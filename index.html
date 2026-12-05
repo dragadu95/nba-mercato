@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NBA Mercato</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: une rédaction sportive : vive, serrée, lisible d'un coup d'œil.
+   IDEA: le fil d'une salle de rédaction NBA : une une, des dépêches, des étiquettes de rubrique.
+   PICTURE: la une (grande dépêche sur bande orange ballon) puis le fil de dépêches.
+   COLOUR and TYPE: blanc cassé, encre #111, orange ballon #ff5a1f ; Barlow Condensed pour les titres, Manrope pour le texte.
+   LAYOUT: colonne de 760px, rubriques en pastilles collantes, dépêches empilées. */
+:root{color-scheme:light dark;--bg:light-dark(#f7f6f3,#0f1012);--card:light-dark(#fff,#18191c);--ink:light-dark(#111214,#f1f0ec);--mut:light-dark(#62656b,#9a9da3);--line:light-dark(#e4e2dc,#2a2b2f);--o:#ff5a1f;--oink:#fff;--soft:light-dark(#efede8,#202125)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:760px;margin:0 auto;padding:0 max(4vw,16px)}
+h1,h2,h3,p{margin:0}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--o);outline-offset:2px;border-radius:6px}
+.cond{font-family:"Barlow Condensed","Arial Narrow",sans-serif;letter-spacing:.005em}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.mast{background:var(--ink);color:var(--bg)}
+.mast .wrap{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding-top:16px;padding-bottom:14px}
+.logo{font-size:34px;font-weight:800;line-height:1;text-transform:uppercase}
+.logo span{color:var(--o)}
+.upd{font-size:13px;opacity:.75;text-align:right}
+</style>
+<header class="mast"><div class="wrap">
+  <h1 class="logo cond">NBA <span>Mercato</span></h1>
+  <p class="upd" id="upd">Chargement…</p>
+</div></header>
+
+<style>
+.une{background:var(--o);color:var(--oink)}
+.une .wrap{padding-top:20px;padding-bottom:22px}
+.kick{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;opacity:.9}
+.une h2{font-size:clamp(30px,7vw,46px);line-height:1;font-weight:800;margin:6px 0 10px;text-wrap:balance}
+.une p{font-size:16px;max-width:62ch}
+.une .meta{margin-top:12px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:14px;font-weight:600}
+.une .go{font:inherit;cursor:pointer;background:var(--oink);color:#111;border-radius:999px;padding:8px 16px;text-decoration:none;font-weight:700;min-height:40px;display:inline-flex;align-items:center}
+.une[hidden]{display:none}
+.brief{background:var(--card);border-bottom:1px solid var(--line)}
+.brief .wrap{padding-top:14px;padding-bottom:14px}
+.brief h3{font-size:20px;font-weight:700;margin-bottom:6px}
+.brief ul{margin:0;padding-left:18px;font-size:15px}
+.brief[hidden]{display:none}
+</style>
+<section class="une" id="une" hidden><div class="wrap">
+  <p class="kick" id="uneK">À la une</p>
+  <h2 class="cond" id="uneT"></h2>
+  <p id="uneR"></p>
+  <div class="meta"><span id="uneS"></span><button class="go" id="uneL" type="button" style="border:0">Lire la fiche</button></div>
+</div></section>
+<section class="brief" id="brief" hidden><div class="wrap"><h3 class="cond">Ce qu'il faut retenir</h3><ul id="briefL"></ul></div></section>
+
+<style>
+.bar{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:10px 0 8px}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-weight:700;font-size:15px;display:flex;align-items:center;gap:6px;white-space:nowrap}
+.chip em{font-style:normal;font-size:12px;color:var(--mut)}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip[aria-pressed=true] em{color:inherit;opacity:.7}
+.tools{display:flex;gap:8px;padding-bottom:10px}
+.in{height:44px;border:1px solid var(--line);border-radius:12px;background:var(--card);padding:0 12px;font-size:16px}
+.in.q{flex:1}
+.in.t{max-width:44%}
+</style>
+<nav class="bar" aria-label="Rubriques"><div class="wrap">
+  <div class="chips" id="cats"></div>
+  <div class="tools"><input class="in q" id="q" type="search" placeholder="Joueur, équipe…" aria-label="Rechercher"><select class="in t" id="team" aria-label="Équipe"><option value="">Toutes les équipes</option></select></div>
+</div></nav>
+
+<style>
+main{padding:14px 0 80px}
+.day{font-size:14px;font-weight:700;color:var(--mut);text-transform:uppercase;letter-spacing:.04em;margin:18px 0 8px}
+.day:first-child{margin-top:4px}
+.it{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:10px}
+.top{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:13px;color:var(--mut);font-weight:600}
+.tag{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.03em;padding:2px 8px;border-radius:6px;background:var(--soft);color:var(--ink)}
+.tag.mercato{background:var(--o);color:#fff}
+.tag.fr{background:#1d3fbf;color:#fff}
+.it h3{font-size:23px;line-height:1.1;font-weight:700;margin:8px 0 6px;text-wrap:balance}
+.it p.r{font-size:15px}
+.foot{display:flex;align-items:center;gap:10px;margin-top:10px;flex-wrap:wrap}
+.src{font-size:14px;font-weight:700}
+.src span{font-weight:500;color:var(--mut)}
+.lnk{margin-left:auto;font-weight:700;font-size:14px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:0 14px;min-height:40px;display:inline-flex;align-items:center}
+.fav{border:1px solid var(--line);background:transparent;border-radius:999px;min-width:40px;min-height:40px;font-size:17px}
+.fav[aria-pressed=true]{background:var(--o);border-color:var(--o);color:#fff}
+.empty{text-align:center;color:var(--mut);padding:50px 10px}
+.empty b{display:block;color:var(--ink);font-size:20px;margin-bottom:4px}
+.more{display:block;margin:10px auto 0;min-height:46px;padding:0 22px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-weight:700}
+.note{font-size:13px;color:var(--mut);text-align:center;margin-top:24px}
+</style>
+<main class="wrap">
+  <div id="list"><p class="empty"><b>Chargement des infos…</b></p></div>
+  <p class="note">Infos et fiches rédigées par Claude à partir de plusieurs sources, citées sous chaque fiche. Les articles d’origine appartiennent à leurs médias.</p>
+</main>
+
+<style>
+.kpi{background:#111;color:#fff;border-radius:14px;padding:14px 18px;margin:18px 0}
+.kpi .rdmeta{color:#ff5a1f;margin:0 0 6px}
+.kpi ul{margin:0;padding-left:18px;font-size:15px;line-height:1.5}
+.kpi li{margin:4px 0}
+.rd{position:fixed;inset:0;z-index:30;background:var(--bg);overflow-y:auto;overscroll-behavior:contain}
+.rd[hidden]{display:none}
+.rdbar{position:sticky;top:0;background:var(--ink);color:var(--bg);display:flex;align-items:center;gap:10px;padding:10px max(4vw,16px)}
+.rdbar button{border:0;background:transparent;color:inherit;font-weight:700;min-height:44px;font-size:16px;display:flex;align-items:center;gap:6px}
+.rdbar .sp{flex:1}
+.rdbody{max-width:680px;margin:0 auto;padding:20px max(4vw,16px) 80px}
+.rdbody h2{font-size:clamp(30px,7vw,42px);line-height:1.02;font-weight:800;margin:10px 0 12px;text-wrap:balance}
+.rdmeta{font-size:14px;color:var(--mut);font-weight:600}
+.rdlead{font-size:18px;line-height:1.5;font-weight:600;margin:14px 0 6px}
+.rdbody h3{font-size:21px;font-weight:700;margin:22px 0 6px;color:var(--o)}
+.rdbody p.t{font-size:17px;line-height:1.65;margin:0 0 10px}
+.rdsrc{margin-top:26px;border-top:1px solid var(--line);padding-top:14px}
+.rdsrc ul{padding-left:18px;margin:6px 0 0}
+.rdsrc li{margin:6px 0}
+.rdorig{display:inline-flex;margin-top:16px;min-height:46px;align-items:center;padding:0 18px;border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:700}
+.wait{background:var(--soft);border-radius:12px;padding:12px 14px;font-size:15px;color:var(--mut);margin-top:14px}
+.it h3{cursor:pointer}
+.read{font-weight:700;font-size:14px;border:0!important;background:var(--o)!important;color:#fff;border-radius:999px;padding:0 16px;min-height:40px}
+</style>
+<div class="rd" id="rd" hidden role="dialog" aria-modal="true" aria-labelledby="rdT">
+  <div class="rdbar"><button id="rdX" type="button">← Retour</button><span class="sp"></span><button id="rdFav" type="button">☆ Garder</button></div>
+  <article class="rdbody"><p class="rdmeta" id="rdK"></p><h2 class="cond" id="rdT"></h2><p class="rdmeta" id="rdM"></p><div id="rdC"></div></article>
+</div>
+<script>
+{
+const CATS=[["tout","Tout"],["mercato","Mercato"],["matchs","Matchs"],["blessures","Blessures"],["francais","Français"],["coulisses","Coulisses"],["draft","Draft & rookies"],["fav","★ Gardés"]];
+const CL=Object.fromEntries(CATS);
+const TEAMS=["Atlanta Hawks","Boston Celtics","Brooklyn Nets","Charlotte Hornets","Chicago Bulls","Cleveland Cavaliers","Dallas Mavericks","Denver Nuggets","Detroit Pistons","Golden State Warriors","Houston Rockets","Indiana Pacers","LA Clippers","Los Angeles Lakers","Memphis Grizzlies","Miami Heat","Milwaukee Bucks","Minnesota Timberwolves","New Orleans Pelicans","New York Knicks","Oklahoma City Thunder","Orlando Magic","Philadelphia 76ers","Phoenix Suns","Portland Trail Blazers","Sacramento Kings","San Antonio Spurs","Toronto Raptors","Utah Jazz","Washington Wizards"];
+let items=[],favs=new Set(),cat="tout",shown=30,db=null,uid=null;
+const $=id=>document.getElementById(id);
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const okUrl=u=>/^https:\/\//.test(u||"")?u:"";
+const dkey=d=>String(d||"").slice(0,10);
+function dayLabel(s){if(!s)return"Date inconnue";const [y,m,d]=s.split("-").map(Number);const t=new Date(y,m-1,d),n=new Date();n.setHours(0,0,0,0);const k=Math.round((n-t)/864e5);if(k==0)return"Aujourd'hui";if(k==1)return"Hier";return t.toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long"})}
+const catsOf=o=>Array.isArray(o.categories)?o.categories.map(String):[String(o.categorie||"")];
+$("team").innerHTML+=TEAMS.map(t=>`<option>${esc(t)}</option>`).join("");
+try{favs=new Set(JSON.parse(localStorage.getItem("nba:fav")||"[]"))}catch(e){}
+try{const c=localStorage.getItem("nba:cat");if(c&&CL[c])cat=c}catch(e){}
+
+function chips(){
+  const n={};CATS.forEach(([k])=>n[k]=0);items.forEach(o=>{n.tout++;catsOf(o).forEach(c=>{if(n[c]!=null)n[c]++});if(favs.has(o.id))n.fav++});
+  $("cats").innerHTML=CATS.map(([k,l])=>`<button class="chip" data-c="${k}" aria-pressed="${cat==k}">${l}<em>${n[k]}</em></button>`).join("");
+}
+function une(){
+  const L=[...items].sort((a,b)=>String(b.date).localeCompare(String(a.date))||String(b.ajouteLe||"").localeCompare(String(a.ajouteLe||"")));
+  const u=L.find(o=>o.une)||L[0];
+  if(!u){$("une").hidden=true;return}
+  $("une").hidden=false;$("uneK").textContent="À la une · "+(CL[catsOf(u)[0]]||"NBA");$("uneT").textContent=u.titre||"";$("uneR").textContent=u.resume||"";
+  $("uneS").textContent=(u.source||"")+" · "+dayLabel(dkey(u.date)).toLowerCase();$("uneL").dataset.o=u.id;
+}
+function render(){
+  chips();
+  const q=$("q").value.trim().toLowerCase(),tm=$("team").value;
+  let L=items.filter(o=>(cat=="tout"||(cat=="fav"?favs.has(o.id):catsOf(o).includes(cat)))
+    &&(!tm||(Array.isArray(o.equipes)&&o.equipes.map(String).includes(tm)))
+    &&(!q||[o.titre,o.resume,o.source,...(o.equipes||[]),...(o.joueurs||[])].map(x=>String(x??"")).join(" ").toLowerCase().includes(q)));
+  L.sort((a,b)=>String(b.date).localeCompare(String(a.date))||String(b.ajouteLe||"").localeCompare(String(a.ajouteLe||"")));
+  if(!L.length){$("list").innerHTML=`<p class="empty"><b>${cat=="fav"?"Rien de gardé pour l'instant":"Aucune info ici"}</b>${cat=="fav"?"Appuie sur ☆ pour garder une info.":"Essaie une autre rubrique ou équipe."}</p>`;return}
+  let out="",last=null;
+  for(const o of L.slice(0,shown)){
+    const d=dkey(o.date);if(d!==last){out+=`<p class="day">${esc(dayLabel(d))}</p>`;last=d}
+    const cs=catsOf(o),url=okUrl(o.url);
+    out+=`<article class="it"><div class="top">${cs.map(c=>CL[c]?`<span class="tag ${c=="mercato"?"mercato":c=="francais"?"fr":""}">${esc(CL[c])}</span>`:"").join("")}${(o.equipes||[]).slice(0,3).map(esc).join(" · ")}</div>
+    <h3 class="cond" data-o="${esc(o.id)}">${esc(o.titre)}</h3><p class="r">${esc(o.resume)}</p>
+    <div class="foot"><span class="src">${esc(o.source)}${o.langue=="en"?" <span>· en anglais</span>":""}</span>
+    <button class="fav" data-f="${esc(o.id)}" aria-pressed="${favs.has(o.id)}" aria-label="Garder">${favs.has(o.id)?"★":"☆"}</button>
+    <button class="read lnk" data-o="${esc(o.id)}">${o.fiche?"Lire la fiche":"Lire"}</button></div></article>`;
+  }
+  if(L.length>shown)out+=`<button class="more" id="more">Voir ${Math.min(30,L.length-shown)} infos de plus</button>`;
+  $("list").innerHTML=out;
+}
+$("cats").addEventListener("click",e=>{const b=e.target.closest("[data-c]");if(!b)return;cat=b.dataset.c;shown=30;try{localStorage.setItem("nba:cat",cat)}catch(err){}render();document.querySelector(".bar").scrollIntoView({behavior:"smooth"})});
+$("q").addEventListener("input",()=>{shown=30;render()});
+$("team").addEventListener("change",()=>{shown=30;render()});
+$("list").addEventListener("click",async e=>{
+  if(e.target.id=="more"){shown+=30;render();return}
+  const r=e.target.closest("[data-o]");if(r){openRd(r.dataset.o);return}
+  const f=e.target.closest("[data-f]");if(!f)return;const id=f.dataset.f;
+  favs.has(id)?favs.delete(id):favs.add(id);
+  try{localStorage.setItem("nba:fav",JSON.stringify([...favs]))}catch(err){}
+  render();
+});
+let openId=null;
+function openRd(id){
+  const o=items.find(x=>x.id==id);if(!o)return;openId=id;
+  const f=o.fiche&&typeof o.fiche=="object"?o.fiche:null;
+  $("rdK").textContent=catsOf(o).map(c=>CL[c]).filter(Boolean).join(" · ")+((o.equipes||[]).length?" — "+o.equipes.slice(0,3).join(", "):"");
+  $("rdT").textContent=o.titre||"";
+  const ns=f&&Array.isArray(f.sources)?f.sources.length:0;
+  $("rdM").textContent=dayLabel(dkey(o.date))+" · rédigé par Claude à partir de "+(ns>1?ns+" sources":"la source citée");
+  const par=t=>String(t||"").split(/\n+/).filter(Boolean).map(x=>`<p class="t">${esc(x)}</p>`).join("");
+  let h=`<p class="rdlead">${esc(o.resume)}</p>`;
+  if(f){const ch=Array.isArray(f.chiffres)?f.chiffres.filter(x=>typeof x=="string"&&x).slice(0,6):[];
+    if(f.quoi)h+=`<h3 class="cond">Ce qui s'est passé</h3>${par(f.quoi)}`;
+    if(ch.length)h+=`<div class="kpi"><p class="rdmeta">Les chiffres clés</p><ul>${ch.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`;
+    if(f.contexte)h+=`<h3 class="cond">Le contexte</h3>${par(f.contexte)}`;
+    if(f.analyse)h+=`<h3 class="cond">L'analyse</h3>${par(f.analyse)}`;
+    if(f.suite)h+=`<h3 class="cond">La suite</h3>${par(f.suite)}`;
+    const w=[o.resume,f.quoi,f.contexte,f.analyse,f.suite,...ch].join(" ").split(/\s+/).filter(Boolean).length;
+    $("rdM").textContent+=" · "+Math.max(1,Math.round(w/200))+" min de lecture"}
+  else h+=`<p class="wait">La fiche complète de cette info est en préparation : l'agent la rédige à son prochain passage.</p>`;
+  const srcs=(f&&Array.isArray(f.sources)?f.sources:[]).filter(x=>x&&okUrl(x.url));
+  if(!srcs.find(x=>x.url==o.url)&&okUrl(o.url))srcs.unshift({nom:o.source,url:o.url});
+  h+=`<div class="rdsrc"><p class="rdmeta">Sources</p><ul>${srcs.map(x=>`<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.nom||"Article")}</a></li>`).join("")}</ul>${okUrl(o.url)?`<a class="rdorig" href="${esc(o.url)}" target="_blank" rel="noopener">Article d'origine (${esc(o.source)}) →</a>`:""}</div>`;
+  $("rdC").innerHTML=h;$("rdFav").textContent=favs.has(id)?"★ Gardé":"☆ Garder";
+  $("rd").hidden=false;$("rd").scrollTop=0;document.body.style.overflow="hidden";
+}
+function closeRd(){$("rd").hidden=true;openId=null;document.body.style.overflow=""}
+$("rdX").addEventListener("click",closeRd);
+document.addEventListener("keydown",e=>{if(e.key=="Escape"&&!$("rd").hidden)closeRd()});
+$("rdFav").addEventListener("click",async()=>{if(!openId)return;favs.has(openId)?favs.delete(openId):favs.add(openId);try{localStorage.setItem("nba:fav",JSON.stringify([...favs]))}catch(err){}$("rdFav").textContent=favs.has(openId)?"★ Gardé":"☆ Garder";render();});
+$("uneL").addEventListener("click",()=>openRd($("uneL").dataset.o));
+const showMeta=m=>{$("upd").textContent=m&&m.quand?`Mis à jour ${String(m.quand)}`:"";
+  const b=m&&Array.isArray(m.retenir)?m.retenir.filter(x=>typeof x=="string"&&x).slice(0,4):[];$("brief").hidden=!b.length;$("briefL").innerHTML=b.map(x=>`<li>${esc(x)}</li>`).join("")};
+async function fromFile(){
+  try{const r=await fetch("data.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw 0;const j=await r.json();
+    items=(Array.isArray(j.articles)?j.articles:[]).filter(a=>a&&typeof a=="object"&&a.id).sort((a,b)=>String(b.date||"").localeCompare(String(a.date||"")));
+    showMeta(j);une();render();if(!items.length)throw 0}
+  catch(e){if(items.length)return;$("upd").textContent="";$("list").innerHTML='<p class="empty"><b>Les infos arrivent bientôt</b><br>Repasse dans quelques minutes.</p>'}
+}
+fromFile();
+setInterval(()=>{if(!document.hidden)fromFile()},10*60*1000);
+}
+</script>
+</body>
+</html>
