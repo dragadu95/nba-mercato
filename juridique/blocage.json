@@ -1,8 +1,22 @@
 {
- "maj": "2026-12-05T19:15",
- "par": "mise en place",
- "veille": {"bloque": false, "raison": "", "depuis": ""},
- "publication": {"bloque": false, "raison": "", "depuis": ""},
+ "maj": "2026-12-05T23:50",
+ "par": "juriste",
+ "veille": {
+  "bloque": false,
+  "raison": "",
+  "depuis": ""
+ },
+ "publication": {
+  "bloque": false,
+  "raison": "",
+  "depuis": ""
+ },
  "sources_interdites": [],
- "sujets_interdits": []
+ "sujets_interdits": [
+  {
+   "sujet": "Détails de l'état de santé de Kristaps Porzingis (nature de la maladie, conséquences sur sa vie ou sa carrière) au-delà de ce que l'équipe ou le joueur ont annoncé eux-mêmes",
+   "raison": "Problème de santé non détaillé officiellement : vie privée (Code civil art. 9, charte §4). Les infos sportives (absence, rumeurs d'échange attribuées) restent possibles.",
+   "depuis": "2026-12-05T23:50"
+  }
+ ]
 }
