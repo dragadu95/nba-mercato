@@ -289,7 +289,7 @@ function videos(v){
   $("vids").hidden=!L.length;
   $("vrow").innerHTML=L.map(x=>`<div class="vc"><button class="vplay" type="button" data-v="${esc(x.youtubeId)}" aria-label="Lire la vidéo : ${esc(x.titre)}" style="background-image:url('https://i.ytimg.com/vi/${esc(x.youtubeId)}/hqdefault.jpg')"></button><p>${esc(x.titre)}</p><small>${esc(x.chaine||"YouTube")} · <a href="https://www.youtube.com/watch?v=${esc(x.youtubeId)}" target="_blank" rel="noopener">ouvrir sur YouTube</a></small></div>`).join("");
 }
-$("vrow").addEventListener("click",e=>{const b=e.target.closest("[data-v]");if(!b)return;const f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+b.dataset.v+"?autoplay=1&rel=0";f.title="Vidéo";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;b.replaceWith(f)});
+$("vrow").addEventListener("click",e=>{const b=e.target.closest("[data-v]");if(!b)return;const f=document.createElement("iframe");f.referrerPolicy="strict-origin-when-cross-origin";const og=location.origin&&location.origin!="null"?"&origin="+encodeURIComponent(location.origin):"";f.src="https://www.youtube-nocookie.com/embed/"+b.dataset.v+"?autoplay=1&rel=0&playsinline=1"+og;f.title="Vidéo";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;b.replaceWith(f)});
 async function fromFile(){
   try{const r=await fetch("data.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw 0;const j=await r.json();
     items=(Array.isArray(j.articles)?j.articles:[]).filter(a=>a&&typeof a=="object"&&a.id).sort((a,b)=>String(b.date||"").localeCompare(String(a.date||"")));
