@@ -27,6 +27,26 @@
    }
   ]
  },
+ "soir": {
+  "date": "2026-12-05",
+  "source": "CBS Sports",
+  "matchs": [
+   {
+    "ext": "Boston Celtics",
+    "dom": "Detroit Pistons",
+    "heure": "01h30",
+    "note": "NBA Cup · quart de finale",
+    "diffuseur": ""
+   },
+   {
+    "ext": "Memphis Grizzlies",
+    "dom": "Portland Trail Blazers",
+    "heure": "04h00",
+    "note": "NBA Cup · quart de finale",
+    "diffuseur": ""
+   }
+  ]
+ },
  "classement": {
   "maj": "2026-12-04",
   "source": "Basketball-Reference, mis à jour avec les matchs du 4 décembre",
@@ -588,10 +608,10 @@
   },
   {
    "id": "2026-12-05-cunningham-forfait-cup",
-   "titre": "Detroit sans Cade Cunningham pour son quart de finale à Boston",
+   "titre": "Detroit sans Cade Cunningham pour son quart de finale face à Boston",
    "resume": "Le meneur des Pistons manquera samedi soir le quart de finale de NBA Cup contre les Celtics, à cause d'une tendinopathie au genou droit. Ce sera son sixième match d'absence d'affilée.",
    "fiche": {
-    "quoi": "Les Pistons ont confirmé que Cade Cunningham ne jouera pas le quart de finale de NBA Cup face à Boston, samedi soir (dans la nuit de samedi à dimanche, heure de Paris). En cause, une tendinopathie au genou droit, a rapporté Vincent Goodwill d'ESPN.\nC'est son sixième forfait consécutif. Son dernier match remonte au 22 novembre contre Atlanta : 5 points mais 15 passes, son record de la saison.",
+    "quoi": "Les Pistons ont confirmé que Cade Cunningham ne jouera pas le quart de finale de NBA Cup face à Boston, samedi soir à Detroit (dans la nuit de samedi à dimanche, heure de Paris). En cause, une tendinopathie au genou droit, a rapporté Vincent Goodwill d'ESPN.\nC'est son sixième forfait consécutif. Son dernier match remonte au 22 novembre contre Atlanta : 5 points mais 15 passes, son record de la saison.",
     "chiffres": [
      "24,2 points, 8,3 passes, 5,1 rebonds en 15 matchs",
      "6e match d'absence consécutif",
