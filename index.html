@@ -64,6 +64,27 @@ a{color:inherit}
 <section class="brief" id="brief" hidden><div class="wrap"><h3 class="cond">Ce qu'il faut retenir</h3><ul id="briefL"></ul></div></section>
 
 <style>
+.vids{background:var(--ink);color:var(--bg)}
+.vids .wrap{padding-top:14px;padding-bottom:16px}
+.vids h3{font-size:22px;font-weight:800;text-transform:uppercase;margin-bottom:10px}
+.vids h3 span{color:var(--o)}
+.vrow{display:flex;gap:12px;overflow-x:auto;scrollbar-width:thin;padding-bottom:4px;scroll-snap-type:x mandatory}
+.vc{flex:none;width:min(78vw,300px);scroll-snap-align:start}
+.vplay{position:relative;display:block;width:100%;aspect-ratio:16/9;border:0;padding:0;border-radius:10px;overflow:hidden;background:#000 center/cover no-repeat}
+.vplay::after{content:"▶";position:absolute;inset:auto auto 10px 10px;width:44px;height:44px;border-radius:50%;background:var(--o);color:#fff;display:grid;place-items:center;font-size:18px}
+.vc iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:10px;display:block}
+.vc p{font-size:14px;font-weight:600;line-height:1.3;margin-top:6px}
+.vc small{display:block;font-size:12px;opacity:.7;margin-top:2px}
+.vc small a{color:inherit}
+.vids[hidden]{display:none}
+.it.grand{border:2px solid var(--o)}
+.it.grand .gk{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:var(--o)}
+.it.grand h3{font-size:27px}
+.rdbody .chapo{font-size:19px;line-height:1.5;font-weight:700;margin:14px 0 8px;border-left:4px solid var(--o);padding-left:12px}
+</style>
+<section class="vids" id="vids" hidden><div class="wrap"><h3 class="cond">Les vidéos <span>de la nuit</span></h3><div class="vrow" id="vrow"></div></div></section>
+
+<style>
 .bar{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:10px 0 8px}
 .chips::-webkit-scrollbar{display:none}
@@ -105,7 +126,7 @@ main{padding:14px 0 80px}
 </style>
 <main class="wrap">
   <div id="list"><p class="empty"><b>Chargement des infos…</b></p></div>
-  <p class="note">Infos et fiches rédigées par Claude à partir de plusieurs sources, citées sous chaque fiche. Les articles d’origine appartiennent à leurs médias.</p>
+  <p class="note">Infos, fiches et grands formats rédigés par Claude à partir de plusieurs sources, citées sous chaque texte. Les articles d’origine appartiennent à leurs médias ; les vidéos sont celles des chaînes officielles, lues depuis YouTube.</p>
 </main>
 
 <style>
@@ -138,7 +159,7 @@ main{padding:14px 0 80px}
 </div>
 <script>
 {
-const CATS=[["tout","Tout"],["mercato","Mercato"],["matchs","Matchs"],["blessures","Blessures"],["francais","Français"],["coulisses","Coulisses"],["draft","Draft & rookies"],["fav","★ Gardés"]];
+const CATS=[["tout","Tout"],["grands","Grands formats"],["mercato","Mercato"],["matchs","Matchs"],["blessures","Blessures"],["francais","Français"],["coulisses","Coulisses"],["draft","Draft & rookies"],["fav","★ Gardés"]];
 const CL=Object.fromEntries(CATS);
 const TEAMS=["Atlanta Hawks","Boston Celtics","Brooklyn Nets","Charlotte Hornets","Chicago Bulls","Cleveland Cavaliers","Dallas Mavericks","Denver Nuggets","Detroit Pistons","Golden State Warriors","Houston Rockets","Indiana Pacers","LA Clippers","Los Angeles Lakers","Memphis Grizzlies","Miami Heat","Milwaukee Bucks","Minnesota Timberwolves","New Orleans Pelicans","New York Knicks","Oklahoma City Thunder","Orlando Magic","Philadelphia 76ers","Phoenix Suns","Portland Trail Blazers","Sacramento Kings","San Antonio Spurs","Toronto Raptors","Utah Jazz","Washington Wizards"];
 let items=[],favs=new Set(),cat="tout",shown=30,db=null,uid=null;
@@ -147,7 +168,9 @@ const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 const okUrl=u=>/^https:\/\//.test(u||"")?u:"";
 const dkey=d=>String(d||"").slice(0,10);
 function dayLabel(s){if(!s)return"Date inconnue";const [y,m,d]=s.split("-").map(Number);const t=new Date(y,m-1,d),n=new Date();n.setHours(0,0,0,0);const k=Math.round((n-t)/864e5);if(k==0)return"Aujourd'hui";if(k==1)return"Hier";return t.toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long"})}
-const catsOf=o=>Array.isArray(o.categories)?o.categories.map(String):[String(o.categorie||"")];
+const isGrand=o=>o.format=="grand"&&o.papier&&typeof o.papier=="object";
+const GENRES={analyse:"Analyse",portrait:"Portrait",dossier:"Dossier mercato",recap:"Récap de la semaine",enquete:"Grand format",actu:"Grand format"};
+const catsOf=o=>{const c=Array.isArray(o.categories)?o.categories.map(String):[String(o.categorie||"")];return isGrand(o)?["grands",...c]:c};
 $("team").innerHTML+=TEAMS.map(t=>`<option>${esc(t)}</option>`).join("");
 try{favs=new Set(JSON.parse(localStorage.getItem("nba:fav")||"[]"))}catch(e){}
 try{const c=localStorage.getItem("nba:cat");if(c&&CL[c])cat=c}catch(e){}
@@ -175,11 +198,12 @@ function render(){
   for(const o of L.slice(0,shown)){
     const d=dkey(o.date);if(d!==last){out+=`<p class="day">${esc(dayLabel(d))}</p>`;last=d}
     const cs=catsOf(o),url=okUrl(o.url);
-    out+=`<article class="it"><div class="top">${cs.map(c=>CL[c]?`<span class="tag ${c=="mercato"?"mercato":c=="francais"?"fr":""}">${esc(CL[c])}</span>`:"").join("")}${(o.equipes||[]).slice(0,3).map(esc).join(" · ")}</div>
+    const g=isGrand(o);
+    out+=`<article class="it${g?" grand":""}">${g?`<p class="gk">${esc(GENRES[o.genre]||"Grand format")}</p>`:""}<div class="top">${cs.filter(c=>c!="grands").map(c=>CL[c]?`<span class="tag ${c=="mercato"?"mercato":c=="francais"?"fr":""}">${esc(CL[c])}</span>`:"").join("")}${(o.equipes||[]).slice(0,3).map(esc).join(" · ")}</div>
     <h3 class="cond" data-o="${esc(o.id)}">${esc(o.titre)}</h3><p class="r">${esc(o.resume)}</p>
     <div class="foot"><span class="src">${esc(o.source)}${o.langue=="en"?" <span>· en anglais</span>":""}</span>
     <button class="fav" data-f="${esc(o.id)}" aria-pressed="${favs.has(o.id)}" aria-label="Garder">${favs.has(o.id)?"★":"☆"}</button>
-    <button class="read lnk" data-o="${esc(o.id)}">${o.fiche?"Lire la fiche":"Lire"}</button></div></article>`;
+    <button class="read lnk" data-o="${esc(o.id)}">${g?"Lire l'article":o.fiche?"Lire la fiche":"Lire"}</button></div></article>`;
   }
   if(L.length>shown)out+=`<button class="more" id="more">Voir ${Math.min(30,L.length-shown)} infos de plus</button>`;
   $("list").innerHTML=out;
@@ -204,7 +228,20 @@ function openRd(id){
   const ns=f&&Array.isArray(f.sources)?f.sources.length:0;
   $("rdM").textContent=dayLabel(dkey(o.date))+" · rédigé par Claude à partir de "+(ns>1?ns+" sources":"la source citée");
   const par=t=>String(t||"").split(/\n+/).filter(Boolean).map(x=>`<p class="t">${esc(x)}</p>`).join("");
-  let h=`<p class="rdlead">${esc(o.resume)}</p>`;
+  let h="";
+  if(isGrand(o)){const p=o.papier,secs=Array.isArray(p.sections)?p.sections.filter(s=>s&&s.texte):[];
+    $("rdK").textContent=(GENRES[o.genre]||"Grand format")+((o.equipes||[]).length?" — "+o.equipes.slice(0,3).join(", "):"");
+    h+=`<p class="chapo">${esc(p.chapo||o.resume)}</p>`;
+    secs.forEach((s,i)=>{if(s.intertitre)h+=`<h3 class="cond">${esc(s.intertitre)}</h3>`;h+=par(s.texte);
+      if(i==0&&p.encadre&&Array.isArray(p.encadre.lignes)){const ls=p.encadre.lignes.filter(x=>typeof x=="string"&&x).slice(0,8);if(ls.length)h+=`<div class="kpi"><p class="rdmeta">${esc(p.encadre.titre||"Les chiffres clés")}</p><ul>${ls.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`}});
+    const w=[p.chapo,...secs.map(s=>s.texte)].join(" ").split(/\s+/).filter(Boolean).length;
+    const ns=Array.isArray(p.sources)?p.sources.length:0;
+    $("rdM").textContent=dayLabel(dkey(o.date))+" · rédigé par Claude à partir de "+ns+" sources · "+Math.max(1,Math.round(w/200))+" min de lecture";
+    const srcs=(Array.isArray(p.sources)?p.sources:[]).filter(x=>x&&okUrl(x.url));
+    h+=`<div class="rdsrc"><p class="rdmeta">Sources</p><ul>${srcs.map(x=>`<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.nom||"Article")}</a></li>`).join("")}</ul></div>`;
+    $("rdC").innerHTML=h;$("rdFav").textContent=favs.has(id)?"★ Gardé":"☆ Garder";
+    $("rd").hidden=false;$("rd").scrollTop=0;document.body.style.overflow="hidden";return}
+  h=`<p class="rdlead">${esc(o.resume)}</p>`;
   if(f){const ch=Array.isArray(f.chiffres)?f.chiffres.filter(x=>typeof x=="string"&&x).slice(0,6):[];
     if(f.quoi)h+=`<h3 class="cond">Ce qui s'est passé</h3>${par(f.quoi)}`;
     if(ch.length)h+=`<div class="kpi"><p class="rdmeta">Les chiffres clés</p><ul>${ch.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`;
@@ -227,10 +264,16 @@ $("rdFav").addEventListener("click",async()=>{if(!openId)return;favs.has(openId)
 $("uneL").addEventListener("click",()=>openRd($("uneL").dataset.o));
 const showMeta=m=>{$("upd").textContent=m&&m.quand?`Mis à jour ${String(m.quand)}`:"";
   const b=m&&Array.isArray(m.retenir)?m.retenir.filter(x=>typeof x=="string"&&x).slice(0,4):[];$("brief").hidden=!b.length;$("briefL").innerHTML=b.map(x=>`<li>${esc(x)}</li>`).join("")};
+function videos(v){
+  const L=(Array.isArray(v)?v:[]).filter(x=>x&&/^[A-Za-z0-9_-]{11}$/.test(String(x.youtubeId||""))).slice(0,12);
+  $("vids").hidden=!L.length;
+  $("vrow").innerHTML=L.map(x=>`<div class="vc"><button class="vplay" type="button" data-v="${esc(x.youtubeId)}" aria-label="Lire la vidéo : ${esc(x.titre)}" style="background-image:url('https://i.ytimg.com/vi/${esc(x.youtubeId)}/hqdefault.jpg')"></button><p>${esc(x.titre)}</p><small>${esc(x.chaine||"YouTube")} · <a href="https://www.youtube.com/watch?v=${esc(x.youtubeId)}" target="_blank" rel="noopener">ouvrir sur YouTube</a></small></div>`).join("");
+}
+$("vrow").addEventListener("click",e=>{const b=e.target.closest("[data-v]");if(!b)return;const f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+b.dataset.v+"?autoplay=1&rel=0";f.title="Vidéo";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;b.replaceWith(f)});
 async function fromFile(){
   try{const r=await fetch("data.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw 0;const j=await r.json();
     items=(Array.isArray(j.articles)?j.articles:[]).filter(a=>a&&typeof a=="object"&&a.id).sort((a,b)=>String(b.date||"").localeCompare(String(a.date||"")));
-    showMeta(j);une();render();if(!items.length)throw 0}
+    showMeta(j);videos(j.videos);une();render();if(!items.length)throw 0}
   catch(e){if(items.length)return;$("upd").textContent="";$("list").innerHTML='<p class="empty"><b>Les infos arrivent bientôt</b><br>Repasse dans quelques minutes.</p>'}
 }
 fromFile();
