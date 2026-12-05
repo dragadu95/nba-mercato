@@ -8,6 +8,8 @@ Aucune licence n'est devinée : sans auteur ou sans licence autorisée, pas de p
 Tourne dans GitHub Actions (.github/workflows/phototheque.yml).
 """
 import datetime as dt
+import os
+import unicodedata
 import html
 import json
 import re
@@ -23,7 +25,12 @@ DATA = "data.json"
 MAX_PAR_PASSAGE = 120
 RECHERCHE_OK_JOURS = 30      # on revérifie une photo trouvée au bout de 30 jours
 RECHERCHE_VIDE_JOURS = 7     # on recherche à nouveau un joueur sans photo au bout de 7 jours
-EXCLUS = re.compile(r"logo|signature|autograph|card|carte|jersey|maillot|cartoon|caricature|drawing|dessin|mural|statue|wax|poster|affiche|screenshot|capture", re.I)
+EXCLUS = re.compile(r"logo|signature|autograph|card|carte|jersey|maillot|cartoon|caricature|drawing|dessin|mural|statue|wax|poster|affiche|screenshot|capture|white house|president|parade|ceremon|interview|press conference|conférence|wheelchair|paralymp|\bCES\b|award|gala|wedding|mariage|family|famille|school|lycée|high school|celebrat|visit|meets|with fans|selfie", re.I)
+PLUSIEURS = re.compile(r"\b(and|et|und|y|with|avec|mit|&)\b|,.+,", re.I)
+
+
+def simple(t):
+    return "".join(c for c in unicodedata.normalize("NFD", t or "") if unicodedata.category(c) != "Mn").lower()
 SPORT = re.compile(r"basket|nba|game|match|playoff|cup|spurs|lakers|celtics|warriors|knicks|vs\.?|against|court|dunk|layup|shoot|draft|summer league|olymp|fiba|eurobasket|world cup|équipe de france|france", re.I)
 
 
@@ -55,7 +62,6 @@ def appel(params):
 
 
 def chercher(joueur):
-    nom = joueur.split()[-1]
     res = appel({
         "action": "query", "generator": "search", "gsrnamespace": "6",
         "gsrsearch": f'"{joueur}" filetype:bitmap', "gsrlimit": "25",
@@ -79,7 +85,15 @@ def chercher(joueur):
             continue
         if EXCLUS.search(titre) or EXCLUS.search(desc[:200]):
             continue
-        if nom.lower() not in (titre + " " + desc + " " + cats).lower():
+        # le nom de famille doit être dans le TITRE du fichier, le prénom dans le titre ou la description
+        prenom = joueur.split()[0]
+        nom_sans_suffixe = [w for w in joueur.split() if w.rstrip(".").lower() not in ("jr", "sr", "ii", "iii", "iv")][-1]
+        if simple(nom_sans_suffixe) not in simple(titre):
+            continue
+        if simple(prenom) not in simple(titre + " " + desc):
+            continue
+        # pas de photo de groupe : un seul nom de personne dans le titre
+        if PLUSIEURS.search(re.sub(r"\(.*?\)", "", titre.replace("File:", ""))):
             continue
         if not SPORT.search(titre + " " + desc + " " + cats):
             continue
@@ -153,6 +167,7 @@ def main():
         "source": "Wikimedia Commons, licences CC0, domaine public, CC BY et CC BY-SA uniquement",
         "joueurs": dict(sorted(fiches.items())),
     }
+    os.makedirs(os.path.dirname(OUT), exist_ok=True)
     json.dump(base, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     ok = sum(1 for v in fiches.values() if not v.get("aucune"))
     print(f"{faits} joueurs recherchés, {ok} photos au total sur {len(fiches)} joueurs")
