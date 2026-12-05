@@ -1,1 +1,395 @@
-{"maj": "", "pistes": []}
+{
+ "maj": "2026-12-05T21:40",
+ "pistes": [
+  {
+   "id": "2026-12-05-kawhi-leonard-retour-decembre",
+   "type": "actu",
+   "titre": "Kawhi Leonard pourrait rejouer en décembre avec Toronto",
+   "resume": "Absent depuis le 23 octobre, l'ailier des Raptors a reçu le feu vert pour les contacts à l'entraînement ; un retour dans le courant du mois est envisagé.",
+   "importance": 4,
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "Toronto Raptors"
+   ],
+   "joueurs": [
+    "Kawhi Leonard"
+   ],
+   "faits": [
+    "Retour possible courant décembre selon Shams Charania (ESPN, émission NBA Today)",
+    "Autorisé à reprendre les contacts à l'entraînement (ESPN)",
+    "19 matchs manqués d'affilée depuis le 23 octobre (ESPN)",
+    "Absence classée en gestion d'une blessure au genou (ESPN)"
+   ],
+   "sources": [
+    {
+     "nom": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-05",
+   "vuLe": "2026-12-05T21:40"
+  },
+  {
+   "id": "2026-12-05-monk-cheville-version-espn",
+   "type": "actu",
+   "titre": "Affaire Malik Monk : ESPN évoque une cheville raide",
+   "resume": "Après la sanction infligée par les Kings, un article d'ESPN avance qu'une gêne à la cheville expliquerait pourquoi Monk n'est pas entré en jeu lors de l'avant-dernier match de Doug Christie.",
+   "importance": 3,
+   "categories": [
+    "coulisses"
+   ],
+   "equipes": [
+    "Sacramento Kings"
+   ],
+   "joueurs": [
+    "Malik Monk"
+   ],
+   "faits": [
+    "Selon des sources de Shams Charania (ESPN), Monk a refusé d'entrer en jeu contre New Orleans à la demande de Doug Christie",
+    "Les Kings l'ont mis à l'amende et l'ont laissé sur le banc contre Phoenix (ESPN, Anthony Slater)",
+    "Kris Rhim (ESPN) rapporte qu'une cheville raide l'a empêché d'entrer en jeu",
+    "Temps de jeu de Monk : 16,7 minutes par match cette saison contre 22 la saison passée (ESPN)",
+    "Rapporter les deux versions, chacune attribuée, sans trancher"
+   ],
+   "sources": [
+    {
+     "nom": "ESPN (Anthony Slater)",
+     "url": "https://www.espn.com/nba/story/_/id/50679190/inside-kings-doug-christie-fired-vivek",
+     "langue": "en"
+    },
+    {
+     "nom": "ESPN (Kris Rhim)",
+     "url": "https://www.espn.com/nba/story/_/id/50687617/tight-ankle-kept-monk-dnp-days-kings-fired-christie",
+     "langue": "en"
+    },
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/malik-monk-reportedly-fined-by-kings.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-05",
+   "vuLe": "2026-12-05T21:40"
+  },
+  {
+   "id": "2026-12-05-curry-reprend-entrainement",
+   "type": "actu",
+   "titre": "Stephen Curry de retour à l'entraînement",
+   "resume": "Touché aux obliques, le meneur des Warriors a repris l'entraînement collectif et se rapproche d'un retour au jeu.",
+   "importance": 3,
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "Golden State Warriors"
+   ],
+   "joueurs": [
+    "Stephen Curry"
+   ],
+   "faits": [
+    "Curry a participé à l'entraînement des Warriors (ESPN)",
+    "Il soigne une élongation aux obliques (Hoops Rumors, d'après Janie McCauley d'Associated Press)",
+    "Aucune date de retour officielle communiquée par l'équipe à ce stade (ESPN)"
+   ],
+   "sources": [
+    {
+     "nom": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50687095/stephen-curry-back-warriors-practice-nears-return",
+     "langue": "en"
+    },
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/pacific-notes-curry-booker-brooks-wagler.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-05",
+   "vuLe": "2026-12-05T21:40"
+  },
+  {
+   "id": "2026-12-05-quarts-samedi-effectifs",
+   "type": "actu",
+   "titre": "Quarts de NBA Cup de samedi : les incertitudes à Portland",
+   "resume": "Outre Lillard, forfait, Portland attend des nouvelles de Jrue Holiday et Robert Williams avant d'accueillir Memphis ; Detroit reçoit Boston sans Cunningham.",
+   "importance": 3,
+   "categories": [
+    "blessures",
+    "matchs"
+   ],
+   "equipes": [
+    "Portland Trail Blazers",
+    "Memphis Grizzlies",
+    "Detroit Pistons",
+    "Boston Celtics"
+   ],
+   "joueurs": [
+    "Damian Lillard",
+    "Jrue Holiday",
+    "Robert Williams III",
+    "Cade Cunningham"
+   ],
+   "faits": [
+    "Jrue Holiday (épaule gauche) et Robert Williams (maladie) incertains contre Memphis (Hoops Rumors)",
+    "Lillard manque un 5e match de suite, gestion du mollet droit, selon Marc Stein (Hoops Rumors)",
+    "Cunningham manque un 6e match de suite pour une tendinopathie du genou droit, selon Vincent Goodwill (ESPN)",
+    "Cunningham tournait à 24,2 points, 8,3 passes et 5,1 rebonds en 15 matchs (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/injury-notes-dort-harris-sixers-trail-blazers.html",
+     "langue": "en"
+    },
+    {
+     "nom": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50687378/pistons-cade-cunningham-nba-cup-game-vs-celtics",
+     "langue": "en"
+    },
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/central-notes-cunningham-pistons-stewart-haliburton-siakam.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-05",
+   "vuLe": "2026-12-05T21:40"
+  },
+  {
+   "id": "2026-12-05-portrait-dylan-harper",
+   "type": "portrait",
+   "titre": "Dylan Harper, l'autre arme des Spurs",
+   "resume": "31 points dans le quart à Dallas aux côtés de Wembanyama : le jeune arrière s'installe dans le cinq le plus efficace de la ligue.",
+   "angle": "Comment Dylan Harper est devenu le deuxième danger offensif d'un cinq des Spurs qui écrase tout, et ce que ça change pour Wembanyama.",
+   "importance": 3,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "San Antonio Spurs"
+   ],
+   "joueurs": [
+    "Dylan Harper",
+    "Victor Wembanyama"
+   ],
+   "faits": [
+    "31 points contre Dallas en quart de NBA Cup (Basket USA)",
+    "Wembanyama 40 points, 6 rebonds, 2 contres dans le même match (Hoops Rumors)",
+    "Le cinq Wembanyama-Harper-Castle-Fox-Vassell est à +100 en 146 minutes (Hoops Rumors)",
+    "Fox a signé un triple-double, 19 points, 13 passes, 10 rebonds (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/969431/victor-wembanyama-et-dylan-harper-ont-le-dernier-mot-face-a-cooper-flagg/",
+     "langue": "fr"
+    },
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/southwest-notes-irving-flagg-wembanyama-fox-sengun.html",
+     "langue": "en"
+    },
+    {
+     "nom": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50690481/victor-wembanyama-calls-spurs-starting-five-nba-best-nba-cup-win",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-05",
+   "vuLe": "2026-12-05T21:40"
+  },
+  {
+   "id": "2026-12-05-analyse-dernier-carre-nba-cup",
+   "type": "analyse",
+   "titre": "NBA Cup : qui peut aller au bout ?",
+   "resume": "Spurs et Hawks sont en demi-finale ; Pistons-Celtics et Blazers-Grizzlies donnent les deux derniers billets samedi soir.",
+   "angle": "Forces et failles des quatre futurs demi-finalistes, avec des absences majeures (Cunningham, Lillard) qui pèsent sur le tableau.",
+   "importance": 3,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "San Antonio Spurs",
+    "Atlanta Hawks",
+    "Detroit Pistons",
+    "Boston Celtics",
+    "Portland Trail Blazers",
+    "Memphis Grizzlies"
+   ],
+   "joueurs": [
+    "Victor Wembanyama",
+    "Aaron Wiggins"
+   ],
+   "faits": [
+    "Spurs vainqueurs 129-122 à Dallas (Basket USA)",
+    "Hawks vainqueurs 107-98 de Philadelphie après avoir été menés de 8 à la pause (Hoops Rumors)",
+    "Aaron Wiggins 18 points dans le 4e quart-temps (Basket USA)",
+    "Dyson Daniels 17 points et 10 rebonds pour Atlanta (Hoops Rumors)",
+    "Lu Dort (Hawks) sorti avec une contusion à l'épaule gauche (ESPN)"
+   ],
+   "sources": [
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/969411/aaron-wiggins-assomme-les-sixers-et-envoie-atlanta-en-demi-finale/",
+     "langue": "fr"
+    },
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/hawks-spurs-advance-to-nba-cup-semifinals.html",
+     "langue": "en"
+    },
+    {
+     "nom": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50689282/hawks-lu-dort-exits-nba-cup-game-vs-76ers-left-shoulder-contusion",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-05",
+   "vuLe": "2026-12-05T21:40"
+  },
+  {
+   "id": "2026-12-05-irving-contusion-dos",
+   "type": "actu",
+   "titre": "Kyrie Irving : probable contusion au dos",
+   "resume": "Après sa chute dans le public lors du quart de finale contre les Spurs, son entraîneur Dusty May parle d'une probable contusion au dos.",
+   "importance": 2,
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "Dallas Mavericks"
+   ],
+   "joueurs": [
+    "Kyrie Irving"
+   ],
+   "faits": [
+    "Diagnostic provisoire de contusion au dos selon Dusty May (Grant Afseth, Dallas Sports Journal, via Hoops Rumors)",
+    "16 points, 4 rebonds, 8 passes à 6 sur 19 en 30 minutes face aux Spurs (Hoops Rumors)",
+    "Moyenne de la saison : 20,3 points, 3,7 rebonds, 4,9 passes en 18 matchs (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/southwest-notes-irving-flagg-wembanyama-fox-sengun.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-05",
+   "vuLe": "2026-12-05T21:40"
+  },
+  {
+   "id": "2026-12-05-jaylen-brown-dean-wade-proches",
+   "type": "actu",
+   "titre": "Sixers : Jaylen Brown et Dean Wade proches d'un retour",
+   "resume": "Les deux joueurs, gênés aux ischio-jambiers gauches, approchent de leur retour ; Philadelphie ne rejoue pas avant mardi.",
+   "importance": 2,
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "Philadelphia 76ers"
+   ],
+   "joueurs": [
+    "Jaylen Brown",
+    "Dean Wade"
+   ],
+   "faits": [
+    "Retour proche pour les deux selon Adam Aaronson (PhillyVoice, via Hoops Rumors)",
+    "Blessure aux ischio-jambiers gauches pour chacun (Hoops Rumors)",
+    "Prochain match des Sixers au plus tôt mardi (Hoops Rumors)",
+    "Philadelphie vient d'être éliminé 107-98 en quart de NBA Cup par Atlanta (Basket USA)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/injury-notes-dort-harris-sixers-trail-blazers.html",
+     "langue": "en"
+    },
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/969411/aaron-wiggins-assomme-les-sixers-et-envoie-atlanta-en-demi-finale/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-05",
+   "vuLe": "2026-12-05T21:40"
+  },
+  {
+   "id": "2026-12-05-portrait-sengun",
+   "type": "portrait",
+   "titre": "Alperen Sengun, moteur de Houston",
+   "resume": "Le pivot turc des Rockets signe ses meilleures stats en carrière, au cœur d'un des meilleurs bilans de l'Ouest.",
+   "angle": "Sengun, pivot-meneur : pourquoi son profil de passeur porte Houston cette saison.",
+   "importance": 2,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Houston Rockets"
+   ],
+   "joueurs": [
+    "Alperen Sengun"
+   ],
+   "faits": [
+    "22,1 points, 8,9 rebonds et 7,2 passes de moyenne (Hoops Rumors)",
+    "45,5 % de réussite, meilleur taux en carrière selon Hoops Rumors (à vérifier sur Basketball-Reference)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/southwest-notes-irving-flagg-wembanyama-fox-sengun.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-05",
+   "vuLe": "2026-12-05T21:40"
+  },
+  {
+   "id": "2026-12-05-gafford-record-carriere",
+   "type": "actu",
+   "titre": "Daniel Gafford, record en carrière malgré la défaite",
+   "resume": "Dans le quart perdu contre San Antonio, le pivot des Mavericks a battu son record de points en carrière.",
+   "importance": 1,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Dallas Mavericks"
+   ],
+   "joueurs": [
+    "Daniel Gafford"
+   ],
+   "faits": [
+    "32 points, record en carrière (Hoops Rumors)",
+    "Défaite de Dallas 129-122 contre les Spurs (Basket USA)",
+    "Cooper Flagg a ajouté 38 points et 8 passes (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/hawks-spurs-advance-to-nba-cup-semifinals.html",
+     "langue": "en"
+    },
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/969431/victor-wembanyama-et-dylan-harper-ont-le-dernier-mot-face-a-cooper-flagg/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-05",
+   "vuLe": "2026-12-05T21:40"
+  }
+ ]
+}
