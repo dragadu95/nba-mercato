@@ -79,6 +79,7 @@ a{color:inherit}
 .brief[hidden]{display:none}
 </style>
 <section class="une" id="une" hidden><div class="wrap">
+  <div id="uneP"></div>
   <p class="kick" id="uneK">À la une</p>
   <h2 class="cond" id="uneT"></h2>
   <p id="uneR"></p>
@@ -98,6 +99,17 @@ a{color:inherit}
 .gc p{margin:0;font-size:14px;line-height:1.45;opacity:.85;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
 .gc .gm{margin-top:auto;font-size:13px;font-weight:700;opacity:.75;padding-top:4px}
 .gfs[hidden]{display:none}
+.gc .gph{margin:-16px -18px 4px;aspect-ratio:16/9;overflow:hidden;border-radius:10px 10px 0 0;background:#2a2b2f}
+.gc .gph img,.it .iph img,.une .uph img,.rdph img{width:100%;height:100%;object-fit:cover;display:block}
+.it .iph{margin:-18px -18px 12px;aspect-ratio:21/9;overflow:hidden;border-radius:0;background:#2a2b2f}
+.une .uph{aspect-ratio:21/9;overflow:hidden;border-radius:12px;margin:2px 0 14px;background:rgba(0,0,0,.15)}
+.rdph{margin:16px 0 4px}
+.rdph div{aspect-ratio:16/9;overflow:hidden;border-radius:12px;background:var(--soft)}
+.gc .gcr{font-size:11px;opacity:.55;margin-top:-4px}
+.it.grand .credit{color:#a9abb0;margin:-6px 0 10px}
+.credit{font-size:12px;color:var(--mut);margin-top:6px;line-height:1.35}
+.credit a{color:inherit}
+.une .credit{color:inherit;opacity:.85;margin:-8px 0 12px}
 </style>
 <section class="gfs" id="gfs" hidden><div class="wrap"><h3 class="cond gh">Les grands <span>formats</span></h3><div class="grow" id="grow"></div></div></section>
 
@@ -251,7 +263,7 @@ main{padding:14px 0 80px}
     <p class="t">Version publique : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis (github.com).<br>Version appli : Anthropic PBC, San Francisco, États-Unis (anthropic.com), dans Claude.</p>
     <h3 class="cond">Contenus et intelligence artificielle</h3>
     <p class="t">Les textes (brèves, fiches, grands formats) sont rédigés par Claude, une intelligence artificielle, à partir de plusieurs sources de presse citées et liées sous chaque texte. Ils reprennent des faits, jamais la forme des articles d'origine, qui restent la propriété de leurs médias. Les citations sont courtes et attribuées.</p>
-    <p class="t">Les vidéos sont des intégrations YouTube des chaînes officielles des diffuseurs de la NBA en France (Prime Video Sport France, NBA Extra - beIN SPORTS France) ; elles restent hébergées par YouTube. Les scores et le classement sont des données factuelles, vérifiées à chaque mise à jour. Aucune photo ni logo n'est repris.</p>
+    <p class="t">Les vidéos sont des intégrations YouTube des chaînes officielles des diffuseurs de la NBA en France (Prime Video Sport France, NBA Extra - beIN SPORTS France) ; elles restent hébergées par YouTube. Les photos sont soit des photos génériques de basket publiées sur Unsplash sous la licence Unsplash, soit des photos de Wikimedia Commons sous licence libre ; chacune est créditée avec un lien vers sa page d'origine. Aucun logo n'est repris. Les scores et le classement sont des données factuelles, vérifiées à chaque mise à jour.</p>
     <p class="t">NBA et les noms des franchises sont des marques de leurs propriétaires. Ce site n'est ni affilié à la NBA ou aux équipes, ni approuvé par elles.</p>
     <h3 class="cond">Données personnelles</h3>
     <p class="t">Le site ne collecte aucune donnée et ne dépose aucun traceur publicitaire. Les infos « gardées » et la rubrique choisie sont enregistrées uniquement dans ton navigateur. La lecture d'une vidéo charge le lecteur YouTube (mode sans cookie publicitaire, youtube-nocookie.com).</p>
@@ -273,6 +285,12 @@ function dayLabel(s){if(!s)return"Date inconnue";const [y,m,d]=s.split("-").map(
 const isGrand=o=>o.format=="grand"&&o.papier&&typeof o.papier=="object";
 const GENRES={analyse:"Analyse",portrait:"Portrait",dossier:"Dossier mercato",recap:"Récap de la semaine",enquete:"Grand format",actu:"Grand format"};
 const catsOf=o=>{const c=Array.isArray(o.categories)?o.categories.map(String):[String(o.categorie||"")];return isGrand(o)?["grands",...c]:c};
+let bank=[];
+const hsh=s=>{let h=0;for(const c of String(s))h=(h*31+c.charCodeAt(0))|0;return Math.abs(h)};
+const photoOf=o=>{const p=o&&o.photo;if(p&&okUrl(p.url))return p;if(o&&isGrand(o)&&bank.length)return bank[hsh(o.id)%bank.length];return null};
+const credit=p=>p&&p.credit?`<p class="credit">${okUrl(p.lien)?`<a href="${esc(p.lien)}" target="_blank" rel="noopener">${esc(p.credit)}</a>`:esc(p.credit)}</p>`:"";
+const phImg=p=>`<img src="${esc(p.url)}" alt="${esc(p.alt||"")}" loading="lazy" onerror="var f=this.parentNode;if(f.nextElementSibling&&f.nextElementSibling.classList.contains('credit'))f.nextElementSibling.remove();f.remove()">`;
+const phBox=(o,c)=>{const p=photoOf(o);return p?`<div class="${c}">${phImg(p)}</div>${credit(p)}`:""};
 $("team").innerHTML+=TEAMS.map(t=>`<option>${esc(t)}</option>`).join("");
 try{favs=new Set(JSON.parse(localStorage.getItem("nba:fav")||"[]"))}catch(e){}
 try{const c=localStorage.getItem("nba:cat");if(c&&CL[c])cat=c}catch(e){}
@@ -286,7 +304,7 @@ function une(){
   const u=L.find(o=>o.une)||L[0];
   if(!u){$("une").hidden=true;return}
   $("une").hidden=false;$("uneK").textContent="À la une · "+(isGrand(u)?(GENRES[u.genre]||"Grand format"):(CL[catsOf(u)[0]]||"NBA"));$("uneL").textContent=isGrand(u)?"Lire l'article":u.fiche?"Lire la fiche":"Lire";$("uneT").textContent=u.titre||"";$("uneR").textContent=u.resume||"";
-  $("uneS").textContent=(u.source||"")+" · "+dayLabel(dkey(u.date)).toLowerCase();$("uneL").dataset.o=u.id;
+  $("uneS").textContent=(u.source||"")+" · "+dayLabel(dkey(u.date)).toLowerCase();$("uneL").dataset.o=u.id;$("uneP").innerHTML=phBox(u,"uph");
 }
 function render(){
   chips();
@@ -301,7 +319,7 @@ function render(){
     const d=dkey(o.date);if(d!==last){out+=`<p class="day">${esc(dayLabel(d))}</p>`;last=d}
     const cs=catsOf(o),url=okUrl(o.url);
     const g=isGrand(o);
-    out+=`<article class="it${g?" grand":""}">${g?`<p class="gk">${esc(GENRES[o.genre]||"Grand format")}</p>`:""}<div class="top">${cs.filter(c=>c!="grands").map(c=>CL[c]?`<span class="tag ${c=="mercato"?"mercato":c=="francais"?"fr":""}">${esc(CL[c])}</span>`:"").join("")}${(o.equipes||[]).slice(0,3).map(esc).join(" · ")}</div>
+    out+=`<article class="it${g?" grand":""}">${g?phBox(o,"iph"):""}${g?`<p class="gk">${esc(GENRES[o.genre]||"Grand format")}</p>`:""}<div class="top">${cs.filter(c=>c!="grands").map(c=>CL[c]?`<span class="tag ${c=="mercato"?"mercato":c=="francais"?"fr":""}">${esc(CL[c])}</span>`:"").join("")}${(o.equipes||[]).slice(0,3).map(esc).join(" · ")}</div>
     <h3 class="cond" data-o="${esc(o.id)}">${esc(o.titre)}</h3><p class="r">${esc(o.resume)}</p>
     <div class="foot"><span class="src">${esc(o.source)}${o.langue=="en"?" <span>· en anglais</span>":""}</span>
     <button class="fav" data-f="${esc(o.id)}" aria-pressed="${favs.has(o.id)}" aria-label="Garder">${favs.has(o.id)?"★":"☆"}</button>
@@ -333,6 +351,7 @@ function openRd(id){
   let h="";
   if(isGrand(o)){const p=o.papier,secs=Array.isArray(p.sections)?p.sections.filter(s=>s&&s.texte):[];
     $("rdK").textContent=(GENRES[o.genre]||"Grand format")+((o.equipes||[]).length?" — "+o.equipes.slice(0,3).join(", "):"");
+    {const ph=photoOf(o);if(ph)h+=`<figure class="rdph" style="margin-left:0;margin-right:0"><div>${phImg(ph)}</div>${credit(ph)}</figure>`;}
     h+=`<p class="chapo">${esc(p.chapo||o.resume)}</p>`;
     secs.forEach((s,i)=>{if(s.intertitre)h+=`<h3 class="cond">${esc(s.intertitre)}</h3>`;h+=par(s.texte);
       if(i==0&&p.encadre&&Array.isArray(p.encadre.lignes)){const ls=p.encadre.lignes.filter(x=>typeof x=="string"&&x).slice(0,8);if(ls.length)h+=`<div class="kpi"><p class="rdmeta">${esc(p.encadre.titre||"Les chiffres clés")}</p><ul>${ls.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`}});
@@ -344,6 +363,7 @@ function openRd(id){
     $("rdC").innerHTML=h;$("rdFav").textContent=favs.has(id)?"★ Gardé":"☆ Garder";
     $("rd").hidden=false;$("rd").scrollTop=0;document.body.style.overflow="hidden";return}
   h=`<p class="rdlead">${esc(o.resume)}</p>`;
+  {const ph=o.photo&&okUrl(o.photo.url)?o.photo:null;if(ph)h+=`<figure class="rdph" style="margin-left:0;margin-right:0"><div>${phImg(ph)}</div>${credit(ph)}</figure>`;}
   if(f){const ch=Array.isArray(f.chiffres)?f.chiffres.filter(x=>typeof x=="string"&&x).slice(0,6):[];
     if(f.quoi)h+=`<h3 class="cond">Ce qui s'est passé</h3>${par(f.quoi)}`;
     if(ch.length)h+=`<div class="kpi"><p class="rdmeta">Les chiffres clés</p><ul>${ch.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`;
@@ -433,13 +453,14 @@ function grands(){
   const L=items.filter(isGrand).sort((a,b)=>String(b.date).localeCompare(String(a.date))||String(b.ajouteLe||"").localeCompare(String(a.ajouteLe||""))).slice(0,8);
   $("gfs").hidden=!L.length;
   $("grow").innerHTML=L.map(o=>{const p=o.papier,w=[p.chapo,...(Array.isArray(p.sections)?p.sections.map(s=>s&&s.texte):[])].join(" ").split(/\s+/).filter(Boolean).length;
-    return `<button class="gc" type="button" data-o="${esc(o.id)}"><span class="gk">${esc(GENRES[o.genre]||"Grand format")}</span><h4>${esc(o.titre)}</h4><p>${esc(o.resume)}</p><span class="gm">${esc(dayLabel(dkey(o.date)))} · ${Math.max(1,Math.round(w/200))} min de lecture</span></button>`}).join("");
+    const ph=photoOf(o);
+    return `<button class="gc" type="button" data-o="${esc(o.id)}">${ph?`<span class="gph">${phImg(ph)}</span>`:""}<span class="gk">${esc(GENRES[o.genre]||"Grand format")}</span><h4>${esc(o.titre)}</h4><p>${esc(o.resume)}</p><span class="gm">${esc(dayLabel(dkey(o.date)))} · ${Math.max(1,Math.round(w/200))} min de lecture</span>${ph&&ph.credit?`<span class="gcr">${esc(ph.credit)}</span>`:""}</button>`}).join("");
 }
 $("grow").addEventListener("click",e=>{const b=e.target.closest("[data-o]");if(b)openRd(b.dataset.o)});
 async function fromFile(){
   try{const r=await fetch("data.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw 0;const j=await r.json();
     items=(Array.isArray(j.articles)?j.articles:[]).filter(a=>a&&typeof a=="object"&&a.id).sort((a,b)=>String(b.date||"").localeCompare(String(a.date||"")));
-    showMeta(j);videos(j.videos);clData=j.classement&&typeof j.classement=="object"?j.classement:null;ldData=j.leaders&&typeof j.leaders=="object"?j.leaders:null;$("clO").hidden=!clData;scores(j.scores);grands();une();render();if(!items.length)throw 0}
+    showMeta(j);videos(j.videos);clData=j.classement&&typeof j.classement=="object"?j.classement:null;ldData=j.leaders&&typeof j.leaders=="object"?j.leaders:null;bank=Array.isArray(j.photos)?j.photos.filter(p=>p&&okUrl(p.url)):[];$("clO").hidden=!clData;scores(j.scores);grands();une();render();if(!items.length)throw 0}
   catch(e){if(items.length)return;$("upd").textContent="";$("list").innerHTML='<p class="empty"><b>Les infos arrivent bientôt</b><br>Repasse dans quelques minutes.</p>'}
 }
 fromFile();
