@@ -16,7 +16,7 @@ Textes : Code de la propriété intellectuelle, art. L122-4 (reproduction interd
 ## 2. Images, vidéos, marques
 
 - Aucune photo, illustration, infographie ou capture reprise d'un site. Aucun logo NBA ou de franchise.
-- Vidéos : uniquement des intégrations YouTube (lecteur youtube-nocookie) de chaînes officielles (NBA, franchises, NBA en français), vérifiées par l'oEmbed de YouTube (author_name). Jamais de vidéo téléchargée, découpée ou réhébergée, jamais de chaîne non officielle.
+- Vidéos : uniquement des intégrations YouTube (lecteur youtube-nocookie) de chaînes officielles des diffuseurs de la NBA en France : « Prime Video Sport France » en priorité, sinon « NBA Extra - beIN SPORTS France » (décision de Frédéric du 5 décembre 2026 : les chaînes NBA en anglais sont bloquées en France). Chaque vidéo est vérifiée par l'oEmbed de YouTube (author_name exact et titre correspondant au match). Jamais de vidéo téléchargée, découpée ou réhébergée, jamais de chaîne non officielle.
 - Les noms NBA et des franchises sont des marques citées pour désigner l'actualité, sans laisser croire à un lien : le site n'est ni affilié ni approuvé par la NBA ou les équipes.
 
 ## 3. Diffamation, injure, présomption d'innocence
