@@ -122,6 +122,70 @@ def chercher(joueur):
     return meilleurs[0][1] if meilleurs else None
 
 
+WIKIDATA = "https://www.wikidata.org/w/api.php"
+BASKET = {"Q3665646", "Q5137571"}  # joueur de basket-ball, entraîneur de basket-ball
+
+
+def appel_wd(params):
+    params = dict(params, format="json")
+    url = WIKIDATA + "?" + urllib.parse.urlencode(params)
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    for essai in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return json.load(r)
+        except Exception as e:
+            if essai == 2:
+                print("échec", url, e, file=sys.stderr)
+                return {}
+            time.sleep(3)
+
+
+def portrait(joueur):
+    """Photo principale (P18) de la fiche Wikidata du joueur, si sa licence Commons est libre."""
+    res = appel_wd({"action": "wbsearchentities", "search": joueur, "language": "en", "type": "item", "limit": "7"})
+    ids = [x["id"] for x in res.get("search", [])]
+    if not ids:
+        return None
+    ent = appel_wd({"action": "wbgetentities", "ids": "|".join(ids), "props": "claims|descriptions|labels", "languages": "en|fr"}).get("entities", {})
+    for qid in ids:  # dans l'ordre de pertinence
+        e = ent.get(qid) or {}
+        cl = e.get("claims", {})
+        metiers = {c.get("mainsnak", {}).get("datavalue", {}).get("value", {}).get("id") for c in cl.get("P106", [])}
+        sports = {c.get("mainsnak", {}).get("datavalue", {}).get("value", {}).get("id") for c in cl.get("P641", [])}
+        desc = " ".join(d.get("value", "") for d in (e.get("descriptions") or {}).values())
+        if not (metiers & BASKET or "Q5372" in sports or re.search(r"basket", desc, re.I)):
+            continue
+        p18 = [c.get("mainsnak", {}).get("datavalue", {}).get("value") for c in cl.get("P18", [])]
+        p18 = [f for f in p18 if isinstance(f, str)]
+        if not p18:
+            return None
+        fichier = "File:" + p18[0]
+        r = appel({"action": "query", "titles": fichier, "prop": "imageinfo", "iiprop": "url|extmetadata|mime", "iiurlwidth": "480"})
+        pages = (r.get("query") or {}).get("pages") or []
+        if not pages:
+            return None
+        ii = (pages[0].get("imageinfo") or [{}])[0]
+        meta = ii.get("extmetadata") or {}
+        lic = (meta.get("LicenseShortName") or {}).get("value", "")
+        auteur = texte((meta.get("Artist") or {}).get("value", ""))
+        if not licence_ok(lic) or not auteur or ii.get("mime") not in ("image/jpeg", "image/png"):
+            return None
+        return {
+            "url": ii.get("thumburl") or ii.get("url"),
+            "lien": ii.get("descriptionurl") or ("https://commons.wikimedia.org/wiki/" + urllib.parse.quote(fichier.replace(" ", "_"))),
+            "auteur": auteur[:120],
+            "licence": lic,
+            "licenceUrl": texte((meta.get("LicenseUrl") or {}).get("value", "")),
+            "titre": fichier,
+            "wikidata": qid,
+            "alt": f"Portrait de {joueur}",
+            "credit": f"Photo : {auteur[:80]}, {lic}, via Wikimedia Commons",
+            "source": "Wikimedia Commons (photo principale de la fiche Wikidata)",
+        }
+    return None
+
+
 def main():
     aujourd = dt.date.today()
     try:
@@ -150,27 +214,36 @@ def main():
     fiches = base.get("joueurs", {})
     faits = 0
     for j in liste:
-        f = fiches.get(j)
-        if f:
-            jours = (aujourd - dt.date.fromisoformat(f.get("verifie", "2000-01-01"))).days
-            if jours < (RECHERCHE_VIDE_JOURS if f.get("aucune") else RECHERCHE_OK_JOURS):
-                continue
+        f = fiches.get(j) or {}
+        jours = (aujourd - dt.date.fromisoformat(f.get("verifie", "2000-01-01"))).days
+        action_a_faire = not f or jours >= (RECHERCHE_VIDE_JOURS if f.get("aucune") else RECHERCHE_OK_JOURS)
+        portrait_a_faire = "portrait" not in f or (f.get("portrait") is None and jours >= RECHERCHE_VIDE_JOURS) or action_a_faire
+        if not action_a_faire and not portrait_a_faire:
+            continue
         if faits >= MAX_PAR_PASSAGE:
             break
-        photo = chercher(j)
         faits += 1
-        fiches[j] = dict(photo, verifie=aujourd.isoformat()) if photo else {"aucune": True, "verifie": aujourd.isoformat()}
-        print(("OK  " if photo else "--  ") + j + ("  " + photo["licence"] + "  " + photo["titre"] if photo else ""))
+        if action_a_faire:
+            photo = chercher(j)
+            nf = dict(photo, verifie=aujourd.isoformat()) if photo else {"aucune": True, "verifie": aujourd.isoformat()}
+        else:
+            photo = None if f.get("aucune") else f
+            nf = dict(f)
+        pt = portrait(j)
+        nf["portrait"] = pt
+        fiches[j] = nf
+        print(("OK  " if not nf.get("aucune") else "--  ") + ("PORTRAIT  " if pt else "sans portrait  ") + j + ("  " + pt["licence"] + "  " + pt["titre"] if pt else ""))
         time.sleep(1)
     base = {
         "maj": aujourd.isoformat(),
-        "source": "Wikimedia Commons, licences CC0, domaine public, CC BY et CC BY-SA uniquement",
+        "source": "Wikimedia Commons (photos d'action) et photo principale des fiches Wikidata (portraits), licences CC0, domaine public, CC BY et CC BY-SA uniquement",
         "joueurs": dict(sorted(fiches.items())),
     }
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     json.dump(base, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     ok = sum(1 for v in fiches.values() if not v.get("aucune"))
-    print(f"{faits} joueurs recherchés, {ok} photos au total sur {len(fiches)} joueurs")
+    po = sum(1 for v in fiches.values() if v.get("portrait"))
+    print(f"{faits} joueurs traités, {ok} photos d'action et {po} portraits sur {len(fiches)} joueurs")
 
 
 if __name__ == "__main__":
