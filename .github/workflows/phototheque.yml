@@ -1,0 +1,40 @@
+name: Photothèque (Wikimedia Commons)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - data.json
+      - scripts/phototheque.py
+      - .github/workflows/phototheque.yml
+  schedule:
+    - cron: "23 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: phototheque
+  cancel-in-progress: false
+
+jobs:
+  phototheque:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Chercher les photos sous licence libre
+        run: python3 scripts/phototheque.py
+      - name: Enregistrer la photothèque
+        run: |
+          if [ -z "$(git status --porcelain photos)" ]; then echo "Rien de nouveau"; exit 0; fi
+          git config user.name "Photothèque NBA Mercato"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add photos/joueurs.json
+          git commit -m "Photothèque : photos de joueurs sous licence libre (Wikimedia Commons)"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin main && exit 0
+            sleep 5
+          done
+          exit 1

@@ -1,0 +1,162 @@
+#!/usr/bin/env python3
+"""Photothèque NBA Mercato.
+
+Construit photos/joueurs.json : pour chaque joueur cité sur le site (articles et leaders de data.json),
+une photo de Wikimedia Commons sous licence libre (CC0, domaine public, CC BY, CC BY-SA), avec l'auteur,
+la licence et le lien de la page d'origine, lus dans les métadonnées officielles de Commons.
+Aucune licence n'est devinée : sans auteur ou sans licence autorisée, pas de photo.
+Tourne dans GitHub Actions (.github/workflows/phototheque.yml).
+"""
+import datetime as dt
+import html
+import json
+import re
+import sys
+import time
+import urllib.parse
+import urllib.request
+
+API = "https://commons.wikimedia.org/w/api.php"
+UA = "NBA-Mercato-phototheque/1.0 (https://github.com/dragadu95/nba-mercato; site non commercial)"
+OUT = "photos/joueurs.json"
+DATA = "data.json"
+MAX_PAR_PASSAGE = 120
+RECHERCHE_OK_JOURS = 30      # on revérifie une photo trouvée au bout de 30 jours
+RECHERCHE_VIDE_JOURS = 7     # on recherche à nouveau un joueur sans photo au bout de 7 jours
+EXCLUS = re.compile(r"logo|signature|autograph|card|carte|jersey|maillot|cartoon|caricature|drawing|dessin|mural|statue|wax|poster|affiche|screenshot|capture", re.I)
+SPORT = re.compile(r"basket|nba|game|match|playoff|cup|spurs|lakers|celtics|warriors|knicks|vs\.?|against|court|dunk|layup|shoot|draft|summer league|olymp|fiba|eurobasket|world cup|équipe de france|france", re.I)
+
+
+def licence_ok(nom):
+    n = (nom or "").strip()
+    if not n or re.search(r"\bNC\b|\bND\b|non-?commercial|no ?deriv", n, re.I):
+        return False
+    return bool(re.match(r"^(CC0|CC-?0|Public domain|PD\b|PDM|CC BY(-SA)?( \d(\.\d)?)?\b)", n, re.I))
+
+
+def texte(v):
+    v = re.sub(r"<[^>]+>", " ", v or "")
+    return re.sub(r"\s+", " ", html.unescape(v)).strip()
+
+
+def appel(params):
+    params = dict(params, format="json", formatversion="2")
+    url = API + "?" + urllib.parse.urlencode(params)
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    for essai in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return json.load(r)
+        except Exception as e:  # réseau : on réessaie
+            if essai == 2:
+                print("échec", url, e, file=sys.stderr)
+                return {}
+            time.sleep(3)
+
+
+def chercher(joueur):
+    nom = joueur.split()[-1]
+    res = appel({
+        "action": "query", "generator": "search", "gsrnamespace": "6",
+        "gsrsearch": f'"{joueur}" filetype:bitmap', "gsrlimit": "25",
+        "prop": "imageinfo", "iiprop": "url|extmetadata|size|mime", "iiurlwidth": "1280",
+    })
+    pages = (res.get("query") or {}).get("pages") or []
+    meilleurs = []
+    for p in pages:
+        titre = p.get("title", "")
+        ii = (p.get("imageinfo") or [{}])[0]
+        meta = ii.get("extmetadata") or {}
+        lic = (meta.get("LicenseShortName") or {}).get("value", "")
+        auteur = texte((meta.get("Artist") or {}).get("value", ""))
+        desc = texte((meta.get("ImageDescription") or {}).get("value", ""))
+        cats = texte((meta.get("Categories") or {}).get("value", ""))
+        date = texte((meta.get("DateTimeOriginal") or {}).get("value", ""))
+        larg, haut = ii.get("width", 0), ii.get("height", 0)
+        if ii.get("mime") not in ("image/jpeg", "image/png"):
+            continue
+        if not licence_ok(lic) or not auteur:
+            continue
+        if EXCLUS.search(titre) or EXCLUS.search(desc[:200]):
+            continue
+        if nom.lower() not in (titre + " " + desc + " " + cats).lower():
+            continue
+        if not SPORT.search(titre + " " + desc + " " + cats):
+            continue
+        if min(larg, haut) < 600:
+            continue
+        annee = int(m.group(0)) if (m := re.search(r"(19|20)\d{2}", date)) else 0
+        if annee and annee < 2018:
+            continue
+        # plusieurs joueurs sur la photo ? on préfère celles où il est seul dans le titre
+        autres = len(re.findall(r"\b(and|et|vs\.?|&)\b", titre, re.I))
+        score = annee * 10 - autres * 15 + (5 if larg >= haut else 0) + min(larg, 4000) / 1000
+        meilleurs.append((score, {
+            "joueur": joueur,
+            "url": ii.get("thumburl") or ii.get("url"),
+            "lien": ii.get("descriptionurl") or ("https://commons.wikimedia.org/wiki/" + urllib.parse.quote(titre.replace(" ", "_"))),
+            "auteur": auteur[:120],
+            "licence": lic,
+            "licenceUrl": texte((meta.get("LicenseUrl") or {}).get("value", "")),
+            "date": date[:10],
+            "titre": titre,
+            "alt": f"{joueur} en match",
+            "credit": f"Photo : {auteur[:80]}, {lic}, via Wikimedia Commons",
+            "source": "Wikimedia Commons",
+        }))
+    meilleurs.sort(key=lambda x: -x[0])
+    return meilleurs[0][1] if meilleurs else None
+
+
+def main():
+    aujourd = dt.date.today()
+    try:
+        data = json.load(open(DATA, encoding="utf-8"))
+    except Exception as e:
+        print("data.json illisible", e)
+        return
+    joueurs = []
+    for a in data.get("articles", []):
+        for j in a.get("joueurs") or []:
+            if isinstance(j, str) and len(j.split()) >= 2:
+                joueurs.append(j.strip())
+    for c in (data.get("leaders") or {}).get("cats", []):
+        for p in c.get("top", []):
+            if p.get("joueur"):
+                joueurs.append(p["joueur"].strip())
+    vus, liste = set(), []
+    for j in joueurs:  # garde l'ordre (les plus récents d'abord)
+        if j not in vus:
+            vus.add(j)
+            liste.append(j)
+    try:
+        base = json.load(open(OUT, encoding="utf-8"))
+    except Exception:
+        base = {"joueurs": {}}
+    fiches = base.get("joueurs", {})
+    faits = 0
+    for j in liste:
+        f = fiches.get(j)
+        if f:
+            jours = (aujourd - dt.date.fromisoformat(f.get("verifie", "2000-01-01"))).days
+            if jours < (RECHERCHE_VIDE_JOURS if f.get("aucune") else RECHERCHE_OK_JOURS):
+                continue
+        if faits >= MAX_PAR_PASSAGE:
+            break
+        photo = chercher(j)
+        faits += 1
+        fiches[j] = dict(photo, verifie=aujourd.isoformat()) if photo else {"aucune": True, "verifie": aujourd.isoformat()}
+        print(("OK  " if photo else "--  ") + j + ("  " + photo["licence"] + "  " + photo["titre"] if photo else ""))
+        time.sleep(1)
+    base = {
+        "maj": aujourd.isoformat(),
+        "source": "Wikimedia Commons, licences CC0, domaine public, CC BY et CC BY-SA uniquement",
+        "joueurs": dict(sorted(fiches.items())),
+    }
+    json.dump(base, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    ok = sum(1 for v in fiches.values() if not v.get("aucune"))
+    print(f"{faits} joueurs recherchés, {ok} photos au total sur {len(fiches)} joueurs")
+
+
+if __name__ == "__main__":
+    main()
