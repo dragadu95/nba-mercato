@@ -6,6 +6,185 @@
   "Las Vegas se rapproche : le clan Walton Laurie est favori pour la franchise d'expansion, accord attendu avant janvier.",
   "À Sacramento, Scott Perry assume le renvoi de Doug Christie ; Sabonis, LaVine et Monk restent sur le marché."
  ],
+ "scores": {
+  "date": "2026-12-04",
+  "matchs": [
+   {
+    "ext": "San Antonio Spurs",
+    "dom": "Dallas Mavericks",
+    "sExt": 129,
+    "sDom": 122,
+    "note": "NBA Cup · quart de finale",
+    "top": "Wembanyama 40 pts, Flagg 38 pts"
+   },
+   {
+    "ext": "Philadelphia 76ers",
+    "dom": "Atlanta Hawks",
+    "sExt": 98,
+    "sDom": 107,
+    "note": "NBA Cup · quart de finale",
+    "top": "Wiggins 18 pts dans le 4e quart"
+   }
+  ]
+ },
+ "classement": {
+  "maj": "2026-12-04",
+  "source": "Basketball-Reference, mis à jour avec les matchs du 4 décembre",
+  "est": [
+   {
+    "equipe": "Philadelphia 76ers",
+    "v": 18,
+    "d": 6
+   },
+   {
+    "equipe": "Miami Heat",
+    "v": 14,
+    "d": 7
+   },
+   {
+    "equipe": "Detroit Pistons",
+    "v": 14,
+    "d": 7
+   },
+   {
+    "equipe": "Boston Celtics",
+    "v": 14,
+    "d": 8
+   },
+   {
+    "equipe": "Atlanta Hawks",
+    "v": 14,
+    "d": 8
+   },
+   {
+    "equipe": "New York Knicks",
+    "v": 12,
+    "d": 10
+   },
+   {
+    "equipe": "Orlando Magic",
+    "v": 10,
+    "d": 10
+   },
+   {
+    "equipe": "Cleveland Cavaliers",
+    "v": 10,
+    "d": 12
+   },
+   {
+    "equipe": "Toronto Raptors",
+    "v": 8,
+    "d": 13
+   },
+   {
+    "equipe": "Chicago Bulls",
+    "v": 8,
+    "d": 13
+   },
+   {
+    "equipe": "Indiana Pacers",
+    "v": 8,
+    "d": 14
+   },
+   {
+    "equipe": "Washington Wizards",
+    "v": 7,
+    "d": 15
+   },
+   {
+    "equipe": "Brooklyn Nets",
+    "v": 6,
+    "d": 15
+   },
+   {
+    "equipe": "Charlotte Hornets",
+    "v": 5,
+    "d": 15
+   },
+   {
+    "equipe": "Milwaukee Bucks",
+    "v": 5,
+    "d": 18
+   }
+  ],
+  "ouest": [
+   {
+    "equipe": "San Antonio Spurs",
+    "v": 19,
+    "d": 5
+   },
+   {
+    "equipe": "Houston Rockets",
+    "v": 17,
+    "d": 5
+   },
+   {
+    "equipe": "Los Angeles Lakers",
+    "v": 17,
+    "d": 5
+   },
+   {
+    "equipe": "Minnesota Timberwolves",
+    "v": 17,
+    "d": 6
+   },
+   {
+    "equipe": "Portland Trail Blazers",
+    "v": 15,
+    "d": 7
+   },
+   {
+    "equipe": "Memphis Grizzlies",
+    "v": 15,
+    "d": 8
+   },
+   {
+    "equipe": "Dallas Mavericks",
+    "v": 12,
+    "d": 10
+   },
+   {
+    "equipe": "Denver Nuggets",
+    "v": 11,
+    "d": 9
+   },
+   {
+    "equipe": "Golden State Warriors",
+    "v": 11,
+    "d": 10
+   },
+   {
+    "equipe": "Oklahoma City Thunder",
+    "v": 11,
+    "d": 11
+   },
+   {
+    "equipe": "Phoenix Suns",
+    "v": 10,
+    "d": 11
+   },
+   {
+    "equipe": "New Orleans Pelicans",
+    "v": 7,
+    "d": 16
+   },
+   {
+    "equipe": "LA Clippers",
+    "v": 5,
+    "d": 16
+   },
+   {
+    "equipe": "Utah Jazz",
+    "v": 5,
+    "d": 18
+   },
+   {
+    "equipe": "Sacramento Kings",
+    "v": 2,
+    "d": 19
+   }
+  ]
+ },
  "videos": [
   {
    "titre": "Spurs-Mavericks : le résumé du quart de finale",

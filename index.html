@@ -41,6 +41,29 @@ a{color:inherit}
 </div></header>
 
 <style>
+.scores{background:var(--soft);border-bottom:1px solid var(--line)}
+.scores .wrap{padding-top:10px;padding-bottom:12px}
+.shead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}
+.shead h3{font-size:19px;font-weight:800;text-transform:uppercase;line-height:1.1}
+.shead h3 span{color:var(--mut);font-weight:700;text-transform:none;font-size:15px;margin-left:4px}
+.clbtn{flex:none;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);font-weight:700;font-size:14px}
+.srow{display:flex;gap:8px;overflow-x:auto;scrollbar-width:thin;padding-bottom:4px;scroll-snap-type:x mandatory}
+.sc{flex:none;width:186px;scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:9px 12px;font-size:15px}
+.sc .tm{display:flex;justify-content:space-between;gap:8px;align-items:baseline;color:var(--mut)}
+.sc .tm b{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-size:22px;line-height:1.15;font-variant-numeric:tabular-nums}
+.sc .tm.w{color:var(--ink);font-weight:700}
+.sc .tm.w b{color:var(--o)}
+.sc .nt{font-size:12px;color:var(--mut);font-weight:600;margin-top:4px;line-height:1.3}
+.sc .tp{font-size:12px;font-weight:700;margin-top:2px;line-height:1.3}
+.scores[hidden]{display:none}
+.nosc{font-size:14px;color:var(--mut)}
+</style>
+<section class="scores" id="scores" hidden aria-label="Scores"><div class="wrap">
+  <div class="shead"><h3 class="cond">Les scores <span id="scD"></span></h3><button class="clbtn" id="clO" type="button">Classement</button></div>
+  <div class="srow" id="srow"></div>
+</div></section>
+
+<style>
 .une{background:var(--o);color:var(--oink)}
 .une .wrap{padding-top:20px;padding-bottom:22px}
 .kick{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;opacity:.9}
@@ -64,6 +87,21 @@ a{color:inherit}
 <section class="brief" id="brief" hidden><div class="wrap"><h3 class="cond">Ce qu'il faut retenir</h3><ul id="briefL"></ul></div></section>
 
 <style>
+.gfs{background:var(--bg);border-bottom:1px solid var(--line)}
+.gfs .wrap{padding-top:16px;padding-bottom:18px}
+.gfs h3.gh{font-size:24px;font-weight:800;text-transform:uppercase;margin-bottom:10px}
+.gfs h3.gh span{color:var(--o)}
+.grow{display:flex;gap:12px;overflow-x:auto;scrollbar-width:thin;padding-bottom:6px;scroll-snap-type:x mandatory}
+.gc{flex:none;width:min(84vw,340px);scroll-snap-align:start;background:#141517;color:#f4f2ee;border-radius:16px;padding:16px 18px 14px;display:flex;flex-direction:column;gap:8px;border-top:6px solid var(--o);cursor:pointer;text-align:left;border-left:0;border-right:0;border-bottom:0;font:inherit}
+.gc .gk{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--o)}
+.gc h4{margin:0;font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-size:27px;line-height:1.02;font-weight:800;text-wrap:balance}
+.gc p{margin:0;font-size:14px;line-height:1.45;opacity:.85;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.gc .gm{margin-top:auto;font-size:13px;font-weight:700;opacity:.75;padding-top:4px}
+.gfs[hidden]{display:none}
+</style>
+<section class="gfs" id="gfs" hidden><div class="wrap"><h3 class="cond gh">Les grands <span>formats</span></h3><div class="grow" id="grow"></div></div></section>
+
+<style>
 .vids{background:var(--ink);color:var(--bg)}
 .vids .wrap{padding-top:14px;padding-bottom:16px}
 .vids h3{font-size:22px;font-weight:800;text-transform:uppercase;margin-bottom:10px}
@@ -77,7 +115,12 @@ a{color:inherit}
 .vc small{display:block;font-size:12px;opacity:.7;margin-top:2px}
 .vc small a{color:inherit}
 .vids[hidden]{display:none}
-.it.grand{border:2px solid var(--o)}
+.it.grand{background:#141517;color:#f4f2ee;border:0;border-top:6px solid var(--o);padding:18px 18px 16px}
+.it.grand .top{color:#a9abb0}
+.it.grand .tag{background:#2a2b2f;color:#f4f2ee}
+.it.grand .src span{color:#a9abb0}
+.it.grand .fav{border-color:#3a3b40}
+.it.grand p.r{opacity:.9}
 .it.grand .gk{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:var(--o)}
 .it.grand h3{font-size:27px}
 .rdbody .chapo{font-size:19px;line-height:1.5;font-weight:700;margin:14px 0 8px;border-left:4px solid var(--o);padding-left:12px}
@@ -157,6 +200,21 @@ main{padding:14px 0 80px}
   <div class="rdbar"><button id="rdX" type="button">← Retour</button><span class="sp"></span><button id="rdFav" type="button">☆ Garder</button></div>
   <article class="rdbody"><p class="rdmeta" id="rdK"></p><h2 class="cond" id="rdT"></h2><p class="rdmeta" id="rdM"></p><div id="rdC"></div></article>
 </div>
+<style>
+.cltab{width:100%;border-collapse:collapse;font-size:15px;margin:6px 0 4px;font-variant-numeric:tabular-nums}
+.cltab th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--mut);text-align:right;padding:6px 4px;border-bottom:2px solid var(--ink)}
+.cltab th:nth-child(2),.cltab td:nth-child(2){text-align:left}
+.cltab td{padding:7px 4px;border-bottom:1px solid var(--line);text-align:right}
+.cltab td:first-child{color:var(--mut);font-weight:700;width:26px}
+.cltab td:nth-child(2){font-weight:600}
+.cltab tr.po6 td{border-bottom:2px solid var(--o)}
+.cltab tr.pi10 td{border-bottom:2px dashed var(--mut)}
+.clleg{font-size:13px;color:var(--mut);margin-top:8px}
+</style>
+<div class="rd" id="cl" hidden role="dialog" aria-modal="true" aria-labelledby="clT">
+  <div class="rdbar"><button id="clX" type="button">← Retour</button></div>
+  <article class="rdbody"><h2 class="cond" id="clT">Le classement</h2><p class="rdmeta" id="clM"></p><div id="clC"></div></article>
+</div>
 <div class="rd" id="ml" hidden role="dialog" aria-modal="true" aria-labelledby="mlT">
   <div class="rdbar"><button id="mlX" type="button">← Retour</button></div>
   <article class="rdbody">
@@ -167,7 +225,7 @@ main{padding:14px 0 80px}
     <p class="t">Version publique : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis (github.com).<br>Version appli : Anthropic PBC, San Francisco, États-Unis (anthropic.com), dans Claude.</p>
     <h3 class="cond">Contenus et intelligence artificielle</h3>
     <p class="t">Les textes (brèves, fiches, grands formats) sont rédigés par Claude, une intelligence artificielle, à partir de plusieurs sources de presse citées et liées sous chaque texte. Ils reprennent des faits, jamais la forme des articles d'origine, qui restent la propriété de leurs médias. Les citations sont courtes et attribuées.</p>
-    <p class="t">Les vidéos sont des intégrations YouTube des chaînes officielles de la NBA et des franchises ; elles restent hébergées par YouTube. Aucune photo ni logo n'est repris.</p>
+    <p class="t">Les vidéos sont des intégrations YouTube des chaînes officielles des diffuseurs de la NBA en France (Prime Video Sport France, NBA Extra - beIN SPORTS France) ; elles restent hébergées par YouTube. Les scores et le classement sont des données factuelles, vérifiées à chaque mise à jour. Aucune photo ni logo n'est repris.</p>
     <p class="t">NBA et les noms des franchises sont des marques de leurs propriétaires. Ce site n'est ni affilié à la NBA ou aux équipes, ni approuvé par elles.</p>
     <h3 class="cond">Données personnelles</h3>
     <p class="t">Le site ne collecte aucune donnée et ne dépose aucun traceur publicitaire. Les infos « gardées » et la rubrique choisie sont enregistrées uniquement dans ton navigateur. La lecture d'une vidéo charge le lecteur YouTube (mode sans cookie publicitaire, youtube-nocookie.com).</p>
@@ -290,10 +348,42 @@ function videos(v){
   $("vrow").innerHTML=L.map(x=>`<div class="vc"><button class="vplay" type="button" data-v="${esc(x.youtubeId)}" aria-label="Lire la vidéo : ${esc(x.titre)}" style="background-image:url('https://i.ytimg.com/vi/${esc(x.youtubeId)}/hqdefault.jpg')"></button><p>${esc(x.titre)}</p><small>${esc(x.chaine||"YouTube")} · <a href="https://www.youtube.com/watch?v=${esc(x.youtubeId)}" target="_blank" rel="noopener">ouvrir sur YouTube</a></small></div>`).join("");
 }
 $("vrow").addEventListener("click",e=>{const b=e.target.closest("[data-v]");if(!b)return;const f=document.createElement("iframe");f.referrerPolicy="strict-origin-when-cross-origin";const og=location.origin&&location.origin!="null"?"&origin="+encodeURIComponent(location.origin):"";f.src="https://www.youtube-nocookie.com/embed/"+b.dataset.v+"?autoplay=1&rel=0&playsinline=1"+og;f.title="Vidéo";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;b.replaceWith(f)});
+const shortT=t=>{t=String(t||"");if(t=="Portland Trail Blazers")return"Blazers";if(t=="Philadelphia 76ers")return"Sixers";return t.split(" ").pop()};
+const MOIS=["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"];
+const nightLabel=d=>{const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(String(d||""));if(!m)return"";const a=new Date(+m[1],+m[2]-1,+m[3]),b=new Date(+m[1],+m[2]-1,+m[3]+1);return a.getMonth()==b.getMonth()?`nuit du ${a.getDate()} au ${b.getDate()} ${MOIS[b.getMonth()]}`:`nuit du ${a.getDate()} ${MOIS[a.getMonth()]} au ${b.getDate()} ${MOIS[b.getMonth()]}`};
+function scores(s){
+  const L=s&&Array.isArray(s.matchs)?s.matchs.filter(x=>x&&x.dom&&x.ext):[];
+  $("scores").hidden=!L.length&&!clData;
+  $("scD").textContent=L.length?nightLabel(s.date):"";
+  const num=v=>Number.isFinite(+v)&&v!==""&&v!=null?+v:null;
+  $("srow").innerHTML=L.length?L.map(x=>{const a=num(x.sExt),h=num(x.sDom),fin=a!=null&&h!=null;
+    const row=(t,v,w)=>`<div class="tm${w?" w":""}"><span>${esc(shortT(t))}</span><b>${v==null?"–":v}</b></div>`;
+    return `<div class="sc">${row(x.ext,a,fin&&a>h)}${row(x.dom,h,fin&&h>a)}${x.note?`<p class="nt">${esc(x.note)}</p>`:""}${x.top?`<p class="tp">${esc(x.top)}</p>`:""}</div>`}).join(""):`<p class="nosc">Pas de match cette nuit.</p>`;
+}
+let clData=null;
+function openCl(){
+  const c=clData;if(!c)return;
+  const tab=(n,L)=>{if(!Array.isArray(L)||!L.length)return"";
+    const R=L.filter(x=>x&&x.equipe).map(x=>({e:String(x.equipe),v:+x.v||0,d:+x.d||0}));
+    return `<h3 class="cond">Conférence ${n}</h3><table class="cltab"><thead><tr><th>#</th><th>Équipe</th><th>V</th><th>D</th><th>%</th></tr></thead><tbody>${R.map((x,i)=>`<tr class="${i==5?"po6":i==9?"pi10":""}"><td>${i+1}</td><td>${esc(x.e)}</td><td>${x.v}</td><td>${x.d}</td><td>${x.v+x.d?(x.v/(x.v+x.d)).toFixed(3).replace(/^0/,""):"–"}</td></tr>`).join("")}</tbody></table>`};
+  $("clM").textContent=c.maj?"Après les matchs du "+new Date(c.maj+"T12:00").toLocaleDateString("fr-FR",{day:"numeric",month:"long"}):"";
+  $("clC").innerHTML=tab("Est",c.est)+tab("Ouest",c.ouest)+`<p class="clleg">Trait orange : qualifiés directs pour les playoffs (1 à 6). Pointillés : fin du play-in (7 à 10).${c.source?" Source : "+esc(c.source)+".":""}</p>`;
+  $("cl").hidden=false;$("cl").scrollTop=0;document.body.style.overflow="hidden";
+}
+$("clO").addEventListener("click",openCl);
+$("clX").addEventListener("click",()=>{$("cl").hidden=true;document.body.style.overflow=""});
+document.addEventListener("keydown",e=>{if(e.key=="Escape"&&!$("cl").hidden){$("cl").hidden=true;document.body.style.overflow=""}});
+function grands(){
+  const L=items.filter(isGrand).sort((a,b)=>String(b.date).localeCompare(String(a.date))||String(b.ajouteLe||"").localeCompare(String(a.ajouteLe||""))).slice(0,8);
+  $("gfs").hidden=!L.length;
+  $("grow").innerHTML=L.map(o=>{const p=o.papier,w=[p.chapo,...(Array.isArray(p.sections)?p.sections.map(s=>s&&s.texte):[])].join(" ").split(/\s+/).filter(Boolean).length;
+    return `<button class="gc" type="button" data-o="${esc(o.id)}"><span class="gk">${esc(GENRES[o.genre]||"Grand format")}</span><h4>${esc(o.titre)}</h4><p>${esc(o.resume)}</p><span class="gm">${esc(dayLabel(dkey(o.date)))} · ${Math.max(1,Math.round(w/200))} min de lecture</span></button>`}).join("");
+}
+$("grow").addEventListener("click",e=>{const b=e.target.closest("[data-o]");if(b)openRd(b.dataset.o)});
 async function fromFile(){
   try{const r=await fetch("data.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw 0;const j=await r.json();
     items=(Array.isArray(j.articles)?j.articles:[]).filter(a=>a&&typeof a=="object"&&a.id).sort((a,b)=>String(b.date||"").localeCompare(String(a.date||"")));
-    showMeta(j);videos(j.videos);une();render();if(!items.length)throw 0}
+    showMeta(j);videos(j.videos);clData=j.classement&&typeof j.classement=="object"?j.classement:null;$("clO").hidden=!clData;scores(j.scores);grands();une();render();if(!items.length)throw 0}
   catch(e){if(items.length)return;$("upd").textContent="";$("list").innerHTML='<p class="empty"><b>Les infos arrivent bientôt</b><br>Repasse dans quelques minutes.</p>'}
 }
 fromFile();
