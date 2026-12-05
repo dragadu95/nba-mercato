@@ -51,7 +51,16 @@ Textes : Code civil art. 9, RGPD.
 
 - Toute demande de retrait (ayant droit, personne citée) arrive par les issues du dépôt GitHub (https://github.com/dragadu95/nba-mercato/issues) ou par Frédéric : le contenu visé est retiré au passage suivant du juriste, puis Frédéric décide.
 
-## 8. Rôle de chaque agent
+## 8. Pouvoir de blocage du juriste
+
+Le juriste a le dernier mot : la règle est d'être 100 % dans les clous, et en cas de doute on bloque. Ses décisions sont dans juridique/blocage.json, que la veille et le rédacteur lisent au début de chaque passage et respectent sans discussion :
+- veille.bloque = true : la veille s'arrête sans rien collecter ni écrire.
+- publication.bloque = true : le rédacteur s'arrête sans rien publier, ni sur l'appli ni sur GitHub.
+- sources_interdites : médias ou sites (nom ou domaine, avec la raison) qu'aucun agent ne doit plus utiliser, ni comme source ni comme lien.
+- sujets_interdits : sujets (personne, affaire, thème, avec la raison) sur lesquels aucun agent ne range ni n'écrit plus rien.
+Seuls le juriste et Frédéric modifient ce fichier. Le juriste lève un blocage seulement quand la cause a disparu, et l'explique dans le journal ; Frédéric peut lever n'importe quel blocage lui-même.
+
+## 9. Rôle de chaque agent
 
 - Veille : ne range que des faits et des liens, avec ses propres mots ; aucune phrase d'article recopiée dans veille/file.json (le dépôt est public) ; écarte les sources douteuses et les infos qui touchent à la vie privée.
 - Rédacteur : applique la charte en écrivant et fait l'auto-contrôle avant de publier.
