@@ -374,7 +374,7 @@ const credit=(p,link)=>p&&p.credit?(link&&okUrl(p.lien)?`<a href="${esc(p.lien)}
 const keyStat=g=>{const l=((g.papier&&g.papier.encadre||{}).lignes||[])[0]||"";const m=/^([+\-−]?\d[\d,.]*)\s*(?::\s*)?(.*)$/.exec(l);return m&&m[1].length<=6?{n:m[1],t:m[2]}:null};
 
 function mini(o){const c=catsOf(o).filter(x=>x!="grands");
-  return `<button class="mini c-${esc(c[0]||"")}" data-o="${esc(o.id)}" type="button"><span><h4>${esc(o.titre)}</h4><span class="s">${c.slice(0,2).map(x=>esc(CL[x]||"")).join(" · ")}<span>·</span>${esc(o.source)}${o.langue=="en"?'<span class="en">EN</span>':""}${favs.has(o.id)?"<span>★</span>":""}</span></span><span class="tm">${o.fiche||isGrand(o)?mins(o)+" min":""}</span></button>`}
+  return `<button class="mini c-${esc(c[0]||"")}" data-o="${esc(o.id)}" type="button"><span><h4>${esc(o.titre)}</h4><span class="s">${c.slice(0,2).map(x=>esc(CL[x]||"")).join(" · ")}<span>·</span>${esc(o.source)}${o.langue=="en"?'<span class="en">EN</span>':""}${favs.has(o.id)?"<span>★</span>":""}</span></span><span class="tm">${isGrand(o)?mins(o)+" min":""}</span></button>`}
 function gfCard(g){const p=g.papier,s=keyStat(g),M=media(g,"ph",GENRES[g.genre]||"Grand format"),ph=M.p;
   return `<button class="gf" data-o="${esc(g.id)}" data-ph type="button">${M.h}<span class="band"><span class="k">${esc(GENRES[g.genre]||"Grand format")} · ${mins(g)} min</span>${s?`<span class="big">${esc(s.n)}</span><small>${esc(s.t)}</small>`:""}</span><span class="body"><h3>${esc(g.titre)}</h3><p>${esc(g.resume)}</p><span class="m">${esc(dayLabel(dkey(g.date)))} · ${(p.sources||[]).length} sources · rédigé par Claude</span>${ph&&ph.credit?`<span class="cr">${esc(ph.credit)}</span>`:""}</span></button>`}
 
@@ -406,7 +406,7 @@ function home(){
   const b=(Array.isArray(J.retenir)?J.retenir:[]).filter(x=>typeof x=="string"&&x).slice(0,4);
   const G=L.filter(o=>isGrand(o)&&o!==u).slice(0,8);
   const s=isGrand(u)?keyStat(u):null,M=media(u,"ph",""),ph=M.p;
-  let h=`<button class="une" data-o="${esc(u.id)}" data-ph type="button">${M.h}${ph&&ph.credit?`<span class="cr">${esc(ph.credit)}</span>`:""}<span class="k">À la une · ${esc(isGrand(u)?(GENRES[u.genre]||"Grand format"):(CL[catsOf(u).filter(c=>c!="grands")[0]]||"NBA"))}</span>${s?`<span class="stat"><b>${esc(s.n)}</b><span>${esc(s.t)}</span></span>`:""}<h2>${esc(u.titre)}</h2><p>${esc(u.resume)}</p><span class="m"><span>${esc(u.source)} · ${mins(u)} min</span><b>${isGrand(u)?"Lire l'article":u.fiche?"Lire la fiche":"Lire"}</b></span></button>`;
+  let h=`<button class="une" data-o="${esc(u.id)}" data-ph type="button">${M.h}${ph&&ph.credit?`<span class="cr">${esc(ph.credit)}</span>`:""}<span class="k">À la une · ${esc(isGrand(u)?(GENRES[u.genre]||"Grand format"):(CL[catsOf(u).filter(c=>c!="grands")[0]]||"NBA"))}</span>${s?`<span class="stat"><b>${esc(s.n)}</b><span>${esc(s.t)}</span></span>`:""}<h2>${esc(u.titre)}</h2><p>${esc(u.resume)}</p><span class="m"><span>${esc(u.source)}${isGrand(u)?" · "+mins(u)+" min":""}</span><b>${isGrand(u)?"Lire l'article":u.fiche?"Lire la fiche":"Lire"}</b></span></button>`;
   if(b.length)h+=`<section class="brief" aria-label="Le briefing"><h3>Le briefing · ${b.length} infos</h3><ol>${b.map(x=>`<li>${esc(x)}</li>`).join("")}</ol></section>`;
   if(G.length)h+=`<section class="gfs full" aria-labelledby="gH"><div class="sec-h"><h2 id="gH">Les grands <span>formats</span></h2><em>${G.length}</em><button class="all" type="button" data-cat="grands">Tout voir →</button></div><div class="hs">${G.map(gfCard).join("")}</div></section>`;
   h+=`<div class="shelves">${SHELVES.map(c=>{const S=L.filter(o=>o!==u&&!isGrand(o)&&catsOf(o).includes(c));if(!S.length)return"";
@@ -516,7 +516,7 @@ function openRd(id){const o=items.find(x=>x.id==id);if(!o)return;openId=id;
     else h+=`<p class="rdmeta" style="background:var(--card2);padding:12px;border-radius:12px">La fiche complète de cette info est en préparation : l'agent la rédige à son prochain passage.</p>`;
     srcs=(f&&Array.isArray(f.sources)?f.sources:[]).filter(x=>x&&okUrl(x.url));if(!srcs.find(x=>x.url==o.url)&&okUrl(o.url))srcs.unshift({nom:o.source,url:o.url})}
   const ns=srcs.length;
-  $("rdM").textContent=dayLabel(dkey(o.date))+" · rédigé par Claude à partir de "+(ns>1?ns+" sources":"la source citée")+" · "+mins(o)+" min de lecture";
+  $("rdM").textContent=dayLabel(dkey(o.date))+" · rédigé par Claude à partir de "+(ns>1?ns+" sources":"la source citée")+(isGrand(o)?" · "+mins(o)+" min de lecture":"");
   h+=`<div class="rdsrc"><p class="rdmeta">Sources</p><ul>${srcs.map(x=>`<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.nom||"Article")}</a></li>`).join("")}</ul>${!isGrand(o)&&okUrl(o.url)?`<a class="orig" href="${esc(o.url)}" target="_blank" rel="noopener">Article d'origine (${esc(o.source)}) →</a>`:""}</div>`;
   $("rdC").innerHTML=h;$("rdFav").textContent=favs.has(id)?"★ Gardé":"☆ Garder";$("rdP").style.width="0";
   const was=!$("rd").hidden;$("rd").hidden=false;$("rd").scrollTop=0;document.body.style.overflow="hidden";$("rdT").focus({preventScroll:true});if(!was)try{history.pushState({rd:1},"")}catch(e){}}
