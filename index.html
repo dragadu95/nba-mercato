@@ -208,6 +208,21 @@ a{color:inherit}
 .rdph .ph.tv,.gf .ph.tv,.une .ph.tv{background:var(--t1)}
 .rdph .ph.tv.duo,.gf .ph.tv.duo,.une .ph.tv.duo{background:linear-gradient(115deg,var(--t1) 0 50%,var(--t2) 50% 100%)}
 
+/* portraits */
+.av{--s:36px;position:relative;width:var(--s);height:var(--s);border-radius:50%;overflow:hidden;flex:none;background:var(--t1,#3a3b40);display:inline-grid;place-items:center;color:#fff;font:800 calc(var(--s) * .38)/1 var(--cond);letter-spacing:.02em;vertical-align:middle;box-shadow:0 0 0 2px var(--card)}
+.av img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+.lhero .who{display:flex;align-items:center;gap:12px}
+.lrow .av{margin-right:2px}
+.game .tp{display:flex;align-items:center;gap:8px}
+.mini .tm .av{--s:44px}
+.rdwho{display:flex;align-items:center;gap:12px;margin:12px 0 2px;padding:10px 12px;background:var(--card);border:1px solid var(--line);border-radius:14px}
+.rdwho b{display:block;font-size:16px}
+.rdwho small{display:block;font-size:12px;color:var(--mut);line-height:1.35}
+.rdwho small a{color:inherit}
+.crlist{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:8px}
+.crlist li{display:flex;align-items:center;gap:10px;font-size:14px;line-height:1.35}
+.crlist li a{color:inherit}
+
 /* ce soir */
 .game.soon{background:#141518;border-style:dashed}
 .game.soon .row{color:#e9e9e6}
@@ -302,7 +317,7 @@ a{color:inherit}
   <div class="list" id="slist"></div>
 </div></div>
 
-<div class="wrap"><p class="note">Infos, fiches et grands formats rédigés par Claude, une IA, à partir de plusieurs sources citées sous chaque texte. Les articles d'origine appartiennent à leurs médias ; vidéos des diffuseurs officiels, lues depuis YouTube ; photos sous licence libre, créditées.<br><button type="button" id="mlO">Mentions légales</button></p></div>
+<div class="wrap"><p class="note">Infos, fiches et grands formats rédigés par Claude, une IA, à partir de plusieurs sources citées sous chaque texte. Les articles d'origine appartiennent à leurs médias ; vidéos des diffuseurs officiels, lues depuis YouTube ; photos sous licence libre, créditées.<br><button type="button" id="mlO">Mentions légales</button> · <button type="button" id="crO">Crédits photos</button></p></div>
 
 <nav class="tabs" aria-label="Navigation principale"><div class="wrap">
   <button class="tab" type="button" data-go="home" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7v9h-6v-6H9v6H3z"/></svg>Accueil</button>
@@ -316,6 +331,10 @@ a{color:inherit}
   <div class="rdbar"><button id="rdX" type="button">← Retour</button><span class="sp"></span><button id="rdFav" type="button">☆ Garder</button></div>
   <div class="rdprog" aria-hidden="true"><i id="rdP"></i></div>
   <article class="rdbody"><p class="rdk" id="rdK"></p><h2 id="rdT" tabindex="-1"></h2><p class="rdmeta" id="rdM"></p><div id="rdC"></div></article>
+</div>
+<div class="rd" id="crd" hidden role="dialog" aria-modal="true" aria-labelledby="crT">
+  <div class="rdbar"><button id="crX" type="button">← Retour</button></div>
+  <article class="rdbody"><h2 id="crT" tabindex="-1">Crédits photos</h2><p class="rdmeta">Toutes les photos de joueurs viennent de Wikimedia Commons, sous licence libre (CC0, domaine public, CC BY ou CC BY-SA), avec l'auteur et la licence indiqués sur leur page d'origine. Elles sont seulement recadrées à l'affichage. Les photos génériques viennent d'Unsplash.</p><div id="crC"></div></article>
 </div>
 <div class="rd" id="ml" hidden role="dialog" aria-modal="true" aria-labelledby="mlT">
   <div class="rdbar"><button id="mlX" type="button">← Retour</button></div>
@@ -373,13 +392,19 @@ function media(o,cls,label){const p=o&&o.photo;if(p&&okUrl(p.url))return{h:`<spa
   const T=(o&&o.equipes||[]).filter(t=>COL[t]);if(T.length)return{h:teamVis(T.length>1&&!/match/.test((o.categories||[]).join(" "))?T.slice(0,1):T,cls,label,o.id,(o.joueurs||[])[0]),p:null};
   if(o&&isGrand(o)&&bank.length){const b=bank[hsh(o.id)%bank.length];return{h:`<span class="${cls}">${phImg(b)}</span>`,p:b}}
   return{h:"",p:null}}
+/* portraits (photothèque, licence libre vérifiée) */
+const initials=n=>String(n||"").split(/\s+/).filter(w=>!/^(jr|sr|ii|iii|iv)\.?$/i.test(w)).map(w=>w[0]).slice(0,2).join("").toUpperCase();
+const portraitOf=n=>{const f=PT[n];return f&&f.portrait&&okUrl(f.portrait.url)?f.portrait:null};
+function avatar(n,team,size){const p=portraitOf(n),c=COL[team]||null;
+  return `<span class="av" style="--s:${size||36}px${c?`;--t1:${c[0]}`:""}"${p?` title="${esc(p.credit)}"`:""} aria-hidden="true">${esc(initials(n))}${p?`<img src="${esc(p.url)}" alt="" loading="lazy" onerror="this.remove()">`:""}</span>`}
+const byLast=n=>{const k=Object.keys(PT).find(x=>x.split(" ").filter(w=>!/^(jr|sr|ii|iii|iv)\.?$/i.test(w)).pop()==n);return k||""};
 const credit=(p,link)=>p&&p.credit?(link&&okUrl(p.lien)?`<a href="${esc(p.lien)}" target="_blank" rel="noopener">${esc(p.credit)}</a>`:esc(p.credit)):"";
 
 /* stat clé d'un grand format (1re ligne de l'encadré) */
 const keyStat=g=>{const l=((g.papier&&g.papier.encadre||{}).lignes||[])[0]||"";const m=/^([+\-−]?\d[\d,.]*)\s*(?::\s*)?(.*)$/.exec(l);return m&&m[1].length<=6?{n:m[1],t:m[2]}:null};
 
 function mini(o){const c=catsOf(o).filter(x=>x!="grands");
-  return `<button class="mini c-${esc(c[0]||"")}" data-o="${esc(o.id)}" type="button"><span><h4>${esc(o.titre)}</h4><span class="s">${c.slice(0,2).map(x=>esc(CL[x]||"")).join(" · ")}<span>·</span>${esc(o.source)}${o.langue=="en"?'<span class="en">EN</span>':""}${favs.has(o.id)?"<span>★</span>":""}</span></span><span class="tm">${isGrand(o)?mins(o)+" min":""}</span></button>`}
+  return `<button class="mini c-${esc(c[0]||"")}" data-o="${esc(o.id)}" type="button"><span><h4>${esc(o.titre)}</h4><span class="s">${c.slice(0,2).map(x=>esc(CL[x]||"")).join(" · ")}<span>·</span>${esc(o.source)}${o.langue=="en"?'<span class="en">EN</span>':""}${favs.has(o.id)?"<span>★</span>":""}</span></span><span class="tm">${isGrand(o)?mins(o)+" min":(o.joueurs&&o.joueurs[0]&&portraitOf(o.joueurs[0])?avatar(o.joueurs[0],(o.equipes||[])[0],44):"")}</span></button>`}
 function gfCard(g){const p=g.papier,s=keyStat(g),M=media(g,"ph",GENRES[g.genre]||"Grand format"),ph=M.p;
   return `<button class="gf" data-o="${esc(g.id)}" data-ph type="button">${M.h}<span class="band"><span class="k">${esc(GENRES[g.genre]||"Grand format")} · ${mins(g)} min</span>${s?`<span class="big">${esc(s.n)}</span><small>${esc(s.t)}</small>`:""}</span><span class="body"><h3>${esc(g.titre)}</h3><p>${esc(g.resume)}</p><span class="m">${esc(dayLabel(dkey(g.date)))} · ${(p.sources||[]).length} sources · rédigé par Claude</span>${ph&&ph.credit?`<span class="cr">${esc(ph.credit)}</span>`:""}</span></button>`}
 
@@ -391,7 +416,7 @@ function renderGames(){
   const num=v=>v!==""&&v!=null&&Number.isFinite(+v)?+v:null;
   $("nH").innerHTML=games.length?`La nuit <span>en résultats</span>`:`Les <span>résultats</span>`;
   let h=games.map(m=>{const a=num(m.sExt),b=num(m.sDom),fin=a!=null&&b!=null,vi=videoFor(m);
-    return `<article class="game"><p class="st"><span>${esc(m.note||"Saison régulière")}</span><span>${fin?"Terminé":""}</span></p>${trow(m.ext,a,fin&&a>b,fin)}${trow(m.dom,b,fin&&b>a,fin)}${m.top?`<p class="tp">${esc(m.top)}</p>`:""}${vi>=0?`<button class="pl" type="button" data-v="${vi}"><i>▶</i>Voir le résumé</button><p class="fr">${esc(vids[vi].chaine||"")}</p>`:""}</article>`}).join("");
+    return `<article class="game"><p class="st"><span>${esc(m.note||"Saison régulière")}</span><span>${fin?"Terminé":""}</span></p>${trow(m.ext,a,fin&&a>b,fin)}${trow(m.dom,b,fin&&b>a,fin)}${m.top?`<p class="tp">${(()=>{const n=byLast(String(m.top).split(/[\s,]/)[0]);return n&&portraitOf(n)?avatar(n,"",28):""})()}<span>${esc(m.top)}</span></p>`:""}${vi>=0?`<button class="pl" type="button" data-v="${vi}"><i>▶</i>Voir le résumé</button><p class="fr">${esc(vids[vi].chaine||"")}</p>`:""}</article>`}).join("");
   const so=J.soir||{},S=Array.isArray(so.matchs)?so.matchs.filter(x=>x&&x.dom&&x.ext):[];
   const pending=(!so.date||(s.date&&so.date<s.date))?[]:S.filter(x=>!games.some(g=>g.dom==x.dom&&g.ext==x.ext&&s.date&&so.date&&s.date>=so.date));
   h+=pending.map(m=>`<article class="game soon"><p class="st"><span>${esc(m.note||"Saison régulière")}</span><span>À venir</span></p><p class="hr">${esc(m.heure?"Cette nuit · "+m.heure:"Cette nuit")}</p>${trow(m.ext,null,false,false)}${trow(m.dom,null,false,false)}<p class="fr">${esc(m.diffuseur?m.diffuseur+" · ":"")}heure de Paris · ${esc(shortT(m.dom))} à domicile</p></article>`).join("");
@@ -452,8 +477,8 @@ function renderLd(){const l=J.leaders;if(!l||!Array.isArray(l.cats))return;
   $("ldK").innerHTML=C.map((c,i)=>`<button type="button" class="chip" role="tab" data-k="${i}" aria-selected="${i==ldCat}" tabindex="${i==ldCat?0:-1}" aria-label="${esc(c.libelle||c.nom)}">${esc(c.nom)}</button>`).join("");
   const c=C[ldCat],T=c.top.slice(0,5),u=esc(c.unite||""),h=T[0];
   const fr=p=>p.fr?`<span class="frb" aria-label="Joueur français">FR</span>`:"";
-  $("ldB").innerHTML=`<div class="lcard"><div class="lhero"><div><p class="rk">N°1 · ${esc(c.libelle||c.nom)}</p><p class="nm">${esc(h.joueur)}${fr(h)}</p><p class="tm">${esc(shortT(h.equipe))}${h.code?` (${esc(h.code)})`:""}</p></div><p class="vl" aria-label="${fmt(h.val)} ${u}">${fmt(h.val)}<small>${u}</small></p></div>${T.slice(1).map((p,i)=>`<div class="lrow"><span class="rk">${i+2}</span><span class="nm">${esc(p.joueur)}${fr(p)}<small>${esc(p.code||shortT(p.equipe))}</small></span><span class="vl">${fmt(p.val)}</span></div>`).join("")}</div>`;
-  $("ldM").textContent=(l.maj?"Matchs jusqu'au "+longDate(l.maj)+" · ":"")+(l.note||"moyenne par match")+(l.source?" · Source : "+l.source:"")}
+  $("ldB").innerHTML=`<div class="lcard"><div class="lhero"><div class="who">${avatar(h.joueur,h.equipe,58)}<div><p class="rk">N°1 · ${esc(c.libelle||c.nom)}</p><p class="nm">${esc(h.joueur)}${fr(h)}</p><p class="tm">${esc(shortT(h.equipe))}${h.code?` (${esc(h.code)})`:""}</p></div></div><p class="vl" aria-label="${fmt(h.val)} ${u}">${fmt(h.val)}<small>${u}</small></p></div>${T.slice(1).map((p,i)=>`<div class="lrow"><span class="rk">${i+2}</span>${avatar(p.joueur,p.equipe,32)}<span class="nm">${esc(p.joueur)}${fr(p)}<small>${esc(p.code||shortT(p.equipe))}</small></span><span class="vl">${fmt(p.val)}</span></div>`).join("")}</div>`;
+  $("ldM").textContent=(l.maj?"Matchs jusqu'au "+longDate(l.maj)+" · ":"")+(l.note||"moyenne par match")+(l.source?" · Source : "+l.source:"")+" · Portraits : voir Crédits photos"}
 $("tbC").addEventListener("click",()=>setTab("c"));$("tbL").addEventListener("click",()=>setTab("l"));
 document.querySelector(".sttabs").addEventListener("keydown",e=>{if((e.key!="ArrowRight"&&e.key!="ArrowLeft")||$("tbL").hidden)return;const n=stTab=="c"?"l":"c";setTab(n);(n=="l"?$("tbL"):$("tbC")).focus()});
 $("ldK").addEventListener("click",e=>{const b=e.target.closest("[data-k]");if(!b)return;ldCat=+b.dataset.k;renderLd();const n=$("ldK").querySelector(`[data-k="${ldCat}"]`);if(n){n.focus();n.scrollIntoView({block:"nearest",inline:"nearest"})}});
@@ -475,7 +500,7 @@ function teamPage(){const t=curTeam;if(!t)return;
   h+=`<div class="tstats"><div><b>${row?rank+(rank==1?"er":"e"):"–"}</b><span>${conf?"à l'"+conf:"Classement"}</span></div><div><b>${row?v+"-"+d:"–"}</b><span>Bilan</span></div><div><b>${row&&v+d?(v/(v+d)*100).toFixed(0)+" %":"–"}</b><span>Victoires</span></div></div>`;
   if(g)h+=`<h3 class="tsec">${esc(nightLabel(s.date))}</h3>${res(g)}`;
   if(n&&!(g&&s.date>=so.date))h+=`<h3 class="tsec">Prochain match</h3><p class="tgame">Cette nuit${n.heure?` à ${esc(n.heure)}`:""} · ${n.dom==t?"contre":"à"} ${esc(n.dom==t?n.ext:n.dom)}${n.note?` · ${esc(n.note)}`:""}${n.diffuseur?` · ${esc(n.diffuseur)}`:""}</p>`;
-  if(L.length)h+=`<h3 class="tsec">Dans les leaders</h3><div class="tlead">${L.map(x=>`<p><b>${esc(x.p.joueur)}</b> : ${x.i+1}${x.i==0?"er":"e"} de la ligue en ${esc((x.cat.libelle||x.cat.nom).toLowerCase())} (${fmt(x.p.val)} ${esc(x.cat.unite||"")})</p>`).join("")}</div>`;
+  if(L.length)h+=`<h3 class="tsec">Dans les leaders</h3><div class="tlead">${L.map(x=>`<p style="display:flex;gap:10px;align-items:center">${avatar(x.p.joueur,t,36)}<span><b>${esc(x.p.joueur)}</b> : ${x.i+1}${x.i==0?"er":"e"} de la ligue en ${esc((x.cat.libelle||x.cat.nom).toLowerCase())} (${fmt(x.p.val)} ${esc(x.cat.unite||"")})</span></p>`).join("")}</div>`;
   h+=`<h3 class="tsec">Les dernières infos · ${A.length}</h3><div class="list">${A.length?grouped(A):'<p class="empty">Pas encore d\'info sur cette équipe.</p>'}</div>`;
   $("tC").innerHTML=h}
 
@@ -523,6 +548,7 @@ function openRd(id){const o=items.find(x=>x.id==id);if(!o)return;openId=id;
   const ns=srcs.length;
   $("rdM").textContent=dayLabel(dkey(o.date))+" · rédigé par Claude à partir de "+(ns>1?ns+" sources":"la source citée")+(isGrand(o)?" · "+mins(o)+" min de lecture":"");
   h+=`<div class="rdsrc"><p class="rdmeta">Sources</p><ul>${srcs.map(x=>`<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.nom||"Article")}</a></li>`).join("")}</ul>${!isGrand(o)&&okUrl(o.url)?`<a class="orig" href="${esc(o.url)}" target="_blank" rel="noopener">Article d'origine (${esc(o.source)}) →</a>`:""}</div>`;
+  {const j0=(o.joueurs||[])[0],pp=j0&&portraitOf(j0);if(pp)h=`<div class="rdwho">${avatar(j0,(o.equipes||[])[0],52)}<div><b>${esc(j0)}</b><small><a href="${esc(pp.lien)}" target="_blank" rel="noopener">${esc(pp.credit)}</a></small></div></div>`+h}
   $("rdC").innerHTML=h;$("rdFav").textContent=favs.has(id)?"★ Gardé":"☆ Garder";$("rdP").style.width="0";
   const was=!$("rd").hidden;$("rd").hidden=false;$("rd").scrollTop=0;document.body.style.overflow="hidden";$("rdT").focus({preventScroll:true});if(!was)try{history.pushState({rd:1},"")}catch(e){}}
 function hideRd(){$("rd").hidden=true;openId=null;document.body.style.overflow=""}
@@ -530,9 +556,16 @@ $("rdX").addEventListener("click",()=>{if(history.state&&history.state.rd)histor
 addEventListener("popstate",()=>{if(!$("rd").hidden)hideRd()});
 $("rd").addEventListener("scroll",()=>{const r=$("rd");$("rdP").style.width=(100*r.scrollTop/Math.max(1,r.scrollHeight-r.clientHeight))+"%"});
 $("rdFav").addEventListener("click",()=>{if(!openId)return;favs.has(openId)?favs.delete(openId):favs.add(openId);try{localStorage.setItem("nba:fav",JSON.stringify([...favs]))}catch(e){}$("rdFav").textContent=favs.has(openId)?"★ Gardé":"☆ Garder";if(view=="list")list();if(view=="home")home()});
+function credits(){const seen=new Map();
+  Object.entries(PT).forEach(([n,f])=>{if(f&&f.portrait&&okUrl(f.portrait.url))seen.set(f.portrait.lien,{n:"Portrait : "+n,p:f.portrait});if(f&&!f.aucune&&okUrl(f.url))seen.set(f.lien,{n:"En match : "+n,p:f})});
+  items.forEach(o=>{if(o.photo&&okUrl(o.photo.url))seen.set(o.photo.lien,{n:o.titre,p:o.photo})});
+  bank.forEach(b=>seen.set(b.lien,{n:b.alt||"Photo générique",p:b}));
+  $("crC").innerHTML=`<ul class="crlist">${[...seen.values()].sort((a,b)=>a.n.localeCompare(b.n)).map(x=>`<li><span><b>${esc(x.n)}</b><br>${okUrl(x.p.lien)?`<a href="${esc(x.p.lien)}" target="_blank" rel="noopener">${esc(x.p.credit||"")}</a>`:esc(x.p.credit||"")}</span></li>`).join("")}</ul>`}
+$("crO").addEventListener("click",()=>{credits();$("crd").hidden=false;$("crd").scrollTop=0;document.body.style.overflow="hidden";$("crT").focus()});
+$("crX").addEventListener("click",()=>{$("crd").hidden=true;document.body.style.overflow=""});
 $("mlO").addEventListener("click",()=>{$("ml").hidden=false;$("ml").scrollTop=0;document.body.style.overflow="hidden";$("mlT").focus()});
 $("mlX").addEventListener("click",()=>{$("ml").hidden=true;document.body.style.overflow=""});
-document.addEventListener("keydown",e=>{if(e.key!="Escape")return;if(!$("rd").hidden)$("rdX").click();else if(!$("ml").hidden)$("mlX").click()});
+document.addEventListener("keydown",e=>{if(e.key!="Escape")return;if(!$("rd").hidden)$("rdX").click();else if(!$("ml").hidden)$("mlX").click();else if(!$("crd").hidden)$("crX").click()});
 
 /* données */
 function apply(j){J=j||{};
@@ -546,7 +579,7 @@ function apply(j){J=j||{};
   renderGames();home();
   if(view=="list")list();if(view=="videos")vlist();if(view=="stats")stats();if(view=="search")search();if(view=="team")teamPage();
 }
-async function loadPT(){try{const r=await fetch("photos/joueurs.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)return;const j=await r.json();if(j&&j.joueurs&&typeof j.joueurs=="object"){PT=j.joueurs;if(items.length){renderGames();home();if(view=="team")teamPage();if(view=="list")list()}}}catch(e){}}
+async function loadPT(){try{const r=await fetch("photos/joueurs.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)return;const j=await r.json();if(j&&j.joueurs&&typeof j.joueurs=="object"){PT=j.joueurs;if(items.length){renderGames();home();if(view=="team")teamPage();if(view=="list")list();if(view=="stats")stats()}}}catch(e){}}
 async function load(){
   loadPT();
   try{const r=await fetch("data.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw 0;apply(await r.json())}
