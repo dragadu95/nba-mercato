@@ -249,6 +249,8 @@ def leaders():
                 break
         if len(top) == 5:
             cats.append({"id": cid, "nom": n, "libelle": lib, "unite": u, "top": top})
+        else:
+            print("leaders illisibles :", sid, len(top), re.sub(r"\s+", " ", str(bloc))[:1200], file=sys.stderr)
     return cats if len(cats) == 6 else None
 
 
