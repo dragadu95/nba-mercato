@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T00:30",
+ "maj": "2026-12-06T01:05",
  "pistes": [
   {
    "id": "2026-12-05-portrait-dylan-harper",
@@ -96,6 +96,130 @@
    "vuLe": "2026-12-05T21:40"
   },
   {
+   "id": "2026-12-06-diffuseurs-quarts-cup-samedi",
+   "type": "actu",
+   "titre": "Diffuseurs : les deux derniers quarts de NBA Cup sur Prime Video",
+   "resume": "Les quarts de finale Celtics-Pistons et Grizzlies-Blazers du samedi 5 décembre sont annoncés sur Prime Video.",
+   "importance": 3,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Boston Celtics",
+    "Detroit Pistons",
+    "Memphis Grizzlies",
+    "Portland Trail Blazers"
+   ],
+   "joueurs": [],
+   "faits": [
+    "Boston Celtics à Detroit Pistons, samedi 5 décembre (date américaine), 19h30 heure de l'Est soit 1h30 à Paris, sur Prime Video (NBA.com)",
+    "Memphis Grizzlies à Portland Trail Blazers, samedi 5 décembre (date américaine), 22h heure de l'Est soit 4h à Paris, sur Prime Video (NBA.com)",
+    "Le vainqueur de Celtics-Pistons affronte Atlanta en demi-finale (NBA.com, AP)",
+    "Le vainqueur de Grizzlies-Blazers affronte San Antonio mardi en demi-finale (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "NBA.com",
+     "url": "https://www.nba.com/news/emirates-nba-cup-mvp-ladder-dec-3-2026",
+     "langue": "en"
+    },
+    {
+     "nom": "NBA.com (fiche du match)",
+     "url": "https://www.nba.com/game/bos-vs-det-0022601201",
+     "langue": "en"
+    },
+    {
+     "nom": "NBA.com (fiche du match)",
+     "url": "https://www.nba.com/game/mem-vs-por-0022601204",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-05",
+   "vuLe": "2026-12-06T01:05"
+  },
+  {
+   "id": "2026-12-06-davis-wizards-prix",
+   "type": "actu",
+   "titre": "Anthony Davis : le prix réclamé par Washington",
+   "resume": "Selon Sean Deveney (Heavy), les Wizards demanderaient deux premiers tours de draft et un joueur utile pour céder Anthony Davis ; une rencontre avec son agent est attendue avant Noël selon Shams Charania.",
+   "importance": 3,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Washington Wizards"
+   ],
+   "joueurs": [
+    "Anthony Davis"
+   ],
+   "faits": [
+    "Washington réclamerait deux premiers tours de draft plus un joueur utile, selon Sean Deveney (Heavy, repris par Parlons Basket)",
+    "Ce prix pourrait baisser si les discussions s'éternisent, selon Sean Deveney (Heavy)",
+    "Option joueur de 62,8 millions de dollars pour la saison prochaine (Parlons Basket)",
+    "Les Wizards et l'agent Rich Paul doivent se rencontrer entre mi-décembre et Noël, selon Shams Charania (ESPN, repris par Parlons Basket)"
+   ],
+   "sources": [
+    {
+     "nom": "Parlons Basket",
+     "url": "https://www.parlons-basket.com/2026/12/05/nba-le-prix-demande-pour-anthony-davis-revele-aux-wizards/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-05",
+   "vuLe": "2026-12-06T01:05"
+  },
+  {
+   "id": "2026-12-06-course-mvp-nba-cup",
+   "type": "analyse",
+   "titre": "NBA Cup : la course au titre de MVP",
+   "resume": "Avant les quarts, NBA.com plaçait Wembanyama en tête de sa course au MVP de la Coupe, devant Flagg, Avdija, Jalen Johnson et Tatum ; Flagg est déjà éliminé.",
+   "angle": "Qui peut encore être MVP de la NBA Cup, maintenant que Flagg est sorti : Wembanyama favori, Johnson, Tatum et Avdija en embuscade selon les résultats des quarts.",
+   "importance": 3,
+   "categories": [
+    "matchs",
+    "francais"
+   ],
+   "equipes": [
+    "San Antonio Spurs",
+    "Dallas Mavericks",
+    "Portland Trail Blazers",
+    "Atlanta Hawks",
+    "Boston Celtics"
+   ],
+   "joueurs": [
+    "Victor Wembanyama",
+    "Cooper Flagg",
+    "Deni Avdija",
+    "Jalen Johnson",
+    "Jayson Tatum"
+   ],
+   "faits": [
+    "Classement de Shaun Powell avant les quarts : 1. Wembanyama, 2. Flagg, 3. Avdija, 4. Jalen Johnson, 5. Tatum (NBA.com)",
+    "Wembanyama en phase de groupes : 27,8 points, 14,5 rebonds, 3,3 passes, dont 44 points et 16 rebonds contre Portland (NBA.com)",
+    "Avdija : 28,8 points, 8,5 rebonds, 7,3 passes ; Portland premier du groupe C de l'Ouest (NBA.com)",
+    "Jalen Johnson : 25,7 points, 9,7 rebonds, 6,3 passes (NBA.com)",
+    "Tatum : 30,3 points, 7,5 rebonds, 7,3 passes, dont 41 points contre Washington (NBA.com)",
+    "Wembanyama a ensuite marqué 40 points en quart, Flagg 38 dans la défaite de Dallas (Basket USA)"
+   ],
+   "sources": [
+    {
+     "nom": "NBA.com",
+     "url": "https://www.nba.com/news/emirates-nba-cup-mvp-ladder-dec-3-2026",
+     "langue": "en"
+    },
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/969431/victor-wembanyama-et-dylan-harper-ont-le-dernier-mot-face-a-cooper-flagg/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-05",
+   "vuLe": "2026-12-06T01:05"
+  },
+  {
    "id": "2026-12-05-irving-contusion-dos",
    "type": "actu",
    "titre": "Kyrie Irving : probable contusion au dos",
@@ -125,6 +249,115 @@
    "payant": false,
    "date": "2026-12-05",
    "vuLe": "2026-12-05T21:40"
+  },
+  {
+   "id": "2026-12-06-siakam-38-points",
+   "type": "actu",
+   "titre": "Pascal Siakam à 38 points, Haliburton en minutes limitées",
+   "resume": "Indiana s'est imposé à Cleveland porté par un Pascal Siakam très adroit, tandis que Tyrese Haliburton jouait sous restriction de temps de jeu.",
+   "importance": 2,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Indiana Pacers",
+    "Cleveland Cavaliers"
+   ],
+   "joueurs": [
+    "Pascal Siakam",
+    "Tyrese Haliburton"
+   ],
+   "faits": [
+    "Siakam : 38 points à 17 sur 23 en 33 minutes (Hoops Rumors, d'après l'Indianapolis Star)",
+    "Haliburton : 12 points et 6 passes en 16 minutes, sous restriction de temps de jeu (Dustin Dopirak, Indianapolis Star, via Hoops Rumors)",
+    "Victoire des Pacers à Cleveland (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/central-notes-cunningham-pistons-stewart-haliburton-siakam.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-05",
+   "vuLe": "2026-12-06T01:05"
+  },
+  {
+   "id": "2026-12-06-magic-relance-sans-banchero",
+   "type": "analyse",
+   "titre": "Orlando relancé sans Paolo Banchero",
+   "resume": "Parti à 2-7, le Magic est revenu à 10-10 avec 8 victoires en 11 matchs, alors que Banchero est absent depuis 18 matchs.",
+   "angle": "Comment Orlando a redressé sa saison sans sa star : Franz Wagner en leader, l'adresse de Tristan da Silva et Desmond Bane, et la question du retour de Banchero.",
+   "importance": 2,
+   "categories": [
+    "matchs",
+    "blessures"
+   ],
+   "equipes": [
+    "Orlando Magic"
+   ],
+   "joueurs": [
+    "Franz Wagner",
+    "Paolo Banchero",
+    "Tristan da Silva",
+    "Desmond Bane"
+   ],
+   "faits": [
+    "Orlando à 10-10 après un départ à 2-7, 8 victoires sur les 11 derniers matchs (Hoops Rumors)",
+    "Banchero : 18 matchs manqués d'affilée, entorse haute de la cheville droite, sans date de retour selon le coach Sean Sweeney (Hoops Rumors)",
+    "Wagner : 26 points, 12 rebonds, 6 passes lors de la victoire à Dallas (Orlando Sentinel, via Hoops Rumors)",
+    "Da Silva : 23 points et 7 sur 7 à 3 points dans ce match (Orlando Sentinel, via Hoops Rumors)",
+    "Bane : 22 points à 7 sur 15 à 3 points (Hoops Rumors)",
+    "Noah Penda a participé à une opposition à l'entraînement, Jonathan Isaac au shoot individuel ; aucun n'a encore joué cette saison (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/magic-notes-wagner-da-silva-bane-banchero-penda-more.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-05",
+   "vuLe": "2026-12-06T01:05"
+  },
+  {
+   "id": "2026-12-06-shaq-wembanyama-pivot",
+   "type": "actu",
+   "titre": "Shaquille O'Neal encense Victor Wembanyama",
+   "resume": "L'ancien pivot des Lakers salue la palette offensive et la défense du Français et le compare aux légendes des Spurs.",
+   "importance": 1,
+   "categories": [
+    "francais"
+   ],
+   "equipes": [
+    "San Antonio Spurs"
+   ],
+   "joueurs": [
+    "Victor Wembanyama",
+    "Shaquille O'Neal"
+   ],
+   "faits": [
+    "O'Neal estime que Wembanyama a changé le poste de pivot (Parlons Basket)",
+    "Il évoque le nombre de titres futurs du Français en le comparant à David Robinson (2) et Tim Duncan (5) (Parlons Basket)",
+    "Wembanyama sort de 40 points en quart de NBA Cup à Dallas (Basket USA)"
+   ],
+   "sources": [
+    {
+     "nom": "Parlons Basket",
+     "url": "https://www.parlons-basket.com/2026/12/05/nba-shaquille-oneal-sur-victor-wembanyama-il-a-definitivement-change-le-poste-de-pivot/",
+     "langue": "fr"
+    },
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/969444/le-mvp-de-la-nuit-wemby-promet-detre-encore-plus-effrayant/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-05",
+   "vuLe": "2026-12-06T01:05"
   }
  ]
 }
