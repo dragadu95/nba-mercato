@@ -15,7 +15,10 @@ Textes : Code de la propriété intellectuelle, art. L122-4 (reproduction interd
 
 ## 2. Images, vidéos, marques
 
-- Aucune photo, illustration, infographie ou capture reprise d'un site. Aucun logo NBA ou de franchise.
+- Aucune photo, illustration, infographie ou capture reprise d'un site de presse ou d'un média. Aucun logo NBA ou de franchise comme sujet.
+- Photos autorisées (décision de Frédéric du 5 décembre 2026), seulement dans le champ photo d'un article ou la liste photos de data.json, toujours affichées avec leur crédit et un lien vers leur page d'origine :
+  - Photos de joueurs ou d'équipes : uniquement depuis Wikimedia Commons, sous licence CC0, domaine public, CC BY ou CC BY-SA, prises lors d'un match ou d'un événement public (jamais la vie privée, jamais un mineur). L'auteur et la licence doivent avoir été lus sur la page du fichier ; crédit « Photo : <auteur>, <licence>, via Wikimedia Commons ». Photo non modifiée (simple recadrage d'affichage). Si l'auteur ou la licence ne peuvent pas être vérifiés, pas de photo.
+  - Photos génériques de basket (terrain, ballon, panier, salle vide) : depuis Unsplash sous la licence Unsplash (usage libre ; seule interdiction : compiler les photos pour reproduire un service concurrent), jamais « Unsplash+ », sans personne reconnaissable ni logo visible comme sujet ; crédit « Photo : <photographe> / Unsplash ».
 - Vidéos : uniquement des intégrations YouTube (lecteur youtube-nocookie) de chaînes officielles des diffuseurs de la NBA en France : « Prime Video Sport France » en priorité, sinon « NBA Extra - beIN SPORTS France » (décision de Frédéric du 5 décembre 2026 : les chaînes NBA en anglais sont bloquées en France). Chaque vidéo est vérifiée par l'oEmbed de YouTube (author_name exact et titre correspondant au match). Jamais de vidéo téléchargée, découpée ou réhébergée, jamais de chaîne non officielle.
 - Les noms NBA et des franchises sont des marques citées pour désigner l'actualité, sans laisser croire à un lien : le site n'est ni affilié ni approuvé par la NBA ou les équipes.
 
