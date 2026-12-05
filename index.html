@@ -126,7 +126,7 @@ main{padding:14px 0 80px}
 </style>
 <main class="wrap">
   <div id="list"><p class="empty"><b>Chargement des infos…</b></p></div>
-  <p class="note">Infos, fiches et grands formats rédigés par Claude à partir de plusieurs sources, citées sous chaque texte. Les articles d’origine appartiennent à leurs médias ; les vidéos sont celles des chaînes officielles, lues depuis YouTube.</p>
+  <p class="note">Infos, fiches et grands formats rédigés par Claude à partir de plusieurs sources, citées sous chaque texte. Les articles d’origine appartiennent à leurs médias ; les vidéos sont celles des chaînes officielles, lues depuis YouTube.<br><button type="button" id="mlO" style="border:0;background:none;color:inherit;text-decoration:underline;font-size:13px;min-height:40px;padding:0 6px">Mentions légales</button></p>
 </main>
 
 <style>
@@ -156,6 +156,24 @@ main{padding:14px 0 80px}
 <div class="rd" id="rd" hidden role="dialog" aria-modal="true" aria-labelledby="rdT">
   <div class="rdbar"><button id="rdX" type="button">← Retour</button><span class="sp"></span><button id="rdFav" type="button">☆ Garder</button></div>
   <article class="rdbody"><p class="rdmeta" id="rdK"></p><h2 class="cond" id="rdT"></h2><p class="rdmeta" id="rdM"></p><div id="rdC"></div></article>
+</div>
+<div class="rd" id="ml" hidden role="dialog" aria-modal="true" aria-labelledby="mlT">
+  <div class="rdbar"><button id="mlX" type="button">← Retour</button></div>
+  <article class="rdbody">
+    <h2 class="cond" id="mlT">Mentions légales</h2>
+    <h3 class="cond">Éditeur</h3>
+    <p class="t">NBA Mercato est un site d'information non commercial, édité à titre non professionnel par un particulier, qui a choisi de rester anonyme comme le permet la loi pour la confiance dans l'économie numérique (art. 1-1, II) ; ses coordonnées sont connues de l'hébergeur.</p>
+    <h3 class="cond">Hébergement</h3>
+    <p class="t">Version publique : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis (github.com).<br>Version appli : Anthropic PBC, San Francisco, États-Unis (anthropic.com), dans Claude.</p>
+    <h3 class="cond">Contenus et intelligence artificielle</h3>
+    <p class="t">Les textes (brèves, fiches, grands formats) sont rédigés par Claude, une intelligence artificielle, à partir de plusieurs sources de presse citées et liées sous chaque texte. Ils reprennent des faits, jamais la forme des articles d'origine, qui restent la propriété de leurs médias. Les citations sont courtes et attribuées.</p>
+    <p class="t">Les vidéos sont des intégrations YouTube des chaînes officielles de la NBA et des franchises ; elles restent hébergées par YouTube. Aucune photo ni logo n'est repris.</p>
+    <p class="t">NBA et les noms des franchises sont des marques de leurs propriétaires. Ce site n'est ni affilié à la NBA ou aux équipes, ni approuvé par elles.</p>
+    <h3 class="cond">Données personnelles</h3>
+    <p class="t">Le site ne collecte aucune donnée et ne dépose aucun traceur publicitaire. Les infos « gardées » et la rubrique choisie sont enregistrées uniquement dans ton navigateur. La lecture d'une vidéo charge le lecteur YouTube (mode sans cookie publicitaire, youtube-nocookie.com).</p>
+    <h3 class="cond">Retrait, rectification, droit de réponse</h3>
+    <p class="t">Pour demander le retrait ou la correction d'un contenu (ayant droit, personne citée), ouvre une demande sur <a href="https://github.com/dragadu95/nba-mercato/issues" target="_blank" rel="noopener">github.com/dragadu95/nba-mercato/issues</a>. Le contenu visé est retiré en attendant l'examen de la demande.</p>
+  </article>
 </div>
 <script>
 {
@@ -259,7 +277,9 @@ function openRd(id){
 }
 function closeRd(){$("rd").hidden=true;openId=null;document.body.style.overflow=""}
 $("rdX").addEventListener("click",closeRd);
-document.addEventListener("keydown",e=>{if(e.key=="Escape"&&!$("rd").hidden)closeRd()});
+document.addEventListener("keydown",e=>{if(e.key=="Escape"&&!$("rd").hidden)closeRd();if(e.key=="Escape"&&!$("ml").hidden){$("ml").hidden=true;document.body.style.overflow=""}});
+$("mlO").addEventListener("click",()=>{$("ml").hidden=false;$("ml").scrollTop=0;document.body.style.overflow="hidden"});
+$("mlX").addEventListener("click",()=>{$("ml").hidden=true;document.body.style.overflow=""});
 $("rdFav").addEventListener("click",async()=>{if(!openId)return;favs.has(openId)?favs.delete(openId):favs.add(openId);try{localStorage.setItem("nba:fav",JSON.stringify([...favs]))}catch(err){}$("rdFav").textContent=favs.has(openId)?"★ Gardé":"☆ Garder";render();});
 $("uneL").addEventListener("click",()=>openRd($("uneL").dataset.o));
 const showMeta=m=>{$("upd").textContent=m&&m.quand?`Mis à jour ${String(m.quand)}`:"";
