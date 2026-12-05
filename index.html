@@ -201,7 +201,7 @@ function une(){
   const L=[...items].sort((a,b)=>String(b.date).localeCompare(String(a.date))||String(b.ajouteLe||"").localeCompare(String(a.ajouteLe||"")));
   const u=L.find(o=>o.une)||L[0];
   if(!u){$("une").hidden=true;return}
-  $("une").hidden=false;$("uneK").textContent="À la une · "+(CL[catsOf(u)[0]]||"NBA");$("uneT").textContent=u.titre||"";$("uneR").textContent=u.resume||"";
+  $("une").hidden=false;$("uneK").textContent="À la une · "+(isGrand(u)?(GENRES[u.genre]||"Grand format"):(CL[catsOf(u)[0]]||"NBA"));$("uneL").textContent=isGrand(u)?"Lire l'article":u.fiche?"Lire la fiche":"Lire";$("uneT").textContent=u.titre||"";$("uneR").textContent=u.resume||"";
   $("uneS").textContent=(u.source||"")+" · "+dayLabel(dkey(u.date)).toLowerCase();$("uneL").dataset.o=u.id;
 }
 function render(){
