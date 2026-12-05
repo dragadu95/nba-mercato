@@ -148,14 +148,22 @@ def portrait(joueur):
     if not ids:
         return None
     ent = appel_wd({"action": "wbgetentities", "ids": "|".join(ids), "props": "claims|descriptions|labels", "languages": "en|fr"}).get("entities", {})
-    for qid in ids:  # dans l'ordre de pertinence
+    ids_val = lambda cl, prop: {c.get("mainsnak", {}).get("datavalue", {}).get("value", {}).get("id") for c in cl.get(prop, []) if isinstance(c.get("mainsnak", {}).get("datavalue", {}).get("value"), dict)}
+    candidats = []
+    for rang, qid in enumerate(ids):  # dans l'ordre de pertinence
         e = ent.get(qid) or {}
         cl = e.get("claims", {})
-        metiers = {c.get("mainsnak", {}).get("datavalue", {}).get("value", {}).get("id") for c in cl.get("P106", [])}
-        sports = {c.get("mainsnak", {}).get("datavalue", {}).get("value", {}).get("id") for c in cl.get("P641", [])}
+        metiers, sports, ligues = ids_val(cl, "P106"), ids_val(cl, "P641"), ids_val(cl, "P118")
         desc = " ".join(d.get("value", "") for d in (e.get("descriptions") or {}).values())
         if not (metiers & BASKET or "Q5372" in sports or re.search(r"basket", desc, re.I)):
             continue
+        if re.search(r"wheelchair|fauteuil|women|féminin|female|footballer|american football", desc, re.I):
+            continue
+        nba = "Q155223" in ligues or bool(re.search(r"\bNBA\b", desc))
+        candidats.append((0 if nba else 1, rang, qid, cl))
+    # il faut un joueur ou entraîneur rattaché à la NBA (ligue P118 ou description)
+    candidats = [c for c in sorted(candidats) if c[0] == 0]
+    for _, _, qid, cl in candidats[:1]:
         p18 = [c.get("mainsnak", {}).get("datavalue", {}).get("value") for c in cl.get("P18", [])]
         p18 = [f for f in p18 if isinstance(f, str)]
         if not p18:
@@ -179,6 +187,7 @@ def portrait(joueur):
             "licenceUrl": texte((meta.get("LicenseUrl") or {}).get("value", "")),
             "titre": fichier,
             "wikidata": qid,
+            "v": 2,
             "alt": f"Portrait de {joueur}",
             "credit": f"Photo : {auteur[:80]}, {lic}, via Wikimedia Commons",
             "source": "Wikimedia Commons (photo principale de la fiche Wikidata)",
@@ -217,7 +226,7 @@ def main():
         f = fiches.get(j) or {}
         jours = (aujourd - dt.date.fromisoformat(f.get("verifie", "2000-01-01"))).days
         action_a_faire = not f or jours >= (RECHERCHE_VIDE_JOURS if f.get("aucune") else RECHERCHE_OK_JOURS)
-        portrait_a_faire = "portrait" not in f or (f.get("portrait") is None and jours >= RECHERCHE_VIDE_JOURS) or action_a_faire
+        portrait_a_faire = "portrait" not in f or (f.get("portrait") is None and jours >= RECHERCHE_VIDE_JOURS) or (f.get("portrait") and f["portrait"].get("v") != 2) or action_a_faire
         if not action_a_faire and not portrait_a_faire:
             continue
         if faits >= MAX_PAR_PASSAGE:
