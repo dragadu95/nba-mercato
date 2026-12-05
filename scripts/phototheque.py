@@ -162,7 +162,9 @@ def portrait(joueur):
         nba = "Q155223" in ligues or bool(re.search(r"\bNBA\b", desc))
         candidats.append((0 if nba else 1, rang, qid, cl))
     # il faut un joueur ou entraîneur rattaché à la NBA (ligue P118 ou description)
-    candidats = [c for c in sorted(candidats) if c[0] == 0]
+    nba = [c for c in sorted(candidats) if c[0] == 0]
+    # priorité à la fiche rattachée à la NBA ; sinon, un seul joueur de basket possible (pas d'homonyme)
+    candidats = nba if nba else (candidats if len(candidats) == 1 else [])
     for _, _, qid, cl in candidats[:1]:
         p18 = [c.get("mainsnak", {}).get("datavalue", {}).get("value") for c in cl.get("P18", [])]
         p18 = [f for f in p18 if isinstance(f, str)]
@@ -226,7 +228,7 @@ def main():
         f = fiches.get(j) or {}
         jours = (aujourd - dt.date.fromisoformat(f.get("verifie", "2000-01-01"))).days
         action_a_faire = not f or jours >= (RECHERCHE_VIDE_JOURS if f.get("aucune") else RECHERCHE_OK_JOURS)
-        portrait_a_faire = "portrait" not in f or (f.get("portrait") is None and jours >= RECHERCHE_VIDE_JOURS) or (f.get("portrait") and f["portrait"].get("v") != 2) or action_a_faire
+        portrait_a_faire = "portrait" not in f or (f.get("portrait") is None and (jours >= RECHERCHE_VIDE_JOURS or f.get("pv") != 3)) or (f.get("portrait") and f["portrait"].get("v") != 2) or action_a_faire
         if not action_a_faire and not portrait_a_faire:
             continue
         if faits >= MAX_PAR_PASSAGE:
@@ -240,6 +242,7 @@ def main():
             nf = dict(f)
         pt = portrait(j)
         nf["portrait"] = pt
+        nf["pv"] = 3
         fiches[j] = nf
         print(("OK  " if not nf.get("aucune") else "--  ") + ("PORTRAIT  " if pt else "sans portrait  ") + j + ("  " + pt["licence"] + "  " + pt["titre"] if pt else ""))
         time.sleep(1)
