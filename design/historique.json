@@ -1,10 +1,28 @@
 {
  "page": "https://claude.ai/artifact/PjodvcsHjgcHfpyhPu9ibn",
  "passages": [
-  {"date": "2026-12-05", "propositions": [
-   {"id": "p1-coup-de-propre", "titre": "Coup de propre", "statut": "proposée", "retour": ""},
-   {"id": "p2-la-nuit", "titre": "La nuit en un coup d'œil", "statut": "proposée", "retour": "Frédéric, 5 déc. : « pas trop mal » (réponse à la session, compris comme visant cette maquette, à confirmer)"},
-   {"id": "p3-edition-du-soir", "titre": "L'édition du soir", "statut": "proposée", "retour": ""}
-  ]}
+  {
+   "date": "2026-12-05",
+   "propositions": [
+    {
+     "id": "p1-coup-de-propre",
+     "titre": "Coup de propre",
+     "statut": "non retenue",
+     "retour": "Frédéric a préféré la proposition 2 (5 déc.) ; idées réutilisables plus tard."
+    },
+    {
+     "id": "p2-la-nuit",
+     "titre": "La nuit en un coup d'œil",
+     "statut": "retenue et appliquée",
+     "retour": "Frédéric, 5 déc. : « je préfère la proposition 2 ». Appliquée le 5 déc. avec en plus le bandeau des scores, l'onglet Stats (classement et leaders) et les photos créditées."
+    },
+    {
+     "id": "p3-edition-du-soir",
+     "titre": "L'édition du soir",
+     "statut": "non retenue",
+     "retour": "Frédéric a préféré la proposition 2 (5 déc.) ; idées réutilisables plus tard."
+    }
+   ]
+  }
  ]
 }
