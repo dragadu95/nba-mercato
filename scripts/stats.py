@@ -224,14 +224,15 @@ def leaders():
             print("leaders introuvables :", sid, file=sys.stderr)
             continue
         top = []
-        for tr in bloc.find_all("tr"):
+        lignes = [w.parent for w in bloc.select("span.who")] or bloc.find_all("tr")
+        for tr in lignes:
             a = tr.find("a", href=re.compile(r"/players/"))
             val = tr.find(class_="value")
             if not a or not val:
                 continue
             txt = tr.get_text(" ", strip=True)
             code = ""
-            ta = tr.find("a", href=re.compile(r"/teams/"))
+            ta = tr.find("a", href=re.compile(r"/teams/")) or tr.find(class_="desc")
             if ta:
                 code = ta.get_text(strip=True)
             else:
