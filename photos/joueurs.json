@@ -59,12 +59,26 @@
    "credit": "Photo : TonyTheTiger, CC0, via Wikimedia Commons",
    "source": "Wikimedia Commons",
    "verifie": "2026-12-05",
-   "portrait": null
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/20260211_Aday_Mara_and_Arrinten_Page_02.jpg/500px-20260211_Aday_Mara_and_Arrinten_Page_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:20260211_Aday_Mara_and_Arrinten_Page_02.jpg",
+    "auteur": "TonyTheTiger",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "titre": "File:20260211 Aday Mara and Arrinten Page 02.jpg",
+    "wikidata": "Q109314187",
+    "v": 2,
+    "alt": "Portrait de Aday Mara",
+    "credit": "Photo : TonyTheTiger, CC0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
   },
   "Allen Graves": {
    "aucune": true,
    "verifie": "2026-12-05",
-   "portrait": null
+   "portrait": null,
+   "pv": 3
   },
   "Andre Drummond": {
    "joueur": "Andre Drummond",
@@ -133,7 +147,20 @@
    "credit": "Photo : Tim Weight, CC BY-SA 2.0, via Wikimedia Commons",
    "source": "Wikimedia Commons",
    "verifie": "2026-12-05",
-   "portrait": null
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Nahshon_Hyland.jpg/500px-Nahshon_Hyland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Nahshon_Hyland.jpg",
+    "auteur": "Tim Weight",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "titre": "File:Nahshon Hyland.jpg",
+    "wikidata": "Q100807991",
+    "v": 2,
+    "alt": "Portrait de Bones Hyland",
+    "credit": "Photo : Tim Weight, CC BY-SA 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
   },
   "Cade Cunningham": {
    "joueur": "Cade Cunningham",
@@ -165,7 +192,8 @@
   "Caleb Wilson": {
    "aucune": true,
    "verifie": "2026-12-05",
-   "portrait": null
+   "portrait": null,
+   "pv": 3
   },
   "Cam Thomas": {
    "joueur": "Cam Thomas",
@@ -180,12 +208,38 @@
    "credit": "Photo : CCS Pictures, CC BY-SA 2.0, via Wikimedia Commons",
    "source": "Wikimedia Commons",
    "verifie": "2026-12-05",
-   "portrait": null
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Cameron_Thomas.jpg/500px-Cameron_Thomas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Cameron_Thomas.jpg",
+    "auteur": "CCS Pictures",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "titre": "File:Cameron Thomas.jpg",
+    "wikidata": "Q96374318",
+    "v": 2,
+    "alt": "Portrait de Cam Thomas",
+    "credit": "Photo : CCS Pictures, CC BY-SA 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
   },
   "Cooper Flagg": {
    "aucune": true,
    "verifie": "2026-12-05",
-   "portrait": null
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Duke_at_UNC%2C_Mar_2025%2C_Flagg.jpg/500px-Duke_at_UNC%2C_Mar_2025%2C_Flagg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Duke_at_UNC,_Mar_2025,_Flagg.jpg",
+    "auteur": "Hameltion",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "titre": "File:Duke at UNC, Mar 2025, Flagg.jpg",
+    "wikidata": "Q115492038",
+    "v": 2,
+    "alt": "Portrait de Cooper Flagg",
+    "credit": "Photo : Hameltion, CC0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
   },
   "Damian Lillard": {
    "joueur": "Damian Lillard",
@@ -227,7 +281,20 @@
    "credit": "Photo : Pikraken, CC0, via Wikimedia Commons",
    "source": "Wikimedia Commons",
    "verifie": "2026-12-05",
-   "portrait": null
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Daniss_Jenkins_01072026_%28cropped%29.jpg/500px-Daniss_Jenkins_01072026_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Daniss_Jenkins_01072026_(cropped).jpg",
+    "auteur": "Pikraken",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "titre": "File:Daniss Jenkins 01072026 (cropped).jpg",
+    "wikidata": "Q100831053",
+    "v": 2,
+    "alt": "Portrait de Daniss Jenkins",
+    "credit": "Photo : Pikraken, CC0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
   },
   "Darius Acuff": {
    "joueur": "Darius Acuff",
@@ -242,22 +309,62 @@
    "credit": "Photo : Inside Arkansas, CC BY 4.0, via Wikimedia Commons",
    "source": "Wikimedia Commons",
    "verifie": "2026-12-05",
-   "portrait": null
+   "portrait": null,
+   "pv": 3
   },
   "Darius Acuff Jr.": {
    "aucune": true,
    "verifie": "2026-12-05",
-   "portrait": null
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Darius_Acuff_2025_%28cropped%29.png/500px-Darius_Acuff_2025_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Darius_Acuff_2025_(cropped).png",
+    "auteur": "Inside Arkansas",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "titre": "File:Darius Acuff 2025 (cropped).png",
+    "wikidata": "Q130749172",
+    "v": 2,
+    "alt": "Portrait de Darius Acuff Jr.",
+    "credit": "Photo : Inside Arkansas, CC BY 4.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
   },
   "Darko Rajakovic": {
    "aucune": true,
    "verifie": "2026-12-05",
-   "portrait": null
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Darko_Rajakovi%C4%87_pregame_interview.png/500px-Darko_Rajakovi%C4%87_pregame_interview.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Darko_Rajakovi%C4%87_pregame_interview.png",
+    "auteur": "CLNS Media Press Room",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "titre": "File:Darko Rajaković pregame interview.png",
+    "wikidata": "Q16548646",
+    "v": 2,
+    "alt": "Portrait de Darko Rajakovic",
+    "credit": "Photo : CLNS Media Press Room, CC BY 4.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
   },
   "David Adelman": {
    "aucune": true,
    "verifie": "2026-12-05",
-   "portrait": null
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/David_Adelman_interview%2C_2025.png/500px-David_Adelman_interview%2C_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:David_Adelman_interview,_2025.png",
+    "auteur": "Houston Roundball Review Media Group",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "titre": "File:David Adelman interview, 2025.png",
+    "wikidata": "Q106647240",
+    "v": 2,
+    "alt": "Portrait de David Adelman",
+    "credit": "Photo : Houston Roundball Review Media Group, CC BY 4.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
   },
   "Davion Mitchell": {
    "joueur": "Davion Mitchell",
@@ -272,12 +379,38 @@
    "credit": "Photo : LockedIN Magazine, CC BY-SA 2.0, via Wikimedia Commons",
    "source": "Wikimedia Commons",
    "verifie": "2026-12-05",
-   "portrait": null
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Davion_Mitchell.jpg/500px-Davion_Mitchell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Davion_Mitchell.jpg",
+    "auteur": "LockedIN Magazine",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "titre": "File:Davion Mitchell.jpg",
+    "wikidata": "Q100885338",
+    "v": 2,
+    "alt": "Portrait de Davion Mitchell",
+    "credit": "Photo : LockedIN Magazine, CC BY-SA 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
   },
   "De'Aaron Fox": {
    "aucune": true,
    "verifie": "2026-12-05",
-   "portrait": null
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/DeAaron_Fox_DBZ_2.jpg/500px-DeAaron_Fox_DBZ_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:DeAaron_Fox_DBZ_2.jpg",
+    "auteur": "Bandai Namco Entertainment America",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "titre": "File:DeAaron Fox DBZ 2.jpg",
+    "wikidata": "Q21621315",
+    "v": 2,
+    "alt": "Portrait de De'Aaron Fox",
+    "credit": "Photo : Bandai Namco Entertainment America, CC BY 3.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
   },
   "Dean Wade": {
    "joueur": "Dean Wade",
@@ -319,7 +452,20 @@
    "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
    "source": "Wikimedia Commons",
    "verifie": "2026-12-05",
-   "portrait": null
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Dejounte_Murray_Tours_the_METC_%285148235%29_%28cropped%29.jpg/500px-Dejounte_Murray_Tours_the_METC_%285148235%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Dejounte_Murray_Tours_the_METC_(5148235)_(cropped).jpg",
+    "auteur": "U.S. Navy photo by Mass Communication Specialist 2nd Class Shayla D. Hamilton/Released",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "titre": "File:Dejounte Murray Tours the METC (5148235) (cropped).jpg",
+    "wikidata": "Q24006188",
+    "v": 2,
+    "alt": "Portrait de Dejounte Murray",
+    "credit": "Photo : U.S. Navy photo by Mass Communication Specialist 2nd Class Shayla D. Hamilton/Re, Public domain, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
   },
   "Desmond Bane": {
    "joueur": "Desmond Bane",
@@ -405,7 +551,20 @@
   "Donovan Clingan": {
    "aucune": true,
    "verifie": "2026-12-05",
-   "portrait": null
+   "portrait": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Donovan_Clingan_White_House_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "lien": "https://commons.wikimedia.org/wiki/File:Donovan_Clingan_White_House_(cropped).jpg",
+    "auteur": "The White House",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "titre": "File:Donovan Clingan White House (cropped).jpg",
+    "wikidata": "Q117268111",
+    "v": 2,
+    "alt": "Portrait de Donovan Clingan",
+    "credit": "Photo : The White House, Public domain, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
   },
   "Donovan Mitchell": {
    "joueur": "Donovan Mitchell",
@@ -420,12 +579,38 @@
    "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
    "source": "Wikimedia Commons",
    "verifie": "2026-12-05",
-   "portrait": null
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Donovan_Mitchell_Utah_2018_%28cropped%29.jpg/500px-Donovan_Mitchell_Utah_2018_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Donovan_Mitchell_Utah_2018_(cropped).jpg",
+    "auteur": "Frenchieinportland",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "titre": "File:Donovan Mitchell Utah 2018 (cropped).jpg",
+    "wikidata": "Q30122104",
+    "v": 2,
+    "alt": "Portrait de Donovan Mitchell",
+    "credit": "Photo : Frenchieinportland, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
   },
   "Doug Christie": {
    "aucune": true,
    "verifie": "2026-12-05",
-   "portrait": null
+   "portrait": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Doug_Christie_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "lien": "https://commons.wikimedia.org/wiki/File:Doug_Christie_cropped.jpg",
+    "auteur": "MavsFan28",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "titre": "File:Doug Christie cropped.jpg",
+    "wikidata": "Q741265",
+    "v": 2,
+    "alt": "Portrait de Doug Christie",
+    "credit": "Photo : MavsFan28, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
   },
   "Draymond Green": {
    "joueur": "Draymond Green",
@@ -467,7 +652,8 @@
    "credit": "Photo : Petsbikes, CC BY-SA 4.0, via Wikimedia Commons",
    "source": "Wikimedia Commons",
    "verifie": "2026-12-05",
-   "portrait": null
+   "portrait": null,
+   "pv": 3
   },
   "Dyson Daniels": {
    "aucune": true,
@@ -499,12 +685,38 @@
    "credit": "Photo : Marc-Gregor Campredon / MGoBlog, CC BY-SA 2.0, via Wikimedia Commons",
    "source": "Wikimedia Commons",
    "verifie": "2026-12-05",
-   "portrait": null
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Franz_Wagner_%28basketball%29.jpg/500px-Franz_Wagner_%28basketball%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Franz_Wagner_(basketball).jpg",
+    "auteur": "Sven Mandel",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "titre": "File:Franz Wagner (basketball).jpg",
+    "wikidata": "Q53394086",
+    "v": 2,
+    "alt": "Portrait de Franz Wagner",
+    "credit": "Photo : Sven Mandel, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
   },
   "Freddy Fauthoux": {
    "aucune": true,
    "verifie": "2026-12-05",
-   "portrait": null
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Frederic_Fauthoux_mod.jpg/500px-Frederic_Fauthoux_mod.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Frederic_Fauthoux_mod.jpg",
+    "auteur": "Karta24 ( talk )",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "titre": "File:Frederic Fauthoux mod.jpg",
+    "wikidata": "Q1085736",
+    "v": 2,
+    "alt": "Portrait de Freddy Fauthoux",
+    "credit": "Photo : Karta24 ( talk ), CC BY-SA 3.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
   },
   "Giannis Antetokounmpo": {
    "joueur": "Giannis Antetokounmpo",
@@ -546,7 +758,20 @@
    "credit": "Photo : All-Pro Reels, CC BY-SA 2.0, via Wikimedia Commons",
    "source": "Wikimedia Commons",
    "verifie": "2026-12-05",
-   "portrait": null
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Isaiah_Stewart_%28cropped%29.jpg/500px-Isaiah_Stewart_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Isaiah_Stewart_(cropped).jpg",
+    "auteur": "The Hoosier from Bloomington, IN, United States",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "titre": "File:Isaiah Stewart (cropped).jpg",
+    "wikidata": "Q61173132",
+    "v": 2,
+    "alt": "Portrait de Isaiah Stewart",
+    "credit": "Photo : The Hoosier from Bloomington, IN, United States, CC BY-SA 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
   },
   "Jalen Duren": {
    "joueur": "Jalen Duren",
@@ -642,7 +867,20 @@
    "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
    "source": "Wikimedia Commons",
    "verifie": "2026-12-05",
-   "portrait": null
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Harden_dribbling_midcourt%2C_Cavaliers_vs_Nets_on_January_17%2C_2022_%28cropped%29.jpg/500px-Harden_dribbling_midcourt%2C_Cavaliers_vs_Nets_on_January_17%2C_2022_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Harden_dribbling_midcourt,_Cavaliers_vs_Nets_on_January_17,_2022_(cropped).jpg",
+    "auteur": "Erik Drost",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "titre": "File:Harden dribbling midcourt, Cavaliers vs Nets on January 17, 2022 (cropped).jpg",
+    "wikidata": "Q136678",
+    "v": 2,
+    "alt": "Portrait de James Harden",
+    "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
   },
   "Jarrett Allen": {
    "joueur": "Jarrett Allen",
@@ -728,7 +966,8 @@
   "Joan Beringer": {
    "aucune": true,
    "verifie": "2026-12-05",
-   "portrait": null
+   "portrait": null,
+   "pv": 3
   },
   "Joe Mazzulla": {
    "joueur": "Joe Mazzulla",
@@ -743,7 +982,20 @@
    "credit": "Photo : Boston Celtics, CC BY 3.0, via Wikimedia Commons",
    "source": "Wikimedia Commons",
    "verifie": "2026-12-05",
-   "portrait": null
+   "portrait": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/%D0%8F%D0%BE_%D0%9C%D0%B0%D0%B7%D1%83%D0%BB%D0%B0_2024.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "lien": "https://commons.wikimedia.org/wiki/File:%D0%8F%D0%BE_%D0%9C%D0%B0%D0%B7%D1%83%D0%BB%D0%B0_2024.png",
+    "auteur": "NBC Sports Boston",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "titre": "File:Џо Мазула 2024.png",
+    "wikidata": "Q96100106",
+    "v": 2,
+    "alt": "Portrait de Joe Mazzulla",
+    "credit": "Photo : NBC Sports Boston, CC BY 3.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
   },
   "Joel Embiid": {
    "joueur": "Joel Embiid",
@@ -812,7 +1064,20 @@
    "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
    "source": "Wikimedia Commons",
    "verifie": "2026-12-05",
-   "portrait": null
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Josh_Giddey_2022.jpg/500px-Josh_Giddey_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Josh_Giddey_2022.jpg",
+    "auteur": "Erik Drost",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "titre": "File:Josh Giddey 2022.jpg",
+    "wikidata": "Q89162230",
+    "v": 2,
+    "alt": "Portrait de Josh Giddey",
+    "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
   },
   "Josh Hart": {
    "joueur": "Josh Hart",
@@ -952,7 +1217,20 @@
    "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
    "source": "Wikimedia Commons",
    "verifie": "2026-12-05",
-   "portrait": null
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/KevinLove_%28cropped%29.jpg/500px-KevinLove_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:KevinLove_(cropped).jpg",
+    "auteur": "Erik Drost",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "titre": "File:KevinLove (cropped).jpg",
+    "wikidata": "Q297221",
+    "v": 2,
+    "alt": "Portrait de Kevin Love",
+    "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
   },
   "Klay Thompson": {
    "aucune": true,
@@ -1227,7 +1505,20 @@
    "credit": "Photo : Pikraken, CC BY 4.0, via Wikimedia Commons",
    "source": "Wikimedia Commons",
    "verifie": "2026-12-05",
-   "portrait": null
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Maxime_Raynaud_01252026_%28cropped%29.jpg/500px-Maxime_Raynaud_01252026_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Maxime_Raynaud_01252026_(cropped).jpg",
+    "auteur": "Pikraken",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "titre": "File:Maxime Raynaud 01252026 (cropped).jpg",
+    "wikidata": "Q120727118",
+    "v": 2,
+    "alt": "Portrait de Maxime Raynaud",
+    "credit": "Photo : Pikraken, CC BY 4.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
   },
   "Michael Porter Jr.": {
    "joueur": "Michael Porter Jr.",
@@ -1286,7 +1577,8 @@
   "Mikel Brown Jr.": {
    "aucune": true,
    "verifie": "2026-12-05",
-   "portrait": null
+   "portrait": null,
+   "pv": 3
   },
   "Moses Moody": {
    "aucune": true,
@@ -1389,7 +1681,20 @@
   "Noah Penda": {
    "aucune": true,
    "verifie": "2026-12-05",
-   "portrait": null
+   "portrait": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/All-Star_Game_LNB_2024_%28885%29_%28Noah_Penda%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "lien": "https://commons.wikimedia.org/wiki/File:All-Star_Game_LNB_2024_(885)_(Noah_Penda).jpg",
+    "auteur": "Like tears in rain",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "titre": "File:All-Star Game LNB 2024 (885) (Noah Penda).jpg",
+    "wikidata": "Q127690215",
+    "v": 2,
+    "alt": "Portrait de Noah Penda",
+    "credit": "Photo : Like tears in rain, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
   },
   "OG Anunoby": {
    "joueur": "OG Anunoby",
@@ -1492,7 +1797,20 @@
    "credit": "Photo : TigerNet.com, CC BY-SA 2.0, via Wikimedia Commons",
    "source": "Wikimedia Commons",
    "verifie": "2026-12-05",
-   "portrait": null
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Pelle_Larsson.jpg/500px-Pelle_Larsson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Pelle_Larsson.jpg",
+    "auteur": "TigerNet.com",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "titre": "File:Pelle Larsson.jpg",
+    "wikidata": "Q106819095",
+    "v": 2,
+    "alt": "Portrait de Pelle Larsson",
+    "credit": "Photo : TigerNet.com, CC BY-SA 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
   },
   "Quenton Jackson": {
    "aucune": true,
@@ -1568,7 +1886,8 @@
    "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
    "source": "Wikimedia Commons",
    "verifie": "2026-12-05",
-   "portrait": null
+   "portrait": null,
+   "pv": 3
   },
   "Ryan Conwell": {
    "joueur": "Ryan Conwell",
@@ -1583,7 +1902,20 @@
    "credit": "Photo : Governor Eric Holcomb, Public domain, via Wikimedia Commons",
    "source": "Wikimedia Commons",
    "verifie": "2026-12-05",
-   "portrait": null
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Ryan_Conwell.jpg/500px-Ryan_Conwell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Ryan_Conwell.jpg",
+    "auteur": "Governor Eric Holcomb",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "titre": "File:Ryan Conwell.jpg",
+    "wikidata": "Q133286646",
+    "v": 2,
+    "alt": "Portrait de Ryan Conwell",
+    "credit": "Photo : Governor Eric Holcomb, Public domain, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
   },
   "Scoot Henderson": {
    "joueur": "Scoot Henderson",
@@ -1625,7 +1957,20 @@
    "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
    "source": "Wikimedia Commons",
    "verifie": "2026-12-05",
-   "portrait": null
+   "portrait": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Scottie_Barnes_Florida_State.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "lien": "https://commons.wikimedia.org/wiki/File:Scottie_Barnes_Florida_State.jpg",
+    "auteur": "TigerNet.com",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "titre": "File:Scottie Barnes Florida State.jpg",
+    "wikidata": "Q66459298",
+    "v": 2,
+    "alt": "Portrait de Scottie Barnes",
+    "credit": "Photo : TigerNet.com, CC BY-SA 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
   },
   "Shai Gilgeous-Alexander": {
    "joueur": "Shai Gilgeous-Alexander",
@@ -1684,7 +2029,20 @@
    "credit": "Photo : Petsbikes, CC BY-SA 4.0, via Wikimedia Commons",
    "source": "Wikimedia Commons",
    "verifie": "2026-12-05",
-   "portrait": null
+   "portrait": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Stephon_Castle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "lien": "https://commons.wikimedia.org/wiki/File:Stephon_Castle.jpg",
+    "auteur": "The White House",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "titre": "File:Stephon Castle.jpg",
+    "wikidata": "Q116407174",
+    "v": 2,
+    "alt": "Portrait de Stephon Castle",
+    "credit": "Photo : The White House, Public domain, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
   },
   "Tobias Harris": {
    "joueur": "Tobias Harris",
@@ -1780,12 +2138,26 @@
    "credit": "Photo : Jeff Ruane, CC BY 2.0, via Wikimedia Commons",
    "source": "Wikimedia Commons",
    "verifie": "2026-12-05",
-   "portrait": null
+   "portrait": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Tristan_da_Silva_Colorado.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "lien": "https://commons.wikimedia.org/wiki/File:Tristan_da_Silva_Colorado.jpg",
+    "auteur": "Jeff Ruane",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "titre": "File:Tristan da Silva Colorado.jpg",
+    "wikidata": "Q106819050",
+    "v": 2,
+    "alt": "Portrait de Tristan da Silva",
+    "credit": "Photo : Jeff Ruane, CC BY 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
   },
   "Tyran Stokes": {
    "aucune": true,
    "verifie": "2026-12-05",
-   "portrait": null
+   "portrait": null,
+   "pv": 3
   },
   "Victor Wembanyama": {
    "joueur": "Victor Wembanyama",
@@ -1844,7 +2216,20 @@
    "credit": "Photo : Yoann210, CC BY 4.0, via Wikimedia Commons",
    "source": "Wikimedia Commons",
    "verifie": "2026-12-05",
-   "portrait": null
+   "portrait": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Zaccharie_Risacher_All_Star_Game_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "lien": "https://commons.wikimedia.org/wiki/File:Zaccharie_Risacher_All_Star_Game_(cropped).jpg",
+    "auteur": "Yoann210",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "titre": "File:Zaccharie Risacher All Star Game (cropped).jpg",
+    "wikidata": "Q109669843",
+    "v": 2,
+    "alt": "Portrait de Zaccharie Risacher",
+    "credit": "Photo : Yoann210, CC BY 4.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
   },
   "Zach LaVine": {
    "joueur": "Zach LaVine",
