@@ -34,3 +34,25 @@ Premier passage : 62 textes vérifiés (1 grand format, 61 brèves ajoutées dep
 
 ### Points confirmés notables
 Score 129-122 (une page Hoops Rumors donne 126-118, contredite par AP, ESPN, Basket USA) ; 18,6 pts de Fox en 2025-26 et 2e triple-double de sa carrière (Basket USA) ; vidéos : scores 129-122 et 98-107 conformes.
+
+## 2026-12-05 23h40 (UTC 22h40)
+
+### À signaler au rédacteur
+- Record en carrière de Daniel Gafford (32 points contre les Spurs) : deuxième passage de suite où il est publié alors qu'il n'est confirmé que par une page Hoops Rumors, la même qui donne un score faux (126-118 au lieu de 129-122). Basket USA parle seulement d'une performance « assez inattendue ».
+
+vérifié jusqu'à : 2026-12-05T23:20
+
+9 textes vérifiés (1 grand format, 8 brèves ajoutés à 23h20), environ 120 faits, plus retenir et vidéos (champ diffuseurs vide). Sources : Basket USA, Hoops Rumors, NBA.com (The Athletic, AP), CBS Sports, ESPN (AP, Shams Charania, Anthony Slater, Vincent Goodwill), TSN (AP, Josh Lewenberg), Spectrum News (AP). Aucun site Sports Reference ouvert.
+
+### Corrections
+- 2026-12-05-kawhi-leonard-retour-decembre : « Darko Rajakovic avait annoncé ce feu vert pour le contact » → il avait annoncé que ce feu vert était attendu dans la semaine (TSN, 1er décembre) ; ESPN a confirmé le feu vert ensuite.
+- 2026-12-05-monk-cheville : refus d'entrer en jeu rapporté par « des sources d'ESPN citées par Anthony Slater » → sources de Shams Charania (ESPN, Hoops Rumors).
+- 2026-12-05-monk-cheville : « première décision technique de ce type de Christie cette saison » → première mise à l'écart de Monk sur décision de l'entraîneur cette saison (ESPN).
+- 2026-12-05-brown-wade-proches : « élimination en quart de NBA Cup à Atlanta » → « contre Atlanta » (lieu non confirmé ; Philadelphie était tête de série).
+- 2026-12-01-haliburton-retour-cavs : « ischio-jambiers droits » → « ischio-jambiers » (côté non précisé par AP ni Hoops Rumors).
+
+### Retraits
+- 2026-12-05-gafford-record : info principale (record en carrière) confirmée par une seule source, peu fiable sur ce match (Hoops Rumors donne 126-118) ; aucune autre source.
+
+### Points confirmés notables
+Sengun 22,1 pts / 8,9 reb / 7,2 pd, 55,6 % et 45,5 % (Basket USA) ; 110-105 contre les Lakers, 119-114 contre Toronto, triple-double 23-11-11 contre Phoenix ; Curry 27,8 pts, 7-3 / 3-6 (AP) ; Leonard 19 matchs manqués depuis le 23 octobre (ESPN) ; Pistons 14-7, 121-113 le 20 octobre (ESPN) ; Haliburton 12 pts, 6 pd en 15 min, 124-107 (AP). Vidéos : 129-122 et 98-107 conformes.
