@@ -59,7 +59,7 @@ a{color:inherit}
 .nosc{font-size:14px;color:var(--mut)}
 </style>
 <section class="scores" id="scores" hidden aria-label="Scores"><div class="wrap">
-  <div class="shead"><h3 class="cond">Les scores <span id="scD"></span></h3><button class="clbtn" id="clO" type="button">Classement</button></div>
+  <div class="shead"><h3 class="cond">Les scores <span id="scD"></span></h3><button class="clbtn" id="clO" type="button">Classement &amp; leaders</button></div>
   <div class="srow" id="srow"></div>
 </div></section>
 
@@ -210,10 +210,36 @@ main{padding:14px 0 80px}
 .cltab tr.po6 td{border-bottom:2px solid var(--o)}
 .cltab tr.pi10 td{border-bottom:2px dashed var(--mut)}
 .clleg{font-size:13px;color:var(--mut);margin-top:8px}
+.cltabs{position:sticky;top:64px;z-index:2;background:var(--bg);padding:10px 0 8px;display:flex;gap:6px}
+.cltabs button{flex:1;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);font-weight:800;font-size:15px;text-transform:uppercase;letter-spacing:.03em;font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-size:18px}
+.cltabs button[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.lchips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:10px 0 12px}
+.lchips::-webkit-scrollbar{display:none}
+.lchips button{flex:none;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-weight:700;font-size:15px;white-space:nowrap}
+.lchips button[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.lcard{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.lhero{border-left:4px solid var(--o);padding:16px 18px 14px;display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
+.lhero .who{min-width:0}
+.lhero .rk{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--mut)}
+.lhero .nm{font-size:20px;font-weight:700;line-height:1.2;margin-top:2px}
+.lhero .tm{font-size:13px;color:var(--mut);margin-top:2px}
+.lhero .vl{flex:none;text-align:right;font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:800;font-size:56px;line-height:.9;color:var(--o);font-variant-numeric:tabular-nums}
+.lhero .vl small{display:block;font-family:Manrope,system-ui,sans-serif;font-size:13px;font-weight:700;color:var(--mut);margin-top:4px}
+.lrow{display:flex;align-items:center;gap:10px;min-height:52px;padding:0 18px;border-top:1px solid var(--line)}
+.lrow .rk{width:24px;flex:none;color:var(--mut);font-weight:700}
+.lrow .nm{flex:1;font-size:16px;font-weight:600;line-height:1.25}
+.lrow .nm small{font-size:12px;color:var(--mut);font-weight:600;margin-left:6px}
+.lrow .vl{flex:none;font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:800;font-size:24px;font-variant-numeric:tabular-nums}
+.fr{display:inline-flex;align-items:center;justify-content:center;height:18px;padding:0 5px;border-radius:9px;border:1.5px solid #3b5bdb;color:light-dark(#1d3fbf,#9db0ff);font-size:10px;font-weight:800;margin-left:6px;vertical-align:2px}
 </style>
 <div class="rd" id="cl" hidden role="dialog" aria-modal="true" aria-labelledby="clT">
   <div class="rdbar"><button id="clX" type="button">← Retour</button></div>
-  <article class="rdbody"><h2 class="cond" id="clT">Le classement</h2><p class="rdmeta" id="clM"></p><div id="clC"></div></article>
+  <article class="rdbody">
+    <h2 class="cond" id="clT">Classement & leaders</h2>
+    <div class="cltabs" role="tablist" aria-label="Classement ou leaders"><button type="button" role="tab" id="tbC" aria-controls="clC" aria-selected="true">Classement</button><button type="button" role="tab" id="tbL" aria-controls="ldC" aria-selected="false" tabindex="-1">Leaders</button></div>
+    <div id="clC" role="tabpanel" aria-labelledby="tbC"><p class="rdmeta" id="clM"></p><div id="clB"></div></div>
+    <div id="ldC" role="tabpanel" aria-labelledby="tbL" hidden><div class="lchips" id="ldK" role="tablist" aria-label="Catégories"></div><div id="ldB" aria-live="polite"></div><p class="clleg" id="ldM"></p></div>
+  </article>
 </div>
 <div class="rd" id="ml" hidden role="dialog" aria-modal="true" aria-labelledby="mlT">
   <div class="rdbar"><button id="mlX" type="button">← Retour</button></div>
@@ -367,9 +393,39 @@ function openCl(){
     const R=L.filter(x=>x&&x.equipe).map(x=>({e:String(x.equipe),v:+x.v||0,d:+x.d||0}));
     return `<h3 class="cond">Conférence ${n}</h3><table class="cltab"><thead><tr><th>#</th><th>Équipe</th><th>V</th><th>D</th><th>%</th></tr></thead><tbody>${R.map((x,i)=>`<tr class="${i==5?"po6":i==9?"pi10":""}"><td>${i+1}</td><td>${esc(x.e)}</td><td>${x.v}</td><td>${x.d}</td><td>${x.v+x.d?(x.v/(x.v+x.d)).toFixed(3).replace(/^0/,""):"–"}</td></tr>`).join("")}</tbody></table>`};
   $("clM").textContent=c.maj?"Après les matchs du "+new Date(c.maj+"T12:00").toLocaleDateString("fr-FR",{day:"numeric",month:"long"}):"";
-  $("clC").innerHTML=tab("Est",c.est)+tab("Ouest",c.ouest)+`<p class="clleg">Trait orange : qualifiés directs pour les playoffs (1 à 6). Pointillés : fin du play-in (7 à 10).${c.source?" Source : "+esc(c.source)+".":""}</p>`;
+  $("clB").innerHTML=tab("Est",c.est)+tab("Ouest",c.ouest)+`<p class="clleg">Trait orange : qualifiés directs pour les playoffs (1 à 6). Pointillés : fin du play-in (7 à 10).${c.source?" Source : "+esc(c.source)+".":""}</p>`;
+  const hasL=!!(ldData&&Array.isArray(ldData.cats)&&ldData.cats.length);
+  $("tbL").hidden=!hasL;
+  let t="c";try{t=localStorage.getItem("nba:cltab")||"c"}catch(e){}
+  setTab(hasL&&t=="l"?"l":"c");
   $("cl").hidden=false;$("cl").scrollTop=0;document.body.style.overflow="hidden";
 }
+let ldData=null,ldCat=0;
+const fmt=v=>{const n=+v;return Number.isFinite(n)?n.toFixed(1).replace(".",","):esc(v)};
+function setTab(t){
+  const l=t=="l";
+  $("tbC").setAttribute("aria-selected",!l);$("tbL").setAttribute("aria-selected",l);
+  $("tbC").tabIndex=l?-1:0;$("tbL").tabIndex=l?0:-1;
+  $("clC").hidden=l;$("ldC").hidden=!l;
+  try{localStorage.setItem("nba:cltab",t)}catch(e){}
+  if(l)renderLd();
+}
+function renderLd(){
+  const C=ldData.cats.filter(c=>c&&Array.isArray(c.top)&&c.top.length);if(!C.length)return;
+  if(ldCat>=C.length)ldCat=0;
+  $("ldK").innerHTML=C.map((c,i)=>`<button type="button" role="tab" data-k="${i}" aria-selected="${i==ldCat}" tabindex="${i==ldCat?0:-1}" aria-label="${esc(c.libelle||c.nom)}">${esc(c.nom)}</button>`).join("");
+  const c=C[ldCat],T=c.top.slice(0,5),u=esc(c.unite||"");
+  const team=p=>`${esc(shortT(p.equipe))}${p.code?` (${esc(p.code)})`:""}`;
+  const fr=p=>p.fr?`<span class="fr" aria-label="Joueur français">FR</span>`:"";
+  const h=T[0];
+  $("ldB").innerHTML=`<div class="lcard"><div class="lhero"><div class="who"><p class="rk">N°1 · ${esc(c.libelle||c.nom)}</p><p class="nm">${esc(h.joueur)}${fr(h)}</p><p class="tm">${team(h)}</p></div><p class="vl" aria-label="${fmt(h.val)} ${u}">${fmt(h.val)}<small>${u}</small></p></div>${T.slice(1).map((p,i)=>`<div class="lrow"><span class="rk">${i+2}</span><span class="nm">${esc(p.joueur)}${fr(p)}<small>${esc(p.code||shortT(p.equipe))}</small></span><span class="vl">${fmt(p.val)}</span></div>`).join("")}</div>`;
+  $("ldM").textContent=(ldData.maj?"Mis à jour avec les matchs jusqu'au "+new Date(ldData.maj+"T12:00").toLocaleDateString("fr-FR",{day:"numeric",month:"long"})+" · ":"")+(ldData.note||"moyenne par match")+(ldData.source?" · Source : "+ldData.source:"");
+}
+$("ldK").addEventListener("click",e=>{const b=e.target.closest("[data-k]");if(!b)return;ldCat=+b.dataset.k;renderLd();const n=$("ldK").querySelector(`[data-k="${ldCat}"]`);if(n){n.focus();n.scrollIntoView({block:"nearest",inline:"nearest"})}});
+$("ldK").addEventListener("keydown",e=>{if(e.key!="ArrowRight"&&e.key!="ArrowLeft")return;const n=$("ldK").children.length;ldCat=(ldCat+(e.key=="ArrowRight"?1:n-1))%n;renderLd();$("ldK").children[ldCat].focus()});
+$("tbC").addEventListener("click",()=>setTab("c"));
+$("tbL").addEventListener("click",()=>setTab("l"));
+document.querySelector(".cltabs").addEventListener("keydown",e=>{if(e.key!="ArrowRight"&&e.key!="ArrowLeft")return;if($("tbL").hidden)return;const l=$("tbC").getAttribute("aria-selected")=="true";setTab(l?"l":"c");(l?$("tbL"):$("tbC")).focus()});
 $("clO").addEventListener("click",openCl);
 $("clX").addEventListener("click",()=>{$("cl").hidden=true;document.body.style.overflow=""});
 document.addEventListener("keydown",e=>{if(e.key=="Escape"&&!$("cl").hidden){$("cl").hidden=true;document.body.style.overflow=""}});
@@ -383,7 +439,7 @@ $("grow").addEventListener("click",e=>{const b=e.target.closest("[data-o]");if(b
 async function fromFile(){
   try{const r=await fetch("data.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw 0;const j=await r.json();
     items=(Array.isArray(j.articles)?j.articles:[]).filter(a=>a&&typeof a=="object"&&a.id).sort((a,b)=>String(b.date||"").localeCompare(String(a.date||"")));
-    showMeta(j);videos(j.videos);clData=j.classement&&typeof j.classement=="object"?j.classement:null;$("clO").hidden=!clData;scores(j.scores);grands();une();render();if(!items.length)throw 0}
+    showMeta(j);videos(j.videos);clData=j.classement&&typeof j.classement=="object"?j.classement:null;ldData=j.leaders&&typeof j.leaders=="object"?j.leaders:null;$("clO").hidden=!clData;scores(j.scores);grands();une();render();if(!items.length)throw 0}
   catch(e){if(items.length)return;$("upd").textContent="";$("list").innerHTML='<p class="empty"><b>Les infos arrivent bientôt</b><br>Repasse dans quelques minutes.</p>'}
 }
 fromFile();

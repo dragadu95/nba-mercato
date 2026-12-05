@@ -185,6 +185,244 @@
    }
   ]
  },
+ "leaders": {
+  "maj": "2026-12-03",
+  "source": "Basketball-Reference",
+  "note": "moyenne par match",
+  "cats": [
+   {
+    "id": "pts",
+    "nom": "Points",
+    "libelle": "Points par match",
+    "unite": "pts/m",
+    "top": [
+     {
+      "joueur": "Luka Dončić",
+      "code": "LAL",
+      "equipe": "Los Angeles Lakers",
+      "val": 36.3
+     },
+     {
+      "joueur": "Shai Gilgeous-Alexander",
+      "code": "OKC",
+      "equipe": "Oklahoma City Thunder",
+      "val": 32.0
+     },
+     {
+      "joueur": "Victor Wembanyama",
+      "code": "SAS",
+      "equipe": "San Antonio Spurs",
+      "val": 31.0,
+      "fr": true
+     },
+     {
+      "joueur": "Giannis Antetokounmpo",
+      "code": "MIA",
+      "equipe": "Miami Heat",
+      "val": 28.4
+     },
+     {
+      "joueur": "Scottie Barnes",
+      "code": "TOR",
+      "equipe": "Toronto Raptors",
+      "val": 27.5
+     }
+    ]
+   },
+   {
+    "id": "reb",
+    "nom": "Rebonds",
+    "libelle": "Rebonds par match",
+    "unite": "reb/m",
+    "top": [
+     {
+      "joueur": "Karl-Anthony Towns",
+      "code": "NYK",
+      "equipe": "New York Knicks",
+      "val": 13.3
+     },
+     {
+      "joueur": "Domantas Sabonis",
+      "code": "SAC",
+      "equipe": "Sacramento Kings",
+      "val": 13.2
+     },
+     {
+      "joueur": "Giannis Antetokounmpo",
+      "code": "MIA",
+      "equipe": "Miami Heat",
+      "val": 12.8
+     },
+     {
+      "joueur": "Victor Wembanyama",
+      "code": "SAS",
+      "equipe": "San Antonio Spurs",
+      "val": 12.5,
+      "fr": true
+     },
+     {
+      "joueur": "Donovan Clingan",
+      "code": "POR",
+      "equipe": "Portland Trail Blazers",
+      "val": 11.5
+     }
+    ]
+   },
+   {
+    "id": "pd",
+    "nom": "Passes",
+    "libelle": "Passes décisives par match",
+    "unite": "pd/m",
+    "top": [
+     {
+      "joueur": "Josh Giddey",
+      "code": "CHI",
+      "equipe": "Chicago Bulls",
+      "val": 9.2
+     },
+     {
+      "joueur": "Davion Mitchell",
+      "code": "MIA",
+      "equipe": "Miami Heat",
+      "val": 8.9
+     },
+     {
+      "joueur": "Nikola Jokić",
+      "code": "DEN",
+      "equipe": "Denver Nuggets",
+      "val": 8.9
+     },
+     {
+      "joueur": "Trae Young",
+      "code": "WAS",
+      "equipe": "Washington Wizards",
+      "val": 8.8
+     },
+     {
+      "joueur": "Cade Cunningham",
+      "code": "DET",
+      "equipe": "Detroit Pistons",
+      "val": 8.3
+     }
+    ]
+   },
+   {
+    "id": "ct",
+    "nom": "Contres",
+    "libelle": "Contres par match",
+    "unite": "ct/m",
+    "top": [
+     {
+      "joueur": "Victor Wembanyama",
+      "code": "SAS",
+      "equipe": "San Antonio Spurs",
+      "val": 3.8,
+      "fr": true
+     },
+     {
+      "joueur": "Donovan Clingan",
+      "code": "POR",
+      "equipe": "Portland Trail Blazers",
+      "val": 2.3
+     },
+     {
+      "joueur": "Myles Turner",
+      "code": "MIL",
+      "equipe": "Milwaukee Bucks",
+      "val": 2.3
+     },
+     {
+      "joueur": "Walker Kessler",
+      "code": "LAL",
+      "equipe": "Los Angeles Lakers",
+      "val": 2.0
+     },
+     {
+      "joueur": "Aday Mara",
+      "code": "OKC",
+      "equipe": "Oklahoma City Thunder",
+      "val": 1.7
+     }
+    ]
+   },
+   {
+    "id": "int",
+    "nom": "Interceptions",
+    "libelle": "Interceptions par match",
+    "unite": "int/m",
+    "top": [
+     {
+      "joueur": "Dyson Daniels",
+      "code": "ATL",
+      "equipe": "Atlanta Hawks",
+      "val": 3.0
+     },
+     {
+      "joueur": "Matisse Thybulle",
+      "code": "LAL",
+      "equipe": "Los Angeles Lakers",
+      "val": 2.2
+     },
+     {
+      "joueur": "Cooper Flagg",
+      "code": "DAL",
+      "equipe": "Dallas Mavericks",
+      "val": 2.2
+     },
+     {
+      "joueur": "Paul George",
+      "code": "BOS",
+      "equipe": "Boston Celtics",
+      "val": 2.0
+     },
+     {
+      "joueur": "Luka Dončić",
+      "code": "LAL",
+      "equipe": "Los Angeles Lakers",
+      "val": 1.9
+     }
+    ]
+   },
+   {
+    "id": "3pts",
+    "nom": "3 pts",
+    "libelle": "Tirs à 3 points réussis par match",
+    "unite": "3pts/m",
+    "top": [
+     {
+      "joueur": "Luka Dončić",
+      "code": "LAL",
+      "equipe": "Los Angeles Lakers",
+      "val": 4.7
+     },
+     {
+      "joueur": "Desmond Bane",
+      "code": "ORL",
+      "equipe": "Orlando Magic",
+      "val": 4.2
+     },
+     {
+      "joueur": "Klay Thompson",
+      "code": "MIA",
+      "equipe": "Miami Heat",
+      "val": 3.8
+     },
+     {
+      "joueur": "Tristan da Silva",
+      "code": "ORL",
+      "equipe": "Orlando Magic",
+      "val": 3.6
+     },
+     {
+      "joueur": "LaMelo Ball",
+      "code": "MIN",
+      "equipe": "Minnesota Timberwolves",
+      "val": 3.3
+     }
+    ]
+   }
+  ]
+ },
  "videos": [
   {
    "titre": "Spurs-Mavericks : le résumé du quart de finale",
