@@ -1,6 +1,67 @@
 {
- "maj": "2026-12-06T01:05",
+ "maj": "2026-12-06T03:35",
  "pistes": [
+  {
+   "id": "2026-12-06-dossier-marche-avant-15-decembre",
+   "type": "dossier",
+   "titre": "Mercato : les dossiers chauds avant le 15 décembre",
+   "resume": "Davis à Washington, les Suns après Murray, les Sixers en quête d'un pivot : tour des acheteurs et vendeurs à l'approche du 15 décembre, quand une partie des recrues de l'été deviennent échangeables.",
+   "angle": "Qui achète, qui vend et à quel prix, de la mi-décembre à la date limite du 11 février.",
+   "importance": 3,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Washington Wizards",
+    "Phoenix Suns",
+    "Philadelphia 76ers",
+    "Denver Nuggets"
+   ],
+   "joueurs": [
+    "Anthony Davis",
+    "Dejounte Murray",
+    "Jalen Smith",
+    "Nikola Jokic"
+   ],
+   "faits": [
+    "La fenêtre d'échanges s'élargit le 15 décembre (CBS Sports)",
+    "La date limite des échanges est fixée au 11 février (ClutchPoints via Yahoo Sports)",
+    "Washington réclamerait deux premiers tours et un joueur utile pour Anthony Davis, selon Sean Deveney (Heavy, repris par Parlons Basket)",
+    "Les Suns ne seraient pas au bout de leurs mouvements selon Mike Scotto (HoopsHype, via Yahoo Sports)",
+    "Philadelphie cherche un pivot vétéran, selon Jake Fischer (SiriusXM, repris par Hoops Rumors)",
+    "Denver n'écoute pas d'offres pour Jokic, selon le Denver Post (repris par Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "CBS Sports",
+     "url": "https://www.cbssports.com/nba/news/nba-rumors-dejounte-murray-trade-suitors-anthony-davis/",
+     "langue": "en"
+    },
+    {
+     "nom": "Yahoo Sports (ClutchPoints)",
+     "url": "https://sports.yahoo.com/nba/articles/wizards-rumors-shams-charania-declares-153851459.html",
+     "langue": "en"
+    },
+    {
+     "nom": "Parlons Basket",
+     "url": "https://www.parlons-basket.com/2026/12/05/nba-le-prix-demande-pour-anthony-davis-revele-aux-wizards/",
+     "langue": "fr"
+    },
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/sixers-notes-maxey-15th-man-backup-center-embiid.html",
+     "langue": "en"
+    },
+    {
+     "nom": "Yahoo Sports (Roundtable)",
+     "url": "https://sports.yahoo.com/nba/articles/phoenix-suns-trade-rumors-insider-145809944.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-06",
+   "vuLe": "2026-12-06T03:35"
+  },
   {
    "id": "2026-12-05-portrait-dylan-harper",
    "type": "portrait",
@@ -157,18 +218,25 @@
     "Washington réclamerait deux premiers tours de draft plus un joueur utile, selon Sean Deveney (Heavy, repris par Parlons Basket)",
     "Ce prix pourrait baisser si les discussions s'éternisent, selon Sean Deveney (Heavy)",
     "Option joueur de 62,8 millions de dollars pour la saison prochaine (Parlons Basket)",
-    "Les Wizards et l'agent Rich Paul doivent se rencontrer entre mi-décembre et Noël, selon Shams Charania (ESPN, repris par Parlons Basket)"
+    "Les Wizards et l'agent Rich Paul doivent se rencontrer entre mi-décembre et Noël, selon Shams Charania (ESPN, repris par Parlons Basket)",
+    "Chris Mannix (Sports Illustrated) estime qu'un échange de Davis est probable (ClutchPoints via Yahoo Sports)",
+    "Davis tourne à 25,3 points et 10,1 rebonds sur 18 matchs (ClutchPoints via Yahoo Sports)"
    ],
    "sources": [
     {
      "nom": "Parlons Basket",
      "url": "https://www.parlons-basket.com/2026/12/05/nba-le-prix-demande-pour-anthony-davis-revele-aux-wizards/",
      "langue": "fr"
+    },
+    {
+     "nom": "Yahoo Sports (ClutchPoints)",
+     "url": "https://sports.yahoo.com/nba/articles/wizards-rumors-shams-charania-declares-153851459.html",
+     "langue": "en"
     }
    ],
    "payant": false,
    "date": "2026-12-05",
-   "vuLe": "2026-12-06T01:05"
+   "vuLe": "2026-12-06T03:35"
   },
   {
    "id": "2026-12-06-course-mvp-nba-cup",
@@ -218,6 +286,243 @@
    "payant": false,
    "date": "2026-12-05",
    "vuLe": "2026-12-06T01:05"
+  },
+  {
+   "id": "2026-12-06-nuggets-adelman-jokic-pas-a-vendre",
+   "type": "actu",
+   "titre": "Nuggets : pas de changement d'entraîneur, Jokic pas à vendre",
+   "resume": "Malgré la mauvaise passe de Denver, une source du club assure au Denver Post qu'aucun changement d'entraîneur n'est envisagé et que Denver n'écoute aucune offre pour Nikola Jokic ; Spencer Jones voit un spécialiste pour son pouce.",
+   "importance": 3,
+   "categories": [
+    "coulisses",
+    "mercato"
+   ],
+   "equipes": [
+    "Denver Nuggets"
+   ],
+   "joueurs": [
+    "Nikola Jokic",
+    "David Adelman",
+    "Spencer Jones",
+    "Julian Strawther",
+    "Cameron Johnson"
+   ],
+   "faits": [
+    "La place de l'entraîneur David Adelman est discutée après la série de défaites, mais un changement n'est pas envisagé selon une source du club (Bennett Durando, Denver Post, repris par Hoops Rumors)",
+    "Denver n'écoute pas d'offres pour Nikola Jokic, selon la même source (Denver Post, repris par Hoops Rumors)",
+    "Des dirigeants interrogés par Anthony Slater (ESPN) doutent que Jokic songe à quitter Denver (repris par Parlons Basket)",
+    "Jokic devrait refuser son option 2027-28 ; un contrat de 5 ans autour de 359 millions de dollars serait alors possible (Basketball Network via Yahoo Sports)",
+    "Brian Windhorst (ESPN) ne croit pas à un départ et voit surtout le risque d'une équipe chère qui n'avance plus (Basketball Network via Yahoo Sports)",
+    "Spencer Jones (entorse du pouce gauche) a manqué 2 matchs et doit voir un spécialiste, peut-être dimanche (Denver Post, repris par Hoops Rumors)",
+    "Julian Strawther est revenu de sa blessure au genou ; Cameron Johnson tire à 34,3 % à 3 points, son plus bas en carrière (Denver Post, Denver Gazette, repris par Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/nuggets-notes-s-jones-adelman-strawther-johnson.html",
+     "langue": "en"
+    },
+    {
+     "nom": "Parlons Basket",
+     "url": "https://www.parlons-basket.com/2026/12/05/nba-nikola-jokic-loin-des-nuggets-les-dirigeants-surveillent-le-dossier/",
+     "langue": "fr"
+    },
+    {
+     "nom": "Yahoo Sports (Basketball Network)",
+     "url": "https://sports.yahoo.com/nba/articles/brian-windhorst-points-biggest-concern-002457801.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-05",
+   "vuLe": "2026-12-06T03:35"
+  },
+  {
+   "id": "2026-12-06-sixers-cherchent-pivot-jalen-smith",
+   "type": "actu",
+   "titre": "Les Sixers cherchent un pivot vétéran, Jalen Smith cité",
+   "resume": "Philadelphie chercherait un pivot d'expérience pour soulager Joel Embiid, selon Jake Fischer ; Evan Sidery cite Jalen Smith (Chicago) comme nom à surveiller.",
+   "importance": 3,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Philadelphia 76ers",
+    "Chicago Bulls"
+   ],
+   "joueurs": [
+    "Jalen Smith",
+    "Joel Embiid",
+    "Adem Bona",
+    "Dean Wade",
+    "Tyrese Maxey"
+   ],
+   "faits": [
+    "Philadelphie cherche un grand vétéran, selon Jake Fischer (SiriusXM NBA Radio, repris par Hoops Rumors)",
+    "Evan Sidery cite Jalen Smith, pivot des Bulls de 26 ans, comme piste avant la date limite (rapporté par Parlons Basket)",
+    "Jalen Smith est dans la dernière année de son contrat, à 9,4 millions de dollars (Parlons Basket)",
+    "Ariel Hukporti s'est rompu le tendon d'Achille en présaison ; Adem Bona, doublure d'Embiid, est gêné au cou (Hoops Rumors, Yahoo Sports)",
+    "Les Sixers sont 19es au rebond et derniers au rebond offensif (Roundtable via Yahoo Sports)",
+    "Ils ont la marge sous le hard cap du premier tablier pour signer un 15e joueur, mais devraient attendre l'approche de la date limite selon Adam Aaronson (PhillyVoice, repris par Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/sixers-notes-maxey-15th-man-backup-center-embiid.html",
+     "langue": "en"
+    },
+    {
+     "nom": "Parlons Basket",
+     "url": "https://www.parlons-basket.com/2026/12/05/nba-une-piste-serieuse-pour-les-sixers-afin-dameliorer-le-roster/",
+     "langue": "fr"
+    },
+    {
+     "nom": "Yahoo Sports (Roundtable)",
+     "url": "https://sports.yahoo.com/nba/articles/76ers-rumors-nba-insider-reveals-200030853.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-05",
+   "vuLe": "2026-12-06T03:35"
+  },
+  {
+   "id": "2026-12-06-suns-pas-fini-apres-murray",
+   "type": "actu",
+   "titre": "Suns : Dejounte Murray peut débuter dimanche, d'autres mouvements possibles",
+   "resume": "Après l'échange de Jalen Green contre Dejounte Murray, Phoenix ne serait pas au bout de ses mouvements selon Mike Scotto (HoopsHype) ; Murray pourrait débuter dimanche contre Houston.",
+   "importance": 3,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Phoenix Suns",
+    "New Orleans Pelicans",
+    "Houston Rockets"
+   ],
+   "joueurs": [
+    "Dejounte Murray",
+    "Jalen Green",
+    "Khaman Maluach"
+   ],
+   "faits": [
+    "Phoenix a échangé Jalen Green contre Dejounte Murray et des seconds tours de draft (NBA.com, Yahoo Sports)",
+    "Murray pourrait faire ses débuts dimanche contre Houston (Roundtable via Yahoo Sports)",
+    "Selon Mike Scotto (HoopsHype), l'effectif des Suns n'est pas encore définitif (rapporté par Yahoo Sports)",
+    "Khaman Maluach, Koa Peat, Rasheer Fleming et Ryan Dunn sont présentés comme des monnaies d'échange possibles (analyse de Roundtable via Yahoo Sports)",
+    "Murray a répondu aux rumeurs sur son comportement à La Nouvelle-Orléans (HoopsHype via Yahoo Sports)"
+   ],
+   "sources": [
+    {
+     "nom": "Yahoo Sports (Roundtable)",
+     "url": "https://sports.yahoo.com/nba/articles/phoenix-suns-trade-rumors-insider-145809944.html",
+     "langue": "en"
+    },
+    {
+     "nom": "NBA.com",
+     "url": "https://www.nba.com/news/suns-pelicans-jalen-green-dejounte-murray-trade",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-05",
+   "vuLe": "2026-12-06T03:35"
+  },
+  {
+   "id": "2026-12-06-analyse-sixers-clutch-maxey",
+   "type": "analyse",
+   "titre": "Sixers : 13-1 dans le money-time, puis le premier raté",
+   "resume": "Imbattables ou presque dans les fins de match serrées, les Sixers ont calé à Atlanta en quart de NBA Cup avec un Maxey maladroit.",
+   "angle": "Les Sixers dépendent-ils trop de Tyrese Maxey dans les fins de match, et que dit leur effondrement offensif d'Atlanta de leurs limites (rebond, rotation intérieure) ?",
+   "importance": 3,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Philadelphia 76ers",
+    "Atlanta Hawks"
+   ],
+   "joueurs": [
+    "Tyrese Maxey",
+    "Joel Embiid",
+    "Jaylen Brown",
+    "LeBron James"
+   ],
+   "faits": [
+    "Les Sixers étaient 13-1 dans les matchs serrés avant la défaite à Atlanta (Hoops Rumors, d'après Kris Rhim d'ESPN)",
+    "Défaite 107-98 à Atlanta en quart de finale de NBA Cup, 39 points en seconde période (Basket USA)",
+    "Tyrese Maxey : 15 points à 5/21, dont 0/6 à 3 points (Basket USA)",
+    "Maxey tourne à 24,7 points et 5,7 passes sur 23 matchs ; une sélection All-NBA le rendrait éligible au super-maximum (PhillyVoice, repris par Hoops Rumors)",
+    "Philadelphie reçoit jeudi le perdant de Celtics-Pistons, après 5 jours sans match (PhillyVoice, repris par Hoops Rumors)",
+    "Les Sixers sont derniers au rebond offensif (Roundtable via Yahoo Sports)"
+   ],
+   "sources": [
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/969464/pour-une-fois-les-sixers-nont-pas-su-conclure/",
+     "langue": "fr"
+    },
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/sixers-notes-maxey-15th-man-backup-center-embiid.html",
+     "langue": "en"
+    },
+    {
+     "nom": "Yahoo Sports (Roundtable)",
+     "url": "https://sports.yahoo.com/nba/articles/76ers-rumors-nba-insider-reveals-200030853.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-05",
+   "vuLe": "2026-12-06T03:35"
+  },
+  {
+   "id": "2026-12-06-analyse-nuggets-crise",
+   "type": "analyse",
+   "titre": "Denver, l'inquiétude autour de Jokic",
+   "resume": "Résultats décevants, adresse de Cameron Johnson en berne, blessures en rotation : les Nuggets doutent, et l'avenir contractuel de Jokic plane.",
+   "angle": "Pourquoi les Nuggets patinent et ce que cela change pour le dossier Jokic, qui peut refuser son option en 2027.",
+   "importance": 3,
+   "categories": [
+    "coulisses",
+    "mercato"
+   ],
+   "equipes": [
+    "Denver Nuggets"
+   ],
+   "joueurs": [
+    "Nikola Jokic",
+    "Cameron Johnson",
+    "David Adelman"
+   ],
+   "faits": [
+    "Le club n'envisage pas de changer d'entraîneur ni d'écouter des offres pour Jokic, selon le Denver Post (repris par Hoops Rumors)",
+    "Cameron Johnson tire à 34,3 % à 3 points, plus bas de sa carrière (Denver Gazette, repris par Hoops Rumors)",
+    "Jokic n'a pas prolongé l'été dernier ; une prolongation de 4 ans pour 278 millions de dollars était possible (Parlons Basket)",
+    "Attendre 2027 lui ouvrirait un contrat de 5 ans autour de 359 millions (Parlons Basket, Basketball Network via Yahoo Sports)",
+    "Brian Windhorst (ESPN) juge que le vrai risque est une équipe chère qui ne progresse plus (Basketball Network via Yahoo Sports)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/nuggets-notes-s-jones-adelman-strawther-johnson.html",
+     "langue": "en"
+    },
+    {
+     "nom": "Parlons Basket",
+     "url": "https://www.parlons-basket.com/2026/12/05/nba-nikola-jokic-loin-des-nuggets-les-dirigeants-surveillent-le-dossier/",
+     "langue": "fr"
+    },
+    {
+     "nom": "Yahoo Sports (Basketball Network)",
+     "url": "https://sports.yahoo.com/nba/articles/brian-windhorst-points-biggest-concern-002457801.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-05",
+   "vuLe": "2026-12-06T03:35"
   },
   {
    "id": "2026-12-05-irving-contusion-dos",
@@ -323,6 +628,141 @@
    "vuLe": "2026-12-06T01:05"
   },
   {
+   "id": "2026-12-06-raptors-barnes-barrett-retours",
+   "type": "actu",
+   "titre": "Raptors : Barnes, Quickley et Murray-Boyles attendus lundi",
+   "resume": "Toronto a fait le point samedi : Scottie Barnes, Immanuel Quickley et Collin Murray-Boyles devraient rejouer lundi contre Charlotte, RJ Barrett a repris l'entraînement, Trayce Jackson-Davis s'est tordu la cheville.",
+   "importance": 2,
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "Toronto Raptors",
+    "Charlotte Hornets"
+   ],
+   "joueurs": [
+    "Scottie Barnes",
+    "RJ Barrett",
+    "Immanuel Quickley",
+    "Collin Murray-Boyles",
+    "Trayce Jackson-Davis",
+    "Kawhi Leonard"
+   ],
+   "faits": [
+    "Scottie Barnes souffre d'une contusion au coude droit, son genou n'a rien ; retour prévu lundi contre Charlotte (Sportsnet, TSN, repris par Hoops Rumors)",
+    "RJ Barrett (ischio-jambiers droits, absent depuis le 17 novembre) a été autorisé à s'entraîner mais doit encore franchir quelques étapes (Hoops Rumors)",
+    "Collin Murray-Boyles (contusion au tibia gauche) et Immanuel Quickley (fasciite plantaire droite) sont aussi attendus lundi (Hoops Rumors)",
+    "Trayce Jackson-Davis a une entorse de la cheville gauche et a quitté la salle avec une botte de protection, sans délai annoncé (Hoops Rumors)",
+    "Darko Rajakovic n'a pas voulu confirmer que Kawhi Leonard a été autorisé au contact (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/raptors-share-injury-updates-on-barnes-barrett-cmb-more.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-05",
+   "vuLe": "2026-12-06T03:35"
+  },
+  {
+   "id": "2026-12-06-blazers-arena-henderson",
+   "type": "actu",
+   "titre": "Blazers : négociations de salle bloquées, Scoot Henderson en forme",
+   "resume": "Portland et la ville restent loin d'un accord sur la rénovation du Moda Center avant l'échéance du 31 décembre ; Scoot Henderson tourne à 18,8 points sur ses 4 derniers matchs.",
+   "importance": 2,
+   "categories": [
+    "coulisses"
+   ],
+   "equipes": [
+    "Portland Trail Blazers"
+   ],
+   "joueurs": [
+    "Scoot Henderson",
+    "Damian Lillard",
+    "Jrue Holiday",
+    "Robert Williams"
+   ],
+   "faits": [
+    "Les discussions avec la ville sur la salle restent éloignées, avec une échéance fixée au 31 décembre (The Oregonian, Rose Garden Report, The Athletic, repris par Hoops Rumors)",
+    "Le financement public évoqué atteint 586 millions de dollars (Hoops Rumors)",
+    "Scoot Henderson tourne à 18,8 points et 3,8 passes sur 4 matchs ; sans prolongation, il sera agent libre restreint l'été prochain (Hoops Rumors)",
+    "Damian Lillard (mollet droit) est forfait pour le quart de finale contre Memphis ; Jrue Holiday (épaule) et Robert Williams (malade) sont incertains (communiqué des Blazers, repris par Hoops Rumors)",
+    "Portland a gagné 5 de ses 6 derniers matchs (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/blazers-notes-lillard-holiday-henderson-dundon-arena-negotiations.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-05",
+   "vuLe": "2026-12-06T03:35"
+  },
+  {
+   "id": "2026-12-06-mock-draft-2027-woo",
+   "type": "actu",
+   "titre": "Draft 2027 : Tyran Stokes en tête du projet de Jeremy Woo",
+   "resume": "Le dernier projet de draft 2027 de Jeremy Woo (ESPN) place Tyran Stokes en premier choix, devant Quentin Coleman et Caleb Holt.",
+   "importance": 2,
+   "categories": [
+    "draft"
+   ],
+   "equipes": [],
+   "joueurs": [
+    "Tyran Stokes",
+    "Quentin Coleman",
+    "Caleb Holt",
+    "Stefan Joksimovic",
+    "Motiejus Krivas"
+   ],
+   "faits": [
+    "Ordre du projet : 1 Tyran Stokes, 2 Quentin Coleman, 3 Caleb Holt, 4 Stefan Joksimovic, 5 Motiejus Krivas (Jeremy Woo, ESPN, repris par Hoops Rumors)",
+    "Steve Kerr est favorable à un calendrier NBA allongé d'environ une semaine (Nick Friedell, The Athletic, repris par Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/and-ones-kerr-2027-draft-rozier-beaubois.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-05",
+   "vuLe": "2026-12-06T03:35"
+  },
+  {
+   "id": "2026-12-06-beaubois-paris-basketball",
+   "type": "actu",
+   "titre": "Rodrigue Beaubois rejoint Paris Basketball",
+   "resume": "L'ancien meneur des Mavericks Rodrigue Beaubois signe à Paris Basketball comme joker médical de Tyson Etienne, blessé à un doigt.",
+   "importance": 2,
+   "categories": [
+    "francais"
+   ],
+   "equipes": [],
+   "joueurs": [
+    "Rodrigue Beaubois",
+    "Tyson Etienne"
+   ],
+   "faits": [
+    "Paris Basketball a engagé Rodrigue Beaubois pour remplacer Tyson Etienne, victime d'une fracture d'un doigt (annonces du club, reprises par Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/and-ones-kerr-2027-draft-rozier-beaubois.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-05",
+   "vuLe": "2026-12-06T03:35"
+  },
+  {
    "id": "2026-12-06-shaq-wembanyama-pivot",
    "type": "actu",
    "titre": "Shaquille O'Neal encense Victor Wembanyama",
@@ -358,6 +798,71 @@
    "payant": false,
    "date": "2026-12-05",
    "vuLe": "2026-12-06T01:05"
+  },
+  {
+   "id": "2026-12-06-lakers-sexton-temps-de-jeu",
+   "type": "actu",
+   "titre": "Lakers : Collin Sexton en retrait, Adou Thiero de retour",
+   "resume": "Collin Sexton a joué 15 minutes ou moins lors des 4 derniers matchs des Lakers ; Adou Thiero a retrouvé le terrain mercredi.",
+   "importance": 1,
+   "categories": [
+    "coulisses"
+   ],
+   "equipes": [
+    "Los Angeles Lakers"
+   ],
+   "joueurs": [
+    "Collin Sexton",
+    "Adou Thiero",
+    "Ziaire Williams"
+   ],
+   "faits": [
+    "Collin Sexton : 10,1 points en sortie de banc, 43,9 % aux tirs et 26,5 % à 3 points ; 15 minutes ou moins lors des 4 derniers matchs (Los Angeles Times, repris par Hoops Rumors)",
+    "Sexton est sous contrat 2 ans pour 19,2 millions de dollars, avec option joueur (Hoops Rumors)",
+    "Adou Thiero a joué 6 minutes mercredi contre La Nouvelle-Orléans, sa première apparition en deux semaines (Southern California News Group, repris par Hoops Rumors)",
+    "Ziaire Williams : 8,9 points en 22,5 minutes sur 19 matchs, après avoir signé au minimum (California Post, repris par Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/lakers-notes-williams-sexton-trade-idea-thiero.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-05",
+   "vuLe": "2026-12-06T03:35"
+  },
+  {
+   "id": "2026-12-06-lebron-hommage-buffett",
+   "type": "actu",
+   "titre": "LeBron James rend hommage à Warren Buffett",
+   "resume": "LeBron James a salué la mémoire de Warren Buffett, mort à 96 ans, qu'il présente comme un mentor depuis une vingtaine d'années.",
+   "importance": 1,
+   "categories": [
+    "coulisses"
+   ],
+   "equipes": [
+    "Philadelphia 76ers"
+   ],
+   "joueurs": [
+    "LeBron James"
+   ],
+   "faits": [
+    "Warren Buffett est mort à 96 ans (Parlons Basket)",
+    "LeBron James le décrit comme un mentor et un ami depuis une vingtaine d'années (Parlons Basket)",
+    "L'hommage a été rendu après une victoire des Sixers contre Memphis (Parlons Basket)"
+   ],
+   "sources": [
+    {
+     "nom": "Parlons Basket",
+     "url": "https://www.parlons-basket.com/2026/12/05/nba-lebron-james-lun-des-meilleurs-hommes-que-jai-rencontres-dans-ce-milieu/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-05",
+   "vuLe": "2026-12-06T03:35"
   }
  ]
 }
