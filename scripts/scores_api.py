@@ -210,11 +210,20 @@ def main():
                          "prolongation": ("" if nb_per <= 4 else "OT" if nb_per == 5 else f"{nb_per - 4}OT"),
                          "note": x.get("note", ""), "equipes": eq, "quarts": quarts,
                          "lien": "https://www.api-sports.io/sports/nba", "source": SOURCE}
+            x["feuille"] = True
+            meilleurs = []
+            for e in eq:
+                b = sorted((j for j in e["joueurs"] if j.get("pts") is not None), key=lambda j: -j["pts"])
+                if b:
+                    meilleurs.append(f'{b[0]["joueur"].split()[-1]} {b[0]["pts"]} pts')
+            x["top"] = ", ".join(meilleurs)
+            faits_s += 1
             faits_f += 1
     if faits_s:
         ecrire("calendrier.json", cal)
     if faits_f:
-        ecrire("feuilles.json", feu)
+        with open(os.path.join(DOSSIER, "feuilles.json"), "w", encoding="utf-8") as fh:
+            json.dump(feu, fh, ensure_ascii=False, separators=(",", ":"))
     print(f"API-NBA : {_appels[0]} appels, {faits_s} scores et {faits_f} feuilles ajoutés")
 
 

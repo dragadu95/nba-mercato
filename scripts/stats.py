@@ -28,7 +28,7 @@ SOURCE = "Basketball-Reference (Sports Reference)"
 ET, PARIS = ZoneInfo("America/New_York"), ZoneInfo("Europe/Paris")
 DOSSIER = "stats"
 PAUSE = 4.0
-MAX_FEUILLES = 16
+MAX_FEUILLES = 30  # au plus 30 pages par passage (4 s entre chaque) : la saison se complète en un ou deux jours
 
 NOMS = {"Los Angeles Clippers": "LA Clippers"}
 CODES = {"ATL": "Atlanta Hawks", "BOS": "Boston Celtics", "BRK": "Brooklyn Nets", "CHO": "Charlotte Hornets", "CHI": "Chicago Bulls",
@@ -100,25 +100,37 @@ def charger(nomf, defaut):
         return defaut
 
 
-def ecrire(nomf, obj):
+def ecrire(nomf, obj, compact=False):
     os.makedirs(DOSSIER, exist_ok=True)
-    json.dump(obj, open(os.path.join(DOSSIER, nomf), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    with open(os.path.join(DOSSIER, nomf), "w", encoding="utf-8") as fh:
+        if compact:
+            json.dump(obj, fh, ensure_ascii=False, separators=(",", ":"))
+        else:
+            json.dump(obj, fh, ensure_ascii=False, indent=1)
 
 
 # ---------- calendrier ----------
-def calendrier(aujourdhui_et):
-    mois = {aujourdhui_et.replace(day=1)}
+def calendrier(aujourdhui_et, ancien):
+    """Toute la saison : les mois déjà finis sont repris du fichier précédent (relus une seule fois),
+    les jours de moins3 à plus7 sont relus à chaque passage."""
+    debut = dt.date(SAISON - 1, 10, 1)
     plus7 = aujourdhui_et + dt.timedelta(days=7)
-    mois.add(plus7.replace(day=1))
     moins3 = aujourdhui_et - dt.timedelta(days=3)
-    mois.add(moins3.replace(day=1))
-    matchs = []
-    for m in sorted(mois):
+    a_lire = {moins3.replace(day=1), aujourdhui_et.replace(day=1), plus7.replace(day=1)}
+    m = debut
+    while m <= aujourdhui_et:
+        mois_deja = any(d[:7] == m.isoformat()[:7] for d in ancien)
+        if not mois_deja:
+            a_lire.add(m)
+        m = (m.replace(day=28) + dt.timedelta(days=4)).replace(day=1)
+    matchs, relus = [], set()
+    for m in sorted(a_lire):
         soup = page(f"/leagues/NBA_{SAISON}_games-{MOIS[m.month - 1]}.html")
         table = soup and soup.find("table", id="schedule")
         if not table:
             print("calendrier introuvable pour", m, file=sys.stderr)
             continue
+        relus.add(m.isoformat()[:7])
         for tr in table.select("tbody tr"):
             if "thead" in (tr.get("class") or []):
                 continue
@@ -128,7 +140,7 @@ def calendrier(aujourdhui_et):
                 jour = dt.date(int(csk[:4]), int(csk[4:6]), int(csk[6:8]))
             except Exception:
                 continue
-            if not (moins3 <= jour <= plus7):
+            if jour > plus7:
                 continue
             box = tr.find("td", attrs={"data-stat": "box_score_text"})
             lien = box.find("a")["href"] if box and box.find("a") else ""
@@ -143,7 +155,22 @@ def calendrier(aujourdhui_et):
     jours = {}
     for x in sorted(matchs, key=lambda x: (x["date"], x["dateParis"], x["heure"])):
         jours.setdefault(x["date"], []).append(x)
-    return jours
+    # les jours des mois non relus à ce passage restent ceux du fichier précédent
+    for d, L in ancien.items():
+        if d[:7] not in relus and d not in jours:
+            jours[d] = L
+    return dict(sorted(jours.items()))
+
+
+def top(eq):
+    """Meilleur marqueur de chaque équipe : « Tatum 27 pts, Cunningham 25 pts »."""
+    out = []
+    for e in eq:
+        b = sorted((j for j in e["joueurs"] if j.get("pts") is not None), key=lambda j: -j["pts"])
+        if b:
+            n = [w for w in b[0]["joueur"].split() if not re.match(r"^(jr|sr|ii|iii|iv)\.?$", w, re.I)]
+            out.append(f'{n[-1] if n else b[0]["joueur"]} {b[0]["pts"]} pts')
+    return ", ".join(out)
 
 
 # ---------- feuilles de match ----------
@@ -284,52 +311,64 @@ def main():
     maintenant = dt.datetime.now(ET)
     # la « journée NBA » bascule à 6 h du matin heure de l'Est
     aujourdhui_et = (maintenant - dt.timedelta(hours=6)).date()
-    jours = calendrier(aujourdhui_et)
-    if jours:
-        # garde les scores déjà complétés par API-NBA (scripts/scores_api.py) tant que la source ne les a pas
-        ancien = charger("calendrier.json", {}).get("jours", {})
-        for d, L in jours.items():
-            for x in L:
-                if x["sExt"] is None or x["sDom"] is None:
-                    a = next((y for y in ancien.get(d, []) if y.get("dom") == x["dom"] and y.get("ext") == x["ext"]), None)
-                    if a and a.get("sExt") is not None and a.get("sDom") is not None:
-                        x["sExt"], x["sDom"], x["sourceScore"] = a["sExt"], a["sDom"], a.get("sourceScore", "")
-        ecrire("calendrier.json", {"maj": maintenant.astimezone(PARIS).strftime("%Y-%m-%dT%H:%M"), "source": SOURCE,
-                                   "note": "Heures de début en heure de Paris. Diffuseurs en France : voir le programme du site.",
-                                   "jours": jours})
-    # feuilles de match des matchs terminés des 3 derniers jours
+    ancien = charger("calendrier.json", {}).get("jours", {})
+    jours = calendrier(aujourdhui_et, ancien)
+    # garde les scores déjà complétés par API-NBA (scripts/scores_api.py) tant que la source ne les a pas
+    for d, L in jours.items():
+        for x in L:
+            if x["sExt"] is None or x["sDom"] is None:
+                a = next((y for y in ancien.get(d, []) if y.get("dom") == x["dom"] and y.get("ext") == x["ext"]), None)
+                if a and a.get("sExt") is not None and a.get("sDom") is not None:
+                    x["sExt"], x["sDom"], x["sourceScore"] = a["sExt"], a["sDom"], a.get("sourceScore", "")
+    # feuilles de match de toute la saison (gardées), lues petit à petit
     f = charger("feuilles.json", {"matchs": {}})
     deja = f.get("matchs", {})
     faits = 0
     derniere_soiree = None
-    # d'abord les matchs jamais lus (les plus récents en premier), puis les feuilles sans score par quart-temps
+    recent = (aujourdhui_et - dt.timedelta(days=4)).isoformat()
+    # ordre : matchs jamais lus les plus récents d'abord, puis quarts-temps manquants des 4 derniers jours
     a_lire = []
     for d in sorted(jours):
         for x in jours[d]:
-            if x["sExt"] is None or x["sDom"] is None or not x["box"]:
+            if x["sExt"] is None or x["sDom"] is None:
                 continue
             derniere_soiree = max(derniere_soiree or d, d)
+            if not x["box"]:
+                continue
             cle = f'{d}|{x["dom"]}'
-            if cle in deja and "quarts" in deja[cle]:
+            if cle in deja and ("quarts" in deja[cle] or d < recent):
                 continue
             a_lire.append((cle not in deja, d, x, cle))
     a_lire.sort(key=lambda t: (t[0], t[1]), reverse=True)
     for _, d, x, cle in a_lire:
-            if faits >= MAX_FEUILLES:
-                break
-            res = feuille(x["box"])
-            faits += 1
-            if res:
-                eq, qt = res
-                deja[cle] = {"date": d, "ext": x["ext"], "dom": x["dom"], "sExt": x["sExt"], "sDom": x["sDom"],
-                             "prolongation": x["prolongation"], "note": x["note"], "equipes": eq, "quarts": qt,
-                             "lien": BASE + x["box"]}
-                print("feuille OK", cle)
-            else:
-                print("feuille illisible", cle, file=sys.stderr)
-    limite = (aujourdhui_et - dt.timedelta(days=4)).isoformat()
-    deja = {k: v for k, v in deja.items() if v.get("date", "") >= limite}
-    ecrire("feuilles.json", {"maj": maintenant.astimezone(PARIS).strftime("%Y-%m-%dT%H:%M"), "source": SOURCE, "matchs": deja})
+        if faits >= MAX_FEUILLES:
+            break
+        res = feuille(x["box"])
+        faits += 1
+        if res:
+            eq, qt = res
+            deja[cle] = {"date": d, "ext": x["ext"], "dom": x["dom"], "sExt": x["sExt"], "sDom": x["sDom"],
+                         "prolongation": x["prolongation"], "note": x["note"], "equipes": eq, "quarts": qt,
+                         "lien": BASE + x["box"]}
+            print("feuille OK", cle)
+        else:
+            print("feuille illisible", cle, file=sys.stderr)
+    debut = dt.date(SAISON - 1, 10, 1).isoformat()
+    deja = {k: v for k, v in deja.items() if v.get("date", "") >= debut}
+    # repères pour la page : feuille disponible et meilleurs marqueurs, sur chaque match du calendrier
+    for d, L in jours.items():
+        for x in L:
+            fe = deja.get(f'{d}|{x["dom"]}')
+            x["feuille"] = bool(fe)
+            if fe:
+                x["top"] = top(fe["equipes"])
+    if jours:
+        ecrire("calendrier.json", {"maj": maintenant.astimezone(PARIS).strftime("%Y-%m-%dT%H:%M"), "source": SOURCE,
+                                   "note": "Heures de début en heure de Paris. Diffuseurs en France : voir le programme du site.",
+                                   "jours": jours})
+    ecrire("feuilles.json", {"maj": maintenant.astimezone(PARIS).strftime("%Y-%m-%dT%H:%M"), "source": SOURCE, "matchs": deja},
+           compact=True)
+    print(f"calendrier : {sum(len(v) for v in jours.values())} matchs sur {len(jours)} jours ; {faits} feuilles lues ; {len(deja)} feuilles en tout")
     # classement et leaders (après la dernière soirée terminée)
     c = classement()
     if c:
@@ -339,7 +378,6 @@ def main():
     if l:
         ecrire("leaders.json", {"maj": derniere_soiree or aujourdhui_et.isoformat(), "source": SOURCE, "note": "moyenne par match", "cats": l})
         print("leaders OK")
-    print(f"calendrier : {sum(len(v) for v in jours.values())} matchs sur {len(jours)} jours ; {faits} feuilles lues")
 
 
 if __name__ == "__main__":
