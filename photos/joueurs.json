@@ -992,6 +992,12 @@
    },
    "pv": 3
   },
+  "Charles Lee": {
+   "aucune": true,
+   "verifie": "2026-12-06",
+   "portrait": null,
+   "pv": 3
+  },
   "Chris Cenac Jr.": {
    "aucune": true,
    "verifie": "2026-12-06",
@@ -1339,7 +1345,9 @@
    "alt": "Daniel Gafford en match",
    "credit": "Photo : Gamecock Central, CC BY 2.0, via Wikimedia Commons",
    "source": "Wikimedia Commons",
-   "verifie": "2026-12-05",
+   "verifie": "2026-12-06",
+   "autres": [],
+   "av": 1,
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Daniel_Gafford.jpg/500px-Daniel_Gafford.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Daniel_Gafford.jpg",
@@ -2800,6 +2808,24 @@
    "aucune": true,
    "verifie": "2026-12-06",
    "portrait": null,
+   "pv": 3
+  },
+  "J.B. Bickerstaff": {
+   "aucune": true,
+   "verifie": "2026-12-06",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/J.B._Bickerstaff_%28cropped%29.jpg/500px-J.B._Bickerstaff_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:J.B._Bickerstaff_(cropped).jpg",
+    "auteur": "Erik Drost",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "titre": "File:J.B. Bickerstaff (cropped).jpg",
+    "wikidata": "Q18921436",
+    "v": 2,
+    "alt": "Portrait de J.B. Bickerstaff",
+    "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
    "pv": 3
   },
   "Ja Morant": {
@@ -5656,6 +5682,36 @@
    },
    "pv": 3
   },
+  "Ousmane Dieng": {
+   "joueur": "Ousmane Dieng",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Ousmane_Dieng_-_NBA_G_League.jpg/1280px-Ousmane_Dieng_-_NBA_G_League.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Ousmane_Dieng_-_NBA_G_League.jpg",
+   "auteur": "Goldenshoppingbag",
+   "licence": "CC0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2023-11-15",
+   "titre": "File:Ousmane Dieng - NBA G League.jpg",
+   "alt": "Ousmane Dieng en match",
+   "credit": "Photo : Goldenshoppingbag, CC0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-06",
+   "autres": [],
+   "av": 1,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Ousmane_Dieng_-_NBA_G_League.jpg/500px-Ousmane_Dieng_-_NBA_G_League.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Ousmane_Dieng_-_NBA_G_League.jpg",
+    "auteur": "Goldenshoppingbag",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "titre": "File:Ousmane Dieng - NBA G League.jpg",
+    "wikidata": "Q96755147",
+    "v": 2,
+    "alt": "Portrait de Ousmane Dieng",
+    "credit": "Photo : Goldenshoppingbag, CC0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
   "Pacôme Dadiet": {
    "aucune": true,
    "verifie": "2026-12-06",
@@ -6110,6 +6166,61 @@
     "v": 2,
     "alt": "Portrait de Robert Williams III",
     "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
+  "Rodrigue Beaubois": {
+   "joueur": "Rodrigue Beaubois",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Rodrigue_Beaubois_1_Anadolu_Efes_Euroleague_20260115_%281%29.jpg/1280px-Rodrigue_Beaubois_1_Anadolu_Efes_Euroleague_20260115_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Rodrigue_Beaubois_1_Anadolu_Efes_Euroleague_20260115_(1).jpg",
+   "auteur": "Zafer",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "date": "15 January",
+   "titre": "File:Rodrigue Beaubois 1 Anadolu Efes Euroleague 20260115 (1).jpg",
+   "alt": "Rodrigue Beaubois en match",
+   "credit": "Photo : Zafer, CC BY 4.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-06",
+   "autres": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Rodrigue_Beaubois_1_Anadolu_Efes_Euroleague_20260115_%282%29.jpg/1280px-Rodrigue_Beaubois_1_Anadolu_Efes_Euroleague_20260115_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Rodrigue_Beaubois_1_Anadolu_Efes_Euroleague_20260115_(2).jpg",
+     "auteur": "Zafer",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+     "date": "15 January",
+     "titre": "File:Rodrigue Beaubois 1 Anadolu Efes Euroleague 20260115 (2).jpg",
+     "alt": "Rodrigue Beaubois en match",
+     "credit": "Photo : Zafer, CC BY 4.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Rodrigue_Beaubois_1_Anadolu_Efes_Euroleague_20260115_%283%29.jpg/1280px-Rodrigue_Beaubois_1_Anadolu_Efes_Euroleague_20260115_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Rodrigue_Beaubois_1_Anadolu_Efes_Euroleague_20260115_(3).jpg",
+     "auteur": "Zafer",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+     "date": "15 January",
+     "titre": "File:Rodrigue Beaubois 1 Anadolu Efes Euroleague 20260115 (3).jpg",
+     "alt": "Rodrigue Beaubois en match",
+     "credit": "Photo : Zafer, CC BY 4.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    }
+   ],
+   "av": 1,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Rodrigue_Beaubois_1_Anadolu_Efes_Euroleague_20260115_%283%29.jpg/500px-Rodrigue_Beaubois_1_Anadolu_Efes_Euroleague_20260115_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Rodrigue_Beaubois_1_Anadolu_Efes_Euroleague_20260115_(3).jpg",
+    "auteur": "Zafer",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "titre": "File:Rodrigue Beaubois 1 Anadolu Efes Euroleague 20260115 (3).jpg",
+    "wikidata": "Q514061",
+    "v": 2,
+    "alt": "Portrait de Rodrigue Beaubois",
+    "credit": "Photo : Zafer, CC BY 4.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
    "pv": 3
@@ -6599,6 +6710,49 @@
    },
    "pv": 3
   },
+  "Steve Kerr": {
+   "joueur": "Steve Kerr",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/1_steve_kerr_2019.jpg/1280px-1_steve_kerr_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:1_steve_kerr_2019.jpg",
+   "auteur": "Chensiyuan",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-06-02",
+   "titre": "File:1 steve kerr 2019.jpg",
+   "alt": "Steve Kerr en match",
+   "credit": "Photo : Chensiyuan, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-06",
+   "autres": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/1_steve_kerr_2019_%28cropped%29.jpg/1280px-1_steve_kerr_2019_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:1_steve_kerr_2019_(cropped).jpg",
+     "auteur": "Chensiyuan",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "date": "2019-06-02",
+     "titre": "File:1 steve kerr 2019 (cropped).jpg",
+     "alt": "Steve Kerr en match",
+     "credit": "Photo : Chensiyuan, CC BY-SA 4.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    }
+   ],
+   "av": 1,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/1_steve_kerr_2019_%28cropped%29.jpg/500px-1_steve_kerr_2019_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:1_steve_kerr_2019_(cropped).jpg",
+    "auteur": "Chensiyuan",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "titre": "File:1 steve kerr 2019 (cropped).jpg",
+    "wikidata": "Q523630",
+    "v": 2,
+    "alt": "Portrait de Steve Kerr",
+    "credit": "Photo : Chensiyuan, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
   "Tarris Reed Jr.": {
    "aucune": true,
    "verifie": "2026-12-06",
@@ -6615,6 +6769,12 @@
     "credit": "Photo : MGoBlog, CC BY 4.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
+   "pv": 3
+  },
+  "Taylor Jenkins": {
+   "aucune": true,
+   "verifie": "2026-12-06",
+   "portrait": null,
    "pv": 3
   },
   "Tobi Lawal": {
