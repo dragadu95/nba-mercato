@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T21:25",
+ "maj": "2026-12-06T22:42",
  "source": "Basketball-Reference (Sports Reference)",
  "note": "Heures de début en heure de Paris. Diffuseurs en France : voir le programme du site.",
  "jours": {
@@ -60,7 +60,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202610210WAS.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Herro 24 pts, Davis 34 pts"
    },
    {
     "date": "2026-10-21",
@@ -216,7 +217,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202610220PHI.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Mitchell 32 pts, Maxey 32 pts"
    },
    {
     "date": "2026-10-22",
@@ -230,7 +232,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202610220OKC.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Gordon 20 pts, Williams 21 pts"
    }
   ],
   "2026-10-23": [
@@ -246,7 +249,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202610230MIL.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Powell 25 pts, Herro 34 pts"
    },
    {
     "date": "2026-10-23",
@@ -260,7 +264,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202610230WAS.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Barnes 28 pts, Young 22 pts"
    },
    {
     "date": "2026-10-23",
@@ -274,7 +279,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202610230ORL.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Edwards 15 pts, Carter 20 pts"
    },
    {
     "date": "2026-10-23",
@@ -288,7 +294,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202610230CHO.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Johnson 19 pts, Reid 17 pts"
    },
    {
     "date": "2026-10-23",
@@ -302,7 +309,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202610230BOS.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Towns 22 pts, Tatum 36 pts"
    },
    {
     "date": "2026-10-23",
@@ -316,7 +324,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202610230IND.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Irving 24 pts, Siakam 23 pts"
    },
    {
     "date": "2026-10-23",
@@ -330,7 +339,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202610230MIA.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Collins 23 pts, Antetokounmpo 36 pts"
    },
    {
     "date": "2026-10-23",
@@ -344,7 +354,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202610230SAS.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Şengün 29 pts, Wembanyama 25 pts"
    },
    {
     "date": "2026-10-23",
@@ -358,7 +369,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202610230UTA.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Williamson 23 pts, Jackson 24 pts"
    },
    {
     "date": "2026-10-23",
@@ -372,7 +384,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202610230LAL.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Garland 26 pts, Reaves 28 pts"
    },
    {
     "date": "2026-10-23",
@@ -386,7 +399,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202610230GSW.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Jerome 28 pts, Curry 24 pts"
    },
    {
     "date": "2026-10-23",
@@ -400,7 +414,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202610230SAC.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Avdija 26 pts, Acuff 33 pts"
    }
   ],
   "2026-10-24": [
@@ -416,7 +431,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202610240CHO.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Mitchell 22 pts, Miller 34 pts"
    },
    {
     "date": "2026-10-24",
@@ -430,7 +446,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202610240PHI.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Jaquez 21 pts, Embiid 28 pts"
    },
    {
     "date": "2026-10-24",
@@ -444,7 +461,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202610240CLE.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Porter 28 pts, Mitchell 22 pts"
    },
    {
     "date": "2026-10-24",
@@ -458,7 +476,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202610240DAL.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Wembanyama 23 pts, Larrea 21 pts"
    },
    {
     "date": "2026-10-24",
@@ -472,7 +491,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202610240CHI.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Young 25 pts, Wilson 30 pts"
    },
    {
     "date": "2026-10-24",
@@ -486,7 +506,8 @@
     "prolongation": "OT",
     "note": "",
     "box": "/boxscores/202610240DEN.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Murphy 26 pts, Murray 42 pts"
    },
    {
     "date": "2026-10-24",
@@ -500,7 +521,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202610240ATL.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Durant 22 pts, Johnson 26 pts"
    },
    {
     "date": "2026-10-24",
@@ -514,7 +536,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202610240PHO.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Lendeborg 26 pts, Booker 43 pts"
    }
   ],
   "2026-10-25": [
@@ -530,7 +553,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202610250UTA.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Dončić 52 pts, Markkanen 28 pts"
    },
    {
     "date": "2026-10-25",
@@ -544,7 +568,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202610250BRK.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Haliburton 24 pts, Traoré 17 pts"
    },
    {
     "date": "2026-10-25",
@@ -558,7 +583,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202610250MIN.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Walter 22 pts, Edwards 26 pts"
    },
    {
     "date": "2026-10-25",
@@ -572,7 +598,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202610250NYK.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Wagner 23 pts, Brunson 28 pts"
    },
    {
     "date": "2026-10-25",
@@ -586,7 +613,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202610250OKC.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Garland 16 pts, Gilgeous-Alexander 34 pts"
    },
    {
     "date": "2026-10-25",
@@ -600,7 +628,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202610250PHI.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Cunningham 26 pts, Maxey 29 pts"
    },
    {
     "date": "2026-10-25",
@@ -614,7 +643,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202610250SAC.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Jerome 31 pts, LaVine 37 pts"
    }
   ],
   "2026-10-26": [
