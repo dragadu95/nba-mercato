@@ -42,14 +42,14 @@
     {
      "id": "p3-nuit-30-secondes",
      "titre": "La nuit en 30 secondes",
-     "statut": "retenue",
-     "retour": "Frédéric, 6 déc. : « c'est génial la maquette 3 avec les stories, je valide complètement ! » À appliquer à sa demande, avec l'onglet Équipe (p4). Confirmé : « je valide la présentation des stories de la proposition 3 pour la page d'accueil »."
+     "statut": "retenue et appliquée",
+     "retour": "Frédéric, 6 déc. : « c'est génial la maquette 3 avec les stories, je valide complètement ! » À appliquer à sa demande, avec l'onglet Équipe (p4). Confirmé : « je valide la présentation des stories de la proposition 3 pour la page d'accueil ». Appliquée le 6 déc. à sa demande (commit « Accueil : stories… ; onglet Équipe »)."
     },
     {
      "id": "p4-stories-equipe",
      "titre": "Les stories + un onglet Équipe",
-     "statut": "retenue",
-     "retour": "Frédéric, 6 déc. : « je valide […] la rubrique équipe de ta proposition 4 également ». À appliquer : stories de p3 sur l'accueil + onglet Équipe de p4."
+     "statut": "retenue et appliquée",
+     "retour": "Frédéric, 6 déc. : « je valide […] la rubrique équipe de ta proposition 4 également ». À appliquer : stories de p3 sur l'accueil + onglet Équipe de p4. Appliquée le 6 déc. à sa demande (commit « Accueil : stories… ; onglet Équipe »)."
     }
    ]
   }

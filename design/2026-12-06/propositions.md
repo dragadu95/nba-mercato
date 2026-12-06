@@ -46,4 +46,4 @@ Maquette : 2026-12-06-p4-stories-equipe.html (sans les données Basketball-Refer
 
 ## Décision de Frédéric (6 décembre)
 « Je valide la présentation des stories de la proposition 3 pour la page d'accueil et la rubrique équipe de ta proposition 4 également. »
-Statuts : p3 retenue (stories sur l'accueil), p4 retenue (onglet Équipe). Application sur le site : à sa demande.
+Statuts : p3 et p4 retenues et appliquées le 6 décembre, à la demande de Frédéric (stories sur l'accueil, onglet Équipe).
