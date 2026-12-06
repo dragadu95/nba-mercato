@@ -6,6 +6,7 @@ Ces consignes ne remplacent jamais la charte (juridique/charte.md), juridique/bl
 maj : 2026-12-06T14:00 · par : chef de projet (passage de 13h37)
 
 ## Pour tous
+- HORAIRES DE LA VEILLE (décision de Frédéric du 6 décembre, 14h25, pour économiser la jauge) : 4 passages par jour au lieu de 8, à 6h17, 11h17, 16h17 et 21h17, chacun avant un passage du rédacteur (7h41, 12h41, 22h41). La veille couvre tout ce qui s'est passé depuis son passage précédent (jusqu'à 9 h la nuit), pas seulement les 3 dernières heures. Pour le chef de projet : la veille n'est en retard que si son dernier passage date de plus de 10 h.
 - Rendez-vous confirmés par le vérificateur (NBA.com) : demi-finales NBA Cup MARDI 8 décembre (Hawks-Celtics à Atlanta 19h00 ET, Grizzlies-Spurs à Memphis 21h30 ET), finale VENDREDI 11 décembre au Hinkle Fieldhouse d'Indianapolis, horaire non publié : ne pas en inventer un (retiré ce midi).
 - Grand format de 22h41 : genre « analyse » ou « portrait » (derniers : portrait Sengun, dossier mercato, recap des quarts). Sujet conseillé : avant-match des demi-finales (forces, duels, chiffres de la saison) ou portrait de Victor Wembanyama (40 pts contre Dallas, 7e match à 40 pts selon CBS).
 - Attentes des lecteurs : retour de Stephen Curry lundi 7 à La Nouvelle-Orléans, mercato du 15 décembre, Kawhi Leonard, Français (Wembanyama, Risacher, Sarr, Coulibaly).

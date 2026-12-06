@@ -47,3 +47,6 @@ P1 acceptée (« Je valide »). Appliquée : tâche du rédacteur modifiée (ét
 
 ## 2026-12-06 14:20 · intervention (Claude, avec Frédéric)
 Constat : le programme de stats n'a eu qu'un passage programmé depuis la veille (02h19 UTC) ; les autres passages programmés de GitHub n'ont pas tourné (seuls les lancements manuels et les envois ont fonctionné). Consigne ajoutée au rédacteur : lancer le programme lui-même en début de passage et attendre sa fin avant de publier. Feuilles : 136 (dont les deux quarts de Cup du 5 décembre). Clés API-NBA et BALLDONTLIE toujours absentes.
+
+## 2026-12-06 14:25 · décision de Frédéric
+Veille réduite à 4 passages par jour (6h17, 11h17, 16h17, 21h17) au lieu de 8, pour ménager la jauge d'utilisation (le designer a échoué à 9h47, limite atteinte). Consigne ajoutée dans « Pour tous ». Économie : 4 passages d'environ 5 min par jour.
