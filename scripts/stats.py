@@ -111,16 +111,18 @@ def ecrire(nomf, obj, compact=False):
 
 # ---------- calendrier ----------
 def calendrier(aujourdhui_et, ancien):
-    """Toute la saison : les mois déjà finis sont repris du fichier précédent (relus une seule fois),
-    les jours de moins3 à plus7 sont relus à chaque passage."""
+    """Toute la saison, d'octobre à avril : les mois déjà lus sont repris du fichier précédent,
+    les jours de moins3 à plus7 sont relus à chaque passage, les mois à venir une fois par semaine."""
     debut = dt.date(SAISON - 1, 10, 1)
     plus7 = aujourdhui_et + dt.timedelta(days=7)
     moins3 = aujourdhui_et - dt.timedelta(days=3)
     a_lire = {moins3.replace(day=1), aujourdhui_et.replace(day=1), plus7.replace(day=1)}
+    fin = dt.date(SAISON, 4, 30)  # fin de la saison régulière (avril)
     m = debut
-    while m <= aujourdhui_et:
+    while m <= fin:
         mois_deja = any(d[:7] == m.isoformat()[:7] for d in ancien)
-        if not mois_deja:
+        # mois jamais lus, et une relecture par semaine (le lundi) des mois à venir, pour suivre les changements d'horaire
+        if not mois_deja or (m > aujourdhui_et and aujourdhui_et.weekday() == 0 and dt.datetime.now(ET).hour < 8):
             a_lire.add(m)
         m = (m.replace(day=28) + dt.timedelta(days=4)).replace(day=1)
     matchs, relus = [], set()
@@ -139,8 +141,6 @@ def calendrier(aujourdhui_et, ancien):
             try:
                 jour = dt.date(int(csk[:4]), int(csk[4:6]), int(csk[6:8]))
             except Exception:
-                continue
-            if jour > plus7:
                 continue
             box = tr.find("td", attrs={"data-stat": "box_score_text"})
             lien = box.find("a")["href"] if box and box.find("a") else ""
