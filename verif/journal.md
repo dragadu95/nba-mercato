@@ -117,3 +117,34 @@ Vidéos : matchs et scores (117-103, 102-88) exacts ; chaîne et titre non véri
 
 ### Lectures refusées
 - dicodusport.fr (robots.txt, 3 pages) ; youtube.com/oembed (validation non obtenue, 2 adresses).
+
+## 2026-12-06 23h05 (UTC 22h05)
+
+### À signaler au rédacteur
+- Citations attribuées « à Basket USA » alors que Basket USA les relaie d'une autre source (vidéo, presse américaine) : Iisalo (grand format), Traoré. Écrire « propos relayés par Basket USA ».
+- Nuances déformées dans les rattrapages d'analyse : Coby White (« le rythme revient en dernier » n'est pas dans la source), Dieng (« mieux jouer » au lieu d'« appliquer les consignes »), Jokic (constat attribué à Parlons Basket alors que c'est l'avis de Jokic, plus une phrase absente de la source). Comme aux passages précédents : un détail qu'on n'a pas lu ne s'écrit pas.
+
+vérifié jusqu'à : 2026-12-06T22:54
+
+14 textes vérifiés (1 grand format et 9 brèves ajoutés à 22h54, plus les 4 brèves enrichies d'une analyse : Davis, Coby White, Dieng, Beaubois), environ 230 faits, plus retenir, diffuseurs (2 nouvelles entrées) et vidéos (inchangées, validées par le juriste, non recontrôlées). Preuves (verif/preuves.json, P1) : 170 relevés contrôlés ; 4 extraits ne disent pas la même chose que le texte (Iisalo « à Basket USA », Traoré « à Basket USA », Jokic attribution, Davis : calendrier attribué à Sidery), 2 faits publiés absents du relevé (« le rythme revient en dernier », « mieux jouer ») ; 2 extraits incomplets (banc de Philadelphie 8 pts, Wembanyama 13/21 : confirmés par ESPN). Sources ouvertes : ESPN (page NBA Cup), CBS Sports (AP Hawks-Sixers, AP Grizzlies-Blazers, RotoWire Murray), NBA.com (Mavericks), Hoops Rumors (demi-finales, Southeast, Suns, Jalen Green, Heat, Central, And-Ones, Injury Notes), Yahoo Sports (MassLive, Roundtable), SI (Murray, Thybulle), Basket USA (Spencer, Traoré, Giddey, Buzelis, Coby White, Dieng), Parlons Basket (Jokic, Davis), AgendaTV-Basket. Aucun site Sports Reference ouvert, aucun fichier stats/ lu.
+
+### Corrections
+- 2026-12-06-analyse-demi-finales-nba-cup : Iisalo « a-t-il déclaré à Basket USA » → « propos relayés par Basket USA » (Basket USA renvoie à une vidéo YouTube).
+- 2026-12-06-traore-reeducation-nets : « a confié … à Basket USA » → « dans des propos relayés par Basket USA » (citation non attribuée par Basket USA).
+- 2026-12-06-murray-debuts-reportes-houston : « L'information avait d'abord été donnée par Duane Rankin » → « a été donnée par » (aucune source ne dit qu'il était le premier) ; « Yahoo Sports évoquait l'objectif d'un temps de jeu de plus de 20 minutes » → Phoenix comptait le tester avant le match pour s'assurer qu'il pouvait tenir plus de 20 minutes (Yahoo/Roundtable).
+- 2026-12-06-jokic-tout-a-corriger : « Parlons Basket note que les victoires ont parfois masqué des dysfonctionnements…, que les défaites lourdes rendent désormais visibles » → « Pour Jokic, selon Parlons Basket, les victoires ont parfois masqué des dysfonctionnements collectifs » (avis de Jokic ; seconde moitié absente de la source).
+- 2026-12-06-davis-portland-pretendant : calendrier des discussions « selon Evan Sidery » → « rapporte Parlons Basket » ; Sidery garde l'attribution du souhait de prolongation au maximum.
+- 2026-12-06-coby-white-hornets-forme (analyse) : « après une blessure, c'est le rythme qui revient en dernier » → « tout est surtout une question de timing et de rythme » (Basket USA).
+- 2026-12-06-dieng-bucks-createur (contexte) : « le groupe a commencé à mieux jouer » → « a commencé à appliquer ce que demande le staff » lors des quatre ou cinq derniers matchs (Basket USA).
+
+### Retraits
+- Aucun.
+
+### Points confirmés notables
+Grand format : 87-86 à Boston le 27 novembre en clôture des poules, 5e défense, 16 pts concédés dans le 4e, Maxey 5/21, 8 pertes de balle provoquées, bancs 32-8, Daniels +19 et 17-10, Wiggins 18 pts tous dans le 4e à 7/11, Sixers 11/39 après la pause, menés de 13 dans le 3e, 30-8 (ESPN, AP) ; Hawks 14-8 (Tony Jones), citations de Daniels (Hoops Rumors) ; Tatum 27-6-6, -8 à la pause, +15 dans le 3e, White 12 pts 8 pd, 117-103, Pritchard 23, première demi-finale des Celtics, Pistons sans Cunningham ni Duren, Reed et Javonte Green sortis (ESPN, Hoops Rumors) ; Grizzlies 16-8, 36,2 %, 88 pts plus bas total de Portland, Spencer 24 pts et 5 paniers à 3 pts en sortie de banc, 2e tour 2024, UConn, 49 % (AP, Hoops Rumors, Basket USA) ; Spurs 19-5, Wembanyama 40 pts à 13/21 dont 4 dans le 1er et 30 dans les 2e et 3e, Harper 31, Fox 19-13-10, finale 2025 Knicks 124-113 (NBA.com, ESPN) ; demi-finales mardi 19h00 et 21h30 ET, finale le 11 décembre au Hinkle Fieldhouse ; primes 120 997 $ et 604 985 $ par joueur (MassLive). À noter : ESPN donne désormais 20h00 ET (Prime) pour la finale ; le texte n'en parle pas.
+Brèves : Murray (Ott, 11 novembre, jeudi contre OKC, -20,5, Williams), Jalen Green (Solokoff/WGNO, Walker/NOLA.com, 13,1 pts et 50,2 % TS ; Murray, un 2e tour et un échange de 2es tours envoyés par les Pelicans aux Suns), Traoré (deux mois, 12,9 pts, 16 pts sur 8 matchs, 8,9 sur 56), Larsson (entorse cheville droite, Winderman, Chiang, Spoelstra, 11 sur 12), Cavaliers (21 pertes provoquées, 104 pts, Hezonja 119,9, 24e/25e), Jokic (119-103, « Littéralement tout »), Giddey (9,2 pd, 10,3 pts à 41,8 %, 4 ans/100 M$, 8-13, 10e à l'Est), Buzelis (7 sur 11), Ayton (Hardy et deux 2es tours, 3,5/3,9/12,4, -14,4/-4,5, 8,1 M$, 28 ans), Thybulle (côtes, Paycom Center, 2,2/2,8/2,0, minimum vétéran), Beaubois (Efes 2018-26, EuroLigues 2021 et 2022).
+Diffuseurs : Pacers-Heat beIN SPORTS 1 (nuit du 7 au 8, 1h00), Heat-Knicks beIN SPORTS 1 (12 décembre, 2h30), Bulls-Rockets beIN SPORTS 3 (13 décembre, 0h00) confirmés par AgendaTV-Basket. Thunder-Raptors tranché : AgendaTV-Basket le place le dimanche 13 décembre à 21h30 sur Prime Video, comme bleublancdunk ; l'entrée du 13 est correcte. Demi-finales du 8 décembre : aucun diffuseur français trouvé (pas d'entrée, rien à retirer).
+Retenir : 4 lignes exactes.
+
+### Lectures refusées / sources non retrouvées
+- Aucune lecture refusée. Recherche refusée par le proxy pour expressnews.com : l'URL Express-News de 2026-12-04-tobias-harris-spurs n'a pas pu être retrouvée par recherche (lien conservé, non vérifié).
