@@ -74,6 +74,12 @@
    },
    "pv": 3
   },
+  "Adam Caporn": {
+   "aucune": true,
+   "verifie": "2026-12-06",
+   "portrait": null,
+   "pv": 3
+  },
   "Aday Mara": {
    "joueur": "Aday Mara",
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/20260211_Aday_Mara_01.jpg/1280px-20260211_Aday_Mara_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -1122,6 +1128,49 @@
     "v": 2,
     "alt": "Portrait de Colin Castleton",
     "credit": "Photo : MGoBlog, CC BY-SA 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
+  "Collin Gillespie": {
+   "joueur": "Collin Gillespie",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Collin_Gillespie_2021.jpg/1280px-Collin_Gillespie_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Collin_Gillespie_2021.jpg",
+   "auteur": "Steve Cheng, Bruin Report Online",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2021-11-12",
+   "titre": "File:Collin Gillespie 2021.jpg",
+   "alt": "Collin Gillespie en match",
+   "credit": "Photo : Steve Cheng, Bruin Report Online, CC BY 2.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-06",
+   "autres": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Collin_Gillespie.jpg/1280px-Collin_Gillespie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Collin_Gillespie.jpg",
+     "auteur": "Ken Jancef",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+     "date": "2018-02-14",
+     "titre": "File:Collin Gillespie.jpg",
+     "alt": "Collin Gillespie en match",
+     "credit": "Photo : Ken Jancef, CC BY 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    }
+   ],
+   "av": 1,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Collin_Gillespie.jpg/500px-Collin_Gillespie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Collin_Gillespie.jpg",
+    "auteur": "Ken Jancef",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "titre": "File:Collin Gillespie.jpg",
+    "wikidata": "Q52751104",
+    "v": 2,
+    "alt": "Portrait de Collin Gillespie",
+    "credit": "Photo : Ken Jancef, CC BY 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
    "pv": 3
@@ -2334,6 +2383,61 @@
    "aucune": true,
    "verifie": "2026-12-06",
    "portrait": null,
+   "pv": 3
+  },
+  "Erik Spoelstra": {
+   "joueur": "Erik Spoelstra",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Erik_Spoelstra_%2851914963194%29.jpg/1280px-Erik_Spoelstra_%2851914963194%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Erik_Spoelstra_(51914963194).jpg",
+   "auteur": "Erik Drost",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2022-02-19",
+   "titre": "File:Erik Spoelstra (51914963194).jpg",
+   "alt": "Erik Spoelstra en match",
+   "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-06",
+   "autres": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Erik_Spoelstra_%2851915254910%29.jpg/1280px-Erik_Spoelstra_%2851915254910%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Erik_Spoelstra_(51915254910).jpg",
+     "auteur": "Erik Drost",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+     "date": "2022-02-19",
+     "titre": "File:Erik Spoelstra (51915254910).jpg",
+     "alt": "Erik Spoelstra en match",
+     "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Erik_Spoelstra_%2851915142739%29.jpg/1280px-Erik_Spoelstra_%2851915142739%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Erik_Spoelstra_(51915142739).jpg",
+     "auteur": "Erik Drost",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+     "date": "2022-02-19",
+     "titre": "File:Erik Spoelstra (51915142739).jpg",
+     "alt": "Erik Spoelstra en match",
+     "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    }
+   ],
+   "av": 1,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Erik_Spoelstra_2016.jpg/500px-Erik_Spoelstra_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Erik_Spoelstra_2016.jpg",
+    "auteur": "Keith Allison from Hanover, MD, USA",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "titre": "File:Erik Spoelstra 2016.jpg",
+    "wikidata": "Q440324",
+    "v": 2,
+    "alt": "Portrait de Erik Spoelstra",
+    "credit": "Photo : Keith Allison from Hanover, MD, USA, CC BY-SA 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
    "pv": 3
   },
   "Felix Okpara": {
@@ -5050,6 +5154,48 @@
    },
    "pv": 3
   },
+  "Mario Hezonja": {
+   "aucune": true,
+   "verifie": "2026-12-06",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Mario_Hezonja_11_Real_Madrid_Baloncesto_Euroleague_20260409_%284%29_%28cropped%29.jpg/500px-Mario_Hezonja_11_Real_Madrid_Baloncesto_Euroleague_20260409_%284%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Mario_Hezonja_11_Real_Madrid_Baloncesto_Euroleague_20260409_(4)_(cropped).jpg",
+    "auteur": "Zafer",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "titre": "File:Mario Hezonja 11 Real Madrid Baloncesto Euroleague 20260409 (4) (cropped).jpg",
+    "wikidata": "Q2024753",
+    "v": 2,
+    "alt": "Portrait de Mario Hezonja",
+    "credit": "Photo : Zafer, CC BY 4.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
+  "Mark Williams": {
+   "aucune": true,
+   "verifie": "2026-12-06",
+   "portrait": null,
+   "pv": 3
+  },
+  "Matas Buzelis": {
+   "aucune": true,
+   "verifie": "2026-12-06",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Matas_Buzelis_Jan_14_2026.jpg/500px-Matas_Buzelis_Jan_14_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Matas_Buzelis_Jan_14_2026.jpg",
+    "auteur": "Brady Saylor",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "titre": "File:Matas Buzelis Jan 14 2026.jpg",
+    "wikidata": "Q116407129",
+    "v": 2,
+    "alt": "Portrait de Matas Buzelis",
+    "credit": "Photo : Brady Saylor, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
   "Matisse Thybulle": {
    "joueur": "Matisse Thybulle",
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Matisse_Thybulle_Sixers.jpg/1280px-Matisse_Thybulle_Sixers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -5587,6 +5733,61 @@
     "v": 2,
     "alt": "Portrait de Noah Penda",
     "credit": "Photo : Like tears in rain, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
+  "Nolan Traoré": {
+   "joueur": "Nolan Traoré",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Efthimios_Rentzias_-_Nolan_Traor%C3%A9_20250510.jpg/1280px-Efthimios_Rentzias_-_Nolan_Traor%C3%A9_20250510.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Efthimios_Rentzias_-_Nolan_Traor%C3%A9_20250510.jpg",
+   "auteur": "Zafer",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "date": "10 May 202",
+   "titre": "File:Efthimios Rentzias - Nolan Traoré 20250510.jpg",
+   "alt": "Nolan Traoré en match",
+   "credit": "Photo : Zafer, CC BY 4.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-06",
+   "autres": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Nolan_Traor%C3%A9_20250510.jpg/1280px-Nolan_Traor%C3%A9_20250510.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Nolan_Traor%C3%A9_20250510.jpg",
+     "auteur": "Zafer",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+     "date": "10 May 202",
+     "titre": "File:Nolan Traoré 20250510.jpg",
+     "alt": "Nolan Traoré en match",
+     "credit": "Photo : Zafer, CC BY 4.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Nolan_Traor%C3%A9_at_the_2024_U18_EuroBasket.jpg/1280px-Nolan_Traor%C3%A9_at_the_2024_U18_EuroBasket.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Nolan_Traor%C3%A9_at_the_2024_U18_EuroBasket.jpg",
+     "auteur": "Pajicz",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+     "date": "2024-08-04",
+     "titre": "File:Nolan Traoré at the 2024 U18 EuroBasket.jpg",
+     "alt": "Nolan Traoré en match",
+     "credit": "Photo : Pajicz, CC BY 4.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    }
+   ],
+   "av": 1,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Nolan_Traor%C3%A9_at_the_2024_U18_EuroBasket.jpg/500px-Nolan_Traor%C3%A9_at_the_2024_U18_EuroBasket.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Nolan_Traor%C3%A9_at_the_2024_U18_EuroBasket.jpg",
+    "auteur": "Pajicz",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "titre": "File:Nolan Traoré at the 2024 U18 EuroBasket.jpg",
+    "wikidata": "Q125140895",
+    "v": 2,
+    "alt": "Portrait de Nolan Traoré",
+    "credit": "Photo : Pajicz, CC BY 4.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
    "pv": 3
@@ -6336,6 +6537,61 @@
     "v": 2,
     "alt": "Portrait de Ryan Conwell",
     "credit": "Photo : Governor Eric Holcomb, Public domain, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
+  "Sam Merrill": {
+   "joueur": "Sam Merrill",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Sam_Merrill.jpg/1280px-Sam_Merrill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Sam_Merrill.jpg",
+   "auteur": "Erik Drost",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2023-11-25",
+   "titre": "File:Sam Merrill.jpg",
+   "alt": "Sam Merrill en match",
+   "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-06",
+   "autres": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Sam_Merrill_%28cropped%29.jpg/1280px-Sam_Merrill_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Sam_Merrill_(cropped).jpg",
+     "auteur": "Erik Drost",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+     "date": "2023-11-25",
+     "titre": "File:Sam Merrill (cropped).jpg",
+     "alt": "Sam Merrill en match",
+     "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Sam_Merrill_takes_shot_in_last_game_as_a_college_athlete_at_home.jpg/1280px-Sam_Merrill_takes_shot_in_last_game_as_a_college_athlete_at_home.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Sam_Merrill_takes_shot_in_last_game_as_a_college_athlete_at_home.jpg",
+     "auteur": "GrantBess",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "date": "2020-02-26",
+     "titre": "File:Sam Merrill takes shot in last game as a college athlete at home.jpg",
+     "alt": "Sam Merrill en match",
+     "credit": "Photo : GrantBess, CC BY-SA 4.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    }
+   ],
+   "av": 1,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Sam_Merrill_%28cropped%29.jpg/500px-Sam_Merrill_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Sam_Merrill_(cropped).jpg",
+    "auteur": "Erik Drost",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "titre": "File:Sam Merrill (cropped).jpg",
+    "wikidata": "Q62719191",
+    "v": 2,
+    "alt": "Portrait de Sam Merrill",
+    "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
    "pv": 3
