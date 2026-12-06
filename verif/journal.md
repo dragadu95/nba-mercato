@@ -85,3 +85,35 @@ vérifié jusqu'à : 2026-12-06T07:53
 
 ### Lectures refusées
 - tv-sports.fr (robots.txt). Recherches WebSearch avec plusieurs domaines autorisés refusées par le proxy (relancées autrement).
+
+## 2026-12-06 13h16 (UTC 12h16)
+
+### À signaler au rédacteur
+- Chiffres ou détails absents de la source citée (3e passage de suite) : 7-0 de Dallas placé au début du dernier quart (il ouvrait la seconde mi-temps), horaire de la finale « 20h00 ET » (aucune source), « temps de jeu ajusté » d'Okorie (Bickerstaff : « on verra selon le match »).
+- Nuances d'une rumeur effacées : Parlons Basket écrit au conditionnel (« si les Mavericks souhaitaient faire des économies », Portland bien placé « si Davis réclamait son départ ») ; garder le conditionnel.
+
+vérifié jusqu'à : 2026-12-06T12:56
+
+10 textes vérifiés (1 grand format, 9 brèves ajoutés à 12h56), environ 190 faits, plus retenir, scores (5 décembre), vidéos (2) et diffuseurs (65 entrées). Point en suspens du chef de projet traité (plus-minus, fiche Murray). Sources : NBA.com (quarts du 4 et du 5 décembre, dates clés NBA Cup, preview des Suns), Basket USA (Hawks-Sixers, Wiggins, Spurs-Mavericks, Pistons-Celtics, Blazers-Grizzlies, Curry, Coby White, Dieng), CBS Sports (AP Hawks-Sixers, gagnants et perdants), ESPN (Curry), Hoops Rumors (Curry, Pacific, Central, Pistons, Suns, Murray, And-Ones), Arizona Sports, Parlons Basket (3), Bebasket, SI, Sortiraparis, Yardbarker (date limite du 11 février), bleublancdunk.com/diffusions, matchs.tv. Aucun site Sports Reference ouvert.
+
+### Corrections
+- 2026-12-06-recap-quarts-nba-cup : « Dallas a ouvert le dernier quart par un 7-0 » → a ouvert la seconde mi-temps par un 7-0, puis recollé à 108-108 dans le dernier quart (Basket USA ; NBA.com ne mentionne aucun 7-0 dans le 4e).
+- 2026-12-06-recap-quarts-nba-cup : « après trois quarts-temps (100-86) » → score retiré (Basket USA 100-86, NBA.com 100-87).
+- 2026-12-06-recap-quarts-nba-cup : « douze tirs manqués d'affilée dans le dernier quart » → « douze tirs manqués d'affilée » (NBA.com place la série dans le 4e en direct et dans le 3e dans son récap).
+- 2026-12-06-recap-quarts-nba-cup et 2026-12-06-nba-cup-programme-demi-finales : finale « à 20h00 heure de New York (2h00 à Paris) » → horaire retiré (date et lieu confirmés par NBA.com et SI, aucun horaire publié).
+- 2026-12-06-warriors-murphy-gafford-pistes : « Dallas cherchant plutôt à alléger sa masse salariale » / « buterait sur la logique d'économies » → conditionnel (Parlons Basket : « si les Mavericks souhaitaient… »).
+- 2026-12-06-davis-portland-pretendant : Portland le mieux placé → « si Davis réclamait son départ » (Parlons Basket d'après Sidery).
+- 2026-12-06-pistons-infirmerie-apres-cup : « son temps de jeu sera ajusté au fil des matchs » → Bickerstaff décidera selon le déroulement des matchs (« We'll play it by ear », Hoops Rumors).
+- 2026-12-06-murray-presente-phoenix (point du chef de projet) : « dernier de la ligue au plus-minus selon Hoops Rumors » → pire différentiel net de la ligue parmi les cinq de départ habituels (−20,5), selon The Athletic (Doug Haller) cité par Hoops Rumors ; lien Hoops Rumors « Suns Notes » ajouté aux sources.
+- scores (5 décembre) : meilleur marqueur de Portland-Memphis « Spencer 24 pts » → « Morant 26 pts » (NBA.com, Basket USA). Score 102-88 et Tatum 27 pts (117-103) confirmés.
+
+### Retraits
+- Aucun.
+
+### Points confirmés notables
+Hawks-Sixers 107-98 à Atlanta, Wiggins 18 pts à 7/11 dans le 4e (0 pt avant), 30-16 dans le 4e, LeBron 19 pts en 1re mi-temps (record avec les Sixers), 28 pts 10/16 5/7, 59-51 à la pause pour Philadelphie, 28 % en 2e mi-temps, Maxey 5/21 0/6, 13-0 dans les matchs serrés, 8 victoires après 10 pts de retard (NBA.com), Johnson 23-9-6, NAW 21, Daniels 17 pts 8/10 10 rbds +19. Spurs-Mavericks 129-122, Wembanyama 40 pts 13/21 11/13 (30 pts dans les 2e et 3e quarts ; 7e match à 40 pts, 6 la saison passée selon CBS), Harper 31 (13/22), Fox 19-10-13 (2e triple-double), 63-48, Flagg 38, Gafford 32 et 11 rbds (NBA.com parle de record en carrière). Celtics-Pistons et Grizzlies-Blazers : tous les chiffres confirmés (NBA.com, Basket USA), première demi-finale des Celtics. Demi-finales mardi 8 décembre, 19h00 ET à Atlanta et 21h30 ET à Memphis, Prime Video aux États-Unis ; finale vendredi 11 décembre au Hinkle Fieldhouse ; finale de la Coupe dans l'offre Prime Video France (Sortiraparis). Curry : retour attendu lundi (ESPN), 9 matchs manqués, 3-6, 11-10, 27,3 pts en 26,3 min (ESPN ; Hoops Rumors donne 30,6 sur 9 matchs complets), 0-5 sur la route, 6 des 7 prochains matchs dehors. Murray : incertain, 13h30 MST au Toyota Center, 13,4/4,6/4,4 à 43,1 %, Suns 10-11, Rockets 17-5, 116-101 contre Sacramento, Booker 31. Date limite des échanges le 11 février 2027 (Yardbarker/Hoops Rumors). Coby White, Dieng, Beaubois : tout confirmé. Cunningham 24,2/8,3/5,1, 5-1 sans lui, All-NBA 1re équipe (Hoops Rumors) ; Duren absent au moins une semaine de plus (CBS Sports).
+Diffuseurs : les 60 matchs Prime Video du 13 décembre au 9 avril correspondent exactement à bleublancdunk.com/diffusions ; les 3 matchs beIN confirmés par matchs.tv (Houston-Phoenix 6 déc. beIN SPORTS 2 ; Indiana-Miami nuit du 7 au 8, beIN SPORTS 1 ; Miami-Cleveland nuit du 10 au 11, beIN SPORTS 1) et par la liste beIN de bleublancdunk. À noter : matchs.tv annonce aussi Oklahoma City-Toronto le 6 décembre à 21h30 sur Prime Video, alors que bleublancdunk le date du 13 décembre (entrée du 13 conservée, à vérifier par la veille).
+Vidéos : matchs et scores (117-103, 102-88) exacts ; chaîne et titre non vérifiables ce passage (oEmbed refusé, vidéos introuvables par recherche YouTube) ; conservées (vérifiées sur YouTube par le chef de projet, liens donnés par Frédéric).
+
+### Lectures refusées
+- dicodusport.fr (robots.txt, 3 pages) ; youtube.com/oembed (validation non obtenue, 2 adresses).
