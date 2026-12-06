@@ -237,12 +237,13 @@ NOMS_EQUIPES = {"Los Angeles Clippers": "LA Clippers"}
 def salles(base):
     """Photo libre de la salle de chaque équipe : image principale (P18) de la salle (P115) sur Wikidata, licence lue sur Commons."""
     aujourd = dt.date.today()
-    if base.get("maj") and (aujourd - dt.date.fromisoformat(base["maj"])).days < RECHERCHE_OK_JOURS and base.get("equipes"):
+    if base.get("maj") and (aujourd - dt.date.fromisoformat(base["maj"])).days < RECHERCHE_OK_JOURS and base.get("equipes") and base.get("v") == 2:
         return base
     lignes = sparql(f"""
-SELECT ?equipeNom ?salleNom ?image WHERE {{
+SELECT ?equipeNom ?salleNom ?image ?debut WHERE {{
   ?equipe wdt:P118 wd:{NBA} ; wdt:P31/wdt:P279* wd:Q13393265 ; p:P115 ?st .
   ?st ps:P115 ?salle . FILTER NOT EXISTS {{ ?st pq:P582 ?fin }}
+  OPTIONAL {{ ?st pq:P580 ?debut }}
   ?salle wdt:P18 ?image .
   ?equipe rdfs:label ?equipeNom . FILTER(LANG(?equipeNom) = "en")
   ?salle rdfs:label ?salleNom . FILTER(LANG(?salleNom) = "en")
@@ -250,7 +251,14 @@ SELECT ?equipeNom ?salleNom ?image WHERE {{
     if not lignes:  # Wikidata indisponible : on garde l'existant et on réessaiera au prochain passage
         return base
     equipes = dict(base.get("equipes") or {})
+    # une équipe peut avoir plusieurs salles sans date de fin sur Wikidata : on garde la plus récemment ouverte
+    garde = {}
     for l in lignes:
+        nom = NOMS_EQUIPES.get(l["equipeNom"]["value"], l["equipeNom"]["value"])
+        debut = (l.get("debut") or {}).get("value", "")
+        if nom not in garde or debut > (garde[nom].get("debut") or {}).get("value", ""):
+            garde[nom] = l
+    for l in garde.values():
         nom = l["equipeNom"]["value"]
         nom = NOMS_EQUIPES.get(nom, nom)
         fichier = "File:" + urllib.parse.unquote(l["image"]["value"].rsplit("/", 1)[-1]).replace("_", " ")
@@ -275,7 +283,7 @@ SELECT ?equipeNom ?salleNom ?image WHERE {{
         }
         print("SALLE", nom, "·", salle, "·", lic)
         time.sleep(1)
-    return {"maj": aujourd.isoformat(), "source": "Wikimedia Commons, licences CC0, domaine public, CC BY et CC BY-SA uniquement", "equipes": dict(sorted(equipes.items()))}
+    return {"maj": aujourd.isoformat(), "v": 2, "source": "Wikimedia Commons, licences CC0, domaine public, CC BY et CC BY-SA uniquement", "equipes": dict(sorted(equipes.items()))}
 
 
 def main():
