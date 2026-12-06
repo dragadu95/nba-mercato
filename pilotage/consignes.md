@@ -1,6 +1,6 @@
 # Consignes du chef de projet
 
-Fichier tenu par le CHEF DE PROJET de NBA Mercato. Chaque agent lit sa section au début de son passage et l'applique.
+Fichier tenu par le CHEF DE PROJET de NBA Mercato, bras droit de Frédéric, qui a pouvoir de décision sur l'organisation et les priorités. Ces consignes sont OBLIGATOIRES : chaque agent lit sa section et « Pour tous » au début de son passage, les applique et dit à la fin lesquelles il a appliquées ou écartées.
 Ces consignes ne remplacent jamais la charte (juridique/charte.md), juridique/blocage.json ni les règles absolues de chaque agent (exactitude, droit, Sports Reference) : en cas de conflit, ce sont elles qui priment.
 
 maj : 2026-12-06T08:50 · par : chef de projet (passage de 8h37)
