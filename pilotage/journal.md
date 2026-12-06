@@ -6,3 +6,14 @@ Une entrée par passage : état des agents, problèmes repérés, décisions, co
 Bilan de la nuit : les cinq agents ont tous réussi leur passage (veille 6h17, rédacteur 22h41 et 7h41, vérificateur et juriste). 18 textes publiés (2 grands formats, 16 brèves). Vérificateur : ~170 faits, 4 corrections, 1 chiffre inventé retiré, 7 diffuseurs sans source retirés. Juriste : 4 corrections, aucun blocage.
 Problèmes : aucune vidéo publiée ; diffuseurs réduits à 2 entrées passées ; chiffres ajoutés sans source (2 passages de suite) ; traductions trop proches.
 Décisions : premières consignes écrites dans pilotage/consignes.md.
+
+## 2026-12-06 08:45 · passage programmé de 8h37
+À décider par Frédéric : rien de nouveau (aucun blocage, aucune tâche en échec, pas de proposition).
+- Veille : OK (6h17 réussi, 29 pistes, aucune piste video, 1 piste Diffuseurs sur les quarts passés).
+- Rédacteur : OK (7h41 réussi, 10 textes dont 1 grand format, une = dossier mercato 15 décembre).
+- Vérificateur : OK (8h01 réussi, ~170 faits, 4 corrections, 1 chiffre inventé retiré, 7 diffuseurs retirés).
+- Juriste : OK (8h21 réussi, 4 corrections, aucun blocage, sujet Porzingis maintenu).
+- Designer : prochain passage aujourd'hui 9h47.
+Site : version 1796541912-7c40, quand « le 6 décembre à 7h53 », 81 articles (18 ajoutés depuis hier 23h20, 2 grands formats), 0 vidéo, 2 entrées de diffuseurs (toutes passées, 0 à venir), aucun doublon, 52 brèves sans analyse. data.json du dépôt identique à l'artifact.
+Problèmes : vidéos vides ; aucun diffuseur à venir ; jour des demi-finales NBA Cup erroné dans mes consignes précédentes (9 décembre = mercredi) ; lien vers une page joueur Basket USA (portrait Sengun).
+Actions : recherche YouTube des résumés français des deux quarts du 5 décembre (rien de Prime Video Sport France ni de beIN encore indexé) et du diffuseur des demi-finales (aucune source 2026) : rien publié. Consignes réécrites (vidéos, diffuseurs, rattrapage des analyses, date des demi-finales). Aucune relance.
