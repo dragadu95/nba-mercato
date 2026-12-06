@@ -21,8 +21,12 @@ import urllib.request
 API = "https://commons.wikimedia.org/w/api.php"
 UA = "NBA-Mercato-phototheque/1.0 (https://github.com/dragadu95/nba-mercato; site non commercial)"
 OUT = "photos/joueurs.json"
+SPARQL = "https://query.wikidata.org/sparql"
+NBA = "Q155223"
+AUTRES_MAX = 2            # photos d'action supplémentaires par joueur (en plus de la principale)
+AUTRES_V = 1              # version du format « autres » (relance la recherche des fiches plus anciennes)
 DATA = "data.json"
-MAX_PAR_PASSAGE = 120
+MAX_PAR_PASSAGE = 220
 RECHERCHE_OK_JOURS = 30      # on revérifie une photo trouvée au bout de 30 jours
 RECHERCHE_VIDE_JOURS = 7     # on recherche à nouveau un joueur sans photo au bout de 7 jours
 EXCLUS = re.compile(r"logo|signature|autograph|card|carte|jersey|maillot|cartoon|caricature|drawing|dessin|mural|statue|wax|poster|affiche|screenshot|capture|white house|president|parade|ceremon|interview|press conference|conférence|wheelchair|paralymp|\bCES\b|award|gala|wedding|mariage|family|famille|school|lycée|high school|celebrat|visit|meets|with fans|selfie", re.I)
@@ -119,7 +123,7 @@ def chercher(joueur):
             "source": "Wikimedia Commons",
         }))
     meilleurs.sort(key=lambda x: -x[0])
-    return meilleurs[0][1] if meilleurs else None
+    return [m[1] for m in meilleurs]
 
 
 WIKIDATA = "https://www.wikidata.org/w/api.php"
@@ -197,6 +201,83 @@ def portrait(joueur):
     return None
 
 
+def sparql(requete):
+    url = SPARQL + "?" + urllib.parse.urlencode({"query": requete, "format": "json"})
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/sparql-results+json"})
+    for essai in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return (json.load(r).get("results") or {}).get("bindings") or []
+        except Exception as e:
+            if essai == 2:
+                print("échec SPARQL", e, file=sys.stderr)
+                return []
+            time.sleep(5)
+
+
+def effectifs():
+    """Joueurs des 30 effectifs selon Wikidata : appartenance (P54) à une équipe de la NBA, commencée depuis 2021, sans date de fin."""
+    lignes = sparql(f"""
+SELECT DISTINCT ?nom WHERE {{
+  ?equipe wdt:P118 wd:{NBA} ; wdt:P31/wdt:P279* wd:Q13393265 .
+  ?joueur p:P54 ?st . ?st ps:P54 ?equipe ; pq:P580 ?debut .
+  FILTER NOT EXISTS {{ ?st pq:P582 ?fin }}
+  FILTER(YEAR(?debut) >= 2021)
+  ?joueur wdt:P106 wd:Q3665646 .
+  FILTER NOT EXISTS {{ ?joueur wdt:P570 ?mort }}
+  ?joueur rdfs:label ?nom . FILTER(LANG(?nom) = "en")
+}} LIMIT 900""")
+    noms = [l["nom"]["value"].strip() for l in lignes if l.get("nom")]
+    return [n for n in noms if len(n.split()) >= 2 and not re.search(r"[()]", n)]
+
+
+NOMS_EQUIPES = {"Los Angeles Clippers": "LA Clippers"}
+
+
+def salles(base):
+    """Photo libre de la salle de chaque équipe : image principale (P18) de la salle (P115) sur Wikidata, licence lue sur Commons."""
+    aujourd = dt.date.today()
+    if base.get("maj") and (aujourd - dt.date.fromisoformat(base["maj"])).days < RECHERCHE_OK_JOURS and base.get("equipes"):
+        return base
+    lignes = sparql(f"""
+SELECT ?equipeNom ?salleNom ?image WHERE {{
+  ?equipe wdt:P118 wd:{NBA} ; wdt:P31/wdt:P279* wd:Q13393265 ; p:P115 ?st .
+  ?st ps:P115 ?salle . FILTER NOT EXISTS {{ ?st pq:P582 ?fin }}
+  ?salle wdt:P18 ?image .
+  ?equipe rdfs:label ?equipeNom . FILTER(LANG(?equipeNom) = "en")
+  ?salle rdfs:label ?salleNom . FILTER(LANG(?salleNom) = "en")
+}}""")
+    if not lignes:  # Wikidata indisponible : on garde l'existant et on réessaiera au prochain passage
+        return base
+    equipes = dict(base.get("equipes") or {})
+    for l in lignes:
+        nom = l["equipeNom"]["value"]
+        nom = NOMS_EQUIPES.get(nom, nom)
+        fichier = "File:" + urllib.parse.unquote(l["image"]["value"].rsplit("/", 1)[-1]).replace("_", " ")
+        r = appel({"action": "query", "titles": fichier, "prop": "imageinfo", "iiprop": "url|extmetadata|mime", "iiurlwidth": "1280"})
+        pages = (r.get("query") or {}).get("pages") or []
+        ii = ((pages[0].get("imageinfo") if pages else None) or [{}])[0]
+        meta = ii.get("extmetadata") or {}
+        lic = (meta.get("LicenseShortName") or {}).get("value", "")
+        auteur = texte((meta.get("Artist") or {}).get("value", ""))
+        if not licence_ok(lic) or not auteur or ii.get("mime") not in ("image/jpeg", "image/png"):
+            continue
+        salle = l["salleNom"]["value"]
+        equipes[nom] = {
+            "salle": salle,
+            "url": ii.get("thumburl") or ii.get("url"),
+            "lien": ii.get("descriptionurl") or ("https://commons.wikimedia.org/wiki/" + urllib.parse.quote(fichier.replace(" ", "_"))),
+            "auteur": auteur[:120], "licence": lic,
+            "licenceUrl": texte((meta.get("LicenseUrl") or {}).get("value", "")),
+            "titre": fichier, "alt": f"{salle}, salle des {nom}",
+            "credit": f"Photo : {auteur[:80]}, {lic}, via Wikimedia Commons",
+            "source": "Wikimedia Commons (image principale de la fiche Wikidata de la salle)",
+        }
+        print("SALLE", nom, "·", salle, "·", lic)
+        time.sleep(1)
+    return {"maj": aujourd.isoformat(), "source": "Wikimedia Commons, licences CC0, domaine public, CC BY et CC BY-SA uniquement", "equipes": dict(sorted(equipes.items()))}
+
+
 def main():
     aujourd = dt.date.today()
     try:
@@ -213,6 +294,10 @@ def main():
         for p in c.get("top", []):
             if p.get("joueur"):
                 joueurs.append(p["joueur"].strip())
+    try:
+        joueurs += effectifs()  # après les joueurs cités : ceux-ci passent en premier
+    except Exception as e:
+        print("effectifs indisponibles", e, file=sys.stderr)
     vus, liste = set(), []
     for j in joueurs:  # garde l'ordre (les plus récents d'abord)
         if j not in vus:
@@ -227,7 +312,7 @@ def main():
     for j in liste:
         f = fiches.get(j) or {}
         jours = (aujourd - dt.date.fromisoformat(f.get("verifie", "2000-01-01"))).days
-        action_a_faire = not f or jours >= (RECHERCHE_VIDE_JOURS if f.get("aucune") else RECHERCHE_OK_JOURS)
+        action_a_faire = not f or jours >= (RECHERCHE_VIDE_JOURS if f.get("aucune") else RECHERCHE_OK_JOURS) or (not f.get("aucune") and f.get("av") != AUTRES_V)
         portrait_a_faire = "portrait" not in f or (f.get("portrait") is None and (jours >= RECHERCHE_VIDE_JOURS or f.get("pv") != 3)) or (f.get("portrait") and f["portrait"].get("v") != 2) or action_a_faire
         if not action_a_faire and not portrait_a_faire:
             continue
@@ -235,8 +320,12 @@ def main():
             break
         faits += 1
         if action_a_faire:
-            photo = chercher(j)
+            photos = chercher(j)
+            photo = photos[0] if photos else None
             nf = dict(photo, verifie=aujourd.isoformat()) if photo else {"aucune": True, "verifie": aujourd.isoformat()}
+            if photo:
+                nf["autres"] = [{k: v for k, v in x.items() if k != "joueur"} for x in photos[1:1 + AUTRES_MAX]]
+                nf["av"] = AUTRES_V
         else:
             photo = None if f.get("aucune") else f
             nf = dict(f)
@@ -246,10 +335,17 @@ def main():
         fiches[j] = nf
         print(("OK  " if not nf.get("aucune") else "--  ") + ("PORTRAIT  " if pt else "sans portrait  ") + j + ("  " + pt["licence"] + "  " + pt["titre"] if pt else ""))
         time.sleep(1)
+    sb = base.get("salles") or {}
+    try:
+        sb = salles(sb)  # dans le même fichier : la page et la publication n'ont rien d'autre à charger
+        print(len(sb.get("equipes") or {}), "salles avec photo libre")
+    except Exception as e:
+        print("salles indisponibles", e, file=sys.stderr)
     base = {
         "maj": aujourd.isoformat(),
         "source": "Wikimedia Commons (photos d'action) et photo principale des fiches Wikidata (portraits), licences CC0, domaine public, CC BY et CC BY-SA uniquement",
         "joueurs": dict(sorted(fiches.items())),
+        "salles": sb,
     }
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     json.dump(base, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
