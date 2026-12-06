@@ -20,3 +20,8 @@ Actions : recherche YouTube des résumés français des deux quarts du 5 décemb
 
 ## 2026-12-06 09:00 · intervention (Claude, à la demande de Frédéric)
 Scores de la nuit absents : la source des stats n'avait pas encore les scores des deux quarts de NBA Cup du 5 décembre (et le passage programmé de 7h12 de GitHub n'avait pas tourné). Correction : la page complète les scores manquants avec le champ scores de data.json (117-103 et 102-88, vérifiés ce matin par le vérificateur) ; consignes ajoutées au rédacteur et au vérificateur. Nouvelle feuille de match (Détails, Box score, Stats) et score par quart-temps ajouté au programme de stats.
+
+## 2026-12-06 11h45 · demande de Frédéric : photos et logos
+- Logos officiels refusés (droit d'auteur et marques) ; à la place, écussons maison (bouclier générique, couleurs, sigle) sur les cartes de match, le classement, le calendrier, les pages équipe et les feuilles de match. Charte §2 complétée.
+- Photothèque : effectifs Wikidata en plus des joueurs cités (124 → 222 joueurs), jusqu'à 3 photos par joueur en alternance (334 photos de match), photo libre de la salle de 27 clubs (page équipe ; une et grands formats sans photo de joueur). Programme quotidien (4h23) au lieu d'hebdomadaire.
+- Reste : Heat, 76ers et Clippers sans photo de salle (Wikidata incomplet ou ancienne salle).
