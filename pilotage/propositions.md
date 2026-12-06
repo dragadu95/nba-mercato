@@ -21,3 +21,11 @@ Frédéric décide. Une entrée par proposition : problème, changement proposé
 - Coût en utilisation : un peu plus long pour le rédacteur (quelques minutes), plus court pour le vérificateur ; à peu près neutre.
 - Statut : acceptée, appliquée le 6 décembre vers 14h (tâche du rédacteur modifiée : étape 11d preuves, copie verif/preuves.json ; consigne au vérificateur)
 - Réponse de Frédéric : « Je valide » (6 décembre 2026, 14h)
+
+## P2 · 2026-12-06 · Retirer de data.json les anciens champs classement, leaders, scores et soir
+- Constat : le juriste signale (journal du 6 décembre, 23h50) que data.json, public, contient encore les champs classement (maj 4 décembre) et leaders (maj 3 décembre) avec la mention « Basketball-Reference ». Ils datent de l'ancienne tâche « actus et fiches », écrite par une IA qui lisait ce site, ce que la charte §2 interdit. La page ne s'en sert plus (elle lit les fichiers stats/ produits par le programme sans IA), mais la consigne du rédacteur lui impose de les garder tels quels, et je n'ai pas le droit de les toucher.
+- Changement proposé : supprimer une fois ces quatre champs anciens (scores, soir, classement, leaders) de data.json, en gardant le champ scores seulement si la page en a encore besoin pour compléter un score manquant (à vérifier), et modifier l'étape 12 du rédacteur (« garde tels quels scores, soir, classement et leaders » → ne plus les recréer).
+- Effet attendu : plus aucune trace de contenu Sports Reference produit par une IA dans le site public ; data.json plus léger.
+- Coût : une courte intervention (environ 10 min), aucun coût ensuite.
+- Statut : en attente
+- Réponse de Frédéric :

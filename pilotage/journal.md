@@ -50,3 +50,14 @@ Constat : le programme de stats n'a eu qu'un passage programmé depuis la veille
 
 ## 2026-12-06 14:25 · décision de Frédéric
 Veille réduite à 4 passages par jour (6h17, 11h17, 16h17, 21h17) au lieu de 8, pour ménager la jauge d'utilisation (le designer a échoué à 9h47, limite atteinte). Consigne ajoutée dans « Pour tous ». Économie : 4 passages d'environ 5 min par jour.
+
+## 2026-12-06 23:50 · passage programmé de 23h37
+À décider par Frédéric : P2 (retrait des anciens champs classement/leaders « Basketball-Reference » de data.json) en attente ; nouveau sujet interdit posé par le juriste à 23h45 (affaire des paris visant Terry Rozier, mesure de précaution qu'il peut lever).
+- Veille : OK (21h17 réussi, 39 pistes : 24 actu, 9 analyse, 3 portrait, 3 dossier ; aucune piste video ; 1 piste Diffuseurs 6-14 décembre).
+- Rédacteur : OK (22h41 réussi, 10 textes dont 1 grand format « analyse » des demi-finales, à la une ; 4 rattrapages).
+- Vérificateur : OK (23h01 réussi, ~230 faits, 7 corrections, 0 retrait ; 170 preuves contrôlées dont 6 fausses ou manquantes ; Thunder-Raptors tranché : 13 décembre, Prime Video).
+- Juriste : OK (23h21 réussi, 6 textes réécrits pour reprise de forme ou attribution, 1 piste de veille retirée, sujet Rozier interdit, aucune vidéo retirée).
+- Designer : prochain passage le 13 décembre (échec du 6 à 9h47, limite d'utilisation).
+Site : version 1796595923-21a2, quand « le 6 décembre à 22h54 », 101 articles (10 ajoutés depuis 13h45, 1 grand format), 2 vidéos (soirée du 5 décembre, complète), 67 diffuseurs dont 6 sur les 7 prochaines soirées, aucun doublon, 54 brèves sans analyse (14 sans fiche), 8 liens vers une page d'accueil ou de rubrique. data.json du dépôt identique à l'artifact.
+Problèmes : demi-finales du 8 toujours sans diffuseur (3e cycle) ; détails hors source et attributions erronées (4e passage) ; reprises de forme Basket USA ; champs anciens Sports Reference dans data.json.
+Actions : 2 recherches diffuseurs (demi-finales, programme beIN) ; dicodusport.fr refuse la lecture automatique ; rien publié. Consignes réécrites (attributions, rattrapages, sujet Rozier, horaire de la finale, liens, grands formats de lundi). Proposition P2. Aucune relance. Dépôt local réaligné sur origin/main (historique réécrit sur GitHub ; ancien état gardé dans la branche locale sauvegarde-locale).
