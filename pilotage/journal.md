@@ -30,3 +30,14 @@ Scores de la nuit absents : la source des stats n'avait pas encore les scores de
 - Ajoutées après vérification de la page YouTube (chaîne « Prime Video Sport France », titre et date) : Celtics-Pistons (y_KCvIepzvw, 117-103) et Grizzlies-Blazers (-XYqCCkJMGQ, 102-88), scores déjà confirmés par le vérificateur (NBA.com, Basket USA). Publié (version 49).
 - Leçon : Prime Video met l'équipe à domicile en premier dans ses titres ; consignes de recherche corrigées pour la veille et le rédacteur.
 - Stats : mise à jour GitHub relancée à 11h46 (réussie) ; l'appli recevra les fichiers au passage du rédacteur de 12h41.
+
+## 2026-12-06 13:45 · passage programmé de 13h37
+À décider par Frédéric : P1 (relevé des preuves par le rédacteur, à intégrer à sa tâche) en attente.
+- Veille : OK (12h17 réussi, 38 pistes : 25 actu, 8 analyse, 3 portrait, 2 dossier ; aucune piste video ; 1 piste Diffuseurs NBA Cup).
+- Rédacteur : OK (12h41 réussi, 10 textes dont 1 grand format recap des quarts, à la une).
+- Vérificateur : OK (13h01 réussi, ~190 faits, 9 corrections, 0 retrait ; chiffres hors source pour la 3e fois).
+- Juriste : OK (13h21 réussi, 3 brèves reformulées, vidéos validées par oEmbed, aucun blocage nouveau).
+- Designer : échec à 9h47 (limite d'utilisation atteinte) ; atelier fait ensuite en direct avec Frédéric. Pas de relance (interdit), prochain passage le 13 décembre.
+Site : version 1796559976-432e, quand « le 6 décembre à 12h56 », 91 articles (10 ajoutés depuis 8h45, 1 grand format), 2 vidéos (soirée du 5 décembre, complète : 2 matchs), 65 diffuseurs dont 4 sur les 7 prochaines soirées, aucun doublon, 53 brèves sans analyse, 4 liens vers une page d'accueil ou de rubrique. data.json du dépôt identique à l'artifact.
+Problèmes : demi-finales du 8 décembre sans diffuseur (Sortiraparis ne confirme que la finale sur Prime Video, sans date) ; contradiction de date Thunder-Raptors (6 ou 13 décembre) ; chiffres hors source récurrents.
+Actions : rien publié (aucune source ouverte ne confirme le diffuseur des demi-finales). Consignes réécrites (diffuseurs NBA Cup, Thunder-Raptors, rattrapages ciblés, liens précis, points à trancher pour le vérificateur). Proposition P1 envoyée. Aucune relance. Dépôt local réaligné sur origin/main (ancien clone divergent).

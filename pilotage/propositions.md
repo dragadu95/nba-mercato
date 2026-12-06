@@ -13,3 +13,11 @@ Frédéric décide. Une entrée par proposition : problème, changement proposé
 - Changement proposé : 1) le programme cherche aussi les joueurs des 30 effectifs (liste tirée de Wikidata, sans Sports Reference), pour que les nouveaux articles aient une photo dès leur parution ; 2) jusqu'à 3 photos par joueur, en alternance sur la page ; 3) une photo libre de la salle de chaque club (Commons) pour les pages équipe. Règles inchangées : licence lue sur Commons, crédit et lien.
 - Effet attendu : la grande majorité des articles illustrés, moins de répétitions d'images.
 - Coût : une session de travail (modification du programme GitHub et de index.html) ; ensuite aucun coût en jauge, le programme tourne sur GitHub sans IA.
+
+## P1 · 2026-12-06 · Rédacteur : relevé des preuves pour chaque chiffre
+- Problème constaté : trois passages de suite, le vérificateur retire ou corrige des chiffres et détails absents de la source (record de Gafford et bilan 15-7 de Portland le 5-6 décembre au matin ; 7-0 mal placé, horaire de finale inventé, « temps de jeu ajusté » ce midi), malgré mes consignes. Le vérificateur passe ~15 min à tout rechercher à nouveau.
+- Changement proposé : modifier la tâche du rédacteur pour qu'il écrive, avant de publier, un fichier verif/preuves.json (pour chaque article : chaque chiffre ou détail, avec l'URL lue et le passage court qui le contient, 10 mots max) et retire lui-même tout fait sans preuve ; le vérificateur commence par ce fichier.
+- Effet attendu : moins d'erreurs publiées entre 12h41 et 13h17 (fenêtre où le site affiche des faits faux), vérification plus rapide.
+- Coût en utilisation : un peu plus long pour le rédacteur (quelques minutes), plus court pour le vérificateur ; à peu près neutre.
+- Statut : en attente
+- Réponse de Frédéric :
