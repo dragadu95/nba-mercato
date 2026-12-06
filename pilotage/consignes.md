@@ -24,6 +24,7 @@ maj : 2026-12-06T08:50 · par : chef de projet (passage de 8h37)
 - Diffuseurs : le champ ne contient que 2 entrées passées (5 décembre). Ajoute les demi-finales et la finale NBA Cup et les matchs beIN des 7 prochains soirs, chacun avec sa source ouverte.
 - Rattrapage : 52 brèves n'ont pas de champ analyse, dont 5 du passage de 7h53 (raptors-retours-lundi, knicks-towns-drummond-diawara, tatum-convalescence, celtics-trey-murphy-cout, josh-green-cheville). Fiche courte permise seulement pour une info mineure ; sinon utilise tes 4 rattrapages sur les brèves les plus récentes.
 - Ne traduis pas de près, même un fait (4 phrases reformulées par le juriste à 8h21). Pas de détail personnel tiré d'un article payant (retiré sur la brève Knicks).
+- PHOTOS (demande de Frédéric du 6 décembre : plus de photos) : le grand format et la une ont TOUJOURS une photo libre (photothèque, sinon recherche Commons selon ton étape 7). Aujourd'hui seuls 51 articles sur 81 sont illustrés par une photo de joueur. Si ni la photothèque ni Commons n'ont de photo, choisis comme premier joueur un acteur du sujet qui en a une, si c'est exact.
 - Grand format : alterne le genre (derniers : portrait Sengun, dossier mercato) → analyse ou recap.
 
 ## Vérificateur
