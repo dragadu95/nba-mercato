@@ -77,7 +77,7 @@
      "joueur": "Donovan Clingan",
      "code": "POR",
      "equipe": "Portland Trail Blazers",
-     "val": 11.5
+     "val": 11.2
     }
    ]
   },
@@ -112,10 +112,10 @@
      "val": 8.8
     },
     {
-     "joueur": "Cade Cunningham",
-     "code": "DET",
-     "equipe": "Detroit Pistons",
-     "val": 8.3
+     "joueur": "Luka Dončić",
+     "code": "LAL",
+     "equipe": "Los Angeles Lakers",
+     "val": 7.8
     }
    ]
   },
@@ -133,16 +133,16 @@
      "fr": true
     },
     {
-     "joueur": "Donovan Clingan",
-     "code": "POR",
-     "equipe": "Portland Trail Blazers",
-     "val": 2.3
-    },
-    {
      "joueur": "Myles Turner",
      "code": "MIL",
      "equipe": "Milwaukee Bucks",
      "val": 2.3
+    },
+    {
+     "joueur": "Donovan Clingan",
+     "code": "POR",
+     "equipe": "Portland Trail Blazers",
+     "val": 2.2
     },
     {
      "joueur": "Walker Kessler",
@@ -183,15 +183,15 @@
      "val": 2.1
     },
     {
-     "joueur": "Paul George",
-     "code": "BOS",
-     "equipe": "Boston Celtics",
-     "val": 2.0
-    },
-    {
      "joueur": "Luka Dončić",
      "code": "LAL",
      "equipe": "Los Angeles Lakers",
+     "val": 1.9
+    },
+    {
+     "joueur": "Paul George",
+     "code": "BOS",
+     "equipe": "Boston Celtics",
      "val": 1.9
     }
    ]

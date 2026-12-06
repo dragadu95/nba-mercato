@@ -11,9 +11,9 @@
    "d": 7
   },
   {
-   "equipe": "Detroit Pistons",
-   "v": 14,
-   "d": 7
+   "equipe": "Boston Celtics",
+   "v": 15,
+   "d": 8
   },
   {
    "equipe": "Atlanta Hawks",
@@ -21,7 +21,7 @@
    "d": 8
   },
   {
-   "equipe": "Boston Celtics",
+   "equipe": "Detroit Pistons",
    "v": 14,
    "d": 8
   },
@@ -98,12 +98,12 @@
    "d": 6
   },
   {
-   "equipe": "Portland Trail Blazers",
-   "v": 15,
-   "d": 7
+   "equipe": "Memphis Grizzlies",
+   "v": 16,
+   "d": 8
   },
   {
-   "equipe": "Memphis Grizzlies",
+   "equipe": "Portland Trail Blazers",
    "v": 15,
    "d": 8
   },

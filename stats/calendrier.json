@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T09:26",
+ "maj": "2026-12-06T11:44",
  "source": "Basketball-Reference (Sports Reference)",
  "note": "Heures de début en heure de Paris. Diffuseurs en France : voir le programme du site.",
  "jours": {
@@ -2698,7 +2698,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202611150PHI.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Siakam 31 pts, Brown 31 pts"
    },
    {
     "date": "2026-11-15",
@@ -2712,7 +2713,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202611150PHO.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Dončić 43 pts, Gillespie 26 pts"
    },
    {
     "date": "2026-11-15",
@@ -2726,7 +2728,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202611150LAC.html",
-    "feuille": false
+    "feuille": true,
+    "top": "White 21 pts, Garland 27 pts"
    },
    {
     "date": "2026-11-15",
@@ -2740,7 +2743,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202611150UTA.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Harper 31 pts, Bamba 26 pts"
    },
    {
     "date": "2026-11-15",
@@ -2826,7 +2830,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202611160BOS.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Bane 24 pts, Tatum 24 pts"
    },
    {
     "date": "2026-11-16",
@@ -2840,7 +2845,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202611160CLE.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Powell 27 pts, Mitchell 39 pts"
    },
    {
     "date": "2026-11-16",
@@ -2854,7 +2860,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202611160WAS.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Boozer 29 pts, Davis 23 pts"
    },
    {
     "date": "2026-11-16",
@@ -2868,7 +2875,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202611160BRK.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Embiid 37 pts, Randle 33 pts"
    },
    {
     "date": "2026-11-16",
@@ -2882,7 +2890,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202611160MIA.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Şengün 23 pts, Antetokounmpo 20 pts"
    },
    {
     "date": "2026-11-16",
@@ -2896,7 +2905,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202611160MIN.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Avdija 27 pts, Shannon 34 pts"
    },
    {
     "date": "2026-11-16",
@@ -2910,7 +2920,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202611160NOP.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Lendeborg 28 pts, Bey 23 pts"
    },
    {
     "date": "2026-11-16",
@@ -2924,7 +2935,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202611160DEN.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Booker 20 pts, Jokić 28 pts"
    }
   ],
   "2026-11-17": [
@@ -2940,7 +2952,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202611170TOR.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Brunson 31 pts, Walter 25 pts"
    },
    {
     "date": "2026-11-17",
@@ -2954,7 +2967,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202611170MIN.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Lillard 25 pts, Dosunmu 30 pts"
    },
    {
     "date": "2026-11-17",
@@ -2968,7 +2982,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202611170SAS.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Cunningham 27 pts, Wembanyama 25 pts"
    },
    {
     "date": "2026-11-17",
@@ -2982,7 +2997,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202611170LAC.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Sensabaugh 40 pts, Lopez 23 pts"
    },
    {
     "date": "2026-11-17",
@@ -2996,7 +3012,8 @@
     "prolongation": "OT",
     "note": "",
     "box": "/boxscores/202611170LAL.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Miller 28 pts, Grimes 47 pts"
    }
   ],
   "2026-11-18": [
@@ -3027,7 +3044,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202611180IND.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Durant 21 pts, Siakam 24 pts"
    },
    {
     "date": "2026-11-18",
@@ -3041,7 +3059,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202611180MIA.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Kuzma 26 pts, Antetokounmpo 27 pts"
    },
    {
     "date": "2026-11-18",
@@ -3055,7 +3074,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202611180ORL.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Embiid 26 pts, Wagner 27 pts"
    },
    {
     "date": "2026-11-18",
@@ -3069,7 +3089,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202611180BRK.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Buzelis 25 pts, Dëmin 22 pts"
    },
    {
     "date": "2026-11-18",
@@ -3083,7 +3104,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202611180TOR.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Davis 25 pts, Quickley 24 pts"
    },
    {
     "date": "2026-11-18",
@@ -3097,7 +3119,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202611180DAL.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Richard 20 pts, Flagg 33 pts"
    },
    {
     "date": "2026-11-18",
@@ -3111,7 +3134,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202611180NOP.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Collins 20 pts, Williamson 24 pts"
    },
    {
     "date": "2026-11-18",
@@ -3125,7 +3149,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202611180OKC.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Okongwu 28 pts, Gilgeous-Alexander 34 pts"
    },
    {
     "date": "2026-11-18",
@@ -3139,7 +3164,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202611180DEN.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Tatum 24 pts, Jokić 24 pts"
    },
    {
     "date": "2026-11-18",
@@ -3153,7 +3179,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202611180LAL.html",
-    "feuille": false
+    "feuille": true,
+    "top": "George 30 pts, Dončić 29 pts"
    },
    {
     "date": "2026-11-18",
@@ -3167,7 +3194,8 @@
     "prolongation": "",
     "note": "",
     "box": "/boxscores/202611180SAC.html",
-    "feuille": false
+    "feuille": true,
+    "top": "Booker 29 pts, Acuff 36 pts"
    }
   ],
   "2026-11-19": [
@@ -4787,31 +4815,9 @@
     "sDom": 103,
     "prolongation": "",
     "note": "NBA Cup",
-    "box": "",
-    "sourceScore": "Relevé du 6 décembre (Google, scores officiels)",
-    "quarts": {
-     "periodes": [
-      "Q1",
-      "Q2",
-      "Q3",
-      "Q4"
-     ],
-     "equipes": {
-      "Boston Celtics": [
-       25,
-       26,
-       38,
-       28
-      ],
-      "Detroit Pistons": [
-       28,
-       31,
-       23,
-       21
-      ]
-     }
-    },
-    "feuille": false
+    "box": "/boxscores/202612050DET.html",
+    "feuille": true,
+    "top": "Tatum 27 pts, Jenkins 22 pts"
    },
    {
     "date": "2026-12-05",
@@ -4824,9 +4830,9 @@
     "sDom": 88,
     "prolongation": "",
     "note": "NBA Cup",
-    "box": "",
-    "sourceScore": "NBA.com (vérifié par la rédaction)",
-    "feuille": false
+    "box": "/boxscores/202612050POR.html",
+    "feuille": true,
+    "top": "Spencer 24 pts, Morant 26 pts"
    }
   ],
   "2026-12-06": [
@@ -4987,6 +4993,36 @@
     "feuille": false
    }
   ],
+  "2026-12-08": [
+   {
+    "date": "2026-12-08",
+    "heureET": "7:00p",
+    "heure": "01h00",
+    "dateParis": "2026-12-09",
+    "ext": "Boston Celtics",
+    "dom": "Atlanta Hawks",
+    "sExt": null,
+    "sDom": null,
+    "prolongation": "",
+    "note": "NBA Cup",
+    "box": "",
+    "feuille": false
+   },
+   {
+    "date": "2026-12-08",
+    "heureET": "9:30p",
+    "heure": "03h30",
+    "dateParis": "2026-12-09",
+    "ext": "San Antonio Spurs",
+    "dom": "Memphis Grizzlies",
+    "sExt": null,
+    "sDom": null,
+    "prolongation": "",
+    "note": "NBA Cup",
+    "box": "",
+    "feuille": false
+   }
+  ],
   "2026-12-10": [
    {
     "date": "2026-12-10",
@@ -5009,6 +5045,20 @@
     "dateParis": "2026-12-11",
     "ext": "Chicago Bulls",
     "dom": "Orlando Magic",
+    "sExt": null,
+    "sDom": null,
+    "prolongation": "",
+    "note": "",
+    "box": "",
+    "feuille": false
+   },
+   {
+    "date": "2026-12-10",
+    "heureET": "7:00p",
+    "heure": "01h00",
+    "dateParis": "2026-12-11",
+    "ext": "Detroit Pistons",
+    "dom": "Philadelphia 76ers",
     "sExt": null,
     "sDom": null,
     "prolongation": "",
@@ -5051,6 +5101,20 @@
     "dateParis": "2026-12-11",
     "ext": "Cleveland Cavaliers",
     "dom": "Miami Heat",
+    "sExt": null,
+    "sDom": null,
+    "prolongation": "",
+    "note": "",
+    "box": "",
+    "feuille": false
+   },
+   {
+    "date": "2026-12-10",
+    "heureET": "8:00p",
+    "heure": "02h00",
+    "dateParis": "2026-12-11",
+    "ext": "Portland Trail Blazers",
+    "dom": "Dallas Mavericks",
     "sExt": null,
     "sDom": null,
     "prolongation": "",
