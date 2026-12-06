@@ -36,3 +36,22 @@ Retraits : aucun. Vidéos retirées : aucune (liste vide). Veille : rien à corr
 Blocage : aucun changement (veille et publication non bloquées, sujet Porzingis maintenu).
 Remarques pour le rédacteur : les phrases traduites de près, même factuelles, doivent être reformulées ; ne pas ajouter de détail personnel tiré d'un article payant. À vérifier par la vérification des faits : « dernier de la ligue au plus-minus » (fiche Murray) n'apparaît pas dans l'article Hoops Rumors cité.
 Lectures refusées : aucune.
+
+## 2026-12-06 13:26
+relu jusqu'à : 2026-12-06T12:56
+
+10 textes relus (1 grand format, 9 fiches, tous ajoutés à 12h56), briefing (retenir), champs scores, soir et diffuseurs (aucune cote ni opérateur), 2 vidéos, veille/file.json (38 pistes), pilotage/consignes.md.
+
+Contrôles : 3 citations, toutes courtes et attribuées (Alexander-Walker/Basket USA, Kerr/Basket USA, Dieng/Basket USA), au plus 1 par brève et 1 dans le grand format ; rumeurs (Davis, Murphy, Gafford) attribuées à Evan Sidery/Parlons Basket et au conditionnel ; blessures officielles ou rapportées par des médias sérieux, rien sur Porzingis au-delà de l'échange ; aucune affaire judiciaire, aucun mineur ; source du grand format « Rédaction NBA Mercato ». Comparaison de forme : grand format (Basket USA x2 : plan, attaque et intertitres propres, aucune phrase reprise, contenus gratuits) ; brèves Curry et Pistons et Beaubois (Hoops Rumors, consigne du chef de projet) : pas de traduction suivie, ordre et tournures propres ; Davis (Parlons Basket), Coby White et Dieng (Basket USA) : plusieurs phrases calquées sur la source dans le même ordre.
+Vidéos : y_KCvIepzvw et -XYqCCkJMGQ (ajoutées par le chef de projet) vérifiées par oEmbed : chaîne « Prime Video Sport France », titres « PISTONS vs CELTICS » et « TRAIL BLAZERS vs GRIZZLIES | LE RÉSUMÉ COMPLET DU MATCH ⎜ Le 6 décembre 2026 » : conformes.
+
+Corrections :
+- 2026-12-06-davis-portland-pretendant : 3 phrases quasi identiques à Parlons Basket (Portland « le mieux placé si Davis réclamait son départ », prolongation « quelle que soit son équipe », Pistons/Raptors/Warriors « pourraient se renseigner ») → résumé, quoi et contexte réécrits, attributions gardées, renvoi à l'article ; phrase non sourcée « le dossier occupe Washington depuis plusieurs semaines » retirée.
+- 2026-12-06-coby-white-hornets-forme : quoi et contexte suivant l'ordre et les tournures de Basket USA (« première saison pleine à Charlotte… arrivé en cours de saison », élongation au mollet « manqué toute la présaison et les dix premiers jours ») → réécrits.
+- 2026-12-06-dieng-bucks-createur : « redistribuer les responsabilités offensives » repris mot pour mot, « interrogé par Basket USA » non étayé (rien n'indique une interview exclusive) → reformulé en « propos rapportés par Basket USA » ; citation gardée et attribuée.
+Retraits : aucun. Vidéos retirées : aucune. Veille : rien à corriger (aucune citation, pas de vie privée ; projet de draft 2027 limité aux infos sportives).
+
+Blocage : aucun changement (veille et publication non bloquées, sujet Porzingis maintenu).
+Pour la vérification des faits (hors champ juridique) : Duren « absent au moins une semaine de plus » attribué à CBS Sports et « 5-1 sans Cunningham » absents de la page Hoops Rumors lue ; « Kerr a indiqué qu'il serait listé incertain » (Hoops Rumors attribue le statut à Friedell) ; « longue carrière en Europe » de Beaubois.
+Consignes du chef de projet appliquées : vidéos de 12h contrôlées, comparaison de forme sur les brèves Hoops Rumors, journal horodaté à l'heure réelle.
+Lectures refusées : aucune.
