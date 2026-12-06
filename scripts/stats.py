@@ -294,15 +294,21 @@ def main():
     deja = f.get("matchs", {})
     faits = 0
     derniere_soiree = None
+    # d'abord les matchs jamais lus (les plus récents en premier), puis les feuilles sans score par quart-temps
+    a_lire = []
     for d in sorted(jours):
         for x in jours[d]:
             if x["sExt"] is None or x["sDom"] is None or not x["box"]:
                 continue
             derniere_soiree = max(derniere_soiree or d, d)
             cle = f'{d}|{x["dom"]}'
-            # une feuille déjà lue n'est relue qu'une fois, pour y ajouter le score par quart-temps
-            if (cle in deja and "quarts" in deja[cle]) or faits >= MAX_FEUILLES:
+            if cle in deja and "quarts" in deja[cle]:
                 continue
+            a_lire.append((cle not in deja, d, x, cle))
+    a_lire.sort(key=lambda t: (t[0], t[1]), reverse=True)
+    for _, d, x, cle in a_lire:
+            if faits >= MAX_FEUILLES:
+                break
             res = feuille(x["box"])
             faits += 1
             if res:
