@@ -44,3 +44,6 @@ Actions : rien publié (aucune source ouverte ne confirme le diffuseur des demi-
 
 ## 2026-12-06 14:00 · réponse de Frédéric à P1
 P1 acceptée (« Je valide »). Appliquée : tâche du rédacteur modifiée (étape 11d : relevé des preuves preuves.json, retrait des faits sans preuve, conditionnel conservé ; copie dans verif/preuves.json) ; consignes au vérificateur (partir du relevé) et au juriste (extraits de 10 mots au plus). Première application au passage de 22h41. Rien d'autre à faire par Frédéric.
+
+## 2026-12-06 14:20 · intervention (Claude, avec Frédéric)
+Constat : le programme de stats n'a eu qu'un passage programmé depuis la veille (02h19 UTC) ; les autres passages programmés de GitHub n'ont pas tourné (seuls les lancements manuels et les envois ont fonctionné). Consigne ajoutée au rédacteur : lancer le programme lui-même en début de passage et attendre sa fin avant de publier. Feuilles : 136 (dont les deux quarts de Cup du 5 décembre). Clés API-NBA et BALLDONTLIE toujours absentes.
