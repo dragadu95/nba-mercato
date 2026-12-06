@@ -55,3 +55,28 @@ Blocage : aucun changement (veille et publication non bloquées, sujet Porzingis
 Pour la vérification des faits (hors champ juridique) : Duren « absent au moins une semaine de plus » attribué à CBS Sports et « 5-1 sans Cunningham » absents de la page Hoops Rumors lue ; « Kerr a indiqué qu'il serait listé incertain » (Hoops Rumors attribue le statut à Friedell) ; « longue carrière en Europe » de Beaubois.
 Consignes du chef de projet appliquées : vidéos de 12h contrôlées, comparaison de forme sur les brèves Hoops Rumors, journal horodaté à l'heure réelle.
 Lectures refusées : aucune.
+
+## 2026-12-06 23:50
+relu jusqu'à : 2026-12-06T22:54
+
+10 textes relus (1 grand format « analyse » des demi-finales, 9 fiches, tous ajoutés à 22h54), briefing (retenir), 2 vidéos (déjà validées, non recontrôlées selon la consigne), veille/file.json (40 pistes), verif/preuves.json (209 extraits), pilotage/consignes.md.
+
+Contrôles : 5 citations, toutes de 10 mots au plus, attribuées avec le média (Daniels/Hoops Rumors et Iisalo/Basket USA dans le grand format, Traoré/Basket USA, Jokic/Parlons Basket), au plus 1 par brève et 2 par grand format ; aucune rumeur de transfert nouvelle sans attribution ; blessures (Traoré, Larsson, Thybulle, Murray) au vocabulaire sportif et sourcées ; aucune affaire judiciaire, aucun mineur, rien sur la vie privée ; diffuseurs cités (beIN SPORTS) sans cote ni opérateur de paris ; source du grand format « Rédaction NBA Mercato ». Comparaison de forme : grand format (Basket USA Cam Spencer), Traoré et Giddey/Buzelis (Basket USA), Jokic (Parlons Basket), Jalen Green et Cavaliers (Hoops Rumors) ; contenus gratuits.
+
+Corrections :
+- 2026-12-06-analyse-demi-finales-nba-cup : passage Cam Spencer calqué sur Basket USA (« candidat crédible au trophée de meilleur sixième homme » quasi identique, « second tour de la draft 2024, champion NCAA avec UConn » dans le même ordre) → réécrit, attribution et citation d'Iisalo gardées.
+- 2026-12-06-traore-reeducation-nets : quoi et contexte reprenant les tournures de Basket USA (« en pleine accélération face au Magic il y a deux semaines », « en a pour deux mois de convalescence », « sur les huit matchs… de novembre », « saison de 82 matchs ») → réécrits, citation gardée.
+- 2026-12-06-jokic-tout-a-corriger : phrases presque identiques à Parlons Basket et même plan ; ajouts non sourcés (« hausser le ton », « en répétant », « seule la victoire compte ») ; cadrage du journaliste présenté comme pensée de Jokic → résumé, quoi et contexte réécrits, attribution corrigée.
+- 2026-12-06-giddey-doute-bulls-buzelis : contexte quasi identique à Basket USA (Splitter « se passe souvent de lui dans les moments clés », Wilson « pas encore repris les exercices avec contact… aucune date de retour n'a été fixée ») → réécrit.
+- 2026-12-06-jalen-green-nouveau-depart-pelicans : phrase Mosley/USA Basketball traduite de près de Hoops Rumors → reformulée ; « 50,2 % de réussite réelle » (contresens) → « efficacité au tir (true shooting) ».
+- 2026-12-06-cavs-seance-video-hezonja : motif de la mise à l'écart d'Hezonja présenté comme fait alors que c'est une supposition de Hoops Rumors → attribué et nuancé (échantillon réduit) ; analyse mise au conditionnel.
+Retraits : aucun. Vidéos retirées : aucune.
+
+Veille : piste « 2026-12-06-rozier-coaccuses-plaident-coupable » retirée (affaire pénale en cours, particuliers nommés, détail « ami d'enfance » sur la relation personnelle d'un coaccusé). Aucune autre phrase recopiée, aucune source interdite ; mentions de Porzingis limitées aux rumeurs d'échange (conforme au sujet interdit). verif/preuves.json : aucun extrait de plus de 10 mots. pilotage/consignes.md : rien à signaler.
+
+Blocage : ajout aux sujets_interdits de l'affaire fédérale des paris visant Terry Rozier et ses coaccusés (procédure pénale en cours, Rozier plaide non coupable, procès en février 2027 ; risque pour la présomption d'innocence et la vie privée de particuliers). Mesure de précaution que Frédéric peut lever. Veille et publication non bloquées, sujet Porzingis maintenu.
+
+À signaler au chef de projet : data.json contient encore les champs classement et leaders avec la source « Basketball-Reference » (maj 3 et 4 décembre). Si ces champs sont remplis par un agent IA et non par scripts/stats.py, c'est contraire à la charte §2 (Sports Reference) : à vérifier, et à remplacer par les fichiers stats/ produits par le programme.
+Consignes du chef de projet appliquées : extraits de preuves.json contrôlés, comparaison de forme sur Basket USA et Parlons Basket, seules les vidéos nouvelles contrôlées (aucune), conditionnel et attribution des rumeurs vérifiés.
+Lectures refusées : aucune.
+Note dépôt : l'historique de main a été réécrit sur GitHub ; l'ancien état local est conservé dans la branche locale sauvegarde-ancien-main (non envoyée).
