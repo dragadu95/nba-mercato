@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T03:19",
+ "maj": "2026-12-06T08:52",
  "source": "Basketball-Reference (Sports Reference)",
  "matchs": {
   "2026-12-02|Detroit Pistons": {
@@ -471,6 +471,28 @@
      }
     }
    ],
+   "quarts": {
+    "periodes": [
+     "Q1",
+     "Q2",
+     "Q3",
+     "Q4"
+    ],
+    "equipes": {
+     "Memphis Grizzlies": [
+      23,
+      21,
+      21,
+      24
+     ],
+     "Detroit Pistons": [
+      23,
+      15,
+      29,
+      30
+     ]
+    }
+   },
    "lien": "https://www.basketball-reference.com/boxscores/202612020DET.html"
   },
   "2026-12-02|Philadelphia 76ers": {
@@ -970,6 +992,28 @@
      }
     }
    ],
+   "quarts": {
+    "periodes": [
+     "Q1",
+     "Q2",
+     "Q3",
+     "Q4"
+    ],
+    "equipes": {
+     "Denver Nuggets": [
+      27,
+      21,
+      27,
+      28
+     ],
+     "Philadelphia 76ers": [
+      36,
+      34,
+      31,
+      18
+     ]
+    }
+   },
    "lien": "https://www.basketball-reference.com/boxscores/202612020PHI.html"
   },
   "2026-12-02|Boston Celtics": {
@@ -1465,6 +1509,28 @@
      }
     }
    ],
+   "quarts": {
+    "periodes": [
+     "Q1",
+     "Q2",
+     "Q3",
+     "Q4"
+    ],
+    "equipes": {
+     "Charlotte Hornets": [
+      25,
+      21,
+      26,
+      27
+     ],
+     "Boston Celtics": [
+      23,
+      28,
+      27,
+      27
+     ]
+    }
+   },
    "lien": "https://www.basketball-reference.com/boxscores/202612020BOS.html"
   },
   "2026-12-02|Atlanta Hawks": {
@@ -1922,6 +1988,28 @@
      }
     }
    ],
+   "quarts": {
+    "periodes": [
+     "Q1",
+     "Q2",
+     "Q3",
+     "Q4"
+    ],
+    "equipes": {
+     "Indiana Pacers": [
+      36,
+      31,
+      36,
+      24
+     ],
+     "Atlanta Hawks": [
+      35,
+      28,
+      29,
+      27
+     ]
+    }
+   },
    "lien": "https://www.basketball-reference.com/boxscores/202612020ATL.html"
   },
   "2026-12-02|Dallas Mavericks": {
@@ -2365,6 +2453,28 @@
      }
     }
    ],
+   "quarts": {
+    "periodes": [
+     "Q1",
+     "Q2",
+     "Q3",
+     "Q4"
+    ],
+    "equipes": {
+     "Orlando Magic": [
+      23,
+      26,
+      28,
+      27
+     ],
+     "Dallas Mavericks": [
+      31,
+      25,
+      20,
+      20
+     ]
+    }
+   },
    "lien": "https://www.basketball-reference.com/boxscores/202612020DAL.html"
   },
   "2026-12-02|Milwaukee Bucks": {
@@ -2813,6 +2923,28 @@
      }
     }
    ],
+   "quarts": {
+    "periodes": [
+     "Q1",
+     "Q2",
+     "Q3",
+     "Q4"
+    ],
+    "equipes": {
+     "New York Knicks": [
+      36,
+      17,
+      30,
+      20
+     ],
+     "Milwaukee Bucks": [
+      27,
+      29,
+      32,
+      26
+     ]
+    }
+   },
    "lien": "https://www.basketball-reference.com/boxscores/202612020MIL.html"
   },
   "2026-12-02|New Orleans Pelicans": {
@@ -3280,6 +3412,28 @@
      }
     }
    ],
+   "quarts": {
+    "periodes": [
+     "Q1",
+     "Q2",
+     "Q3",
+     "Q4"
+    ],
+    "equipes": {
+     "Los Angeles Lakers": [
+      30,
+      33,
+      29,
+      37
+     ],
+     "New Orleans Pelicans": [
+      35,
+      34,
+      29,
+      25
+     ]
+    }
+   },
    "lien": "https://www.basketball-reference.com/boxscores/202612020NOP.html"
   },
   "2026-12-02|Oklahoma City Thunder": {
@@ -3737,6 +3891,28 @@
      }
     }
    ],
+   "quarts": {
+    "periodes": [
+     "Q1",
+     "Q2",
+     "Q3",
+     "Q4"
+    ],
+    "equipes": {
+     "Brooklyn Nets": [
+      25,
+      36,
+      23,
+      35
+     ],
+     "Oklahoma City Thunder": [
+      30,
+      25,
+      30,
+      26
+     ]
+    }
+   },
    "lien": "https://www.basketball-reference.com/boxscores/202612020OKC.html"
   },
   "2026-12-02|San Antonio Spurs": {
@@ -4208,6 +4384,28 @@
      }
     }
    ],
+   "quarts": {
+    "periodes": [
+     "Q1",
+     "Q2",
+     "Q3",
+     "Q4"
+    ],
+    "equipes": {
+     "Toronto Raptors": [
+      23,
+      26,
+      33,
+      27
+     ],
+     "San Antonio Spurs": [
+      29,
+      24,
+      33,
+      34
+     ]
+    }
+   },
    "lien": "https://www.basketball-reference.com/boxscores/202612020SAS.html"
   },
   "2026-12-02|Phoenix Suns": {
@@ -4745,6 +4943,28 @@
      }
     }
    ],
+   "quarts": {
+    "periodes": [
+     "Q1",
+     "Q2",
+     "Q3",
+     "Q4"
+    ],
+    "equipes": {
+     "Sacramento Kings": [
+      23,
+      24,
+      30,
+      24
+     ],
+     "Phoenix Suns": [
+      25,
+      39,
+      30,
+      22
+     ]
+    }
+   },
    "lien": "https://www.basketball-reference.com/boxscores/202612020PHO.html"
   },
   "2026-12-02|LA Clippers": {
@@ -5188,6 +5408,28 @@
      }
     }
    ],
+   "quarts": {
+    "periodes": [
+     "Q1",
+     "Q2",
+     "Q3",
+     "Q4"
+    ],
+    "equipes": {
+     "Minnesota Timberwolves": [
+      19,
+      31,
+      42,
+      32
+     ],
+     "LA Clippers": [
+      36,
+      37,
+      26,
+      23
+     ]
+    }
+   },
    "lien": "https://www.basketball-reference.com/boxscores/202612020LAC.html"
   },
   "2026-12-03|Miami Heat": {
@@ -5674,6 +5916,28 @@
      }
     }
    ],
+   "quarts": {
+    "periodes": [
+     "Q1",
+     "Q2",
+     "Q3",
+     "Q4"
+    ],
+    "equipes": {
+     "Washington Wizards": [
+      25,
+      37,
+      26,
+      33
+     ],
+     "Miami Heat": [
+      28,
+      23,
+      32,
+      42
+     ]
+    }
+   },
    "lien": "https://www.basketball-reference.com/boxscores/202612030MIA.html"
   },
   "2026-12-03|Chicago Bulls": {
@@ -6206,6 +6470,28 @@
      }
     }
    ],
+   "quarts": {
+    "periodes": [
+     "Q1",
+     "Q2",
+     "Q3",
+     "Q4"
+    ],
+    "equipes": {
+     "Cleveland Cavaliers": [
+      26,
+      32,
+      27,
+      31
+     ],
+     "Chicago Bulls": [
+      23,
+      31,
+      24,
+      26
+     ]
+    }
+   },
    "lien": "https://www.basketball-reference.com/boxscores/202612030CHI.html"
   },
   "2026-12-03|Portland Trail Blazers": {
@@ -6644,6 +6930,28 @@
      }
     }
    ],
+   "quarts": {
+    "periodes": [
+     "Q1",
+     "Q2",
+     "Q3",
+     "Q4"
+    ],
+    "equipes": {
+     "Utah Jazz": [
+      23,
+      29,
+      24,
+      33
+     ],
+     "Portland Trail Blazers": [
+      13,
+      40,
+      33,
+      32
+     ]
+    }
+   },
    "lien": "https://www.basketball-reference.com/boxscores/202612030POR.html"
   },
   "2026-12-04|Atlanta Hawks": {
@@ -7082,6 +7390,28 @@
      }
     }
    ],
+   "quarts": {
+    "periodes": [
+     "Q1",
+     "Q2",
+     "Q3",
+     "Q4"
+    ],
+    "equipes": {
+     "Philadelphia 76ers": [
+      28,
+      31,
+      23,
+      16
+     ],
+     "Atlanta Hawks": [
+      28,
+      23,
+      26,
+      30
+     ]
+    }
+   },
    "lien": "https://www.basketball-reference.com/boxscores/202612040ATL.html"
   },
   "2026-12-04|Dallas Mavericks": {
@@ -7525,6 +7855,28 @@
      }
     }
    ],
+   "quarts": {
+    "periodes": [
+     "Q1",
+     "Q2",
+     "Q3",
+     "Q4"
+    ],
+    "equipes": {
+     "San Antonio Spurs": [
+      34,
+      29,
+      37,
+      29
+     ],
+     "Dallas Mavericks": [
+      33,
+      15,
+      38,
+      36
+     ]
+    }
+   },
    "lien": "https://www.basketball-reference.com/boxscores/202612040DAL.html"
   }
  }
