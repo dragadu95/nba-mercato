@@ -4753,12 +4753,35 @@
     "dateParis": "2026-12-06",
     "ext": "Boston Celtics",
     "dom": "Detroit Pistons",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 117,
+    "sDom": 103,
     "prolongation": "",
     "note": "NBA Cup",
     "box": "",
-    "feuille": false
+    "feuille": false,
+    "sourceScore": "Relevé du 6 décembre (Google, scores officiels)",
+    "quarts": {
+     "periodes": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ],
+     "equipes": {
+      "Boston Celtics": [
+       25,
+       26,
+       38,
+       28
+      ],
+      "Detroit Pistons": [
+       28,
+       31,
+       23,
+       21
+      ]
+     }
+    }
    },
    {
     "date": "2026-12-05",
@@ -4767,12 +4790,13 @@
     "dateParis": "2026-12-06",
     "ext": "Memphis Grizzlies",
     "dom": "Portland Trail Blazers",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 102,
+    "sDom": 88,
     "prolongation": "",
     "note": "NBA Cup",
     "box": "",
-    "feuille": false
+    "feuille": false,
+    "sourceScore": "NBA.com (vérifié par la rédaction)"
    }
   ],
   "2026-12-06": [
