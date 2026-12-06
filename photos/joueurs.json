@@ -7589,6 +7589,7 @@
  },
  "salles": {
   "maj": "2026-12-06",
+  "v": 2,
   "source": "Wikimedia Commons, licences CC0, domaine public, CC BY et CC BY-SA uniquement",
   "equipes": {
    "Atlanta Hawks": {
@@ -7785,26 +7786,26 @@
    },
    "Minnesota Timberwolves": {
     "salle": "Target Center",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/012308-TC-Twolves001.jpg/1280px-012308-TC-Twolves001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "lien": "https://commons.wikimedia.org/wiki/File:012308-TC-Twolves001.jpg",
-    "auteur": "Bobak Ha'Eri",
-    "licence": "CC BY 3.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
-    "titre": "File:012308-TC-Twolves001.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Target_Center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "lien": "https://commons.wikimedia.org/wiki/File:Target_Center.jpg",
+    "auteur": "No machine-readable author provided. Mulad assumed (based on copyright claims).",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "titre": "File:Target Center.jpg",
     "alt": "Target Center, salle des Minnesota Timberwolves",
-    "credit": "Photo : Bobak Ha'Eri, CC BY 3.0, via Wikimedia Commons",
+    "credit": "Photo : No machine-readable author provided. Mulad assumed (based on copyright claims)., Public domain, via Wikimedia Commons",
     "source": "Wikimedia Commons (image principale de la fiche Wikidata de la salle)"
    },
    "New Orleans Pelicans": {
     "salle": "Smoothie King Center",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/NO_Arena_CIMG6266.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "lien": "https://commons.wikimedia.org/wiki/File:NO_Arena_CIMG6266.jpg",
-    "auteur": "Photo by Nick22aku",
-    "licence": "CC BY-SA 2.5",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5",
-    "titre": "File:NO Arena CIMG6266.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/New_Orleans_Arena%2C_exterior_view%2C_10_January_2022_%28cropped%29.jpg/1280px-New_Orleans_Arena%2C_exterior_view%2C_10_January_2022_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:New_Orleans_Arena,_exterior_view,_10_January_2022_(cropped).jpg",
+    "auteur": "Infrogmation of New Orleans",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "titre": "File:New Orleans Arena, exterior view, 10 January 2022 (cropped).jpg",
     "alt": "Smoothie King Center, salle des New Orleans Pelicans",
-    "credit": "Photo : Photo by Nick22aku, CC BY-SA 2.5, via Wikimedia Commons",
+    "credit": "Photo : Infrogmation of New Orleans, CC BY-SA 4.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (image principale de la fiche Wikidata de la salle)"
    },
    "New York Knicks": {
@@ -7833,14 +7834,14 @@
    },
    "Orlando Magic": {
     "salle": "Kia Center",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Kia_Center_12-22-24.jpg/1280px-Kia_Center_12-22-24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "lien": "https://commons.wikimedia.org/wiki/File:Kia_Center_12-22-24.jpg",
-    "auteur": "Csab6482",
-    "licence": "CC0",
-    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "titre": "File:Kia Center 12-22-24.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Magic_lakers09.JPG/1280px-Magic_lakers09.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Magic_lakers09.JPG",
+    "auteur": "Ttodaizzm",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "titre": "File:Magic lakers09.JPG",
     "alt": "Kia Center, salle des Orlando Magic",
-    "credit": "Photo : Csab6482, CC0, via Wikimedia Commons",
+    "credit": "Photo : Ttodaizzm, CC BY-SA 3.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (image principale de la fiche Wikidata de la salle)"
    },
    "Phoenix Suns": {
