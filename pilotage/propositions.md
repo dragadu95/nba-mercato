@@ -19,5 +19,5 @@ Frédéric décide. Une entrée par proposition : problème, changement proposé
 - Changement proposé : modifier la tâche du rédacteur pour qu'il écrive, avant de publier, un fichier verif/preuves.json (pour chaque article : chaque chiffre ou détail, avec l'URL lue et le passage court qui le contient, 10 mots max) et retire lui-même tout fait sans preuve ; le vérificateur commence par ce fichier.
 - Effet attendu : moins d'erreurs publiées entre 12h41 et 13h17 (fenêtre où le site affiche des faits faux), vérification plus rapide.
 - Coût en utilisation : un peu plus long pour le rédacteur (quelques minutes), plus court pour le vérificateur ; à peu près neutre.
-- Statut : en attente
-- Réponse de Frédéric :
+- Statut : acceptée, appliquée le 6 décembre vers 14h (tâche du rédacteur modifiée : étape 11d preuves, copie verif/preuves.json ; consigne au vérificateur)
+- Réponse de Frédéric : « Je valide » (6 décembre 2026, 14h)

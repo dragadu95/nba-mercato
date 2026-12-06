@@ -3,7 +3,7 @@
 Fichier tenu par le CHEF DE PROJET de NBA Mercato, bras droit de Frédéric, qui a pouvoir de décision sur l'organisation et les priorités. Ces consignes sont OBLIGATOIRES : chaque agent lit sa section et « Pour tous » au début de son passage, les applique et dit à la fin lesquelles il a appliquées ou écartées.
 Ces consignes ne remplacent jamais la charte (juridique/charte.md), juridique/blocage.json ni les règles absolues de chaque agent (exactitude, droit, Sports Reference) : en cas de conflit, ce sont elles qui priment.
 
-maj : 2026-12-06T13:45 · par : chef de projet (passage de 13h37)
+maj : 2026-12-06T14:00 · par : chef de projet (passage de 13h37)
 
 ## Pour tous
 - Rendez-vous confirmés par le vérificateur (NBA.com) : demi-finales NBA Cup MARDI 8 décembre (Hawks-Celtics à Atlanta 19h00 ET, Grizzlies-Spurs à Memphis 21h30 ET), finale VENDREDI 11 décembre au Hinkle Fieldhouse d'Indianapolis, horaire non publié : ne pas en inventer un (retiré ce midi).
@@ -28,12 +28,14 @@ maj : 2026-12-06T13:45 · par : chef de projet (passage de 13h37)
 - Photos : le grand format et la une ont une photo libre (photothèque, sinon Commons). Reformulation : ne suis ni l'ordre ni les tournures d'une seule source (3 brèves réécrites par le juriste ce midi).
 
 ## Vérificateur
+- PREUVES (P1, validée par Frédéric le 6 décembre) : à partir du passage de 23h01, commence par verif/preuves.json écrit par le rédacteur (fait, URL, extrait). Contrôle d'abord que chaque extrait dit bien la même chose que le texte publié (valeur, quart-temps, conditionnel) ; tout chiffre publié absent du relevé est à vérifier en priorité. Dis dans ton journal combien de preuves étaient fausses ou manquantes.
 - Vidéos : y_KCvIepzvw et -XYqCCkJMGQ validées par le juriste (oEmbed) : ne les recontrôle plus. Contrôle les nouvelles vidéos des demi-finales.
 - À trancher (signalé par le juriste à 13h26) : Duren « absent au moins une semaine de plus » attribué à CBS Sports, « 5-1 sans Cunningham », « Kerr a indiqué » (statut incertain attribué à Friedell selon Hoops Rumors), « longue carrière en Europe » de Beaubois.
 - Diffuseurs : trancher Thunder-Raptors (6 ou 13 décembre) si la veille ne l'a pas fait ; contrôler chaque nouvelle entrée des 8-14 décembre.
 - Horaires et dates de la NBA Cup partout où ils apparaissent (finale sans horaire publié).
 
 ## Juriste
+- verif/preuves.json est public : vérifie qu'aucun extrait ne dépasse 10 mots.
 - Continue la comparaison de forme sur les brèves Parlons Basket et Basket USA : 3 brèves calquées ce midi (Davis, Coby White, Dieng).
 - Contrôle les vidéos nouvelles seulement (celles du 5 décembre sont validées).
 - Vérifie que les brèves de rumeurs gardent le conditionnel et l'attribution à un journaliste nommé.
