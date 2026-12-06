@@ -232,12 +232,14 @@ SELECT DISTINCT ?nom WHERE {{
 
 
 NOMS_EQUIPES = {"Los Angeles Clippers": "LA Clippers"}
+# salles quittées que Wikidata garde encore sans date de fin (les Clippers jouent à l'Intuit Dome depuis 2024)
+SALLES_QUITTEES = {("LA Clippers", "Crypto.com Arena")}
 
 
 def salles(base):
     """Photo libre de la salle de chaque équipe : image principale (P18) de la salle (P115) sur Wikidata, licence lue sur Commons."""
     aujourd = dt.date.today()
-    if base.get("maj") and (aujourd - dt.date.fromisoformat(base["maj"])).days < RECHERCHE_OK_JOURS and base.get("equipes") and base.get("v") == 2:
+    if base.get("maj") and (aujourd - dt.date.fromisoformat(base["maj"])).days < RECHERCHE_OK_JOURS and base.get("equipes") and base.get("v") == 3:
         return base
     lignes = sparql(f"""
 SELECT ?equipeNom ?salleNom ?image ?debut WHERE {{
@@ -271,6 +273,9 @@ SELECT ?equipeNom ?salleNom ?image ?debut WHERE {{
         if not licence_ok(lic) or not auteur or ii.get("mime") not in ("image/jpeg", "image/png"):
             continue
         salle = l["salleNom"]["value"]
+        if (nom, salle) in SALLES_QUITTEES:
+            equipes.pop(nom, None)
+            continue
         equipes[nom] = {
             "salle": salle,
             "url": ii.get("thumburl") or ii.get("url"),
@@ -283,7 +288,7 @@ SELECT ?equipeNom ?salleNom ?image ?debut WHERE {{
         }
         print("SALLE", nom, "·", salle, "·", lic)
         time.sleep(1)
-    return {"maj": aujourd.isoformat(), "v": 2, "source": "Wikimedia Commons, licences CC0, domaine public, CC BY et CC BY-SA uniquement", "equipes": dict(sorted(equipes.items()))}
+    return {"maj": aujourd.isoformat(), "v": 3, "source": "Wikimedia Commons, licences CC0, domaine public, CC BY et CC BY-SA uniquement", "equipes": dict(sorted(equipes.items()))}
 
 
 def main():
