@@ -7,10 +7,16 @@ on:
       - scripts/stats.py
       - .github/workflows/stats.yml
   schedule:
-    # avant chaque passage du rédacteur (7h41, 12h41, 22h41 à Paris) ; heures en UTC
-    - cron: "12 6 * * *"
-    - cron: "12 11 * * *"
-    - cron: "12 21 * * *"
+    # heures en UTC (Paris = UTC+1 en hiver). GitHub retarde ou saute parfois un passage programmé :
+    # les passages de rattrapage limitent le retard (peu de pages lues quand rien n'a changé).
+    - cron: "42 4 * * *"   # 5h42 Paris, après les derniers matchs de la côte Ouest
+    - cron: "12 6 * * *"   # 7h12, avant le rédacteur de 7h41
+    - cron: "17 7 * * *"   # 8h17, rattrapage avant le chef de projet de 8h37
+    - cron: "47 9 * * *"   # 10h47, rattrapage (scores publiés tard par la source)
+    - cron: "12 11 * * *"  # 12h12, avant le rédacteur de 12h41
+    - cron: "17 12 * * *"  # 13h17, rattrapage avant le chef de projet de 13h37
+    - cron: "12 21 * * *"  # 22h12, avant le rédacteur de 22h41
+    - cron: "17 22 * * *"  # 23h17, rattrapage avant le chef de projet de 23h37
   workflow_dispatch:
 
 permissions:
