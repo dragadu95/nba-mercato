@@ -286,6 +286,14 @@ def main():
     aujourdhui_et = (maintenant - dt.timedelta(hours=6)).date()
     jours = calendrier(aujourdhui_et)
     if jours:
+        # garde les scores déjà complétés par API-NBA (scripts/scores_api.py) tant que la source ne les a pas
+        ancien = charger("calendrier.json", {}).get("jours", {})
+        for d, L in jours.items():
+            for x in L:
+                if x["sExt"] is None or x["sDom"] is None:
+                    a = next((y for y in ancien.get(d, []) if y.get("dom") == x["dom"] and y.get("ext") == x["ext"]), None)
+                    if a and a.get("sExt") is not None and a.get("sDom") is not None:
+                        x["sExt"], x["sDom"], x["sourceScore"] = a["sExt"], a["sDom"], a.get("sourceScore", "")
         ecrire("calendrier.json", {"maj": maintenant.astimezone(PARIS).strftime("%Y-%m-%dT%H:%M"), "source": SOURCE,
                                    "note": "Heures de début en heure de Paris. Diffuseurs en France : voir le programme du site.",
                                    "jours": jours})
