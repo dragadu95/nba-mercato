@@ -694,7 +694,7 @@ document.addEventListener("keydown",e=>{if(e.key!="Escape")return;if(!$("rd").hi
 
 /* stats automatiques (stats/*.json, programme sans IA, source Basketball-Reference) */
 let CAL=null,FEU={},SCL=null,SLD=null;
-const feuilleKey=(d,m)=>{if(!d||!m)return"";const k=d+"|"+m.dom;if(FEU[k])return k;const L=CAL&&CAL.jours&&CAL.jours[d];return L&&L.some(x=>x&&x.dom==m.dom&&x.feuille)?k:""};
+const feuilleKey=(d,m)=>{if(!d||!m)return"";const k=d+"|"+m.dom;if(FEU[k])return k;const L=CAL&&CAL.jours&&CAL.jours[d];return L&&L.some(x=>x&&x.dom==m.dom&&(x.feuille||x.quarts))?k:""};
 /* feuilles de match de toute la saison : fichier lourd, chargé seulement à l'ouverture d'une feuille */
 let FEUok=false,FEUp=null;
 function ensureFeu(force){if(FEUok&&!force)return Promise.resolve();if(FEUp)return FEUp;
@@ -744,6 +744,7 @@ const recOf=t=>{const c=J.classement||{};const r=[...(c.est||[]),...(c.ouest||[]
 const absTxt=a=>a=="Did Not Play"?"N'a pas joué":a=="Did Not Dress"?"Absent":a=="Not With Team"?"Pas avec l'équipe":a;
 const fmtN=x=>String(x).replace(".",",");
 async function openFm(k){if(!FEU[k]){FM=null;$("fmT").textContent="Feuille de match";$("fmC").innerHTML='<p class="empty"><b>Chargement de la feuille de match…</b></p>';$("fmd").hidden=false;document.body.style.overflow="hidden";await ensureFeu(true)}
+  if(!FEU[k]&&CAL){const [d0,h0]=k.split("|"),x=((CAL.jours||{})[d0]||[]).find(y=>y&&y.dom==h0);if(x&&x.quarts&&x.sExt!=null)FEU[k]={date:d0,ext:x.ext,dom:x.dom,sExt:x.sExt,sDom:x.sDom,note:x.note||"",prolongation:x.prolongation||"",quarts:x.quarts,source:x.sourceScore||"",partiel:true,equipes:[{equipe:x.ext,joueurs:[],total:{}},{equipe:x.dom,joueurs:[],total:{}}]}}
   const m=FEU[k];if(!m){$("fmC").innerHTML='<p class="empty"><b>Feuille pas encore disponible</b>Elle arrive après la mise à jour des stats.</p>';$("fmd").hidden=false;document.body.style.overflow="hidden";return}FM=m;fmTab="d";fmSide=0;fmLd="pts";renderFm();
   $("fmd").hidden=false;$("fmd").scrollTop=0;document.body.style.overflow="hidden";$("fmT").focus()}
 function renderFm(){const m=FM;if(!m)return;
@@ -770,12 +771,13 @@ function renderFm(){const m=FM;if(!m)return;
     const block=(t,tt,L)=>L.length?`<section class="fm-card bs"><h3>${t}</h3><div class="fmwrap"><table class="bst"><thead><tr><th scope="col">Joueur</th>${cols.map(c=>`<th scope="col">${c[1]}</th>`).join("")}</tr></thead><tbody>${L.map(j=>`<tr><td><span class="pn">${avatar(j.joueur,e.equipe,34)}<span>${esc(ini(j.joueur))}</span></span></td>${cols.map(([k])=>`<td class="${k=="pts"?"pts":""}">${esc(val(j,k))}</td>`).join("")}</tr>`).join("")}<tr class="tot"><td>${tt}</td>${cols.map(([k])=>`<td>${k=="mp"||k=="plus_minus"?"":sh(k)?sum(L,k)+"/"+sum(L,k+"a"):sum(L,k)}</td>`).join("")}</tr></tbody></table></div></section>`:"";
     h+=`<div class="seg seg2" role="tablist" aria-label="Équipe">${T.map((x,i)=>`<button type="button" role="tab" data-fms="${i}" aria-selected="${fmSide==i}" style="--t1:${tcol(x.equipe)}">${esc(shortT(x.equipe))}</button>`).join("")}</div>`;
     h+=block("Titulaires","Total titulaires",tit)+block("Banc","Total banc",ban);
+    if(!tit.length&&!ban.length)h+=`<p class="empty"><b>Box score pas encore disponible</b>Il arrive avec la prochaine mise à jour des stats.</p>`;
     if(abs.length)h+=`<section class="fm-card"><h3>Absents</h3><ul class="abs">${abs.map(j=>`<li>${avatar(j.joueur,e.equipe,28)}<span>${esc(j.joueur)}</span><small>${esc(absTxt(j.absent))}</small></li>`).join("")}</ul></section>`;
     h+=`<p class="fmsrc">Min = minutes, Pd = passes décisives, Int = interceptions, Ct = contres, LF = lancers francs, BP = balles perdues, F = fautes. Fais glisser le tableau pour voir toutes les colonnes.</p>`;
   }else{
     const pc=(a,b)=>a!=null&&b?Math.round(a/b*1000)/10:null;
     const L=[["Tirs",t=>pc(t.fg,t.fga),"%",t=>t.fg+"/"+t.fga],["3 points",t=>pc(t.fg3,t.fg3a),"%",t=>t.fg3+"/"+t.fg3a],["Lancers francs",t=>pc(t.ft,t.fta),"%",t=>t.ft+"/"+t.fta],["Rebonds",t=>t.trb],["Passes décisives",t=>t.ast],["Interceptions",t=>t.stl],["Contres",t=>t.blk],["Balles perdues",t=>t.tov,"",null,1]];
-    h+=`<section class="fm-card"><h3>Statistiques d'équipe</h3><div class="cmp-h"><span><i style="background:${c0}"></i>${esc(shortT(m.ext))}</span><span>${esc(shortT(m.dom))}<i style="background:${c1}"></i></span></div>${L.map(([l,f,u,d,low])=>{const A=ext.total||{},B=dom.total||{},a=f(A),b=f(B);if(a==null||b==null||isNaN(a)||isNaN(b))return"";const s=(+a)+(+b)||1,best=a==b?-1:(low?a<b:a>b)?0:1;
+    if(m.partiel)h+=`<p class="empty"><b>Statistiques pas encore disponibles</b>Elles arrivent avec la prochaine mise à jour des stats.</p>`;else h+=`<section class="fm-card"><h3>Statistiques d'équipe</h3><div class="cmp-h"><span><i style="background:${c0}"></i>${esc(shortT(m.ext))}</span><span>${esc(shortT(m.dom))}<i style="background:${c1}"></i></span></div>${L.map(([l,f,u,d,low])=>{const A=ext.total||{},B=dom.total||{},a=f(A),b=f(B);if(a==null||b==null||isNaN(a)||isNaN(b))return"";const s=(+a)+(+b)||1,best=a==b?-1:(low?a<b:a>b)?0:1;
       return `<div class="cmp"><div class="cmp-v"><b class="${best==0?"w":""}">${fmtN(a)}${u||""}${d?`<small>${esc(d(A))}</small>`:""}</b><span>${l}</span><b class="${best==1?"w":""}">${fmtN(b)}${u||""}${d?`<small>${esc(d(B))}</small>`:""}</b></div><div class="cmp-b" aria-hidden="true"><i style="flex:${a/s};background:${c0}"></i><i style="flex:${b/s};background:${c1}"></i></div></div>`}).join("")}</section>`;
   }
   h+=`<p class="fmsrc">Source : <a href="${esc(okUrl(m.lien)||"https://www.basketball-reference.com/")}" target="_blank" rel="noopener">${esc(m.source||(CAL&&CAL.source)||"Basketball-Reference")}</a>. Données factuelles reprises telles quelles, sans traitement par une IA. Bilan : victoires-défaites à ce jour.</p></div>`;

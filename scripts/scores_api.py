@@ -136,8 +136,9 @@ def box(game_id, equipes):
 
 
 def main():
-    if not os.environ.get("API_SPORTS_KEY"):
-        print("Pas de clé API_SPORTS_KEY : rien à faire")
+    cle_api, cle_bdl = os.environ.get("API_SPORTS_KEY"), os.environ.get("BALLDONTLIE_KEY")
+    if not cle_api and not cle_bdl:
+        print("Pas de clé API_SPORTS_KEY ni BALLDONTLIE_KEY : rien à faire")
         return
     cal = charger("calendrier.json", None)
     if not cal or not isinstance(cal.get("jours"), dict):
@@ -160,7 +161,7 @@ def main():
         return
     # les matchs du soir américain commencent souvent après minuit UTC : on lit le jour et le lendemain (UTC)
     jeux = {}
-    for d in sorted(manque):
+    for d in (sorted(manque) if cle_api else []):
         for jd in (d, (dt.date.fromisoformat(d) + dt.timedelta(days=1)).isoformat()):
             if jd in jeux:
                 continue
@@ -219,6 +220,31 @@ def main():
             x["top"] = ", ".join(meilleurs)
             faits_s += 1
             faits_f += 1
+    # secours pour les scores et les quarts-temps : BALLDONTLIE (offre gratuite, 5 requêtes par minute, une seule ici)
+    restants = [(d, x) for d, L in manque.items() for x in L if x.get("sExt") is None or x.get("sDom") is None]
+    if restants and cle_bdl:
+        q = urllib.parse.urlencode([("dates[]", d) for d in sorted({d for d, _ in restants})] + [("per_page", "100")])
+        try:
+            req = urllib.request.Request("https://api.balldontlie.io/v1/games?" + q, headers={"Authorization": cle_bdl})
+            with urllib.request.urlopen(req, timeout=40) as r:
+                bdl = json.load(r).get("data") or []
+        except Exception as e:
+            print("échec BALLDONTLIE", e, file=sys.stderr)
+            bdl = []
+        for d, x in restants:
+            g = next((g for g in bdl if str(g.get("date", ""))[:10] == d and nom((g.get("visitor_team") or {}).get("full_name")) == x["ext"]
+                      and nom((g.get("home_team") or {}).get("full_name")) == x["dom"]), None)
+            if not g or str(g.get("status", "")).lower() != "final":
+                continue
+            pe, ph = num(g.get("visitor_team_score")), num(g.get("home_team_score"))
+            if pe is None or ph is None:
+                continue
+            x["sExt"], x["sDom"], x["sourceScore"] = pe, ph, "BALLDONTLIE"
+            faits_s += 1
+            per = [k for k in ("q1", "q2", "q3", "q4", "ot1", "ot2", "ot3") if g.get("home_" + k) is not None and g.get("visitor_" + k) is not None]
+            if len(per) >= 4:
+                x["quarts"] = {"periodes": [p.upper() if p[0] == "q" else ("Prol." if p == "ot1" else "Prol. " + p[2]) for p in per],
+                               "equipes": {x["ext"]: [num(g["visitor_" + p]) for p in per], x["dom"]: [num(g["home_" + p]) for p in per]}}
     if faits_s:
         ecrire("calendrier.json", cal)
     if faits_f:

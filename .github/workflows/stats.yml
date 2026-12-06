@@ -38,9 +38,10 @@ jobs:
         run: python3 -m pip install --quiet beautifulsoup4
       - name: Lire les stats (Basketball-Reference, quelques pages, 4 s entre chaque)
         run: python3 scripts/stats.py
-      - name: Compléter les scores de la nuit (API-NBA, offre gratuite, seulement s'il en manque)
+      - name: Compléter les scores de la nuit (API-NBA puis BALLDONTLIE, offres gratuites, seulement s'il en manque)
         env:
           API_SPORTS_KEY: ${{ secrets.API_SPORTS_KEY }}
+          BALLDONTLIE_KEY: ${{ secrets.BALLDONTLIE_KEY }}
         run: python3 scripts/scores_api.py
       - name: Enregistrer
         run: |
