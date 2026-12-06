@@ -1,10 +1,10 @@
 {
- "quand": "le 5 décembre à 23h20",
+ "quand": "le 6 décembre à 7h53",
  "retenir": [
-  "Alperen Sengun porte Houston (17-5) : 22,1 points et 7,2 passes, ses meilleurs chiffres en carrière.",
-  "Cette nuit, Pistons-Celtics (1h30) et Blazers-Grizzlies (4h) désignent les deux derniers demi-finalistes de la NBA Cup.",
-  "Kawhi Leonard est autorisé au contact ; Toronto espère son retour en décembre, selon ESPN.",
-  "Stephen Curry s'entraîne de nouveau et viserait un retour lundi à La Nouvelle-Orléans."
+  "Boston (117-103 à Detroit) et Memphis (102-88 à Portland) complètent le dernier carré de la NBA Cup.",
+  "Demi-finales mardi soir : Atlanta-Boston et Memphis-San Antonio, la finale le 11 décembre à Indianapolis.",
+  "Le marché des échanges s'ouvre davantage le 15 décembre ; Phoenix a déjà échangé Jalen Green contre Dejounte Murray.",
+  "Denver assure ne pas écouter d'offres pour Nikola Jokic et garder son entraîneur."
  ],
  "scores": {
   "date": "2026-12-04",
@@ -36,14 +36,14 @@
     "dom": "Detroit Pistons",
     "heure": "01h30",
     "note": "NBA Cup · quart de finale",
-    "diffuseur": ""
+    "diffuseur": "Prime Video"
    },
    {
     "ext": "Memphis Grizzlies",
     "dom": "Portland Trail Blazers",
     "heure": "04h00",
     "note": "NBA Cup · quart de finale",
-    "diffuseur": ""
+    "diffuseur": "Prime Video"
    }
   ]
  },
@@ -443,22 +443,7 @@
    }
   ]
  },
- "videos": [
-  {
-   "titre": "Spurs-Mavericks : le résumé du quart de finale",
-   "youtubeId": "-T0Mx9_oMPg",
-   "chaine": "Prime Video Sport France",
-   "match": "San Antonio Spurs - Dallas Mavericks, 129-122",
-   "date": "2026-12-04"
-  },
-  {
-   "titre": "Sixers-Hawks : le résumé du quart de finale",
-   "youtubeId": "ryIxZ8I4uGk",
-   "chaine": "Prime Video Sport France",
-   "match": "Philadelphia 76ers - Atlanta Hawks, 98-107",
-   "date": "2026-12-04"
-  }
- ],
+ "videos": [],
  "photos": [
   {
    "url": "https://images.unsplash.com/photo-1546519638-68e109498ffc?fm=jpg&q=70&w=1200&auto=format&fit=crop",
@@ -511,6 +496,515 @@
  ],
  "articles": [
   {
+   "id": "2026-12-06-dossier-mercato-15-decembre",
+   "titre": "Mercato : le marché attend le 15 décembre, Phoenix n'a pas attendu",
+   "resume": "Le premier gros échange de la saison, Jalen Green contre Dejounte Murray, a été bouclé avant l'ouverture du 15 décembre. Derrière lui, le marché reste suspendu au calendrier et à quelques dossiers lourds : Anthony Davis à Washington, Kristaps Porzingis à Golden State, le pivot que cherche Philadelphie.",
+   "format": "grand",
+   "genre": "dossier",
+   "papier": {
+    "chapo": "Phoenix a choisi de ne pas attendre. Le 3 décembre, les Suns ont envoyé Jalen Green à La Nouvelle-Orléans contre Dejounte Murray, alors que le 15 décembre doit rendre échangeables de nombreux joueurs recrutés l'été dernier. Ce coup d'avance éclaire un marché encore figé, où les dossiers les plus lourds dépendent autant des dates du règlement que de la volonté des dirigeants. Qui peut bouger, qui attend, et pourquoi l'essentiel pourrait se jouer plus tard, jusqu'à la date limite du 11 février.",
+    "sections": [
+     {
+      "intertitre": "Phoenix a tiré avant tout le monde",
+      "texte": "L'échange a été officialisé le 3 décembre par les Pelicans, après une première annonce de Shams Charania (ESPN). Phoenix cède Jalen Green, 24 ans, deuxième choix de la draft 2021, payé 36,3 millions de dollars cette saison avec une option joueur de 36 millions pour 2027-28. En retour arrive Dejounte Murray, 30 ans, ancien All-Star avec San Antonio, à 32,8 millions cette saison et 30,8 millions en option l'an prochain, selon Hoops Rumors.\nLes Suns récupèrent aussi un second tour de draft 2033 et un échange de seconds tours en 2032, détaille Jake Fischer (The Stein Line), plus 3 millions de dollars versés par La Nouvelle-Orléans selon ESPN. Phoenix réclamait au départ un premier tour : il s'est contenté de beaucoup moins. Le calcul est aussi financier : d'après Bobby Marks (ESPN), la facture de taxe de luxe projetée des Suns passe d'environ 44,6 à 30,6 millions.\nLe directeur général Brian Gregory a expliqué avoir saisi l'occasion plutôt que d'attendre que d'autres joueurs deviennent échangeables le 15 décembre. Côté terrain, l'issue reste incertaine : en neuf matchs avec les Pelicans cette saison, Murray tournait à 13,4 points à 43,1 % au tir et 29,6 % à trois points, et son équipe n'en avait gagné qu'un."
+     },
+     {
+      "intertitre": "Le 15 décembre, première porte d'un calendrier à étages",
+      "texte": "Le règlement interdit d'échanger tout de suite un joueur signé comme agent libre pendant l'intersaison : la plupart deviennent disponibles à la mi-décembre, comme le rappelait CBS Sports l'an dernier en dressant la liste des joueurs concernés. Certains joueurs re-signés avec une forte augmentation doivent attendre la mi-janvier, et les prolongations de vétérans imposent leur propre délai.\nCes dates pèsent sur toutes les discussions. Anthony Slater (ESPN) l'a dit à propos de Golden State : la marge de manœuvre des Warriors autour du contrat de Kristaps Porzingis grandit à chaque étape, le 15 décembre, puis le 15 janvier, puis la date limite. Plus le calendrier avance, plus les équipes peuvent assembler des salaires pour équilibrer un échange.\nC'est précisément ce que Phoenix a évité : avec deux contrats de taille proche, Green et Murray s'échangeaient sans attendre personne. Les montages plus complexes, eux, ont besoin des joueurs qui seront libérés mardi 15 décembre."
+     },
+     {
+      "intertitre": "Washington et Anthony Davis, le dossier qui pèse le plus",
+      "texte": "À 33 ans, Anthony Davis dispose d'une option joueur de 62,8 millions de dollars pour la saison prochaine, rappelle Parlons Basket. Les Wizards, qui ont limogé Brian Keefe le 28 novembre et confié l'intérim à Adam Caporn, étaient à 7-13 fin novembre selon ESPN. Shams Charania a annoncé une rencontre entre le joueur et la franchise sur son avenir, avec un nouveau point prévu autour de la barre des 25 matchs, et parlé d'un moment « do-or-die » pour Davis et son agent Rich Paul.\nSans accord sur un contrat long, les équipes intéressées regarderaient du côté d'un échange avant le 11 février, toujours selon Charania. Mais rien ne presse côté joueur : Brian Windhorst (ESPN) estime que Davis ne mettra pas la pression sur Washington, et Tim MacMahon fait remarquer qu'aucune destination ne lui offrirait aujourd'hui de prolongation, ce qui explique l'absence de demande de départ.\nNotre lecture : tant que Davis n'exige rien, Washington garde la main sur le prix. Le dossier ressemble moins à une vente forcée qu'à un bras de fer où chacun attend que l'autre fixe la valeur."
+     },
+     {
+      "intertitre": "Les acheteurs : un pivot pour Philadelphie, des ambitions à Boston",
+      "texte": "Philadelphie cherche un grand pour épauler Joel Embiid. Adam Aaronson (PhillyVoice) voit en Jalen Smith, pivot des Bulls, une cible idéale s'il devenait disponible : contrat expirant d'environ 9,4 millions de dollars, 14,1 points et 7,5 rebonds de moyenne fin novembre, selon ClutchPoints. Les Sixers l'avaient déjà ciblé à la dernière date limite ; reste à savoir s'ils peuvent offrir assez de valeur et de salaire sortant.\nÀ Boston, l'idée de Trey Murphy III circule, mais Brian Robb (MassLive) en chiffre le coût à au moins deux futurs premiers tours, et son salaire de 27 millions enfoncerait les Celtics dans la taxe de luxe. Les Celtics, qualifiés samedi pour les demi-finales de la NBA Cup, n'ont aucune urgence apparente.\nÀ l'inverse, Denver ferme la porte : une source du club assure au Denver Post que les Nuggets n'écoutent aucune offre pour Nikola Jokic, malgré quatre défaites en cinq matchs. Le Serbe n'a pas signé l'été dernier la prolongation de quatre ans et 278 millions de dollars à laquelle il avait droit, et pourrait viser jusqu'à cinq ans et 359,5 millions, selon Anthony Slater (ESPN)."
+     },
+     {
+      "intertitre": "Ce qu'il faut surveiller d'ici février",
+      "texte": "Le premier rendez-vous tombe mardi 15 décembre. Le deuxième est la rencontre annoncée entre Washington et le clan Davis, qui dira si le dossier bascule vers un échange. Le troisième, à la mi-janvier, libérera d'autres contrats et donnera aux équipes comme Golden State de nouvelles combinaisons.\nL'échange des Suns montre qu'un dirigeant peut gagner du temps quand deux salaires s'emboîtent. Pour les autres, le scénario le plus probable reste celui d'un marché qui s'anime par paliers, avec les grands noms en fin de course, à l'approche du 11 février."
+     }
+    ],
+    "encadre": {
+     "titre": "Le marché en chiffres",
+     "lignes": [
+      "15 décembre : de nombreux joueurs signés l'été dernier deviennent échangeables",
+      "11 février : date limite des échanges",
+      "62,8 M$ : l'option joueur d'Anthony Davis pour 2027-28",
+      "36,3 M$ : le salaire de Jalen Green cette saison",
+      "32,8 M$ : celui de Dejounte Murray",
+      "1 victoire en 9 matchs pour les Pelicans avec Murray cette saison",
+      "9,4 M$ : le contrat expirant de Jalen Smith à Chicago"
+     ]
+    },
+    "sources": [
+     {
+      "nom": "ESPN (NBA buzz)",
+      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals"
+     },
+     {
+      "nom": "Hoops Rumors (échange Green-Murray)",
+      "url": "https://www.hoopsrumors.com/2026/12/suns-trading-jalen-green-to-pelicans-for-dejounte-murray-draft-picks.html"
+     },
+     {
+      "nom": "Hoops Rumors (Dejounte Murray)",
+      "url": "https://www.hoopsrumors.com/2026/12/dejounte-murray-hurt-by-reaction-to-trade-request.html"
+     },
+     {
+      "nom": "Hoops Rumors (Nuggets)",
+      "url": "https://www.hoopsrumors.com/2026/12/nuggets-notes-s-jones-adelman-strawther-johnson.html"
+     },
+     {
+      "nom": "Hoops Rumors (Celtics)",
+      "url": "https://www.hoopsrumors.com/2026/12/celtics-notes-tatum-conley-nba-cup-t-murphy.html"
+     },
+     {
+      "nom": "Parlons Basket",
+      "url": "https://www.parlons-basket.com/2026/12/04/nba-anthony-davis-coince-chez-les-wizards-sa-situation-expliquee/"
+     },
+     {
+      "nom": "ClutchPoints",
+      "url": "https://clutchpoints.com/nba/chicago-bulls/nba-rumors-76ers-insider-targets-bulls-breakout-star-as-ideal-trade-target"
+     },
+     {
+      "nom": "CBS Sports",
+      "url": "https://www.cbssports.com/nba/news/nba-trade-candidates-rumors-deadline-december-15/"
+     }
+    ]
+   },
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Washington Wizards",
+    "Phoenix Suns",
+    "New Orleans Pelicans",
+    "Philadelphia 76ers",
+    "Golden State Warriors",
+    "Denver Nuggets",
+    "Boston Celtics"
+   ],
+   "joueurs": [
+    "Anthony Davis",
+    "Dejounte Murray",
+    "Jalen Green",
+    "Kristaps Porzingis",
+    "Jalen Smith",
+    "Trey Murphy III",
+    "Nikola Jokic"
+   ],
+   "source": "Rédaction NBA Mercato",
+   "langue": "fr",
+   "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
+   "date": "2026-12-06",
+   "une": true,
+   "ajouteLe": "2026-12-06T07:53"
+  },
+  {
+   "id": "2026-12-06-celtics-pistons-cup",
+   "titre": "NBA Cup : Boston renverse Detroit et file en demi-finale",
+   "resume": "Menés de huit points à la pause, les Celtics ont gagné 117-103 à Detroit grâce à un troisième quart-temps à 38 points. Jayson Tatum (27 points) et Payton Pritchard (23) envoient Boston dans le dernier carré de la NBA Cup, une première pour la franchise.",
+   "fiche": {
+    "quoi": "Boston s'est qualifié pour sa première demi-finale de NBA Cup en s'imposant 117-103 à Detroit, samedi soir (dans la nuit en France). Les Pistons menaient 59-51 à la pause ; les Celtics ont inscrit 38 points dans le troisième quart-temps et menaient 89-82 avant le dernier.\nJayson Tatum a terminé à 27 points (10 sur 20), 6 rebonds, 6 passes et 3 contres. Payton Pritchard, sorti du banc, a ajouté 23 points, Jordan Walsh 17 à 7 sur 9, Paul George 16 points et 10 rebonds, Derrick White 12 points et 8 passes.\nPrivé de Cade Cunningham et Jalen Duren, Detroit a pu compter sur un triple-double d'Ausar Thompson (18 points, 13 rebonds, 10 passes) et sur Daniss Jenkins (22 points), Isaiah Joe en ajoutant 21.",
+    "chiffres": [
+     "117-103 : la victoire de Boston à Detroit",
+     "38 points pour Boston dans le troisième quart-temps",
+     "46 rebonds à 31 en faveur des Celtics",
+     "27 points, 6 rebonds, 6 passes et 3 contres pour Jayson Tatum",
+     "18 points, 13 rebonds, 10 passes pour Ausar Thompson"
+    ],
+    "contexte": "Les Celtics, passés par le repêchage après une défaite 87-86 contre Atlanta lors du dernier match de poule, montent à 15-8 selon Basket USA. Detroit jouait sans Cade Cunningham, absent pour une tendinopathie du genou droit (sixième match manqué de suite), et sans Jalen Duren, touché à la cheville. Les Pistons avaient gagné cinq de leurs six matchs sans leur meneur avant ce quart. Ces matchs à élimination comptent aussi au classement de la saison régulière.",
+    "analyse": "Le match s'est joué près du cercle : Boston n'a tenté que 29 tirs à trois points, son plus bas total de la saison selon Basket USA, mais a dominé le rebond de quinze longueurs. Face à une équipe privée de son pivot titulaire, les Celtics ont choisi d'attaquer la raquette plutôt que de se reposer sur leur adresse.\nCôté Detroit, la première période brillante de Daniss Jenkins (6 sur 6 au tir avant la pause, selon NBA.com) et le triple-double de Thompson n'ont pas suffi à compenser l'absence de Cunningham, qui tourne à 24,2 points et 8,3 passes cette saison. Sans son créateur principal, l'attaque des Pistons a calé dès que Boston a resserré sa défense.",
+    "suite": "Boston affronte Atlanta mardi 8 décembre en demi-finale, à 19h heure de l'Est selon NBA.com, soit 1h dans la nuit de mardi à mercredi en France. La finale est programmée le vendredi 11 décembre à Indianapolis.",
+    "sources": [
+     {
+      "nom": "Basket USA",
+      "url": "https://www.basketusa.com/news/969608/jayson-tatum-et-les-celtics-font-leur-loi-a-detroit/"
+     },
+     {
+      "nom": "NBA.com",
+      "url": "https://www.nba.com/news/emirates-nba-cup-quarterfinals-celtics-pistons-grizzlies-blazers-live-updates"
+     },
+     {
+      "nom": "Basket Session",
+      "url": "https://www.basketsession.com/NBA/cqfr-nba-tatum-et-boston-au-rendez-vous-memphis-defiera-wembanyama-et-les-spurs-788596/"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/central-notes-cunningham-pistons-stewart-haliburton-siakam.html"
+     }
+    ]
+   },
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Boston Celtics",
+    "Detroit Pistons",
+    "Atlanta Hawks"
+   ],
+   "joueurs": [
+    "Jayson Tatum",
+    "Payton Pritchard",
+    "Ausar Thompson",
+    "Jordan Walsh",
+    "Paul George",
+    "Daniss Jenkins"
+   ],
+   "source": "Basket USA",
+   "langue": "fr",
+   "url": "https://www.basketusa.com/news/969608/jayson-tatum-et-les-celtics-font-leur-loi-a-detroit/",
+   "date": "2026-12-06",
+   "ajouteLe": "2026-12-06T07:53"
+  },
+  {
+   "id": "2026-12-06-grizzlies-blazers-cup",
+   "titre": "NBA Cup : Memphis étouffe Portland et retrouvera les Spurs",
+   "resume": "Les Grizzlies se sont imposés 102-88 à Portland, portés par Cam Spencer (24 points) et une défense qui a tenu les Blazers à 36 % au tir. Ja Morant a marqué 26 points face à son ancienne équipe. Memphis reçoit San Antonio mardi en demi-finale.",
+   "fiche": {
+    "quoi": "Memphis a validé le dernier billet pour les demi-finales de la NBA Cup en gagnant 102-88 à Portland. Les Grizzlies ont pris le match en main au deuxième quart-temps avec une série de 17-0, menaient 51-42 à la pause puis 74-60 après trois quarts-temps.\nCam Spencer, sorti du banc, a mené Memphis avec 24 points, dont 5 sur 8 à trois points, et 7 passes. Ty Jerome a ajouté 15 points, Isaiah Stewart 13 avec 3 contres.\nCôté Portland, Ja Morant a marqué 26 points (10 sur 21) face à son ancienne équipe et Deni Avdija 23 avec 9 rebonds, mais les Blazers n'ont réussi que 15 de leurs 47 tirs à trois points.",
+    "chiffres": [
+     "102-88 : la victoire de Memphis à Portland",
+     "17-0 : la série des Grizzlies au deuxième quart-temps",
+     "34 sur 94 au tir (36 %) et 15 sur 47 à trois points pour Portland",
+     "59 rebonds pour Memphis",
+     "24 points et 7 passes pour Cam Spencer"
+    ],
+    "contexte": "Portland jouait sans Damian Lillard, ménagé pour son mollet droit, tandis que Jrue Holiday et Robert Williams III étaient incertains avant la rencontre. Memphis signe sa 16e victoire de la saison et pointe au 5e rang de l'Ouest, selon Basket USA. Les Blazers, 15-7 avant le match, s'inclinent pour la deuxième fois de la saison contre les Grizzlies.",
+    "analyse": "Memphis a gagné ce quart sans briller en attaque : c'est la pression sur le porteur de balle qui a fait la différence, en poussant Portland à tirer 47 fois de loin. Basket Session souligne aussi le rôle de Zach Edey dans la protection du cercle, et les Blazers ont signé leur plus faible total offensif de la saison selon Basket USA.\nSans Lillard, Portland a manqué de création : derrière Morant et Avdija, seul Scoot Henderson (15 points) a apporté du banc avant les dernières secondes. Face à une défense aussi dense, la profondeur de Memphis et l'adresse de Spencer ont pesé plus lourd que les exploits individuels.",
+    "suite": "Memphis reçoit San Antonio mardi 8 décembre en demi-finale, à 21h30 heure de l'Est selon NBA.com, soit 3h30 dans la nuit de mardi à mercredi en France. Le vainqueur jouera la finale le 11 décembre à Indianapolis.",
+    "sources": [
+     {
+      "nom": "Basket USA",
+      "url": "https://basketusa.com/news/969616/les-grizzlies-etouffent-les-blazerspour-retrouver-les-spurs-en-demi-finale"
+     },
+     {
+      "nom": "NBA.com",
+      "url": "https://www.nba.com/news/emirates-nba-cup-quarterfinals-celtics-pistons-grizzlies-blazers-live-updates"
+     },
+     {
+      "nom": "Basket Session",
+      "url": "https://www.basketsession.com/NBA/cqfr-nba-tatum-et-boston-au-rendez-vous-memphis-defiera-wembanyama-et-les-spurs-788596/"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-dort-harris-sixers-trail-blazers.html"
+     }
+    ]
+   },
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Memphis Grizzlies",
+    "Portland Trail Blazers",
+    "San Antonio Spurs"
+   ],
+   "joueurs": [
+    "Cam Spencer",
+    "Ja Morant",
+    "Deni Avdija",
+    "Ty Jerome",
+    "Isaiah Stewart",
+    "Zach Edey"
+   ],
+   "source": "Basket USA",
+   "langue": "fr",
+   "url": "https://basketusa.com/news/969616/les-grizzlies-etouffent-les-blazerspour-retrouver-les-spurs-en-demi-finale",
+   "date": "2026-12-06",
+   "ajouteLe": "2026-12-06T07:53"
+  },
+  {
+   "id": "2026-12-06-murray-presente-phoenix",
+   "titre": "Dejounte Murray présenté à Phoenix, touché par les critiques",
+   "resume": "Lors de sa présentation samedi, Dejounte Murray a dit avoir mal vécu les critiques sur son caractère après sa demande de départ de La Nouvelle-Orléans. Ses débuts avec les Suns pourraient avoir lieu dimanche à Houston.",
+   "fiche": {
+    "quoi": "Dejounte Murray a été présenté samedi à Phoenix, trois jours après l'échange qui l'a envoyé aux Suns contre Jalen Green. Selon Dana Scott (Arizona Republic), cité par Hoops Rumors, le meneur a dit avoir été blessé par les commentaires sur son caractère qui ont suivi sa demande de transfert.\nIl a assuré que sa place derrière le jeune Jeremiah Fears n'était pas en cause, affirmant avoir lui-même poussé l'entraîneur Jamahl Mosley à titulariser le rookie, et a remercié le président Joe Dumars. Il ne savait pas encore s'il jouerait dimanche à Houston.",
+    "chiffres": [
+     "13,4 points, 4,6 rebonds et 4,4 passes en 9 matchs avec les Pelicans cette saison",
+     "1-8 : le bilan des Pelicans avec lui",
+     "32,8 M$ : son salaire cette saison"
+    ],
+    "contexte": "Murray, 30 ans, avait demandé son transfert à la mi-novembre. Phoenix a récupéré en plus un second tour de draft 2033 et un échange de seconds tours en 2032, selon Jake Fischer (The Stein Line). Les Suns étaient à 10-11 au moment de l'échange. Le directeur général Brian Gregory a dit avoir saisi l'occasion sans attendre le 15 décembre, date à laquelle d'autres joueurs deviennent échangeables.",
+    "analyse": "Phoenix mise sur l'expérience d'un ancien All-Star pour remettre de l'ordre dans un cinq de départ en difficulté, dernier de la ligue au plus-minus selon Hoops Rumors. Le choix n'est pas sans risque : Murray tirait à 29,6 % à trois points cette saison et revient de deux saisons hachées.\nSa prise de parole vise aussi à tourner la page de La Nouvelle-Orléans. Devin Booker l'a accueilli avec enthousiasme : à Phoenix, le terrain dira vite si son profil de défenseur et de passeur corrige les manques d'une équipe qui cherche encore son équilibre.",
+    "suite": "Si Murray ne joue pas dimanche à Houston, ses débuts pourraient intervenir le 10 décembre contre Oklahoma City. Les Suns pourraient encore bouger avant la date limite du 11 février.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors (Arizona Republic)",
+      "url": "https://www.hoopsrumors.com/2026/12/dejounte-murray-hurt-by-reaction-to-trade-request.html"
+     },
+     {
+      "nom": "Hoops Rumors (échange)",
+      "url": "https://www.hoopsrumors.com/2026/12/suns-trading-jalen-green-to-pelicans-for-dejounte-murray-draft-picks.html"
+     },
+     {
+      "nom": "ESPN (NBA buzz)",
+      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals"
+     }
+    ]
+   },
+   "categories": [
+    "mercato",
+    "coulisses"
+   ],
+   "equipes": [
+    "Phoenix Suns",
+    "New Orleans Pelicans"
+   ],
+   "joueurs": [
+    "Dejounte Murray",
+    "Jalen Green",
+    "Devin Booker",
+    "Jeremiah Fears"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/dejounte-murray-hurt-by-reaction-to-trade-request.html",
+   "date": "2026-12-06",
+   "ajouteLe": "2026-12-06T07:53"
+  },
+  {
+   "id": "2026-12-06-nuggets-jokic-pas-a-vendre",
+   "titre": "Denver ne vend pas Jokic et garde David Adelman",
+   "resume": "Malgré quatre défaites en cinq matchs, les Nuggets n'envisagent ni de changer d'entraîneur ni d'écouter des offres pour Nikola Jokic, selon une source du club citée par le Denver Post.",
+   "fiche": {
+    "quoi": "Les Nuggets traversent une mauvaise passe, avec quatre défaites lors de leurs cinq derniers matchs, mais ne comptent pas tout bouleverser. Selon Bennett Durando (Denver Post), cité par Hoops Rumors, une source du club assure qu'aucun changement d'entraîneur n'est envisagé et que Denver n'écoute aucune offre pour Nikola Jokic.\nCôté infirmerie, Spencer Jones (entorse du pouce gauche) a manqué deux matchs et pourrait consulter un spécialiste dimanche. Julian Strawther est revenu de sa blessure au genou.",
+    "chiffres": [
+     "4 défaites en 5 matchs pour Denver",
+     "34,3 % à trois points pour Cameron Johnson, son plus bas en carrière (Denver Gazette)",
+     "278 M$ sur 4 ans : la prolongation que Jokic n'a pas signée l'été dernier (ESPN)"
+    ],
+    "contexte": "La situation contractuelle de Jokic alimente les spéculations : selon Anthony Slater (ESPN), le Serbe a préféré attendre plutôt que de signer une prolongation de quatre ans et 278 millions de dollars, et pourrait viser jusqu'à cinq ans et 359,5 millions. Le co-directeur général Jon Wallace a assuré à ESPN que ce choix n'inquiétait personne au club.",
+    "analyse": "Le message est clair : Denver considère sa crise comme un passage à vide et non comme la fin d'un cycle. Fermer la porte aux offres pour Jokic coupe court aux rumeurs avant le 15 décembre, quand le marché va s'animer.\nLe chantier est ailleurs : l'adresse de Cameron Johnson et la profondeur du banc, fragilisé par les blessures de Jones et Strawther, pèsent sur une équipe dont les résultats dépendent beaucoup de son pivot.",
+    "suite": "Denver attend le diagnostic du spécialiste pour Spencer Jones. Les dirigeants devront décider d'ici le 11 février s'ils renforcent l'effectif autour de Jokic.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors (Denver Post)",
+      "url": "https://www.hoopsrumors.com/2026/12/nuggets-notes-s-jones-adelman-strawther-johnson.html"
+     },
+     {
+      "nom": "ESPN (NBA buzz)",
+      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals"
+     }
+    ]
+   },
+   "categories": [
+    "mercato",
+    "coulisses"
+   ],
+   "equipes": [
+    "Denver Nuggets"
+   ],
+   "joueurs": [
+    "Nikola Jokic",
+    "Spencer Jones",
+    "Julian Strawther",
+    "Cameron Johnson"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/nuggets-notes-s-jones-adelman-strawther-johnson.html",
+   "date": "2026-12-06",
+   "ajouteLe": "2026-12-06T07:53"
+  },
+  {
+   "id": "2026-12-06-raptors-retours-lundi",
+   "titre": "Raptors : Barnes, Quickley et Murray-Boyles attendus lundi",
+   "resume": "Toronto espère récupérer Scottie Barnes, Immanuel Quickley et Collin Murray-Boyles lundi contre Charlotte. RJ Barrett a repris l'entraînement, Trayce Jackson-Davis s'est tordu la cheville.",
+   "fiche": {
+    "quoi": "Les Raptors ont fait le point samedi sur leur infirmerie, selon Michael Grange (Sportsnet) et Josh Lewenberg (TSN), cités par Hoops Rumors. Scottie Barnes souffre d'une contusion au coude droit, son genou n'a rien : il doit rejouer lundi contre Charlotte. Collin Murray-Boyles (contusion au tibia gauche) et Immanuel Quickley (fasciite plantaire droite, absence de précaution mercredi) sont aussi attendus lundi.\nRJ Barrett, absent depuis le 17 novembre pour une élongation aux ischio-jambiers droits, a été autorisé à s'entraîner mais doit encore franchir quelques étapes. Trayce Jackson-Davis a une entorse de la cheville gauche, sans délai annoncé.",
+    "chiffres": [
+     "3 retours prévus lundi contre Charlotte",
+     "Depuis le 17 novembre : l'absence de RJ Barrett",
+     "Depuis le 23 octobre : l'absence de Kawhi Leonard"
+    ],
+    "contexte": "Toronto était très diminué lors de sa défaite mercredi à San Antonio. Darko Rajakovic n'a pas voulu dire samedi si Kawhi Leonard, absent depuis le 23 octobre pour la gestion de son genou gauche, avait été autorisé au contact.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/raptors-share-injury-updates-on-barnes-barrett-cmb-more.html"
+     },
+     {
+      "nom": "ESPN (NBA buzz)",
+      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals"
+     }
+    ]
+   },
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "Toronto Raptors",
+    "Charlotte Hornets"
+   ],
+   "joueurs": [
+    "Scottie Barnes",
+    "Immanuel Quickley",
+    "Collin Murray-Boyles",
+    "RJ Barrett",
+    "Trayce Jackson-Davis",
+    "Kawhi Leonard"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/raptors-share-injury-updates-on-barnes-barrett-cmb-more.html",
+   "date": "2026-12-06",
+   "ajouteLe": "2026-12-06T07:53"
+  },
+  {
+   "id": "2026-12-06-knicks-towns-drummond-diawara",
+   "titre": "Knicks : Towns et Drummond de retour, Diawara passe devant Dadiet",
+   "resume": "Karl-Anthony Towns et Andre Drummond ont repris l'entraînement et devraient rejouer dimanche contre Washington, OG Anunoby est incertain. Côté français, Mohamed Diawara a gagné du temps de jeu aux dépens de Pacôme Dadiet.",
+   "fiche": {
+    "quoi": "Les Knicks, sur une série de quatre défaites, récupèrent du monde. Karl-Anthony Towns (douleur au tendon d'Achille droit) et Andre Drummond (commotion, quatre matchs manqués) sont sortis du rapport de blessures et se sont entraînés samedi, selon Jared Schwartz (New York Post), cité par Hoops Rumors. Ils devraient jouer dimanche contre Washington.\nOG Anunoby, gêné aux ischio-jambiers droits, est incertain. Jordan Clarkson reste absent (fasciite plantaire droite). Côté français, Mohamed Diawara est passé devant Pacôme Dadiet dans la rotation lors des deux derniers matchs, rapporte Steve Popper dans un article réservé aux abonnés de Newsday.",
+    "chiffres": [
+     "4 défaites de suite pour New York",
+     "4 matchs manqués par Andre Drummond",
+     "0 lancer franc tenté par Jalen Brunson lors des deux derniers matchs"
+    ],
+    "contexte": "Mike Brown a critiqué le manque de coups de sifflet en faveur de Jalen Brunson, qui n'a pas tiré un lancer franc en deux matchs ; le meneur dit ne pas s'en préoccuper. Les deux jeunes Français, proches en dehors du terrain, se disputent les minutes en fin de rotation.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors (New York Post, Newsday)",
+      "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-towns-drummond-anunoby-brunson-diawara-dadiet.html"
+     }
+    ]
+   },
+   "categories": [
+    "blessures",
+    "francais"
+   ],
+   "equipes": [
+    "New York Knicks",
+    "Washington Wizards"
+   ],
+   "joueurs": [
+    "Karl-Anthony Towns",
+    "Andre Drummond",
+    "OG Anunoby",
+    "Mohamed Diawara",
+    "Pacôme Dadiet",
+    "Jalen Brunson"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-towns-drummond-anunoby-brunson-diawara-dadiet.html",
+   "date": "2026-12-06",
+   "ajouteLe": "2026-12-06T07:53"
+  },
+  {
+   "id": "2026-12-06-tatum-convalescence",
+   "titre": "Jayson Tatum se sent encore en convalescence",
+   "resume": "Revenu d'une rupture du tendon d'Achille, Jayson Tatum tourne à 26 points de moyenne mais estime ne pas avoir terminé sa récupération, selon le Boston Globe.",
+   "fiche": {
+    "quoi": "Dix mois après sa rupture du tendon d'Achille, Jayson Tatum affiche 26,0 points, 7,2 rebonds et 6,9 passes en 20 matchs, pour 34,7 minutes par rencontre. Il estime pourtant être encore en phase de récupération, selon Adam Himmelsbach dans un article réservé aux abonnés du Boston Globe, résumé par Hoops Rumors.\nSamedi, il a encore mené Boston en demi-finale de la NBA Cup avec 27 points à Detroit.",
+    "chiffres": [
+     "26,0 points, 7,2 rebonds, 6,9 passes en 20 matchs",
+     "34,7 minutes par match",
+     "27 points samedi à Detroit"
+    ],
+    "contexte": "Boston est à 15-8 après sa victoire en quart de finale et affrontera Atlanta mardi pour une place en finale de la NBA Cup.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors (Boston Globe)",
+      "url": "https://www.hoopsrumors.com/2026/12/celtics-notes-tatum-conley-nba-cup-t-murphy.html"
+     },
+     {
+      "nom": "Basket USA",
+      "url": "https://www.basketusa.com/news/969608/jayson-tatum-et-les-celtics-font-leur-loi-a-detroit/"
+     }
+    ]
+   },
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "Boston Celtics"
+   ],
+   "joueurs": [
+    "Jayson Tatum"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/celtics-notes-tatum-conley-nba-cup-t-murphy.html",
+   "date": "2026-12-06",
+   "ajouteLe": "2026-12-06T07:53"
+  },
+  {
+   "id": "2026-12-06-celtics-trey-murphy-cout",
+   "titre": "Trey Murphy III coûterait au moins deux premiers tours à Boston",
+   "resume": "Selon Brian Robb (MassLive), un échange pour Trey Murphy III demanderait aux Celtics au moins deux futurs premiers tours de draft, et son salaire les enfoncerait dans la taxe de luxe.",
+   "fiche": {
+    "quoi": "L'ailier des Pelicans Trey Murphy III est régulièrement cité comme une cible possible pour Boston. Brian Robb (MassLive), cité par Hoops Rumors, estime qu'il faudrait au moins deux futurs premiers tours de draft pour l'obtenir.\nSon salaire de 27 millions de dollars ferait aussi grimper la facture : les Celtics s'enfonceraient nettement dans la taxe de luxe et perdraient toute chance de remettre à zéro, cette saison, le compteur de la taxe pour récidive.",
+    "chiffres": [
+     "27 M$ : le salaire de Trey Murphy III",
+     "2 premiers tours au minimum, selon MassLive"
+    ],
+    "contexte": "Les Celtics (15-8) viennent de se qualifier pour les demi-finales de la NBA Cup avec un effectif au complet, selon MassLive. La Nouvelle-Orléans, 7-16 au moment de l'échange de Dejounte Murray, a déjà commencé à bouger.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors (MassLive)",
+      "url": "https://www.hoopsrumors.com/2026/12/celtics-notes-tatum-conley-nba-cup-t-murphy.html"
+     },
+     {
+      "nom": "Hoops Rumors (échange Green-Murray)",
+      "url": "https://www.hoopsrumors.com/2026/12/suns-trading-jalen-green-to-pelicans-for-dejounte-murray-draft-picks.html"
+     }
+    ]
+   },
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Boston Celtics",
+    "New Orleans Pelicans"
+   ],
+   "joueurs": [
+    "Trey Murphy III"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/celtics-notes-tatum-conley-nba-cup-t-murphy.html",
+   "date": "2026-12-06",
+   "ajouteLe": "2026-12-06T07:53"
+  },
+  {
+   "id": "2026-12-06-josh-green-cheville",
+   "titre": "Jazz : Josh Green absent au moins dix jours",
+   "resume": "Touché à la cheville droite mardi contre Golden State, Josh Green sera réévalué dans dix jours, selon le Salt Lake Tribune. L'infirmerie du Jazz continue de se remplir.",
+   "fiche": {
+    "quoi": "Josh Green s'est fait une entorse de la cheville droite mardi contre Golden State, après seulement trois minutes de jeu dans le premier quart-temps. Il sera réévalué dans dix jours, selon Shreyas Laddha (Salt Lake Tribune), cité par Hoops Rumors.",
+    "chiffres": [
+     "10 jours avant une nouvelle évaluation",
+     "13 titularisations en 20 matchs",
+     "4,4 points en 19,9 minutes de moyenne"
+    ],
+    "contexte": "Utah compte déjà plusieurs absents : Lauri Markkanen (deux fractures sans déplacement à la main droite) et Jaren Jackson Jr. (ligament collatéral médial du genou rompu, absent au moins jusqu'à la deuxième quinzaine de décembre). Svi Mykhailiuk (mollet gauche) manquera le match de dimanche contre Milwaukee.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors (Salt Lake Tribune)",
+      "url": "https://hoopsrumors.com/2026/12/utahs-josh-green-to-miss-at-least-10-days-with-sprained-ankle.html"
+     }
+    ]
+   },
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "Utah Jazz"
+   ],
+   "joueurs": [
+    "Josh Green",
+    "Lauri Markkanen",
+    "Jaren Jackson Jr."
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://hoopsrumors.com/2026/12/utahs-josh-green-to-miss-at-least-10-days-with-sprained-ankle.html",
+   "date": "2026-12-06",
+   "ajouteLe": "2026-12-06T07:53"
+  },
+  {
    "id": "2026-12-05-sengun-portrait",
    "titre": "Alperen Sengun, le pivot qui a pris les clés de Houston",
    "resume": "Désigné « surcoté » au printemps, le Turc signe le meilleur début de saison de sa carrière : 22,1 points, 7,2 passes et des pourcentages jamais vus chez lui. Portrait d'un pivot devenu le premier distributeur d'une équipe à 17-5.",
@@ -532,7 +1026,6 @@
    "langue": "fr",
    "url": "https://www.basketusa.com/news/968654/les-rockets-senvolent-grace-a-leur-cohesion/",
    "date": "2026-12-05",
-   "une": true,
    "ajouteLe": "2026-12-05T23:20",
    "papier": {
     "chapo": "En mai, Houston sortait des playoffs face aux Lakers et Alperen Sengun héritait, dans un sondage anonyme de The Athletic, de l'étiquette de joueur le plus surcoté de la ligue. Six mois plus tard, le pivot turc tourne à 22,1 points, 8,9 rebonds et 7,2 passes décisives, et les Rockets affichent 17 victoires pour 5 défaites. La question n'est plus de savoir s'il mérite son statut, mais jusqu'où ce pivot qui fait jouer les autres peut porter Houston.",
@@ -735,20 +1228,18 @@
    "titre": "Sixers : Jaylen Brown et Dean Wade se rapprochent",
    "resume": "Selon Nick Nurse, Jaylen Brown et Dean Wade, gênés aux ischio-jambiers gauches, sont proches d'un retour. Philadelphie ne rejoue pas avant mardi.",
    "fiche": {
-    "quoi": "Jaylen Brown et Dean Wade, tous deux touchés aux ischio-jambiers gauches, sont proches d'un retour, a indiqué Nick Nurse, cité par Hoops Rumors. L'entraîneur des Sixers veut d'abord les voir disputer une ou deux oppositions à l'entraînement. Philadelphie ne rejoue pas avant mardi au plus tôt.",
+    "quoi": "Jaylen Brown et Dean Wade, tous deux gênés aux ischio-jambiers gauches, sont proches d'un retour, a indiqué Nick Nurse, selon Adam Aaronson (PhillyVoice), cité par Hoops Rumors. Ni l'un ni l'autre n'a encore disputé d'opposition à l'entraînement.\nPhiladelphie ne rejoue pas avant mardi au plus tôt.",
     "chiffres": [
-     "107-98 : l'élimination en quart de NBA Cup contre Atlanta",
-     "28 points pour LeBron James dans ce match"
+     "107-98 : l'élimination des Sixers contre Atlanta en quart de NBA Cup",
+     "Mardi au plus tôt : le prochain match de Philadelphie"
     ],
-    "contexte": "Les Sixers viennent d'être sortis de la NBA Cup par Atlanta, après avoir mené de 13 points en seconde période. La pause de plusieurs jours doit permettre à Brown et Wade de terminer leur réathlétisation.",
+    "contexte": "Les Sixers sortent d'une élimination en quart de finale de la NBA Cup contre Atlanta. Les jours sans match doivent permettre à Brown et Wade de franchir les dernières étapes, tandis que l'équipe cherche aussi un renfort au poste de pivot, selon la presse de Philadelphie.",
+    "analyse": "Le retour de Brown changerait la hiérarchie offensive des Sixers, qui ont dû compenser son absence par une charge accrue sur leurs autres créateurs. Celui de Wade apporterait de la taille et de la défense sur les ailes.\nLa prudence de Nick Nurse se comprend : une rechute aux ischio-jambiers coûterait plus cher qu'une semaine d'attente supplémentaire.",
+    "suite": "Brown et Wade doivent d'abord passer par des oppositions à l'entraînement. Leur retour pourrait intervenir la semaine prochaine.",
     "sources": [
      {
-      "nom": "Hoops Rumors",
+      "nom": "Hoops Rumors (PhillyVoice)",
       "url": "https://www.hoopsrumors.com/2026/12/injury-notes-dort-harris-sixers-trail-blazers.html"
-     },
-     {
-      "nom": "Hoops Rumors (quarts de finale)",
-      "url": "https://www.hoopsrumors.com/2026/12/hawks-spurs-advance-to-nba-cup-semifinals.html"
      },
      {
       "nom": "Basket USA",
@@ -777,24 +1268,27 @@
    "titre": "Portland sans Lillard, Holiday et Williams incertains face à Memphis",
    "resume": "Pour le quart de NBA Cup contre Memphis, les Blazers doivent déjà faire sans Damian Lillard, absent pour un cinquième match de suite. Jrue Holiday et Robert Williams III sont incertains.",
    "fiche": {
-    "quoi": "Portland reçoit Memphis dans la nuit de samedi à dimanche (4h, heure de Paris) en quart de finale de la NBA Cup. Damian Lillard est forfait pour la gestion de son mollet droit, son cinquième match d'absence d'affilée, selon Marc Stein cité par Hoops Rumors. Jrue Holiday (épaule gauche) et Robert Williams III (maladie) sont incertains.",
+    "quoi": "Pour son quart de finale de NBA Cup contre Memphis, Portland était privé de Damian Lillard, ménagé pour son mollet droit (cinquième absence de suite), selon Marc Stein, cité par Hoops Rumors. Jrue Holiday (épaule gauche) et Robert Williams III (malade) étaient incertains.\nMise à jour : les Blazers ont perdu 102-88 et sont éliminés.",
     "chiffres": [
      "5e match de suite manqué par Lillard",
-     "4h : coup d'envoi à Paris (22h sur la côte Est)"
+     "102-88 : la défaite de Portland contre Memphis",
+     "15 sur 47 à trois points pour les Blazers"
     ],
-    "contexte": "Le vainqueur affrontera San Antonio mardi en demi-finale, après la victoire des Spurs à Dallas. Privés de Lillard, les Blazers pourraient aussi devoir se passer de Holiday.",
+    "contexte": "Portland avait gagné cinq de ses six matchs avant ce quart. Sans Lillard, les Blazers se sont appuyés sur Ja Morant (26 points) et Deni Avdija (23), mais ont tiré à 36 % face à la défense de Memphis.",
+    "analyse": "L'absence de Lillard a pesé sur la création : derrière Morant et Avdija, seul Scoot Henderson a vraiment apporté du banc. Face à une défense qui les a poussés à tirer de loin, les Blazers ont manqué d'un deuxième meneur capable de casser la pression.\nLa gestion prudente du mollet de Lillard reste logique sur une saison longue, mais elle a coûté cher dans un match à élimination.",
+    "suite": "Memphis affronte San Antonio mardi en demi-finale. Portland attend des nouvelles de Lillard et de Holiday pour la suite de la saison régulière.",
     "sources": [
      {
       "nom": "Hoops Rumors",
       "url": "https://www.hoopsrumors.com/2026/12/injury-notes-dort-harris-sixers-trail-blazers.html"
      },
      {
-      "nom": "CBS Sports (programme)",
-      "url": "https://www.cbssports.com/nba/schedule/20261205/"
+      "nom": "Basket USA",
+      "url": "https://basketusa.com/news/969616/les-grizzlies-etouffent-les-blazerspour-retrouver-les-spurs-en-demi-finale"
      },
      {
-      "nom": "Hoops Rumors (quarts de finale)",
-      "url": "https://www.hoopsrumors.com/2026/12/hawks-spurs-advance-to-nba-cup-semifinals.html"
+      "nom": "NBA.com",
+      "url": "https://www.nba.com/news/emirates-nba-cup-quarterfinals-celtics-pistons-grizzlies-blazers-live-updates"
      }
     ]
    },
@@ -822,25 +1316,27 @@
    "titre": "NBA Cup : en cas de victoire, Detroit jouerait sa demi-finale mercredi",
    "resume": "Si les Pistons battent Boston cette nuit, leur demi-finale contre Atlanta aurait lieu mercredi et non mardi, la salle de Detroit étant indisponible. Les deux demies se joueraient mardi en cas de victoire des Celtics.",
    "fiche": {
-    "quoi": "La date de la demi-finale de l'Est dépend du résultat de Pistons-Celtics, cette nuit à 1h30 (heure de Paris). En cas de victoire de Detroit, le match contre Atlanta se jouerait mercredi, la Little Caesars Arena étant indisponible mardi, selon Anthony Gharib d'ESPN, cité par Hoops Rumors. Si Boston l'emporte, les deux demi-finales auront lieu mardi.",
+    "quoi": "Avant le quart de finale, la date de la demi-finale de l'Est dépendait du résultat de Pistons-Celtics : en cas de victoire de Detroit, le match contre Atlanta aurait été décalé à mercredi, selon Anthony Gharib d'ESPN, cité par Hoops Rumors.\nMise à jour : Boston a gagné 117-103 à Detroit. Les deux demi-finales se jouent donc mardi 8 décembre, Atlanta-Boston et Memphis-San Antonio.",
     "chiffres": [
-     "14-7 : le bilan de Detroit, deuxième ex aequo à l'Est (ESPN)",
-     "121-113 : victoire des Pistons contre Boston le 20 octobre",
-     "6e match de suite manqué par Cade Cunningham"
+     "117-103 : la victoire de Boston à Detroit",
+     "6e match de suite manqué par Cade Cunningham",
+     "8 décembre : date des deux demi-finales"
     ],
-    "contexte": "Detroit reçoit sans Cade Cunningham, forfait pour une tendinopathie du genou droit. Les Pistons avaient battu les Celtics lors du match d'ouverture de la saison.",
+    "contexte": "Detroit recevait sans Cade Cunningham, forfait pour une tendinopathie du genou droit, ni Jalen Duren, touché à la cheville. Les Pistons avaient gagné cinq de leurs six matchs sans leur meneur avant ce quart, mais ont lâché prise au troisième quart-temps, encaissant 38 points.",
+    "analyse": "Le scénario du décalage n'aura pas servi : Boston a fait respecter son effectif complet face à des Pistons trop diminués. La question de la salle, indisponible mardi à Detroit, ne se posera plus.\nPour Detroit, l'élimination laisse surtout une interrogation sur la durée de l'absence de Cunningham, dont dépend l'essentiel de la création offensive de l'équipe.",
+    "suite": "Les demi-finales ont lieu mardi 8 décembre, dans la nuit de mardi à mercredi en France. La finale est prévue le vendredi 11 décembre à Indianapolis.",
     "sources": [
      {
       "nom": "Hoops Rumors",
       "url": "https://www.hoopsrumors.com/2026/12/central-notes-cunningham-pistons-stewart-haliburton-siakam.html"
      },
      {
-      "nom": "ESPN (Vincent Goodwill)",
-      "url": "https://www.espn.com/nba/story/_/id/50687378/pistons-cade-cunningham-nba-cup-game-vs-celtics"
+      "nom": "Basket USA",
+      "url": "https://www.basketusa.com/news/969608/jayson-tatum-et-les-celtics-font-leur-loi-a-detroit/"
      },
      {
-      "nom": "CBS Sports (programme)",
-      "url": "https://www.cbssports.com/nba/schedule/20261205/"
+      "nom": "Basket Session",
+      "url": "https://www.basketsession.com/NBA/cqfr-nba-tatum-et-boston-au-rendez-vous-memphis-defiera-wembanyama-et-les-spurs-788596/"
      }
     ]
    },
@@ -1414,19 +1910,26 @@
    "titre": "Blazers : pas de Damian Lillard pour le quart contre Memphis",
    "resume": "Portland jouera son quart de finale de NBA Cup sans Damian Lillard, ménagé pour son mollet droit. Jrue Holiday et Robert Williams sont incertains.",
    "fiche": {
-    "quoi": "Damian Lillard ne jouera pas samedi soir le quart de finale de NBA Cup face à Memphis, a indiqué Marc Stein. Les Blazers gèrent une gêne au mollet droit ; ce sera son cinquième match d'absence consécutif.\nJrue Holiday (épaule gauche) et Robert Williams (malade) sont annoncés incertains.",
+    "quoi": "Damian Lillard n'a pas joué le quart de finale de NBA Cup contre Memphis, a indiqué Marc Stein, cité par Hoops Rumors. Les Blazers gèrent une gêne à son mollet droit ; c'était sa cinquième absence de suite.\nJrue Holiday (épaule gauche) et Robert Williams (malade) étaient annoncés incertains. Portland a perdu 102-88.",
     "chiffres": [
-     "5e absence de suite pour Lillard"
+     "5e absence de suite pour Lillard",
+     "102-88 : la défaite de Portland en quart"
     ],
-    "contexte": "Portland s'est qualifié en battant Golden State 116-94. Le vainqueur de ce quart affrontera San Antonio en demi-finale mardi. En coulisses, le président Dewayne Hankins quitte le club fin décembre.",
+    "contexte": "Portland s'était qualifié en battant Golden State 116-94. Sans Lillard, les Blazers ont été éliminés par Memphis, qui affronte San Antonio en demi-finale.",
+    "analyse": "Le mollet de Lillard est géré avec prudence, signe que Portland pense à la saison entière plutôt qu'à la seule NBA Cup.\nLe prix de cette prudence s'est vu samedi : sans son meneur, l'attaque des Blazers a manqué de solutions face à la défense de Memphis.",
+    "suite": "La suite dépendra de l'évolution de son mollet, que Portland n'a pas assortie d'un calendrier de retour.",
     "sources": [
      {
       "nom": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/"
+      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-dort-harris-sixers-trail-blazers.html"
      },
      {
       "nom": "KSL (AP)",
       "url": "https://www.ksl.com/article/51648506/trail-blazers-beat-the-warriors-116-94-to-advance-to-the-nba-cup-quarterfinals"
+     },
+     {
+      "nom": "Basket USA",
+      "url": "https://basketusa.com/news/969616/les-grizzlies-etouffent-les-blazerspour-retrouver-les-spurs-en-demi-finale"
      }
     ]
    },
@@ -3053,5 +3556,15 @@
    "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals"
   }
  ],
- "diffuseurs": {}
+ "diffuseurs": {
+  "2026-12-05|Detroit Pistons": "Prime Video",
+  "2026-12-05|Portland Trail Blazers": "Prime Video",
+  "2026-12-06|Houston Rockets": "beIN SPORTS 2",
+  "2026-12-07|Indiana Pacers": "beIN SPORTS 1",
+  "2026-12-10|Miami Heat": "beIN SPORTS 1",
+  "2026-12-13|Oklahoma City Thunder": "Prime Video",
+  "2026-12-18|Miami Heat": "Prime Video",
+  "2026-12-23|Los Angeles Lakers": "Prime Video",
+  "2026-12-23|Philadelphia 76ers": "Prime Video"
+ }
 }
