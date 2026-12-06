@@ -36,14 +36,20 @@
     {
      "id": "p2-mes-equipes",
      "titre": "Mes équipes",
-     "statut": "proposée",
-     "retour": ""
+     "statut": "idée reprise",
+     "retour": "Frédéric, 6 déc. : « avoir la possibilité de regarder son équipe aussi je trouve ça intéressant », sous forme d'une rubrique Équipe entre Le fil et Stats : reprise dans p4."
     },
     {
      "id": "p3-nuit-30-secondes",
      "titre": "La nuit en 30 secondes",
+     "statut": "retenue",
+     "retour": "Frédéric, 6 déc. : « c'est génial la maquette 3 avec les stories, je valide complètement ! » À appliquer à sa demande, avec l'onglet Équipe (p4)."
+    },
+    {
+     "id": "p4-stories-equipe",
+     "titre": "Les stories + un onglet Équipe",
      "statut": "proposée",
-     "retour": ""
+     "retour": "Faite le 6 déc. après le retour de Frédéric : stories de p3 + onglet Équipe (articles, vidéos, calendrier de l'équipe choisie) entre Le fil et Stats."
     }
    ]
   }

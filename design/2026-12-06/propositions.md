@@ -35,3 +35,11 @@ Maquette : 2026-12-06-p3-nuit-30-secondes.html
 - https://www.tubefilter.com/2025/08/19/espn-app-tiktok-style-feed-sports-center/
 - https://screensdesign.com/showcase/the-athletic-sports-news
 - https://www.cbnews.fr/node/44006
+
+## Retour de Frédéric (6 décembre, dans la session)
+« c'est génial la maquette 3 avec les stories, je valide complètement ! » ; intéressé par le suivi d'une équipe, sous forme d'une rubrique Équipe entre Le fil et Stats avec tous les articles, vidéos et le calendrier de l'équipe choisie.
+Statuts : p3 retenue ; p2 idée reprise dans p4.
+
+## p4-stories-equipe — Les stories + un onglet Équipe (effort moyen à gros)
+Stories de p3 (avec un bouton « ▶ Le résumé » dans la story d'un match quand la vidéo existe) et un sixième onglet « Équipe » entre Le fil et Stats : choix de l'équipe la première fois (mémorisé dans le navigateur), puis page équipe avec raccourcis Infos / Vidéos / Matchs, bouton « La story <équipe> », vidéos de l'équipe, et ce qu'a déjà la page équipe (bilan, résultat de la nuit, leaders, calendrier, résultats et feuilles de match, toutes ses infos). « Changer d'équipe » toujours disponible.
+Maquette : 2026-12-06-p4-stories-equipe.html (sans les données Basketball-Reference ; prochains matchs tirés du programme télé dans la maquette, du calendrier dans l'appli).
