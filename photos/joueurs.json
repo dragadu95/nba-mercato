@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-05",
+ "maj": "2026-12-06",
  "source": "Wikimedia Commons (photos d'action) et photo principale des fiches Wikidata (portraits), licences CC0, domaine public, CC BY et CC BY-SA uniquement",
  "joueurs": {
   "AJ Dybantsa": {
@@ -178,6 +178,34 @@
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    }
   },
+  "Ausar Thompson": {
+   "joueur": "Ausar Thompson",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Ausar_Thompson_free_throw_1252026.jpg/1280px-Ausar_Thompson_free_throw_1252026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Ausar_Thompson_free_throw_1252026.jpg",
+   "auteur": "Pikraken",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2026-01-25",
+   "titre": "File:Ausar Thompson free throw 1252026.jpg",
+   "alt": "Ausar Thompson en match",
+   "credit": "Photo : Pikraken, CC BY 4.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-06",
+   "portrait": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Ausar_Thompson_on_Bench_1262025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "lien": "https://commons.wikimedia.org/wiki/File:Ausar_Thompson_on_Bench_1262025.jpg",
+    "auteur": "Pikraken",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "titre": "File:Ausar Thompson on Bench 1262025.jpg",
+    "wikidata": "Q114433117",
+    "v": 2,
+    "alt": "Portrait de Ausar Thompson",
+    "credit": "Photo : Pikraken, CC0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
   "Bones Hyland": {
    "joueur": "Bones Hyland",
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Nahshon_Hyland_Trent_Buttrick.jpg/1280px-Nahshon_Hyland_Trent_Buttrick.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -239,6 +267,24 @@
    "portrait": null,
    "pv": 3
   },
+  "Cam Spencer": {
+   "aucune": true,
+   "verifie": "2026-12-06",
+   "portrait": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/SpencerWH.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "lien": "https://commons.wikimedia.org/wiki/File:SpencerWH.jpg",
+    "auteur": "The White House",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "titre": "File:SpencerWH.jpg",
+    "wikidata": "Q100925863",
+    "v": 2,
+    "alt": "Portrait de Cam Spencer",
+    "credit": "Photo : The White House, Public domain, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
   "Cam Thomas": {
    "joueur": "Cam Thomas",
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Cameron_Thomas.jpg/1280px-Cameron_Thomas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -263,6 +309,62 @@
     "v": 2,
     "alt": "Portrait de Cam Thomas",
     "credit": "Photo : CCS Pictures, CC BY-SA 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
+  "Cameron Johnson": {
+   "joueur": "Cameron Johnson",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Knicks_vs_Nets_%28Claxton%2C_DiVincenzo%2C_Johnson%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "lien": "https://commons.wikimedia.org/wiki/File:Knicks_vs_Nets_(Claxton,_DiVincenzo,_Johnson).jpg",
+   "auteur": "Saggittarius A",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2024-03-23",
+   "titre": "File:Knicks vs Nets (Claxton, DiVincenzo, Johnson).jpg",
+   "alt": "Cameron Johnson en match",
+   "credit": "Photo : Saggittarius A, CC BY 4.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-06",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Cameron_Johnson.jpg/500px-Cameron_Johnson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Cameron_Johnson.jpg",
+    "auteur": "Hayden Schiff",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "titre": "File:Cameron Johnson.jpg",
+    "wikidata": "Q54860931",
+    "v": 2,
+    "alt": "Portrait de Cameron Johnson",
+    "credit": "Photo : Hayden Schiff, CC BY 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
+  "Collin Murray-Boyles": {
+   "joueur": "Collin Murray-Boyles",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Collin_Murray-Boyles.jpg/1280px-Collin_Murray-Boyles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Collin_Murray-Boyles.jpg",
+   "auteur": "Gamecock Central",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2024-03-01",
+   "titre": "File:Collin Murray-Boyles.jpg",
+   "alt": "Collin Murray-Boyles en match",
+   "credit": "Photo : Gamecock Central, CC BY-SA 2.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-06",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Collin_Murray-Boyles.jpg/500px-Collin_Murray-Boyles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Collin_Murray-Boyles.jpg",
+    "auteur": "Gamecock Central",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "titre": "File:Collin Murray-Boyles.jpg",
+    "wikidata": "Q124788522",
+    "v": 2,
+    "alt": "Portrait de Collin Murray-Boyles",
+    "credit": "Photo : Gamecock Central, CC BY-SA 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
    "pv": 3
@@ -539,6 +641,34 @@
    },
    "pv": 3
   },
+  "Deni Avdija": {
+   "joueur": "Deni Avdija",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Deni_Avdija_2022_%2852380408867%29.jpg/1280px-Deni_Avdija_2022_%2852380408867%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Deni_Avdija_2022_(52380408867).jpg",
+   "auteur": "All-Pro Reels from District of Columbia, USA",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2022-09-23",
+   "titre": "File:Deni Avdija 2022 (52380408867).jpg",
+   "alt": "Deni Avdija en match",
+   "credit": "Photo : All-Pro Reels from District of Columbia, USA, CC BY-SA 2.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-06",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Deni_Avdija_1_%28cropped%29.jpg/500px-Deni_Avdija_1_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Deni_Avdija_1_(cropped).jpg",
+    "auteur": "All-Pro Reels",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "titre": "File:Deni Avdija 1 (cropped).jpg",
+    "wikidata": "Q42302125",
+    "v": 2,
+    "alt": "Portrait de Deni Avdija",
+    "credit": "Photo : All-Pro Reels, CC BY-SA 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
   "Desmond Bane": {
    "joueur": "Desmond Bane",
    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Desmond_Bane%2C_Magic_vs_Raptors.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -565,6 +695,34 @@
     "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    }
+  },
+  "Devin Booker": {
+   "joueur": "Devin Booker",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Devin_Booker_31_FC_Bayern_M%C3%BCnchen_%28Basketball%29_20241112_%286%29.jpg/1280px-Devin_Booker_31_FC_Bayern_M%C3%BCnchen_%28Basketball%29_20241112_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Devin_Booker_31_FC_Bayern_M%C3%BCnchen_(Basketball)_20241112_(6).jpg",
+   "auteur": "Zafer",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "date": "12 Novembe",
+   "titre": "File:Devin Booker 31 FC Bayern München (Basketball) 20241112 (6).jpg",
+   "alt": "Devin Booker en match",
+   "credit": "Photo : Zafer, CC BY 4.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-06",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Devin_Booker_%2830362063153%29_%28cropped%29.jpg/500px-Devin_Booker_%2830362063153%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Devin_Booker_(30362063153)_(cropped).jpg",
+    "auteur": "Keith Allison from Hanover, MD, USA",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "titre": "File:Devin Booker (30362063153) (cropped).jpg",
+    "wikidata": "Q20031362",
+    "v": 2,
+    "alt": "Portrait de Devin Booker",
+    "credit": "Photo : Keith Allison from Hanover, MD, USA, CC BY-SA 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
   },
   "Devin Vassell": {
    "joueur": "Devin Vassell",
@@ -845,6 +1003,34 @@
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    }
   },
+  "Immanuel Quickley": {
+   "joueur": "Immanuel Quickley",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Immanuel_Quickley.jpg/1280px-Immanuel_Quickley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Immanuel_Quickley.jpg",
+   "auteur": "Thomas Savoja",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2019-03-23",
+   "titre": "File:Immanuel Quickley.jpg",
+   "alt": "Immanuel Quickley en match",
+   "credit": "Photo : Thomas Savoja, CC BY 2.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-06",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Immanuel_Quickley.jpg/500px-Immanuel_Quickley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Immanuel_Quickley.jpg",
+    "auteur": "Thomas Savoja",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "titre": "File:Immanuel Quickley.jpg",
+    "wikidata": "Q55433150",
+    "v": 2,
+    "alt": "Portrait de Immanuel Quickley",
+    "credit": "Photo : Thomas Savoja, CC BY 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
   "Isaiah Stewart": {
    "joueur": "Isaiah Stewart",
    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Isaiah_Stewart_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -869,6 +1055,62 @@
     "v": 2,
     "alt": "Portrait de Isaiah Stewart",
     "credit": "Photo : The Hoosier from Bloomington, IN, United States, CC BY-SA 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
+  "Ja Morant": {
+   "joueur": "Ja Morant",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Ja_Morant_%2851915910464%29.jpg/1280px-Ja_Morant_%2851915910464%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Ja_Morant_(51915910464).jpg",
+   "auteur": "Erik Drost",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2022-02-20",
+   "titre": "File:Ja Morant (51915910464).jpg",
+   "alt": "Ja Morant en match",
+   "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-06",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Ja_Morant_2021.jpg/500px-Ja_Morant_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Ja_Morant_2021.jpg",
+    "auteur": "All-Pro Reels",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "titre": "File:Ja Morant 2021.jpg",
+    "wikidata": "Q59656031",
+    "v": 2,
+    "alt": "Portrait de Ja Morant",
+    "credit": "Photo : All-Pro Reels, CC BY-SA 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
+  "Jalen Brunson": {
+   "joueur": "Jalen Brunson",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Jalen_Brunson_2023_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "lien": "https://commons.wikimedia.org/wiki/File:Jalen_Brunson_2023_(cropped).jpg",
+   "auteur": "Erik Drost",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2023-04-26",
+   "titre": "File:Jalen Brunson 2023 (cropped).jpg",
+   "alt": "Jalen Brunson en match",
+   "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-06",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Jalen_Brunson_2023_%28cropped%29.jpg/500px-Jalen_Brunson_2023_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Jalen_Brunson_2023_(cropped).jpg",
+    "auteur": "Erik Drost",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "titre": "File:Jalen Brunson 2023 (cropped).jpg",
+    "wikidata": "Q17305725",
+    "v": 2,
+    "alt": "Portrait de Jalen Brunson",
+    "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
    "pv": 3
@@ -927,6 +1169,34 @@
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    }
   },
+  "Jalen Smith": {
+   "joueur": "Jalen Smith",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Jalen_Smith_dunk.jpg/1280px-Jalen_Smith_dunk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Jalen_Smith_dunk.jpg",
+   "auteur": "Alexander Jonesi",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2020-01-07",
+   "titre": "File:Jalen Smith dunk.jpg",
+   "alt": "Jalen Smith en match",
+   "credit": "Photo : Alexander Jonesi, CC BY-SA 2.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-06",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Jalen_Smith_at_the_line_%28cropped%29.jpg/500px-Jalen_Smith_at_the_line_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Jalen_Smith_at_the_line_(cropped).jpg",
+    "auteur": "File:Jalen Smith at the line.jpg : Alexander Jonesi derivative work: Shakeydeal33",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "titre": "File:Jalen Smith at the line (cropped).jpg",
+    "wikidata": "Q56250275",
+    "v": 2,
+    "alt": "Portrait de Jalen Smith",
+    "credit": "Photo : File:Jalen Smith at the line.jpg : Alexander Jonesi derivative work: Shakeydeal3, CC BY-SA 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
   "Jamal Murray": {
    "joueur": "Jamal Murray",
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Jamal_Murray_free_throw.jpg/1280px-Jamal_Murray_free_throw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -978,6 +1248,24 @@
     "v": 2,
     "alt": "Portrait de James Harden",
     "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
+  "Jaren Jackson Jr.": {
+   "aucune": true,
+   "verifie": "2026-12-06",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/20170329_MCDAAG_Jaren_Jackson_Jr._inbounds.jpg/500px-20170329_MCDAAG_Jaren_Jackson_Jr._inbounds.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:20170329_MCDAAG_Jaren_Jackson_Jr._inbounds.jpg",
+    "auteur": "TonyTheTiger",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "titre": "File:20170329 MCDAAG Jaren Jackson Jr. inbounds.jpg",
+    "wikidata": "Q28450897",
+    "v": 2,
+    "alt": "Portrait de Jaren Jackson Jr.",
+    "credit": "Photo : TonyTheTiger, CC BY-SA 4.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
    "pv": 3
@@ -1035,6 +1323,52 @@
     "credit": "Photo : Keith Allison from Hanover, MD, USA, CC BY-SA 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    }
+  },
+  "Jayson Tatum": {
+   "joueur": "Jayson Tatum",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Joe_Mazzulla_Jayson_Tatum.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "lien": "https://commons.wikimedia.org/wiki/File:Joe_Mazzulla_Jayson_Tatum.png",
+   "auteur": "Boston Celtics",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2022-10-06",
+   "titre": "File:Joe Mazzulla Jayson Tatum.png",
+   "alt": "Jayson Tatum en match",
+   "credit": "Photo : Boston Celtics, CC BY 3.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-06",
+   "portrait": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Jayson_Tatum_%2851687926198%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "lien": "https://commons.wikimedia.org/wiki/File:Jayson_Tatum_(51687926198)_(cropped).jpg",
+    "auteur": "Erik Drost",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "titre": "File:Jayson Tatum (51687926198) (cropped).jpg",
+    "wikidata": "Q21623063",
+    "v": 2,
+    "alt": "Portrait de Jayson Tatum",
+    "credit": "Photo : Erik Drost, CC BY-SA 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
+  "Jeremiah Fears": {
+   "aucune": true,
+   "verifie": "2026-12-06",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Jeremiah_Fears_at_Oklahoma.png/500px-Jeremiah_Fears_at_Oklahoma.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Jeremiah_Fears_at_Oklahoma.png",
+    "auteur": "Goldenshoppingbag",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "titre": "File:Jeremiah Fears at Oklahoma.png",
+    "wikidata": "Q131344354",
+    "v": 2,
+    "alt": "Portrait de Jeremiah Fears",
+    "credit": "Photo : Goldenshoppingbag, CC0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
   },
   "Jimmy Butler": {
    "joueur": "Jimmy Butler",
@@ -1151,6 +1485,34 @@
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    }
   },
+  "Jordan Walsh": {
+   "joueur": "Jordan Walsh",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Jordan_Walsh.jpg/1280px-Jordan_Walsh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Jordan_Walsh.jpg",
+   "auteur": "Gamecock Central",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2023-02-04",
+   "titre": "File:Jordan Walsh.jpg",
+   "alt": "Jordan Walsh en match",
+   "credit": "Photo : Gamecock Central, CC BY-SA 2.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-06",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Jordan_Walsh_%28cropped%29.jpg/500px-Jordan_Walsh_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Jordan_Walsh_(cropped).jpg",
+    "auteur": "Gamecock Central",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "titre": "File:Jordan Walsh (cropped).jpg",
+    "wikidata": "Q116763883",
+    "v": 2,
+    "alt": "Portrait de Jordan Walsh",
+    "credit": "Photo : Gamecock Central, CC BY-SA 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
   "Josh Giddey": {
    "joueur": "Josh Giddey",
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Josh_Giddey_%2851915148076%29.jpg/1280px-Josh_Giddey_%2851915148076%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -1175,6 +1537,34 @@
     "v": 2,
     "alt": "Portrait de Josh Giddey",
     "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
+  "Josh Green": {
+   "joueur": "Josh Green",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Josh_Green_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "lien": "https://commons.wikimedia.org/wiki/File:Josh_Green_2026.jpg",
+   "auteur": "Totallynotarandomalt69",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2026-04-04",
+   "titre": "File:Josh Green 2026.jpg",
+   "alt": "Josh Green en match",
+   "credit": "Photo : Totallynotarandomalt69, CC BY 4.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-06",
+   "portrait": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Josh_Green_Arizona.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "lien": "https://commons.wikimedia.org/wiki/File:Josh_Green_Arizona.jpg",
+    "auteur": "Ron Sellers from Alameda, USA",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "titre": "File:Josh Green Arizona.jpg",
+    "wikidata": "Q55102402",
+    "v": 2,
+    "alt": "Portrait de Josh Green",
+    "credit": "Photo : Ron Sellers from Alameda, USA, CC BY 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
    "pv": 3
@@ -1222,6 +1612,34 @@
     "credit": "Photo : All-Pro Reels, CC BY-SA 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    }
+  },
+  "Julian Strawther": {
+   "joueur": "Julian Strawther",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Julian_Strawther.jpg/1280px-Julian_Strawther.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Julian_Strawther.jpg",
+   "auteur": "Steve Cheng, Bruin Report Online",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2021-11-23",
+   "titre": "File:Julian Strawther.jpg",
+   "alt": "Julian Strawther en match",
+   "credit": "Photo : Steve Cheng, Bruin Report Online, CC BY 2.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-06",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Julian_Strawther_%28cropped%29.jpg/500px-Julian_Strawther_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Julian_Strawther_(cropped).jpg",
+    "auteur": "Steve Cheng, Bruin Report Online",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "titre": "File:Julian Strawther (cropped).jpg",
+    "wikidata": "Q106817954",
+    "v": 2,
+    "alt": "Portrait de Julian Strawther",
+    "credit": "Photo : Steve Cheng, Bruin Report Online, CC BY 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
   },
   "Karl-Anthony Towns": {
    "joueur": "Karl-Anthony Towns",
@@ -1429,6 +1847,24 @@
     "credit": "Photo : Fox Life Visuals, CC BY-SA 4.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    }
+  },
+  "Lauri Markkanen": {
+   "aucune": true,
+   "verifie": "2026-12-06",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Lauri_Markkanen%2C_Cavaliers_vs_Rockets_on_December_15%2C_2021_%28cropped%29.jpg/500px-Lauri_Markkanen%2C_Cavaliers_vs_Rockets_on_December_15%2C_2021_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Lauri_Markkanen,_Cavaliers_vs_Rockets_on_December_15,_2021_(cropped).jpg",
+    "auteur": "Erik Drost",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "titre": "File:Lauri Markkanen, Cavaliers vs Rockets on December 15, 2021 (cropped).jpg",
+    "wikidata": "Q19706820",
+    "v": 2,
+    "alt": "Portrait de Lauri Markkanen",
+    "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
   },
   "LeBron James": {
    "joueur": "LeBron James",
@@ -1680,6 +2116,12 @@
    "portrait": null,
    "pv": 3
   },
+  "Mohamed Diawara": {
+   "aucune": true,
+   "verifie": "2026-12-06",
+   "portrait": null,
+   "pv": 3
+  },
   "Moses Moody": {
    "aucune": true,
    "verifie": "2026-12-05",
@@ -1822,6 +2264,24 @@
     "credit": "Photo : Keith Allison: Flickr , e-mail , Twitter , Instagram , website, CC BY-SA 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    }
+  },
+  "Pacôme Dadiet": {
+   "aucune": true,
+   "verifie": "2026-12-06",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/2023-10-07_ratiopharm_Ulm_gegen_ALBA_Berlin_%28Basketball-Bundesliga_2023-24%29_by_Sandro_Halank%E2%80%93067.jpg/500px-2023-10-07_ratiopharm_Ulm_gegen_ALBA_Berlin_%28Basketball-Bundesliga_2023-24%29_by_Sandro_Halank%E2%80%93067.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:2023-10-07_ratiopharm_Ulm_gegen_ALBA_Berlin_(Basketball-Bundesliga_2023-24)_by_Sandro_Halank%E2%80%93067.jpg",
+    "auteur": "Sandro Halank, Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "titre": "File:2023-10-07 ratiopharm Ulm gegen ALBA Berlin (Basketball-Bundesliga 2023-24) by Sandro Halank–067.jpg",
+    "wikidata": "Q116450796",
+    "v": 2,
+    "alt": "Portrait de Pacôme Dadiet",
+    "credit": "Photo : Sandro Halank, Wikimedia Commons, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
   },
   "Paolo Banchero": {
    "aucune": true,
@@ -2127,6 +2587,22 @@
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    }
   },
+  "Spencer Jones": {
+   "joueur": "Spencer Jones",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Spencer_Jones_at_Yankee_game.jpg/1280px-Spencer_Jones_at_Yankee_game.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Spencer_Jones_at_Yankee_game.jpg",
+   "auteur": "J. Passepartout",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2026-09-25",
+   "titre": "File:Spencer Jones at Yankee game.jpg",
+   "alt": "Spencer Jones en match",
+   "credit": "Photo : J. Passepartout, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-06",
+   "portrait": null,
+   "pv": 3
+  },
   "Stephen Curry": {
    "aucune": true,
    "verifie": "2026-12-05",
@@ -2253,6 +2729,12 @@
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    }
   },
+  "Trey Murphy III": {
+   "aucune": true,
+   "verifie": "2026-12-06",
+   "portrait": null,
+   "pv": 3
+  },
   "Tristan da Silva": {
    "joueur": "Tristan da Silva",
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Tristan_da_Silva_watching_an_Eddie_Lampkin_layup_%2853620504522%29.jpg/1280px-Tristan_da_Silva_watching_an_Eddie_Lampkin_layup_%2853620504522%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -2277,6 +2759,34 @@
     "v": 2,
     "alt": "Portrait de Tristan da Silva",
     "credit": "Photo : Jeff Ruane, CC BY 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
+  "Ty Jerome": {
+   "joueur": "Ty Jerome",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/TY_JEROME.jpg/1280px-TY_JEROME.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:TY_JEROME.jpg",
+   "auteur": "SneakinDeacon from New River Valley, Va, United States",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2019-02-18",
+   "titre": "File:TY JEROME.jpg",
+   "alt": "Ty Jerome en match",
+   "credit": "Photo : SneakinDeacon from New River Valley, Va, United States, CC BY-SA 2.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-06",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/TY_JEROME_%28cropped%29.jpg/500px-TY_JEROME_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:TY_JEROME_(cropped).jpg",
+    "auteur": "SneakinDeacon from New River Valley, Va, United States",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "titre": "File:TY JEROME (cropped).jpg",
+    "wikidata": "Q61660709",
+    "v": 2,
+    "alt": "Portrait de Ty Jerome",
+    "credit": "Photo : SneakinDeacon from New River Valley, Va, United States, CC BY-SA 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
    "pv": 3
@@ -2383,6 +2893,34 @@
     "v": 2,
     "alt": "Portrait de Zaccharie Risacher",
     "credit": "Photo : Yoann210, CC BY 4.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
+  "Zach Edey": {
+   "joueur": "Zach Edey",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Zach_Edey.jpg/1280px-Zach_Edey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Zach_Edey.jpg",
+   "auteur": "MGoBlog",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2021-01-22",
+   "titre": "File:Zach Edey.jpg",
+   "alt": "Zach Edey en match",
+   "credit": "Photo : MGoBlog, CC BY-SA 2.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-06",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Zach_Edey_2_%28cropped%29.jpg/500px-Zach_Edey_2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Zach_Edey_2_(cropped).jpg",
+    "auteur": "Alexander Jonesi",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "titre": "File:Zach Edey 2 (cropped).jpg",
+    "wikidata": "Q106817973",
+    "v": 2,
+    "alt": "Portrait de Zach Edey",
+    "credit": "Photo : Alexander Jonesi, CC BY-SA 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
    "pv": 3
