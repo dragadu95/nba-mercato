@@ -444,7 +444,22 @@
    }
   ]
  },
- "videos": [],
+ "videos": [
+  {
+   "titre": "Celtics-Pistons : le résumé",
+   "youtubeId": "y_KCvIepzvw",
+   "chaine": "Prime Video Sport France",
+   "match": "Boston Celtics - Detroit Pistons, 117-103",
+   "date": "2026-12-05"
+  },
+  {
+   "titre": "Grizzlies-Blazers : le résumé",
+   "youtubeId": "-XYqCCkJMGQ",
+   "chaine": "Prime Video Sport France",
+   "match": "Memphis Grizzlies - Portland Trail Blazers, 102-88",
+   "date": "2026-12-05"
+  }
+ ],
  "photos": [
   {
    "url": "https://images.unsplash.com/photo-1546519638-68e109498ffc?fm=jpg&q=70&w=1200&auto=format&fit=crop",
