@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T09:45",
+ "maj": "2026-12-06T12:45",
  "pistes": [
   {
    "id": "2026-12-06-demi-finales-cup-mardi-8",
@@ -21,12 +21,14 @@
     "Jayson Tatum"
    ],
    "faits": [
-    "Demi-finale Boston Celtics à Atlanta Hawks : mardi 8 décembre, 19h00 heure de New York, soit 1h00 à Paris dans la nuit de mardi à mercredi (NBA.com)",
-    "Demi-finale San Antonio Spurs à Memphis Grizzlies : mardi 8 décembre, 21h30 heure de New York, soit 3h30 à Paris (NBA.com)",
     "Finale : vendredi 11 décembre, 20h00 heure de New York (2h00 à Paris samedi 12), à Hinkle Fieldhouse, Indianapolis (NBA.com)",
     "Les quarts et les demi-finales se jouent chez l'équipe la mieux classée ; la finale quitte Las Vegas et se joue pour la première fois dans une salle universitaire (ESPN)",
     "Atlanta avait battu Boston 87-86 à Boston le 27 novembre en phase de groupes (ESPN)",
-    "Attention : la date du 9 décembre circulait en interne ; le 9 est un mercredi, les demi-finales sont bien le mardi 8 (NBA.com)"
+    "Attention : la date du 9 décembre circulait en interne ; le 9 est un mercredi, les demi-finales sont bien le mardi 8 (NBA.com)",
+    "Demi-finales le mardi 8 décembre, chez l'équipe la mieux classée de chaque affiche, et non à Las Vegas (Sports Illustrated)",
+    "Est : Atlanta (tête de série n°2) reçoit Boston (n°4) ; Ouest : Memphis (n°3) reçoit San Antonio (n°4) (Sports Illustrated)",
+    "Finale le vendredi 11 décembre au Hinkle Fieldhouse d'Indianapolis (Sports Illustrated, NBA.com)",
+    "Heures des demi-finales pas encore publiées dans les pages consultées (NBA.com, Sports Illustrated)"
    ],
    "sources": [
     {
@@ -43,10 +45,68 @@
      "nom": "NBA.com",
      "url": "https://www.nba.com/news/emirates-nba-cup-quarterfinals-celtics-pistons-grizzlies-blazers-live-updates",
      "langue": "en"
+    },
+    {
+     "nom": "Sports Illustrated",
+     "url": "https://www.si.com/nba/official-2026-nba-cup-bracket-full-schedule",
+     "langue": "en"
     }
    ],
    "payant": false,
-   "vuLe": "2026-12-06T09:45",
+   "vuLe": "2026-12-06T12:45",
+   "date": "2026-12-06"
+  },
+  {
+   "id": "2026-12-06-curry-scrimmage-incertain",
+   "type": "actu",
+   "titre": "Stephen Curry attendu lundi à La Nouvelle-Orléans",
+   "resume": "Selon Shams Charania d'ESPN, Golden State compte sur le retour de Curry lundi face aux Pelicans, après neuf matchs d'absence. Il sera listé incertain mais devrait jouer, selon Steve Kerr.",
+   "importance": 4,
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "Golden State Warriors",
+    "New Orleans Pelicans"
+   ],
+   "joueurs": [
+    "Stephen Curry",
+    "Steve Kerr"
+   ],
+   "faits": [
+    "Entraînement contrôlé vendredi puis scrimmage de 12 minutes samedi (Parlons Basket)",
+    "Retour attendu lundi 7 décembre à La Nouvelle-Orléans, selon Shams Charania d'ESPN (Hoops Rumors)",
+    "Steve Kerr confirme qu'il voyagera, mais il reste listé incertain (Parlons Basket)",
+    "Retour attendu lundi 7 décembre contre les Pelicans, fin d'une absence de neuf matchs (Shams Charania, ESPN)",
+    "Scrimmage léger vendredi, opposition de 12 minutes samedi, puis voyage avec l'équipe dimanche (ESPN)",
+    "Blessé à l'oblique le 11 novembre à Houston ; Golden State était alors à 8-3 (ESPN)",
+    "Bilan de 3-6 sans lui ; les Warriors sont 9es à l'Ouest à 11-10, avec six déplacements sur les sept prochains matchs (ESPN, Basket USA)",
+    "27,3 points en 26,3 minutes de moyenne avant sa blessure (ESPN, Basket USA)"
+   ],
+   "sources": [
+    {
+     "nom": "Parlons Basket",
+     "url": "https://www.parlons-basket.com/2026/12/06/nba-le-retour-de-stephen-curry-confirme-chez-les-warriors/",
+     "langue": "fr"
+    },
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://hoopsrumors.com/2026/12/warriors-stephen-curry-expected-to-return-on-monday.html",
+     "langue": "en"
+    },
+    {
+     "nom": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50695591/sources-warriors-expect-stephen-curry-back-vs-pelicans",
+     "langue": "en"
+    },
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/969645/stephen-curry-pret-a-remettre-les-warriors-sur-les-rails/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "vuLe": "2026-12-06T12:45",
    "date": "2026-12-06"
   },
   {
@@ -129,7 +189,10 @@
     "San Antonio Spurs à Memphis Grizzlies, mardi 8 décembre (date américaine), 21h30 ET : Prime Video aux États-Unis ; diffuseur français non encore confirmé (NBA.com)",
     "Finale, vendredi 11 décembre (date américaine), 20h00 ET : Prime Video aux États-Unis ; diffuseur français non encore confirmé (NBA.com)",
     "Pour comparaison, les deux quarts du 5 décembre étaient diffusés en France sur Prime Video, à 1h30 et 4h00 (Basket USA, Programme du soir)",
-    "Aucun match beIN SPORTS des 7 prochains soirs trouvé : la grille beIN n'a pas pu être lue (veille du 6 décembre, 9h17)"
+    "Aucun match beIN SPORTS des 7 prochains soirs trouvé : la grille beIN n'a pas pu être lue (veille du 6 décembre, 9h17)",
+    "Demi-finales mardi 8 décembre (date américaine) : Atlanta Hawks - Boston Celtics et Memphis Grizzlies - San Antonio Spurs, diffuseur français et horaires non encore confirmés (Sports Illustrated)",
+    "Finale vendredi 11 décembre (date américaine) à Indianapolis : un encadré de NBA.com annonce une diffusion par Prime Video, à confirmer (NBA.com)",
+    "Programme TV de dicodusport.fr pour les nuits du 6 au 8 décembre non lisible (lecture refusée par le site)"
    ],
    "sources": [
     {
@@ -141,10 +204,15 @@
      "nom": "Basket USA",
      "url": "https://www.basketusa.com/news/969596/programme-du-soir-ja-morant-retrouve-les-grizzlies-avec-une-place-en-demi-finale-en-jeu/",
      "langue": "fr"
+    },
+    {
+     "nom": "Sports Illustrated",
+     "url": "https://www.si.com/nba/official-2026-nba-cup-bracket-full-schedule",
+     "langue": "en"
     }
    ],
    "payant": false,
-   "vuLe": "2026-12-06T09:45",
+   "vuLe": "2026-12-06T12:45",
    "date": "2026-12-06"
   },
   {
@@ -309,7 +377,10 @@
     "Davis vise une prolongation pluriannuelle au maximum (Evan Sidery, relayé par Parlons Basket)",
     "Portland jugé le mieux placé ; Detroit, Toronto et Golden State possibles (Parlons Basket)",
     "Date limite des échanges : 11 février (Parlons Basket)",
-    "Les Warriors disposent de leviers d'échange comme Porzingis et Butler (ESPN, Hoop Collective)"
+    "Les Warriors disposent de leviers d'échange comme Porzingis et Butler (ESPN, Hoop Collective)",
+    "Washington demanderait au moins deux premiers tours plus un joueur utile pour Davis, selon Sean Deveney de Heavy (Yahoo Sports)",
+    "Davis est éligible à une prolongation de 4 ans et 275 M$ ; selon Sam Amick (The Athletic), Golden State ne bougerait qu'en étant prêt à le prolonger (Heavy via Yahoo Sports)",
+    "Chris Mannix (Sports Illustrated) juge un échange avant le 11 février plutôt probable (Heavy via Yahoo Sports)"
    ],
    "sources": [
     {
@@ -321,11 +392,246 @@
      "nom": "ESPN",
      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
      "langue": "en"
+    },
+    {
+     "nom": "Yahoo Sports (Heavy)",
+     "url": "https://sports.yahoo.com/nba/articles/warriors-learn-anthony-davis-asking-191016751.html",
+     "langue": "en"
     }
    ],
    "payant": false,
-   "vuLe": "2026-12-06T09:45",
+   "vuLe": "2026-12-06T12:45",
    "date": "2026-12-06"
+  },
+  {
+   "id": "2026-12-06-murray-debut-houston-ou-okc",
+   "type": "actu",
+   "titre": "Suns : Dejounte Murray incertain pour ses débuts à Houston",
+   "resume": "Dejounte Murray, qui n'a plus joué depuis plus de trois semaines, est incertain pour le match des Suns à Houston dimanche après-midi ; sinon ses débuts auraient lieu jeudi 10 contre Oklahoma City.",
+   "importance": 3,
+   "categories": [
+    "mercato",
+    "blessures"
+   ],
+   "equipes": [
+    "Phoenix Suns",
+    "Houston Rockets",
+    "Oklahoma City Thunder"
+   ],
+   "joueurs": [
+    "Dejounte Murray",
+    "Devin Booker"
+   ],
+   "faits": [
+    "Les Suns jouent à Houston dimanche 6 décembre en après-midi, puis reçoivent Oklahoma City jeudi 10 (Arizona Sports)",
+    "Murray a passé sa visite médicale ; l'entraîneur Jordan Ott voulait le voir s'entraîner au contact avant de l'aligner (Arizona Sports)",
+    "Murray lui-même ne savait pas samedi s'il jouerait à Houston (Hoops Rumors, d'après The Arizona Republic)",
+    "Ses chiffres à La Nouvelle-Orléans cette saison : 13,4 points, 4,6 rebonds, 4,4 passes en neuf matchs (Hoops Rumors)",
+    "Suns à Houston dimanche 6 décembre, coup d'envoi 13h30 heure de l'Arizona, soit 21h30 à Paris (Phoenix Suns, NBA.com)",
+    "Dejounte Murray listé incertain (remise en condition), Mark Williams absent après une opération à l'épaule gauche (Phoenix Suns, NBA.com)",
+    "Bilans avant le match : Houston 17-5, Phoenix 10-11 (Phoenix Suns, NBA.com)",
+    "Dernier match des Suns : victoire 116-101 contre Sacramento, 31 points de Devin Booker (Phoenix Suns, NBA.com)"
+   ],
+   "sources": [
+    {
+     "nom": "Arizona Sports",
+     "url": "https://arizonasports.com/?p=3640739",
+     "langue": "en"
+    },
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/dejounte-murray-hurt-by-reaction-to-trade-request.html",
+     "langue": "en"
+    },
+    {
+     "nom": "Phoenix Suns (NBA.com)",
+     "url": "https://www.nba.com/suns/news/12-06-2026-suns-at-rockets-game-preview",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "vuLe": "2026-12-06T12:45",
+   "date": "2026-12-06"
+  },
+  {
+   "id": "2026-12-06-warriors-mavericks-porzingis-gafford",
+   "type": "actu",
+   "titre": "Warriors et Mavericks auraient évoqué un échange Porzingis-Gafford",
+   "resume": "Selon Evan Sidery, Golden State et Dallas ont discuté d'un échange autour de Kristaps Porzingis et Daniel Gafford, sans accord en vue.",
+   "importance": 3,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Golden State Warriors",
+    "Dallas Mavericks"
+   ],
+   "joueurs": [
+    "Kristaps Porzingis",
+    "Daniel Gafford"
+   ],
+   "faits": [
+    "Discussions récentes entre Golden State et Dallas autour de Porzingis et Gafford, rapportées par Evan Sidery (Parlons Basket)",
+    "Aucun accord n'est en vue ; Dallas chercherait surtout à faire des économies (Parlons Basket)",
+    "Porzingis a prolongé de 2 ans pour 40 M$, avec seulement 3 M$ garantis en 2027-28 (Parlons Basket)",
+    "Gafford, 28 ans, est sous contrat jusqu'en 2029 (Parlons Basket)",
+    "Golden State peut aussi associer Draymond Green (27 M$ en fin de contrat) ou Jimmy Butler (56,8 M$) à un échange (Heavy via Yahoo Sports)"
+   ],
+   "sources": [
+    {
+     "nom": "Parlons Basket",
+     "url": "https://www.parlons-basket.com/2026/12/06/nba-un-possible-trade-entre-les-warriors-et-les-mavericks/",
+     "langue": "fr"
+    },
+    {
+     "nom": "Yahoo Sports (Heavy)",
+     "url": "https://sports.yahoo.com/nba/articles/warriors-learn-anthony-davis-asking-191016751.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-06",
+   "vuLe": "2026-12-06T12:45"
+  },
+  {
+   "id": "2026-12-06-warriors-trey-murphy-relance",
+   "type": "actu",
+   "titre": "Golden State aurait relancé New Orleans pour Trey Murphy III",
+   "resume": "Selon Evan Sidery, les Warriors ont repris contact avec les Pelicans au sujet de Trey Murphy III ; New Orleans réclamerait l'équivalent de trois premiers tours.",
+   "importance": 3,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Golden State Warriors",
+    "New Orleans Pelicans",
+    "Boston Celtics"
+   ],
+   "joueurs": [
+    "Trey Murphy III",
+    "Kristaps Porzingis",
+    "Moses Moody"
+   ],
+   "faits": [
+    "Golden State a repris contact avec New Orleans pour Murphy, selon Evan Sidery (Parlons Basket)",
+    "Piste évoquée, non confirmée : Porzingis, Moses Moody et des choix de draft (Parlons Basket)",
+    "Les Pelicans voudraient l'équivalent de trois premiers tours de draft (Parlons Basket)",
+    "Murphy, 26 ans, est sous contrat jusqu'en 2028-29 pour 27 M$ par an (Parlons Basket, Hoops Rumors)",
+    "Brian Robb (MassLive) estime qu'il faudrait au moins deux premiers tours à Boston pour l'obtenir (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Parlons Basket",
+     "url": "https://www.parlons-basket.com/2026/12/06/nba-un-package-des-warriors-evoque-pour-valider-un-echange/",
+     "langue": "fr"
+    },
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/celtics-notes-tatum-conley-nba-cup-t-murphy.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-06",
+   "vuLe": "2026-12-06T12:45"
+  },
+  {
+   "id": "2026-12-06-portrait-cam-spencer",
+   "type": "portrait",
+   "titre": "Cam Spencer, le second tour devenu arme de Memphis",
+   "resume": "Auteur de 24 points en sortie de banc à Portland, Cam Spencer est l'un des meilleurs tireurs de la ligue et un candidat au titre de sixième homme.",
+   "angle": "Comment un second tour de draft, champion NCAA avec UConn, s'est imposé comme le tireur clé des Grizzlies avant leur demi-finale à domicile contre les Spurs.",
+   "importance": 3,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Memphis Grizzlies"
+   ],
+   "joueurs": [
+    "Cam Spencer",
+    "Ty Jerome"
+   ],
+   "faits": [
+    "24 points dont 5 paniers à 3 points en sortie de banc lors du quart de finale gagné à Portland (Basket USA)",
+    "12,3 points, 5,6 passes et 47,8 % à 3 points en 23,7 minutes sur 23 matchs (Basket USA)",
+    "Choisi au second tour de la draft 2024, freiné à ses débuts par une cheville ; champion NCAA avec UConn (Basket USA)",
+    "Tuomas Iisalo loue son tir et ses progrès en défense et au dribble (Basket USA)",
+    "Ty Jerome dit n'avoir jamais eu un coéquipier qui pose autant de questions (Basket USA)",
+    "Memphis (n°3) reçoit San Antonio en demi-finale mardi 8 décembre (Sports Illustrated)"
+   ],
+   "sources": [
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/969626/cam-spencer-la-revanche-dun-sous-estime/",
+     "langue": "fr"
+    },
+    {
+     "nom": "Sports Illustrated",
+     "url": "https://www.si.com/nba/official-2026-nba-cup-bracket-full-schedule",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-06",
+   "vuLe": "2026-12-06T12:45"
+  },
+  {
+   "id": "2026-12-06-dossier-warriors-carrefour",
+   "type": "dossier",
+   "titre": "Warriors : le retour de Curry et un marché à trois pistes",
+   "resume": "Golden State récupère Curry au moment où son nom circule dans les rumeurs Anthony Davis, Trey Murphy III et Porzingis-Gafford.",
+   "angle": "Avec Curry de retour et un bilan de 11-10, Golden State doit choisir avant le 11 février entre une grosse prise (Davis), un ailier jeune (Murphy) ou un simple ajustement (Gafford).",
+   "importance": 3,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Golden State Warriors",
+    "Washington Wizards",
+    "New Orleans Pelicans",
+    "Dallas Mavericks"
+   ],
+   "joueurs": [
+    "Stephen Curry",
+    "Anthony Davis",
+    "Trey Murphy III",
+    "Kristaps Porzingis",
+    "Daniel Gafford"
+   ],
+   "faits": [
+    "Curry attendu lundi à La Nouvelle-Orléans après neuf matchs d'absence ; 3-6 sans lui (Shams Charania, ESPN)",
+    "Washington voudrait au moins deux premiers tours plus un joueur pour Davis, selon Sean Deveney (Heavy via Yahoo Sports)",
+    "Golden State disposerait de jusqu'à trois premiers tours échangeables et pourrait associer Porzingis, Green ou Butler (Heavy via Yahoo Sports)",
+    "Pour Murphy, New Orleans réclamerait l'équivalent de trois premiers tours, selon Evan Sidery (Parlons Basket)",
+    "Discussions Golden State-Dallas autour de Porzingis et Gafford, sans accord en vue, selon Evan Sidery (Parlons Basket)",
+    "Golden State pourrait avoir plus de 50 M$ de marge salariale en 2027 (Heavy via Yahoo Sports)"
+   ],
+   "sources": [
+    {
+     "nom": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50695591/sources-warriors-expect-stephen-curry-back-vs-pelicans",
+     "langue": "en"
+    },
+    {
+     "nom": "Yahoo Sports (Heavy)",
+     "url": "https://sports.yahoo.com/nba/articles/warriors-learn-anthony-davis-asking-191016751.html",
+     "langue": "en"
+    },
+    {
+     "nom": "Parlons Basket",
+     "url": "https://www.parlons-basket.com/2026/12/06/nba-un-package-des-warriors-evoque-pour-valider-un-echange/",
+     "langue": "fr"
+    },
+    {
+     "nom": "Parlons Basket",
+     "url": "https://www.parlons-basket.com/2026/12/06/nba-un-possible-trade-entre-les-warriors-et-les-mavericks/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-06",
+   "vuLe": "2026-12-06T12:45"
   },
   {
    "id": "2026-12-05-portrait-dylan-harper",
@@ -586,6 +892,55 @@
    "vuLe": "2026-12-06T03:35"
   },
   {
+   "id": "2026-12-06-bulls-powell-giddey",
+   "type": "actu",
+   "titre": "Bulls : Norman Powell bientôt de retour, Giddey en difficulté au tir",
+   "resume": "Absent depuis six matchs, Norman Powell pourrait revenir la semaine prochaine ; Josh Giddey mène la ligue aux passes mais tire à des niveaux bas.",
+   "importance": 3,
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "Chicago Bulls"
+   ],
+   "joueurs": [
+    "Norman Powell",
+    "Josh Giddey",
+    "Matas Buzelis",
+    "Caleb Wilson"
+   ],
+   "faits": [
+    "Giddey : 9,2 passes par match, 1er de la NBA, mais 10,3 points à 41,8 % au tir (Hoops Rumors)",
+    "Buzelis : 18,6 points de moyenne sur ses 13 derniers matchs (Hoops Rumors)",
+    "Chicago a gagné 7 de ses 11 derniers matchs après un départ à 1-9 (Hoops Rumors)",
+    "Caleb Wilson (main droite fracturée) absent environ cinq semaines selon Tiago Splitter (Chicago Sun-Times, via Hoops Rumors)",
+    "Josh Giddey juge ses 20 premiers matchs probablement les pires de sa carrière (Basket USA)",
+    "10,3 points à 41,8 % aux tirs et 9,2 passes en 28,5 minutes, contre 17 points à 45 % la saison passée (Basket USA)",
+    "Souvent sur le banc dans les fins de match sous Tiago Splitter ; Chicago est 10e à l'Est à 8-13 (Basket USA)",
+    "Contrat de 4 ans et 100 M$ signé en septembre 2025 (Basket USA)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://hoopsrumors.com/2026/12/bulls-notes-splitter-buzelis-giddey-powell-more.html",
+     "langue": "en"
+    },
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://hoopsrumors.com/2026/12/injury-notes-brown-wade-landale-wilson-penda-q-jackson.html",
+     "langue": "en"
+    },
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/969369/josh-giddey-je-ne-sais-pas-pourquoi-je-joue-aussi-mal/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-04",
+   "vuLe": "2026-12-06T12:45"
+  },
+  {
    "id": "2026-12-06-portrait-ausar-thompson",
    "type": "portrait",
    "titre": "Ausar Thompson, le couteau suisse de Detroit",
@@ -621,47 +976,6 @@
    "payant": false,
    "date": "2026-12-06",
    "vuLe": "2026-12-06T06:35"
-  },
-  {
-   "id": "2026-12-06-murray-debut-houston-ou-okc",
-   "type": "actu",
-   "titre": "Suns : Dejounte Murray incertain pour ses débuts à Houston",
-   "resume": "Dejounte Murray, qui n'a plus joué depuis plus de trois semaines, est incertain pour le match des Suns à Houston dimanche après-midi ; sinon ses débuts auraient lieu jeudi 10 contre Oklahoma City.",
-   "importance": 2,
-   "categories": [
-    "mercato",
-    "blessures"
-   ],
-   "equipes": [
-    "Phoenix Suns",
-    "Houston Rockets",
-    "Oklahoma City Thunder"
-   ],
-   "joueurs": [
-    "Dejounte Murray",
-    "Devin Booker"
-   ],
-   "faits": [
-    "Les Suns jouent à Houston dimanche 6 décembre en après-midi, puis reçoivent Oklahoma City jeudi 10 (Arizona Sports)",
-    "Murray a passé sa visite médicale ; l'entraîneur Jordan Ott voulait le voir s'entraîner au contact avant de l'aligner (Arizona Sports)",
-    "Murray lui-même ne savait pas samedi s'il jouerait à Houston (Hoops Rumors, d'après The Arizona Republic)",
-    "Ses chiffres à La Nouvelle-Orléans cette saison : 13,4 points, 4,6 rebonds, 4,4 passes en neuf matchs (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Arizona Sports",
-     "url": "https://arizonasports.com/?p=3640739",
-     "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/dejounte-murray-hurt-by-reaction-to-trade-request.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "vuLe": "2026-12-06T09:45",
-   "date": "2026-12-06"
   },
   {
    "id": "2026-12-06-sixers-cinq-jours-sans-match",
@@ -705,45 +1019,6 @@
    "date": "2026-12-06"
   },
   {
-   "id": "2026-12-06-curry-scrimmage-incertain",
-   "type": "actu",
-   "titre": "Stephen Curry : scrimmage de 12 minutes, toujours incertain pour lundi",
-   "resume": "Stephen Curry a enchaîné deux séances au contact et doit voyager à La Nouvelle-Orléans, mais reste officiellement incertain pour son retour visé lundi 7.",
-   "importance": 2,
-   "categories": [
-    "blessures"
-   ],
-   "equipes": [
-    "Golden State Warriors",
-    "New Orleans Pelicans"
-   ],
-   "joueurs": [
-    "Stephen Curry",
-    "Steve Kerr"
-   ],
-   "faits": [
-    "Absent depuis le 11 novembre pour une déchirure à l'oblique (Hoops Rumors)",
-    "Entraînement contrôlé vendredi puis scrimmage de 12 minutes samedi (Parlons Basket)",
-    "Retour attendu lundi 7 décembre à La Nouvelle-Orléans, selon Shams Charania d'ESPN (Hoops Rumors)",
-    "Steve Kerr confirme qu'il voyagera, mais il reste listé incertain (Parlons Basket)"
-   ],
-   "sources": [
-    {
-     "nom": "Parlons Basket",
-     "url": "https://www.parlons-basket.com/2026/12/06/nba-le-retour-de-stephen-curry-confirme-chez-les-warriors/",
-     "langue": "fr"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://hoopsrumors.com/2026/12/warriors-stephen-curry-expected-to-return-on-monday.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "vuLe": "2026-12-06T09:45",
-   "date": "2026-12-06"
-  },
-  {
    "id": "2026-12-06-knicks-anunoby-brunson-lancers",
    "type": "actu",
    "titre": "Knicks : Anunoby incertain contre Washington, Mike Brown râle pour Brunson",
@@ -779,6 +1054,75 @@
    "payant": false,
    "vuLe": "2026-12-06T09:45",
    "date": "2026-12-06"
+  },
+  {
+   "id": "2026-12-06-coby-white-31-points",
+   "type": "actu",
+   "titre": "Coby White retrouve son niveau à Charlotte",
+   "resume": "Après un retour difficile de blessure au mollet, Coby White tourne à plus de 31 points sur ses trois derniers matchs avec les Hornets.",
+   "importance": 2,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Charlotte Hornets"
+   ],
+   "joueurs": [
+    "Coby White"
+   ],
+   "faits": [
+    "Élongation au mollet gauche au camp : toute la présaison et les dix premiers jours manqués (Basket USA)",
+    "7 points de moyenne sur ses 4 premiers matchs après son retour (Basket USA)",
+    "Puis 37 points contre les Nets (record de la saison), 32 contre les Wizards et 25 contre les Celtics (Basket USA)",
+    "Moyenne remontée à 17,4 points en 23,6 minutes sur 13 matchs (Basket USA)",
+    "Charles Lee salue son leadership, selon le site des Hornets sur NBA.com (Basket USA)"
+   ],
+   "sources": [
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/969385/coby-white-commence-a-retrouver-du-piquant/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-06",
+   "vuLe": "2026-12-06T12:45"
+  },
+  {
+   "id": "2026-12-06-analyse-kings-marche",
+   "type": "analyse",
+   "titre": "Kings : LaVine, Sabonis et Monk, trois contrats difficiles à placer",
+   "resume": "Après le renvoi de Doug Christie (2-19), Sacramento est prêt à écouter les offres pour ses cadres, autour du rookie Darius Acuff Jr.",
+   "angle": "Quels clubs peuvent absorber les contrats de LaVine, Sabonis et Monk, et ce que Sacramento peut en tirer pour accompagner Acuff.",
+   "importance": 2,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Sacramento Kings"
+   ],
+   "joueurs": [
+    "Zach LaVine",
+    "Domantas Sabonis",
+    "Malik Monk",
+    "Darius Acuff Jr."
+   ],
+   "faits": [
+    "Doug Christie renvoyé le 3 décembre après un départ à 2-19, Mike Woodson nommé par intérim (Shams Charania, ESPN, via Bleacher Report)",
+    "LaVine, Sabonis et Monk devraient être disponibles avant la date limite, selon Anthony Slater d'ESPN (Bleacher Report)",
+    "LaVine : 48,9 M$ avant de devenir agent libre ; Sabonis : 94 M$ sur deux saisons ; Monk : 20,1 M$ puis option joueur de 21,5 M$ (Bleacher Report)",
+    "Darius Acuff Jr., 7e choix de la draft, tourne à 25 points et 7 passes (Bleacher Report)"
+   ],
+   "sources": [
+    {
+     "nom": "Bleacher Report",
+     "url": "https://bleacherreport.com/articles/25540994-new-nba-trade-rumors-kings-zach-lavine-domantas-sabonis-malik-monk-after-doug-christie-firing",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-06",
+   "vuLe": "2026-12-06T12:45"
   },
   {
    "id": "2026-12-05-irving-contusion-dos",
@@ -1066,47 +1410,6 @@
    "vuLe": "2026-12-06T09:45"
   },
   {
-   "id": "2026-12-06-bulls-powell-giddey",
-   "type": "actu",
-   "titre": "Bulls : Norman Powell bientôt de retour, Giddey en difficulté au tir",
-   "resume": "Absent depuis six matchs, Norman Powell pourrait revenir la semaine prochaine ; Josh Giddey mène la ligue aux passes mais tire à des niveaux bas.",
-   "importance": 2,
-   "categories": [
-    "blessures"
-   ],
-   "equipes": [
-    "Chicago Bulls"
-   ],
-   "joueurs": [
-    "Norman Powell",
-    "Josh Giddey",
-    "Matas Buzelis",
-    "Caleb Wilson"
-   ],
-   "faits": [
-    "Powell, ischio-jambiers droits, pourrait revenir dès la semaine prochaine (Julia Poe, Chicago Tribune, via Hoops Rumors)",
-    "Giddey : 9,2 passes par match, 1er de la NBA, mais 10,3 points à 41,8 % au tir (Hoops Rumors)",
-    "Buzelis : 18,6 points de moyenne sur ses 13 derniers matchs (Hoops Rumors)",
-    "Chicago a gagné 7 de ses 11 derniers matchs après un départ à 1-9 (Hoops Rumors)",
-    "Caleb Wilson (main droite fracturée) absent environ cinq semaines selon Tiago Splitter (Chicago Sun-Times, via Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://hoopsrumors.com/2026/12/bulls-notes-splitter-buzelis-giddey-powell-more.html",
-     "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://hoopsrumors.com/2026/12/injury-notes-brown-wade-landale-wilson-penda-q-jackson.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-04",
-   "vuLe": "2026-12-06T06:35"
-  },
-  {
    "id": "2026-12-06-nuggets-spencer-jones-cam-johnson",
    "type": "actu",
    "titre": "Nuggets : Spencer Jones chez un spécialiste, Cam Johnson en panne à 3 points",
@@ -1138,6 +1441,40 @@
    "payant": false,
    "vuLe": "2026-12-06T09:45",
    "date": "2026-12-06"
+  },
+  {
+   "id": "2026-12-06-lakers-derrick-jones",
+   "type": "actu",
+   "titre": "Les Lakers pourraient regarder du côté de Derrick Jones Jr.",
+   "resume": "Selon Sean Deveney de Heavy, les Clippers auraient du mal à obtenir un premier tour pour Derrick Jones Jr., en fin de contrat ; les Lakers sont cités comme acheteurs possibles.",
+   "importance": 1,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Los Angeles Lakers",
+    "Los Angeles Clippers"
+   ],
+   "joueurs": [
+    "Derrick Jones Jr.",
+    "Brook Lopez"
+   ],
+   "faits": [
+    "Sean Deveney (Heavy) doute que les Clippers obtiennent un premier tour pour Jones, en fin de contrat (Yahoo Sports)",
+    "Brook Lopez est aussi cité parmi les Clippers évoqués sur le marché (Yahoo Sports)",
+    "Les Lakers ont peu de choix de draft échangeables après la venue de Walker Kessler (Yahoo Sports)",
+    "Hypothèse d'un échange contre des seconds tours, sans source d'équipe (Yahoo Sports)"
+   ],
+   "sources": [
+    {
+     "nom": "Yahoo Sports (Heavy)",
+     "url": "https://sports.yahoo.com/nba/articles/lakers-great-news-30m-top-221330320.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-06",
+   "vuLe": "2026-12-06T12:45"
   },
   {
    "id": "2026-12-06-shaq-wembanyama-pivot",
@@ -1241,6 +1578,38 @@
    "payant": false,
    "date": "2026-12-05",
    "vuLe": "2026-12-06T03:35"
+  },
+  {
+   "id": "2026-12-06-conley-choix-boston",
+   "type": "actu",
+   "titre": "Mike Conley explique son choix des Celtics",
+   "resume": "Mike Conley raconte à Andscape avoir pu rester à Minnesota avant de signer à Boston, qui l'avait contacté tôt.",
+   "importance": 1,
+   "categories": [
+    "coulisses"
+   ],
+   "equipes": [
+    "Boston Celtics",
+    "Minnesota Timberwolves"
+   ],
+   "joueurs": [
+    "Mike Conley"
+   ],
+   "faits": [
+    "Conley pouvait rester aux Timberwolves, mais Boston l'a approché tôt dans la free agency (Marc J. Spears, Andscape, via Hoops Rumors)",
+    "Contrat de 3,8 M$ avec les Celtics (Hoops Rumors)",
+    "Il estime que Boston a une vraie chance s'il est au complet (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/celtics-notes-tatum-conley-nba-cup-t-murphy.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-05",
+   "vuLe": "2026-12-06T12:45"
   }
  ]
 }
