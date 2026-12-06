@@ -7589,7 +7589,7 @@
  },
  "salles": {
   "maj": "2026-12-06",
-  "v": 2,
+  "v": 3,
   "source": "Wikimedia Commons, licences CC0, domaine public, CC BY et CC BY-SA uniquement",
   "equipes": {
    "Atlanta Hawks": {
@@ -7734,18 +7734,6 @@
     "titre": "File:ConsecoFieldhouse.jpg",
     "alt": "Gainbridge Fieldhouse, salle des Indiana Pacers",
     "credit": "Photo : Durin at English Wikipedia, CC BY-SA 3.0, via Wikimedia Commons",
-    "source": "Wikimedia Commons (image principale de la fiche Wikidata de la salle)"
-   },
-   "LA Clippers": {
-    "salle": "Crypto.com Arena",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Crypto.com_Arena_exterior_2023.jpg/1280px-Crypto.com_Arena_exterior_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "lien": "https://commons.wikimedia.org/wiki/File:Crypto.com_Arena_exterior_2023.jpg",
-    "auteur": "Troutfarm27",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "titre": "File:Crypto.com Arena exterior 2023.jpg",
-    "alt": "Crypto.com Arena, salle des LA Clippers",
-    "credit": "Photo : Troutfarm27, CC BY-SA 4.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (image principale de la fiche Wikidata de la salle)"
    },
    "Los Angeles Lakers": {
