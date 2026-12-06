@@ -1,174 +1,53 @@
 {
- "maj": "2026-12-06T06:35",
+ "maj": "2026-12-06T09:45",
  "pistes": [
   {
-   "id": "2026-12-06-celtics-pistons-cup",
+   "id": "2026-12-06-demi-finales-cup-mardi-8",
    "type": "actu",
-   "titre": "NBA Cup : Boston renverse Detroit et file en demi-finale",
-   "resume": "Menés de 8 points à la pause, les Celtics ont battu des Pistons privés de Cade Cunningham et Jalen Duren (117-103) et affronteront Atlanta mardi en demi-finale.",
+   "titre": "NBA Cup : demi-finales mardi 8 décembre, finale vendredi 11 à Indianapolis",
+   "resume": "NBA.com et ESPN fixent les deux demi-finales au mardi 8 décembre (nuit de mardi à mercredi en France), chez les têtes de série : Celtics à Atlanta puis Spurs à Memphis. La finale suit le vendredi 11 à Hinkle Fieldhouse.",
    "importance": 4,
    "categories": [
     "matchs"
    ],
    "equipes": [
+    "Atlanta Hawks",
     "Boston Celtics",
-    "Detroit Pistons",
-    "Atlanta Hawks"
-   ],
-   "joueurs": [
-    "Jayson Tatum",
-    "Payton Pritchard",
-    "Ausar Thompson",
-    "Jordan Walsh",
-    "Paul George",
-    "Daniss Jenkins"
-   ],
-   "faits": [
-    "Score final 117-103 pour Boston à Detroit (NBA.com, Field Level Media, Yahoo Sports)",
-    "Detroit menait 59-51 à la pause, Boston a gagné la seconde période 66-44 (Field Level Media)",
-    "Jayson Tatum 27 points, 6 rebonds, 6 passes et 3 contres (Field Level Media, Yahoo Sports)",
-    "Payton Pritchard 23 points en sortie de banc, Jordan Walsh 17, Paul George 16 points et 10 rebonds (Field Level Media)",
-    "Ausar Thompson en triple-double (18 points, 13 rebonds, 10 passes), le deuxième de sa carrière ; Daniss Jenkins 22 points (Field Level Media)",
-    "Première demi-finale de NBA Cup de l'histoire des Celtics (NBA.com)",
-    "Paul Reed (cheville droite) et Javonte Green (aine gauche) touchés côté Detroit (Field Level Media, Yahoo Sports)",
-    "Demi-finale Celtics-Hawks à Atlanta mardi 8 décembre (Field Level Media, NBA.com)"
-   ],
-   "sources": [
-    {
-     "nom": "NBA.com",
-     "url": "https://www.nba.com/news/emirates-nba-cup-quarterfinals-celtics-pistons-grizzlies-blazers-live-updates",
-     "langue": "en"
-    },
-    {
-     "nom": "Field Level Media",
-     "url": "https://fieldlevelmedia.com/nba/celtics-rally-past-pistons-book-nba-cup-semifinal-vs-hawks/",
-     "langue": "en"
-    },
-    {
-     "nom": "Yahoo Sports (USA Today)",
-     "url": "https://sports.yahoo.com/nba/articles/nba-cup-winners-losers-jayson-033339872.html",
-     "langue": "en"
-    },
-    {
-     "nom": "Basket USA (feuille de match)",
-     "url": "https://www.basketusa.com/resultats/boxscore_051226_det-bos/",
-     "langue": "fr"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-06",
-   "vuLe": "2026-12-06T06:35"
-  },
-  {
-   "id": "2026-12-06-grizzlies-blazers-cup",
-   "type": "actu",
-   "titre": "NBA Cup : Memphis-Portland, le dernier billet pour les demi-finales",
-   "resume": "Memphis menait 74-60 après trois quart-temps à Portland, d'après le direct de NBA.com ; le score final n'était pas encore lisible dans les sources au moment de la veille. Le vainqueur affronte les Spurs mardi.",
-   "importance": 4,
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
     "Memphis Grizzlies",
-    "Portland Trail Blazers",
     "San Antonio Spurs"
    ],
    "joueurs": [
-    "Ja Morant",
-    "Cam Spencer",
-    "Zach Edey",
-    "Deni Avdija",
-    "Scoot Henderson"
+    "Victor Wembanyama",
+    "Jayson Tatum"
    ],
    "faits": [
-    "RÉSULTAT FINAL À VÉRIFIER avant toute publication (non confirmé lors de ce passage)",
-    "Memphis menait 51-42 à la pause après une série de 17-0 au deuxième quart-temps, puis 74-60 après trois quart-temps (NBA.com, direct)",
-    "Cam Spencer 14 points à la pause, Deni Avdija 13 pour Portland à la pause (NBA.com, direct)",
-    "Ja Morant affrontait son ancienne équipe ; Damian Lillard (mollet droit) et Jrue Holiday (épaule gauche) absents côté Portland (Yahoo Sports / Commercial Appeal)",
-    "Memphis privé de Cameron Boozer (cheville) et Jerami Grant (mollet) (Yahoo Sports / Commercial Appeal)",
-    "En cas de victoire, Memphis reçoit San Antonio en demi-finale le 8 décembre (Yahoo Sports / Commercial Appeal)"
+    "Demi-finale Boston Celtics à Atlanta Hawks : mardi 8 décembre, 19h00 heure de New York, soit 1h00 à Paris dans la nuit de mardi à mercredi (NBA.com)",
+    "Demi-finale San Antonio Spurs à Memphis Grizzlies : mardi 8 décembre, 21h30 heure de New York, soit 3h30 à Paris (NBA.com)",
+    "Finale : vendredi 11 décembre, 20h00 heure de New York (2h00 à Paris samedi 12), à Hinkle Fieldhouse, Indianapolis (NBA.com)",
+    "Les quarts et les demi-finales se jouent chez l'équipe la mieux classée ; la finale quitte Las Vegas et se joue pour la première fois dans une salle universitaire (ESPN)",
+    "Atlanta avait battu Boston 87-86 à Boston le 27 novembre en phase de groupes (ESPN)",
+    "Attention : la date du 9 décembre circulait en interne ; le 9 est un mercredi, les demi-finales sont bien le mardi 8 (NBA.com)"
    ],
    "sources": [
     {
      "nom": "NBA.com",
+     "url": "https://www.nba.com/news/emirates-nba-cup-key-dates-schedule",
+     "langue": "en"
+    },
+    {
+     "nom": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
+     "langue": "en"
+    },
+    {
+     "nom": "NBA.com",
      "url": "https://www.nba.com/news/emirates-nba-cup-quarterfinals-celtics-pistons-grizzlies-blazers-live-updates",
      "langue": "en"
-    },
-    {
-     "nom": "Yahoo Sports (Commercial Appeal)",
-     "url": "https://sports.yahoo.com/nba/articles/grizzlies-vs-blazers-ja-morant-000058008.html",
-     "langue": "en"
-    },
-    {
-     "nom": "ClutchPoints",
-     "url": "https://clutchpoints.com/nba/portland-trail-blazers/blazers-news-ja-morant-hits-guitar-celly-after-big-nba-cup-bucket-grizzlies",
-     "langue": "en"
     }
    ],
    "payant": false,
-   "date": "2026-12-06",
-   "vuLe": "2026-12-06T06:35"
-  },
-  {
-   "id": "2026-12-06-dossier-marche-avant-15-decembre",
-   "type": "dossier",
-   "titre": "Mercato : les dossiers chauds avant le 15 décembre",
-   "resume": "Davis à Washington, les Suns après Murray, les Sixers en quête d'un pivot : tour des acheteurs et vendeurs à l'approche du 15 décembre, quand une partie des recrues de l'été deviennent échangeables.",
-   "angle": "Qui achète, qui vend et à quel prix, de la mi-décembre à la date limite du 11 février.",
-   "importance": 3,
-   "categories": [
-    "mercato"
-   ],
-   "equipes": [
-    "Washington Wizards",
-    "Phoenix Suns",
-    "Philadelphia 76ers",
-    "Denver Nuggets"
-   ],
-   "joueurs": [
-    "Anthony Davis",
-    "Dejounte Murray",
-    "Jalen Smith",
-    "Nikola Jokic"
-   ],
-   "faits": [
-    "La fenêtre d'échanges s'élargit le 15 décembre (CBS Sports)",
-    "La date limite des échanges est fixée au 11 février (ClutchPoints via Yahoo Sports)",
-    "Washington réclamerait deux premiers tours et un joueur utile pour Anthony Davis, selon Sean Deveney (Heavy, repris par Parlons Basket)",
-    "Les Suns ne seraient pas au bout de leurs mouvements selon Mike Scotto (HoopsHype, via Yahoo Sports)",
-    "Philadelphie cherche un pivot vétéran, selon Jake Fischer (SiriusXM, repris par Hoops Rumors)",
-    "Denver n'écoute pas d'offres pour Jokic, selon le Denver Post (repris par Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "CBS Sports",
-     "url": "https://www.cbssports.com/nba/news/nba-rumors-dejounte-murray-trade-suitors-anthony-davis/",
-     "langue": "en"
-    },
-    {
-     "nom": "Yahoo Sports (ClutchPoints)",
-     "url": "https://sports.yahoo.com/nba/articles/wizards-rumors-shams-charania-declares-153851459.html",
-     "langue": "en"
-    },
-    {
-     "nom": "Parlons Basket",
-     "url": "https://www.parlons-basket.com/2026/12/05/nba-le-prix-demande-pour-anthony-davis-revele-aux-wizards/",
-     "langue": "fr"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/sixers-notes-maxey-15th-man-backup-center-embiid.html",
-     "langue": "en"
-    },
-    {
-     "nom": "Yahoo Sports (Roundtable)",
-     "url": "https://sports.yahoo.com/nba/articles/phoenix-suns-trade-rumors-insider-145809944.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-06",
-   "vuLe": "2026-12-06T03:35"
+   "vuLe": "2026-12-06T09:45",
+   "date": "2026-12-06"
   },
   {
    "id": "2026-12-06-analyse-banc-celtics",
@@ -194,7 +73,9 @@
     "Pritchard 23 points à 11 sur 18 (NBA.com, Field Level Media)",
     "Série de 10-0 au 3e quart-temps conclue par Jordan Walsh (Field Level Media)",
     "Boston a dominé les rebonds 29-14 en seconde période (Yahoo Sports)",
-    "Boston qualifié sans avoir gagné son groupe, grâce à un différentiel de +67 (Field Level Media)"
+    "Boston qualifié sans avoir gagné son groupe, grâce à un différentiel de +67 (Field Level Media)",
+    "Boston a gagné la seconde mi-temps 66-44 ; Derrick White 12 points et 8 passes, tous après la pause (CBS Sports)",
+    "Première demi-finale de NBA Cup de l'histoire de la franchise (MassLive, via Yahoo Sports)"
    ],
    "sources": [
     {
@@ -216,11 +97,235 @@
      "nom": "Basket USA",
      "url": "https://basketusa.com/news/965928/a-boston-les-seconds-couteaux-ont-du-tranchant",
      "langue": "fr"
+    },
+    {
+     "nom": "CBS Sports",
+     "url": "https://www.cbssports.com/nba/news/nba-cup-quarterfinals-winner-and-losers-76ers-hawks/",
+     "langue": "en"
     }
    ],
    "payant": false,
    "date": "2026-12-06",
-   "vuLe": "2026-12-06T06:35"
+   "vuLe": "2026-12-06T09:45"
+  },
+  {
+   "id": "2026-12-06-diffuseurs-demi-finales-finale-cup",
+   "type": "actu",
+   "titre": "Diffuseurs : demi-finales et finale de la NBA Cup",
+   "resume": "Aux États-Unis, les deux demi-finales et la finale sont sur Prime Video ; aucun diffuseur français n'est encore annoncé dans les sources lues, alors que les quarts étaient sur Prime Video Sport France.",
+   "importance": 3,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Atlanta Hawks",
+    "Boston Celtics",
+    "Memphis Grizzlies",
+    "San Antonio Spurs"
+   ],
+   "joueurs": [],
+   "faits": [
+    "Boston Celtics à Atlanta Hawks, mardi 8 décembre (date américaine), 19h00 ET : Prime Video aux États-Unis ; diffuseur français non encore confirmé (NBA.com)",
+    "San Antonio Spurs à Memphis Grizzlies, mardi 8 décembre (date américaine), 21h30 ET : Prime Video aux États-Unis ; diffuseur français non encore confirmé (NBA.com)",
+    "Finale, vendredi 11 décembre (date américaine), 20h00 ET : Prime Video aux États-Unis ; diffuseur français non encore confirmé (NBA.com)",
+    "Pour comparaison, les deux quarts du 5 décembre étaient diffusés en France sur Prime Video, à 1h30 et 4h00 (Basket USA, Programme du soir)",
+    "Aucun match beIN SPORTS des 7 prochains soirs trouvé : la grille beIN n'a pas pu être lue (veille du 6 décembre, 9h17)"
+   ],
+   "sources": [
+    {
+     "nom": "NBA.com",
+     "url": "https://www.nba.com/news/emirates-nba-cup-key-dates-schedule",
+     "langue": "en"
+    },
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/969596/programme-du-soir-ja-morant-retrouve-les-grizzlies-avec-une-place-en-demi-finale-en-jeu/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "vuLe": "2026-12-06T09:45",
+   "date": "2026-12-06"
+  },
+  {
+   "id": "2026-12-06-wembanyama-sept-matchs-40-points",
+   "type": "actu",
+   "titre": "Wembanyama déjà à sept matchs à 40 points cette saison",
+   "resume": "Avec ses 40 points à Dallas en quart de NBA Cup, Victor Wembanyama compte déjà sept matchs à 40 points cette saison, un de plus que sur toute la saison dernière, selon CBS Sports.",
+   "importance": 3,
+   "categories": [
+    "francais",
+    "matchs"
+   ],
+   "equipes": [
+    "San Antonio Spurs"
+   ],
+   "joueurs": [
+    "Victor Wembanyama",
+    "Cooper Flagg"
+   ],
+   "faits": [
+    "40 points de Wembanyama dans la victoire 129-122 à Dallas le 4 décembre, à 13 sur 21 avec 3 contres (ESPN)",
+    "Septième match à 40 points de la saison, contre six sur toute la saison précédente (CBS Sports)",
+    "En face, Cooper Flagg a marqué 38 points (CBS Sports)",
+    "Les Spurs jouent leur demi-finale mardi 8 décembre à Memphis (NBA.com)"
+   ],
+   "sources": [
+    {
+     "nom": "CBS Sports",
+     "url": "https://www.cbssports.com/nba/news/nba-cup-quarterfinals-winner-and-losers-76ers-hawks/",
+     "langue": "en"
+    },
+    {
+     "nom": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
+     "langue": "en"
+    },
+    {
+     "nom": "NBA.com",
+     "url": "https://www.nba.com/news/emirates-nba-cup-key-dates-schedule",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "vuLe": "2026-12-06T09:45",
+   "date": "2026-12-06"
+  },
+  {
+   "id": "2026-12-06-davis-portland-favori",
+   "type": "actu",
+   "titre": "Anthony Davis : Portland serait le prétendant le mieux placé",
+   "resume": "Selon le journaliste Evan Sidery, relayé par Parlons Basket, Washington doit ouvrir des discussions de prolongation avec Anthony Davis, et Portland serait le mieux placé en cas d'échange avant le 11 février.",
+   "importance": 3,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Washington Wizards",
+    "Portland Trail Blazers",
+    "Detroit Pistons",
+    "Toronto Raptors",
+    "Golden State Warriors"
+   ],
+   "joueurs": [
+    "Anthony Davis",
+    "Donovan Clingan"
+   ],
+   "faits": [
+    "Les Wizards et l'entourage de Davis doivent parler prolongation entre la mi-décembre et Noël (Evan Sidery, relayé par Parlons Basket)",
+    "Davis n'a pas demandé à partir mais vise une prolongation pluriannuelle au maximum, où qu'il joue (Evan Sidery, relayé par Parlons Basket)",
+    "Sans accord financier, un échange avant la date limite du 11 février est envisagé (Parlons Basket)",
+    "Portland en tête des prétendants, Detroit, Toronto et Golden State pourraient se renseigner (Evan Sidery, relayé par Parlons Basket)",
+    "La présence de Donovan Clingan dans la raquette de Portland pourrait freiner une opération coûteuse (Parlons Basket)"
+   ],
+   "sources": [
+    {
+     "nom": "Parlons Basket",
+     "url": "https://www.parlons-basket.com/2026/12/06/nba-un-possible-favori-pour-le-trade-danthony-davis/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "vuLe": "2026-12-06T09:45",
+   "date": "2026-12-06"
+  },
+  {
+   "id": "2026-12-06-analyse-hawks-celtics-revanche",
+   "type": "analyse",
+   "titre": "Hawks-Celtics : la revanche du 87-86",
+   "resume": "Atlanta, tombeur des Sixers grâce à son banc et sa défense, reçoit un Boston qui atteint pour la première fois le dernier carré de la NBA Cup.",
+   "angle": "Comment la défense d'Atlanta, qui a déjà tenu Boston à 86 points, peut freiner un Tatum qui retrouve son efficacité.",
+   "importance": 3,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Atlanta Hawks",
+    "Boston Celtics"
+   ],
+   "joueurs": [
+    "Jayson Tatum",
+    "Aaron Wiggins",
+    "Dyson Daniels",
+    "Payton Pritchard",
+    "Derrick White"
+   ],
+   "faits": [
+    "Atlanta a battu Boston 87-86 à Boston le 27 novembre en phase de groupes (ESPN)",
+    "Les Hawks ont tenu Philadelphie à 16 points dans le dernier quart en quart de finale ; Aaron Wiggins 18 points en sortie de banc, Dyson Daniels +19 (ESPN)",
+    "Tatum : 27 points à 10 sur 20 contre Detroit ; Boston est 6-0 quand il tire à 50 % ou mieux (CBS Sports)",
+    "Boston a gagné la seconde mi-temps 66-44 à Detroit, avec 12 points et 8 passes de Derrick White, tous après la pause (CBS Sports)",
+    "Première demi-finale de NBA Cup de l'histoire des Celtics (MassLive, via Yahoo Sports)",
+    "Match mardi 8 décembre, 19h00 ET à Atlanta (NBA.com)"
+   ],
+   "sources": [
+    {
+     "nom": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
+     "langue": "en"
+    },
+    {
+     "nom": "CBS Sports",
+     "url": "https://www.cbssports.com/nba/news/nba-cup-quarterfinals-winner-and-losers-76ers-hawks/",
+     "langue": "en"
+    },
+    {
+     "nom": "Yahoo Sports (MassLive)",
+     "url": "https://sports.yahoo.com/nba/articles/celtics-nba-cup-history-win-045142332.html",
+     "langue": "en"
+    },
+    {
+     "nom": "NBA.com",
+     "url": "https://www.nba.com/news/emirates-nba-cup-key-dates-schedule",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "vuLe": "2026-12-06T09:45",
+   "date": "2026-12-06"
+  },
+  {
+   "id": "2026-12-06-dossier-davis-marche",
+   "type": "dossier",
+   "titre": "Anthony Davis : qui peut s'offrir l'intérieur des Wizards ?",
+   "resume": "Entre prolongation à négocier et rumeurs d'échange, le dossier Anthony Davis sera l'un des plus suivis d'ici au 11 février.",
+   "angle": "Passer en revue les prétendants cités (Portland, Detroit, Toronto, Golden State), ce que chacun peut offrir et ce que Washington réclame.",
+   "importance": 3,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Washington Wizards",
+    "Portland Trail Blazers",
+    "Detroit Pistons",
+    "Toronto Raptors",
+    "Golden State Warriors"
+   ],
+   "joueurs": [
+    "Anthony Davis"
+   ],
+   "faits": [
+    "Discussions de prolongation prévues entre la mi-décembre et Noël (Evan Sidery, relayé par Parlons Basket)",
+    "Davis vise une prolongation pluriannuelle au maximum (Evan Sidery, relayé par Parlons Basket)",
+    "Portland jugé le mieux placé ; Detroit, Toronto et Golden State possibles (Parlons Basket)",
+    "Date limite des échanges : 11 février (Parlons Basket)",
+    "Les Warriors disposent de leviers d'échange comme Porzingis et Butler (ESPN, Hoop Collective)"
+   ],
+   "sources": [
+    {
+     "nom": "Parlons Basket",
+     "url": "https://www.parlons-basket.com/2026/12/06/nba-un-possible-favori-pour-le-trade-danthony-davis/",
+     "langue": "fr"
+    },
+    {
+     "nom": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "vuLe": "2026-12-06T09:45",
+   "date": "2026-12-06"
   },
   {
    "id": "2026-12-05-portrait-dylan-harper",
@@ -295,7 +400,8 @@
     "Dyson Daniels 17 points et 10 rebonds pour Atlanta (Hoops Rumors)",
     "Lu Dort (Hawks) sorti avec une contusion à l'épaule gauche (ESPN)",
     "Boston a battu Detroit 117-103 et affronte Atlanta mardi à Atlanta (Field Level Media)",
-    "Le vainqueur de Grizzlies-Blazers affronte San Antonio mardi (Yahoo Sports / Commercial Appeal)"
+    "Le vainqueur de Grizzlies-Blazers affronte San Antonio mardi (Yahoo Sports / Commercial Appeal)",
+    "Demi-finales mardi 8 décembre : Celtics à Atlanta (19h00 ET), Spurs à Memphis (21h30 ET) ; finale vendredi 11 à Indianapolis (NBA.com)"
    ],
    "sources": [
     {
@@ -317,99 +423,16 @@
      "nom": "Field Level Media",
      "url": "https://fieldlevelmedia.com/nba/celtics-rally-past-pistons-book-nba-cup-semifinal-vs-hawks/",
      "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-05",
-   "vuLe": "2026-12-06T06:35"
-  },
-  {
-   "id": "2026-12-06-diffuseurs-quarts-cup-samedi",
-   "type": "actu",
-   "titre": "Diffuseurs : les deux derniers quarts de NBA Cup sur Prime Video",
-   "resume": "Les quarts de finale Celtics-Pistons et Grizzlies-Blazers du samedi 5 décembre sont annoncés sur Prime Video.",
-   "importance": 3,
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Boston Celtics",
-    "Detroit Pistons",
-    "Memphis Grizzlies",
-    "Portland Trail Blazers"
-   ],
-   "joueurs": [],
-   "faits": [
-    "Boston Celtics à Detroit Pistons, samedi 5 décembre (date américaine), 19h30 heure de l'Est soit 1h30 à Paris, sur Prime Video (NBA.com)",
-    "Memphis Grizzlies à Portland Trail Blazers, samedi 5 décembre (date américaine), 22h heure de l'Est soit 4h à Paris, sur Prime Video (NBA.com)",
-    "Le vainqueur de Celtics-Pistons affronte Atlanta en demi-finale (NBA.com, AP)",
-    "Le vainqueur de Grizzlies-Blazers affronte San Antonio mardi en demi-finale (Hoops Rumors)",
-    "Basket USA annonce aussi les deux matchs sur Prime Video, à 1h30 et 4h heure de Paris (Basket USA)"
-   ],
-   "sources": [
+    },
     {
      "nom": "NBA.com",
-     "url": "https://www.nba.com/news/emirates-nba-cup-mvp-ladder-dec-3-2026",
-     "langue": "en"
-    },
-    {
-     "nom": "NBA.com (fiche du match)",
-     "url": "https://www.nba.com/game/bos-vs-det-0022601201",
-     "langue": "en"
-    },
-    {
-     "nom": "NBA.com (fiche du match)",
-     "url": "https://www.nba.com/game/mem-vs-por-0022601204",
-     "langue": "en"
-    },
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/969596/programme-du-soir-ja-morant-retrouve-les-grizzlies-avec-une-place-en-demi-finale-en-jeu/",
-     "langue": "fr"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-05",
-   "vuLe": "2026-12-06T06:35"
-  },
-  {
-   "id": "2026-12-06-davis-wizards-prix",
-   "type": "actu",
-   "titre": "Anthony Davis : le prix réclamé par Washington",
-   "resume": "Selon Sean Deveney (Heavy), les Wizards demanderaient deux premiers tours de draft et un joueur utile pour céder Anthony Davis ; une rencontre avec son agent est attendue avant Noël selon Shams Charania.",
-   "importance": 3,
-   "categories": [
-    "mercato"
-   ],
-   "equipes": [
-    "Washington Wizards"
-   ],
-   "joueurs": [
-    "Anthony Davis"
-   ],
-   "faits": [
-    "Washington réclamerait deux premiers tours de draft plus un joueur utile, selon Sean Deveney (Heavy, repris par Parlons Basket)",
-    "Ce prix pourrait baisser si les discussions s'éternisent, selon Sean Deveney (Heavy)",
-    "Option joueur de 62,8 millions de dollars pour la saison prochaine (Parlons Basket)",
-    "Les Wizards et l'agent Rich Paul doivent se rencontrer entre mi-décembre et Noël, selon Shams Charania (ESPN, repris par Parlons Basket)",
-    "Chris Mannix (Sports Illustrated) estime qu'un échange de Davis est probable (ClutchPoints via Yahoo Sports)",
-    "Davis tourne à 25,3 points et 10,1 rebonds sur 18 matchs (ClutchPoints via Yahoo Sports)"
-   ],
-   "sources": [
-    {
-     "nom": "Parlons Basket",
-     "url": "https://www.parlons-basket.com/2026/12/05/nba-le-prix-demande-pour-anthony-davis-revele-aux-wizards/",
-     "langue": "fr"
-    },
-    {
-     "nom": "Yahoo Sports (ClutchPoints)",
-     "url": "https://sports.yahoo.com/nba/articles/wizards-rumors-shams-charania-declares-153851459.html",
+     "url": "https://www.nba.com/news/emirates-nba-cup-key-dates-schedule",
      "langue": "en"
     }
    ],
    "payant": false,
    "date": "2026-12-05",
-   "vuLe": "2026-12-06T03:35"
+   "vuLe": "2026-12-06T09:45"
   },
   {
    "id": "2026-12-06-course-mvp-nba-cup",
@@ -461,160 +484,6 @@
    "vuLe": "2026-12-06T01:05"
   },
   {
-   "id": "2026-12-06-nuggets-adelman-jokic-pas-a-vendre",
-   "type": "actu",
-   "titre": "Nuggets : pas de changement d'entraîneur, Jokic pas à vendre",
-   "resume": "Malgré la mauvaise passe de Denver, une source du club assure au Denver Post qu'aucun changement d'entraîneur n'est envisagé et que Denver n'écoute aucune offre pour Nikola Jokic ; Spencer Jones voit un spécialiste pour son pouce.",
-   "importance": 3,
-   "categories": [
-    "coulisses",
-    "mercato"
-   ],
-   "equipes": [
-    "Denver Nuggets"
-   ],
-   "joueurs": [
-    "Nikola Jokic",
-    "David Adelman",
-    "Spencer Jones",
-    "Julian Strawther",
-    "Cameron Johnson"
-   ],
-   "faits": [
-    "La place de l'entraîneur David Adelman est discutée après la série de défaites, mais un changement n'est pas envisagé selon une source du club (Bennett Durando, Denver Post, repris par Hoops Rumors)",
-    "Denver n'écoute pas d'offres pour Nikola Jokic, selon la même source (Denver Post, repris par Hoops Rumors)",
-    "Des dirigeants interrogés par Anthony Slater (ESPN) doutent que Jokic songe à quitter Denver (repris par Parlons Basket)",
-    "Jokic devrait refuser son option 2027-28 ; un contrat de 5 ans autour de 359 millions de dollars serait alors possible (Basketball Network via Yahoo Sports)",
-    "Brian Windhorst (ESPN) ne croit pas à un départ et voit surtout le risque d'une équipe chère qui n'avance plus (Basketball Network via Yahoo Sports)",
-    "Spencer Jones (entorse du pouce gauche) a manqué 2 matchs et doit voir un spécialiste, peut-être dimanche (Denver Post, repris par Hoops Rumors)",
-    "Julian Strawther est revenu de sa blessure au genou ; Cameron Johnson tire à 34,3 % à 3 points, son plus bas en carrière (Denver Post, Denver Gazette, repris par Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/nuggets-notes-s-jones-adelman-strawther-johnson.html",
-     "langue": "en"
-    },
-    {
-     "nom": "Parlons Basket",
-     "url": "https://www.parlons-basket.com/2026/12/05/nba-nikola-jokic-loin-des-nuggets-les-dirigeants-surveillent-le-dossier/",
-     "langue": "fr"
-    },
-    {
-     "nom": "Yahoo Sports (Basketball Network)",
-     "url": "https://sports.yahoo.com/nba/articles/brian-windhorst-points-biggest-concern-002457801.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-05",
-   "vuLe": "2026-12-06T03:35"
-  },
-  {
-   "id": "2026-12-06-sixers-cherchent-pivot-jalen-smith",
-   "type": "actu",
-   "titre": "Les Sixers cherchent un pivot vétéran, Jalen Smith cité",
-   "resume": "Philadelphie chercherait un pivot d'expérience pour soulager Joel Embiid, selon Jake Fischer ; Evan Sidery cite Jalen Smith (Chicago) comme nom à surveiller.",
-   "importance": 3,
-   "categories": [
-    "mercato"
-   ],
-   "equipes": [
-    "Philadelphia 76ers",
-    "Chicago Bulls"
-   ],
-   "joueurs": [
-    "Jalen Smith",
-    "Joel Embiid",
-    "Adem Bona",
-    "Dean Wade",
-    "Tyrese Maxey"
-   ],
-   "faits": [
-    "Philadelphie cherche un grand vétéran, selon Jake Fischer (SiriusXM NBA Radio, repris par Hoops Rumors)",
-    "Evan Sidery cite Jalen Smith, pivot des Bulls de 26 ans, comme piste avant la date limite (rapporté par Parlons Basket)",
-    "Jalen Smith est dans la dernière année de son contrat, à 9,4 millions de dollars (Parlons Basket)",
-    "Ariel Hukporti s'est rompu le tendon d'Achille en présaison ; Adem Bona, doublure d'Embiid, est gêné au cou (Hoops Rumors, Yahoo Sports)",
-    "Les Sixers sont 19es au rebond et derniers au rebond offensif (Roundtable via Yahoo Sports)",
-    "Ils ont la marge sous le hard cap du premier tablier pour signer un 15e joueur, mais devraient attendre l'approche de la date limite selon Adam Aaronson (PhillyVoice, repris par Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/sixers-notes-maxey-15th-man-backup-center-embiid.html",
-     "langue": "en"
-    },
-    {
-     "nom": "Parlons Basket",
-     "url": "https://www.parlons-basket.com/2026/12/05/nba-une-piste-serieuse-pour-les-sixers-afin-dameliorer-le-roster/",
-     "langue": "fr"
-    },
-    {
-     "nom": "Yahoo Sports (Roundtable)",
-     "url": "https://sports.yahoo.com/nba/articles/76ers-rumors-nba-insider-reveals-200030853.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-05",
-   "vuLe": "2026-12-06T03:35"
-  },
-  {
-   "id": "2026-12-06-suns-pas-fini-apres-murray",
-   "type": "actu",
-   "titre": "Suns : Dejounte Murray peut débuter dimanche, d'autres mouvements possibles",
-   "resume": "Après l'échange de Jalen Green contre Dejounte Murray, Phoenix ne serait pas au bout de ses mouvements selon Mike Scotto (HoopsHype) ; Murray pourrait débuter dimanche contre Houston.",
-   "importance": 3,
-   "categories": [
-    "mercato"
-   ],
-   "equipes": [
-    "Phoenix Suns",
-    "New Orleans Pelicans",
-    "Houston Rockets"
-   ],
-   "joueurs": [
-    "Dejounte Murray",
-    "Jalen Green",
-    "Khaman Maluach"
-   ],
-   "faits": [
-    "Phoenix a échangé Jalen Green contre Dejounte Murray et des seconds tours de draft (NBA.com, Yahoo Sports)",
-    "Murray pourrait faire ses débuts dimanche contre Houston (Roundtable via Yahoo Sports)",
-    "Selon Mike Scotto (HoopsHype), l'effectif des Suns n'est pas encore définitif (rapporté par Yahoo Sports)",
-    "Khaman Maluach, Koa Peat, Rasheer Fleming et Ryan Dunn sont présentés comme des monnaies d'échange possibles (analyse de Roundtable via Yahoo Sports)",
-    "Murray a répondu aux rumeurs sur son comportement à La Nouvelle-Orléans (HoopsHype via Yahoo Sports)",
-    "Murray s'est dit blessé par les critiques sur son caractère, lors de sa présentation samedi à Phoenix (Dana Scott, Arizona Republic, via Hoops Rumors)",
-    "Avec New Orleans : 13,4 points, 4,6 rebonds, 4,4 passes en 9 matchs, l'équipe 1-8 avec lui (Hoops Rumors)",
-    "Le GM Brian Gregory dit avoir saisi l'occasion avant le 15 décembre, date d'ouverture des échanges (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Yahoo Sports (Roundtable)",
-     "url": "https://sports.yahoo.com/nba/articles/phoenix-suns-trade-rumors-insider-145809944.html",
-     "langue": "en"
-    },
-    {
-     "nom": "NBA.com",
-     "url": "https://www.nba.com/news/suns-pelicans-jalen-green-dejounte-murray-trade",
-     "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/dejounte-murray-hurt-by-reaction-to-trade-request.html",
-     "langue": "en"
-    },
-    {
-     "nom": "Arizona Republic",
-     "url": "https://www.azcentral.com/story/sports/nba/suns/2026/12/05/suns-introduce-dejounte-murray-after-jalen-green-trade/93094402007/",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-05",
-   "vuLe": "2026-12-06T06:35"
-  },
-  {
    "id": "2026-12-06-analyse-sixers-clutch-maxey",
    "type": "analyse",
    "titre": "Sixers : 13-1 dans le money-time, puis le premier raté",
@@ -640,7 +509,8 @@
     "Tyrese Maxey : 15 points à 5/21, dont 0/6 à 3 points (Basket USA)",
     "Maxey tourne à 24,7 points et 5,7 passes sur 23 matchs ; une sélection All-NBA le rendrait éligible au super-maximum (PhillyVoice, repris par Hoops Rumors)",
     "Philadelphie reçoit jeudi le perdant de Celtics-Pistons, après 5 jours sans match (PhillyVoice, repris par Hoops Rumors)",
-    "Les Sixers sont derniers au rebond offensif (Roundtable via Yahoo Sports)"
+    "Les Sixers sont derniers au rebond offensif (Roundtable via Yahoo Sports)",
+    "Après l'élimination, cinq jours sans match jusqu'à jeudi (Parlons Basket)"
    ],
    "sources": [
     {
@@ -657,11 +527,16 @@
      "nom": "Yahoo Sports (Roundtable)",
      "url": "https://sports.yahoo.com/nba/articles/76ers-rumors-nba-insider-reveals-200030853.html",
      "langue": "en"
+    },
+    {
+     "nom": "Parlons Basket",
+     "url": "https://www.parlons-basket.com/2026/12/06/nba-cette-erreur-de-calendrier-qui-agace-lebron-james-aux-sixers/",
+     "langue": "fr"
     }
    ],
    "payant": false,
    "date": "2026-12-05",
-   "vuLe": "2026-12-06T03:35"
+   "vuLe": "2026-12-06T09:45"
   },
   {
    "id": "2026-12-06-analyse-nuggets-crise",
@@ -711,47 +586,6 @@
    "vuLe": "2026-12-06T03:35"
   },
   {
-   "id": "2026-12-06-tatum-retour-achille",
-   "type": "actu",
-   "titre": "Jayson Tatum se dit encore en convalescence malgré ses chiffres",
-   "resume": "Revenu d'une rupture du tendon d'Achille, Tatum tourne à près de 26 points de moyenne mais estime ne pas avoir fini sa récupération, rapporte le Boston Globe.",
-   "importance": 3,
-   "categories": [
-    "blessures"
-   ],
-   "equipes": [
-    "Boston Celtics"
-   ],
-   "joueurs": [
-    "Jayson Tatum"
-   ],
-   "faits": [
-    "26,0 points, 7,2 rebonds et 6,9 passes en 20 matchs, 34,7 minutes par match (Hoops Rumors, d'après le Boston Globe)",
-    "Tatum estime être encore en phase de récupération après sa rupture du tendon d'Achille (Adam Himmelsbach, Boston Globe, via Hoops Rumors)",
-    "27 points, 6 rebonds, 6 passes en quart de finale de NBA Cup à Detroit (Field Level Media)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/celtics-notes-tatum-conley-nba-cup-t-murphy.html",
-     "langue": "en"
-    },
-    {
-     "nom": "Boston Globe",
-     "url": "https://www.bostonglobe.com/2026/12/04/sports/jayson-tatum-celtics/",
-     "langue": "en"
-    },
-    {
-     "nom": "Field Level Media",
-     "url": "https://fieldlevelmedia.com/nba/celtics-rally-past-pistons-book-nba-cup-semifinal-vs-hawks/",
-     "langue": "en"
-    }
-   ],
-   "payant": true,
-   "date": "2026-12-05",
-   "vuLe": "2026-12-06T06:35"
-  },
-  {
    "id": "2026-12-06-portrait-ausar-thompson",
    "type": "portrait",
    "titre": "Ausar Thompson, le couteau suisse de Detroit",
@@ -787,6 +621,164 @@
    "payant": false,
    "date": "2026-12-06",
    "vuLe": "2026-12-06T06:35"
+  },
+  {
+   "id": "2026-12-06-murray-debut-houston-ou-okc",
+   "type": "actu",
+   "titre": "Suns : Dejounte Murray incertain pour ses débuts à Houston",
+   "resume": "Dejounte Murray, qui n'a plus joué depuis plus de trois semaines, est incertain pour le match des Suns à Houston dimanche après-midi ; sinon ses débuts auraient lieu jeudi 10 contre Oklahoma City.",
+   "importance": 2,
+   "categories": [
+    "mercato",
+    "blessures"
+   ],
+   "equipes": [
+    "Phoenix Suns",
+    "Houston Rockets",
+    "Oklahoma City Thunder"
+   ],
+   "joueurs": [
+    "Dejounte Murray",
+    "Devin Booker"
+   ],
+   "faits": [
+    "Les Suns jouent à Houston dimanche 6 décembre en après-midi, puis reçoivent Oklahoma City jeudi 10 (Arizona Sports)",
+    "Murray a passé sa visite médicale ; l'entraîneur Jordan Ott voulait le voir s'entraîner au contact avant de l'aligner (Arizona Sports)",
+    "Murray lui-même ne savait pas samedi s'il jouerait à Houston (Hoops Rumors, d'après The Arizona Republic)",
+    "Ses chiffres à La Nouvelle-Orléans cette saison : 13,4 points, 4,6 rebonds, 4,4 passes en neuf matchs (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Arizona Sports",
+     "url": "https://arizonasports.com/?p=3640739",
+     "langue": "en"
+    },
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/dejounte-murray-hurt-by-reaction-to-trade-request.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "vuLe": "2026-12-06T09:45",
+   "date": "2026-12-06"
+  },
+  {
+   "id": "2026-12-06-sixers-cinq-jours-sans-match",
+   "type": "actu",
+   "titre": "Sixers : cinq jours sans match après l'élimination en NBA Cup",
+   "resume": "Éliminés par Atlanta, les Sixers n'ont plus de match avant jeudi ; LeBron James y voit un risque pour le rythme, mais Jaylen Brown et Joel Embiid en profitent pour souffler.",
+   "importance": 2,
+   "categories": [
+    "matchs",
+    "blessures"
+   ],
+   "equipes": [
+    "Philadelphia 76ers"
+   ],
+   "joueurs": [
+    "LeBron James",
+    "Jaylen Brown",
+    "Joel Embiid"
+   ],
+   "faits": [
+    "Défaite 107-98 à Atlanta en quart de NBA Cup le 4 décembre (ESPN)",
+    "Prochain match jeudi, soit cinq jours de coupure (Parlons Basket)",
+    "LeBron James estime que l'équipe perd son rythme pendant une telle pause (Parlons Basket)",
+    "Jaylen Brown gagne du temps pour soigner sa blessure aux ischio-jambiers (Parlons Basket)",
+    "Fin de la série de 13 victoires sans défaite dans les fins de match serrées (CBS Sports)"
+   ],
+   "sources": [
+    {
+     "nom": "Parlons Basket",
+     "url": "https://www.parlons-basket.com/2026/12/06/nba-cette-erreur-de-calendrier-qui-agace-lebron-james-aux-sixers/",
+     "langue": "fr"
+    },
+    {
+     "nom": "CBS Sports",
+     "url": "https://www.cbssports.com/nba/news/nba-cup-quarterfinals-winner-and-losers-76ers-hawks/",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "vuLe": "2026-12-06T09:45",
+   "date": "2026-12-06"
+  },
+  {
+   "id": "2026-12-06-curry-scrimmage-incertain",
+   "type": "actu",
+   "titre": "Stephen Curry : scrimmage de 12 minutes, toujours incertain pour lundi",
+   "resume": "Stephen Curry a enchaîné deux séances au contact et doit voyager à La Nouvelle-Orléans, mais reste officiellement incertain pour son retour visé lundi 7.",
+   "importance": 2,
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "Golden State Warriors",
+    "New Orleans Pelicans"
+   ],
+   "joueurs": [
+    "Stephen Curry",
+    "Steve Kerr"
+   ],
+   "faits": [
+    "Absent depuis le 11 novembre pour une déchirure à l'oblique (Hoops Rumors)",
+    "Entraînement contrôlé vendredi puis scrimmage de 12 minutes samedi (Parlons Basket)",
+    "Retour attendu lundi 7 décembre à La Nouvelle-Orléans, selon Shams Charania d'ESPN (Hoops Rumors)",
+    "Steve Kerr confirme qu'il voyagera, mais il reste listé incertain (Parlons Basket)"
+   ],
+   "sources": [
+    {
+     "nom": "Parlons Basket",
+     "url": "https://www.parlons-basket.com/2026/12/06/nba-le-retour-de-stephen-curry-confirme-chez-les-warriors/",
+     "langue": "fr"
+    },
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://hoopsrumors.com/2026/12/warriors-stephen-curry-expected-to-return-on-monday.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "vuLe": "2026-12-06T09:45",
+   "date": "2026-12-06"
+  },
+  {
+   "id": "2026-12-06-knicks-anunoby-brunson-lancers",
+   "type": "actu",
+   "titre": "Knicks : Anunoby incertain contre Washington, Mike Brown râle pour Brunson",
+   "resume": "Avant de recevoir les Wizards dimanche, les Knicks, sur quatre défaites de suite, attendent OG Anunoby ; Mike Brown a critiqué l'absence de lancers francs pour Jalen Brunson.",
+   "importance": 2,
+   "categories": [
+    "blessures",
+    "matchs"
+   ],
+   "equipes": [
+    "New York Knicks",
+    "Washington Wizards"
+   ],
+   "joueurs": [
+    "OG Anunoby",
+    "Jalen Brunson",
+    "Jordan Clarkson",
+    "Mike Brown"
+   ],
+   "faits": [
+    "OG Anunoby incertain dimanche contre Washington, gêne aux ischio-jambiers droits (Hoops Rumors, d'après le New York Post)",
+    "Jordan Clarkson absent, fasciite plantaire au pied droit (Hoops Rumors)",
+    "Jalen Brunson n'a tiré aucun lancer franc sur ses deux derniers matchs, ce que Mike Brown a dénoncé (Hoops Rumors)",
+    "Les Knicks restent sur quatre défaites consécutives (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-towns-drummond-anunoby-brunson-diawara-dadiet.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "vuLe": "2026-12-06T09:45",
+   "date": "2026-12-06"
   },
   {
    "id": "2026-12-05-irving-contusion-dos",
@@ -892,45 +884,6 @@
    "vuLe": "2026-12-06T01:05"
   },
   {
-   "id": "2026-12-06-raptors-barnes-barrett-retours",
-   "type": "actu",
-   "titre": "Raptors : Barnes, Quickley et Murray-Boyles attendus lundi",
-   "resume": "Toronto a fait le point samedi : Scottie Barnes, Immanuel Quickley et Collin Murray-Boyles devraient rejouer lundi contre Charlotte, RJ Barrett a repris l'entraînement, Trayce Jackson-Davis s'est tordu la cheville.",
-   "importance": 2,
-   "categories": [
-    "blessures"
-   ],
-   "equipes": [
-    "Toronto Raptors",
-    "Charlotte Hornets"
-   ],
-   "joueurs": [
-    "Scottie Barnes",
-    "RJ Barrett",
-    "Immanuel Quickley",
-    "Collin Murray-Boyles",
-    "Trayce Jackson-Davis",
-    "Kawhi Leonard"
-   ],
-   "faits": [
-    "Scottie Barnes souffre d'une contusion au coude droit, son genou n'a rien ; retour prévu lundi contre Charlotte (Sportsnet, TSN, repris par Hoops Rumors)",
-    "RJ Barrett (ischio-jambiers droits, absent depuis le 17 novembre) a été autorisé à s'entraîner mais doit encore franchir quelques étapes (Hoops Rumors)",
-    "Collin Murray-Boyles (contusion au tibia gauche) et Immanuel Quickley (fasciite plantaire droite) sont aussi attendus lundi (Hoops Rumors)",
-    "Trayce Jackson-Davis a une entorse de la cheville gauche et a quitté la salle avec une botte de protection, sans délai annoncé (Hoops Rumors)",
-    "Darko Rajakovic n'a pas voulu confirmer que Kawhi Leonard a été autorisé au contact (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/raptors-share-injury-updates-on-barnes-barrett-cmb-more.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-05",
-   "vuLe": "2026-12-06T03:35"
-  },
-  {
    "id": "2026-12-06-blazers-arena-henderson",
    "type": "actu",
    "titre": "Blazers : négociations de salle bloquées, Scoot Henderson en forme",
@@ -1027,48 +980,6 @@
    "vuLe": "2026-12-06T03:35"
   },
   {
-   "id": "2026-12-06-knicks-towns-drummond-retour",
-   "type": "actu",
-   "titre": "Knicks : Towns et Drummond de retour, Anunoby incertain",
-   "resume": "Karl-Anthony Towns et Andre Drummond ont quitté le rapport de blessures avant le match de dimanche contre Washington, OG Anunoby est incertain.",
-   "importance": 2,
-   "categories": [
-    "blessures"
-   ],
-   "equipes": [
-    "New York Knicks",
-    "Washington Wizards"
-   ],
-   "joueurs": [
-    "Karl-Anthony Towns",
-    "Andre Drummond",
-    "OG Anunoby",
-    "Jordan Clarkson",
-    "Mohamed Diawara"
-   ],
-   "faits": [
-    "Towns (douleur au tendon d'Achille droit) et Drummond (commotion, 4 matchs manqués) se sont entraînés samedi (New York Post, via Hoops Rumors)",
-    "OG Anunoby incertain dimanche contre Washington (raideur aux ischio-jambiers droits) (New York Post)",
-    "Jordan Clarkson absent, fasciite plantaire droite, selon l'entraîneur Mike Brown (Hoops Rumors)",
-    "Le Français Mohamed Diawara est passé devant Pacôme Dadiet dans la rotation lors des deux derniers matchs (Steve Popper, Newsday, via Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-towns-drummond-anunoby-brunson-diawara-dadiet.html",
-     "langue": "en"
-    },
-    {
-     "nom": "New York Post",
-     "url": "https://nypost.com/2026/12/05/sports/karl-anthony-towns-cleared-for-knicks-og-anunoby-questionable/",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-05",
-   "vuLe": "2026-12-06T06:35"
-  },
-  {
    "id": "2026-12-06-pistons-okorie-cunningham",
    "type": "actu",
    "titre": "Pistons : Ebuka Okorie apte, pas d'inquiétude à long terme pour Cunningham",
@@ -1090,7 +1001,10 @@
     "Pas d'inquiétude à long terme pour Cunningham selon Omari Sankofa II (Detroit Free Press, via Hoops Rumors)",
     "Okorie, touché aux obliques en G League le 17 novembre, est rétabli (Hoops Rumors)",
     "Jalen Duren s'est fait une entorse de la cheville en revenant d'une élongation aux ischio-jambiers (Hoops Rumors)",
-    "Detroit était 5-1 sans Cunningham avant le quart de finale (Hoops Rumors)"
+    "Detroit était 5-1 sans Cunningham avant le quart de finale (Hoops Rumors)",
+    "Cunningham passe incertain pour mercredi contre Memphis ; aucune inquiétude à long terme selon J.B. Bickerstaff (Hoops Rumors, d'après le Detroit Free Press)",
+    "Javonte Green (aine) et Paul Reed (cheville) se sont blessés pendant le quart perdu contre Boston (CBS Sports)",
+    "Jalen Duren s'est retordu la cheville et sera absent au moins une semaine de plus (CBS Sports)"
    ],
    "sources": [
     {
@@ -1107,11 +1021,49 @@
      "nom": "Detroit Free Press",
      "url": "https://www.freep.com/story/sports/nba/pistons/2026/12/05/detroit-pistons-will-get-playoff-test-with-nba-cup-matchup-vs-celtics/93089869007/",
      "langue": "en"
+    },
+    {
+     "nom": "CBS Sports",
+     "url": "https://www.cbssports.com/nba/news/nba-cup-quarterfinals-winner-and-losers-76ers-hawks/",
+     "langue": "en"
     }
    ],
    "payant": false,
    "date": "2026-12-05",
-   "vuLe": "2026-12-06T06:35"
+   "vuLe": "2026-12-06T09:45"
+  },
+  {
+   "id": "2026-12-05-dieng-bucks-declic",
+   "type": "actu",
+   "titre": "Ousmane Dieng raconte la remontée des Bucks",
+   "resume": "De retour de blessure, Ousmane Dieng tient un rôle de meneur remplaçant à Milwaukee, qui a gagné quatre de ses six derniers matchs.",
+   "importance": 2,
+   "categories": [
+    "francais"
+   ],
+   "equipes": [
+    "Milwaukee Bucks"
+   ],
+   "joueurs": [
+    "Ousmane Dieng",
+    "Taylor Jenkins"
+   ],
+   "faits": [
+    "Les Bucks ont gagné quatre de leurs six derniers matchs, dont trois de suite contre le Thunder, les Spurs et les Knicks (Basket USA)",
+    "Dieng, revenu de blessure, a davantage le ballon en main en sortie de banc (Basket USA)",
+    "Il attribue le déclic au jeu sans ballon et à une meilleure résistance aux séries adverses (Basket USA)",
+    "Saison 2026-27 : 13 matchs, environ 5,8 points en 15,7 minutes (Basket USA)"
+   ],
+   "date": "2026-12-05",
+   "sources": [
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/969540/ousmane-dieng-raconte-le-declic-des-bucks/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "vuLe": "2026-12-06T09:45"
   },
   {
    "id": "2026-12-06-bulls-powell-giddey",
@@ -1153,6 +1105,39 @@
    "payant": false,
    "date": "2026-12-04",
    "vuLe": "2026-12-06T06:35"
+  },
+  {
+   "id": "2026-12-06-nuggets-spencer-jones-cam-johnson",
+   "type": "actu",
+   "titre": "Nuggets : Spencer Jones chez un spécialiste, Cam Johnson en panne à 3 points",
+   "resume": "Denver attend l'avis d'un spécialiste pour le pouce de Spencer Jones, pendant que Cam Johnson traverse sa pire saison de carrière derrière l'arc.",
+   "importance": 1,
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "Denver Nuggets"
+   ],
+   "joueurs": [
+    "Spencer Jones",
+    "Cam Johnson",
+    "Julian Strawther"
+   ],
+   "faits": [
+    "Spencer Jones, blessé au pouce gauche, a manqué deux matchs et doit voir un spécialiste, peut-être dimanche (Hoops Rumors, d'après The Denver Post)",
+    "Cam Johnson tire à 34,3 % à 3 points, son plus bas en carrière (Hoops Rumors, d'après The Denver Gazette)",
+    "Julian Strawther joue sa dernière année de contrat sans prolongation (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/nuggets-notes-s-jones-adelman-strawther-johnson.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "vuLe": "2026-12-06T09:45",
+   "date": "2026-12-06"
   },
   {
    "id": "2026-12-06-shaq-wembanyama-pivot",
@@ -1212,7 +1197,8 @@
     "Collin Sexton : 10,1 points en sortie de banc, 43,9 % aux tirs et 26,5 % à 3 points ; 15 minutes ou moins lors des 4 derniers matchs (Los Angeles Times, repris par Hoops Rumors)",
     "Sexton est sous contrat 2 ans pour 19,2 millions de dollars, avec option joueur (Hoops Rumors)",
     "Adou Thiero a joué 6 minutes mercredi contre La Nouvelle-Orléans, sa première apparition en deux semaines (Southern California News Group, repris par Hoops Rumors)",
-    "Ziaire Williams : 8,9 points en 22,5 minutes sur 19 matchs, après avoir signé au minimum (California Post, repris par Hoops Rumors)"
+    "Ziaire Williams : 8,9 points en 22,5 minutes sur 19 matchs, après avoir signé au minimum (California Post, repris par Hoops Rumors)",
+    "Ziaire Williams, signé au minimum, tourne à 8,9 points à 51,8 % en 19 matchs (Hoops Rumors, d'après le California Post)"
    ],
    "sources": [
     {
@@ -1223,7 +1209,7 @@
    ],
    "payant": false,
    "date": "2026-12-05",
-   "vuLe": "2026-12-06T03:35"
+   "vuLe": "2026-12-06T09:45"
   },
   {
    "id": "2026-12-06-lebron-hommage-buffett",
