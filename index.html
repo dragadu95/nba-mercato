@@ -686,6 +686,8 @@ function mergeStats(){
   if(SCL&&(!J.classement||String(SCL.maj||"")>=String(J.classement.maj||"")))J.classement=SCL;
   if(SLD&&(!J.leaders||String(SLD.maj||"")>=String(J.leaders.maj||"")))J.leaders=SLD;
   if(!CAL)return;
+  /* scores manquants dans les stats (ex. matchs de NBA Cup pas encore mis à jour par la source) : on prend ceux de la rédaction, vérifiés */
+  {const o=J.scores||{},L=CAL.jours[o.date];if(L&&Array.isArray(o.matchs))L.forEach(x=>{if(x.sExt!=null&&x.sDom!=null)return;const m=o.matchs.find(m=>m&&m.dom==x.dom&&m.ext==x.ext);if(m&&Number.isFinite(+m.sExt)&&Number.isFinite(+m.sDom)&&m.sExt!==""&&m.sDom!==""){x.sExt=+m.sExt;x.sDom=+m.sDom}})}
   const days=Object.keys(CAL.jours).sort(),done=days.filter(d=>CAL.jours[d].length&&CAL.jours[d].every(x=>x.sExt!=null&&x.sDom!=null));
   const last=done[done.length-1],old=J.scores||{};
   if(last&&String(last)>=String(old.date||"")){

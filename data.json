@@ -7,23 +7,24 @@
   "Denver assure ne pas écouter d'offres pour Nikola Jokic et garder son entraîneur."
  ],
  "scores": {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
+  "source": "NBA.com, Basket USA",
   "matchs": [
    {
-    "ext": "San Antonio Spurs",
-    "dom": "Dallas Mavericks",
-    "sExt": 129,
-    "sDom": 122,
+    "ext": "Boston Celtics",
+    "dom": "Detroit Pistons",
+    "sExt": 117,
+    "sDom": 103,
     "note": "NBA Cup · quart de finale",
-    "top": "Wembanyama 40 pts, Flagg 38 pts"
+    "top": "Tatum 27 pts"
    },
    {
-    "ext": "Philadelphia 76ers",
-    "dom": "Atlanta Hawks",
-    "sExt": 98,
-    "sDom": 107,
+    "ext": "Memphis Grizzlies",
+    "dom": "Portland Trail Blazers",
+    "sExt": 102,
+    "sDom": 88,
     "note": "NBA Cup · quart de finale",
-    "top": "Wiggins 18 pts dans le 4e quart"
+    "top": "Spencer 24 pts"
    }
   ]
  },

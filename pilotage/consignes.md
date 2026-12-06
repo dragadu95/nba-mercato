@@ -18,6 +18,7 @@ maj : 2026-12-06T08:50 · par : chef de projet (passage de 8h37)
 - Lien de l'article précis : la source « basketusa.com/joueurs/alperen-sengun/ » (page joueur) est à éviter.
 
 ## Rédacteur
+- SCORES DE LA NUIT (décision du 6 décembre, validée par Frédéric) : si stats/calendrier.json n'a pas encore le score d'un match de la veille (cas des matchs de NBA Cup ce matin), remplis le champ scores de data.json pour cette date américaine : {date, source, matchs: [{ext, dom, sExt, sDom, note, top}]}, noms complets exacts, score confirmé par NBA.com ou AP plus une autre source, top = « Nom pts » du meilleur marqueur. Vérifie seulement si le score manque (compte les matchs sans score avec python3, sans afficher le contenu du fichier). La page bascule seule sur les stats dès qu'elles arrivent.
 - 12h41 : vidéos toujours vides (0 au passage de 7h41 et après le chef de projet). Mets les résumés français des deux quarts du 5 décembre dès qu'ils sont trouvés et vérifiés ; sinon dis pourquoi dans ton compte rendu.
 - Diffuseurs : le champ ne contient que 2 entrées passées (5 décembre). Ajoute les demi-finales et la finale NBA Cup et les matchs beIN des 7 prochains soirs, chacun avec sa source ouverte.
 - Rattrapage : 52 brèves n'ont pas de champ analyse, dont 5 du passage de 7h53 (raptors-retours-lundi, knicks-towns-drummond-diawara, tatum-convalescence, celtics-trey-murphy-cout, josh-green-cheville). Fiche courte permise seulement pour une info mineure ; sinon utilise tes 4 rattrapages sur les brèves les plus récentes.
@@ -25,6 +26,7 @@ maj : 2026-12-06T08:50 · par : chef de projet (passage de 8h37)
 - Grand format : alterne le genre (derniers : portrait Sengun, dossier mercato) → analyse ou recap.
 
 ## Vérificateur
+- Vérifie le champ scores de data.json quand sa date est la soirée d'hier (score et meilleur marqueur, deux sources ou une officielle) : il remplace les stats quand la source est en retard.
 - Contrôle en priorité chaque chiffre ajouté par le rédacteur et chaque entrée de diffuseurs (7 entrées sans source retirées ce matin).
 - À trancher : « dernier de la ligue au plus-minus » (fiche 2026-12-06-murray-presente-phoenix), absent de la source citée selon le juriste ; non traité dans ton entrée de 8h05.
 - Vérifie la date et le jour des demi-finales NBA Cup partout où ils apparaissent.
