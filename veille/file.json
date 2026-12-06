@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T16:23",
+ "maj": "2026-12-06T21:24",
  "pistes": [
   {
    "id": "2026-12-06-analyse-banc-celtics",
@@ -87,7 +87,9 @@
     "Tatum : 27 points à 10 sur 20 contre Detroit ; Boston est 6-0 quand il tire à 50 % ou mieux (CBS Sports)",
     "Boston a gagné la seconde mi-temps 66-44 à Detroit, avec 12 points et 8 passes de Derrick White, tous après la pause (CBS Sports)",
     "Première demi-finale de NBA Cup de l'histoire des Celtics (MassLive, via Yahoo Sports)",
-    "Match mardi 8 décembre, 19h00 ET à Atlanta (NBA.com)"
+    "Match mardi 8 décembre, 19h00 ET à Atlanta (NBA.com)",
+    "Atlanta est 14-8 avec la 5e défense de la ligue, selon Tony Jones de The Athletic (Hoops Rumors)",
+    "Dyson Daniels souligne que Tyrese Maxey a été tenu à 15 points à 5/21 en quart de finale (Hoops Rumors)"
    ],
    "sources": [
     {
@@ -109,10 +111,15 @@
      "nom": "NBA.com",
      "url": "https://www.nba.com/news/emirates-nba-cup-key-dates-schedule",
      "langue": "en"
+    },
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-ayton-caporn-hawks-magic.html",
+     "langue": "en"
     }
    ],
    "payant": false,
-   "vuLe": "2026-12-06T09:45",
+   "vuLe": "2026-12-06T21:24",
    "date": "2026-12-06"
   },
   {
@@ -289,7 +296,11 @@
     "CBS Sports (dépêche Field Level Media du 5 décembre) écrit qu'il fera ses débuts dimanche à Houston",
     "Mark Williams absent (opération de l'épaule gauche) (rapport officiel NBA)",
     "Bilans : Suns 10-11, Rockets 17-5 ; série de la saison à 1-1 (Suns.com/NBA.com)",
-    "Houston reste sur 5 victoires de suite et 12-1 à domicile (CBS Sports)"
+    "Houston reste sur 5 victoires de suite et 12-1 à domicile (CBS Sports)",
+    "Premier entraînement samedi ; l'équipe avait dîné avec lui jeudi soir, selon Jordan Ott (Basket USA)",
+    "Ryan Dunn estime à environ deux semaines le temps d'adaptation, sur Arizona Sports (Basket USA)",
+    "John Gambadoro (Arizona Sports) rapporte que Devin Booker réclamait depuis un moment un meneur pour jouer davantage sans ballon (Hoops Rumors)",
+    "Match diffusé en France sur beIN SPORTS 2 à 21h30 (Basket USA, programme du soir)"
    ],
    "sources": [
     {
@@ -306,11 +317,21 @@
      "nom": "NBA (rapport des blessures)",
      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_07_00AM.pdf",
      "langue": "en"
+    },
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/969593/les-suns-veulent-accelerer-lintegration-de-dejounte-murray/",
+     "langue": "fr"
+    },
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://hoopsrumors.com/2026/12/pacific-notes-curry-booker-brooks-wagler.html",
+     "langue": "en"
     }
    ],
    "payant": false,
    "date": "2026-12-06",
-   "vuLe": "2026-12-06T16:23"
+   "vuLe": "2026-12-06T21:24"
   },
   {
    "id": "2026-12-06-programme-dimanche-absents",
@@ -368,7 +389,7 @@
    "id": "2026-12-06-diffuseurs-semaine-6-14-decembre",
    "type": "actu",
    "titre": "Diffuseurs : les matchs NBA en France du 6 au 14 décembre",
-   "resume": "Sport Flash liste six matchs sur Prime Video entre dimanche soir et mardi matin (heure de Paris) et un Spurs-Clippers sur beIN SPORTS 3 ; Thunder-Raptors se joue le 13 décembre, sur League Pass seulement selon Sport Flash. Aucune source française ne nomme encore le diffuseur des demi-finales de la NBA Cup.",
+   "resume": "Rockets-Suns ce dimanche sur beIN SPORTS 2, Pacers-Heat dans la nuit de lundi à mardi sur beIN SPORTS 1 (et non Prime Video), plusieurs matchs Prime Video du 6 décembre ; le diffuseur français des demi-finales de NBA Cup n'est toujours confirmé par aucune source.",
    "importance": 3,
    "categories": [
     "matchs"
@@ -386,11 +407,15 @@
    "faits": [
     "Prime Video : Bucks-Jazz, dimanche 6 décembre (date de Paris), match du 6 décembre à 17h ET (Sport Flash, page Prime Video ; horaire Hoops Rumors) — https://www.sport-flash.com/sports/basketball/fr/broadcasters/prime-video-fr",
     "Prime Video, nuit du 6 au 7 décembre (Paris) : Magic-Cavaliers, Wizards-Knicks, Lakers-Thunder, Kings-Nuggets, matchs du 6 décembre aux États-Unis (Sport Flash, page Prime Video) — https://www.sport-flash.com/sports/basketball/fr/broadcasters/prime-video-fr",
-    "Prime Video, nuit du 7 au 8 décembre (Paris) : Heat-Pacers, match du 7 décembre à 19h ET (Sport Flash, page Prime Video) — https://www.sport-flash.com/sports/basketball/fr/broadcasters/prime-video-fr",
     "beIN SPORTS 3 : Clippers-Spurs, match du 13 décembre aux États-Unis, 14 décembre à 1h00 à Paris (Sport Flash) — https://www.sport-flash.com/sports/basketball/fr/calendar/2026-12-13",
     "Thunder-Raptors : dimanche 13 décembre à 21h30 à Paris, diffuseur indiqué NBA League Pass seulement, absent du calendrier Prime Video (Sport Flash) ; le 6 décembre, le Thunder reçoit les Lakers et non Toronto (rapport officiel NBA) — https://www.sport-flash.com/sports/basketball/fr/calendar/2026-12-13",
     "Demi-finales du 8 décembre : NBA.com indique Prime Video pour la diffusion aux États-Unis ; pour la France, seul le guide de BeBasket (20 octobre) dit en général que Prime Video diffuse les matchs à élimination directe de la NBA Cup, sans confirmation match par match — https://www.bebasket.fr/chaine-diffusion-prix-comment-suivre-la-nba-en-2026-2027",
-    "Sport Flash précise que Prime Video publie ses horaires exacts quelques jours avant chaque match (Sport Flash) — https://www.sport-flash.com/sports/basketball/fr/broadcasters/prime-video-fr"
+    "Sport Flash précise que Prime Video publie ses horaires exacts quelques jours avant chaque match (Sport Flash) — https://www.sport-flash.com/sports/basketball/fr/broadcasters/prime-video-fr",
+    "beIN SPORTS 2 : Rockets-Suns, dimanche 6 décembre à 21h30 (heure de Paris), match du 6 décembre aux États-Unis ; Basket USA n'indique aucun diffuseur pour les six autres matchs du soir (Basket USA, programme du soir) — https://www.basketusa.com/news/969754/programme-du-soir-devin-booker-et-kevin-durant-a-lheure-europeenne/",
+    "beIN SPORTS 1 : Pacers-Heat, match du 7 décembre à 19h00 ET, mardi 8 à 1h00 à Paris ; Raptors-Hornets et Bulls-Nets sur League Pass seulement (Sport Flash, programme du 7 décembre ; corrige l'indication Prime Video du passage précédent) — https://www.sport-flash.com/sports/basketball/fr/calendar/2026-12-07/nba-2026-2027",
+    "Nuit du 14 au 15 décembre (Paris) : 11 matchs, tous indiqués sur NBA League Pass seulement (Sport Flash, programme du 14 décembre) — https://www.sport-flash.com/sports/basketball/fr/calendar/2026-12-14/nba-2026-2027",
+    "Demi-finales du 8 décembre : toujours aucune source française qui nomme leur diffuseur ; Sport Flash cite seulement Hawks-Celtics comme prochain match du 8 décembre, sans chaîne (Sport Flash) — https://www.sport-flash.com/sports/basketball/fr/calendar/2026-12-07/nba-2026-2027",
+    "Thunder-Raptors : pas de nouvelle source ; la date du 13 décembre (Sport Flash) reste la seule compatible, le Thunder recevant les Lakers le 6 décembre (rapport officiel NBA)"
    ],
    "sources": [
     {
@@ -426,7 +451,7 @@
    ],
    "payant": false,
    "date": "2026-12-06",
-   "vuLe": "2026-12-06T16:23"
+   "vuLe": "2026-12-06T21:24"
   },
   {
    "id": "2026-12-06-analyse-rockets-attaque",
@@ -467,6 +492,84 @@
    "payant": false,
    "date": "2026-12-06",
    "vuLe": "2026-12-06T16:23"
+  },
+  {
+   "type": "actu",
+   "titre": "Jalen Green veut repartir de zéro à La Nouvelle-Orléans",
+   "resume": "Après son premier entraînement avec les Pelicans, Jalen Green dit vouloir tourner la page d'une saison difficile à Phoenix ; Jamahl Mosley l'attend lundi contre Golden State.",
+   "importance": 3,
+   "categories": [
+    "mercato",
+    "matchs"
+   ],
+   "equipes": [
+    "New Orleans Pelicans",
+    "Phoenix Suns",
+    "Golden State Warriors"
+   ],
+   "joueurs": [
+    "Jalen Green",
+    "Jamahl Mosley",
+    "Dejounte Murray"
+   ],
+   "faits": [
+    "Green s'est exprimé samedi après sa première séance avec les Pelicans, propos recueillis par Jon Solokoff de WGNO (Hoops Rumors)",
+    "Il souhaite jouer au poste d'arrière, son poste naturel selon Rod Walker de NOLA.com (Hoops Rumors)",
+    "À Phoenix cette saison : 13,1 points de moyenne et 50,2 % de réussite réelle, deux plus bas en carrière (Hoops Rumors)",
+    "Mosley s'attend à le voir débuter lundi face aux Warriors, selon Rod Walker (Hoops Rumors)",
+    "Green évoque ses meilleures années à Houston sous Ime Udoka et dit avoir hâte de jouer pour Mosley (Hoops Rumors)",
+    "Mosley estime que le groupe a tourné la page de la demande de départ de Murray (Hoops Rumors)",
+    "Basket USA note qu'il a déjà participé à l'entraînement à La Nouvelle-Orléans (Basket USA)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/jalen-green-ready-for-fresh-start-with-pelicans.html",
+     "langue": "en"
+    }
+   ],
+   "id": "2026-12-06-jalen-green-pelicans-nouveau-depart",
+   "payant": false,
+   "date": "2026-12-06",
+   "vuLe": "2026-12-06T21:24"
+  },
+  {
+   "type": "dossier",
+   "titre": "Été 2027 : huit équipes avec de la marge salariale",
+   "resume": "Hoops Rumors recense huit équipes qui devraient disposer d'espace sous le plafond à l'été 2027, projeté à 176 M$, dont Atlanta.",
+   "angle": "Qui pourra frapper fort lors de la free agency 2027 et comment cela pèse déjà sur les échanges de cet hiver.",
+   "importance": 3,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Atlanta Hawks",
+    "Golden State Warriors",
+    "LA Clippers",
+    "Memphis Grizzlies"
+   ],
+   "joueurs": [
+    "Dorian Finney-Smith"
+   ],
+   "faits": [
+    "Plafond salarial projeté pour 2027-28 : 176 M$ (Hoops Rumors)",
+    "Huit équipes projetées avec de l'espace, chiffre susceptible de bouger avec échanges, prolongations ou rachats (Hoops Rumors)",
+    "Atlanta ne devrait pas garantir les 13,3 M$ de Dorian Finney-Smith pour 2027-28 (Hoops Rumors)",
+    "Les Hawks auraient alors environ 125,5 M$ garantis pour 10 joueurs (Hoops Rumors)",
+    "Le chapô cite aussi les Warriors, les Clippers et les Grizzlies parmi les équipes bien placées (Hoops Rumors)",
+    "Le reste de l'article est réservé aux abonnés de Hoops Rumors (Hoops Rumors)"
+   ],
+   "payant": true,
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/the-eight-teams-projected-to-have-cap-room-in-2027.html",
+     "langue": "en"
+    }
+   ],
+   "id": "2026-12-06-dossier-cap-2027",
+   "date": "2026-12-06",
+   "vuLe": "2026-12-06T21:24"
   },
   {
    "id": "2026-12-05-portrait-dylan-harper",
@@ -1038,6 +1141,211 @@
    "vuLe": "2026-12-06T16:23"
   },
   {
+   "type": "actu",
+   "titre": "Heat : Pelle Larsson vise un retour lundi à Indiana",
+   "resume": "Touché à la cheville droite jeudi contre Washington, Pelle Larsson s'est entraîné samedi avec une chevillère et espère jouer lundi chez les Pacers, où Miami arrive sur quatre victoires de suite.",
+   "importance": 2,
+   "categories": [
+    "blessures",
+    "matchs"
+   ],
+   "equipes": [
+    "Miami Heat",
+    "Indiana Pacers"
+   ],
+   "joueurs": [
+    "Pelle Larsson",
+    "Erik Spoelstra",
+    "Myron Gardner",
+    "Giannis Antetokounmpo"
+   ],
+   "faits": [
+    "Entorse de la cheville droite au 2e quart-temps de la victoire contre les Wizards, jeudi 3 décembre (Basket USA)",
+    "Retour à l'entraînement samedi avec une chevillère, séance limitée ; objectif : jouer lundi contre les Pacers (Basket USA, d'après le Miami Herald)",
+    "Si le staff reste prudent, Myron Gardner pourrait commencer le match (Basket USA)",
+    "Larsson : 18 matchs, 10,8 points, 42,1 % à 3 points, titulaire à neuf reprises (Basket USA)",
+    "Pacers-Heat lundi 7 décembre à 19h00 ET au Gainbridge Fieldhouse ; Heat 14-7, 2e de l'Est, 4 victoires de suite et 11 sur les 12 derniers matchs ; Pacers 8-14 (Pacers.com)",
+    "Côté Indiana : Johnny Furphy, Quenton Jackson (fracture du pied gauche, 10 à 12 semaines) et Ben Sheppard absents (Pacers.com)",
+    "Giannis Antetokounmpo tourne à 28,5 points (4e de la ligue) et 12,9 rebonds (Pacers.com)"
+   ],
+   "sources": [
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/969591/plus-de-peur-que-de-mal-pour-pelle-larsson/",
+     "langue": "fr"
+    },
+    {
+     "nom": "Pacers.com (NBA.com)",
+     "url": "https://www.nba.com/pacers/news/preview-pacers-heat-261207",
+     "langue": "en"
+    }
+   ],
+   "id": "2026-12-06-heat-larsson-pacers-lundi",
+   "payant": false,
+   "date": "2026-12-06",
+   "vuLe": "2026-12-06T21:24"
+  },
+  {
+   "type": "actu",
+   "titre": "Cavaliers : séance vidéo entre joueurs, Hezonja sort de la rotation",
+   "resume": "Après une 4e défaite de suite, les joueurs de Cleveland ont mené eux-mêmes leur séance vidéo avant de battre Chicago ; Mario Hezonja a été écarté de la rotation par Kenny Atkinson.",
+   "importance": 2,
+   "categories": [
+    "coulisses",
+    "matchs"
+   ],
+   "equipes": [
+    "Cleveland Cavaliers",
+    "Orlando Magic"
+   ],
+   "joueurs": [
+    "Mario Hezonja",
+    "Jarrett Allen",
+    "Kenny Atkinson",
+    "Sam Merrill",
+    "Donovan Mitchell"
+   ],
+   "faits": [
+    "Les joueurs ont organisé mercredi leur propre séance vidéo, sans les entraîneurs, après une 4e défaite de suite contre Indiana, selon Chris Fedor de Cleveland.com (Hoops Rumors)",
+    "Jeudi, victoire contre Chicago avec 21 balles perdues provoquées, record de la saison, et 104 points encaissés (Hoops Rumors)",
+    "Cleveland est 24e au classement défensif (Hoops Rumors)",
+    "Mario Hezonja n'est pas entré en jeu jeudi par choix de l'entraîneur, une première cette saison ; son écart défensif sur/hors terrain (119,9) est le pire de l'équipe, selon Chris Fedor (Hoops Rumors)",
+    "Dimanche contre Orlando à 18h00 ET : Cavaliers 10-12, Evan Mobley absent (orteil), Jarrett Allen incertain (oblique) (Orlando Magic/NBA.com)",
+    "Donovan Mitchell : 25,0 points et 5,1 passes ; James Harden : 19,1 points et 6,4 passes (Orlando Magic/NBA.com)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/central-notes-cavs-hezonja-sellers-jenkins-pistons.html",
+     "langue": "en"
+    },
+    {
+     "nom": "Orlando Magic (NBA.com)",
+     "url": "https://www.nba.com/magic/news/orlando-magic-cleveland-cavaliers-game-preview-injury-report-20261206",
+     "langue": "en"
+    }
+   ],
+   "id": "2026-12-06-cavs-seance-video-hezonja",
+   "payant": false,
+   "date": "2026-12-06",
+   "vuLe": "2026-12-06T21:24"
+  },
+  {
+   "type": "actu",
+   "titre": "Wizards : Deandre Ayton au plus bas de sa carrière",
+   "resume": "Arrivé des Lakers cet été, Deandre Ayton tourne à 3,5 points en 12,4 minutes et Washington s'effondre quand il est sur le terrain ; son contrat expire en fin de saison.",
+   "importance": 2,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Washington Wizards",
+    "Los Angeles Lakers"
+   ],
+   "joueurs": [
+    "Deandre Ayton",
+    "Adam Caporn"
+   ],
+   "faits": [
+    "Échangé cet été par les Lakers contre Jaden Hardy et deux seconds tours (Hoops Rumors)",
+    "3,5 points, 3,9 rebonds en 12,4 minutes : plus bas de sa carrière (Hoops Rumors)",
+    "Différentiel de Washington : -14,4 avec lui, -4,5 sans lui (Hoops Rumors)",
+    "Greg Finberg de WizardsCentral juge son contrat bien trop cher payé (Hoops Rumors)",
+    "28 ans, contrat expirant de 8,1 M$, agent libre sans restriction l'été prochain (Hoops Rumors)",
+    "Adam Caporn, entraîneur par intérim, est le premier entraîneur principal NBA né en Australie (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-ayton-caporn-hawks-magic.html",
+     "langue": "en"
+    }
+   ],
+   "id": "2026-12-06-ayton-wizards-plus-bas",
+   "payant": false,
+   "date": "2026-12-06",
+   "vuLe": "2026-12-06T21:24"
+  },
+  {
+   "type": "actu",
+   "titre": "Nikola Jokic : Denver doit tout corriger",
+   "resume": "Après la défaite 119-103 à Philadelphie, Nikola Jokic a dit en conférence de presse que les Nuggets devaient tout revoir, sans savoir comment faire réagir le groupe.",
+   "importance": 2,
+   "categories": [
+    "coulisses"
+   ],
+   "equipes": [
+    "Denver Nuggets",
+    "Philadelphia 76ers"
+   ],
+   "joueurs": [
+    "Nikola Jokic"
+   ],
+   "faits": [
+    "Défaite des Nuggets 119-103 chez les Sixers (Parlons Basket)",
+    "Jokic estime qu'il faut corriger absolument tout, propos tenus en conférence de presse (Parlons Basket)",
+    "Il dit ne pas savoir comment faire prendre conscience des lacunes à ses coéquipiers, tout en écartant un manque de confiance envers eux (Parlons Basket)",
+    "Il se demande s'il doit prendre davantage de tirs, sa priorité restant de gagner (Parlons Basket)",
+    "Les Nuggets jouent dimanche à 21h00 ET contre Sacramento (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Parlons Basket",
+     "url": "https://www.parlons-basket.com/2026/12/06/nba-litteralement-tout-nikola-jokic-en-colere-aux-nuggets/",
+     "langue": "fr"
+    },
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/11/nba-announces-schedule-updates-for-non-cup-qualifiers.html",
+     "langue": "en"
+    }
+   ],
+   "id": "2026-12-06-jokic-tout-corriger-nuggets",
+   "payant": false,
+   "date": "2026-12-06",
+   "vuLe": "2026-12-06T21:24"
+  },
+  {
+   "type": "analyse",
+   "titre": "Bulls : 7-4 sans Caleb Wilson, Buzelis conteste",
+   "resume": "Chicago a gagné 7 de ses 11 matchs depuis la fracture de la main de Caleb Wilson ; Matas Buzelis refuse d'y voir un lien et Wilson n'a pas encore repris le contact.",
+   "angle": "Les Bulls sont-ils vraiment meilleurs sans leur rookie vedette, ou le calendrier et le retour de forme de Buzelis expliquent-ils la série ?",
+   "importance": 2,
+   "categories": [
+    "matchs",
+    "blessures"
+   ],
+   "equipes": [
+    "Chicago Bulls"
+   ],
+   "joueurs": [
+    "Caleb Wilson",
+    "Matas Buzelis",
+    "Tiago Splitter",
+    "Norman Powell",
+    "Josh Giddey"
+   ],
+   "faits": [
+    "7 victoires et 4 défaites depuis la blessure de Wilson (Basket USA)",
+    "Fracture de la main à la mi-novembre, aucune date de retour ; il tire des lancers mais n'a pas repris les exercices avec contact (Basket USA)",
+    "Buzelis parle d'automatismes en construction et dit ne pas être inquiet (Basket USA)",
+    "Tiago Splitter fait travailler Wilson à la vidéo pour assimiler les principes de jeu (Basket USA)",
+    "Wilson : 18,9 points et 6,2 rebonds en 10 matchs ; Powell 20,8 points ; Buzelis 16,4 points (Basket USA)",
+    "Giddey : 10,3 points et 9,2 passes en 20 matchs (Basket USA)"
+   ],
+   "sources": [
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/969684/les-bulls-meilleurs-sans-caleb-wilson-matas-buzelis-sinsurge/",
+     "langue": "fr"
+    }
+   ],
+   "id": "2026-12-06-analyse-bulls-sans-wilson",
+   "payant": false,
+   "date": "2026-12-06",
+   "vuLe": "2026-12-06T21:24"
+  },
+  {
    "id": "2026-12-05-irving-contusion-dos",
    "type": "actu",
    "titre": "Kyrie Irving : probable contusion au dos",
@@ -1127,18 +1435,31 @@
     "Wagner : 26 points, 12 rebonds, 6 passes lors de la victoire à Dallas (Orlando Sentinel, via Hoops Rumors)",
     "Da Silva : 23 points et 7 sur 7 à 3 points dans ce match (Orlando Sentinel, via Hoops Rumors)",
     "Bane : 22 points à 7 sur 15 à 3 points (Hoops Rumors)",
-    "Noah Penda a participé à une opposition à l'entraînement, Jonathan Isaac au shoot individuel ; aucun n'a encore joué cette saison (Hoops Rumors)"
+    "Noah Penda a participé à une opposition à l'entraînement, Jonathan Isaac au shoot individuel ; aucun n'a encore joué cette saison (Hoops Rumors)",
+    "Après un départ à 2-7, Orlando a gagné 8 de ses 11 matchs suivants ; Sean Sweeney veut resserrer la défense sur les tirs à 3 points, surtout dans les coins, selon Jason Beede de l'Orlando Sentinel (Hoops Rumors)",
+    "Magic 10-10 avant Cleveland dimanche, 9 victoires à l'extérieur, total le plus élevé de l'Est (Orlando Magic/NBA.com)",
+    "Franz Wagner compte 8 matchs à au moins 25 points, 5 rebonds et 5 passes cette saison (Orlando Magic/NBA.com)"
    ],
    "sources": [
     {
      "nom": "Hoops Rumors",
      "url": "https://www.hoopsrumors.com/2026/12/magic-notes-wagner-da-silva-bane-banchero-penda-more.html",
      "langue": "en"
+    },
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-ayton-caporn-hawks-magic.html",
+     "langue": "en"
+    },
+    {
+     "nom": "Orlando Magic (NBA.com)",
+     "url": "https://www.nba.com/magic/news/orlando-magic-cleveland-cavaliers-game-preview-injury-report-20261206",
+     "langue": "en"
     }
    ],
    "payant": false,
    "date": "2026-12-05",
-   "vuLe": "2026-12-06T01:05"
+   "vuLe": "2026-12-06T21:24"
   },
   {
    "id": "2026-12-06-blazers-arena-henderson",
