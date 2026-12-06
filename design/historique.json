@@ -23,6 +23,29 @@
      "retour": "Frédéric a préféré la proposition 2 (5 déc.) ; idées réutilisables plus tard."
     }
    ]
+  },
+  {
+   "date": "2026-12-06",
+   "propositions": [
+    {
+     "id": "p1-accueil-net",
+     "titre": "Un accueil plus net",
+     "statut": "proposée",
+     "retour": ""
+    },
+    {
+     "id": "p2-mes-equipes",
+     "titre": "Mes équipes",
+     "statut": "proposée",
+     "retour": ""
+    },
+    {
+     "id": "p3-nuit-30-secondes",
+     "titre": "La nuit en 30 secondes",
+     "statut": "proposée",
+     "retour": ""
+    }
+   ]
   }
  ]
 }
