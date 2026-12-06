@@ -505,6 +505,7 @@ a{color:inherit}
 .tnext p{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:15px}
 .tnext small{display:block;color:var(--mut);font-size:12px;margin-top:2px}
 .tpk{margin-top:16px}
+.tmore{display:block;width:100%;min-height:48px;margin-top:2px;border-radius:14px;border:1.5px dashed var(--line);background:none;font-weight:800;font-size:15px;color:var(--otxt)}
 .tname{font:800 36px/1 var(--cond);text-transform:uppercase;margin:14px 0 2px}
 .tjump{display:flex;gap:8px;margin-top:12px;overflow-x:auto;scrollbar-width:none}
 .tjump button{flex:none;min-height:40px;border-radius:999px;border:0;background:var(--card2);font-weight:700;font-size:14px;padding:0 14px}
@@ -756,9 +757,9 @@ function teamPage(){if(!curTeam){try{curTeam=localStorage.getItem("nba:team")||"
   if(CAL){const R=[];Object.keys(CAL.jours).sort().forEach(d=>(CAL.jours[d]||[]).forEach(x=>{if(x&&(x.dom==t||x.ext==t))R.push([d,x])}));
     const P=R.filter(([d,x])=>x.sExt!=null&&x.sDom!=null).reverse(),N=R.filter(([d,x])=>x.sExt==null).slice(0,5);
     if(N.length)h+=`<h3 class="tsec">Prochains matchs</h3><div class="list">${N.map(([d,x])=>`<div class="cgame"><span class="h">${esc(x.heure||"")}</span><span class="tm2">${x.dom==t?"contre":"à"} ${ecu(x.dom==t?x.ext:x.dom,16)} ${esc(x.dom==t?x.ext:x.dom)}<small>${esc(nightLabel(d))}${x.note?" · "+esc(x.note):""}</small></span><span class="r"></span></div>`).join("")}</div>`;
-    if(P.length)h+=`<h3 class="tsec">Résultats de la saison · ${P.filter(([d,x])=>(x.dom==t?x.sDom>x.sExt:x.sExt>x.sDom)).length}-${P.filter(([d,x])=>(x.dom==t?x.sDom<x.sExt:x.sExt<x.sDom)).length}</h3><div class="list">${P.map(([d,x])=>{const me=x.dom==t?x.sDom:x.sExt,op=x.dom==t?x.sExt:x.sDom,k=feuilleKey(d,x),w=me>op;
+    if(P.length)h+=`<h3 class="tsec">Résultats de la saison · ${P.filter(([d,x])=>(x.dom==t?x.sDom>x.sExt:x.sExt>x.sDom)).length}-${P.filter(([d,x])=>(x.dom==t?x.sDom<x.sExt:x.sExt<x.sDom)).length}</h3><div class="list">${P.slice(0,teamAll?P.length:5).map(([d,x])=>{const me=x.dom==t?x.sDom:x.sExt,op=x.dom==t?x.sExt:x.sDom,k=feuilleKey(d,x),w=me>op;
       const inner=`<span class="h ${w?"wv":"lv"}">${w?"V":"D"}</span><span class="tm2">${x.dom==t?"contre":"à"} ${ecu(x.dom==t?x.ext:x.dom,16)} ${esc(shortT(x.dom==t?x.ext:x.dom))}<small>${esc(longDate(d))}${x.note?" · "+esc(x.note):""}${x.top?" · "+esc(x.top):""}</small></span><span class="r">${esc(me)}-${esc(op)}${k?"<small>Feuille →</small>":""}</span>`;
-      return k?`<button class="cgame" type="button" data-fm="${esc(k)}">${inner}</button>`:`<div class="cgame">${inner}</div>`}).join("")}</div>`}
+      return k?`<button class="cgame" type="button" data-fm="${esc(k)}">${inner}</button>`:`<div class="cgame">${inner}</div>`}).join("")}</div>${P.length>5?`<button type="button" class="tmore" data-tall aria-expanded="${teamAll}">${teamAll?"Voir seulement les 5 derniers":`Voir tous les matchs (${P.length})`}</button>`:""}`}
   h+=`<h3 class="tsec">Les dernières infos · ${A.length}</h3><div class="list">${A.length?grouped(A):'<p class="empty">Pas encore d\'info sur cette équipe.</p>'}</div>`;
   $("tC").innerHTML=h}
 
@@ -808,7 +809,7 @@ document.addEventListener("keydown",e=>{if($("sv").hidden)return;if(e.key=="Esca
 
 
 /* ---- P4 · onglet Équipe : l'équipe choisie est mémorisée dans le navigateur ---- */
-let teamPick=false;
+let teamPick=false,teamAll=false;
 function teamPicker(){return `<div class="tpk"><section class="pick" aria-labelledby="tpH"><h3 id="tpH">Quelle équipe ?</h3><p>L'onglet Équipe s'ouvrira ensuite directement sur elle : ses infos, ses vidéos, ses matchs, sa story. Tu peux en changer à tout moment ; ton choix reste dans ton navigateur.</p><div class="g">${TEAMS.map(t=>{const c=COL[t]||["#333","#666"];return `<button type="button" class="tm" data-tpick="${esc(t)}" aria-pressed="${t==curTeam}" style="--t1:${c[0]};--t2:${c[1]}"><i aria-hidden="true">${esc(AB[t])}</i>${esc(shortT(t))}</button>`}).join("")}</div></section></div>`}
 function teamBar(t,h){const A=items.filter(o=>(o.equipes||[]).includes(t)&&!isGrand(o)&&o.fiche).length,N=items.filter(o=>(o.equipes||[]).includes(t)).length,V=vids.filter(v=>String(v.match||"").includes(t)).length;return `${h.includes("<h2>")?"":`<h2 class="tname">${esc(t)}</h2>`}<div class="tjump" role="navigation" aria-label="Aller à"><button type="button" data-tjump="Les dernières infos">Infos <b>${N}</b></button><button type="button" data-tjump="Vidéos">Vidéos <b>${V}</b></button><button type="button" data-tjump="Prochains matchs">Matchs</button></div><div class="tbar">${A?`<button type="button" class="stbtn" data-tstory="${esc(t)}"><i aria-hidden="true">▶</i>La story ${esc(shortT(t))}</button>`:""}<button type="button" data-tchange>Changer d'équipe</button></div>`}
 function teamVids(t){const V=vids.map((v,i)=>[v,i]).filter(([v])=>String(v.match||"").includes(t));
@@ -823,7 +824,8 @@ function teamStory(t){const sc=J.scores||{},g=(sc.matchs||[]).find(m=>m&&(m.dom=
   const c=COL[t]||["#333","#666"],sl=[];if(g)sl.push(gameSlide(g,sc));A.forEach(o=>sl.push(newsSlide(o,shortT(t))));
   return{id:"eq-"+t,t:shortT(t),ic:{s:`--t1:${c[0]};--t2:${c[1]}`,d:0,ab:AB[t]},sl}}
 document.addEventListener("click",e=>{
-  const p=e.target.closest("[data-tpick]");if(p){curTeam=p.dataset.tpick;teamPick=false;teamPage();scrollTo(0,0);return}
+  const ta=e.target.closest("[data-tall]");if(ta){const y=scrollY,top=ta.getBoundingClientRect().top;teamAll=!teamAll;teamPage();if(!teamAll){const H=[...document.querySelectorAll("#tC .tsec")].find(x=>x.textContent.startsWith("Résultats de la saison"));if(H)H.scrollIntoView({block:"start"})}else scrollTo(0,y);const b=document.querySelector("[data-tall]");b&&b.focus({preventScroll:true});return}
+  const p=e.target.closest("[data-tpick]");if(p){curTeam=p.dataset.tpick;teamPick=false;teamAll=false;teamPage();scrollTo(0,0);return}
   const j=e.target.closest("[data-tjump]");if(j){const H=[...document.querySelectorAll("#tC .tsec")].find(x=>x.textContent.startsWith(j.dataset.tjump));if(H){H.style.scrollMarginTop="70px";H.scrollIntoView({behavior:"smooth"});H.tabIndex=-1;H.focus({preventScroll:true})}return}
   if(e.target.closest("[data-tchange]")){teamPick=true;teamPage();scrollTo(0,0);return}
   const s=e.target.closest("[data-tstory]");if(s){const S=teamStory(s.dataset.tstory);if(S.sl.length){ST=[S];stOpen(0)}return}
@@ -831,7 +833,7 @@ document.addEventListener("click",e=>{
 
 /* navigation */
 const VIEWS={home:"vHome",videos:"vVideos",list:"vList",stats:"vStats",search:"vSearch",team:"vTeam"};
-function go(v,c){view=v;if(v=="list"&&c)cat=c;if(v=="team"&&c){curTeam=c;teamPick=false}
+function go(v,c){view=v;if(v=="list"&&c)cat=c;if(v=="team"&&c){if(c!=curTeam)teamAll=false;curTeam=c;teamPick=false}
   Object.values(VIEWS).forEach(id=>$(id).hidden=true);$(VIEWS[v]).hidden=false;
   document.querySelectorAll(".tab").forEach(t=>{if(t.dataset.go==v)t.setAttribute("aria-current","page");else t.removeAttribute("aria-current")});
   if(v=="list")list();if(v=="videos")vlist();if(v=="stats")stats();if(v=="search")search();if(v=="team")teamPage();scrollTo(0,0)}
