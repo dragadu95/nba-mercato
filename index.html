@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>NBA Mercato</title>
+<title>NBA Mercato</title><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#111214"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="NBA Mercato"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -507,7 +507,7 @@ const byLast=n=>{const k=Object.keys(PT).find(x=>x.split(" ").filter(w=>!/^(jr|s
 const credit=(p,link)=>p&&p.credit?(link&&okUrl(p.lien)?`<a href="${esc(p.lien)}" target="_blank" rel="noopener">${esc(p.credit)}</a>`:esc(p.credit)):"";
 
 /* stat clé d'un grand format (1re ligne de l'encadré) */
-const keyStat=g=>{const l=((g.papier&&g.papier.encadre||{}).lignes||[])[0]||"";const m=/^([+\-−]?\d[\d,.]*)\s*(?::\s*)?(.*)$/.exec(l);return m&&m[1].length<=6?{n:m[1],t:m[2]}:null};
+const keyStat=g=>{for(const l of ((g.papier&&g.papier.encadre||{}).lignes||[]).slice(0,3)){const m=/^([+\-−]?\d[\d,.]*)\s*(?::\s*)?(.*)$/.exec(l||"");if(m&&m[1].length<=6&&!/^(er\s)?(janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre)\b/i.test(m[2]))return{n:m[1],t:m[2]}}return null};
 
 function mini(o){const c=catsOf(o).filter(x=>x!="grands");
   return `<button class="mini c-${esc(c[0]||"")}" data-o="${esc(o.id)}" type="button"><span><h4>${esc(o.titre)}</h4><span class="s">${c.slice(0,2).map(x=>esc(CL[x]||"")).join(" · ")}<span>·</span>${esc(o.source)}${o.langue=="en"?'<span class="en">EN</span>':""}${favs.has(o.id)?"<span>★</span>":""}</span></span><span class="tm">${isGrand(o)?mins(o)+" min":(o.joueurs&&o.joueurs[0]&&portraitOf(o.joueurs[0])?avatar(o.joueurs[0],(o.equipes||[])[0],44):"")}</span></button>`}
@@ -778,5 +778,6 @@ load();
 setInterval(()=>{if(!document.hidden&&$("rd").hidden)load()},10*60*1000);
 }
 </script>
+<script>try{if("serviceWorker" in navigator&&location.protocol==="https:"&&!/claude|anthropic|usercontent/.test(location.hostname))addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))}catch(e){}</script>
 </body>
 </html>
