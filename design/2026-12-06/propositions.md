@@ -43,3 +43,7 @@ Statuts : p3 retenue ; p2 idée reprise dans p4.
 ## p4-stories-equipe — Les stories + un onglet Équipe (effort moyen à gros)
 Stories de p3 (avec un bouton « ▶ Le résumé » dans la story d'un match quand la vidéo existe) et un sixième onglet « Équipe » entre Le fil et Stats : choix de l'équipe la première fois (mémorisé dans le navigateur), puis page équipe avec raccourcis Infos / Vidéos / Matchs, bouton « La story <équipe> », vidéos de l'équipe, et ce qu'a déjà la page équipe (bilan, résultat de la nuit, leaders, calendrier, résultats et feuilles de match, toutes ses infos). « Changer d'équipe » toujours disponible.
 Maquette : 2026-12-06-p4-stories-equipe.html (sans les données Basketball-Reference ; prochains matchs tirés du programme télé dans la maquette, du calendrier dans l'appli).
+
+## Décision de Frédéric (6 décembre)
+« Je valide la présentation des stories de la proposition 3 pour la page d'accueil et la rubrique équipe de ta proposition 4 également. »
+Statuts : p3 retenue (stories sur l'accueil), p4 retenue (onglet Équipe). Application sur le site : à sa demande.
