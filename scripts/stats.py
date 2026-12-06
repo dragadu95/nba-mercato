@@ -176,7 +176,32 @@ def feuille(lien):
         tot = t.select_one("tfoot tr")
         total = {k: num(cell(tot, k)) for k in ("pts", "trb", "ast", "stl", "blk", "tov", "fg", "fga", "fg3", "fg3a", "ft", "fta")} if tot else {}
         eq.append({"code": code, "equipe": equipe, "joueurs": joueurs, "total": total})
-    return eq if len(eq) == 2 else None
+    return (eq, quarts(soup)) if len(eq) == 2 else None
+
+
+def quarts(soup):
+    """Score par quart-temps (tableau line_score) : {"periodes": ["Q1", ...], "equipes": {nom: [points, ...]}}, ou {} si illisible."""
+    t = soup.find("table", id="line_score")
+    if not t:
+        return {}
+    periodes, equipes = [], {}
+    for tr in t.select("tbody tr"):
+        tete = tr.find("th")
+        code = (tete.get_text(" ", strip=True) if tete else "").upper()
+        if code not in CODES:
+            continue
+        cellules = [c for c in tr.find_all("td") if c.get("data-stat") not in ("T", "team", None)]
+        valeurs = [num(c.get_text(strip=True)) for c in cellules]
+        if not valeurs or any(v is None for v in valeurs):
+            return {}
+        if not periodes:
+            for c in cellules:
+                d = c.get("data-stat", "")
+                periodes.append("Q" + d if d.isdigit() else ("Prol." if d == "1OT" else "Prol. " + d[:-2] if d.endswith("OT") else d))
+        if len(valeurs) != len(periodes):
+            return {}
+        equipes[CODES[code]] = valeurs
+    return {"periodes": periodes, "equipes": equipes} if len(equipes) == 2 and len(periodes) >= 4 else {}
 
 
 # ---------- classement ----------
@@ -275,13 +300,15 @@ def main():
                 continue
             derniere_soiree = max(derniere_soiree or d, d)
             cle = f'{d}|{x["dom"]}'
-            if cle in deja or faits >= MAX_FEUILLES:
+            # une feuille déjà lue n'est relue qu'une fois, pour y ajouter le score par quart-temps
+            if (cle in deja and "quarts" in deja[cle]) or faits >= MAX_FEUILLES:
                 continue
-            eq = feuille(x["box"])
+            res = feuille(x["box"])
             faits += 1
-            if eq:
+            if res:
+                eq, qt = res
                 deja[cle] = {"date": d, "ext": x["ext"], "dom": x["dom"], "sExt": x["sExt"], "sDom": x["sDom"],
-                             "prolongation": x["prolongation"], "note": x["note"], "equipes": eq,
+                             "prolongation": x["prolongation"], "note": x["note"], "equipes": eq, "quarts": qt,
                              "lien": BASE + x["box"]}
                 print("feuille OK", cle)
             else:
