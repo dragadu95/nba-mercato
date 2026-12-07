@@ -1,10 +1,10 @@
 {
- "quand": "le 6 décembre à 22h54",
+ "quand": "le 7 décembre à 7h53",
  "retenir": [
-  "Demi-finales de NBA Cup mardi : Hawks-Celtics à 1h00 et Grizzlies-Spurs à 3h30, heure de Paris.",
-  "Dejounte Murray n'a pas débuté avec Phoenix à Houston : rendez-vous jeudi contre le Thunder.",
-  "Jalen Green attendu lundi pour ses débuts avec les Pelicans face aux Warriors.",
-  "Nolan Traoré, blessé aux ischio-jambiers, en a pour deux mois selon Basket USA."
+  "Les Knicks ont perdu une cinquième fois de suite, 115-112 face aux Wizards d'un Anthony Davis à 37 points, et retombent à 12-11.",
+  "À l'Ouest, les Lakers (vainqueurs à Oklahoma City malgré le mollet de Luka Doncic) et les Rockets (sixième succès de suite) sont tous deux à 18-5, juste derrière les Spurs.",
+  "Demi-finales de la NBA Cup mardi : Celtics-Hawks à 19h00 heure de New York, puis Spurs à Memphis à 21h30 ; finale le 11 décembre à Indianapolis.",
+  "Stephen Curry est attendu ce lundi à La Nouvelle-Orléans après neuf matchs d'absence, selon Shams Charania d'ESPN."
  ],
  "scores": {
   "date": "2026-12-05",
@@ -444,22 +444,7 @@
    }
   ]
  },
- "videos": [
-  {
-   "titre": "Celtics-Pistons : le résumé",
-   "youtubeId": "y_KCvIepzvw",
-   "chaine": "Prime Video Sport France",
-   "match": "Boston Celtics - Detroit Pistons, 117-103",
-   "date": "2026-12-05"
-  },
-  {
-   "titre": "Grizzlies-Blazers : le résumé",
-   "youtubeId": "-XYqCCkJMGQ",
-   "chaine": "Prime Video Sport France",
-   "match": "Memphis Grizzlies - Portland Trail Blazers, 102-88",
-   "date": "2026-12-05"
-  }
- ],
+ "videos": [],
  "photos": [
   {
    "url": "https://images.unsplash.com/photo-1546519638-68e109498ffc?fm=jpg&q=70&w=1200&auto=format&fit=crop",
@@ -511,6 +496,553 @@
   }
  ],
  "articles": [
+  {
+   "id": "2026-12-07-recap-semaine-bancs-decisifs",
+   "titre": "La semaine NBA : les bancs ont fait la loi, New York a perdu pied",
+   "resume": "Du 30 novembre au 6 décembre, la NBA Cup a désigné son dernier carré, l'Ouest s'est resserré en haut du classement et les Knicks ont enchaîné cinq défaites. Fil rouge de la semaine : les équipes qui ont gagné l'ont souvent fait grâce à leurs remplaçants.",
+   "format": "grand",
+   "genre": "recap",
+   "papier": {
+    "chapo": "Une semaine de NBA se lit d'ordinaire à travers ses stars. Celle du 30 novembre au 6 décembre se comprend mieux en regardant le bout du banc : Payton Pritchard, Cam Spencer ou Reed Sheppard, tous sortis du banc, ont pesé plus lourd que bien des têtes d'affiche, pendant que les Knicks, malgré un Jalen Brunson à 37 points, ont glissé vers le ventre mou de l'Est.",
+    "sections": [
+     {
+      "intertitre": "Un dernier carré de NBA Cup écrit par les remplaçants",
+      "texte": "Les quarts de finale de la NBA Cup ont donné le ton. À Detroit, Boston s'est imposé 117-103 face à des Pistons privés de Cade Cunningham et de Jalen Duren. Jayson Tatum a signé 27 points, mais c'est Payton Pritchard, sorti du banc, qui a fait basculer la soirée avec 23 points à 11 sur 18. Les Celtics atteignent les demi-finales de la compétition pour la première fois, selon NBA.com.\nÀ Portland, Memphis a étouffé les Trail Blazers (102-88) grâce à une série de 17-0 dans le deuxième quart-temps. Là encore, le meilleur marqueur des Grizzlies venait du banc : Cam Spencer, 24 points avec cinq paniers à trois points. En face, Ja Morant, désormais à Portland, a réussi 26 points sans pouvoir empêcher l'élimination.\nLa veille, Atlanta avait renversé Philadelphie (107-98). Aaron Wiggins a marqué 18 points à 7 sur 11, et à lui seul plus que les Sixers dans le dernier quart-temps (18-16), d'après NBA.com. Un revers marquant pour Philadelphie, qui restait sur un 13-0 dans les fins de match serrées. La qualification la plus portée par les stars reste celle des Spurs à Dallas (129-122), avec 40 points de Victor Wembanyama et 31 de Dylan Harper, malgré les 38 points de Cooper Flagg et un record en carrière de Daniel Gafford (32 points)."
+     },
+     {
+      "intertitre": "À l'Ouest, quatre équipes dans un mouchoir",
+      "texte": "Le haut de la Conférence Ouest se resserre. Les Lakers ont gagné 117-113 à Oklahoma City dimanche et comptent 18 victoires pour 5 défaites, à une demi-victoire des Spurs, selon ESPN. Luka Doncic a joué malgré une contusion au mollet droit, et Austin Reaves a marqué 12 de ses 26 points dans le dernier quart-temps.\nHouston affiche le même bilan (18-5) après sa sixième victoire de suite, 121-110 face à Phoenix. Les Rockets ont bouclé une série de six matchs à domicile sans défaite et en sont à 13-1 chez eux, meilleur bilan de la ligue. Alperen Sengun (35 points) a mené l'attaque, mais Reed Sheppard a ajouté 18 points en sortie de banc, avec 4 sur 6 à trois points.\nMinnesota (18-6) suit, avec sept victoires lors de ses huit derniers matchs, et ce sans Anthony Edwards, LaMelo Ball ni Donte DiVincenzo. Dimanche, Jonathan Kuminga a donné la victoire aux Wolves face aux Clippers (105-104) d'un dunk à 6,4 secondes de la fin. Plus bas, Denver a relevé la tête contre Sacramento (115-102) : Nikola Jokic a signé son 204e triple-double en carrière, et le banc des Nuggets a dominé celui des Kings 51-20."
+     },
+     {
+      "intertitre": "New York, la chute d'un prétendant",
+      "texte": "À l'Est, la semaine appartient en négatif aux Knicks. Dimanche, ils ont perdu 115-112 au Madison Square Garden contre Washington, qui restait sur douze défaites de suite face à eux. C'est leur cinquième revers d'affilée, et leur bilan retombe à 12-11. Jalen Brunson a pourtant marqué 37 points, et Karl-Anthony Towns a aligné son 21e double-double consécutif. Mais Anthony Davis (37 points, 16 rebonds) a dominé la raquette, et le rookie AJ Dybantsa a ajouté 22 points.\nLe classement de puissance de Bleacher Report, publié le 4 décembre, résumait déjà la dégringolade : New York est passé de la 2e à la 10e place en une semaine. La suite n'invite pas à l'optimisme : six matchs à l'extérieur avant de retrouver le Garden le 23 décembre contre Utah.\nCôté français, Mohamed Diawara a profité de l'absence d'OG Anunoby pour être titulaire pour la première fois cette saison (5 points en 21 minutes, selon Basket USA). En face, Bilal Coulibaly a planté un tir à trois points décisif à 31 secondes de la fin. Pour Washington, c'est la première victoire sous les ordres d'Adam Caporn, entraîneur par intérim depuis le renvoi de Brian Keefe le 28 novembre."
+     },
+     {
+      "intertitre": "Sacramento tranche, Phoenix et La Nouvelle-Orléans échangent",
+      "texte": "Le marché s'est animé hors des parquets. Le 3 décembre, Sacramento a renvoyé Doug Christie après un départ à 2 victoires pour 19 défaites, le pire de la ligue, selon ESPN. Mike Woodson assure l'intérim ; son premier match, dimanche à Denver, s'est soldé par une sixième défaite de suite.\nLe même jour, l'échange entre Phoenix et La Nouvelle-Orléans a été officialisé : Jalen Green part chez les Pelicans, Dejounte Murray rejoint les Suns avec un second tour de draft 2033 et un échange de seconds tours en 2032, détaille Hoops Rumors. Selon Bobby Marks d'ESPN, cité par Hoops Rumors, la facture de taxe de luxe projetée de Phoenix passe d'environ 44,6 à 30,6 millions de dollars. Murray n'a pas encore joué avec les Suns : il n'était pas sur le terrain dimanche à Houston.\nÀ Golden State, l'attente touche à sa fin : selon Shams Charania d'ESPN, les Warriors comptent récupérer Stephen Curry ce lundi à La Nouvelle-Orléans, après neuf matchs d'absence pour une déchirure de l'oblique. Sans lui, l'équipe a fait 3-6."
+     },
+     {
+      "intertitre": "Ce que la semaine annonce",
+      "texte": "Le mardi 8 décembre, Boston affronte Atlanta (19h00 heure de New York) et San Antonio se déplace à Memphis (21h30) pour les demi-finales de la NBA Cup ; la finale aura lieu le 11 décembre au Hinkle Fieldhouse d'Indianapolis.\nNotre lecture : cette semaine a rappelé qu'en décembre, avec des infirmeries pleines, la profondeur d'effectif vaut autant qu'une superstar. Reste à savoir si cette profondeur suffira face à Victor Wembanyama et à ses 40 points du quart de finale : mardi soir à Memphis, les Grizzlies de Cam Spencer auront la première réponse."
+     }
+    ],
+    "encadre": {
+     "titre": "La semaine en chiffres",
+     "lignes": [
+      "5 défaites de suite pour les Knicks, désormais 12-11",
+      "13-1 : le bilan des Rockets à domicile",
+      "18-5 pour les Lakers comme pour Houston",
+      "23 points pour Pritchard, 24 pour Spencer, en sortie de banc",
+      "2-19 : le bilan de Sacramento au renvoi de Doug Christie",
+      "204 triples-doubles en carrière pour Nikola Jokic"
+     ]
+    },
+    "sources": [
+     {
+      "nom": "NBA.com",
+      "url": "https://www.nba.com/news/emirates-nba-cup-quarterfinals-celtics-pistons-grizzlies-blazers-live-updates"
+     },
+     {
+      "nom": "NBA.com",
+      "url": "https://www.nba.com/news/emirates-nba-cup-2026-live-updates-quarterfinals-december-4"
+     },
+     {
+      "nom": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50711577/hobbled-calf-contusion-doncic-keys-lakers-win-thunder"
+     },
+     {
+      "nom": "ESPN (AP)",
+      "url": "https://www.espn.com/nba/recap?gameId=401937096"
+     },
+     {
+      "nom": "ESPN (AP)",
+      "url": "https://www.espn.com/nba/recap?gameId=401937100"
+     },
+     {
+      "nom": "CBS Sports (AP)",
+      "url": "https://www.cbssports.com/nba/news/anthony-davis-scores-37-as-wizards-hand-knicks-fifth-straight-loss/"
+     },
+     {
+      "nom": "Basket USA",
+      "url": "https://www.basketusa.com/news/969791/meme-les-wizards-gagnent-a-new-york/"
+     },
+     {
+      "nom": "Bleacher Report",
+      "url": "https://bleacherreport.com/articles/25540647-new-nba-power-rankings-lakers-and-rockets-rising-knicks-falling"
+     },
+     {
+      "nom": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50676360/sources-kings-fire-doug-christie-2-19-start-season"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/suns-trading-jalen-green-to-pelicans-for-dejounte-murray-draft-picks.html"
+     },
+     {
+      "nom": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50695591/sources-warriors-expect-stephen-curry-back-vs-pelicans"
+     },
+     {
+      "nom": "NBA.com (Denver Nuggets)",
+      "url": "https://www.nba.com/nuggets/news/nuggets-get-wire-to-wire-win-over-kings"
+     }
+    ]
+   },
+   "categories": [
+    "matchs",
+    "mercato"
+   ],
+   "equipes": [
+    "New York Knicks",
+    "Boston Celtics",
+    "Memphis Grizzlies",
+    "Atlanta Hawks",
+    "San Antonio Spurs",
+    "Los Angeles Lakers",
+    "Houston Rockets",
+    "Minnesota Timberwolves",
+    "Sacramento Kings",
+    "Phoenix Suns"
+   ],
+   "joueurs": [
+    "Victor Wembanyama",
+    "Payton Pritchard",
+    "Cam Spencer",
+    "Aaron Wiggins",
+    "Jalen Brunson",
+    "Anthony Davis",
+    "Luka Doncic",
+    "Alperen Sengun",
+    "Mohamed Diawara",
+    "Bilal Coulibaly"
+   ],
+   "source": "Rédaction NBA Mercato",
+   "langue": "fr",
+   "url": "https://www.nba.com/news/emirates-nba-cup-quarterfinals-celtics-pistons-grizzlies-blazers-live-updates",
+   "date": "2026-12-07",
+   "une": true,
+   "ajouteLe": "2026-12-07T07:52"
+  },
+  {
+   "id": "2026-12-07-wizards-knicks-davis-37",
+   "titre": "Anthony Davis fait tomber le Garden, les Knicks s'enfoncent",
+   "resume": "Washington a gagné 115-112 à New York grâce à 37 points et 16 rebonds d'Anthony Davis. Cinquième défaite de suite pour les Knicks (12-11), malgré 37 points de Jalen Brunson ; Mohamed Diawara était titulaire pour la première fois de la saison.",
+   "fiche": {
+    "quoi": "Les Wizards ont battu les Knicks 115-112 dimanche au Madison Square Garden. Anthony Davis a signé 37 points et 16 rebonds, dont 25 points avant la pause et 15 dès le premier quart-temps.\nNew York menait 56-55 à la mi-temps, mais Washington est passé devant (87-83 après trois quarts-temps), puis a ouvert le dernier par des tirs à trois points de Will Riley et Khris Middleton. Un panier de Kyshawn George a porté l'écart à 95-83. Jalen Brunson a enchaîné huit points de suite pour relancer les Knicks, avant qu'un tir à trois points de Bilal Coulibaly à 31 secondes de la fin ne donne huit longueurs d'avance aux Wizards (110-102), selon Basket USA.\nLe rookie AJ Dybantsa a ajouté 22 points et 8 rebonds, Kyshawn George 19 points, Trae Young 15 points et 12 passes.",
+    "chiffres": [
+     "37 points et 16 rebonds pour Anthony Davis",
+     "25 points en première mi-temps pour Davis",
+     "37 points pour Jalen Brunson (15 sur 26)",
+     "20 points et 13 rebonds pour Karl-Anthony Towns",
+     "5 défaites de suite pour New York"
+    ],
+    "contexte": "C'est la première victoire de Washington sous Adam Caporn, nommé par intérim après le renvoi de Brian Keefe le 28 novembre ; les Wizards avaient perdu leurs deux premiers matchs avec lui et restaient sur quatre défaites. Ils mettent aussi fin à une série de douze revers face aux Knicks. Les Wizards sont 8-15.\nNew York tombe à 12-11. Les Knicks jouaient sans OG Anunoby, gêné aux ischio-jambiers ; le Français Mohamed Diawara l'a remplacé dans le cinq de départ, une première pour lui cette saison, selon Fred Katz de The Athletic relayé par Hoops Rumors. Il a terminé avec 5 points en 21 minutes, selon Basket USA. Karl-Anthony Towns a signé son 21e double-double de suite.",
+    "analyse": "Les Knicks ont perdu ce match à l'intérieur : Davis a pris 16 rebonds et a dicté le rythme dès le premier quart-temps, alors que New York tirait à 1 sur 10 à trois points sur cette période, selon l'AP. Les 37 points de Brunson ont maintenu le suspense, sans suffire à combler l'écart creusé au début du dernier quart-temps.\nCôté Washington, la victoire confirme que Davis reste l'atout majeur d'un effectif jeune. Avec Dybantsa à 22 points et Coulibaly décisif en fin de rencontre, Caporn peut s'appuyer sur un noyau qui a répondu présent dans un match serré.",
+    "suite": "Les Knicks entament une série de six matchs à l'extérieur, en commençant jeudi à Charlotte ; ils ne retrouveront le Garden que le 23 décembre contre Utah. Les Wizards reçoivent Indiana jeudi.",
+    "sources": [
+     {
+      "nom": "CBS Sports (AP)",
+      "url": "https://www.cbssports.com/nba/news/anthony-davis-scores-37-as-wizards-hand-knicks-fifth-straight-loss/"
+     },
+     {
+      "nom": "ESPN (AP)",
+      "url": "https://www.espn.com/nba/recap/_/gameId/401937099"
+     },
+     {
+      "nom": "Basket USA",
+      "url": "https://www.basketusa.com/news/969791/meme-les-wizards-gagnent-a-new-york/"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-pritchard-robinson-barrett-anunoby.html"
+     }
+    ]
+   },
+   "categories": [
+    "matchs",
+    "francais"
+   ],
+   "equipes": [
+    "Washington Wizards",
+    "New York Knicks"
+   ],
+   "joueurs": [
+    "Anthony Davis",
+    "Jalen Brunson",
+    "AJ Dybantsa",
+    "Karl-Anthony Towns",
+    "Mohamed Diawara",
+    "Bilal Coulibaly",
+    "Trae Young"
+   ],
+   "source": "CBS Sports (AP)",
+   "langue": "en",
+   "url": "https://www.cbssports.com/nba/news/anthony-davis-scores-37-as-wizards-hand-knicks-fifth-straight-loss/",
+   "date": "2026-12-07",
+   "ajouteLe": "2026-12-07T07:52"
+  },
+  {
+   "id": "2026-12-07-lakers-thunder-doncic-mollet",
+   "titre": "Doncic serre les dents, les Lakers gagnent à Oklahoma City",
+   "resume": "Les Lakers ont battu le Thunder 117-113 dimanche malgré une contusion au mollet droit de Luka Doncic, qui a fini avec 27 points, 10 rebonds et 8 passes. Austin Reaves a marqué 12 points dans le dernier quart-temps ; Los Angeles est 18-5.",
+   "fiche": {
+    "quoi": "Les Lakers se sont imposés 117-113 à Oklahoma City dimanche. Luka Doncic a terminé avec 27 points, 10 rebonds et 8 passes, alors qu'il jouait avec une contusion au mollet droit, selon ESPN : Alex Caruso a heurté l'arrière de sa jambe.\nSelon Benjamin Royer de l'Orange County Register, relayé par CBS Sports, Doncic est sorti en fin de troisième quart-temps pour se faire soigner, puis est revenu en jeu. À 1:36 de la fin, alors que les Lakers menaient 113-111, il a provoqué un passage en force adverse, son sixième de la saison.\nLos Angeles était mené de sept points à 9:46 de la fin. Austin Reaves a alors inscrit 12 de ses 26 points dans le dernier quart-temps.",
+    "chiffres": [
+     "27 points, 10 rebonds et 8 passes pour Luka Doncic",
+     "12 de ses 26 points dans le 4e quart-temps pour Austin Reaves",
+     "23 points et 13 passes pour Shai Gilgeous-Alexander",
+     "18-5 pour les Lakers"
+    ],
+    "contexte": "Les Lakers comptent 18 victoires pour 5 défaites, à une demi-victoire des Spurs, en tête de l'Ouest, selon ESPN. Leur voyage avait été compliqué : samedi, leur avion a été dérouté vers Kansas City à cause d'une alerte à la tornade et l'équipe est restée plus de quatre heures sur le tarmac.\nCôté Thunder, Shai Gilgeous-Alexander a fini à 23 points (9 sur 21) et 13 passes, son record de la saison, pour son premier double-double de l'exercice. Sa série de dix matchs de suite à 30 points ou plus s'est arrêtée, selon CBS Sports.",
+    "analyse": "Ce succès dit beaucoup de la solidité des Lakers : revenir de sept points dans le dernier quart-temps chez un adversaire de ce calibre, avec un leader diminué, demande un deuxième créateur fiable. Reaves a tenu ce rôle, avec 12 points et 3 passes décisives dans la période.\nLe passage en force provoqué par Doncic à 1:36 de la fin illustre aussi un aspect moins visible de son jeu : il pointe au 3e rang de la ligue dans ce domaine, selon ESPN. L'état de son mollet sera à suivre, même si le Slovène a assuré après le match que ça devrait aller.",
+    "suite": "Les Lakers n'ont qu'un match dans les huit prochains jours : la réception d'Utah jeudi, ce qui laisse du temps à Doncic pour récupérer.",
+    "sources": [
+     {
+      "nom": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50711577/hobbled-calf-contusion-doncic-keys-lakers-win-thunder"
+     },
+     {
+      "nom": "CBS Sports",
+      "url": "https://www.cbssports.com/fantasy/basketball/news/lakers-luka-doncic-returns-to-sundays-game-against-thunder/"
+     },
+     {
+      "nom": "CBS Sports",
+      "url": "https://www.cbssports.com/fantasy/basketball/news/thunders-shai-gilgeous-alexander-tallies-first-double-double-of-season/"
+     }
+    ]
+   },
+   "categories": [
+    "matchs",
+    "blessures"
+   ],
+   "equipes": [
+    "Los Angeles Lakers",
+    "Oklahoma City Thunder"
+   ],
+   "joueurs": [
+    "Luka Doncic",
+    "Austin Reaves",
+    "Shai Gilgeous-Alexander",
+    "Alex Caruso"
+   ],
+   "source": "ESPN",
+   "langue": "en",
+   "url": "https://www.espn.com/nba/story/_/id/50711577/hobbled-calf-contusion-doncic-keys-lakers-win-thunder",
+   "date": "2026-12-07",
+   "ajouteLe": "2026-12-07T07:52"
+  },
+  {
+   "id": "2026-12-07-rockets-suns-sengun-35",
+   "titre": "Sengun à 35 points, Houston termine sa série à domicile sans faute",
+   "resume": "Houston a battu Phoenix 121-110 et signe une sixième victoire de suite. Alperen Sengun a marqué 35 points, les Rockets sont 13-1 à domicile et 18-5 au total ; Dejounte Murray n'a toujours pas joué avec les Suns.",
+   "fiche": {
+    "quoi": "Les Rockets ont battu les Suns 121-110 dimanche à Houston. Alperen Sengun a compilé 35 points à 15 sur 25, 13 rebonds et 8 passes décisives.\nHouston a fait la différence avant la pause : 41-26 dans le deuxième quart-temps, 72-51 à la mi-temps. Jabari Smith Jr. a ajouté 20 points, Reed Sheppard 18 en sortie de banc (4 sur 6 à trois points) et Kevin Durant 15.\nPour Phoenix, Dillon Brooks a signé 32 points, son record de la saison, et Devin Booker 31, dont 14 lancers francs réussis sur 15. Le match a été tendu : plusieurs fautes techniques ont été sifflées, notamment contre Sengun, Brooks, Marcus Smart et Amen Thompson.",
+    "chiffres": [
+     "35 points, 13 rebonds et 8 passes pour Alperen Sengun",
+     "72-51 pour Houston à la mi-temps",
+     "60-46 pour Houston dans la raquette",
+     "32 points pour Dillon Brooks, record de sa saison",
+     "13-1 à domicile pour les Rockets"
+    ],
+    "contexte": "C'est la sixième victoire de suite de Houston, qui boucle sans défaite une série de six matchs à domicile et affiche le meilleur bilan de la ligue chez lui (13-1). Les Rockets sont 18-5.\nPhoenix tombe à 10-12 et concède sa cinquième défaite en six matchs, selon Basket USA. Dejounte Murray, arrivé de La Nouvelle-Orléans le 3 décembre en échange de Jalen Green, n'a pas joué : il est en phase de reprise et pourrait faire ses débuts cette semaine, selon l'AP.",
+    "analyse": "Houston a gagné ce match par sa domination intérieure : 60 points dans la raquette contre 46, et un Sengun qui a pesé comme meneur de jeu autant que comme marqueur avec 8 passes. Que Durant n'ait eu besoin que de 15 points montre la variété des solutions offensives des Rockets.\nPhoenix, de son côté, a trouvé 63 points dans le duo Brooks-Booker mais pas grand-chose ailleurs. L'arrivée de Murray doit précisément offrir une autre source de création à une équipe qui a perdu cinq de ses six derniers matchs.",
+    "suite": "Les Rockets se rendent chez les Clippers jeudi. Les Suns reçoivent Oklahoma City jeudi, et Murray pourrait débuter ce soir-là ou samedi contre Minnesota, selon Basket USA.",
+    "sources": [
+     {
+      "nom": "ESPN (AP)",
+      "url": "https://www.espn.com/nba/recap?gameId=401937096"
+     },
+     {
+      "nom": "Basket USA",
+      "url": "https://www.basketusa.com/news/969758/alperen-sengun-regale-les-rockets-enchainent/"
+     },
+     {
+      "nom": "CBS Sports",
+      "url": "https://www.cbssports.com/fantasy/basketball/news/suns-dillon-brooks-pours-in-season-high-32-in-loss/"
+     }
+    ]
+   },
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Houston Rockets",
+    "Phoenix Suns"
+   ],
+   "joueurs": [
+    "Alperen Sengun",
+    "Dillon Brooks",
+    "Devin Booker",
+    "Reed Sheppard",
+    "Dejounte Murray"
+   ],
+   "source": "ESPN (AP)",
+   "langue": "en",
+   "url": "https://www.espn.com/nba/recap?gameId=401937096",
+   "date": "2026-12-07",
+   "ajouteLe": "2026-12-07T07:52"
+  },
+  {
+   "id": "2026-12-07-magic-wagner-37-cavaliers",
+   "titre": "Franz Wagner s'enflamme dans le dernier quart, Orlando passe au-dessus de l'équilibre",
+   "resume": "Orlando a gagné 118-105 à Cleveland avec 37 points de Franz Wagner, dont 21 dans le quatrième quart-temps. Quatrième victoire de suite pour le Magic, toutes à l'extérieur, qui passe à 11-10.",
+   "fiche": {
+    "quoi": "Le Magic s'est imposé 118-105 dimanche à Cleveland. Franz Wagner a marqué 37 points, dont 21 dans le quatrième quart-temps, avec 7 rebonds et 7 passes en 37 minutes.\nL'Allemand a notamment signé un 9-0 à lui seul pour porter Orlando à 97-81 ; l'avance du Magic est montée jusqu'à 20 points. Desmond Bane a ajouté 20 points, Tristan da Silva 14 en sortie de banc, Wendell Carter Jr. et Jalen Suggs 13 chacun.\nCôté Cavaliers, Donovan Mitchell a marqué 31 points avec 8 passes, Peyton Watson 18 et Jarrett Allen 14 avec 9 rebonds et 3 contres, malgré une élongation à l'oblique droit.",
+    "chiffres": [
+     "37 points dont 21 au 4e quart-temps pour Franz Wagner",
+     "48-32 au rebond pour Orlando",
+     "34 points dans la raquette pour Cleveland, contre 48,2 de moyenne",
+     "10-4 à l'extérieur pour le Magic"
+    ],
+    "contexte": "Orlando enchaîne une quatrième victoire, toutes hors de chez lui, et passe au-dessus de l'équilibre (11-10) pour la première fois de la saison. Avec 10 succès en 14 matchs à l'extérieur, le Magic compte le plus de victoires loin de ses bases dans la Conférence Est, selon le site de l'équipe.\nCleveland tombe à 10-13 et a perdu cinq de ses six derniers matchs.",
+    "analyse": "Ce match montre les deux visages du Magic actuel. La défense a fait le travail de fond : Cleveland, habitué à 48,2 points par match dans la raquette, n'y en a trouvé que 34, et Orlando a gagné la bataille du rebond 48-32.\nWagner a ensuite apporté l'étincelle offensive. Selon le site du Magic, il est le premier joueur de l'histoire de la franchise à réussir plusieurs quarts-temps à 20 points ou plus dans une même saison, après celui du 25 octobre à New York.",
+    "suite": "Orlando reçoit Chicago jeudi. Cleveland se déplace à Miami le même soir.",
+    "sources": [
+     {
+      "nom": "NBA.com (Orlando Magic)",
+      "url": "https://www.nba.com/magic/news/another-stifling-defensive-effort-leads-to-orlando-magic-winning-fourth-straight-20261206"
+     },
+     {
+      "nom": "ESPN (AP)",
+      "url": "https://www.espn.com/nba/recap/_/gameId/401937098"
+     }
+    ]
+   },
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Orlando Magic",
+    "Cleveland Cavaliers"
+   ],
+   "joueurs": [
+    "Franz Wagner",
+    "Donovan Mitchell",
+    "Desmond Bane",
+    "Jarrett Allen"
+   ],
+   "source": "NBA.com (Orlando Magic)",
+   "langue": "en",
+   "url": "https://www.nba.com/magic/news/another-stifling-defensive-effort-leads-to-orlando-magic-winning-fourth-straight-20261206",
+   "date": "2026-12-07",
+   "ajouteLe": "2026-12-07T07:52"
+  },
+  {
+   "id": "2026-12-07-wolves-kuminga-clippers",
+   "titre": "Kuminga crucifie encore les Clippers sur le fil",
+   "resume": "Minnesota a battu les Clippers 105-104 sur un dunk de Jonathan Kuminga à 6,4 secondes de la fin, sans Anthony Edwards, LaMelo Ball, Donte DiVincenzo ni Jaden McDaniels. Les Wolves sont 18-6.",
+   "fiche": {
+    "quoi": "Les Timberwolves ont battu les Clippers 105-104 dimanche à Minneapolis. Menés 104-101 dans la dernière minute, ils sont revenus après un passage en force de Brandon Ingram à 45 secondes de la fin et un dunk de Rudy Gobert.\nÀ 17,1 secondes du terme, Ingram a mis le pied hors du terrain, 24e balle perdue des Clippers. Sur la possession suivante, Bones Hyland a servi Gobert, qui a trouvé Jonathan Kuminga pour le dunk de la victoire à 6,4 secondes de la fin. La tentative désespérée de Brook Lopez à trois points n'est pas rentrée.\nKuminga a fini avec 21 points et 5 rebonds. Ingram a marqué 35 points, dont 12 dans le dernier quart-temps, pour son sixième match de la saison.",
+    "chiffres": [
+     "21 points et +19 pour Jonathan Kuminga",
+     "35 points pour Brandon Ingram",
+     "24 balles perdues pour les Clippers",
+     "18-6 pour Minnesota"
+    ],
+    "contexte": "Minnesota jouait sans Anthony Edwards (opéré du genou), Donte DiVincenzo (tendon d'Achille), LaMelo Ball (entorse de la cheville) et Jaden McDaniels (malade). Les Wolves ont gagné sept de leurs huit derniers matchs et sont 18-6. Mercredi déjà, ils les avaient battus sur un tir de Hyland à 0,6 seconde de la fin.\nLes Clippers tombent à 5-17, avec neuf défaites lors de leurs dix derniers matchs et un bilan de 1-11 à l'extérieur.",
+    "sources": [
+     {
+      "nom": "ESPN (AP)",
+      "url": "https://www.espn.com/nba/recap?gameId=401937100"
+     },
+     {
+      "nom": "CBS Sports",
+      "url": "https://www.cbssports.com/fantasy/basketball/news/timberwolves-jonathan-kuminga-leads-minnesota-in-scoring-sunday/"
+     }
+    ]
+   },
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Minnesota Timberwolves",
+    "LA Clippers"
+   ],
+   "joueurs": [
+    "Jonathan Kuminga",
+    "Brandon Ingram",
+    "Rudy Gobert",
+    "Bones Hyland"
+   ],
+   "source": "ESPN (AP)",
+   "langue": "en",
+   "url": "https://www.espn.com/nba/recap?gameId=401937100",
+   "date": "2026-12-07",
+   "ajouteLe": "2026-12-07T07:52"
+  },
+  {
+   "id": "2026-12-07-nuggets-kings-jokic-204",
+   "titre": "Jokic signe son 204e triple-double, Woodson démarre par une défaite",
+   "resume": "Denver a battu Sacramento 115-102 sans jamais être mené, avec 30 points, 13 rebonds et 10 passes de Nikola Jokic. Pour son premier match d'entraîneur par intérim des Kings, Mike Woodson a vu son équipe perdre une sixième fois de suite.",
+   "fiche": {
+    "quoi": "Les Nuggets ont battu les Kings 115-102 dimanche à Denver, sans jamais être menés au score, leur troisième victoire de ce type cette saison selon le site de l'équipe.\nNikola Jokic a signé 30 points à 12 sur 23, 13 rebonds et 10 passes : c'est le 204e triple-double de sa carrière, quatre de moins que Russell Westbrook, et son sixième cette saison, meilleur total de la ligue. DeMar DeRozan a ajouté 19 points à 7 sur 11, et Ryan Nembhard 11 points à 5 sur 6. Le banc de Denver a dominé celui de Sacramento 51-20.",
+    "chiffres": [
+     "30 points, 13 rebonds et 10 passes pour Nikola Jokic",
+     "204 triples-doubles en carrière pour Jokic",
+     "51-20 pour le banc de Denver",
+     "2-20 pour Sacramento"
+    ],
+    "contexte": "Denver (12-9) restait sur quatre défaites lors de ses cinq matchs précédents, selon Bleacher Report. Sacramento tombe à 2-20 et enchaîne une sixième défaite.\nC'était le premier match de Mike Woodson à la tête des Kings : l'ancien entraîneur des Knicks et des Hawks assure l'intérim depuis le renvoi de Doug Christie le 3 décembre, après un départ à 2 victoires pour 19 défaites, selon ESPN.",
+    "analyse": "Pour Denver, la victoire compte surtout par sa manière : une équipe qui sortait d'une mauvaise passe a mené de bout en bout et a obtenu 51 points de son banc. Jokic reste le point d'appui, mais DeRozan et Nembhard ont apporté l'efficacité qui manquait.\nPour Sacramento, le changement d'entraîneur n'a pas produit d'effet immédiat. Woodson a annoncé vouloir s'appuyer d'abord sur ses joueurs expérimentés, selon des propos rapportés par Jason Anderson d'Abridged et relayés par Hoops Rumors ; le chantier reste immense.",
+    "suite": "Les Kings reçoivent Minnesota jeudi.",
+    "sources": [
+     {
+      "nom": "NBA.com (Denver Nuggets)",
+      "url": "https://www.nba.com/nuggets/news/nuggets-get-wire-to-wire-win-over-kings"
+     },
+     {
+      "nom": "ESPN",
+      "url": "https://www.espn.com/nba/recap?gameId=401937102"
+     },
+     {
+      "nom": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50676360/sources-kings-fire-doug-christie-2-19-start-season"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/pacific-notes-woodson-bridges-murray-trade-curry.html"
+     },
+     {
+      "nom": "Bleacher Report",
+      "url": "https://bleacherreport.com/articles/25540647-new-nba-power-rankings-lakers-and-rockets-rising-knicks-falling"
+     }
+    ]
+   },
+   "categories": [
+    "matchs",
+    "coulisses"
+   ],
+   "equipes": [
+    "Denver Nuggets",
+    "Sacramento Kings"
+   ],
+   "joueurs": [
+    "Nikola Jokic",
+    "DeMar DeRozan",
+    "Ryan Nembhard"
+   ],
+   "source": "NBA.com (Denver Nuggets)",
+   "langue": "en",
+   "url": "https://www.nba.com/nuggets/news/nuggets-get-wire-to-wire-win-over-kings",
+   "date": "2026-12-07",
+   "ajouteLe": "2026-12-07T07:52"
+  },
+  {
+   "id": "2026-12-07-jazz-bucks-136-109",
+   "titre": "Utah déroule face à Milwaukee avec trois marqueurs au-dessus de 20 points",
+   "resume": "Le Jazz a battu les Bucks 136-109 à domicile, porté par Ace Bailey (23 points), Keyonte George (22) et le rookie Darryn Peterson (21).",
+   "fiche": {
+    "quoi": "Utah a largement dominé Milwaukee dimanche (136-109). Trois titulaires ont dépassé les 20 points : Ace Bailey (23), Keyonte George (22) et Darryn Peterson (21 points à 8 sur 13, 6 passes et 2 interceptions en 30 minutes).\nSur ses cinq derniers matchs, Peterson tourne à 20,2 points et 3,6 passes de moyenne, selon CBS Sports.",
+    "chiffres": [
+     "27 points d'écart (136-109)",
+     "23 points pour Ace Bailey",
+     "21 points à 8 sur 13 pour Darryn Peterson"
+    ],
+    "contexte": "Les deux équipes comptaient 5 victoires pour 18 défaites avant le match ; Utah passe à 6-18, selon le classement d'ESPN.",
+    "sources": [
+     {
+      "nom": "CBS Sports",
+      "url": "https://www.cbssports.com/fantasy/basketball/news/jazzs-darryn-peterson-hits-for-21-against-bucks/"
+     },
+     {
+      "nom": "ESPN",
+      "url": "https://www.espn.com/nba/boxscore/_/gameId/401937097"
+     },
+     {
+      "nom": "ESPN",
+      "url": "https://www.espn.com/nba/recap?gameId=401937100"
+     }
+    ]
+   },
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Utah Jazz",
+    "Milwaukee Bucks"
+   ],
+   "joueurs": [
+    "Ace Bailey",
+    "Keyonte George"
+   ],
+   "source": "CBS Sports",
+   "langue": "en",
+   "url": "https://www.cbssports.com/fantasy/basketball/news/jazzs-darryn-peterson-hits-for-21-against-bucks/",
+   "date": "2026-12-07",
+   "ajouteLe": "2026-12-07T07:52"
+  },
+  {
+   "id": "2026-12-07-celtics-robinson-adaptation",
+   "titre": "Mitchell Robinson cherche encore ses repères à Boston",
+   "resume": "Arrivé à Boston après huit saisons aux Knicks, Mitchell Robinson dit travailler à la vidéo et poser davantage d'écrans, selon le Boston Globe relayé par Hoops Rumors.",
+   "fiche": {
+    "quoi": "Mitchell Robinson peine encore à trouver sa place dans le jeu des Celtics, après huit saisons passées aux Knicks, rapporte Adam Himmelsbach du Boston Globe, relayé par Hoops Rumors. Le pivot a étudié la vidéo de ses matchs et dit poser davantage d'écrans pour le porteur de balle.\nIl a aussi reconnu ne pas avoir abordé la saison au meilleur de sa forme physique.",
+    "chiffres": [
+     "8 saisons aux Knicks avant Boston",
+     "23 points pour Payton Pritchard samedi contre Detroit"
+    ],
+    "contexte": "Dans le même temps, Payton Pritchard retrouve son niveau : auteur de 23 points samedi lors de la victoire face aux Pistons en quart de finale de NBA Cup, il attribue à Joe Mazzulla le retour de son plaisir de jouer, selon Jay King de The Athletic relayé par Hoops Rumors. Boston joue mardi sa demi-finale contre Atlanta.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-pritchard-robinson-barrett-anunoby.html"
+     },
+     {
+      "nom": "NBA.com",
+      "url": "https://www.nba.com/news/emirates-nba-cup-quarterfinals-celtics-pistons-grizzlies-blazers-live-updates"
+     }
+    ]
+   },
+   "categories": [
+    "coulisses"
+   ],
+   "equipes": [
+    "Boston Celtics"
+   ],
+   "joueurs": [
+    "Mitchell Robinson",
+    "Payton Pritchard"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-pritchard-robinson-barrett-anunoby.html",
+   "date": "2026-12-07",
+   "ajouteLe": "2026-12-07T07:52"
+  },
+  {
+   "id": "2026-12-07-raptors-barrett-incertain",
+   "titre": "RJ Barrett proche d'un retour avec Toronto",
+   "resume": "Absent depuis sept matchs pour un problème aux ischio-jambiers, RJ Barrett est désormais incertain, et non plus forfait, pour la réception de Charlotte lundi.",
+   "fiche": {
+    "quoi": "RJ Barrett a manqué les sept derniers matchs des Raptors à cause d'une blessure aux ischio-jambiers. Selon Blake Murphy de Sportsnet, relayé par Hoops Rumors, son statut est passé à incertain pour le match de lundi face aux Hornets.",
+    "chiffres": [
+     "7 matchs manqués",
+     "3-4 pour Toronto sans lui"
+    ],
+    "contexte": "Toronto a fait 3-4 en son absence. Le retour de son ailier offrirait une option offensive de plus aux Raptors.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-pritchard-robinson-barrett-anunoby.html"
+     }
+    ]
+   },
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "Toronto Raptors",
+    "Charlotte Hornets"
+   ],
+   "joueurs": [
+    "RJ Barrett"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-pritchard-robinson-barrett-anunoby.html",
+   "date": "2026-12-07",
+   "ajouteLe": "2026-12-07T07:52"
+  },
   {
    "id": "2026-12-06-analyse-demi-finales-nba-cup",
    "titre": "NBA Cup : deux défenses à domicile face à Tatum et Wembanyama",
@@ -608,7 +1140,6 @@
    "langue": "fr",
    "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
    "date": "2026-12-06",
-   "une": true,
    "ajouteLe": "2026-12-06T22:54"
   },
   {
@@ -4586,8 +5117,6 @@
   }
  ],
  "diffuseurs": {
-  "2026-12-05|Detroit Pistons": "Prime Video",
-  "2026-12-05|Portland Trail Blazers": "Prime Video",
   "2026-12-06|Houston Rockets": "beIN SPORTS 2",
   "2026-12-07|Indiana Pacers": "beIN SPORTS 1",
   "2026-12-10|Miami Heat": "beIN SPORTS 1",

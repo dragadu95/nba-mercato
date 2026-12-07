@@ -1,1079 +1,1381 @@
 {
- "maj": "2026-12-06T22:54",
+ "maj": "2026-12-07T07:52",
  "articles": {
-  "2026-12-06-analyse-demi-finales-nba-cup": [
+  "2026-12-07-recap-semaine-bancs-decisifs": [
    {
-    "fait": "87-86 à Boston le 27 novembre",
-    "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
-    "extrait": "The Hawks beat the Celtics 87-86 in Boston"
+    "fait": "Boston 117-103 à Detroit",
+    "url": "https://www.nba.com/news/emirates-nba-cup-quarterfinals-celtics-pistons-grizzlies-blazers-live-updates",
+    "extrait": "scratched out a 117-103 win over the Pistons"
    },
    {
-    "fait": "14-8 selon Tony Jones",
-    "url": "https://hoopsrumors.com/2026/12/southeast-notes-ayton-caporn-hawks-magic.html",
-    "extrait": "built a 14-8 record through their resiliency"
+    "fait": "Pistons sans Cunningham",
+    "url": "https://www.nba.com/news/emirates-nba-cup-quarterfinals-celtics-pistons-grizzlies-blazers-live-updates",
+    "extrait": "without their engine in Cade Cunningham"
    },
    {
-    "fait": "cinquième défense de la ligue",
-    "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
-    "extrait": "the Hawks own the NBA's fifth-ranked defense"
+    "fait": "Pistons sans Duren (ischio)",
+    "url": "https://www.nba.com/news/emirates-nba-cup-quarterfinals-celtics-pistons-grizzlies-blazers-live-updates",
+    "extrait": "Jalen Duren (right hamstring strain"
    },
    {
-    "fait": "menés de 13 points dans le 3e quart",
-    "url": "https://www.cbssports.com/nba/news/hawks-rally-past-76ers-to-reach-nba-cup-semifinals/",
-    "extrait": "Philadelphia led by 13 points in the third quarter"
+    "fait": "Tatum 27 points",
+    "url": "https://www.nba.com/news/emirates-nba-cup-quarterfinals-celtics-pistons-grizzlies-blazers-live-updates",
+    "extrait": "Jayson Tatum (27 points) and Payton Pritchard (23)"
    },
    {
-    "fait": "30-8 porté par le banc",
-    "url": "https://www.cbssports.com/nba/news/hawks-rally-past-76ers-to-reach-nba-cup-semifinals/",
-    "extrait": "extended 30-8 run to flip the game"
+    "fait": "Pritchard 23 pts à 11/18",
+    "url": "https://www.nba.com/news/emirates-nba-cup-quarterfinals-celtics-pistons-grizzlies-blazers-live-updates",
+    "extrait": "Payton Pritchard (23 points on 11-for-18 shooting)"
    },
    {
-    "fait": "16 points concédés dans le dernier quart",
-    "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
-    "extrait": "including a mere 16 in the fourth quarter"
+    "fait": "Pritchard remplaçant",
+    "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-pritchard-robinson-barrett-anunoby.html",
+    "extrait": "a 23-point outing from reserve point guard"
    },
    {
-    "fait": "Sixers 11 sur 39 après la pause",
-    "url": "https://www.cbssports.com/nba/news/hawks-rally-past-76ers-to-reach-nba-cup-semifinals/",
-    "extrait": "shot just 11 of 39 (28.2%) in the second half"
+    "fait": "Première demi-finale de Boston",
+    "url": "https://www.nba.com/news/emirates-nba-cup-quarterfinals-celtics-pistons-grizzlies-blazers-live-updates",
+    "extrait": "advanced to the Semifinals for the first time"
    },
    {
-    "fait": "Maxey 5 sur 21",
-    "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
-    "extrait": "frustrated Tyrese Maxey into 5-for-21 shooting"
+    "fait": "Memphis 102-88 à Portland",
+    "url": "https://www.nba.com/news/emirates-nba-cup-quarterfinals-celtics-pistons-grizzlies-blazers-live-updates",
+    "extrait": "the Grizzlies beat Portland 102-88"
    },
    {
-    "fait": "huit pertes de balle provoquées",
-    "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
-    "extrait": "forcing only eight turnovers"
+    "fait": "Portland reçoit",
+    "url": "https://www.nba.com/news/emirates-nba-cup-quarterfinals-celtics-pistons-grizzlies-blazers-live-updates",
+    "extrait": "will play host to Memphis tonight"
    },
    {
-    "fait": "citation Daniels",
-    "url": "https://hoopsrumors.com/2026/12/southeast-notes-ayton-caporn-hawks-magic.html",
-    "extrait": "We just kept pressuring the basketball"
+    "fait": "17-0 au 2e quart",
+    "url": "https://www.nba.com/news/emirates-nba-cup-quarterfinals-celtics-pistons-grizzlies-blazers-live-updates",
+    "extrait": "a 17-0 run in the second quarter"
    },
    {
-    "fait": "jeu placé pas la force des Hawks (Daniels)",
-    "url": "https://hoopsrumors.com/2026/12/southeast-notes-ayton-caporn-hawks-magic.html",
-    "extrait": "our strength isn't playing in the half court"
+    "fait": "Spencer 24 pts, 5 tirs à 3, banc",
+    "url": "https://www.nba.com/news/emirates-nba-cup-quarterfinals-celtics-pistons-grizzlies-blazers-live-updates",
+    "extrait": "Cam Spencer drops 24 PTS (5 3PM) off the bench"
    },
    {
-    "fait": "Wiggins 18 points, tous dans le 4e",
-    "url": "https://www.cbssports.com/nba/news/hawks-rally-past-76ers-to-reach-nba-cup-semifinals/",
-    "extrait": "Aaron Wiggins scored all 18 of his points"
+    "fait": "Morant 26 pts",
+    "url": "https://www.nba.com/news/emirates-nba-cup-quarterfinals-celtics-pistons-grizzlies-blazers-live-updates",
+    "extrait": "Blazers guard Ja Morant scored 26 points"
    },
    {
-    "fait": "Wiggins 7 sur 11 dans le 4e",
-    "url": "https://www.cbssports.com/nba/news/hawks-rally-past-76ers-to-reach-nba-cup-semifinals/",
-    "extrait": "Wiggins shot 7 of 11 in the final period"
+    "fait": "Atlanta 107-98 Philadelphie",
+    "url": "https://www.nba.com/news/emirates-nba-cup-2026-live-updates-quarterfinals-december-4",
+    "extrait": "Sixers 98, Hawks 107. FINAL"
    },
    {
-    "fait": "banc d'Atlanta 32 points",
-    "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
-    "extrait": "Atlanta's bench scored 32 points"
+    "fait": "Wiggins 18 pts",
+    "url": "https://www.nba.com/news/emirates-nba-cup-2026-live-updates-quarterfinals-december-4",
+    "extrait": "Aaron Wiggins who sparked the comeback with 18 points"
    },
    {
-    "fait": "banc de Philadelphie 8 points (même phrase ESPN)",
-    "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
-    "extrait": "Atlanta's bench scored 32 points"
+    "fait": "Wiggins 7/11",
+    "url": "https://www.nba.com/news/emirates-nba-cup-2026-live-updates-quarterfinals-december-4",
+    "extrait": "He shot 7-of-11 from the field"
    },
    {
-    "fait": "Daniels +19",
-    "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
-    "extrait": "a game-high plus-19"
+    "fait": "Wiggins 18-16 au 4e",
+    "url": "https://www.nba.com/news/emirates-nba-cup-2026-live-updates-quarterfinals-december-4",
+    "extrait": "outscoring the 76ers himself 18 to 16"
    },
    {
-    "fait": "Daniels 17 points et 10 rebonds",
-    "url": "https://www.cbssports.com/nba/news/hawks-rally-past-76ers-to-reach-nba-cup-semifinals/",
-    "extrait": "Dyson Daniels had 17 points and 10 rebounds"
+    "fait": "Sixers 13-0 en fin de match serrée",
+    "url": "https://www.nba.com/news/emirates-nba-cup-2026-live-updates-quarterfinals-december-4",
+    "extrait": "They're 13-0 in clutch games"
    },
    {
-    "fait": "Pritchard 23 points en sortie de banc",
-    "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
-    "extrait": "added 23 points off the bench"
+    "fait": "Spurs 129-122 à Dallas",
+    "url": "https://www.nba.com/news/emirates-nba-cup-2026-live-updates-quarterfinals-december-4",
+    "extrait": "Spurs 129, Mavericks 122. Final"
    },
    {
-    "fait": "Tatum rupture du tendon d'Achille",
-    "url": "https://www.hoopsrumors.com/2026/12/nba-cup-semifinals-set-as-celtics-grizzlies-advance.html",
-    "extrait": "missed most of last season with a torn Achilles"
+    "fait": "À Dallas",
+    "url": "https://www.nba.com/news/emirates-nba-cup-2026-live-updates-quarterfinals-december-4",
+    "extrait": "Quarterfinals action in Dallas!"
    },
    {
-    "fait": "Tatum 27 points, 6 rebonds, 6 passes",
-    "url": "https://www.hoopsrumors.com/2026/12/nba-cup-semifinals-set-as-celtics-grizzlies-advance.html",
-    "extrait": "led the way for Boston with 27 points"
+    "fait": "Wembanyama 40 pts",
+    "url": "https://www.nba.com/news/emirates-nba-cup-2026-live-updates-quarterfinals-december-4",
+    "extrait": "Victor Wembanyama had a 40-point game"
    },
    {
-    "fait": "mené de huit points à la pause",
-    "url": "https://www.hoopsrumors.com/2026/12/nba-cup-semifinals-set-as-celtics-grizzlies-advance.html",
-    "extrait": "were down eight points at halftime"
+    "fait": "Harper 31",
+    "url": "https://www.nba.com/news/emirates-nba-cup-2026-live-updates-quarterfinals-december-4",
+    "extrait": "Dylan Harper added 31 points"
    },
    {
-    "fait": "3e quart gagné de 15 points",
-    "url": "https://www.hoopsrumors.com/2026/12/nba-cup-semifinals-set-as-celtics-grizzlies-advance.html",
-    "extrait": "outscored the Pistons by 15 in the third quarter"
+    "fait": "Flagg 38",
+    "url": "https://www.nba.com/news/emirates-nba-cup-2026-live-updates-quarterfinals-december-4",
+    "extrait": "with 38 points, 7 rebounds and 8 assists"
    },
    {
-    "fait": "117-103",
-    "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
-    "extrait": "Boston Celtics 117, Detroit Pistons 103"
+    "fait": "Gafford record 32",
+    "url": "https://www.nba.com/news/emirates-nba-cup-2026-live-updates-quarterfinals-december-4",
+    "extrait": "Daniel Gafford added a career-high 32 points"
    },
    {
-    "fait": "White 12 points et 8 passes",
-    "url": "https://www.hoopsrumors.com/2026/12/nba-cup-semifinals-set-as-celtics-grizzlies-advance.html",
-    "extrait": "12 points, eight assists, six rebounds"
+    "fait": "Lakers 117-113 à OKC",
+    "url": "https://www.espn.com/nba/story/_/id/50711577/hobbled-calf-contusion-doncic-keys-lakers-win-thunder",
+    "extrait": "117-113 road win"
    },
    {
-    "fait": "première demi-finale des Celtics",
-    "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
-    "extrait": "Boston is making its first semifinals appearance"
+    "fait": "18-5",
+    "url": "https://www.espn.com/nba/story/_/id/50711577/hobbled-calf-contusion-doncic-keys-lakers-win-thunder",
+    "extrait": "We're 18-5. That's pretty good."
    },
    {
-    "fait": "Pistons sans Cunningham ni Duren",
-    "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
-    "extrait": "without injured stars Cade Cunningham (knee)"
+    "fait": "Demi-victoire derrière les Spurs",
+    "url": "https://www.espn.com/nba/story/_/id/50711577/hobbled-calf-contusion-doncic-keys-lakers-win-thunder",
+    "extrait": "half game behind the West's No. 1 team"
    },
    {
-    "fait": "Reed et Green sortis en cours de match",
-    "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
-    "extrait": "exited early with injuries against Boston"
+    "fait": "Contusion mollet droit",
+    "url": "https://www.espn.com/nba/story/_/id/50711577/hobbled-calf-contusion-doncic-keys-lakers-win-thunder",
+    "extrait": "played through a right calf contusion"
    },
    {
-    "fait": "Grizzlies 16-8",
-    "url": "https://cbssports.com/nba/news/grizzlies-top-trail-blazers-to-reach-nba-cup-semifinals",
-    "extrait": "Ty Jerome added 15 points for the Grizzlies (16-8)"
+    "fait": "Reaves 12 de ses 26 au 4e",
+    "url": "https://www.espn.com/nba/story/_/id/50711577/hobbled-calf-contusion-doncic-keys-lakers-win-thunder",
+    "extrait": "12 of his 26 points and three of his six"
    },
    {
-    "fait": "jamais allés aussi loin",
-    "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
-    "extrait": "Memphis has never advanced this far"
+    "fait": "Houston 121-110 Phoenix",
+    "url": "https://www.espn.com/nba/recap?gameId=401937096",
+    "extrait": "beat the Phoenix Suns 121-110 on Sunday"
    },
    {
-    "fait": "Portland tenu à 88 points, plus faible total",
-    "url": "https://www.hoopsrumors.com/2026/12/nba-cup-semifinals-set-as-celtics-grizzlies-advance.html",
-    "extrait": "a season-low 88 points in the 14-point win"
+    "fait": "Sixième victoire de suite",
+    "url": "https://www.basketusa.com/news/969758/alperen-sengun-regale-les-rockets-enchainent/",
+    "extrait": "Sixième victoire de suite pour les Rockets"
    },
    {
-    "fait": "36,2 % de réussite",
-    "url": "https://cbssports.com/nba/news/grizzlies-top-trail-blazers-to-reach-nba-cup-semifinals",
-    "extrait": "held the Blazers to 36.2% shooting"
+    "fait": "Houston 18-5, 13-1 à domicile",
+    "url": "https://www.espn.com/nba/recap?gameId=401937096",
+    "extrait": "18-5, 13-1 Home"
    },
    {
-    "fait": "Spencer second tour 2024",
-    "url": "https://www.basketusa.com/news/969626/cam-spencer-la-revanche-dun-sous-estime/",
-    "extrait": "Sélectionné au deuxième tour de la Draft 2024"
+    "fait": "Meilleur bilan à domicile",
+    "url": "https://www.espn.com/nba/recap?gameId=401937096",
+    "extrait": "improve to an NBA-best 13-1 at home"
    },
    {
-    "fait": "Spencer champion NCAA avec UConn",
-    "url": "https://www.basketusa.com/news/969626/cam-spencer-la-revanche-dun-sous-estime/",
-    "extrait": "l'ancien champion NCAA avec UConn"
+    "fait": "Six matchs à domicile gagnés",
+    "url": "https://www.espn.com/nba/recap?gameId=401937096",
+    "extrait": "sweep a six-game homestand"
    },
    {
-    "fait": "Spencer 24 points et cinq paniers à 3 points",
-    "url": "https://cbssports.com/nba/news/grizzlies-top-trail-blazers-to-reach-nba-cup-semifinals",
-    "extrait": "Cam Spencer made five 3-pointers and scored 24 points"
+    "fait": "Sengun 35",
+    "url": "https://www.espn.com/nba/recap?gameId=401937096",
+    "extrait": "Alperen Sengun scored 35 points"
    },
    {
-    "fait": "Spencer meilleur tireur à 3 points",
-    "url": "https://www.basketusa.com/news/969626/cam-spencer-la-revanche-dun-sous-estime/",
-    "extrait": "Meilleur shooteur à 3-points de la NBA cette saison"
+    "fait": "Sheppard 18 pts banc",
+    "url": "https://www.espn.com/nba/recap?gameId=401937096",
+    "extrait": "scored 18 points off the bench"
    },
    {
-    "fait": "49 % à 3 points",
-    "url": "https://www.basketusa.com/news/969626/cam-spencer-la-revanche-dun-sous-estime/",
-    "extrait": "affiche désormais 49% de réussite à 3-points"
+    "fait": "Sheppard 4/6 à 3 pts",
+    "url": "https://www.basketusa.com/news/969758/alperen-sengun-regale-les-rockets-enchainent/",
+    "extrait": "Reed Sheppard | 23 | 7/9 | 4/6 | 0/0"
    },
    {
-    "fait": "candidat sixième homme",
-    "url": "https://www.basketusa.com/news/969626/cam-spencer-la-revanche-dun-sous-estime/",
-    "extrait": "candidat crédible au trophée de meilleur sixième homme"
+    "fait": "Minnesota 18-6",
+    "url": "https://www.espn.com/nba/recap?gameId=401937100",
+    "extrait": "18-6, 10-4 Home"
    },
    {
-    "fait": "citation Iisalo",
-    "url": "https://www.basketusa.com/news/969626/cam-spencer-la-revanche-dun-sous-estime/",
-    "extrait": "Son adresse est incroyable"
+    "fait": "7 victoires sur 8",
+    "url": "https://www.espn.com/nba/recap?gameId=401937100",
+    "extrait": "The Timberwolves have won seven of their last eight games."
    },
    {
-    "fait": "Memphis et San Antonio pas encore affrontés",
-    "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
-    "extrait": "have yet to face off this season"
+    "fait": "Sans Edwards",
+    "url": "https://www.espn.com/nba/recap?gameId=401937100",
+    "extrait": "Already missing guards Anthony Edwards (knee surgery)"
    },
    {
-    "fait": "Spurs 19-5 meilleur bilan",
-    "url": "https://www.nba.com/mavs/news/wembanyama-finish-with-40-points-as-spurs-defeat-mavs-129-122-in-emirates-nba-cup-game",
-    "extrait": "the Spurs own the NBA's best record at 19-5"
+    "fait": "Sans DiVincenzo",
+    "url": "https://www.espn.com/nba/recap?gameId=401937100",
+    "extrait": "Donte DiVincenzo (Achilles)"
    },
    {
-    "fait": "finale 2025 perdue 124-113 face aux Knicks",
-    "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
-    "extrait": "defeat San Antonio Spurs, 124-113"
+    "fait": "Sans Ball",
+    "url": "https://www.espn.com/nba/recap?gameId=401937100",
+    "extrait": "LaMelo Ball (ankle sprain)"
    },
    {
-    "fait": "Wembanyama 40 points à 13 sur 21",
-    "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
-    "extrait": "Wembanyama scored 40 points on 13-for-21 shooting"
+    "fait": "Wolves 105-104 Clippers",
+    "url": "https://www.espn.com/nba/recap?gameId=401937100",
+    "extrait": "beat the Los Angeles Clippers 105-104 on Sunday night"
    },
    {
-    "fait": "4 points au 1er quart, 30 aux 2e et 3e",
-    "url": "https://www.nba.com/mavs/news/wembanyama-finish-with-40-points-as-spurs-defeat-mavs-129-122-in-emirates-nba-cup-game",
-    "extrait": "who scored just four points in the first quarter"
+    "fait": "Dunk de Kuminga à 6,4 s",
+    "url": "https://www.cbssports.com/fantasy/basketball/news/timberwolves-jonathan-kuminga-leads-minnesota-in-scoring-sunday/",
+    "extrait": "his dunk with 6.4 seconds remaining"
    },
    {
-    "fait": "Harper 31 points",
-    "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
-    "extrait": "31 points on 13-for-22 shooting"
+    "fait": "Denver 115-102 Sacramento",
+    "url": "https://www.nba.com/nuggets/news/nuggets-get-wire-to-wire-win-over-kings",
+    "extrait": "defeated the Sacramento Kings, 115-102"
    },
    {
-    "fait": "Fox 19 points, 13 passes, 10 rebonds",
-    "url": "https://www.nba.com/mavs/news/wembanyama-finish-with-40-points-as-spurs-defeat-mavs-129-122-in-emirates-nba-cup-game",
-    "extrait": "De'Aaron Fox (19 points, 13 assists, 10 rebounds)"
+    "fait": "204e triple-double de Jokic",
+    "url": "https://www.nba.com/nuggets/news/nuggets-get-wire-to-wire-win-over-kings",
+    "extrait": "This was the 204th triple-double of his career"
    },
    {
-    "fait": "duel Wembanyama-Edey",
-    "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
-    "extrait": "setting up a showdown between big men"
+    "fait": "Banc 51-20",
+    "url": "https://www.nba.com/nuggets/news/nuggets-get-wire-to-wire-win-over-kings",
+    "extrait": "Their reserves outscored Sacramento's, 51-20"
    },
    {
-    "fait": "Hawks-Celtics 19h00 ET mardi",
-    "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
-    "extrait": "Boston Celtics at Atlanta Hawks, 7 p.m. ET (Prime)"
+    "fait": "Wizards 115-112 Knicks",
+    "url": "https://www.cbssports.com/nba/news/anthony-davis-scores-37-as-wizards-hand-knicks-fifth-straight-loss/",
+    "extrait": "115-112 on Sunday night"
    },
    {
-    "fait": "Grizzlies-Spurs 21h30 ET",
-    "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
-    "extrait": "San Antonio Spurs at Memphis Grizzlies, 9:30 p.m. ET"
+    "fait": "Au Garden",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401937099",
+    "extrait": "Madison Square Garden"
    },
    {
-    "fait": "finale au Hinkle Fieldhouse d'Indianapolis",
-    "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
-    "extrait": "At Hinkle Fieldhouse, Indianapolis"
+    "fait": "12 défaites de suite face aux Knicks",
+    "url": "https://www.cbssports.com/nba/news/anthony-davis-scores-37-as-wizards-hand-knicks-fifth-straight-loss/",
+    "extrait": "snapped a 12-game losing streak against the Knicks"
    },
    {
-    "fait": "finale vendredi",
-    "url": "https://cbssports.com/nba/news/grizzlies-top-trail-blazers-to-reach-nba-cup-semifinals",
-    "extrait": "The championship game is Friday night in Indianapolis."
+    "fait": "5e défaite de suite",
+    "url": "https://www.cbssports.com/nba/news/anthony-davis-scores-37-as-wizards-hand-knicks-fifth-straight-loss/",
+    "extrait": "losing streak to five games"
    },
    {
-    "fait": "120 997 dollars assurés par Celtic",
-    "url": "https://sports.yahoo.com/nba/articles/nba-announces-start-time-celtics-110224171.html",
-    "extrait": "Boston players have already secured $120,997"
+    "fait": "Knicks 12-11",
+    "url": "https://www.cbssports.com/nba/news/anthony-davis-scores-37-as-wizards-hand-knicks-fifth-straight-loss/",
+    "extrait": "who fell to 12-11 ahead of a six-game road trip"
    },
    {
-    "fait": "604 985 dollars par joueur champion",
-    "url": "https://sports.yahoo.com/nba/articles/nba-announces-start-time-celtics-110224171.html",
-    "extrait": "will have $604,985 in prize money at stake"
+    "fait": "Brunson 37",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401937099",
+    "extrait": "Jalen Brunson snapped out of a shooting slump"
+   },
+   {
+    "fait": "Brunson 37 points (feuille)",
+    "url": "https://www.basketusa.com/news/969791/meme-les-wizards-gagnent-a-new-york/",
+    "extrait": "Jalen Brunson | 38 | 15/26 | 3/7 | 4/5"
+   },
+   {
+    "fait": "Towns 21e double-double de suite",
+    "url": "https://www.nba.com/news/emirates-nba-cup-quarterfinals-celtics-pistons-grizzlies-blazers-live-updates",
+    "extrait": "collected his 21st straight double-double"
+   },
+   {
+    "fait": "Davis 37 pts 16 rbds",
+    "url": "https://www.cbssports.com/nba/news/anthony-davis-scores-37-as-wizards-hand-knicks-fifth-straight-loss/",
+    "extrait": "Anthony Davis had 37 points and 16 rebounds"
+   },
+   {
+    "fait": "Dybantsa 22 pts",
+    "url": "https://www.cbssports.com/nba/news/anthony-davis-scores-37-as-wizards-hand-knicks-fifth-straight-loss/",
+    "extrait": "AJ Dybantsa added 22 points and eight rebounds"
+   },
+   {
+    "fait": "Bleacher Report 4 décembre, Knicks 10e (2e avant)",
+    "url": "https://bleacherreport.com/articles/25540647-new-nba-power-rankings-lakers-and-rockets-rising-knicks-falling",
+    "extrait": "Previous Rank: 2 Net Rating: +3.1"
+   },
+   {
+    "fait": "Six matchs à l'extérieur, retour au Garden le 23 contre Utah",
+    "url": "https://www.cbssports.com/nba/news/anthony-davis-scores-37-as-wizards-hand-knicks-fifth-straight-loss/",
+    "extrait": "until hosting Utah on Dec. 23"
+   },
+   {
+    "fait": "Diawara titulaire pour la première fois",
+    "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-pritchard-robinson-barrett-anunoby.html",
+    "extrait": "marking the second-year forward’s first start of the season"
+   },
+   {
+    "fait": "Diawara 5 pts en 21 min",
+    "url": "https://www.basketusa.com/news/969791/meme-les-wizards-gagnent-a-new-york/",
+    "extrait": "il a terminé à 5 points, 2 rebonds"
+   },
+   {
+    "fait": "21 minutes",
+    "url": "https://www.basketusa.com/news/969791/meme-les-wizards-gagnent-a-new-york/",
+    "extrait": "1 interception et 1 contre en 21 minutes"
+   },
+   {
+    "fait": "Coulibaly 3 pts à 31 s",
+    "url": "https://www.basketusa.com/news/969791/meme-les-wizards-gagnent-a-new-york/",
+    "extrait": "un 3-points décisif à 31 secondes de la fin"
+   },
+   {
+    "fait": "Première victoire sous Caporn",
+    "url": "https://www.cbssports.com/nba/news/anthony-davis-scores-37-as-wizards-hand-knicks-fifth-straight-loss/",
+    "extrait": "winning for the first time under interim coach Adam Caporn"
+   },
+   {
+    "fait": "Keefe renvoyé le 28 novembre",
+    "url": "https://www.cbssports.com/nba/news/anthony-davis-scores-37-as-wizards-hand-knicks-fifth-straight-loss/",
+    "extrait": "who fired Brian Keefe on Nov. 28"
+   },
+   {
+    "fait": "Christie renvoyé, 2-19",
+    "url": "https://www.espn.com/nba/story/_/id/50676360/sources-kings-fire-doug-christie-2-19-start-season",
+    "extrait": "disappointing 2-19 start to the season"
+   },
+   {
+    "fait": "Jeudi 3 décembre (article du 3 décembre)",
+    "url": "https://www.espn.com/nba/story/_/id/50676360/sources-kings-fire-doug-christie-2-19-start-season",
+    "extrait": "informed Christie of the coaching change Thursday morning"
+   },
+   {
+    "fait": "Pire bilan",
+    "url": "https://www.espn.com/nba/story/_/id/50676360/sources-kings-fire-doug-christie-2-19-start-season",
+    "extrait": "Kings fire Doug Christie after NBA-worst 2-19 start"
+   },
+   {
+    "fait": "Woodson intérim",
+    "url": "https://www.espn.com/nba/story/_/id/50676360/sources-kings-fire-doug-christie-2-19-start-season",
+    "extrait": "with associate coach Mike Woodson assuming duties"
+   },
+   {
+    "fait": "Premier match de Woodson à Denver dimanche",
+    "url": "https://www.espn.com/nba/story/_/id/50676360/sources-kings-fire-doug-christie-2-19-start-season",
+    "extrait": "first game in charge of the Kings"
+   },
+   {
+    "fait": "Kings 6 défaites de suite",
+    "url": "https://www.espn.com/nba/recap?gameId=401937102",
+    "extrait": "2 | 20 | .091 | 15.5 | L6"
+   },
+   {
+    "fait": "Échange officiel le 3 décembre",
+    "url": "https://www.hoopsrumors.com/2026/12/suns-trading-jalen-green-to-pelicans-for-dejounte-murray-draft-picks.html",
+    "extrait": "The trade is official, the Pelicans confirmed today"
+   },
+   {
+    "fait": "Second tour 2033",
+    "url": "https://www.hoopsrumors.com/2026/12/suns-trading-jalen-green-to-pelicans-for-dejounte-murray-draft-picks.html",
+    "extrait": "Phoenix will receive a 2033 second-round pick from the Pelicans"
+   },
+   {
+    "fait": "Échange de seconds tours 2032",
+    "url": "https://www.hoopsrumors.com/2026/12/suns-trading-jalen-green-to-pelicans-for-dejounte-murray-draft-picks.html",
+    "extrait": "a 2032 second-round pick swap"
+   },
+   {
+    "fait": "Taxe 44,6 à 30,6 M$ (Bobby Marks)",
+    "url": "https://www.hoopsrumors.com/2026/12/suns-trading-jalen-green-to-pelicans-for-dejounte-murray-draft-picks.html",
+    "extrait": "from about $44.6MM to $30.6MM"
+   },
+   {
+    "fait": "Murray n'a pas joué à Houston",
+    "url": "https://www.basketusa.com/news/969758/alperen-sengun-regale-les-rockets-enchainent/",
+    "extrait": "n'a pas effectué ses débuts sous ses nouvelles couleurs"
+   },
+   {
+    "fait": "Curry attendu lundi à La Nouvelle-Orléans",
+    "url": "https://www.espn.com/nba/story/_/id/50695591/sources-warriors-expect-stephen-curry-back-vs-pelicans",
+    "extrait": "back on Monday night in New Orleans"
+   },
+   {
+    "fait": "Selon Shams Charania",
+    "url": "https://www.espn.com/nba/story/_/id/50695591/sources-warriors-expect-stephen-curry-back-vs-pelicans",
+    "extrait": "league sources told ESPN's Shams Charania on Saturday"
+   },
+   {
+    "fait": "Neuf matchs, oblique",
+    "url": "https://www.espn.com/nba/story/_/id/50695591/sources-warriors-expect-stephen-curry-back-vs-pelicans",
+    "extrait": "ending a nine-game absence for a torn oblique"
+   },
+   {
+    "fait": "3-6 sans lui",
+    "url": "https://www.espn.com/nba/story/_/id/50695591/sources-warriors-expect-stephen-curry-back-vs-pelicans",
+    "extrait": "the Warriors went 3-6 in Curry's nine-game absence"
+   },
+   {
+    "fait": "Celtics-Hawks 19h ET mardi",
+    "url": "https://www.nba.com/news/emirates-nba-cup-quarterfinals-celtics-pistons-grizzlies-blazers-live-updates",
+    "extrait": "The Celtics will play the Hawks at 7 p.m. ET"
+   },
+   {
+    "fait": "Spurs à Memphis 21h30 ET",
+    "url": "https://www.nba.com/news/emirates-nba-cup-quarterfinals-celtics-pistons-grizzlies-blazers-live-updates",
+    "extrait": "the Spurs will play the Grizzlies at 9:30 p.m. ET"
+   },
+   {
+    "fait": "Memphis reçoit",
+    "url": "https://www.nba.com/news/emirates-nba-cup-quarterfinals-celtics-pistons-grizzlies-blazers-live-updates",
+    "extrait": "the Grizzlies will play host to the Spurs"
+   },
+   {
+    "fait": "Finale 11 décembre Hinkle",
+    "url": "https://www.nba.com/news/emirates-nba-cup-quarterfinals-celtics-pistons-grizzlies-blazers-live-updates",
+    "extrait": "held at Hinkle Fieldhouse in Indianapolis on Dec. 11"
    }
   ],
-  "2026-12-06-murray-debuts-reportes-houston": [
+  "2026-12-07-wizards-knicks-davis-37": [
    {
-    "fait": "Murray ne jouera pas dimanche (Ott)",
-    "url": "https://www.si.com/nba/suns/onsi/dejounte-murray-playing-phoenix-suns-make-final-call-before-houston-rockets-battle",
-    "extrait": "Jordan Ott said Dejounte Murray won't play today"
+    "fait": "115-112 au Garden",
+    "url": "https://www.cbssports.com/nba/news/anthony-davis-scores-37-as-wizards-hand-knicks-fifth-straight-loss/",
+    "extrait": "115-112 on Sunday night"
    },
    {
-    "fait": "Toyota Center / Houston",
-    "url": "https://www.si.com/nba/suns/onsi/dejounte-murray-playing-phoenix-suns-make-final-call-before-houston-rockets-battle",
-    "extrait": "Suns-Rockets tips just past 1:30 pm (MST) in Houston."
+    "fait": "Davis 37 pts 16 rbds",
+    "url": "https://www.cbssports.com/nba/news/anthony-davis-scores-37-as-wizards-hand-knicks-fifth-straight-loss/",
+    "extrait": "Anthony Davis had 37 points and 16 rebounds"
    },
    {
-    "fait": "info de Duane Rankin via RotoWire/CBS",
-    "url": "https://www.cbssports.com/fantasy/basketball/news/suns-dejounte-murray-wont-suit-up-sunday/",
-    "extrait": "won't play in Sunday's game against the Rockets"
+    "fait": "25 en 1re mi-temps",
+    "url": "https://www.cbssports.com/nba/news/anthony-davis-scores-37-as-wizards-hand-knicks-fifth-straight-loss/",
+    "extrait": "Davis scored 25 points in the first half"
    },
    {
-    "fait": "incertain, remise en condition",
-    "url": "https://sports.yahoo.com/nba/articles/phoenix-suns-injury-report-dejounte-135415019.html",
-    "extrait": "Murray (Return to Competition Reconditioning) is questionable for the game"
+    "fait": "15 au 1er quart",
+    "url": "https://www.cbssports.com/nba/news/anthony-davis-scores-37-as-wizards-hand-knicks-fifth-straight-loss/",
+    "extrait": "Davis scored 15 points in the first quarter"
    },
    {
-    "fait": "pas joué depuis le 11 novembre",
-    "url": "https://www.si.com/nba/suns/onsi/dejounte-murray-playing-phoenix-suns-make-final-call-before-houston-rockets-battle",
-    "extrait": "hasn't played since Nov. 11"
+    "fait": "56-55 à la pause pour NY",
+    "url": "https://www.cbssports.com/nba/news/anthony-davis-scores-37-as-wizards-hand-knicks-fifth-straight-loss/",
+    "extrait": "to give the Knicks a 56-55 edge"
    },
    {
-    "fait": "Gillespie titulaire",
-    "url": "https://www.cbssports.com/fantasy/basketball/news/suns-dejounte-murray-wont-suit-up-sunday/",
-    "extrait": "Collin Gillespie figures to draw another start"
+    "fait": "87-83 après trois quarts",
+    "url": "https://www.cbssports.com/nba/news/anthony-davis-scores-37-as-wizards-hand-knicks-fifth-straight-loss/",
+    "extrait": "Washington led 87-83 after three"
    },
    {
-    "fait": "prochaine occasion jeudi contre OKC",
-    "url": "https://www.si.com/nba/suns/onsi/dejounte-murray-playing-phoenix-suns-make-final-call-before-houston-rockets-battle",
-    "extrait": "Murray's next opportunity to play will be on Thursday"
+    "fait": "Riley et Middleton à 3 pts",
+    "url": "https://www.cbssports.com/nba/news/anthony-davis-scores-37-as-wizards-hand-knicks-fifth-straight-loss/",
+    "extrait": "3-pointers by Will Riley and Khris Middleton"
    },
    {
-    "fait": "-20,5 net rating du cinq",
-    "url": "https://www.hoopsrumors.com/2026/12/suns-notes-starting-lineup-green-trade-talks-davis-kennard.html",
-    "extrait": "has a minus-20.5 net rating"
+    "fait": "95-83",
+    "url": "https://www.cbssports.com/nba/news/anthony-davis-scores-37-as-wizards-hand-knicks-fifth-straight-loss/",
+    "extrait": "George’s basket made it 95-83"
    },
    {
-    "fait": "le plus faible parmi les cinq habituels",
-    "url": "https://www.hoopsrumors.com/2026/12/suns-notes-starting-lineup-green-trade-talks-davis-kennard.html",
-    "extrait": "the lowest in the league among regular starting fives"
+    "fait": "Brunson 8 points de suite",
+    "url": "https://www.cbssports.com/nba/news/anthony-davis-scores-37-as-wizards-hand-knicks-fifth-straight-loss/",
+    "extrait": "scored eight consecutive Knicks points"
    },
    {
-    "fait": "échangé contre Jalen Green",
-    "url": "https://www.si.com/nba/suns/onsi/dejounte-murray-playing-phoenix-suns-make-final-call-before-houston-rockets-battle",
-    "extrait": "who was swapped for Jalen Green on Wednesday night"
+    "fait": "Coulibaly à 31 s, 110-102",
+    "url": "https://www.basketusa.com/news/969791/meme-les-wizards-gagnent-a-new-york/",
+    "extrait": "un 3-points décisif à 31 secondes de la fin (102-110)"
    },
    {
-    "fait": "avait demandé son départ",
-    "url": "https://www.si.com/nba/suns/onsi/dejounte-murray-playing-phoenix-suns-make-final-call-before-houston-rockets-battle",
-    "extrait": "Murray, who requested a trade from New Orleans"
+    "fait": "Dybantsa 22 et 8",
+    "url": "https://www.cbssports.com/nba/news/anthony-davis-scores-37-as-wizards-hand-knicks-fifth-straight-loss/",
+    "extrait": "AJ Dybantsa added 22 points and eight rebounds"
    },
    {
-    "fait": "Mark Williams opéré de l'épaule en septembre",
-    "url": "https://www.hoopsrumors.com/2026/12/suns-notes-starting-lineup-green-trade-talks-davis-kennard.html",
-    "extrait": "who underwent shoulder surgery in September"
+    "fait": "George 19",
+    "url": "https://www.cbssports.com/nba/news/anthony-davis-scores-37-as-wizards-hand-knicks-fifth-straight-loss/",
+    "extrait": "Kyshawn George had 19 points for the Wizards"
    },
    {
-    "fait": "seul autre joueur sur le rapport",
-    "url": "https://www.si.com/nba/suns/onsi/dejounte-murray-playing-phoenix-suns-make-final-call-before-houston-rockets-battle",
-    "extrait": "He was the only player listed on Phoenix's injury report"
+    "fait": "Young 15 et 12",
+    "url": "https://www.cbssports.com/nba/news/anthony-davis-scores-37-as-wizards-hand-knicks-fifth-straight-loss/",
+    "extrait": "Trae Young finished with 15 points and 12 assists"
    },
    {
-    "fait": "objectif 20 minutes et plus",
-    "url": "https://sports.yahoo.com/nba/articles/phoenix-suns-injury-report-dejounte-135415019.html",
-    "extrait": "ready to play a 20-plus minute workload"
+    "fait": "Brunson 15/26",
+    "url": "https://www.basketusa.com/news/969791/meme-les-wizards-gagnent-a-new-york/",
+    "extrait": "Jalen Brunson | 38 | 15/26 | 3/7 | 4/5"
    },
    {
-    "fait": "Kennard et Goodwin",
-    "url": "https://www.cbssports.com/fantasy/basketball/news/suns-dejounte-murray-wont-suit-up-sunday/",
-    "extrait": "Luke Kennard and Jordan Goodwin could see"
+    "fait": "Brunson 37",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401937099",
+    "extrait": "Jalen Brunson snapped out of a shooting slump"
+   },
+   {
+    "fait": "Towns 20 et 13",
+    "url": "https://www.cbssports.com/nba/news/anthony-davis-scores-37-as-wizards-hand-knicks-fifth-straight-loss/",
+    "extrait": "Karl-Anthony Towns had 20 points and 13 rebounds"
+   },
+   {
+    "fait": "Première victoire sous Caporn",
+    "url": "https://www.cbssports.com/nba/news/anthony-davis-scores-37-as-wizards-hand-knicks-fifth-straight-loss/",
+    "extrait": "winning for the first time under interim coach Adam Caporn"
+   },
+   {
+    "fait": "Keefe 28 novembre",
+    "url": "https://www.cbssports.com/nba/news/anthony-davis-scores-37-as-wizards-hand-knicks-fifth-straight-loss/",
+    "extrait": "who fired Brian Keefe on Nov. 28"
+   },
+   {
+    "fait": "Deux défaites sous Caporn",
+    "url": "https://www.cbssports.com/nba/news/anthony-davis-scores-37-as-wizards-hand-knicks-fifth-straight-loss/",
+    "extrait": "then lost their first two games under Caporn"
+   },
+   {
+    "fait": "Quatre défaites de suite",
+    "url": "https://www.cbssports.com/nba/news/anthony-davis-scores-37-as-wizards-hand-knicks-fifth-straight-loss/",
+    "extrait": "Washington had dropped four in a row overall"
+   },
+   {
+    "fait": "12 revers de suite face aux Knicks",
+    "url": "https://www.cbssports.com/nba/news/anthony-davis-scores-37-as-wizards-hand-knicks-fifth-straight-loss/",
+    "extrait": "snapped a 12-game losing streak against the Knicks"
+   },
+   {
+    "fait": "Wizards 8-15",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401937099",
+    "extrait": "8-15, 5-8 Away"
+   },
+   {
+    "fait": "Knicks 12-11",
+    "url": "https://www.cbssports.com/nba/news/anthony-davis-scores-37-as-wizards-hand-knicks-fifth-straight-loss/",
+    "extrait": "who fell to 12-11 ahead of a six-game road trip"
+   },
+   {
+    "fait": "Anunoby ischio",
+    "url": "https://www.cbssports.com/nba/news/anthony-davis-scores-37-as-wizards-hand-knicks-fifth-straight-loss/",
+    "extrait": "The Knicks played without OG Anunoby because of hamstring tightness"
+   },
+   {
+    "fait": "Diawara titulaire selon Katz",
+    "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-pritchard-robinson-barrett-anunoby.html",
+    "extrait": "will start, per Fred Katz of the Athletic"
+   },
+   {
+    "fait": "Première titularisation",
+    "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-pritchard-robinson-barrett-anunoby.html",
+    "extrait": "marking the second-year forward’s first start of the season"
+   },
+   {
+    "fait": "5 pts en 21 min",
+    "url": "https://www.basketusa.com/news/969791/meme-les-wizards-gagnent-a-new-york/",
+    "extrait": "1 interception et 1 contre en 21 minutes"
+   },
+   {
+    "fait": "21e double-double de suite",
+    "url": "https://www.cbssports.com/nba/news/anthony-davis-scores-37-as-wizards-hand-knicks-fifth-straight-loss/",
+    "extrait": "21st straight double-double"
+   },
+   {
+    "fait": "1 sur 10 à 3 pts au 1er quart",
+    "url": "https://www.cbssports.com/nba/news/anthony-davis-scores-37-as-wizards-hand-knicks-fifth-straight-loss/",
+    "extrait": "the Knicks were 1 for 10 on 3s"
+   },
+   {
+    "fait": "16 rebonds Davis",
+    "url": "https://www.cbssports.com/nba/news/anthony-davis-scores-37-as-wizards-hand-knicks-fifth-straight-loss/",
+    "extrait": "Anthony Davis had 37 points and 16 rebounds"
+   },
+   {
+    "fait": "Knicks à Charlotte jeudi",
+    "url": "https://www.cbssports.com/nba/news/anthony-davis-scores-37-as-wizards-hand-knicks-fifth-straight-loss/",
+    "extrait": "Knicks: Visit Charlotte on Thursday night."
+   },
+   {
+    "fait": "Retour au Garden le 23 contre Utah",
+    "url": "https://www.cbssports.com/nba/news/anthony-davis-scores-37-as-wizards-hand-knicks-fifth-straight-loss/",
+    "extrait": "until hosting Utah on Dec. 23"
+   },
+   {
+    "fait": "Wizards reçoivent Indiana jeudi",
+    "url": "https://www.cbssports.com/nba/news/anthony-davis-scores-37-as-wizards-hand-knicks-fifth-straight-loss/",
+    "extrait": "Wizards: Host Indiana on Thursday night."
+   },
+   {
+    "fait": "5e défaite",
+    "url": "https://www.cbssports.com/nba/news/anthony-davis-scores-37-as-wizards-hand-knicks-fifth-straight-loss/",
+    "extrait": "losing streak to five games"
    }
   ],
-  "2026-12-06-jalen-green-nouveau-depart-pelicans": [
+  "2026-12-07-lakers-thunder-doncic-mollet": [
    {
-    "fait": "première séance samedi",
-    "url": "https://www.hoopsrumors.com/2026/12/jalen-green-ready-for-fresh-start-with-pelicans.html",
-    "extrait": "Speaking to the media on Saturday after his first practice"
+    "fait": "117-113 à OKC",
+    "url": "https://www.espn.com/nba/story/_/id/50711577/hobbled-calf-contusion-doncic-keys-lakers-win-thunder",
+    "extrait": "117-113 road win"
    },
    {
-    "fait": "enthousiaste nouveau départ",
-    "url": "https://www.hoopsrumors.com/2026/12/jalen-green-ready-for-fresh-start-with-pelicans.html",
-    "extrait": "I'm always excited for a fresh start"
+    "fait": "27-10-8",
+    "url": "https://www.espn.com/nba/story/_/id/50711577/hobbled-calf-contusion-doncic-keys-lakers-win-thunder",
+    "extrait": "He finished with 27 points, 10 rebounds and eight assists"
    },
    {
-    "fait": "poste naturel d'arrière (Rod Walker)",
-    "url": "https://www.hoopsrumors.com/2026/12/jalen-green-ready-for-fresh-start-with-pelicans.html",
-    "extrait": "his “natural position” of shooting guard"
+    "fait": "Contusion mollet droit",
+    "url": "https://www.espn.com/nba/story/_/id/50711577/hobbled-calf-contusion-doncic-keys-lakers-win-thunder",
+    "extrait": "played through a right calf contusion"
    },
    {
-    "fait": "2e choix draft 2021",
-    "url": "https://www.hoopsrumors.com/2026/12/jalen-green-ready-for-fresh-start-with-pelicans.html",
-    "extrait": "the second overall pick in the 2021 draft"
+    "fait": "Caruso a heurté l'arrière de la jambe",
+    "url": "https://www.espn.com/nba/story/_/id/50711577/hobbled-calf-contusion-doncic-keys-lakers-win-thunder",
+    "extrait": "collided with the back of his leg"
    },
    {
-    "fait": "meilleures années à Houston sous Udoka",
-    "url": "https://www.hoopsrumors.com/2026/12/jalen-green-ready-for-fresh-start-with-pelicans.html",
-    "extrait": "he had his “best years” in Houston"
+    "fait": "Royer, OC Register",
+    "url": "https://www.cbssports.com/fantasy/basketball/news/lakers-luka-doncic-returns-to-sundays-game-against-thunder/",
+    "extrait": "Benjamin Royer of The Orange County Register reports"
    },
    {
-    "fait": "Mosley l'a dirigé en 2023",
-    "url": "https://www.hoopsrumors.com/2026/12/jalen-green-ready-for-fresh-start-with-pelicans.html",
-    "extrait": "Mosley, who coached Green in the 2023 offseason"
+    "fait": "Sorti fin du 3e quart",
+    "url": "https://www.cbssports.com/fantasy/basketball/news/lakers-luka-doncic-returns-to-sundays-game-against-thunder/",
+    "extrait": "subbed out late in the third quarter"
    },
    {
-    "fait": "débuts lundi contre Golden State",
-    "url": "https://www.hoopsrumors.com/2026/12/jalen-green-ready-for-fresh-start-with-pelicans.html",
-    "extrait": "to make his Pelicans debut on Monday against Golden State"
+    "fait": "Soigné, revenu",
+    "url": "https://www.cbssports.com/fantasy/basketball/news/lakers-luka-doncic-returns-to-sundays-game-against-thunder/",
+    "extrait": "has since returned to the contest"
    },
    {
-    "fait": "13,1 points plus bas carrière",
-    "url": "https://www.hoopsrumors.com/2026/12/jalen-green-ready-for-fresh-start-with-pelicans.html",
-    "extrait": "averaging a career-low 13.1 points per game"
+    "fait": "1:36 de la fin",
+    "url": "https://www.espn.com/nba/story/_/id/50711577/hobbled-calf-contusion-doncic-keys-lakers-win-thunder",
+    "extrait": "with 1:36 remaining in the fourth"
    },
    {
-    "fait": "50,2 % réussite réelle",
-    "url": "https://www.hoopsrumors.com/2026/12/jalen-green-ready-for-fresh-start-with-pelicans.html",
-    "extrait": "on a career-worst 50.2 true shooting percentage"
+    "fait": "113-111",
+    "url": "https://www.espn.com/nba/story/_/id/50711577/hobbled-calf-contusion-doncic-keys-lakers-win-thunder",
+    "extrait": "clinging to a 113-111 lead"
    },
    {
-    "fait": "second tour + échange de seconds tours",
-    "url": "https://www.hoopsrumors.com/2026/12/jalen-green-ready-for-fresh-start-with-pelicans.html",
-    "extrait": "a second-round pick and a second-round swap to Phoenix"
+    "fait": "6e passage en force provoqué",
+    "url": "https://www.espn.com/nba/story/_/id/50711577/hobbled-calf-contusion-doncic-keys-lakers-win-thunder",
+    "extrait": "his sixth drawn charge of the season"
    },
    {
-    "fait": "distraction demande de départ de Murray",
-    "url": "https://www.hoopsrumors.com/2026/12/jalen-green-ready-for-fresh-start-with-pelicans.html",
-    "extrait": "the team is glad to move past"
+    "fait": "3e de la ligue",
+    "url": "https://www.espn.com/nba/story/_/id/50711577/hobbled-calf-contusion-doncic-keys-lakers-win-thunder",
+    "extrait": "ranking him third in the NBA"
    },
    {
-    "fait": "défendre plusieurs postes",
-    "url": "https://www.hoopsrumors.com/2026/12/jalen-green-ready-for-fresh-start-with-pelicans.html",
-    "extrait": "he has the ability to guard multiple positions"
+    "fait": "-7 à 9:46",
+    "url": "https://www.espn.com/nba/story/_/id/50711577/hobbled-calf-contusion-doncic-keys-lakers-win-thunder",
+    "extrait": "a seven-point deficit with 9:46 remaining"
+   },
+   {
+    "fait": "Reaves 12 de ses 26, 3 passes",
+    "url": "https://www.espn.com/nba/story/_/id/50711577/hobbled-calf-contusion-doncic-keys-lakers-win-thunder",
+    "extrait": "12 of his 26 points and three of his six"
+   },
+   {
+    "fait": "18-5",
+    "url": "https://www.espn.com/nba/story/_/id/50711577/hobbled-calf-contusion-doncic-keys-lakers-win-thunder",
+    "extrait": "We're 18-5. That's pretty good."
+   },
+   {
+    "fait": "Demi-victoire des Spurs",
+    "url": "https://www.espn.com/nba/story/_/id/50711577/hobbled-calf-contusion-doncic-keys-lakers-win-thunder",
+    "extrait": "half game behind the West's No. 1 team"
+   },
+   {
+    "fait": "Avion dérouté vers Kansas City (tornade)",
+    "url": "https://www.espn.com/nba/story/_/id/50711577/hobbled-calf-contusion-doncic-keys-lakers-win-thunder",
+    "extrait": "diverted to Kansas City on Saturday because of a tornado"
+   },
+   {
+    "fait": "Plus de 4 h sur le tarmac",
+    "url": "https://www.espn.com/nba/story/_/id/50711577/hobbled-calf-contusion-doncic-keys-lakers-win-thunder",
+    "extrait": "stuck on the tarmac for more than four hours"
+   },
+   {
+    "fait": "SGA 23 pts 9/21",
+    "url": "https://www.cbssports.com/fantasy/basketball/news/thunders-shai-gilgeous-alexander-tallies-first-double-double-of-season/",
+    "extrait": "23 points (9-21 FG, 1-4 3Pt, 4-5 FT)"
+   },
+   {
+    "fait": "13 passes record",
+    "url": "https://www.cbssports.com/fantasy/basketball/news/thunders-shai-gilgeous-alexander-tallies-first-double-double-of-season/",
+    "extrait": "The 13 dimes were easily a season high"
+   },
+   {
+    "fait": "Premier double-double",
+    "url": "https://www.cbssports.com/fantasy/basketball/news/thunders-shai-gilgeous-alexander-tallies-first-double-double-of-season/",
+    "extrait": "first double-double of the season in the loss"
+   },
+   {
+    "fait": "Série de 10 matchs à 30+",
+    "url": "https://www.cbssports.com/fantasy/basketball/news/thunders-shai-gilgeous-alexander-tallies-first-double-double-of-season/",
+    "extrait": "streak of consecutive games with 30-plus points snapped at 10"
+   },
+   {
+    "fait": "Doncic dit que ça devrait aller",
+    "url": "https://www.espn.com/nba/story/_/id/50711577/hobbled-calf-contusion-doncic-keys-lakers-win-thunder",
+    "extrait": "should be fine."
+   },
+   {
+    "fait": "Un match en huit jours, Utah jeudi",
+    "url": "https://www.espn.com/nba/story/_/id/50711577/hobbled-calf-contusion-doncic-keys-lakers-win-thunder",
+    "extrait": "when it hosts the Utah Jazz on Thursday"
+   },
+   {
+    "fait": "Un seul match en huit jours",
+    "url": "https://www.espn.com/nba/story/_/id/50711577/hobbled-calf-contusion-doncic-keys-lakers-win-thunder",
+    "extrait": "just one game in the next eight days"
    }
   ],
-  "2026-12-06-traore-reeducation-nets": [
+  "2026-12-07-rockets-suns-sengun-35": [
    {
-    "fait": "blessure ischio-jambiers",
-    "url": "https://www.basketusa.com/news/969601/nolan-traore-poursuit-son-apprentissage-loin-des-parquets/",
-    "extrait": "Coupé dans son élan par une blessure aux ischio-jambiers"
+    "fait": "121-110",
+    "url": "https://www.espn.com/nba/recap?gameId=401937096",
+    "extrait": "beat the Phoenix Suns 121-110 on Sunday"
    },
    {
-    "fait": "face au Magic en pleine accélération",
-    "url": "https://www.basketusa.com/news/969601/nolan-traore-poursuit-son-apprentissage-loin-des-parquets/",
-    "extrait": "En pleine accélération face au Magic"
+    "fait": "Sengun 35, 15/25, 13 rbds",
+    "url": "https://www.espn.com/nba/recap?gameId=401937096",
+    "extrait": "hitting 15 of 25 shots while adding 13 rebounds"
    },
    {
-    "fait": "deux mois de convalescence",
-    "url": "https://www.basketusa.com/news/969601/nolan-traore-poursuit-son-apprentissage-loin-des-parquets/",
-    "extrait": "le Français en a pour deux mois de convalescence"
+    "fait": "8 passes (feuille)",
+    "url": "https://www.basketusa.com/news/969758/alperen-sengun-regale-les-rockets-enchainent/",
+    "extrait": "Alperen Sengun | 37 | 15/25 | 1/5 | 4/4"
    },
    {
-    "fait": "citation Traoré",
-    "url": "https://www.basketusa.com/news/969601/nolan-traore-poursuit-son-apprentissage-loin-des-parquets/",
-    "extrait": "Ça craint, mais ça fait partie du jeu."
+    "fait": "8 passes",
+    "url": "https://www.basketusa.com/news/969758/alperen-sengun-regale-les-rockets-enchainent/",
+    "extrait": "35 points, 12 rebonds et 8 passes"
    },
    {
-    "fait": "20 ans",
-    "url": "https://www.basketusa.com/news/969601/nolan-traore-poursuit-son-apprentissage-loin-des-parquets/",
-    "extrait": "le meneur de 20 ans"
+    "fait": "41-26 au 2e quart",
+    "url": "https://www.espn.com/nba/recap?gameId=401937096",
+    "extrait": "Houston outscored Phoenix 41-26 in the second quarter"
    },
    {
-    "fait": "rééducation et soins",
-    "url": "https://www.basketusa.com/news/969601/nolan-traore-poursuit-son-apprentissage-loin-des-parquets/",
-    "extrait": "C'est beaucoup de rééducation, beaucoup de soins."
+    "fait": "72-51 mi-temps",
+    "url": "https://www.espn.com/nba/recap?gameId=401937096",
+    "extrait": "extending a 72-51 lead at halftime"
    },
    {
-    "fait": "regarde les vidéos",
-    "url": "https://www.basketusa.com/news/969601/nolan-traore-poursuit-son-apprentissage-loin-des-parquets/",
-    "extrait": "je continue à regarder les vidéos"
+    "fait": "Smith 20",
+    "url": "https://www.espn.com/nba/recap?gameId=401937096",
+    "extrait": "Jabari Smith Jr. had 20 points"
    },
    {
-    "fait": "pas encore allé aux matchs à l'extérieur",
-    "url": "https://www.basketusa.com/news/969601/nolan-traore-poursuit-son-apprentissage-loin-des-parquets/",
-    "extrait": "Je ne suis pas encore allé aux matchs"
+    "fait": "Sheppard 18 banc",
+    "url": "https://www.espn.com/nba/recap?gameId=401937096",
+    "extrait": "scored 18 points off the bench"
    },
    {
-    "fait": "12,9 points en 22,3 min sur 14 matchs",
-    "url": "https://www.basketusa.com/news/969601/nolan-traore-poursuit-son-apprentissage-loin-des-parquets/",
-    "extrait": "2026-27 BRO 14 22.3 51.1 40.4 70.0"
+    "fait": "Sheppard 4/6",
+    "url": "https://www.basketusa.com/news/969758/alperen-sengun-regale-les-rockets-enchainent/",
+    "extrait": "Reed Sheppard | 23 | 7/9 | 4/6 | 0/0"
    },
    {
-    "fait": "plus de 16 points sur 8 matchs",
-    "url": "https://www.basketusa.com/news/969601/nolan-traore-poursuit-son-apprentissage-loin-des-parquets/",
-    "extrait": "huit matchs disputés depuis le début du mois de novembre"
+    "fait": "Durant 15",
+    "url": "https://www.espn.com/nba/recap?gameId=401937096",
+    "extrait": "Kevin Durant added 15"
    },
    {
-    "fait": "8,9 points sur 56 matchs",
-    "url": "https://www.basketusa.com/news/969601/nolan-traore-poursuit-son-apprentissage-loin-des-parquets/",
-    "extrait": "2025-26 BRO 56 22.2 38.0 31.8 78.7"
+    "fait": "Brooks 32 record",
+    "url": "https://www.cbssports.com/fantasy/basketball/news/suns-dillon-brooks-pours-in-season-high-32-in-loss/",
+    "extrait": "The 32 points were a season high for Brooks"
    },
    {
-    "fait": "deuxième saison",
-    "url": "https://www.basketusa.com/news/969601/nolan-traore-poursuit-son-apprentissage-loin-des-parquets/",
-    "extrait": "pour sa deuxième saison en NBA"
+    "fait": "Booker 31, 14/15 LF",
+    "url": "https://www.espn.com/nba/recap?gameId=401937096",
+    "extrait": "Devin Booker had 31, making 14 of 15 free throws"
    },
    {
-    "fait": "Fernandez, 82 matchs",
-    "url": "https://www.basketusa.com/news/969601/nolan-traore-poursuit-son-apprentissage-loin-des-parquets/",
-    "extrait": "Il faut pouvoir le faire sur 82 matchs"
+    "fait": "Techniques Sengun",
+    "url": "https://www.espn.com/nba/recap?gameId=401937096",
+    "extrait": "Sengun later received a tech for something he said"
    },
    {
-    "fait": "plus de 16 points et 3 passes",
-    "url": "https://www.basketusa.com/news/969601/nolan-traore-poursuit-son-apprentissage-loin-des-parquets/",
-    "extrait": "plus de 16 points et 3 passes décisives de moyenne"
+    "fait": "Techniques Smith, Smart",
+    "url": "https://www.espn.com/nba/recap?gameId=401937096",
+    "extrait": "Smith and Marcus Smart later also received technical fouls"
+   },
+   {
+    "fait": "Techniques Thompson, Brooks",
+    "url": "https://www.espn.com/nba/recap?gameId=401937096",
+    "extrait": "as did Amen Thompson and Brooks"
+   },
+   {
+    "fait": "60-46 raquette",
+    "url": "https://www.espn.com/nba/recap?gameId=401937096",
+    "extrait": "Houston outscored Phoenix 60-46 in the paint"
+   },
+   {
+    "fait": "6e victoire de suite",
+    "url": "https://www.basketusa.com/news/969758/alperen-sengun-regale-les-rockets-enchainent/",
+    "extrait": "Sixième victoire de suite pour les Rockets"
+   },
+   {
+    "fait": "Six matchs à domicile",
+    "url": "https://www.espn.com/nba/recap?gameId=401937096",
+    "extrait": "sweep a six-game homestand"
+   },
+   {
+    "fait": "13-1, meilleur bilan",
+    "url": "https://www.espn.com/nba/recap?gameId=401937096",
+    "extrait": "improve to an NBA-best 13-1 at home"
+   },
+   {
+    "fait": "18-5",
+    "url": "https://www.espn.com/nba/recap?gameId=401937096",
+    "extrait": "18-5, 13-1 Home"
+   },
+   {
+    "fait": "Suns 10-12",
+    "url": "https://www.espn.com/nba/recap?gameId=401937096",
+    "extrait": "10-12, 4-6 Away"
+   },
+   {
+    "fait": "5e défaite en 6 matchs",
+    "url": "https://www.basketusa.com/news/969758/alperen-sengun-regale-les-rockets-enchainent/",
+    "extrait": "la cinquième défaite en six matchs des Suns"
+   },
+   {
+    "fait": "Murray arrivé le 3 décembre contre Green",
+    "url": "https://www.espn.com/nba/recap?gameId=401937096",
+    "extrait": "in exchange for Jalen Green on Dec. 3"
+   },
+   {
+    "fait": "Murray pourrait débuter cette semaine",
+    "url": "https://www.espn.com/nba/recap?gameId=401937096",
+    "extrait": "could make his Phoenix debut this week"
+   },
+   {
+    "fait": "63 points Brooks-Booker",
+    "url": "https://www.basketusa.com/news/969758/alperen-sengun-regale-les-rockets-enchainent/",
+    "extrait": "auteurs de 63 points à eux deux"
+   },
+   {
+    "fait": "Rockets aux Clippers jeudi",
+    "url": "https://www.espn.com/nba/recap?gameId=401937096",
+    "extrait": "Rockets: At Los Angeles Clippers on Thursday night."
+   },
+   {
+    "fait": "Suns reçoivent OKC jeudi",
+    "url": "https://www.espn.com/nba/recap?gameId=401937096",
+    "extrait": "Suns: Host Oklahoma City on Thursday night."
+   },
+   {
+    "fait": "Murray jeudi ou samedi contre Minnesota",
+    "url": "https://www.basketusa.com/news/969758/alperen-sengun-regale-les-rockets-enchainent/",
+    "extrait": "ou samedi prochain, pour celle des Timberwolves"
    }
   ],
-  "2026-12-06-larsson-vise-indiana": [
+  "2026-12-07-magic-wagner-37-cavaliers": [
    {
-    "fait": "entorse cheville droite jeudi",
-    "url": "https://hoopsrumors.com/2026/12/heat-notes-thompson-larsson-wiggins-rotation.html",
-    "extrait": "due to a right ankle sprain"
+    "fait": "118-105 à Cleveland",
+    "url": "https://www.nba.com/magic/news/another-stifling-defensive-effort-leads-to-orlando-magic-winning-fourth-straight-20261206",
+    "extrait": "118-105 victory at Rocket Arena"
    },
    {
-    "fait": "très soulagé",
-    "url": "https://hoopsrumors.com/2026/12/heat-notes-thompson-larsson-wiggins-rotation.html",
-    "extrait": "was “very relieved” the injury wasn't more severe"
+    "fait": "Wagner 37 dont 21 au 4e",
+    "url": "https://www.nba.com/magic/news/another-stifling-defensive-effort-leads-to-orlando-magic-winning-fourth-straight-20261206",
+    "extrait": "scoring 21 of his game-high 37 points"
    },
    {
-    "fait": "plus de travail dimanche (Chiang)",
-    "url": "https://hoopsrumors.com/2026/12/heat-notes-thompson-larsson-wiggins-rotation.html",
-    "extrait": "was able to do more on-court work on Sunday"
+    "fait": "7 rbds 7 passes 37 min",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401937098",
+    "extrait": "seven rebounds and seven assists in 37 dominant minutes"
    },
    {
-    "fait": "Spoelstra optimiste pour lundi à Indiana",
-    "url": "https://hoopsrumors.com/2026/12/heat-notes-thompson-larsson-wiggins-rotation.html",
-    "extrait": "might be able to play on Monday in Indiana"
+    "fait": "9-0 à 97-81",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401937098",
+    "extrait": "Wagner's personal 9-0 run to go ahead 97-81"
    },
    {
-    "fait": "voir sa réaction",
-    "url": "https://hoopsrumors.com/2026/12/heat-notes-thompson-larsson-wiggins-rotation.html",
-    "extrait": "We'll have to just see how he responds"
+    "fait": "Avance de 20",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401937098",
+    "extrait": "which eventually led by 20"
    },
    {
-    "fait": "11 victoires sur 12",
-    "url": "https://hoopsrumors.com/2026/12/heat-notes-thompson-larsson-wiggins-rotation.html",
-    "extrait": "Miami has won 11 of its past 12 games"
+    "fait": "Bane 20",
+    "url": "https://www.nba.com/magic/news/another-stifling-defensive-effort-leads-to-orlando-magic-winning-fourth-straight-20261206",
+    "extrait": "Desmond Bane chipped in with 20 points"
    },
    {
-    "fait": "cinq de départ",
-    "url": "https://hoopsrumors.com/2026/12/heat-notes-thompson-larsson-wiggins-rotation.html",
-    "extrait": "The starting five (Davion Mitchell, Thompson, Larsson,"
+    "fait": "da Silva 14 banc",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401937098",
+    "extrait": "added 14 points off the bench"
    },
    {
-    "fait": "remplaçants Wiggins, Portis, Conwell",
-    "url": "https://hoopsrumors.com/2026/12/heat-notes-thompson-larsson-wiggins-rotation.html",
-    "extrait": "Bobby Portis and Ryan Conwell acting as the primary reserves"
+    "fait": "Carter et Suggs 13",
+    "url": "https://www.nba.com/magic/news/another-stifling-defensive-effort-leads-to-orlando-magic-winning-fourth-straight-20261206",
+    "extrait": "Carter Jr. and Jalen Suggs each finished with 13"
    },
    {
-    "fait": "Gardner neuvième homme",
-    "url": "https://hoopsrumors.com/2026/12/heat-notes-thompson-larsson-wiggins-rotation.html",
-    "extrait": "Forward Myron Gardner has been the ninth man"
+    "fait": "Mitchell 31 et 8",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401937098",
+    "extrait": "had 31 points and eight assists"
    },
    {
-    "fait": "Pacers-Heat beIN SPORTS 1, 1h00 lun.->mar.",
-    "url": "https://www.agendatv-basket.com/competition/programme-tv-nba",
-    "extrait": "01h00 lun. -> mar. Bein1"
+    "fait": "Watson 18",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401937098",
+    "extrait": "Peyton Watson scored 18 points"
    },
    {
-    "fait": "jeudi contre Washington",
-    "url": "https://hoopsrumors.com/2026/12/heat-notes-thompson-larsson-wiggins-rotation.html",
-    "extrait": "during Thursday's comeback win over Washington"
+    "fait": "Allen 14-9-3",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401937098",
+    "extrait": "had 14 points, nine rebounds and three blocked shots"
+   },
+   {
+    "fait": "Allen oblique",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401937098",
+    "extrait": "Allen played with a right oblique strain"
+   },
+   {
+    "fait": "48-32 rebond",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401937098",
+    "extrait": "won the rebounding battle 48-32"
+   },
+   {
+    "fait": "34 dans la raquette",
+    "url": "https://www.nba.com/magic/news/another-stifling-defensive-effort-leads-to-orlando-magic-winning-fourth-straight-20261206",
+    "extrait": "only accumulated 34 points in the paint"
+   },
+   {
+    "fait": "48,2 de moyenne",
+    "url": "https://www.nba.com/magic/news/another-stifling-defensive-effort-leads-to-orlando-magic-winning-fourth-straight-20261206",
+    "extrait": "averaging 48.2 points in the paint"
+   },
+   {
+    "fait": "4 de suite à l'extérieur",
+    "url": "https://www.nba.com/magic/news/another-stifling-defensive-effort-leads-to-orlando-magic-winning-fourth-straight-20261206",
+    "extrait": "winning their fourth straight – all on the road"
+   },
+   {
+    "fait": "Au-dessus de .500, première fois",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401937098",
+    "extrait": "Orlando moved above .500 for the first time this season"
+   },
+   {
+    "fait": "11-10",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401937098",
+    "extrait": "11-10, 10-4 Away"
+   },
+   {
+    "fait": "10-4 extérieur",
+    "url": "https://www.nba.com/magic/news/another-stifling-defensive-effort-leads-to-orlando-magic-winning-fourth-straight-20261206",
+    "extrait": "The Magic are now 10-4 on the road."
+   },
+   {
+    "fait": "Plus de victoires à l'extérieur à l'Est",
+    "url": "https://www.nba.com/magic/news/another-stifling-defensive-effort-leads-to-orlando-magic-winning-fourth-straight-20261206",
+    "extrait": "the most road wins by an Eastern Conference team"
+   },
+   {
+    "fait": "Cavs 10-13",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401937098",
+    "extrait": "10-13, 7-6 Home"
+   },
+   {
+    "fait": "5 défaites en 6",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401937098",
+    "extrait": "lost for the fifth time in six games"
+   },
+   {
+    "fait": "Premier de l'histoire de la franchise",
+    "url": "https://www.nba.com/magic/news/another-stifling-defensive-effort-leads-to-orlando-magic-winning-fourth-straight-20261206",
+    "extrait": "the first player in franchise history"
+   },
+   {
+    "fait": "25 octobre à New York",
+    "url": "https://www.nba.com/magic/news/another-stifling-defensive-effort-leads-to-orlando-magic-winning-fourth-straight-20261206",
+    "extrait": "win in New York on Oct. 25"
+   },
+   {
+    "fait": "Reçoit Chicago jeudi",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401937098",
+    "extrait": "Magic: Host Chicago on Thursday."
+   },
+   {
+    "fait": "Cavs à Miami jeudi",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401937098",
+    "extrait": "Cavaliers: Visit Miami on Thursday."
    }
   ],
-  "2026-12-06-cavs-seance-video-hezonja": [
+  "2026-12-07-wolves-kuminga-clippers": [
    {
-    "fait": "4e défaite de suite mardi contre Indiana",
-    "url": "https://www.hoopsrumors.com/2026/12/central-notes-cavs-hezonja-sellers-jenkins-pistons.html",
-    "extrait": "lost their fourth straight game on Tuesday"
+    "fait": "105-104",
+    "url": "https://www.espn.com/nba/recap?gameId=401937100",
+    "extrait": "beat the Los Angeles Clippers 105-104 on Sunday night"
    },
    {
-    "fait": "séance menée par les joueurs au lieu des entraîneurs",
-    "url": "https://www.hoopsrumors.com/2026/12/central-notes-cavs-hezonja-sellers-jenkins-pistons.html",
-    "extrait": "a typical film session led by coaches"
+    "fait": "À Minneapolis (Target Center)",
+    "url": "https://www.espn.com/nba/recap?gameId=401937100",
+    "extrait": "Target Center"
    },
    {
-    "fait": "Fedor, Cleveland.com",
-    "url": "https://www.hoopsrumors.com/2026/12/central-notes-cavs-hezonja-sellers-jenkins-pistons.html",
-    "extrait": "as Chris Fedor of Cleveland.com details"
+    "fait": "Passage en force d'Ingram à 45 s",
+    "url": "https://www.espn.com/nba/recap?gameId=401937100",
+    "extrait": "Ingram committed an offensive foul with 45 seconds left"
    },
    {
-    "fait": "Merrill très productive",
-    "url": "https://www.hoopsrumors.com/2026/12/central-notes-cavs-hezonja-sellers-jenkins-pistons.html",
-    "extrait": "called the player-led film session, “really productive,”"
+    "fait": "Dunk de Gobert",
+    "url": "https://www.espn.com/nba/recap?gameId=401937100",
+    "extrait": "Gobert scored on a dunk"
    },
    {
-    "fait": "victoire jeudi contre Chicago",
-    "url": "https://www.hoopsrumors.com/2026/12/central-notes-cavs-hezonja-sellers-jenkins-pistons.html",
-    "extrait": "ahead of Thursday's much-needed win over Chicago"
+    "fait": "104-101 avant",
+    "url": "https://www.espn.com/nba/recap?gameId=401937100",
+    "extrait": "Ingram committed an offensive foul with 45 seconds left"
    },
    {
-    "fait": "21 pertes de balle record",
-    "url": "https://www.hoopsrumors.com/2026/12/central-notes-cavs-hezonja-sellers-jenkins-pistons.html",
-    "extrait": "they forced a season-high 21 turnovers"
+    "fait": "Hors du terrain à 17,1 s",
+    "url": "https://www.espn.com/nba/recap?gameId=401937100",
+    "extrait": "stepped on the sideline with 17.1 seconds left"
    },
    {
-    "fait": "Bulls limités à 104 points",
-    "url": "https://www.hoopsrumors.com/2026/12/central-notes-cavs-hezonja-sellers-jenkins-pistons.html",
-    "extrait": "limited the Bulls to 104 points"
+    "fait": "24e balle perdue",
+    "url": "https://www.espn.com/nba/recap?gameId=401937100",
+    "extrait": "the 24th turnover by Los Angeles"
    },
    {
-    "fait": "Hezonja première DNP-CD",
-    "url": "https://www.hoopsrumors.com/2026/12/central-notes-cavs-hezonja-sellers-jenkins-pistons.html",
-    "extrait": "received his first DNP-CD of the season on Thursday"
+    "fait": "Hyland vers Gobert",
+    "url": "https://www.espn.com/nba/recap?gameId=401937100",
+    "extrait": "Hyland dribbled for a few seconds before passing to"
    },
    {
-    "fait": "24e défense",
-    "url": "https://www.hoopsrumors.com/2026/12/central-notes-cavs-hezonja-sellers-jenkins-pistons.html",
-    "extrait": "currently 24th in the league in defensive rating"
+    "fait": "Gobert vers Kuminga",
+    "url": "https://www.espn.com/nba/recap?gameId=401937100",
+    "extrait": "who fed Kuminga for the winner"
    },
    {
-    "fait": "25e avant jeudi",
-    "url": "https://www.hoopsrumors.com/2026/12/central-notes-cavs-hezonja-sellers-jenkins-pistons.html",
-    "extrait": "were 25th before Thursday"
+    "fait": "Dunk à 6,4 s",
+    "url": "https://www.cbssports.com/fantasy/basketball/news/timberwolves-jonathan-kuminga-leads-minnesota-in-scoring-sunday/",
+    "extrait": "his dunk with 6.4 seconds remaining"
    },
    {
-    "fait": "119,9 pire de l'équipe",
-    "url": "https://www.hoopsrumors.com/2026/12/central-notes-cavs-hezonja-sellers-jenkins-pistons.html",
-    "extrait": "119.9 defensive rating is the worst mark on the team"
+    "fait": "Lopez raté",
+    "url": "https://www.espn.com/nba/recap?gameId=401937100",
+    "extrait": "desperation 3-point attempt by Brook Lopez"
    },
    {
-    "fait": "Atkinson l'a écarté",
-    "url": "https://www.hoopsrumors.com/2026/12/central-notes-cavs-hezonja-sellers-jenkins-pistons.html",
-    "extrait": "head coach Kenny Atkinson to pull him from the rotation"
+    "fait": "Kuminga 21 pts 5 rbds",
+    "url": "https://www.cbssports.com/fantasy/basketball/news/timberwolves-jonathan-kuminga-leads-minnesota-in-scoring-sunday/",
+    "extrait": "amassed 21 points (7-17 FG, 1-2 3Pt, 6-10 FT)"
    },
    {
-    "fait": "sous les 50 % (Allen)",
-    "url": "https://www.hoopsrumors.com/2026/12/central-notes-cavs-hezonja-sellers-jenkins-pistons.html",
-    "extrait": "Below .500."
+    "fait": "5 rebonds",
+    "url": "https://www.cbssports.com/fantasy/basketball/news/timberwolves-jonathan-kuminga-leads-minnesota-in-scoring-sunday/",
+    "extrait": "five rebounds, three assists and two steals"
    },
    {
-    "fait": "Allen pilier défense",
-    "url": "https://www.hoopsrumors.com/2026/12/central-notes-cavs-hezonja-sellers-jenkins-pistons.html",
-    "extrait": "one of the biggest anchors for the defense"
+    "fait": "+19",
+    "url": "https://www.cbssports.com/fantasy/basketball/news/timberwolves-jonathan-kuminga-leads-minnesota-in-scoring-sunday/",
+    "extrait": "Kuminga finished a game-best plus-19"
    },
    {
-    "fait": "place menacée",
-    "url": "https://www.hoopsrumors.com/2026/12/central-notes-cavs-hezonja-sellers-jenkins-pistons.html",
-    "extrait": "his spot in the rotation appears to be"
+    "fait": "Ingram 35 dont 12 au 4e",
+    "url": "https://www.espn.com/nba/recap?gameId=401937100",
+    "extrait": "scored 12 of his 35 points in the fourth"
    },
    {
-    "fait": "Magic à Cleveland dimanche",
-    "url": "https://hoopsrumors.com/2026/12/southeast-notes-ayton-caporn-hawks-magic.html",
-    "extrait": "before Sunday's game in Cleveland"
+    "fait": "6e match",
+    "url": "https://www.espn.com/nba/recap?gameId=401937100",
+    "extrait": "Playing just his sixth game this season"
+   },
+   {
+    "fait": "Edwards opéré du genou",
+    "url": "https://www.espn.com/nba/recap?gameId=401937100",
+    "extrait": "Already missing guards Anthony Edwards (knee surgery)"
+   },
+   {
+    "fait": "DiVincenzo Achille",
+    "url": "https://www.espn.com/nba/recap?gameId=401937100",
+    "extrait": "Donte DiVincenzo (Achilles)"
+   },
+   {
+    "fait": "Ball cheville",
+    "url": "https://www.espn.com/nba/recap?gameId=401937100",
+    "extrait": "LaMelo Ball (ankle sprain)"
+   },
+   {
+    "fait": "McDaniels malade",
+    "url": "https://www.espn.com/nba/recap?gameId=401937100",
+    "extrait": "played without starting forward Jaden McDaniels due to illness"
+   },
+   {
+    "fait": "7 sur 8",
+    "url": "https://www.espn.com/nba/recap?gameId=401937100",
+    "extrait": "The Timberwolves have won seven of their last eight games."
+   },
+   {
+    "fait": "18-6",
+    "url": "https://www.espn.com/nba/recap?gameId=401937100",
+    "extrait": "18-6, 10-4 Home"
+   },
+   {
+    "fait": "Mercredi 124-122, tir à 0,6 s",
+    "url": "https://www.espn.com/nba/recap?gameId=401937100",
+    "extrait": "hit a jumper with 0.6 seconds left"
+   },
+   {
+    "fait": "Clippers 5-17",
+    "url": "https://www.espn.com/nba/recap?gameId=401937100",
+    "extrait": "5-17, 1-11 Away"
+   },
+   {
+    "fait": "9 défaites en 10",
+    "url": "https://www.espn.com/nba/recap?gameId=401937100",
+    "extrait": "which lost for the ninth time in 10 games"
+   },
+   {
+    "fait": "1-11 extérieur",
+    "url": "https://www.espn.com/nba/recap?gameId=401937100",
+    "extrait": "The Clippers are 1-11 on the road."
+   },
+   {
+    "fait": "Clippers reçoivent Houston jeudi",
+    "url": "https://www.espn.com/nba/recap?gameId=401937100",
+    "extrait": "Clippers: Home against Houston on Thursday night."
+   },
+   {
+    "fait": "Wolves à Sacramento jeudi",
+    "url": "https://www.espn.com/nba/recap?gameId=401937100",
+    "extrait": "Timberwolves: At Sacramento on Thursday night."
    }
   ],
-  "2026-12-06-jokic-tout-a-corriger": [
+  "2026-12-07-nuggets-kings-jokic-204": [
    {
-    "fait": "119-103 chez les Sixers",
-    "url": "https://www.parlons-basket.com/2026/12/06/nba-litteralement-tout-nikola-jokic-en-colere-aux-nuggets/",
-    "extrait": "La défaite des Nuggets sur le parquet des Sixers (119-103)"
+    "fait": "115-102",
+    "url": "https://www.nba.com/nuggets/news/nuggets-get-wire-to-wire-win-over-kings",
+    "extrait": "defeated the Sacramento Kings, 115-102"
    },
    {
-    "fait": "citation Littéralement tout",
-    "url": "https://www.parlons-basket.com/2026/12/06/nba-litteralement-tout-nikola-jokic-en-colere-aux-nuggets/",
-    "extrait": "Littéralement tout. Absolument tout, je pense."
+    "fait": "À Denver (Ball Arena)",
+    "url": "https://www.espn.com/nba/recap?gameId=401937102",
+    "extrait": "Sacramento Kings @ Denver Nuggets"
    },
    {
-    "fait": "triple MVP",
-    "url": "https://www.parlons-basket.com/2026/12/06/nba-litteralement-tout-nikola-jokic-en-colere-aux-nuggets/",
-    "extrait": "Le triple MVP a dressé un constat"
+    "fait": "Jamais menés",
+    "url": "https://www.nba.com/nuggets/news/nuggets-get-wire-to-wire-win-over-kings",
+    "extrait": "Denver never trailed on Sunday"
    },
    {
-    "fait": "ne sait pas comment amener ses partenaires",
-    "url": "https://www.parlons-basket.com/2026/12/06/nba-litteralement-tout-nikola-jokic-en-colere-aux-nuggets/",
-    "extrait": "Jokic reconnaît ne pas savoir comment amener ses partenaires"
+    "fait": "3e victoire de ce type",
+    "url": "https://www.nba.com/nuggets/news/nuggets-get-wire-to-wire-win-over-kings",
+    "extrait": "securing their third wire-to-wire victory of the season"
    },
    {
-    "fait": "écarte manque de confiance",
-    "url": "https://www.parlons-basket.com/2026/12/06/nba-litteralement-tout-nikola-jokic-en-colere-aux-nuggets/",
-    "extrait": "écarté l'hypothèse d'un manque de confiance"
+    "fait": "Jokic 30 à 12/23",
+    "url": "https://www.nba.com/nuggets/news/nuggets-get-wire-to-wire-win-over-kings",
+    "extrait": "30 points on 12-of-23 shooting from the field"
    },
    {
-    "fait": "plus de tirs, forcer",
-    "url": "https://www.parlons-basket.com/2026/12/06/nba-litteralement-tout-nikola-jokic-en-colere-aux-nuggets/",
-    "extrait": "Peut-être prendre davantage de tirs, forcer des tirs."
+    "fait": "13 rbds 10 passes",
+    "url": "https://www.nba.com/nuggets/news/nuggets-get-wire-to-wire-win-over-kings",
+    "extrait": "13 rebounds, and 10 assists"
    },
    {
-    "fait": "veut gagner",
-    "url": "https://www.parlons-basket.com/2026/12/06/nba-litteralement-tout-nikola-jokic-en-colere-aux-nuggets/",
-    "extrait": "Je veux simplement gagner, c'est le plus important pour moi"
+    "fait": "204e triple-double",
+    "url": "https://www.nba.com/nuggets/news/nuggets-get-wire-to-wire-win-over-kings",
+    "extrait": "This was the 204th triple-double of his career"
    },
    {
-    "fait": "victoires ont masqué dysfonctionnements",
-    "url": "https://www.parlons-basket.com/2026/12/06/nba-litteralement-tout-nikola-jokic-en-colere-aux-nuggets/",
-    "extrait": "masquer des dysfonctionnements collectifs"
+    "fait": "4 de moins que Westbrook",
+    "url": "https://www.nba.com/nuggets/news/nuggets-get-wire-to-wire-win-over-kings",
+    "extrait": "by just four triple-doubles"
+   },
+   {
+    "fait": "6 cette saison, meilleur total",
+    "url": "https://www.nba.com/nuggets/news/nuggets-get-wire-to-wire-win-over-kings",
+    "extrait": "paces the NBA in triple-doubles with six"
+   },
+   {
+    "fait": "DeRozan 19 à 7/11",
+    "url": "https://www.nba.com/nuggets/news/nuggets-get-wire-to-wire-win-over-kings",
+    "extrait": "scored 19 points on 7-of-11 shooting from the field"
+   },
+   {
+    "fait": "Nembhard 11 à 5/6",
+    "url": "https://www.nba.com/nuggets/news/nuggets-get-wire-to-wire-win-over-kings",
+    "extrait": "finished with 11 points on 5-of-6 shooting"
+   },
+   {
+    "fait": "Banc 51-20",
+    "url": "https://www.nba.com/nuggets/news/nuggets-get-wire-to-wire-win-over-kings",
+    "extrait": "Their reserves outscored Sacramento's, 51-20"
+   },
+   {
+    "fait": "Denver 12-9",
+    "url": "https://www.espn.com/nba/recap?gameId=401937102",
+    "extrait": "12-9, 5-4 Home"
+   },
+   {
+    "fait": "4 défaites en 5 par 10+",
+    "url": "https://bleacherreport.com/articles/25540647-new-nba-power-rankings-lakers-and-rockets-rising-knicks-falling",
+    "extrait": "Denver has lost four of its last five games"
+   },
+   {
+    "fait": "Kings 2-20",
+    "url": "https://www.espn.com/nba/recap?gameId=401937102",
+    "extrait": "2-20, 1-8 Away"
+   },
+   {
+    "fait": "6e défaite",
+    "url": "https://www.espn.com/nba/recap?gameId=401937102",
+    "extrait": "2 | 20 | .091 | 15.5 | L6"
+   },
+   {
+    "fait": "Premier match de Woodson à Denver",
+    "url": "https://www.espn.com/nba/story/_/id/50676360/sources-kings-fire-doug-christie-2-19-start-season",
+    "extrait": "first game in charge of the Kings"
+   },
+   {
+    "fait": "Ancien coach des Knicks et des Hawks",
+    "url": "https://www.hoopsrumors.com/2026/12/pacific-notes-woodson-bridges-murray-trade-curry.html",
+    "extrait": "The former Knicks and Hawks head coach"
+   },
+   {
+    "fait": "Woodson intérim",
+    "url": "https://www.hoopsrumors.com/2026/12/pacific-notes-woodson-bridges-murray-trade-curry.html",
+    "extrait": "appointed Mike Woodson as their interim head coach"
+   },
+   {
+    "fait": "Christie renvoyé à 2-19",
+    "url": "https://www.espn.com/nba/story/_/id/50676360/sources-kings-fire-doug-christie-2-19-start-season",
+    "extrait": "disappointing 2-19 start to the season"
+   },
+   {
+    "fait": "Woodson veut s'appuyer sur les vétérans",
+    "url": "https://www.hoopsrumors.com/2026/12/pacific-notes-woodson-bridges-murray-trade-curry.html",
+    "extrait": "The veteran players are the ones who"
+   },
+   {
+    "fait": "Kings reçoivent Minnesota jeudi",
+    "url": "https://www.espn.com/nba/recap?gameId=401937100",
+    "extrait": "Timberwolves: At Sacramento on Thursday night."
    }
   ],
-  "2026-12-06-giddey-doute-bulls-buzelis": [
+  "2026-12-07-jazz-bucks-136-109": [
    {
-    "fait": "20 pires matchs",
-    "url": "https://www.basketusa.com/news/969369/josh-giddey-je-ne-sais-pas-pourquoi-je-joue-aussi-mal/",
-    "extrait": "Ce sont probablement les 20 pires matchs"
+    "fait": "136-109",
+    "url": "https://www.cbssports.com/fantasy/basketball/news/jazzs-darryn-peterson-hits-for-21-against-bucks/",
+    "extrait": "during Sunday's 136-109 win over Milwaukee"
    },
    {
-    "fait": "trop réfléchir",
-    "url": "https://www.basketusa.com/news/969369/josh-giddey-je-ne-sais-pas-pourquoi-je-joue-aussi-mal/",
-    "extrait": "Je réfléchis probablement trop"
+    "fait": "Utah reçoit",
+    "url": "https://www.espn.com/nba/boxscore/_/gameId/401937097",
+    "extrait": "Milwaukee Bucks @ Utah Jazz"
    },
    {
-    "fait": "pression sur chaque tir",
-    "url": "https://www.basketusa.com/news/969369/josh-giddey-je-ne-sais-pas-pourquoi-je-joue-aussi-mal/",
-    "extrait": "je me mets tellement de pression"
+    "fait": "Bailey 23, George 22",
+    "url": "https://www.cbssports.com/fantasy/basketball/news/jazzs-darryn-peterson-hits-for-21-against-bucks/",
+    "extrait": "behind Ace Bailey's 23 points and Keyonte George's 22"
    },
    {
-    "fait": "9,2 passes meilleur passeur",
-    "url": "https://www.basketusa.com/news/969369/josh-giddey-je-ne-sais-pas-pourquoi-je-joue-aussi-mal/",
-    "extrait": "le meilleur passeur de la ligue (9.2 passes par match)"
+    "fait": "Peterson 21 à 8/13",
+    "url": "https://www.cbssports.com/fantasy/basketball/news/jazzs-darryn-peterson-hits-for-21-against-bucks/",
+    "extrait": "ended with 21 points (8-13 FG, 2-4 3Pt, 3-3 FT)"
    },
    {
-    "fait": "10,3 points à 41,8 %",
-    "url": "https://www.basketusa.com/news/969369/josh-giddey-je-ne-sais-pas-pourquoi-je-joue-aussi-mal/",
-    "extrait": "10.3 points de moyenne à 41.8% de réussite"
+    "fait": "6 passes 2 interceptions",
+    "url": "https://www.cbssports.com/fantasy/basketball/news/jazzs-darryn-peterson-hits-for-21-against-bucks/",
+    "extrait": "one rebound, six assists, one block and two steals"
    },
    {
-    "fait": "17 points à 45 % l'an passé",
-    "url": "https://www.basketusa.com/news/969369/josh-giddey-je-ne-sais-pas-pourquoi-je-joue-aussi-mal/",
-    "extrait": "contre 17 points à 45% un an plus tôt"
+    "fait": "30 minutes",
+    "url": "https://www.cbssports.com/fantasy/basketball/news/jazzs-darryn-peterson-hits-for-21-against-bucks/",
+    "extrait": "across 30 minutes during Sunday's"
    },
    {
-    "fait": "7 victoires en 11 matchs",
-    "url": "https://basketusa.com/news/969684/les-bulls-meilleurs-sans-caleb-wilson-matas-buzelis-sinsurge",
-    "extrait": "Vainqueurs de sept de leurs onze matchs depuis la blessure"
+    "fait": "5 derniers : 20,2 pts 3,6 passes",
+    "url": "https://www.cbssports.com/fantasy/basketball/news/jazzs-darryn-peterson-hits-for-21-against-bucks/",
+    "extrait": "averaging 20.2 points, 3.6 assists, 3.2 boards"
    },
    {
-    "fait": "fracture main mi-novembre",
-    "url": "https://basketusa.com/news/969684/les-bulls-meilleurs-sans-caleb-wilson-matas-buzelis-sinsurge",
-    "extrait": "s'est fracturé la main à la mi-novembre"
+    "fait": "Bucks 5-18 avant",
+    "url": "https://www.espn.com/nba/boxscore/_/gameId/401937097",
+    "extrait": "5-18, 1-9 Away"
    },
    {
-    "fait": "Buzelis rejette l'idée",
-    "url": "https://basketusa.com/news/969684/les-bulls-meilleurs-sans-caleb-wilson-matas-buzelis-sinsurge",
-    "extrait": "Je déteste l'idée selon laquelle"
+    "fait": "Jazz 5-18 avant",
+    "url": "https://www.espn.com/nba/boxscore/_/gameId/401937097",
+    "extrait": "5-18, 2-10 Home"
    },
    {
-    "fait": "prolongation septembre 2025, 4 ans",
-    "url": "https://www.basketusa.com/news/969369/josh-giddey-je-ne-sais-pas-pourquoi-je-joue-aussi-mal/",
-    "extrait": "a prolongé en septembre 2025 pour quatre ans"
-   },
-   {
-    "fait": "100 M$ : 25 M$ par saison",
-    "url": "https://www.basketusa.com/news/969369/josh-giddey-je-ne-sais-pas-pourquoi-je-joue-aussi-mal/",
-    "extrait": "25 millions de dollars par saison"
-   },
-   {
-    "fait": "8-13",
-    "url": "https://www.basketusa.com/news/969369/josh-giddey-je-ne-sais-pas-pourquoi-je-joue-aussi-mal/",
-    "extrait": "un bilan de huit victoires pour treize défaites"
-   },
-   {
-    "fait": "Splitter remplace Donovan",
-    "url": "https://www.basketusa.com/news/969369/josh-giddey-je-ne-sais-pas-pourquoi-je-joue-aussi-mal/",
-    "extrait": "avec l'arrivée de Tiago Splitter en remplacement de"
-   },
-   {
-    "fait": "souvent sur le banc moments clés",
-    "url": "https://www.basketusa.com/news/969369/josh-giddey-je-ne-sais-pas-pourquoi-je-joue-aussi-mal/",
-    "extrait": "de souvent se passer de lui dans les moments clés"
-   },
-   {
-    "fait": "Wilson pas de contact",
-    "url": "https://basketusa.com/news/969684/les-bulls-meilleurs-sans-caleb-wilson-matas-buzelis-sinsurge",
-    "extrait": "n'a pas encore repris les exercices avec contact"
-   },
-   {
-    "fait": "pas de date de retour",
-    "url": "https://basketusa.com/news/969684/les-bulls-meilleurs-sans-caleb-wilson-matas-buzelis-sinsurge",
-    "extrait": "aucune date de retour n'a été fixée"
+    "fait": "Utah 6-18",
+    "url": "https://www.espn.com/nba/recap?gameId=401937100",
+    "extrait": "6 | 18 | .250 | 12 | W1"
    }
   ],
-  "2026-12-06-ayton-wizards-plus-bas": [
+  "2026-12-07-celtics-robinson-adaptation": [
    {
-    "fait": "échangé contre Hardy et deux seconds tours",
-    "url": "https://hoopsrumors.com/2026/12/southeast-notes-ayton-caporn-hawks-magic.html",
-    "extrait": "Jaden Hardy and two second-round picks to acquire"
+    "fait": "Huit ans aux Knicks",
+    "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-pritchard-robinson-barrett-anunoby.html",
+    "extrait": "after coming to Boston following eight years with the Knicks"
    },
    {
-    "fait": "3,5 points, 3,9 rebonds",
-    "url": "https://hoopsrumors.com/2026/12/southeast-notes-ayton-caporn-hawks-magic.html",
-    "extrait": "career lows in points (3.5), rebounds (3.9)"
+    "fait": "Himmelsbach, Boston Globe",
+    "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-pritchard-robinson-barrett-anunoby.html",
+    "extrait": "according to Adam Himmelsbach of the Boston Globe"
    },
    {
-    "fait": "12,4 minutes plus bas carrière (même phrase)",
-    "url": "https://hoopsrumors.com/2026/12/southeast-notes-ayton-caporn-hawks-magic.html",
-    "extrait": "career lows in points (3.5), rebounds (3.9)"
+    "fait": "Plus d'écrans",
+    "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-pritchard-robinson-barrett-anunoby.html",
+    "extrait": "I’m more setting ball screens"
    },
    {
-    "fait": "Finberg prix trop élevé",
-    "url": "https://hoopsrumors.com/2026/12/southeast-notes-ayton-caporn-hawks-magic.html",
-    "extrait": "massive overpay"
+    "fait": "Pas en pleine forme",
+    "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-pritchard-robinson-barrett-anunoby.html",
+    "extrait": "he came into the season not in top shape"
    },
    {
-    "fait": "-14,4 avec lui",
-    "url": "https://hoopsrumors.com/2026/12/southeast-notes-ayton-caporn-hawks-magic.html",
-    "extrait": "a -14.4 net rating when he's on the court"
+    "fait": "Pritchard 23 pts",
+    "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-pritchard-robinson-barrett-anunoby.html",
+    "extrait": "a 23-point outing from reserve point guard"
    },
    {
-    "fait": "-4,5 sans lui",
-    "url": "https://hoopsrumors.com/2026/12/southeast-notes-ayton-caporn-hawks-magic.html",
-    "extrait": "a -4.5 mark when he's not playing"
+    "fait": "Crédite Mazzulla",
+    "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-pritchard-robinson-barrett-anunoby.html",
+    "extrait": "he credited head coach Joe Mazzulla"
    },
    {
-    "fait": "28 ans, contrat expirant 8,1 M$",
-    "url": "https://hoopsrumors.com/2026/12/southeast-notes-ayton-caporn-hawks-magic.html",
-    "extrait": "playing on an expiring $8.1MM contract"
+    "fait": "Jay King, The Athletic",
+    "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-pritchard-robinson-barrett-anunoby.html",
+    "extrait": "Jay King writes for The Athletic"
    },
    {
-    "fait": "Caporn intérim",
-    "url": "https://hoopsrumors.com/2026/12/southeast-notes-ayton-caporn-hawks-magic.html",
-    "extrait": "new Wizards interim head coach Adam Caporn talks about"
-   },
-   {
-    "fait": "premier entraîneur né en Australie",
-    "url": "https://hoopsrumors.com/2026/12/southeast-notes-ayton-caporn-hawks-magic.html",
-    "extrait": "being the first Australian-born NBA head coach"
+    "fait": "Demi-finale mardi contre Atlanta",
+    "url": "https://www.nba.com/news/emirates-nba-cup-quarterfinals-celtics-pistons-grizzlies-blazers-live-updates",
+    "extrait": "The Celtics will play the Hawks at 7 p.m. ET"
    }
   ],
-  "2026-12-06-thybulle-disponible-okc": [
+  "2026-12-07-raptors-barrett-incertain": [
    {
-    "fait": "blessure aux côtes contre les Pelicans",
-    "url": "https://www.si.com/nba/lakers/onsi/lakers-get-encouraging-matisse-thybulle-news-ahead-of-thunder-matchup",
-    "extrait": "dealing with a rib injury he suffered"
+    "fait": "7 matchs manqués",
+    "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-pritchard-robinson-barrett-anunoby.html",
+    "extrait": "have been without RJ Barrett for their last seven games"
    },
    {
-    "fait": "apte contre le Thunder",
-    "url": "https://www.si.com/nba/lakers/onsi/lakers-get-encouraging-matisse-thybulle-news-ahead-of-thunder-matchup",
-    "extrait": "Matisse Thybulle is AVAILABLE to play tomorrow against the Thunder."
+    "fait": "Incertain lundi contre Charlotte",
+    "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-pritchard-robinson-barrett-anunoby.html",
+    "extrait": "upgraded to questionable for Monday’s game against the Hornets"
    },
    {
-    "fait": "dimanche, Paycom Center",
-    "url": "https://www.si.com/nba/lakers/onsi/lakers-get-encouraging-matisse-thybulle-news-ahead-of-thunder-matchup",
-    "extrait": "Sunday matchup against the Oklahoma City Thunder at Paycom Center"
-   },
-   {
-    "fait": "Doncic triple-double 45 points",
-    "url": "https://www.si.com/nba/lakers/onsi/lakers-get-encouraging-matisse-thybulle-news-ahead-of-thunder-matchup",
-    "extrait": "impressive 45-point triple-double"
-   },
-   {
-    "fait": "2,2 interceptions 2e",
-    "url": "https://www.si.com/nba/lakers/onsi/lakers-get-encouraging-matisse-thybulle-news-ahead-of-thunder-matchup",
-    "extrait": "second in the NBA in steals per game at 2.2"
-   },
-   {
-    "fait": "Daniels 2,8",
-    "url": "https://www.si.com/nba/lakers/onsi/lakers-get-encouraging-matisse-thybulle-news-ahead-of-thunder-matchup",
-    "extrait": "behind Dyson Daniels (2.8) of the Atlanta Hawks"
-   },
-   {
-    "fait": "Doncic 2,0",
-    "url": "https://www.si.com/nba/lakers/onsi/lakers-get-encouraging-matisse-thybulle-news-ahead-of-thunder-matchup",
-    "extrait": "Doncic isn't far behind his teammate at 2.0 per game"
-   },
-   {
-    "fait": "minimum vétéran",
-    "url": "https://www.si.com/nba/lakers/onsi/lakers-get-encouraging-matisse-thybulle-news-ahead-of-thunder-matchup",
-    "extrait": "after signing him to the veteran minimum over the summer"
-   },
-   {
-    "fait": "titulaire avec Doncic, Reaves, Kessler",
-    "url": "https://www.si.com/nba/lakers/onsi/lakers-get-encouraging-matisse-thybulle-news-ahead-of-thunder-matchup",
-    "extrait": "alongside Doncic, Austin Reaves, Walker Kessler and the fifth starter"
-   }
-  ],
-  "2026-12-06-davis-portland-pretendant": [
-   {
-    "fait": "discussions mi-décembre à Noël",
-    "url": "https://www.parlons-basket.com/2026/12/06/nba-un-possible-favori-pour-le-trade-danthony-davis/",
-    "extrait": "entre la mi-décembre et Noël"
-   },
-   {
-    "fait": "Sidery source",
-    "url": "https://www.parlons-basket.com/2026/12/06/nba-un-possible-favori-pour-le-trade-danthony-davis/",
-    "extrait": "Selon les informations du journaliste Evan Sidery"
-   },
-   {
-    "fait": "prolongation au maximum",
-    "url": "https://www.parlons-basket.com/2026/12/06/nba-un-possible-favori-pour-le-trade-danthony-davis/",
-    "extrait": "Davis souhaite obtenir une prolongation au montant maximum"
-   },
-   {
-    "fait": "échange avant le 11 février",
-    "url": "https://www.parlons-basket.com/2026/12/06/nba-un-possible-favori-pour-le-trade-danthony-davis/",
-    "extrait": "un trade avant le 11 février"
-   },
-   {
-    "fait": "si Davis réclamait son départ",
-    "url": "https://www.parlons-basket.com/2026/12/06/nba-un-possible-favori-pour-le-trade-danthony-davis/",
-    "extrait": "si ce dernier venait à réclamer son départ"
-   },
-   {
-    "fait": "Portland bien placé (conditionnel)",
-    "url": "https://www.parlons-basket.com/2026/12/06/nba-un-possible-favori-pour-le-trade-danthony-davis/",
-    "extrait": "serait particulièrement bien placé"
-   },
-   {
-    "fait": "Pistons, Raptors, Warriors",
-    "url": "https://www.parlons-basket.com/2026/12/06/nba-un-possible-favori-pour-le-trade-danthony-davis/",
-    "extrait": "Les Pistons, les Raptors et les Warriors seraient également"
-   },
-   {
-    "fait": "pas de volonté de partir",
-    "url": "https://www.parlons-basket.com/2026/12/06/nba-un-possible-favori-pour-le-trade-danthony-davis/",
-    "extrait": "n'a pas manifesté de volonté de quitter Washington"
-   },
-   {
-    "fait": "58,4 M$ et option 62,7 M$",
-    "url": "https://www.hoopsrumors.com/2026/12/suns-notes-starting-lineup-green-trade-talks-davis-kennard.html",
-    "extrait": "$58.4MM this season with a $62.7MM player option"
-   },
-   {
-    "fait": "Phoenix pas intéressé (Gambadoro)",
-    "url": "https://www.hoopsrumors.com/2026/12/suns-notes-starting-lineup-green-trade-talks-davis-kennard.html",
-    "extrait": "Phoenix wouldn't have any interest in trading for"
-   },
-   {
-    "fait": "champion 2020",
-    "url": "https://www.parlons-basket.com/2026/12/06/nba-un-possible-favori-pour-le-trade-danthony-davis/",
-    "extrait": "champion NBA 2020"
-   },
-   {
-    "fait": "Lillard et Avdija",
-    "url": "https://www.parlons-basket.com/2026/12/06/nba-un-possible-favori-pour-le-trade-danthony-davis/",
-    "extrait": "autour de Damian Lillard et Deni Avdija"
-   },
-   {
-    "fait": "Clingan",
-    "url": "https://www.parlons-basket.com/2026/12/06/nba-un-possible-favori-pour-le-trade-danthony-davis/",
-    "extrait": "notamment avec Donovan Clingan"
-   }
-  ],
-  "2026-12-06-coby-white-hornets-forme": [
-   {
-    "fait": "37 points contre les Nets",
-    "url": "https://www.basketusa.com/news/969385/coby-white-commence-a-retrouver-du-piquant/",
-    "extrait": "Après une sortie à 37 points face aux Nets"
-   },
-   {
-    "fait": "32 contre Wizards",
-    "url": "https://www.basketusa.com/news/969385/coby-white-commence-a-retrouver-du-piquant/",
-    "extrait": "dans une victoire face aux Wizards"
-   },
-   {
-    "fait": "25 contre Celtics",
-    "url": "https://www.basketusa.com/news/969385/coby-white-commence-a-retrouver-du-piquant/",
-    "extrait": "puis encore 25 points face aux Celtics"
-   },
-   {
-    "fait": "plus de 31 de moyenne",
-    "url": "https://www.basketusa.com/news/969385/coby-white-commence-a-retrouver-du-piquant/",
-    "extrait": "plus de 31 points de moyenne en trois rencontres"
-   },
-   {
-    "fait": "7 points sur 4 premiers matchs",
-    "url": "https://www.basketusa.com/news/969385/coby-white-commence-a-retrouver-du-piquant/",
-    "extrait": "seulement 7 points de moyenne sur ses quatre premières sorties"
-   },
-   {
-    "fait": "Lee fier",
-    "url": "https://www.basketusa.com/news/969385/coby-white-commence-a-retrouver-du-piquant/",
-    "extrait": "vraiment fier de ce que Coby a réussi à faire"
-   },
-   {
-    "fait": "30 passes",
-    "url": "https://www.basketusa.com/news/969385/coby-white-commence-a-retrouver-du-piquant/",
-    "extrait": "à atteindre 30 passes décisives ce soir"
-   },
-   {
-    "fait": "26 ans",
-    "url": "https://www.basketusa.com/news/969385/coby-white-commence-a-retrouver-du-piquant/",
-    "extrait": "le joueur de 26 ans"
-   },
-   {
-    "fait": "première saison pleine à Charlotte",
-    "url": "https://www.basketusa.com/news/969385/coby-white-commence-a-retrouver-du-piquant/",
-    "extrait": "qui dispute sa première saison pleine à Charlotte"
-   },
-   {
-    "fait": "mollet gauche au camp",
-    "url": "https://www.basketusa.com/news/969385/coby-white-commence-a-retrouver-du-piquant/",
-    "extrait": "Victime d'une élongation au mollet gauche pendant le camp d'entraînement"
-   },
-   {
-    "fait": "dix premiers jours",
-    "url": "https://www.basketusa.com/news/969385/coby-white-commence-a-retrouver-du-piquant/",
-    "extrait": "les dix premiers jours de compétition"
-   },
-   {
-    "fait": "17,4 points, 23,6 min, 13 matchs, 31,9 % à 3 pts",
-    "url": "https://www.basketusa.com/news/969385/coby-white-commence-a-retrouver-du-piquant/",
-    "extrait": "| 2026-27 | CHA | 13 | 23.6 |"
-   },
-   {
-    "fait": "trois points de moins",
-    "url": "https://www.basketusa.com/news/969385/coby-white-commence-a-retrouver-du-piquant/",
-    "extrait": "encore trois points de moins que lors"
-   },
-   {
-    "fait": "20,4 en 2024-25 (tableau)",
-    "url": "https://www.basketusa.com/news/969385/coby-white-commence-a-retrouver-du-piquant/",
-    "extrait": "2024-25 20.4"
-   },
-   {
-    "fait": "timing et rythme (novembre)",
-    "url": "https://www.basketusa.com/news/969385/coby-white-commence-a-retrouver-du-piquant/",
-    "extrait": "c'est surtout le timing et le rythme"
-   }
-  ],
-  "2026-12-06-dieng-bucks-createur": [
-   {
-    "fait": "de retour de blessure",
-    "url": "https://www.basketusa.com/news/969540/ousmane-dieng-raconte-le-declic-des-bucks/",
-    "extrait": "De retour de blessure"
-   },
-   {
-    "fait": "ballon en main",
-    "url": "https://www.basketusa.com/news/969540/ousmane-dieng-raconte-le-declic-des-bucks/",
-    "extrait": "J'ai évidemment un peu plus le ballon en main"
-   },
-   {
-    "fait": "pas de discussion avec Jenkins",
-    "url": "https://www.basketusa.com/news/969540/ousmane-dieng-raconte-le-declic-des-bucks/",
-    "extrait": "n'est pas le fruit d'une discussion avec Taylor Jenkins"
-   },
-   {
-    "fait": "joueurs absents",
-    "url": "https://www.basketusa.com/news/969540/ousmane-dieng-raconte-le-declic-des-bucks/",
-    "extrait": "On avait des joueurs absents"
-   },
-   {
-    "fait": "Jenkins super",
-    "url": "https://www.basketusa.com/news/969540/ousmane-dieng-raconte-le-declic-des-bucks/",
-    "extrait": "Il a été super à ce niveau-là"
-   },
-   {
-    "fait": "4 victoires en 6",
-    "url": "https://www.basketusa.com/news/969540/ousmane-dieng-raconte-le-declic-des-bucks/",
-    "extrait": "Quatre victoires en six matches"
-   },
-   {
-    "fait": "Thunder, Spurs, Knicks",
-    "url": "https://www.basketusa.com/news/969540/ousmane-dieng-raconte-le-declic-des-bucks/",
-    "extrait": "dont trois d'affilée face au Thunder"
-   },
-   {
-    "fait": "début compliqué",
-    "url": "https://www.basketusa.com/news/969540/ousmane-dieng-raconte-le-declic-des-bucks/",
-    "extrait": "Après un début de saison compliqué"
-   },
-   {
-    "fait": "13 matchs, 15,7 min, 5,8 pts, 49,1 %, 41,2 %",
-    "url": "https://www.basketusa.com/news/969540/ousmane-dieng-raconte-le-declic-des-bucks/",
-    "extrait": "| 2026-27 | MIL | 13 | 15.7 |"
-   },
-   {
-    "fait": "2025-26 OKC/CHI/MIL",
-    "url": "https://www.basketusa.com/news/969540/ousmane-dieng-raconte-le-declic-des-bucks/",
-    "extrait": "2025-26 OKC/CHI/MIL"
-   },
-   {
-    "fait": "4 ou 5 derniers matchs",
-    "url": "https://www.basketusa.com/news/969540/ousmane-dieng-raconte-le-declic-des-bucks/",
-    "extrait": "lors des quatre ou cinq derniers matches"
-   }
-  ],
-  "2026-12-06-beaubois-paris-basketball": [
-   {
-    "fait": "joker médical",
-    "url": "https://www.hoopsrumors.com/2026/12/and-ones-kerr-2027-draft-rozier-beaubois.html",
-    "extrait": "signed Beaubois as an injury replacement"
-   },
-   {
-    "fait": "doigt main droite Etienne",
-    "url": "https://www.hoopsrumors.com/2026/12/and-ones-kerr-2027-draft-rozier-beaubois.html",
-    "extrait": "fractured a finger on his right hand"
-   },
-   {
-    "fait": "38 ans, actif à l'étranger",
-    "url": "https://www.hoopsrumors.com/2026/12/and-ones-kerr-2027-draft-rozier-beaubois.html",
-    "extrait": "the 38-year-old remains active overseas"
-   },
-   {
-    "fait": "premier tour 2009, pas en NBA depuis 2013",
-    "url": "https://www.hoopsrumors.com/2026/12/and-ones-kerr-2027-draft-rozier-beaubois.html",
-    "extrait": "hasn't played in the NBA since 2013"
-   },
-   {
-    "fait": "Mavericks 2009-13",
-    "url": "https://www.hoopsrumors.com/2026/12/and-ones-kerr-2027-draft-rozier-beaubois.html",
-    "extrait": "who played for the Mavericks from 2009-13"
-   },
-   {
-    "fait": "deux EuroLigues Efes",
-    "url": "https://www.hoopsrumors.com/2026/12/and-ones-kerr-2027-draft-rozier-beaubois.html",
-    "extrait": "winning a pair of EuroLeague titles"
+    "fait": "3-4 sans lui",
+    "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-pritchard-robinson-barrett-anunoby.html",
+    "extrait": "Toronto went 3-4 in his absence"
    }
   ],
   "diffuseurs": [
    {
-    "fait": "2026-12-12|Miami Heat : beIN SPORTS 1 (Heat-Knicks, 02h30 nuit sam.->dim.)",
+    "fait": "2026-12-07|Indiana Pacers : beIN SPORTS 1 (confirmé, inchangé)",
+    "url": "https://www.agendatv-basket.com/competition/programme-tv-nba",
+    "extrait": "01h00 lun. -> mar. Bein1"
+   },
+   {
+    "fait": "2026-12-10|Miami Heat : beIN SPORTS 1 (confirmé, inchangé)",
+    "url": "https://www.agendatv-basket.com/competition/programme-tv-nba",
+    "extrait": "01h30 jeu. -> vend. Bein1"
+   },
+   {
+    "fait": "2026-12-12|Miami Heat : beIN SPORTS 1 (confirmé, inchangé)",
     "url": "https://www.agendatv-basket.com/competition/programme-tv-nba",
     "extrait": "02h30 sam. -> dim. Bein1"
    },
    {
-    "fait": "2026-12-13|Chicago Bulls : beIN SPORTS 3 (Bulls-Rockets, 00h00 nuit dim.->lun.)",
+    "fait": "2026-12-13|Chicago Bulls : beIN SPORTS 3 (confirmé, inchangé)",
     "url": "https://www.agendatv-basket.com/competition/programme-tv-nba",
     "extrait": "00h00 dim. -> lun. Bein3"
+   },
+   {
+    "fait": "2026-12-13|Oklahoma City Thunder : Prime Video (confirmé, inchangé)",
+    "url": "https://www.agendatv-basket.com/competition/programme-tv-nba",
+    "extrait": "21h30 Primevideo"
    }
   ],
   "videos": []
