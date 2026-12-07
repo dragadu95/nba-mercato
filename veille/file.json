@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-07T06:50",
+ "maj": "2026-12-07T06:55",
  "pistes": [
   {
    "id": "2026-12-07-lakers-thunder-grimes-doncic",
@@ -401,6 +401,53 @@
    "payant": false,
    "date": "2026-12-07",
    "vuLe": "2026-12-07T06:50"
+  },
+  {
+   "id": "2026-12-07-diffuseurs-semaine-7-13-decembre",
+   "type": "actu",
+   "titre": "Diffuseurs : matchs NBA en France du 10 au 13 décembre, demi-finales toujours sans chaîne française confirmée",
+   "resume": "AgendaTV-Basket annonce trois matchs sur beIN SPORTS entre le 10 et le 13 décembre ; NBA.com confirme les horaires américains des demi-finales et de la finale de NBA Cup, mais aucune source française ne nomme encore leur diffuseur.",
+   "importance": 3,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Miami Heat",
+    "Cleveland Cavaliers",
+    "New York Knicks",
+    "Chicago Bulls",
+    "Houston Rockets",
+    "Toronto Raptors"
+   ],
+   "joueurs": [],
+   "faits": [
+    "beIN SPORTS 1 : Heat-Cavaliers, match du 10 décembre aux États-Unis, nuit du jeudi au vendredi à 1h30 à Paris (AgendaTV-Basket)",
+    "beIN SPORTS 1 : Heat-Knicks, match du 12 décembre aux États-Unis, nuit du samedi au dimanche à 2h30 à Paris (AgendaTV-Basket)",
+    "beIN SPORTS 3 : Bulls-Rockets, match du 13 décembre aux États-Unis, à minuit à Paris (AgendaTV-Basket)",
+    "Raptors-Thunder, dimanche 13 décembre à 21h30 à Paris : AgendaTV-Basket indique Prime Video, Sport Flash ne donnait que le League Pass ; à recouper avant d'écrire (AgendaTV-Basket)",
+    "Pour les États-Unis, NBA.com donne Celtics-Hawks mardi 8 à 19h00 ET, Spurs-Grizzlies mardi 8 à 21h30 ET et la finale vendredi 11 à 20h00 ET à Hinkle Fieldhouse, sur Prime (diffuseur américain) (NBA.com, Starting 5 du 6 décembre)",
+    "Demi-finales et finale : aucune source française lue ce matin ne nomme le diffuseur ; AgendaTV-Basket ne liste pas ces matchs et la page NBA de Prime Video consultée n'était pas la version française (vérification du 7 décembre)"
+   ],
+   "sources": [
+    {
+     "nom": "AgendaTV-Basket",
+     "url": "https://www.agendatv-basket.com/",
+     "langue": "fr"
+    },
+    {
+     "nom": "NBA.com (Starting 5)",
+     "url": "https://www.nba.com/news/starting-5-december-6-2026",
+     "langue": "en"
+    },
+    {
+     "nom": "Sport Flash (13 décembre)",
+     "url": "https://www.sport-flash.com/sports/basketball/fr/calendar/2026-12-13",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-07",
+   "vuLe": "2026-12-07T06:55"
   },
   {
    "id": "2026-12-06-analyse-banc-celtics",
