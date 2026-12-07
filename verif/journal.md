@@ -148,3 +148,28 @@ Retenir : 4 lignes exactes.
 
 ### Lectures refusées / sources non retrouvées
 - Aucune lecture refusée. Recherche refusée par le proxy pour expressnews.com : l'URL Express-News de 2026-12-04-tobias-harris-spurs n'a pas pu être retrouvée par recherche (lien conservé, non vérifié).
+
+## 2026-12-07 08h25 (UTC 07h25)
+
+### À signaler au rédacteur
+- Attributions encore élargies au-delà de la source (3e passage de suite) : Robinson (constat de Hoops Rumors attribué à Himmelsbach/Boston Globe), Woodson (« s'appuyer d'abord sur ses joueurs expérimentés » au lieu d'« exiger du leadership des plus expérimentés »). Nuance aussi sur Franz Wagner : le record de franchise porte sur les quatrièmes quarts-temps à 20 points, pas sur n'importe quel quart-temps.
+- Finale NBA Cup : 20h00 ET (Prime) CONFIRMÉ par NBA.com (article « Championship court unveiled », 4 décembre) : vendredi 11 décembre, Hinkle Fieldhouse. Peut s'écrire.
+
+vérifié jusqu'à : 2026-12-07T07:52
+
+10 textes vérifiés (1 grand format « recap » et 9 brèves ajoutés à 7h52), environ 270 faits, plus retenir (4 lignes exactes). Vidéos : aucune entrée (0). Diffuseurs : aucune nouvelle entrée (65, deux anciennes retirées par le rédacteur). Preuves (verif/preuves.json) : 266 relevés pour ces 10 textes ; 3 faux ou déformés (Wagner « quarts-temps », Woodson « s'appuyer d'abord », Robinson attribution du constat), 1 relevé qui ne prouve pas le fait cité (ESPN « snapped out of a shooting slump » pour Brunson 37 : confirmé par l'AP), 1 manquant (« a reconnu », la source dit « noted ») ; Wizards 8-15 confirmé par ESPN (7-15 avant le match).
+Sources ouvertes : CBS Sports (AP Wizards-Knicks, AP Rockets-Suns, RotoWire Doncic, Gilgeous-Alexander, Brooks, Kuminga, Peterson, Barrett), ESPN (Doncic, Wizards-Caporn, récaps Rockets-Suns, Magic-Cavaliers, Wolves-Clippers, Nuggets-Kings, Wizards-Knicks, Christie, Curry, boxscore Jazz), NBA.com (quarts du 4 et du 5 décembre, Magic, Nuggets, calendrier NBA Cup, terrain de la finale), Hoops Rumors (Atlantic Notes, Pacific Notes, échange Green-Murray), Basket USA (Wizards-Knicks + feuille, Rockets-Suns), Bleacher Report (classement du 4 décembre). Aucun site Sports Reference ouvert, aucun fichier stats/ lu.
+
+### Corrections
+- 2026-12-07-magic-wagner-37-cavaliers (analyse) : « premier joueur de l'histoire de la franchise à réussir plusieurs quarts-temps à 20 points ou plus » → « plusieurs quatrièmes quarts-temps à 20 points ou plus » (NBA.com/Magic : « multiple 20-plus-point fourth quarters »).
+- 2026-12-07-nuggets-kings-jokic-204 (analyse) : « Woodson a annoncé vouloir s'appuyer d'abord sur ses joueurs expérimentés » → « vouloir exiger davantage de ses joueurs expérimentés, appelés selon lui à jouer un rôle majeur » (Hoops Rumors citant Jason Anderson, Abridged).
+- 2026-12-07-celtics-robinson-adaptation (quoi) : le constat « peine encore à trouver sa place » est de Hoops Rumors (« note Hoops Rumors »), Himmelsbach (Boston Globe) n'est crédité que pour l'étude de la vidéo ; « Il a aussi reconnu » → « Il a aussi indiqué » (Hoops Rumors : « He also noted »).
+
+### Retraits
+- Aucun.
+
+### Points confirmés notables
+Wizards-Knicks : 115-112 au Garden, Davis 37-16 (25 avant la pause, 15 au 1er quart), 56-55, 87-83, Riley et Middleton, 95-83, 8 points de suite de Brunson, Coulibaly à 31 s (110-102, Basket USA), Dybantsa 22-8, George 19, Young 15-12, Brunson 37 à 15/26, Towns 20-13 et 21e double-double, Caporn, Keefe 28 novembre, série de 12, 1/10 à 3 pts, Knicks 12-11, six matchs dehors, Utah le 23 ; Diawara titulaire (Katz), 5 pts en 21 min selon le texte de Basket USA (sa feuille de match indique 20 min ; attribution exacte, laissé). Lakers-Thunder : tout confirmé (ESPN, CBS/Royer), y compris l'alerte à la tornade et les 4 h sur le tarmac. Rockets-Suns : tout confirmé ; Sengun 13 rebonds (AP et feuille Basket USA ; le texte de Basket USA dit 12). Magic, Wolves (Ingram « stepped on the sideline » = sorti du terrain), Nuggets (Woodson premier match : Kings 2-19 au renvoi, 2-20 après Denver), Jazz (trois titulaires, CBS), Barrett (Raptors à domicile contre Charlotte), recap (quarts du 4 et du 5, échange, Christie, Curry, demi-finales 19h00/21h30 ET, Hawks et Grizzlies à domicile, Bleacher Report 2e → 10e).
+
+### Lectures refusées
+- nba.com/news/hinkle-fieldhouse-to-host-emirates-nba-cup-2026-championship (validation non obtenue). WebSearch refusé par le proxy pour les requêtes limitées à apnews.com (3 recherches), refaites sans ce domaine.
