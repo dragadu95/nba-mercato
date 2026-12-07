@@ -95,3 +95,13 @@ P2 et P3 acceptées (« Je valide pour P2 et P3 »).
 Site : version 1796646578-32c3, quand « le 7 décembre à 13h01 », 120 articles (9 ajoutés depuis 8h50, 1 grand format portrait à la une), 1 vidéo (soirée du 6 : Suns-Rockets, beIN), 65 diffuseurs dont 5 sur les 7 prochaines soirées (demi-finales du 8 et finale du 11 sans diffuseur), aucun doublon, 59 brèves sans analyse (14 sans fiche), 5 liens vers une page d'accueil ou de rubrique (9 ce matin). Aucune trace « Basketball-Reference ». data.json du dépôt identique à l'artifact.
 Problèmes : attributions élargies (6e passage) ; reprises de forme de Hoops Rumors ; décalage horaire rédacteur/vérificateur (preuves non disponibles) ; demi-finales sans diffuseur (5e cycle) ; Lakers-Thunder du 6 sans résumé français trouvé (seulement un extrait Prime Video dans le flux).
 Actions : 2 recherches (résumé Lakers-Thunder sur YouTube, diffuseur des demi-finales) sans résultat utilisable : rien publié. Consignes réécrites (grand format Grizzlies à 22h41, attribution « page ouverte seulement », Hoops Rumors croisé, pull des preuves pour le vérificateur, liens). Proposition P4. Aucune relance. Clone local divergent réaligné sur origin/main (ancien état dans la branche locale backup-local-main).
+
+## 2026-12-07 20:40 · décisions de Frédéric : économie de jauge (et P4)
+Frédéric a demandé ce que consomment les agents (estimation par durée des derniers passages : ~2 h 50 d'agents par jour, rédacteur et chef de projet > 60 %) et validé 5 leviers + P4. Appliqué :
+- Deux cycles par jour : veille 9h47 et 21h47, rédacteur 10h27 et 22h27 (au lieu de 10h30 et 22h demandés : une seule règle horaire par tâche), vérificateur 10h57 et 22h57, juriste 11h17 et 23h17 (P4 : 30 et 50 min après le rédacteur).
+- Moins de textes : 1 grand format par jour (10h27), 6 à 10 brèves par passage, 2 rattrapages au plus (section permanente « Organisation » de consignes.md).
+- Sonnet pour la veille et le chef de projet (rédacteur, vérificateur, juriste restent sur Opus pour la qualité et le droit).
+- Chef de projet : un seul passage, 23h37, qui reprend le contrôle du rapport du matin (consigne de la tâche réécrite) ; notification seulement en cas de problème.
+- Designer : le 1er de chaque mois (prochain le 1er janvier).
+- À faire par Frédéric : désactiver la tâche « NBA Mercato – rapport du matin » (ma désactivation a été refusée par le contrôle de sécurité) ; sinon elle signalera à tort les nouveaux horaires comme des passages manquants.
+Effet attendu : environ 55 à 70 % de jauge en moins.

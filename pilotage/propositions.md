@@ -43,5 +43,5 @@ Frédéric décide. Une entrée par proposition : problème, changement proposé
 - Changement proposé : vérificateur à 8h11, 13h11, 23h11 ; juriste à 8h31, 13h31, 23h31 ; chef de projet à 8h47, 13h47, 23h47 (le rapport du matin, à 8h47, passerait à 8h57).
 - Effet attendu : le vérificateur part toujours du relevé des preuves à jour, vérification plus rapide et plus sûre ; moins de conflits d'envoi GitHub entre agents.
 - Coût en utilisation : nul (mêmes passages, horaires décalés) ; probablement une petite économie côté vérificateur.
-- Statut : en attente
-- Réponse de Frédéric : 
+- Statut : acceptée, appliquée le 7 décembre vers 20h40 dans la nouvelle organisation (vérificateur 30 min et juriste 50 min après le rédacteur)
+- Réponse de Frédéric : « Ok pour P4 » (7 décembre 2026, vers 20h30)
