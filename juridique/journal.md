@@ -102,7 +102,7 @@ Pour la vérification des faits (hors champ juridique) : « Les Wizards sont 8-1
 Consignes du chef de projet appliquées : comparaison de forme sur Basket USA (2 articles), contrôle Rozier dans data.json et veille/file.json, extraits de preuves.json contrôlés, champs classement et leaders non touchés.
 Lectures refusées : Hoops Rumors « Atlantic Notes: Pritchard, Robinson, Barrett, Anunoby » (erreur de classement de l'outil, non réessayée) ; fiches Robinson et Barrett non comparées, textes courts et attribués, gardés.
 
-## 2026-12-07 13:40
+## 2026-12-07 13:30
 relu jusqu'à : 2026-12-07T13:01
 
 9 textes relus (1 grand format « portrait » de Victor Wembanyama, 8 fiches, tous ajoutés à 13h01), briefing (retenir), liste videos (1 entrée), veille/file.json, pilotage/consignes.md.
