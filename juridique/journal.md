@@ -80,3 +80,24 @@ Blocage : ajout aux sujets_interdits de l'affaire fédérale des paris visant Te
 Consignes du chef de projet appliquées : extraits de preuves.json contrôlés, comparaison de forme sur Basket USA et Parlons Basket, seules les vidéos nouvelles contrôlées (aucune), conditionnel et attribution des rumeurs vérifiés.
 Lectures refusées : aucune.
 Note dépôt : l'historique de main a été réécrit sur GitHub ; l'ancien état local est conservé dans la branche locale sauvegarde-ancien-main (non envoyée).
+
+## 2026-12-07 08:26
+relu jusqu'à : 2026-12-07T07:52
+
+10 textes relus (1 grand format « recap » de la semaine, 9 fiches, tous ajoutés à 7h52), briefing (retenir), champs soir et diffuseurs (aucune cote ni opérateur), liste videos (vide), photos (6 photos Unsplash génériques, créditées), veille/file.json (39 pistes), verif/preuves.json, pilotage/consignes.md.
+
+Contrôles : aucune citation entre guillemets dans les 10 textes ; aucune rumeur de transfert nouvelle non attribuée ; blessures (Doncic, Anunoby, Barrett, Edwards, Ball, DiVincenzo, McDaniels, Allen) au vocabulaire sportif et sourcées ; rien sur Rozier (sujet interdit) ni dans data.json ni dans veille/file.json ; Porzingis cité seulement dans des rumeurs d'échange attribuées (veille), conforme ; aucune affaire judiciaire, aucun mineur, rien sur la vie privée ; source du grand format « Rédaction NBA Mercato ». Comparaison de forme (8 pages ouvertes, toutes gratuites) : grand format (NBA.com quarts du 5 décembre : plan et intertitres propres, une phrase factuelle proche « pour la première fois », acceptable) ; Wizards-Knicks (Basket USA + AP/CBS) ; Rockets-Suns (Basket USA + AP/ESPN) ; Magic (site du Magic) ; Nuggets (site des Nuggets) ; Lakers (ESPN) ; Wolves (AP/ESPN). Magic et Nuggets : seules les lignes de stats sont proches de la source, plan propre, rien à corriger.
+
+Corrections :
+- 2026-12-07-wizards-knicks-davis-37 : quoi et contexte traduisant de près la dépêche AP dans le même ordre (fin de match 87-83, Riley/Middleton, 95-83, huit points de Brunson ; paragraphe Caporn/Keefe/quatre défaites ; douze revers) et phrase Diawara proche de Basket USA → réécrits avec un plan propre ; les huit points de suite de Brunson, absents de Basket USA, sont désormais attribués à l'AP ; analyse reformulée (les 16 rebonds sont ceux du match, pas du premier quart-temps).
+- 2026-12-07-wolves-kuminga-clippers : fin de match suivie phrase à phrase sur l'AP (17,1 s, Lopez, Ingram 35 points « sixième match ») → quoi et contexte réécrits.
+- 2026-12-07-lakers-thunder-doncic-mollet : plusieurs phrases calquées sur ESPN (7 points à 9:46, passage en force à 1:36, avion dérouté et quatre heures sur le tarmac, « ça devrait aller ») → quoi, contexte et fin de l'analyse réécrits, propos de Doncic attribués à ESPN.
+- 2026-12-07-rockets-suns-sengun-35 : suite traduisant la phrase de Basket USA sur les débuts de Murray, analyse reprenant « 63 points à eux deux », quoi suivant l'AP → réécrits, attributions gardées.
+Retraits : aucun. Vidéos retirées : aucune (liste vide).
+
+Veille : rien à corriger (aucune citation, aucune source interdite, rien sur Rozier ni sur la vie privée). verif/preuves.json : aucun extrait de plus de 10 mots. pilotage/consignes.md : rien à signaler.
+Blocage : aucun changement (veille et publication non bloquées ; sujets Porzingis et Rozier maintenus).
+
+Pour la vérification des faits (hors champ juridique) : « Les Wizards sont 8-15 » absent des deux sources lues ; Kuminga « 5 rebonds » absent du récit AP (peut-être dans la page CBS) ; Basket USA donne 93-87 après trois quarts-temps, l'AP 87-83 ; Basket USA écrit 12 rebonds pour Sengun dans son texte (13 dans sa feuille de match) ; plusieurs chiffres de la fiche Magic (9-0, 97-81, 48-32 au rebond, Allen) absents de la page du Magic (sans doute AP).
+Consignes du chef de projet appliquées : comparaison de forme sur Basket USA (2 articles), contrôle Rozier dans data.json et veille/file.json, extraits de preuves.json contrôlés, champs classement et leaders non touchés.
+Lectures refusées : Hoops Rumors « Atlantic Notes: Pritchard, Robinson, Barrett, Anunoby » (erreur de classement de l'outil, non réessayée) ; fiches Robinson et Barrett non comparées, textes courts et attribués, gardés.
