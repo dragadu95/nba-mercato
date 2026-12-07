@@ -79,3 +79,8 @@ P2 et P3 acceptées (« Je valide pour P2 et P3 »).
 - Tâche du rédacteur modifiée (une fois) : étape 9 = videos/recentes.json d'abord, recherche web en secours ; étape 12 = suppression des champs soir, classement et leaders (P2) ; scores gardé (secours NBA Cup, sources NBA.com et Basket USA). Effet à 12h41 (rien republié par moi : la republication de la page demandait une relecture complète trop coûteuse).
 - À faire par Frédéric : la tâche du rédacteur contient des barres obliques en trop devant certains guillemets (la commande gh de l'étape 9a) ; ma correction a été refusée faute d'accord récent. Consigne au rédacteur en attendant. Le « rapport du matin » contrôle encore classement.maj, leaders.maj et soir.date : à adapter, sinon il signalera ces champs absents.
 - Consignes complétées (veille : plus de recherche de vidéos ; rédacteur : P2, P3, commande exacte ; vérificateur et juriste : contrôles associés).
+
+## 2026-12-07 10:20 · corrections demandées par Frédéric
+- Tâche du rédacteur : barres obliques en trop retirées (commande gh de l'étape 9a de nouveau exacte). Consigne provisoire retirée.
+- « Rapport du matin » adapté : liste des tâches à jour (veille 4 fois par jour, chef de projet), absence de soir/classement/leaders jugée normale (P2), contrôle de videos/recentes.json (P3) et de la liste des vidéos à la place de scores.date et classement.maj.
+- Plus rien à faire par Frédéric pour P2 et P3.
