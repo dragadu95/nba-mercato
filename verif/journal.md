@@ -203,3 +203,30 @@ Brèves : Green option 36 M$, 24 ans, 18 mois avec Fears, Mathurin fasciite pied
 
 ### Lectures refusées
 - Aucune.
+
+## 2026-12-07 23h05 (UTC 22h05)
+
+### À signaler au rédacteur
+- Attributions et nuances encore élargies (7e passage) : « Charlotte serait prêt à accepter » alors que Parlons Basket écrit « disposés à envisager » (Naz Reid) ; Chus Bueno (directeur général de l'EuroLeague) est un homme : « le directeur général… il », pas « la directrice… elle ».
+
+vérifié jusqu'à : 2026-12-07T22:35
+
+7 brèves vérifiées (ajoutées à 22h35 ; pas de grand format), environ 110 faits, plus retenir (4 lignes exactes), vidéos (1 entrée inchangée, déjà vérifiée) et diffuseurs (68 ; 3 nouvelles entrées vérifiées). preuves.json à jour (maj 22:35 = ajouteLe). 
+Sources ouvertes : ESPN (avant-match AP Hawks-Celtics), Inside Basket (programme Prime Video 2026-27 du 20 octobre ; guide NBA Cup), Hoops Rumors (Nuggets Notes ; NBA-EuroLeague « unlikely »), Basket USA (Cavs/Atkinson ; Jokic/Nuggets ; modèle MVP 969444 ; course au MVP 964742), Eurohoops (17 novembre ; Bueno, 3 décembre), EuroLeague Basketball (nomination de Chus Bueno), Sky Sport Italia (Bueno), AgendaTV-Basket (programme NBA ; Spurs), Parlons Basket (Naz Reid ; Herb Jones). Kings-Plumlee : faits déjà prouvés dans preuves.json (NBA.com/Kings, Hoops Rumors), non recherchés à nouveau (consigne d'économie). Aucun site Sports Reference ouvert, aucun fichier stats/ lu.
+
+### Corrections
+- 2026-12-07-nba-europe-euroleague-accord-improbable (quoi) : « Pour la directrice générale de l'EuroLeague, Chus Bueno, … elle évoque » → « Pour le directeur général de l'EuroLeague, Chus Bueno, … il évoque » (EuroLeague Basketball, nomination : « His mandate » ; Sky Sport Italia : « lo spagnolo Chus Bueno »).
+- 2026-12-07-warriors-naz-reid-hornets (quoi) : « Charlotte serait prêt à accepter un échange incluant Kristaps Porzingis » → « Charlotte serait disposé à envisager un échange incluant Kristaps Porzingis » ; (resume) « Charlotte accepterait un montage » → « Charlotte envisagerait un montage » (Parlons Basket : « seraient disposés à envisager une opération impliquant Porzingis »).
+
+### Retraits
+- Aucun.
+
+### Points tranchés (consignes du chef de projet)
+- Brève Sengun « 5e du modèle MVP derrière Wembanyama, Doncic, Antetokounmpo et Jokic » : EXACT (Basket USA 969444, tableau « Score du modèle » : 4. Jokic 1,78 ; 5. Sengun 1,59). Attention : le « Top 5 » éditorial du 27 novembre (964742) est différent et n'inclut pas Sengun.
+- Kevin Love 38 ans : EXACT (né le 7 septembre 1988 ; âge confirmé par l'AP via ABC News au passage de 13h20).
+
+### Points confirmés notables
+Hawks-Celtics : mardi 19h00 ET, State Farm Arena, 15-8 3e / 14-8 4e, 7-3 / 4-6, McCollum (mollet), Veesaar (LCA, saison), Gueye (pied), Newell (orteil) out, Dort day-to-day (épaule), Celtics « None listed », 87-86 (Johnson 24, Tatum 20), 13,5 rebonds offensifs 2e NBA, 26,7 passes, Tatum 26/7,1/6,9, Johnson 20,8/9,4/6,5 ; Inside Basket (20 octobre) : « Prime Video diffusera ensuite tout le tableau final » dont « demi-finales à partir du 8 » → entrées diffuseurs 2026-12-08 Hawks et Grizzlies « Prime Video » confirmées. Cavaliers : 10-13, 8e de l'Est, citations Mitchell/Allen/Watson, Atkinson mars 2020 après 4 saisons, stats 25,3 (22 m.), 18,8, 13,4/8,8 ; Heat-Cavaliers jeudi 10, 1h30, beIN SPORTS 1 (AgendaTV). Nuggets : Scotto/HoopsHype, cheville gauche, Durando (Denver Post) poignet droit/3e quart/sortie par ses propres moyens, Gordon, DeRozan 19 pts en 30 min, Johnson 18 min/malade/Vogt (DNVR), « plus-14 », 4 défaites en 5 matchs, 3 jours, « Non. ». EuroLeague : Vardon/Amick/Vorkunov, fin novembre, « nonstarter », 12 licences A sans droit d'entrée, pas de chiffre, Mark Tatum deputy commissioner, 2028-29, offre d'octobre (6 + paiements aux 6 autres), 12 + 4, octobre 2027 avec la FIBA ; Eurohoops 17 novembre d'après The Athletic (Real, Barça, Bayern ; Olympiakos et Milan opposés). Herb Jones : tout conforme à Parlons Basket (Siegel). Naz Reid : Sidery, 17,7/7,9/2,4 en 20 matchs, 5 ans 125 M$ juin 2025, 27 ans, titulaire, Gafford. Diffuseur 2026-12-13 Spurs « beIN SPORTS 3 » : Spurs-Clippers, nuit du dimanche 13 au lundi 14 à 1h00 sur beIN SPORTS 3 (AgendaTV, programme NBA et page Spurs) : confirmé.
+
+### Lectures refusées
+- Aucune. (Les URL NBA.com/Kings et Hoops Rumors de la brève Plumlee et l'article Bleacher Report sur Naz Reid ne sont pas ressortis en recherche ; faits couverts par preuves.json.)
