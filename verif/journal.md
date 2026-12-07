@@ -173,3 +173,33 @@ Wizards-Knicks : 115-112 au Garden, Davis 37-16 (25 avant la pause, 15 au 1er qu
 
 ### Lectures refusées
 - nba.com/news/hinkle-fieldhouse-to-host-emirates-nba-cup-2026-championship (validation non obtenue). WebSearch refusé par le proxy pour les requêtes limitées à apnews.com (3 recherches), refaites sans ce domaine.
+
+## 2026-12-07 13h20 (UTC 12h20)
+
+### À signaler au rédacteur
+- Attributions encore élargies (6e passage de suite) : contexte de l'échange Green-Murray attribué à « Shams Charania d'ESPN, cité par Hoops Rumors » alors qu'aucune des deux pages Hoops Rumors ne cite Charania ; moyennes de Wembanyama (30,9 pts, 12,6 rbds) attribuées à ESPN alors qu'elles viennent de l'AP (1er décembre), et rangs « 3e marqueur, 4e rebondeur » introuvables ; Udoka « selon le Houston Chronicle » (Basket USA ne nomme pas le Chronicle) ; Kevin Love : « reconnaît l'AP » alors que c'est Love qui sait que l'appel peut ne pas venir.
+- Sengun contre Phoenix : 13 rebonds (AP, feuille Basket USA) ; le texte de Basket USA dit 12, ne pas le reprendre (consigne du chef de projet, erreur revenue dans la brève MVP).
+- Portée des records : le +18,0 de Draymond Green est la meilleure marque d'un joueur de rotation depuis 2000 (NBA Advanced Stats), pas un « record de référence » général ; « défenseur le plus proche » ≠ « contesting ».
+
+vérifié jusqu'à : 2026-12-07T13:01
+
+9 textes vérifiés (1 grand format, portrait de Wembanyama, et 8 brèves ajoutés à 13h01), environ 190 faits, plus retenir (4 lignes exactes), vidéos (1 entrée : beIN Bwcs2T_mWAA, Suns-Rockets 110-121 le 6 décembre, titre « SUNS @ ROCKETS » dans videos/recentes.json, match et date conformes au récap AP/ESPN déjà vérifié) et diffuseurs (65, aucune nouvelle entrée ; Pacers-Heat beIN SPORTS 1 à 1h00 reconfirmé par Basket Session). Preuves : verif/preuves.json pas encore mis à jour pour les textes de 13h01 dans le dépôt (maj 07:52) ; vérification faite directement sur les sources.
+Sources ouvertes : TSN (Zach Kram, Wembanyama ; ESPN, Quenton Jackson), NBA.com (live quarts du 4 décembre, récap Mavericks, fiche joueur Wembanyama), ESPN (page NBA Cup), ADN (AP, 1er décembre), ABC News (AP, Kevin Love), Hoops Rumors (Fischer's Latest, Injury Notes Furphy/Powell/Harris, Central Notes, Raptors Notes, Curry, Dejounte Murray), Basket USA (Sengun MVP, Tobias Harris, MVP de la nuit 969444, Dallas 969498, défenseur du mois 968819), Parlons Basket (Shaq), Basket Session (programme du 7 décembre). Aucun site Sports Reference ouvert, aucun fichier stats/ lu.
+
+### Corrections
+- 2026-12-07-portrait-wembanyama-defense-hors-echelle : « Quand Wembanyama est le défenseur le plus proche … (au moins 2 000 tirs défendus) » → « Quand Wembanyama conteste un tir … (au moins 2 000 tirs contestés) » (Kram/TSN : « contesting », « shots contested »).
+- même texte : « Le record de référence, le +18,0 de Draymond Green » → « La meilleure marque d'une saison pour un joueur de rotation depuis 2000, le +18,0 de Draymond Green » (Kram : « top single-season net rating for any rotation player this century »).
+- même texte : « 30,9 points et 12,6 rebonds de moyenne, troisième marqueur et quatrième rebondeur de la ligue selon ESPN » → « tournait à 30,9 points et 12,6 rebonds de moyenne fin novembre, selon l'AP » (AP via ADN, 1er décembre ; rangs introuvables, NBA.com donne 31,4/12,2 au 5 décembre).
+- 2026-12-07-sengun-objectif-mvp : « 12 rebonds et 8 passes, selon Basket USA » → « 13 rebonds et 8 passes » (AP/ESPN, feuille Basket USA, déjà au site) ; Udoka « selon le Houston Chronicle cité par le même média » → « dans des propos relayés par le même média » ; lien Inside Basket (programme Prime Video, sans rapport avec le sujet) retiré des sources.
+- 2026-12-07-pelicans-green-option-mathurin : « un second tour de draft et un échange de seconds tours, selon Shams Charania d'ESPN, cité par Hoops Rumors » → « un second tour de draft (2033) et un échange de seconds tours (2032), selon Hoops Rumors » (Hoops Rumors, Fischer's Latest).
+- 2026-12-07-sixers-kevin-love-piste : « Il attend un appel qui, reconnaît l'AP, pourrait ne jamais venir » → « Il attend un appel dont il sait, selon l'AP, qu'il pourrait ne jamais venir » (AP : « He knows that call might not come »).
+
+### Retraits
+- Aucun.
+
+### Points confirmés notables
+Portrait : 4 tirs à 3 pts contrés contre Boston (le plus en un match depuis 1996-97), 3,9 contres contre 2,3 pour Turner, contreur n°1 chaque saison, premier DPOY unanime, tous les GM adverses (Kram) ; 6,7 % / 513 joueurs / Gobert 4,4 % ; 0,73 pt / 1 599 saisons ; +7 vs Minnesota, -2 vs Sacramento, 24 points, Collins 13,7 (CtG) ; +25,7 ; xRAPM 9,0, +3,8 sur Caruso, 1,5 ; DARKO après 22 ans ; 126-105, 40-10-7, 5e match à 40 pts et 5 contres (NBA.com) ; 78 contres en 20 matchs, 30 de plus que Clingan, 107,3 / 96,1, joueur et défenseur du mois à l'Ouest (Basket USA, 2 décembre) ; Dallas : 40 pts à 13/21 (ESPN), 11/13 LF, 13 dans le 2e et 17 dans le 3e, 63-48, 108-108, 129-122, zone 2-3 (NBA.com), Dusty May (Basket USA, Mavs.com), Harper 31, Gervin-Mitchell 1984 ; « Ça va être encore plus effrayant » (Prime Video via Basket USA) ; Shaq (Parlons Basket) ; modèle MVP Basket USA 1 Wembanyama, 2 Doncic, 3 Antetokounmpo, 5 Sengun ; Memphis jamais allé aussi loin (ESPN) ; demi-finale 21h30 ET, finale 11 décembre au Hinkle Fieldhouse.
+Brèves : Green option 36 M$, 24 ans, 18 mois avec Fears, Mathurin fasciite pied gauche, 15 décembre - 11 février ; Turner entorse MCL au moins 5 semaines, Poeltl, Lopez 9 M$ expirant ; Raptors (Grange/Sportsnet : Jackson-Davis cheville et IRM, Barnes genou droit à Houston, Kawhi genou) ; Love 38 ans, 5 All-Star, 15 669 pts, 9 712 rbds, titre 2016, Minnesota/Miami/Utah ; Harris (Orsborn, mollet gauche au camp, 34 ans, +30 M$ sur 2 ans, 13,3 pts en 63 matchs, ~60 matchs, Harper) ; Sengun 35 pts 15/25 8 pd, 22,7/9,1/7,2, 56 %/43 %, 18-5, 6 victoires, 20,4/8,9/6,2 en 72 matchs, chants MVP au 2e quart ; Bulls 6-5/2-8 (Cowley), Powell ischio droit depuis le 20 novembre, doubtful (Lorenzi), Wilson 4e choix main droite, Splitter, Buzelis ; Furphy (LCA droit en février, 14 pts à 7/7, 6 rbds, 2 pd en 14 min de 1re mi-temps, 2,3 M$, option 2,5 M$), Q. Jackson (fracture de Jones pied gauche, 10-12 semaines, Carlisle vendredi, 9,1/3,2/2,6, 21 sur 22), Oubre/Slawson/Walker (East/Forbes), Haliburton revenu mardi après 17 matchs ; programme : 4 matchs, horaires et diffuseurs exacts (Basket Session), Curry 9 matchs, 3-6, incertain, ~30 min, 30,6 pts en 28,8 min sur 9 matchs complets (Hoops Rumors), Barrett autorisé à l'entraînement (Sportsnet).
+
+### Lectures refusées
+- Aucune.
