@@ -129,3 +129,26 @@ Blocage : aucun changement (veille et publication non bloquées ; sujets Porzing
 Pour la vérification des faits (hors champ juridique) : Basket USA donne 12 rebonds à Sengun (13 au site, chiffre AP retenu par le chef de projet) et ne donne pas le score 121-110 ; « 5e rang du modèle MVP derrière Wembanyama, Doncic, Antetokounmpo et Jokic » non retrouvé dans l'article Sengun de Basket USA ; fiche Love : âge 38 ans et « a expliqué à l'AP » absents de la page Hoops Rumors (viennent sans doute de la page AP, non lue).
 Consignes du chef de projet appliquées : comparaison de forme élargie à ESPN (étude de Kram) en plus de Basket USA ; contrôle Rozier dans data.json et veille/file.json ; contrôle de la disparition des champs soir, classement et leaders (fait) ; contrôle oEmbed des vidéos tenté (refusé).
 Lectures refusées : oEmbed YouTube de Bwcs2T_mWAA (validation non obtenue).
+
+## 2026-12-07 23:35
+relu jusqu'à : 2026-12-07T22:35
+
+7 textes relus (7 fiches ajoutées à 22h35, aucun grand format : conforme à la consigne du lundi soir), briefing (retenir), liste videos (1 entrée, déjà contrôlée), diffuseurs, veille/file.json (41 pistes), pilotage/consignes.md.
+
+Contrôles : 2 citations, toutes deux de 10 mots au plus et attribuées avec le média (Mitchell « Kenny n'est pas le sujet » et Jokic, via Basket USA), une seule par brève ; rumeurs (Herb Jones, Naz Reid/Porzingis) attribuées et au conditionnel ; Porzingis seulement dans une rumeur d'échange, rien sur sa santé (conforme au sujet interdit) ; rien sur Rozier dans data.json (seul un lien Hoops Rumors ancien, déjà relu, contient le mot dans son adresse) ni dans veille/file.json ; blessures (Murray, McCollum, Veesaar, Dort, Gueye, Newell) au vocabulaire sportif et sourcées ; maladie de Cam Johnson annoncée par son entraîneur ; aucune affaire judiciaire, aucun mineur, rien sur la vie privée ; aucune cote (la page ESPN affiche une ligne de pari, non reprise), aucun opérateur. Comparaison de forme (8 pages ouvertes, toutes gratuites) : Hoops Rumors Nuggets, Plumlee et EuroLeague ; Basket USA Cavs et Jokic ; Parlons Basket Herb Jones et Naz Reid ; avant-match AP sur ESPN ; ClutchPoints (Siegel, 5 novembre).
+
+Corrections :
+- 2026-12-07-kings-liberent-plumlee : quoi et contexte suivant la brève de Hoops Rumors dans le même ordre (contrat non garanti « ne lui devra rien », Raynaud/Sabonis/Cardwell, 14 contrats et trois two-way) → réécrits avec un plan propre, faits gardés.
+- 2026-12-07-nba-europe-euroleague-accord-improbable : résumé détaillé d'un article exclusif de The Athletic (contenu payant) relayé par Hoops Rumors (contenu de la contre-proposition, licences A sans droit d'entrée, rencontres de Mark Tatum avec les clubs) → réduit à l'essentiel (confirmation par la NBA, doutes des dirigeants européens, horizon 2028-29 de Bueno) avec renvoi vers l'article ; ligne de chiffres « 12 clubs à licence A » retirée.
+- 2026-12-07-lakers-herb-jones-prix-baisse : fiche bâtie sur une seule page (Parlons Basket), reprise paragraphe par paragraphe → réécrite avec un plan propre, Siegel identifié comme insider de ClutchPoints, seconde source ajoutée (ClutchPoints, 5 novembre), rumeurs au conditionnel.
+Retraits : aucun. Vidéos retirées : aucune (Bwcs2T_mWAA présente dans videos/recentes.json, flux officiel « NBA Extra - beIN SPORTS France », titre « Résumé : SUNS @ ROCKETS… » ; oEmbed non retenté).
+
+Gardés sans correction : Cavaliers (Basket USA : plan, attaque et intertitres différents, une seule citation), Nuggets (ordre propre, deux sources), Naz Reid (deux sources, plan propre), Hawks-Celtics (avant-match AP réorganisé, analyse propre).
+
+Veille : rien à corriger (aucune phrase recopiée de plus de 10 mots, aucune source interdite, rien sur Rozier ni sur la vie privée ; « maladie » d'Ayton tirée du rapport officiel NBA). pilotage/consignes.md : rien à signaler.
+Blocage : aucun changement (veille et publication non bloquées ; sujets Porzingis et Rozier maintenus). Hoops Rumors : 1 reprise de forme sur 3 fiches ce soir (contre 5 sur 6 ce midi) ; pas de restriction de source, surveillance maintenue.
+
+À signaler au chef de projet : chaque fiche « rumeur » tirée de Parlons Basket doit nommer le média d'origine de l'insider et croiser une seconde source ; les exclusivités d'un média payant (The Athletic) se résument en 1 à 3 phrases avec renvoi au lien.
+Pour la vérification des faits (hors champ juridique) : « environ +14 pour le cinq de départ, selon Adelman » et « boité dans le troisième quart-temps » non retrouvés dans Hoops Rumors (qui dit que Durando l'a vu partir sans boiter) ; « Jamahl Mosley » présenté par Parlons Basket comme l'entraîneur de Jones (à vérifier).
+Consignes du chef de projet appliquées : comparaison de forme en priorité sur Hoops Rumors (3 fiches) ; contrôle Rozier dans data.json et veille/file.json ; vidéo vérifiée par le titre et la chaîne de videos/recentes.json ; aucun grand format lundi soir constaté.
+Lectures refusées : aucune.
