@@ -1,6 +1,53 @@
 {
- "maj": "2026-12-07T16:35",
+ "maj": "2026-12-07T21:55",
  "pistes": [
+  {
+   "id": "2026-12-07-curry-mathurin-out-pelicans-warriors",
+   "type": "actu",
+   "titre": "Curry attendu à La Nouvelle-Orléans, Mathurin forfait côté Pelicans",
+   "resume": "Stephen Curry est donné incertain pour le match de lundi chez les Pelicans, son retour visé après près d'un mois d'absence ; Bennedict Mathurin manquera la rencontre.",
+   "importance": 4,
+   "categories": [
+    "blessures",
+    "matchs"
+   ],
+   "equipes": [
+    "Golden State Warriors",
+    "New Orleans Pelicans"
+   ],
+   "joueurs": [
+    "Stephen Curry",
+    "Bennedict Mathurin"
+   ],
+   "faits": [
+    "Curry est absent depuis le 11 novembre (déchirure d'un oblique), il a voyagé avec l'équipe et son statut est « questionable » (CBS Sports)",
+    "Sa date cible était le 7 décembre à La Nouvelle-Orléans, sinon le 10 contre Denver à domicile (Anthony Slater, ESPN, article du 29 novembre)",
+    "Avant sa blessure : 27,8 points, 50 % au tir et 45,7 % à trois points de moyenne (ESPN)",
+    "Warriors 11-10 au bilan, seulement 2-8 à l'extérieur ; Pelicans 7-16, 4-9 à domicile (page du match, ESPN)",
+    "Mathurin est forfait pour un 2e match de suite (pied), retour possible jeudi contre Brooklyn (note RotoWire sur CBS Sports)",
+    "Jordan Poole et Jeremiah Fears devraient récupérer ses minutes (RotoWire, CBS Sports)"
+   ],
+   "sources": [
+    {
+     "nom": "ESPN (Anthony Slater)",
+     "url": "https://www.espn.com/nba/story/_/id/50640635/warriors-stephen-curry-targeting-december-7-return-oblique-injury-vs-pelicans",
+     "langue": "en"
+    },
+    {
+     "nom": "CBS Sports (Jack Maloney)",
+     "url": "https://www.cbssports.com/nba/news/stephen-curry-injury-return-golden-state-warriors/",
+     "langue": "en"
+    },
+    {
+     "nom": "CBS Sports (RotoWire)",
+     "url": "https://www.cbssports.com/fantasy/basketball/news/pelicans-bennedict-mathurin-ruled-out-for-monday/",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-07",
+   "vuLe": "2026-12-07T21:55"
+  },
   {
    "id": "2026-12-07-dossier-noms-du-15-decembre",
    "type": "dossier",
@@ -380,6 +427,48 @@
    "payant": false,
    "date": "2026-12-07",
    "vuLe": "2026-12-07T16:35"
+  },
+  {
+   "id": "2026-12-07-cup-hawks-celtics-effectifs-bilans",
+   "type": "actu",
+   "titre": "Demi-finale de Cup : Hawks diminués, Celtics sans blessé déclaré",
+   "resume": "Avant Hawks-Celtics mardi à Atlanta, les Hawks comptent plusieurs absents tandis que Boston n'a aucun joueur listé blessé ; les deux équipes s'étaient quittées sur un point d'écart fin novembre.",
+   "importance": 3,
+   "categories": [
+    "matchs",
+    "blessures"
+   ],
+   "equipes": [
+    "Atlanta Hawks",
+    "Boston Celtics"
+   ],
+   "joueurs": [
+    "Jayson Tatum",
+    "Jalen Johnson"
+   ],
+   "faits": [
+    "Match mardi 8 décembre à 19h00 heure de l'Est à la State Farm Arena (AP via ESPN Afrique)",
+    "Bilans : Celtics 15-8, Hawks 14-8 (AP via ESPN Afrique)",
+    "Précédent : Hawks 87, Celtics 86 le 28 novembre ; Jalen Johnson 24 points, Tatum 20 (AP via ESPN Afrique)",
+    "Absents Hawks : CJ McCollum (mollet), Henri Veesaar (saison terminée, ligament croisé), Mouhamed Gueye et Asa Newell ; Luguentz Dort incertain (épaule) (AP via ESPN Afrique)",
+    "Hawks 2es de la ligue aux rebonds offensifs (13,5 par match) ; Celtics 26,7 passes décisives par match (AP via ESPN Afrique)",
+    "Jaylen Brown est présenté comme blessé sans précision de gravité dans le bilan des quarts (CBS Sports)"
+   ],
+   "sources": [
+    {
+     "nom": "ESPN Afrique (AP / Data Skrive)",
+     "url": "https://africa.espn.com/nba/preview/_/gameId/401937079",
+     "langue": "en"
+    },
+    {
+     "nom": "CBS Sports",
+     "url": "https://www.cbssports.com/nba/news/nba-cup-quarterfinals-winner-and-losers-76ers-hawks/",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-07",
+   "vuLe": "2026-12-07T21:55"
   },
   {
    "id": "2026-12-06-analyse-banc-celtics",
@@ -904,7 +993,8 @@
     "Aucune source française lue ce lundi matin ne nomme la chaîne des demi-finales ni de la finale ; les pages « programme TV » de dicodusport ont refusé la lecture automatique",
     "Attention : la page « Programme TV » de Basket USA lue ce matin porte des jours de semaine qui ne correspondent pas au calendrier 2026 (12 décembre présenté comme un lundi) : ne pas l'utiliser (Basket USA)",
     "Rockets-Suns du 6 décembre était annoncé sur beIN SPORTS 2 à 21h30 (Basket USA, programme du soir)",
-    "Passage de 16h17 lundi : toujours aucune source française ouverte qui nomme la chaîne des demi-finales du 8 ni de la finale du 11 ; les programmes de dicodusport pour les nuits du 7 au 8 et du 8 au 9 ont refusé la lecture automatique (robots.txt) et aucun « Programme du soir » de Basket USA daté du 7 n'est encore sorti en recherche"
+    "Passage de 16h17 lundi : toujours aucune source française ouverte qui nomme la chaîne des demi-finales du 8 ni de la finale du 11 ; les programmes de dicodusport pour les nuits du 7 au 8 et du 8 au 9 ont refusé la lecture automatique (robots.txt) et aucun « Programme du soir » de Basket USA daté du 7 n'est encore sorti en recherche",
+    "Contrôle du 7 décembre au soir : aucun diffuseur français nommé pour les demi-finales du 8 ni la finale du 11 sur les pages Basket USA lues (la grille « programme TV » est périmée)"
    ],
    "sources": [
     {
@@ -925,7 +1015,7 @@
    ],
    "payant": false,
    "date": "2026-12-07",
-   "vuLe": "2026-12-07T16:35"
+   "vuLe": "2026-12-07T21:55"
   },
   {
    "id": "2026-12-07-nuggets-murray-cheville-rotation",
@@ -964,6 +1054,55 @@
    "payant": false,
    "date": "2026-12-07",
    "vuLe": "2026-12-07T16:35"
+  },
+  {
+   "id": "2026-12-07-videos-resumes-fr-veille",
+   "type": "video",
+   "titre": "Vidéos en français : Suns-Rockets en résumé, Lakers-Thunder seulement en extrait",
+   "resume": "Le résumé de Suns-Rockets existe sur NBA Extra beIN SPORTS ; pour Lakers-Thunder, Prime Video n'a publié qu'un extrait sur la perte de balle de Caruso, pas de résumé complet repéré.",
+   "importance": 2,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Phoenix Suns",
+    "Houston Rockets",
+    "Los Angeles Lakers",
+    "Oklahoma City Thunder"
+   ],
+   "joueurs": [
+    "Alperen Sengun",
+    "Alex Caruso"
+   ],
+   "faits": [
+    "Suns @ Rockets, 6 décembre : résumé de NBA Extra - beIN SPORTS France (flux officiel de la chaîne)",
+    "Lakers @ Thunder, 6 décembre : extrait de Prime Video Sport France, non complet (flux officiel)",
+    "Aucun résumé complet français de Lakers-Thunder trouvé hors de videos/recentes.json à ce passage (recherche YouTube)"
+   ],
+   "sources": [
+    {
+     "nom": "YouTube - NBA Extra - beIN SPORTS France",
+     "url": "https://www.youtube.com/watch?v=Bwcs2T_mWAA",
+     "langue": "fr"
+    },
+    {
+     "nom": "YouTube - Prime Video Sport France",
+     "url": "https://www.youtube.com/watch?v=QWZalYAGDHU",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "videos": [
+    {
+     "titre": "Résumé : SUNS @ ROCKETS, ŞENGÜN et BOOKER se livrent un DUEL XXL !",
+     "youtubeId": "Bwcs2T_mWAA",
+     "chaine": "NBA Extra - beIN SPORTS France",
+     "match": "Phoenix Suns @ Houston Rockets",
+     "date": "2026-12-06"
+    }
+   ],
+   "date": "2026-12-07",
+   "vuLe": "2026-12-07T21:55"
   },
   {
    "id": "2026-12-06-portrait-ausar-thompson",
@@ -1433,6 +1572,39 @@
    "payant": false,
    "date": "2026-12-07",
    "vuLe": "2026-12-07T16:35"
+  },
+  {
+   "id": "2026-12-07-kings-plumlee-coupe",
+   "type": "actu",
+   "titre": "Les Kings se séparent de Mason Plumlee",
+   "resume": "Sacramento libère le pivot vétéran signé en novembre au minimum, après deux apparitions seulement ; le retour de Maxime Raynaud explique en partie le choix.",
+   "importance": 1,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Sacramento Kings"
+   ],
+   "joueurs": [
+    "Mason Plumlee"
+   ],
+   "faits": [
+    "Plumlee (36 ans, 2,13 m, 14 saisons NBA) avait signé le 11 novembre un contrat d'un an au minimum non garanti (Hoops Rumors)",
+    "Il n'a joué que 9 minutes en 2 apparitions avec les Kings cette saison (Hoops Rumors)",
+    "Info donnée par les Kings et relayée par Marc Stein (The Stein Line), selon Hoops Rumors",
+    "Raynaud est revenu de son genou ; Sabonis et Dylan Cardwell restent au poste de pivot (Hoops Rumors)",
+    "Les Kings ont 14 contrats standards et leurs 3 places en two-way sont occupées (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors (Rory Maher)",
+     "url": "https://www.hoopsrumors.com/2026/12/kings-waive-mason-plumlee.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-07",
+   "vuLe": "2026-12-07T21:55"
   },
   {
    "id": "2026-12-06-nuggets-spencer-jones-cam-johnson",
