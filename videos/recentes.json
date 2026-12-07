@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-07T07:45Z",
+ "maj": "2026-12-07T11:42Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,16 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "QWZalYAGDHU",
+   "titre": "😱🏀 LA TERRIBLE PERTE DE BALLE D’ALEX CARUSO QUI OFFRE LA VICTOIRE AUX LAKERS ! 🔥",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-07T10:41:46+00:00",
+   "equipes": [
+    "Los Angeles Lakers"
+   ],
+   "url": "https://www.youtube.com/watch?v=QWZalYAGDHU"
+  },
   {
    "youtubeId": "Bwcs2T_mWAA",
    "titre": "Résumé : SUNS @ ROCKETS, ŞENGÜN et BOOKER se livrent un DUEL XXL !",
@@ -164,14 +174,6 @@
     "San Antonio Spurs"
    ],
    "url": "https://www.youtube.com/watch?v=MPKbBtC8oN8"
-  },
-  {
-   "youtubeId": "nCoVH08znjo",
-   "titre": "🇫🇷⚽ C'est Wemby ou Neymar ?",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-05T08:54:10+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=nCoVH08znjo"
   },
   {
    "youtubeId": "GdOriXM80y0",
