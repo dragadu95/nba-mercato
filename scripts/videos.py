@@ -1,0 +1,152 @@
+#!/usr/bin/env python3
+"""Vidéos NBA Mercato (proposition P3, validée par Frédéric le 7 décembre 2026).
+
+Lit les flux RSS publics et officiels de YouTube des deux chaînes autorisées par la charte
+(« Prime Video Sport France » et « NBA Extra - beIN SPORTS France ») et écrit videos/recentes.json :
+les vidéos publiées ces 10 derniers jours, avec l'identifiant, le titre, la chaîne (nom lu dans le flux)
+et la date de publication. Aucune IA, aucun identifiant deviné : tout vient du flux de la chaîne.
+Le rédacteur y choisit les résumés des matchs de la veille ; le juriste garde son contrôle oEmbed.
+Tourne dans GitHub Actions (.github/workflows/videos.yml).
+"""
+import datetime as dt
+import json
+import os
+import re
+import sys
+import time
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+
+OUT = "videos/recentes.json"
+UA = "Mozilla/5.0 (compatible; NBA-Mercato-videos/1.0; +https://github.com/dragadu95/nba-mercato)"
+JOURS = 10
+# Chaque chaîne : nom exact attendu, et comment retrouver son identifiant (UC…) :
+# une page de la chaîne, ou une vidéo dont la chaîne a déjà été vérifiée (oEmbed -> page de la chaîne).
+CHAINES = [
+    {"nom": "Prime Video Sport France", "video": "y_KCvIepzvw"},
+    {"nom": "NBA Extra - beIN SPORTS France", "page": "https://www.youtube.com/@nbaextra-beinsports"},
+]
+NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015",
+      "media": "http://search.yahoo.com/mrss/"}
+EQUIPES = {
+    "Atlanta Hawks": "hawks", "Boston Celtics": "celtics", "Brooklyn Nets": "nets", "Charlotte Hornets": "hornets",
+    "Chicago Bulls": "bulls", "Cleveland Cavaliers": "cavaliers|cavs", "Dallas Mavericks": "mavericks|mavs",
+    "Denver Nuggets": "nuggets", "Detroit Pistons": "pistons", "Golden State Warriors": "warriors",
+    "Houston Rockets": "rockets", "Indiana Pacers": "pacers", "LA Clippers": "clippers", "Los Angeles Lakers": "lakers",
+    "Memphis Grizzlies": "grizzlies", "Miami Heat": "heat", "Milwaukee Bucks": "bucks",
+    "Minnesota Timberwolves": "timberwolves|wolves", "New Orleans Pelicans": "pelicans", "New York Knicks": "knicks",
+    "Oklahoma City Thunder": "thunder", "Orlando Magic": "magic", "Philadelphia 76ers": "76ers|sixers",
+    "Phoenix Suns": "suns", "Portland Trail Blazers": "blazers|trail blazers", "Sacramento Kings": "kings",
+    "San Antonio Spurs": "spurs", "Toronto Raptors": "raptors", "Utah Jazz": "jazz", "Washington Wizards": "wizards",
+}
+
+
+def get(url, essais=3):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "fr-FR,fr;q=0.9",
+                                               "Cookie": "CONSENT=YES+1; SOCS=CAI"})
+    for i in range(essais):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return r.read().decode("utf-8", "replace")
+        except Exception as e:  # noqa: BLE001
+            print(f"  essai {i + 1} : {url} -> {e}", file=sys.stderr)
+            time.sleep(3 * (i + 1))
+    return None
+
+
+def id_chaine(c, connu):
+    if connu.get(c["nom"]):
+        return connu[c["nom"]]
+    page = c.get("page")
+    if not page and c.get("video"):
+        o = get("https://www.youtube.com/oembed?format=json&url=" +
+                urllib.parse.quote("https://www.youtube.com/watch?v=" + c["video"], safe=""))
+        if not o:
+            return None
+        o = json.loads(o)
+        if o.get("author_name") != c["nom"]:
+            print(f"  chaîne inattendue pour {c['video']} : {o.get('author_name')!r}", file=sys.stderr)
+            return None
+        page = o.get("author_url")
+        m = re.search(r"/channel/(UC[\w-]{22})", page or "")
+        if m:
+            return m.group(1)
+    h = get(page) if page else None
+    if not h:
+        return None
+    for motif in (r'<link rel="canonical" href="https://www\.youtube\.com/channel/(UC[\w-]{22})"',
+                  r'feeds/videos\.xml\?channel_id=(UC[\w-]{22})', r'"externalId":"(UC[\w-]{22})"',
+                  r'"channelId":"(UC[\w-]{22})"'):
+        m = re.search(motif, h)
+        if m:
+            return m.group(1)
+    return None
+
+
+def equipes(titre):
+    t = titre.lower()
+    return [n for n, mots in EQUIPES.items() if re.search(r"\b(" + mots + r")\b", t)]
+
+
+def main():
+    ancien = {}
+    if os.path.exists(OUT):
+        try:
+            ancien = json.load(open(OUT, encoding="utf-8"))
+        except Exception:  # noqa: BLE001
+            ancien = {}
+    connu = ancien.get("chaines", {})
+    limite = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=JOURS)
+    videos, chaines, erreurs = [], {}, []
+    for c in CHAINES:
+        cid = id_chaine(c, connu)
+        if not cid:
+            erreurs.append(f"identifiant introuvable pour {c['nom']}")
+            continue
+        flux = get(f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}")
+        if not flux:
+            erreurs.append(f"flux illisible pour {c['nom']}")
+            continue
+        racine = ET.fromstring(flux)
+        auteur = (racine.findtext("a:author/a:name", default="", namespaces=NS) or "").strip()
+        if auteur != c["nom"]:
+            erreurs.append(f"nom de chaîne inattendu : {auteur!r} au lieu de {c['nom']!r}")
+            continue
+        chaines[c["nom"]] = cid
+        for e in racine.findall("a:entry", NS):
+            vid = e.findtext("yt:videoId", default="", namespaces=NS)
+            titre = (e.findtext("a:title", default="", namespaces=NS) or "").strip()
+            pub = e.findtext("a:published", default="", namespaces=NS)
+            try:
+                quand = dt.datetime.fromisoformat(pub.replace("Z", "+00:00"))
+            except ValueError:
+                continue
+            if not re.fullmatch(r"[\w-]{11}", vid or "") or quand < limite:
+                continue
+            videos.append({"youtubeId": vid, "titre": titre, "chaine": auteur, "publie": pub,
+                           "equipes": equipes(titre), "url": f"https://www.youtube.com/watch?v={vid}"})
+    for nom, cid in connu.items():
+        chaines.setdefault(nom, cid)
+    if not videos and not chaines:
+        print("Aucune chaîne lisible : fichier inchangé.", file=sys.stderr)
+        print("\n".join(erreurs), file=sys.stderr)
+        return 1
+    videos.sort(key=lambda v: v["publie"], reverse=True)
+    sortie = {
+        "maj": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
+        "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
+        "chaines": chaines,
+        "erreurs": erreurs,
+        "videos": videos,
+    }
+    os.makedirs(os.path.dirname(OUT), exist_ok=True)
+    with open(OUT, "w", encoding="utf-8") as f:
+        json.dump(sortie, f, ensure_ascii=False, indent=1)
+        f.write("\n")
+    print(f"{len(videos)} vidéos, chaînes : {chaines}, erreurs : {erreurs}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
