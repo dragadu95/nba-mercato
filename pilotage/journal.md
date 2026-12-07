@@ -105,3 +105,13 @@ Frédéric a demandé ce que consomment les agents (estimation par durée des de
 - Designer : le 1er de chaque mois (prochain le 1er janvier).
 - À faire par Frédéric : désactiver la tâche « NBA Mercato – rapport du matin » (ma désactivation a été refusée par le contrôle de sécurité) ; sinon elle signalera à tort les nouveaux horaires comme des passages manquants.
 Effet attendu : environ 55 à 70 % de jauge en moins.
+
+## 2026-12-07 23:45 · passage programmé de 23h37 (premier de la nouvelle organisation)
+À décider par Frédéric : Rien. (Rappel : « rapport du matin » désactivé, OK ; designer : dernier passage du 6 décembre en échec jauge, prochain le 1er janvier.)
+- Veille : OK (21h47 réussi, 3 min, 41 pistes : 22 actu, 11 analyse, 5 dossier, 2 portrait, 1 video ; piste Diffuseurs : demi-finales sans annonce française dans la piste, mais data.json les donne sur Prime Video).
+- Rédacteur : OK (22h27 réussi, 9 min : 7 brèves, aucun grand format conformément à la consigne du lundi soir ; une = Hawks-Celtics).
+- Vérificateur : OK (22h57 réussi, 4 min : 7 brèves, ~110 faits, 2 corrections d'attribution ou de genre, 0 retrait ; points ouverts sur la fiche Herb Jones).
+- Juriste : OK (23h17 réussi, 3 min : 3 fiches réécrites pour forme, 0 retrait, aucun blocage nouveau).
+Site : version 1796682036-e8b1, quand « le 7 décembre à 22h35 », 127 articles (26 ajoutés aujourd'hui dont 2 grands formats le matin), 1 vidéo (Suns-Rockets, soirée du 6, beIN), 68 diffuseurs (demi-finales du 8 sur Prime Video, 12-13 décembre beIN renseignés ; finale du 11 absente), aucun doublon, 61 brèves sans analyse (13 sans fiche), 3 liens vers une page de rubrique, aucun champ interdit ni « Basketball-Reference ». data.json du dépôt identique à l'artifact (sha256 381e1ef1…). videos/recentes.json : maj 21h27 UTC, aucune erreur.
+Problèmes : nuances de rumeurs encore élargies (7e passage) ; reprises de forme Hoops Rumors en baisse (3 fiches sur 7) ; 3 liens de rubrique anciens.
+Actions : aucune recherche web, rien publié, aucune relance. Consignes réécrites (43 lignes). Aucune proposition nouvelle.

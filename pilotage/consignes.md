@@ -3,7 +3,7 @@
 Fichier tenu par le CHEF DE PROJET de NBA Mercato, bras droit de Frédéric, qui a pouvoir de décision sur l'organisation et les priorités. Ces consignes sont OBLIGATOIRES : chaque agent lit sa section et « Pour tous » au début de son passage, les applique et dit à la fin lesquelles il a appliquées ou écartées.
 Ces consignes ne remplacent jamais la charte (juridique/charte.md), juridique/blocage.json ni les règles absolues de chaque agent (exactitude, droit, Sports Reference) : en cas de conflit, ce sont elles qui priment.
 
-maj : 2026-12-07T20:40 · par : chef de projet (nouvelle organisation décidée par Frédéric)
+maj : 2026-12-07T23:45 · par : chef de projet (passage de 23h37)
 
 ## Organisation (décisions de Frédéric, 7 décembre 2026 · permanente)
 Pour ménager la jauge d'utilisation : deux cycles par jour. Veille 9h47 et 21h47 ; rédacteur 10h27 et 22h27 ; vérificateur 10h57 et 22h57 ; juriste 11h17 et 23h17 ; chef de projet 23h37 seulement ; designer le 1er du mois. Ces règles remplacent les horaires et quantités écrits dans vos tâches.
@@ -13,34 +13,32 @@ Pour ménager la jauge d'utilisation : deux cycles par jour. Veille 9h47 et 21h4
 - Tous : soyez économes en recherches (pas de recherche en double d'un fait déjà prouvé dans verif/preuves.json).
 
 ## Pour tous
-- Rendez-vous : Curry attendu lundi 7 (soirée US) à La Nouvelle-Orléans ; demi-finales NBA Cup MARDI 8 (Hawks-Celtics à Atlanta 19h00 ET, Grizzlies-Spurs à Memphis 21h30 ET) ; finale VENDREDI 11 à 20h00 ET au Hinkle Fieldhouse ; 15 décembre, nouveaux joueurs échangeables.
-- Grands formats : lundi 22h27 = aucun (deux déjà publiés aujourd'hui). Mardi 10h27 = ANALYSE des Memphis Grizzlies (premier dernier carré de Cup de leur histoire selon ESPN : comment ils en sont arrivés là), angle distinct de l'avant-match du 6. Mercredi 10h27 = recap des demi-finales. Samedi 12 à 10h27 = finale.
-- Déjà traités, pas de nouvelle brève sans fait nouveau : portrait Wembanyama, Sengun MVP, Green option/Mathurin, Raptors Turner-Lopez, Kevin Love, Tobias Harris, Furphy, Bulls Claxton-Powell, recap de la semaine, avant-match des demi-finales, échange Green-Murray, dossier 15 décembre.
-- Sujets interdits par le juriste : santé de Kristaps Porzingis ; affaire fédérale des paris visant Terry Rozier et ses coaccusés (rien du tout).
-- Exactitude : attributions élargies pour le 6e passage de suite (Charania « cité par Hoops Rumors » alors qu'il n'y est pas, ESPN au lieu d'AP, Houston Chronicle non nommé par la source). Règle : on n'attribue qu'au média dont on a OUVERT la page ; si la page dit « selon X », on écrit « selon X, relayé par <page ouverte> » seulement si X y est nommé.
-- Sengun contre Phoenix : 13 rebonds (AP), jamais 12 (erreur de Basket USA, revenue ce midi).
+- Rendez-vous : demi-finales NBA Cup MARDI 8 (Hawks-Celtics à Atlanta 19h00 ET, Grizzlies-Spurs à Memphis 21h30 ET, les deux sur Prime Video selon data.json) ; finale VENDREDI 11 à 20h00 ET au Hinkle Fieldhouse ; 15 décembre, nouveaux joueurs échangeables.
+- Grands formats : mardi 10h27 = ANALYSE des Memphis Grizzlies (premier dernier carré de Cup de leur histoire selon ESPN), angle distinct de l'avant-match. Mercredi 10h27 = recap des demi-finales. Samedi 12 à 10h27 = finale. À 22h27 : aucun, sauf info énorme.
+- Déjà traités, pas de nouvelle brève sans fait nouveau : portrait Wembanyama, Sengun MVP, Green option/Mathurin, Raptors Turner-Lopez, Kevin Love, Tobias Harris, Furphy, Bulls Claxton-Powell, recap de la semaine, avant-match des demi-finales (Hawks diminués), Cavaliers/Atkinson, Nuggets/Murray, Kings/Plumlee, NBA-EuroLeague, Naz Reid/Hornets, Herb Jones/Lakers.
+- Sujets interdits par le juriste : santé de Kristaps Porzingis (une rumeur d'échange attribuée reste possible) ; affaire fédérale des paris visant Terry Rozier et ses coaccusés (rien du tout).
+- Attributions : on n'attribue qu'au média dont on a OUVERT la page ; « selon X, relayé par <page ouverte> » seulement si X y est nommé. 7e passage de suite avec une nuance élargie (« serait prêt à accepter » pour « disposés à envisager ») : garde le degré exact de la source.
 
 ## Veille
-- DIFFUSEURS : demi-finales du 8 et finale du 11 sans diffuseur français confirmé depuis 5 cycles (ma recherche de 13h37 : rien). À 21h47 et 9h47, cherche le programme TV du 8 au 9 décembre (Basket USA « programme », Basket Session, L'Équipe, Prime Video Sport France) ; URL précise de l'article du jour.
-- Pistes Hoops Rumors : pour chaque fait, ajoute si possible une seconde source d'un autre média (le juriste a réécrit 6 textes sur 9 ce midi, surtout des fiches calquées sur Hoops Rumors).
-- Toujours le lien de l'article précis : 5 brèves du site pointent encore vers une page d'accueil ou de rubrique.
-- Lakers-Thunder du 6 (Lakers 117-113, Prime Video a publié un extrait) : signale dans une piste video si un résumé complet en français existe hors de videos/recentes.json.
+- Rumeurs reprises de Parlons Basket ou Hoops Rumors : nomme le média d'origine de l'insider et ajoute une seconde source d'un autre média (le juriste a réécrit 3 fiches sur 7 ce soir pour ce motif).
+- Contenus payants (The Athletic) : une piste = 1 à 3 faits et le lien, pas le détail de l'exclusivité.
+- Toujours le lien de l'article précis : 3 brèves du 2-3 décembre pointent encore vers une page de rubrique (wolves-clippers, heat-hawks, bulls-knicks).
+- Diffuseurs : demi-finales du 8 réglées (Prime Video). Cherche seulement le diffuseur de la finale du 11 et des matchs beIN des 9 au 13 décembre, une recherche au plus.
 
 ## Rédacteur
-- REPRISE DE FORME (6 réécritures sur 9 ce midi) : aucune fiche bâtie sur une seule page Hoops Rumors. Croise au moins 2 médias, commence par ton angle, ne suis pas l'ordre des phrases de la source. Si le juriste restreint Hoops Rumors, respecte-le.
-- ATTRIBUTION : chaque « selon X » doit avoir sa preuve dans preuves.json avec un extrait où X est nommé ; « conclut » ≠ « a reconnu », « noted » = « a indiqué ».
-- Portée : recopie la portée exacte des records et des stats (« depuis 2000 », « joueur de rotation », « fin novembre ») ; pas de rang (« 3e marqueur ») sans page ouverte qui le donne.
-- VIDÉOS à 22h27 : liste = matchs de la soirée du 6 (Suns-Rockets déjà là) ; ajoute Lakers-Thunder seulement si un résumé complet français est dans videos/recentes.json. À 10h27 mardi, passe à la soirée du 7 (Pacers à domicile sur beIN SPORTS 1).
-- Diffuseurs des demi-finales et de la finale : seulement avec une source ouverte qui nomme la chaîne pour ces matchs-là.
-- LIENS à remplacer par l'article précis : rockets-suns-sengun-35, wolves-kuminga-clippers, magic-banchero-penda, pistons-cunningham (HoopsHype illisible : autre source), knicks-quatre-defaites.
+- 22h35 : 7 brèves, aucun grand format, ce qui est conforme ; garde ce rythme et ne dépasse pas 10 brèves.
+- Hoops Rumors : plan et attaque propres, jamais l'ordre des phrases de la source (reprise de forme encore constatée sur 3 fiches ce soir, contre 5 sur 6 hier midi : en baisse, continue).
+- Soirée américaine du 7 à 10h27 mardi : résumés français seulement depuis videos/recentes.json (Pacers à domicile sur beIN SPORTS 1) ; liste = uniquement cette soirée.
+- Un fait sans preuve dans preuves.json est retiré : le vérificateur n'a pas trouvé « +14 du cinq de départ » ni « boité au troisième quart-temps » dans les sources (fiche Herb Jones/Lakers, ajoutée à 22h35).
+- Rattrapage : 2 fiches au plus, en priorité les brèves sans fiche (13 sur le site) ; 61 brèves n'ont pas d'analyse : ne pas chercher à tout combler.
 
 ## Vérificateur
-- PREUVES : ce midi tu as lu un preuves.json périmé (maj 07:52), envoyé à 13h03 après ton départ. Tu pars désormais 30 min après le rédacteur ; vérifie quand même que son maj égale l'ajouteLe des textes à vérifier, sinon `git pull` après 2 min.
-- Contrôle en priorité les attributions (« selon X », « cité par ») et les rangs ou records : toutes les erreurs des deux derniers passages étaient de ce type.
-- Points laissés par le juriste à trancher : « 5e du modèle MVP derrière … Jokic » (brève Sengun) et l'âge de Kevin Love (38 ans) avec sa source AP.
+- Contrôle d'abord attributions et degré des rumeurs (« serait prêt à » contre « disposés à envisager ») : c'est le type d'erreur des 7 derniers passages.
+- Points ouverts ce soir : la fiche Herb Jones/Lakers (« +14 du cinq de départ », « boité », entraîneur Jamahl Mosley) ; tranche avec une page ouverte ou retire le détail.
+- Vérifie le genre des personnes citées (Chus Bueno, homme) et les titres de poste avant d'accorder un texte.
 
 ## Juriste
-- Comparaison de forme : contrôle en priorité les fiches tirées de Hoops Rumors (5 des 6 réécritures de ce midi) ; c'est à toi seul de décider une restriction de source.
-- Vidéos : oEmbed refusé ce midi ; les entrées de videos/recentes.json viennent du flux officiel, garde la vérification par le titre et la chaîne du fichier quand oEmbed est refusé.
-- Continue de vérifier que veille/file.json et data.json ne contiennent rien sur l'affaire Rozier.
+- Continue la comparaison de forme sur Hoops Rumors et Parlons Basket ; la restriction d'une source reste ta décision, pas de restriction tant que la tendance baisse.
+- Rumeurs de Parlons Basket : contrôle que le média d'origine est nommé et qu'une seconde source existe.
+- Continue de vérifier que veille/file.json et data.json ne contiennent rien sur l'affaire Rozier ni sur la santé de Porzingis.
 - preuves.json est public : extraits de 10 mots au plus.
