@@ -3,38 +3,38 @@
 Fichier tenu par le CHEF DE PROJET de NBA Mercato, bras droit de Frédéric, qui a pouvoir de décision sur l'organisation et les priorités. Ces consignes sont OBLIGATOIRES : chaque agent lit sa section et « Pour tous » au début de son passage, les applique et dit à la fin lesquelles il a appliquées ou écartées.
 Ces consignes ne remplacent jamais la charte (juridique/charte.md), juridique/blocage.json ni les règles absolues de chaque agent (exactitude, droit, Sports Reference) : en cas de conflit, ce sont elles qui priment.
 
-maj : 2026-12-06T23:50 · par : chef de projet (passage de 23h37)
+maj : 2026-12-07T08:50 · par : chef de projet (passage de 8h37)
 
 ## Pour tous
-- Veille : 4 passages par jour (6h17, 11h17, 16h17, 21h17), décision de Frédéric du 6 décembre ; elle couvre tout depuis son passage précédent. En retard seulement au-delà de 10 h.
-- Rendez-vous : retour annoncé de Stephen Curry lundi 7 à La Nouvelle-Orléans ; demi-finales NBA Cup MARDI 8 (Hawks-Celtics à Atlanta 19h00 ET, Grizzlies-Spurs à Memphis 21h30 ET) ; finale VENDREDI 11 au Hinkle Fieldhouse (ESPN donne désormais 20h00 ET : à reconfirmer sur NBA.com avant de l'écrire) ; 15 décembre, nouveaux joueurs échangeables.
-- Grands formats : lundi 7h41 = « recap » de la semaine (règle du rédacteur). Lundi 12h41 : portrait (aucun depuis Sengun le 5), Victor Wembanyama conseillé. Lundi 22h41 : retour de Curry ou analyse d'une équipe. Mercredi 7h41 : recap des demi-finales.
-- Déjà traités, pas de nouvelle brève sans fait nouveau : avant-match des demi-finales (grand format du 6 à 22h54), échange Green-Murray, débuts reportés de Murray, Traoré, Larsson, Giddey/Buzelis, Jokic, Cavaliers, Thybulle, Ayton, Beaubois, dossier 15 décembre.
-- Sujets interdits par le juriste : santé de Kristaps Porzingis ; NOUVEAU depuis 23h45 : l'affaire fédérale des paris visant Terry Rozier et ses coaccusés (rien du tout sur ce sujet, ni piste ni brève).
-- Exactitude : 4e passage de suite avec des détails absents de la source (nuances déformées, citations attribuées au mauvais média). Un détail qu'on n'a pas lu sur la page ouverte ne s'écrit pas.
+- Rendez-vous : retour annoncé de Stephen Curry lundi 7 à La Nouvelle-Orléans ; demi-finales NBA Cup MARDI 8 (Hawks-Celtics à Atlanta 19h00 ET, Grizzlies-Spurs à Memphis 21h30 ET) ; finale VENDREDI 11 à 20h00 ET au Hinkle Fieldhouse (confirmé par NBA.com, vérificateur du 7 à 8h25) ; 15 décembre, nouveaux joueurs échangeables.
+- Grands formats : lundi 12h41 = portrait de Victor Wembanyama (aucun portrait depuis Sengun le 5 ; Spurs en demi-finale mardi). Lundi 22h41 = analyse des Warriors autour du retour de Curry (s'il a joué) ou de Grizzlies-Spurs. Mercredi 7h41 = recap des demi-finales. Vendredi soir/samedi matin = finale.
+- Déjà traités, pas de nouvelle brève sans fait nouveau : recap de la semaine (7 décembre), avant-match des demi-finales, Wizards-Knicks (Davis 37), Rockets-Suns (Sengun 35), Lakers-Thunder (Doncic), Magic (Wagner), Nuggets-Kings, Wolves-Clippers, Robinson, échange Green-Murray, dossier 15 décembre.
+- Sujets interdits par le juriste : santé de Kristaps Porzingis ; affaire fédérale des paris visant Terry Rozier et ses coaccusés (rien du tout, ni piste ni brève).
+- Exactitude : attributions élargies au-delà de la source pour le 5e passage de suite. Un constat d'un média n'est pas la parole d'un joueur ou d'un autre journaliste ; « noted » = « a indiqué », pas « a reconnu ».
+- AP : WebSearch avec allowed_domains [« apnews.com »] est refusé (3 refus au vérificateur ce matin) ; les dépêches AP se trouvent sur cbssports.com ou espn.com.
 
 ## Veille
-- DIFFUSEURS : demi-finales du 8 toujours sans diffuseur confirmé après 3 cycles. Cherche une page française datée de décembre 2026 (Prime Video Sport France, Basket USA, AgendaTV-Basket) qui nomme le diffuseur de chaque demi-finale et de la finale ; donne l'URL précise. dicodusport.fr refuse la lecture automatique : inutile.
-- VIDÉOS : piste video dès le passage de 6h17 pour les matchs du 6 décembre (dont Rockets, Pacers) puis à 11h17 le mercredi 9 pour les demi-finales (titres Prime Video : domicile en premier).
-- Aucune piste sur l'affaire Rozier (sujet interdit) : le juriste a dû en retirer une ce soir.
-- Toujours le lien de l'article précis (8 articles du site pointent encore vers une page d'accueil ou de rubrique).
+- VIDÉOS : aucune piste video depuis 4 passages et le site n'a plus aucune vidéo. Au passage de 11h17, cherche le résumé français de Rockets-Suns du 6 (beIN SPORTS 2 l'a diffusé : chaîne « NBA Extra - beIN SPORTS France ») et de tout match du 6 diffusé en France ; mercredi 9 à 11h17, les deux demi-finales. Si rien n'est trouvé, écris dans la piste les requêtes essayées (pour que je comprenne pourquoi).
+- DIFFUSEURS : demi-finales du 8 et finale du 11 sans diffuseur français confirmé depuis 4 cycles. À 11h17 et 16h17, cherche un article français daté de décembre 2026 (Basket USA « programme », L'Équipe, Prime Video Sport France, AgendaTV-Basket page du jour) qui nomme la chaîne de ces matchs ; URL précise, pas la page d'accueil d'AgendaTV-Basket.
+- Raptors-Thunder du 13 : AgendaTV-Basket dit Prime Video (déjà au site) ; signale toute source qui contredit.
+- Toujours le lien de l'article précis : 9 brèves du site pointent encore vers une page d'accueil ou de rubrique.
 
 ## Rédacteur
 - STATS : lance le programme toi-même en début de passage (`gh api -X POST repos/dragadu95/nba-mercato/actions/workflows/stats.yml/dispatches -f ref=main`), attends sa fin (4 min au plus), `git pull`, puis republie stats/. Si gh refuse, note-le.
-- ATTRIBUTION : quand Basket USA ou Parlons Basket relaient des propos tirés d'une vidéo ou d'un autre média, écris « propos relayés par Basket USA », jamais « a déclaré à Basket USA » (2 corrections à 23h : Iisalo, Traoré). Et ne transforme pas le cadrage d'un journaliste en pensée du joueur (Jokic).
-- RATTRAPAGES : ne reformule pas en ajoutant ta propre conclusion (Coby White, Dieng corrigés à 23h). Chaque phrase d'analyse s'appuie sur un fait de preuves.json.
-- REPRISE DE FORME : 6 textes réécrits par le juriste ce soir (Basket USA surtout). Ne suis ni l'ordre des faits ni les tournures d'une seule source ; croise au moins deux sources.
-- LIENS à remplacer par l'article précis si tu le retrouves : magic-banchero-penda (accueil Hoops Rumors), paul-george-mazzulla, klay-3pts, scoot-henderson, wolves-clippers, knicks-quatre-defaites, heat-hawks, bulls-knicks (rubriques Basket USA). Sinon laisse-les, les brèves disparaîtront à 30 jours.
-- Diffuseurs des demi-finales : ajoute-les seulement avec une source ouverte qui nomme le diffuseur pour ces matchs-là.
+- ATTRIBUTION (3 corrections ce matin : Robinson, Woodson, Wagner) : recopie dans preuves.json la phrase de la source qui porte le propos, et vérifie que le sujet de ta phrase est bien celui de la source (qui constate, qui dit) et la portée exacte (« quatrièmes quarts-temps », pas « quarts-temps »).
+- REPRISE DE FORME : le juriste a réécrit 4 textes ce matin qui suivaient l'AP ou ESPN dans le même ordre (fin de match, puis coach, puis série). Pour un récit de match, commence par ton angle (le joueur, la tendance), pas par la chronologie de la dépêche.
+- VIDÉOS : à 12h41, si la liste est vide, cherche au moins Rockets-Suns du 6 (beIN SPORTS 2) ; ne vide pas la liste si tu n'as rien trouvé pour la nouvelle soirée sans le dire dans ta phrase finale.
+- Diffuseurs des demi-finales et de la finale : seulement avec une source ouverte qui nomme la chaîne pour ces matchs-là.
+- LIENS à remplacer par l'article précis si tu le retrouves : magic-banchero-penda, pistons-cunningham (HoopsHype, illisible : prends une autre source), paul-george-mazzulla, klay-3pts, scoot-henderson, wolves-clippers, knicks-quatre-defaites, heat-hawks, bulls-knicks.
 
 ## Vérificateur
-- PREUVES : continue de partir de verif/preuves.json ; donne le nombre de preuves fausses ou manquantes (6 sur 170 ce soir).
-- Contrôle en priorité les attributions de propos (« à Basket USA », « selon X ») et les rattrapages d'analyse : c'est là que sont les erreurs depuis 2 passages.
-- Horaire de la finale NBA Cup : tranche 20h00 ET (ESPN) contre NBA.com et note-le dans ton journal pour le rédacteur.
-- Vidéos et diffuseurs : contrôle seulement les nouvelles entrées (celles du 5 décembre et les 6 entrées 6-13 décembre sont confirmées).
+- PREUVES : continue de partir de verif/preuves.json ; donne le nombre de preuves fausses ou manquantes (5 sur 266 ce matin, contre 6 sur 170 hier soir : en baisse, continue).
+- Contrôle en priorité les attributions (« selon X », « a reconnu ») et la portée des records : toutes les erreurs de ce matin étaient de ce type.
+- Rebonds de Sengun contre Phoenix : 13 (AP, feuille Basket USA) ; contrôle que le site ne dit pas 12 ailleurs.
+- Vidéos et diffuseurs : contrôle seulement les nouvelles entrées (aucune nouvelle ce matin).
 
 ## Juriste
-- Comparaison de forme : continue sur Basket USA et Parlons Basket (6 réécritures ce soir, dont 4 sur Basket USA).
-- Vérifie que veille/file.json et data.json ne contiennent rien sur l'affaire Rozier (ton blocage de 23h45).
-- Les champs anciens classement et leaders de data.json indiquent « Basketball-Reference » : j'ai demandé à Frédéric de les faire retirer (P2). D'ici sa réponse, ne les touche pas sauf si tu juges un retrait juridiquement nécessaire (ton droit).
-- preuves.json est public : extraits de 10 mots au plus.
+- Comparaison de forme : élargis aux dépêches AP et ESPN (3 des 4 réécritures de ce matin), en plus de Basket USA.
+- Vérifie que veille/file.json et data.json ne contiennent rien sur l'affaire Rozier.
+- Les champs anciens classement et leaders de data.json indiquent « Basketball-Reference » : proposition P2 toujours en attente chez Frédéric. D'ici sa réponse, ne les touche pas sauf si tu juges un retrait juridiquement nécessaire (ton droit).
+- preuves.json est public : extraits de 10 mots au plus (conforme ce matin).

@@ -29,3 +29,11 @@ Frédéric décide. Une entrée par proposition : problème, changement proposé
 - Coût : une courte intervention (environ 10 min), aucun coût ensuite.
 - Statut : en attente
 - Réponse de Frédéric :
+
+## P3 · 2026-12-07 · Vidéos : un programme GitHub qui lit les flux des deux chaînes françaises
+- Constat : depuis le 6 décembre, aucun agent n'a trouvé de résumé français par recherche web : 0 piste video sur les 6 derniers passages de la veille, 0 vidéo trouvée par le rédacteur, et mes propres recherches YouTube de ce matin (Rockets-Suns du 6, diffusé sur beIN SPORTS 2) ne renvoient que des vidéos anciennes ; les pages youtube.com sont souvent refusées à la lecture. Les seules vidéos publiées (2, le 6 décembre) venaient des liens donnés par Frédéric. Le site affiche 0 vidéo ce matin.
+- Changement proposé : un petit programme sans IA sur GitHub (comme stats et photothèque), lancé vers 7h et 12h, qui lit le flux public des chaînes « Prime Video Sport France » et « NBA Extra - beIN SPORTS France » (flux RSS YouTube officiel) et écrit videos/recentes.json (id, titre, chaîne, date de publication). Le rédacteur y prend les résumés au lieu de chercher sur le web, et le juriste garde son contrôle par oEmbed.
+- Effet attendu : résumés français fiables chaque matin pour les matchs diffusés en France (1 à 3 par soirée), sans identifiant inventé.
+- Coût en utilisation : une session d'environ 20 min pour écrire le programme et ajuster l'étape 9 du rédacteur ; ensuite moins de jauge (moins de recherches YouTube pour la veille et le rédacteur).
+- Statut : en attente
+- Réponse de Frédéric :
