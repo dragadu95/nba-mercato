@@ -1,111 +1,6 @@
 {
- "maj": "2026-12-07T11:40",
+ "maj": "2026-12-07T16:35",
  "pistes": [
-  {
-   "id": "2026-12-07-curry-retour-pelicans-lundi",
-   "type": "actu",
-   "titre": "Stephen Curry attendu ce lundi à La Nouvelle-Orléans, autour de 30 minutes",
-   "resume": "Les Warriors comptent sur le retour de Curry face aux Pelicans après neuf matchs d'absence (déchirure de l'oblique) ; il est officiellement incertain et serait limité à environ 30 minutes.",
-   "importance": 4,
-   "categories": [
-    "blessures",
-    "matchs"
-   ],
-   "equipes": [
-    "Golden State Warriors",
-    "New Orleans Pelicans"
-   ],
-   "joueurs": [
-    "Stephen Curry",
-    "Jalen Green"
-   ],
-   "faits": [
-    "Retour attendu lundi 7 décembre face aux Pelicans, selon Shams Charania (ESPN) ; Steve Kerr l'annonce incertain (ESPN)",
-    "Blessé le 11 novembre à Houston (déchirure d'un muscle oblique de l'abdomen), neuf matchs manqués, bilan de 3-6 sans lui (ESPN)",
-    "Limite d'environ 30 minutes, selon Nick Friedell de The Athletic (Hoops Rumors) et Luca Evans du San Francisco Chronicle (CBS Sports)",
-    "Golden State : 11-10, 9e de l'Ouest, six des sept prochains matchs à l'extérieur (ESPN)",
-    "Avant sa blessure : 30,6 points en 28,8 minutes sur neuf matchs complets (Hoops Rumors) ; ESPN donne 27,3 points de moyenne",
-    "Pas de matchs deux soirs de suite avant les 22 et 23 décembre, selon Anthony Slater (Hoops Rumors)",
-    "En face, Jalen Green devait faire ses débuts avec les Pelicans (Basket USA)"
-   ],
-   "sources": [
-    {
-     "nom": "ESPN",
-     "url": "https://www.espn.com/nba/story/_/id/50695591/sources-warriors-expect-stephen-curry-back-vs-pelicans",
-     "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/warriors-stephen-curry-expected-to-return-on-monday.html",
-     "langue": "en"
-    },
-    {
-     "nom": "CBS Sports",
-     "url": "https://www.cbssports.com/fantasy/basketball/news/warriors-stephen-curry-questionable-for-monday-542453/",
-     "langue": "en"
-    },
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/969645/stephen-curry-pret-a-remettre-les-warriors-sur-les-rails/",
-     "langue": "fr"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-07",
-   "vuLe": "2026-12-07T06:50"
-  },
-  {
-   "id": "2026-12-07-portrait-wembanyama-defense",
-   "type": "portrait",
-   "titre": "Victor Wembanyama, une défense hors normes avant la demi-finale de NBA Cup",
-   "resume": "Meilleur contreur de la ligue à 3,9 contres par match et 30,9 points de moyenne, Wembanyama affiche des chiffres défensifs inédits, à la veille de la demi-finale à Memphis.",
-   "angle": "Portrait conseillé par le chef de projet pour lundi 12h41 : pourquoi les chiffres défensifs de Wembanyama cette saison sortent de toutes les échelles, et ce que ça change pour les Spurs en Cup.",
-   "importance": 4,
-   "categories": [
-    "francais"
-   ],
-   "equipes": [
-    "San Antonio Spurs"
-   ],
-   "joueurs": [
-    "Victor Wembanyama",
-    "Dylan Harper"
-   ],
-   "faits": [
-    "3,9 contres par match, loin devant Myles Turner (2,3) ; il a été meilleur contreur à chaque saison de sa carrière (ESPN, Zach Kram, 1er décembre)",
-    "Défense des Spurs meilleure de 24 points sur 100 possessions avec lui sur le terrain ; net rating de +25,7, au-dessus du record de Draymond Green (+18,0) (ESPN, Zach Kram)",
-    "Quatre tirs à 3 points contrés face à Boston, un record depuis 1996-97 ; premier DPOY unanime la saison dernière (ESPN, Zach Kram)",
-    "30,9 points et 12,6 rebonds par match sur 20 matchs, 53,6 % au tir (ESPN, fiche joueur)",
-    "40 points, 10 rebonds, 7 contres contre Boston le 29 novembre : son 5e match à 40 points et 5 contres (NBA.com)",
-    "Quart de finale de Cup : 40 points face à Dallas (129-122), Harper 31 ; premier duo des Spurs à 30 points ou plus deux matchs de suite depuis Gervin et Mitchell en 1984 (NBA.com)",
-    "Demi-finale mardi 8 décembre à Memphis à 21h30 ET (NBA.com, Starting 5)"
-   ],
-   "sources": [
-    {
-     "nom": "ESPN",
-     "url": "https://espn.com/nba/story/_/id/50598680/victor-wembanyama-defense-best-ever-spurs",
-     "langue": "en"
-    },
-    {
-     "nom": "ESPN (fiche)",
-     "url": "https://www.espn.com/nba/player/_/id/5104157/victor-wembanyama",
-     "langue": "en"
-    },
-    {
-     "nom": "NBA.com",
-     "url": "https://www.nba.com/news/emirates-nba-cup-2026-live-updates-quarterfinals-december-4",
-     "langue": "en"
-    },
-    {
-     "nom": "NBA.com",
-     "url": "https://www.nba.com/news/starting-5-december-6-2026",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-07",
-   "vuLe": "2026-12-07T06:50"
-  },
   {
    "id": "2026-12-07-dossier-noms-du-15-decembre",
    "type": "dossier",
@@ -208,118 +103,6 @@
    "vuLe": "2026-12-07T11:40"
   },
   {
-   "id": "2026-12-07-fischer-green-option-mathurin-raptors",
-   "type": "actu",
-   "titre": "Mercato : Jalen Green vers son option, Mathurin sur le marché, Toronto cherche un pivot",
-   "resume": "Selon Jake Fischer (The Stein Line), Jalen Green devrait activer son option à 36 M$, Bennedict Mathurin deviendrait un candidat à l'échange et Toronto s'intéresse aux pivots Myles Turner et Brook Lopez.",
-   "importance": 3,
-   "categories": [
-    "mercato"
-   ],
-   "equipes": [
-    "New Orleans Pelicans",
-    "Toronto Raptors",
-    "Milwaukee Bucks",
-    "LA Clippers",
-    "Philadelphia 76ers",
-    "Golden State Warriors"
-   ],
-   "joueurs": [
-    "Jalen Green",
-    "Bennedict Mathurin",
-    "Myles Turner",
-    "Brook Lopez",
-    "Jakob Poeltl",
-    "Kevin Love"
-   ],
-   "faits": [
-    "Rumeur : Jalen Green (24 ans) serait bien parti pour activer son option de joueur à 36 M$ l'été prochain, ce qui fixerait le duo Green-Jeremiah Fears pour au moins 18 mois, selon Jake Fischer de The Stein Line (Hoops Rumors)",
-    "Rumeur : Bennedict Mathurin, en retour d'une aponévrosite plantaire gauche, serait un candidat à l'échange entre le 15 décembre et la date limite du 11 février, selon Jake Fischer (Hoops Rumors)",
-    "Rumeur : Toronto avait Myles Turner sur sa liste avant son entorse du ligament latéral interne (au moins cinq semaines d'absence) ; Fischer juge qu'un échange Turner-Poeltl, deux contrats jugés négatifs, pourrait arranger les deux équipes (Hoops Rumors)",
-    "Rumeur : les Raptors s'intéressent aussi à Brook Lopez (Clippers), contrat de 9 M$ qui expire, attendu parmi les noms en vue avant la date limite, selon Fischer (Hoops Rumors)",
-    "Rumeur : Philadelphie a été reliée à Kevin Love, sans contrat depuis juillet et qui s'est dit « semi-retraité » mais ouvert aux offres à l'AP, selon Fischer (Hoops Rumors)",
-    "Rumeur : Golden State préférerait échanger le salaire de Porzingis contre des contrats courts pour garder de la marge l'été prochain, selon Fischer (Hoops Rumors)",
-    "Les Pelicans ont cédé deux seconds tours (2033 et un échange de second tour 2032) dans l'échange Green-Murray (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-green-mathurin-turner-lopez-love-warriors.html",
-     "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors (Love)",
-     "url": "https://www.hoopsrumors.com/2026/12/kevin-love-semi-retired-but-open-to-nba-offers.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-07",
-   "vuLe": "2026-12-07T11:40"
-  },
-  {
-   "id": "2026-12-07-programme-lundi-curry-heat-pacers",
-   "type": "actu",
-   "titre": "Lundi soir : retour de Curry, Heat-Pacers et Hornets-Raptors au programme",
-   "resume": "La soirée américaine de lundi est marquée par le retour attendu de Stephen Curry à La Nouvelle-Orléans, un Heat en série à Indiana et des Raptors qui récupèrent du monde contre Charlotte.",
-   "importance": 3,
-   "categories": [
-    "matchs",
-    "blessures"
-   ],
-   "equipes": [
-    "Miami Heat",
-    "Indiana Pacers",
-    "Toronto Raptors",
-    "Charlotte Hornets",
-    "Golden State Warriors",
-    "New Orleans Pelicans",
-    "Chicago Bulls",
-    "Brooklyn Nets"
-   ],
-   "joueurs": [
-    "Giannis Antetokounmpo",
-    "Tyrese Haliburton",
-    "Stephen Curry",
-    "Jalen Green",
-    "RJ Barrett",
-    "Norman Powell"
-   ],
-   "faits": [
-    "Heat-Pacers lundi 7 décembre à 19h00 ET : Miami (14-7, 2e de l'Est) reste sur quatre victoires et 11 succès en 12 matchs, Indiana (8-14) vise sa première série de trois victoires (site des Pacers)",
-    "Giannis Antetokounmpo (orteil gauche) et Pelle Larsson (cheville droite) sont incertains côté Heat ; Haliburton, revenu après 16 matchs d'absence, doit jouer son premier match à domicile depuis le 23 octobre (site des Pacers)",
-    "Hornets-Raptors à 19h30 ET : Charlotte 5-15 et huit défaites de suite à l'extérieur, Toronto 8-13 ; Knueppel et Schroder absents pour Charlotte (ESPN)",
-    "RJ Barrett (ischio-jambiers) est passé incertain après sept matchs manqués, Toronto à 3-4 sans lui, selon Blake Murphy de Sportsnet (Hoops Rumors)",
-    "Bulls-Nets : Norman Powell (ischio-jambiers, absent depuis le 20 novembre) passe à « doubtful », selon The Athletic (Hoops Rumors) ; Moritz Wagner forfait côté Nets (ESPN)",
-    "Warriors-Pelicans : Curry incertain mais attendu, Jalen Green prévu pour ses débuts avec New Orleans selon Jamahl Mosley (ESPN)"
-   ],
-   "sources": [
-    {
-     "nom": "Pacers.com (NBA.com)",
-     "url": "https://www.nba.com/pacers/news/preview-pacers-heat-261207",
-     "langue": "en"
-    },
-    {
-     "nom": "ESPN",
-     "url": "https://www.espn.com/nba/preview/_/gameId/401937104",
-     "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/injury-notes-furphy-powell-d-murray-harris-monk-thybulle.html",
-     "langue": "en"
-    },
-    {
-     "nom": "ESPN (blessures)",
-     "url": "https://www.espn.com/nba/injuries",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-07",
-   "vuLe": "2026-12-07T11:40"
-  },
-  {
    "id": "2026-12-07-analyse-heat-giannis-adebayo",
    "type": "analyse",
    "titre": "Le Heat, 11 victoires en 12 matchs : comment Miami s'est hissé au 2e rang de l'Est",
@@ -345,7 +128,9 @@
     "Davion Mitchell : 16,7 points et 8,9 passes, 2e passeur de la NBA (site des Pacers)",
     "Victoire 125-121 contre Washington jeudi après avoir été mené de 16 points : Giannis 29 points et 13 rebonds, Adebayo 23-13-9 (Field Level Media sur CBS Sports)",
     "Klay Thompson a dépassé Ray Allen (2 973) et compte 2 975 paniers à 3 points, 3e de l'histoire derrière Curry et Harden (Field Level Media sur CBS Sports)",
-    "Andrew Wiggins affiche des chiffres au plus bas de sa carrière, avec 30,1 M$ cette saison, selon Ira Winderman (Hoops Rumors)"
+    "Andrew Wiggins affiche des chiffres au plus bas de sa carrière, avec 30,1 M$ cette saison, selon Ira Winderman (Hoops Rumors)",
+    "Cinq de départ du Heat : Davion Mitchell, Klay Thompson, Pelle Larsson, Antetokounmpo, Adebayo ; Wiggins, Portis et Ryan Conwell en premiers remplaçants, selon Ira Winderman du Sun Sentinel (relayé par Hoops Rumors)",
+    "Premier duel le 31 octobre : Miami vainqueur 145-125 avec 31 points de Giannis ; Heat 9-1 sur ses dix derniers matchs (ESPN)"
    ],
    "sources": [
     {
@@ -357,11 +142,21 @@
      "nom": "CBS Sports (Field Level Media)",
      "url": "https://www.cbssports.com/nba/news/heat-pacers-put-winning-streaks-on-the-line-in-indianapolis/",
      "langue": "en"
+    },
+    {
+     "nom": "ESPN",
+     "url": "https://www.espn.com/nba/preview/_/gameId/401937103",
+     "langue": "en"
+    },
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://hoopsrumors.com/2026/12/heat-notes-thompson-larsson-wiggins-rotation.html",
+     "langue": "en"
     }
    ],
    "payant": false,
    "date": "2026-12-07",
-   "vuLe": "2026-12-07T11:40"
+   "vuLe": "2026-12-07T16:35"
   },
   {
    "id": "2026-12-07-dossier-raptors-acheteurs-pivot",
@@ -413,6 +208,178 @@
    "payant": false,
    "date": "2026-12-07",
    "vuLe": "2026-12-07T11:40"
+  },
+  {
+   "id": "2026-12-07-nba-europe-euroleague-impasse",
+   "type": "actu",
+   "titre": "NBA Europe : un accord avec l'EuroLeague paraît de plus en plus improbable",
+   "resume": "Selon The Athletic, la dernière contre-proposition de l'EuroLeague est jugée très insuffisante par la NBA, qui va sonder les clubs un par un pour sa future ligue européenne.",
+   "importance": 3,
+   "categories": [
+    "coulisses"
+   ],
+   "equipes": [],
+   "joueurs": [],
+   "faits": [
+    "La NBA a confirmé avoir reçu fin novembre une contre-proposition de l'EuroLeague, jugée inacceptable par ses dirigeants, qui acceptent toutefois de continuer à discuter, selon Joe Vardon, Sam Amick et Mike Vorkunov (The Athletic, relayés par Hoops Rumors)",
+    "Cette contre-proposition ferait entrer sans droit d'entrée les 12 clubs titulaires d'une licence A de l'EuroLeague, le droit d'entrée ne visant que les nouvelles équipes, sans chiffre financier précis (The Athletic, relayé par Hoops Rumors)",
+    "Mark Tatum, numéro deux de la NBA, doit rencontrer des clubs individuellement pour mesurer leur intérêt pour une NBA Europe lancée sans l'EuroLeague (The Athletic, relayé par Hoops Rumors)",
+    "Le directeur général de l'EuroLeague, Chus Bueno, se dit ouvert mais juge un accord très difficile, et évoque 2028-29 comme horizon possible (The Athletic, relayé par Hoops Rumors)",
+    "Début octobre, une première offre de la NBA (six clubs intégrés, compensation pour six autres) avait été rejetée (The Athletic, relayé par Hoops Rumors)",
+    "Le projet vise 12 équipes permanentes et quatre places qualificatives, avec un lancement toujours espéré en octobre 2027 avec la FIBA (Hoops Rumors)",
+    "Mi-novembre, Real Madrid, Barcelone et le Bayern se montraient intéressés sans vouloir bouger sans accord global avec l'EuroLeague ; Olympiacos et Milan étaient décrits comme opposés (Eurohoops, d'après The Athletic)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/deal-between-nba-euroleague-appears-unlikely.html",
+     "langue": "en"
+    },
+    {
+     "nom": "Eurohoops",
+     "url": "https://www.eurohoops.net/en/nba-news/2036478/delay-of-a-deal-with-euroleague-reportedly-complicate-nba-europe-launch/",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-07",
+   "vuLe": "2026-12-07T16:35"
+  },
+  {
+   "id": "2026-12-07-cavaliers-soutien-atkinson",
+   "type": "actu",
+   "titre": "Cavaliers : à 10-13, les cadres font bloc derrière Kenny Atkinson",
+   "resume": "Battus par Orlando dimanche, les Cavaliers sont 8es de l'Est ; Jarrett Allen et Donovan Mitchell défendent leur entraîneur et pointent la responsabilité des joueurs.",
+   "importance": 3,
+   "categories": [
+    "coulisses",
+    "matchs"
+   ],
+   "equipes": [
+    "Cleveland Cavaliers"
+   ],
+   "joueurs": [
+    "Kenny Atkinson",
+    "Donovan Mitchell",
+    "Jarrett Allen",
+    "Peyton Watson"
+   ],
+   "faits": [
+    "Après la défaite contre le Magic dimanche, Cleveland est 10-13 et 8e de l'Est, un an après une finale de conférence (Basket USA)",
+    "Jarrett Allen dit soutenir son coach et reproche aux joueurs de compter sur leur talent plutôt que sur l'effort (Basket USA)",
+    "Donovan Mitchell assure que le problème vient des joueurs et dit vivre sa pire période de défaites depuis sa saison rookie (Basket USA)",
+    "Peyton Watson décrit une équipe qui avance d'un pas puis recule de deux (Basket USA)",
+    "Le 1er décembre, Brian Windhorst indiquait que les Cavaliers, alors 9-11, ne comptaient pas changer d'entraîneur (ESPN)",
+    "Mitchell tourne à 25,3 points en 22 matchs, James Harden à 18,8 points, Allen à 13,4 points et 8,8 rebonds (Basket USA)"
+   ],
+   "sources": [
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/969909/en-pleine-crise-les-cavs-font-bloc-derriere-kenny-atkinson/",
+     "langue": "fr"
+    },
+    {
+     "nom": "ESPN (NBA buzz)",
+     "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-07",
+   "vuLe": "2026-12-07T16:35"
+  },
+  {
+   "id": "2026-12-07-analyse-cavaliers-crise",
+   "type": "analyse",
+   "titre": "Cleveland, finaliste de conférence devenu 8e de l'Est : ce qui coince",
+   "resume": "À 10-13, les Cavaliers de Mitchell, Harden et Allen traversent une crise que les joueurs s'attribuent eux-mêmes.",
+   "angle": "Analyse : pourquoi l'effectif le plus expérimenté de l'Est s'effondre-t-il, et Atkinson est-il vraiment menacé alors que les joueurs le protègent ?",
+   "importance": 3,
+   "categories": [
+    "matchs",
+    "coulisses"
+   ],
+   "equipes": [
+    "Cleveland Cavaliers"
+   ],
+   "joueurs": [
+    "Donovan Mitchell",
+    "James Harden",
+    "Jarrett Allen",
+    "Kenny Atkinson"
+   ],
+   "faits": [
+    "Cleveland 10-13 et 8e de l'Est après la défaite contre Orlando dimanche (Basket USA)",
+    "Les Cavaliers avaient atteint la finale de conférence la saison passée (Basket USA)",
+    "Mitchell 25,3 points, Harden 18,8, Allen 13,4 points et 8,8 rebonds, Watson 11,7 points (Basket USA)",
+    "Le 1er décembre, la direction ne prévoyait pas de changer d'entraîneur selon Brian Windhorst (ESPN)",
+    "Orlando, vainqueur à Cleveland, reste sur huit succès en onze matchs après un départ à 2-7, selon Jason Beede de l'Orlando Sentinel (relayé par Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/969909/en-pleine-crise-les-cavs-font-bloc-derriere-kenny-atkinson/",
+     "langue": "fr"
+    },
+    {
+     "nom": "ESPN (NBA buzz)",
+     "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
+     "langue": "en"
+    },
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-ayton-caporn-hawks-magic.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-07",
+   "vuLe": "2026-12-07T16:35"
+  },
+  {
+   "id": "2026-12-07-analyse-hawks-defense-cup",
+   "type": "analyse",
+   "titre": "Atlanta, 5e défense de la NBA malgré les blessures, avant la demi-finale contre Boston",
+   "resume": "Les Hawks (14-8) tiennent malgré un secteur intérieur décimé, grâce à une défense parmi les meilleures de la ligue.",
+   "angle": "Analyse : comment Atlanta défend sans ses intérieurs blessés, et ce que cela promet contre Jayson Tatum mardi.",
+   "importance": 3,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Atlanta Hawks",
+    "Boston Celtics"
+   ],
+   "joueurs": [
+    "Dyson Daniels",
+    "Tyrese Maxey"
+   ],
+   "faits": [
+    "Atlanta est 14-8 et 5e défense de la NBA malgré de nombreuses blessures, surtout à l'intérieur, selon Tony Jones de The Athletic (relayé par Hoops Rumors)",
+    "En quart de finale de NBA Cup, Tyrese Maxey a été tenu à 15 points à 5 sur 21, avec Dyson Daniels en défense (Hoops Rumors)",
+    "Lu Dort est au jour le jour, retour estimé le 8 décembre ; CJ McCollum et Mouhamed Gueye sont absents jusqu'au 19 décembre environ, Asa Newell jusqu'en mars (ESPN)",
+    "Demi-finale Hawks-Celtics mardi 8 décembre à 19h00 ET à Atlanta, Spurs-Grizzlies ensuite à Memphis (ESPN, calendrier)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-ayton-caporn-hawks-magic.html",
+     "langue": "en"
+    },
+    {
+     "nom": "ESPN (blessures)",
+     "url": "https://www.espn.com/nba/injuries",
+     "langue": "en"
+    },
+    {
+     "nom": "ESPN (Spurs-Grizzlies)",
+     "url": "https://www.espn.com/nba/game/_/gameId/401937080/spurs-grizzlies",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-07",
+   "vuLe": "2026-12-07T16:35"
   },
   {
    "id": "2026-12-06-analyse-banc-celtics",
@@ -916,168 +883,6 @@
    "vuLe": "2026-12-07T06:50"
   },
   {
-   "id": "2026-12-07-pacers-quenton-jackson-furphy",
-   "type": "actu",
-   "titre": "Pacers : Quenton Jackson absent 10 à 12 semaines, Johnny Furphy reprend en G League",
-   "resume": "Indiana perd Quenton Jackson pour deux à trois mois (fracture de Jones au pied gauche) au moment où Johnny Furphy, opéré du ligament croisé, refait ses premiers pas en G League.",
-   "importance": 2,
-   "categories": [
-    "blessures"
-   ],
-   "equipes": [
-    "Indiana Pacers"
-   ],
-   "joueurs": [
-    "Quenton Jackson",
-    "Johnny Furphy",
-    "Tyrese Haliburton",
-    "Kelly Oubre Jr."
-   ],
-   "faits": [
-    "Rick Carlisle a annoncé le 4 décembre une fracture de Jones au pied gauche pour Quenton Jackson, absent 10 à 12 semaines ; blessé le 2 décembre face à Atlanta (ESPN)",
-    "Jackson tournait à 9,1 points, 3,2 rebonds et 2,6 passes sur 21 des 22 matchs, dont trois titularisations (ESPN)",
-    "Kelly Oubre Jr. devrait servir d'arrière remplaçant, selon Tony East de Forbes (Hoops Rumors) ; Indiana garde sa 15e place d'effectif libre",
-    "Johnny Furphy (rupture du croisé droit en février) : 14 points à 7/7 en 14 minutes pour les Noblesville Boom dimanche, selon Scott Agness (Hoops Rumors)",
-    "Furphy : 2,3 M$ cette saison, option d'équipe de 2,5 M$ pour 2027-28 (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "ESPN",
-     "url": "https://www.espn.com/nba/story/_/id/50686106/pacers-quenton-jackson-10-12-weeks-foot-fracture",
-     "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/central-notes-wilson-thompsonjackson-claxton.html",
-     "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors (Furphy)",
-     "url": "https://www.hoopsrumors.com/2026/12/injury-notes-furphy-powell-d-murray-harris-monk-thybulle.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-07",
-   "vuLe": "2026-12-07T11:40"
-  },
-  {
-   "id": "2026-12-07-tobias-harris-proche-debuts-spurs",
-   "type": "actu",
-   "titre": "Spurs : Tobias Harris s'entraîne pleinement, ses débuts approchent",
-   "resume": "Blessé au mollet gauche depuis le camp d'entraînement, Tobias Harris a participé à tout l'entraînement de dimanche ; les Spurs ne veulent pas brûler les étapes.",
-   "importance": 2,
-   "categories": [
-    "blessures"
-   ],
-   "equipes": [
-    "San Antonio Spurs"
-   ],
-   "joueurs": [
-    "Tobias Harris",
-    "Dylan Harper",
-    "Mitch Johnson"
-   ],
-   "faits": [
-    "Harris (34 ans) n'a pas encore joué cette saison à cause d'une blessure au mollet gauche subie au camp (Basket USA)",
-    "Participation complète à l'entraînement de dimanche, selon Tom Orsborn du San Antonio Express-News (Hoops Rumors)",
-    "Mitch Johnson insiste sur la condition physique et rappelle qu'il reste environ 60 matchs (Hoops Rumors, Basket USA)",
-    "Contrat de plus de 30 M$ sur deux ans signé début juillet (Basket USA)",
-    "ESPN l'annonce absent avec un retour estimé au 8 décembre, jour de la demi-finale de NBA Cup à Memphis (ESPN, page blessures)"
-   ],
-   "sources": [
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/969769/tobias-harris-se-rapproche-enfin-de-ses-debuts-avec-les-spurs/",
-     "langue": "fr"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/injury-notes-furphy-powell-d-murray-harris-monk-thybulle.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-07",
-   "vuLe": "2026-12-07T11:40"
-  },
-  {
-   "id": "2026-12-07-sengun-objectif-mvp",
-   "type": "actu",
-   "titre": "Alperen Sengun assume viser le titre de MVP",
-   "resume": "Acclamé aux cris de « MVP » contre Phoenix, Alperen Sengun dit que la récompense fait partie de ses objectifs, alors que Houston est 2e de la ligue.",
-   "importance": 2,
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Houston Rockets"
-   ],
-   "joueurs": [
-    "Alperen Sengun",
-    "Ime Udoka"
-   ],
-   "faits": [
-    "Le Toyota Center a scandé « MVP » dès le 2e quart-temps face aux Suns ; Sengun a dit que c'était un de ses objectifs (Basket USA)",
-    "Moyennes sur 21 matchs : 22,7 points à 56 % au tir et 43 % à 3 points, 9,1 rebonds, 7,2 passes (Basket USA)",
-    "Houston à 18-5, 2e bilan de la ligue derrière San Antonio, sixième victoire de suite (Basket USA)",
-    "Ime Udoka a salué sa ruse et sa capacité à attaquer de partout, propos rapportés par le Houston Chronicle (Basket USA)",
-    "Basket USA place encore Wembanyama et Doncic devant lui dans la course au MVP (Basket USA)"
-   ],
-   "sources": [
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/969851/alperen-sengun-se-reve-en-futur-mvp/",
-     "langue": "fr"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-07",
-   "vuLe": "2026-12-07T11:40"
-  },
-  {
-   "id": "2026-12-07-bulls-claxton-powell",
-   "type": "actu",
-   "titre": "Bulls : 6-5 avec Claxton, 2-8 sans lui ; Powell se rapproche",
-   "resume": "Chicago, dans la course au play-in sans Caleb Wilson, attend le meilleur de Nic Claxton, gêné par les ischio-jambiers, et pourrait bientôt récupérer Norman Powell.",
-   "importance": 2,
-   "categories": [
-    "blessures",
-    "matchs"
-   ],
-   "equipes": [
-    "Chicago Bulls"
-   ],
-   "joueurs": [
-    "Nic Claxton",
-    "Norman Powell",
-    "Caleb Wilson",
-    "Matas Buzelis"
-   ],
-   "faits": [
-    "Les Bulls sont 6-5 avec Claxton et 2-8 sans lui ; Tiago Splitter attend son meilleur niveau, selon Joe Cowley du Chicago Sun-Times (Hoops Rumors)",
-    "Claxton a démarré lentement à cause d'une gêne persistante aux ischio-jambiers (Hoops Rumors, Sun-Times)",
-    "Chicago est 7-5 sur ses 11 derniers matchs sans Caleb Wilson, 4e choix de draft, main droite fracturée (Hoops Rumors)",
-    "Julia Poe (Chicago Tribune) juge Wilson irrégulier en défense loin du ballon mais toujours central pour l'avenir (Hoops Rumors)",
-    "Norman Powell, absent depuis le 20 novembre (ischio-jambiers droit), est annoncé « doubtful » pour lundi contre Brooklyn, selon The Athletic (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/central-notes-wilson-thompsonjackson-claxton.html",
-     "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors (blessures)",
-     "url": "https://www.hoopsrumors.com/2026/12/injury-notes-furphy-powell-d-murray-harris-monk-thybulle.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-07",
-   "vuLe": "2026-12-07T11:40"
-  },
-  {
    "id": "2026-12-07-diffuseurs-nba-cup-france",
    "type": "actu",
    "titre": "Diffuseurs : quarts de NBA Cup sur Prime Video en France, demi-finales toujours sans annonce française",
@@ -1098,7 +903,8 @@
     "Demi-finales mardi 8 décembre : Celtics-Hawks 19h00 ET, Spurs-Grizzlies 21h30 ET, sur Prime aux États-Unis selon le compte officiel de la NBA sur X (NBA)",
     "Aucune source française lue ce lundi matin ne nomme la chaîne des demi-finales ni de la finale ; les pages « programme TV » de dicodusport ont refusé la lecture automatique",
     "Attention : la page « Programme TV » de Basket USA lue ce matin porte des jours de semaine qui ne correspondent pas au calendrier 2026 (12 décembre présenté comme un lundi) : ne pas l'utiliser (Basket USA)",
-    "Rockets-Suns du 6 décembre était annoncé sur beIN SPORTS 2 à 21h30 (Basket USA, programme du soir)"
+    "Rockets-Suns du 6 décembre était annoncé sur beIN SPORTS 2 à 21h30 (Basket USA, programme du soir)",
+    "Passage de 16h17 lundi : toujours aucune source française ouverte qui nomme la chaîne des demi-finales du 8 ni de la finale du 11 ; les programmes de dicodusport pour les nuits du 7 au 8 et du 8 au 9 ont refusé la lecture automatique (robots.txt) et aucun « Programme du soir » de Basket USA daté du 7 n'est encore sorti en recherche"
    ],
    "sources": [
     {
@@ -1119,7 +925,45 @@
    ],
    "payant": false,
    "date": "2026-12-07",
-   "vuLe": "2026-12-07T11:40"
+   "vuLe": "2026-12-07T16:35"
+  },
+  {
+   "id": "2026-12-07-nuggets-murray-cheville-rotation",
+   "type": "actu",
+   "titre": "Nuggets : Jamal Murray au jour le jour après une entorse de la cheville, Adelman remanie sa rotation",
+   "resume": "Après la victoire contre Sacramento, Jamal Murray est considéré au jour le jour (cheville gauche) ; David Adelman a revu ses rotations, DeMar DeRozan rebondissant en sortie de banc.",
+   "importance": 2,
+   "categories": [
+    "blessures",
+    "matchs"
+   ],
+   "equipes": [
+    "Denver Nuggets"
+   ],
+   "joueurs": [
+    "Jamal Murray",
+    "DeMar DeRozan",
+    "Nikola Jokic",
+    "Aaron Gordon",
+    "Cam Johnson"
+   ],
+   "faits": [
+    "Jamal Murray est considéré au jour le jour après une entorse de la cheville gauche en fin de match dimanche, selon Michael Scotto de HoopsHype (relayé par Hoops Rumors)",
+    "Selon Bennett Durando (The Denver Post, relayé par Hoops Rumors), Murray est reparti de la salle sans botte ni boiterie, sans bilan officiel d'Adelman",
+    "David Adelman a profité de trois jours sans match pour revoir ses rotations ; il dit son cinq majeur positif (+14) et son banc défaillant (Hoops Rumors)",
+    "Aaron Gordon a joué avec le banc en première mi-temps ; DeMar DeRozan a marqué 19 points en 30 minutes comme remplaçant (Hoops Rumors)",
+    "Cam Johnson, limité à 18 minutes, était malade selon Adelman (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/nuggets-notes-rotation-changes-murray-jokic-johnson.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-07",
+   "vuLe": "2026-12-07T16:35"
   },
   {
    "id": "2026-12-06-portrait-ausar-thompson",
@@ -1370,6 +1214,87 @@
    "vuLe": "2026-12-06T16:23"
   },
   {
+   "id": "2026-12-07-lakers-herb-jones-siegel",
+   "type": "actu",
+   "titre": "Herb Jones : les Lakers pourraient finir par l'obtenir, selon Brett Siegel",
+   "resume": "Brett Siegel juge probable un accord entre Lakers et Pelicans pour Herb Jones, avec un prix plus bas qu'espéré par New Orleans jusqu'ici.",
+   "importance": 2,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Los Angeles Lakers",
+    "New Orleans Pelicans"
+   ],
+   "joueurs": [
+    "Herbert Jones",
+    "Jalen Green"
+   ],
+   "faits": [
+    "Les Pelicans réclamaient jusqu'ici deux premiers tours dont un non protégé, ou un mélange de choix et d'un jeune joueur, pour Herb Jones (Parlons Basket)",
+    "Selon Brett Siegel, cité par Parlons Basket, un accord est probable autour d'un premier tour et de quelques seconds tours, protection inconnue",
+    "Siegel cite l'arrivée de Jalen Green à New Orleans et des relations tendues entre Jones et l'entraîneur Jamahl Mosley (Parlons Basket)",
+    "Le Thunder et les Warriors s'intéresseraient aussi à Jones (Parlons Basket)",
+    "Herb Jones figurait au jour le jour sur la liste des blessés des Pelicans, retour estimé le 7 décembre (ESPN)"
+   ],
+   "sources": [
+    {
+     "nom": "Parlons Basket",
+     "url": "https://www.parlons-basket.com/2026/12/06/nba-bonne-nouvelle-pour-les-lakers-sur-le-marche/",
+     "langue": "fr"
+    },
+    {
+     "nom": "ESPN (blessures)",
+     "url": "https://www.espn.com/nba/injuries",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-06",
+   "vuLe": "2026-12-07T16:35"
+  },
+  {
+   "id": "2026-12-07-warriors-naz-reid-hornets",
+   "type": "actu",
+   "titre": "Warriors : des discussions préliminaires avec Charlotte pour Naz Reid, selon Evan Sidery",
+   "resume": "Golden State aurait sondé les Hornets pour Naz Reid ; Charlotte accepterait un montage incluant Kristaps Porzingis si un premier tour de draft est ajouté.",
+   "importance": 2,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Golden State Warriors",
+    "Charlotte Hornets"
+   ],
+   "joueurs": [
+    "Naz Reid",
+    "Kristaps Porzingis",
+    "Daniel Gafford"
+   ],
+   "faits": [
+    "Selon Evan Sidery, cité par Parlons Basket, les Warriors ont entamé des discussions préliminaires avec les Hornets pour Naz Reid, 27 ans",
+    "Charlotte serait ouvert à un échange incluant Porzingis à condition que Golden State ajoute un premier tour (Evan Sidery, cité par Parlons Basket)",
+    "Daniel Gafford reste une autre cible citée des Warriors (Parlons Basket)",
+    "Reid tourne à 17,7 points, 7,9 rebonds et 2,4 passes en 20 matchs comme titulaire à Charlotte ; contrat de 5 ans et 125 M$ signé en juin 2025 (Parlons Basket)",
+    "Mi-novembre, Jon Krawczynski (The Athletic) jugeait très probable un nouvel échange de Reid, arrivé à Charlotte dans l'opération LaMelo Ball (Bleacher Report)"
+   ],
+   "sources": [
+    {
+     "nom": "Parlons Basket",
+     "url": "https://www.parlons-basket.com/2026/12/06/nba-un-pivot-sur-le-radar-des-warriors-avant-la-deadline/",
+     "langue": "fr"
+    },
+    {
+     "nom": "Bleacher Report",
+     "url": "https://bleacherreport.com/articles/25532602-naz-reid-trade-addressed-nba-insider-potential-changes-hornets-roster-eyed",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-06",
+   "vuLe": "2026-12-07T16:35"
+  },
+  {
    "id": "2026-12-05-irving-contusion-dos",
    "type": "actu",
    "titre": "Kyrie Irving : probable contusion au dos",
@@ -1470,6 +1395,46 @@
    "vuLe": "2026-12-06T03:35"
   },
   {
+   "id": "2026-12-07-curry-salue-klay-ray-allen",
+   "type": "actu",
+   "titre": "Stephen Curry salue Klay Thompson, nouveau 3e shooteur à 3 points de l'histoire",
+   "resume": "Curry s'est dit heureux de voir son ancien coéquipier dépasser Ray Allen, en rappelant les deux saisons perdues de Thompson sur blessure.",
+   "importance": 1,
+   "categories": [
+    "coulisses"
+   ],
+   "equipes": [
+    "Golden State Warriors",
+    "Miami Heat"
+   ],
+   "joueurs": [
+    "Stephen Curry",
+    "Klay Thompson",
+    "Ray Allen"
+   ],
+   "faits": [
+    "Klay Thompson compte 2 975 paniers à 3 points, contre 2 973 pour Ray Allen ; derrière Curry (4 291) et James Harden (3 446) (Basket USA)",
+    "Curry, dans des propos rapportés par Yahoo Sports et repris par Basket USA, se dit fier et rappelle que Thompson voulait jouer comme Allen dès ses débuts",
+    "Curry évoque les deux saisons perdues par Thompson (genou gauche puis tendon d'Achille droit) (Basket USA)",
+    "Thompson avait raté ses sept premiers tirs à 3 points du match du record, selon Tim Reynolds de l'AP (relayé par Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/969768/stephen-curry-fier-de-voir-klay-thompson-depasser-ray-allen/",
+     "langue": "fr"
+    },
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://hoopsrumors.com/2026/12/heat-notes-thompson-larsson-wiggins-rotation.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-07",
+   "vuLe": "2026-12-07T16:35"
+  },
+  {
    "id": "2026-12-06-nuggets-spencer-jones-cam-johnson",
    "type": "actu",
    "titre": "Nuggets : Spencer Jones chez un spécialiste, Cam Johnson en panne à 3 points",
@@ -1541,43 +1506,6 @@
    "payant": false,
    "date": "2026-12-06",
    "vuLe": "2026-12-06T12:45"
-  },
-  {
-   "id": "2026-12-06-shaq-wembanyama-pivot",
-   "type": "actu",
-   "titre": "Shaquille O'Neal encense Victor Wembanyama",
-   "resume": "L'ancien pivot des Lakers salue la palette offensive et la défense du Français et le compare aux légendes des Spurs.",
-   "importance": 1,
-   "categories": [
-    "francais"
-   ],
-   "equipes": [
-    "San Antonio Spurs"
-   ],
-   "joueurs": [
-    "Victor Wembanyama",
-    "Shaquille O'Neal"
-   ],
-   "faits": [
-    "O'Neal estime que Wembanyama a changé le poste de pivot (Parlons Basket)",
-    "Il évoque le nombre de titres futurs du Français en le comparant à David Robinson (2) et Tim Duncan (5) (Parlons Basket)",
-    "Wembanyama sort de 40 points en quart de NBA Cup à Dallas (Basket USA)"
-   ],
-   "sources": [
-    {
-     "nom": "Parlons Basket",
-     "url": "https://www.parlons-basket.com/2026/12/05/nba-shaquille-oneal-sur-victor-wembanyama-il-a-definitivement-change-le-poste-de-pivot/",
-     "langue": "fr"
-    },
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/969444/le-mvp-de-la-nuit-wemby-promet-detre-encore-plus-effrayant/",
-     "langue": "fr"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-05",
-   "vuLe": "2026-12-06T01:05"
   },
   {
    "id": "2026-12-06-lakers-sexton-temps-de-jeu",
