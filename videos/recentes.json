@@ -1,0 +1,284 @@
+{
+ "maj": "2026-12-07T07:45Z",
+ "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
+ "chaines": {
+  "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
+  "NBA Extra - beIN SPORTS France": "UCcMGbm0EYWh1SZZ8MsM75tw"
+ },
+ "erreurs": [],
+ "videos": [
+  {
+   "youtubeId": "Bwcs2T_mWAA",
+   "titre": "Résumé : SUNS @ ROCKETS, ŞENGÜN et BOOKER se livrent un DUEL XXL !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-06T23:07:53+00:00",
+   "equipes": [
+    "Houston Rockets",
+    "Phoenix Suns"
+   ],
+   "url": "https://www.youtube.com/watch?v=Bwcs2T_mWAA"
+  },
+  {
+   "youtubeId": "BQoO4MYAvz4",
+   "titre": "C’est ce qu’on appelle perdre ses appuis au Basket ! 👀",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-06T16:51:10+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=BQoO4MYAvz4"
+  },
+  {
+   "youtubeId": "oghxf11Mn3Q",
+   "titre": "REPLAY - NBA Extra (06/12) : BOSTON et MEMPHIS dans le DERNIER CARRÉ, CURRY is BACK !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-06T15:06:12+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=oghxf11Mn3Q"
+  },
+  {
+   "youtubeId": "6Z-GZaRKDQ4",
+   "titre": "💪 Le Havre décroche sa toute première victoire de la saison en Ligue 1, après 13 journées !",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-06T14:44:13+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=6Z-GZaRKDQ4"
+  },
+  {
+   "youtubeId": "pSHLcqN0Ur0",
+   "titre": "❤️ DES RETROUVAILLES QUI ONT FORCÉMENT UNE SAVEUR PARTICULIÈRE POUR JA MORANT…",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-06T11:21:29+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=pSHLcqN0Ur0"
+  },
+  {
+   "youtubeId": "9j8UEo46S1A",
+   "titre": "🔥 CAM SPENCER EN MODE PATRON FACE AUX TRAIL BLAZERS !",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-06T10:06:06+00:00",
+   "equipes": [
+    "Portland Trail Blazers"
+   ],
+   "url": "https://www.youtube.com/watch?v=9j8UEo46S1A"
+  },
+  {
+   "youtubeId": "IE4baNWb9XA",
+   "titre": "📏 36 cm d’écart entre Ja Morant et Zach Edey",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-06T09:17:20+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=IE4baNWb9XA"
+  },
+  {
+   "youtubeId": "56A_3-AN39c",
+   "titre": "Bonne équipe… mais pas le bon maillot pour Paul George 😂☘️",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-06T08:57:27+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=56A_3-AN39c"
+  },
+  {
+   "youtubeId": "VG1ZyeUa5es",
+   "titre": "Daniss Jenkins a réveillé le monstre en Jayson Tatum ☘️🔥",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-06T08:01:16+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=VG1ZyeUa5es"
+  },
+  {
+   "youtubeId": "YdNFvx6lBfM",
+   "titre": "Ça a chauffé entre Paul George et un fan lors du match Celtics-Pistons 😳",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-06T07:00:57+00:00",
+   "equipes": [
+    "Boston Celtics",
+    "Detroit Pistons"
+   ],
+   "url": "https://www.youtube.com/watch?v=YdNFvx6lBfM"
+  },
+  {
+   "youtubeId": "-XYqCCkJMGQ",
+   "titre": "🏀 TRAIL BLAZERS vs GRIZZLIES | LE RÉSUMÉ COMPLET DU MATCH ⎜ Le 6 décembre 2026",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-06T05:53:15+00:00",
+   "equipes": [
+    "Memphis Grizzlies",
+    "Portland Trail Blazers"
+   ],
+   "url": "https://www.youtube.com/watch?v=-XYqCCkJMGQ"
+  },
+  {
+   "youtubeId": "y_KCvIepzvw",
+   "titre": "🏀 PISTONS vs CELTICS | LE RÉSUMÉ COMPLET DU MATCH ⎜ Le 6 décembre 2026",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-06T05:41:36+00:00",
+   "equipes": [
+    "Boston Celtics",
+    "Detroit Pistons"
+   ],
+   "url": "https://www.youtube.com/watch?v=y_KCvIepzvw"
+  },
+  {
+   "youtubeId": "2kK18fNR9So",
+   "titre": "🇫🇷🔥 SIDY CISSOKO EST EN TRAIN DE DEVENIR INDISPENSABLE AUX TRAIL BLAZERS !",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-05T16:00:59+00:00",
+   "equipes": [
+    "Portland Trail Blazers"
+   ],
+   "url": "https://www.youtube.com/watch?v=2kK18fNR9So"
+  },
+  {
+   "youtubeId": "NW8Yl6LUlcY",
+   "titre": "👽🔥 WEMBANYAMA ET DYLAN HARPER : UN DUO QUI FAIT DES RAVAGES EN NBA !",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-05T14:09:41+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=NW8Yl6LUlcY"
+  },
+  {
+   "youtubeId": "OGn6-9KmAQ4",
+   "titre": "REPLAY - NBA Extra (05/12) : WEMBY et les SPURS en 1/2 finale, les HAWKS se payent les SIXERS",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-05T13:53:56+00:00",
+   "equipes": [
+    "Atlanta Hawks",
+    "Philadelphia 76ers",
+    "San Antonio Spurs"
+   ],
+   "url": "https://www.youtube.com/watch?v=OGn6-9KmAQ4"
+  },
+  {
+   "youtubeId": "7ql7d3QxisI",
+   "titre": "🤯🏀 78 POINTS À EUX DEUX… WEMBY VS COOPER FLAGG, C’EST DU CINÉMA ! 🍿",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-05T11:17:02+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=7ql7d3QxisI"
+  },
+  {
+   "youtubeId": "MPKbBtC8oN8",
+   "titre": "👽🏆 WEMBANYAMA A ENVOYÉ LES SPURS EN DEMI-FINALE DE LA NBA CUP !",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-05T09:51:52+00:00",
+   "equipes": [
+    "San Antonio Spurs"
+   ],
+   "url": "https://www.youtube.com/watch?v=MPKbBtC8oN8"
+  },
+  {
+   "youtubeId": "nCoVH08znjo",
+   "titre": "🇫🇷⚽ C'est Wemby ou Neymar ?",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-05T08:54:10+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=nCoVH08znjo"
+  },
+  {
+   "youtubeId": "GdOriXM80y0",
+   "titre": "L'énorme perf' de WEMBANYAMA qui envoie les SPURS en 1/2 finale de la NBA CUP !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-05T08:00:47+00:00",
+   "equipes": [
+    "San Antonio Spurs"
+   ],
+   "url": "https://www.youtube.com/watch?v=GdOriXM80y0"
+  },
+  {
+   "youtubeId": "zp0OAsdmVe0",
+   "titre": "Résumé : OLYMPIAKOS - ASVEL, Le MOMENT ou JAMAIS pour SE RELEVER !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-04T21:36:15+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=zp0OAsdmVe0"
+  },
+  {
+   "youtubeId": "o7uaa6p0JqQ",
+   "titre": "👀 Faut-il être égoïste pour être MVP ?",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-04T16:01:33+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=o7uaa6p0JqQ"
+  },
+  {
+   "youtubeId": "pJH-UBtRrjA",
+   "titre": "Faut-il être ÉGOÏSTE pour devenir MVP ?",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-04T15:56:12+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=pJH-UBtRrjA"
+  },
+  {
+   "youtubeId": "YrJox2NGRhs",
+   "titre": "REPLAY - NBA Extra (04/12) : Le HEAT inarrêtable, KLAY THOMPSON dépasse RAY ALLEN !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-04T13:56:12+00:00",
+   "equipes": [
+    "Miami Heat"
+   ],
+   "url": "https://www.youtube.com/watch?v=YrJox2NGRhs"
+  },
+  {
+   "youtubeId": "BdQl6dJZ-vU",
+   "titre": "🔥 Klay Thompson dépasse Ray Allen et passe 3ème au classement des tirs à 3 points !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-04T07:34:56+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=BdQl6dJZ-vU"
+  },
+  {
+   "youtubeId": "WlRvsyETV2k",
+   "titre": "Résumé : WIZARDS @ HEAT, un match RENVERSANT, Klay THOMPSON dans l’histoire!",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-04T07:22:31+00:00",
+   "equipes": [
+    "Miami Heat",
+    "Washington Wizards"
+   ],
+   "url": "https://www.youtube.com/watch?v=WlRvsyETV2k"
+  },
+  {
+   "youtubeId": "BttufaHibTM",
+   "titre": "Résumé : REAL MADRID - BARÇA, un CLASICO en EuroLeague !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-03T21:49:46+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=BttufaHibTM"
+  },
+  {
+   "youtubeId": "di669kE6gss",
+   "titre": "Résumé : BAYERN MUNICH - PARIS BASKET, le 8 à la suite pour les Parisiens ?",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-03T21:16:58+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=di669kE6gss"
+  },
+  {
+   "youtubeId": "opQS7dbkWk0",
+   "titre": "REPLAY - NBA Extra (03/12) : DONCIC en feu avec les LAKERS, WEMBANYAMA encore XXL !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-03T14:45:45+00:00",
+   "equipes": [
+    "Los Angeles Lakers"
+   ],
+   "url": "https://www.youtube.com/watch?v=opQS7dbkWk0"
+  },
+  {
+   "youtubeId": "fRE6MHLk58I",
+   "titre": "VICTOR WEMBANYAMA fait TRÈS MAL aux RAPTORS pour son RETOUR !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-03T10:16:03+00:00",
+   "equipes": [
+    "Toronto Raptors"
+   ],
+   "url": "https://www.youtube.com/watch?v=fRE6MHLk58I"
+  },
+  {
+   "youtubeId": "5L5Wnrzdq4E",
+   "titre": "❌ Moussa Diabaté dit non à Jayson Tatum !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-03T08:03:57+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=5L5Wnrzdq4E"
+  }
+ ]
+}
