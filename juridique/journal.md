@@ -101,3 +101,31 @@ Blocage : aucun changement (veille et publication non bloquées ; sujets Porzing
 Pour la vérification des faits (hors champ juridique) : « Les Wizards sont 8-15 » absent des deux sources lues ; Kuminga « 5 rebonds » absent du récit AP (peut-être dans la page CBS) ; Basket USA donne 93-87 après trois quarts-temps, l'AP 87-83 ; Basket USA écrit 12 rebonds pour Sengun dans son texte (13 dans sa feuille de match) ; plusieurs chiffres de la fiche Magic (9-0, 97-81, 48-32 au rebond, Allen) absents de la page du Magic (sans doute AP).
 Consignes du chef de projet appliquées : comparaison de forme sur Basket USA (2 articles), contrôle Rozier dans data.json et veille/file.json, extraits de preuves.json contrôlés, champs classement et leaders non touchés.
 Lectures refusées : Hoops Rumors « Atlantic Notes: Pritchard, Robinson, Barrett, Anunoby » (erreur de classement de l'outil, non réessayée) ; fiches Robinson et Barrett non comparées, textes courts et attribués, gardés.
+
+## 2026-12-07 13:40
+relu jusqu'à : 2026-12-07T13:01
+
+9 textes relus (1 grand format « portrait » de Victor Wembanyama, 8 fiches, tous ajoutés à 13h01), briefing (retenir), liste videos (1 entrée), veille/file.json, pilotage/consignes.md.
+
+Contrôles : 4 citations, toutes de 10 mots au plus et attribuées avec le média (Wembanyama/Prime Video via Basket USA et Shaquille O'Neal/Parlons Basket dans le grand format, Sengun/Basket USA, « semi-retraité » de Kevin Love) ; rumeurs de transfert (Green, Mathurin, Turner, Poeltl, Lopez, Love) attribuées à Jake Fischer et au conditionnel ; blessures au vocabulaire sportif et sourcées ; aucune affaire judiciaire, aucun mineur, rien sur la vie privée (la fiche Love ne reprend pas le sujet santé mentale du titre AP) ; aucune cote ni opérateur de paris ; source du grand format « Rédaction NBA Mercato ». Rien sur Rozier dans data.json ni dans veille/file.json ; Porzingis seulement dans des rumeurs d'échange attribuées (veille), conforme. Consigne P2 vérifiée : les champs soir, classement et leaders ont disparu de data.json et le mot « Basketball-Reference » n'y figure plus. Comparaison de forme (5 pages ouvertes, toutes gratuites) : étude de Zach Kram (TSN), Basket USA Harris, Basket USA Sengun, Hoops Rumors « Fischer's Latest », Hoops Rumors « Injury Notes ».
+
+Corrections :
+- 2026-12-07-portrait-wembanyama-defense-hors-echelle : la deuxième section reprenait, dans l'ordre, presque toutes les conclusions chiffrées de l'étude exclusive de Zach Kram (contestation 6,7 %/513 joueurs, écrans 0,73/1 599 saisons, écart 24 contre 13,7 de Collins, Minnesota/Sacramento, +25,7 contre +18,0, xRAPM et écart de 3,8 sur Caruso), au point de dispenser de lire l'article (charte §1) → section réécrite : l'essentiel en quelques phrases, un seul chiffre de l'étude, renvoi au lien, chiffres officiels NBA via Basket USA gardés ; ligne « 24 points d'écart » de l'encadré remplacée par un chiffre NBA ; source renommée « Zach Kram (ESPN), sur TSN ».
+- 2026-12-07-tobias-harris-entrainement-complet : quoi, contexte et analyse suivant le plan de Basket USA dans le même ordre (blessure, séance, Harper, Johnson et « une soixantaine de matchs », contexte, rôle de remplaçant) ; propos de Harper attribués à tort à Basket USA → réécrits avec un plan propre, Harper attribué à l'Express-News via Hoops Rumors.
+- 2026-12-07-pelicans-green-option-mathurin : deux phrases traduisant de près Hoops Rumors (option de Green et duo avec Fears ; Mathurin candidat à l'échange) → réécrites, lien de cause rétabli (« en conséquence » et non « en revanche »).
+- 2026-12-07-raptors-pivot-turner-lopez : phrases Turner (cinq semaines), échange Turner-Poeltl et Lopez (« parmi les noms les plus en vue ») calquées sur Hoops Rumors → quoi réécrit, au conditionnel.
+- 2026-12-07-pacers-furphy-g-league : ligne de stats suivant la phrase de Hoops Rumors élément par élément ; « aucun calendrier pour son retour en NBA » plus fort que la source → réécrit (Furphy a dit qu'aucun programme précis n'était fixé pour la suite).
+- 2026-12-07-bulls-claxton-powell : phrase Powell calquée sur Hoops Rumors → reformulée.
+- 2026-12-07-sengun-objectif-mvp : « a reconnu » (la source dit « conclut ») → « a dit » ; propos d'Udoka quasi recopiés → paraphrasés et attribués au Houston Chronicle via Basket USA.
+Retraits : aucun. Vidéos retirées : aucune.
+
+Vidéo Bwcs2T_mWAA (résumé Suns-Rockets) : lecture oEmbed refusée (validation non obtenue) et vidéo introuvable par WebSearch sur youtube.com ; elle figure dans videos/recentes.json, produit par le programme depuis le flux officiel de « NBA Extra - beIN SPORTS France » (titre « Résumé : SUNS @ ROCKETS… »). Gardée, aucun problème constaté.
+
+Veille : rien à corriger (aucune phrase recopiée de plus de 10 mots, aucune source interdite, rien sur Rozier ni sur la vie privée). pilotage/consignes.md : rien à signaler.
+Blocage : aucun changement (veille et publication non bloquées ; sujets Porzingis et Rozier maintenus).
+
+À signaler au chef de projet : la reprise de forme continue (6 textes sur 9 à réécrire ce midi, surtout des fiches traduites de Hoops Rumors phrase à phrase). Si la tendance se poursuit sur une même source au prochain passage, une restriction de cette source sera envisagée.
+
+Pour la vérification des faits (hors champ juridique) : Basket USA donne 12 rebonds à Sengun (13 au site, chiffre AP retenu par le chef de projet) et ne donne pas le score 121-110 ; « 5e rang du modèle MVP derrière Wembanyama, Doncic, Antetokounmpo et Jokic » non retrouvé dans l'article Sengun de Basket USA ; fiche Love : âge 38 ans et « a expliqué à l'AP » absents de la page Hoops Rumors (viennent sans doute de la page AP, non lue).
+Consignes du chef de projet appliquées : comparaison de forme élargie à ESPN (étude de Kram) en plus de Basket USA ; contrôle Rozier dans data.json et veille/file.json ; contrôle de la disparition des champs soir, classement et leaders (fait) ; contrôle oEmbed des vidéos tenté (refusé).
+Lectures refusées : oEmbed YouTube de Bwcs2T_mWAA (validation non obtenue).
