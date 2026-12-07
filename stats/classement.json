@@ -26,19 +26,19 @@
    "d": 8
   },
   {
-   "equipe": "New York Knicks",
-   "v": 12,
+   "equipe": "Orlando Magic",
+   "v": 11,
    "d": 10
   },
   {
-   "equipe": "Orlando Magic",
-   "v": 10,
-   "d": 10
+   "equipe": "New York Knicks",
+   "v": 12,
+   "d": 11
   },
   {
    "equipe": "Cleveland Cavaliers",
    "v": 10,
-   "d": 12
+   "d": 13
   },
   {
    "equipe": "Toronto Raptors",
@@ -57,7 +57,7 @@
   },
   {
    "equipe": "Washington Wizards",
-   "v": 7,
+   "v": 8,
    "d": 15
   },
   {
@@ -73,7 +73,7 @@
   {
    "equipe": "Milwaukee Bucks",
    "v": 5,
-   "d": 18
+   "d": 19
   }
  ],
  "ouest": [
@@ -84,17 +84,17 @@
   },
   {
    "equipe": "Houston Rockets",
-   "v": 17,
+   "v": 18,
    "d": 5
   },
   {
    "equipe": "Los Angeles Lakers",
-   "v": 17,
+   "v": 18,
    "d": 5
   },
   {
    "equipe": "Minnesota Timberwolves",
-   "v": 17,
+   "v": 18,
    "d": 6
   },
   {
@@ -109,7 +109,7 @@
   },
   {
    "equipe": "Denver Nuggets",
-   "v": 11,
+   "v": 12,
    "d": 9
   },
   {
@@ -125,12 +125,12 @@
   {
    "equipe": "Oklahoma City Thunder",
    "v": 11,
-   "d": 11
+   "d": 12
   },
   {
    "equipe": "Phoenix Suns",
    "v": 10,
-   "d": 11
+   "d": 12
   },
   {
    "equipe": "New Orleans Pelicans",
@@ -138,21 +138,21 @@
    "d": 16
   },
   {
-   "equipe": "LA Clippers",
-   "v": 5,
-   "d": 16
+   "equipe": "Utah Jazz",
+   "v": 6,
+   "d": 18
   },
   {
-   "equipe": "Utah Jazz",
+   "equipe": "LA Clippers",
    "v": 5,
-   "d": 18
+   "d": 17
   },
   {
    "equipe": "Sacramento Kings",
    "v": 2,
-   "d": 19
+   "d": 20
   }
  ],
- "maj": "2026-12-05",
+ "maj": "2026-12-06",
  "source": "Basketball-Reference (Sports Reference)"
 }

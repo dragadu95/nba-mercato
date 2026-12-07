@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-07T07:42",
+ "maj": "2026-12-07T12:42",
  "source": "Basketball-Reference (Sports Reference)",
  "note": "Heures de début en heure de Paris. Diffuseurs en France : voir le programme du site.",
  "jours": {
@@ -5036,12 +5036,13 @@
     "dateParis": "2026-12-06",
     "ext": "Phoenix Suns",
     "dom": "Houston Rockets",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 110,
+    "sDom": 121,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612060HOU.html",
+    "feuille": true,
+    "top": "Brooks 32 pts, Şengün 35 pts"
    },
    {
     "date": "2026-12-06",
@@ -5050,12 +5051,13 @@
     "dateParis": "2026-12-06",
     "ext": "Milwaukee Bucks",
     "dom": "Utah Jazz",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 109,
+    "sDom": 136,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612060UTA.html",
+    "feuille": true,
+    "top": "Herro 20 pts, Bailey 23 pts"
    },
    {
     "date": "2026-12-06",
@@ -5064,12 +5066,13 @@
     "dateParis": "2026-12-07",
     "ext": "Orlando Magic",
     "dom": "Cleveland Cavaliers",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 118,
+    "sDom": 105,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612060CLE.html",
+    "feuille": true,
+    "top": "Wagner 37 pts, Mitchell 31 pts"
    },
    {
     "date": "2026-12-06",
@@ -5078,12 +5081,13 @@
     "dateParis": "2026-12-07",
     "ext": "Washington Wizards",
     "dom": "New York Knicks",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 115,
+    "sDom": 112,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612060NYK.html",
+    "feuille": true,
+    "top": "Davis 37 pts, Brunson 37 pts"
    },
    {
     "date": "2026-12-06",
@@ -5092,12 +5096,13 @@
     "dateParis": "2026-12-07",
     "ext": "LA Clippers",
     "dom": "Minnesota Timberwolves",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 104,
+    "sDom": 105,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612060MIN.html",
+    "feuille": true,
+    "top": "Ingram 35 pts, Kuminga 21 pts"
    },
    {
     "date": "2026-12-06",
@@ -5106,12 +5111,13 @@
     "dateParis": "2026-12-07",
     "ext": "Los Angeles Lakers",
     "dom": "Oklahoma City Thunder",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 117,
+    "sDom": 113,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612060OKC.html",
+    "feuille": true,
+    "top": "Dončić 27 pts, Gilgeous-Alexander 23 pts"
    },
    {
     "date": "2026-12-06",
@@ -5120,12 +5126,13 @@
     "dateParis": "2026-12-07",
     "ext": "Sacramento Kings",
     "dom": "Denver Nuggets",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 102,
+    "sDom": 115,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612060DEN.html",
+    "feuille": true,
+    "top": "Hunter 26 pts, Jokić 30 pts"
    }
   ],
   "2026-12-07": [

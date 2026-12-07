@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-05",
+ "maj": "2026-12-06",
  "source": "Basketball-Reference (Sports Reference)",
  "note": "moyenne par match",
  "cats": [
@@ -13,13 +13,13 @@
      "joueur": "Luka Dončić",
      "code": "LAL",
      "equipe": "Los Angeles Lakers",
-     "val": 36.3
+     "val": 35.9
     },
     {
      "joueur": "Shai Gilgeous-Alexander",
      "code": "OKC",
      "equipe": "Oklahoma City Thunder",
-     "val": 32.0
+     "val": 31.6
     },
     {
      "joueur": "Victor Wembanyama",
@@ -58,7 +58,7 @@
      "joueur": "Domantas Sabonis",
      "code": "SAC",
      "equipe": "Sacramento Kings",
-     "val": 13.2
+     "val": 13.1
     },
     {
      "joueur": "Giannis Antetokounmpo",
@@ -74,9 +74,9 @@
      "fr": true
     },
     {
-     "joueur": "Donovan Clingan",
-     "code": "POR",
-     "equipe": "Portland Trail Blazers",
+     "joueur": "Nikola Jokić",
+     "code": "DEN",
+     "equipe": "Denver Nuggets",
      "val": 11.2
     }
    ]
@@ -94,28 +94,28 @@
      "val": 9.2
     },
     {
+     "joueur": "Trae Young",
+     "code": "WAS",
+     "equipe": "Washington Wizards",
+     "val": 9.0
+    },
+    {
+     "joueur": "Nikola Jokić",
+     "code": "DEN",
+     "equipe": "Denver Nuggets",
+     "val": 9.0
+    },
+    {
      "joueur": "Davion Mitchell",
      "code": "MIA",
      "equipe": "Miami Heat",
      "val": 8.9
     },
     {
-     "joueur": "Nikola Jokić",
-     "code": "DEN",
-     "equipe": "Denver Nuggets",
-     "val": 8.9
-    },
-    {
-     "joueur": "Trae Young",
-     "code": "WAS",
-     "equipe": "Washington Wizards",
-     "val": 8.8
-    },
-    {
      "joueur": "Luka Dončić",
      "code": "LAL",
      "equipe": "Los Angeles Lakers",
-     "val": 7.8
+     "val": 7.9
     }
    ]
   },
@@ -154,7 +154,7 @@
      "joueur": "Aday Mara",
      "code": "OKC",
      "equipe": "Oklahoma City Thunder",
-     "val": 1.7
+     "val": 1.6
     }
    ]
   },
@@ -206,13 +206,13 @@
      "joueur": "Luka Dončić",
      "code": "LAL",
      "equipe": "Los Angeles Lakers",
-     "val": 4.7
+     "val": 4.6
     },
     {
      "joueur": "Desmond Bane",
      "code": "ORL",
      "equipe": "Orlando Magic",
-     "val": 4.2
+     "val": 4.1
     },
     {
      "joueur": "Klay Thompson",
