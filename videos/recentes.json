@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-07T11:42Z",
+ "maj": "2026-12-07T21:27Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,45 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "Bq61IB_Tlv8",
+   "titre": "😳 Nikola Jokić peut-il vraiment quitter les Nuggets cet été ? - PODCAST",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-07T17:53:18+00:00",
+   "equipes": [
+    "Denver Nuggets"
+   ],
+   "url": "https://www.youtube.com/watch?v=Bq61IB_Tlv8"
+  },
+  {
+   "youtubeId": "78bFzsumI64",
+   "titre": "JOKIC peut-il QUITTER LES NUGGETS cet été ? - PODCAST",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-07T17:00:34+00:00",
+   "equipes": [
+    "Denver Nuggets"
+   ],
+   "url": "https://www.youtube.com/watch?v=78bFzsumI64"
+  },
+  {
+   "youtubeId": "bPUckdk0Rro",
+   "titre": "REPLAY - NBA Extra (07/12) : Les LAKERS S'OFFRENT le THUNDER !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-07T14:13:28+00:00",
+   "equipes": [
+    "Los Angeles Lakers",
+    "Oklahoma City Thunder"
+   ],
+   "url": "https://www.youtube.com/watch?v=bPUckdk0Rro"
+  },
+  {
+   "youtubeId": "ZKZK0iso2O0",
+   "titre": "🤯🇫🇷 RUDY GOBERT DÉCOCHE LA PASSE PARFAITE À JONATHAN KUMINGA POUR LE DUNK DÉCISIF ! 🪣🍿",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-07T13:02:06+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=ZKZK0iso2O0"
+  },
   {
    "youtubeId": "QWZalYAGDHU",
    "titre": "😱🏀 LA TERRIBLE PERTE DE BALLE D’ALEX CARUSO QUI OFFRE LA VICTOIRE AUX LAKERS ! 🔥",
@@ -166,16 +205,6 @@
    "url": "https://www.youtube.com/watch?v=7ql7d3QxisI"
   },
   {
-   "youtubeId": "MPKbBtC8oN8",
-   "titre": "👽🏆 WEMBANYAMA A ENVOYÉ LES SPURS EN DEMI-FINALE DE LA NBA CUP !",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-05T09:51:52+00:00",
-   "equipes": [
-    "San Antonio Spurs"
-   ],
-   "url": "https://www.youtube.com/watch?v=MPKbBtC8oN8"
-  },
-  {
    "youtubeId": "GdOriXM80y0",
    "titre": "L'énorme perf' de WEMBANYAMA qui envoie les SPURS en 1/2 finale de la NBA CUP !",
    "chaine": "NBA Extra - beIN SPORTS France",
@@ -253,34 +282,6 @@
    "publie": "2026-12-03T21:16:58+00:00",
    "equipes": [],
    "url": "https://www.youtube.com/watch?v=di669kE6gss"
-  },
-  {
-   "youtubeId": "opQS7dbkWk0",
-   "titre": "REPLAY - NBA Extra (03/12) : DONCIC en feu avec les LAKERS, WEMBANYAMA encore XXL !",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-03T14:45:45+00:00",
-   "equipes": [
-    "Los Angeles Lakers"
-   ],
-   "url": "https://www.youtube.com/watch?v=opQS7dbkWk0"
-  },
-  {
-   "youtubeId": "fRE6MHLk58I",
-   "titre": "VICTOR WEMBANYAMA fait TRÈS MAL aux RAPTORS pour son RETOUR !",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-03T10:16:03+00:00",
-   "equipes": [
-    "Toronto Raptors"
-   ],
-   "url": "https://www.youtube.com/watch?v=fRE6MHLk58I"
-  },
-  {
-   "youtubeId": "5L5Wnrzdq4E",
-   "titre": "❌ Moussa Diabaté dit non à Jayson Tatum !",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-03T08:03:57+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=5L5Wnrzdq4E"
   }
  ]
 }
