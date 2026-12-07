@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06",
+ "maj": "2026-12-07",
  "source": "Wikimedia Commons (photos d'action) et photo principale des fiches Wikidata (portraits), licences CC0, domaine public, CC BY et CC BY-SA uniquement",
  "joueurs": {
   "AJ Dybantsa": {
@@ -72,6 +72,12 @@
     "credit": "Photo : SneakinDeacon, CC BY-SA 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
+   "pv": 3
+  },
+  "Ace Bailey": {
+   "aucune": true,
+   "verifie": "2026-12-07",
+   "portrait": null,
    "pv": 3
   },
   "Adam Caporn": {
@@ -149,6 +155,36 @@
     "v": 2,
     "alt": "Portrait de Ajay Mitchell",
     "credit": "Photo : Daiei Onoguchi, CC BY 4.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
+  "Alex Caruso": {
+   "joueur": "Alex Caruso",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Alex_Caruso_%2852480104636%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "lien": "https://commons.wikimedia.org/wiki/File:Alex_Caruso_(52480104636)_(cropped).jpg",
+   "auteur": "All-Pro Reels",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2022-10-21",
+   "titre": "File:Alex Caruso (52480104636) (cropped).jpg",
+   "alt": "Alex Caruso en match",
+   "credit": "Photo : All-Pro Reels, CC BY-SA 2.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-07",
+   "autres": [],
+   "av": 1,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Alex_Caruso.jpg/500px-Alex_Caruso.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Alex_Caruso.jpg",
+    "auteur": "Dennis Adair",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "titre": "File:Alex Caruso.jpg",
+    "wikidata": "Q27662581",
+    "v": 2,
+    "alt": "Portrait de Alex Caruso",
+    "credit": "Photo : Dennis Adair, CC BY 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
    "pv": 3
@@ -591,6 +627,49 @@
    },
    "pv": 3
   },
+  "Bilal Coulibaly": {
+   "joueur": "Bilal Coulibaly",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/2025_Bilal_Coulibaly_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "lien": "https://commons.wikimedia.org/wiki/File:2025_Bilal_Coulibaly_(cropped).jpg",
+   "auteur": "All-Pro Reels",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2025-09-29",
+   "titre": "File:2025 Bilal Coulibaly (cropped).jpg",
+   "alt": "Bilal Coulibaly en match",
+   "credit": "Photo : All-Pro Reels, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-07",
+   "autres": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Bilal_Coulibaly_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "lien": "https://commons.wikimedia.org/wiki/File:Bilal_Coulibaly_2024.jpg",
+     "auteur": "Hameltion",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "date": "2024-12-15",
+     "titre": "File:Bilal Coulibaly 2024.jpg",
+     "alt": "Bilal Coulibaly en match",
+     "credit": "Photo : Hameltion, CC BY-SA 4.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    }
+   ],
+   "av": 1,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/2025_Washington_Wizards_Media_Day_56.jpg/500px-2025_Washington_Wizards_Media_Day_56.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:2025_Washington_Wizards_Media_Day_56.jpg",
+    "auteur": "All-Pro Reels",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "titre": "File:2025 Washington Wizards Media Day 56.jpg",
+    "wikidata": "Q116447764",
+    "v": 2,
+    "alt": "Portrait de Bilal Coulibaly",
+    "credit": "Photo : All-Pro Reels, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
   "Bones Hyland": {
    "joueur": "Bones Hyland",
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Nahshon_Hyland_Trent_Buttrick.jpg/1280px-Nahshon_Hyland_Trent_Buttrick.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -691,6 +770,61 @@
     "v": 2,
     "alt": "Portrait de Bradley Beal",
     "credit": "Photo : All-Pro Reels, CC BY-SA 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
+  "Brandon Ingram": {
+   "joueur": "Brandon Ingram",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Brandon_Ingram_2020.jpg/1280px-Brandon_Ingram_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Brandon_Ingram_2020.jpg",
+   "auteur": "Erik Drost",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2020-01-28",
+   "titre": "File:Brandon Ingram 2020.jpg",
+   "alt": "Brandon Ingram en match",
+   "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-07",
+   "autres": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Brandon_Ingram_2020_%28cropped%29.jpg/1280px-Brandon_Ingram_2020_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Brandon_Ingram_2020_(cropped).jpg",
+     "auteur": "Erik Drost",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+     "date": "2020-01-28",
+     "titre": "File:Brandon Ingram 2020 (cropped).jpg",
+     "alt": "Brandon Ingram en match",
+     "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Brandon_Ingram_2020_%28cropped2%29.jpg/1280px-Brandon_Ingram_2020_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Brandon_Ingram_2020_(cropped2).jpg",
+     "auteur": "Erik Drost",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+     "date": "2020-01-28",
+     "titre": "File:Brandon Ingram 2020 (cropped2).jpg",
+     "alt": "Brandon Ingram en match",
+     "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    }
+   ],
+   "av": 1,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Brandon_Ingram_2020.jpg/500px-Brandon_Ingram_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Brandon_Ingram_2020.jpg",
+    "auteur": "Erik Drost",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "titre": "File:Brandon Ingram 2020.jpg",
+    "wikidata": "Q19880865",
+    "v": 2,
+    "alt": "Portrait de Brandon Ingram",
+    "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
    "pv": 3
@@ -1686,6 +1820,61 @@
    },
    "pv": 3
   },
+  "DeMar DeRozan": {
+   "joueur": "DeMar DeRozan",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/DeMar_DeRozan_2022.jpg/1280px-DeMar_DeRozan_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:DeMar_DeRozan_2022.jpg",
+   "auteur": "Erik Drost",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2022-02-19",
+   "titre": "File:DeMar DeRozan 2022.jpg",
+   "alt": "DeMar DeRozan en match",
+   "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-07",
+   "autres": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/DeMar_DeRozan_%2825715910937%29.jpg/1280px-DeMar_DeRozan_%2825715910937%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:DeMar_DeRozan_(25715910937).jpg",
+     "auteur": "Keith Allison from Hanover, MD, USA",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "date": "2018-03-02",
+     "titre": "File:DeMar DeRozan (25715910937).jpg",
+     "alt": "DeMar DeRozan en match",
+     "credit": "Photo : Keith Allison from Hanover, MD, USA, CC BY-SA 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/DeMar_DeRozan_%2825715231917%29.jpg/1280px-DeMar_DeRozan_%2825715231917%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:DeMar_DeRozan_(25715231917).jpg",
+     "auteur": "Keith Allison from Hanover, MD, USA",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "date": "2018-03-02",
+     "titre": "File:DeMar DeRozan (25715231917).jpg",
+     "alt": "DeMar DeRozan en match",
+     "credit": "Photo : Keith Allison from Hanover, MD, USA, CC BY-SA 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    }
+   ],
+   "av": 1,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/DeMar_DeRozan_2022.jpg/500px-DeMar_DeRozan_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:DeMar_DeRozan_2022.jpg",
+    "auteur": "Erik Drost",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "titre": "File:DeMar DeRozan 2022.jpg",
+    "wikidata": "Q456374",
+    "v": 2,
+    "alt": "Portrait de DeMar DeRozan",
+    "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
   "Dean Wade": {
    "joueur": "Dean Wade",
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Dean_Wade_%2851177100974%29.jpg/1280px-Dean_Wade_%2851177100974%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -2035,6 +2224,24 @@
     "v": 2,
     "alt": "Portrait de Devin Vassell",
     "credit": "Photo : Photo by Jacob Gralton, CC BY-SA 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
+  "Dillon Brooks": {
+   "aucune": true,
+   "verifie": "2026-12-07",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/2023-08-09_Deutschland_gegen_Kanada_%28Basketball-L%C3%A4nderspiel%29_by_Sandro_Halank%E2%80%93091.jpg/500px-2023-08-09_Deutschland_gegen_Kanada_%28Basketball-L%C3%A4nderspiel%29_by_Sandro_Halank%E2%80%93091.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:2023-08-09_Deutschland_gegen_Kanada_(Basketball-L%C3%A4nderspiel)_by_Sandro_Halank%E2%80%93091.jpg",
+    "auteur": "Sandro Halank, Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "titre": "File:2023-08-09 Deutschland gegen Kanada (Basketball-Länderspiel) by Sandro Halank–091.jpg",
+    "wikidata": "Q23302754",
+    "v": 2,
+    "alt": "Portrait de Dillon Brooks",
+    "credit": "Photo : Sandro Halank, Wikimedia Commons, CC BY-SA 4.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
    "pv": 3
@@ -4011,6 +4218,24 @@
    },
    "pv": 3
   },
+  "Jonathan Kuminga": {
+   "aucune": true,
+   "verifie": "2026-12-07",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Jonathan_Kuminga_%28cropped%29_2.jpg/500px-Jonathan_Kuminga_%28cropped%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Jonathan_Kuminga_(cropped)_2.jpg",
+    "auteur": "Position Sports, Inc.",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "titre": "File:Jonathan Kuminga (cropped) 2.jpg",
+    "wikidata": "Q66391607",
+    "v": 2,
+    "alt": "Portrait de Jonathan Kuminga",
+    "credit": "Photo : Position Sports, Inc., CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
   "Jordan Walsh": {
    "joueur": "Jordan Walsh",
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Jordan_Walsh.jpg/1280px-Jordan_Walsh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4488,6 +4713,36 @@
     "v": 2,
     "alt": "Portrait de Kevin Love",
     "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
+  "Keyonte George": {
+   "joueur": "Keyonte George",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Keyonte_George_Jan_14_2026.jpg/1280px-Keyonte_George_Jan_14_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Keyonte_George_Jan_14_2026.jpg",
+   "auteur": "Brady Saylor",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2026-01-14",
+   "titre": "File:Keyonte George Jan 14 2026.jpg",
+   "alt": "Keyonte George en match",
+   "credit": "Photo : Brady Saylor, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-07",
+   "autres": [],
+   "av": 1,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Keyonte_George_Jan_14_2026.jpg/500px-Keyonte_George_Jan_14_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Keyonte_George_Jan_14_2026.jpg",
+    "auteur": "Brady Saylor",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "titre": "File:Keyonte George Jan 14 2026.jpg",
+    "wikidata": "Q108576613",
+    "v": 2,
+    "alt": "Portrait de Keyonte George",
+    "credit": "Photo : Brady Saylor, CC BY-SA 4.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
    "pv": 3
@@ -5365,6 +5620,24 @@
    "aucune": true,
    "verifie": "2026-12-05",
    "portrait": null,
+   "pv": 3
+  },
+  "Mitchell Robinson": {
+   "aucune": true,
+   "verifie": "2026-12-07",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/20170329_MCDAAG_Mitchell_Robinson_dunk_%284%29.jpg/500px-20170329_MCDAAG_Mitchell_Robinson_dunk_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:20170329_MCDAAG_Mitchell_Robinson_dunk_(4).jpg",
+    "auteur": "TonyTheTiger",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "titre": "File:20170329 MCDAAG Mitchell Robinson dunk (4).jpg",
+    "wikidata": "Q32123497",
+    "v": 2,
+    "alt": "Portrait de Mitchell Robinson",
+    "credit": "Photo : TonyTheTiger, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
    "pv": 3
   },
   "Mohamed Diawara": {
@@ -6263,6 +6536,24 @@
    },
    "pv": 3
   },
+  "Reed Sheppard": {
+   "aucune": true,
+   "verifie": "2026-12-07",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Reed_Sheppard_Kentucky_v._Kansas.jpg/500px-Reed_Sheppard_Kentucky_v._Kansas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Reed_Sheppard_Kentucky_v._Kansas.jpg",
+    "auteur": "Brady Saylor",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "titre": "File:Reed Sheppard Kentucky v. Kansas.jpg",
+    "wikidata": "Q116408003",
+    "v": 2,
+    "alt": "Portrait de Reed Sheppard",
+    "credit": "Photo : Brady Saylor, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
   "Richie Saunders": {
    "joueur": "Richie Saunders",
    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Richie_Saunders.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -6539,6 +6830,12 @@
     "credit": "Photo : Governor Eric Holcomb, Public domain, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
+   "pv": 3
+  },
+  "Ryan Nembhard": {
+   "aucune": true,
+   "verifie": "2026-12-07",
+   "portrait": null,
    "pv": 3
   },
   "Sam Merrill": {
