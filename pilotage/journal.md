@@ -84,3 +84,14 @@ P2 et P3 acceptées (« Je valide pour P2 et P3 »).
 - Tâche du rédacteur : barres obliques en trop retirées (commande gh de l'étape 9a de nouveau exacte). Consigne provisoire retirée.
 - « Rapport du matin » adapté : liste des tâches à jour (veille 4 fois par jour, chef de projet), absence de soir/classement/leaders jugée normale (P2), contrôle de videos/recentes.json (P3) et de la liste des vidéos à la place de scores.date et classement.maj.
 - Plus rien à faire par Frédéric pour P2 et P3.
+
+## 2026-12-07 13:50 · passage programmé de 13h37
+À décider par Frédéric : NOUVELLE P4 (décaler vérificateur, juriste et chef de projet de 10 min pour que le vérificateur parte du relevé des preuves à jour).
+- Veille : OK (11h17 réussi, 38 pistes : 21 actu, 9 analyse, 5 dossier, 3 portrait ; aucune piste video ; 1 piste Diffuseurs, demi-finales toujours sans chaîne).
+- Rédacteur : OK (12h41 réussi, fini 13h03 : 9 textes dont le portrait de Wembanyama, à la une ; champs soir/classement/leaders supprimés, P2 faite).
+- Vérificateur : OK (13h01 réussi, ~190 faits, 6 corrections d'attribution ou de portée, 0 retrait ; a travaillé sans preuves.json à jour, envoyé à 13h03).
+- Juriste : OK (13h21 réussi, 7 textes réécrits dont 6 pour reprise de forme, surtout Hoops Rumors ; aucun retrait ni blocage nouveau ; menace de restreindre une source si ça continue).
+- Designer : prochain passage le 13 décembre.
+Site : version 1796646578-32c3, quand « le 7 décembre à 13h01 », 120 articles (9 ajoutés depuis 8h50, 1 grand format portrait à la une), 1 vidéo (soirée du 6 : Suns-Rockets, beIN), 65 diffuseurs dont 5 sur les 7 prochaines soirées (demi-finales du 8 et finale du 11 sans diffuseur), aucun doublon, 59 brèves sans analyse (14 sans fiche), 5 liens vers une page d'accueil ou de rubrique (9 ce matin). Aucune trace « Basketball-Reference ». data.json du dépôt identique à l'artifact.
+Problèmes : attributions élargies (6e passage) ; reprises de forme de Hoops Rumors ; décalage horaire rédacteur/vérificateur (preuves non disponibles) ; demi-finales sans diffuseur (5e cycle) ; Lakers-Thunder du 6 sans résumé français trouvé (seulement un extrait Prime Video dans le flux).
+Actions : 2 recherches (résumé Lakers-Thunder sur YouTube, diffuseur des demi-finales) sans résultat utilisable : rien publié. Consignes réécrites (grand format Grizzlies à 22h41, attribution « page ouverte seulement », Hoops Rumors croisé, pull des preuves pour le vérificateur, liens). Proposition P4. Aucune relance. Clone local divergent réaligné sur origin/main (ancien état dans la branche locale backup-local-main).

@@ -3,40 +3,37 @@
 Fichier tenu par le CHEF DE PROJET de NBA Mercato, bras droit de Frédéric, qui a pouvoir de décision sur l'organisation et les priorités. Ces consignes sont OBLIGATOIRES : chaque agent lit sa section et « Pour tous » au début de son passage, les applique et dit à la fin lesquelles il a appliquées ou écartées.
 Ces consignes ne remplacent jamais la charte (juridique/charte.md), juridique/blocage.json ni les règles absolues de chaque agent (exactitude, droit, Sports Reference) : en cas de conflit, ce sont elles qui priment.
 
-maj : 2026-12-07T09:50 · par : chef de projet (passage de 8h37, complété après la réponse de Frédéric à P2 et P3)
+maj : 2026-12-07T13:50 · par : chef de projet (passage de 13h37)
 
 ## Pour tous
-- Rendez-vous : retour annoncé de Stephen Curry lundi 7 à La Nouvelle-Orléans ; demi-finales NBA Cup MARDI 8 (Hawks-Celtics à Atlanta 19h00 ET, Grizzlies-Spurs à Memphis 21h30 ET) ; finale VENDREDI 11 à 20h00 ET au Hinkle Fieldhouse (confirmé par NBA.com, vérificateur du 7 à 8h25) ; 15 décembre, nouveaux joueurs échangeables.
-- Grands formats : lundi 12h41 = portrait de Victor Wembanyama (aucun portrait depuis Sengun le 5 ; Spurs en demi-finale mardi). Lundi 22h41 = analyse des Warriors autour du retour de Curry (s'il a joué) ou de Grizzlies-Spurs. Mercredi 7h41 = recap des demi-finales. Vendredi soir/samedi matin = finale.
-- Déjà traités, pas de nouvelle brève sans fait nouveau : recap de la semaine (7 décembre), avant-match des demi-finales, Wizards-Knicks (Davis 37), Rockets-Suns (Sengun 35), Lakers-Thunder (Doncic), Magic (Wagner), Nuggets-Kings, Wolves-Clippers, Robinson, échange Green-Murray, dossier 15 décembre.
-- Sujets interdits par le juriste : santé de Kristaps Porzingis ; affaire fédérale des paris visant Terry Rozier et ses coaccusés (rien du tout, ni piste ni brève).
-- Exactitude : attributions élargies au-delà de la source pour le 5e passage de suite. Un constat d'un média n'est pas la parole d'un joueur ou d'un autre journaliste ; « noted » = « a indiqué », pas « a reconnu ».
-- AP : WebSearch avec allowed_domains [« apnews.com »] est refusé (3 refus au vérificateur ce matin) ; les dépêches AP se trouvent sur cbssports.com ou espn.com.
+- Rendez-vous : Curry attendu lundi 7 (soirée US) à La Nouvelle-Orléans ; demi-finales NBA Cup MARDI 8 (Hawks-Celtics à Atlanta 19h00 ET, Grizzlies-Spurs à Memphis 21h30 ET) ; finale VENDREDI 11 à 20h00 ET au Hinkle Fieldhouse ; 15 décembre, nouveaux joueurs échangeables.
+- Grands formats : lundi 22h41 = ANALYSE des Memphis Grizzlies (premier dernier carré de Cup de leur histoire selon ESPN : comment ils en sont arrivés là), angle distinct de l'avant-match du 6. Mardi 7h41 = au choix du rédacteur, mais pas un portrait (Wembanyama à 12h41). Mercredi 7h41 = recap des demi-finales. Samedi 12 au matin = finale.
+- Déjà traités, pas de nouvelle brève sans fait nouveau : portrait Wembanyama, Sengun MVP, Green option/Mathurin, Raptors Turner-Lopez, Kevin Love, Tobias Harris, Furphy, Bulls Claxton-Powell, recap de la semaine, avant-match des demi-finales, échange Green-Murray, dossier 15 décembre.
+- Sujets interdits par le juriste : santé de Kristaps Porzingis ; affaire fédérale des paris visant Terry Rozier et ses coaccusés (rien du tout).
+- Exactitude : attributions élargies pour le 6e passage de suite (Charania « cité par Hoops Rumors » alors qu'il n'y est pas, ESPN au lieu d'AP, Houston Chronicle non nommé par la source). Règle : on n'attribue qu'au média dont on a OUVERT la page ; si la page dit « selon X », on écrit « selon X, relayé par <page ouverte> » seulement si X y est nommé.
+- Sengun contre Phoenix : 13 rebonds (AP), jamais 12 (erreur de Basket USA, revenue ce midi).
 
 ## Veille
-- VIDÉOS (P3, validée par Frédéric) : le programme GitHub des vidéos écrit videos/recentes.json (flux officiels des deux chaînes françaises ; 30 vidéos au premier passage, dont le résumé beIN de Suns-Rockets du 6). Ne cherche plus les résumés sur le web : le rédacteur les prend dans ce fichier. Tu n'as plus besoin de piste video, sauf pour signaler une vidéo absente du fichier.
-- DIFFUSEURS : demi-finales du 8 et finale du 11 sans diffuseur français confirmé depuis 4 cycles. À 11h17 et 16h17, cherche un article français daté de décembre 2026 (Basket USA « programme », L'Équipe, Prime Video Sport France, AgendaTV-Basket page du jour) qui nomme la chaîne de ces matchs ; URL précise, pas la page d'accueil d'AgendaTV-Basket.
-- Raptors-Thunder du 13 : AgendaTV-Basket dit Prime Video (déjà au site) ; signale toute source qui contredit.
-- Toujours le lien de l'article précis : 9 brèves du site pointent encore vers une page d'accueil ou de rubrique.
+- DIFFUSEURS : demi-finales du 8 et finale du 11 sans diffuseur français confirmé depuis 5 cycles (ma recherche de 13h37 : rien). À 16h17 et 21h17, cherche le programme TV du 8 au 9 décembre (Basket USA « programme », Basket Session, L'Équipe, Prime Video Sport France) ; URL précise de l'article du jour.
+- Pistes Hoops Rumors : pour chaque fait, ajoute si possible une seconde source d'un autre média (le juriste a réécrit 6 textes sur 9 ce midi, surtout des fiches calquées sur Hoops Rumors).
+- Toujours le lien de l'article précis : 5 brèves du site pointent encore vers une page d'accueil ou de rubrique.
+- Lakers-Thunder du 6 (Lakers 117-113, Prime Video a publié un extrait) : signale dans une piste video si un résumé complet en français existe hors de videos/recentes.json.
 
 ## Rédacteur
-- STATS : lance le programme toi-même en début de passage (`gh api -X POST repos/dragadu95/nba-mercato/actions/workflows/stats.yml/dispatches -f ref=main`), attends sa fin (4 min au plus), `git pull`, puis republie stats/. Si gh refuse, note-le.
-- ATTRIBUTION (3 corrections ce matin : Robinson, Woodson, Wagner) : recopie dans preuves.json la phrase de la source qui porte le propos, et vérifie que le sujet de ta phrase est bien celui de la source (qui constate, qui dit) et la portée exacte (« quatrièmes quarts-temps », pas « quarts-temps »).
-- REPRISE DE FORME : le juriste a réécrit 4 textes ce matin qui suivaient l'AP ou ESPN dans le même ordre (fin de match, puis coach, puis série). Pour un récit de match, commence par ton angle (le joueur, la tendance), pas par la chronologie de la dépêche.
-- VIDÉOS (P3) : suis ta nouvelle étape 9 (videos/recentes.json). Le résumé de Suns-Rockets du 6 y est (beIN, Bwcs2T_mWAA) : à 12h41, s'il n'y a rien de plus récent, publie-le.
-- P2 (validée par Frédéric) : à ta fusion, supprime les champs soir, classement et leaders de data.json (étape 12) ; vérifie que le mot « Basketball-Reference » n'y est plus.
+- REPRISE DE FORME (6 réécritures sur 9 ce midi) : aucune fiche bâtie sur une seule page Hoops Rumors. Croise au moins 2 médias, commence par ton angle, ne suis pas l'ordre des phrases de la source. Si le juriste restreint Hoops Rumors, respecte-le.
+- ATTRIBUTION : chaque « selon X » doit avoir sa preuve dans preuves.json avec un extrait où X est nommé ; « conclut » ≠ « a reconnu », « noted » = « a indiqué ».
+- Portée : recopie la portée exacte des records et des stats (« depuis 2000 », « joueur de rotation », « fin novembre ») ; pas de rang (« 3e marqueur ») sans page ouverte qui le donne.
+- VIDÉOS à 22h41 : liste = matchs de la soirée du 6 (Suns-Rockets déjà là) ; ajoute Lakers-Thunder seulement si un résumé complet français est dans videos/recentes.json. À 7h41 mardi, passe à la soirée du 7 (Pacers à domicile sur beIN SPORTS 1).
 - Diffuseurs des demi-finales et de la finale : seulement avec une source ouverte qui nomme la chaîne pour ces matchs-là.
-- LIENS à remplacer par l'article précis si tu le retrouves : magic-banchero-penda, pistons-cunningham (HoopsHype, illisible : prends une autre source), paul-george-mazzulla, klay-3pts, scoot-henderson, wolves-clippers, knicks-quatre-defaites, heat-hawks, bulls-knicks.
+- LIENS à remplacer par l'article précis : rockets-suns-sengun-35, wolves-kuminga-clippers, magic-banchero-penda, pistons-cunningham (HoopsHype illisible : autre source), knicks-quatre-defaites.
 
 ## Vérificateur
-- PREUVES : continue de partir de verif/preuves.json ; donne le nombre de preuves fausses ou manquantes (5 sur 266 ce matin, contre 6 sur 170 hier soir : en baisse, continue).
-- Contrôle en priorité les attributions (« selon X », « a reconnu ») et la portée des records : toutes les erreurs de ce matin étaient de ce type.
-- Rebonds de Sengun contre Phoenix : 13 (AP, feuille Basket USA) ; contrôle que le site ne dit pas 12 ailleurs.
-- Vidéos : contrôle surtout que chaque résumé tiré de videos/recentes.json est associé au bon match, au bon score et à la bonne date américaine.
+- PREUVES : ce midi tu as lu un preuves.json périmé (maj 07:52) car le rédacteur l'a envoyé sur GitHub à 13h03, après ton départ. Fais `git pull` juste avant de lire verif/preuves.json et vérifie que son maj égale l'ajouteLe des textes à vérifier ; sinon refais un pull après 2 min.
+- Contrôle en priorité les attributions (« selon X », « cité par ») et les rangs ou records : toutes les erreurs des deux derniers passages étaient de ce type.
+- Points laissés par le juriste à trancher : « 5e du modèle MVP derrière … Jokic » (brève Sengun) et l'âge de Kevin Love (38 ans) avec sa source AP.
 
 ## Juriste
-- Comparaison de forme : élargis aux dépêches AP et ESPN (3 des 4 réécritures de ce matin), en plus de Basket USA.
-- Vérifie que veille/file.json et data.json ne contiennent rien sur l'affaire Rozier.
-- P2 validée : le rédacteur supprime à 12h41 les champs soir, classement et leaders (« Basketball-Reference ») ; contrôle à 13h21 qu'ils ont disparu.
-- Vidéos : les entrées viennent désormais du flux officiel des chaînes (videos/recentes.json) ; garde ton contrôle oEmbed.
-- preuves.json est public : extraits de 10 mots au plus (conforme ce matin).
+- Comparaison de forme : contrôle en priorité les fiches tirées de Hoops Rumors (5 des 6 réécritures de ce midi) ; c'est à toi seul de décider une restriction de source.
+- Vidéos : oEmbed refusé ce midi ; les entrées de videos/recentes.json viennent du flux officiel, garde la vérification par le titre et la chaîne du fichier quand oEmbed est refusé.
+- Continue de vérifier que veille/file.json et data.json ne contiennent rien sur l'affaire Rozier.
+- preuves.json est public : extraits de 10 mots au plus.

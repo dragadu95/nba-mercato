@@ -37,3 +37,11 @@ Frédéric décide. Une entrée par proposition : problème, changement proposé
 - Coût en utilisation : une session d'environ 20 min pour écrire le programme et ajuster l'étape 9 du rédacteur ; ensuite moins de jauge (moins de recherches YouTube pour la veille et le rédacteur).
 - Statut : acceptée, appliquée le 7 décembre vers 9h45 (scripts/videos.py et .github/workflows/videos.yml, premier passage réussi : 30 vidéos ; étape 9 du rédacteur modifiée). Tâche du rédacteur corrigée et « rapport du matin » adapté le 7 décembre vers 10h20, à la demande de Frédéric
 - Réponse de Frédéric : « Je valide pour P2 et P3 » (7 décembre 2026, vers 8h40)
+
+## P4 · 2026-12-07 · Décaler vérificateur et juriste de 10 minutes
+- Constat : le rédacteur met 20 à 22 minutes (12h41 → 13h03 ce midi) ; le vérificateur part à 13h01-13h02, avant l'envoi de verif/preuves.json sur GitHub (13h03). Il a donc travaillé ce midi sans le relevé des preuves (« maj 07:52 », verif/journal.md), ce qui annule l'intérêt de P1 et l'oblige à tout rechercher à nouveau. Le juriste, parti à 13h21 et fini à 13h30, est aussi serré.
+- Changement proposé : vérificateur à 8h11, 13h11, 23h11 ; juriste à 8h31, 13h31, 23h31 ; chef de projet à 8h47, 13h47, 23h47 (le rapport du matin, à 8h47, passerait à 8h57).
+- Effet attendu : le vérificateur part toujours du relevé des preuves à jour, vérification plus rapide et plus sûre ; moins de conflits d'envoi GitHub entre agents.
+- Coût en utilisation : nul (mêmes passages, horaires décalés) ; probablement une petite économie côté vérificateur.
+- Statut : en attente
+- Réponse de Frédéric : 
