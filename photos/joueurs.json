@@ -19,6 +19,36 @@
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    }
   },
+  "Aaron Gordon": {
+   "joueur": "Aaron Gordon",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Aaron_Gordon_%2850638322598%29.jpg/1280px-Aaron_Gordon_%2850638322598%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Aaron_Gordon_(50638322598).jpg",
+   "auteur": "Mogami Kariya",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2019-12-03",
+   "titre": "File:Aaron Gordon (50638322598).jpg",
+   "alt": "Aaron Gordon en match",
+   "credit": "Photo : Mogami Kariya, CC BY-SA 2.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-07",
+   "autres": [],
+   "av": 1,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Aaron_Gordon_2019_%28cropped%29.jpg/500px-Aaron_Gordon_2019_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Aaron_Gordon_2019_(cropped).jpg",
+    "auteur": "Reggie Hildred",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "titre": "File:Aaron Gordon 2019 (cropped).jpg",
+    "wikidata": "Q12058834",
+    "v": 2,
+    "alt": "Portrait de Aaron Gordon",
+    "credit": "Photo : Reggie Hildred, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
   "Aaron Wiggins": {
    "joueur": "Aaron Wiggins",
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Aaron_Wiggins_layup.jpg/1280px-Aaron_Wiggins_layup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -345,6 +375,12 @@
     "credit": "Photo : Zafer, CC BY 4.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
+   "pv": 3
+  },
+  "Alvydas Pazdrazdis": {
+   "aucune": true,
+   "verifie": "2026-12-07",
+   "portrait": null,
    "pv": 3
   },
   "Amen Thompson": {
@@ -1017,6 +1053,61 @@
    "portrait": null,
    "pv": 3
   },
+  "CJ McCollum": {
+   "joueur": "CJ McCollum",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/CJ_McCollum_%282022_All-Star_Weekend%29.jpg/1280px-CJ_McCollum_%282022_All-Star_Weekend%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:CJ_McCollum_(2022_All-Star_Weekend).jpg",
+   "auteur": "Erik Drost",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2022-02-19",
+   "titre": "File:CJ McCollum (2022 All-Star Weekend).jpg",
+   "alt": "CJ McCollum en match",
+   "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-07",
+   "autres": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/CJ_McCollum_%2851914272807%29.jpg/1280px-CJ_McCollum_%2851914272807%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:CJ_McCollum_(51914272807).jpg",
+     "auteur": "Erik Drost",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+     "date": "2022-02-19",
+     "titre": "File:CJ McCollum (51914272807).jpg",
+     "alt": "CJ McCollum en match",
+     "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/CJ_McCollum_%2851915242871%29.jpg/1280px-CJ_McCollum_%2851915242871%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:CJ_McCollum_(51915242871).jpg",
+     "auteur": "Erik Drost",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+     "date": "2022-02-19",
+     "titre": "File:CJ McCollum (51915242871).jpg",
+     "alt": "CJ McCollum en match",
+     "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    }
+   ],
+   "av": 1,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/2025_C.J._McCollum_%28cropped%29.jpg/500px-2025_C.J._McCollum_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:2025_C.J._McCollum_(cropped).jpg",
+    "auteur": "All-Pro Reels",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "titre": "File:2025 C.J. McCollum (cropped).jpg",
+    "wikidata": "Q5006560",
+    "v": 2,
+    "alt": "Portrait de CJ McCollum",
+    "credit": "Photo : All-Pro Reels, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
   "Cade Cunningham": {
    "joueur": "Cade Cunningham",
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Cade_Cunningham_%2851914153087%29.jpg/1280px-Cade_Cunningham_%2851914153087%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -1076,6 +1167,36 @@
    "aucune": true,
    "verifie": "2026-12-05",
    "portrait": null,
+   "pv": 3
+  },
+  "Cam Johnson": {
+   "joueur": "Cam Johnson",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Cam_Johnson_PreGame.jpg/1280px-Cam_Johnson_PreGame.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Cam_Johnson_PreGame.jpg",
+   "auteur": "WOWyerrr",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2025-02-07",
+   "titre": "File:Cam Johnson PreGame.jpg",
+   "alt": "Cam Johnson en match",
+   "credit": "Photo : WOWyerrr, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-07",
+   "autres": [],
+   "av": 1,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Cameron_Johnson.jpg/500px-Cameron_Johnson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Cameron_Johnson.jpg",
+    "auteur": "Hayden Schiff",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "titre": "File:Cameron Johnson.jpg",
+    "wikidata": "Q54860931",
+    "v": 2,
+    "alt": "Portrait de Cam Johnson",
+    "credit": "Photo : Hayden Schiff, CC BY 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
    "pv": 3
   },
   "Cam Spencer": {
@@ -3030,6 +3151,24 @@
    "portrait": null,
    "pv": 3
   },
+  "Herbert Jones": {
+   "aucune": true,
+   "verifie": "2026-12-07",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Herb_Jones.jpg/500px-Herb_Jones.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Herb_Jones.jpg",
+    "auteur": "TigerNet.com",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "titre": "File:Herb Jones.jpg",
+    "wikidata": "Q100983694",
+    "v": 2,
+    "alt": "Portrait de Herbert Jones",
+    "credit": "Photo : TigerNet.com, CC BY-SA 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
   "Hugo González": {
    "joueur": "Hugo González",
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Hugo_Gonz%C3%A1lez_9_Real_Madrid_Baloncesto_Euroleague_20250206_%281%29.jpg/1280px-Hugo_Gonz%C3%A1lez_9_Real_Madrid_Baloncesto_Euroleague_20250206_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -3663,6 +3802,24 @@
    },
    "pv": 3
   },
+  "Jalen Johnson": {
+   "aucune": true,
+   "verifie": "2026-12-07",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Jalen-Johnson.jpg/500px-Jalen-Johnson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Jalen-Johnson.jpg",
+    "auteur": "Unknown author Unknown author",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "titre": "File:Jalen-Johnson.jpg",
+    "wikidata": "Q66187310",
+    "v": 2,
+    "alt": "Portrait de Jalen Johnson",
+    "credit": "Photo : Unknown author Unknown author, CC BY 4.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
   "Jalen Smith": {
    "joueur": "Jalen Smith",
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Jalen_Smith_dunk.jpg/1280px-Jalen_Smith_dunk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -3771,6 +3928,12 @@
     "credit": "Photo : All-Pro Reels, CC BY-SA 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
+   "pv": 3
+  },
+  "Jamahl Mosley": {
+   "aucune": true,
+   "verifie": "2026-12-07",
+   "portrait": null,
    "pv": 3
   },
   "Jamal Cain": {
@@ -4870,6 +5033,12 @@
    },
    "pv": 3
   },
+  "Kel'el Ware": {
+   "aucune": true,
+   "verifie": "2026-12-07",
+   "portrait": null,
+   "pv": 3
+  },
   "Kelly Oubre Jr.": {
    "joueur": "Kelly Oubre Jr.",
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Otto_Porter_Jr._Bradley_Beal_Kelly_Oubre_Jr._%2850595921092%29.jpg/1280px-Otto_Porter_Jr._Bradley_Beal_Kelly_Oubre_Jr._%2850595921092%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -5131,6 +5300,61 @@
     "wikidata": "Q14834367",
     "v": 2,
     "alt": "Portrait de Kristaps Porzingis",
+    "credit": "Photo : All-Pro Reels, CC BY-SA 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
+  "Kyle Kuzma": {
+   "joueur": "Kyle Kuzma",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Georges_Niang_Kyle_Kuzma_%2851827355728%29.jpg/1280px-Georges_Niang_Kyle_Kuzma_%2851827355728%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Georges_Niang_Kyle_Kuzma_(51827355728).jpg",
+   "auteur": "All-Pro Reels",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2022-01-17",
+   "titre": "File:Georges Niang Kyle Kuzma (51827355728).jpg",
+   "alt": "Kyle Kuzma en match",
+   "credit": "Photo : All-Pro Reels, CC BY-SA 2.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-07",
+   "autres": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Kyle_Kuzma_%2852480104636%29.jpg/1280px-Kyle_Kuzma_%2852480104636%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Kyle_Kuzma_(52480104636).jpg",
+     "auteur": "All-Pro Reels",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "date": "2022-10-21",
+     "titre": "File:Kyle Kuzma (52480104636).jpg",
+     "alt": "Kyle Kuzma en match",
+     "credit": "Photo : All-Pro Reels, CC BY-SA 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Kyle_Kuzma_%2889%29.jpg/1280px-Kyle_Kuzma_%2889%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Kyle_Kuzma_(89).jpg",
+     "auteur": "All-Pro Reels",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "date": "2022-10-21",
+     "titre": "File:Kyle Kuzma (89).jpg",
+     "alt": "Kyle Kuzma en match",
+     "credit": "Photo : All-Pro Reels, CC BY-SA 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    }
+   ],
+   "av": 1,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Kyle_Kuzma_2018_%28cropped%29.jpg/500px-Kyle_Kuzma_2018_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Kyle_Kuzma_2018_(cropped).jpg",
+    "auteur": "All-Pro Reels",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "titre": "File:Kyle Kuzma 2018 (cropped).jpg",
+    "wikidata": "Q30063347",
+    "v": 2,
+    "alt": "Portrait de Kyle Kuzma",
     "credit": "Photo : All-Pro Reels, CC BY-SA 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
@@ -5411,6 +5635,49 @@
     "wikidata": "Q59209443",
     "v": 2,
     "alt": "Portrait de Lu Dort",
+    "credit": "Photo : The Hoosier from Bloomington, IN, United States, CC BY 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
+  "Luguentz Dort": {
+   "joueur": "Luguentz Dort",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Luguentz_Dort_%2851816119629%29_%28cropped%29.jpg/1280px-Luguentz_Dort_%2851816119629%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Luguentz_Dort_(51816119629)_(cropped).jpg",
+   "auteur": "All-Pro Reels",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2022-01-11",
+   "titre": "File:Luguentz Dort (51816119629) (cropped).jpg",
+   "alt": "Luguentz Dort en match",
+   "credit": "Photo : All-Pro Reels, CC BY-SA 2.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-07",
+   "autres": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Luguentz_Dort_vs._Buffalo.jpg/1280px-Luguentz_Dort_vs._Buffalo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Luguentz_Dort_vs._Buffalo.jpg",
+     "auteur": "Vincent Simone",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "date": "2019-03-22",
+     "titre": "File:Luguentz Dort vs. Buffalo.jpg",
+     "alt": "Luguentz Dort en match",
+     "credit": "Photo : Vincent Simone, CC BY-SA 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    }
+   ],
+   "av": 1,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Luguentz_Dort.jpg/500px-Luguentz_Dort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Luguentz_Dort.jpg",
+    "auteur": "The Hoosier from Bloomington, IN, United States",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "titre": "File:Luguentz Dort.jpg",
+    "wikidata": "Q59209443",
+    "v": 2,
+    "alt": "Portrait de Luguentz Dort",
     "credit": "Photo : The Hoosier from Bloomington, IN, United States, CC BY 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
@@ -5714,6 +5981,61 @@
    "portrait": null,
    "pv": 3
   },
+  "Mason Plumlee": {
+   "joueur": "Mason Plumlee",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/MasonPlumlee_%28full%29.jpg/1280px-MasonPlumlee_%28full%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:MasonPlumlee_(full).jpg",
+   "auteur": "All-Pro Reels",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2020-01-04",
+   "titre": "File:MasonPlumlee (full).jpg",
+   "alt": "Mason Plumlee en match",
+   "credit": "Photo : All-Pro Reels, CC BY-SA 2.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-07",
+   "autres": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/MasonPlumlee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "lien": "https://commons.wikimedia.org/wiki/File:MasonPlumlee.jpg",
+     "auteur": "All-Pro Reels",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "date": "2020-01-04",
+     "titre": "File:MasonPlumlee.jpg",
+     "alt": "Mason Plumlee en match",
+     "credit": "Photo : All-Pro Reels, CC BY-SA 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Mason_Plumlee_%2839172078530%29.jpg/1280px-Mason_Plumlee_%2839172078530%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Mason_Plumlee_(39172078530).jpg",
+     "auteur": "Keith Allison from Hanover, MD, USA",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "date": "2018-03-23",
+     "titre": "File:Mason Plumlee (39172078530).jpg",
+     "alt": "Mason Plumlee en match",
+     "credit": "Photo : Keith Allison from Hanover, MD, USA, CC BY-SA 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    }
+   ],
+   "av": 1,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/MasonPlumlee.jpg/500px-MasonPlumlee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:MasonPlumlee.jpg",
+    "auteur": "All-Pro Reels",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "titre": "File:MasonPlumlee.jpg",
+    "wikidata": "Q6783608",
+    "v": 2,
+    "alt": "Portrait de Mason Plumlee",
+    "credit": "Photo : All-Pro Reels, CC BY-SA 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
   "Matas Buzelis": {
    "aucune": true,
    "verifie": "2026-12-06",
@@ -5862,6 +6184,49 @@
     "wikidata": "Q28810445",
     "v": 2,
     "alt": "Portrait de Michael Porter Jr.",
+    "credit": "Photo : TonyTheTiger, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
+  "Mikal Bridges": {
+   "joueur": "Mikal Bridges",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Knicks_vs_Nets_%28Bridges%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "lien": "https://commons.wikimedia.org/wiki/File:Knicks_vs_Nets_(Bridges).jpg",
+   "auteur": "Saggittarius A",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2024-03-23",
+   "titre": "File:Knicks vs Nets (Bridges).jpg",
+   "alt": "Mikal Bridges en match",
+   "credit": "Photo : Saggittarius A, CC BY 4.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-07",
+   "autres": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Knicks_vs_Nets_%28Hart%2C_Claxton%2C_Bridges%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "lien": "https://commons.wikimedia.org/wiki/File:Knicks_vs_Nets_(Hart,_Claxton,_Bridges).jpg",
+     "auteur": "Saggittarius A",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+     "date": "2024-03-23",
+     "titre": "File:Knicks vs Nets (Hart, Claxton, Bridges).jpg",
+     "alt": "Mikal Bridges en match",
+     "credit": "Photo : Saggittarius A, CC BY 4.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    }
+   ],
+   "av": 1,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/20170213_Villanova-Depaul_Mikal_Bridges_on_the_move.jpg/500px-20170213_Villanova-Depaul_Mikal_Bridges_on_the_move.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:20170213_Villanova-Depaul_Mikal_Bridges_on_the_move.jpg",
+    "auteur": "TonyTheTiger",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "titre": "File:20170213 Villanova-Depaul Mikal Bridges on the move.jpg",
+    "wikidata": "Q23800231",
+    "v": 2,
+    "alt": "Portrait de Mikal Bridges",
     "credit": "Photo : TonyTheTiger, CC BY-SA 4.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
@@ -6068,6 +6433,61 @@
     "v": 2,
     "alt": "Portrait de Nate Ament",
     "credit": "Photo : MGoBlog, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
+  "Naz Reid": {
+   "joueur": "Naz Reid",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Kyle_Kuzma_Naz_Reid_%2851733687822%29.jpg/1280px-Kyle_Kuzma_Naz_Reid_%2851733687822%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Kyle_Kuzma_Naz_Reid_(51733687822).jpg",
+   "auteur": "All-Pro Reels",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2021-12-01",
+   "titre": "File:Kyle Kuzma Naz Reid (51733687822).jpg",
+   "alt": "Naz Reid en match",
+   "credit": "Photo : All-Pro Reels, CC BY-SA 2.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-07",
+   "autres": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Naz_Reid_%2851733687822%29_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "lien": "https://commons.wikimedia.org/wiki/File:Naz_Reid_(51733687822)_(cropped2).jpg",
+     "auteur": "All-Pro Reels",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "date": "2021-12-01",
+     "titre": "File:Naz Reid (51733687822) (cropped2).jpg",
+     "alt": "Naz Reid en match",
+     "credit": "Photo : All-Pro Reels, CC BY-SA 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Naz_Reid.jpg/1280px-Naz_Reid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Naz_Reid.jpg",
+     "auteur": "Thomas Savoja",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+     "date": "2019-03-23",
+     "titre": "File:Naz Reid.jpg",
+     "alt": "Naz Reid en match",
+     "credit": "Photo : Thomas Savoja, CC BY 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    }
+   ],
+   "av": 1,
+   "portrait": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Naz_Reid_%2851733687822%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "lien": "https://commons.wikimedia.org/wiki/File:Naz_Reid_(51733687822)_(cropped).jpg",
+    "auteur": "All-Pro Reels",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "titre": "File:Naz Reid (51733687822) (cropped).jpg",
+    "wikidata": "Q55641235",
+    "v": 2,
+    "alt": "Portrait de Naz Reid",
+    "credit": "Photo : All-Pro Reels, CC BY-SA 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
    "pv": 3
@@ -6808,6 +7228,36 @@
     "v": 2,
     "alt": "Portrait de Pelle Larsson",
     "credit": "Photo : TigerNet.com, CC BY-SA 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
+  "Peyton Watson": {
+   "joueur": "Peyton Watson",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Peyton_Watson.jpg/1280px-Peyton_Watson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Peyton_Watson.jpg",
+   "auteur": "Steve Cheng, Bruin Report Online",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2021-11-04",
+   "titre": "File:Peyton Watson.jpg",
+   "alt": "Peyton Watson en match",
+   "credit": "Photo : Steve Cheng, Bruin Report Online, CC BY 2.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-07",
+   "autres": [],
+   "av": 1,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Peyton_Watson.jpg/500px-Peyton_Watson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Peyton_Watson.jpg",
+    "auteur": "Steve Cheng, Bruin Report Online",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "titre": "File:Peyton Watson.jpg",
+    "wikidata": "Q106641631",
+    "v": 2,
+    "alt": "Portrait de Peyton Watson",
+    "credit": "Photo : Steve Cheng, Bruin Report Online, CC BY 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
    "pv": 3
