@@ -1,10 +1,10 @@
 {
- "quand": "le 7 décembre à 7h53",
+ "quand": "le 7 décembre à 13h01",
  "retenir": [
-  "Les Knicks ont perdu une cinquième fois de suite, 115-112 face aux Wizards d'un Anthony Davis à 37 points, et retombent à 12-11.",
-  "À l'Ouest, les Lakers (vainqueurs à Oklahoma City malgré le mollet de Luka Doncic) et les Rockets (sixième succès de suite) sont tous deux à 18-5, juste derrière les Spurs.",
-  "Demi-finales de la NBA Cup mardi : Celtics-Hawks à 19h00 heure de New York, puis Spurs à Memphis à 21h30 ; finale le 11 décembre à Indianapolis.",
-  "Stephen Curry est attendu ce lundi à La Nouvelle-Orléans après neuf matchs d'absence, selon Shams Charania d'ESPN."
+  "Victor Wembanyama affiche des chiffres défensifs jamais mesurés avant la demi-finale de NBA Cup des Spurs, mardi à Memphis.",
+  "Cette nuit, Indiana reçoit Miami sur beIN SPORTS 1 à 1h00, et Stephen Curry est attendu à La Nouvelle-Orléans après neuf matchs d'absence.",
+  "Selon Jake Fischer, Toronto chercherait un pivot et Bennedict Mathurin pourrait être échangé après le 15 décembre.",
+  "Alperen Sengun, à 22,7 points de moyenne avec des Rockets à 18-5, assume désormais viser le titre de MVP."
  ],
  "scores": {
   "date": "2026-12-05",
@@ -28,423 +28,15 @@
    }
   ]
  },
- "soir": {
-  "date": "2026-12-05",
-  "source": "CBS Sports",
-  "matchs": [
-   {
-    "ext": "Boston Celtics",
-    "dom": "Detroit Pistons",
-    "heure": "01h30",
-    "note": "NBA Cup · quart de finale",
-    "diffuseur": "Prime Video"
-   },
-   {
-    "ext": "Memphis Grizzlies",
-    "dom": "Portland Trail Blazers",
-    "heure": "04h00",
-    "note": "NBA Cup · quart de finale",
-    "diffuseur": "Prime Video"
-   }
-  ]
- },
- "classement": {
-  "maj": "2026-12-04",
-  "source": "Basketball-Reference, mis à jour avec les matchs du 4 décembre",
-  "est": [
-   {
-    "equipe": "Philadelphia 76ers",
-    "v": 18,
-    "d": 6
-   },
-   {
-    "equipe": "Miami Heat",
-    "v": 14,
-    "d": 7
-   },
-   {
-    "equipe": "Detroit Pistons",
-    "v": 14,
-    "d": 7
-   },
-   {
-    "equipe": "Boston Celtics",
-    "v": 14,
-    "d": 8
-   },
-   {
-    "equipe": "Atlanta Hawks",
-    "v": 14,
-    "d": 8
-   },
-   {
-    "equipe": "New York Knicks",
-    "v": 12,
-    "d": 10
-   },
-   {
-    "equipe": "Orlando Magic",
-    "v": 10,
-    "d": 10
-   },
-   {
-    "equipe": "Cleveland Cavaliers",
-    "v": 10,
-    "d": 12
-   },
-   {
-    "equipe": "Toronto Raptors",
-    "v": 8,
-    "d": 13
-   },
-   {
-    "equipe": "Chicago Bulls",
-    "v": 8,
-    "d": 13
-   },
-   {
-    "equipe": "Indiana Pacers",
-    "v": 8,
-    "d": 14
-   },
-   {
-    "equipe": "Washington Wizards",
-    "v": 7,
-    "d": 15
-   },
-   {
-    "equipe": "Brooklyn Nets",
-    "v": 6,
-    "d": 15
-   },
-   {
-    "equipe": "Charlotte Hornets",
-    "v": 5,
-    "d": 15
-   },
-   {
-    "equipe": "Milwaukee Bucks",
-    "v": 5,
-    "d": 18
-   }
-  ],
-  "ouest": [
-   {
-    "equipe": "San Antonio Spurs",
-    "v": 19,
-    "d": 5
-   },
-   {
-    "equipe": "Houston Rockets",
-    "v": 17,
-    "d": 5
-   },
-   {
-    "equipe": "Los Angeles Lakers",
-    "v": 17,
-    "d": 5
-   },
-   {
-    "equipe": "Minnesota Timberwolves",
-    "v": 17,
-    "d": 6
-   },
-   {
-    "equipe": "Portland Trail Blazers",
-    "v": 15,
-    "d": 7
-   },
-   {
-    "equipe": "Memphis Grizzlies",
-    "v": 15,
-    "d": 8
-   },
-   {
-    "equipe": "Dallas Mavericks",
-    "v": 12,
-    "d": 10
-   },
-   {
-    "equipe": "Denver Nuggets",
-    "v": 11,
-    "d": 9
-   },
-   {
-    "equipe": "Golden State Warriors",
-    "v": 11,
-    "d": 10
-   },
-   {
-    "equipe": "Oklahoma City Thunder",
-    "v": 11,
-    "d": 11
-   },
-   {
-    "equipe": "Phoenix Suns",
-    "v": 10,
-    "d": 11
-   },
-   {
-    "equipe": "New Orleans Pelicans",
-    "v": 7,
-    "d": 16
-   },
-   {
-    "equipe": "LA Clippers",
-    "v": 5,
-    "d": 16
-   },
-   {
-    "equipe": "Utah Jazz",
-    "v": 5,
-    "d": 18
-   },
-   {
-    "equipe": "Sacramento Kings",
-    "v": 2,
-    "d": 19
-   }
-  ]
- },
- "leaders": {
-  "maj": "2026-12-03",
-  "source": "Basketball-Reference",
-  "note": "moyenne par match",
-  "cats": [
-   {
-    "id": "pts",
-    "nom": "Points",
-    "libelle": "Points par match",
-    "unite": "pts/m",
-    "top": [
-     {
-      "joueur": "Luka Dončić",
-      "code": "LAL",
-      "equipe": "Los Angeles Lakers",
-      "val": 36.3
-     },
-     {
-      "joueur": "Shai Gilgeous-Alexander",
-      "code": "OKC",
-      "equipe": "Oklahoma City Thunder",
-      "val": 32.0
-     },
-     {
-      "joueur": "Victor Wembanyama",
-      "code": "SAS",
-      "equipe": "San Antonio Spurs",
-      "val": 31.0,
-      "fr": true
-     },
-     {
-      "joueur": "Giannis Antetokounmpo",
-      "code": "MIA",
-      "equipe": "Miami Heat",
-      "val": 28.4
-     },
-     {
-      "joueur": "Scottie Barnes",
-      "code": "TOR",
-      "equipe": "Toronto Raptors",
-      "val": 27.5
-     }
-    ]
-   },
-   {
-    "id": "reb",
-    "nom": "Rebonds",
-    "libelle": "Rebonds par match",
-    "unite": "reb/m",
-    "top": [
-     {
-      "joueur": "Karl-Anthony Towns",
-      "code": "NYK",
-      "equipe": "New York Knicks",
-      "val": 13.3
-     },
-     {
-      "joueur": "Domantas Sabonis",
-      "code": "SAC",
-      "equipe": "Sacramento Kings",
-      "val": 13.2
-     },
-     {
-      "joueur": "Giannis Antetokounmpo",
-      "code": "MIA",
-      "equipe": "Miami Heat",
-      "val": 12.8
-     },
-     {
-      "joueur": "Victor Wembanyama",
-      "code": "SAS",
-      "equipe": "San Antonio Spurs",
-      "val": 12.5,
-      "fr": true
-     },
-     {
-      "joueur": "Donovan Clingan",
-      "code": "POR",
-      "equipe": "Portland Trail Blazers",
-      "val": 11.5
-     }
-    ]
-   },
-   {
-    "id": "pd",
-    "nom": "Passes",
-    "libelle": "Passes décisives par match",
-    "unite": "pd/m",
-    "top": [
-     {
-      "joueur": "Josh Giddey",
-      "code": "CHI",
-      "equipe": "Chicago Bulls",
-      "val": 9.2
-     },
-     {
-      "joueur": "Davion Mitchell",
-      "code": "MIA",
-      "equipe": "Miami Heat",
-      "val": 8.9
-     },
-     {
-      "joueur": "Nikola Jokić",
-      "code": "DEN",
-      "equipe": "Denver Nuggets",
-      "val": 8.9
-     },
-     {
-      "joueur": "Trae Young",
-      "code": "WAS",
-      "equipe": "Washington Wizards",
-      "val": 8.8
-     },
-     {
-      "joueur": "Cade Cunningham",
-      "code": "DET",
-      "equipe": "Detroit Pistons",
-      "val": 8.3
-     }
-    ]
-   },
-   {
-    "id": "ct",
-    "nom": "Contres",
-    "libelle": "Contres par match",
-    "unite": "ct/m",
-    "top": [
-     {
-      "joueur": "Victor Wembanyama",
-      "code": "SAS",
-      "equipe": "San Antonio Spurs",
-      "val": 3.8,
-      "fr": true
-     },
-     {
-      "joueur": "Donovan Clingan",
-      "code": "POR",
-      "equipe": "Portland Trail Blazers",
-      "val": 2.3
-     },
-     {
-      "joueur": "Myles Turner",
-      "code": "MIL",
-      "equipe": "Milwaukee Bucks",
-      "val": 2.3
-     },
-     {
-      "joueur": "Walker Kessler",
-      "code": "LAL",
-      "equipe": "Los Angeles Lakers",
-      "val": 2.0
-     },
-     {
-      "joueur": "Aday Mara",
-      "code": "OKC",
-      "equipe": "Oklahoma City Thunder",
-      "val": 1.7
-     }
-    ]
-   },
-   {
-    "id": "int",
-    "nom": "Interceptions",
-    "libelle": "Interceptions par match",
-    "unite": "int/m",
-    "top": [
-     {
-      "joueur": "Dyson Daniels",
-      "code": "ATL",
-      "equipe": "Atlanta Hawks",
-      "val": 3.0
-     },
-     {
-      "joueur": "Matisse Thybulle",
-      "code": "LAL",
-      "equipe": "Los Angeles Lakers",
-      "val": 2.2
-     },
-     {
-      "joueur": "Cooper Flagg",
-      "code": "DAL",
-      "equipe": "Dallas Mavericks",
-      "val": 2.2
-     },
-     {
-      "joueur": "Paul George",
-      "code": "BOS",
-      "equipe": "Boston Celtics",
-      "val": 2.0
-     },
-     {
-      "joueur": "Luka Dončić",
-      "code": "LAL",
-      "equipe": "Los Angeles Lakers",
-      "val": 1.9
-     }
-    ]
-   },
-   {
-    "id": "3pts",
-    "nom": "3 pts",
-    "libelle": "Tirs à 3 points réussis par match",
-    "unite": "3pts/m",
-    "top": [
-     {
-      "joueur": "Luka Dončić",
-      "code": "LAL",
-      "equipe": "Los Angeles Lakers",
-      "val": 4.7
-     },
-     {
-      "joueur": "Desmond Bane",
-      "code": "ORL",
-      "equipe": "Orlando Magic",
-      "val": 4.2
-     },
-     {
-      "joueur": "Klay Thompson",
-      "code": "MIA",
-      "equipe": "Miami Heat",
-      "val": 3.8
-     },
-     {
-      "joueur": "Tristan da Silva",
-      "code": "ORL",
-      "equipe": "Orlando Magic",
-      "val": 3.6
-     },
-     {
-      "joueur": "LaMelo Ball",
-      "code": "MIN",
-      "equipe": "Minnesota Timberwolves",
-      "val": 3.3
-     }
-    ]
-   }
-  ]
- },
- "videos": [],
+ "videos": [
+  {
+   "titre": "Suns-Rockets : le résumé",
+   "youtubeId": "Bwcs2T_mWAA",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "match": "Phoenix Suns - Houston Rockets, 110-121",
+   "date": "2026-12-06"
+  }
+ ],
  "photos": [
   {
    "url": "https://images.unsplash.com/photo-1546519638-68e109498ffc?fm=jpg&q=70&w=1200&auto=format&fit=crop",
@@ -496,6 +88,473 @@
   }
  ],
  "articles": [
+  {
+   "id": "2026-12-07-portrait-wembanyama-defense-hors-echelle",
+   "titre": "Victor Wembanyama, la défense qui fait sauter les compteurs",
+   "resume": "Meilleur contreur de la ligue, impact défensif jamais mesuré, 40 points pour envoyer les Spurs en demi-finale de NBA Cup : à 22 ans, Victor Wembanyama ne bat plus seulement des adversaires, il dépasse les références historiques. Portrait avant le déplacement à Memphis mardi.",
+   "format": "grand",
+   "genre": "portrait",
+   "papier": {
+    "chapo": "Les statistiques défensives ont longtemps été le parent pauvre du basket : difficiles à mesurer, faciles à contester. Victor Wembanyama est en train de régler la question à sa façon, en affichant des écarts si grands qu'ils ne laissent plus de place au débat. À 22 ans, le pivot des Spurs n'est plus seulement le meilleur défenseur de la NBA : selon plusieurs indicateurs, il est en avance sur tous ceux qui l'ont précédé. Et mardi à Memphis, en demi-finale de NBA Cup, c'est cette arme-là que San Antonio emmène avec lui.",
+    "sections": [
+     {
+      "intertitre": "Quatre tirs à trois points renvoyés en un soir",
+      "texte": "Fin novembre, face à Boston, Wembanyama a contré quatre tentatives à trois points dans le même match. Personne n'en avait fait autant depuis que la ligue enregistre le détail de chaque action, en 1996-97, rappelle Zach Kram d'ESPN. Ce soir-là, il a aussi aligné 40 points, 10 rebonds et 7 contres dans une victoire 126-105 : son cinquième match de saison régulière à 40 points et 5 contres, selon NBA.com.\nLe reste de la saison est à l'avenant. Il tourne à 3,9 contres par match, quand le deuxième de la ligue, Myles Turner, plafonne à 2,3. Basket USA a fait le compte au 2 décembre : 78 contres en 20 matchs, soit 30 de plus que Donovan Clingan, son premier poursuivant. Il a terminé meilleur contreur à chacune de ses saisons, et l'an dernier, il est devenu le premier défenseur de l'année élu à l'unanimité. Au sondage annuel des dirigeants, chaque manager général adverse l'a désigné comme le meilleur défenseur de la ligue."
+     },
+     {
+      "intertitre": "Des écarts que les tableurs n'avaient jamais vus",
+      "texte": "Le contre n'est que la partie visible. Ce qui frappe dans l'étude d'ESPN, ce sont les marges. Quand Wembanyama est le défenseur le plus proche, ses adversaires tirent 6,7 % moins bien que prévu, le meilleur chiffre sur 513 joueurs étudiés depuis 2013-14 (au moins 2 000 tirs défendus) ; Rudy Gobert, deuxième, est à 4,4 %. Sur les situations d'écran qu'il défend, il concède 0,73 point par action, la marque la plus basse sur 1 599 saisons recensées (au moins 400 écrans).\nL'effet sur l'équipe est encore plus spectaculaire. Avec lui sur le parquet, la défense des Spurs est 7 points sur 100 possessions meilleure que celle de Minnesota, la meilleure du championnat ; sans lui, elle est 2 points moins bonne que celle de Sacramento, la pire. L'écart entre ces deux versions atteint 24 points, quand le record d'une saison, selon Cleaning the Glass, était de 13,7 pour Jason Collins avec les Nets en 2004-05. Les chiffres de la NBA, cités par Basket USA, racontent la même histoire : 107,3 points encaissés pour 100 possessions par San Antonio, 96,1 quand son pivot est en jeu.\nAu total, les Spurs gagnent leurs minutes avec lui de 25,7 points sur 100 possessions. Le record de référence, le +18,0 de Draymond Green lors de la saison à 73 victoires des Warriors en 2015-16, est loin derrière. Le modèle d'impact xRAPM l'évalue à 9 points de mieux que la moyenne en défense, avec 3,8 points d'avance sur Alex Caruso, deuxième ; avant lui, le plus grand écart mesuré entre les deux premiers était de 1,5 point."
+     },
+     {
+      "intertitre": "Dallas a tout essayé, il a mis 40 points",
+      "texte": "Ce serait presque oublier qu'il attaque aussi. Wembanyama tourne à 30,9 points et 12,6 rebonds de moyenne, troisième marqueur et quatrième rebondeur de la ligue selon ESPN. Le quart de finale de NBA Cup à Dallas, vendredi 4 décembre, en a donné un concentré : 40 points à 13 sur 21 et 11 sur 13 aux lancers francs, dont 13 dans le deuxième quart-temps et 17 dans le troisième, selon Basket USA et NBA.com. Les Spurs menaient 63-48 à la pause, ont vu Dallas revenir à 108-108, puis ont fini par s'imposer 129-122.\nLe plus parlant est venu du banc d'en face. Dallas est passé en zone 2-3 en cours de match, a relevé NBA.com, et Dusty May, l'entraîneur des Mavericks, a expliqué que sa priorité était de ne pas l'envoyer sur la ligne des lancers, selon des propos relayés par Basket USA. Il en a pourtant tenté 13. Dylan Harper a ajouté 31 points, et NBA.com a relevé que c'était la première fois depuis George Gervin et Mike Mitchell, en 1984, que deux joueurs des Spurs passaient la barre des 30 points deux matchs de suite.\nLe Français, lui, regarde ses manques. Au micro de Prime Video, dans des propos relayés par Basket USA, il a cité ses lancers francs et sa pire saison en carrière à trois points, avant de prévenir : « Ça va être encore plus effrayant »."
+     },
+     {
+      "intertitre": "Le pivot qui oblige à redéfinir le poste",
+      "texte": "Cette double casquette explique pourquoi les comparaisons ne tiennent plus dans une seule case. Shaquille O'Neal l'a résumé à sa manière : « Il a définitivement changé le poste de pivot », a-t-il déclaré dans des propos rapportés par Parlons Basket, en se disant impatient de voir son palmarès, mesuré à l'aune des deux titres de David Robinson et des cinq de Tim Duncan. En octobre et novembre, Wembanyama a d'ailleurs été élu à la fois joueur du mois et défenseur du mois à l'Ouest, a noté Basket USA.\nLe modèle MVP de Basket USA le place largement en tête de la course, devant Luka Doncic et Giannis Antetokounmpo. Ce n'est pas un hasard : rares sont les joueurs dont la présence change à ce point l'équation des deux côtés du terrain. San Antonio est 19-5, premier de l'Ouest, sans avoir encore pu utiliser Tobias Harris, revenu à l'entraînement complet dimanche."
+     },
+     {
+      "intertitre": "Memphis, puis Indianapolis ?",
+      "texte": "Reste à transformer ces chiffres en trophée. L'an dernier, les Spurs avaient perdu la finale de la NBA Cup contre les Knicks (124-113). Mardi 8 décembre, ils jouent la demi-finale chez les Grizzlies à 21h30 heure de New York, soit 3h30 dans la nuit de mardi à mercredi en France. Memphis, qui n'était jamais allé aussi loin dans la compétition, vient d'éliminer Portland (102-88). Le vainqueur retrouvera Atlanta ou Boston vendredi 11 décembre au Hinkle Fieldhouse d'Indianapolis.\nUne dernière donnée devrait inquiéter le reste de la ligue. Selon l'étude d'ESPN, tous les défenseurs du top 10 du modèle DARKO ont encore progressé de plusieurs points après 22 ans. C'est précisément l'âge de Wembanyama."
+     }
+    ],
+    "encadre": {
+     "titre": "Wembanyama en chiffres",
+     "lignes": [
+      "+25,7 de net rating pour les Spurs avec lui sur le terrain",
+      "3,9 contres par match, contre 2,3 pour le deuxième",
+      "4 tirs à 3 points contrés face à Boston, un record depuis 1996-97",
+      "24 points d'écart défensif avec ou sans lui (record : 13,7)",
+      "40 points à 13 sur 21 en quart de NBA Cup à Dallas",
+      "19-5 : le bilan des Spurs, premiers de l'Ouest"
+     ]
+    },
+    "sources": [
+     {
+      "nom": "ESPN (Zach Kram), repris par TSN",
+      "url": "https://www.tsn.ca/nba/article/wembanyamas-case-as-the-nbas-greatest-defensive-player-ever-n1-50598680/"
+     },
+     {
+      "nom": "NBA.com",
+      "url": "https://www.nba.com/news/emirates-nba-cup-2026-live-updates-quarterfinals-december-4"
+     },
+     {
+      "nom": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates"
+     },
+     {
+      "nom": "Basket USA",
+      "url": "https://www.basketusa.com/news/968819/deja-joueur-du-mois-victor-wembanyama-est-aussi-defenseur-du-mois/"
+     },
+     {
+      "nom": "Basket USA",
+      "url": "https://www.basketusa.com/news/969444/le-mvp-de-la-nuit-wemby-promet-detre-encore-plus-effrayant/"
+     },
+     {
+      "nom": "Basket USA",
+      "url": "https://www.basketusa.com/news/969431/victor-wembanyama-et-dylan-harper-ont-le-dernier-mot-face-a-cooper-flagg/"
+     },
+     {
+      "nom": "Basket USA",
+      "url": "https://www.basketusa.com/news/969498/dallas-ne-pouvait-pas-mieux-defendre-sur-victor-wembanyama/"
+     },
+     {
+      "nom": "Parlons Basket",
+      "url": "https://www.parlons-basket.com/2026/12/05/nba-shaquille-oneal-sur-victor-wembanyama-il-a-definitivement-change-le-poste-de-pivot/"
+     }
+    ]
+   },
+   "categories": [
+    "francais",
+    "matchs"
+   ],
+   "equipes": [
+    "San Antonio Spurs",
+    "Memphis Grizzlies"
+   ],
+   "joueurs": [
+    "Victor Wembanyama",
+    "Dylan Harper"
+   ],
+   "source": "Rédaction NBA Mercato",
+   "langue": "fr",
+   "url": "https://www.tsn.ca/nba/article/wembanyamas-case-as-the-nbas-greatest-defensive-player-ever-n1-50598680/",
+   "date": "2026-12-07",
+   "une": true,
+   "ajouteLe": "2026-12-07T13:01"
+  },
+  {
+   "id": "2026-12-07-pelicans-green-option-mathurin",
+   "titre": "Pelicans : Jalen Green parti pour rester, Bennedict Mathurin sur le marché ?",
+   "resume": "Selon Jake Fischer (The Stein Line), Jalen Green pourrait activer son option de 36 millions de dollars l'été prochain, tandis que Bennedict Mathurin deviendrait l'un des joueurs à surveiller d'ici la date limite des échanges.",
+   "fiche": {
+    "quoi": "Arrivé de Phoenix en échange de Dejounte Murray, Jalen Green pourrait s'installer à La Nouvelle-Orléans. Selon Jake Fischer, dans sa chronique pour The Stein Line relayée par Hoops Rumors, il existe une forte possibilité que l'arrière de 24 ans active son option de joueur à 36 millions de dollars l'été prochain, ce qui fixerait son duo avec Jeremiah Fears pour au moins 18 mois.\nLe même journaliste voit en revanche Bennedict Mathurin, qui revient d'une fasciite plantaire au pied gauche, devenir un candidat sérieux à l'échange entre le 15 décembre et la date limite du 11 février.",
+    "chiffres": [
+     "36 millions de dollars : l'option de joueur de Jalen Green",
+     "18 mois : la durée minimale du duo Green-Fears si l'option est levée",
+     "11 février : la date limite des échanges"
+    ],
+    "contexte": "Dans l'échange, les Pelicans ont aussi cédé un second tour de draft et un échange de seconds tours, selon Shams Charania d'ESPN, cité par Hoops Rumors. Murray, lui, n'a pas encore débuté avec Phoenix. Ces projections restent des hypothèses de Fischer, pas des décisions annoncées.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors (Jake Fischer, The Stein Line)",
+      "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-green-mathurin-turner-lopez-love-warriors.html"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/dejounte-murray-hurt-by-reaction-to-trade-request.html"
+     }
+    ]
+   },
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "New Orleans Pelicans",
+    "Phoenix Suns"
+   ],
+   "joueurs": [
+    "Jalen Green",
+    "Bennedict Mathurin",
+    "Jeremiah Fears"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-green-mathurin-turner-lopez-love-warriors.html",
+   "date": "2026-12-07",
+   "ajouteLe": "2026-12-07T13:01"
+  },
+  {
+   "id": "2026-12-07-raptors-pivot-turner-lopez",
+   "titre": "Toronto chercherait un pivot : Myles Turner et Brook Lopez dans le viseur",
+   "resume": "Les Raptors avaient Myles Turner sur leur liste avant son entorse au genou et s'intéresseraient aussi à Brook Lopez, selon Jake Fischer. Un échange Turner-Poeltl est évoqué comme une piste logique.",
+   "fiche": {
+    "quoi": "Toronto prospecte à l'intérieur, à en croire Jake Fischer (The Stein Line), relayé par Hoops Rumors. Les Raptors comptaient Myles Turner parmi leurs cibles avant que le pivot des Bucks ne se blesse au ligament latéral interne du genou, une entorse qui doit l'éloigner encore au moins cinq semaines.\nFischer estime qu'un échange entre Turner et Jakob Poeltl pourrait avoir du sens pour les deux équipes. Autre nom cité : Brook Lopez, chez les Clippers, dont le contrat de 9 millions de dollars expire en fin de saison et qui devrait faire partie des joueurs les plus en vue sur le marché.",
+    "chiffres": [
+     "5 semaines au moins : l'absence encore prévue pour Myles Turner",
+     "9 millions de dollars : le contrat expirant de Brook Lopez",
+     "15 décembre : date à partir de laquelle de nombreux joueurs deviennent échangeables"
+    ],
+    "contexte": "La raquette de Toronto a souffert ces dernières semaines. Trayce Jackson-Davis s'est blessé à la cheville le 2 décembre et devait passer une IRM, rapportait Michael Grange de Sportsnet, cité par Hoops Rumors. Scottie Barnes, touché au genou droit à Houston, était lui considéré au jour le jour, et Kawhi Leonard reste absent sur blessure au genou.\nÀ Milwaukee, la blessure de Turner change la donne : un joueur indisponible pour plusieurs semaines se négocie rarement au prix fort.",
+    "analyse": "La logique sportive est claire : Toronto manque de centimètres solides, et Poeltl comme Turner sont des pivots défensifs. Un échange de l'un contre l'autre aurait l'avantage de la simplicité, sans grosse opération à monter.\nLopez est la piste la moins engageante : un contrat de 9 millions qui expire en fin de saison. Pour les Clippers, le céder permettrait de récupérer un actif sans engager l'avenir. Tout cela reste au stade des hypothèses rapportées, sans négociation confirmée.",
+    "suite": "Le 15 décembre, de nouveaux joueurs deviendront échangeables, ce qui élargira le marché. La date limite est fixée au 11 février. D'ici là, l'état du genou de Turner pèsera sur toute discussion.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors (Jake Fischer, The Stein Line)",
+      "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-green-mathurin-turner-lopez-love-warriors.html"
+     },
+     {
+      "nom": "Hoops Rumors (Sportsnet)",
+      "url": "https://www.hoopsrumors.com/2026/12/raptors-notes-barrett-barnes-jackson-davis.html"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/dejounte-murray-hurt-by-reaction-to-trade-request.html"
+     }
+    ]
+   },
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Toronto Raptors",
+    "Milwaukee Bucks",
+    "LA Clippers"
+   ],
+   "joueurs": [
+    "Myles Turner",
+    "Brook Lopez",
+    "Jakob Poeltl"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-green-mathurin-turner-lopez-love-warriors.html",
+   "date": "2026-12-07",
+   "ajouteLe": "2026-12-07T13:01"
+  },
+  {
+   "id": "2026-12-07-sixers-kevin-love-piste",
+   "titre": "Les Sixers reliés à Kevin Love, toujours sans contrat",
+   "resume": "Philadelphie a été associé à Kevin Love, agent libre de 38 ans qui se dit « semi-retraité » mais prêt à revenir si une bonne situation se présente, selon Jake Fischer.",
+   "fiche": {
+    "quoi": "Selon Jake Fischer (The Stein Line), relayé par Hoops Rumors, les 76ers ont été reliés à Kevin Love. L'intérieur de 38 ans est agent libre et a expliqué à l'Associated Press qu'il se considérait comme semi-retraité, tout en restant prêt à rejouer si l'appel venait d'une bonne situation.",
+    "chiffres": [
+     "38 ans",
+     "5 sélections au All-Star Game",
+     "15 669 points et 9 712 rebonds en carrière"
+    ],
+    "contexte": "Champion NBA 2016 avec Cleveland, Love a aussi porté les maillots de Minnesota, Miami et Utah. Il attend un appel qui, reconnaît l'AP, pourrait ne jamais venir. Aucune offre n'a été annoncée à ce stade.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors (Jake Fischer, The Stein Line)",
+      "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-green-mathurin-turner-lopez-love-warriors.html"
+     },
+     {
+      "nom": "AP, via ABC News",
+      "url": "https://abcnews.com/Sports/wireStory/semi-retired-kevin-love-shining-light-mental-health-138666978"
+     }
+    ]
+   },
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Philadelphia 76ers"
+   ],
+   "joueurs": [
+    "Kevin Love"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-green-mathurin-turner-lopez-love-warriors.html",
+   "date": "2026-12-07",
+   "ajouteLe": "2026-12-07T13:01"
+  },
+  {
+   "id": "2026-12-07-tobias-harris-entrainement-complet",
+   "titre": "Spurs : Tobias Harris a fait tout l'entraînement, ses débuts se rapprochent",
+   "resume": "Toujours pas apparu cette saison à cause d'un mollet gauche touché au camp, Tobias Harris a participé à l'intégralité de l'entraînement collectif dimanche. Mitch Johnson ne veut pas brûler les étapes.",
+   "fiche": {
+    "quoi": "Tobias Harris a franchi un cap dimanche : l'ailier fort des Spurs a pris part à toute la séance collective, a rapporté Tom Orsborn du San Antonio Express-News, cité par Hoops Rumors. Le travail a surtout porté sur la condition physique.\nRecruté l'été dernier, le joueur de 34 ans n'a pas disputé la moindre minute cette saison à cause d'une blessure au mollet gauche survenue pendant le camp d'entraînement. Dylan Harper l'a trouvé en forme, dans des propos relayés par Basket USA.",
+    "chiffres": [
+     "0 minute jouée cette saison",
+     "34 ans",
+     "Plus de 30 millions de dollars sur deux ans : son contrat signé début juillet",
+     "19-5 : le bilan des Spurs, premiers de l'Ouest"
+    ],
+    "contexte": "San Antonio n'a pas eu besoin de lui pour dominer la conférence Ouest et se hisser en demi-finale de la NBA Cup. Victor Wembanyama, Dylan Harper et De'Aaron Fox portent l'équipe, qui s'est encore imposée 129-122 à Dallas en quart de finale.\nMitch Johnson, l'entraîneur, a insisté sur le fait qu'Harris devait être prêt physiquement avant de revenir, en rappelant qu'il restait une soixantaine de matchs, selon Basket USA. La saison dernière, à Detroit, Harris tournait à 13,3 points en 63 matchs.",
+    "analyse": "Le discours du staff est cohérent avec la situation : les Spurs gagnent sans lui, ils n'ont donc aucune raison de prendre le moindre risque avec un joueur de 34 ans qui sort de plusieurs mois d'arrêt. La priorité est d'éviter une rechute.\nÀ terme, Harris apporte de l'expérience à une rotation jeune. Basket USA l'imagine plutôt dans un rôle de remplaçant, ce qui allongerait le banc sans bousculer un cinq qui fonctionne.",
+    "suite": "Les Spurs jouent mardi 8 décembre la demi-finale de NBA Cup à Memphis (21h30 heure de New York). Rien n'indique pour l'instant qu'Harris sera disponible pour ce match.",
+    "sources": [
+     {
+      "nom": "Basket USA",
+      "url": "https://www.basketusa.com/news/969769/tobias-harris-se-rapproche-enfin-de-ses-debuts-avec-les-spurs/"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-furphy-powell-d-murray-harris-monk-thybulle.html"
+     },
+     {
+      "nom": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates"
+     }
+    ]
+   },
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "San Antonio Spurs"
+   ],
+   "joueurs": [
+    "Tobias Harris",
+    "Dylan Harper"
+   ],
+   "source": "Basket USA",
+   "langue": "fr",
+   "url": "https://www.basketusa.com/news/969769/tobias-harris-se-rapproche-enfin-de-ses-debuts-avec-les-spurs/",
+   "date": "2026-12-07",
+   "ajouteLe": "2026-12-07T13:01"
+  },
+  {
+   "id": "2026-12-07-sengun-objectif-mvp",
+   "titre": "Alperen Sengun ne cache plus son ambition : le titre de MVP",
+   "resume": "Acclamé aux cris de MVP contre Phoenix, Alperen Sengun a reconnu que la récompense faisait partie de ses objectifs. Houston est deuxième de la ligue, mais le pivot turc reste derrière Victor Wembanyama dans la course.",
+   "fiche": {
+    "quoi": "Le Toyota Center a commencé à scander MVP dès le deuxième quart-temps dimanche, pendant la victoire de Houston contre Phoenix (121-110). Alperen Sengun a fini avec 35 points à 15 sur 25, 12 rebonds et 8 passes, selon Basket USA.\nLe pivot a assumé l'ambition : « C'est un de mes objectifs un jour », a-t-il dit, dans des propos relayés par Basket USA. Ime Udoka a de son côté salué un joueur rusé, capable d'attaquer de partout, selon le Houston Chronicle cité par le même média.",
+    "chiffres": [
+     "22,7 points, 9,1 rebonds et 7,2 passes de moyenne",
+     "56 % au tir, dont 43 % à 3 points",
+     "18-5 : le bilan des Rockets, 2e de la NBA",
+     "6 victoires de suite"
+    ],
+    "contexte": "Houston affiche le deuxième bilan de la ligue derrière San Antonio. Sengun, double All-Star, progresse encore par rapport à sa saison 2025-26 (20,4 points, 8,9 rebonds, 6,2 passes en 72 matchs).\nDans le modèle MVP publié par Basket USA, il pointe au 5e rang, derrière Victor Wembanyama, Luka Doncic, Giannis Antetokounmpo et Nikola Jokic.",
+    "analyse": "La candidature tient d'abord à l'adresse : 43 % à 3 points pour un pivot qui distribue plus de sept passes, c'est un profil qui oblige les défenses à sortir loin du cercle. Houston gagne, et un MVP se joue aussi sur le bilan collectif.\nMais l'écart avec Wembanyama reste net, au score du modèle comme dans l'impact défensif. Pour Sengun, l'enjeu est de durer : enchaîner ce niveau sur toute la saison et rester au contact du Français si les Rockets continuent de suivre le rythme des Spurs.",
+    "suite": "Les Rockets ne sont pas qualifiés pour le dernier carré de la NBA Cup. Le duel à distance avec Wembanyama et Doncic se jugera sur la durée.",
+    "sources": [
+     {
+      "nom": "Basket USA",
+      "url": "https://www.basketusa.com/news/969851/alperen-sengun-se-reve-en-futur-mvp/"
+     },
+     {
+      "nom": "Basket USA (modèle MVP)",
+      "url": "https://www.basketusa.com/news/969444/le-mvp-de-la-nuit-wemby-promet-detre-encore-plus-effrayant/"
+     },
+     {
+      "nom": "Inside Basket",
+      "url": "https://www.insidebasket.com/actu/nba-sur-prime-video-le-programme-complet-de-la-saison-2026-2027-en-france.html"
+     }
+    ]
+   },
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Houston Rockets",
+    "Phoenix Suns"
+   ],
+   "joueurs": [
+    "Alperen Sengun",
+    "Ime Udoka"
+   ],
+   "source": "Basket USA",
+   "langue": "fr",
+   "url": "https://www.basketusa.com/news/969851/alperen-sengun-se-reve-en-futur-mvp/",
+   "date": "2026-12-07",
+   "ajouteLe": "2026-12-07T13:01"
+  },
+  {
+   "id": "2026-12-07-bulls-claxton-powell",
+   "titre": "Bulls : 6-5 avec Nic Claxton, 2-8 sans lui, et Norman Powell toujours incertain",
+   "resume": "Gêné par les ischio-jambiers, Nic Claxton a démarré lentement, mais Chicago gagne nettement plus quand il joue. Norman Powell est annoncé peu probable contre Brooklyn.",
+   "fiche": {
+    "quoi": "Les chiffres parlent pour Nic Claxton : Chicago est 6-5 quand il joue, 2-8 quand il manque, a relevé Joe Cowley du Chicago Sun-Times, cité par Hoops Rumors. Le pivot a pourtant mis du temps à trouver son rythme, freiné par une gêne persistante aux ischio-jambiers.\nCôté arrières, Norman Powell, absent depuis le 20 novembre pour une élongation à l'ischio-jambier droit, a été placé en « doubtful » (peu probable) pour le match de lundi contre Brooklyn, selon Joel Lorenzi de The Athletic.",
+    "chiffres": [
+     "6-5 avec Claxton, 2-8 sans lui",
+     "20 novembre : dernier match de Norman Powell",
+     "4e choix de draft : Caleb Wilson, absent pour une main droite fracturée"
+    ],
+    "contexte": "Les Bulls de Tiago Splitter doivent aussi composer sans Caleb Wilson, leur rookie choisi en 4e position, qui s'est fracturé la main droite. Julia Poe (Chicago Tribune) juge ses débuts irréguliers, et Matas Buzelis a rejeté l'idée que l'équipe tournerait mieux sans lui, selon le Sun-Times.\nLe match contre les Nets, lundi soir (2h00 à Paris), n'est diffusé en France que sur le NBA League Pass.",
+    "analyse": "L'écart de bilan avec et sans Claxton dit l'essentiel : sans pivot mobile capable de protéger le cercle et de servir de relais, Chicago perd son équilibre. Que l'équipe gagne malgré un Claxton diminué laisse penser qu'il y a de la marge à mesure que ses ischio-jambiers le laissent tranquille.\nLe retour de Powell compterait autant : c'est un marqueur fiable dans une rotation qui manque de points en sortie de banc. Tant qu'il n'est pas là, la charge offensive repose sur trop peu d'épaules.",
+    "suite": "Bulls-Nets lundi soir, heure américaine. Le statut de Powell sera tranché avant le match ; celui de Wilson dépend de la consolidation de sa main.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors (Chicago Sun-Times)",
+      "url": "https://www.hoopsrumors.com/2026/12/central-notes-wilson-thompsonjackson-claxton.html"
+     },
+     {
+      "nom": "Hoops Rumors (The Athletic)",
+      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-furphy-powell-d-murray-harris-monk-thybulle.html"
+     },
+     {
+      "nom": "Basket Session",
+      "url": "https://www.basketsession.com/NBA/desole-jai-basket-tyrese-steph-et-tete-au-menu-788722"
+     }
+    ]
+   },
+   "categories": [
+    "blessures",
+    "matchs"
+   ],
+   "equipes": [
+    "Chicago Bulls",
+    "Brooklyn Nets"
+   ],
+   "joueurs": [
+    "Nic Claxton",
+    "Norman Powell",
+    "Caleb Wilson"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/central-notes-wilson-thompsonjackson-claxton.html",
+   "date": "2026-12-07",
+   "ajouteLe": "2026-12-07T13:01"
+  },
+  {
+   "id": "2026-12-07-pacers-furphy-g-league",
+   "titre": "Pacers : Johnny Furphy rejoue enfin, Quenton Jackson laisse un vide",
+   "resume": "Opéré du ligament croisé en février, Johnny Furphy a signé 14 points à 7 sur 7 pour son retour en G League. Indiana compose sans Quenton Jackson, absent 10 à 12 semaines, avant de recevoir Miami lundi.",
+   "fiche": {
+    "quoi": "Dix mois après sa rupture du ligament croisé antérieur du genou droit, Johnny Furphy a retrouvé un terrain dimanche avec les Noblesville Boom, l'équipe de G League des Pacers. L'ailier a marqué 14 points sans rater un tir (7 sur 7), avec 6 rebonds et 2 passes en 14 minutes de première mi-temps, a rapporté Scott Agness (Fieldhouse Files), cité par Hoops Rumors.\nAucun calendrier n'est fixé pour son retour en NBA.",
+    "chiffres": [
+     "14 points à 7 sur 7 en 14 minutes",
+     "2,3 millions de dollars de salaire cette saison",
+     "2,5 millions : son option d'équipe pour 2027-28",
+     "10 à 12 semaines d'absence pour Quenton Jackson"
+    ],
+    "contexte": "Le retour tombe à point. Rick Carlisle a annoncé vendredi que Quenton Jackson souffrait d'une fracture de Jones au pied gauche et serait absent 10 à 12 semaines, selon ESPN. L'arrière tournait à 9,1 points, 3,2 rebonds et 2,6 passes, présent dans 21 des 22 matchs.\nSelon Tony East (Forbes), Kelly Oubre Jr. doit glisser au poste d'arrière remplaçant, et Jalen Slawson ou Jarace Walker pourraient récupérer des minutes. Tyrese Haliburton, lui, est revenu mardi après 17 matchs manqués pour un problème aux ischio-jambiers.",
+    "analyse": "Furphy ne remplacera pas Jackson poste pour poste, mais Indiana a besoin de bras sur les extérieurs. Sa première sortie, efficace et courte, montre surtout que le genou tient.\nLe vrai test sera le volume : enchaîner les matchs et les minutes en G League avant de prétendre à une place dans la rotation. L'option d'équipe sur son contrat donne à Indiana le temps de juger sans pression.",
+    "suite": "Les Pacers, sur deux victoires de suite, reçoivent Miami lundi soir (1h00 à Paris, sur beIN SPORTS 1). Furphy devrait d'abord accumuler des matchs avec Noblesville.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors (Fieldhouse Files)",
+      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-furphy-powell-d-murray-harris-monk-thybulle.html"
+     },
+     {
+      "nom": "ESPN, via TSN",
+      "url": "https://www.tsn.ca/nba/article/pacers-jackson-out-10-12-weeks-with-foot-fracture-n1-50686106/"
+     },
+     {
+      "nom": "Hoops Rumors (Forbes)",
+      "url": "https://www.hoopsrumors.com/2026/12/central-notes-wilson-thompsonjackson-claxton.html"
+     },
+     {
+      "nom": "Basket Session",
+      "url": "https://www.basketsession.com/NBA/desole-jai-basket-tyrese-steph-et-tete-au-menu-788722"
+     }
+    ]
+   },
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "Indiana Pacers",
+    "Miami Heat"
+   ],
+   "joueurs": [
+    "Johnny Furphy",
+    "Quenton Jackson",
+    "Kelly Oubre Jr."
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/injury-notes-furphy-powell-d-murray-harris-monk-thybulle.html",
+   "date": "2026-12-07",
+   "ajouteLe": "2026-12-07T13:01"
+  },
+  {
+   "id": "2026-12-07-programme-nuit-heat-pacers-curry",
+   "titre": "Cette nuit : Heat-Pacers sur beIN SPORTS 1, Stephen Curry attendu à La Nouvelle-Orléans",
+   "resume": "Quatre matchs dans la nuit de lundi à mardi : Indiana reçoit Miami à 1h00 sur beIN SPORTS 1, puis Raptors-Hornets, Bulls-Nets et Pelicans-Warriors, où Stephen Curry devrait faire son retour.",
+   "fiche": {
+    "quoi": "La soirée américaine de lundi compte quatre rencontres, selon le programme de Basket Session. Pacers-Heat ouvre la nuit à 1h00 (heure de Paris), le seul match diffusé sur beIN SPORTS 1, également confirmé par AgendaTV-Basket. Suivent Raptors-Hornets à 1h30, puis Bulls-Nets et Pelicans-Warriors à 2h00, ces trois-là uniquement sur le NBA League Pass.\nÀ La Nouvelle-Orléans, Stephen Curry est attendu après neuf matchs d'absence, même s'il est listé incertain ; Steve Kerr prévoit une limite d'environ 30 minutes s'il joue, selon Hoops Rumors.",
+    "chiffres": [
+     "1h00 : Pacers-Heat sur beIN SPORTS 1",
+     "9 matchs manqués par Stephen Curry",
+     "3-6 : le bilan des Warriors pendant son absence",
+     "30 minutes environ : sa limite prévue"
+    ],
+    "contexte": "Indiana reçoit Miami sur deux victoires de suite, mais sans Quenton Jackson (pied). Toronto pourrait récupérer RJ Barrett, autorisé à reprendre l'entraînement après une élongation aux ischio-jambiers, selon Sportsnet. À Chicago, Norman Powell est annoncé peu probable. Avant sa blessure, Curry tournait à 30,6 points en 28,8 minutes sur ses neuf matchs complets, selon Hoops Rumors.",
+    "sources": [
+     {
+      "nom": "Basket Session",
+      "url": "https://www.basketsession.com/NBA/desole-jai-basket-tyrese-steph-et-tete-au-menu-788722"
+     },
+     {
+      "nom": "AgendaTV-Basket",
+      "url": "https://www.agendatv-basket.com/competition/programme-tv-nba"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://hoopsrumors.com/2026/12/warriors-stephen-curry-expected-to-return-on-monday.html"
+     },
+     {
+      "nom": "ESPN, via TSN",
+      "url": "https://www.tsn.ca/nba/article/pacers-jackson-out-10-12-weeks-with-foot-fracture-n1-50686106/"
+     }
+    ]
+   },
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Indiana Pacers",
+    "Miami Heat",
+    "Golden State Warriors",
+    "New Orleans Pelicans"
+   ],
+   "joueurs": [
+    "Stephen Curry",
+    "RJ Barrett",
+    "Norman Powell"
+   ],
+   "source": "Basket Session",
+   "langue": "fr",
+   "url": "https://www.basketsession.com/NBA/desole-jai-basket-tyrese-steph-et-tete-au-menu-788722",
+   "date": "2026-12-07",
+   "ajouteLe": "2026-12-07T13:01"
+  },
   {
    "id": "2026-12-07-recap-semaine-bancs-decisifs",
    "titre": "La semaine NBA : les bancs ont fait la loi, New York a perdu pied",
@@ -620,7 +679,6 @@
    "langue": "fr",
    "url": "https://www.nba.com/news/emirates-nba-cup-quarterfinals-celtics-pistons-grizzlies-blazers-live-updates",
    "date": "2026-12-07",
-   "une": true,
    "ajouteLe": "2026-12-07T07:52"
   },
   {
@@ -1438,17 +1496,27 @@
    "titre": "Wizards : Deandre Ayton au plus bas de sa carrière",
    "resume": "Arrivé cet été des Lakers, Deandre Ayton tourne à 3,5 points et 3,9 rebonds en 12,4 minutes, des plus bas en carrière. Washington fait nettement mieux quand il est sur le banc.",
    "fiche": {
-    "quoi": "Récupéré cet été auprès des Lakers contre Jaden Hardy et deux seconds tours, Deandre Ayton n'a pas trouvé sa place à Washington. Il tourne à 3,5 points et 3,9 rebonds en 12,4 minutes, trois plus bas en carrière, rapporte Hoops Rumors. Greg Finberg, de WizardsCentral, juge le prix payé bien trop élevé.",
+    "quoi": "L'échange de l'été n'a pas tenu ses promesses. Washington a récupéré Deandre Ayton auprès des Lakers en cédant Jaden Hardy et deux seconds tours de draft, mais le pivot de 28 ans ne joue que 12,4 minutes par match, pour 3,5 points et 3,9 rebonds, trois plus bas en carrière, rapporte Hoops Rumors.\nGreg Finberg, de WizardsCentral, juge que les Wizards ont largement surpayé.",
     "chiffres": [
-     "3,5 points, 3,9 rebonds en 12,4 minutes",
+     "3,5 points et 3,9 rebonds en 12,4 minutes",
      "-14,4 de différentiel avec lui sur le terrain, -4,5 sans lui",
      "8,1 millions de dollars : son contrat, qui expire en fin de saison"
     ],
-    "contexte": "À 28 ans, Ayton joue sa dernière saison de contrat et sera agent libre sans restriction l'été prochain. Les Wizards sont dirigés par Adam Caporn, entraîneur par intérim et premier entraîneur principal de la NBA né en Australie.",
+    "contexte": "Ayton joue la dernière année de son contrat et sera agent libre l'été prochain. Les Wizards sont dirigés par Adam Caporn, entraîneur par intérim, qui s'est présenté comme le premier entraîneur principal de la NBA né en Australie dans un entretien à Monumental Sports Network, cité par Hoops Rumors.\nWashington vient de battre les Knicks 115-112 dimanche à New York.",
+    "analyse": "Le différentiel est le chiffre qui accuse : Washington encaisse nettement plus qu'il ne marque quand Ayton est sur le parquet, bien plus que lorsqu'il est assis. Avec si peu de minutes, l'échantillon reste limité, mais la tendance est nette.\nPour les Wizards, la question n'est plus sportive mais comptable : un contrat de 8,1 millions qui expire peut servir d'appoint dans un échange d'ici la date limite du 11 février. Pour Ayton, une fin de saison à ce niveau pèserait lourd au moment de négocier son prochain contrat.",
+    "suite": "Le temps de jeu d'Ayton sous Caporn sera l'indicateur à suivre. La date limite des échanges est fixée au 11 février, et le pivot sera agent libre en juillet.",
     "sources": [
      {
       "nom": "Hoops Rumors",
-      "url": "https://hoopsrumors.com/2026/12/southeast-notes-ayton-caporn-hawks-magic.html"
+      "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-ayton-caporn-hawks-magic.html"
+     },
+     {
+      "nom": "Inside Basket",
+      "url": "https://www.insidebasket.com/actu/nba-sur-prime-video-le-programme-complet-de-la-saison-2026-2027-en-france.html"
+     },
+     {
+      "nom": "Hoops Rumors (Fischer)",
+      "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-green-mathurin-turner-lopez-love-warriors.html"
      }
     ]
    },
@@ -1472,19 +1540,24 @@
   {
    "id": "2026-12-06-thybulle-disponible-okc",
    "titre": "Lakers : Matisse Thybulle disponible à Oklahoma City",
-   "resume": "Touché aux côtes contre les Pelicans, Matisse Thybulle a été déclaré apte pour le déplacement des Lakers chez le Thunder dimanche. Il est le deuxième intercepteur de la ligue.",
+   "resume": "Blessé à un doigt de la main gauche lors de la victoire des Lakers à La Nouvelle-Orléans, Matisse Thybulle a été déclaré disponible avec une attelle pour le déplacement à Oklahoma City, remporté 117-113.",
    "fiche": {
-    "quoi": "Matisse Thybulle, gêné aux côtes depuis la victoire contre La Nouvelle-Orléans, pourra jouer dimanche à la Paycom Center d'Oklahoma City, rapporte Ryan Ward de Sports Illustrated. Le match contre les Pelicans avait été marqué par un triple-double à 45 points de Luka Doncic.",
+    "quoi": "Matisse Thybulle a bien tenu sa place dimanche à Oklahoma City. Blessé à un doigt de la main gauche, qui n'est pas sa main de tir, lors de la victoire des Lakers mercredi à La Nouvelle-Orléans, l'ailier a été déclaré disponible, avec une attelle à la main, selon Law Murray de The Athletic, cité par Hoops Rumors.\nLos Angeles s'est imposé 117-113 chez le Thunder.",
     "chiffres": [
-     "2,2 interceptions par match pour Thybulle, 2e de la NBA",
-     "2,8 pour Dyson Daniels, 1er",
-     "2,0 pour Luka Doncic"
+     "117-113 : la victoire des Lakers à Oklahoma City",
+     "1 attelle à la main gauche"
     ],
-    "contexte": "Signé au salaire minimum pour vétéran cet été, Thybulle est titulaire aux côtés de Doncic, Austin Reaves et Walker Kessler, le cinquième poste alternant entre Ziaire Williams et Jake LaRavia.",
+    "contexte": "Correction : une première version de cette brève évoquait une blessure aux côtes ; selon The Athletic, relayé par Hoops Rumors, il s'agit d'un doigt de la main gauche.\nThybulle est l'un des défenseurs extérieurs des Lakers, qui ont gagné dimanche à Oklahoma City.",
+    "analyse": "Une blessure à la main non dominante est l'une des plus faciles à gérer pour un spécialiste défensif : l'attelle gêne peu ses déplacements et ses lectures, qui font sa valeur. Que les Lakers l'aient déclaré disponible pour un déplacement aussi exigeant montre qu'ils n'avaient pas envie de se priver de son activité sur le porteur de balle.\nUne main protégée peut en revanche gêner la réception et le dribble dans les prochains jours.",
+    "suite": "Les Lakers ne sont pas qualifiés pour le dernier carré de la NBA Cup. L'évolution de son doigt dira combien de temps il gardera sa protection.",
     "sources": [
      {
-      "nom": "Sports Illustrated",
-      "url": "https://www.si.com/nba/lakers/onsi/lakers-get-encouraging-matisse-thybulle-news-ahead-of-thunder-matchup"
+      "nom": "Hoops Rumors (The Athletic)",
+      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-furphy-powell-d-murray-harris-monk-thybulle.html"
+     },
+     {
+      "nom": "Inside Basket",
+      "url": "https://www.insidebasket.com/actu/nba-sur-prime-video-le-programme-complet-de-la-saison-2026-2027-en-france.html"
      }
     ]
    },
@@ -1499,9 +1572,9 @@
     "Matisse Thybulle",
     "Luka Doncic"
    ],
-   "source": "Sports Illustrated",
+   "source": "Hoops Rumors",
    "langue": "en",
-   "url": "https://www.si.com/nba/lakers/onsi/lakers-get-encouraging-matisse-thybulle-news-ahead-of-thunder-matchup",
+   "url": "https://www.hoopsrumors.com/2026/12/injury-notes-furphy-powell-d-murray-harris-monk-thybulle.html",
    "date": "2026-12-06",
    "ajouteLe": "2026-12-06T22:54"
   },
