@@ -27,13 +27,13 @@ Frédéric décide. Une entrée par proposition : problème, changement proposé
 - Changement proposé : supprimer une fois ces quatre champs anciens (scores, soir, classement, leaders) de data.json, en gardant le champ scores seulement si la page en a encore besoin pour compléter un score manquant (à vérifier), et modifier l'étape 12 du rédacteur (« garde tels quels scores, soir, classement et leaders » → ne plus les recréer).
 - Effet attendu : plus aucune trace de contenu Sports Reference produit par une IA dans le site public ; data.json plus léger.
 - Coût : une courte intervention (environ 10 min), aucun coût ensuite.
-- Statut : en attente
-- Réponse de Frédéric :
+- Statut : acceptée, appliquée le 7 décembre vers 9h45 (tâche du rédacteur modifiée : étape 12 supprime soir, classement et leaders ; effet à sa publication de 12h41)
+- Réponse de Frédéric : « Je valide pour P2 et P3 » (7 décembre 2026, vers 8h40)
 
 ## P3 · 2026-12-07 · Vidéos : un programme GitHub qui lit les flux des deux chaînes françaises
 - Constat : depuis le 6 décembre, aucun agent n'a trouvé de résumé français par recherche web : 0 piste video sur les 6 derniers passages de la veille, 0 vidéo trouvée par le rédacteur, et mes propres recherches YouTube de ce matin (Rockets-Suns du 6, diffusé sur beIN SPORTS 2) ne renvoient que des vidéos anciennes ; les pages youtube.com sont souvent refusées à la lecture. Les seules vidéos publiées (2, le 6 décembre) venaient des liens donnés par Frédéric. Le site affiche 0 vidéo ce matin.
 - Changement proposé : un petit programme sans IA sur GitHub (comme stats et photothèque), lancé vers 7h et 12h, qui lit le flux public des chaînes « Prime Video Sport France » et « NBA Extra - beIN SPORTS France » (flux RSS YouTube officiel) et écrit videos/recentes.json (id, titre, chaîne, date de publication). Le rédacteur y prend les résumés au lieu de chercher sur le web, et le juriste garde son contrôle par oEmbed.
 - Effet attendu : résumés français fiables chaque matin pour les matchs diffusés en France (1 à 3 par soirée), sans identifiant inventé.
 - Coût en utilisation : une session d'environ 20 min pour écrire le programme et ajuster l'étape 9 du rédacteur ; ensuite moins de jauge (moins de recherches YouTube pour la veille et le rédacteur).
-- Statut : en attente
-- Réponse de Frédéric :
+- Statut : acceptée, appliquée le 7 décembre vers 9h45 (scripts/videos.py et .github/workflows/videos.yml, premier passage réussi : 30 vidéos ; étape 9 du rédacteur modifiée). Reste à faire par Frédéric : corriger dans la tâche du rédacteur des barres obliques en trop devant des guillemets (en attendant, consigne au rédacteur), et adapter le contrôle du « rapport du matin » (il vérifie encore classement.maj et leaders.maj)
+- Réponse de Frédéric : « Je valide pour P2 et P3 » (7 décembre 2026, vers 8h40)
