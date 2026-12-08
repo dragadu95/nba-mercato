@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-08T08:45",
+ "maj": "2026-12-08T16:52",
  "source": "Basketball-Reference (Sports Reference)",
  "note": "Heures de début en heure de Paris. Diffuseurs en France : voir le programme du site.",
  "jours": {
@@ -5143,12 +5143,13 @@
     "dateParis": "2026-12-08",
     "ext": "Miami Heat",
     "dom": "Indiana Pacers",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 110,
+    "sDom": 138,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612070IND.html",
+    "feuille": true,
+    "top": "Adebayo 20 pts, Haliburton 33 pts"
    },
    {
     "date": "2026-12-07",
@@ -5157,12 +5158,13 @@
     "dateParis": "2026-12-08",
     "ext": "Charlotte Hornets",
     "dom": "Toronto Raptors",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 111,
+    "sDom": 117,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612070TOR.html",
+    "feuille": true,
+    "top": "Reid 24 pts, Barnes 54 pts"
    },
    {
     "date": "2026-12-07",
@@ -5171,12 +5173,13 @@
     "dateParis": "2026-12-08",
     "ext": "Brooklyn Nets",
     "dom": "Chicago Bulls",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 118,
+    "sDom": 91,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612070CHI.html",
+    "feuille": true,
+    "top": "Randle 24 pts, Sellers 13 pts"
    },
    {
     "date": "2026-12-07",
@@ -5185,12 +5188,13 @@
     "dateParis": "2026-12-08",
     "ext": "Golden State Warriors",
     "dom": "New Orleans Pelicans",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 120,
+    "sDom": 119,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612070NOP.html",
+    "feuille": true,
+    "top": "Curry 47 pts, Williamson 29 pts"
    }
   ],
   "2026-12-08": [

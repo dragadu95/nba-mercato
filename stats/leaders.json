@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06",
+ "maj": "2026-12-07",
  "source": "Basketball-Reference (Sports Reference)",
  "note": "moyenne par match",
  "cats": [
@@ -29,16 +29,16 @@
      "fr": true
     },
     {
+     "joueur": "Scottie Barnes",
+     "code": "TOR",
+     "equipe": "Toronto Raptors",
+     "val": 29.1
+    },
+    {
      "joueur": "Giannis Antetokounmpo",
      "code": "MIA",
      "equipe": "Miami Heat",
      "val": 28.4
-    },
-    {
-     "joueur": "Scottie Barnes",
-     "code": "TOR",
-     "equipe": "Toronto Raptors",
-     "val": 27.5
     }
    ]
   },
@@ -215,22 +215,22 @@
      "val": 4.1
     },
     {
-     "joueur": "Klay Thompson",
-     "code": "MIA",
-     "equipe": "Miami Heat",
-     "val": 3.8
-    },
-    {
      "joueur": "Tristan Da Silva",
      "code": "ORL",
      "equipe": "Orlando Magic",
      "val": 3.6
     },
     {
-     "joueur": "LaMelo Ball",
-     "code": "MIN",
-     "equipe": "Minnesota Timberwolves",
-     "val": 3.3
+     "joueur": "Klay Thompson",
+     "code": "MIA",
+     "equipe": "Miami Heat",
+     "val": 3.6
+    },
+    {
+     "joueur": "Michael Porter Jr.",
+     "code": "BRK",
+     "equipe": "Brooklyn Nets",
+     "val": 3.4
     }
    ]
   }
