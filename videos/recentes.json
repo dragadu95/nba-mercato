@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-08T07:09Z",
+ "maj": "2026-12-08T09:27Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,14 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "gIPzwb12Ne4",
+   "titre": "47 POINTS DÈS SON RETOUR ! Stephen Curry CHOQUE la NBA !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-08T07:39:22+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=gIPzwb12Ne4"
+  },
   {
    "youtubeId": "y6Q6SXal-Rs",
    "titre": "Résumé : HEAT @ PACERS, HALIBURTON peut-il faire plier MIAMI ?",
@@ -277,14 +285,6 @@
     "Washington Wizards"
    ],
    "url": "https://www.youtube.com/watch?v=WlRvsyETV2k"
-  },
-  {
-   "youtubeId": "BttufaHibTM",
-   "titre": "Résumé : REAL MADRID - BARÇA, un CLASICO en EuroLeague !",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-03T21:49:46+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=BttufaHibTM"
   }
  ]
 }
