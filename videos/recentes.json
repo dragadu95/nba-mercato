@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-08T17:15Z",
+ "maj": "2026-12-08T21:27Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,16 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "m_IrprEghFs",
+   "titre": "🐻 Les Memphis Grizzlies, l'équipe surprise de la saison ?",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-08T18:16:47+00:00",
+   "equipes": [
+    "Memphis Grizzlies"
+   ],
+   "url": "https://www.youtube.com/watch?v=m_IrprEghFs"
+  },
   {
    "youtubeId": "eZfNPDEx73c",
    "titre": "REPLAY - NBA Extra (08/12) : CURRY est BEAUCOUP TROP FORT, le GRAND SOIR de SCOTTIE BARNES",
@@ -205,17 +215,6 @@
     "Portland Trail Blazers"
    ],
    "url": "https://www.youtube.com/watch?v=-XYqCCkJMGQ"
-  },
-  {
-   "youtubeId": "y_KCvIepzvw",
-   "titre": "🏀 PISTONS vs CELTICS | LE RÉSUMÉ COMPLET DU MATCH ⎜ Le 6 décembre 2026",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-06T05:41:36+00:00",
-   "equipes": [
-    "Boston Celtics",
-    "Detroit Pistons"
-   ],
-   "url": "https://www.youtube.com/watch?v=y_KCvIepzvw"
   },
   {
    "youtubeId": "OGn6-9KmAQ4",
