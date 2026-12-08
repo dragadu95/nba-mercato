@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-07",
+ "maj": "2026-12-08",
  "source": "Wikimedia Commons (photos d'action) et photo principale des fiches Wikidata (portraits), licences CC0, domaine public, CC BY et CC BY-SA uniquement",
  "joueurs": {
   "AJ Dybantsa": {
@@ -641,6 +641,49 @@
     "v": 2,
     "alt": "Portrait de Baba Miller",
     "credit": "Photo : TigerNet.com, CC BY-SA 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
+  "Bam Adebayo": {
+   "joueur": "Bam Adebayo",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Bam_Adebayo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "lien": "https://commons.wikimedia.org/wiki/File:Bam_Adebayo.jpg",
+   "auteur": "Joe Glorioso",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2020-03-08",
+   "titre": "File:Bam Adebayo.jpg",
+   "alt": "Bam Adebayo en match",
+   "credit": "Photo : Joe Glorioso, CC BY-SA 2.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-08",
+   "autres": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Bam_Adebayo_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "lien": "https://commons.wikimedia.org/wiki/File:Bam_Adebayo_(cropped).jpg",
+     "auteur": "File:Bam Adebayo.jpg : Joe Glorioso derivative work: Shakeydeal33",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "date": "2020-03-08",
+     "titre": "File:Bam Adebayo (cropped).jpg",
+     "alt": "Bam Adebayo en match",
+     "credit": "Photo : File:Bam Adebayo.jpg : Joe Glorioso derivative work: Shakeydeal33, CC BY-SA 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    }
+   ],
+   "av": 1,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/20160330_MCDAAG_Bam_Adebayo_with_the_ball.jpg/500px-20160330_MCDAAG_Bam_Adebayo_with_the_ball.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:20160330_MCDAAG_Bam_Adebayo_with_the_ball.jpg",
+    "auteur": "TonyTheTiger",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "titre": "File:20160330 MCDAAG Bam Adebayo with the ball.jpg",
+    "wikidata": "Q21620668",
+    "v": 2,
+    "alt": "Portrait de Bam Adebayo",
+    "credit": "Photo : TonyTheTiger, CC BY-SA 4.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
    "pv": 3
@@ -1322,6 +1365,42 @@
     "v": 2,
     "alt": "Portrait de Cameron Johnson",
     "credit": "Photo : Hayden Schiff, CC BY 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
+  "Cedric Coward": {
+   "aucune": true,
+   "verifie": "2026-12-08",
+   "portrait": null,
+   "pv": 3
+  },
+  "Charles Bassey": {
+   "joueur": "Charles Bassey",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Charles_Bassey_San_Antonio_Spurs_2024.jpg/1280px-Charles_Bassey_San_Antonio_Spurs_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Charles_Bassey_San_Antonio_Spurs_2024.jpg",
+   "auteur": "Frenchieinportland",
+   "licence": "CC0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2024-12-13",
+   "titre": "File:Charles Bassey San Antonio Spurs 2024.jpg",
+   "alt": "Charles Bassey en match",
+   "credit": "Photo : Frenchieinportland, CC0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-08",
+   "autres": [],
+   "av": 1,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Charles_Bassey.png/500px-Charles_Bassey.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Charles_Bassey.png",
+    "auteur": "Hoop District",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "titre": "File:Charles Bassey.png",
+    "wikidata": "Q55183425",
+    "v": 2,
+    "alt": "Portrait de Charles Bassey",
+    "credit": "Photo : Hoop District, CC BY 3.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
    "pv": 3
@@ -4870,6 +4949,24 @@
     "v": 2,
     "alt": "Portrait de Julian Strawther",
     "credit": "Photo : Steve Cheng, Bruin Report Online, CC BY 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
+  "Julius Randle": {
+   "aucune": true,
+   "verifie": "2026-12-08",
+   "portrait": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Julius-Randle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "lien": "https://commons.wikimedia.org/wiki/File:Julius-Randle.jpg",
+    "auteur": "Acdixon",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "titre": "File:Julius-Randle.jpg",
+    "wikidata": "Q15623860",
+    "v": 2,
+    "alt": "Portrait de Julius Randle",
+    "credit": "Photo : Acdixon, CC0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
    "pv": 3
@@ -9062,6 +9159,61 @@
     "wikidata": "Q15908942",
     "v": 2,
     "alt": "Portrait de Zach LaVine",
+    "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
+  "Zion Williamson": {
+   "joueur": "Zion Williamson",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Zion_Williamson_%2849488462157%29.jpg/1280px-Zion_Williamson_%2849488462157%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Zion_Williamson_(49488462157).jpg",
+   "auteur": "Erik Drost on Flickr",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2020-01-28",
+   "titre": "File:Zion Williamson (49488462157).jpg",
+   "alt": "Zion Williamson en match",
+   "credit": "Photo : Erik Drost on Flickr, CC BY 2.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-08",
+   "autres": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Zion_Williamson_%2849488155071%29.jpg/1280px-Zion_Williamson_%2849488155071%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Zion_Williamson_(49488155071).jpg",
+     "auteur": "Erik Drost",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+     "date": "2020-01-28",
+     "titre": "File:Zion Williamson (49488155071).jpg",
+     "alt": "Zion Williamson en match",
+     "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Zion_Williamson_%2849488364572%29.jpg/1280px-Zion_Williamson_%2849488364572%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Zion_Williamson_(49488364572).jpg",
+     "auteur": "Erik Drost",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+     "date": "2020-01-28",
+     "titre": "File:Zion Williamson (49488364572).jpg",
+     "alt": "Zion Williamson en match",
+     "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    }
+   ],
+   "av": 1,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Zion_Williamson_2020_%28cropped%29.jpg/500px-Zion_Williamson_2020_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Zion_Williamson_2020_(cropped).jpg",
+    "auteur": "Erik Drost",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "titre": "File:Zion Williamson 2020 (cropped).jpg",
+    "wikidata": "Q29165842",
+    "v": 2,
+    "alt": "Portrait de Zion Williamson",
     "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
