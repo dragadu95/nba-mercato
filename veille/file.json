@@ -1,232 +1,134 @@
 {
- "maj": "2026-12-08T08:50",
+ "maj": "2026-12-08T22:05",
  "pistes": [
   {
-   "id": "2026-12-08-curry-47-points-retour-warriors-pelicans",
+   "id": "2026-12-08-anthony-davis-wizards-pas-de-prolongation",
    "type": "actu",
-   "titre": "Curry de retour avec 47 points, les Warriors s'imposent d'un point à La Nouvelle-Orléans",
-   "resume": "Après neuf matchs d'absence (oblique droit), Stephen Curry a signé sa rentrée avec 47 points et Golden State a battu les Pelicans 120-119 lundi soir.",
+   "titre": "Anthony Davis : pas de discussion de prolongation à Washington, trois prétendants",
+   "resume": "Les Wizards et Davis ne parlent pas de prolongation, et les équipes rivales pensent que Washington étudiera des échanges avant la date limite du 11 février. Warriors, Raptors et Hawks sont cités.",
    "importance": 5,
    "categories": [
-    "matchs",
-    "blessures"
+    "mercato"
    ],
    "equipes": [
+    "Washington Wizards",
     "Golden State Warriors",
+    "Toronto Raptors",
+    "Atlanta Hawks"
+   ],
+   "joueurs": [
+    "Anthony Davis"
+   ],
+   "faits": [
+    "Aucune discussion de prolongation et aucune prévue à court terme (Shams Charania, ESPN)",
+    "Davis, 33 ans, gagne 58,4 M$ cette saison avec une option joueur de 62,8 M$ en 2027-28 (ESPN)",
+    "25,6 points et 10,6 rebonds de moyenne sur 20 des 23 matchs des Wizards, 8-15 (Hoops Rumors, d'après ESPN)",
+    "Warriors, Raptors et Hawks sont cités comme prétendants (ESPN, relayé par Basket USA)",
+    "Raptors : décision après le retour de Kawhi Leonard ; Hawks : environ 50 M$ de marge, plutôt visés pour l'été (ESPN)",
+    "Selon ESPN, Davis préférerait refuser son option pour signer un nouveau contrat de plusieurs années"
+   ],
+   "sources": [
+    {
+     "nom": "ESPN (Shams Charania)",
+     "url": "https://www.espn.com/nba/story/_/id/50700327/shams-nba-pass-trade-buzz-expansion",
+     "langue": "en"
+    },
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/no-extension-talks-expected-for-anthony-davis-wizards.html",
+     "langue": "en"
+    },
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/970350/les-warriors-raptors-et-hawks-a-laffut-pour-anthony-davis/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-08",
+   "vuLe": "2026-12-08T22:05"
+  },
+  {
+   "id": "2026-12-08-pelicans-ouverts-offres-murphy-jones-poole",
+   "type": "actu",
+   "titre": "Pelicans : pas de discussion pour Zion, mais ouverture sur Murphy, Jones, Poole et Mathurin",
+   "resume": "La Nouvelle-Orléans n'a engagé aucune discussion pour Zion Williamson mais écouterait des offres pour plusieurs autres joueurs. Mathurin devient échangeable le 15 décembre.",
+   "importance": 4,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
     "New Orleans Pelicans"
    ],
    "joueurs": [
-    "Stephen Curry",
-    "Charles Bassey",
     "Zion Williamson",
-    "Jalen Green"
+    "Trey Murphy III",
+    "Herbert Jones",
+    "Jordan Poole",
+    "Bennedict Mathurin"
    ],
    "faits": [
-    "Score final : Warriors 120, Pelicans 119, match joué lundi 7 décembre heure américaine (Basket USA)",
-    "Curry : 47 points, 14/21 aux tirs dont 9/12 à trois points, 10/11 aux lancers, en 30 minutes (Basket USA)",
-    "Il a manqué neuf matchs sur déchirure de l'oblique droit ; Golden State en avait perdu six sans lui (Basket USA)",
-    "Charles Bassey a inscrit le panier de la victoire sur une passe de Curry et finit à 14 points, 10 rebonds (Basket USA)",
-    "Zion Williamson : 29 points, 9 rebonds pour les Pelicans ; Jalen Green, 19 points pour ses débuts à La Nouvelle-Orléans (Basket USA)",
-    "Son retour avait été annoncé par Steve Kerr, selon NBC Sports Bay Area relayé par Hoops Rumors (Hoops Rumors)",
-    "Kerr a dit ne plus avoir de superlatifs pour Curry et l'a qualifié de « trésor national » (Basket USA)"
+    "Pas de discussion sur Zion Williamson (Shams Charania, ESPN)",
+    "Zion : 21,4 points en 83 matchs depuis octobre 2025, 44,9 M$ la saison prochaine, contrat jusqu'en 2028 (Hoops Rumors)",
+    "Les Pelicans demanderaient au moins trois premiers tours pour Trey Murphy III et deux pour Herbert Jones (Hoops Rumors, d'après ESPN)",
+    "Jordan Poole : contrat expirant de 34 M$ (Hoops Rumors)",
+    "Mathurin éligible à l'échange le 15 décembre (Jake Fischer, relayé par Hoops Rumors)",
+    "Brian Windhorst (ESPN) n'entend pas que les Pelicans liquident leur effectif (Parlons Basket)"
    ],
    "sources": [
     {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/970134/stephen-curry-fracasse-tout-pour-sa-rentree-47-points-et-la-victoire-dun-point/",
-     "langue": "fr"
-    },
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/970156/stephen-curry-ce-tresor-national",
-     "langue": "fr"
-    },
-    {
      "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/injury-notes-giannis-curry-grizzlies-barrett-giddey.html",
+     "url": "https://www.hoopsrumors.com/2026/12/pelicans-not-engaging-in-zion-trade-talks-open-to-offers-on-several-others.html",
      "langue": "en"
+    },
+    {
+     "nom": "ESPN (Shams Charania)",
+     "url": "https://www.espn.com/nba/story/_/id/50700327/shams-nba-pass-trade-buzz-expansion",
+     "langue": "en"
+    },
+    {
+     "nom": "Parlons Basket",
+     "url": "https://www.parlons-basket.com/2026/12/08/nba-mauvaise-nouvelle-sur-le-marche-concernant-jordan-poole/",
+     "langue": "fr"
     }
    ],
    "payant": false,
    "date": "2026-12-08",
-   "vuLe": "2026-12-08T08:50"
+   "vuLe": "2026-12-08T22:05"
   },
   {
-   "id": "2026-12-08-pacers-heat-haliburton-33-points",
+   "id": "2026-12-08-grizzlies-jerome-forfait-cup",
    "type": "actu",
-   "titre": "Haliburton à 33 points, Indiana écrase un Heat sans Giannis (138-110)",
-   "resume": "Tyrese Haliburton a brillé en 21 minutes et les Pacers ont dominé Miami, privé de Giannis Antetokounmpo ; Klay Thompson est sorti blessé à la cheville.",
-   "importance": 4,
-   "categories": [
-    "matchs",
-    "blessures"
-   ],
-   "equipes": [
-    "Indiana Pacers",
-    "Miami Heat"
-   ],
-   "joueurs": [
-    "Tyrese Haliburton",
-    "Giannis Antetokounmpo",
-    "Klay Thompson",
-    "Pascal Siakam"
-   ],
-   "faits": [
-    "Score : Pacers 138, Heat 110 à Indianapolis, lundi 7 décembre heure américaine (Basket USA)",
-    "Haliburton : 33 points, 11/15 aux tirs dont 6/8 à trois points, +23 en 21 minutes ; deuxième match depuis son retour d'une blessure aux ischio-jambiers (Basket USA)",
-    "Indiana a tiré à 20/37 à trois points (54,1 %), son meilleur pourcentage de la saison (Basket USA)",
-    "Siakam 22 points, Zubac 16 points et 12 rebonds, Nesmith 17 points (Basket USA)",
-    "Miami jouait pour la première fois de la saison sans Giannis : douleur au pied selon Basket USA, au gros orteil gauche selon Ira Winderman (Sun Sentinel) cité par Hoops Rumors",
-    "Bam Adebayo a mis 20 points pour le Heat ; Klay Thompson s'est blessé à la cheville au 3e quart-temps, gravité non précisée (Basket USA)"
-   ],
-   "sources": [
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/970121/miami-goute-a-la-furia-de-tyrese-haliburton/",
-     "langue": "fr"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/injury-notes-giannis-curry-grizzlies-barrett-giddey.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-08",
-   "vuLe": "2026-12-08T08:50"
-  },
-  {
-   "id": "2026-12-07-curry-mathurin-out-pelicans-warriors",
-   "type": "actu",
-   "titre": "Curry attendu à La Nouvelle-Orléans, Mathurin forfait côté Pelicans",
-   "resume": "Stephen Curry est donné incertain pour le match de lundi chez les Pelicans, son retour visé après près d'un mois d'absence ; Bennedict Mathurin manquera la rencontre.",
+   "titre": "Cup : Ty Jerome forfait pour la demi-finale des Grizzlies contre les Spurs",
+   "resume": "Le meilleur marqueur de Memphis, touché aux ischio-jambiers, manque la demi-finale. D'autres Grizzlies sont incertains ou absents.",
    "importance": 4,
    "categories": [
     "blessures",
     "matchs"
-   ],
-   "equipes": [
-    "Golden State Warriors",
-    "New Orleans Pelicans"
-   ],
-   "joueurs": [
-    "Stephen Curry",
-    "Bennedict Mathurin"
-   ],
-   "faits": [
-    "Curry est absent depuis le 11 novembre (déchirure d'un oblique), il a voyagé avec l'équipe et son statut est « questionable » (CBS Sports)",
-    "Sa date cible était le 7 décembre à La Nouvelle-Orléans, sinon le 10 contre Denver à domicile (Anthony Slater, ESPN, article du 29 novembre)",
-    "Avant sa blessure : 27,8 points, 50 % au tir et 45,7 % à trois points de moyenne (ESPN)",
-    "Warriors 11-10 au bilan, seulement 2-8 à l'extérieur ; Pelicans 7-16, 4-9 à domicile (page du match, ESPN)",
-    "Mathurin est forfait pour un 2e match de suite (pied), retour possible jeudi contre Brooklyn (note RotoWire sur CBS Sports)",
-    "Jordan Poole et Jeremiah Fears devraient récupérer ses minutes (RotoWire, CBS Sports)"
-   ],
-   "sources": [
-    {
-     "nom": "ESPN (Anthony Slater)",
-     "url": "https://www.espn.com/nba/story/_/id/50640635/warriors-stephen-curry-targeting-december-7-return-oblique-injury-vs-pelicans",
-     "langue": "en"
-    },
-    {
-     "nom": "CBS Sports (Jack Maloney)",
-     "url": "https://www.cbssports.com/nba/news/stephen-curry-injury-return-golden-state-warriors/",
-     "langue": "en"
-    },
-    {
-     "nom": "CBS Sports (RotoWire)",
-     "url": "https://www.cbssports.com/fantasy/basketball/news/pelicans-bennedict-mathurin-ruled-out-for-monday/",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-07",
-   "vuLe": "2026-12-07T21:55"
-  },
-  {
-   "id": "2026-12-08-cup-grizzlies-spurs-avant-match",
-   "type": "actu",
-   "titre": "Demi-finale de Cup : Memphis sans Boozer reçoit les Spurs de Wembanyama",
-   "resume": "Les Grizzlies accueillent mardi soir San Antonio pour une place en finale ; Cameron Boozer est absent, Ty Jerome et Cedric Coward sont incertains.",
-   "importance": 4,
-   "categories": [
-    "matchs",
-    "blessures",
-    "francais"
    ],
    "equipes": [
     "Memphis Grizzlies",
     "San Antonio Spurs"
    ],
    "joueurs": [
-    "Victor Wembanyama",
-    "Cameron Boozer",
-    "Ty Jerome",
-    "Cedric Coward"
+    "Ty Jerome"
    ],
    "faits": [
-    "Demi-finale de la NBA Cup mardi 8 décembre à Memphis ; le vainqueur jouera la finale (CBS Sports / Field Level Media)",
-    "Memphis est 16-8 ; San Antonio compte 19 victoires en 24 matchs (CBS Sports / Field Level Media)",
-    "Wembanyama tourne à 31,4 points, 12,2 rebonds et près de 4 contres, après 40 points contre Dallas (CBS Sports / Field Level Media)",
-    "Boozer, recrue des Grizzlies, est absent sur blessure à la cheville depuis fin novembre (CBS Sports / Field Level Media)",
-    "Ty Jerome et Cedric Coward sont listés incertains pour ce match (Hoops Rumors)",
-    "Spurs : Dylan Harper a inscrit 31 points et De'Aaron Fox a fini en triple-double contre Dallas en quart (CBS Sports / Field Level Media)"
+    "Jerome (ischio-jambier droit) forfait, annonce de l'équipe (ESPN, Anthony Gharib)",
+    "21,9 points de moyenne cette saison, record personnel ; Memphis 5-0 sans lui (ESPN)",
+    "Cameron Boozer et GG Jackson absents ; Coward, Grant et Pippen Jr. incertains (ESPN)",
+    "Côté Spurs : Tobias Harris et Luke Kornet absents (ESPN)"
    ],
    "sources": [
     {
-     "nom": "CBS Sports",
-     "url": "https://www.cbssports.com/nba/news/grizzlies-host-wembanyama-spurs-in-nba-cup-semifinals/",
+     "nom": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50723633/grizzlies-jerome-hamstring-miss-nba-cup-semi-vs-spurs",
      "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/injury-notes-giannis-curry-grizzlies-barrett-giddey.html",
-     "langue": "en"
-    }
-   ],
-   "date": "2026-12-07",
-   "payant": false,
-   "vuLe": "2026-12-08T08:50"
-  },
-  {
-   "id": "2026-12-08-analyse-warriors-curry-bassey",
-   "type": "analyse",
-   "titre": "Warriors : ce que le retour de Curry change, Bassey en prime",
-   "resume": "Golden State sans Curry, 3-6 sur neuf matchs, retrouve son tireur et un pivot qui compte.",
-   "angle": "Mesurer l'effet Curry sur le rendement des Warriors et le rôle nouveau de Charles Bassey dans le money time.",
-   "importance": 3,
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Golden State Warriors"
-   ],
-   "joueurs": [
-    "Stephen Curry",
-    "Charles Bassey",
-    "Draymond Green"
-   ],
-   "faits": [
-    "Six défaites en neuf matchs sans Curry (Basket USA)",
-    "Curry en saison : 11 matchs, 29,5 points, 49,1 % à trois points (Basket USA)",
-    "Bassey : 14 points, 10 rebonds en 17 minutes, panier décisif sur passe de Curry (Basket USA)",
-    "Draymond Green a fini sur six fautes ; les Warriors ont raté 11 lancers (Basket USA)",
-    "Quand on envoyait deux défenseurs sur Curry, il passait vite le ballon, ce qui a ouvert des coupes à Lendeborg, selon Green (Basket USA)"
-   ],
-   "sources": [
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/970156/stephen-curry-ce-tresor-national",
-     "langue": "fr"
-    },
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/970134/stephen-curry-fracasse-tout-pour-sa-rentree-47-points-et-la-victoire-dun-point/",
-     "langue": "fr"
     }
    ],
    "payant": false,
    "date": "2026-12-08",
-   "vuLe": "2026-12-08T08:50"
+   "vuLe": "2026-12-08T22:05"
   },
   {
    "id": "2026-12-08-analyse-pacers-attaque-haliburton",
@@ -267,6 +169,110 @@
    "payant": false,
    "date": "2026-12-08",
    "vuLe": "2026-12-08T08:50"
+  },
+  {
+   "id": "2026-12-08-diffuseurs-demi-finales-cup",
+   "type": "actu",
+   "titre": "Diffuseurs : les deux demi-finales de la Cup sur Prime Video cette nuit",
+   "resume": "Hawks-Celtics puis Grizzlies-Spurs sont diffusés sur Prime Video dans la nuit de mardi à mercredi.",
+   "importance": 3,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Atlanta Hawks",
+    "Boston Celtics",
+    "Memphis Grizzlies",
+    "San Antonio Spurs"
+   ],
+   "joueurs": [
+    "Victor Wembanyama"
+   ],
+   "faits": [
+    "Hawks-Celtics : 19h00 ET le 8 décembre, 1h00 à Paris, Prime Video (Basket USA)",
+    "Grizzlies-Spurs : 21h30 ET le 8 décembre, 3h30 à Paris, Prime Video (Basket USA)",
+    "Finale prévue le vendredi 11 décembre à Indianapolis (ESPN) ; diffuseur français de la finale non trouvé"
+   ],
+   "sources": [
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/970429/programme-du-soir-victor-wembanyama-et-les-spurs-en-finale-de-la-nba-cup/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-08",
+   "vuLe": "2026-12-08T22:05"
+  },
+  {
+   "id": "2026-12-08-calendrier-15-16-decembre-expansion",
+   "type": "actu",
+   "titre": "Calendrier : 15 décembre échanges rouverts, 16 décembre conseil des gouverneurs",
+   "resume": "Charania rappelle les dates clés des prochains jours, dont la réunion virtuelle du conseil sur l'expansion (Las Vegas, Seattle).",
+   "importance": 3,
+   "categories": [
+    "mercato",
+    "coulisses"
+   ],
+   "equipes": [],
+   "joueurs": [],
+   "faits": [
+    "Près de 90 % des joueurs deviennent échangeables le 15 décembre (Shams Charania, ESPN)",
+    "Conseil des gouverneurs le 16 décembre, virtuel (ESPN)",
+    "Las Vegas et Seattle sont cités comme candidats à l'expansion (ESPN)",
+    "Date limite des échanges : 11 février (ESPN)"
+   ],
+   "sources": [
+    {
+     "nom": "ESPN (Shams Charania)",
+     "url": "https://www.espn.com/nba/story/_/id/50700327/shams-nba-pass-trade-buzz-expansion",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-08",
+   "vuLe": "2026-12-08T22:05"
+  },
+  {
+   "id": "2026-12-08-dossier-davis-acheteurs-salaires",
+   "type": "dossier",
+   "titre": "Dossier Anthony Davis : qui peut payer, avec quels contrats",
+   "resume": "Les salaires de Warriors, Raptors et Hawks rendent chaque scénario différent.",
+   "angle": "Comparer les trois prétendants : ce que chacun peut envoyer, et le calendrier d'été contre février.",
+   "importance": 3,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Golden State Warriors",
+    "Toronto Raptors",
+    "Atlanta Hawks",
+    "Washington Wizards"
+   ],
+   "joueurs": [
+    "Anthony Davis"
+   ],
+   "faits": [
+    "Davis : 58,4 M$ cette saison, option de 62,8 M$ (ESPN)",
+    "Warriors : trois premiers tours disponibles, contrat de 20 M$ évoqué comme monnaie d échange (ESPN)",
+    "Hawks : environ 50 M$ de marge à l'été, Towns et Gobert aussi visés (ESPN)",
+    "Raptors : attendent le retour de Kawhi Leonard (ESPN)"
+   ],
+   "sources": [
+    {
+     "nom": "ESPN (Shams Charania)",
+     "url": "https://www.espn.com/nba/story/_/id/50700327/shams-nba-pass-trade-buzz-expansion",
+     "langue": "en"
+    },
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/970350/les-warriors-raptors-et-hawks-a-laffut-pour-anthony-davis/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-08",
+   "vuLe": "2026-12-08T22:05"
   },
   {
    "id": "2026-12-07-dossier-noms-du-15-decembre",
@@ -1071,68 +1077,69 @@
    "vuLe": "2026-12-07T06:50"
   },
   {
-   "id": "2026-12-08-blessures-giddey-barrett-lundi",
+   "id": "2026-12-08-nets-demin-brown-quintette",
    "type": "actu",
-   "titre": "Blessures du lundi : Giddey aux ischios, Barrett absent mais proche d'un retour",
-   "resume": "Josh Giddey manque le match de Brooklyn pour une gêne aux ischio-jambiers ; RJ Barrett pourrait rejouer jeudi.",
-   "importance": 2,
-   "categories": [
-    "blessures"
-   ],
-   "equipes": [
-    "Chicago Bulls",
-    "Toronto Raptors"
-   ],
-   "joueurs": [
-    "Josh Giddey",
-    "RJ Barrett"
-   ],
-   "faits": [
-    "Giddey (Bulls) ajouté au rapport à 18h00 pour les ischios droits, absent face à Brooklyn, « au jour le jour » selon Tiago Splitter (K.C. Johnson, Chicago Sports Network, via Hoops Rumors)",
-    "Barrett (Raptors) absent lundi, de bonnes chances de jouer jeudi contre Milwaukee, selon Michael Grange (Sportsnet) cité par Hoops Rumors"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/injury-notes-giannis-curry-grizzlies-barrett-giddey.html",
-     "langue": "en"
-    }
-   ],
-   "date": "2026-12-07",
-   "payant": false,
-   "vuLe": "2026-12-08T08:50"
-  },
-  {
-   "id": "2026-12-08-joueurs-semaine-sengun-wagner",
-   "type": "actu",
-   "titre": "Sengun et Franz Wagner, joueurs de la semaine",
-   "resume": "La NBA a distingué Alperen Sengun à l'Ouest et Franz Wagner à l'Est pour la semaine 7.",
+   "titre": "Nets : Egor Demin déçoit, le rookie Mikel Brown Jr. s'installe",
+   "resume": "Brooklyn s'appuie sur un cinq majeur avec Brown Jr. qui affiche un bon bilan, alors que sa défense reste 28e de la ligue.",
    "importance": 2,
    "categories": [
     "matchs"
    ],
    "equipes": [
-    "Houston Rockets",
-    "Orlando Magic"
+    "Brooklyn Nets"
    ],
    "joueurs": [
-    "Alperen Sengun",
-    "Franz Wagner"
+    "Mikel Brown Jr.",
+    "Egor Demin"
    ],
    "faits": [
-    "Sengun : 27,0 points, 8,3 rebonds, 8,0 passes sur trois victoires à domicile, troisième trophée hebdomadaire de sa carrière (Hoops Rumors)",
-    "Wagner : 31,5 points, 9,5 rebonds, 6,5 passes sur deux victoires à l'extérieur (Dallas, Cleveland), deuxième trophée (Hoops Rumors)"
+    "Le cinq Randle, Porter Jr., Wolf, Brown, Sharpe est titulaire depuis 7 matchs, net rating de +10,7 (Hoops Rumors)",
+    "Défense des Nets classée 28e (Hoops Rumors)",
+    "Demin juge décevant ; le constat vient de la presse locale relayée par Hoops Rumors"
    ],
    "sources": [
     {
      "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/alperen-sengun-franz-wagner-named-players-of-the-week.html",
+     "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-barnes-knicks-nets-sixers.html",
      "langue": "en"
     }
    ],
-   "date": "2026-12-07",
    "payant": false,
-   "vuLe": "2026-12-08T08:50"
+   "date": "2026-12-08",
+   "vuLe": "2026-12-08T22:05"
+  },
+  {
+   "id": "2026-12-08-heat-defense-138-points-spoelstra",
+   "type": "actu",
+   "titre": "Heat : 138 points encaissés, Spoelstra fait travailler la défense",
+   "resume": "Après la lourde défaite contre Indiana, Miami a deux jours libres avant de recevoir Cleveland jeudi.",
+   "importance": 2,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Miami Heat"
+   ],
+   "joueurs": [
+    "Bam Adebayo",
+    "Erik Spoelstra"
+   ],
+   "faits": [
+    "138-110 pour les Pacers, record défensif négatif égalé cette saison (Basket USA)",
+    "Heat : 23e défense de la ligue (Basket USA)",
+    "Adebayo vise le top 10 défensif (Basket USA)",
+    "Match à Cleveland jeudi (Basket USA)"
+   ],
+   "sources": [
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/970199/le-heat-a-travaille-sa-defense-pour-encaisser-138-points/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-08",
+   "vuLe": "2026-12-08T22:05"
   },
   {
    "id": "2026-12-06-portrait-ausar-thompson",
@@ -1483,6 +1490,37 @@
    "vuLe": "2026-12-06T03:35"
   },
   {
+   "id": "2026-12-08-blazers-davis-opinion-quick",
+   "type": "actu",
+   "titre": "Anthony Davis : les Blazers évoqués par un journaliste de The Athletic",
+   "resume": "Jason Quick pense que Portland pourrait tenter sa chance ; il s'agit de son avis, sans négociation établie.",
+   "importance": 1,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Portland Trail Blazers",
+    "Washington Wizards"
+   ],
+   "joueurs": [
+    "Anthony Davis"
+   ],
+   "faits": [
+    "Avis personnel de Jason Quick (The Athletic), exprimé dans un podcast, relayé par Parlons Basket",
+    "Aucune négociation établie (Parlons Basket)"
+   ],
+   "sources": [
+    {
+     "nom": "Parlons Basket",
+     "url": "https://www.parlons-basket.com/2026/12/08/nba-anthony-davis-sur-le-marche-avant-la-deadline-cette-franchise-se-positionne/",
+     "langue": "fr"
+    }
+   ],
+   "payant": true,
+   "date": "2026-12-08",
+   "vuLe": "2026-12-08T22:05"
+  },
+  {
    "id": "2026-12-07-curry-salue-klay-ray-allen",
    "type": "actu",
    "titre": "Stephen Curry salue Klay Thompson, nouveau 3e shooteur à 3 points de l'histoire",
@@ -1521,6 +1559,38 @@
    "payant": false,
    "date": "2026-12-07",
    "vuLe": "2026-12-07T16:35"
+  },
+  {
+   "id": "2026-12-08-wizards-ukomadu-two-way",
+   "type": "actu",
+   "titre": "Wizards : John Ukomadu signe un contrat two-way",
+   "resume": "L'ailier de 25 ans, passé par la G League, rejoint Washington. Le meneur Reece Beekman sera libéré pour faire de la place.",
+   "importance": 1,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Washington Wizards"
+   ],
+   "joueurs": [
+    "John Ukomadu",
+    "Reece Beekman"
+   ],
+   "faits": [
+    "Accord annoncé via son agent (Marc Stein)",
+    "Beekman va être renvoyé pour libérer la place (Michael Scotto, HoopsHype)",
+    "18,2 points et 7,0 rebonds en G League cette saison (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/wizards-to-sign-john-ukomadu-to-two-way-deal.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-07",
+   "vuLe": "2026-12-08T22:05"
   },
   {
    "id": "2026-12-06-nuggets-spencer-jones-cam-johnson",
