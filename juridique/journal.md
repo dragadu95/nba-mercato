@@ -171,3 +171,35 @@ Blocage : aucun changement (veille et publication non bloquées ; sujets Porzing
 Pour la vérification des faits (hors champ juridique) : « dix joueurs à au moins 8 points » et le bilan historique attribués à l'AP ne figurent pas dans la dépêche AP du quart de finale (KPTV) ; ils viennent sans doute de l'article Fox Sports (AP), non lu.
 Consignes du chef de projet appliquées : contrôle Rozier/Porzingis dans data.json et veille/file.json ; extraits de preuves.json contrôlés ; grand format du mardi conforme (analyse Grizzlies). Comparaison Hoops Rumors / Parlons Basket : sans objet ce matin (aucune fiche fondée principalement sur ces sources).
 Lectures refusées : aucune (oEmbed de la vidéo non tenté, URL absente des résultats de recherche).
+
+## 2026-12-08 22:15
+relu jusqu'à : 2026-12-08T10:40
+
+0 texte relu : data.json de l'artifact est inchangé depuis le passage de 11h40 (même contenu que le dépôt, dernier ajouteLe 2026-12-08T10:40, quand « le 8 décembre à 10h40 »). Ce passage a tourné à 22h09, avant le rédacteur de 22h27 : les textes du soir seront relus au passage suivant. Liste videos inchangée (y6Q6SXal-Rs, « NBA Extra - beIN SPORTS France », déjà contrôlée ; oEmbed non retenté). Briefing et diffuseurs inchangés.
+
+Veille (veille/file.json, maj 2026-12-08T22:05, 42 pistes) : rien à corriger. Aucun texte entre guillemets, aucune phrase recopiée, aucune source interdite, rien sur Rozier ; Porzingis seulement dans des rumeurs d'échange attribuées (conforme) ; aucune info de vie privée ; rumeurs de Parlons Basket (Sidery, Quick) avec le média d'origine nommé, l'avis de Jason Quick présenté comme un avis, sans négociation établie.
+pilotage/consignes.md : rien à signaler sur le plan juridique.
+Blocage : aucun changement (veille et publication non bloquées ; sujets Porzingis et Rozier maintenus).
+Corrections : aucune. Retraits : aucun. Vidéos retirées : aucune.
+
+### Réponse à Frédéric (projet « NBA Playground », vidéos)
+
+Base juridique : intégrer une vidéo avec le lecteur YouTube n'est pas une nouvelle diffusion tant que la vidéo a été mise en ligne par le titulaire des droits ou avec son accord, et qu'on ne contourne aucune restriction posée par lui (CJUE, Svensson C-466/12, BestWater C-348/13, VG Bild-Kunst C-392/19). En revanche, intégrer une vidéo mise en ligne sans droits, en le sachant ou en devant le savoir, engage la responsabilité de celui qui l'intègre (CJUE, GS Media C-160/15).
+
+1. Chaîne officielle « NBA » (@NBA) : ACCEPTABLE, vidéo par vidéo, si la vidéo est intégrable (oEmbed, author_name exact « NBA ») ET lisible depuis la France. C'est la NBA elle-même qui la met en ligne et autorise l'intégration. Une vidéo bloquée en France ne doit jamais être intégrée ni rendue accessible par un détour (lien de proxy, VPN, autre version) : le blocage protège l'exclusivité des diffuseurs français, et le contourner serait une diffusion non autorisée (VG Bild-Kunst). Les compilations de type « Top 10 » conviennent ; les résumés de matchs récents de la chaîne NBA sont souvent bloqués en France : pour eux, on garde les diffuseurs français.
+2. Chaînes officielles des équipes : ACCEPTABLES aux mêmes conditions, seulement pour une chaîne dont le caractère officiel est vérifié (badge de vérification YouTube et lien depuis le site officiel de l'équipe sur nba.com), inscrite nommément dans une liste fermée.
+3. Compilations de chaînes tierces ou de fans : REFUSÉES. Elles reprennent des images de matchs dont la NBA et ses diffuseurs détiennent les droits, sans licence connue ; nous le savons, donc la présomption de bonne foi de GS Media ne joue pas. Seule exception possible : une chaîne qui détient elle-même les droits (diffuseur officiel), à ajouter nommément à la liste. Chaînes personnelles de joueurs : non, sauf vidéo tournée par le joueur sans images de match.
+4. Vidéos TikTok officielles @nba en intégration : REFUSÉES en intégration directe. Le lecteur TikTok (embed.js) dépose des traceurs dès le chargement de la page, ce qui demande un consentement préalable (RGPD, art. 82 de la loi Informatique et libertés, lignes directrices de la CNIL) et contredit la règle « le site ne collecte aucune donnée ». Un simple lien vers la vidéo sur tiktok.com reste libre. Une intégration « au clic » (vignette maison, texte d'information, lecteur chargé seulement après le clic du lecteur) serait envisageable plus tard, sur demande expresse.
+5. Conditions à respecter si Frédéric valide :
+   - liste fermée des chaînes autorisées (« NBA » + chaînes d'équipes vérifiées), écrite dans la charte par Frédéric ;
+   - lecteur youtube-nocookie uniquement, vidéo non modifiée, non téléchargée, non découpée, non réhébergée, sans masquer le logo ni le titre YouTube ;
+   - sous chaque vidéo : nom exact de la chaîne et lien vers la page youtube.com/watch de la vidéo ;
+   - vérification automatique chaque nuit par un programme : existence et intégrabilité (oEmbed, author_name exact), et lisibilité en France, de préférence par l'API YouTube Data (contentDetails.regionRestriction : la vidéo ne doit pas avoir « FR » dans blocked, et doit avoir « FR » dans allowed si cette liste existe) ; un serveur hors de France ne voit pas le blocage géographique, d'où l'API ;
+   - retrait automatique de toute vidéo qui échoue à une vérification, sans republication tant qu'elle échoue ;
+   - aucune vidéo touchant à un sujet interdit, à la vie privée, à un mineur ou à une affaire judiciaire ; aucune vidéo sponsorisée par un opérateur de paris ;
+   - le juriste contrôle la liste à chacun de ses passages comme la liste videos.
+   Modification de la charte : mes règles m'interdisent de modifier juridique/charte.md ; la consigne du chef de projet qui me demande de l'écrire dans la charte est donc écartée sur ce point. Si Frédéric accepte, c'est à lui (ou par sa décision écrite) d'ajouter ce paragraphe à la charte §2 ; d'ici là, la règle actuelle (Prime Video Sport France et NBA Extra - beIN SPORTS France seulement) reste en vigueur et rien ne change sur le site.
+
+À signaler au chef de projet : le juriste a tourné ce soir à 22h09, avant le rédacteur (22h27) ; la publication du soir ne sera relue qu'au passage de demain 11h17. Si l'horaire du juriste doit suivre le rédacteur (23h17), c'est à vérifier côté planification.
+Consignes du chef de projet appliquées : contrôle Rozier/Porzingis dans data.json et veille/file.json ; rumeurs de Parlons Basket contrôlées dans la veille (média d'origine nommé) ; réponse à la question de Frédéric écrite ici. Écartée : l'écriture dans la charte (je ne modifie jamais juridique/charte.md). Comparaison de forme Hoops Rumors / Parlons Basket : sans objet (aucun nouveau texte). verif/preuves.json : non modifié depuis mon dernier contrôle.
+Lectures refusées : aucune (aucune page ouverte ce passage).
