@@ -2804,6 +2804,49 @@
    "portrait": null,
    "pv": 3
   },
+  "Egor Demin": {
+   "joueur": "Egor Demin",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Egor_Demin_-_BYU_Blue_vs._White_2024.jpg/1280px-Egor_Demin_-_BYU_Blue_vs._White_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Egor_Demin_-_BYU_Blue_vs._White_2024.jpg",
+   "auteur": "Ken Lund",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2024-10-09",
+   "titre": "File:Egor Demin - BYU Blue vs. White 2024.jpg",
+   "alt": "Egor Demin en match",
+   "credit": "Photo : Ken Lund, CC BY-SA 2.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-08",
+   "autres": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Egor_Demin_-_BYU_Blue_vs._White_2024_%28cropped%29.jpg/1280px-Egor_Demin_-_BYU_Blue_vs._White_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Egor_Demin_-_BYU_Blue_vs._White_2024_(cropped).jpg",
+     "auteur": "Ken Lund",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "date": "2024-10-09",
+     "titre": "File:Egor Demin - BYU Blue vs. White 2024 (cropped).jpg",
+     "alt": "Egor Demin en match",
+     "credit": "Photo : Ken Lund, CC BY-SA 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    }
+   ],
+   "av": 1,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Egor_Demin_-_BYU_Blue_vs._White_2024_%28cropped%29.jpg/500px-Egor_Demin_-_BYU_Blue_vs._White_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Egor_Demin_-_BYU_Blue_vs._White_2024_(cropped).jpg",
+    "auteur": "Ken Lund",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "titre": "File:Egor Demin - BYU Blue vs. White 2024 (cropped).jpg",
+    "wikidata": "Q118235978",
+    "v": 2,
+    "alt": "Portrait de Egor Demin",
+    "credit": "Photo : Ken Lund, CC BY-SA 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
   "Eli Ndiaye": {
    "joueur": "Eli Ndiaye",
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Eli_Ndiaye_Joventut_2026.jpg/1280px-Eli_Ndiaye_Joventut_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4600,6 +4643,12 @@
    },
    "pv": 3
   },
+  "John Ukomadu": {
+   "aucune": true,
+   "verifie": "2026-12-08",
+   "portrait": null,
+   "pv": 3
+  },
   "Johnny Furphy": {
    "joueur": "Johnny Furphy",
    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Johnny_Furphy_Paris_NBA_Game_20250123.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -4700,6 +4749,61 @@
     "v": 2,
     "alt": "Portrait de Jonathan Kuminga",
     "credit": "Photo : Position Sports, Inc., CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
+  "Jordan Poole": {
+   "joueur": "Jordan Poole",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/20181204_Jordan_Poole_at_UM-NW_game_%283%29.jpg/1280px-20181204_Jordan_Poole_at_UM-NW_game_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:20181204_Jordan_Poole_at_UM-NW_game_(3).jpg",
+   "auteur": "TonyTheTiger",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018-12-04",
+   "titre": "File:20181204 Jordan Poole at UM-NW game (3).jpg",
+   "alt": "Jordan Poole en match",
+   "credit": "Photo : TonyTheTiger, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-08",
+   "autres": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/20180206_UM-NW_Jordan_Poole_7DM26867.jpg/1280px-20180206_UM-NW_Jordan_Poole_7DM26867.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:20180206_UM-NW_Jordan_Poole_7DM26867.jpg",
+     "auteur": "TonyTheTiger",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "date": "2018-02-06",
+     "titre": "File:20180206 UM-NW Jordan Poole 7DM26867.jpg",
+     "alt": "Jordan Poole en match",
+     "credit": "Photo : TonyTheTiger, CC BY-SA 4.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20180206_UM-NW_Jordan_Poole_7DM26873.jpg/1280px-20180206_UM-NW_Jordan_Poole_7DM26873.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:20180206_UM-NW_Jordan_Poole_7DM26873.jpg",
+     "auteur": "TonyTheTiger",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "date": "2018-02-06",
+     "titre": "File:20180206 UM-NW Jordan Poole 7DM26873.jpg",
+     "alt": "Jordan Poole en match",
+     "credit": "Photo : TonyTheTiger, CC BY-SA 4.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    }
+   ],
+   "av": 1,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/20180206_UM-NW_Jordan_Poole_7DM26858.jpg/500px-20180206_UM-NW_Jordan_Poole_7DM26858.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:20180206_UM-NW_Jordan_Poole_7DM26858.jpg",
+    "auteur": "TonyTheTiger",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "titre": "File:20180206 UM-NW Jordan Poole 7DM26858.jpg",
+    "wikidata": "Q50820763",
+    "v": 2,
+    "alt": "Portrait de Jordan Poole",
+    "credit": "Photo : TonyTheTiger, CC BY-SA 4.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
    "pv": 3
@@ -7470,6 +7574,36 @@
     "v": 2,
     "alt": "Portrait de RJ Barrett",
     "credit": "Photo : Travis from United States, CC BY-SA 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
+  "Reece Beekman": {
+   "joueur": "Reece Beekman",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Reece_Beekman.jpg/1280px-Reece_Beekman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Reece_Beekman.jpg",
+   "auteur": "SneakinDeacon",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2022-02-14",
+   "titre": "File:Reece Beekman.jpg",
+   "alt": "Reece Beekman en match",
+   "credit": "Photo : SneakinDeacon, CC BY-SA 2.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-08",
+   "autres": [],
+   "av": 1,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Reece_Beekman.jpg/500px-Reece_Beekman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Reece_Beekman.jpg",
+    "auteur": "SneakinDeacon",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "titre": "File:Reece Beekman.jpg",
+    "wikidata": "Q97585938",
+    "v": 2,
+    "alt": "Portrait de Reece Beekman",
+    "credit": "Photo : SneakinDeacon, CC BY-SA 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
    "pv": 3
