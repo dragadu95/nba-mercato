@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-08T09:27Z",
+ "maj": "2026-12-08T17:15Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,38 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "eZfNPDEx73c",
+   "titre": "REPLAY - NBA Extra (08/12) : CURRY est BEAUCOUP TROP FORT, le GRAND SOIR de SCOTTIE BARNES",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-08T14:17:14+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=eZfNPDEx73c"
+  },
+  {
+   "youtubeId": "RB0UoXgM9hk",
+   "titre": "⏳🐉 STEPHEN CURRY EST SORTI DE LA SALLE DU TEMPS POUR ÉCRASER LA CONCURRENCE EN NBA !",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-08T12:57:01+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=RB0UoXgM9hk"
+  },
+  {
+   "youtubeId": "nu3bbY2lx1M",
+   "titre": "Malgré la défaite, belle sortie de Moussa Diabaté cette nuit à Toronto ! 👀💪",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-08T11:41:50+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=nu3bbY2lx1M"
+  },
+  {
+   "youtubeId": "G3SbXtBTXb4",
+   "titre": "😭🏀 LA LÉGENDE RACONTE QU’IL EST ENCORE EN TRAIN DE CHERCHER OÙ EST PASSÉ LE BALLON…",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-08T09:55:32+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=G3SbXtBTXb4"
+  },
   {
    "youtubeId": "gIPzwb12Ne4",
    "titre": "47 POINTS DÈS SON RETOUR ! Stephen Curry CHOQUE la NBA !",
@@ -186,24 +218,6 @@
    "url": "https://www.youtube.com/watch?v=y_KCvIepzvw"
   },
   {
-   "youtubeId": "2kK18fNR9So",
-   "titre": "🇫🇷🔥 SIDY CISSOKO EST EN TRAIN DE DEVENIR INDISPENSABLE AUX TRAIL BLAZERS !",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-05T16:00:59+00:00",
-   "equipes": [
-    "Portland Trail Blazers"
-   ],
-   "url": "https://www.youtube.com/watch?v=2kK18fNR9So"
-  },
-  {
-   "youtubeId": "NW8Yl6LUlcY",
-   "titre": "👽🔥 WEMBANYAMA ET DYLAN HARPER : UN DUO QUI FAIT DES RAVAGES EN NBA !",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-05T14:09:41+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=NW8Yl6LUlcY"
-  },
-  {
    "youtubeId": "OGn6-9KmAQ4",
    "titre": "REPLAY - NBA Extra (05/12) : WEMBY et les SPURS en 1/2 finale, les HAWKS se payent les SIXERS",
    "chaine": "NBA Extra - beIN SPORTS France",
@@ -214,14 +228,6 @@
     "San Antonio Spurs"
    ],
    "url": "https://www.youtube.com/watch?v=OGn6-9KmAQ4"
-  },
-  {
-   "youtubeId": "7ql7d3QxisI",
-   "titre": "🤯🏀 78 POINTS À EUX DEUX… WEMBY VS COOPER FLAGG, C’EST DU CINÉMA ! 🍿",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-05T11:17:02+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=7ql7d3QxisI"
   },
   {
    "youtubeId": "GdOriXM80y0",
@@ -274,17 +280,6 @@
    "publie": "2026-12-04T07:34:56+00:00",
    "equipes": [],
    "url": "https://www.youtube.com/watch?v=BdQl6dJZ-vU"
-  },
-  {
-   "youtubeId": "WlRvsyETV2k",
-   "titre": "Résumé : WIZARDS @ HEAT, un match RENVERSANT, Klay THOMPSON dans l’histoire!",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-04T07:22:31+00:00",
-   "equipes": [
-    "Miami Heat",
-    "Washington Wizards"
-   ],
-   "url": "https://www.youtube.com/watch?v=WlRvsyETV2k"
   }
  ]
 }
