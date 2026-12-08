@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-08T00:35Z",
+ "maj": "2026-12-08T07:09Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,17 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "y6Q6SXal-Rs",
+   "titre": "Résumé : HEAT @ PACERS, HALIBURTON peut-il faire plier MIAMI ?",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-08T06:50:21+00:00",
+   "equipes": [
+    "Indiana Pacers",
+    "Miami Heat"
+   ],
+   "url": "https://www.youtube.com/watch?v=y6Q6SXal-Rs"
+  },
   {
    "youtubeId": "Bq61IB_Tlv8",
    "titre": "😳 Nikola Jokić peut-il vraiment quitter les Nuggets cet été ? - PODCAST",
@@ -274,14 +285,6 @@
    "publie": "2026-12-03T21:49:46+00:00",
    "equipes": [],
    "url": "https://www.youtube.com/watch?v=BttufaHibTM"
-  },
-  {
-   "youtubeId": "di669kE6gss",
-   "titre": "Résumé : BAYERN MUNICH - PARIS BASKET, le 8 à la suite pour les Parisiens ?",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-03T21:16:58+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=di669kE6gss"
   }
  ]
 }
