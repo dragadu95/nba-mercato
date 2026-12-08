@@ -1,10 +1,10 @@
 {
- "quand": "le 8 décembre à 10h40",
+ "quand": "le 8 décembre à 22h35",
  "retenir": [
-  "Stephen Curry a fêté son retour avec 47 points et une victoire 120-119 des Warriors à La Nouvelle-Orléans.",
-  "Scottie Barnes a égalé le record des Raptors avec 54 points contre Charlotte.",
-  "Tyrese Haliburton (33 points en 21 minutes) a lancé Indiana contre un Heat privé de Giannis Antetokounmpo.",
-  "Demi-finales de la NBA Cup cette nuit : Hawks-Celtics à 1h00, puis Grizzlies-Spurs à 3h30, heure de Paris."
+  "Demi-finales de la NBA Cup cette nuit : Hawks-Celtics à 1h00, puis Grizzlies-Spurs à 3h30, heure de Paris, sur Prime Video.",
+  "Memphis jouera sans Ty Jerome, son meilleur marqueur, touché à l'ischio-jambier droit.",
+  "Selon ESPN, Anthony Davis et les Wizards ne parlent pas de prolongation ; Warriors, Raptors et Hawks sont à l'affût.",
+  "Les Pelicans gardent Zion Williamson mais écoutent les offres pour Murphy, Jones, Poole et Mathurin."
  ],
  "scores": {
   "date": "2026-12-05",
@@ -88,6 +88,273 @@
   }
  ],
  "articles": [
+  {
+   "id": "2026-12-08-davis-wizards-aucune-prolongation-pretendants",
+   "titre": "Anthony Davis : rien ne bouge à Washington, Golden State, Toronto et Atlanta à l'affût",
+   "resume": "Les Wizards et Anthony Davis n'ont pas parlé de prolongation et ne devraient pas le faire à court terme, selon Shams Charania d'ESPN. Les dirigeants rivaux pensent que Washington étudiera des échanges d'ici le 11 février, avec les Warriors, les Raptors et les Hawks parmi les prétendants cités.",
+   "fiche": {
+    "quoi": "Selon Shams Charania d'ESPN, aucune discussion de prolongation n'a eu lieu entre les Washington Wizards et Anthony Davis, et aucune n'est attendue dans l'immédiat. Les deux camps s'étaient pourtant donné rendez-vous vers le 25e ou le 30e match de la saison pour rouvrir le dossier, d'après ESPN et Basket USA.\nCe silence nourrit une conviction chez les dirigeants rivaux : Washington va explorer le marché avant la date limite des échanges, fixée au 11 février. Toujours selon ESPN, les Golden State Warriors, les Toronto Raptors et les Atlanta Hawks figurent parmi les principaux prétendants.",
+    "chiffres": [
+     "25,6 points et 10,6 rebonds de moyenne cette saison (Hoops Rumors, Basket USA)",
+     "20 matchs joués sur 23 par Davis (ESPN)",
+     "58,4 M$ de salaire cette saison (ESPN, Basket USA)",
+     "62,8 M$ d'option joueur pour 2027-28 (ESPN, Hoops Rumors)",
+     "8-15 et 12e de l'Est pour Washington (ESPN)"
+    ],
+    "contexte": "Arrivé à Washington par un échange avec Dallas en février dernier, Davis, 33 ans et dix fois All-Star, vit la dernière année garantie de son contrat. Selon ESPN, il aimerait refuser son option l'été prochain pour signer un nouveau contrat de plusieurs saisons, ce qui lui donne du poids dans la discussion. Les Wizards, eux, sont 12es de l'Est avec un bilan de 8-15. Golden State avait déjà fait une offre agressive pour lui avant la date limite de la saison dernière, selon ESPN, et dispose de trois premiers tours de draft à céder. Toronto veut d'abord revoir Kawhi Leonard sur le terrain avant de trancher, tandis qu'Atlanta, qui pourrait dégager environ 50 M$ de marge salariale après la saison, apparaît surtout comme un candidat pour l'été.",
+    "analyse": "La situation ressemble à une partie de poker. Davis veut un contrat plus long, Washington n'a ouvert aucune discussion, et chacun attend que l'autre bouge. Ce flottement suffit à attirer les équipes pressées, à commencer par Golden State, qui a déjà tenté le coup la saison dernière.\nLe vrai obstacle est le montage financier. Absorber 58,4 M$ en cours de saison oblige à renvoyer beaucoup de salaire, ce qui explique pourquoi les Warriors étudient des échanges autour du contrat de Kristaps Porzingis, selon ESPN. Toronto et Atlanta, eux, peuvent attendre : les Hawks ont l'été et leur marge salariale en ligne de mire, quand les Raptors, qui se donnent une fenêtre de trois ans selon ESPN, veulent d'abord revoir Leonard.",
+    "suite": "Le 15 décembre, près de 90 % des joueurs de la ligue seront échangeables, selon ESPN, ce qui élargit les montages possibles. La date limite des échanges tombe le 11 février : sans prolongation d'ici là, la pression montera sur Washington.",
+    "sources": [
+     {
+      "nom": "ESPN (Shams Charania)",
+      "url": "https://www.espn.com/nba/story/_/id/50700327/shams-nba-pass-trade-buzz-expansion"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/no-extension-talks-expected-for-anthony-davis-wizards.html"
+     },
+     {
+      "nom": "Basket USA",
+      "url": "https://www.basketusa.com/news/970350/les-warriors-raptors-et-hawks-a-laffut-pour-anthony-davis/"
+     }
+    ]
+   },
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Washington Wizards",
+    "Golden State Warriors",
+    "Toronto Raptors",
+    "Atlanta Hawks"
+   ],
+   "joueurs": [
+    "Anthony Davis",
+    "Kawhi Leonard",
+    "Kristaps Porzingis"
+   ],
+   "source": "ESPN",
+   "langue": "en",
+   "url": "https://www.espn.com/nba/story/_/id/50700327/shams-nba-pass-trade-buzz-expansion",
+   "date": "2026-12-08",
+   "une": true,
+   "ajouteLe": "2026-12-08T22:35"
+  },
+  {
+   "id": "2026-12-08-pelicans-zion-intouchable-murphy-jones-poole-offres",
+   "titre": "Pelicans : Zion Williamson reste, Murphy, Jones et Poole sur le marché",
+   "resume": "La Nouvelle-Orléans n'a engagé aucune discussion au sujet de Zion Williamson, selon Shams Charania d'ESPN, mais écoute les offres pour Trey Murphy III, Herbert Jones, Jordan Poole et Bennedict Mathurin. Le prix demandé pour Murphy et Jones resterait élevé.",
+   "fiche": {
+    "quoi": "Selon Shams Charania d'ESPN, les New Orleans Pelicans n'ont eu aucune discussion d'échange concernant Zion Williamson. En revanche, ils écoutent les propositions pour plusieurs autres joueurs : Trey Murphy III, Herbert Jones, Jordan Poole et Bennedict Mathurin.\nD'après Hoops Rumors, les Pelicans auraient demandé au moins trois premiers tours de draft pour Murphy et au moins deux pour Jones, des exigences que les équipes intéressées jugent régulièrement trop élevées.",
+    "chiffres": [
+     "Zion Williamson : 22,8 points à 60,4 % au tir cette saison (ESPN)",
+     "44,9 M$ la saison prochaine pour Zion, contrat jusqu'en 2028 (Hoops Rumors)",
+     "Jordan Poole : 34 M$, contrat expirant (Hoops Rumors)",
+     "Bennedict Mathurin : 5,1 points à 35,4 % au tir en 13 matchs (Hoops Rumors)"
+    ],
+    "contexte": "Les Pelicans sont dirigés depuis 2025 par Joe Dumars, qui avait déjà répété ne pas vouloir échanger Zion Williamson, rappelle Hoops Rumors. Le club a récemment envoyé Dejounte Murray à Phoenix contre Jalen Green, selon ESPN. Murphy et Jones sont sous contrat au moins jusqu'en 2028-29, Poole arrive en fin de contrat, et Mathurin, signé en septembre, ne pourra être échangé qu'à partir du 15 décembre.",
+    "analyse": "Le message est clair : Zion Williamson est la pierre angulaire, le reste peut bouger. Mais les Pelicans ne bradent rien, et c'est logique pour Murphy et Jones, deux joueurs sous contrat au moins jusqu'en 2028-29.\nLe cas de Poole est différent : son gros salaire expirant sert surtout de monnaie d'échange pour équilibrer un montage. La question est de savoir si New Orleans veut repartir de zéro autour de Zion ou simplement ajuster ; le prix fixé pour Murphy et Jones suggère la seconde option.",
+    "suite": "Le 15 décembre, Mathurin et près de 90 % des joueurs de la ligue deviendront échangeables. La date limite des échanges est fixée au 11 février.",
+    "sources": [
+     {
+      "nom": "ESPN (Shams Charania)",
+      "url": "https://www.espn.com/nba/story/_/id/50700327/shams-nba-pass-trade-buzz-expansion"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/pelicans-not-engaging-in-zion-trade-talks-open-to-offers-on-several-others.html"
+     }
+    ]
+   },
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "New Orleans Pelicans",
+    "Phoenix Suns"
+   ],
+   "joueurs": [
+    "Zion Williamson",
+    "Trey Murphy III",
+    "Herbert Jones",
+    "Jordan Poole",
+    "Bennedict Mathurin"
+   ],
+   "source": "ESPN",
+   "langue": "en",
+   "url": "https://www.espn.com/nba/story/_/id/50700327/shams-nba-pass-trade-buzz-expansion",
+   "date": "2026-12-08",
+   "ajouteLe": "2026-12-08T22:35"
+  },
+  {
+   "id": "2026-12-08-cup-grizzlies-sans-jerome-contre-spurs",
+   "titre": "NBA Cup : Memphis défie les Spurs sans Ty Jerome, son meilleur marqueur",
+   "resume": "Ty Jerome, touché à l'ischio-jambier droit, manque la demi-finale de la NBA Cup des Grizzlies contre San Antonio. Memphis a gagné ses cinq matchs sans lui cette saison, mais d'autres cadres sont absents ou incertains.",
+   "fiche": {
+    "quoi": "Les Memphis Grizzlies ont annoncé que Ty Jerome souffre d'une élongation à l'ischio-jambier droit et ne jouera pas la demi-finale de la NBA Cup contre les San Antonio Spurs, mardi soir à Memphis, rapporte ESPN. Il figurait lundi sur la liste des blessés pour une simple douleur.\nMemphis sera aussi privé du rookie Cameron Boozer (cheville) et de GG Jackson (pied), tandis que Cedric Coward, Jerami Grant et Scotty Pippen Jr. sont incertains. Côté Spurs, Tobias Harris (mollet) et Luke Kornet (raisons personnelles) sont forfaits.",
+    "chiffres": [
+     "21,9 points, 4,8 passes et 3,4 rebonds par match pour Jerome, records en carrière (ESPN, Hoops Rumors)",
+     "5-0 pour Memphis sans Jerome cette saison (ESPN, Hoops Rumors)",
+     "16-8 pour Memphis (ESPN), 19-5 pour San Antonio (Basket USA)",
+     "120 000 dollars déjà assurés à chaque joueur des Grizzlies (Basket USA)"
+    ],
+    "contexte": "Jerome, 29 ans, en est à sa troisième blessure de l'automne après des alertes au dos en octobre et à la hanche en novembre, selon Hoops Rumors. Memphis s'est qualifié en battant Portland en quart de finale, et Tuomas Iisalo assume le statut d'outsider face à la meilleure équipe de la ligue : « Nous n'avons vraiment rien à perdre », a dit l'entraîneur, cité par Basket USA.",
+    "analyse": "Le bilan de 5-0 sans Jerome rassure, mais la situation est bien plus lourde cette fois : si Coward ne joue pas, Memphis sera privé de ses trois meilleurs marqueurs, selon ESPN. Hoops Rumors s'attend à voir Cam Spencer et Javon Small hériter de la création.\nFace à des Spurs portés par Victor Wembanyama, les Grizzlies devront compenser par l'intensité et le collectif qui les ont menés jusqu'ici. San Antonio a aussi ses absents, mais ses deux forfaits ne touchent pas Victor Wembanyama.",
+    "suite": "Le vainqueur retrouvera celui d'Atlanta-Boston en finale vendredi à Indianapolis. Les Grizzlies n'ont pas donné de délai de retour pour Jerome.",
+    "sources": [
+     {
+      "nom": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50723633/grizzlies-jerome-hamstring-miss-nba-cup-semi-vs-spurs"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/ty-jerome-has-hamstring-strain-out-for-nba-cup-semifinal.html"
+     },
+     {
+      "nom": "Basket USA",
+      "url": "https://www.basketusa.com/news/970293/face-a-la-montagne-wemby-les-grizzlies-nont-vraiment-rien-a-perdre/"
+     }
+    ]
+   },
+   "categories": [
+    "blessures",
+    "matchs"
+   ],
+   "equipes": [
+    "Memphis Grizzlies",
+    "San Antonio Spurs"
+   ],
+   "joueurs": [
+    "Ty Jerome",
+    "Cameron Boozer",
+    "Victor Wembanyama"
+   ],
+   "source": "ESPN",
+   "langue": "en",
+   "url": "https://www.espn.com/nba/story/_/id/50723633/grizzlies-jerome-hamstring-miss-nba-cup-semi-vs-spurs",
+   "date": "2026-12-08",
+   "ajouteLe": "2026-12-08T22:35"
+  },
+  {
+   "id": "2026-12-08-expansion-las-vegas-prix-conseil-16-decembre",
+   "titre": "Expansion : Las Vegas estimée à 10,5 milliards, rendez-vous le 16 décembre",
+   "resume": "Selon ESPN, une franchise à Las Vegas serait valorisée 10,5 milliards de dollars, plus environ 2 milliards pour une nouvelle salle. Le conseil des gouverneurs se réunit en visio le 16 décembre pour entendre les projets de Las Vegas et de Seattle.",
+   "fiche": {
+    "quoi": "Selon Shams Charania d'ESPN, le prix d'une future franchise à Las Vegas devrait correspondre à une valorisation de 10,5 milliards de dollars, auxquels s'ajouteraient environ 2 milliards pour construire une salle. Le groupe de Nancy Walton Laurie et Bill Laurie est en tête pour l'obtenir.\nLe comité chargé de l'expansion se réunit cette semaine pour préparer une recommandation, et le conseil des gouverneurs se tiendra virtuellement le mercredi 16 décembre, avec une présentation des dossiers de Las Vegas et de Seattle.",
+    "chiffres": [
+     "10,5 milliards de dollars : valorisation attendue pour Las Vegas (ESPN)",
+     "Environ 2 milliards de plus pour une salle (ESPN)",
+     "Plus de 7 milliards pour toute offre à Seattle (ESPN)",
+     "16 décembre : conseil des gouverneurs, en visio (ESPN)"
+    ],
+    "contexte": "À Seattle, Samantha Holloway, propriétaire majoritaire des Kraken de la NHL, fait figure de favorite, et toute offre devrait dépasser 7 milliards, selon ESPN. Hoops Rumors, qui reprend les informations de Charania, indique que la saison 2029-30 est désormais jugée la date de lancement la plus probable. Aucun accord n'est encore signé.",
+    "sources": [
+     {
+      "nom": "ESPN (Shams Charania)",
+      "url": "https://www.espn.com/nba/story/_/id/50700327/shams-nba-pass-trade-buzz-expansion"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/latest-on-potential-nba-expansion-2.html"
+     }
+    ]
+   },
+   "categories": [
+    "coulisses"
+   ],
+   "equipes": [],
+   "joueurs": [],
+   "source": "ESPN",
+   "langue": "en",
+   "url": "https://www.espn.com/nba/story/_/id/50700327/shams-nba-pass-trade-buzz-expansion",
+   "date": "2026-12-08",
+   "ajouteLe": "2026-12-08T22:35"
+  },
+  {
+   "id": "2026-12-08-nets-cinq-mikel-brown-demin",
+   "titre": "Nets : le cinq de Mikel Brown Jr. tient la route, Egor Demin marque le pas",
+   "resume": "Le cinq de départ de Brooklyn avec le rookie Mikel Brown Jr. affiche un net rating de +10,7 depuis sept matchs, selon la presse new-yorkaise relayée par Hoops Rumors. Egor Demin, lui, n'avance pas, et la défense reste 28e de la ligue.",
+   "fiche": {
+    "quoi": "Julius Randle, Michael Porter Jr., Danny Wolf, Mikel Brown Jr. et Day'Ron Sharpe ont commencé les sept derniers matchs des Brooklyn Nets, et ce cinq, de loin le plus utilisé, présente un net rating de +10,7, selon C.J. Holmes du New York Daily News, relayé par Hoops Rumors.\nPour Brian Lewis du New York Post, le rookie Brown a fait une bonne première impression, mais le manque de progrès d'Egor Demin est la déception de la saison. Brooklyn vient en outre de s'imposer 118-91 à Chicago, sa quatrième victoire en six matchs, selon Basket USA.",
+    "chiffres": [
+     "+10,7 de net rating pour le cinq de départ (Hoops Rumors)",
+     "+7,5 en 205 minutes pour le trio Randle, Porter Jr., Wolf (Hoops Rumors)",
+     "28e défense de la ligue (Hoops Rumors)",
+     "118-91 à Chicago, 35-14 dans le troisième quart-temps (Basket USA)"
+    ],
+    "contexte": "Selon Lewis, cité par Hoops Rumors, la défense des Nets ne progressera guère sans changement d'effectif. La victoire de Chicago a valeur de revanche : le 18 novembre, Brooklyn avait perdu de 30 points à domicile contre les Bulls, rappelle Basket USA.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-barnes-knicks-nets-sixers.html"
+     },
+     {
+      "nom": "Basket USA",
+      "url": "https://www.basketusa.com/news/970157/les-nets-rendent-une-bonne-gifle-aux-bulls/"
+     }
+    ]
+   },
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Brooklyn Nets",
+    "Chicago Bulls"
+   ],
+   "joueurs": [
+    "Mikel Brown Jr.",
+    "Egor Demin",
+    "Julius Randle",
+    "Michael Porter Jr."
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-barnes-knicks-nets-sixers.html",
+   "date": "2026-12-08",
+   "ajouteLe": "2026-12-08T22:35"
+  },
+  {
+   "id": "2026-12-08-heat-defense-23e-spoelstra-adebayo",
+   "titre": "Heat : 138 points encaissés, la défense de Miami au pied du mur",
+   "resume": "La lourde défaite à Indiana (138-110) a égalé le pire total encaissé par Miami cette saison. Le Heat n'est que 23e au defensive rating, et Bam Adebayo vise le top 10.",
+   "fiche": {
+    "quoi": "Le Miami Heat a encaissé 138 points lundi à Indiana (défaite 138-110), son pire total de la saison égalé, rapporte Basket USA. Privé de Giannis Antetokounmpo, Miami a vu Tyrese Haliburton marquer 33 points en 21 minutes et les Pacers réussir 20 tirs à 3 points sur 37.\nErik Spoelstra a reconnu que son équipe n'était pas là où elle voulait être, et Bam Adebayo a fixé l'objectif : figurer parmi les dix meilleures défenses de la ligue.",
+    "chiffres": [
+     "23e au defensive rating (Basket USA)",
+     "26e pour les points encaissés par match (Basket USA)",
+     "20/37 à 3 points pour Indiana (Basket USA)"
+    ],
+    "contexte": "Miami reste parmi les dix plus mauvaises défenses après sept semaines, selon Basket USA. Le Heat retrouve Cleveland jeudi, un match diffusé en France sur beIN SPORTS 1 à 1h30 dans la nuit de jeudi à vendredi, selon AgendaTV-Basket.",
+    "sources": [
+     {
+      "nom": "Basket USA",
+      "url": "https://www.basketusa.com/news/970199/le-heat-a-travaille-sa-defense-pour-encaisser-138-points/"
+     },
+     {
+      "nom": "AgendaTV-Basket",
+      "url": "https://www.agendatv-basket.com/competition/programme-tv-nba"
+     }
+    ]
+   },
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Miami Heat",
+    "Indiana Pacers",
+    "Cleveland Cavaliers"
+   ],
+   "joueurs": [
+    "Bam Adebayo",
+    "Tyrese Haliburton",
+    "Giannis Antetokounmpo"
+   ],
+   "source": "Basket USA",
+   "langue": "fr",
+   "url": "https://www.basketusa.com/news/970199/le-heat-a-travaille-sa-defense-pour-encaisser-138-points/",
+   "date": "2026-12-08",
+   "ajouteLe": "2026-12-08T22:35"
+  },
   {
    "id": "2026-12-08-analyse-grizzlies-reconstruction-dernier-carre",
    "titre": "Memphis, la reconstruction qui a brûlé les étapes",
@@ -194,7 +461,6 @@
    "langue": "fr",
    "url": "https://www.foxsports.com/articles/nba/grizzlies-arent-fazed-by-joining-spurs-hawks-and-celtics-in-nba-cup-semifinals",
    "date": "2026-12-08",
-   "une": true,
    "ajouteLe": "2026-12-08T10:40"
   },
   {
@@ -403,6 +669,40 @@
    "url": "https://chicago.suntimes.com/bulls/2026/12/07/life-guard-josh-giddey-bad-look-for-bulls-on-monday",
    "date": "2026-12-08",
    "ajouteLe": "2026-12-08T10:40"
+  },
+  {
+   "id": "2026-12-07-wizards-ukomadu-two-way-beekman",
+   "titre": "Wizards : John Ukomadu décroche un contrat two-way",
+   "resume": "L'ailier de 25 ans, passé par un essai ouvert en G League, signe un contrat two-way à Washington, selon Marc Stein. Reece Beekman doit être libéré pour lui faire de la place.",
+   "fiche": {
+    "quoi": "John Ukomadu a accepté un contrat two-way avec les Washington Wizards, a annoncé son agent à Marc Stein, selon Hoops Rumors. Pour libérer la place, Washington compte se séparer du meneur Reece Beekman, selon Michael Scotto de HoopsHype, et Ukomadu avait plusieurs offres du même type.",
+    "chiffres": [
+     "18,2 points, 7,0 rebonds et 2,0 passes en G League cette saison (Hoops Rumors)",
+     "10,5 points en 50 matchs avec le Motor City Cruise en 2025-26 (Hoops Rumors)"
+    ],
+    "contexte": "Non drafté en 2024 à la sortie d'Eastern Kentucky, Ukomadu avait payé 250 dollars pour participer à un essai ouvert du Motor City Cruise, l'équipe de G League des Pistons, et a remporté le concours de dunks de la ligue la saison dernière. Beekman, gêné à l'épaule droite, n'a joué qu'un match NBA cette saison.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/wizards-to-sign-john-ukomadu-to-two-way-deal.html"
+     }
+    ]
+   },
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Washington Wizards"
+   ],
+   "joueurs": [
+    "John Ukomadu",
+    "Reece Beekman"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/wizards-to-sign-john-ukomadu-to-two-way-deal.html",
+   "date": "2026-12-07",
+   "ajouteLe": "2026-12-08T22:35"
   },
   {
    "id": "2026-12-07-joueurs-semaine-sengun-wagner",
@@ -5929,8 +6229,14 @@
  ],
  "diffuseurs": {
   "2026-12-07|Indiana Pacers": "beIN SPORTS 1",
+  "2026-12-08|Atlanta Hawks": "Prime Video",
+  "2026-12-08|Memphis Grizzlies": "Prime Video",
   "2026-12-10|Miami Heat": "beIN SPORTS 1",
+  "2026-12-12|Miami Heat": "beIN SPORTS 1",
+  "2026-12-13|Chicago Bulls": "beIN SPORTS 3",
   "2026-12-13|Oklahoma City Thunder": "Prime Video",
+  "2026-12-13|San Antonio Spurs": "beIN SPORTS 3",
+  "2026-12-14|Orlando Magic": "beIN SPORTS 1",
   "2026-12-18|Miami Heat": "Prime Video",
   "2026-12-23|Los Angeles Lakers": "Prime Video",
   "2026-12-23|Philadelphia 76ers": "Prime Video",
@@ -5989,11 +6295,6 @@
   "2027-04-08|Miami Heat": "Prime Video",
   "2027-04-08|Oklahoma City Thunder": "Prime Video",
   "2027-04-09|New York Knicks": "Prime Video",
-  "2027-04-09|San Antonio Spurs": "Prime Video",
-  "2026-12-12|Miami Heat": "beIN SPORTS 1",
-  "2026-12-13|Chicago Bulls": "beIN SPORTS 3",
-  "2026-12-08|Atlanta Hawks": "Prime Video",
-  "2026-12-08|Memphis Grizzlies": "Prime Video",
-  "2026-12-13|San Antonio Spurs": "beIN SPORTS 3"
+  "2027-04-09|San Antonio Spurs": "Prime Video"
  }
 }
