@@ -152,3 +152,22 @@ Blocage : aucun changement (veille et publication non bloquées ; sujets Porzing
 Pour la vérification des faits (hors champ juridique) : « environ +14 pour le cinq de départ, selon Adelman » et « boité dans le troisième quart-temps » non retrouvés dans Hoops Rumors (qui dit que Durando l'a vu partir sans boiter) ; « Jamahl Mosley » présenté par Parlons Basket comme l'entraîneur de Jones (à vérifier).
 Consignes du chef de projet appliquées : comparaison de forme en priorité sur Hoops Rumors (3 fiches) ; contrôle Rozier dans data.json et veille/file.json ; vidéo vérifiée par le titre et la chaîne de videos/recentes.json ; aucun grand format lundi soir constaté.
 Lectures refusées : aucune.
+
+## 2026-12-08 11:40
+relu jusqu'à : 2026-12-08T10:40
+
+7 textes relus (1 grand format « analyse » des Grizzlies, 6 fiches, tous ajoutés à 10h40), briefing (retenir), liste videos (1 entrée), diffuseurs, veille/file.json (39 pistes), verif/preuves.json (extraits), pilotage/consignes.md.
+
+Contrôles : 2 citations, chacune de 10 mots au plus et attribuée avec le média (Iisalo « Son adresse est incroyable » via Basket USA dans le grand format ; Kerr « trésor national » via Basket USA) ; aucune rumeur de transfert dans les textes du jour ; blessures (Boozer, Jerome, Coward, Grant, Pippen Jr., Curry, Haliburton, Antetokounmpo, Thompson, Giddey, Leonard, Barrett, Wilson) au vocabulaire sportif et sourcées ; aucune affaire judiciaire, aucun mineur, rien sur la vie privée ; aucune cote ni opérateur ; source du grand format « Rédaction NBA Mercato ». Rien sur Rozier ni sur la santé de Porzingis dans data.json ; dans veille/file.json, Porzingis seulement dans des rumeurs d'échange attribuées (conforme).
+Comparaison de forme (6 pages ouvertes, toutes gratuites) : Basket USA « Stephen Curry, ce trésor national » ; récit AP Pacers-Heat sur ESPN ; Sports Illustrated (Dobbins) et dépêche AP Grizzlies-Blazers (KPTV) pour le grand format ; Yahoo Sports Barnes ; Chicago Sun-Times Giddey. Grand format : plan, attaque et intertitres propres, idée de Dobbins et données de Coleman attribuées. Curry, Barnes, Giddey : plan propre, faits croisés. Pacers-Heat : fiche factuelle qui suit d'assez près l'ordre du récit AP (score, ligne de Haliburton, mi-temps, autres marqueurs, Heat, programme) mais sans phrase traduite et avec une analyse propre ; gardée.
+
+Corrections :
+- 2026-12-07-nba-cup-affluence-bilan-kram : la fiche livrait l'ensemble des chiffres de l'analyse propre de Zach Kram (ESPN) (+1,3 %, 230 spectateurs, +0,6 %, 115 spectateurs, audiences TV), au point de dispenser de la lire (charte §1) → réduite à la conclusion (effet de l'ordre de 0,6 % après correction) avec renvoi vers ESPN.
+Retraits : aucun. Vidéos retirées : aucune (y6Q6SXal-Rs, résumé Heat-Pacers, présente dans videos/recentes.json depuis le flux officiel « NBA Extra - beIN SPORTS France », titre correspondant au match ; oEmbed non ouvert car non obtenu par recherche, vidéo introuvable par WebSearch).
+
+Veille : rien à corriger (aucune phrase recopiée de plus de 10 mots, aucune source interdite, rien sur Rozier ni sur la vie privée). verif/preuves.json : aucun extrait de plus de 10 mots. pilotage/consignes.md : rien à signaler.
+Blocage : aucun changement (veille et publication non bloquées ; sujets Porzingis et Rozier maintenus). Hoops Rumors et Parlons Basket : aucune fiche du jour bâtie sur une seule de ces pages ; pas de restriction.
+
+Pour la vérification des faits (hors champ juridique) : « dix joueurs à au moins 8 points » et le bilan historique attribués à l'AP ne figurent pas dans la dépêche AP du quart de finale (KPTV) ; ils viennent sans doute de l'article Fox Sports (AP), non lu.
+Consignes du chef de projet appliquées : contrôle Rozier/Porzingis dans data.json et veille/file.json ; extraits de preuves.json contrôlés ; grand format du mardi conforme (analyse Grizzlies). Comparaison Hoops Rumors / Parlons Basket : sans objet ce matin (aucune fiche fondée principalement sur ces sources).
+Lectures refusées : aucune (oEmbed de la vidéo non tenté, URL absente des résultats de recherche).
