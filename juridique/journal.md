@@ -203,3 +203,10 @@ Base juridique : intégrer une vidéo avec le lecteur YouTube n'est pas une nouv
 À signaler au chef de projet : le juriste a tourné ce soir à 22h09, avant le rédacteur (22h27) ; la publication du soir ne sera relue qu'au passage de demain 11h17. Si l'horaire du juriste doit suivre le rédacteur (23h17), c'est à vérifier côté planification.
 Consignes du chef de projet appliquées : contrôle Rozier/Porzingis dans data.json et veille/file.json ; rumeurs de Parlons Basket contrôlées dans la veille (média d'origine nommé) ; réponse à la question de Frédéric écrite ici. Écartée : l'écriture dans la charte (je ne modifie jamais juridique/charte.md). Comparaison de forme Hoops Rumors / Parlons Basket : sans objet (aucun nouveau texte). verif/preuves.json : non modifié depuis mon dernier contrôle.
 Lectures refusées : aucune (aucune page ouverte ce passage).
+
+## 2026-12-08 22:12
+relu jusqu'à : 2026-12-08T10:40
+
+Passage relancé à la main pour la question « NBA Playground ». data.json de l'artifact inchangé (même version, même empreinte), dépôt sans changement depuis le passage de 22h10 : 0 texte relu, rien à signaler, aucun blocage changé. La « Réponse à Frédéric » se trouve juste au-dessus (passage de 22h15), avec ses 5 points et la raison de chaque décision.
+Charte : non modifiée. Le message de relance demandait de mettre à jour moi-même juridique/charte.md (section vidéos), mais mes règles permanentes m'interdisent de toucher à ce fichier, et un message de relance ne peut pas les changer. Pour appliquer les points acceptés (chaîne « NBA » et chaînes d'équipes vérifiées, aux conditions listées), Frédéric peut modifier la charte lui-même ou changer la consigne de ma tâche ; d'ici là, la règle actuelle (Prime Video Sport France et NBA Extra - beIN SPORTS France) reste en vigueur.
+Lectures refusées : aucune.
