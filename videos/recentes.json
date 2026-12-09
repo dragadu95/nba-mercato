@@ -1,14 +1,139 @@
 {
- "maj": "2026-12-09T05:53Z",
+ "maj": "2026-12-09T19:29Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
   "NBA Extra - beIN SPORTS France": "UCcMGbm0EYWh1SZZ8MsM75tw"
  },
- "erreurs": [
-  "flux illisible pour NBA Extra - beIN SPORTS France"
- ],
+ "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "FeF2YSQ_ADQ",
+   "titre": "🇪🇸🏆 Un discours de patron signé Rodri 🌍💪",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-09T14:22:15+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=FeF2YSQ_ADQ"
+  },
+  {
+   "youtubeId": "d2oTyX8c-uM",
+   "titre": "😂 La réaction de Gabby Williams quand elle a reçu un message de Michael Jordan !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-09T14:02:28+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=d2oTyX8c-uM"
+  },
+  {
+   "youtubeId": "IFs5WVLE1PQ",
+   "titre": "REPLAY - NBA Extra (09/12) : Une FINALE SPURS - CELTICS en NBA CUP !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-09T13:53:37+00:00",
+   "equipes": [
+    "Boston Celtics",
+    "San Antonio Spurs"
+   ],
+   "url": "https://www.youtube.com/watch?v=IFs5WVLE1PQ"
+  },
+  {
+   "youtubeId": "29s-PYq7Ahc",
+   "titre": "🗣️ EXPRIMER LE FOND DE SA PENSÉE À L’ARBITRE EN NBA, ÇA PEUT COÛTER TRÈS CHER ! ⚠️",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-09T12:14:40+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=29s-PYq7Ahc"
+  },
+  {
+   "youtubeId": "88VXxyjAe6s",
+   "titre": "👽😂 « ON DIRAIT UN ADULTE AU MILIEU DE GAMINS »",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-09T11:31:22+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=88VXxyjAe6s"
+  },
+  {
+   "youtubeId": "lML6VJRAI1E",
+   "titre": "👽🔥 WEMBY A DOMINÉ LES GRIZZLIES DÈS LES PREMIÈRES MINUTES !",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-09T10:33:44+00:00",
+   "equipes": [
+    "Memphis Grizzlies"
+   ],
+   "url": "https://www.youtube.com/watch?v=lML6VJRAI1E"
+  },
+  {
+   "youtubeId": "jbg5nuNf0XI",
+   "titre": "👑👽 LE POUVOIR DE DISSUASION DE VICTOR WEMBANYAMA !",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-09T09:17:23+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=jbg5nuNf0XI"
+  },
+  {
+   "youtubeId": "dcYuW2Q36zo",
+   "titre": "🎄💰 UNE BELLE PRIME DE NOËL À ALLER CHERCHER POUR LES FINALISTES DE LA NBA CUP !",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-09T08:12:42+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=dcYuW2Q36zo"
+  },
+  {
+   "youtubeId": "8yEA0OsqGIo",
+   "titre": "WEMBANYAMA sort le GRAND JEU contre MEMPHIS et envoie les SPURS en FINALE de la NBA CUP !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-09T08:12:20+00:00",
+   "equipes": [
+    "San Antonio Spurs"
+   ],
+   "url": "https://www.youtube.com/watch?v=8yEA0OsqGIo"
+  },
+  {
+   "youtubeId": "TEEQhPEhyx8",
+   "titre": "😭🏀 LE BANC DES CELTICS A COMPLÈTEMENT VRILLÉ",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-09T07:45:33+00:00",
+   "equipes": [
+    "Boston Celtics"
+   ],
+   "url": "https://www.youtube.com/watch?v=TEEQhPEhyx8"
+  },
+  {
+   "youtubeId": "33hda3a3kU0",
+   "titre": "😮‍💨🔥 L'AURA FARMING DE JAYSON TATUM SUR CE TIR SPECTACULAIRE !",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-09T06:40:35+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=33hda3a3kU0"
+  },
+  {
+   "youtubeId": "CFWigjvd3dY",
+   "titre": "👽💥 CETTE DOMINATION DE WEMBANYAMA SOUS LE PANIER !",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-09T06:22:28+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=CFWigjvd3dY"
+  },
+  {
+   "youtubeId": "UO-7t8s7Ls0",
+   "titre": "🏀 GRIZZLIES vs SPURS | LE RÉSUMÉ COMPLET DU MATCH ⎜ Le 9 décembre 2026",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-09T06:01:12+00:00",
+   "equipes": [
+    "Memphis Grizzlies",
+    "San Antonio Spurs"
+   ],
+   "url": "https://www.youtube.com/watch?v=UO-7t8s7Ls0"
+  },
+  {
+   "youtubeId": "UjYpLc5vL_0",
+   "titre": "🏀 HAWKS vs CELTICS | LE RÉSUMÉ COMPLET DU MATCH ⎜ Le 9 décembre 2026",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-09T05:44:59+00:00",
+   "equipes": [
+    "Atlanta Hawks",
+    "Boston Celtics"
+   ],
+   "url": "https://www.youtube.com/watch?v=UjYpLc5vL_0"
+  },
   {
    "youtubeId": "m_IrprEghFs",
    "titre": "🐻 Les Memphis Grizzlies, l'équipe surprise de la saison ?",
@@ -18,6 +143,14 @@
     "Memphis Grizzlies"
    ],
    "url": "https://www.youtube.com/watch?v=m_IrprEghFs"
+  },
+  {
+   "youtubeId": "eZfNPDEx73c",
+   "titre": "REPLAY - NBA Extra (08/12) : CURRY est BEAUCOUP TROP FORT, le GRAND SOIR de SCOTTIE BARNES",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-08T14:17:14+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=eZfNPDEx73c"
   },
   {
    "youtubeId": "RB0UoXgM9hk",
@@ -44,102 +177,111 @@
    "url": "https://www.youtube.com/watch?v=G3SbXtBTXb4"
   },
   {
-   "youtubeId": "ZKZK0iso2O0",
-   "titre": "🤯🇫🇷 RUDY GOBERT DÉCOCHE LA PASSE PARFAITE À JONATHAN KUMINGA POUR LE DUNK DÉCISIF ! 🪣🍿",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-07T13:02:06+00:00",
+   "youtubeId": "gIPzwb12Ne4",
+   "titre": "47 POINTS DÈS SON RETOUR ! Stephen Curry CHOQUE la NBA !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-08T07:39:22+00:00",
    "equipes": [],
-   "url": "https://www.youtube.com/watch?v=ZKZK0iso2O0"
+   "url": "https://www.youtube.com/watch?v=gIPzwb12Ne4"
   },
   {
-   "youtubeId": "QWZalYAGDHU",
-   "titre": "😱🏀 LA TERRIBLE PERTE DE BALLE D’ALEX CARUSO QUI OFFRE LA VICTOIRE AUX LAKERS ! 🔥",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-07T10:41:46+00:00",
+   "youtubeId": "y6Q6SXal-Rs",
+   "titre": "Résumé : HEAT @ PACERS, HALIBURTON peut-il faire plier MIAMI ?",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-08T06:50:21+00:00",
    "equipes": [
-    "Los Angeles Lakers"
+    "Indiana Pacers",
+    "Miami Heat"
    ],
-   "url": "https://www.youtube.com/watch?v=QWZalYAGDHU"
+   "url": "https://www.youtube.com/watch?v=y6Q6SXal-Rs"
   },
   {
-   "youtubeId": "BQoO4MYAvz4",
-   "titre": "C’est ce qu’on appelle perdre ses appuis au Basket ! 👀",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-06T16:51:10+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=BQoO4MYAvz4"
-  },
-  {
-   "youtubeId": "6Z-GZaRKDQ4",
-   "titre": "💪 Le Havre décroche sa toute première victoire de la saison en Ligue 1, après 13 journées !",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-06T14:44:13+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=6Z-GZaRKDQ4"
-  },
-  {
-   "youtubeId": "pSHLcqN0Ur0",
-   "titre": "❤️ DES RETROUVAILLES QUI ONT FORCÉMENT UNE SAVEUR PARTICULIÈRE POUR JA MORANT…",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-06T11:21:29+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=pSHLcqN0Ur0"
-  },
-  {
-   "youtubeId": "9j8UEo46S1A",
-   "titre": "🔥 CAM SPENCER EN MODE PATRON FACE AUX TRAIL BLAZERS !",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-06T10:06:06+00:00",
+   "youtubeId": "Bq61IB_Tlv8",
+   "titre": "😳 Nikola Jokić peut-il vraiment quitter les Nuggets cet été ? - PODCAST",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-07T17:53:18+00:00",
    "equipes": [
-    "Portland Trail Blazers"
+    "Denver Nuggets"
    ],
-   "url": "https://www.youtube.com/watch?v=9j8UEo46S1A"
+   "url": "https://www.youtube.com/watch?v=Bq61IB_Tlv8"
   },
   {
-   "youtubeId": "IE4baNWb9XA",
-   "titre": "📏 36 cm d’écart entre Ja Morant et Zach Edey",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-06T09:17:20+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=IE4baNWb9XA"
-  },
-  {
-   "youtubeId": "56A_3-AN39c",
-   "titre": "Bonne équipe… mais pas le bon maillot pour Paul George 😂☘️",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-06T08:57:27+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=56A_3-AN39c"
-  },
-  {
-   "youtubeId": "VG1ZyeUa5es",
-   "titre": "Daniss Jenkins a réveillé le monstre en Jayson Tatum ☘️🔥",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-06T08:01:16+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=VG1ZyeUa5es"
-  },
-  {
-   "youtubeId": "YdNFvx6lBfM",
-   "titre": "Ça a chauffé entre Paul George et un fan lors du match Celtics-Pistons 😳",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-06T07:00:57+00:00",
+   "youtubeId": "78bFzsumI64",
+   "titre": "JOKIC peut-il QUITTER LES NUGGETS cet été ? - PODCAST",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-07T17:00:34+00:00",
    "equipes": [
-    "Boston Celtics",
-    "Detroit Pistons"
+    "Denver Nuggets"
    ],
-   "url": "https://www.youtube.com/watch?v=YdNFvx6lBfM"
+   "url": "https://www.youtube.com/watch?v=78bFzsumI64"
   },
   {
-   "youtubeId": "-XYqCCkJMGQ",
-   "titre": "🏀 TRAIL BLAZERS vs GRIZZLIES | LE RÉSUMÉ COMPLET DU MATCH ⎜ Le 6 décembre 2026",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-06T05:53:15+00:00",
+   "youtubeId": "bPUckdk0Rro",
+   "titre": "REPLAY - NBA Extra (07/12) : Les LAKERS S'OFFRENT le THUNDER !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-07T14:13:28+00:00",
    "equipes": [
-    "Memphis Grizzlies",
-    "Portland Trail Blazers"
+    "Los Angeles Lakers",
+    "Oklahoma City Thunder"
    ],
-   "url": "https://www.youtube.com/watch?v=-XYqCCkJMGQ"
+   "url": "https://www.youtube.com/watch?v=bPUckdk0Rro"
+  },
+  {
+   "youtubeId": "Bwcs2T_mWAA",
+   "titre": "Résumé : SUNS @ ROCKETS, ŞENGÜN et BOOKER se livrent un DUEL XXL !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-06T23:07:53+00:00",
+   "equipes": [
+    "Houston Rockets",
+    "Phoenix Suns"
+   ],
+   "url": "https://www.youtube.com/watch?v=Bwcs2T_mWAA"
+  },
+  {
+   "youtubeId": "oghxf11Mn3Q",
+   "titre": "REPLAY - NBA Extra (06/12) : BOSTON et MEMPHIS dans le DERNIER CARRÉ, CURRY is BACK !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-06T15:06:12+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=oghxf11Mn3Q"
+  },
+  {
+   "youtubeId": "OGn6-9KmAQ4",
+   "titre": "REPLAY - NBA Extra (05/12) : WEMBY et les SPURS en 1/2 finale, les HAWKS se payent les SIXERS",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-05T13:53:56+00:00",
+   "equipes": [
+    "Atlanta Hawks",
+    "Philadelphia 76ers",
+    "San Antonio Spurs"
+   ],
+   "url": "https://www.youtube.com/watch?v=OGn6-9KmAQ4"
+  },
+  {
+   "youtubeId": "GdOriXM80y0",
+   "titre": "L'énorme perf' de WEMBANYAMA qui envoie les SPURS en 1/2 finale de la NBA CUP !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-05T08:00:47+00:00",
+   "equipes": [
+    "San Antonio Spurs"
+   ],
+   "url": "https://www.youtube.com/watch?v=GdOriXM80y0"
+  },
+  {
+   "youtubeId": "zp0OAsdmVe0",
+   "titre": "Résumé : OLYMPIAKOS - ASVEL, Le MOMENT ou JAMAIS pour SE RELEVER !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-04T21:36:15+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=zp0OAsdmVe0"
+  },
+  {
+   "youtubeId": "o7uaa6p0JqQ",
+   "titre": "👀 Faut-il être égoïste pour être MVP ?",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-04T16:01:33+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=o7uaa6p0JqQ"
   }
  ]
 }
