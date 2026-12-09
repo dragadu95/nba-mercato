@@ -7,7 +7,7 @@
   },
   {
    "equipe": "Boston Celtics",
-   "v": 15,
+   "v": 16,
    "d": 8
   },
   {
@@ -23,7 +23,7 @@
   {
    "equipe": "Atlanta Hawks",
    "v": 14,
-   "d": 8
+   "d": 9
   },
   {
    "equipe": "Orlando Magic",
@@ -79,7 +79,7 @@
  "ouest": [
   {
    "equipe": "San Antonio Spurs",
-   "v": 19,
+   "v": 20,
    "d": 5
   },
   {
@@ -98,14 +98,14 @@
    "d": 6
   },
   {
-   "equipe": "Memphis Grizzlies",
-   "v": 16,
-   "d": 8
-  },
-  {
    "equipe": "Portland Trail Blazers",
    "v": 15,
    "d": 8
+  },
+  {
+   "equipe": "Memphis Grizzlies",
+   "v": 16,
+   "d": 9
   },
   {
    "equipe": "Denver Nuggets",
@@ -153,6 +153,6 @@
    "d": 20
   }
  ],
- "maj": "2026-12-07",
+ "maj": "2026-12-08",
  "source": "Basketball-Reference (Sports Reference)"
 }

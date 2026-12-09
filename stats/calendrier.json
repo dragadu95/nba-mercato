@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-09T07:48",
+ "maj": "2026-12-09T19:22",
  "source": "Basketball-Reference (Sports Reference)",
  "note": "Heures de début en heure de Paris. Diffuseurs en France : voir le programme du site.",
  "jours": {
@@ -5205,12 +5205,13 @@
     "dateParis": "2026-12-09",
     "ext": "Boston Celtics",
     "dom": "Atlanta Hawks",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 111,
+    "sDom": 97,
     "prolongation": "",
     "note": "NBA Cup",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612080ATL.html",
+    "feuille": true,
+    "top": "Tatum 33 pts, Alexander-Walker 20 pts"
    },
    {
     "date": "2026-12-08",
@@ -5219,12 +5220,13 @@
     "dateParis": "2026-12-09",
     "ext": "San Antonio Spurs",
     "dom": "Memphis Grizzlies",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 109,
+    "sDom": 91,
     "prolongation": "",
     "note": "NBA Cup",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612080MEM.html",
+    "feuille": true,
+    "top": "Wembanyama 35 pts, Coward 17 pts"
    }
   ],
   "2026-12-10": [

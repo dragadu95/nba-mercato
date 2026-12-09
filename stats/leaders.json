@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-07",
+ "maj": "2026-12-08",
  "source": "Basketball-Reference (Sports Reference)",
  "note": "moyenne par match",
  "cats": [
@@ -25,7 +25,7 @@
      "joueur": "Victor Wembanyama",
      "code": "SAS",
      "equipe": "San Antonio Spurs",
-     "val": 31.4,
+     "val": 31.6,
      "fr": true
     },
     {
@@ -70,7 +70,7 @@
      "joueur": "Victor Wembanyama",
      "code": "SAS",
      "equipe": "San Antonio Spurs",
-     "val": 12.2,
+     "val": 12.3,
      "fr": true
     },
     {
@@ -183,15 +183,15 @@
      "val": 2.1
     },
     {
-     "joueur": "Luka Dončić",
-     "code": "LAL",
-     "equipe": "Los Angeles Lakers",
-     "val": 1.9
-    },
-    {
      "joueur": "Paul George",
      "code": "BOS",
      "equipe": "Boston Celtics",
+     "val": 1.9
+    },
+    {
+     "joueur": "Luka Dončić",
+     "code": "LAL",
+     "equipe": "Los Angeles Lakers",
      "val": 1.9
     }
    ]
