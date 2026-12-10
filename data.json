@@ -1,10 +1,10 @@
 {
- "quand": "le 10 décembre à 20h27",
+ "quand": "le 10 décembre à 20h29",
  "retenir": [
   "Finale de la NBA Cup dans la nuit de vendredi à samedi, à 2h00 sur Prime Video : Spurs-Celtics au Hinkle Fieldhouse d'Indianapolis.",
   "Victor Wembanyama a porté San Antonio en finale avec 35 points et 14 rebonds contre Memphis (109-91).",
   "Jayson Tatum (33 points) et le banc de Boston ont fait tomber Atlanta (111-97).",
-  "Côté Spurs, radios négatives pour Dylan Harper, touché à la cheville droite ; Keldon Johnson est gêné aux ischio-jambiers."
+  "Selon ESPN, le comité d'expansion recommande le dossier Walton Laurie pour Las Vegas, présenté aux propriétaires le 16 décembre."
  ],
  "scores": {
   "date": "2026-12-05",
@@ -95,6 +95,43 @@
   }
  ],
  "articles": [
+  {
+   "id": "2026-12-10-expansion-comite-recommande-walton-laurie-las-vegas",
+   "titre": "Expansion : le comité de la NBA recommanderait le dossier Walton Laurie pour Las Vegas",
+   "resume": "Selon ESPN, le comité d'expansion de la NBA recommande aux propriétaires l'offre du groupe de Nancy Walton Laurie et Bill Laurie pour Las Vegas, autour de 13 milliards de dollars avec la salle. Présentation prévue le 16 décembre.",
+   "fiche": {
+    "quoi": "Le comité d'expansion de la NBA recommande au conseil des gouverneurs l'offre du groupe mené par Nancy Walton Laurie et Bill Laurie pour la future franchise de Las Vegas, selon Shams Charania et Ramona Shelburne d'ESPN, qui citent des sources.\nLe montage atteindrait environ 13 milliards de dollars avec une nouvelle salle, dont plus de 10,5 milliards de valorisation pour la seule franchise. Le dossier doit être présenté aux propriétaires lors d'une réunion virtuelle le 16 décembre, et un vote formel pourrait suivre peu après.\nToujours selon ESPN, Mark Davis, propriétaire des Raiders, rejoint ce groupe, et une partie des investisseurs du groupe de Bill Foley a basculé de son côté.",
+    "chiffres": [
+     "Environ 13 milliards de dollars avec la salle",
+     "Plus de 10,5 milliards de valorisation pour la franchise",
+     "Plus de 7 milliards attendus pour Seattle",
+     "Arrivée des deux équipes prévue pour la saison 2029-30"
+    ],
+    "contexte": "Le conseil des gouverneurs avait voté en mars pour étudier l'ajout de franchises à Las Vegas et à Seattle. Trois groupes étaient en lice pour Las Vegas : celui des Laurie, celui de Bill Foley, propriétaire des Golden Knights, et celui de Steve Apostolopoulos et Marc Lasry. À Seattle, le dossier mené par Samantha Holloway, propriétaire du Kraken, progresse ; selon ESPN, l'offre gagnante devra dépasser 7 milliards de dollars. Les deux équipes doivent rejoindre la ligue en 2029-30, selon les sources d'ESPN.",
+    "analyse": "Si la recommandation est suivie, la NBA franchirait une étape décisive vers l'expansion. Selon ESPN, l'ensemble des droits d'entrée versés aux 30 franchises actuelles pourrait dépasser 18 milliards de dollars, ce qui explique l'intérêt des propriétaires.\nRestent des chantiers sportifs : la draft d'expansion et le partage des revenus doivent encore être discutés par le conseil, selon ESPN. Ce sont eux qui diront à quel point l'arrivée de deux équipes pèsera sur les effectifs actuels.",
+    "suite": "Réunion virtuelle du conseil des gouverneurs le 16 décembre, puis vote formel possible dans la foulée. Adam Silver espère une annonce officielle avant la fin de l'année, selon Hoops Rumors.",
+    "sources": [
+     {
+      "nom": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50741467/sources-nba-committee-recommending-walmart-heiress-bid-vegas-team"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/nba-expansion-committee-recommends-walton-laurie-vegas-bid.html"
+     }
+    ]
+   },
+   "categories": [
+    "coulisses"
+   ],
+   "equipes": [],
+   "joueurs": [],
+   "source": "ESPN",
+   "langue": "en",
+   "url": "https://www.espn.com/nba/story/_/id/50741467/sources-nba-committee-recommending-walmart-heiress-bid-vegas-team",
+   "date": "2026-12-10",
+   "ajouteLe": "2026-12-10T20:29"
+  },
   {
    "id": "2026-12-10-finale-cup-celtics-spurs-horaire-primes",
    "titre": "Finale de la NBA Cup : Celtics-Spurs vendredi à 2h00, ce qu'il faut savoir",
