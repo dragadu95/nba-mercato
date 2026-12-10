@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-10T09:45Z",
+ "maj": "2026-12-10T19:16Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,14 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "vxoyVpCrvQE",
+   "titre": "DERBY D'ATHÈNES, la plus grande RIVALITÉ de la PLANÈTE BASKET ? - EuroLeague Extra #1",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-10T11:00:19+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=vxoyVpCrvQE"
+  },
   {
    "youtubeId": "s8ff9IBL0iM",
    "titre": "Lille et Lens gagnent en Ligue des champions le même soir, ça mérite bien une petite danse 🕺",
@@ -274,14 +282,6 @@
    "publie": "2026-12-04T21:36:15+00:00",
    "equipes": [],
    "url": "https://www.youtube.com/watch?v=zp0OAsdmVe0"
-  },
-  {
-   "youtubeId": "o7uaa6p0JqQ",
-   "titre": "👀 Faut-il être égoïste pour être MVP ?",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-04T16:01:33+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=o7uaa6p0JqQ"
   }
  ]
 }
