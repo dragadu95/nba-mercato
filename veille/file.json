@@ -1,177 +1,56 @@
 {
- "maj": "2026-12-10T20:45",
+ "maj": "2026-12-10T21:55",
  "pistes": [
   {
-   "id": "2026-12-09-cup-spurs-ecrasent-grizzlies-wembanyama-35",
+   "id": "2026-12-10-spurs-keldon-johnson-plusieurs-semaines",
    "type": "actu",
-   "titre": "NBA Cup : Wembanyama (35 points) envoie les Spurs en finale",
-   "resume": "San Antonio a battu Memphis 109-91 en demi-finale de la NBA Cup, porté par un Victor Wembanyama à 35 points et 14 rebonds.",
-   "importance": 5,
-   "categories": [
-    "matchs",
-    "francais"
-   ],
-   "equipes": [
-    "San Antonio Spurs",
-    "Memphis Grizzlies"
-   ],
-   "joueurs": [
-    "Victor Wembanyama",
-    "Cedric Coward",
-    "Dylan Harper"
-   ],
-   "faits": [
-    "Spurs 109, Grizzlies 91, demi-finale disputée à Memphis le 8 décembre (Hoops Rumors, Basket USA)",
-    "Wembanyama : 35 points, 14 rebonds, 3 contres, dont 20 points dans le premier quart-temps (Basket USA)",
-    "Cedric Coward meilleur marqueur de Memphis avec 17 points et 8 rebonds (Basket USA)",
-    "Memphis privé de Ty Jerome (ischio-jambiers) et de Cameron Boozer (cheville) (Hoops Rumors)",
-    "Tuomas Iisalo, coach de Memphis, estime que personne n'a encore trouvé la parade face à Wembanyama (Basket USA)",
-    "Deuxième finale de NBA Cup consécutive pour San Antonio (Basket USA)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/celtics-spurs-advance-to-nba-cup-final.html",
-     "langue": "en"
-    },
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/970514/des-grizzlies-admiratifs-et-impuissants-face-a-wemby/",
-     "langue": "fr"
-    },
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/970450/nba-cup-victor-wembanyama-et-les-spurs-soffrent-une-nouvelle-finale/",
-     "langue": "fr"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-09",
-   "vuLe": "2026-12-10T20:20"
-  },
-  {
-   "id": "2026-12-10-finale-cup-celtics-spurs-vendredi",
-   "type": "actu",
-   "titre": "Finale de la NBA Cup : Celtics-Spurs vendredi au Hinkle Fieldhouse",
-   "resume": "Boston et San Antonio se disputent le trophée vendredi 11 décembre à Indianapolis, dans l'ancienne salle de Brad Stevens à Butler ; le match ne compte pas au classement.",
+   "titre": "Spurs : Keldon Johnson absent plusieurs semaines, forfait pour la finale de la Cup",
+   "resume": "L'ailier des Spurs, touché aux ischio-jambiers droits en demi-finale contre Memphis, est arrêté au moins quelques semaines selon Shams Charania (ESPN) et manquera la finale contre Boston.",
    "importance": 4,
    "categories": [
+    "blessures",
     "matchs"
    ],
    "equipes": [
-    "Boston Celtics",
-    "San Antonio Spurs"
+    "San Antonio Spurs",
+    "Boston Celtics"
    ],
    "joueurs": [
-    "Jayson Tatum",
-    "Victor Wembanyama",
-    "Brad Stevens"
+    "Keldon Johnson",
+    "Dylan Harper",
+    "Tobias Harris",
+    "Carter Bryant",
+    "Harrison Barnes"
    ],
    "faits": [
-    "Finale le vendredi 11 décembre au Hinkle Fieldhouse de Butler, salle où Brad Stevens a entraîné (Hoops Rumors)",
-    "La finale ne compte pas dans le bilan de saison régulière (Hoops Rumors)",
-    "Prime d'environ 605 000 dollars par joueur vainqueur et d'environ 240 000 dollars pour les finalistes battus (Hoops Rumors)",
-    "Les joueurs en contrat two-way touchent une demi-part (Hoops Rumors)",
-    "Pritchard, Gonzalez et Mitchell Robinson, remplaçants, ont pesé lourd en demi-finale selon la presse de Boston relayée par Hoops Rumors (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/celtics-spurs-advance-to-nba-cup-final.html",
-     "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/celtics-notes-nba-cup-tatum-stevens-robinson.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-10",
-   "vuLe": "2026-12-10T20:20"
-  },
-  {
-   "id": "2026-12-10-expansion-comite-recommande-vegas-walton-laurie",
-   "type": "actu",
-   "titre": "Expansion : le comité recommande la candidature Walton Laurie pour Las Vegas",
-   "resume": "Le comité d'expansion de la NBA soutient l'offre du couple Nancy Walton Laurie et Bill Laurie, environ 13 milliards de dollars avec la salle ; présentation aux propriétaires le 16 décembre.",
-   "importance": 4,
-   "categories": [
-    "coulisses"
-   ],
-   "equipes": [],
-   "joueurs": [],
-   "faits": [
-    "Le comité d'expansion recommande l'offre de Nancy Walton Laurie et Bill Laurie pour Las Vegas (Shams Charania et Ramona Shelburne, ESPN)",
-    "Environ 13 milliards de dollars avec une nouvelle salle, plus de 10,5 milliards pour la seule franchise (ESPN, Hoops Rumors)",
-    "Présentation au conseil des gouverneurs en visioconférence le 16 décembre, vote formel possible peu après (ESPN)",
-    "Mark Davis, propriétaire des Raiders (NFL) et des Aces (WNBA), rejoint le tour de table (ESPN)",
-    "Des investisseurs du groupe de Bill Foley ont rejoint cette candidature ; une offre rivale menée par Steve Apostolopoulos et Marc Lasry existait aussi (ESPN, Hoops Rumors)",
-    "Seattle (candidature menée par Samantha Holloway) devrait coûter plus de 7 milliards ; arrivée des deux équipes visée pour 2029-30 (ESPN)"
+    "Élongation des ischio-jambiers droits, absence d'au moins quelques semaines, selon des sources de Shams Charania (ESPN)",
+    "Blessure survenue à 10:39 de la fin de la demi-finale gagnée 109-91 contre Memphis, sur un drive face à Zach Edey (ESPN)",
+    "Johnson manquera la finale de la NBA Cup vendredi contre les Celtics ; Basket USA évoque un possible retour seulement en 2027 (Basket USA)",
+    "Cette saison : 8,3 points, 5,2 rebonds, 44,4 % au tir et 23,4 % à 3 points en 25 matchs (ESPN, Hoops Rumors)",
+    "Meilleur sixième homme 2025-26 avec 13,2 points en 82 matchs (Hoops Rumors)",
+    "Tobias Harris (mollet) s'entraîne pleinement et serait proche d'un retour ; Carter Bryant et Harrison Barnes pourraient hériter de minutes (Hoops Rumors)",
+    "Spurs 20-5, Celtics 16-8 avant la finale (ESPN)"
    ],
    "sources": [
     {
      "nom": "ESPN",
-     "url": "https://www.espn.com/nba/story/_/id/50741467/sources-nba-committee-recommending-walmart-heiress-bid-vegas-team",
+     "url": "https://www.espn.com/nba/story/_/id/50742624/sources-spurs-keldon-johnson-weeks",
      "langue": "en"
     },
     {
      "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/nba-expansion-committee-recommends-walton-laurie-vegas-bid.html",
+     "url": "https://www.hoopsrumors.com/2026/12/spurs-keldon-johnson-hamstring-strain-to-miss-multiple-weeks.html",
      "langue": "en"
+    },
+    {
+     "nom": "Basket USA",
+     "url": "https://basketusa.com/news/970947/keldon-johnson-sur-la-touche-pour-plusieurs-semaines",
+     "langue": "fr"
     }
    ],
    "payant": false,
    "date": "2026-12-10",
-   "vuLe": "2026-12-10T20:45"
-  },
-  {
-   "id": "2026-12-09-cup-celtics-battent-hawks-tatum-33",
-   "type": "actu",
-   "titre": "NBA Cup : Tatum et le banc de Boston font tomber Atlanta",
-   "resume": "Boston s'est imposé 111-97 à Atlanta en demi-finale de la NBA Cup, avec 33 points de Jayson Tatum et 20 de Payton Pritchard.",
-   "importance": 4,
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Boston Celtics",
-    "Atlanta Hawks"
-   ],
-   "joueurs": [
-    "Jayson Tatum",
-    "Payton Pritchard",
-    "Onyeka Okongwu",
-    "Hugo Gonzalez"
-   ],
-   "faits": [
-    "Celtics 111, Hawks 97 le 8 décembre à Atlanta ; les Hawks n'ont marqué que 14 points dans le dernier quart-temps (Hoops Rumors)",
-    "Tatum : 33 points à 10 sur 17 dont 7 sur 11 à trois points, et 10 rebonds (Basket USA, Hoops Rumors)",
-    "Pritchard 20 points, Derrick White 16 points et 5 passes, Hugo Gonzalez 11 points en 12 minutes (Hoops Rumors)",
-    "Okongwu : 19 points, 14 rebonds, 8 passes ; Atlanta à 13 sur 47 à trois points (Hoops Rumors)",
-    "Les Hawks étaient revenus d'un retard de 21 points en début de seconde période (Basket USA)",
-    "Selon Basket USA, 170e match à 30 points ou plus de Tatum avec Boston : seuls Havlicek, Pierce et Bird font mieux dans l'histoire du club (Basket USA)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/celtics-spurs-advance-to-nba-cup-final.html",
-     "langue": "en"
-    },
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/970453/le-mvp-de-la-nuit-jayson-tatum-avait-reponse-a-tout-face-aux-hawks/",
-     "langue": "fr"
-    },
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/970253/jayson-tatum-propulse-les-celtics-en-finale-de-la-nba-cup/",
-     "langue": "fr"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-09",
-   "vuLe": "2026-12-10T20:20"
+   "vuLe": "2026-12-10T21:55"
   },
   {
    "id": "2026-12-10-lakers-doncic-forfait-jazz-mollet",
@@ -390,125 +269,44 @@
    "vuLe": "2026-12-10T20:45"
   },
   {
-   "id": "2026-12-09-spurs-harper-cheville-keldon-johnson",
-   "type": "actu",
-   "titre": "Spurs : Dylan Harper touché à la cheville, Keldon Johnson aux ischios",
-   "resume": "Deux Spurs sont sortis blessés de la demi-finale à Memphis ; les radios de Harper sont négatives et Stephon Castle l'attend pour la finale.",
+   "id": "2026-12-10-analyse-castle-tir-exterieur",
+   "type": "analyse",
+   "titre": "Stephon Castle, devenu une menace à 3 points",
+   "resume": "Le meneur des Spurs tire à 48 % de loin sur ses 12 derniers matchs, après des saisons à 29 et 33 %.",
+   "angle": "Comment l'adresse nouvelle de Castle change l'attaque des Spurs avant la finale, d'autant plus sans Keldon Johnson.",
    "importance": 3,
    "categories": [
-    "blessures"
+    "matchs"
    ],
    "equipes": [
     "San Antonio Spurs"
    ],
    "joueurs": [
-    "Dylan Harper",
-    "Keldon Johnson",
-    "Stephon Castle"
+    "Stephon Castle",
+    "Victor Wembanyama"
    ],
    "faits": [
-    "Harper s'est blessé à la cheville droite dès le premier quart-temps à Memphis (Tom Orsborn, San Antonio Express-News, relayé par Hoops Rumors)",
-    "Radios négatives pour Harper (San Antonio Express-News, relayé par Hoops Rumors)",
-    "Stephon Castle s'attend à ce que Harper soit prêt pour la finale de vendredi (Hoops Rumors)",
-    "Keldon Johnson est sorti tôt avec un souci aux ischio-jambiers droits (Marc Stein, The Stein Line, relayé par Hoops Rumors)",
-    "Le cinq Harper-Wembanyama-Vassell-Castle-Fox affiche +30,7 de différentiel net pour 100 possessions, meilleur de la ligue parmi les cinq à 60 minutes ou plus (Hoops Rumors)"
+    "32 % à 3 points et 14 points de moyenne sur ses 12 premiers matchs, puis 48 % et 21,2 points sur les 12 suivants, à 6 tentatives par match (Basket USA)",
+    "Saison 2026-27 : 17,6 points, 6,4 passes, 5,5 rebonds, 40,0 % à 3 points en 24 matchs (Basket USA)",
+    "À 3 points : 28,5 % en 2024-25 et 33,2 % en 2025-26 (Basket USA)",
+    "Rookie de l'année 2025, 22 ans (Basket USA)",
+    "Spurs 20-5 avant la finale de la NBA Cup (ESPN)"
    ],
    "sources": [
     {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/celtics-spurs-advance-to-nba-cup-final.html",
-     "langue": "en"
+     "nom": "Basket USA",
+     "url": "https://basketusa.com/news/970705/stephon-castle-la-nouvelle-menace-exterieure-des-spurs",
+     "langue": "fr"
     },
     {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/injury-notes-doncic-reaves-harper-ball-murray-konan-niederhauser.html",
-     "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/spurs-notes-harper-reed-vassell-castle.html",
+     "nom": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50742624/sources-spurs-keldon-johnson-weeks",
      "langue": "en"
     }
    ],
    "payant": false,
-   "date": "2026-12-09",
-   "vuLe": "2026-12-10T20:20"
-  },
-  {
-   "id": "2026-12-09-wizards-caporn-premiere-sarr-role",
-   "type": "actu",
-   "titre": "Wizards : Adam Caporn voit en Alex Sarr un joueur de rôle d'élite",
-   "resume": "L'entraîneur intérimaire de Washington, vainqueur pour son premier match à New York, mise sur une rotation à neuf et décrit le rôle d'Alex Sarr.",
-   "importance": 3,
-   "categories": [
-    "francais",
-    "coulisses"
-   ],
-   "equipes": [
-    "Washington Wizards"
-   ],
-   "joueurs": [
-    "Alex Sarr",
-    "Adam Caporn",
-    "Deandre Ayton"
-   ],
-   "faits": [
-    "Caporn a gagné son premier match, 115-112 contre les Knicks dimanche 6 décembre, avec neuf joueurs utilisés (Hoops Rumors, d'après WizardsCentral)",
-    "Deandre Ayton était absent, malade (Hoops Rumors)",
-    "Les pourcentages de tir de Sarr sont en hausse, mais la plupart de ses statistiques cumulées baissent (Hoops Rumors)",
-    "Caporn qualifie Sarr d'« elite role player » (Adam Caporn, via Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-caporn-ayton-sarr-banchero-giannis-thompson.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-09",
-   "vuLe": "2026-12-10T20:20"
-  },
-  {
-   "id": "2026-12-09-knicks-cinq-defaites-anunoby-brunson-time",
-   "type": "actu",
-   "titre": "Knicks : cinq défaites de suite, Anunoby de retour à l'entraînement",
-   "resume": "New York est dans le dur, mais OG Anunoby s'est entraîné normalement et Jalen Brunson a été désigné athlète de l'année 2026 par TIME.",
-   "importance": 3,
-   "categories": [
-    "matchs",
-    "coulisses"
-   ],
-   "equipes": [
-    "New York Knicks"
-   ],
-   "joueurs": [
-    "Jalen Brunson",
-    "OG Anunoby",
-    "Josh Hart"
-   ],
-   "faits": [
-    "Les Knicks restent sur cinq défaites consécutives et sont à 12-11 (Hoops Rumors)",
-    "Anunoby, forfait contre Washington (ischios), a fait un entraînement complet mardi (Hoops Rumors)",
-    "Anunoby tire à 40,1 % et 31,8 % à trois points sur 18 matchs, plus bas de sa carrière (Hoops Rumors)",
-    "Josh Hart pointe un manque d'attention aux détails et d'énergie (Stefan Bondy, New York Post, relayé par Hoops Rumors)",
-    "Jalen Brunson élu athlète de l'année 2026 par le magazine TIME (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/new-york-notes-wolf-demin-hart-anunoby-brunson.html",
-     "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/community-shootaround-eastern-conferences-slow-starters.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-09",
-   "vuLe": "2026-12-10T20:20"
+   "date": "2026-12-10",
+   "vuLe": "2026-12-10T21:55"
   },
   {
    "id": "2026-12-08-analyse-pacers-attaque-haliburton",
@@ -1434,74 +1232,39 @@
    "vuLe": "2026-12-10T20:20"
   },
   {
-   "id": "2026-12-10-jazz-markkanen-retour-possible",
+   "id": "2026-12-10-grizzlies-isaiah-stewart-amende-60000",
    "type": "actu",
-   "titre": "Jazz : Lauri Markkanen proche d'un retour, Jaren Jackson Jr. à l'entraînement",
-   "resume": "Absent depuis le 6 novembre (deux fractures à la main droite), Markkanen est incertain pour le match de jeudi contre les Lakers ; Utah a gagné 3 de ses 4 derniers matchs.",
+   "titre": "Grizzlies : Isaiah Stewart sanctionné de 60 000 dollars par la NBA",
+   "resume": "La ligue a mis à l'amende l'intérieur de Memphis pour son comportement envers l'arbitre Tony Brothers lors de la demi-finale de la Cup contre San Antonio.",
    "importance": 2,
    "categories": [
-    "blessures"
-   ],
-   "equipes": [
-    "Utah Jazz"
-   ],
-   "joueurs": [
-    "Lauri Markkanen",
-    "Jaren Jackson Jr."
-   ],
-   "faits": [
-    "Markkanen passé à « incertain » pour jeudi contre les Lakers (Hoops Rumors)",
-    "Il n'a disputé que 8 matchs cette saison (Hoops Rumors)",
-    "Jaren Jackson Jr. (ligament latéral interne du genou droit, environ six semaines annoncées) participe à une partie des entraînements selon le Jazz (Hoops Rumors)",
-    "Utah est à 6-18 mais a gagné 3 de ses 4 derniers matchs (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/jazz-notes-hardy-george-markkanen-sales-tax.html",
-     "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/injury-notes-jjj-markkanen-knueppel-mobley-sixers-mavs.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-09",
-   "vuLe": "2026-12-10T20:20"
-  },
-  {
-   "id": "2026-12-09-nets-danny-wolf-meilleur-tireur",
-   "type": "actu",
-   "titre": "Nets : Danny Wolf, meilleur tireur à trois points de la NBA",
-   "resume": "Titulaire depuis 12 matchs, Danny Wolf mène la ligue à trois points, pendant qu'Egor Demin peine depuis la perte de sa place.",
-   "importance": 2,
-   "categories": [
+    "coulisses",
     "matchs"
    ],
    "equipes": [
-    "Brooklyn Nets"
+    "Memphis Grizzlies",
+    "San Antonio Spurs"
    ],
    "joueurs": [
-    "Danny Wolf",
-    "Egor Demin"
+    "Isaiah Stewart",
+    "Stephon Castle"
    ],
    "faits": [
-    "Wolf : 10,4 points, 5,9 rebonds, 2,2 passes en 26,4 minutes sur 12 titularisations (Brian Lewis, New York Post, relayé par Hoops Rumors)",
-    "50,7 % à trois points, meilleur taux de la NBA (Hoops Rumors)",
-    "Demin : 9,0 points à 32,8 % au tir et 22 % à trois points sur 8 matchs depuis sa sortie du cinq (Hoops Rumors)"
+    "Amende de 60 000 dollars annoncée par communiqué de la NBA pour conduite inappropriée envers un arbitre (Hoops Rumors)",
+    "Pendant la demi-finale de mardi, faute flagrante pour avoir mis Stephon Castle au sol, puis faute technique et expulsion par Tony Brothers (Hoops Rumors)",
+    "Stewart s'est ensuite dirigé brièvement vers l'arbitre en criant (Hoops Rumors)",
+    "La NBA a tenu compte de ses sanctions passées, dont 7 matchs de suspension en février 2026 avec les Pistons (Hoops Rumors)"
    ],
    "sources": [
     {
      "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/new-york-notes-wolf-demin-hart-anunoby-brunson.html",
+     "url": "https://www.hoopsrumors.com/2026/12/grizzlies-isaiah-stewart-fined-60k-by-nba.html",
      "langue": "en"
     }
    ],
    "payant": false,
-   "date": "2026-12-09",
-   "vuLe": "2026-12-10T20:20"
+   "date": "2026-12-10",
+   "vuLe": "2026-12-10T21:55"
   },
   {
    "id": "2026-12-06-portrait-ausar-thompson",
