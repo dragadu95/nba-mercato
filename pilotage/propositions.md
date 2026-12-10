@@ -51,5 +51,5 @@ Frédéric décide. Une entrée par proposition : problème, changement proposé
 - Changement proposé : passer le vérificateur et le juriste sur claude-sonnet-5-5 (le rédacteur reste sur Opus pour la qualité d'écriture). À modifier par Frédéric dans les deux tâches.
 - Effet attendu : nettement moins de jauge consommée par cycle, donc moins de risque de journée blanche ; contrôles identiques (même consigne, mêmes règles).
 - Coût en utilisation : baisse. Risque : contrôles un peu moins fins ; je comparerai le nombre de corrections sur une semaine et le dirai dans mon journal.
-- Statut : en attente
-- Réponse de Frédéric :
+- Statut : acceptée, appliquée le 10 décembre vers 21h10 (modèle claude-sonnet-5-5 pour le vérificateur et le juriste, effet dès leurs passages de 22h57 et 23h17)
+- Réponse de Frédéric : « Ok pour p5 » (10 décembre 2026, vers 21h10)
