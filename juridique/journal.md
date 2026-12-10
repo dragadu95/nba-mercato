@@ -287,3 +287,20 @@ Avertissement : c'est l'avis du juriste-IA, pas d'un avocat. Les points 1 et 2 r
 Rien ne change sur le site ni dans la charte tant que Frédéric n'a pas validé.
 
 Consignes du chef de projet appliquées : publication relue ; Rozier et Porzingis contrôlés dans data.json et veille/file.json ; question de Frédéric (Playground, étape 0) tranchée ci-dessus ; extraits de preuves : non relus ce passage (économie). Aucune consigne écartée.
+
+### Complément du 10 décembre, 23h40 (lecture intégrale, à la demande de Frédéric)
+Pages relues mot à mot en entier : YouTube API Services Developer Policies (mise à jour du 6 novembre 2026, sections III.E à III.L et IV) et conditions de NBA.com (mise à jour du 13 juillet 2026, sections 9 à 21). Ce complément remplace les points 1 et 3 de la réponse ci-dessus là où ils diffèrent.
+
+Point 1 (API YouTube), réponse durcie : PAS DE CATALOGUE MULTI-CHAÎNES PAR L'API sans confirmation écrite de YouTube.
+- III.E.2.a interdit d'agréger des données de l'API (titres, identifiants, chaînes compris), sauf pour des chaînes d'un même propriétaire de contenus reconnu par YouTube, et seulement pour ce propriétaire ; l'exemple du texte interdit de combiner les données de propriétaires différents. Un catalogue public qui regroupe par joueur les vidéos de @NBA et de 30 chaînes d'équipes peut tomber sous cette interdiction : on ne sait pas si la NBA et les équipes forment un seul propriétaire, et le résultat serait visible du public. Doute sérieux, donc non par précaution.
+- III.E.4.h interdit de tirer des données ou métriques nouvelles des données de l'API ; une donnée qui ne vient pas de YouTube, affichée à côté, doit être clairement signalée comme telle. Les stats des joueurs restent possibles à côté d'une vidéo, dans un bloc marqué « ne vient pas de YouTube ».
+- III.I.1 interdit de reproduire la navigation de YouTube sans valeur propre importante ; III.I.13 interdit tout contournement géographique ; III.F.2 impose que la source YouTube soit visible sur chaque page qui montre une vidéo.
+- III.E.4.i : lecteur sans lecture automatique ; III.E.4.j : vérifier le statut « conçu pour les enfants » de chaque vidéo intégrée (on les écarte).
+- Ce qui reste possible : intégrer, avec le lecteur YouTube normal, des vidéos choisies une à une (comme aujourd'hui pour Prime Video et beIN), chacune sur une page de joueur, avec les règles de la charte §2. Ce n'est pas une agrégation de données de l'API. Variante à faire confirmer : un catalogue limité aux chaînes d'un seul propriétaire, après confirmation de YouTube.
+- Nature du risque : contractuel (retrait de la clé API, coupure de l'accès), pas pénal. Mais Frédéric veut être à 100 % dans les clous : on applique la lecture stricte.
+
+Point 3 (NBA.com), confirmé : NON pour une base de stats.
+- §9 (vii) : interdit, sans accord préalable exprès, d'utiliser leurs stats dans un site qui contient « a database […] of comprehensive, regularly updated statistics ». §9 ne distingue pas stats de base et stats avancées ; §1 couvre aussi les scores mis à jour.
+- §9 (i) et (ii) : même pour un usage ponctuel, mention bien visible de NBA.com, et seulement pour de l'information d'actualité légitime ou un usage privé non commercial. §9 (vi) : aucun récit action par action d'un match.
+- Flux cdn.nba.com : mêmes données, mêmes conditions. Les stats actuelles du site ne viennent pas de NBA.com (programme scripts/stats.py) : §9 ne les vise pas.
+Points 2 et 4 : inchangés.
