@@ -52,6 +52,29 @@
      "retour": "Frédéric, 6 déc. : « je valide […] la rubrique équipe de ta proposition 4 également ». À appliquer : stories de p3 sur l'accueil + onglet Équipe de p4. Appliquée le 6 déc. à sa demande (commit « Accueil : stories… ; onglet Équipe »)."
     }
    ]
+  },
+  {
+   "date": "2026-12-10",
+   "propositions": [
+    {
+     "id": "p1-accueil-resserre",
+     "titre": "Un accueil resserré",
+     "statut": "proposée",
+     "retour": ""
+    },
+    {
+     "id": "p2-salle-projection",
+     "titre": "La salle de projection",
+     "statut": "proposée",
+     "retour": ""
+    },
+    {
+     "id": "p3-playground-joueur",
+     "titre": "Playground : la page joueur (Anthony Edwards)",
+     "statut": "proposée",
+     "retour": ""
+    }
+   ]
   }
  ]
 }
