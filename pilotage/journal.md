@@ -115,3 +115,15 @@ Effet attendu : environ 55 à 70 % de jauge en moins.
 Site : version 1796682036-e8b1, quand « le 7 décembre à 22h35 », 127 articles (26 ajoutés aujourd'hui dont 2 grands formats le matin), 1 vidéo (Suns-Rockets, soirée du 6, beIN), 68 diffuseurs (demi-finales du 8 sur Prime Video, 12-13 décembre beIN renseignés ; finale du 11 absente), aucun doublon, 61 brèves sans analyse (13 sans fiche), 3 liens vers une page de rubrique, aucun champ interdit ni « Basketball-Reference ». data.json du dépôt identique à l'artifact (sha256 381e1ef1…). videos/recentes.json : maj 21h27 UTC, aucune erreur.
 Problèmes : nuances de rumeurs encore élargies (7e passage) ; reprises de forme Hoops Rumors en baisse (3 fiches sur 7) ; 3 liens de rubrique anciens.
 Actions : aucune recherche web, rien publié, aucune relance. Consignes réécrites (43 lignes). Aucune proposition nouvelle.
+
+## 2026-12-10 20:50 · passage relancé à la demande de Frédéric (cycle complet relancé maintenant)
+À décider par Frédéric : P5 (vérificateur et juriste sur Sonnet pour ménager la jauge). Jauge atteinte du 9 au soir au 10 à 11h17 : tous les passages perdus, réglé par la relance de ce soir.
+- Veille : 9 et 10 au matin en échec (jauge) ; relancée 20h06, OK (commits 20h20 et 20h45), 42 pistes, mais ni piste video ni piste Diffuseurs.
+- Rédacteur : 9 et 10 au matin en échec (jauge) ; relancé 20h15, OK à 20h27 : 1 grand format (recap des demi-finales de la NBA Cup, une), 7 brèves, 2 vidéos (demi-finales du 8, Celtics-Hawks et Spurs-Grizzlies), finale du 11 sur Prime Video.
+- Vérificateur : 8 au soir, 9 et 10 au matin non faits ou en échec ; relancé 20h28, OK à 20h35 : 16 textes (dont la publication du 8 à 22h35), 6 corrections d'attribution ou de chiffre, 0 retrait.
+- Juriste : 9 et 10 au matin en échec ; passages à 20h39 et 20h40 (le second = ma relance, travail déjà fait), 16 textes, 3 corrections, aucun blocage nouveau.
+- Chef de projet : passage du 9 à 23h37 en échec (jauge) ; celui-ci relancé.
+- Designer : non relancé (mensuel, propositions seulement ; prochain le 1er janvier).
+Site : version 1796931525-f605, quand « le 10 décembre à 20h27 », 149 articles (8 ajoutés le 10 dont 1 grand format ; aucun le 9), vidéos de la soirée du 8 (pas de match NBA le 9 en dehors de la Cup, à confirmer), diffuseurs 10-17 déc : 10 entrées (finale du 11 sur Prime Video), aucun doublon, aucun champ interdit ni « Basketball-Reference ». data.json du dépôt identique à l'artifact (sha256 f14e9998…). videos/recentes.json : maj 10 déc 09h45 UTC, aucune erreur.
+Problèmes : 46 h sans mise à jour (jauge) ; attributions Hoops Rumors encore fautives (9e passage) ; la veille ne range plus de piste video ni Diffuseurs.
+Décisions : relance exceptionnelle de la veille, du rédacteur, du vérificateur et du juriste dans l'ordre, à la demande de Frédéric (la règle d'une relance par jour reprend demain). Consignes réécrites (44 lignes). P5 proposée. Aucune recherche web, rien publié par moi. Le cycle programmé de ce soir (21h47 à 23h37) tournera quand même : consigne donnée de faire court si le travail est déjà fait.

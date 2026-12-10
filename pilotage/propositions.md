@@ -45,3 +45,11 @@ Frédéric décide. Une entrée par proposition : problème, changement proposé
 - Coût en utilisation : nul (mêmes passages, horaires décalés) ; probablement une petite économie côté vérificateur.
 - Statut : acceptée, appliquée le 7 décembre vers 20h40 dans la nouvelle organisation (vérificateur 30 min et juriste 50 min après le rédacteur)
 - Réponse de Frédéric : « Ok pour P4 » (7 décembre 2026, vers 20h30)
+
+## P5 · 2026-12-10 · Vérificateur et juriste sur Sonnet pour ménager la jauge
+- Constat : jauge atteinte du 9 décembre 23h37 au 10 décembre 11h17 : 9 passages perdus d'affilée (chef de projet, veille, rédacteur, vérificateur, juriste), site figé 46 h (du 8 à 22h35 au 10 à 20h27). Quatre agents sur six tournent sur Opus (rédacteur, vérificateur, juriste, designer) ; veille et chef de projet sur Sonnet.
+- Changement proposé : passer le vérificateur et le juriste sur claude-sonnet-5-5 (le rédacteur reste sur Opus pour la qualité d'écriture). À modifier par Frédéric dans les deux tâches.
+- Effet attendu : nettement moins de jauge consommée par cycle, donc moins de risque de journée blanche ; contrôles identiques (même consigne, mêmes règles).
+- Coût en utilisation : baisse. Risque : contrôles un peu moins fins ; je comparerai le nombre de corrections sur une semaine et le dirai dans mon journal.
+- Statut : en attente
+- Réponse de Frédéric :
