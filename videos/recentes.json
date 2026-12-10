@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-09T19:29Z",
+ "maj": "2026-12-10T01:34Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,30 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "s8ff9IBL0iM",
+   "titre": "Lille et Lens gagnent en Ligue des champions le même soir, ça mérite bien une petite danse 🕺",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-09T22:39:17+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=s8ff9IBL0iM"
+  },
+  {
+   "youtubeId": "GtYFxeCYpnE",
+   "titre": "La réaction de Rakan Alghamdi en réalisant que Cristiano Ronaldo était juste derrière lui… 🥹❤️",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-09T19:35:21+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=GtYFxeCYpnE"
+  },
+  {
+   "youtubeId": "t03hFhDb73Y",
+   "titre": "« Il avait gagné dix fois Roland, moi j'ai fait finale à Asnières. » 🤣",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-09T19:29:29+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=t03hFhDb73Y"
+  },
   {
    "youtubeId": "FeF2YSQ_ADQ",
    "titre": "🇪🇸🏆 Un discours de patron signé Rodri 🌍💪",
@@ -151,30 +175,6 @@
    "publie": "2026-12-08T14:17:14+00:00",
    "equipes": [],
    "url": "https://www.youtube.com/watch?v=eZfNPDEx73c"
-  },
-  {
-   "youtubeId": "RB0UoXgM9hk",
-   "titre": "⏳🐉 STEPHEN CURRY EST SORTI DE LA SALLE DU TEMPS POUR ÉCRASER LA CONCURRENCE EN NBA !",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-08T12:57:01+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=RB0UoXgM9hk"
-  },
-  {
-   "youtubeId": "nu3bbY2lx1M",
-   "titre": "Malgré la défaite, belle sortie de Moussa Diabaté cette nuit à Toronto ! 👀💪",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-08T11:41:50+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=nu3bbY2lx1M"
-  },
-  {
-   "youtubeId": "G3SbXtBTXb4",
-   "titre": "😭🏀 LA LÉGENDE RACONTE QU’IL EST ENCORE EN TRAIN DE CHERCHER OÙ EST PASSÉ LE BALLON…",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-08T09:55:32+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=G3SbXtBTXb4"
   },
   {
    "youtubeId": "gIPzwb12Ne4",
