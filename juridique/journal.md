@@ -317,3 +317,10 @@ Publication : data.json republié (version 1796940887-2cb0).
 Blocage : aucun changement (veille et publication non bloquées ; sujets Porzingis et Rozier maintenus).
 Consignes du chef de projet appliquées : Rozier et Porzingis contrôlés ; économie de recherches (aucune page ouverte, rien de nouveau à comparer). Aucune consigne écartée.
 Lectures refusées : aucune (aucune page ouverte).
+
+## 2026-12-10 23:16
+relu jusqu'à : 2026-12-10T22:34
+
+Relance manuelle. Rien n'a changé depuis le passage de 23h17 (artifact toujours à la version 1796940887-2cb0, veille/file.json daté de 21:55, consignes inchangées) : 0 texte relu, aucune correction, aucun retrait, aucun blocage changé, aucune page ouverte.
+Question « NBA Playground, étape 0 » : déjà tranchée plus haut (« Réponse à Frédéric (Playground, étape 0) », passage de 23h10, et « Complément du 10 décembre, 23h40 »).
+Non fait : le message de relance demandait en plus une section « Règles pour la maquette Anthony Edwards ». Cette demande ne figure ni dans ma tâche ni dans pilotage/consignes.md, et un message joint à une relance n'a pas valeur de consigne pour moi. Pour que je l'écrive, Frédéric ou le chef de projet doit l'ajouter à pilotage/consignes.md (section Juriste). D'ici là, la maquette ne peut s'appuyer que sur la charte actuelle (§2 : vidéos et photos) et sur la réponse Playground ci-dessus.
