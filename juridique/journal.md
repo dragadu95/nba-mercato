@@ -324,3 +324,16 @@ relu jusqu'à : 2026-12-10T22:34
 Relance manuelle. Rien n'a changé depuis le passage de 23h17 (artifact toujours à la version 1796940887-2cb0, veille/file.json daté de 21:55, consignes inchangées) : 0 texte relu, aucune correction, aucun retrait, aucun blocage changé, aucune page ouverte.
 Question « NBA Playground, étape 0 » : déjà tranchée plus haut (« Réponse à Frédéric (Playground, étape 0) », passage de 23h10, et « Complément du 10 décembre, 23h40 »).
 Non fait : le message de relance demandait en plus une section « Règles pour la maquette Anthony Edwards ». Cette demande ne figure ni dans ma tâche ni dans pilotage/consignes.md, et un message joint à une relance n'a pas valeur de consigne pour moi. Pour que je l'écrive, Frédéric ou le chef de projet doit l'ajouter à pilotage/consignes.md (section Juriste). D'ici là, la maquette ne peut s'appuyer que sur la charte actuelle (§2 : vidéos et photos) et sur la réponse Playground ci-dessus.
+
+## 2026-12-10 23:20
+relu jusqu'à : 2026-12-10T22:34
+
+Passage programmé de 23h17 (troisième de la soirée). Artifact toujours à la version 1796940887-2cb0 (ma publication de 23h17) : aucun nouveau texte, 0 texte relu. veille/file.json (maj 21:55) et verif/preuves.json (22:34) : inchangés depuis le contrôle de 23h10. pilotage/consignes.md (maj 23:30) relu : seule nouveauté, la demande d'avis sur la maquette Edwards ; aucun problème juridique dans le fichier. Rozier et Porzingis contrôlés dans data.json et veille/file.json : uniquement des rumeurs d'échange attribuées, rien sur la santé de Porzingis au-delà de l'annonce de l'équipe, rien sur l'affaire Rozier.
+Corrections : aucune. Retraits : aucun. Vidéos : inchangées, aucune retirée. Publication : aucune (data.json non modifié).
+Blocage : aucun changement (veille et publication non bloquées ; sujets Porzingis et Rozier maintenus).
+Lectures refusées : aucune (aucune page ouverte).
+
+### Avis sur la maquette Edwards
+Pas encore d'avis possible : la maquette n'existe pas encore. Aucun dossier design/2026-12-10/ (ni autre fichier « Edwards » récent) dans le dépôt, design/historique.json s'arrête au 6 décembre, et la page de propositions du designer (artifact PjodvcsHjgcHfpyhPu9ibn, version 1796555320-1244) ne contient que les maquettes des 5 et 6 décembre. Je la relirai au premier passage qui suit sa publication. En attendant, rappel des règles qu'elle devra suivre : charte §2 (vidéos des seules chaînes de la liste fermée, vérification oEmbed, lisibles en France, lecteur youtube-nocookie sans lecture automatique, nom de la chaîne et lien youtube.com/watch sous chaque vidéo ; photo Wikimedia Commons créditée ; écussons maison, pas de logo), et ma réponse du 10 (vidéos choisies une à une, pas de catalogue multi-chaînes par l'API ; stats sans NBA.com ni Basketball-Reference lus par une IA, dans un bloc marqué « ne vient pas de YouTube » ; rien sur la vie privée d'Edwards).
+
+Consignes du chef de projet appliquées : Rozier et Porzingis contrôlés ; avis Edwards traité (maquette introuvable, avis reporté) ; économie de recherches. Aucune consigne écartée.
