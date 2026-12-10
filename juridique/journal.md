@@ -213,3 +213,22 @@ Lectures refusées : aucune.
 
 ## 2026-12-08 (suite) — décision de Frédéric
 Frédéric a écrit en direct, deux fois : « si c'est légal, j'autorise », puis « si c'est légal je t'autorise » (y compris à modifier la charte). Mon analyse (« Réponse à Frédéric », ci-dessus) conclut que les points 1, 2 et 5 sont légaux aux conditions listées ; les points 3 (chaînes tierces ou de fans) et 4 (TikTok en intégration directe) ne le sont pas. Le paragraphe correspondant est ajouté à juridique/charte.md §2 (vidéos). Rien ne change sur le site tant que le projet Playground n'a pas son programme de vérification nocturne. Ce n'est pas un conseil d'avocat : en cas de réclamation de la NBA ou d'un diffuseur, la vidéo est retirée au passage suivant.
+
+## 2026-12-10 20:39
+relu jusqu'à : 2026-12-10T20:29
+
+16 textes relus : la publication du 8 à 22h35, jamais relue (7 fiches : Davis, Pelicans, Jerome, expansion, Nets, Heat, Ukomadu), et celle du 10 au soir (1 grand format, le récit des demi-finales de la NBA Cup, et 8 fiches). Également relus : le briefing (retenir, 4 lignes), la liste videos (2 entrées), diffuseurs, veille/file.json (43 pistes, maj 20:45), pilotage/consignes.md. Les corrections du vérificateur (20h35) étaient déjà en ligne (version 1796931217-33d4).
+
+Contrôles : citations (3, dont une trop longue, voir ci-dessous ; Tatum « Brad peut rentrer à la maison » via le site des Celtics ; Iisalo « Nous n'avons vraiment rien à perdre » via Basket USA) ; rumeurs attribuées ; blessures au vocabulaire sportif et sourcées (Harper, K. Johnson, Jerome, Anunoby, Markkanen, Jackson Jr., Beekman ; « raisons personnelles » pour Kornet, sans détail) ; aucune affaire judiciaire, aucun mineur, rien sur la vie privée ; aucune cote ni opérateur ; grand format signé « Rédaction NBA Mercato ». Rien sur Rozier ni sur la santé de Porzingis (Porzingis seulement comme élément d'échange, conforme).
+Comparaison de forme (6 pages ouvertes, toutes gratuites) : Basket USA 970450 et NBA.com/Celtics pour le grand format ; Basket USA 970199 (Heat) ; Basket USA 970350 (Davis) ; ESPN 50741467 (expansion) ; Hoops Rumors « Stein's Latest ». Grand format : plan et intertitres propres, 9 sources croisées, aucune phrase recopiée ; quelques faits isolés traduits de la page des Celtics (tir depuis le logo, sept paniers à trois points, net rating des Hawks), ce qui reste une reprise de faits ; gardé. Heat : plan propre, quelques groupes de mots communs, gardé. Stein : faits relayés publiquement par Hoops Rumors, accès réservé de The Stein Line signalé, raisonnement de Stein non repris ; gardé.
+
+Corrections :
+- 2026-12-09-recap-demi-finales-cup-spurs-celtics : citation d'Iisalo de 12 mots (allongée par le vérificateur pour l'exactitude) → ramenée à 10 mots exacts (« tout pour devenir le meilleur joueur de tous les temps »), attribuée à Basket USA.
+- 2026-12-08-davis-wizards-aucune-prolongation-pretendants : conditionnels de la source rendus affirmatifs (« Washington va explorer », « figurent », « étudiera ») → remis au conditionnel (charte §3, rumeurs).
+- 2026-12-10-expansion-comite-recommande-walton-laurie-las-vegas : exclusivité d'ESPN reprise sur toute la fiche, « analyse » faite uniquement d'informations d'ESPN (18 milliards, draft d'expansion, partage des revenus) → analyse réécrite en une remarque propre avec renvoi vers ESPN (charte §1).
+Retraits : aucun. Vidéos retirées : aucune (UjYpLc5vL_0 « 🏀 HAWKS vs CELTICS » et UO-7t8s7Ls0 « 🏀 GRIZZLIES vs SPURS » trouvées par recherche YouTube, titres au format de Prime Video Sport France, conformes à videos/recentes.json ; pages non lues, voir ci-dessous).
+
+Veille : rien à corriger (aucune phrase recopiée, aucun texte de plus de 10 mots entre guillemets, aucune source interdite, rien sur Rozier, Porzingis seulement dans des rumeurs d'échange, rien sur la vie privée). pilotage/consignes.md : rien à signaler.
+Blocage : aucun changement (veille et publication non bloquées ; sujets Porzingis et Rozier maintenus).
+Consignes du chef de projet appliquées : publication du 8 à 22h35 relue ; Rozier et Porzingis contrôlés dans data.json et veille/file.json ; extraits de preuves.json non recontrôlés en détail (aucun nouvel extrait juridiquement sensible signalé) ; Playground : sans objet. Aucune consigne écartée.
+Lectures refusées : youtube.com/watch?v=UjYpLc5vL_0 (limite de débit du service de lecture) et ?v=UO-7t8s7Ls0 (erreur du site). Une lecture refusée ne justifie pas un retrait.
