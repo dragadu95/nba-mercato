@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-10T20:20",
+ "maj": "2026-12-10T20:45",
  "pistes": [
   {
    "id": "2026-12-09-cup-spurs-ecrasent-grizzlies-wembanyama-35",
@@ -89,6 +89,41 @@
    "payant": false,
    "date": "2026-12-10",
    "vuLe": "2026-12-10T20:20"
+  },
+  {
+   "id": "2026-12-10-expansion-comite-recommande-vegas-walton-laurie",
+   "type": "actu",
+   "titre": "Expansion : le comité recommande la candidature Walton Laurie pour Las Vegas",
+   "resume": "Le comité d'expansion de la NBA soutient l'offre du couple Nancy Walton Laurie et Bill Laurie, environ 13 milliards de dollars avec la salle ; présentation aux propriétaires le 16 décembre.",
+   "importance": 4,
+   "categories": [
+    "coulisses"
+   ],
+   "equipes": [],
+   "joueurs": [],
+   "faits": [
+    "Le comité d'expansion recommande l'offre de Nancy Walton Laurie et Bill Laurie pour Las Vegas (Shams Charania et Ramona Shelburne, ESPN)",
+    "Environ 13 milliards de dollars avec une nouvelle salle, plus de 10,5 milliards pour la seule franchise (ESPN, Hoops Rumors)",
+    "Présentation au conseil des gouverneurs en visioconférence le 16 décembre, vote formel possible peu après (ESPN)",
+    "Mark Davis, propriétaire des Raiders (NFL) et des Aces (WNBA), rejoint le tour de table (ESPN)",
+    "Des investisseurs du groupe de Bill Foley ont rejoint cette candidature ; une offre rivale menée par Steve Apostolopoulos et Marc Lasry existait aussi (ESPN, Hoops Rumors)",
+    "Seattle (candidature menée par Samantha Holloway) devrait coûter plus de 7 milliards ; arrivée des deux équipes visée pour 2029-30 (ESPN)"
+   ],
+   "sources": [
+    {
+     "nom": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50741467/sources-nba-committee-recommending-walmart-heiress-bid-vegas-team",
+     "langue": "en"
+    },
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/nba-expansion-committee-recommends-walton-laurie-vegas-bid.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-10",
+   "vuLe": "2026-12-10T20:45"
   },
   {
    "id": "2026-12-09-cup-celtics-battent-hawks-tatum-33",
@@ -308,6 +343,51 @@
    "payant": false,
    "date": "2026-12-10",
    "vuLe": "2026-12-10T20:20"
+  },
+  {
+   "id": "2026-12-08-blazers-davis-opinion-quick",
+   "type": "actu",
+   "titre": "Anthony Davis : les Blazers évoqués par un journaliste de The Athletic",
+   "resume": "Jason Quick pense que Portland pourrait tenter sa chance ; il s'agit de son avis, sans négociation établie.",
+   "importance": 3,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Portland Trail Blazers",
+    "Washington Wizards"
+   ],
+   "joueurs": [
+    "Anthony Davis"
+   ],
+   "faits": [
+    "Avis personnel de Jason Quick (The Athletic), exprimé dans un podcast, relayé par Parlons Basket",
+    "Aucune négociation établie (Parlons Basket)",
+    "Sam Amick (The Athletic) ajoute Portland aux prétendants à Anthony Davis, relayé par Hoops Rumors (Hoops Rumors)",
+    "Toujours selon Amick, la réputation d'économie du propriétaire Tom Dundon est vue comme un frein majeur (Hoops Rumors)",
+    "Selon Amick, si Davis est échangé vers une équipe qui ne peut pas le prolonger tout de suite, il compte refuser son option et devenir agent libre (Hoops Rumors)",
+    "Golden State, Toronto et Atlanta cités comme prétendants par Shams Charania (ESPN)"
+   ],
+   "sources": [
+    {
+     "nom": "Parlons Basket",
+     "url": "https://www.parlons-basket.com/2026/12/08/nba-anthony-davis-sur-le-marche-avant-la-deadline-cette-franchise-se-positionne/",
+     "langue": "fr"
+    },
+    {
+     "nom": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
+     "langue": "en"
+    },
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/blazers-among-potential-anthony-davis-suitors.html",
+     "langue": "en"
+    }
+   ],
+   "payant": true,
+   "date": "2026-12-10",
+   "vuLe": "2026-12-10T20:45"
   },
   {
    "id": "2026-12-09-spurs-harper-cheville-keldon-johnson",
@@ -1670,37 +1750,6 @@
    "payant": false,
    "date": "2026-12-06",
    "vuLe": "2026-12-06T16:23"
-  },
-  {
-   "id": "2026-12-08-blazers-davis-opinion-quick",
-   "type": "actu",
-   "titre": "Anthony Davis : les Blazers évoqués par un journaliste de The Athletic",
-   "resume": "Jason Quick pense que Portland pourrait tenter sa chance ; il s'agit de son avis, sans négociation établie.",
-   "importance": 1,
-   "categories": [
-    "mercato"
-   ],
-   "equipes": [
-    "Portland Trail Blazers",
-    "Washington Wizards"
-   ],
-   "joueurs": [
-    "Anthony Davis"
-   ],
-   "faits": [
-    "Avis personnel de Jason Quick (The Athletic), exprimé dans un podcast, relayé par Parlons Basket",
-    "Aucune négociation établie (Parlons Basket)"
-   ],
-   "sources": [
-    {
-     "nom": "Parlons Basket",
-     "url": "https://www.parlons-basket.com/2026/12/08/nba-anthony-davis-sur-le-marche-avant-la-deadline-cette-franchise-se-positionne/",
-     "langue": "fr"
-    }
-   ],
-   "payant": true,
-   "date": "2026-12-08",
-   "vuLe": "2026-12-08T22:05"
   },
   {
    "id": "2026-12-08-fever-becky-bonner-gm",
