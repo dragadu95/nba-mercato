@@ -296,3 +296,26 @@ Sources ouvertes : NBA.com/Celtics (finale ; wild card du 27 novembre), NBC Spor
 
 ### Lectures refusées
 - youtube.com/watch?v=UjYpLc5vL_0 et ?v=UO-7t8s7Ls0 : limite de débit du service de lecture (pas un refus du site).
+
+## 2026-12-10 23h10
+
+### À signaler au rédacteur
+- Degré des rumeurs (10e passage) : Naz Reid encore renforcé dans le résumé (« devrait très probablement changer d'équipe » pour « widely expected ») et Kings « prêts à » rouvrir les discussions pour « would be interested in reopening ».
+
+vérifié jusqu'à : 2026-12-10T22:34
+
+7 brèves vérifiées (Keldon Johnson, infirmerie de jeudi, Beringer, amende de Stewart, Pacers vendeurs, Naz Reid/Kings, Brunson floater), environ 130 faits, plus retenir (4 lignes exactes), vidéos (2 entrées inchangées, déjà vérifiées au passage de 20h35) et diffuseurs (70 ; 1 nouvelle entrée : 2026-12-10 Miami Heat beIN SPORTS 1, Heat-Cavaliers vendredi 1h30, confirmée par La Team Basket, programme TV). Vérification faite sur la version en ligne de l'artifact (1796939832-0453), plus récente que data.json du dépôt (retouches du juriste sur Stewart, Pacers et analyse Naz Reid, toutes conformes aux sources).
+Sources ouvertes : ESPN 50742624 (Charania, Keldon Johnson), Hoops Rumors (Keldon Johnson ; Injury Notes Doncic/Reaves/Harper/Ball/Murray/Konan Niederhauser ; Southeast Notes Caporn/Giannis/Thompson ; Stewart 60K ; Amick's Latest Pacers ; Naz Reid/Kings), NBA.com (communiqué amende Stewart), Basket USA (970768 Brunson ; 970918 Pacers), La Team Basket (programme TV). Aucun site Sports Reference ouvert, aucun fichier stats/ lu.
+
+### Corrections
+- 2026-12-10-hornets-naz-reid-kings-interet-sabonis (resume) : « Naz Reid devrait très probablement changer d'équipe avant la date limite » → « Naz Reid est largement attendu sur le départ avant la date limite » (Hoops Rumors d'après Amick : « widely expected »).
+- 2026-12-10-hornets-naz-reid-kings-interet-sabonis (quoi) : Kings « seraient prêts à rouvrir les discussions » → « seraient intéressés par une reprise des discussions » (Hoops Rumors : « would be interested in reopening those discussions »).
+
+### Retraits
+- Aucun.
+
+### Points confirmés notables
+Keldon Johnson : ischio droit, au moins quelques semaines (Charania), 10:39 restant sur Edey, début du 4e quart, 8,3/5,2 en 25 matchs, 44,4 % et 23,4 % (plus bas en carrière), 13,2 pts en 82 matchs remplaçant, 23,3 min, 27 ans, 6e homme en titre, Spurs 20-5 sur 3 victoires, Celtics 16-8, Harper cheville droite au 1er quart, Castle confiant (Orsborn, Express-News via Hoops Rumors), Harris mollet, entraînement complet, pas encore débuté, Bryant et Barnes. Infirmerie : Doncic mollet droit (McMenamin), 27/10/8 en 37 min à OKC, Redick, lundi contre New Orleans, Reaves talon gauche apte, Giannis gros orteil gauche et Thompson cheville gauche incertains (Chiang), Murray cheville gauche, 26,1 pts record, Ball 6e match (Krawczynski), Konan Niederhauser depuis le 27 novembre, Beringer genou gauche et Shannon Jr. contusion incertains. Stewart : 60 000 $ (communiqué NBA, antécédents pris en compte), faute flagrante sur Castle, expulsion par Brothers, Drew Hill, 7 matchs en février avec Detroit (Hornets), 25 ans. Pacers : Walker 8e choix, 8,5 M$ expirant, sous la taxe, vendeurs probables, Siakam « great interest », 9-14 10e, Haliburton 6 matchs, 12 défaites en 17, Siakam 32 ans, 52,3 M$, 22,7 pts, 11 février 2027. Naz Reid : Kings (Amick), Siegel, 5 ans/125 M$ (2025), 23,3 M$, 80,2 M$, option 28,4 M$ 2029-30, 18,0/8,2/32,4 min, 38,3 %, 27 ans, 6e homme 2024, titulaire, 5-16. Brunson : 37 % contre 49 %, 46 % à 2 pts, 25,8/6,0/34,9 min/23 matchs/43,3 %/37,4 %, poignet gauche (main de tir), citations, MVP des Finales contre les Spurs, Hart/Bridges ; Knicks battus 115-112 dimanche par Washington, 1re victoire de Caporn.
+
+### Lectures refusées
+- Aucune.
