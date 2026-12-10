@@ -260,3 +260,39 @@ Grizzlies : 102-88 samedi au Moda Center, Morant 26 (meilleur marqueur), 36,2 %,
 
 ### Lectures refusées
 - Aucune. (Pages ESPN 50700189 et Roundtable non ressorties en recherche ; fiche ESPN 401909453 servie en copie de mi-match ; CBS gametracker BKN@CHI en copie d'avant-match.)
+
+## 2026-12-10 20h35 (UTC 19h35)
+
+### À signaler au rédacteur
+- Attributions et degré des rumeurs (9e passage) : chiffres de Hoops Rumors attribués à un journaliste qu'il ne cite que pour des propos (Wolf/Brian Lewis ; Sarr/Greg Finberg) ; rumeur renforcée (Naz Reid : « growing expectation » que Charlotte « will look to trade », pas un échange attendu) ; citation tronquée qui en change le sens (Iisalo : « de tous les temps » coupé) ; détail ajouté sans source (« quart-temps joué en entier »).
+
+vérifié jusqu'à : 2026-12-10T20:29
+
+16 textes vérifiés : la publication du 8 à 22h35 jamais vérifiée (7 brèves : Davis, Pelicans, Jerome, expansion, Nets, Heat, Ukomadu) et celle du 10 au soir (1 grand format, recap des demi-finales de la NBA Cup, et 8 brèves dont l'expansion ajoutée à 20h29). Environ 290 faits, plus retenir (4 lignes exactes), vidéos (2 entrées) et diffuseurs (69 ; 4 nouvelles entrées vérifiées). preuves.json à jour (maj 20:27, brève de 20h29 incluse).
+Sources ouvertes : NBA.com/Celtics (finale ; wild card du 27 novembre), NBC Sports Boston, ESPN (AP Spurs-Grizzlies 50729150 ; Celtics-Hawks 50727809 ; Harper 50728431 ; Jerome 50723633 ; Shams 50700327 ; expansion 50741467), KSAT (AP), Basket USA (970450, 970514, 970458, 970253, 970293, 970350, 970157, 970199), Hoops Rumors (Celtics-Spurs en finale ; Injury Notes Harper ; Spurs Notes ; Celtics Notes ; Stein's Latest ; New York Notes ; Southeast Notes ; Injury Notes JJJ/Markkanen ; Davis ; Pelicans ; expansion x2 ; Jerome ; Atlantic Notes ; Ukomadu), AgendaTV-Basket (pages Celtics, Spurs, Magic, Timberwolves, Cavaliers). Aucun site Sports Reference ouvert, aucun fichier stats/ lu.
+
+### Corrections
+- 2026-12-09-recap-demi-finales-cup-spurs-celtics : « Pritchard a fini à 20 points, dont 11 dans un dernier quart-temps joué en entier » → « dont 11 des 22 points de Boston dans le dernier quart-temps » (NBA.com/Celtics : « scoring 11 of Boston's 22 fourth-quarter points » ; « joué en entier » absent des 4 comptes rendus ouverts).
+- 2026-12-09-recap-demi-finales-cup-spurs-celtics : Iisalo « Il a tout pour devenir le meilleur joueur » → « Il a tout pour devenir le meilleur joueur de tous les temps » (Basket USA 970514 : « a tout pour devenir le meilleur joueur de tous les temps, et pour le rester longtemps »).
+- 2026-12-10-stein-clippers-lopez-bulls-jalen-smith-premier-tour (resume et quoi) : « le départ / un échange de Naz Reid … serait de plus en plus attendu » → « on s'attendrait de plus en plus à ce que Charlotte cherche à échanger Naz Reid » (Hoops Rumors : « growing expectation » … « will look to trade » ; « it's not certain »).
+- 2026-12-09-nets-danny-wolf-meilleur-tireur-trois-points : stats de Wolf « selon Brian Lewis du New York Post, relayé par Hoops Rumors » → « selon Hoops Rumors, qui relaie aussi les propos recueillis par Brian Lewis » (Hoops Rumors ne cite Lewis que pour les citations).
+- 2026-12-09-wizards-caporn-sarr-role-rotation-neuf : pourcentages en hausse / stats cumulées en baisse attribués à Finberg → attribués à Hoops Rumors (phrase non attribuée sur la page) ; « du mal à retrouver sa place dans la rotation » → « du mal à rester dans la rotation » (Finberg : « may find it difficult to stay in the rotation »).
+- 2026-12-08-cup-grizzlies-sans-jerome-contre-spurs (chiffres) : « 21,9 points, 4,8 passes et 3,4 rebonds …, records en carrière » → « 21,9 points (record en carrière), 4,8 passes et 3,4 rebonds » (ESPN : « a career-high 21.9 points plus 4.8 assists and 3.4 rebounds »).
+
+### Retraits
+- Aucun.
+
+### Points tranchés (consignes du chef de projet)
+- Primes : 604 985 $ (vainqueurs) et 241 994 $ (déjà acquis en atteignant la finale, donc gain des battus) : EXACT (NBA.com/Celtics) ; two-way moitié (120 997 / 302 493).
+- « Brad peut rentrer à la maison », Tatum : EXACT (NBA.com/Celtics : « Brad's able to go back home, » Tatum said).
+- 27 novembre : défaite 87-86 à TD Garden, Boston qualifié comme wild card de l'Est : EXACT (NBA.com/Celtics, 27 novembre).
+- Écart de 22 points : NBC Sports Boston (« 22-point lead ») ; ESPN et Basket USA écrivent 21 ; conservé (source fiable).
+- Jerami Grant « incertain » (brève du 8, avant-match) : EXACT à la date de publication (ESPN : questionable, mollet).
+- Genres et titres de poste : Brad Stevens (président des opérations basket), Joe Dumars, Adam Caporn (intérimaire), Samantha Holloway (propriétaire du Kraken), Nancy Walton Laurie, Tom Orsborn, Ramona Shelburne : conformes.
+
+### Vidéos et diffuseurs
+- Vidéos UjYpLc5vL_0 (« 🏀 HAWKS vs CELTICS… ») et UO-7t8s7Ls0 (« 🏀 GRIZZLIES vs SPURS… »), Prime Video Sport France : identifiants et titres confirmés par recherche YouTube et videos/recentes.json ; scores 111-97 et 109-91 conformes (ESPN, AP/KSAT, NBA.com). Pages YouTube non lues (limite du service de lecture).
+- Diffuseurs confirmés (AgendaTV-Basket) : 2026-12-11 Spurs et Celtics Prime Video (2h00, nuit de vendredi à samedi) ; 2026-12-14 Magic beIN SPORTS 1 (Magic-76ers, nuit du 14 au 15, 1h00) ; 2026-12-16 Celtics beIN SPORTS 1 (Celtics-Wizards, 1h00) et Timberwolves beIN SPORTS 2 (Timberwolves-Lakers, 3h30).
+
+### Lectures refusées
+- youtube.com/watch?v=UjYpLc5vL_0 et ?v=UO-7t8s7Ls0 : limite de débit du service de lecture (pas un refus du site).
