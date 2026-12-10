@@ -1,10 +1,10 @@
 {
- "quand": "le 8 décembre à 22h35",
+ "quand": "le 10 décembre à 20h27",
  "retenir": [
-  "Demi-finales de la NBA Cup cette nuit : Hawks-Celtics à 1h00, puis Grizzlies-Spurs à 3h30, heure de Paris, sur Prime Video.",
-  "Memphis jouera sans Ty Jerome, son meilleur marqueur, touché à l'ischio-jambier droit.",
-  "Selon ESPN, Anthony Davis et les Wizards ne parlent pas de prolongation ; Warriors, Raptors et Hawks sont à l'affût.",
-  "Les Pelicans gardent Zion Williamson mais écoutent les offres pour Murphy, Jones, Poole et Mathurin."
+  "Finale de la NBA Cup dans la nuit de vendredi à samedi, à 2h00 sur Prime Video : Spurs-Celtics au Hinkle Fieldhouse d'Indianapolis.",
+  "Victor Wembanyama a porté San Antonio en finale avec 35 points et 14 rebonds contre Memphis (109-91).",
+  "Jayson Tatum (33 points) et le banc de Boston ont fait tomber Atlanta (111-97).",
+  "Côté Spurs, radios négatives pour Dylan Harper, touché à la cheville droite ; Keldon Johnson est gêné aux ischio-jambiers."
  ],
  "scores": {
   "date": "2026-12-05",
@@ -30,11 +30,18 @@
  },
  "videos": [
   {
-   "titre": "Heat-Pacers : le résumé",
-   "youtubeId": "y6Q6SXal-Rs",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "match": "Miami Heat - Indiana Pacers, 110-138",
-   "date": "2026-12-07"
+   "titre": "Hawks-Celtics : le résumé",
+   "youtubeId": "UjYpLc5vL_0",
+   "chaine": "Prime Video Sport France",
+   "match": "Boston Celtics - Atlanta Hawks, 111-97",
+   "date": "2026-12-08"
+  },
+  {
+   "titre": "Grizzlies-Spurs : le résumé",
+   "youtubeId": "UO-7t8s7Ls0",
+   "chaine": "Prime Video Sport France",
+   "match": "San Antonio Spurs - Memphis Grizzlies, 109-91",
+   "date": "2026-12-08"
   }
  ],
  "photos": [
@@ -89,6 +96,386 @@
  ],
  "articles": [
   {
+   "id": "2026-12-10-finale-cup-celtics-spurs-horaire-primes",
+   "titre": "Finale de la NBA Cup : Celtics-Spurs vendredi à 2h00, ce qu'il faut savoir",
+   "resume": "Boston et San Antonio se disputent le trophée dans la nuit de vendredi à samedi au Hinkle Fieldhouse d'Indianapolis, sur Prime Video. Le match ne compte pas au classement, mais vaut environ 605 000 dollars par joueur vainqueur.",
+   "fiche": {
+    "quoi": "La finale de la NBA Cup opposera les Boston Celtics aux San Antonio Spurs vendredi 11 décembre à 20h00, heure de New York, soit 2h00 dans la nuit de vendredi à samedi en France, sur Prime Video. Elle se jouera au Hinkle Fieldhouse d'Indianapolis, la salle de l'université Butler, que Brad Stevens, patron des opérations basket de Boston, a entraînée pendant six saisons.\nLes joueurs sous contrat standard du vainqueur toucheront 604 985 dollars chacun, contre 241 994 pour les finalistes battus, selon le site des Celtics ; les contrats two-way reçoivent la moitié.",
+    "chiffres": [
+     "604 985 dollars par joueur vainqueur (contrat standard)",
+     "241 994 dollars par joueur finaliste",
+     "Match à 20h00 heure de New York, 2h00 en France"
+    ],
+    "contexte": "Boston dispute sa première finale de NBA Cup après sa victoire 111-97 à Atlanta ; San Antonio en est à sa deuxième de suite après son succès 109-91 à Memphis. Selon Hoops Rumors, la finale ne compte pas au classement de la saison régulière : c'est un 83e match pour les deux équipes.",
+    "sources": [
+     {
+      "nom": "Boston Celtics (site officiel)",
+      "url": "https://www.nba.com/celtics/news/sidebar-post-20261208-celtics-take-down-hawks-advance-to-first-nba-cup-final"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/celtics-spurs-advance-to-nba-cup-final.html"
+     },
+     {
+      "nom": "NBC Sports Boston",
+      "url": "https://www.nbcsportsboston.com/nba/boston-celtics/live-updates-hawks-highlights-score-nba-cup/818366/"
+     },
+     {
+      "nom": "AgendaTV-Basket",
+      "url": "https://www.agendatv-basket.com/competition/programme-tv-nba"
+     }
+    ]
+   },
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Boston Celtics",
+    "San Antonio Spurs"
+   ],
+   "joueurs": [
+    "Jayson Tatum",
+    "Victor Wembanyama",
+    "Brad Stevens"
+   ],
+   "source": "Boston Celtics",
+   "langue": "en",
+   "url": "https://www.nba.com/celtics/news/sidebar-post-20261208-celtics-take-down-hawks-advance-to-first-nba-cup-final",
+   "date": "2026-12-10",
+   "ajouteLe": "2026-12-10T20:27"
+  },
+  {
+   "id": "2026-12-10-stein-clippers-lopez-bulls-jalen-smith-premier-tour",
+   "titre": "Mercato : un premier tour pour Brook Lopez ? Les Clippers placent la barre haut, selon Marc Stein",
+   "resume": "Selon Marc Stein, les Clippers réclameraient un choix de premier tour pour Brook Lopez, et Chicago en ferait autant pour Jalen Smith. Le départ de Naz Reid de Charlotte serait de plus en plus attendu.",
+   "fiche": {
+    "quoi": "Selon Marc Stein (The Stein Line, réservé aux abonnés), relayé par Hoops Rumors, les Clippers demanderaient un choix de premier tour dans les discussions autour de Brook Lopez, 38 ans, en fin de contrat (9,2 millions de dollars). Stein estimerait cette demande difficile à satisfaire.\nToujours selon lui, Chicago réclamerait aussi un premier tour pour Jalen Smith (contrat expirant de 9,4 millions), et un échange de Naz Reid par Charlotte avant la date limite du 11 février serait de plus en plus attendu, sans être certain.",
+    "chiffres": [
+     "Brook Lopez : 14,3 points et 5,5 rebonds en moins de 25 minutes, 41,8 % à trois points",
+     "Jalen Smith : 13,7 points et 7,4 rebonds comme titulaire"
+    ],
+    "contexte": "Selon Stein, les Clippers seraient très motivés à céder des vétérans, tandis que les Bulls, propriétaires de leur premier tour 2027, avanceraient avec plus de prudence. Les détails complets sont réservés aux abonnés de The Stein Line.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://hoopsrumors.com/2026/12/steins-latest-lopez-j-smith-reid-pelicans-lively.html"
+     }
+    ]
+   },
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "LA Clippers",
+    "Chicago Bulls",
+    "Charlotte Hornets"
+   ],
+   "joueurs": [
+    "Brook Lopez",
+    "Jalen Smith",
+    "Naz Reid"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://hoopsrumors.com/2026/12/steins-latest-lopez-j-smith-reid-pelicans-lively.html",
+   "date": "2026-12-10",
+   "ajouteLe": "2026-12-10T20:27"
+  },
+  {
+   "id": "2026-12-09-recap-demi-finales-cup-spurs-celtics",
+   "titre": "Wembanyama ouvre, le banc de Boston ferme : comment Spurs et Celtics ont gagné leur billet pour la finale",
+   "resume": "San Antonio a écrasé Memphis (109-91) avec un Victor Wembanyama à 35 points, Boston a résisté au retour d'Atlanta (111-97) grâce à Jayson Tatum et à ses remplaçants. Deux demi-finales, une même leçon avant la finale de vendredi à Indianapolis.",
+   "format": "grand",
+   "genre": "recap",
+   "papier": {
+    "chapo": "Victor Wembanyama a tué le suspense en un quart-temps, Jayson Tatum a dû frapper deux fois. Mardi soir, San Antonio et Boston ont rejoint la finale de la NBA Cup par des chemins opposés, mais avec un point commun : quand l'adversaire est revenu, ce sont les joueurs autour de la star qui ont refermé la porte. Vendredi à Indianapolis, cette profondeur pourrait bien décider du trophée.",
+    "sections": [
+     {
+      "intertitre": "Memphis : vingt points en douze minutes",
+      "texte": "Il n'a pas fallu attendre longtemps au FedExForum. Victor Wembanyama a passé la barre des dix points avant la fin de la troisième minute, selon l'Associated Press, et il en comptait 20 à la fin du premier quart-temps, avec quatre paniers à trois points d'après Basket USA. Les Spurs n'ont jamais été menés et se sont imposés 109-91.\nLe Français a terminé à 35 points et 14 rebonds, à 11 sur 24 au tir et 9 sur 11 aux lancers francs, avec trois contres en 34 minutes. Basket USA relève qu'il enchaînait un quatrième match de suite à 30 points ou plus, sa plus longue série en carrière, après ses 40 points contre Dallas en quart de finale. Au micro de Prime Video, il a lui-même décortiqué son dunk sur Cedric Coward, arraché au milieu de cinq défenseurs : Zach Edey, chargé de fautes, avait dû laisser la raquette aux petits gabarits.\nDerrière lui, Stephon Castle (20 points, dont 10 sur 11 aux lancers), Devin Vassell (16) et De'Aaron Fox (13 points, 7 passes) ont fourni le reste."
+     },
+     {
+      "intertitre": "Les Grizzlies, privés de leur marqueur, ont manqué d'adresse",
+      "texte": "Memphis se présentait sans Ty Jerome, son meilleur marqueur, touché à l'ischio-jambier droit, et, selon Basket USA, sans Cameron Boozer. Menés 62-49 à la pause, puis 88-70 avant le dernier quart-temps, les Grizzlies ont tout de même réagi : une série de 19-8 les a ramenés à 98-89 à 4'32 de la fin. San Antonio a répondu par huit points de suite, aidé par une faute flagrante et une faute technique d'Isaiah Stewart, exclu peu après.\nLe tir extérieur a trahi Memphis : 10 sur 40 à trois points, contre 15 sur 43 pour les Spurs, qui ont aussi réussi deux fois plus de lancers francs (26 contre 13). Cedric Coward a fini meilleur marqueur des siens (17 points, 8 rebonds), devant Cam Spencer (15 points, 6 rebonds, 6 passes). Après la rencontre, Tuomas Iisalo a parlé de Wembanyama en des termes rares : « Il a tout pour devenir le meilleur joueur », a dit l'entraîneur de Memphis, cité par Basket USA."
+     },
+     {
+      "intertitre": "Atlanta : Tatum doit frapper deux fois",
+      "texte": "Boston a vécu une soirée moins linéaire. Jayson Tatum a conclu la première mi-temps par un tir au buzzer pris depuis le logo de la NBA Cup, et l'écart a grimpé jusqu'à 22 points en début de seconde période, selon le site des Celtics. Atlanta a alors répliqué avec sept paniers à trois points dans le troisième quart-temps, pour ne plus être mené que de six points à la dernière pause (89-83, selon Basket USA).\nTatum avait pourtant mis 14 points dans ce quart-temps, d'après le site de la franchise. Il a terminé à 33 points et 10 rebonds, à 10 sur 17 au tir dont 7 sur 11 de loin. Basket USA note qu'il signait son 170e match à 30 points ou plus avec Boston : seuls John Havlicek (179), Paul Pierce (197) et Larry Bird (223) font mieux dans l'histoire du club."
+     },
+     {
+      "intertitre": "Le banc verrouille, les Hawks s'éteignent",
+      "texte": "Le tournant est venu quand Tatum s'est assis. Selon Hoops Rumors, les remplaçants emmenés par Payton Pritchard, Hugo Gonzalez et Mitchell Robinson ont fait passer l'avance de six à douze points entre la fin du troisième quart-temps et le retour de leur leader, au milieu du quatrième. Pritchard a fini à 20 points, dont 11 dans un dernier quart-temps joué en entier, Gonzalez en a ajouté 11, et Boston a dominé de 26 points les 21 minutes passées par Robinson sur le parquet. Derrick White a complété avec 16 points et 5 passes, sans perte de balle.\nEn face, Atlanta abordait le match avec le meilleur net rating de la ligue dans les quatrièmes quarts-temps (11,2 points d'écart pour 100 possessions), selon le site des Celtics. Cette fois, les Hawks n'ont marqué que 14 points dans la dernière période, à 3 sur 21 au tir et 1 sur 15 de loin selon NBC Sports Boston, leur plus faible total de la saison dans un quatrième quart-temps. Onyeka Okongwu (19 points, 14 rebonds, 8 passes) et Nickeil Alexander-Walker (20 points) n'ont pas suffi, avec un 13 sur 47 à trois points sur l'ensemble du match. Boston tenait sa revanche : le 27 novembre, les Hawks l'avaient battu d'un point dans sa salle, l'obligeant à passer par la wild card."
+     },
+     {
+      "intertitre": "Vendredi, Brad Stevens rentre à la maison",
+      "texte": "La finale se jouera vendredi à 20h00, heure de New York (2h00 dans la nuit de vendredi à samedi en France, sur Prime Video), au Hinkle Fieldhouse d'Indianapolis. C'est la salle de l'université Butler, que Brad Stevens a entraînée pendant six saisons avant de rejoindre Boston, dont il dirige aujourd'hui les opérations basket. « Brad peut rentrer à la maison », a glissé Tatum, cité par le site des Celtics. Paul George, 9 points à Atlanta, retrouvera lui aussi la ville où il a longtemps porté le maillot des Pacers.\nLe match ne comptera pas au classement de la saison régulière, mais il rapporte gros : environ 605 000 dollars par joueur sous contrat standard pour les vainqueurs, environ 242 000 dollars pour les battus, et une demi-part pour les contrats two-way. San Antonio, battu par New York en finale l'an dernier, en dispute une deuxième de suite. Reste une inconnue, Dylan Harper, sorti dès le premier quart-temps à Memphis avec une blessure à la cheville droite, mais dont les radios sont négatives. Si les Spurs récupèrent leur cinq de départ, Boston devra réussir là où Memphis a échoué : contenir Wembanyama sans laisser filer tout le reste."
+     }
+    ],
+    "encadre": {
+     "titre": "Les demi-finales en chiffres",
+     "lignes": [
+      "35 points et 14 rebonds pour Victor Wembanyama, dont 20 au premier quart-temps",
+      "33 points pour Jayson Tatum, à 7 sur 11 à trois points",
+      "+26 pour Boston pendant les 21 minutes de Mitchell Robinson",
+      "14 points pour Atlanta dans le dernier quart-temps",
+      "10 sur 40 à trois points pour Memphis",
+      "Environ 605 000 dollars par joueur pour les vainqueurs de la finale"
+     ]
+    },
+    "sources": [
+     {
+      "nom": "ESPN (avec AP)",
+      "url": "https://www.espn.com/nba/story/_/id/50729150/victor-wembanyama-spurs-steamroll-grizzlies-reach-nba-cup-final"
+     },
+     {
+      "nom": "KSAT (Associated Press)",
+      "url": "https://www.ksat.com/sports/2026/12/09/wembanyama-has-35-points-and-14-rebounds-as-the-spurs-beat-the-grizzlies-to-reach-the-nba-cup-final/"
+     },
+     {
+      "nom": "Basket USA",
+      "url": "https://www.basketusa.com/news/970450/nba-cup-victor-wembanyama-et-les-spurs-soffrent-une-nouvelle-finale/"
+     },
+     {
+      "nom": "Basket USA",
+      "url": "https://www.basketusa.com/news/970514/des-grizzlies-admiratifs-et-impuissants-face-a-wemby/"
+     },
+     {
+      "nom": "Basket USA",
+      "url": "https://www.basketusa.com/news/970253/jayson-tatum-propulse-les-celtics-en-finale-de-la-nba-cup/"
+     },
+     {
+      "nom": "Boston Celtics (site officiel)",
+      "url": "https://www.nba.com/celtics/news/sidebar-post-20261208-celtics-take-down-hawks-advance-to-first-nba-cup-final"
+     },
+     {
+      "nom": "NBC Sports Boston",
+      "url": "https://www.nbcsportsboston.com/nba/boston-celtics/live-updates-hawks-highlights-score-nba-cup/818366/"
+     },
+     {
+      "nom": "Yahoo Sports (CelticsBlog)",
+      "url": "https://sports.yahoo.com/nba/articles/celtics-beat-hawks-111-97-023911526.html"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/celtics-notes-nba-cup-tatum-stevens-robinson.html"
+     }
+    ]
+   },
+   "categories": [
+    "matchs",
+    "francais"
+   ],
+   "equipes": [
+    "San Antonio Spurs",
+    "Boston Celtics",
+    "Memphis Grizzlies",
+    "Atlanta Hawks"
+   ],
+   "joueurs": [
+    "Victor Wembanyama",
+    "Jayson Tatum",
+    "Payton Pritchard",
+    "Stephon Castle",
+    "Cedric Coward",
+    "Onyeka Okongwu",
+    "Mitchell Robinson"
+   ],
+   "source": "Rédaction NBA Mercato",
+   "langue": "fr",
+   "url": "https://www.espn.com/nba/story/_/id/50729150/victor-wembanyama-spurs-steamroll-grizzlies-reach-nba-cup-final",
+   "date": "2026-12-09",
+   "une": true,
+   "ajouteLe": "2026-12-10T20:27"
+  },
+  {
+   "id": "2026-12-09-spurs-harper-cheville-keldon-johnson-ischios",
+   "titre": "Spurs : radios négatives pour Dylan Harper, Keldon Johnson touché aux ischios avant la finale",
+   "resume": "Sorti dès le premier quart-temps à Memphis, Dylan Harper a passé des radios négatives et Stephon Castle le voit prêt pour vendredi. Keldon Johnson est lui aussi sorti blessé, aux ischio-jambiers.",
+   "fiche": {
+    "quoi": "Dylan Harper s'est blessé à la cheville droite dès le premier quart-temps de la demi-finale gagnée à Memphis (109-91) et n'est pas revenu en jeu, selon l'Associated Press. Basket USA précise qu'il a tenté de reprendre après avoir fait strapper sa cheville et changé de chaussures, sans y parvenir.\nSes radios sont négatives, selon Tom Orsborn du San Antonio Express-News, relayé par Hoops Rumors, et Stephon Castle pense que son coéquipier sera prêt pour la finale de vendredi.\nKeldon Johnson est sorti à son tour dans le dernier quart-temps avec une gêne aux ischio-jambiers (côté droit, selon Marc Stein, relayé par Hoops Rumors). Wembanyama a aussi ressenti une gêne derrière la cuisse droite avant la pause, avant de revenir quelques minutes plus tard, selon Basket USA.",
+    "chiffres": [
+     "7 minutes et 5 points pour Dylan Harper à Memphis",
+     "16 minutes et 6 points pour Keldon Johnson",
+     "+30,7 points pour 100 possessions pour le cinq Harper-Wembanyama-Vassell-Castle-Fox",
+     "122,1 points marqués et 91,4 encaissés pour 100 possessions avec ce cinq"
+    ],
+    "contexte": "Harper, deuxième choix de la draft 2025, a intégré cette saison le cinq de départ aux côtés de Victor Wembanyama, Devin Vassell, Stephon Castle et De'Aaron Fox. Selon Hoops Rumors, ce cinq affiche le meilleur différentiel de la ligue parmi ceux qui ont joué au moins 60 minutes ensemble. À Memphis, les Spurs jouaient déjà sans Luke Kornet, absent pour raisons personnelles. Ils disputent vendredi leur deuxième finale de NBA Cup de suite, contre Boston, après avoir perdu celle de l'an dernier face aux Knicks.",
+    "analyse": "San Antonio a gagné sa demi-finale en jouant plus de 40 minutes sans Harper, ce qui montre sa marge : Castle (20 points) et Vassell (16) ont absorbé ses minutes face à une équipe de Memphis privée de son meilleur marqueur.\nLa finale sera d'un autre niveau. Boston vient de montrer à Atlanta la profondeur de son banc ; si Harper manque à l'appel ou joue diminué, les Spurs perdent leur cinq le plus efficace et devront puiser plus tôt dans une rotation déjà privée de Keldon Johnson, sur un match sans seconde chance.",
+    "suite": "Finale vendredi à 20h00, heure de New York (2h00 en France, sur Prime Video), au Hinkle Fieldhouse d'Indianapolis. Le rapport de blessures des Spurs dira d'ici là si Harper et Johnson sont disponibles.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-doncic-reaves-harper-ball-murray-konan-niederhauser.html"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/celtics-spurs-advance-to-nba-cup-final.html"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/spurs-notes-harper-reed-vassell-castle.html"
+     },
+     {
+      "nom": "ESPN (avec AP)",
+      "url": "https://www.espn.com/nba/story/_/id/50729150/victor-wembanyama-spurs-steamroll-grizzlies-reach-nba-cup-final"
+     },
+     {
+      "nom": "Basket USA",
+      "url": "https://www.basketusa.com/news/970450/nba-cup-victor-wembanyama-et-les-spurs-soffrent-une-nouvelle-finale/"
+     }
+    ]
+   },
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "San Antonio Spurs"
+   ],
+   "joueurs": [
+    "Dylan Harper",
+    "Keldon Johnson",
+    "Stephon Castle",
+    "Victor Wembanyama"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/injury-notes-doncic-reaves-harper-ball-murray-konan-niederhauser.html",
+   "date": "2026-12-09",
+   "ajouteLe": "2026-12-10T20:27"
+  },
+  {
+   "id": "2026-12-09-nets-danny-wolf-meilleur-tireur-trois-points",
+   "titre": "Nets : Danny Wolf, le titulaire surprise qui tire mieux que tout le monde à trois points",
+   "resume": "Titulaire depuis 12 matchs, Danny Wolf affiche le meilleur pourcentage de la NBA à trois points, pendant qu'Egor Demin peine depuis qu'il a perdu sa place.",
+   "fiche": {
+    "quoi": "Danny Wolf tourne à 10,4 points, 5,9 rebonds et 2,2 passes en 26,4 minutes sur ses 12 titularisations avec Brooklyn, selon Brian Lewis du New York Post, relayé par Hoops Rumors. Il réussit 50,7 % de ses tirs à trois points, le meilleur taux de la NBA.\nÀ l'inverse, Egor Demin, sorti du cinq pour lui laisser la place, tourne à 9,0 points à 32,8 % au tir et 22 % à trois points sur ses huit matchs depuis.",
+    "chiffres": [
+     "50,7 % à trois points pour Danny Wolf, meilleur taux de la NBA",
+     "10,4 points et 5,9 rebonds en 26,4 minutes sur 12 titularisations",
+     "Egor Demin : 9,0 points à 32,8 % au tir sur 8 matchs"
+    ],
+    "contexte": "Wolf mesure 2,11 m. Egor Demin a perdu sa place dans le cinq de départ à son profit, et son rendement a baissé depuis ce changement de rôle, même si Jordi Fernandez dit être très satisfait de lui.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/new-york-notes-wolf-demin-hart-anunoby-brunson.html"
+     }
+    ]
+   },
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Brooklyn Nets"
+   ],
+   "joueurs": [
+    "Danny Wolf",
+    "Egor Demin"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/new-york-notes-wolf-demin-hart-anunoby-brunson.html",
+   "date": "2026-12-09",
+   "ajouteLe": "2026-12-10T20:27"
+  },
+  {
+   "id": "2026-12-09-knicks-cinq-defaites-anunoby-retour-entrainement",
+   "titre": "Knicks : cinq défaites de suite, mais OG Anunoby retrouve l'entraînement",
+   "resume": "New York reste sur cinq revers consécutifs. OG Anunoby, absent contre Washington, s'est entraîné normalement mardi, et Josh Hart pointe un manque d'attention aux détails.",
+   "fiche": {
+    "quoi": "Les Knicks restent sur cinq défaites de suite, la dernière contre Washington dimanche (115-112). OG Anunoby, forfait pour ce match en raison d'une gêne aux ischio-jambiers, a participé à un entraînement complet mardi, selon Hoops Rumors.\nJosh Hart a évoqué un manque d'attention aux détails, dans des propos rapportés par Stefan Bondy du New York Post. Dans un autre registre, Jalen Brunson a été désigné athlète de l'année 2026 par le magazine TIME, selon Hoops Rumors.",
+    "chiffres": [
+     "5 défaites de suite pour New York",
+     "OG Anunoby : 40,1 % au tir et 31,8 % à trois points sur 18 matchs, plus bas de sa carrière"
+    ],
+    "contexte": "Le retour d'Anunoby est attendu, mais son début de saison est le moins adroit de sa carrière : le chantier des Knicks dépasse sa seule présence sur le terrain.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/new-york-notes-wolf-demin-hart-anunoby-brunson.html"
+     }
+    ]
+   },
+   "categories": [
+    "matchs",
+    "blessures"
+   ],
+   "equipes": [
+    "New York Knicks"
+   ],
+   "joueurs": [
+    "OG Anunoby",
+    "Josh Hart",
+    "Jalen Brunson"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/new-york-notes-wolf-demin-hart-anunoby-brunson.html",
+   "date": "2026-12-09",
+   "ajouteLe": "2026-12-10T20:27"
+  },
+  {
+   "id": "2026-12-09-wizards-caporn-sarr-role-rotation-neuf",
+   "titre": "Wizards : Adam Caporn fait d'Alex Sarr un joueur de rôle assumé",
+   "resume": "Vainqueur pour son premier match comme entraîneur intérimaire, Adam Caporn défend une rotation à neuf et décrit un Alex Sarr qui a accepté un rôle de complément.",
+   "fiche": {
+    "quoi": "Adam Caporn a remporté son premier match à la tête des Wizards, 115-112 contre les Knicks dimanche, en n'utilisant que neuf joueurs, un nombre qu'il juge idéal en NBA, selon Hoops Rumors. Deandre Ayton, malade, n'a pas joué.\nL'entraîneur intérimaire estime qu'Alex Sarr a appris à être un joueur de rôle de haut niveau. Selon Greg Finberg (WizardsCentral), relayé par Hoops Rumors, les pourcentages de tir du Français sont en hausse, mais la plupart de ses statistiques cumulées baissent.",
+    "contexte": "Sarr, deuxième choix de la draft 2024, voit son rôle évoluer avec le changement d'entraîneur. Selon Finberg, Ayton pourrait avoir du mal à retrouver sa place dans la rotation à son retour, ce qui reste une prévision et non une décision du club.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-caporn-ayton-sarr-banchero-giannis-thompson.html"
+     }
+    ]
+   },
+   "categories": [
+    "francais",
+    "coulisses"
+   ],
+   "equipes": [
+    "Washington Wizards"
+   ],
+   "joueurs": [
+    "Alex Sarr",
+    "Deandre Ayton"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-caporn-ayton-sarr-banchero-giannis-thompson.html",
+   "date": "2026-12-09",
+   "ajouteLe": "2026-12-10T20:27"
+  },
+  {
+   "id": "2026-12-08-jazz-markkanen-jackson-entrainement",
+   "titre": "Jazz : Lauri Markkanen et Jaren Jackson Jr. de retour à l'entraînement",
+   "resume": "Le Jazz a annoncé que ses deux blessés de longue date peuvent participer à une partie des entraînements, premier pas vers un retour à la compétition.",
+   "fiche": {
+    "quoi": "Le Jazz a annoncé le 8 décembre que Lauri Markkanen et Jaren Jackson Jr. étaient autorisés à participer à une partie des entraînements, selon Hoops Rumors.\nMarkkanen souffre de deux fractures à la main droite ; il avait été déclaré forfait pour au moins quatre semaines, délai atteint mercredi. Jackson Jr. s'est déchiré le ligament latéral interne du genou droit ; l'estimation initiale était de six à huit semaines d'absence, et six semaines sont passées.",
+    "contexte": "Utah récupère progressivement deux de ses joueurs majeurs. Aucune date de retour en match n'a été annoncée par le club.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-jjj-markkanen-knueppel-mobley-sixers-mavs.html"
+     }
+    ]
+   },
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "Utah Jazz"
+   ],
+   "joueurs": [
+    "Lauri Markkanen",
+    "Jaren Jackson Jr."
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/injury-notes-jjj-markkanen-knueppel-mobley-sixers-mavs.html",
+   "date": "2026-12-08",
+   "ajouteLe": "2026-12-10T20:27"
+  },
+  {
    "id": "2026-12-08-davis-wizards-aucune-prolongation-pretendants",
    "titre": "Anthony Davis : rien ne bouge à Washington, Golden State, Toronto et Atlanta à l'affût",
    "resume": "Les Wizards et Anthony Davis n'ont pas parlé de prolongation et ne devraient pas le faire à court terme, selon Shams Charania d'ESPN. Les dirigeants rivaux pensent que Washington étudiera des échanges d'ici le 11 février, avec les Warriors, les Raptors et les Hawks parmi les prétendants cités.",
@@ -137,7 +524,6 @@
    "langue": "en",
    "url": "https://www.espn.com/nba/story/_/id/50700327/shams-nba-pass-trade-buzz-expansion",
    "date": "2026-12-08",
-   "une": true,
    "ajouteLe": "2026-12-08T22:35"
   },
   {
@@ -6228,9 +6614,6 @@
   }
  ],
  "diffuseurs": {
-  "2026-12-07|Indiana Pacers": "beIN SPORTS 1",
-  "2026-12-08|Atlanta Hawks": "Prime Video",
-  "2026-12-08|Memphis Grizzlies": "Prime Video",
   "2026-12-10|Miami Heat": "beIN SPORTS 1",
   "2026-12-12|Miami Heat": "beIN SPORTS 1",
   "2026-12-13|Chicago Bulls": "beIN SPORTS 3",
@@ -6295,6 +6678,10 @@
   "2027-04-08|Miami Heat": "Prime Video",
   "2027-04-08|Oklahoma City Thunder": "Prime Video",
   "2027-04-09|New York Knicks": "Prime Video",
-  "2027-04-09|San Antonio Spurs": "Prime Video"
+  "2027-04-09|San Antonio Spurs": "Prime Video",
+  "2026-12-11|San Antonio Spurs": "Prime Video",
+  "2026-12-11|Boston Celtics": "Prime Video",
+  "2026-12-16|Boston Celtics": "beIN SPORTS 1",
+  "2026-12-16|Minnesota Timberwolves": "beIN SPORTS 2"
  }
 }
