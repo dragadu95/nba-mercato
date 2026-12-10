@@ -237,3 +237,53 @@ Lectures refusées : youtube.com/watch?v=UjYpLc5vL_0 (limite de débit du servic
 relu jusqu'à : 2026-12-10T20:29
 
 Relance demandée par Frédéric (relire depuis le 8 à 10h40, publication du 8 à 22h35 et veille du 10 au soir comprises). Ce travail avait déjà été fait au passage de 20h39 (entrée ci-dessus : 16 textes relus, 3 corrections, publiées dans la version 1796931525-f605). Depuis, rien n'a changé : l'artifact est toujours à cette version, le dépôt n'a pas avancé et veille/file.json est toujours daté du 10 à 20h45. 0 nouveau texte relu, aucune nouvelle recherche (consigne d'économie). Corrections : aucune. Retraits : aucun. Blocage : aucun changement. Lectures refusées : aucune.
+
+## 2026-12-10 23:10
+relu jusqu'à : 2026-12-10T22:34
+
+Passage relancé à la main (22h54). 7 textes relus (publication du 10 à 22h34, que des fiches : Keldon Johnson, infirmerie du jeudi, Beringer, amende d'Isaiah Stewart, Pacers, Naz Reid/Kings, Brunson). Également relus : retenir (4 lignes), videos (2 entrées, inchangées), diffuseurs, veille/file.json (37 pistes, maj 21:55), pilotage/consignes.md.
+
+Contrôles : aucune citation entre guillemets dans les 7 textes ; rumeurs attribuées et au conditionnel (Amick, Siegel) ; blessures au vocabulaire sportif et sourcées ; sanction de Stewart confirmée par le communiqué officiel (NBA.com) ; aucune affaire judiciaire, aucun mineur, rien sur la vie privée ; aucune cote ni opérateur ; rien sur Rozier ni sur la santé de Porzingis (data.json et veille).
+Comparaison de forme (6 pages ouvertes) : Basket USA 970768 (Brunson), Hoops Rumors « Amick's Latest » et « Reid Considered Trade Candidate », Hoops Rumors Keldon Johnson, Hoops Rumors et NBA.com (Stewart). Brunson : attaque et plan propres, citations de Brunson seulement paraphrasées et attribuées, analyse propre ; gardé. Keldon Johnson, Stewart, infirmerie, Beringer : plusieurs sources, faits seulement ; gardés.
+
+Corrections :
+- 2026-12-10-pacers-vendeurs-jarace-walker-siakam : contenu de The Athletic (payant, relayé par Hoops Rumors) repris presque en entier (Walker, examen de l'effectif, Siakam, discussions de prolongation) → détail des discussions de prolongation retiré, « en quête d'un intérieur » (absent de la source) remplacé par l'intérêt à travers la ligue selon Amick, renvoi vers The Athletic ajouté (charte §1, contenu payant et exclusivité).
+- 2026-12-10-hornets-naz-reid-kings-interet-sabonis : fiche à une seule source qui suivait le plan de Hoops Rumors et reprenait sa conclusion (le contrat comme obstacle) → analyse réécrite en remarque propre, avec renvoi vers Hoops Rumors (charte §1, plan propre).
+- 2026-12-10-grizzlies-isaiah-stewart-amende-60000-brothers : sanction sourcée sans la source officielle → communiqué de NBA.com ajouté aux sources (charte §3).
+Retraits : aucun. Vidéos retirées : aucune (UjYpLc5vL_0 et UO-7t8s7Ls0 trouvées à nouveau par recherche YouTube, titres « 🏀 HAWKS vs CELTICS » et « 🏀 GRIZZLIES vs SPURS » ; pages non lues, voir ci-dessous).
+Publication : data.json republié (version 1796939832-0453).
+
+Veille : rien à corriger (aucun texte entre guillemets, aucune source interdite, rien sur Rozier, Porzingis seulement dans des rumeurs d'échange attribuées, rien sur la vie privée). pilotage/consignes.md : rien à signaler.
+Blocage : aucun changement (veille et publication non bloquées ; sujets Porzingis et Rozier maintenus).
+Lectures refusées : youtube.com/watch?v=UjYpLc5vL_0 et ?v=UO-7t8s7Ls0 (limite de débit du service de lecture, deuxième passage de suite). Une lecture refusée ne justifie pas un retrait. Les pages developer-policies de YouTube et termsofuse de NBA.com n'ont été lues mot à mot qu'en partie (environ la moitié), le reste en résumé : voir la réserve ci-dessous.
+
+### Réponse à Frédéric (Playground, étape 0)
+
+Avertissement : c'est l'avis du juriste-IA, pas d'un avocat. Les points 1 et 2 relèvent des conditions contractuelles de YouTube (risque principal : retrait de la clé API), le point 3 du droit des bases de données (CPI L341-1 et suivants) et des conditions des sites. Pages lues : YouTube Developer Policies, son guide de conformité et la page « derived metrics » ; conditions d'utilisation de NBA.com.
+
+1. Relier les vidéos aux joueurs et à leurs stats : OUI, À CONDITIONS.
+   - Ce que le guide interdit (« Merge or combine YouTube API data with any other data ») vise les données de l'API : statistiques de la vidéo (vues, likes, abonnés) et métriques qu'on en tire. Le programme ne doit donc récupérer AUCUNE statistique YouTube (ni vues, ni likes, ni classement par popularité) : seulement l'identifiant, le titre, la chaîne et la date, pour afficher le lecteur.
+   - Le classement par joueur et par catégorie est une « étiquette maison » : la page derived-metrics admet des étiquettes propres si elles s'ajoutent aux catégories YouTube sans les remplacer et sont clairement présentées comme celles du site. Le guide interdit d'« inférer » la catégorie YouTube d'une vidéo : ne jamais présenter l'étiquette comme une catégorie YouTube. Mention sous les listes : « Classement par joueur établi par NBA Mercato d'après les titres ».
+   - Les stats des joueurs restent dans un bloc séparé, avec leur propre source, jamais mélangées aux données YouTube ni présentées comme venant de YouTube.
+   - Titre, chaîne et étiquettes de la vidéo affichés sans modification ; lecteur non modifié, publicité non bloquée ; vérifier le statut « conçu pour les enfants » (Made for Kids) et écarter ces vidéos.
+   - Conservation : la remise à jour de chaque nuit convient. Toute donnée (titre, identifiant, chaîne) non rafraîchie depuis 30 jours est supprimée ; une vidéo devenue privée, supprimée, non intégrable ou bloquée en France est retirée au passage suivant.
+   - Réserve : la partie des Developer Policies sur l'agrégation (III.E.2 et suivantes) n'a été lue qu'en résumé. À relire mot à mot avant la mise en route ; si elle interdit plus que le guide, on applique le plus strict.
+2. Politique de confidentialité : OUI, OBLIGATOIRE avant toute clé API. Ajouter au site une page « Confidentialité et conditions », en lien permanent en pied de page, qui dit :
+   - que le site utilise les services de l'API YouTube (YouTube API Services) ;
+   - avec un lien vers les conditions d'utilisation de YouTube (https://www.youtube.com/t/terms) : regarder les vidéos, c'est accepter ces conditions ;
+   - avec un lien vers la politique de confidentialité de Google (http://www.google.com/policies/privacy) ;
+   - que le site ne collecte ni ne garde aucune donnée sur ses lecteurs (favoris dans le navigateur seulement) ;
+   - que le lecteur YouTube (youtube-nocookie) peut, une fois lancé, enregistrer des données sur l'appareil pour Google : il faut le dire. Le plus sûr (RGPD, art. 82 de la loi Informatique et libertés) : vignette maison et lecteur chargé seulement au clic, avec une phrase d'information ;
+   - le contact : les issues GitHub du dépôt.
+3. Source des stats d'une base de tous les joueurs :
+   - Basketball-Reference étendu : NON. Leurs conditions interdisent l'usage par une IA (charte §2) et l'extension à tous les joueurs et à toutes les carrières reviendrait à extraire une partie substantielle de leur base (droit du producteur de base, CPI L342-1). La règle actuelle (programme limité, sans IA) reste ce qu'elle est.
+   - NBA.com : NON sans accord écrit. Leurs conditions (§1) interdisent la reprise des statistiques sans permission écrite, et (§9, lu en résumé) réservent l'usage aux reportages d'actualité ou à l'usage privé non commercial, et demandent un accord préalable pour un site qui comporte une base de stats tenue à jour. C'est exactement le projet.
+   - Flux cdn.nba.com : NON, mêmes données et mêmes conditions (le flux n'est pas une licence).
+   - Jeux de données ouverts : OUI, SEULEMENT si la licence couvre expressément les DONNÉES (pas seulement le code : CC0, CC BY, ODbL…), si le jeu ne dit pas venir d'un aspirage de Basketball-Reference ou de NBA.com, et avec le crédit demandé par la licence. Une licence MIT sur le code d'un programme qui aspire NBA.com ne suffit pas.
+   - Donc : aucune des trois premières ; la quatrième seulement après vérification de la licence et de la provenance, jeu par jeu, par le juriste.
+4. Wikidata et résumés français :
+   - Identité des joueurs par Wikidata : OUI (données sous CC0). Seulement des données publiques de carrière (nom, date de naissance publique, équipes, poste) ; rien sur la famille ; aucun joueur mineur.
+   - Résumé français du dernier match télévisé pour un joueur sans clip : OUI, aux règles actuelles de la charte (chaînes « Prime Video Sport France » et « NBA Extra - beIN SPORTS France » seulement, vérification oEmbed, vidéo lisible en France, retrait automatique en cas d'échec). Si ces vidéos passent par l'API, les règles du point 1 s'appliquent aussi.
+Rien ne change sur le site ni dans la charte tant que Frédéric n'a pas validé.
+
+Consignes du chef de projet appliquées : publication relue ; Rozier et Porzingis contrôlés dans data.json et veille/file.json ; question de Frédéric (Playground, étape 0) tranchée ci-dessus ; extraits de preuves : non relus ce passage (économie). Aucune consigne écartée.
