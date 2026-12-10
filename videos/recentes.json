@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-10T19:16Z",
+ "maj": "2026-12-10T21:27Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,14 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "0tpk2bFgfco",
+   "titre": "Résumé : HAPOEL TEL AVIV - ASVEL, l'heure du réveil pour les hommes de TONY PARKER ?",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-10T20:52:23+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=0tpk2bFgfco"
+  },
   {
    "youtubeId": "vxoyVpCrvQE",
    "titre": "DERBY D'ATHÈNES, la plus grande RIVALITÉ de la PLANÈTE BASKET ? - EuroLeague Extra #1",
@@ -274,14 +282,6 @@
     "San Antonio Spurs"
    ],
    "url": "https://www.youtube.com/watch?v=GdOriXM80y0"
-  },
-  {
-   "youtubeId": "zp0OAsdmVe0",
-   "titre": "Résumé : OLYMPIAKOS - ASVEL, Le MOMENT ou JAMAIS pour SE RELEVER !",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-04T21:36:15+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=zp0OAsdmVe0"
   }
  ]
 }
