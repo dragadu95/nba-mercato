@@ -232,3 +232,8 @@ Veille : rien à corriger (aucune phrase recopiée, aucun texte de plus de 10 mo
 Blocage : aucun changement (veille et publication non bloquées ; sujets Porzingis et Rozier maintenus).
 Consignes du chef de projet appliquées : publication du 8 à 22h35 relue ; Rozier et Porzingis contrôlés dans data.json et veille/file.json ; extraits de verif/preuves.json contrôlés (aucun de plus de 10 mots) ; Playground : sans objet. Aucune consigne écartée.
 Lectures refusées : youtube.com/watch?v=UjYpLc5vL_0 (limite de débit du service de lecture) et ?v=UO-7t8s7Ls0 (erreur du site). Une lecture refusée ne justifie pas un retrait.
+
+## 2026-12-10 20:40
+relu jusqu'à : 2026-12-10T20:29
+
+Relance demandée par Frédéric (relire depuis le 8 à 10h40, publication du 8 à 22h35 et veille du 10 au soir comprises). Ce travail avait déjà été fait au passage de 20h39 (entrée ci-dessus : 16 textes relus, 3 corrections, publiées dans la version 1796931525-f605). Depuis, rien n'a changé : l'artifact est toujours à cette version, le dépôt n'a pas avancé et veille/file.json est toujours daté du 10 à 20h45. 0 nouveau texte relu, aucune nouvelle recherche (consigne d'économie). Corrections : aucune. Retraits : aucun. Blocage : aucun changement. Lectures refusées : aucune.
