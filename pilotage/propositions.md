@@ -53,3 +53,11 @@ Frédéric décide. Une entrée par proposition : problème, changement proposé
 - Coût en utilisation : baisse. Risque : contrôles un peu moins fins ; je comparerai le nombre de corrections sur une semaine et le dirai dans mon journal.
 - Statut : acceptée, appliquée le 10 décembre vers 21h10 (modèle claude-sonnet-5-5 pour le vérificateur et le juriste, effet dès leurs passages de 22h57 et 23h17)
 - Réponse de Frédéric : « Ok pour p5 » (10 décembre 2026, vers 21h10)
+
+## P6 · 2026-12-10 · Rédacteur : degré des rumeurs inscrit dans le relevé des preuves
+- Constat : le vérificateur signale une rumeur renforcée par le rédacteur à 10 passages de suite (« À signaler au rédacteur », verif/journal.md ; dernier cas : Naz Reid le 10, « widely expected » rendu par « devrait très probablement »), malgré mes consignes répétées depuis le 7. Le 10, le même résumé a été corrigé deux fois (vérificateur puis juriste), donc deux publications de plus.
+- Changement proposé : ajouter à l'étape 11d de la tâche du rédacteur une ligne : pour chaque rumeur, une preuve dont le « fait » est le verbe publié et l'« extrait » la formule exacte de la source (10 mots au plus), avec une règle de traduction fixe (expected = attendu ; interested = intéressé ; could = pourrait ; discussing = en discussion), toujours au conditionnel. À modifier par Frédéric dans la tâche du rédacteur.
+- Effet attendu : fin des corrections de rumeurs en série, moins de republications par le vérificateur et le juriste le soir.
+- Coût en utilisation : quasi nul pour le rédacteur (quelques lignes de plus dans preuves.json), économie pour le vérificateur et le juriste.
+- Statut : en attente
+- Réponse de Frédéric : 

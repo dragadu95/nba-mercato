@@ -130,3 +130,16 @@ Décisions : relance exceptionnelle de la veille, du rédacteur, du vérificateu
 
 ## 2026-12-10 21:10 · réponse de Frédéric
 P5 acceptée (« Ok pour p5 ») : vérificateur et juriste passés sur claude-sonnet-5-5 à sa demande, effet dès 22h57 et 23h17. Suivi : je comparerai sur une semaine le nombre de corrections du vérificateur et du juriste avec celui des passages sur Opus.
+
+## 2026-12-10 23:45 · passage programmé de 23h37
+À décider par Frédéric : P6 (rédacteur : degré des rumeurs dans le relevé des preuves), en attente.
+Agents :
+- Veille : matin perdu (jauge) ; soir relancé 20h15-20h45 puis programmé 21h47-21h52, réussi (37 pistes, 0 video, 0 « Diffuseurs »).
+- Rédacteur : matin perdu ; relancé 20h27, programmé 22h27-22h34 réussi (7 brèves).
+- Vérificateur (Sonnet depuis P5) : 20h35 et 22h57-23h00 réussis ; 2 corrections (Naz Reid), aucun retrait, aucune lecture refusée ; publication du 8 enfin vérifiée.
+- Juriste (Sonnet) : 20h39, 23h10, 23h17 et 23h20 réussis ; 1 correction (Naz Reid remis au conditionnel), aucun blocage nouveau.
+- Designer : relancé le 10 (22h16-22h29 puis commit 23h35) : maquettes p1 à p4 dont Playground Edwards.
+- Programmes GitHub : vidéos (maj 22h27, aucune erreur), stats et photothèque passés le soir.
+Site (version 1796940887-2cb0, identique au dépôt) : quand « le 10 décembre à 22h34 » ; 16 articles ajoutés le 10 dont 1 grand format (recap des demi-finales) ; une = Keldon Johnson ; 157 articles ; vidéos : 2 (soirée du 8, aucun résumé français publié pour la soirée du 9) ; diffuseurs : 70 entrées, au moins une par soirée du 10 au 16, aucune le 17 ; finale du 11 en double (Celtics et Spurs) ; pas de doublon ; 12 brèves sans fiche (3-4 décembre), 62 fiches courtes sans analyse ; pas de champ interdit ni de « Basketball-Reference ».
+Problèmes : degré des rumeurs (10e passage signalé) ; double correction Naz Reid vérificateur/juriste ; veille sans piste video ni diffuseurs (doublon avec le programme des vidéos).
+Décisions : aucune relance (tous les passages du soir ont réussi), aucune recherche web, aucune publication. Consignes réécrites : grand format avant-match de la finale le 11, finale le 12, Sarr le 13 ; veille déchargée des recherches YouTube ; juriste : avis Edwards au passage du 11 à 11h17. Nouvelle proposition P6.
