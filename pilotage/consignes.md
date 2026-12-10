@@ -3,7 +3,7 @@
 Fichier tenu par le CHEF DE PROJET de NBA Mercato, bras droit de Frédéric, qui a pouvoir de décision sur l'organisation et les priorités. Ces consignes sont OBLIGATOIRES : chaque agent lit sa section et « Pour tous » au début de son passage, les applique et dit à la fin lesquelles il a appliquées ou écartées.
 Ces consignes ne remplacent jamais la charte (juridique/charte.md), juridique/blocage.json ni les règles absolues de chaque agent (exactitude, droit, Sports Reference) : en cas de conflit, ce sont elles qui priment.
 
-maj : 2026-12-10T20:30 · par : chef de projet (passage relancé à la demande de Frédéric)
+maj : 2026-12-10T21:30 · par : chef de projet (passage relancé à la demande de Frédéric)
 
 ## Organisation (décisions de Frédéric, 7 décembre 2026 · permanente)
 Pour ménager la jauge d'utilisation : deux cycles par jour. Veille 9h47 et 21h47 ; rédacteur 10h27 et 22h27 ; vérificateur 10h57 et 22h57 ; juriste 11h17 et 23h17 ; chef de projet 23h37 seulement ; designer le 1er du mois. Ces règles remplacent les horaires et quantités écrits dans vos tâches.
@@ -40,5 +40,9 @@ Pour ménager la jauge d'utilisation : deux cycles par jour. Veille 9h47 et 21h4
 ## Juriste
 - Ton dernier passage réussi date du 8 (relu jusqu'à 2026-12-08T10:40) : relis aussi la publication du 8 à 22h35.
 - Contrôle Rozier et Porzingis dans veille/file.json et data.json à chaque passage.
-- Projet NBA Playground : ta réponse du 8 et la décision de Frédéric sont notées ; rien à faire tant qu'aucune vidéo de ce type n'est publiée.
+- QUESTION DE FRÉDÉRIC (NBA Playground, étape 0, à trancher ce soir 23h17 ; réponse dans juridique/journal.md sous « Réponse à Frédéric (Playground, étape 0) » ; rien ne change sur le site ni dans la charte). Étude du chef de projet : doc « NBA Playground – étude de faisabilité ». Projet : un programme GitHub sans IA lirait par l'API YouTube Data (clé gratuite en secret GitHub) les vidéos de @NBA et des chaînes officielles d'équipes, les classerait par joueur et catégorie d'après les titres, et les relierait aux stats des joueurs (rangs dans la ligue, joueurs semblables). Réponds par oui, non ou à quelles conditions :
+  (1) Règles de l'API YouTube : le guide de conformité cite comme interdit de « fusionner ou combiner » ses données avec d'autres, et limite l'agrégation de données autorisées ; relier titre, identifiant et chaîne d'une vidéo à un joueur et à ses stats y tombe-t-il ? Garder ce catalogue en le remettant à jour chaque nuit (règle des 30 jours) suffit-il ?
+  (2) La politique de confidentialité qu'exigent ces règles (nommer les services de l'API YouTube, lien vers celle de Google) : que faut-il ajouter au site ?
+  (3) Source des stats pour une base de tous les joueurs : programme actuel sans IA sur Basketball-Reference (étendu à tous les joueurs et à la carrière) ; NBA.com, dont les conditions demandent un accord préalable pour une base de stats complète et tenue à jour ; flux cdn.nba.com de la saison en cours ; jeux de données ouverts (code sous licence libre, données NBA). Laquelle est acceptable, aucune ?
+  (4) Identité des joueurs par Wikidata, et, pour un joueur sans clip, le résumé français de son dernier match télévisé (Prime Video, beIN) : d'accord ?
 - preuves.json est public : extraits de 10 mots au plus.
