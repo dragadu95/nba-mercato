@@ -1,10 +1,10 @@
 {
- "quand": "le 10 décembre à 20h29",
+ "quand": "le 10 décembre à 22h34",
  "retenir": [
   "Finale de la NBA Cup dans la nuit de vendredi à samedi, à 2h00 sur Prime Video : Spurs-Celtics au Hinkle Fieldhouse d'Indianapolis.",
-  "Victor Wembanyama a porté San Antonio en finale avec 35 points et 14 rebonds contre Memphis (109-91).",
-  "Jayson Tatum (33 points) et le banc de Boston ont fait tomber Atlanta (111-97).",
-  "Selon ESPN, le comité d'expansion recommande le dossier Walton Laurie pour Las Vegas, présenté aux propriétaires le 16 décembre."
+  "Coup dur pour San Antonio : Keldon Johnson, touché aux ischio-jambiers, est arrêté plusieurs semaines et manquera la finale.",
+  "Reprise jeudi avec 13 matchs : Luka Doncic forfait, Giannis Antetokounmpo et Klay Thompson incertains.",
+  "Mercato : à 9-14, les Pacers pourraient devenir vendeurs, et les Kings s'intéresseraient à Naz Reid, selon Sam Amick."
  ],
  "scores": {
   "date": "2026-12-05",
@@ -95,6 +95,345 @@
   }
  ],
  "articles": [
+  {
+   "id": "2026-12-10-spurs-keldon-johnson-ischios-forfait-finale-cup",
+   "titre": "Keldon Johnson arrêté plusieurs semaines : les Spurs iront en finale sans leur sixième homme",
+   "resume": "Touché aux ischio-jambiers droits en demi-finale contre Memphis, Keldon Johnson sera absent au moins quelques semaines, selon Shams Charania d'ESPN. Le meilleur sixième homme de la saison dernière manquera la finale de la NBA Cup contre Boston, dans la nuit de vendredi à samedi.",
+   "categories": [
+    "blessures",
+    "matchs"
+   ],
+   "equipes": [
+    "San Antonio Spurs",
+    "Boston Celtics",
+    "Memphis Grizzlies"
+   ],
+   "joueurs": [
+    "Keldon Johnson",
+    "Dylan Harper",
+    "Tobias Harris",
+    "Carter Bryant",
+    "Harrison Barnes",
+    "Stephon Castle"
+   ],
+   "source": "ESPN",
+   "langue": "en",
+   "url": "https://www.espn.com/nba/story/_/id/50742624/sources-spurs-keldon-johnson-weeks",
+   "date": "2026-12-10",
+   "une": true,
+   "fiche": {
+    "quoi": "Keldon Johnson souffre d'une élongation des ischio-jambiers droits et sera arrêté au moins quelques semaines, selon les sources de Shams Charania (ESPN). L'ailier de San Antonio ne jouera donc pas la finale de la NBA Cup contre les Boston Celtics, vendredi à Indianapolis.\nLa blessure est survenue mardi en demi-finale contre Memphis (victoire 109-91), sur une pénétration face à Zach Edey, à 10:39 de la fin du match, au début du quatrième quart-temps. Johnson a fait signe au banc qu'il devait sortir et n'est pas revenu.\nBasket USA évoque même un retour qui pourrait ne pas intervenir avant 2027.",
+    "chiffres": [
+     "8,3 points et 5,2 rebonds de moyenne en 25 matchs cette saison",
+     "44,4 % au tir et 23,4 % à 3 points en 2026-27",
+     "13,2 points de moyenne la saison dernière, en 82 matchs comme remplaçant",
+     "Spurs 20-5, Celtics 16-8 avant la finale"
+    ],
+    "contexte": "Johnson, 27 ans, a été élu meilleur sixième homme de la saison 2025-26. Il traverse pourtant un début d'exercice difficile : à temps de jeu identique (23,3 minutes), il est passé de 13,2 à 8,3 points par match, ce qui serait le plus bas total de sa carrière, selon Hoops Rumors.\nSan Antonio, meilleur bilan de la ligue (20-5) et sur trois victoires de suite selon ESPN, a aussi perdu Dylan Harper sur une blessure à la cheville droite au premier quart-temps de cette même demi-finale. Stephon Castle s'est dit confiant pour son coéquipier, selon le San Antonio Express-News relayé par Hoops Rumors.\nTobias Harris, recruté l'été dernier et toujours pas aligné sous le maillot des Spurs à cause d'une élongation au mollet, s'entraîne pleinement et approcherait d'un retour.",
+    "analyse": "Sur le papier, l'absence de Johnson pèse moins qu'il y a un an : son adresse s'est effondrée à 3 points (23,4 %) et sa production a chuté de près de cinq points à temps de jeu égal. Il reste néanmoins un remplaçant expérimenté, sacré meilleur sixième homme il y a quelques mois.\nLa vraie inquiétude, pour la finale, concerne donc l'accumulation : si Harper n'était pas à 100 %, San Antonio devrait allonger les minutes de Carter Bryant et Harrison Barnes, cités par Hoops Rumors comme bénéficiaires possibles. Dans une finale sur un seul match, la profondeur du banc pourrait peser.",
+    "suite": "Finale de la NBA Cup contre Boston vendredi à 20h00 heure de l'Est au Hinkle Fieldhouse d'Indianapolis, soit samedi à 2h00 en France sur Prime Video. Le statut de Dylan Harper et un éventuel premier match de Tobias Harris sont les deux points à suivre d'ici là.",
+    "sources": [
+     {
+      "nom": "ESPN (Shams Charania)",
+      "url": "https://www.espn.com/nba/story/_/id/50742624/sources-spurs-keldon-johnson-weeks"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/spurs-keldon-johnson-hamstring-strain-to-miss-multiple-weeks.html"
+     },
+     {
+      "nom": "Basket USA",
+      "url": "https://basketusa.com/news/970947/keldon-johnson-sur-la-touche-pour-plusieurs-semaines"
+     },
+     {
+      "nom": "Hoops Rumors (Injury Notes)",
+      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-doncic-reaves-harper-ball-murray-konan-niederhauser.html"
+     },
+     {
+      "nom": "NBA.com (Starting 5)",
+      "url": "https://www.nba.com/news/starting-5-december-9-2026"
+     }
+    ]
+   },
+   "ajouteLe": "2026-12-10T22:34"
+  },
+  {
+   "id": "2026-12-10-infirmerie-jeudi-doncic-giannis-klay-murray",
+   "titre": "Reprise jeudi : Doncic forfait, Giannis et Klay incertains, Murray apte",
+   "resume": "Pour la reprise de 13 matchs dans la nuit de jeudi à vendredi, les Lakers se passent de Luka Doncic, touché au mollet droit. À Miami, Giannis Antetokounmpo et Klay Thompson sont incertains contre Cleveland, tandis que Jamal Murray ne figure plus sur le rapport des Nuggets.",
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "Los Angeles Lakers",
+    "Miami Heat",
+    "Denver Nuggets",
+    "Cleveland Cavaliers",
+    "Utah Jazz",
+    "Minnesota Timberwolves",
+    "LA Clippers"
+   ],
+   "joueurs": [
+    "Luka Doncic",
+    "Giannis Antetokounmpo",
+    "Klay Thompson",
+    "Jamal Murray",
+    "Austin Reaves",
+    "LaMelo Ball",
+    "Yanic Konan Niederhauser"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/injury-notes-doncic-reaves-harper-ball-murray-konan-niederhauser.html",
+   "date": "2026-12-10",
+   "fiche": {
+    "quoi": "Après une soirée de mercredi sans match, la NBA reprend jeudi avec 13 rencontres. Les Lakers ont décidé de laisser Luka Doncic au repos contre Utah, à cause d'une contusion au mollet droit, selon Hoops Rumors qui cite Dave McMenamin d'ESPN. Austin Reaves, gêné au talon gauche, est en revanche apte.\nÀ Miami, Giannis Antetokounmpo (douleur au gros orteil gauche) et Klay Thompson (entorse de la cheville gauche) sont incertains contre Cleveland, après un entraînement limité mercredi, selon Anthony Chiang du Miami Herald relayé par Hoops Rumors.\nJamal Murray, qui s'était tordu la cheville gauche dimanche, n'apparaît pas sur le rapport des Nuggets avant le déplacement à Golden State.",
+    "chiffres": [
+     "Doncic : 27 points, 10 rebonds et 8 passes en 37 minutes dimanche à Oklahoma City, malgré le coup reçu",
+     "Murray : 26,1 points de moyenne en 20 matchs, record en carrière",
+     "LaMelo Ball : 6e match de suite manqué (entorse de la cheville gauche)",
+     "13 matchs au programme jeudi"
+    ],
+    "contexte": "Doncic a été touché en première mi-temps dimanche à Oklahoma City, est resté sur le terrain et n'a participé ni à l'entraînement de mardi ni à celui de mercredi. JJ Redick assure que son état s'améliore. Côté Clippers, Yanic Konan Niederhauser, absent depuis le 27 novembre (orteil droit), est incertain contre Houston. À Minnesota, LaMelo Ball manque un sixième match de suite pour le déplacement à Sacramento.",
+    "analyse": "Pour les Lakers, la prudence est logique : selon Hoops Rumors, l'équipe ne rejoue ensuite que lundi contre New Orleans, ce qui offre à Doncic une vraie coupure plutôt qu'un retour précipité.\nÀ Miami, la double incertitude Antetokounmpo-Thompson prive potentiellement Erik Spoelstra de deux titulaires contre Cleveland. Denver, à l'inverse, récupère un Murray qui tourne à un record personnel de 26,1 points au moment de défier Golden State.",
+    "suite": "Heat-Cavaliers est diffusé vendredi à 1h30 sur beIN SPORTS 1. Les Lakers rejouent lundi contre New Orleans.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors (Injury Notes)",
+      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-doncic-reaves-harper-ball-murray-konan-niederhauser.html"
+     },
+     {
+      "nom": "Hoops Rumors (Southeast Notes)",
+      "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-caporn-ayton-sarr-banchero-giannis-thompson.html"
+     },
+     {
+      "nom": "NBA.com (Starting 5)",
+      "url": "https://www.nba.com/news/starting-5-december-9-2026"
+     },
+     {
+      "nom": "La Team Basket (programme TV)",
+      "url": "https://www.lateambasket.com/programme-tv"
+     }
+    ]
+   },
+   "ajouteLe": "2026-12-10T22:34"
+  },
+  {
+   "id": "2026-12-10-beringer-genou-gauche-incertain-kings",
+   "titre": "Joan Beringer incertain avant Sacramento, gêné au genou gauche",
+   "resume": "Le pivot français des Timberwolves fait son apparition sur le rapport des blessures de Minnesota avec une douleur au genou gauche. Il est incertain pour le déplacement à Sacramento.",
+   "categories": [
+    "francais",
+    "blessures"
+   ],
+   "equipes": [
+    "Minnesota Timberwolves",
+    "Sacramento Kings"
+   ],
+   "joueurs": [
+    "Joan Beringer",
+    "Terrence Shannon Jr.",
+    "LaMelo Ball"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/injury-notes-doncic-reaves-harper-ball-murray-konan-niederhauser.html",
+   "date": "2026-12-10",
+   "fiche": {
+    "quoi": "Joan Beringer est incertain pour le match de jeudi à Sacramento, à cause d'une douleur au genou gauche, selon Hoops Rumors. Le pivot français vient d'apparaître sur le rapport des blessures des Timberwolves, en même temps que Terrence Shannon Jr., lui aussi incertain (contusion au genou gauche).",
+    "chiffres": [
+     "Coup d'envoi jeudi à 22h00 heure de l'Est, vendredi 4h00 en France",
+     "LaMelo Ball manque un 6e match de suite"
+    ],
+    "contexte": "Minnesota est déjà privé de LaMelo Ball, absent pour un sixième match d'affilée avec une entorse de la cheville gauche, selon Jon Krawczynski de The Athletic relayé par Hoops Rumors.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors (Injury Notes)",
+      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-doncic-reaves-harper-ball-murray-konan-niederhauser.html"
+     },
+     {
+      "nom": "NBA.com (programme du 10 décembre)",
+      "url": "https://www.nba.com/games?date=2026-12-10"
+     }
+    ]
+   },
+   "ajouteLe": "2026-12-10T22:34"
+  },
+  {
+   "id": "2026-12-10-grizzlies-isaiah-stewart-amende-60000-brothers",
+   "titre": "Isaiah Stewart sanctionné de 60 000 dollars après son expulsion en demi-finale",
+   "resume": "La NBA a infligé une amende de 60 000 dollars à l'intérieur de Memphis pour son comportement envers un arbitre lors de la demi-finale de la NBA Cup perdue contre San Antonio. La ligue a tenu compte de ses antécédents.",
+   "categories": [
+    "coulisses",
+    "matchs"
+   ],
+   "equipes": [
+    "Memphis Grizzlies",
+    "San Antonio Spurs"
+   ],
+   "joueurs": [
+    "Isaiah Stewart",
+    "Stephon Castle"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/grizzlies-isaiah-stewart-fined-60k-by-nba.html",
+   "date": "2026-12-10",
+   "fiche": {
+    "quoi": "La NBA a annoncé par communiqué une amende de 60 000 dollars contre Isaiah Stewart, pour un comportement inapproprié envers un arbitre. Mardi, en demi-finale de la NBA Cup, l'intérieur des Grizzlies avait écopé d'une faute flagrante pour avoir envoyé Stephon Castle au sol, puis d'une faute technique synonyme d'expulsion, sifflée par Tony Brothers.\nSelon Hoops Rumors, Stewart s'est ensuite brièvement dirigé vers l'arbitre en criant. Après le match, Brothers a expliqué que la technique sanctionnait des gestes et des propos mettant en cause l'intégrité du trio arbitral, selon Drew Hill (The Memphian), cité par Hoops Rumors.",
+    "chiffres": [
+     "60 000 dollars d'amende",
+     "7 matchs de suspension en février 2026, à l'époque des Pistons",
+     "Défaite de Memphis 109-91 en demi-finale"
+    ],
+    "contexte": "La ligue a pris en compte le passé disciplinaire du joueur de 25 ans, suspendu sept matchs en février dernier pour être sorti du banc lors d'une bagarre avec des joueurs des Hornets, quand il jouait à Detroit.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/grizzlies-isaiah-stewart-fined-60k-by-nba.html"
+     },
+     {
+      "nom": "NBA.com (Starting 5)",
+      "url": "https://www.nba.com/news/starting-5-december-9-2026"
+     }
+    ]
+   },
+   "ajouteLe": "2026-12-10T22:34"
+  },
+  {
+   "id": "2026-12-10-pacers-vendeurs-jarace-walker-siakam",
+   "titre": "Indiana 9-14 : les Pacers se donnent quelques semaines avant de vendre",
+   "resume": "Selon Sam Amick de The Athletic, les Pacers écoutent les offres pour Jarace Walker et pourraient devenir vendeurs à l'approche de la date limite s'ils ne se jugent pas candidats au titre de l'Est. Pascal Siakam intéresserait alors beaucoup de monde.",
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Indiana Pacers"
+   ],
+   "joueurs": [
+    "Jarace Walker",
+    "Pascal Siakam",
+    "Tyrese Haliburton",
+    "Andrew Nembhard",
+    "Ivica Zubac",
+    "Obi Toppin"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/amicks-latest-pacers-divincenzo-black-clippers.html",
+   "date": "2026-12-10",
+   "fiche": {
+    "quoi": "Les Pacers seraient ouverts aux propositions pour Jarace Walker, ancien 8e choix de draft en dernière année de contrat rookie, selon Sam Amick de The Athletic (article réservé aux abonnés), relayé par Hoops Rumors. Son contrat de 8,5 millions de dollars, qui expire en fin de saison, permettrait à Indiana de repasser sous la luxury tax.\nToujours selon Amick, la direction va examiner l'effectif dans les prochaines semaines : si l'équipe ne ressemble pas à un vrai prétendant à l'Est, elle basculerait probablement dans le camp des vendeurs avant la date limite. Pascal Siakam serait alors très recherché par les équipes en quête d'un intérieur.",
+    "chiffres": [
+     "9 victoires, 14 défaites, 10e de l'Est",
+     "Haliburton : 6 matchs joués cette saison",
+     "Sans lui : 12 défaites en 17 matchs",
+     "Siakam : 22,7 points en 22 matchs, 52,3 millions de dollars la saison prochaine",
+     "Walker : contrat de 8,5 millions qui expire"
+    ],
+    "contexte": "Tyrese Haliburton s'est de nouveau blessé après une saison blanche, et Indiana a perdu 12 de ses 17 matchs sans lui, selon Basket USA. Siakam, 32 ans, est sous contrat jusqu'en 2028 ; des discussions de prolongation ont eu lieu avant la saison sans jamais approcher d'un accord, selon les sources d'Amick. Andrew Nembhard, Ivica Zubac et Obi Toppin ont eux aussi un contrat qui court jusqu'à l'été 2028. L'équipe est au-dessus de la luxury tax et veut repasser dessous.",
+    "analyse": "Le cas Walker ressemble à une première étape logique : un contrat qui expire, un joueur encore jeune, et une économie fiscale immédiate. C'est le genre de mouvement qu'une équipe peut faire sans renoncer à la saison.\nLe vrai tournant viendrait d'un départ de Siakam. À 9-14, avec un Haliburton qui a très peu joué, Indiana n'a plus beaucoup de marge pour démontrer qu'il appartient au haut de l'Est, et la valeur d'un ailier fort de 32 ans ne montera pas d'ici l'été.",
+    "suite": "Date limite des échanges le 11 février 2027. Les prochaines semaines, et l'état de Haliburton, diront dans quel camp se rangent les Pacers.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors (Amick's Latest)",
+      "url": "https://www.hoopsrumors.com/2026/12/amicks-latest-pacers-divincenzo-black-clippers.html"
+     },
+     {
+      "nom": "Basket USA",
+      "url": "https://www.basketusa.com/news/970918/les-pacers-a-la-croisee-des-chemins/"
+     }
+    ]
+   },
+   "ajouteLe": "2026-12-10T22:34"
+  },
+  {
+   "id": "2026-12-10-hornets-naz-reid-kings-interet-sabonis",
+   "titre": "Naz Reid : les Kings intéressés, l'idée d'un montage avec Sabonis refait surface",
+   "resume": "Selon Sam Amick de The Athletic, Naz Reid devrait très probablement changer d'équipe avant la date limite, et Sacramento aurait de l'intérêt. Brett Siegel de ClutchPoints dément en revanche qu'il ait demandé son transfert.",
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Charlotte Hornets",
+    "Sacramento Kings"
+   ],
+   "joueurs": [
+    "Naz Reid",
+    "Domantas Sabonis"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/hornets-reid-considered-trade-candidate-kings-have-interest.html",
+   "date": "2026-12-10",
+   "fiche": {
+    "quoi": "Naz Reid serait largement attendu sur le départ avant la date limite de février, selon Sam Amick de The Athletic, relayé par Hoops Rumors. Les Kings auraient un certain intérêt et seraient prêts à rouvrir les discussions autour de Domantas Sabonis en incluant Reid dans l'opération. On ignore si Charlotte s'intéresse encore à Sabonis.\nBrett Siegel de ClutchPoints affirme de son côté qu'une information selon laquelle Reid aurait demandé à être échangé est inexacte.",
+    "chiffres": [
+     "Contrat de 5 ans et 125 millions signé en 2025",
+     "23,3 millions cette saison, 80,2 millions sur 3 ans encore dus",
+     "18,0 points, 8,2 rebonds en 32,4 minutes, records en carrière",
+     "38,3 % au tir, plus bas de sa carrière",
+     "Charlotte : 5-16"
+    ],
+    "contexte": "Selon Hoops Rumors, Sacramento et Charlotte avaient déjà parlé de Sabonis à l'intersaison, mais les Hornets rechignaient à céder le premier tour de draft réclamé par les Kings. Reid, 27 ans, meilleur sixième homme 2024, est devenu titulaire à Charlotte et y signe ses meilleures moyennes, avec une adresse en baisse. Son contrat comprend une option joueur de 28,4 millions pour 2029-30.",
+    "analyse": "L'évolution est nette par rapport aux précédents échos : on ne parle plus seulement d'une attente croissante, mais d'un départ largement anticipé par un insider de premier plan, avec un acheteur nommé.\nLe contrat reste l'obstacle principal : un échange suppose un partenaire prêt à absorber trois saisons de plus. Les Kings, qui avaient déjà discuté de Sabonis avec Charlotte à l'intersaison, font un candidat cohérent, à condition que la question du choix de draft soit réglée.",
+    "suite": "La date limite des échanges est fixée au 11 février 2027 ; d'ici là, la piste Sabonis dira si Sacramento passe de l'intérêt à l'offre.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/hornets-reid-considered-trade-candidate-kings-have-interest.html"
+     }
+    ]
+   },
+   "ajouteLe": "2026-12-10T22:34"
+  },
+  {
+   "id": "2026-12-10-knicks-brunson-floater-poignet",
+   "titre": "Jalen Brunson, le floater en panne",
+   "resume": "Opéré du poignet gauche cet été, le meneur des Knicks ne réussit plus que 37 % de ses floaters, contre 49 % la saison dernière, selon Basket USA. Il endosse une grande part de la mauvaise série new-yorkaise.",
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "New York Knicks"
+   ],
+   "joueurs": [
+    "Jalen Brunson",
+    "Josh Hart",
+    "Mikal Bridges"
+   ],
+   "source": "Basket USA",
+   "langue": "fr",
+   "url": "https://basketusa.com/news/970768/le-floater-symbole-des-difficultes-actuelles-de-jalen-brunson",
+   "date": "2026-12-10",
+   "fiche": {
+    "quoi": "Jalen Brunson rate beaucoup plus ses floaters cette saison : 37 % de réussite dans la raquette hors de la zone restrictive, contre 49 % la saison passée, selon Basket USA. Son adresse à deux points est tombée à 46 %, loin des plus de 50 % habituels.\nLe meneur, opéré cet été du poignet gauche, celui avec lequel il tire, estime qu'il précipite sans doute sa mécanique et assure qu'il va retrouver son niveau. Il juge aussi qu'une bonne part de la série de défaites des Knicks lui revient.",
+    "chiffres": [
+     "37 % sur les floaters, contre 49 % en 2025-26",
+     "46 % à deux points",
+     "25,8 points, 6,0 passes en 34,9 minutes sur 23 matchs",
+     "43,3 % au tir, 37,4 % à 3 points"
+    ],
+    "contexte": "Champion en juin et MVP des Finales face aux Spurs, Brunson n'a pas pu tirer pendant plusieurs semaines après son opération. Il vient d'être désigné athlète de l'année 2026 par le magazine TIME. Les Knicks ont perdu 115-112 dimanche contre Washington, premier succès d'Adam Caporn comme entraîneur intérimaire des Wizards, et Basket USA note que Josh Hart et Mikal Bridges sont eux aussi en difficulté au tir.",
+    "analyse": "Le floater permet de finir au-dessus des intérieurs sans aller jusqu'au cercle. Quand ce tir ne rentre plus, la défense peut resserrer la raquette et attendre qu'il ressorte le ballon.\nSa production reste élevée, mais l'efficacité baisse précisément sur le tir qui structure l'attaque new-yorkaise. Tant que ses partenaires extérieurs ne punissent pas les aides, les Knicks dépendront de la récupération de son poignet.",
+    "suite": "Les Knicks affrontent Charlotte jeudi. Chaque sortie dira si les réglages de Brunson portent leurs fruits.",
+    "sources": [
+     {
+      "nom": "Basket USA",
+      "url": "https://basketusa.com/news/970768/le-floater-symbole-des-difficultes-actuelles-de-jalen-brunson"
+     },
+     {
+      "nom": "Hoops Rumors (Southeast Notes)",
+      "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-caporn-ayton-sarr-banchero-giannis-thompson.html"
+     },
+     {
+      "nom": "NBA.com (Starting 5)",
+      "url": "https://www.nba.com/news/starting-5-december-9-2026"
+     }
+    ]
+   },
+   "ajouteLe": "2026-12-10T22:34"
+  },
   {
    "id": "2026-12-10-expansion-comite-recommande-walton-laurie-las-vegas",
    "titre": "Expansion : le comité de la NBA recommanderait le dossier Walton Laurie pour Las Vegas",
@@ -321,7 +660,6 @@
    "langue": "fr",
    "url": "https://www.espn.com/nba/story/_/id/50729150/victor-wembanyama-spurs-steamroll-grizzlies-reach-nba-cup-final",
    "date": "2026-12-09",
-   "une": true,
    "ajouteLe": "2026-12-10T20:27"
   },
   {
@@ -6652,11 +6990,16 @@
  ],
  "diffuseurs": {
   "2026-12-10|Miami Heat": "beIN SPORTS 1",
+  "2026-12-11|Boston Celtics": "Prime Video",
+  "2026-12-11|San Antonio Spurs": "Prime Video",
   "2026-12-12|Miami Heat": "beIN SPORTS 1",
   "2026-12-13|Chicago Bulls": "beIN SPORTS 3",
   "2026-12-13|Oklahoma City Thunder": "Prime Video",
   "2026-12-13|San Antonio Spurs": "beIN SPORTS 3",
   "2026-12-14|Orlando Magic": "beIN SPORTS 1",
+  "2026-12-15|Cleveland Cavaliers": "beIN SPORTS 1",
+  "2026-12-16|Boston Celtics": "beIN SPORTS 1",
+  "2026-12-16|Minnesota Timberwolves": "beIN SPORTS 2",
   "2026-12-18|Miami Heat": "Prime Video",
   "2026-12-23|Los Angeles Lakers": "Prime Video",
   "2026-12-23|Philadelphia 76ers": "Prime Video",
@@ -6715,10 +7058,6 @@
   "2027-04-08|Miami Heat": "Prime Video",
   "2027-04-08|Oklahoma City Thunder": "Prime Video",
   "2027-04-09|New York Knicks": "Prime Video",
-  "2027-04-09|San Antonio Spurs": "Prime Video",
-  "2026-12-11|San Antonio Spurs": "Prime Video",
-  "2026-12-11|Boston Celtics": "Prime Video",
-  "2026-12-16|Boston Celtics": "beIN SPORTS 1",
-  "2026-12-16|Minnesota Timberwolves": "beIN SPORTS 2"
+  "2027-04-09|San Antonio Spurs": "Prime Video"
  }
 }
