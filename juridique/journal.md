@@ -304,3 +304,16 @@ Point 3 (NBA.com), confirmé : NON pour une base de stats.
 - §9 (i) et (ii) : même pour un usage ponctuel, mention bien visible de NBA.com, et seulement pour de l'information d'actualité légitime ou un usage privé non commercial. §9 (vi) : aucun récit action par action d'un match.
 - Flux cdn.nba.com : mêmes données, mêmes conditions. Les stats actuelles du site ne viennent pas de NBA.com (programme scripts/stats.py) : §9 ne les vise pas.
 Points 2 et 4 : inchangés.
+
+## 2026-12-10 23:17
+relu jusqu'à : 2026-12-10T22:34
+
+Passage programmé, juste après la relance de 23h10. Aucun nouveau texte depuis 22h34 (artifact à la version 1796939998-51a4, publiée par le vérificateur). Seule différence avec ma version de 23h10 : la fiche Naz Reid retouchée par le vérificateur, relue (1 texte). veille/file.json (maj 21:55) et pilotage/consignes.md : inchangés depuis le contrôle de 23h10, rien à signaler. Rozier et Porzingis : rien de nouveau.
+
+Correction :
+- 2026-12-10-hornets-naz-reid-kings-interet-sabonis : le résumé, modifié par le vérificateur, présentait la rumeur à l'indicatif (« Naz Reid est largement attendu sur le départ ») → remis au conditionnel (« serait »), attribution à Sam Amick conservée (charte §3, rumeurs).
+Retraits : aucun. Vidéos : inchangées (2 entrées Prime Video Sport France, déjà contrôlées), aucune retirée.
+Publication : data.json republié (version 1796940887-2cb0).
+Blocage : aucun changement (veille et publication non bloquées ; sujets Porzingis et Rozier maintenus).
+Consignes du chef de projet appliquées : Rozier et Porzingis contrôlés ; économie de recherches (aucune page ouverte, rien de nouveau à comparer). Aucune consigne écartée.
+Lectures refusées : aucune (aucune page ouverte).
