@@ -230,5 +230,5 @@ Retraits : aucun. Vidéos retirées : aucune (UjYpLc5vL_0 « 🏀 HAWKS vs CELTI
 
 Veille : rien à corriger (aucune phrase recopiée, aucun texte de plus de 10 mots entre guillemets, aucune source interdite, rien sur Rozier, Porzingis seulement dans des rumeurs d'échange, rien sur la vie privée). pilotage/consignes.md : rien à signaler.
 Blocage : aucun changement (veille et publication non bloquées ; sujets Porzingis et Rozier maintenus).
-Consignes du chef de projet appliquées : publication du 8 à 22h35 relue ; Rozier et Porzingis contrôlés dans data.json et veille/file.json ; extraits de preuves.json non recontrôlés en détail (aucun nouvel extrait juridiquement sensible signalé) ; Playground : sans objet. Aucune consigne écartée.
+Consignes du chef de projet appliquées : publication du 8 à 22h35 relue ; Rozier et Porzingis contrôlés dans data.json et veille/file.json ; extraits de verif/preuves.json contrôlés (aucun de plus de 10 mots) ; Playground : sans objet. Aucune consigne écartée.
 Lectures refusées : youtube.com/watch?v=UjYpLc5vL_0 (limite de débit du service de lecture) et ?v=UO-7t8s7Ls0 (erreur du site). Une lecture refusée ne justifie pas un retrait.
