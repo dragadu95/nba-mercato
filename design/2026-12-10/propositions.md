@@ -78,3 +78,11 @@ Maquette : `2026-12-10-p7-playground-simple.html`. Un seul parcours : choisir un
 **Vérifié** : aucune erreur JS, pas de débordement à 390, 1280 px ; Mes joueurs et lecture (iframe youtube-nocookie) fonctionnent ; vidéos de Wembanyama issues de `videos/recentes.json` (chaînes autorisées).
 **Non disponible** : vidéo d'Edwards (vérification oEmbed possible seulement depuis le site public), photo d'Edwards, zones de tir, rangs, catégories d'actions.
 **À valider par le juriste** : nom « NBA Playground », chiffres isolés d'Edwards (ESPN, Yahoo Sports, Spotrac), photos Commons, date de découverte en navigateur.
+
+## p8 · NBA Playground par actions + joueurs proches (retour de Frédéric)
+
+Maquette : `2026-12-10-p8-playground-actions.html`. Étape 1 : choisir une action (Dunks, Contres, Passes, Rebonds, Intercept., Clutch, Crossover, Tirs) ; étape 2 : joueurs ayant un clip dans cette action ; fiche avec « Joueurs proches » = autres joueurs de la même action. Classement par action établi par NBA Mercato d'après les titres (formule imposée par le juriste), sans statistique.
+
+**Vérifié** : pas d'erreur JS, pas de débordement à 390 et 1280 px ; filtrage par action, lecture au clic, Mes joueurs.
+**Non disponible** : similarité chiffrée de profil (aucune base de stats autorisée) ; seulement 3 clips rangés aujourd'hui (Dunks Giannis, Contres Wembanyama, Tirs Tatum) ; Edwards dans Dunks seulement si la vérification oEmbed en direct passe.
+**À valider par le juriste** : liste fermée de clips choisis un à un (chaînes autorisées, vérification nocturne), nom « NBA Playground ».

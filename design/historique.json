@@ -97,6 +97,12 @@
           "titre": "NBA Playground simple : un joueur, une vidéo, un bouton",
           "statut": "proposée",
           "retour": "Frédéric : l'interface n'était pas assez pensée pour l'utilisateur ; v3 = parcours unique choisir / regarder / suivre, juridique rangé dans « À propos »."
+        },
+        {
+          "id": "p8-playground-actions",
+          "titre": "NBA Playground par actions + joueurs proches",
+          "statut": "proposée",
+          "retour": "Frédéric : le but est de choisir par actions et d'avoir des joueurs similaires ; v4 = action d'abord, joueurs proches = même action (sans stats)."
         }
       ]
     }
