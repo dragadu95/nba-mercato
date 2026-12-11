@@ -85,6 +85,12 @@
      "titre": "NBA Playground v2 : le look de ta maquette",
      "statut": "proposée",
      "retour": ""
+    },
+    {
+     "id": "p6-playground-test",
+     "titre": "NBA Playground : banc d'essai vidéo (test concret)",
+     "statut": "proposée",
+     "retour": ""
     }
    ]
   }
