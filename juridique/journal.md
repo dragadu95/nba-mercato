@@ -369,3 +369,21 @@ Conditions :
 - Point 4 ci-dessus (Google Fonts) pour la page actuelle : à proposer à Frédéric.
 
 Consignes du chef de projet appliquées : avis sur la maquette Edwards (ci-dessus) ; Rozier et Porzingis contrôlés dans data.json et veille/file.json ; économie de recherches (pas de recherche en double). Aucune consigne écartée.
+
+## 2026-12-11 23:30 (Paris)
+relu jusqu'à : 2026-12-11T22:37
+
+Passage programmé. Artifact à la version 1797026416-dfd2 (publication de 22h37), republié en 1797027567-80b6 après mes corrections.
+10 textes relus (3 mercato/rumeurs avec fiche, 1 fiche blessure, 6 matchs/rumeurs) : Davis-Herro-Randle-Powell (ESPN via Hoops Rumors, à la une), Kawhi Leonard G League, Pacers (Charania), Warriors-Nuggets, Raptors-Bucks, Rockets-Clippers, Wizards-Pacers, Thunder-Suns, Jazz (Laddha), Kings-Randle (Scotto).
+- Reprise de forme : pages comparées (attaque, plan, phrases clés) : Hoops Rumors (Davis, Kings-Randle, Jazz), ESPN (Leonard), Basket USA (Warriors-Nuggets). Plans et phrases différents, faits seulement ; aucun contenu payant. Pas de reprise massive.
+- Corrections (data.json) :
+  - 2026-12-11-mercato-espn-dirigeants-davis-herro-randle-powell : citation traduite d'un dirigeant anonyme (« paquet de seconds tours ») remplacée par une paraphrase ; phrase « plusieurs informations indiquent qu'il compte refuser son option » non retrouvée dans la page Hoops Rumors, remplacée par ce que la page dit (dirigeant de l'Ouest cité par ESPN) ; prédiction « seront vendeurs » attribuée à Windhorst et mise en « compteront parmi ».
+  - 2026-12-11-kings-interet-julius-randle-sabonis-nets : titre mis au conditionnel (« serait intéressé »).
+  - 2026-12-11-pacers-marche-arriere-walker-sheppard-quenton-jackson : titre mis au conditionnel (« chercherait »).
+- Point d'attention (non corrigé, non juridique) : la fiche Leonard prête à Michael Grange (Sportsnet) des « séances avec contacts » et à Barrett 17 points en 22 minutes, absents de l'article ESPN ; ils sont attribués à Hoops Rumors/AP, pages non rouvertes par moi : à vérifier par le vérificateur.
+- Citations : aucune autre à signaler. Vie privée, paris, diffamation : rien. Sujets interdits : rien sur Rozier ; Porzingis seulement en rumeurs d'échange attribuées dans veille/file.json.
+- Vidéo AfqLC9o9fWY (NBA Extra - beIN SPORTS France) : la recherche YouTube renvoie bien la page watch avec un titre de résumé Cavaliers-Heat ; l'ouverture de la page a échoué (limite de débit du service de lecture). Vidéo laissée, aucun problème constaté.
+- veille/file.json (maj 2026-12-11T22:20) et pilotage/consignes.md : rien à changer.
+Blocage : aucun changement.
+Lectures refusées : page YouTube (limite de débit).
+Consignes du chef de projet appliquées : rumeurs au degré exact de la source (titres remis au conditionnel), Rozier et Porzingis contrôlés, pas de recherche en double. Aucune écartée.
