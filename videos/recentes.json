@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-11T21:28Z",
+ "maj": "2026-12-11T22:29Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,14 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "cbgZoe02qqY",
+   "titre": "Résumé : PANATHINAIKOS - OLYMPIACOS, CHOC entre les MEILLEURES ÉQUIPES d'EUROPE !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-11T21:29:18+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=cbgZoe02qqY"
+  },
   {
    "youtubeId": "ELzpyquxre0",
    "titre": "🇫🇷🏆 2026, l'année de tous les exploits pour Gabby Williams !",
@@ -260,14 +268,6 @@
     "San Antonio Spurs"
    ],
    "url": "https://www.youtube.com/watch?v=UO-7t8s7Ls0"
-  },
-  {
-   "youtubeId": "eZfNPDEx73c",
-   "titre": "REPLAY - NBA Extra (08/12) : CURRY est BEAUCOUP TROP FORT, le GRAND SOIR de SCOTTIE BARNES",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-08T14:17:14+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=eZfNPDEx73c"
   }
  ]
 }
