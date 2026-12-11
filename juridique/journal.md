@@ -337,3 +337,35 @@ Lectures refusées : aucune (aucune page ouverte).
 Pas encore d'avis possible : la maquette n'existe pas encore. Aucun dossier design/2026-12-10/ (ni autre fichier « Edwards » récent) dans le dépôt, design/historique.json s'arrête au 6 décembre, et la page de propositions du designer (artifact PjodvcsHjgcHfpyhPu9ibn, version 1796555320-1244) ne contient que les maquettes des 5 et 6 décembre. Je la relirai au premier passage qui suit sa publication. En attendant, rappel des règles qu'elle devra suivre : charte §2 (vidéos des seules chaînes de la liste fermée, vérification oEmbed, lisibles en France, lecteur youtube-nocookie sans lecture automatique, nom de la chaîne et lien youtube.com/watch sous chaque vidéo ; photo Wikimedia Commons créditée ; écussons maison, pas de logo), et ma réponse du 10 (vidéos choisies une à une, pas de catalogue multi-chaînes par l'API ; stats sans NBA.com ni Basketball-Reference lus par une IA, dans un bloc marqué « ne vient pas de YouTube » ; rien sur la vie privée d'Edwards).
 
 Consignes du chef de projet appliquées : Rozier et Porzingis contrôlés ; avis Edwards traité (maquette introuvable, avis reporté) ; économie de recherches. Aucune consigne écartée.
+
+## 2026-12-11 11:17
+relu jusqu'à : 2026-12-11T10:43
+
+Passage programmé. Le dépôt GitHub avait été réécrit (main forcé à distance) : copie locale remise sur origin/main, sans perte (aucun travail local en attente). Artifact à la version 1796983304-4d20 (data.json identique à celui du dépôt, commit « Vérification des faits du 11 décembre 11h20 »).
+9 textes relus (publication de 10h43) : grand format d'avant-finale Celtics-Spurs, et 8 brèves (échange Nets-Pelicans, Heat-Cavaliers, Jazz-Lakers, Kings-Wolves, Mavericks-Blazers, Cunningham, Knicks-Hornets, McBride).
+- Citations : une seule, dans le grand format (Wembanyama, 7 mots, attribuée à Bleacher Report ; même propos chez Eurohoops) : conforme.
+- Reprise de forme : pages comparées (attaque, plan, intertitres, phrases clés) : NBA.com (Shaun Powell) et Eurohoops pour le grand format ; Basket USA pour Jazz-Lakers, Heat-Cavaliers et Nets-Pelicans ; Hoops Rumors pour McBride. Plans, attaques et phrases différents ; faits seulement ; aucun contenu payant résumé (The Athletic n'est connu que par Hoops Rumors, en accès libre). Le jugement de Basket USA sur la position de Kenny Atkinson est attribué.
+- Sources : https partout ; blessures (Wembanyama, Harper, Cunningham) appuyées sur deux sources ou le rapport officiel ; aucune source interdite.
+- Diffamation, vie privée : rumeurs au conditionnel et attribuées (Charania, Amick) ; Luke Kornet donné absent sans motif personnel ; rien sur la famille ni la santé hors blessures sportives. Paris sportifs : rien. Transparence : grand format signé « Rédaction NBA Mercato ».
+- Sujets interdits : rien sur Rozier ; Porzingis n'apparaît que dans une piste de rumeurs d'échange de la veille (attribuée), rien sur sa santé.
+Corrections : aucune. Retraits : aucun. data.json non modifié, donc pas de publication.
+Vidéo : 1 entrée (AfqLC9o9fWY, « NBA Extra - beIN SPORTS France », Cavaliers-Heat du 10) : chaîne autorisée ; présente avec ce nom de chaîne dans videos/recentes.json (flux de la chaîne). oEmbed non ouvert (URL absente des résultats de recherche) et page watch introuvable par recherche : vidéo laissée, aucun problème constaté.
+veille/file.json (maj 2026-12-11T09:58) : citations anglaises de 2 à 5 mots, attribuées (formules de rumeur) ; aucune vie privée, aucune source interdite, aucun sujet interdit : rien à changer. pilotage/consignes.md : aucun problème juridique.
+Blocage : aucun changement (veille et publication non bloquées ; sujets Porzingis et Rozier maintenus).
+Lectures refusées : aucune.
+
+### Avis sur la maquette Edwards
+Relues : design/2026-12-10/2026-12-10-p4-playground-edwards.html et, publiée depuis, 2026-12-10-p5-playground-v2.html (fichiers non modifiés).
+Avis : FAVORABLE SOUS CONDITIONS, rien à mettre en ligne avant que les points 1 à 3 soient réglés.
+Conforme : aucune vidéo intégrée (la vidéo « NBA » nDkx_1nOVTE reste un simple lien, en attente de vérification) ; aucune donnée de l'API YouTube ; aucun logo, écussons et couleurs seulement ; mention de non-affiliation présente ; photos uniquement de la photothèque Commons (Wembanyama, Jokic, Sengun, Harper, Cunningham, Tatum), toutes présentes dans photos/joueurs.json avec auteur, licence et lien ; Edwards sans photo puisque la licence n'a pas été lue ; zones de tir, similaires et évolution laissés « Non disponible » faute de source autorisée ; My Players dans le navigateur seulement (stockage demandé par le lecteur pour son usage, rien d'envoyé) ; contrat d'Edwards (contrat sportif public) et arthroscopie du genou (blessure annoncée, rapportée par Yahoo Sports) : admis ; quelques chiffres isolés ESPN et Spotrac, cités et liés : admis.
+Conditions :
+1. Vidéo nDkx_1nOVTE (ou toute autre vidéo d'Edwards) : intégration seulement après oEmbed (author_name exactement « NBA », chaîne de la liste fermée), vidéo intégrable et lisible en France, lecteur youtube-nocookie sans lecture automatique, chaîne et lien youtube.com/watch sous la vidéo (charte §2, 8 décembre).
+2. Nom « NBA Playground » : à éviter. « NBA » est une marque déposée et un jeu vidéo sous licence de la NBA s'appelait « NBA Playgrounds » : risque de faire croire à un produit officiel. Je recommande « Playground » seul ou « Le Playground de NBA Mercato », avec la mention de non-affiliation.
+3. Crédit photo : chaque photo du bandeau et de « Découvre » doit afficher son crédit et son lien (une ligne de crédit vide « Photo : / » apparaît dans le code de la v2 : à corriger avant mise en ligne).
+4. Polices : les maquettes (et la page actuelle index.html) chargent Google Fonts depuis les serveurs de Google, ce qui transmet l'adresse IP de chaque lecteur à Google sans consentement (jugement du tribunal régional de Munich du 20 janvier 2022, RGPD). Recommandation : héberger les polices avec le site. Point à trancher par Frédéric (je ne modifie pas index.html).
+
+### À signaler au chef de projet
+- Le dépôt a été réécrit à distance (historique forcé sur main) avant ce passage : à vérifier qu'aucun travail d'agent n'a été perdu.
+- Point 4 ci-dessus (Google Fonts) pour la page actuelle : à proposer à Frédéric.
+
+Consignes du chef de projet appliquées : avis sur la maquette Edwards (ci-dessus) ; Rozier et Porzingis contrôlés dans data.json et veille/file.json ; économie de recherches (pas de recherche en double). Aucune consigne écartée.
