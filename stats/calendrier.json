@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-11T06:49",
+ "maj": "2026-12-11T11:54",
  "source": "Basketball-Reference (Sports Reference)",
  "note": "Heures de début en heure de Paris. Diffuseurs en France : voir le programme du site.",
  "jours": {
@@ -5237,12 +5237,13 @@
     "dateParis": "2026-12-11",
     "ext": "New York Knicks",
     "dom": "Charlotte Hornets",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 114,
+    "sDom": 103,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612100CHO.html",
+    "feuille": true,
+    "top": "Towns 33 pts, Reid 22 pts"
    },
    {
     "date": "2026-12-10",
@@ -5251,12 +5252,13 @@
     "dateParis": "2026-12-11",
     "ext": "Chicago Bulls",
     "dom": "Orlando Magic",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 106,
+    "sDom": 101,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612100ORL.html",
+    "feuille": true,
+    "top": "Giddey 18 pts, Porter 24 pts"
    },
    {
     "date": "2026-12-10",
@@ -5265,12 +5267,13 @@
     "dateParis": "2026-12-11",
     "ext": "Detroit Pistons",
     "dom": "Philadelphia 76ers",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 110,
+    "sDom": 93,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612100PHI.html",
+    "feuille": true,
+    "top": "Jenkins 20 pts, Maxey 19 pts"
    },
    {
     "date": "2026-12-10",
@@ -5279,12 +5282,13 @@
     "dateParis": "2026-12-11",
     "ext": "Indiana Pacers",
     "dom": "Washington Wizards",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 105,
+    "sDom": 106,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612100WAS.html",
+    "feuille": true,
+    "top": "Siakam 20 pts, Young 26 pts"
    },
    {
     "date": "2026-12-10",
@@ -5293,12 +5297,13 @@
     "dateParis": "2026-12-11",
     "ext": "New Orleans Pelicans",
     "dom": "Brooklyn Nets",
-    "sExt": null,
-    "sDom": null,
-    "prolongation": "",
+    "sExt": 116,
+    "sDom": 121,
+    "prolongation": "OT",
     "note": "",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612100BRK.html",
+    "feuille": true,
+    "top": "Williamson 31 pts, Randle 32 pts"
    },
    {
     "date": "2026-12-10",
@@ -5307,12 +5312,13 @@
     "dateParis": "2026-12-11",
     "ext": "Cleveland Cavaliers",
     "dom": "Miami Heat",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 89,
+    "sDom": 139,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612100MIA.html",
+    "feuille": true,
+    "top": "Mitchell 20 pts, Antetokounmpo 21 pts"
    },
    {
     "date": "2026-12-10",
@@ -5321,12 +5327,13 @@
     "dateParis": "2026-12-11",
     "ext": "Portland Trail Blazers",
     "dom": "Dallas Mavericks",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 95,
+    "sDom": 129,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612100DAL.html",
+    "feuille": true,
+    "top": "Avdija 27 pts, Flagg 25 pts"
    },
    {
     "date": "2026-12-10",
@@ -5335,12 +5342,13 @@
     "dateParis": "2026-12-11",
     "ext": "Toronto Raptors",
     "dom": "Milwaukee Bucks",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 130,
+    "sDom": 119,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612100MIL.html",
+    "feuille": true,
+    "top": "Barnes 27 pts, Herro 25 pts"
    },
    {
     "date": "2026-12-10",
@@ -5349,12 +5357,13 @@
     "dateParis": "2026-12-11",
     "ext": "Oklahoma City Thunder",
     "dom": "Phoenix Suns",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 123,
+    "sDom": 104,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612100PHO.html",
+    "feuille": true,
+    "top": "Gilgeous-Alexander 25 pts, Brooks 33 pts"
    },
    {
     "date": "2026-12-10",
@@ -5363,12 +5372,13 @@
     "dateParis": "2026-12-11",
     "ext": "Denver Nuggets",
     "dom": "Golden State Warriors",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 117,
+    "sDom": 142,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612100GSW.html",
+    "feuille": true,
+    "top": "Jokić 18 pts, Lendeborg 25 pts"
    },
    {
     "date": "2026-12-10",
@@ -5377,12 +5387,13 @@
     "dateParis": "2026-12-11",
     "ext": "Utah Jazz",
     "dom": "Los Angeles Lakers",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 120,
+    "sDom": 119,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612100LAL.html",
+    "feuille": true,
+    "top": "George 26 pts, Reaves 34 pts"
    },
    {
     "date": "2026-12-10",
@@ -5391,12 +5402,13 @@
     "dateParis": "2026-12-11",
     "ext": "Minnesota Timberwolves",
     "dom": "Sacramento Kings",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 106,
+    "sDom": 109,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612100SAC.html",
+    "feuille": true,
+    "top": "Dosunmu 21 pts, Acuff 29 pts"
    },
    {
     "date": "2026-12-10",
@@ -5405,12 +5417,13 @@
     "dateParis": "2026-12-11",
     "ext": "Houston Rockets",
     "dom": "LA Clippers",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 127,
+    "sDom": 113,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612100LAC.html",
+    "feuille": true,
+    "top": "Durant 33 pts, Garland 22 pts"
    }
   ],
   "2026-12-12": [
