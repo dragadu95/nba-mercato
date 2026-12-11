@@ -1,81 +1,183 @@
 {
- "maj": "2026-12-10T21:55",
+ "maj": "2026-12-11T09:58",
  "pistes": [
   {
-   "id": "2026-12-10-spurs-keldon-johnson-plusieurs-semaines",
+   "id": "2026-12-11-nets-pelicans-murphy-poole-porter",
    "type": "actu",
-   "titre": "Spurs : Keldon Johnson absent plusieurs semaines, forfait pour la finale de la Cup",
-   "resume": "L'ailier des Spurs, touché aux ischio-jambiers droits en demi-finale contre Memphis, est arrêté au moins quelques semaines selon Shams Charania (ESPN) et manquera la finale contre Boston.",
-   "importance": 4,
+   "titre": "Échange : Trey Murphy III et Jordan Poole aux Nets, Michael Porter Jr. aux Pelicans",
+   "resume": "Selon Shams Charania (ESPN), Brooklyn récupère Murphy et Poole contre Porter Jr., Terance Mann, deux premiers tours et deux seconds tours, quelques heures après un Nets-Pelicans.",
+   "importance": 5,
    "categories": [
-    "blessures",
-    "matchs"
+    "mercato"
    ],
    "equipes": [
-    "San Antonio Spurs",
-    "Boston Celtics"
+    "Brooklyn Nets",
+    "New Orleans Pelicans"
    ],
    "joueurs": [
-    "Keldon Johnson",
-    "Dylan Harper",
-    "Tobias Harris",
-    "Carter Bryant",
-    "Harrison Barnes"
+    "Trey Murphy III",
+    "Jordan Poole",
+    "Michael Porter Jr.",
+    "Terance Mann"
    ],
    "faits": [
-    "Élongation des ischio-jambiers droits, absence d'au moins quelques semaines, selon des sources de Shams Charania (ESPN)",
-    "Blessure survenue à 10:39 de la fin de la demi-finale gagnée 109-91 contre Memphis, sur un drive face à Zach Edey (ESPN)",
-    "Johnson manquera la finale de la NBA Cup vendredi contre les Celtics ; Basket USA évoque un possible retour seulement en 2027 (Basket USA)",
-    "Cette saison : 8,3 points, 5,2 rebonds, 44,4 % au tir et 23,4 % à 3 points en 25 matchs (ESPN, Hoops Rumors)",
-    "Meilleur sixième homme 2025-26 avec 13,2 points en 82 matchs (Hoops Rumors)",
-    "Tobias Harris (mollet) s'entraîne pleinement et serait proche d'un retour ; Carter Bryant et Harrison Barnes pourraient hériter de minutes (Hoops Rumors)",
-    "Spurs 20-5, Celtics 16-8 avant la finale (ESPN)"
+    "Annonce dans la nuit du 10 au 11 décembre (23h55 heure de New York) par Shams Charania, selon ses sources (ESPN)",
+    "Les Pelicans reçoivent Porter Jr., Mann, un 1er tour 2027 venu des Knicks protégé top 16 et le moins bon 1er tour 2029 parmi Suns, Rockets et Mavericks (ESPN)",
+    "Seconds tours envoyés à La Nouvelle-Orléans : 2027 via les Lakers et 2028 des Nets (ESPN)",
+    "Murphy est sous contrat jusqu'en 2028-29 (4 ans, 112 millions de dollars) et avait fait savoir qu'il préférait jouer ailleurs, selon les sources d'ESPN (ESPN)",
+    "Poole (4 ans, 140 millions) et Porter Jr. (5 ans, 179,3 millions) sont en dernière année et libres cet été ; Mann touche 15,5 millions cette saison et 16 la suivante (ESPN)",
+    "Le soir même, Brooklyn avait battu New Orleans 121-116 après prolongation ; Nets 8-15, Pelicans 7-18 (Basket USA)",
+    "Le 9 décembre, Marc Stein écrivait que les Pelicans ne cherchaient pas d'offres pour Murphy (Hoops Rumors)"
    ],
    "sources": [
     {
      "nom": "ESPN",
-     "url": "https://www.espn.com/nba/story/_/id/50742624/sources-spurs-keldon-johnson-weeks",
-     "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/spurs-keldon-johnson-hamstring-strain-to-miss-multiple-weeks.html",
+     "url": "https://www.espn.com/nba/story/_/id/50748959/sources-nets-acquiring-poole-murphy-pelicans-porter-two-1st-round-picks",
      "langue": "en"
     },
     {
      "nom": "Basket USA",
-     "url": "https://basketusa.com/news/970947/keldon-johnson-sur-la-touche-pour-plusieurs-semaines",
+     "url": "https://www.basketusa.com/news/971032/stats-highlights-dallas-ecrase-portland-les-kings-piegent-les-wolves/",
+     "langue": "fr"
+    },
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/steins-latest-lopez-j-smith-reid-pelicans-lively.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-11",
+   "vuLe": "2026-12-11T09:58"
+  },
+  {
+   "id": "2026-12-11-finale-cup-avant-match-celtics-spurs",
+   "type": "actu",
+   "titre": "Finale de la NBA Cup : les faits d'avant-match de Celtics-Spurs",
+   "resume": "Boston et San Antonio s'affrontent vendredi soir à Hinkle Fieldhouse (Indianapolis) ; Harper incertain, Keldon Johnson absent, première finale pour Boston, deuxième de suite pour les Spurs.",
+   "importance": 4,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Boston Celtics",
+    "San Antonio Spurs"
+   ],
+   "joueurs": [
+    "Victor Wembanyama",
+    "Jayson Tatum",
+    "Dylan Harper",
+    "Keldon Johnson",
+    "Mitchell Robinson"
+   ],
+   "faits": [
+    "Finale vendredi 11 décembre à 20h00 heure de New York (2h00 à Paris) à Hinkle Fieldhouse, la salle de Butler à Indianapolis, terrain neutre (Bleacher Report)",
+    "Demi-finales du 8 décembre : Boston bat Atlanta 111-97 (Tatum 33 points, 7 sur 11 à trois points), San Antonio bat Memphis 109-91 (Wembanyama 35 points, 14 rebonds) (Bleacher Report)",
+    "Les Spurs jouent leur deuxième finale de suite après celle perdue face aux Knicks en 2025 ; c'est la première finale de Boston (ClutchPoints, Bleacher Report)",
+    "Dylan Harper s'est tordu la cheville droite en demi-finale ; Stephon Castle le dit prêt pour la finale, selon Tom Orsborn (San Antonio Express-News) cité par Hoops Rumors (Hoops Rumors)",
+    "Le 28 novembre, San Antonio avait battu Boston 126-105 avec 40 points de Wembanyama (13 sur 23) (ClutchPoints)",
+    "Wembanyama a passé 30 points lors de ses quatre derniers matchs et de sept des huit derniers (ClutchPoints)",
+    "Mitchell Robinson revient d'une maladie et n'a pas retrouvé tout son souffle ; 15 rebonds et +26 en 21 minutes contre Atlanta (NBC Sports Boston)",
+    "Primes par joueur : 604 985 dollars pour les vainqueurs, 241 994 pour les finalistes ; Brad Stevens, ancien coach de Butler, retrouve Hinkle (Bleacher Report, NBC Sports Boston)"
+   ],
+   "sources": [
+    {
+     "nom": "Bleacher Report",
+     "url": "https://bleacherreport.com/articles/25543224-updated-nba-cup-bracket-championship-game-after-semifinal-results",
+     "langue": "en"
+    },
+    {
+     "nom": "ClutchPoints",
+     "url": "https://clutchpoints.com/nba/san-antonio-spurs/why-spurs-have-to-be-favorites-to-win-nba-cup-over-celtics",
+     "langue": "en"
+    },
+    {
+     "nom": "NBC Sports Boston",
+     "url": "https://www.nbcboston.com/nba/boston-celtics/mailbag-nba-cup-banner-spurs-mitchell-robinson/4061550/",
+     "langue": "en"
+    },
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/injury-notes-doncic-reaves-harper-ball-murray-konan-niederhauser.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-11",
+   "vuLe": "2026-12-11T09:58"
+  },
+  {
+   "id": "2026-12-11-heat-ecrase-cavaliers-50-points",
+   "type": "actu",
+   "titre": "Le Heat écrase Cleveland de 50 points (139-89), réunion de crise chez les Cavaliers",
+   "resume": "Miami a infligé une défaite de 50 points aux Cavaliers ; Kenny Atkinson a tenu une réunion dans le vestiaire et James Harden appelle à réagir.",
+   "importance": 4,
+   "categories": [
+    "matchs",
+    "coulisses"
+   ],
+   "equipes": [
+    "Miami Heat",
+    "Cleveland Cavaliers"
+   ],
+   "joueurs": [
+    "James Harden",
+    "Kenny Atkinson"
+   ],
+   "faits": [
+    "Score final : Heat 139, Cavaliers 89, jeudi 10 décembre (Basket USA)",
+    "Réunion de crise dans le vestiaire après le match, qui a retardé la conférence de presse d'Atkinson (Basket USA)",
+    "James Harden a appelé l'équipe à réagir, selon ESPN cité par Basket USA ; prochain match samedi contre les Warriors (Basket USA)",
+    "Basket USA juge la position d'Atkinson de plus en plus fragile après 24 matchs (Basket USA)"
+   ],
+   "sources": [
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/971061/humilies-a-miami-les-cavaliers-ont-ils-touche-le-fond/",
+     "langue": "fr"
+    },
+    {
+     "nom": "Basket USA (résultats)",
+     "url": "https://www.basketusa.com/news/971032/stats-highlights-dallas-ecrase-portland-les-kings-piegent-les-wolves/",
      "langue": "fr"
     }
    ],
    "payant": false,
-   "date": "2026-12-10",
-   "vuLe": "2026-12-10T21:55"
+   "date": "2026-12-11",
+   "vuLe": "2026-12-11T09:58"
   },
   {
-   "id": "2026-12-10-lakers-doncic-forfait-jazz-mollet",
+   "id": "2026-12-11-jazz-battent-lakers-buzzer-george",
    "type": "actu",
-   "titre": "Lakers : Luka Doncic forfait contre Utah (contusion au mollet)",
-   "resume": "Luka Doncic manquera le match de jeudi contre le Jazz à cause d'une contusion au mollet droit subie dimanche à Oklahoma City ; Austin Reaves est apte.",
+   "titre": "Keyonte George crucifie les Lakers à 0,2 seconde de la fin (120-119)",
+   "resume": "Sans Luka Doncic, les Lakers ont perdu à Utah après avoir mené de 18 points en seconde période et de 5 à dix secondes de la fin.",
    "importance": 3,
    "categories": [
-    "blessures"
+    "matchs"
    ],
    "equipes": [
-    "Los Angeles Lakers",
-    "Utah Jazz"
+    "Utah Jazz",
+    "Los Angeles Lakers"
    ],
    "joueurs": [
-    "Luka Doncic",
-    "Austin Reaves"
+    "Keyonte George",
+    "Walker Kessler",
+    "Matisse Thybulle",
+    "JJ Redick"
    ],
    "faits": [
-    "Doncic absent jeudi 10 décembre contre Utah, contusion au mollet droit (Dave McMenamin, ESPN, relayé par Hoops Rumors)",
-    "Touché en première mi-temps dimanche à OKC, il avait fini avec 27 points, 10 rebonds et 8 passes en 37 minutes (Hoops Rumors)",
-    "Il n'a participé à aucun des entraînements de mardi et mercredi (Hoops Rumors)",
-    "Austin Reaves, gêné au talon gauche, a été déclaré apte (Benjamin Royer, OC Register, relayé par Hoops Rumors)"
+    "Jazz 120, Lakers 119 sur un tir à trois points de Keyonte George à 0,2 seconde de la fin (Basket USA)",
+    "Les Lakers menaient de 18 points en seconde période et de 5 à une dizaine de secondes du terme (Basket USA)",
+    "Walker Kessler : 12 points, 11 rebonds, 4 passes, mais 4 sur 12 aux lancers francs (Basket USA)",
+    "Matisse Thybulle a raté une remise en jeu décisive pour le deuxième match de suite ; JJ Redick le maintient à ce poste (Basket USA)",
+    "Luka Doncic était forfait (contusion au mollet droit), selon Dave McMenamin (ESPN) cité par Hoops Rumors (Hoops Rumors)"
    ],
    "sources": [
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/971105/les-lakers-ont-encore-saborde-une-fin-de-match/",
+     "langue": "fr"
+    },
     {
      "nom": "Hoops Rumors",
      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-doncic-reaves-harper-ball-murray-konan-niederhauser.html",
@@ -83,61 +185,262 @@
     }
    ],
    "payant": false,
-   "date": "2026-12-10",
-   "vuLe": "2026-12-10T20:20"
+   "date": "2026-12-11",
+   "vuLe": "2026-12-11T09:58"
   },
   {
-   "id": "2026-12-10-blessures-jeudi-giannis-klay-mobley-murray",
+   "id": "2026-12-11-warriors-ecrasent-nuggets-lendeborg",
    "type": "actu",
-   "titre": "Infirmerie de jeudi : Giannis et Klay incertains, Mobley et Murray de retour",
-   "resume": "Avant la soirée du 10 décembre : Antetokounmpo et Thompson incertains pour Heat-Cavaliers, Mobley de nouveau à l'entraînement complet, Murray absent du rapport des Nuggets.",
+   "titre": "Warriors 142-117 Nuggets : Yaxel Lendeborg et Brandin Podziemski parfaits",
+   "resume": "Golden State a dominé Denver avec 40 passes décisives ; le rookie Lendeborg a frôlé le triple-double, Podziemski n'a raté aucun tir.",
+   "importance": 3,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Golden State Warriors",
+    "Denver Nuggets"
+   ],
+   "joueurs": [
+    "Yaxel Lendeborg",
+    "Brandin Podziemski",
+    "Stephen Curry",
+    "Nikola Jokic"
+   ],
+   "faits": [
+    "Lendeborg (rookie) : 25 points à 11 sur 13, 9 rebonds, 8 passes (Basket USA)",
+    "Podziemski : 23 points à 9 sur 9, 7 rebonds, 7 passes ; Curry 23 points dont 6 sur 12 à trois points et 14 points dans le dernier quart (Basket USA)",
+    "Les Warriors : 40 passes, 59 % aux tirs et 50 % à trois points ; deuxième victoire depuis le retour de Curry (Basket USA)",
+    "Jokic : 18 points, 7 passes, 5 balles perdues ; Denver a perdu 6 de ses 10 derniers matchs (Basket USA)",
+    "Draymond Green absent (douleurs au cou) (Basket USA)",
+    "La veille, David Adelman avait refusé de sortir Aaron Gordon du cinq, selon Bennett Durando (Denver Post) cité par Hoops Rumors ; Gordon a fini à 2 points (Hoops Rumors, Basket USA)"
+   ],
+   "sources": [
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/971001/les-warriors-en-demonstration-face-a-de-tristes-nuggets/",
+     "langue": "fr"
+    },
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/nuggets-notes-gordon-jokic-derozan-bagley-more.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-11",
+   "vuLe": "2026-12-11T09:58"
+  },
+  {
+   "id": "2026-12-11-kings-battent-wolves-acuff",
+   "type": "actu",
+   "titre": "Les Kings (3-20) piègent les Wolves : 29 points du rookie Darius Acuff Jr.",
+   "resume": "La lanterne rouge Sacramento a battu Minnesota 109-106 grâce à Acuff Jr. et De'Andre Hunter.",
+   "importance": 3,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Sacramento Kings",
+    "Minnesota Timberwolves"
+   ],
+   "joueurs": [
+    "Darius Acuff Jr.",
+    "De'Andre Hunter",
+    "Ayo Dosunmu",
+    "Rudy Gobert"
+   ],
+   "faits": [
+    "Kings 109, Timberwolves 106 ; Sacramento passe à 3-20, Minnesota à 18-7 (Basket USA)",
+    "Acuff Jr. : 29 points à 9 sur 27, dont un tir à trois points décisif en fin de match (Basket USA)",
+    "De'Andre Hunter 25 points ; côté Minnesota, Dosunmu et Bones Hyland 21 points chacun (Basket USA)",
+    "Rudy Gobert : 11 points et 13 rebonds, selon le résumé de Basket USA (Basket USA)",
+    "Joan Beringer était annoncé incertain (genou gauche) avant le match, selon Jon Krawczynski (The Athletic) cité par Hoops Rumors (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/971032/stats-highlights-dallas-ecrase-portland-les-kings-piegent-les-wolves/",
+     "langue": "fr"
+    },
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/injury-notes-doncic-reaves-harper-ball-murray-konan-niederhauser.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-11",
+   "vuLe": "2026-12-11T09:58"
+  },
+  {
+   "id": "2026-12-11-mavericks-ecrasent-blazers-flagg",
+   "type": "actu",
+   "titre": "Dallas écrase Portland 129-95, Cooper Flagg en triple-double à deux rebonds près",
+   "resume": "Les Mavericks ont dominé les Blazers ; Flagg a cumulé 25 points, 8 rebonds et 10 passes, Ja Morant a souffert au tir.",
+   "importance": 3,
+   "categories": [
+    "matchs",
+    "francais"
+   ],
+   "equipes": [
+    "Dallas Mavericks",
+    "Portland Trail Blazers"
+   ],
+   "joueurs": [
+    "Cooper Flagg",
+    "Daniel Gafford",
+    "Zaccharie Risacher",
+    "Ja Morant"
+   ],
+   "faits": [
+    "Mavericks 129, Trail Blazers 95 ; Dallas 13-10, Portland 15-9 (Basket USA)",
+    "Flagg : 25 points, 8 rebonds, 10 passes ; Gafford 22 points, 9 rebonds (Basket USA)",
+    "Ja Morant : 12 points à 4 sur 16 (Basket USA)",
+    "Zaccharie Risacher a inscrit un tir à trois points en 15 minutes (Basket USA)"
+   ],
+   "sources": [
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/971032/stats-highlights-dallas-ecrase-portland-les-kings-piegent-les-wolves/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-11",
+   "vuLe": "2026-12-11T09:58"
+  },
+  {
+   "id": "2026-12-11-cunningham-deux-semaines",
+   "type": "actu",
+   "titre": "Cade Cunningham absent encore au moins deux semaines",
+   "resume": "Le meneur des Pistons souffre d'une tendinopathie rotulienne au genou droit, selon Shams Charania (ESPN).",
    "importance": 3,
    "categories": [
     "blessures"
    ],
    "equipes": [
-    "Miami Heat",
-    "Cleveland Cavaliers",
-    "Denver Nuggets",
+    "Detroit Pistons"
+   ],
+   "joueurs": [
+    "Cade Cunningham"
+   ],
+   "faits": [
+    "Absence d'au moins deux semaines de plus avant réévaluation, selon les sources de Shams Charania (ESPN), relayé par Hoops Rumors (Hoops Rumors)",
+    "Tendinopathie rotulienne du genou droit ; le match contre Philadelphie était sa septième absence de suite (Hoops Rumors)",
+    "24,2 points, 8,3 passes et 5,1 rebonds en 15 matchs (Hoops Rumors)",
+    "Detroit 5-2 sans lui avant jeudi, puis victoire 110-93 contre Philadelphie (Hoops Rumors, Basket USA)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/cade-cunningham-expected-to-miss-at-least-two-more-weeks.html",
+     "langue": "en"
+    },
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/971032/stats-highlights-dallas-ecrase-portland-les-kings-piegent-les-wolves/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-11",
+   "vuLe": "2026-12-11T09:58"
+  },
+  {
+   "id": "2026-12-11-amick-mcbride-walker-black",
+   "type": "actu",
+   "titre": "Rumeurs Sam Amick : McBride disponible, Jarace Walker et Anthony Black surveillés",
+   "resume": "Selon Sam Amick (The Athletic), Miles McBride serait disponible chez les Knicks et Indiana écouterait les offres pour Jarace Walker.",
+   "importance": 3,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "New York Knicks",
+    "Indiana Pacers",
     "Orlando Magic",
-    "Los Angeles Clippers"
+    "Minnesota Timberwolves"
    ],
    "joueurs": [
-    "Giannis Antetokounmpo",
-    "Klay Thompson",
-    "Evan Mobley",
-    "Jamal Murray",
-    "Paolo Banchero",
-    "Yanic Konan Niederhauser"
+    "Miles McBride",
+    "Jarace Walker",
+    "Anthony Black",
+    "Donte DiVincenzo"
    ],
    "faits": [
-    "Giannis Antetokounmpo (orteil gauche) et Klay Thompson (entorse de la cheville gauche) incertains jeudi contre Cleveland, limités à l'entraînement mercredi (Anthony Chiang, Miami Herald, relayé par Hoops Rumors)",
-    "Evan Mobley, absent 11 matchs (gros orteil gauche), a fait un entraînement complet mardi (Hoops Rumors)",
-    "Jamal Murray, qui s'était tordu la cheville dimanche, ne figure pas sur le rapport des Nuggets pour jeudi à Golden State (Anthony Slater, The Athletic, relayé par Hoops Rumors)",
-    "Murray tourne à 26,1 points de moyenne, record en carrière (Hoops Rumors)",
-    "Paolo Banchero toujours sans date de retour, plus de six semaines après son entorse haute de la cheville droite (Hoops Rumors)",
-    "Yanic Konan Niederhauser, out depuis le 27 novembre, incertain jeudi contre Houston (Law Murray, The Athletic, relayé par Hoops Rumors)"
+    "McBride serait « widely known to be available » (formule de Sam Amick, The Athletic, relayée par Hoops Rumors) ; 3,96 millions de dollars, libre cet été (Hoops Rumors)",
+    "Les Knicks seraient « expected to explore » un renfort au poste de pivot ; ils sont à environ 809 000 dollars sous le second tablier (Hoops Rumors)",
+    "Indiana serait « open to inquiries » pour Jarace Walker, 8,5 millions en fin de contrat, selon Amick (Hoops Rumors)",
+    "Des sources continueraient de citer Anthony Black comme candidat à un échange malgré la position d'Orlando, selon Amick (Hoops Rumors)",
+    "Donte DiVincenzo (12,5 millions, fin de contrat) serait surveillé par des équipes rivales, selon Amick (Hoops Rumors)"
    ],
    "sources": [
     {
      "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-caporn-ayton-sarr-banchero-giannis-thompson.html",
+     "url": "https://www.hoopsrumors.com/2026/12/amick-knicks-mcbride-widely-known-to-be-available.html",
      "langue": "en"
     },
     {
      "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/injury-notes-doncic-reaves-harper-ball-murray-konan-niederhauser.html",
-     "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/injury-notes-jjj-markkanen-knueppel-mobley-sixers-mavs.html",
+     "url": "https://www.hoopsrumors.com/2026/12/amicks-latest-pacers-divincenzo-black-clippers.html",
      "langue": "en"
     }
    ],
    "payant": false,
-   "date": "2026-12-10",
-   "vuLe": "2026-12-10T20:20"
+   "date": "2026-12-11",
+   "vuLe": "2026-12-11T09:58"
+  },
+  {
+   "id": "2026-12-11-dossier-pelicans-apres-murphy",
+   "type": "dossier",
+   "titre": "Pelicans : après Murphy, jusqu'où ira le démontage ?",
+   "resume": "New Orleans (7-18) a cédé Murray puis Murphy ; Herbert Jones, Mathurin et désormais Porter Jr. sont les prochains noms à surveiller.",
+   "importance": 3,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "New Orleans Pelicans"
+   ],
+   "joueurs": [
+    "Herbert Jones",
+    "Bennedict Mathurin",
+    "Zion Williamson",
+    "Michael Porter Jr."
+   ],
+   "faits": [
+    "Les Pelicans avaient déjà envoyé Dejounte Murray aux Suns contre Jalen Green et des seconds tours (Arizona Sports)",
+    "Selon Marc Stein, Murphy et Herbert Jones suscitaient le plus d'intérêt, Mathurin et Poole étant les joueurs que New Orleans préférait céder (Hoops Rumors)",
+    "Porter Jr. arrive en fin de contrat (179,3 millions sur 5 ans) et sera libre cet été (ESPN)",
+    "Shams Charania écrivait le 8 décembre que les Pelicans écoutaient des offres pour Murphy, Jones, Poole et Mathurin (ESPN)"
+   ],
+   "sources": [
+    {
+     "nom": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50748959/sources-nets-acquiring-poole-murphy-pelicans-porter-two-1st-round-picks",
+     "langue": "en"
+    },
+    {
+     "nom": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50700327/shams-nba-pass-trade-buzz-expansion",
+     "langue": "en"
+    },
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/steins-latest-lopez-j-smith-reid-pelicans-lively.html",
+     "langue": "en"
+    },
+    {
+     "nom": "Arizona Sports",
+     "url": "https://arizonasports.com/nba/phoenix-suns/dejounte-murray-debut-suns",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-11",
+   "vuLe": "2026-12-11T09:58",
+   "angle": "Ce que dit la vente de Murphy du projet des Pelicans : picks récupérés, contrats expirants et la place de Zion Williamson dans la suite."
   },
   {
    "id": "2026-12-10-analyse-spurs-cinq-majeur",
@@ -865,58 +1168,6 @@
    "vuLe": "2026-12-06T12:45"
   },
   {
-   "id": "2026-12-06-programme-dimanche-absents",
-   "type": "actu",
-   "titre": "Dimanche : sept matchs et une longue liste d'absents",
-   "resume": "Le rapport officiel des blessures du 6 décembre liste sept matchs avec de nombreuses absences majeures, dont Anthony Edwards, LaMelo Ball, Evan Mobley, Paolo Banchero et Chet Holmgren.",
-   "importance": 3,
-   "categories": [
-    "blessures",
-    "matchs"
-   ],
-   "equipes": [
-    "Minnesota Timberwolves",
-    "Cleveland Cavaliers",
-    "Orlando Magic",
-    "Oklahoma City Thunder",
-    "New York Knicks",
-    "Utah Jazz"
-   ],
-   "joueurs": [
-    "Anthony Edwards",
-    "LaMelo Ball",
-    "Evan Mobley",
-    "Paolo Banchero",
-    "Chet Holmgren",
-    "OG Anunoby"
-   ],
-   "faits": [
-    "Matchs du 6 décembre (ET) : Suns-Rockets 15h30, Bucks-Jazz 17h, Magic-Cavaliers 18h, Wizards-Knicks 18h, Clippers-Timberwolves 19h, Lakers-Thunder 19h, Kings-Nuggets 21h (Hoops Rumors, rapport officiel NBA)",
-    "Minnesota sans Anthony Edwards (arthroscopie du genou droit), LaMelo Ball (entorse de la cheville gauche) et Donte DiVincenzo (rapport officiel NBA)",
-    "Cleveland sans Evan Mobley (entorse du gros orteil gauche), Jarrett Allen incertain (oblique droit) (rapport officiel NBA)",
-    "Orlando sans Paolo Banchero (cheville droite), Jonathan Isaac et Noah Penda (rapport officiel NBA)",
-    "Oklahoma City sans Chet Holmgren, Jalen Williams, Cason Wallace et Jaylin Williams (rapport officiel NBA)",
-    "Utah sans Lauri Markkanen (fracture de la main droite), Jaren Jackson Jr. (déchirure du LCM droit) et Josh Green (rapport officiel NBA)",
-    "Knicks : OG Anunoby incertain (ischio-jambiers droits), Jordan Clarkson absent ; Wizards : Deandre Ayton incertain (maladie) (rapport officiel NBA)",
-    "Clippers sans Bradley Beal (genou droit) ; Kings sans Zach LaVine (rapport officiel NBA)"
-   ],
-   "sources": [
-    {
-     "nom": "NBA (rapport des blessures)",
-     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_07_00AM.pdf",
-     "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/11/nba-announces-schedule-updates-for-non-cup-qualifiers.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-06",
-   "vuLe": "2026-12-06T16:23"
-  },
-  {
    "id": "2026-12-06-analyse-rockets-attaque",
    "type": "analyse",
    "titre": "Houston, meilleure attaque de la ligue et forteresse à domicile",
@@ -1199,72 +1450,198 @@
    "vuLe": "2026-12-07T06:50"
   },
   {
-   "id": "2026-12-10-beringer-genou-incertain",
+   "id": "2026-12-11-knicks-stoppent-serie-towns",
    "type": "actu",
-   "titre": "Joan Beringer incertain, gêné au genou gauche",
-   "resume": "Le pivot français Joan Beringer figure comme incertain pour le match de jeudi à Sacramento, avec une douleur au genou gauche.",
+   "titre": "Les Knicks stoppent leur série noire : Towns 33 points contre Charlotte",
+   "resume": "New York a battu les Hornets 114-103 et mis fin à cinq défaites de suite.",
    "importance": 2,
    "categories": [
-    "francais",
-    "blessures"
-   ],
-   "equipes": [
-    "Minnesota Timberwolves"
-   ],
-   "joueurs": [
-    "Joan Beringer",
-    "Terrence Shannon Jr."
-   ],
-   "faits": [
-    "Beringer incertain pour jeudi à Sacramento, douleur au genou gauche (Jon Krawczynski, The Athletic, relayé par Hoops Rumors)",
-    "Terrence Shannon Jr. également incertain, contusion au genou gauche (Hoops Rumors)",
-    "À vérifier par le rédacteur : équipe et adversaire exacts sur le rapport officiel avant publication (note de veille)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/injury-notes-doncic-reaves-harper-ball-murray-konan-niederhauser.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-10",
-   "vuLe": "2026-12-10T20:20"
-  },
-  {
-   "id": "2026-12-10-grizzlies-isaiah-stewart-amende-60000",
-   "type": "actu",
-   "titre": "Grizzlies : Isaiah Stewart sanctionné de 60 000 dollars par la NBA",
-   "resume": "La ligue a mis à l'amende l'intérieur de Memphis pour son comportement envers l'arbitre Tony Brothers lors de la demi-finale de la Cup contre San Antonio.",
-   "importance": 2,
-   "categories": [
-    "coulisses",
     "matchs"
    ],
    "equipes": [
-    "Memphis Grizzlies",
-    "San Antonio Spurs"
+    "New York Knicks",
+    "Charlotte Hornets"
    ],
    "joueurs": [
-    "Isaiah Stewart",
-    "Stephon Castle"
+    "Karl-Anthony Towns",
+    "Jalen Brunson",
+    "Naz Reid"
    ],
    "faits": [
-    "Amende de 60 000 dollars annoncée par communiqué de la NBA pour conduite inappropriée envers un arbitre (Hoops Rumors)",
-    "Pendant la demi-finale de mardi, faute flagrante pour avoir mis Stephon Castle au sol, puis faute technique et expulsion par Tony Brothers (Hoops Rumors)",
-    "Stewart s'est ensuite dirigé brièvement vers l'arbitre en criant (Hoops Rumors)",
-    "La NBA a tenu compte de ses sanctions passées, dont 7 matchs de suspension en février 2026 avec les Pistons (Hoops Rumors)"
+    "Knicks 114, Hornets 103 ; fin d'une série de cinq défaites, Knicks 13-11, Hornets 5-17 (Basket USA)",
+    "Towns : 33 points, 10 rebonds, 14 sur 15 aux lancers ; vif accrochage avec Moussa Diabaté (Basket USA)",
+    "Brunson 22 points, Bridges 20 ; Naz Reid 22 points et 8 rebonds pour Charlotte (Basket USA)"
    ],
    "sources": [
     {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/grizzlies-isaiah-stewart-fined-60k-by-nba.html",
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/971032/stats-highlights-dallas-ecrase-portland-les-kings-piegent-les-wolves/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-11",
+   "vuLe": "2026-12-11T09:58"
+  },
+  {
+   "id": "2026-12-11-raptors-bucks-barnes-battle",
+   "type": "actu",
+   "titre": "Toronto bat Milwaukee 130-119, Scottie Barnes encore en feu",
+   "resume": "Les Raptors ont placé six joueurs à au moins 10 points ; Barnes et Jamison Battle ont mené l'attaque.",
+   "importance": 2,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Toronto Raptors",
+    "Milwaukee Bucks"
+   ],
+   "joueurs": [
+    "Scottie Barnes",
+    "Jamison Battle",
+    "Tyler Herro"
+   ],
+   "faits": [
+    "Raptors 130, Bucks 119 ; Toronto 10-13, Milwaukee 5-20 (Basket USA)",
+    "Barnes : 27 points et 11 passes, trois jours après ses 54 points (Basket USA, NBA.com)",
+    "Jamison Battle : 23 points à 7 sur 12 à trois points ; Tyler Herro 25 points pour Milwaukee (Basket USA)"
+   ],
+   "sources": [
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/971032/stats-highlights-dallas-ecrase-portland-les-kings-piegent-les-wolves/",
+     "langue": "fr"
+    },
+    {
+     "nom": "NBA.com",
+     "url": "https://www.nba.com/news/starting-5-december-10-2026",
      "langue": "en"
     }
    ],
    "payant": false,
-   "date": "2026-12-10",
-   "vuLe": "2026-12-10T21:55"
+   "date": "2026-12-11",
+   "vuLe": "2026-12-11T09:58"
+  },
+  {
+   "id": "2026-12-11-autres-resultats-jeudi",
+   "type": "actu",
+   "titre": "Jeudi 10 décembre : Rockets à sept victoires de suite, Wizards et Bulls gagnent d'un rien",
+   "resume": "Les autres résultats de la soirée à 13 matchs.",
+   "importance": 2,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Houston Rockets",
+    "Washington Wizards",
+    "Chicago Bulls",
+    "Detroit Pistons",
+    "Oklahoma City Thunder"
+   ],
+   "joueurs": [
+    "Josh Giddey",
+    "Kevin Porter Jr.",
+    "Dejounte Murray"
+   ],
+   "faits": [
+    "Rockets 127, Clippers 113 : septième victoire de suite pour Houston (Basket USA)",
+    "Wizards 106, Pacers 105 (Basket USA)",
+    "Bulls 106, Magic 101 : Giddey 18 points et le floater décisif, Kevin Porter Jr. 24 points en sortie de banc pour Orlando ; Magic 11-11, Bulls 9-14 (Basket USA)",
+    "Pistons 110, 76ers 93 (Basket USA)",
+    "Thunder 123, Suns 104, pour les débuts de Dejounte Murray à Phoenix (Basket USA)"
+   ],
+   "sources": [
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/971032/stats-highlights-dallas-ecrase-portland-les-kings-piegent-les-wolves/",
+     "langue": "fr"
+    },
+    {
+     "nom": "NBA.com",
+     "url": "https://www.nba.com/news/starting-5-december-10-2026",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-11",
+   "vuLe": "2026-12-11T09:58"
+  },
+  {
+   "id": "2026-12-11-jazz-interesses-jaquez-demin",
+   "type": "actu",
+   "titre": "Le Jazz intéressé par Jaime Jaquez Jr., Egor Demin et Tre Jones",
+   "resume": "Selon Shreyas Laddha (Salt Lake Tribune), Utah cherche des meneurs et des ailiers et a montré de l'intérêt pour plusieurs joueurs.",
+   "importance": 2,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Utah Jazz",
+    "Milwaukee Bucks",
+    "Brooklyn Nets",
+    "Chicago Bulls"
+   ],
+   "joueurs": [
+    "Jaime Jaquez Jr.",
+    "Egor Demin",
+    "Tre Jones",
+    "Jalen Smith"
+   ],
+   "faits": [
+    "Le Jazz aurait montré des « varying levels of interest » pour plusieurs joueurs, selon Shreyas Laddha (Salt Lake Tribune), relayé par Hoops Rumors (Hoops Rumors)",
+    "Noms cités : Tre Jones et Jalen Smith (Bulls), Ousmane Dieng et Jaime Jaquez Jr. (Bucks), Egor Demin (Nets) (Hoops Rumors)",
+    "Brook Lopez, Rui Hachimura et Kris Dunn auraient aussi été évoqués (Hoops Rumors)",
+    "Besoins prioritaires d'Utah selon ses sources : porteurs de balle et ailiers polyvalents (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/jazz-reportedly-interested-in-jaime-jaquez-egor-demin-others.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-11",
+   "vuLe": "2026-12-11T09:58"
+  },
+  {
+   "id": "2026-12-11-kings-interesses-randle",
+   "type": "actu",
+   "titre": "Les Kings intéressés par Julius Randle, selon Michael Scotto",
+   "resume": "Sacramento, dernier de la ligue, aurait de l'intérêt pour l'ailier fort des Nets ; Domantas Sabonis pourrait faire partie d'un montage.",
+   "importance": 2,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Sacramento Kings",
+    "Brooklyn Nets"
+   ],
+   "joueurs": [
+    "Julius Randle",
+    "Domantas Sabonis"
+   ],
+   "faits": [
+    "Les Kings seraient « interested in acquiring » Randle, selon des sources de Michael Scotto (HoopsHype), relayé par Hoops Rumors le 9 décembre (Hoops Rumors)",
+    "Randle : 22,0 points, 6,0 rebonds, 4,6 passes ; 33,3 millions cette saison, option joueur de 35,8 millions (Hoops Rumors)",
+    "Randle a joué pour le GM des Kings Scott Perry à New York ; Sabonis (45,5 millions) pourrait partir à Brooklyn, selon Scotto (Hoops Rumors)",
+    "Randle a marqué 32 points jeudi lors de la victoire des Nets contre les Pelicans (Basket USA)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/kings-interested-in-trading-for-julius-randle.html",
+     "langue": "en"
+    },
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/971032/stats-highlights-dallas-ecrase-portland-les-kings-piegent-les-wolves/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-11",
+   "vuLe": "2026-12-11T09:58"
   },
   {
    "id": "2026-12-06-portrait-ausar-thompson",
@@ -1311,84 +1688,6 @@
    "vuLe": "2026-12-07T11:40"
   },
   {
-   "id": "2026-12-06-sixers-cinq-jours-sans-match",
-   "type": "actu",
-   "titre": "Sixers : cinq jours sans match après l'élimination en NBA Cup",
-   "resume": "Éliminés par Atlanta, les Sixers n'ont plus de match avant jeudi ; LeBron James y voit un risque pour le rythme, mais Jaylen Brown et Joel Embiid en profitent pour souffler.",
-   "importance": 2,
-   "categories": [
-    "matchs",
-    "blessures"
-   ],
-   "equipes": [
-    "Philadelphia 76ers"
-   ],
-   "joueurs": [
-    "LeBron James",
-    "Jaylen Brown",
-    "Joel Embiid"
-   ],
-   "faits": [
-    "Défaite 107-98 à Atlanta en quart de NBA Cup le 4 décembre (ESPN)",
-    "Prochain match jeudi, soit cinq jours de coupure (Parlons Basket)",
-    "LeBron James estime que l'équipe perd son rythme pendant une telle pause (Parlons Basket)",
-    "Jaylen Brown gagne du temps pour soigner sa blessure aux ischio-jambiers (Parlons Basket)",
-    "Fin de la série de 13 victoires sans défaite dans les fins de match serrées (CBS Sports)"
-   ],
-   "sources": [
-    {
-     "nom": "Parlons Basket",
-     "url": "https://www.parlons-basket.com/2026/12/06/nba-cette-erreur-de-calendrier-qui-agace-lebron-james-aux-sixers/",
-     "langue": "fr"
-    },
-    {
-     "nom": "CBS Sports",
-     "url": "https://www.cbssports.com/nba/news/nba-cup-quarterfinals-winner-and-losers-76ers-hawks/",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "vuLe": "2026-12-06T09:45",
-   "date": "2026-12-06"
-  },
-  {
-   "id": "2026-12-06-knicks-anunoby-brunson-lancers",
-   "type": "actu",
-   "titre": "Knicks : Anunoby incertain contre Washington, Mike Brown râle pour Brunson",
-   "resume": "Avant de recevoir les Wizards dimanche, les Knicks, sur quatre défaites de suite, attendent OG Anunoby ; Mike Brown a critiqué l'absence de lancers francs pour Jalen Brunson.",
-   "importance": 2,
-   "categories": [
-    "blessures",
-    "matchs"
-   ],
-   "equipes": [
-    "New York Knicks",
-    "Washington Wizards"
-   ],
-   "joueurs": [
-    "OG Anunoby",
-    "Jalen Brunson",
-    "Jordan Clarkson",
-    "Mike Brown"
-   ],
-   "faits": [
-    "OG Anunoby incertain dimanche contre Washington, gêne aux ischio-jambiers droits (Hoops Rumors, d'après le New York Post)",
-    "Jordan Clarkson absent, fasciite plantaire au pied droit (Hoops Rumors)",
-    "Jalen Brunson n'a tiré aucun lancer franc sur ses deux derniers matchs, ce que Mike Brown a dénoncé (Hoops Rumors)",
-    "Les Knicks restent sur quatre défaites consécutives (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-towns-drummond-anunoby-brunson-diawara-dadiet.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "vuLe": "2026-12-06T09:45",
-   "date": "2026-12-06"
-  },
-  {
    "id": "2026-12-06-analyse-kings-marche",
    "type": "analyse",
    "titre": "Kings : LaVine, Sabonis et Monk, trois contrats difficiles à placer",
@@ -1423,55 +1722,6 @@
    "payant": false,
    "date": "2026-12-06",
    "vuLe": "2026-12-06T12:45"
-  },
-  {
-   "id": "2026-12-06-calendrier-semaine-cup",
-   "type": "actu",
-   "titre": "Calendrier : semaine allégée autour du dernier carré de la NBA Cup",
-   "resume": "Après sept matchs dimanche et quatre lundi, la ligue ne programme que les demi-finales de la NBA Cup mardi, puis onze matchs jeudi 10 décembre, la veille de la finale.",
-   "importance": 2,
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Golden State Warriors",
-    "New Orleans Pelicans",
-    "Atlanta Hawks",
-    "Boston Celtics",
-    "Memphis Grizzlies",
-    "San Antonio Spurs"
-   ],
-   "joueurs": [
-    "Stephen Curry"
-   ],
-   "faits": [
-    "Lundi 7 décembre (ET) : Heat-Pacers 19h, Hornets-Raptors 19h30, Nets-Bulls 20h, Warriors-Pelicans 20h (Hoops Rumors)",
-    "Aucun match de saison régulière mardi 8 et mercredi 9 décembre dans le calendrier ajouté pour les équipes non qualifiées (Hoops Rumors)",
-    "Demi-finales mardi 8 décembre : Celtics-Hawks à 19h ET, Spurs-Grizzlies à Memphis à 21h30 ET (NBA.com)",
-    "Jeudi 10 décembre : 11 matchs, dont Thunder-Suns à 21h ET et Nuggets-Warriors à 22h ET (Hoops Rumors)",
-    "Finale de la NBA Cup le 11 décembre au Hinkle Fieldhouse d'Indianapolis (NBA.com)",
-    "Les Lakers ne jouent que deux matchs en 12 jours à partir de dimanche (Sports Illustrated)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/11/nba-announces-schedule-updates-for-non-cup-qualifiers.html",
-     "langue": "en"
-    },
-    {
-     "nom": "NBA.com",
-     "url": "https://www.nba.com/news/emirates-nba-cup-quarterfinals-celtics-pistons-grizzlies-blazers-live-updates",
-     "langue": "en"
-    },
-    {
-     "nom": "Sports Illustrated",
-     "url": "https://www.si.com/nba/lakers/onsi/lakers-jj-redick-reveals-plan-for-unusual-two-game-stretch-in-12-days",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-06",
-   "vuLe": "2026-12-06T16:23"
   },
   {
    "id": "2026-12-06-analyse-lakers-pause-redick",
@@ -1583,79 +1833,6 @@
    "payant": false,
    "date": "2026-12-07",
    "vuLe": "2026-12-07T16:35"
-  },
-  {
-   "id": "2026-12-06-nuggets-spencer-jones-cam-johnson",
-   "type": "actu",
-   "titre": "Nuggets : Spencer Jones chez un spécialiste, Cam Johnson en panne à 3 points",
-   "resume": "Denver attend l'avis d'un spécialiste pour le pouce de Spencer Jones, pendant que Cam Johnson traverse sa pire saison de carrière derrière l'arc.",
-   "importance": 1,
-   "categories": [
-    "blessures"
-   ],
-   "equipes": [
-    "Denver Nuggets"
-   ],
-   "joueurs": [
-    "Spencer Jones",
-    "Cam Johnson",
-    "Julian Strawther"
-   ],
-   "faits": [
-    "Spencer Jones, blessé au pouce gauche, a manqué deux matchs et doit voir un spécialiste, peut-être dimanche (Hoops Rumors, d'après The Denver Post)",
-    "Cam Johnson tire à 34,3 % à 3 points, son plus bas en carrière (Hoops Rumors, d'après The Denver Gazette)",
-    "Julian Strawther joue sa dernière année de contrat sans prolongation (Hoops Rumors)",
-    "David Adelman veut que Cam Johnson prenne sept à huit tirs à 3 points par match ; il en tente 6 contre 4,7 la saison passée (Basket USA)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/nuggets-notes-s-jones-adelman-strawther-johnson.html",
-     "langue": "en"
-    },
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/969679/malgre-sa-maladresse-cam-johnson-doit-continuer-a-degainer/",
-     "langue": "fr"
-    }
-   ],
-   "payant": false,
-   "vuLe": "2026-12-07T06:50",
-   "date": "2026-12-06"
-  },
-  {
-   "id": "2026-12-06-lakers-derrick-jones",
-   "type": "actu",
-   "titre": "Les Lakers pourraient regarder du côté de Derrick Jones Jr.",
-   "resume": "Selon Sean Deveney de Heavy, les Clippers auraient du mal à obtenir un premier tour pour Derrick Jones Jr., en fin de contrat ; les Lakers sont cités comme acheteurs possibles.",
-   "importance": 1,
-   "categories": [
-    "mercato"
-   ],
-   "equipes": [
-    "Los Angeles Lakers",
-    "Los Angeles Clippers"
-   ],
-   "joueurs": [
-    "Derrick Jones Jr.",
-    "Brook Lopez"
-   ],
-   "faits": [
-    "Sean Deveney (Heavy) doute que les Clippers obtiennent un premier tour pour Jones, en fin de contrat (Yahoo Sports)",
-    "Brook Lopez est aussi cité parmi les Clippers évoqués sur le marché (Yahoo Sports)",
-    "Les Lakers ont peu de choix de draft échangeables après la venue de Walker Kessler (Yahoo Sports)",
-    "Hypothèse d'un échange contre des seconds tours, sans source d'équipe (Yahoo Sports)"
-   ],
-   "sources": [
-    {
-     "nom": "Yahoo Sports (Heavy)",
-     "url": "https://sports.yahoo.com/nba/articles/lakers-great-news-30m-top-221330320.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-06",
-   "vuLe": "2026-12-06T12:45"
   }
  ]
 }
