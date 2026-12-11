@@ -70,3 +70,11 @@ Adaptations juridiques : pas de logo NBA ni de logos d'équipes (mot « NBA Merc
 ## p6-playground-test — NBA Playground : banc d'essai vidéo (11 décembre, « je veux un test concret » ; effort moyen)
 Même maquette que p5, avec un vrai test dans le navigateur du lecteur : au chargement, la page interroge l'oEmbed de YouTube pour nDkx_1nOVTE et n'accepte la vidéo que si author_name est dans la liste fermée (NBA, Prime Video Sport France, NBA Extra - beIN SPORTS France) ; titre YouTube affiché tel quel ; lecteur youtube-nocookie au clic, sans lecture automatique. Un champ permet de tester un autre lien YouTube (accepté ou refusé selon la chaîne, pour cette visite seulement). La lisibilité en France se juge au lecteur. À ouvrir depuis GitHub Pages (une page publiée sur claude.ai ne peut pas interroger YouTube). Aucune statistique YouTube lue ni affichée. À valider par le juriste.
 Fichier : design/2026-12-10/2026-12-10-p6-playground-test.html
+
+## p7 · NBA Playground simple (demande de Frédéric : « simple et propre »)
+
+Maquette : `2026-12-10-p7-playground-simple.html`. Un seul parcours : choisir un joueur (ou « Surprends-moi »), lire la vidéo (chargée au clic, sans lecture automatique), « Suivre ce joueur ». Deux onglets : Regarder / Mes joueurs (stockés dans le navigateur). Fiche courte (3 faits, dernière info NBA Mercato, volet contrat pour Edwards avec sources). Mentions et limites rangées dans « À propos de cette maquette ».
+
+**Vérifié** : aucune erreur JS, pas de débordement à 390, 1280 px ; Mes joueurs et lecture (iframe youtube-nocookie) fonctionnent ; vidéos de Wembanyama issues de `videos/recentes.json` (chaînes autorisées).
+**Non disponible** : vidéo d'Edwards (vérification oEmbed possible seulement depuis le site public), photo d'Edwards, zones de tir, rangs, catégories d'actions.
+**À valider par le juriste** : nom « NBA Playground », chiffres isolés d'Edwards (ESPN, Yahoo Sports, Spotrac), photos Commons, date de découverte en navigateur.

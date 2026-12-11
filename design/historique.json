@@ -1,98 +1,104 @@
 {
- "page": "https://claude.ai/artifact/PjodvcsHjgcHfpyhPu9ibn",
- "passages": [
-  {
-   "date": "2026-12-05",
-   "propositions": [
+  "page": "https://claude.ai/artifact/PjodvcsHjgcHfpyhPu9ibn",
+  "passages": [
     {
-     "id": "p1-coup-de-propre",
-     "titre": "Coup de propre",
-     "statut": "non retenue",
-     "retour": "Frédéric a préféré la proposition 2 (5 déc.) ; idées réutilisables plus tard."
+      "date": "2026-12-05",
+      "propositions": [
+        {
+          "id": "p1-coup-de-propre",
+          "titre": "Coup de propre",
+          "statut": "non retenue",
+          "retour": "Frédéric a préféré la proposition 2 (5 déc.) ; idées réutilisables plus tard."
+        },
+        {
+          "id": "p2-la-nuit",
+          "titre": "La nuit en un coup d'œil",
+          "statut": "retenue et appliquée",
+          "retour": "Frédéric, 5 déc. : « je préfère la proposition 2 ». Appliquée le 5 déc. avec en plus le bandeau des scores, l'onglet Stats (classement et leaders) et les photos créditées."
+        },
+        {
+          "id": "p3-edition-du-soir",
+          "titre": "L'édition du soir",
+          "statut": "non retenue",
+          "retour": "Frédéric a préféré la proposition 2 (5 déc.) ; idées réutilisables plus tard."
+        }
+      ]
     },
     {
-     "id": "p2-la-nuit",
-     "titre": "La nuit en un coup d'œil",
-     "statut": "retenue et appliquée",
-     "retour": "Frédéric, 5 déc. : « je préfère la proposition 2 ». Appliquée le 5 déc. avec en plus le bandeau des scores, l'onglet Stats (classement et leaders) et les photos créditées."
+      "date": "2026-12-06",
+      "propositions": [
+        {
+          "id": "p1-accueil-net",
+          "titre": "Un accueil plus net",
+          "statut": "proposée",
+          "retour": ""
+        },
+        {
+          "id": "p2-mes-equipes",
+          "titre": "Mes équipes",
+          "statut": "idée reprise",
+          "retour": "Frédéric, 6 déc. : « avoir la possibilité de regarder son équipe aussi je trouve ça intéressant », sous forme d'une rubrique Équipe entre Le fil et Stats : reprise dans p4."
+        },
+        {
+          "id": "p3-nuit-30-secondes",
+          "titre": "La nuit en 30 secondes",
+          "statut": "retenue et appliquée",
+          "retour": "Frédéric, 6 déc. : « c'est génial la maquette 3 avec les stories, je valide complètement ! » À appliquer à sa demande, avec l'onglet Équipe (p4). Confirmé : « je valide la présentation des stories de la proposition 3 pour la page d'accueil ». Appliquée le 6 déc. à sa demande (commit « Accueil : stories… ; onglet Équipe »)."
+        },
+        {
+          "id": "p4-stories-equipe",
+          "titre": "Les stories + un onglet Équipe",
+          "statut": "retenue et appliquée",
+          "retour": "Frédéric, 6 déc. : « je valide […] la rubrique équipe de ta proposition 4 également ». À appliquer : stories de p3 sur l'accueil + onglet Équipe de p4. Appliquée le 6 déc. à sa demande (commit « Accueil : stories… ; onglet Équipe »)."
+        }
+      ]
     },
     {
-     "id": "p3-edition-du-soir",
-     "titre": "L'édition du soir",
-     "statut": "non retenue",
-     "retour": "Frédéric a préféré la proposition 2 (5 déc.) ; idées réutilisables plus tard."
+      "date": "2026-12-10",
+      "propositions": [
+        {
+          "id": "p1-accueil-resserre",
+          "titre": "Un accueil resserré",
+          "statut": "proposée",
+          "retour": ""
+        },
+        {
+          "id": "p2-salle-projection",
+          "titre": "La salle de projection",
+          "statut": "proposée",
+          "retour": ""
+        },
+        {
+          "id": "p3-playground-joueur",
+          "titre": "Playground : la page joueur (Anthony Edwards)",
+          "statut": "proposée",
+          "retour": ""
+        },
+        {
+          "id": "p4-playground-edwards",
+          "titre": "NBA Playground : test Anthony Edwards",
+          "statut": "proposée",
+          "retour": "Frédéric, 11 déc. : veut que la rubrique ressemble visuellement à sa maquette d'intention ; reprise dans p5."
+        },
+        {
+          "id": "p5-playground-v2",
+          "titre": "NBA Playground v2 : le look de ta maquette",
+          "statut": "proposée",
+          "retour": ""
+        },
+        {
+          "id": "p6-playground-test",
+          "titre": "NBA Playground : banc d'essai vidéo (test concret)",
+          "statut": "proposée",
+          "retour": ""
+        },
+        {
+          "id": "p7-playground-simple",
+          "titre": "NBA Playground simple : un joueur, une vidéo, un bouton",
+          "statut": "proposée",
+          "retour": "Frédéric : l'interface n'était pas assez pensée pour l'utilisateur ; v3 = parcours unique choisir / regarder / suivre, juridique rangé dans « À propos »."
+        }
+      ]
     }
-   ]
-  },
-  {
-   "date": "2026-12-06",
-   "propositions": [
-    {
-     "id": "p1-accueil-net",
-     "titre": "Un accueil plus net",
-     "statut": "proposée",
-     "retour": ""
-    },
-    {
-     "id": "p2-mes-equipes",
-     "titre": "Mes équipes",
-     "statut": "idée reprise",
-     "retour": "Frédéric, 6 déc. : « avoir la possibilité de regarder son équipe aussi je trouve ça intéressant », sous forme d'une rubrique Équipe entre Le fil et Stats : reprise dans p4."
-    },
-    {
-     "id": "p3-nuit-30-secondes",
-     "titre": "La nuit en 30 secondes",
-     "statut": "retenue et appliquée",
-     "retour": "Frédéric, 6 déc. : « c'est génial la maquette 3 avec les stories, je valide complètement ! » À appliquer à sa demande, avec l'onglet Équipe (p4). Confirmé : « je valide la présentation des stories de la proposition 3 pour la page d'accueil ». Appliquée le 6 déc. à sa demande (commit « Accueil : stories… ; onglet Équipe »)."
-    },
-    {
-     "id": "p4-stories-equipe",
-     "titre": "Les stories + un onglet Équipe",
-     "statut": "retenue et appliquée",
-     "retour": "Frédéric, 6 déc. : « je valide […] la rubrique équipe de ta proposition 4 également ». À appliquer : stories de p3 sur l'accueil + onglet Équipe de p4. Appliquée le 6 déc. à sa demande (commit « Accueil : stories… ; onglet Équipe »)."
-    }
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "propositions": [
-    {
-     "id": "p1-accueil-resserre",
-     "titre": "Un accueil resserré",
-     "statut": "proposée",
-     "retour": ""
-    },
-    {
-     "id": "p2-salle-projection",
-     "titre": "La salle de projection",
-     "statut": "proposée",
-     "retour": ""
-    },
-    {
-     "id": "p3-playground-joueur",
-     "titre": "Playground : la page joueur (Anthony Edwards)",
-     "statut": "proposée",
-     "retour": ""
-    },
-    {
-     "id": "p4-playground-edwards",
-     "titre": "NBA Playground : test Anthony Edwards",
-     "statut": "proposée",
-     "retour": "Frédéric, 11 déc. : veut que la rubrique ressemble visuellement à sa maquette d'intention ; reprise dans p5."
-    },
-    {
-     "id": "p5-playground-v2",
-     "titre": "NBA Playground v2 : le look de ta maquette",
-     "statut": "proposée",
-     "retour": ""
-    },
-    {
-     "id": "p6-playground-test",
-     "titre": "NBA Playground : banc d'essai vidéo (test concret)",
-     "statut": "proposée",
-     "retour": ""
-    }
-   ]
-  }
- ]
+  ]
 }
