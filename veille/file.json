@@ -1,192 +1,116 @@
 {
- "maj": "2026-12-11T09:58",
+ "maj": "2026-12-11T22:20",
  "pistes": [
   {
-   "id": "2026-12-11-nets-pelicans-murphy-poole-porter",
+   "id": "2026-12-11-windhorst-macmahon-davis-herro-vendeurs",
    "type": "actu",
-   "titre": "Échange : Trey Murphy III et Jordan Poole aux Nets, Michael Porter Jr. aux Pelicans",
-   "resume": "Selon Shams Charania (ESPN), Brooklyn récupère Murphy et Poole contre Porter Jr., Terance Mann, deux premiers tours et deux seconds tours, quelques heures après un Nets-Pelicans.",
-   "importance": 5,
+   "titre": "Mercato : Davis, Herro, Sabonis, Powell, les confidences d'exécutifs à ESPN",
+   "resume": "Windhorst et MacMahon (ESPN) recueillent des avis de dirigeants sur les prochains mouvements ; les Wizards seraient plus enclins à échanger Anthony Davis qu'à le prolonger.",
+   "importance": 3,
    "categories": [
     "mercato"
    ],
    "equipes": [
+    "Washington Wizards",
+    "Milwaukee Bucks",
+    "Sacramento Kings",
+    "Chicago Bulls",
     "Brooklyn Nets",
-    "New Orleans Pelicans"
+    "Los Angeles Clippers"
    ],
    "joueurs": [
-    "Trey Murphy III",
-    "Jordan Poole",
-    "Michael Porter Jr.",
-    "Terance Mann"
+    "Anthony Davis",
+    "Tyler Herro",
+    "Domantas Sabonis",
+    "Norman Powell",
+    "Julius Randle"
    ],
    "faits": [
-    "Annonce dans la nuit du 10 au 11 décembre (23h55 heure de New York) par Shams Charania, selon ses sources (ESPN)",
-    "Les Pelicans reçoivent Porter Jr., Mann, un 1er tour 2027 venu des Knicks protégé top 16 et le moins bon 1er tour 2029 parmi Suns, Rockets et Mavericks (ESPN)",
-    "Seconds tours envoyés à La Nouvelle-Orléans : 2027 via les Lakers et 2028 des Nets (ESPN)",
-    "Murphy est sous contrat jusqu'en 2028-29 (4 ans, 112 millions de dollars) et avait fait savoir qu'il préférait jouer ailleurs, selon les sources d'ESPN (ESPN)",
-    "Poole (4 ans, 140 millions) et Porter Jr. (5 ans, 179,3 millions) sont en dernière année et libres cet été ; Mann touche 15,5 millions cette saison et 16 la suivante (ESPN)",
-    "Le soir même, Brooklyn avait battu New Orleans 121-116 après prolongation ; Nets 8-15, Pelicans 7-18 (Basket USA)",
-    "Le 9 décembre, Marc Stein écrivait que les Pelicans ne cherchaient pas d'offres pour Murphy (Hoops Rumors)"
+    "Anthony Davis (Wizards) touche 58,5 M$ cette saison avec une option joueur de 62,8 M$ ensuite ; des dirigeants situent son prochain contrat entre 40 et 45 M$ par an (Hoops Rumors, citant ESPN)",
+    "Rumeur : les Wizards seraient 'considérés comme plus susceptibles' d'échanger Davis que de le prolonger ('reportedly considered more likely', formule de Hoops Rumors) (Hoops Rumors)",
+    "Tyler Herro est vu comme un possible candidat à l'échange côté Bucks, d'après Tim MacMahon (ESPN) ; un dirigeant dit ne pas vouloir lui payer 30 M$ (Hoops Rumors)",
+    "Domantas Sabonis (Kings) : peu d'équipes sérieusement preneuses selon un dirigeant cité par MacMahon (Hoops Rumors)",
+    "Norman Powell (Bulls) : 44 M$ sur deux ans, un dirigeant estime sa valeur à 'un paquet de seconds tours' (Hoops Rumors)",
+    "Julius Randle (Nets) a une option joueur de 35,8 M$ pour l'an prochain, qui conditionnera son prix (Hoops Rumors)",
+    "Un DG de l'Ouest anonyme prédit que Bucks, Clippers et Nets seront vendeurs ; Jarrett Allen et Zion Williamson sont aussi cités (Hoops Rumors)"
    ],
    "sources": [
-    {
-     "nom": "ESPN",
-     "url": "https://www.espn.com/nba/story/_/id/50748959/sources-nets-acquiring-poole-murphy-pelicans-porter-two-1st-round-picks",
-     "langue": "en"
-    },
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/971032/stats-highlights-dallas-ecrase-portland-les-kings-piegent-les-wolves/",
-     "langue": "fr"
-    },
     {
      "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/steins-latest-lopez-j-smith-reid-pelicans-lively.html",
+     "url": "https://www.hoopsrumors.com/2026/12/windhorst-macmahons-latest-davis-herro-randle-sabonis-powell.html",
      "langue": "en"
     }
    ],
    "payant": false,
    "date": "2026-12-11",
-   "vuLe": "2026-12-11T09:58"
+   "vuLe": "2026-12-11T22:20"
   },
   {
-   "id": "2026-12-11-finale-cup-avant-match-celtics-spurs",
+   "id": "2026-12-11-kawhi-leonard-g-league-retour",
    "type": "actu",
-   "titre": "Finale de la NBA Cup : les faits d'avant-match de Celtics-Spurs",
-   "resume": "Boston et San Antonio s'affrontent vendredi soir à Hinkle Fieldhouse (Indianapolis) ; Harper incertain, Keldon Johnson absent, première finale pour Boston, deuxième de suite pour les Spurs.",
-   "importance": 4,
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Boston Celtics",
-    "San Antonio Spurs"
-   ],
-   "joueurs": [
-    "Victor Wembanyama",
-    "Jayson Tatum",
-    "Dylan Harper",
-    "Keldon Johnson",
-    "Mitchell Robinson"
-   ],
-   "faits": [
-    "Finale vendredi 11 décembre à 20h00 heure de New York (2h00 à Paris) à Hinkle Fieldhouse, la salle de Butler à Indianapolis, terrain neutre (Bleacher Report)",
-    "Demi-finales du 8 décembre : Boston bat Atlanta 111-97 (Tatum 33 points, 7 sur 11 à trois points), San Antonio bat Memphis 109-91 (Wembanyama 35 points, 14 rebonds) (Bleacher Report)",
-    "Les Spurs jouent leur deuxième finale de suite après celle perdue face aux Knicks en 2025 ; c'est la première finale de Boston (ClutchPoints, Bleacher Report)",
-    "Dylan Harper s'est tordu la cheville droite en demi-finale ; Stephon Castle le dit prêt pour la finale, selon Tom Orsborn (San Antonio Express-News) cité par Hoops Rumors (Hoops Rumors)",
-    "Le 28 novembre, San Antonio avait battu Boston 126-105 avec 40 points de Wembanyama (13 sur 23) (ClutchPoints)",
-    "Wembanyama a passé 30 points lors de ses quatre derniers matchs et de sept des huit derniers (ClutchPoints)",
-    "Mitchell Robinson revient d'une maladie et n'a pas retrouvé tout son souffle ; 15 rebonds et +26 en 21 minutes contre Atlanta (NBC Sports Boston)",
-    "Primes par joueur : 604 985 dollars pour les vainqueurs, 241 994 pour les finalistes ; Brad Stevens, ancien coach de Butler, retrouve Hinkle (Bleacher Report, NBC Sports Boston)"
-   ],
-   "sources": [
-    {
-     "nom": "Bleacher Report",
-     "url": "https://bleacherreport.com/articles/25543224-updated-nba-cup-bracket-championship-game-after-semifinal-results",
-     "langue": "en"
-    },
-    {
-     "nom": "ClutchPoints",
-     "url": "https://clutchpoints.com/nba/san-antonio-spurs/why-spurs-have-to-be-favorites-to-win-nba-cup-over-celtics",
-     "langue": "en"
-    },
-    {
-     "nom": "NBC Sports Boston",
-     "url": "https://www.nbcboston.com/nba/boston-celtics/mailbag-nba-cup-banner-spurs-mitchell-robinson/4061550/",
-     "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/injury-notes-doncic-reaves-harper-ball-murray-konan-niederhauser.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-11",
-   "vuLe": "2026-12-11T09:58"
-  },
-  {
-   "id": "2026-12-11-heat-ecrase-cavaliers-50-points",
-   "type": "actu",
-   "titre": "Le Heat écrase Cleveland de 50 points (139-89), réunion de crise chez les Cavaliers",
-   "resume": "Miami a infligé une défaite de 50 points aux Cavaliers ; Kenny Atkinson a tenu une réunion dans le vestiaire et James Harden appelle à réagir.",
-   "importance": 4,
-   "categories": [
-    "matchs",
-    "coulisses"
-   ],
-   "equipes": [
-    "Miami Heat",
-    "Cleveland Cavaliers"
-   ],
-   "joueurs": [
-    "James Harden",
-    "Kenny Atkinson"
-   ],
-   "faits": [
-    "Score final : Heat 139, Cavaliers 89, jeudi 10 décembre (Basket USA)",
-    "Réunion de crise dans le vestiaire après le match, qui a retardé la conférence de presse d'Atkinson (Basket USA)",
-    "James Harden a appelé l'équipe à réagir, selon ESPN cité par Basket USA ; prochain match samedi contre les Warriors (Basket USA)",
-    "Basket USA juge la position d'Atkinson de plus en plus fragile après 24 matchs (Basket USA)"
-   ],
-   "sources": [
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/971061/humilies-a-miami-les-cavaliers-ont-ils-touche-le-fond/",
-     "langue": "fr"
-    },
-    {
-     "nom": "Basket USA (résultats)",
-     "url": "https://www.basketusa.com/news/971032/stats-highlights-dallas-ecrase-portland-les-kings-piegent-les-wolves/",
-     "langue": "fr"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-11",
-   "vuLe": "2026-12-11T09:58"
-  },
-  {
-   "id": "2026-12-11-jazz-battent-lakers-buzzer-george",
-   "type": "actu",
-   "titre": "Keyonte George crucifie les Lakers à 0,2 seconde de la fin (120-119)",
-   "resume": "Sans Luka Doncic, les Lakers ont perdu à Utah après avoir mené de 18 points en seconde période et de 5 à dix secondes de la fin.",
+   "titre": "Kawhi Leonard s'entraîne en G League, retour attendu sous 2 à 3 semaines",
+   "resume": "Le Raptors Kawhi Leonard, absent sur blessure au genou, a été assigné au Raptors 905 pour s'entraîner ; Toronto vise un retour d'ici deux à trois semaines.",
    "importance": 3,
    "categories": [
-    "matchs"
+    "blessures"
    ],
    "equipes": [
-    "Utah Jazz",
-    "Los Angeles Lakers"
+    "Toronto Raptors"
    ],
    "joueurs": [
-    "Keyonte George",
-    "Walker Kessler",
-    "Matisse Thybulle",
-    "JJ Redick"
+    "Kawhi Leonard",
+    "RJ Barrett"
    ],
    "faits": [
-    "Jazz 120, Lakers 119 sur un tir à trois points de Keyonte George à 0,2 seconde de la fin (Basket USA)",
-    "Les Lakers menaient de 18 points en seconde période et de 5 à une dizaine de secondes du terme (Basket USA)",
-    "Walker Kessler : 12 points, 11 rebonds, 4 passes, mais 4 sur 12 aux lancers francs (Basket USA)",
-    "Matisse Thybulle a raté une remise en jeu décisive pour le deuxième match de suite ; JJ Redick le maintient à ce poste (Basket USA)",
-    "Luka Doncic était forfait (contusion au mollet droit), selon Dave McMenamin (ESPN) cité par Hoops Rumors (Hoops Rumors)"
+    "Leonard (genou) assigné en G League mercredi et à l'entraînement avec le Raptors 905 jeudi, selon Shams Charania (ESPN) (Hoops Rumors)",
+    "Toronto croit à un retour 'dans les prochaines semaines', soit deux à trois semaines selon Charania (Hoops Rumors)",
+    "RJ Barrett est revenu jeudi face à Milwaukee après une blessure aux ischio-jambiers datant du 17 novembre : 22 minutes, 17 points, minutes limitées, selon Michael Grange (Sportsnet) (Hoops Rumors)",
+    "Jamison Battle a marqué 23 points jeudi (Hoops Rumors)"
    ],
    "sources": [
     {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/971105/les-lakers-ont-encore-saborde-une-fin-de-match/",
-     "langue": "fr"
-    },
-    {
      "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/injury-notes-doncic-reaves-harper-ball-murray-konan-niederhauser.html",
+     "url": "https://www.hoopsrumors.com/2026/12/eastern-notes-leonard-barrett-pacers-gueye-more.html",
      "langue": "en"
     }
    ],
    "payant": false,
    "date": "2026-12-11",
-   "vuLe": "2026-12-11T09:58"
+   "vuLe": "2026-12-11T22:20"
+  },
+  {
+   "id": "2026-12-11-pacers-marche-backcourt-jackson",
+   "type": "actu",
+   "titre": "Pacers : en quête d'un arrière, Jarace Walker et Ben Sheppard cités",
+   "resume": "Selon Shams Charania, Indiana cherche du renfort au poste d'arrière et à l'adresse ; Quenton Jackson est opéré du pied et absent jusqu'en mars au moins.",
+   "importance": 3,
+   "categories": [
+    "mercato",
+    "blessures"
+   ],
+   "equipes": [
+    "Indiana Pacers"
+   ],
+   "joueurs": [
+    "Jarace Walker",
+    "Ben Sheppard",
+    "Quenton Jackson"
+   ],
+   "faits": [
+    "Charania (ESPN, émission The Pat McAfee Show) dit les Pacers 'sur le marché' pour de l'aide dans le backcourt et au tir (Hoops Rumors)",
+    "Walker et Sheppard, aux contrats expirants, figurent 'parmi les candidats à l'échange' ; Indiana serait prêt à céder des seconds tours (Hoops Rumors, citant Charania)",
+    "Quenton Jackson, fracture de Jones au pied gauche, opéré : absent jusqu'en mars au moins selon Dustin Dopirak (Indianapolis Star) (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/eastern-notes-leonard-barrett-pacers-gueye-more.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-11",
+   "vuLe": "2026-12-11T22:20"
   },
   {
    "id": "2026-12-11-warriors-ecrasent-nuggets-lendeborg",
@@ -224,166 +148,6 @@
     {
      "nom": "Hoops Rumors",
      "url": "https://www.hoopsrumors.com/2026/12/nuggets-notes-gordon-jokic-derozan-bagley-more.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-11",
-   "vuLe": "2026-12-11T09:58"
-  },
-  {
-   "id": "2026-12-11-kings-battent-wolves-acuff",
-   "type": "actu",
-   "titre": "Les Kings (3-20) piègent les Wolves : 29 points du rookie Darius Acuff Jr.",
-   "resume": "La lanterne rouge Sacramento a battu Minnesota 109-106 grâce à Acuff Jr. et De'Andre Hunter.",
-   "importance": 3,
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Sacramento Kings",
-    "Minnesota Timberwolves"
-   ],
-   "joueurs": [
-    "Darius Acuff Jr.",
-    "De'Andre Hunter",
-    "Ayo Dosunmu",
-    "Rudy Gobert"
-   ],
-   "faits": [
-    "Kings 109, Timberwolves 106 ; Sacramento passe à 3-20, Minnesota à 18-7 (Basket USA)",
-    "Acuff Jr. : 29 points à 9 sur 27, dont un tir à trois points décisif en fin de match (Basket USA)",
-    "De'Andre Hunter 25 points ; côté Minnesota, Dosunmu et Bones Hyland 21 points chacun (Basket USA)",
-    "Rudy Gobert : 11 points et 13 rebonds, selon le résumé de Basket USA (Basket USA)",
-    "Joan Beringer était annoncé incertain (genou gauche) avant le match, selon Jon Krawczynski (The Athletic) cité par Hoops Rumors (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/971032/stats-highlights-dallas-ecrase-portland-les-kings-piegent-les-wolves/",
-     "langue": "fr"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/injury-notes-doncic-reaves-harper-ball-murray-konan-niederhauser.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-11",
-   "vuLe": "2026-12-11T09:58"
-  },
-  {
-   "id": "2026-12-11-mavericks-ecrasent-blazers-flagg",
-   "type": "actu",
-   "titre": "Dallas écrase Portland 129-95, Cooper Flagg en triple-double à deux rebonds près",
-   "resume": "Les Mavericks ont dominé les Blazers ; Flagg a cumulé 25 points, 8 rebonds et 10 passes, Ja Morant a souffert au tir.",
-   "importance": 3,
-   "categories": [
-    "matchs",
-    "francais"
-   ],
-   "equipes": [
-    "Dallas Mavericks",
-    "Portland Trail Blazers"
-   ],
-   "joueurs": [
-    "Cooper Flagg",
-    "Daniel Gafford",
-    "Zaccharie Risacher",
-    "Ja Morant"
-   ],
-   "faits": [
-    "Mavericks 129, Trail Blazers 95 ; Dallas 13-10, Portland 15-9 (Basket USA)",
-    "Flagg : 25 points, 8 rebonds, 10 passes ; Gafford 22 points, 9 rebonds (Basket USA)",
-    "Ja Morant : 12 points à 4 sur 16 (Basket USA)",
-    "Zaccharie Risacher a inscrit un tir à trois points en 15 minutes (Basket USA)"
-   ],
-   "sources": [
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/971032/stats-highlights-dallas-ecrase-portland-les-kings-piegent-les-wolves/",
-     "langue": "fr"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-11",
-   "vuLe": "2026-12-11T09:58"
-  },
-  {
-   "id": "2026-12-11-cunningham-deux-semaines",
-   "type": "actu",
-   "titre": "Cade Cunningham absent encore au moins deux semaines",
-   "resume": "Le meneur des Pistons souffre d'une tendinopathie rotulienne au genou droit, selon Shams Charania (ESPN).",
-   "importance": 3,
-   "categories": [
-    "blessures"
-   ],
-   "equipes": [
-    "Detroit Pistons"
-   ],
-   "joueurs": [
-    "Cade Cunningham"
-   ],
-   "faits": [
-    "Absence d'au moins deux semaines de plus avant réévaluation, selon les sources de Shams Charania (ESPN), relayé par Hoops Rumors (Hoops Rumors)",
-    "Tendinopathie rotulienne du genou droit ; le match contre Philadelphie était sa septième absence de suite (Hoops Rumors)",
-    "24,2 points, 8,3 passes et 5,1 rebonds en 15 matchs (Hoops Rumors)",
-    "Detroit 5-2 sans lui avant jeudi, puis victoire 110-93 contre Philadelphie (Hoops Rumors, Basket USA)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/cade-cunningham-expected-to-miss-at-least-two-more-weeks.html",
-     "langue": "en"
-    },
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/971032/stats-highlights-dallas-ecrase-portland-les-kings-piegent-les-wolves/",
-     "langue": "fr"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-11",
-   "vuLe": "2026-12-11T09:58"
-  },
-  {
-   "id": "2026-12-11-amick-mcbride-walker-black",
-   "type": "actu",
-   "titre": "Rumeurs Sam Amick : McBride disponible, Jarace Walker et Anthony Black surveillés",
-   "resume": "Selon Sam Amick (The Athletic), Miles McBride serait disponible chez les Knicks et Indiana écouterait les offres pour Jarace Walker.",
-   "importance": 3,
-   "categories": [
-    "mercato"
-   ],
-   "equipes": [
-    "New York Knicks",
-    "Indiana Pacers",
-    "Orlando Magic",
-    "Minnesota Timberwolves"
-   ],
-   "joueurs": [
-    "Miles McBride",
-    "Jarace Walker",
-    "Anthony Black",
-    "Donte DiVincenzo"
-   ],
-   "faits": [
-    "McBride serait « widely known to be available » (formule de Sam Amick, The Athletic, relayée par Hoops Rumors) ; 3,96 millions de dollars, libre cet été (Hoops Rumors)",
-    "Les Knicks seraient « expected to explore » un renfort au poste de pivot ; ils sont à environ 809 000 dollars sous le second tablier (Hoops Rumors)",
-    "Indiana serait « open to inquiries » pour Jarace Walker, 8,5 millions en fin de contrat, selon Amick (Hoops Rumors)",
-    "Des sources continueraient de citer Anthony Black comme candidat à un échange malgré la position d'Orlando, selon Amick (Hoops Rumors)",
-    "Donte DiVincenzo (12,5 millions, fin de contrat) serait surveillé par des équipes rivales, selon Amick (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/amick-knicks-mcbride-widely-known-to-be-available.html",
-     "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/amicks-latest-pacers-divincenzo-black-clippers.html",
      "langue": "en"
     }
    ],
@@ -441,6 +205,91 @@
    "date": "2026-12-11",
    "vuLe": "2026-12-11T09:58",
    "angle": "Ce que dit la vente de Murphy du projet des Pelicans : picks récupérés, contrats expirants et la place de Zion Williamson dans la suite."
+  },
+  {
+   "id": "2026-12-10-analyse-castle-tir-exterieur",
+   "type": "analyse",
+   "titre": "Stephon Castle, devenu une menace à 3 points",
+   "resume": "Le meneur des Spurs tire à 48 % de loin sur ses 12 derniers matchs, après des saisons à 29 et 33 %.",
+   "angle": "Comment l'adresse nouvelle de Castle change l'attaque des Spurs avant la finale, d'autant plus sans Keldon Johnson.",
+   "importance": 3,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "San Antonio Spurs"
+   ],
+   "joueurs": [
+    "Stephon Castle",
+    "Victor Wembanyama"
+   ],
+   "faits": [
+    "32 % à 3 points et 14 points de moyenne sur ses 12 premiers matchs, puis 48 % et 21,2 points sur les 12 suivants, à 6 tentatives par match (Basket USA)",
+    "Saison 2026-27 : 17,6 points, 6,4 passes, 5,5 rebonds, 40,0 % à 3 points en 24 matchs (Basket USA)",
+    "À 3 points : 28,5 % en 2024-25 et 33,2 % en 2025-26 (Basket USA)",
+    "Rookie de l'année 2025, 22 ans (Basket USA)",
+    "Spurs 20-5 avant la finale de la NBA Cup (ESPN)"
+   ],
+   "sources": [
+    {
+     "nom": "Basket USA",
+     "url": "https://basketusa.com/news/970705/stephon-castle-la-nouvelle-menace-exterieure-des-spurs",
+     "langue": "fr"
+    },
+    {
+     "nom": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50742624/sources-spurs-keldon-johnson-weeks",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-10",
+   "vuLe": "2026-12-10T21:55"
+  },
+  {
+   "id": "2026-12-08-blazers-davis-opinion-quick",
+   "type": "actu",
+   "titre": "Anthony Davis : les Blazers évoqués par un journaliste de The Athletic",
+   "resume": "Jason Quick pense que Portland pourrait tenter sa chance ; il s'agit de son avis, sans négociation établie.",
+   "importance": 3,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Portland Trail Blazers",
+    "Washington Wizards"
+   ],
+   "joueurs": [
+    "Anthony Davis"
+   ],
+   "faits": [
+    "Avis personnel de Jason Quick (The Athletic), exprimé dans un podcast, relayé par Parlons Basket",
+    "Aucune négociation établie (Parlons Basket)",
+    "Sam Amick (The Athletic) ajoute Portland aux prétendants à Anthony Davis, relayé par Hoops Rumors (Hoops Rumors)",
+    "Toujours selon Amick, la réputation d'économie du propriétaire Tom Dundon est vue comme un frein majeur (Hoops Rumors)",
+    "Selon Amick, si Davis est échangé vers une équipe qui ne peut pas le prolonger tout de suite, il compte refuser son option et devenir agent libre (Hoops Rumors)",
+    "Golden State, Toronto et Atlanta cités comme prétendants par Shams Charania (ESPN)"
+   ],
+   "sources": [
+    {
+     "nom": "Parlons Basket",
+     "url": "https://www.parlons-basket.com/2026/12/08/nba-anthony-davis-sur-le-marche-avant-la-deadline-cette-franchise-se-positionne/",
+     "langue": "fr"
+    },
+    {
+     "nom": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
+     "langue": "en"
+    },
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/blazers-among-potential-anthony-davis-suitors.html",
+     "langue": "en"
+    }
+   ],
+   "payant": true,
+   "date": "2026-12-10",
+   "vuLe": "2026-12-10T20:45"
   },
   {
    "id": "2026-12-10-analyse-spurs-cinq-majeur",
@@ -527,131 +376,6 @@
    "vuLe": "2026-12-10T20:20"
   },
   {
-   "id": "2026-12-08-blazers-davis-opinion-quick",
-   "type": "actu",
-   "titre": "Anthony Davis : les Blazers évoqués par un journaliste de The Athletic",
-   "resume": "Jason Quick pense que Portland pourrait tenter sa chance ; il s'agit de son avis, sans négociation établie.",
-   "importance": 3,
-   "categories": [
-    "mercato"
-   ],
-   "equipes": [
-    "Portland Trail Blazers",
-    "Washington Wizards"
-   ],
-   "joueurs": [
-    "Anthony Davis"
-   ],
-   "faits": [
-    "Avis personnel de Jason Quick (The Athletic), exprimé dans un podcast, relayé par Parlons Basket",
-    "Aucune négociation établie (Parlons Basket)",
-    "Sam Amick (The Athletic) ajoute Portland aux prétendants à Anthony Davis, relayé par Hoops Rumors (Hoops Rumors)",
-    "Toujours selon Amick, la réputation d'économie du propriétaire Tom Dundon est vue comme un frein majeur (Hoops Rumors)",
-    "Selon Amick, si Davis est échangé vers une équipe qui ne peut pas le prolonger tout de suite, il compte refuser son option et devenir agent libre (Hoops Rumors)",
-    "Golden State, Toronto et Atlanta cités comme prétendants par Shams Charania (ESPN)"
-   ],
-   "sources": [
-    {
-     "nom": "Parlons Basket",
-     "url": "https://www.parlons-basket.com/2026/12/08/nba-anthony-davis-sur-le-marche-avant-la-deadline-cette-franchise-se-positionne/",
-     "langue": "fr"
-    },
-    {
-     "nom": "ESPN",
-     "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
-     "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/blazers-among-potential-anthony-davis-suitors.html",
-     "langue": "en"
-    }
-   ],
-   "payant": true,
-   "date": "2026-12-10",
-   "vuLe": "2026-12-10T20:45"
-  },
-  {
-   "id": "2026-12-10-analyse-castle-tir-exterieur",
-   "type": "analyse",
-   "titre": "Stephon Castle, devenu une menace à 3 points",
-   "resume": "Le meneur des Spurs tire à 48 % de loin sur ses 12 derniers matchs, après des saisons à 29 et 33 %.",
-   "angle": "Comment l'adresse nouvelle de Castle change l'attaque des Spurs avant la finale, d'autant plus sans Keldon Johnson.",
-   "importance": 3,
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "San Antonio Spurs"
-   ],
-   "joueurs": [
-    "Stephon Castle",
-    "Victor Wembanyama"
-   ],
-   "faits": [
-    "32 % à 3 points et 14 points de moyenne sur ses 12 premiers matchs, puis 48 % et 21,2 points sur les 12 suivants, à 6 tentatives par match (Basket USA)",
-    "Saison 2026-27 : 17,6 points, 6,4 passes, 5,5 rebonds, 40,0 % à 3 points en 24 matchs (Basket USA)",
-    "À 3 points : 28,5 % en 2024-25 et 33,2 % en 2025-26 (Basket USA)",
-    "Rookie de l'année 2025, 22 ans (Basket USA)",
-    "Spurs 20-5 avant la finale de la NBA Cup (ESPN)"
-   ],
-   "sources": [
-    {
-     "nom": "Basket USA",
-     "url": "https://basketusa.com/news/970705/stephon-castle-la-nouvelle-menace-exterieure-des-spurs",
-     "langue": "fr"
-    },
-    {
-     "nom": "ESPN",
-     "url": "https://www.espn.com/nba/story/_/id/50742624/sources-spurs-keldon-johnson-weeks",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-10",
-   "vuLe": "2026-12-10T21:55"
-  },
-  {
-   "id": "2026-12-08-analyse-pacers-attaque-haliburton",
-   "type": "analyse",
-   "titre": "Indiana : l'attaque change de dimension avec Haliburton",
-   "resume": "Avec Haliburton en retour, les Pacers ont posé 138 points avec sept joueurs à au moins 7 points.",
-   "angle": "Voir comment le retour du meneur relance le jeu collectif et l'adresse d'Indiana à trois points, malgré la perte de Quenton Jackson.",
-   "importance": 3,
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Indiana Pacers"
-   ],
-   "joueurs": [
-    "Tyrese Haliburton",
-    "Pascal Siakam",
-    "Ivica Zubac"
-   ],
-   "faits": [
-    "138 points, 32 passes, 20/37 à trois points (54,1 %), meilleur pourcentage de la saison (Basket USA)",
-    "Haliburton a manqué environ six semaines sur blessure aux ischios après quatre matchs (Basket USA)",
-    "Il a fini +23 en 21 minutes ; Indiana menait de 19 à douze minutes de la fin (Basket USA)",
-    "Quenton Jackson, opéré d'une fracture de Jones au pied gauche, tournait à 9,1 points en 21 matchs (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/970121/miami-goute-a-la-furia-de-tyrese-haliburton/",
-     "langue": "fr"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/pacers-quenton-jackson-suffers-jones-fracture-out-10-12-weeks.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-08",
-   "vuLe": "2026-12-08T08:50"
-  },
-  {
    "id": "2026-12-08-dossier-davis-acheteurs-salaires",
    "type": "dossier",
    "titre": "Dossier Anthony Davis : qui peut payer, avec quels contrats",
@@ -700,105 +424,44 @@
    "vuLe": "2026-12-10T20:20"
   },
   {
-   "id": "2026-12-07-dossier-noms-du-15-decembre",
-   "type": "dossier",
-   "titre": "Mercato : Mathurin, Lopez, Turner, les noms à surveiller après le 15 décembre",
-   "resume": "Jake Fischer liste les joueurs appelés à circuler entre le 15 décembre et la date limite du 11 février, de Bennedict Mathurin à Brook Lopez.",
-   "angle": "Dossier mercato : qui sera disponible et pourquoi, des Pelicans encombrés aux Raptors en quête d'intérieur, en passant par la prudence salariale des Warriors.",
-   "importance": 3,
-   "categories": [
-    "mercato"
-   ],
-   "equipes": [
-    "New Orleans Pelicans",
-    "LA Clippers",
-    "Milwaukee Bucks",
-    "Toronto Raptors",
-    "Golden State Warriors",
-    "Philadelphia 76ers"
-   ],
-   "joueurs": [
-    "Bennedict Mathurin",
-    "Brook Lopez",
-    "Myles Turner",
-    "Jakob Poeltl",
-    "Jalen Green",
-    "Kristaps Porzingis"
-   ],
-   "faits": [
-    "Mathurin serait l'un des principaux candidats à un échange entre le 15 décembre et le 11 février, selon Jake Fischer (Hoops Rumors, d'après The Stein Line)",
-    "Brook Lopez, contrat expirant de 9 M$, attendu parmi les noms les plus chauds ; Toronto intéressé, selon Fischer (Hoops Rumors)",
-    "Myles Turner absent encore au moins cinq semaines (entorse du LCM) ; un échange Turner-Poeltl, contrats de taille proche, aurait du sens selon Fischer (Hoops Rumors)",
-    "Jalen Green devrait activer son option de 36 M$ l'été prochain, selon Fischer (Hoops Rumors)",
-    "Les Warriors rechignent à reprendre des salaires pluriannuels dans un échange de Porzingis, pour garder de la marge en 2027, selon Fischer (Hoops Rumors)",
-    "Les Sixers sont liés à Kevin Love, selon Fischer (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-green-mathurin-turner-lopez-love-warriors.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-07",
-   "vuLe": "2026-12-07T06:50"
-  },
-  {
-   "id": "2026-12-07-analyse-knicks-spirale",
+   "id": "2026-12-08-analyse-pacers-attaque-haliburton",
    "type": "analyse",
-   "titre": "Knicks : cinq défaites de suite et six matchs à l'extérieur à venir",
-   "resume": "New York (12-11) enchaîne une cinquième défaite et part pour six matchs loin du Garden, malgré Brunson et Towns en grande forme.",
-   "angle": "Analyse : pourquoi les Knicks glissent malgré un Towns en double-double permanent, et ce que la tournée jusqu'au 23 décembre peut changer.",
+   "titre": "Indiana : l'attaque change de dimension avec Haliburton",
+   "resume": "Avec Haliburton en retour, les Pacers ont posé 138 points avec sept joueurs à au moins 7 points.",
+   "angle": "Voir comment le retour du meneur relance le jeu collectif et l'adresse d'Indiana à trois points, malgré la perte de Quenton Jackson.",
    "importance": 3,
    "categories": [
     "matchs"
    ],
    "equipes": [
-    "New York Knicks"
+    "Indiana Pacers"
    ],
    "joueurs": [
-    "Jalen Brunson",
-    "Karl-Anthony Towns",
-    "OG Anunoby",
-    "Mohamed Diawara",
-    "Josh Hart"
+    "Tyrese Haliburton",
+    "Pascal Siakam",
+    "Ivica Zubac"
    ],
    "faits": [
-    "Cinq défaites de suite, bilan 12-11 après la défaite 115-112 contre Washington (ESPN, CBS Sports/AP)",
-    "Towns a enchaîné 21 double-doubles depuis le début de saison (CBS Sports/AP)",
-    "Brunson à 37 points dimanche, sorti d'une période de maladresse (CBS Sports/AP)",
-    "Anunoby a manqué son 5e match de la saison (ischio-jambiers), Diawara titularisé pour la première fois, selon The Athletic (Hoops Rumors)",
-    "Six matchs de suite à l'extérieur, dont Charlotte jeudi, retour au Garden le 23 décembre (CBS Sports/AP)",
-    "Mike Brown déplore un manque d'intensité et d'efforts dès l'entame et estime que chaque adversaire coche la date du match contre les champions, propos rapportés par le New York Post (Basket USA)",
-    "Brunson s'est dit en grande partie responsable et a pointé une défense toujours en retard ; Josh Hart réclame plus de dureté et de rigueur (Basket USA)",
-    "Les trois dernières défaites sont venues contre des équipes au bilan négatif : Bulls, Bucks et Wizards (Basket USA)"
+    "138 points, 32 passes, 20/37 à trois points (54,1 %), meilleur pourcentage de la saison (Basket USA)",
+    "Haliburton a manqué environ six semaines sur blessure aux ischios après quatre matchs (Basket USA)",
+    "Il a fini +23 en 21 minutes ; Indiana menait de 19 à douze minutes de la fin (Basket USA)",
+    "Quenton Jackson, opéré d'une fracture de Jones au pied gauche, tournait à 9,1 points en 21 matchs (Hoops Rumors)"
    ],
    "sources": [
     {
-     "nom": "CBS Sports (AP)",
-     "url": "https://www.cbssports.com/nba/news/anthony-davis-scores-37-as-wizards-hand-knicks-fifth-straight-loss/",
-     "langue": "en"
-    },
-    {
-     "nom": "ESPN",
-     "url": "https://www.espn.com/nba/game/_/gameId/401937099",
-     "langue": "en"
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/970121/miami-goute-a-la-furia-de-tyrese-haliburton/",
+     "langue": "fr"
     },
     {
      "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-pritchard-robinson-barrett-anunoby.html",
+     "url": "https://www.hoopsrumors.com/2026/12/pacers-quenton-jackson-suffers-jones-fracture-out-10-12-weeks.html",
      "langue": "en"
-    },
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/969841/un-champion-a-la-derive-5e-defaite-daffilee-des-knicks/",
-     "langue": "fr"
     }
    ],
    "payant": false,
-   "date": "2026-12-07",
-   "vuLe": "2026-12-07T11:40"
+   "date": "2026-12-08",
+   "vuLe": "2026-12-08T08:50"
   },
   {
    "id": "2026-12-07-analyse-heat-giannis-adebayo",
@@ -855,57 +518,6 @@
    "payant": false,
    "date": "2026-12-07",
    "vuLe": "2026-12-07T16:35"
-  },
-  {
-   "id": "2026-12-07-dossier-raptors-acheteurs-pivot",
-   "type": "dossier",
-   "titre": "Mercato : Toronto, acheteur en quête d'un pivot",
-   "resume": "Neuvièmes de l'Est et en attente de Kawhi Leonard, les Raptors regardent Myles Turner et Brook Lopez, avec Jakob Poeltl comme monnaie d'échange possible.",
-   "angle": "Dossier : quels pivots Toronto peut viser avant le 11 février, avec quels contrats, et si le retour de Leonard en décembre change la donne.",
-   "importance": 3,
-   "categories": [
-    "mercato"
-   ],
-   "equipes": [
-    "Toronto Raptors",
-    "Milwaukee Bucks",
-    "LA Clippers"
-   ],
-   "joueurs": [
-    "Jakob Poeltl",
-    "Myles Turner",
-    "Brook Lopez",
-    "Kawhi Leonard",
-    "Scottie Barnes"
-   ],
-   "faits": [
-    "Rumeur : Turner figurait sur la liste de Toronto avant sa blessure ; contrats de Turner et Poeltl jugés similaires et négatifs, selon Jake Fischer (Hoops Rumors)",
-    "Rumeur : intérêt des Raptors pour Brook Lopez, contrat expirant de 9 M$, selon Fischer (Hoops Rumors)",
-    "Turner (Bucks) : entorse du ligament latéral interne du genou droit, retour estimé autour du 12 janvier (ESPN, page blessures)",
-    "Toronto 8-13, 9e de l'Est, 3-7 sur ses 10 derniers matchs ; Barnes à 22,4 points sur cette période (ESPN)",
-    "Kawhi Leonard, autorisé au contact, pourrait revenir en décembre, selon Shams Charania (ESPN)",
-    "Date limite des échanges le 11 février ; nouveaux joueurs échangeables à partir du 15 décembre (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-green-mathurin-turner-lopez-love-warriors.html",
-     "langue": "en"
-    },
-    {
-     "nom": "ESPN",
-     "url": "https://www.espn.com/nba/preview/_/gameId/401937104",
-     "langue": "en"
-    },
-    {
-     "nom": "ESPN (NBA buzz)",
-     "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-07",
-   "vuLe": "2026-12-07T11:40"
   },
   {
    "id": "2026-12-07-analyse-cavaliers-crise",
@@ -1001,63 +613,234 @@
    "vuLe": "2026-12-07T16:35"
   },
   {
-   "id": "2026-12-06-analyse-banc-celtics",
+   "id": "2026-12-07-analyse-knicks-spirale",
    "type": "analyse",
-   "titre": "Boston gagne aussi par son banc",
-   "resume": "Six Celtics à 10 points ou plus et 27 passes décisives : à Detroit, Boston a renversé le match grâce à sa profondeur.",
-   "angle": "Pritchard, Walsh et Queta : comment les seconds couteaux de Mazzulla font de Boston un candidat sérieux au titre de la NBA Cup.",
+   "titre": "Knicks : cinq défaites de suite et six matchs à l'extérieur à venir",
+   "resume": "New York (12-11) enchaîne une cinquième défaite et part pour six matchs loin du Garden, malgré Brunson et Towns en grande forme.",
+   "angle": "Analyse : pourquoi les Knicks glissent malgré un Towns en double-double permanent, et ce que la tournée jusqu'au 23 décembre peut changer.",
    "importance": 3,
    "categories": [
     "matchs"
    ],
    "equipes": [
-    "Boston Celtics"
+    "New York Knicks"
    ],
    "joueurs": [
-    "Payton Pritchard",
-    "Jordan Walsh",
-    "Neemias Queta",
-    "Derrick White"
+    "Jalen Brunson",
+    "Karl-Anthony Towns",
+    "OG Anunoby",
+    "Mohamed Diawara",
+    "Josh Hart"
    ],
    "faits": [
-    "Six joueurs de Boston à 10 points ou plus, 27 passes décisives (Yahoo Sports)",
-    "Pritchard 23 points à 11 sur 18 (NBA.com, Field Level Media)",
-    "Série de 10-0 au 3e quart-temps conclue par Jordan Walsh (Field Level Media)",
-    "Boston a dominé les rebonds 29-14 en seconde période (Yahoo Sports)",
-    "Boston qualifié sans avoir gagné son groupe, grâce à un différentiel de +67 (Field Level Media)",
-    "Boston a gagné la seconde mi-temps 66-44 ; Derrick White 12 points et 8 passes, tous après la pause (CBS Sports)",
-    "Première demi-finale de NBA Cup de l'histoire de la franchise (MassLive, via Yahoo Sports)"
+    "Cinq défaites de suite, bilan 12-11 après la défaite 115-112 contre Washington (ESPN, CBS Sports/AP)",
+    "Towns a enchaîné 21 double-doubles depuis le début de saison (CBS Sports/AP)",
+    "Brunson à 37 points dimanche, sorti d'une période de maladresse (CBS Sports/AP)",
+    "Anunoby a manqué son 5e match de la saison (ischio-jambiers), Diawara titularisé pour la première fois, selon The Athletic (Hoops Rumors)",
+    "Six matchs de suite à l'extérieur, dont Charlotte jeudi, retour au Garden le 23 décembre (CBS Sports/AP)",
+    "Mike Brown déplore un manque d'intensité et d'efforts dès l'entame et estime que chaque adversaire coche la date du match contre les champions, propos rapportés par le New York Post (Basket USA)",
+    "Brunson s'est dit en grande partie responsable et a pointé une défense toujours en retard ; Josh Hart réclame plus de dureté et de rigueur (Basket USA)",
+    "Les trois dernières défaites sont venues contre des équipes au bilan négatif : Bulls, Bucks et Wizards (Basket USA)"
    ],
    "sources": [
     {
-     "nom": "Yahoo Sports (USA Today)",
-     "url": "https://sports.yahoo.com/nba/articles/nba-cup-winners-losers-jayson-033339872.html",
+     "nom": "CBS Sports (AP)",
+     "url": "https://www.cbssports.com/nba/news/anthony-davis-scores-37-as-wizards-hand-knicks-fifth-straight-loss/",
      "langue": "en"
     },
     {
-     "nom": "Field Level Media",
-     "url": "https://fieldlevelmedia.com/nba/celtics-rally-past-pistons-book-nba-cup-semifinal-vs-hawks/",
+     "nom": "ESPN",
+     "url": "https://www.espn.com/nba/game/_/gameId/401937099",
      "langue": "en"
     },
     {
-     "nom": "NBA.com",
-     "url": "https://www.nba.com/news/emirates-nba-cup-quarterfinals-celtics-pistons-grizzlies-blazers-live-updates",
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-pritchard-robinson-barrett-anunoby.html",
      "langue": "en"
     },
     {
      "nom": "Basket USA",
-     "url": "https://basketusa.com/news/965928/a-boston-les-seconds-couteaux-ont-du-tranchant",
+     "url": "https://www.basketusa.com/news/969841/un-champion-a-la-derive-5e-defaite-daffilee-des-knicks/",
      "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-07",
+   "vuLe": "2026-12-07T11:40"
+  },
+  {
+   "id": "2026-12-07-dossier-raptors-acheteurs-pivot",
+   "type": "dossier",
+   "titre": "Mercato : Toronto, acheteur en quête d'un pivot",
+   "resume": "Neuvièmes de l'Est et en attente de Kawhi Leonard, les Raptors regardent Myles Turner et Brook Lopez, avec Jakob Poeltl comme monnaie d'échange possible.",
+   "angle": "Dossier : quels pivots Toronto peut viser avant le 11 février, avec quels contrats, et si le retour de Leonard en décembre change la donne.",
+   "importance": 3,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Toronto Raptors",
+    "Milwaukee Bucks",
+    "LA Clippers"
+   ],
+   "joueurs": [
+    "Jakob Poeltl",
+    "Myles Turner",
+    "Brook Lopez",
+    "Kawhi Leonard",
+    "Scottie Barnes"
+   ],
+   "faits": [
+    "Rumeur : Turner figurait sur la liste de Toronto avant sa blessure ; contrats de Turner et Poeltl jugés similaires et négatifs, selon Jake Fischer (Hoops Rumors)",
+    "Rumeur : intérêt des Raptors pour Brook Lopez, contrat expirant de 9 M$, selon Fischer (Hoops Rumors)",
+    "Turner (Bucks) : entorse du ligament latéral interne du genou droit, retour estimé autour du 12 janvier (ESPN, page blessures)",
+    "Toronto 8-13, 9e de l'Est, 3-7 sur ses 10 derniers matchs ; Barnes à 22,4 points sur cette période (ESPN)",
+    "Kawhi Leonard, autorisé au contact, pourrait revenir en décembre, selon Shams Charania (ESPN)",
+    "Date limite des échanges le 11 février ; nouveaux joueurs échangeables à partir du 15 décembre (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-green-mathurin-turner-lopez-love-warriors.html",
+     "langue": "en"
     },
     {
+     "nom": "ESPN",
+     "url": "https://www.espn.com/nba/preview/_/gameId/401937104",
+     "langue": "en"
+    },
+    {
+     "nom": "ESPN (NBA buzz)",
+     "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-07",
+   "vuLe": "2026-12-07T11:40"
+  },
+  {
+   "id": "2026-12-07-dossier-noms-du-15-decembre",
+   "type": "dossier",
+   "titre": "Mercato : Mathurin, Lopez, Turner, les noms à surveiller après le 15 décembre",
+   "resume": "Jake Fischer liste les joueurs appelés à circuler entre le 15 décembre et la date limite du 11 février, de Bennedict Mathurin à Brook Lopez.",
+   "angle": "Dossier mercato : qui sera disponible et pourquoi, des Pelicans encombrés aux Raptors en quête d'intérieur, en passant par la prudence salariale des Warriors.",
+   "importance": 3,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "New Orleans Pelicans",
+    "LA Clippers",
+    "Milwaukee Bucks",
+    "Toronto Raptors",
+    "Golden State Warriors",
+    "Philadelphia 76ers"
+   ],
+   "joueurs": [
+    "Bennedict Mathurin",
+    "Brook Lopez",
+    "Myles Turner",
+    "Jakob Poeltl",
+    "Jalen Green",
+    "Kristaps Porzingis"
+   ],
+   "faits": [
+    "Mathurin serait l'un des principaux candidats à un échange entre le 15 décembre et le 11 février, selon Jake Fischer (Hoops Rumors, d'après The Stein Line)",
+    "Brook Lopez, contrat expirant de 9 M$, attendu parmi les noms les plus chauds ; Toronto intéressé, selon Fischer (Hoops Rumors)",
+    "Myles Turner absent encore au moins cinq semaines (entorse du LCM) ; un échange Turner-Poeltl, contrats de taille proche, aurait du sens selon Fischer (Hoops Rumors)",
+    "Jalen Green devrait activer son option de 36 M$ l'été prochain, selon Fischer (Hoops Rumors)",
+    "Les Warriors rechignent à reprendre des salaires pluriannuels dans un échange de Porzingis, pour garder de la marge en 2027, selon Fischer (Hoops Rumors)",
+    "Les Sixers sont liés à Kevin Love, selon Fischer (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-green-mathurin-turner-lopez-love-warriors.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-07",
+   "vuLe": "2026-12-07T06:50"
+  },
+  {
+   "type": "dossier",
+   "titre": "Été 2027 : huit équipes avec de la marge salariale",
+   "resume": "Hoops Rumors recense huit équipes qui devraient disposer d'espace sous le plafond à l'été 2027, projeté à 176 M$, dont Atlanta.",
+   "angle": "Qui pourra frapper fort lors de la free agency 2027 et comment cela pèse déjà sur les échanges de cet hiver.",
+   "importance": 3,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Atlanta Hawks",
+    "Golden State Warriors",
+    "LA Clippers",
+    "Memphis Grizzlies"
+   ],
+   "joueurs": [
+    "Dorian Finney-Smith"
+   ],
+   "faits": [
+    "Plafond salarial projeté pour 2027-28 : 176 M$ (Hoops Rumors)",
+    "Huit équipes projetées avec de l'espace, chiffre susceptible de bouger avec échanges, prolongations ou rachats (Hoops Rumors)",
+    "Atlanta ne devrait pas garantir les 13,3 M$ de Dorian Finney-Smith pour 2027-28 (Hoops Rumors)",
+    "Les Hawks auraient alors environ 125,5 M$ garantis pour 10 joueurs (Hoops Rumors)",
+    "Le chapô cite aussi les Warriors, les Clippers et les Grizzlies parmi les équipes bien placées (Hoops Rumors)",
+    "Le reste de l'article est réservé aux abonnés de Hoops Rumors (Hoops Rumors)"
+   ],
+   "payant": true,
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/the-eight-teams-projected-to-have-cap-room-in-2027.html",
+     "langue": "en"
+    }
+   ],
+   "id": "2026-12-06-dossier-cap-2027",
+   "date": "2026-12-06",
+   "vuLe": "2026-12-06T21:24"
+  },
+  {
+   "id": "2026-12-06-analyse-rockets-attaque",
+   "type": "analyse",
+   "titre": "Houston, meilleure attaque de la ligue et forteresse à domicile",
+   "resume": "Les Rockets (17-5) enchaînent cinq victoires et dix sur leurs douze derniers matchs, portés par la meilleure attaque de la NBA.",
+   "angle": "Comment Houston est devenu la meilleure attaque de la ligue autour du duo Sengun-Durant, à la veille du test Murray-Booker.",
+   "importance": 3,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Houston Rockets"
+   ],
+   "joueurs": [
+    "Alperen Şengün",
+    "Kevin Durant"
+   ],
+   "faits": [
+    "Bilan 17-5 avant de recevoir Phoenix (Suns.com/NBA.com)",
+    "5 victoires de suite, 10 sur les 12 derniers matchs, 12-1 à domicile (CBS Sports)",
+    "Meilleure efficacité offensive de la NBA : 121,9 points pour 100 possessions (CBS Sports)",
+    "Alperen Şengün à 22,1 points de moyenne, Kevin Durant à 21,0 (CBS Sports)",
+    "Houston avait battu Phoenix 4-0 la saison dernière ; cette saison 1-1 (Suns.com/NBA.com)"
+   ],
+   "sources": [
+    {
      "nom": "CBS Sports",
-     "url": "https://www.cbssports.com/nba/news/nba-cup-quarterfinals-winner-and-losers-76ers-hawks/",
+     "url": "https://www.cbssports.com/nba/news/dejounte-murray-set-to-make-suns-debut-against-rockets/",
+     "langue": "en"
+    },
+    {
+     "nom": "Suns.com (NBA.com)",
+     "url": "https://www.nba.com/suns/news/12-06-2026-suns-at-rockets-game-preview",
      "langue": "en"
     }
    ],
    "payant": false,
    "date": "2026-12-06",
-   "vuLe": "2026-12-06T09:45"
+   "vuLe": "2026-12-06T16:23"
   },
   {
    "id": "2026-12-06-dossier-davis-marche",
@@ -1168,126 +951,121 @@
    "vuLe": "2026-12-06T12:45"
   },
   {
-   "id": "2026-12-06-analyse-rockets-attaque",
+   "id": "2026-12-06-analyse-banc-celtics",
    "type": "analyse",
-   "titre": "Houston, meilleure attaque de la ligue et forteresse à domicile",
-   "resume": "Les Rockets (17-5) enchaînent cinq victoires et dix sur leurs douze derniers matchs, portés par la meilleure attaque de la NBA.",
-   "angle": "Comment Houston est devenu la meilleure attaque de la ligue autour du duo Sengun-Durant, à la veille du test Murray-Booker.",
+   "titre": "Boston gagne aussi par son banc",
+   "resume": "Six Celtics à 10 points ou plus et 27 passes décisives : à Detroit, Boston a renversé le match grâce à sa profondeur.",
+   "angle": "Pritchard, Walsh et Queta : comment les seconds couteaux de Mazzulla font de Boston un candidat sérieux au titre de la NBA Cup.",
    "importance": 3,
    "categories": [
     "matchs"
    ],
    "equipes": [
-    "Houston Rockets"
+    "Boston Celtics"
    ],
    "joueurs": [
-    "Alperen Şengün",
-    "Kevin Durant"
+    "Payton Pritchard",
+    "Jordan Walsh",
+    "Neemias Queta",
+    "Derrick White"
    ],
    "faits": [
-    "Bilan 17-5 avant de recevoir Phoenix (Suns.com/NBA.com)",
-    "5 victoires de suite, 10 sur les 12 derniers matchs, 12-1 à domicile (CBS Sports)",
-    "Meilleure efficacité offensive de la NBA : 121,9 points pour 100 possessions (CBS Sports)",
-    "Alperen Şengün à 22,1 points de moyenne, Kevin Durant à 21,0 (CBS Sports)",
-    "Houston avait battu Phoenix 4-0 la saison dernière ; cette saison 1-1 (Suns.com/NBA.com)"
+    "Six joueurs de Boston à 10 points ou plus, 27 passes décisives (Yahoo Sports)",
+    "Pritchard 23 points à 11 sur 18 (NBA.com, Field Level Media)",
+    "Série de 10-0 au 3e quart-temps conclue par Jordan Walsh (Field Level Media)",
+    "Boston a dominé les rebonds 29-14 en seconde période (Yahoo Sports)",
+    "Boston qualifié sans avoir gagné son groupe, grâce à un différentiel de +67 (Field Level Media)",
+    "Boston a gagné la seconde mi-temps 66-44 ; Derrick White 12 points et 8 passes, tous après la pause (CBS Sports)",
+    "Première demi-finale de NBA Cup de l'histoire de la franchise (MassLive, via Yahoo Sports)"
    ],
    "sources": [
     {
-     "nom": "CBS Sports",
-     "url": "https://www.cbssports.com/nba/news/dejounte-murray-set-to-make-suns-debut-against-rockets/",
+     "nom": "Yahoo Sports (USA Today)",
+     "url": "https://sports.yahoo.com/nba/articles/nba-cup-winners-losers-jayson-033339872.html",
      "langue": "en"
     },
     {
-     "nom": "Suns.com (NBA.com)",
-     "url": "https://www.nba.com/suns/news/12-06-2026-suns-at-rockets-game-preview",
+     "nom": "Field Level Media",
+     "url": "https://fieldlevelmedia.com/nba/celtics-rally-past-pistons-book-nba-cup-semifinal-vs-hawks/",
+     "langue": "en"
+    },
+    {
+     "nom": "NBA.com",
+     "url": "https://www.nba.com/news/emirates-nba-cup-quarterfinals-celtics-pistons-grizzlies-blazers-live-updates",
+     "langue": "en"
+    },
+    {
+     "nom": "Basket USA",
+     "url": "https://basketusa.com/news/965928/a-boston-les-seconds-couteaux-ont-du-tranchant",
+     "langue": "fr"
+    },
+    {
+     "nom": "CBS Sports",
+     "url": "https://www.cbssports.com/nba/news/nba-cup-quarterfinals-winner-and-losers-76ers-hawks/",
      "langue": "en"
     }
    ],
    "payant": false,
    "date": "2026-12-06",
-   "vuLe": "2026-12-06T16:23"
+   "vuLe": "2026-12-06T09:45"
   },
   {
-   "type": "dossier",
-   "titre": "Été 2027 : huit équipes avec de la marge salariale",
-   "resume": "Hoops Rumors recense huit équipes qui devraient disposer d'espace sous le plafond à l'été 2027, projeté à 176 M$, dont Atlanta.",
-   "angle": "Qui pourra frapper fort lors de la free agency 2027 et comment cela pèse déjà sur les échanges de cet hiver.",
+   "id": "2026-12-06-magic-relance-sans-banchero",
+   "type": "analyse",
+   "titre": "Orlando relancé sans Paolo Banchero",
+   "resume": "Parti à 2-7, le Magic est revenu à 10-10 avec 8 victoires en 11 matchs, alors que Banchero est absent depuis 18 matchs.",
+   "angle": "Comment Orlando a redressé sa saison sans sa star : Franz Wagner en leader, l'adresse de Tristan da Silva et Desmond Bane, et la question du retour de Banchero.",
    "importance": 3,
    "categories": [
-    "mercato"
+    "matchs",
+    "blessures"
    ],
    "equipes": [
-    "Atlanta Hawks",
-    "Golden State Warriors",
-    "LA Clippers",
-    "Memphis Grizzlies"
+    "Orlando Magic"
    ],
    "joueurs": [
-    "Dorian Finney-Smith"
+    "Franz Wagner",
+    "Paolo Banchero",
+    "Tristan da Silva",
+    "Desmond Bane"
    ],
    "faits": [
-    "Plafond salarial projeté pour 2027-28 : 176 M$ (Hoops Rumors)",
-    "Huit équipes projetées avec de l'espace, chiffre susceptible de bouger avec échanges, prolongations ou rachats (Hoops Rumors)",
-    "Atlanta ne devrait pas garantir les 13,3 M$ de Dorian Finney-Smith pour 2027-28 (Hoops Rumors)",
-    "Les Hawks auraient alors environ 125,5 M$ garantis pour 10 joueurs (Hoops Rumors)",
-    "Le chapô cite aussi les Warriors, les Clippers et les Grizzlies parmi les équipes bien placées (Hoops Rumors)",
-    "Le reste de l'article est réservé aux abonnés de Hoops Rumors (Hoops Rumors)"
+    "Orlando à 10-10 après un départ à 2-7, 8 victoires sur les 11 derniers matchs (Hoops Rumors)",
+    "Banchero : 18 matchs manqués d'affilée, entorse haute de la cheville droite, sans date de retour selon le coach Sean Sweeney (Hoops Rumors)",
+    "Wagner : 26 points, 12 rebonds, 6 passes lors de la victoire à Dallas (Orlando Sentinel, via Hoops Rumors)",
+    "Da Silva : 23 points et 7 sur 7 à 3 points dans ce match (Orlando Sentinel, via Hoops Rumors)",
+    "Bane : 22 points à 7 sur 15 à 3 points (Hoops Rumors)",
+    "Noah Penda a participé à une opposition à l'entraînement, Jonathan Isaac au shoot individuel ; aucun n'a encore joué cette saison (Hoops Rumors)",
+    "Après un départ à 2-7, Orlando a gagné 8 de ses 11 matchs suivants ; Sean Sweeney veut resserrer la défense sur les tirs à 3 points, surtout dans les coins, selon Jason Beede de l'Orlando Sentinel (Hoops Rumors)",
+    "Magic 10-10 avant Cleveland dimanche, 9 victoires à l'extérieur, total le plus élevé de l'Est (Orlando Magic/NBA.com)",
+    "Franz Wagner compte 8 matchs à au moins 25 points, 5 rebonds et 5 passes cette saison (Orlando Magic/NBA.com)",
+    "Dimanche : victoire 118-105 à Cleveland, 4e succès de suite (tous à l'extérieur), 37 points de Franz Wagner ; 10-4 à l'extérieur et n°1 pour les points encaissés dans la raquette depuis le 10 novembre (NBA.com/Magic)"
    ],
-   "payant": true,
    "sources": [
     {
      "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/the-eight-teams-projected-to-have-cap-room-in-2027.html",
+     "url": "https://www.hoopsrumors.com/2026/12/magic-notes-wagner-da-silva-bane-banchero-penda-more.html",
      "langue": "en"
-    }
-   ],
-   "id": "2026-12-06-dossier-cap-2027",
-   "date": "2026-12-06",
-   "vuLe": "2026-12-06T21:24"
-  },
-  {
-   "id": "2026-12-05-portrait-dylan-harper",
-   "type": "portrait",
-   "titre": "Dylan Harper, l'autre arme des Spurs",
-   "resume": "31 points dans le quart à Dallas aux côtés de Wembanyama : le jeune arrière s'installe dans le cinq le plus efficace de la ligue.",
-   "angle": "Comment Dylan Harper est devenu le deuxième danger offensif d'un cinq des Spurs qui écrase tout, et ce que ça change pour Wembanyama.",
-   "importance": 3,
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "San Antonio Spurs"
-   ],
-   "joueurs": [
-    "Dylan Harper",
-    "Victor Wembanyama"
-   ],
-   "faits": [
-    "31 points contre Dallas en quart de NBA Cup (Basket USA)",
-    "Wembanyama 40 points, 6 rebonds, 2 contres dans le même match (Hoops Rumors)",
-    "Le cinq Wembanyama-Harper-Castle-Fox-Vassell est à +100 en 146 minutes (Hoops Rumors)",
-    "Fox a signé un triple-double, 19 points, 13 passes, 10 rebonds (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/969431/victor-wembanyama-et-dylan-harper-ont-le-dernier-mot-face-a-cooper-flagg/",
-     "langue": "fr"
     },
     {
      "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/southwest-notes-irving-flagg-wembanyama-fox-sengun.html",
+     "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-ayton-caporn-hawks-magic.html",
      "langue": "en"
     },
     {
-     "nom": "ESPN",
-     "url": "https://www.espn.com/nba/story/_/id/50690481/victor-wembanyama-calls-spurs-starting-five-nba-best-nba-cup-win",
+     "nom": "Orlando Magic (NBA.com)",
+     "url": "https://www.nba.com/magic/news/orlando-magic-cleveland-cavaliers-game-preview-injury-report-20261206",
+     "langue": "en"
+    },
+    {
+     "nom": "NBA.com (Orlando Magic)",
+     "url": "https://www.nba.com/magic/news/another-stifling-defensive-effort-leads-to-orlando-magic-winning-fourth-straight-20261206",
      "langue": "en"
     }
    ],
    "payant": false,
    "date": "2026-12-05",
-   "vuLe": "2026-12-05T21:40"
+   "vuLe": "2026-12-07T06:50"
   },
   {
    "id": "2026-12-06-analyse-sixers-clutch-maxey",
@@ -1392,96 +1170,79 @@
    "vuLe": "2026-12-06T03:35"
   },
   {
-   "id": "2026-12-06-magic-relance-sans-banchero",
-   "type": "analyse",
-   "titre": "Orlando relancé sans Paolo Banchero",
-   "resume": "Parti à 2-7, le Magic est revenu à 10-10 avec 8 victoires en 11 matchs, alors que Banchero est absent depuis 18 matchs.",
-   "angle": "Comment Orlando a redressé sa saison sans sa star : Franz Wagner en leader, l'adresse de Tristan da Silva et Desmond Bane, et la question du retour de Banchero.",
+   "id": "2026-12-05-portrait-dylan-harper",
+   "type": "portrait",
+   "titre": "Dylan Harper, l'autre arme des Spurs",
+   "resume": "31 points dans le quart à Dallas aux côtés de Wembanyama : le jeune arrière s'installe dans le cinq le plus efficace de la ligue.",
+   "angle": "Comment Dylan Harper est devenu le deuxième danger offensif d'un cinq des Spurs qui écrase tout, et ce que ça change pour Wembanyama.",
    "importance": 3,
    "categories": [
-    "matchs",
-    "blessures"
+    "matchs"
    ],
    "equipes": [
-    "Orlando Magic"
+    "San Antonio Spurs"
    ],
    "joueurs": [
-    "Franz Wagner",
-    "Paolo Banchero",
-    "Tristan da Silva",
-    "Desmond Bane"
+    "Dylan Harper",
+    "Victor Wembanyama"
    ],
    "faits": [
-    "Orlando à 10-10 après un départ à 2-7, 8 victoires sur les 11 derniers matchs (Hoops Rumors)",
-    "Banchero : 18 matchs manqués d'affilée, entorse haute de la cheville droite, sans date de retour selon le coach Sean Sweeney (Hoops Rumors)",
-    "Wagner : 26 points, 12 rebonds, 6 passes lors de la victoire à Dallas (Orlando Sentinel, via Hoops Rumors)",
-    "Da Silva : 23 points et 7 sur 7 à 3 points dans ce match (Orlando Sentinel, via Hoops Rumors)",
-    "Bane : 22 points à 7 sur 15 à 3 points (Hoops Rumors)",
-    "Noah Penda a participé à une opposition à l'entraînement, Jonathan Isaac au shoot individuel ; aucun n'a encore joué cette saison (Hoops Rumors)",
-    "Après un départ à 2-7, Orlando a gagné 8 de ses 11 matchs suivants ; Sean Sweeney veut resserrer la défense sur les tirs à 3 points, surtout dans les coins, selon Jason Beede de l'Orlando Sentinel (Hoops Rumors)",
-    "Magic 10-10 avant Cleveland dimanche, 9 victoires à l'extérieur, total le plus élevé de l'Est (Orlando Magic/NBA.com)",
-    "Franz Wagner compte 8 matchs à au moins 25 points, 5 rebonds et 5 passes cette saison (Orlando Magic/NBA.com)",
-    "Dimanche : victoire 118-105 à Cleveland, 4e succès de suite (tous à l'extérieur), 37 points de Franz Wagner ; 10-4 à l'extérieur et n°1 pour les points encaissés dans la raquette depuis le 10 novembre (NBA.com/Magic)"
+    "31 points contre Dallas en quart de NBA Cup (Basket USA)",
+    "Wembanyama 40 points, 6 rebonds, 2 contres dans le même match (Hoops Rumors)",
+    "Le cinq Wembanyama-Harper-Castle-Fox-Vassell est à +100 en 146 minutes (Hoops Rumors)",
+    "Fox a signé un triple-double, 19 points, 13 passes, 10 rebonds (Hoops Rumors)"
    ],
    "sources": [
     {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/magic-notes-wagner-da-silva-bane-banchero-penda-more.html",
-     "langue": "en"
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/969431/victor-wembanyama-et-dylan-harper-ont-le-dernier-mot-face-a-cooper-flagg/",
+     "langue": "fr"
     },
     {
      "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-ayton-caporn-hawks-magic.html",
+     "url": "https://www.hoopsrumors.com/2026/12/southwest-notes-irving-flagg-wembanyama-fox-sengun.html",
      "langue": "en"
     },
     {
-     "nom": "Orlando Magic (NBA.com)",
-     "url": "https://www.nba.com/magic/news/orlando-magic-cleveland-cavaliers-game-preview-injury-report-20261206",
-     "langue": "en"
-    },
-    {
-     "nom": "NBA.com (Orlando Magic)",
-     "url": "https://www.nba.com/magic/news/another-stifling-defensive-effort-leads-to-orlando-magic-winning-fourth-straight-20261206",
+     "nom": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50690481/victor-wembanyama-calls-spurs-starting-five-nba-best-nba-cup-win",
      "langue": "en"
     }
    ],
    "payant": false,
    "date": "2026-12-05",
-   "vuLe": "2026-12-07T06:50"
+   "vuLe": "2026-12-05T21:40"
   },
   {
-   "id": "2026-12-11-knicks-stoppent-serie-towns",
+   "id": "2026-12-11-murray-debuts-suns",
    "type": "actu",
-   "titre": "Les Knicks stoppent leur série noire : Towns 33 points contre Charlotte",
-   "resume": "New York a battu les Hornets 114-103 et mis fin à cinq défaites de suite.",
+   "titre": "Dejounte Murray fait ses débuts de la saison avec Phoenix",
+   "resume": "Le meneur des Suns est revenu jeudi contre le Thunder, sorti du banc, après un mois d'absence.",
    "importance": 2,
    "categories": [
-    "matchs"
+    "blessures"
    ],
    "equipes": [
-    "New York Knicks",
-    "Charlotte Hornets"
+    "Phoenix Suns"
    ],
    "joueurs": [
-    "Karl-Anthony Towns",
-    "Jalen Brunson",
-    "Naz Reid"
+    "Dejounte Murray",
+    "Collin Gillespie"
    ],
    "faits": [
-    "Knicks 114, Hornets 103 ; fin d'une série de cinq défaites, Knicks 13-11, Hornets 5-17 (Basket USA)",
-    "Towns : 33 points, 10 rebonds, 14 sur 15 aux lancers ; vif accrochage avec Moussa Diabaté (Basket USA)",
-    "Brunson 22 points, Bridges 20 ; Naz Reid 22 points et 8 rebonds pour Charlotte (Basket USA)"
+    "12 points en 18 minutes sorti du banc face à Oklahoma City ; pas rejoué depuis le 11 novembre selon Duane Rankin (Arizona Republic) (Hoops Rumors)",
+    "L'entraîneur Jordan Ott veut le remettre en rythme progressivement et alterner Murray et Collin Gillespie au poste de meneur (Hoops Rumors)"
    ],
    "sources": [
     {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/971032/stats-highlights-dallas-ecrase-portland-les-kings-piegent-les-wolves/",
-     "langue": "fr"
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/pacific-notes-murray-suns-kings-buss-warriors.html",
+     "langue": "en"
     }
    ],
    "payant": false,
    "date": "2026-12-11",
-   "vuLe": "2026-12-11T09:58"
+   "vuLe": "2026-12-11T22:20"
   },
   {
    "id": "2026-12-11-raptors-bucks-barnes-battle",
@@ -1688,42 +1449,6 @@
    "vuLe": "2026-12-07T11:40"
   },
   {
-   "id": "2026-12-06-analyse-kings-marche",
-   "type": "analyse",
-   "titre": "Kings : LaVine, Sabonis et Monk, trois contrats difficiles à placer",
-   "resume": "Après le renvoi de Doug Christie (2-19), Sacramento est prêt à écouter les offres pour ses cadres, autour du rookie Darius Acuff Jr.",
-   "angle": "Quels clubs peuvent absorber les contrats de LaVine, Sabonis et Monk, et ce que Sacramento peut en tirer pour accompagner Acuff.",
-   "importance": 2,
-   "categories": [
-    "mercato"
-   ],
-   "equipes": [
-    "Sacramento Kings"
-   ],
-   "joueurs": [
-    "Zach LaVine",
-    "Domantas Sabonis",
-    "Malik Monk",
-    "Darius Acuff Jr."
-   ],
-   "faits": [
-    "Doug Christie renvoyé le 3 décembre après un départ à 2-19, Mike Woodson nommé par intérim (Shams Charania, ESPN, via Bleacher Report)",
-    "LaVine, Sabonis et Monk devraient être disponibles avant la date limite, selon Anthony Slater d'ESPN (Bleacher Report)",
-    "LaVine : 48,9 M$ avant de devenir agent libre ; Sabonis : 94 M$ sur deux saisons ; Monk : 20,1 M$ puis option joueur de 21,5 M$ (Bleacher Report)",
-    "Darius Acuff Jr., 7e choix de la draft, tourne à 25 points et 7 passes (Bleacher Report)"
-   ],
-   "sources": [
-    {
-     "nom": "Bleacher Report",
-     "url": "https://bleacherreport.com/articles/25540994-new-nba-trade-rumors-kings-zach-lavine-domantas-sabonis-malik-monk-after-doug-christie-firing",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-06",
-   "vuLe": "2026-12-06T12:45"
-  },
-  {
    "id": "2026-12-06-analyse-lakers-pause-redick",
    "type": "analyse",
    "titre": "Lakers : douze jours pour se refaire une santé",
@@ -1763,6 +1488,42 @@
    "payant": false,
    "date": "2026-12-06",
    "vuLe": "2026-12-06T16:23"
+  },
+  {
+   "id": "2026-12-06-analyse-kings-marche",
+   "type": "analyse",
+   "titre": "Kings : LaVine, Sabonis et Monk, trois contrats difficiles à placer",
+   "resume": "Après le renvoi de Doug Christie (2-19), Sacramento est prêt à écouter les offres pour ses cadres, autour du rookie Darius Acuff Jr.",
+   "angle": "Quels clubs peuvent absorber les contrats de LaVine, Sabonis et Monk, et ce que Sacramento peut en tirer pour accompagner Acuff.",
+   "importance": 2,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Sacramento Kings"
+   ],
+   "joueurs": [
+    "Zach LaVine",
+    "Domantas Sabonis",
+    "Malik Monk",
+    "Darius Acuff Jr."
+   ],
+   "faits": [
+    "Doug Christie renvoyé le 3 décembre après un départ à 2-19, Mike Woodson nommé par intérim (Shams Charania, ESPN, via Bleacher Report)",
+    "LaVine, Sabonis et Monk devraient être disponibles avant la date limite, selon Anthony Slater d'ESPN (Bleacher Report)",
+    "LaVine : 48,9 M$ avant de devenir agent libre ; Sabonis : 94 M$ sur deux saisons ; Monk : 20,1 M$ puis option joueur de 21,5 M$ (Bleacher Report)",
+    "Darius Acuff Jr., 7e choix de la draft, tourne à 25 points et 7 passes (Bleacher Report)"
+   ],
+   "sources": [
+    {
+     "nom": "Bleacher Report",
+     "url": "https://bleacherreport.com/articles/25540994-new-nba-trade-rumors-kings-zach-lavine-domantas-sabonis-malik-monk-after-doug-christie-firing",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-06",
+   "vuLe": "2026-12-06T12:45"
   },
   {
    "id": "2026-12-08-fever-becky-bonner-gm",
