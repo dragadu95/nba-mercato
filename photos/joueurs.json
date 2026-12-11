@@ -792,6 +792,12 @@
    },
    "pv": 3
   },
+  "Ben Sheppard": {
+   "aucune": true,
+   "verifie": "2026-12-11",
+   "portrait": null,
+   "pv": 3
+  },
   "Bennedict Mathurin": {
    "aucune": true,
    "verifie": "2026-12-07",
@@ -991,6 +997,12 @@
     "credit": "Photo : All-Pro Reels, CC BY-SA 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
+   "pv": 3
+  },
+  "Brandin Podziemski": {
+   "aucune": true,
+   "verifie": "2026-12-11",
+   "portrait": null,
    "pv": 3
   },
   "Brandon Ingram": {
@@ -3979,6 +3991,24 @@
    },
    "pv": 3
   },
+  "Jabari Smith Jr.": {
+   "aucune": true,
+   "verifie": "2026-12-11",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Jabari_Smith_Jr.jpg/500px-Jabari_Smith_Jr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Jabari_Smith_Jr.jpg",
+    "auteur": "Gamecock Central",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "titre": "File:Jabari Smith Jr.jpg",
+    "wikidata": "Q100268254",
+    "v": 2,
+    "alt": "Portrait de Jabari Smith Jr.",
+    "credit": "Photo : Gamecock Central, CC BY 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
   "Jack Kayil": {
    "aucune": true,
    "verifie": "2026-12-06",
@@ -4524,6 +4554,24 @@
     "v": 2,
     "alt": "Portrait de James Harden",
     "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
+  "Jamison Battle": {
+   "aucune": true,
+   "verifie": "2026-12-11",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Jamison_Battle.jpg/500px-Jamison_Battle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Jamison_Battle.jpg",
+    "auteur": "MGoBlog",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "titre": "File:Jamison Battle.jpg",
+    "wikidata": "Q100746415",
+    "v": 2,
+    "alt": "Portrait de Jamison Battle",
+    "credit": "Photo : MGoBlog, CC BY-SA 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
    "pv": 3
@@ -6014,6 +6062,61 @@
     "v": 2,
     "alt": "Portrait de Kyrie Irving",
     "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
+  "Kyshawn George": {
+   "joueur": "Kyshawn George",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Kyshawn_George_2025_Washington_Wizards_Media_Day.jpg/1280px-Kyshawn_George_2025_Washington_Wizards_Media_Day.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Kyshawn_George_2025_Washington_Wizards_Media_Day.jpg",
+   "auteur": "All-Pro Reels",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2025-09-29",
+   "titre": "File:Kyshawn George 2025 Washington Wizards Media Day.jpg",
+   "alt": "Kyshawn George en match",
+   "credit": "Photo : All-Pro Reels, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-11",
+   "autres": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/2025_Kyshawn_George_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "lien": "https://commons.wikimedia.org/wiki/File:2025_Kyshawn_George_(cropped).jpg",
+     "auteur": "All-Pro Reels",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "date": "2025-09-29",
+     "titre": "File:2025 Kyshawn George (cropped).jpg",
+     "alt": "Kyshawn George en match",
+     "credit": "Photo : All-Pro Reels, CC BY-SA 4.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Kyshawn_George_%28241117-F-XI802-1065%29_%28cropped%29.jpg/1280px-Kyshawn_George_%28241117-F-XI802-1065%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Kyshawn_George_(241117-F-XI802-1065)_(cropped).jpg",
+     "auteur": "Senior Airman Martha Moore",
+     "licence": "Public domain",
+     "licenceUrl": "",
+     "date": "2024-11-17",
+     "titre": "File:Kyshawn George (241117-F-XI802-1065) (cropped).jpg",
+     "alt": "Kyshawn George en match",
+     "credit": "Photo : Senior Airman Martha Moore, Public domain, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    }
+   ],
+   "av": 1,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Kyshawn_George_2025_Washington_Wizards_Media_Day.jpg/500px-Kyshawn_George_2025_Washington_Wizards_Media_Day.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Kyshawn_George_2025_Washington_Wizards_Media_Day.jpg",
+    "auteur": "All-Pro Reels",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "titre": "File:Kyshawn George 2025 Washington Wizards Media Day.jpg",
+    "wikidata": "Q123155481",
+    "v": 2,
+    "alt": "Portrait de Kyshawn George",
+    "credit": "Photo : All-Pro Reels, CC BY-SA 4.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
    "pv": 3
@@ -9250,6 +9353,49 @@
    "portrait": null,
    "pv": 3
   },
+  "Tre Jones": {
+   "joueur": "Tre Jones",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Tre_Jones_-_Keenan_Hairston.jpg/1280px-Tre_Jones_-_Keenan_Hairston.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Tre_Jones_-_Keenan_Hairston.jpg",
+   "auteur": "Keenan Hairston from Raleigh",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2019-02-02",
+   "titre": "File:Tre Jones - Keenan Hairston.jpg",
+   "alt": "Tre Jones en match",
+   "credit": "Photo : Keenan Hairston from Raleigh, CC BY-SA 2.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-11",
+   "autres": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Jones_%26_Stanley.jpg/1280px-Jones_%26_Stanley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Jones_%26_Stanley.jpg",
+     "auteur": "SneakinDeacon",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "date": "2019-12-06",
+     "titre": "File:Jones & Stanley.jpg",
+     "alt": "Tre Jones en match",
+     "credit": "Photo : SneakinDeacon, CC BY-SA 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Tre_Jones.jpg/1280px-Tre_Jones.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Tre_Jones.jpg",
+     "auteur": "SneakinDeacon",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "date": "2019-12-06",
+     "titre": "File:Tre Jones.jpg",
+     "alt": "Tre Jones en match",
+     "credit": "Photo : SneakinDeacon, CC BY-SA 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    }
+   ],
+   "av": 1,
+   "portrait": null,
+   "pv": 3
+  },
   "Trevon Brazile": {
    "joueur": "Trevon Brazile",
    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Trevon_Brazile.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -9406,6 +9552,61 @@
    ],
    "av": 1,
    "portrait": null,
+   "pv": 3
+  },
+  "Tyler Herro": {
+   "joueur": "Tyler Herro",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Fletcher_Magee%2C_Tyler_Herro_-_2019-03-23_NCAA_Tournament.jpg/1280px-Fletcher_Magee%2C_Tyler_Herro_-_2019-03-23_NCAA_Tournament.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Fletcher_Magee,_Tyler_Herro_-_2019-03-23_NCAA_Tournament.jpg",
+   "auteur": "Thomas Savoja",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2019-03-23",
+   "titre": "File:Fletcher Magee, Tyler Herro - 2019-03-23 NCAA Tournament.jpg",
+   "alt": "Tyler Herro en match",
+   "credit": "Photo : Thomas Savoja, CC BY 2.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-11",
+   "autres": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Tyler_Herro.jpg/1280px-Tyler_Herro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Tyler_Herro.jpg",
+     "auteur": "Thomas Savoja",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+     "date": "2019-03-23",
+     "titre": "File:Tyler Herro.jpg",
+     "alt": "Tyler Herro en match",
+     "credit": "Photo : Thomas Savoja, CC BY 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Tyler_Herro_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "lien": "https://commons.wikimedia.org/wiki/File:Tyler_Herro_(cropped).jpg",
+     "auteur": "Thomas Savoja",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+     "date": "2019-03-23",
+     "titre": "File:Tyler Herro (cropped).jpg",
+     "alt": "Tyler Herro en match",
+     "credit": "Photo : Thomas Savoja, CC BY 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    }
+   ],
+   "av": 1,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Tyler_Herro.jpg/500px-Tyler_Herro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Tyler_Herro.jpg",
+    "auteur": "Thomas Savoja",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "titre": "File:Tyler Herro.jpg",
+    "wikidata": "Q61959905",
+    "v": 2,
+    "alt": "Portrait de Tyler Herro",
+    "credit": "Photo : Thomas Savoja, CC BY 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
    "pv": 3
   },
   "Tyler Nickel": {
@@ -9710,6 +9911,61 @@
    "aucune": true,
    "verifie": "2026-12-10",
    "portrait": null,
+   "pv": 3
+  },
+  "Yaxel Lendeborg": {
+   "joueur": "Yaxel Lendeborg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/20260211_Yaxel_Lendeborg_11.jpg/1280px-20260211_Yaxel_Lendeborg_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:20260211_Yaxel_Lendeborg_11.jpg",
+   "auteur": "TonyTheTiger",
+   "licence": "CC0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2026-02-11",
+   "titre": "File:20260211 Yaxel Lendeborg 11.jpg",
+   "alt": "Yaxel Lendeborg en match",
+   "credit": "Photo : TonyTheTiger, CC0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-11",
+   "autres": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/20260211_Yaxel_Lendeborg_13.jpg/1280px-20260211_Yaxel_Lendeborg_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:20260211_Yaxel_Lendeborg_13.jpg",
+     "auteur": "TonyTheTiger",
+     "licence": "CC0",
+     "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "date": "2026-02-11",
+     "titre": "File:20260211 Yaxel Lendeborg 13.jpg",
+     "alt": "Yaxel Lendeborg en match",
+     "credit": "Photo : TonyTheTiger, CC0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/20260211_Yaxel_Lendeborg_04.jpg/1280px-20260211_Yaxel_Lendeborg_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:20260211_Yaxel_Lendeborg_04.jpg",
+     "auteur": "TonyTheTiger",
+     "licence": "CC0",
+     "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "date": "2026-02-11",
+     "titre": "File:20260211 Yaxel Lendeborg 04.jpg",
+     "alt": "Yaxel Lendeborg en match",
+     "credit": "Photo : TonyTheTiger, CC0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    }
+   ],
+   "av": 1,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/20260211_Yaxel_Lendeborg_13.jpg/500px-20260211_Yaxel_Lendeborg_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:20260211_Yaxel_Lendeborg_13.jpg",
+    "auteur": "TonyTheTiger",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "titre": "File:20260211 Yaxel Lendeborg 13.jpg",
+    "wikidata": "Q131991030",
+    "v": 2,
+    "alt": "Portrait de Yaxel Lendeborg",
+    "credit": "Photo : TonyTheTiger, CC0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
    "pv": 3
   },
   "Yuki Kawamura": {
