@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>NBA Playground : test Anthony Edwards · maquette v2</title>
+<meta name="claude:search" content="Maquette de démonstration du mode Playground de NBA Mercato, version inspirée d'une maquette d'intention : menu latéral, bandeau, huit catégories d'actions, filtres, scène vidéo, fiche joueur, panneau Player Fingerprint, joueurs à découvrir et My Players. Sombre, orange et couleurs des Timberwolves.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE : appli de sport nocturne, directe, honnête sur ce qui manque
+   IDEA : le vestiaire d'un joueur, comme la maquette d'intention : menu, bandeau, actions, fiche, empreinte
+   PICTURE : le bandeau (photos Commons créditées ou couleurs d'équipes) puis la scène vidéo aux couleurs des Wolves
+   COLOUR and TYPE : noir #0b0c0f, orange #ff7a1a, Wolves #0c2340 et #78be20 ; Barlow Condensed + Manrope
+   LAYOUT : menu 228 px | colonne centrale | empreinte 330 px ; sur téléphone tout s'empile */
+:root{color-scheme:dark light;
+  --bg:light-dark(#f1f0ec,#0a0b0e);--panel:light-dark(#fff,#13141a);--panel2:light-dark(#ecebe6,#1a1c24);
+  --ink:light-dark(#111214,#f3f2ee);--mut:light-dark(#5a5d64,#a3a6ae);--line:light-dark(#dedcd5,#272a34);
+  --o:#ff7a1a;--o2:#ff5a1f;--otxt:light-dark(#b23a0b,#ff9448);--night:#0a0b0e;
+  --w1:#0c2340;--w2:#78be20;--w2t:light-dark(#3f7a0a,#8fd63a);
+  --cond:"Barlow Condensed","Arial Narrow","Liberation Sans Narrow",sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Manrope,Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+:focus-visible{outline:3px solid var(--o);outline-offset:2px;border-radius:8px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+.demo{background:repeating-linear-gradient(135deg,#ff5a1f 0 12px,#ff7a45 12px 24px);color:#111;text-align:center;font:800 12px/1.3 Manrope,sans-serif;padding:6px 12px;padding-top:calc(6px + env(safe-area-inset-top))}
+.app{display:grid;grid-template-columns:minmax(0,1fr)}
+@media (min-width:1100px){.app{grid-template-columns:228px minmax(0,1fr)}}
+
+/* menu */
+.side{background:light-dark(#fff,#0e0f14);border-right:1px solid var(--line);padding:14px 16px;display:grid;gap:14px;align-content:start}
+.brand{font:800 26px/.9 var(--cond);text-transform:uppercase;display:flex;flex-direction:column}
+.brand span{color:var(--o)}
+.nav{display:none;gap:4px}
+.nav button{display:flex;align-items:center;gap:12px;min-height:46px;border:0;border-radius:12px;background:none;padding:0 12px;font-weight:700;text-align:left}
+.nav button[aria-current=page]{background:color-mix(in srgb,var(--o) 20%,transparent);color:var(--otxt);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--o) 55%,transparent)}
+.route{border:1px solid color-mix(in srgb,var(--o) 60%,transparent);border-radius:16px;padding:12px;display:none}
+.route h2{font:800 20px/1 var(--cond);text-transform:uppercase;margin-bottom:8px}
+.route ol{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.route a{display:grid;grid-template-columns:34px 1fr;gap:10px;text-decoration:none;padding:8px 6px;border-radius:12px;align-items:center}
+.route a:hover{background:var(--panel2)}
+.route .n{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--o);color:#111;font:800 15px/1 var(--cond)}
+.route b{display:block;font-size:15px;line-height:1.1}
+.route small{font-size:12px;color:var(--mut);line-height:1.25;display:block}
+@media (max-width:1099px){.side{display:none}}
+@media (min-width:1100px){.nav{display:grid}.route{display:block}.side{position:sticky;top:0;height:100vh;overflow:auto}}
+.steps{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;position:sticky;top:0;z-index:10;background:var(--bg);padding:10px 16px;border-bottom:1px solid var(--line)}
+.steps::-webkit-scrollbar{display:none}
+.steps a{flex:none;display:flex;align-items:center;gap:8px;min-height:44px;padding:0 14px 0 6px;border-radius:999px;background:var(--panel);border:1px solid var(--line);text-decoration:none;font-weight:800;font-size:14px}
+.steps a i{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--o);color:#111;font:800 16px/1 var(--cond);font-style:normal}
+.mbrand{display:flex;align-items:center;gap:10px;padding:10px 16px;background:var(--night);color:#f3f2ee}
+.mbrand .brand{flex-direction:row;gap:6px;font-size:22px}
+@media (min-width:1100px){.steps{display:none}.mbrand{display:none}}
+
+/* contenu */
+.main{display:grid;gap:14px;padding:14px 16px 28px;grid-template-columns:minmax(0,1fr);align-content:start}
+@media (min-width:1100px){.main{grid-template-columns:minmax(0,1fr) 330px;padding:0 18px 28px 18px;gap:14px 18px}}
+.hero{grid-column:1/-1;position:relative;overflow:hidden;background:#0a0b0e;color:#fff;border-radius:0 0 22px 22px;margin:0 -16px;min-height:210px;display:grid}
+@media (min-width:1100px){.hero{margin:0 -18px;min-height:210px}}
+.hero .ph{position:absolute;top:0;bottom:0;width:36%;background:linear-gradient(160deg,var(--c1,#1b1d27) 0 62%,var(--c2,#333) 62%);overflow:hidden}
+.hero .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 12%}
+.hero .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0a0b0e 0,transparent 35%),linear-gradient(0deg,rgba(0,0,0,.55),transparent 55%)}
+.hero .ph span{position:absolute;left:10px;bottom:8px;font:800 30px/1 var(--cond);opacity:.5;z-index:1}
+.hero .ph.p1{right:0}.hero .ph.p2{right:24%}.hero .ph.p3{right:48%;display:none}
+@media (min-width:700px){.hero .ph.p3{display:block}.hero .ph{width:30%}.hero .ph.p1{right:0}.hero .ph.p2{right:22%}.hero .ph.p3{right:44%}}
+.hero .tx{position:relative;z-index:2;padding:22px 18px;align-self:center;max-width:62%}
+@media (min-width:700px){.hero .tx{padding:26px 28px;max-width:54%}}
+.hero .crown{width:34px;height:34px;color:var(--o);margin-left:2px}
+.hero h1{font:800 clamp(38px,9vw,76px)/.88 var(--cond);text-transform:uppercase;transform:skewX(-7deg);transform-origin:left bottom;text-shadow:0 2px 14px rgba(0,0,0,.6)}
+.hero h1 span{color:var(--o)}
+.hero .sub{font-size:clamp(13px,3.4vw,17px);margin-top:10px;color:#e8e7e3}
+.hero .sub b{font-weight:600;color:var(--o)}
+.credits{grid-column:1/-1;font-size:11px;color:var(--mut);margin-top:-6px}
+.credits a{color:inherit}
+
+.cats{grid-column:1/-1;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:2px 16px}
+.cats::-webkit-scrollbar{display:none}
+@media (min-width:1100px){.cats{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:10px;margin:0;padding:0;grid-column:1}}
+.cat{flex:none;width:92px;min-height:82px;display:grid;place-items:center;align-content:center;gap:6px;border:1px solid var(--line);background:var(--panel);border-radius:16px;font-weight:700;font-size:13px}
+@media (min-width:1100px){.cat{width:auto}}
+.cat[aria-pressed=true]{border-color:var(--o);background:color-mix(in srgb,var(--o) 14%,var(--panel));box-shadow:0 0 0 1px var(--o) inset;color:var(--otxt)}
+.cat small{font-weight:700;color:var(--mut);font-size:11px;margin-top:-4px}
+.col{display:grid;gap:14px;align-content:start;grid-column:1}
+.toolbar{display:grid;gap:10px}
+.fwrap{border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+.fwrap summary{min-height:48px;display:flex;align-items:center;gap:10px;padding:0 14px;font-weight:800;cursor:pointer;list-style:none}
+.fwrap summary::-webkit-details-marker{display:none}
+.fwrap summary span{font-weight:600;color:var(--mut);font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fwrap summary::after{content:"▾";margin-left:auto;color:var(--otxt)}
+.filters{display:grid;gap:10px;grid-template-columns:repeat(3,minmax(0,1fr));padding:0 14px 14px}
+.filters label{display:grid;gap:4px;font-size:12px;font-weight:800;color:var(--mut)}
+.filters select{font:600 15px/1 Manrope,sans-serif;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--panel2);color:var(--ink);padding:0 10px}
+@media (max-width:560px){.filters{grid-template-columns:1fr 1fr}.filters label:last-child{grid-column:span 2}}
+@media (min-width:1100px){
+  .toolbar{grid-template-columns:minmax(0,1fr) auto;align-items:center}
+  .fwrap{border:0;background:none}
+  .fwrap summary{display:none}
+  .fwrap .filters{padding:0}
+  .filters select{background:var(--panel)}
+}
+.surp{min-height:48px;border:0;border-radius:12px;background:linear-gradient(180deg,#ff9a3a,#ff6a10);color:#111;font-weight:800;font-size:15px;padding:0 22px;display:inline-flex;align-items:center;justify-content:center;gap:10px}
+
+.stage{display:grid;gap:14px}
+@media (min-width:900px){.stage{grid-template-columns:minmax(0,1.55fr) minmax(0,1fr)}}
+.screen{position:relative;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:linear-gradient(130deg,var(--w1) 0 56%,var(--w2) 56% 100%);color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:18px;border:1px solid var(--line)}
+.screen::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 25%,rgba(0,0,0,.72))}
+.screen>*{position:relative}
+.screen .wm{position:absolute;right:-6px;top:-24px;font:800 190px/1 var(--cond);opacity:.14}
+.screen .lab{position:absolute;left:14px;top:14px;font:800 11px/1 Manrope,sans-serif;letter-spacing:.08em;text-transform:uppercase;background:rgba(0,0,0,.6);padding:6px 9px;border-radius:999px}
+.screen .wait{position:absolute;left:14px;top:46px;font:800 11px/1 Manrope,sans-serif;background:#ffd166;color:#111;padding:6px 9px;border-radius:999px}
+.screen h3{font:800 clamp(26px,6vw,40px)/.98 var(--cond);max-width:80%;text-transform:uppercase}
+.screen p{font-size:13px;opacity:.92;margin-top:6px;max-width:80%}
+@media (max-width:699px){.screen{aspect-ratio:4/3}.screen h3{font-size:26px;max-width:100%}.screen p{display:none}}
+.screen .play{position:absolute;left:50%;top:36%;transform:translate(-50%,-50%);width:68px;height:68px;border-radius:50%;border:3px solid #fff;background:rgba(0,0,0,.45);display:grid;place-items:center;color:#fff;z-index:2}
+.screen .play svg{width:30px;height:30px;fill:#fff;stroke:none;margin-left:4px}
+.screen .arr{position:absolute;top:36%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.5);background:rgba(0,0,0,.5);display:grid;place-items:center;color:#fff;z-index:2}
+.screen .arr.l{left:10px}.screen .arr.r{right:10px}
+.under{display:grid;gap:4px;margin-top:8px;font-size:14px}
+.under .yt{font-weight:800;font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.05em}
+.under a{color:var(--otxt);font-weight:700;overflow-wrap:anywhere}
+.note{font-size:13px;color:var(--mut)}
+.fiche{display:grid;gap:12px;align-content:start}
+.fiche h2{font:800 clamp(30px,5vw,40px)/.95 var(--cond)}
+.tm{display:flex;gap:10px;align-items:center;font-weight:700;color:var(--mut)}
+.badge{display:inline-block;justify-self:start;border:1px solid var(--o);color:var(--otxt);background:color-mix(in srgb,var(--o) 14%,transparent);border-radius:8px;font:800 14px/1 Manrope,sans-serif;padding:7px 10px;letter-spacing:.04em}
+.fiche p.t{font-size:17px}
+.fiche .btns{display:flex;gap:10px}
+.btn{min-height:46px;border-radius:12px;border:1px solid var(--line);background:var(--panel);padding:0 16px;font-weight:800;font-size:14px;display:inline-flex;align-items:center;gap:8px}
+.btn.grow{flex:1;justify-content:center}
+.btn[aria-pressed=true]{border-color:var(--o);color:var(--otxt)}
+.disc{font-size:13px;font-weight:700;color:var(--w2t)}
+.srcnote{font-size:12px;color:var(--mut)}
+.ecu{display:inline-grid;place-items:center;width:30px;height:34px;color:#fff;font:800 10px/1 Manrope,sans-serif;background:linear-gradient(160deg,var(--t1) 0 62%,var(--t2) 62%);clip-path:polygon(50% 0,100% 12%,100% 52%,50% 100%,0 52%,0 12%);padding-bottom:3px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:14px}
+.panel>h2{font:800 22px/1 var(--cond);text-transform:uppercase;margin-bottom:4px}
+.panel>p.sub{font-size:13px;color:var(--mut);margin-bottom:12px}
+.hs{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 -14px;padding:2px 14px 4px;scroll-padding-left:14px}
+.hs::-webkit-scrollbar{display:none}
+@media (min-width:1100px){.hs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));overflow:visible;margin:0;padding:0}}
+.pc{flex:none;width:170px;scroll-snap-align:start;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--panel2);text-align:left;padding:0;display:grid}
+@media (min-width:1100px){.pc{width:auto}}
+.pc .im{aspect-ratio:4/3;position:relative;background:linear-gradient(150deg,var(--t1) 0 62%,var(--t2) 62%);display:grid;place-items:center;color:#fff;font:800 34px/1 var(--cond);overflow:hidden}
+.pc .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 15%}
+.pc .bt{display:flex;gap:8px;align-items:center;padding:8px 10px}
+.pc .bt b{display:block;font-size:14px;line-height:1.1}
+.pc .bt small{font-size:12px;color:var(--mut)}
+.pc .cr{font-size:10px;color:var(--mut);padding:0 10px 8px}
+.pc .cr a{color:inherit}
+.pc[aria-pressed=true]{border-color:var(--o)}
+
+.fp{display:grid;gap:12px;align-content:start}
+@media (min-width:1100px){.fp{grid-column:2;grid-row:3 / span 4}}
+.fp h2{font:800 22px/1 var(--cond);text-transform:uppercase;display:flex;align-items:center;gap:10px}
+.fp h2 svg{color:var(--o)}
+.id{display:grid;grid-template-columns:78px 1fr;gap:12px;align-items:center}
+.id .av{width:78px;height:92px;border-radius:12px;display:grid;place-items:center;color:#fff;font:800 32px/1 var(--cond);background:linear-gradient(150deg,var(--w1) 0 62%,var(--w2) 62%)}
+.id b{font:800 24px/1 var(--cond);display:block;margin-bottom:6px}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chips i{font-style:normal;font-size:12px;font-weight:700;border:1px solid var(--line);background:var(--panel2);border-radius:8px;padding:3px 8px}
+.kv{display:grid;grid-template-columns:repeat(3,1fr);background:var(--panel2);border-radius:12px;text-align:center;padding:10px 4px;font-weight:800;font-size:15px}
+.kv span+span{border-left:1px solid var(--line)}
+.kv sup a{color:var(--otxt);text-decoration:none}
+.hz h3{font-size:15px;margin-bottom:6px;color:var(--ink)}
+.hz h3 em{font-style:normal;color:var(--mut);font-weight:600}
+.court{position:relative;border-radius:12px;overflow:hidden;background:var(--panel2);border:1px dashed var(--line)}
+.court svg{display:block;width:100%;height:auto;color:color-mix(in srgb,var(--mut) 55%,transparent)}
+.court .ov{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:12px;font-size:13px;font-weight:700;color:var(--mut);background:color-mix(in srgb,var(--panel2) 70%,transparent)}
+.links{display:grid}
+.links details{border-top:1px solid var(--line)}
+.links summary{min-height:50px;display:flex;align-items:center;gap:12px;list-style:none;font-weight:600;cursor:pointer}
+.links summary::-webkit-details-marker{display:none}
+.links summary::after{content:"›";margin-left:auto;font-size:24px;color:var(--mut);transition:transform .15s}
+.links details[open] summary::after{transform:rotate(90deg)}
+.links .in{padding:0 0 14px;font-size:14px;display:grid;gap:8px}
+.dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:0}
+.dl dt{color:var(--mut);font-weight:700}
+.dl dd{margin:0;font-weight:700}
+sup a{color:var(--otxt);text-decoration:none;font-weight:800}
+.big{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.big div{background:var(--panel2);border-radius:12px;padding:8px 10px}
+.big b{display:block;font:800 28px/1 var(--cond);color:var(--otxt)}
+.big span{font-size:12px;color:var(--mut)}
+.pill{display:inline-block;font-size:11px;font-weight:800;border-radius:6px;padding:2px 7px;background:color-mix(in srgb,#ffd166 28%,transparent);color:light-dark(#7a5500,#ffd166)}
+.sim{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.sim i{aspect-ratio:3/4;border-radius:10px;border:2px dashed var(--line);display:grid;place-items:center;font-style:normal;font-size:11px;color:var(--mut);text-align:center;padding:4px}
+
+.wide{grid-column:1/-1}
+.my{display:grid;gap:10px}
+.mycard{display:flex;gap:12px;align-items:center;background:var(--panel2);border-radius:14px;padding:10px 12px}
+.mycard b{display:block;font:800 20px/1 var(--cond);text-transform:uppercase}
+.mycard small{font-size:13px;color:var(--mut)}
+.mycard button{margin-left:auto;min-height:44px;border:1px solid var(--line);background:none;border-radius:999px;padding:0 12px;font-weight:700;font-size:13px}
+.news{display:grid;gap:8px;margin-top:10px}
+.news a{display:block;background:var(--panel2);border-left:4px solid var(--w2);border-radius:12px;padding:10px 12px;text-decoration:none}
+.news b{display:block;font:700 19px/1.1 var(--cond)}
+.news small{font-size:12px;color:var(--mut)}
+.src{font-size:12px;color:var(--mut);margin:8px 0 0;padding-left:18px}
+.src li{margin:3px 0}
+.checks{display:grid;gap:12px}
+@media (min-width:900px){.checks{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.checks h3{font:800 20px/1 var(--cond);text-transform:uppercase;margin-bottom:6px}
+.checks ul{margin:0;padding-left:18px;font-size:13px}
+.checks li{margin:4px 0}
+.toast{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));transform:translateX(-50%);background:#0a0b0e;color:#fff;border:1px solid var(--o);border-radius:999px;padding:10px 16px;font-weight:700;font-size:14px;z-index:40;max-width:calc(100% - 32px)}
+footer{background:#0a0b0e;color:#c9cbcf;font-size:13px;padding:20px 16px calc(20px + env(safe-area-inset-bottom))}
+footer b{color:#f3f2ee}
+footer p+p{margin-top:6px}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-crown" viewBox="0 0 24 24"><path d="M3 8l4.5 4L12 5l4.5 7L21 8l-2 10H5z"/><path d="M5 21h14"/></symbol>
+<symbol id="i-hand" viewBox="0 0 24 24"><path d="M8 13V5.5a1.5 1.5 0 013 0V11m0-6.5v-1a1.5 1.5 0 013 0V11m0-5a1.5 1.5 0 013 0v8a6 6 0 01-6 6h-1a6 6 0 01-5-2.7L3.5 14a1.6 1.6 0 012.5-2L8 14"/></symbol>
+<symbol id="i-ball" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></symbol>
+<symbol id="i-reb" viewBox="0 0 24 24"><path d="M12 14V4m-4 4l4-4 4 4M5 20c0-3 3-4 7-4s7 1 7 4"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 7.8-8 9-4.6-1.2-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+<symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/></symbol>
+<symbol id="i-wave" viewBox="0 0 24 24"><path d="M2 12h4l2-6 4 12 3-9 2 3h5"/></symbol>
+<symbol id="i-cross" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><path d="M12 2v6M12 16v6M2 12h6M16 12h6"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9h-6v-6H9v6H3z"/></symbol>
+<symbol id="i-tag" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 9h8M8 13h5"/></symbol>
+<symbol id="i-news" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 9h8M8 13h8M8 17h4"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="M5 4l15 8-15 8z"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-8-5-8-11a4.5 4.5 0 018-2.5A4.5 4.5 0 0120 9c0 6-8 11-8 11z"/></symbol>
+<symbol id="i-cube" viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></symbol>
+<symbol id="i-shuf" viewBox="0 0 24 24"><path d="M3 7h4l10 10h4M3 17h4l3-3M14 10l3-3h4M18 4l3 3-3 3M18 14l3 3-3 3"/></symbol>
+<symbol id="i-chart" viewBox="0 0 24 24"><path d="M5 20V11M12 20V5M19 20v-7"/></symbol>
+<symbol id="i-fp" viewBox="0 0 24 24"><path d="M6 8a6 6 0 0112 0v3M4 12a8 8 0 011-4M9 20c1-3 1-6 1-8a2 2 0 014 0c0 3 0 6-1 9M15 21c1-2 2-5 2-8M6 16c.5-1.5.7-3 .7-5"/></symbol>
+<symbol id="i-chev" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+<symbol id="i-share" viewBox="0 0 24 24"><circle cx="6" cy="12" r="2.4"/><circle cx="18" cy="6" r="2.4"/><circle cx="18" cy="18" r="2.4"/><path d="M8 11l8-4M8 13l8 4"/></symbol>
+</svg>
+
+<p class="demo">Maquette de démonstration, pas en ligne · proposition du designer pour NBA Mercato · version 2 d'après ta maquette d'intention</p>
+<div class="mbrand"><p class="brand">NBA <span>Mercato</span></p></div>
+<nav class="steps" aria-label="Parcours">
+  <a href="#choisir"><i>1</i>Choisir</a><a href="#regarder"><i>2</i>Regarder</a><a href="#decouvrir"><i>3</i>Découvrir</a><a href="#comprendre"><i>4</i>Comprendre</a><a href="#suivre"><i>5</i>Suivre</a>
+</nav>
+
+<div class="app">
+<aside class="side">
+  <p class="brand">NBA<span>Mercato</span></p>
+  <nav class="nav" aria-label="Menu">
+    <button type="button" data-off><svg class="i"><use href="#i-home"/></svg>Accueil</button>
+    <button type="button" data-off><svg class="i"><use href="#i-tag"/></svg>Mercato</button>
+    <button type="button" data-off><svg class="i"><use href="#i-news"/></svg>Actualités</button>
+    <button type="button" aria-current="page"><svg class="i"><use href="#i-play"/></svg>Playground</button>
+    <button type="button" data-goto="suivre"><svg class="i"><use href="#i-heart"/></svg>My Players</button>
+    <button type="button" id="side-surp"><svg class="i"><use href="#i-cube"/></svg>Surprends-moi</button>
+  </nav>
+  <section class="route" aria-labelledby="rt">
+    <h2 id="rt">Le parcours Playground</h2>
+    <ol>
+      <li><a href="#choisir"><span class="n">1</span><span><b>Choisir</b><small>un type d'action (dunk, contre, passe…)</small></span></a></li>
+      <li><a href="#regarder"><span class="n">2</span><span><b>Regarder</b><small>les meilleures actions</small></span></a></li>
+      <li><a href="#decouvrir"><span class="n">3</span><span><b>Découvrir</b><small>d'autres joueurs dont on parle</small></span></a></li>
+      <li><a href="#comprendre"><span class="n">4</span><span><b>Comprendre</b><small>leurs caractéristiques et leurs chiffres sourcés</small></span></a></li>
+      <li><a href="#suivre"><span class="n">5</span><span><b>Suivre</b><small>tes joueurs favoris dans My Players</small></span></a></li>
+    </ol>
+  </section>
+</aside>
+
+<div>
+<main class="main">
+  <header class="hero" aria-label="NBA Playground">
+    <div class="ph p3" style="--c1:#0e2240;--c2:#fec524"><span aria-hidden="true">DEN</span><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Nikola_Jokic_%2851913902432%29.jpg/1280px-Nikola_Jokic_%2851913902432%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" alt="Nikola Jokic" loading="lazy" onerror="this.remove()"></div>
+<div class="ph p2" style="--c1:#111111;--c2:#c4ced4"><span aria-hidden="true">SAS</span><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup.jpg/1280px-Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" alt="Victor Wembanyama" loading="lazy" onerror="this.remove()"></div>
+<div class="ph p1" style="--c1:#0c2340;--c2:#78be20"><span aria-hidden="true">MIN</span></div>
+
+    <div class="tx">
+      <svg class="i crown" aria-hidden="true"><use href="#i-crown"/></svg>
+      <h1>NBA <span>Playground</span></h1>
+      <p class="sub">Regarde <b>•</b> Découvre <b>•</b> Comprends <b>•</b> Suis les talents NBA</p>
+    </div>
+  </header>
+  <p class="credits" id="credits"></p>
+
+  <section class="cats" id="choisir" aria-label="Catégories d'actions"><span id="catsIn" style="display:contents"></span></section>
+
+  <div class="col">
+    <div class="toolbar">
+      <details class="fwrap" id="fwrap"><summary>Filtres <span>Anthony Edwards · Minnesota · 2026-27</span></summary>
+        <div class="filters">
+          <label>Joueur<select id="fJ"></select></label>
+          <label>Franchise<select id="fF"></select></label>
+          <label>Saison<select id="fS"><option>2026-27</option><option>Toute la carrière</option></select></label>
+        </div>
+      </details>
+      <button class="surp" type="button" id="surp"><svg class="i"><use href="#i-shuf"/></svg>Surprends-moi</button>
+    </div>
+
+    <section class="stage" id="regarder" aria-label="Regarder">
+      <div>
+        <div id="screen"></div>
+      </div>
+      <aside class="fiche" aria-label="Fiche du joueur">
+        <h2>Anthony Edwards</h2>
+        <p class="tm"><span class="ecu" style="--t1:#0c2340;--t2:#78be20" aria-hidden="true">MIN</span>Minnesota Timberwolves</p>
+        <span class="badge" id="badge">DUNK</span>
+        <p class="t">Absent depuis le 26 octobre après une opération au genou<sup><a href="#s2">2</a>, <a href="#s3">3</a></sup> : en attendant son retour, regarde ses dunks.</p>
+        <div class="btns"><button class="btn grow" type="button" id="addMy"><svg class="i"><use href="#i-heart"/></svg><span>Ajouter à My Players</span></button><button class="btn" type="button" id="share" aria-label="Copier le lien"><svg class="i"><use href="#i-share"/></svg></button></div>
+        <p class="disc" id="disc"></p>
+        <p class="srcnote">Texte rédigé par Claude (IA) d'après les sources numérotées plus bas. Données NBA Mercato, ne viennent pas de YouTube.</p>
+      </aside>
+    </section>
+
+    <section class="panel" id="decouvrir" aria-labelledby="dH">
+      <h2 id="dH">Découvre d'autres joueurs</h2>
+      <p class="sub">Des joueurs dont NBA Mercato parle en ce moment (nombre d'infos au 10 décembre). Aucune « ressemblance » n'est affichée tant qu'elle n'est pas chiffrée et sourcée.</p>
+      <div class="hs" id="others"></div>
+    </section>
+  </div>
+
+  <aside class="panel fp" id="comprendre" aria-labelledby="fpH">
+    <h2 id="fpH"><svg class="i"><use href="#i-fp"/></svg>Player Fingerprint</h2>
+    <div class="id"><span class="av" aria-hidden="true">AE</span><div><b>Anthony Edwards</b><div class="chips"><i>Minnesota Timberwolves</i><i>Draft 2020 · n°1</i></div></div></div>
+    <div class="kv"><span><span id="age"></span> ans<sup><a href="#s1">1</a></sup></span><span>1,93 m<sup><a href="#s1">1</a></sup></span><span>102 kg<sup><a href="#s1">1</a></sup></span></div>
+    <section class="hz">
+      <h3>＋ Zones de tir <em>(tirs)</em></h3>
+      <div class="court" role="img" aria-label="Carte des zones de tir non disponible">
+        <svg viewBox="0 0 150 140" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2" y="2" width="146" height="136" rx="4"/><rect x="52" y="2" width="46" height="62"/><circle cx="75" cy="64" r="18"/><path d="M20 2v36a56 56 0 0 0 110 0V2"/><path d="M64 14h22"/><circle cx="75" cy="16" r="4"/></svg>
+        <div class="ov">Non disponible : aucune source de données autorisée pour l'instant</div>
+      </div>
+    </section>
+    <div class="links">
+      <details><summary><svg class="i"><use href="#i-chart"/></svg>Statistiques</summary><div class="in">
+        <div class="big"><div><b>33,3</b><span>points par match</span></div><div><b>4,8</b><span>rebonds</span></div><div><b>3,5</b><span>passes</span></div><div><b>48,1 %</b><span>au tir</span></div></div>
+        <p class="note">Ses quatre premiers matchs de 2026-27, avant l'opération<sup><a href="#s2">2</a></sup>. Saison complète, carrière, rang dans la ligue : <span class="pill">Calcul à venir, source de stats en cours de validation</span></p></div></details>
+      <details open><summary><svg class="i"><use href="#i-tag"/></svg>Contrat et parcours</summary><div class="in"><dl class="dl">
+        <dt>Contrat</dt><dd>5 ans, 244,6 M$ (2024-25 à 2028-29)<sup><a href="#s4">4</a></sup></dd>
+        <dt>2026-27</dt><dd>48,9 M$<sup><a href="#s4">4</a></sup></dd>
+        <dt>Prolongé le</dt><dd>8 juillet 2023<sup><a href="#s4">4</a></sup></dd>
+        <dt>Libre en</dt><dd>2029<sup><a href="#s4">4</a></sup></dd>
+        <dt>Draft</dt><dd>2020, 1er choix, passé par Georgia<sup><a href="#s1">1</a></sup></dd></dl></div></details>
+      <details><summary><svg class="i"><use href="#i-shield"/></svg>Forces / Faiblesses</summary><div class="in"><p><span class="pill">Calcul à venir, source de stats en cours de validation</span></p><p class="note">Pas de note inventée : chaque force devra s'appuyer sur un chiffre sourcé et son rang dans la ligue (« pourquoi lui ? »).</p></div></details>
+      <details><summary><svg class="i"><use href="#i-wave"/></svg>Évolution des performances</summary><div class="in"><p><span class="pill">Calcul à venir, source de stats en cours de validation</span></p></div></details>
+      <details><summary><svg class="i"><use href="#i-cross"/></svg>Joueurs similaires</summary><div class="in"><p class="note">Un joueur ne sera proposé que pour une raison chiffrée et sourcée. Aucune n'est disponible aujourd'hui.</p><div class="sim" aria-hidden="true"><i>Exemple<br>sans nom</i><i>Exemple<br>sans nom</i><i>Exemple<br>sans nom</i></div></div></details>
+    </div>
+    <ol class="src">
+      <li id="s1">ESPN, fiche biographique : <a href="https://global.espn.com/nba/player/bio/_/id/4594268/anthony-edwards">global.espn.com</a> (date de naissance recoupée avec Spotrac : 5 août 2001)</li>
+      <li id="s2">Yahoo Sports (repris de Fadeaway World), 27 octobre 2026 : <a href="https://sports.yahoo.com/articles/huge-blow-timberwolves-anthony-edwards-235244973.html">sports.yahoo.com</a></li>
+      <li id="s3">Basket USA, via la fiche NBA Mercato du 3 décembre : <a href="https://www.basketusa.com/category/news/resumes/">basketusa.com</a></li>
+      <li id="s4">Spotrac, contrat : <a href="https://www.spotrac.com/nba/player/70643">spotrac.com</a></li>
+    </ol>
+  </aside>
+
+  <section class="panel wide" id="suivre" aria-labelledby="sH">
+    <h2 id="sH">Suivre · My Players</h2>
+    <p class="sub">Ta liste reste dans ton navigateur ; rien n'est envoyé nulle part.</p>
+    <div class="my" id="my"></div>
+    <div class="news">
+      <a href="https://www.espn.com/nba/recap?gameId=401937100"><b>Kuminga crucifie encore les Clippers sur le fil</b><small>7 décembre · ESPN (AP) · Minnesota 18-6 sans Edwards, Ball, DiVincenzo ni McDaniels</small></a>
+      <a href="https://www.basketusa.com/category/news/resumes/"><b>Minnesota renverse les Clippers après avoir compté 23 points de retard</b><small>3 décembre · Basket USA</small></a>
+    </div>
+    <p class="note" style="margin-top:8px">Prochain match télé des Wolves : mercredi 16 décembre, à domicile, sur beIN SPORTS 2 (programme des diffuseurs de NBA Mercato).</p>
+  </section>
+
+  <section class="panel wide" aria-labelledby="vH">
+    <h2 id="vH">D'où vient chaque élément</h2>
+    <div class="checks">
+      <div><h3>Vérifié</h3><ul>
+        <li>Identité, draft, taille, poids : fiche ESPN ouverte ; naissance recoupée avec Spotrac.</li>
+        <li>Blessure et début de saison : article Yahoo Sports du 27 octobre ouvert. Contrat : page Spotrac ouverte.</li>
+        <li>Absence depuis le 26 octobre, 14-5 sans lui, match télé du 16 décembre : fiches NBA Mercato déjà vérifiées.</li>
+        <li>Photos du bandeau et des joueurs à découvrir : photothèque Wikimedia Commons de NBA Mercato, licence et auteur lus, crédit sous le bandeau.</li>
+        <li>Pastilles d'équipes : écussons maison (sigle sur couleurs), aucun logo.</li>
+      </ul></div>
+      <div><h3>Non disponible</h3><ul>
+        <li>Vidéo « Anthony Edwards Top 10 Career Dunks » : oEmbed et page YouTube non ouverts par l'atelier ; non intégrée (lien simple, « En attente de vérification »).</li>
+        <li>Photo d'Anthony Edwards : aucune photo libre vérifiée dans la photothèque ; vignette aux couleurs des Wolves.</li>
+        <li>Zones de tir, rangs dans la ligue, forces et faiblesses, évolution, joueurs semblables : aucune source de stats autorisée.</li>
+        <li>Numéro de maillot et poste : non vérifiés, donc absents.</li>
+      </ul></div>
+      <div><h3>À valider par le juriste</h3><ul>
+        <li>Nom « NBA Playground » (marque citée, non-affiliation affichée).</li>
+        <li>Chiffres isolés d'ESPN et Spotrac, cités et liés.</li>
+        <li>La vidéo, avant intégration : oEmbed avec la chaîne exactement « NBA », intégrable, lisible en France.</li>
+        <li>Photos de la photothèque dans le bandeau.</li>
+        <li>My Players et la date de découverte (navigateur seulement).</li>
+      </ul></div>
+    </div>
+  </section>
+</main>
+<footer>
+  <p><b>Maquette de démonstration, pas en ligne.</b> Textes rédigés par Claude, une IA, à partir des sources citées. Catégories et sélection par joueur établies par NBA Mercato, pas par YouTube.</p>
+  <p>Site non affilié à la NBA ni aux équipes ; NBA et les noms des franchises sont des marques de leurs propriétaires, citées pour désigner l'actualité. Aucun logo : écussons maison et couleurs d'équipes.</p>
+</footer>
+</div>
+</div>
+
+<script>
+{
+const D={"autres": [{"n": "Dylan Harper", "t": "San Antonio Spurs", "ab": "SAS", "c": ["#111111", "#c4ced4"], "photo": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Dylan_Harper_in_2026_Western_Conference_Finals.jpg/1280px-Dylan_Harper_in_2026_Western_Conference_Finals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "lien": "https://commons.wikimedia.org/wiki/File:Dylan_Harper_in_2026_Western_Conference_Finals.jpg", "credit": "Photo : Petsbikes, CC BY-SA 4.0, via Wikimedia Commons"}, "infos": 12}, {"n": "Cade Cunningham", "t": "Detroit Pistons", "ab": "DET", "c": ["#c8102e", "#1d42ba"], "photo": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Cade_Cunningham_%2851914153087%29.jpg/1280px-Cade_Cunningham_%2851914153087%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "lien": "https://commons.wikimedia.org/wiki/File:Cade_Cunningham_(51914153087).jpg", "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons"}, "infos": 9}, {"n": "Jayson Tatum", "t": "Boston Celtics", "ab": "BOS", "c": ["#007a33", "#ba9653"], "photo": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Jayson_Tatum%2C_Olympic_Games_2024.jpg/1280px-Jayson_Tatum%2C_Olympic_Games_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "lien": "https://commons.wikimedia.org/wiki/File:Jayson_Tatum,_Olympic_Games_2024.jpg", "credit": "Photo : Clément Bardot, CC BY-SA 4.0, via Wikimedia Commons"}, "infos": 10}, {"n": "Alperen Sengun", "t": "Houston Rockets", "ab": "HOU", "c": ["#ce1141", "#c4ced4"], "photo": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Sengun_layup_against_Pistons.jpg/1280px-Sengun_layup_against_Pistons.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "lien": "https://commons.wikimedia.org/wiki/File:Sengun_layup_against_Pistons.jpg", "credit": "Photo : Pikraken, CC BY 4.0, via Wikimedia Commons"}, "infos": 5}], "credits": [{"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Nikola_Jokic_%2851913902432%29.jpg/1280px-Nikola_Jokic_%2851913902432%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "lien": "https://commons.wikimedia.org/wiki/File:Nikola_Jokic_(51913902432).jpg", "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons"}, {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup.jpg/1280px-Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "lien": "https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup.jpg", "credit": "Photo : Daiei Onoguchi, CC BY 4.0, via Wikimedia Commons"}]};
+const $=id=>document.getElementById(id);
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const KEY="nba:playground:my";
+const CATS=[["Dunks","crown"],["Contres","hand"],["Passes","ball"],["Rebonds","reb"],["Interceptions","shield"],["Clutch","target"],["Crossover","wave"],["Tirs","cross"]];
+const VIDS={Dunks:[{id:"nDkx_1nOVTE",titre:"Anthony Edwards Top 10 Career Dunks",chaine:"NBA",ok:false}]};
+let cat="Dunks",tT=null;
+const load=()=>{try{return JSON.parse(localStorage.getItem(KEY)||"{}")||{}}catch(e){return {}}};
+const save=o=>{try{localStorage.setItem(KEY,JSON.stringify(o));return true}catch(e){return false}};
+function toast(m){let t=document.querySelector(".toast");if(!t){t=document.createElement("p");t.className="toast";t.setAttribute("role","status");document.body.appendChild(t)}t.textContent=m;clearTimeout(tT);tT=setTimeout(()=>t.remove(),2600)}
+const fr=d=>new Date(d).toLocaleDateString("fr-FR",{day:"numeric",month:"long",year:"numeric"});
+
+function cats(){$("catsIn").innerHTML=CATS.map(([c,ic])=>`<button class="cat" type="button" data-cat="${c}" aria-pressed="${c==cat}"><svg class="i"><use href="#i-${ic}"/></svg>${c}<small>${(VIDS[c]||[]).filter(v=>v.ok).length} vidéo</small></button>`).join("")}
+function screen(){const L=VIDS[cat]||[];$("badge").textContent=cat.replace(/s$/,"").toUpperCase();
+  if(!L.length){$("screen").innerHTML=`<div class="screen"><span class="wm" aria-hidden="true">MIN</span><span class="lab">${esc(cat)} · NBA Mercato</span><h3>Aucune vidéo vérifiée</h3><p>Les compilations de la chaîne NBA ou des Timberwolves arriveront ici une à une, après vérification.</p><button class="arr l" type="button" data-nav="-1" aria-label="Catégorie précédente"><svg class="i" style="transform:scaleX(-1)"><use href="#i-chev"/></svg></button><button class="arr r" type="button" data-nav="1" aria-label="Catégorie suivante"><svg class="i"><use href="#i-chev"/></svg></button></div><div class="under"><span class="yt">Vidéo YouTube</span><span class="note">Rien n'est chargé depuis YouTube.</span></div>`;return}
+  const v=L[0];
+  $("screen").innerHTML=`<div class="screen"><span class="wm" aria-hidden="true">MIN</span><span class="lab">${esc(cat)} · NBA Mercato</span>${v.ok?"":`<span class="wait">En attente de vérification</span>`}<button class="play" type="button" data-play aria-label="Lire la vidéo"><svg class="i"><use href="#i-play"/></svg></button><button class="arr l" type="button" data-nav="-1" aria-label="Catégorie précédente"><svg class="i" style="transform:scaleX(-1)"><use href="#i-chev"/></svg></button><button class="arr r" type="button" data-nav="1" aria-label="Catégorie suivante"><svg class="i"><use href="#i-chev"/></svg></button><h3>${esc(v.titre)}</h3><p>${v.ok?"Appuie pour lancer : le lecteur YouTube ne se charge qu'à ce moment.":"Pas intégrée tant que la vérification (chaîne « NBA », intégration, lecture en France) n'est pas faite."}</p></div>
+  <div class="under"><span class="yt">▶ Vidéo YouTube</span><span>Chaîne annoncée : <b>${esc(v.chaine)}</b> · <a href="https://www.youtube.com/watch?v=${esc(v.id)}" target="_blank" rel="noopener">youtube.com/watch?v=${esc(v.id)}</a></span><span class="note">Aucune statistique YouTube affichée. Pas de lecture ni d'enchaînement automatiques.</span></div>`}
+function others(){const my=load();$("others").innerHTML=D.autres.map(p=>`<button class="pc" type="button" data-p="${esc(p.n)}" aria-pressed="${!!my[p.n]}" style="--t1:${p.c[0]};--t2:${p.c[1]}"><span class="im"><span aria-hidden="true">${esc(p.ab)}</span>${p.photo?`<img src="${esc(p.photo.url)}" alt="${esc(p.n)}" loading="lazy" onerror="this.remove()">`:""}</span><span class="bt"><span class="ecu" style="--t1:${p.c[0]};--t2:${p.c[1]}" aria-hidden="true">${esc(p.ab)}</span><span><b>${esc(p.n)}</b><small>${esc(p.t)} · ${p.infos} infos</small></span></span>${p.photo?`<span class="cr"><a href="${esc(p.photo.lien)}" target="_blank" rel="noopener">${esc(p.photo.credit)}</a></span>`:""}</button>`).join("")}
+function mine(){const my=load(),K=Object.keys(my).filter(n=>my[n].ajoute);
+  $("my").innerHTML=K.length?K.map(n=>{const p=D.autres.find(x=>x.n==n)||{c:["#0c2340","#78be20"],ab:"MIN",t:"Minnesota Timberwolves"};return `<div class="mycard"><span class="ecu" style="--t1:${p.c[0]};--t2:${p.c[1]}" aria-hidden="true">${esc(p.ab)}</span><div><b>${esc(n)}</b><small>${esc(p.t)} · découvert le ${esc(fr(my[n].decouvert))} · suivi depuis le ${esc(fr(my[n].ajoute))}</small></div><button type="button" data-rm="${esc(n)}">Retirer</button></div>`}).join(""):`<p class="note">Ta liste est vide. « Ajouter à My Players » sur une fiche : le joueur y garde sa date de découverte.</p>`;
+  const e=my["Anthony Edwards"],on=!!(e&&e.ajoute);$("addMy").setAttribute("aria-pressed",on);$("addMy").querySelector("span").textContent=on?"Dans My Players":"Ajouter à My Players"}
+function discover(n){const my=load();if(!my[n]){my[n]={decouvert:new Date().toISOString()};save(my)}return my[n]}
+$("credits").innerHTML=D.credits.length?"Photos du bandeau : "+D.credits.map(c=>`<a href="${esc(c.lien)}" target="_blank" rel="noopener">${esc(c.credit.replace(/^Photo : /,""))}</a>`).join(" · ")+" (Wikimedia Commons, simples recadrages)":"";
+$("fJ").innerHTML=["Anthony Edwards",...D.autres.map(p=>p.n)].map(n=>`<option>${esc(n)}</option>`).join("");
+$("fF").innerHTML=["Minnesota Timberwolves"].map(t=>`<option>${esc(t)}</option>`).join("");
+$("fJ").addEventListener("change",e=>{if(e.target.value!="Anthony Edwards"){discover(e.target.value);toast(e.target.value+" découvert : page pas encore construite dans la maquette");e.target.value="Anthony Edwards";mine()}});
+$("age").textContent=(()=>{const n=new Date();let a=n.getFullYear()-2001;if(n<new Date(n.getFullYear(),7,5))a--;return a})();
+document.addEventListener("click",e=>{
+  const c=e.target.closest("[data-cat]");if(c){cat=c.dataset.cat;cats();screen();return}
+  const nv=e.target.closest("[data-nav]");if(nv){const i=CATS.findIndex(x=>x[0]==cat),k=(i+(+nv.dataset.nav)+CATS.length)%CATS.length;cat=CATS[k][0];cats();screen();return}
+  if(e.target.closest("[data-play]")){toast("Vidéo en attente de vérification : rien n'est chargé depuis YouTube");return}
+  if(e.target.closest("[data-off]")){toast("Hors maquette : le reste du site n'est pas reproduit ici");return}
+  const g=e.target.closest("[data-goto]");if(g){$(g.dataset.goto).scrollIntoView();return}
+  const p=e.target.closest("[data-p]");if(p){discover(p.dataset.p);const my=load();toast(p.dataset.p+" découvert : page pas encore construite dans la maquette");mine();return}
+  const r=e.target.closest("[data-rm]");if(r){const my=load();if(my[r.dataset.rm]){delete my[r.dataset.rm].ajoute;save(my)}mine();return}
+  if(e.target.closest("#addMy")){const my=load(),d=my["Anthony Edwards"]||{decouvert:new Date().toISOString()};if(d.ajoute)delete d.ajoute;else d.ajoute=new Date().toISOString();my["Anthony Edwards"]=d;toast(save(my)?(d.ajoute?"Anthony Edwards ajouté à My Players":"Retiré de My Players"):"Ton navigateur ne garde rien : My Players indisponible");mine();return}
+  if(e.target.closest("#share")){let u="";try{u=location.href}catch(_){}try{navigator.clipboard.writeText(u).then(()=>toast("Lien copié"),()=>toast("Copie impossible ici"))}catch(_){toast("Copie impossible ici")}return}
+  if(e.target.closest("#surp")||e.target.closest("#side-surp")){const L=CATS.map(x=>x[0]).filter(c=>c!=cat);cat=L[Math.floor(Math.random()*L.length)];cats();screen();$("regarder").scrollIntoView({block:"center"});toast("Surprise : catégorie « "+cat+" »")}
+});
+cats();screen();others();
+const d0=discover("Anthony Edwards");$("disc").textContent="Découvert le "+fr(d0.decouvert)+" dans le Playground";
+mine();
+try{if(matchMedia("(min-width:1100px)").matches)$("fwrap").open=true}catch(e){}
+}
+</script>
+</body>
+</html>
