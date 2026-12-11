@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-11T04:30Z",
+ "maj": "2026-12-11T09:27Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,27 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "KQjrBvJ-Dyk",
+   "titre": "🔥 L'énorme poster de Giannis Antetokounmpo sur les Cavs !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-11T07:45:56+00:00",
+   "equipes": [
+    "Cleveland Cavaliers"
+   ],
+   "url": "https://www.youtube.com/watch?v=KQjrBvJ-Dyk"
+  },
+  {
+   "youtubeId": "AfqLC9o9fWY",
+   "titre": "Résumé : CAVALIERS @ HEAT, une HUMILIATION totale, Evan MOBLEY de retour !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-11T07:22:56+00:00",
+   "equipes": [
+    "Cleveland Cavaliers",
+    "Miami Heat"
+   ],
+   "url": "https://www.youtube.com/watch?v=AfqLC9o9fWY"
+  },
   {
    "youtubeId": "dSZ_fdmhnzs",
    "titre": "Résumé : PARIS - REAL MADRID, les Parisiens vont-ils poursuivre leur folle série ?",
@@ -257,25 +278,6 @@
     "Oklahoma City Thunder"
    ],
    "url": "https://www.youtube.com/watch?v=bPUckdk0Rro"
-  },
-  {
-   "youtubeId": "Bwcs2T_mWAA",
-   "titre": "Résumé : SUNS @ ROCKETS, ŞENGÜN et BOOKER se livrent un DUEL XXL !",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-06T23:07:53+00:00",
-   "equipes": [
-    "Houston Rockets",
-    "Phoenix Suns"
-   ],
-   "url": "https://www.youtube.com/watch?v=Bwcs2T_mWAA"
-  },
-  {
-   "youtubeId": "oghxf11Mn3Q",
-   "titre": "REPLAY - NBA Extra (06/12) : BOSTON et MEMPHIS dans le DERNIER CARRÉ, CURRY is BACK !",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-06T15:06:12+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=oghxf11Mn3Q"
   }
  ]
 }
