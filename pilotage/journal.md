@@ -143,3 +143,14 @@ Agents :
 Site (version 1796940887-2cb0, identique au dépôt) : quand « le 10 décembre à 22h34 » ; 16 articles ajoutés le 10 dont 1 grand format (recap des demi-finales) ; une = Keldon Johnson ; 157 articles ; vidéos : 2 (soirée du 8, aucun résumé français publié pour la soirée du 9) ; diffuseurs : 70 entrées, au moins une par soirée du 10 au 16, aucune le 17 ; finale du 11 en double (Celtics et Spurs) ; pas de doublon ; 12 brèves sans fiche (3-4 décembre), 62 fiches courtes sans analyse ; pas de champ interdit ni de « Basketball-Reference ».
 Problèmes : degré des rumeurs (10e passage signalé) ; double correction Naz Reid vérificateur/juriste ; veille sans piste video ni diffuseurs (doublon avec le programme des vidéos).
 Décisions : aucune relance (tous les passages du soir ont réussi), aucune recherche web, aucune publication. Consignes réécrites : grand format avant-match de la finale le 11, finale le 12, Sarr le 13 ; veille déchargée des recherches YouTube ; juriste : avis Edwards au passage du 11 à 11h17. Nouvelle proposition P6.
+
+## 2026-12-11 23:55 · passage programmé de 23h37
+À décider par Frédéric : P6 (rédacteur : degré des rumeurs dans le relevé des preuves), toujours en attente, sans réponse. Le problème revient (11e passage : deux titres de rumeur corrigés par le juriste) mais le vérificateur a corrigé un autre type d'erreur (chiffres sans source ouverte).
+- Veille : OK (matin 9h58 ; soir 20h50-20h54 réussi, 36 pistes, maj 22h20).
+- Rédacteur : OK (matin 10h43 ; soir 21h27-21h38 réussi : 1 grand format avant-finale à la une, 9 brèves).
+- Vérificateur (Sonnet) : OK (11h20 ; 22h57-23h00) : 4 corrections de chiffres sans source (Leonard, Jackson, Randle, Kings), 0 retrait.
+- Juriste (Sonnet) : OK (11h20 ; 22h17 ; relecture 23h30) : 3 corrections (citation, 2 titres de rumeur), 0 retrait, aucun blocage nouveau ; avis Edwards rendu.
+- Designer : non concerné (dernier passage le 10, prochain le 1er janvier).
+Site (version 1797027567-80b6, quand « le 11 décembre à 22h37 », identique au dépôt côté contenu : sha256 f253fdd8…) : 176 articles, 19 ajoutés le 11 dont 1 grand format, 1 vidéo (Cavaliers-Heat, soirée du 10), 76 diffuseurs (couverture jusqu'au 20 décembre), aucun doublon, aucun champ interdit ni « Basketball-Reference ». videos/recentes.json : maj 22h29 UTC, aucune erreur. Blocage : aucun (maj 6 décembre).
+Problèmes : degré des rumeurs (11e) ; chiffres ajoutés sans source ouverte (Leonard, Jackson, Randle, Kings) ; double travail vérificateur/juriste sur les titres de rumeur.
+Décisions : aucune relance, aucune recherche web, rien publié. Consignes réécrites (grand format finale le 12, Sarr le 13, recap le 14 ; règle « pas de chiffre sans page ouverte » ; juriste : ne pas refaire une correction déjà faite). Aucune nouvelle proposition (P6 en attente).
