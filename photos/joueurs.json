@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-10",
+ "maj": "2026-12-11",
  "source": "Wikimedia Commons (photos d'action) et photo principale des fiches Wikidata (portraits), licences CC0, domaine public, CC BY et CC BY-SA uniquement",
  "joueurs": {
   "AJ Dybantsa": {
@@ -697,6 +697,24 @@
     "v": 2,
     "alt": "Portrait de Austin Reaves",
     "credit": "Photo : Kevin, CC BY 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
+  "Ayo Dosunmu": {
+   "aucune": true,
+   "verifie": "2026-12-11",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Ayo_Dosunmu_with_the_Chicago_Bulls_in_January_1%2C_2022.jpg/500px-Ayo_Dosunmu_with_the_Chicago_Bulls_in_January_1%2C_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Ayo_Dosunmu_with_the_Chicago_Bulls_in_January_1,_2022.jpg",
+    "auteur": "All-Pro Reels",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "titre": "File:Ayo Dosunmu with the Chicago Bulls in January 1, 2022.jpg",
+    "wikidata": "Q54861294",
+    "v": 2,
+    "alt": "Portrait de Ayo Dosunmu",
+    "credit": "Photo : All-Pro Reels, CC BY-SA 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
    "pv": 3
@@ -2258,6 +2276,36 @@
    },
    "pv": 3
   },
+  "De'Andre Hunter": {
+   "joueur": "De'Andre Hunter",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/De%27Andre_Hunter_%2851636889796%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "lien": "https://commons.wikimedia.org/wiki/File:De%27Andre_Hunter_(51636889796).jpg",
+   "auteur": "All-Pro Reels from District of Columbia, USA",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2021-10-28",
+   "titre": "File:De'Andre Hunter (51636889796).jpg",
+   "alt": "De'Andre Hunter en match",
+   "credit": "Photo : All-Pro Reels from District of Columbia, USA, CC BY-SA 2.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-11",
+   "autres": [],
+   "av": 1,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/De%27Andre_Hunter_%2851636889796%29.jpg/500px-De%27Andre_Hunter_%2851636889796%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:De%27Andre_Hunter_(51636889796).jpg",
+    "auteur": "All-Pro Reels from District of Columbia, USA",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "titre": "File:De'Andre Hunter (51636889796).jpg",
+    "wikidata": "Q55356794",
+    "v": 2,
+    "alt": "Portrait de De'Andre Hunter",
+    "credit": "Photo : All-Pro Reels from District of Columbia, USA, CC BY-SA 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
   "DeMar DeRozan": {
    "joueur": "DeMar DeRozan",
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/DeMar_DeRozan_2022.jpg/1280px-DeMar_DeRozan_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -3124,6 +3172,61 @@
     "v": 2,
     "alt": "Portrait de Erik Spoelstra",
     "credit": "Photo : Keith Allison from Hanover, MD, USA, CC BY-SA 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
+  "Evan Mobley": {
+   "joueur": "Evan Mobley",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Evan_Mobley_FT_PG.jpg/1280px-Evan_Mobley_FT_PG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Evan_Mobley_FT_PG.jpg",
+   "auteur": "Erik Drost",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2023-11-25",
+   "titre": "File:Evan Mobley FT PG.jpg",
+   "alt": "Evan Mobley en match",
+   "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-11",
+   "autres": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Evan_Mobley_-_53368738845.jpg/1280px-Evan_Mobley_-_53368738845.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Evan_Mobley_-_53368738845.jpg",
+     "auteur": "Erik Drost",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+     "date": "2023-11-25",
+     "titre": "File:Evan Mobley - 53368738845.jpg",
+     "alt": "Evan Mobley en match",
+     "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Evan_Mobley_%2851914176247%29.jpg/1280px-Evan_Mobley_%2851914176247%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Evan_Mobley_(51914176247).jpg",
+     "auteur": "Erik Drost",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+     "date": "2022-02-19",
+     "titre": "File:Evan Mobley (51914176247).jpg",
+     "alt": "Evan Mobley en match",
+     "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    }
+   ],
+   "av": 1,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Evan_Mobley.jpg/500px-Evan_Mobley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Evan_Mobley.jpg",
+    "auteur": "Erik Drost",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "titre": "File:Evan Mobley.jpg",
+    "wikidata": "Q64009534",
+    "v": 2,
+    "alt": "Portrait de Evan Mobley",
+    "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
    "pv": 3
@@ -6768,6 +6871,49 @@
    "portrait": null,
    "pv": 3
   },
+  "Miles McBride": {
+   "joueur": "Miles McBride",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Knicks_vs_Nets_%28Claxton_%26_McBride%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "lien": "https://commons.wikimedia.org/wiki/File:Knicks_vs_Nets_(Claxton_%26_McBride).jpg",
+   "auteur": "Saggittarius A",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2024-03-23",
+   "titre": "File:Knicks vs Nets (Claxton & McBride).jpg",
+   "alt": "Miles McBride en match",
+   "credit": "Photo : Saggittarius A, CC BY 4.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-11",
+   "autres": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Knicks_vs_Nets_%28McBride%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "lien": "https://commons.wikimedia.org/wiki/File:Knicks_vs_Nets_(McBride).jpg",
+     "auteur": "Saggittarius A",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+     "date": "2024-03-23",
+     "titre": "File:Knicks vs Nets (McBride).jpg",
+     "alt": "Miles McBride en match",
+     "credit": "Photo : Saggittarius A, CC BY 4.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Knicks_vs_Nets_%28Claxton_and_McBride%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "lien": "https://commons.wikimedia.org/wiki/File:Knicks_vs_Nets_(Claxton_and_McBride).jpg",
+     "auteur": "Saggittarius A",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+     "date": "2024-03-23",
+     "titre": "File:Knicks vs Nets (Claxton and McBride).jpg",
+     "alt": "Miles McBride en match",
+     "credit": "Photo : Saggittarius A, CC BY 4.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    }
+   ],
+   "av": 1,
+   "portrait": null,
+   "pv": 3
+  },
   "Mitchell Robinson": {
    "aucune": true,
    "verifie": "2026-12-07",
@@ -8760,6 +8906,36 @@
    "aucune": true,
    "verifie": "2026-12-06",
    "portrait": null,
+   "pv": 3
+  },
+  "Terance Mann": {
+   "joueur": "Terance Mann",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Terance_Mann.jpg/1280px-Terance_Mann.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Terance_Mann.jpg",
+   "auteur": "Rikster2",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-04-20",
+   "titre": "File:Terance Mann.jpg",
+   "alt": "Terance Mann en match",
+   "credit": "Photo : Rikster2, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-11",
+   "autres": [],
+   "av": 1,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Terance_Mann.jpg/500px-Terance_Mann.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Terance_Mann.jpg",
+    "auteur": "Rikster2",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "titre": "File:Terance Mann.jpg",
+    "wikidata": "Q62764548",
+    "v": 2,
+    "alt": "Portrait de Terance Mann",
+    "credit": "Photo : Rikster2, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
    "pv": 3
   },
   "Terrence Shannon Jr.": {
