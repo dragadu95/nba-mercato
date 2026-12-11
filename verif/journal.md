@@ -349,3 +349,29 @@ Grand format : Wembanyama incertain, contusion genou gauche (Eurohoops, B/R, Hea
 
 ### Lectures refusées
 - Aucune. Page non retrouvée par recherche (donc non ouverte) : yahoo …knicks-end-5-game-losing-025800866 (NY Daily News).
+
+## 2026-12-11 22h57
+
+### À signaler au rédacteur
+- Chiffres ajoutés sans source ouverte : « deux à trois semaines » pour Leonard (ESPN/TSN dit seulement « coming weeks »), « mars » et « opéré » pour Quenton Jackson (la seule page lue dit 10 à 12 semaines, annonce du 4 décembre), « juillet » pour l'arrivée de Randle (échange du 22 juin), Kings 3-20 au moment de l'info de Scotto (2-20 selon Hoops Rumors).
+
+vérifié jusqu'à : 2026-12-11T22:37
+
+10 textes vérifiés (3 mercato Hoops Rumors/ESPN, Leonard, Pacers, Jazz, Kings, et 5 résumés de matchs), environ 90 faits, plus retenir (4 lignes), vidéo (1) et diffuseurs (inchangés).
+Sources ouvertes : Hoops Rumors (Windhorst/MacMahon ; Kings-Randle ; Jazz), TSN/ESPN (Leonard ; Jackson). Via recherche seulement (titres) : Yardbarker (date limite des échanges 11 février 2027), NBA.com/YES Network/amNY (Randle échangé à Brooklyn le 22 juin, échange à quatre équipes).
+
+### Corrections
+- Leonard (titre, fiche, chiffres, retenir) : « deux à trois semaines » → « prochaines semaines, sans calendrier officiel » (TSN/ESPN : « coming weeks », « no official timetable »). Phrase « retour avant la fin de l'année » remplacée par « Aucune date de retour n'a été annoncée ».
+- Pacers (resume, quoi, chiffres, contexte) : « opéré, absent au moins jusqu'en mars » → « 10 à 12 semaines, annoncé par Carlisle le 4 décembre » (TSN/ESPN) ; « 9,1 points et 1,5 interception en 21 minutes » → « 9,1 points en 21 matchs » (TSN) ; phrases sur records personnels (Indianapolis Star, page non retrouvée) retirées.
+- Kings-Randle (contexte) : « arrivé en juillet » → « en juin » (échange du 22 juin) ; Kings « 3-20 » au moment de l'info de Scotto → « 2-20 » (Hoops Rumors).
+- Davis/ESPN (analyse) : retiré « alors qu'il a cédé des choix de draft l'an dernier pour l'obtenir » (aucune source) ; « Un dirigeant de l'Ouest » → « Un dirigeant » pour la phrase sur Powell (Hoops Rumors ne précise pas).
+
+### Retraits
+- Aucun.
+
+### Non vérifié
+- Les 5 résumés de matchs du 10 (Warriors-Nuggets, Raptors-Bucks, Rockets-Clippers, Wizards-Pacers, Thunder-Suns) : les récaps AP/ESPN/Basket USA cités n'apparaissent dans aucun résultat de recherche (moteur renvoyant d'anciens matchs), donc non ouverts ; conservés tels quels, à recontrôler. Idem : Barnes 29,1 pts de moyenne, Barrett blessé le 17 novembre, Pat McAfee/Charania (Pacers), « en fin de contrat » pour Walker et Sheppard.
+- Confirmés (Hoops Rumors) : Davis 58,5/62,8 M$, 40-45 M$, Powell 44 M$, Randle 35,8 M$, Sabonis 45,5/48,6 M$, Jazz (joueurs, options, Jaquez 2e sixième homme), Perry, Fernandez ; date limite 11 février (titre Yardbarker).
+
+### Lectures refusées
+- Aucune ; hoopsrumors « Eastern notes: Leonard, Barrett, Pacers » non retrouvée par recherche.
