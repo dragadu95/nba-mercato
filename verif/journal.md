@@ -319,3 +319,33 @@ Keldon Johnson : ischio droit, au moins quelques semaines (Charania), 10:39 rest
 
 ### Lectures refusées
 - Aucune.
+
+## 2026-12-11 11h20
+
+### À signaler au rédacteur
+- Attributions (rappel du chef de projet) : la brève Knicks-Hornets attribuait au New York Daily News des chiffres (36-17, 21 sur 24 aux lancers, Shamet titulaire, Houston lundi) que ni l'AP, ni Yahoo Sports, ni le New York Post ne donnent, et la page citée (yahoo …025800866) n'a été retrouvée par aucune recherche.
+- « Aucun blessé déclaré » : Heavy dit que Boston n'avait PAS ENCORE publié son rapport (« had yet to submit »), ce qui n'est pas la même chose qu'un effectif au complet.
+
+vérifié jusqu'à : 2026-12-11T10:43
+
+9 textes vérifiés (grand format avant-finale en entier, 8 brèves : échange Nets-Pelicans, Heat-Cavaliers, Jazz-Lakers, Kings-Wolves, Mavericks-Blazers, Cunningham, Knicks-Hornets, McBride), environ 190 faits, plus retenir (4 lignes), vidéos (1 entrée) et diffuseurs (2 entrées nouvelles).
+Sources ouvertes : Eurohoops, Bleacher Report (Stumbaugh ; bracket Polacek), Yahoo Sports (Cwik ; Baer ; Casselberry ; NY Daily News/Holmes échange ; Sporting Tribune ; AP Knicks ; NY Post Knicks), Heavy (Celtics), NBA.com (Powell ; Starting 5 du 28/11 ; parquet de Hinkle ; record de Wembanyama ; Celtics : +67 et keys du 29/11 ; Mavericks/Sefko), NBC Sports Boston (Forsberg), ClutchPoints (favoris ; Tatum/Stevens), Basket USA (970991, 971010, 971061, 971105), theScore (échange ; Cunningham), ESPN (récap AP Heat-Cavaliers), ABC News/AP (Kings-Wolves ; Mavericks-Blazers), ClickOnDetroit/WDIV, Hoops Rumors (McBride), SRN/Field Level Media (Wembanyama 20 points au 1er quart), sport-flash.com (programme beIN SPORTS France). Aucun site Sports Reference ouvert, aucun fichier stats/ lu.
+
+### Corrections
+- 2026-12-11-avant-finale-cup-celtics-spurs-sante-contre-profondeur (chapo) : « des Celtics qui n'ont signalé aucun blessé » → « des Celtics dont le rapport de blessures n'était pas encore publié jeudi après-midi » (Heavy : « Boston had yet to submit its injury report as of Thursday afternoon »).
+- même article (section 1) : « aucun blessé n'avait été déclaré jeudi après-midi » → « le rapport de blessures n'avait pas encore été publié jeudi après-midi » (Heavy).
+- même article (resume) : « sa défense et un effectif au complet » → « et sa défense » (effectif au complet non établi, Heavy).
+- retenir (ligne 2) : « Boston n'a déclaré aucun blessé » → « le rapport de blessures de Boston n'était pas encore publié jeudi » (Heavy).
+- 2026-12-11-knicks-hornets-towns-33-fin-serie (resume, quoi, chiffres) : « remporté la dernière période 36-17 » (invérifiable) → « fini le match sur une série de 28-7 » (New York Post, Bondy : « finished the game on a 28-7 run ») ; attribution « selon le New York Daily News » → « selon le New York Post » ; ajout « à Charlotte » (légende NY Post).
+- même brève : retirés car invérifiables (aucune source ouverte) : « à 8 sur 16 » (Towns), « à 9 sur 14 » (Bridges), Shamet « titularisé » et « avec quatre tirs à trois points » (l'AP parle de deux tirs à trois points décisifs, sans total), chiffre « 21 lancers francs sur 24 », « Houston lundi ». Anunoby : « ischio-jambiers, au repos » (NY Post : « a resting OG Anunoby (hamstring tightness) »). Suite : « série de six matchs à l'extérieur à Miami samedi » (Yahoo Sports).
+- même brève (sources, source, url) : lien NY Daily News (yahoo …025800866, introuvable) remplacé par New York Post via Yahoo (…025315490) et Yahoo Sports (…043635087) ; lien Basket USA conservé.
+- diffuseurs : « 2026-12-16|Portland Trail Blazers » beIN SPORTS 1 → clé « 2026-12-15 » : Blazers-Nuggets est programmé mercredi 16 décembre à 5h00 (heure de Paris) sur beIN SPORTS 1 (sport-flash, programme beIN SPORTS France), soit le mardi 15 aux États-Unis.
+
+### Retraits
+- Aucun.
+
+### Points confirmés notables
+Grand format : Wembanyama incertain, contusion genou gauche (Eurohoops, B/R, Heavy) ; citation « I intend to play every game in my career » (B/R, Eurohoops) ; Harper incertain, entorse cheville droite, sorti au 1er quart, 8 min, 5 pts, radios négatives (Yahoo) ; Mitch Johnson « will not risk or sacrifice » (B/R, Eurohoops) ; Keldon Johnson ischio droit ; Harris mollet gauche ; Quaintance opéré du genou droit ; Kornet absent ; 31,6 pts (record en carrière) et 12,3 rbds, meilleur contreur (B/R, NBA.com) ; 20 pts au 1er quart puis 35/14 contre Memphis (Field Level Media, B/R) ; Harper 18,9/4,9/4,3 en 20 matchs (Basket USA, B/R) ; +67 meilleur de la ligue (Starting 5) et wild card malgré 87-86 contre Atlanta (Celtics.com) ; 117-103 Detroit (Heavy, AP) et 111-97 Atlanta ; 2e défense et 35,9 % dans la raquette (ClutchPoints) ; Tatum Achille et niveau MVP (Powell) ; 33 pts, 10 rbds, 7/11 à 3 pts (B/R) ; Robinson +26 en 21 min, 15 rbds, condition physique, absent le 29/11 (Forsberg) ; 126-105 : Wembanyama 40 pts à 13/23 (ClutchPoints), 10 rbds, 7 contres (NBA.com, Heavy), Spurs 17/41, Celtics 34,9 % (ClutchPoints), Tatum 23/7/7 (Celtics.com, Heavy) ; Hinkle 1928, motif de briques (NBA.com) ; Stevens à Butler 2007-2013, finales NCAA 2010 et 2011 ; 2e finale de Cup des Spurs après 2025 contre New York, Finales 2026 perdues contre les Knicks, 1re finale de Boston (NBA.com, ClutchPoints) ; primes 604 985 / 241 994 $ (B/R) ; 20 h ET = 2h00 à Paris, Prime Video. Brèves : échange Nets-Pelicans (Charania ; 2 premiers et 2 seconds tours ; Knicks 2027 top 16 ; 2029 HOU/PHX/DAL ; non officialisé ; 121-116 a.p. ; Murphy 22 pts, 5 à 3 pts ; Porter 21/13 ; 8-15 après 3-13 ; 27/29/31 M$ (Marks) ; Poole 34 M$ ; Murphy voulait partir ; Jones et Mathurin) ; Heat-Cavaliers (tous les chiffres, ESPN/AP, Yahoo, Basket USA) ; Jazz-Lakers (tous, Sporting Tribune, Basket USA) ; Kings-Wolves (tous, AP) ; Mavericks-Blazers (tous, AP et NBA.com) ; Cunningham (tous, WDIV et theScore ; theScore dit « à égalité 3e » de l'Est, WDIV « 4e », attribué à WDIV) ; McBride (tous, Hoops Rumors). Vidéo AfqLC9o9fWY (NBA Extra - beIN SPORTS France, Cavaliers-Heat 89-139) : titre et chaîne conformes à videos/recentes.json, score conforme (ESPN/AP). Diffuseur 2026-12-17 Denver Nuggets beIN SPORTS 1 : Nuggets-Hawks vendredi 18 à 3h00 (sport-flash), confirmé.
+
+### Lectures refusées
+- Aucune. Page non retrouvée par recherche (donc non ouverte) : yahoo …knicks-end-5-game-losing-025800866 (NY Daily News).
