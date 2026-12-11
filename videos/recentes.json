@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-10T21:27Z",
+ "maj": "2026-12-11T04:30Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,22 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "dSZ_fdmhnzs",
+   "titre": "Résumé : PARIS - REAL MADRID, les Parisiens vont-ils poursuivre leur folle série ?",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-10T22:21:05+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=dSZ_fdmhnzs"
+  },
+  {
+   "youtubeId": "Dj3NaWE7AuQ",
+   "titre": "🤩 Nadir Hifi reçoit son trophée de MVP du mois de Novembre !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-10T21:25:45+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=Dj3NaWE7AuQ"
+  },
   {
    "youtubeId": "0tpk2bFgfco",
    "titre": "Résumé : HAPOEL TEL AVIV - ASVEL, l'heure du réveil pour les hommes de TONY PARKER ?",
@@ -260,28 +276,6 @@
    "publie": "2026-12-06T15:06:12+00:00",
    "equipes": [],
    "url": "https://www.youtube.com/watch?v=oghxf11Mn3Q"
-  },
-  {
-   "youtubeId": "OGn6-9KmAQ4",
-   "titre": "REPLAY - NBA Extra (05/12) : WEMBY et les SPURS en 1/2 finale, les HAWKS se payent les SIXERS",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-05T13:53:56+00:00",
-   "equipes": [
-    "Atlanta Hawks",
-    "Philadelphia 76ers",
-    "San Antonio Spurs"
-   ],
-   "url": "https://www.youtube.com/watch?v=OGn6-9KmAQ4"
-  },
-  {
-   "youtubeId": "GdOriXM80y0",
-   "titre": "L'énorme perf' de WEMBANYAMA qui envoie les SPURS en 1/2 finale de la NBA CUP !",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-05T08:00:47+00:00",
-   "equipes": [
-    "San Antonio Spurs"
-   ],
-   "url": "https://www.youtube.com/watch?v=GdOriXM80y0"
   }
  ]
 }
