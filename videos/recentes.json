@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-12T09:27Z",
+ "maj": "2026-12-12T11:13Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,30 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "8qBVc-MIbPA",
+   "titre": "👏🏀 STEVE NASH A OFFERT UN VOYAGE POUR VOIR LE NBA PARIS GAME 2027 À UN FAN !",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-12T10:47:03+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=8qBVc-MIbPA"
+  },
+  {
+   "youtubeId": "xVD7htR81IA",
+   "titre": "🥹☘️ UN AN APRÈS, JAYSON TATUM A PRIS SA REVANCHE !",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-12T10:12:31+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=xVD7htR81IA"
+  },
+  {
+   "youtubeId": "uSaiNArgKrk",
+   "titre": "😭🏆 JAYSON TATUM N’A PAS PU RETENIR SES LARMES EN ENTENDANT SON NOM COMME MVP DE LA FINALE !",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-12T09:30:31+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=uSaiNArgKrk"
+  },
   {
    "youtubeId": "YXZX-oQJOD8",
    "titre": "Les Boston Celtics avec le trophée de la NBA Cup 2026, un moment historique ☘️🏆",
@@ -225,14 +249,6 @@
    "url": "https://www.youtube.com/watch?v=t03hFhDb73Y"
   },
   {
-   "youtubeId": "FeF2YSQ_ADQ",
-   "titre": "🇪🇸🏆 Un discours de patron signé Rodri 🌍💪",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-09T14:22:15+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=FeF2YSQ_ADQ"
-  },
-  {
    "youtubeId": "d2oTyX8c-uM",
    "titre": "😂 La réaction de Gabby Williams quand elle a reçu un message de Michael Jordan !",
    "chaine": "NBA Extra - beIN SPORTS France",
@@ -250,22 +266,6 @@
     "San Antonio Spurs"
    ],
    "url": "https://www.youtube.com/watch?v=IFs5WVLE1PQ"
-  },
-  {
-   "youtubeId": "29s-PYq7Ahc",
-   "titre": "🗣️ EXPRIMER LE FOND DE SA PENSÉE À L’ARBITRE EN NBA, ÇA PEUT COÛTER TRÈS CHER ! ⚠️",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-09T12:14:40+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=29s-PYq7Ahc"
-  },
-  {
-   "youtubeId": "88VXxyjAe6s",
-   "titre": "👽😂 « ON DIRAIT UN ADULTE AU MILIEU DE GAMINS »",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-09T11:31:22+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=88VXxyjAe6s"
   }
  ]
 }
