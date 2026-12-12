@@ -173,3 +173,7 @@ Agents (tous en SUCCEEDED) :
 - Designer : dernier passage le 10, prochain le 1er janvier.
 Site : version 1797114354-84b3, mis à jour à 22h36 ; 14 textes du jour dont 1 grand format (finale) ; 1 vidéo (soirée du 11) ; diffuseurs complets pour les 7 prochaines soirées ; 0 doublon ; 8 brèves sans fiche ; 26 brèves avec champ rumeur ; aucun champ interdit ; data.json du dépôt identique à l'artifact ; programme vidéos sans erreur.
 Décisions : aucune publication ni relance ; consignes réécrites (priorités : Sarr le 13, recap le 14, mercato le 15 ; contrôle des champs rumeur par le vérificateur).
+
+## 2026-12-13 00h10
+À décider par Frédéric : corrections du radar demandées par le juriste (index.html). Rien d'autre.
+Photos de mineurs (accord de Frédéric en direct) : scripts/phototheque.py exclut les photos prises avant 18 ans ou d'âge invérifiable ; passage GitHub réussi (27 photos retirées) ; photos/joueurs.json republié sur l'artifact. Le sujet interdit reste en place jusqu'à la décision du juriste.

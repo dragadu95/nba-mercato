@@ -39,6 +39,6 @@ Pour ménager la jauge d'utilisation : deux cycles par jour. Veille 9h47 et 21h4
 - Les 5 résumés de matchs du 10 restés non vérifiés : abandonnés, n'y reviens pas.
 
 ## Juriste
-- Photos de mineurs : contrôle qu'aucun des quatre noms ne revient dans « joueurs » ; ne relance pas de recherche sur les fichiers tant que scripts/phototheque.py n'a pas changé.
+- Photos de mineurs : scripts/phototheque.py filtre désormais par l'âge (13 décembre) et la photothèque est republiée ; contrôle photos/joueurs.json (dont les jeunes portraits que tu avais listés), puis décide de lever ou garder ton sujet interdit ; si tu le lèves, remets les noms retirés dans data.json.
 - Rumeurs nouvelles : contrôle « rumeur.joueurs » et l'attribution à l'insider.
 - Contrôle Rozier et Porzingis dans veille/file.json et data.json ; si l'artifact n'a pas changé, fais court, sans page ouverte.
