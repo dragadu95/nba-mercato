@@ -111,6 +111,23 @@
           "retour": ""
         }
       ]
+    },
+    {
+      "date": "2026-12-12",
+      "propositions": [
+        {
+          "id": "p1-radar-liste-de-cartes",
+          "titre": "Radar des rumeurs, variante A : liste de cartes (P7)",
+          "statut": "proposée",
+          "retour": ""
+        },
+        {
+          "id": "p2-radar-circulaire",
+          "titre": "Radar des rumeurs, variante B : radar circulaire (P7)",
+          "statut": "proposée",
+          "retour": ""
+        }
+      ]
     }
   ]
 }

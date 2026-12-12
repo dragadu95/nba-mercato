@@ -1,0 +1,369 @@
+[
+ {
+  "id": "murphy-poole",
+  "ang": 300,
+  "joueurs": [
+   "Trey Murphy III",
+   "Jordan Poole"
+  ],
+  "origine": "New Orleans Pelicans",
+  "visees": [
+   "Brooklyn Nets"
+  ],
+  "insider": "Shams Charania",
+  "media": "ESPN",
+  "degre": "officiel",
+  "texte": "Échange Nets-Pelicans officialisé : Murphy et Poole à Brooklyn, Michael Porter Jr. et Terance Mann à La Nouvelle-Orléans.",
+  "histo": [
+   {
+    "d": "2026-12-08",
+    "degre": "pourrait",
+    "note": "Les Pelicans écoutent les offres pour Murphy et Poole."
+   },
+   {
+    "d": "2026-12-11",
+    "degre": "attendu",
+    "note": "Accord trouvé selon Charania, pas encore annoncé."
+   },
+   {
+    "d": "2026-12-12",
+    "degre": "officiel",
+    "note": "Échange officialisé."
+   }
+  ],
+  "a": {
+   "titre": "Échange Nets-Pelicans officialisé : Herbert Jones et Bennedict Mathurin seraient les prochains candidats au départ",
+   "source": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/more-notes-on-pelicans-nets-trade-2.html",
+   "date": "2026-12-12",
+   "maj": "2026-12-12T10:35:00+01:00",
+   "resume": "L'échange entre Brooklyn et La Nouvelle-Orléans est officiel. Selon Shams Charania d'ESPN, les Pelicans n'envisagent pas d'échanger Zion Williamson, mais Herbert Jones et Bennedict Mathurin seraient considérés comme de sérieux candidats à un départ d'ici le 11 février.",
+   "quoi": "Selon Shams Charania d'ESPN, La Nouvelle-Orléans n'entendrait pas se séparer de Zion Williamson, mais Herbert Jones et Bennedict Mathurin seraient des candidats sérieux à un départ avant la clôture des échanges, le 11 février. L'accord avec Brooklyn pourrait aussi, d'après lui, préparer un mouvement plus important.\nCet accord, bouclé vendredi, envoie Trey Murphy III et Jordan Poole aux Nets, contre Michael Porter Jr., Terance Mann et des choix de draft (Hoops Rumors). Parmi eux, un premier tour 2027 venu des Knicks, protégé top 16 : s'il n'est pas transmis, les Pelicans toucheront à la place les seconds tours de Memphis en 2029 et de Brooklyn en 2031, d'après Shamit Dua d'In The NO.",
+   "contexte": "Les Pelicans avaient déjà cédé Dejounte Murray à Phoenix, qui a fait ses débuts avec les Suns jeudi (Hoops Rumors). Selon Brian Lewis du New York Post, des dirigeants adverses jugent plutôt l'opération favorable à Brooklyn, et Charania rapporte que chaque camp pense avoir récupéré le meilleur ailier de l'échange.",
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/more-notes-on-pelicans-nets-trade-2.html"
+    },
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://hoopsrumors.com/2026/12/pacific-notes-murray-suns-kings-buss-warriors.html"
+    }
+   ]
+  },
+  "maj": "2026-12-12T10:35:00+01:00"
+ },
+ {
+  "id": "davis",
+  "ang": 75,
+  "joueurs": [
+   "Anthony Davis"
+  ],
+  "origine": "Washington Wizards",
+  "visees": [
+   "Portland Trail Blazers",
+   "Golden State Warriors",
+   "Toronto Raptors",
+   "Atlanta Hawks"
+  ],
+  "insider": "Jake Fischer",
+  "media": "via Parlons Basket",
+  "degre": "attendu",
+  "texte": "Selon Jake Fischer, Washington devrait finir par ouvrir la porte à un départ d'ici le 11 février ; Toronto pourrait aussi viser moins cher.",
+  "histo": [
+   {
+    "d": "2026-12-06",
+    "degre": "pourrait",
+    "note": "Portland serait le mieux placé si Davis demandait à partir (Evan Sidery)."
+   },
+   {
+    "d": "2026-12-08",
+    "degre": "intéressé",
+    "note": "Warriors, Raptors et Hawks parmi les prétendants (Shams Charania)."
+   },
+   {
+    "d": "2026-12-12",
+    "degre": "attendu",
+    "note": "Un départ d'ici le 11 février serait attendu (Jake Fischer)."
+   }
+  ],
+  "a": {
+   "titre": "Anthony Davis : Toronto pourrait aussi regarder vers moins cher, selon Jake Fischer",
+   "source": "Parlons Basket",
+   "url": "https://www.parlons-basket.com/2026/12/12/nba-une-autre-equipe-prete-a-tenter-sa-chance-avec-anthony-davis/",
+   "date": "2026-12-12",
+   "maj": "2026-12-12T10:35:00+01:00",
+   "resume": "Les Raptors cherchent un renfort intérieur, mais selon Jake Fischer, rien ne dit qu'ils iront jusqu'à un joueur aussi coûteux qu'Anthony Davis. Myles Turner et Brook Lopez sont aussi cités.",
+   "quoi": "Anthony Davis n'est pas forcément la priorité de Toronto : d'après Jake Fischer, dont Parlons Basket relaie les informations, le coût d'un tel joueur pourrait orienter les Raptors vers un intérieur plus abordable pour épauler Scottie Barnes. Myles Turner et Brook Lopez font partie des noms avancés.\nPour la plupart des équipes de la ligue, ajoute Fischer, Washington devrait finir par ouvrir la porte à un départ de Davis d'ici au 11 février.",
+   "contexte": "Autre inconnue pour les dirigeants : la disponibilité de Kawhi Leonard, recruté à l'intersaison (Parlons Basket). Davis, lui, compte dix sélections au All-Star Game.",
+   "sources": [
+    {
+     "nom": "Parlons Basket",
+     "url": "https://www.parlons-basket.com/2026/12/12/nba-une-autre-equipe-prete-a-tenter-sa-chance-avec-anthony-davis/"
+    }
+   ]
+  },
+  "maj": "2026-12-12T10:35:00+01:00"
+ },
+ {
+  "id": "jones-mathurin",
+  "ang": 270,
+  "joueurs": [
+   "Herbert Jones",
+   "Bennedict Mathurin"
+  ],
+  "origine": "New Orleans Pelicans",
+  "visees": [],
+  "insider": "Shams Charania",
+  "media": "ESPN",
+  "degre": "attendu",
+  "texte": "Herbert Jones et Bennedict Mathurin seraient de sérieux candidats à un départ d'ici le 11 février ; Zion Williamson ne serait pas proposé.",
+  "histo": [],
+  "a": {
+   "titre": "Échange Nets-Pelicans officialisé : Herbert Jones et Bennedict Mathurin seraient les prochains candidats au départ",
+   "source": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/more-notes-on-pelicans-nets-trade-2.html",
+   "date": "2026-12-12",
+   "maj": "2026-12-12T10:35:00+01:00",
+   "resume": "L'échange entre Brooklyn et La Nouvelle-Orléans est officiel. Selon Shams Charania d'ESPN, les Pelicans n'envisagent pas d'échanger Zion Williamson, mais Herbert Jones et Bennedict Mathurin seraient considérés comme de sérieux candidats à un départ d'ici le 11 février.",
+   "quoi": "Selon Shams Charania d'ESPN, La Nouvelle-Orléans n'entendrait pas se séparer de Zion Williamson, mais Herbert Jones et Bennedict Mathurin seraient des candidats sérieux à un départ avant la clôture des échanges, le 11 février. L'accord avec Brooklyn pourrait aussi, d'après lui, préparer un mouvement plus important.\nCet accord, bouclé vendredi, envoie Trey Murphy III et Jordan Poole aux Nets, contre Michael Porter Jr., Terance Mann et des choix de draft (Hoops Rumors). Parmi eux, un premier tour 2027 venu des Knicks, protégé top 16 : s'il n'est pas transmis, les Pelicans toucheront à la place les seconds tours de Memphis en 2029 et de Brooklyn en 2031, d'après Shamit Dua d'In The NO.",
+   "contexte": "Les Pelicans avaient déjà cédé Dejounte Murray à Phoenix, qui a fait ses débuts avec les Suns jeudi (Hoops Rumors). Selon Brian Lewis du New York Post, des dirigeants adverses jugent plutôt l'opération favorable à Brooklyn, et Charania rapporte que chaque camp pense avoir récupéré le meilleur ailier de l'échange.",
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/more-notes-on-pelicans-nets-trade-2.html"
+    },
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://hoopsrumors.com/2026/12/pacific-notes-murray-suns-kings-buss-warriors.html"
+    }
+   ]
+  },
+  "maj": "2026-12-12T10:35:00+01:00"
+ },
+ {
+  "id": "randle",
+  "ang": 100,
+  "joueurs": [
+   "Julius Randle"
+  ],
+  "origine": "Brooklyn Nets",
+  "visees": [
+   "Sacramento Kings"
+  ],
+  "insider": "Michael Scotto",
+  "media": "HoopsHype",
+  "degre": "intéressé",
+  "texte": "Les Kings seraient intéressés par Julius Randle ; Domantas Sabonis pourrait faire le chemin inverse. Aucun accord annoncé.",
+  "histo": [],
+  "a": {
+   "titre": "Sacramento serait intéressé par Julius Randle, Domantas Sabonis pourrait faire le chemin inverse",
+   "source": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/kings-interested-in-trading-for-julius-randle.html",
+   "date": "2026-12-11",
+   "maj": "2026-12-11T22:37:00+01:00",
+   "resume": "Selon Michael Scotto (HoopsHype), cité par Hoops Rumors, les Kings seraient intéressés par l'ailier fort des Nets. Domantas Sabonis pourrait être envoyé à Brooklyn dans un éventuel échange.",
+   "quoi": "Les Kings seraient intéressés par Julius Randle, selon Michael Scotto (HoopsHype), dont l'information est relayée par Hoops Rumors. Randle a joué sous les ordres de Scott Perry, l'actuel directeur général de Sacramento, à New York.\nToujours selon Scotto, Domantas Sabonis pourrait être envoyé à Brooklyn dans un éventuel échange ; il connaît le coach des Nets Jordi Fernandez, ancien assistant à Sacramento. Aucun accord n'est annoncé, et Brooklyn devrait ajouter d'autres joueurs pour équilibrer les salaires.",
+   "contexte": "Randle est arrivé à Brooklyn en juin dans un échange à quatre équipes. Jeudi, il a marqué 32 points lors de la victoire des Nets contre New Orleans après prolongation (121-116), selon Basket USA. Les Kings (2-20) étaient derniers de la ligue au moment de l'information de Scotto. Selon un dirigeant interrogé par ESPN, la valeur de Randle dépendra de sa décision sur son option.",
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/kings-interested-in-trading-for-julius-randle.html"
+    },
+    {
+     "nom": "Hoops Rumors (d'après ESPN)",
+     "url": "https://www.hoopsrumors.com/2026/12/windhorst-macmahons-latest-davis-herro-randle-sabonis-powell.html"
+    },
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/971032/stats-highlights-dallas-ecrase-portland-les-kings-piegent-les-wolves/"
+    }
+   ]
+  },
+  "maj": "2026-12-11T22:37:00+01:00"
+ },
+ {
+  "id": "jaquez",
+  "ang": 215,
+  "joueurs": [
+   "Jaime Jaquez Jr."
+  ],
+  "origine": "Milwaukee Bucks",
+  "visees": [
+   "Utah Jazz"
+  ],
+  "insider": "Shreyas Laddha",
+  "media": "Salt Lake Tribune",
+  "degre": "intéressé",
+  "texte": "Utah aurait manifesté un intérêt plus ou moins marqué pour Jaime Jaquez Jr., Egor Demin et Tre Jones.",
+  "histo": [],
+  "a": {
+   "titre": "Le Jazz s'intéresserait à Jaime Jaquez Jr., Egor Demin et Tre Jones",
+   "source": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/jazz-reportedly-interested-in-jaime-jaquez-egor-demin-others.html",
+   "date": "2026-12-11",
+   "maj": "2026-12-11T22:37:00+01:00",
+   "resume": "Selon Shreyas Laddha (Salt Lake Tribune), relayé par Hoops Rumors, Utah aurait manifesté un intérêt plus ou moins marqué pour plusieurs joueurs, à la recherche de porteurs de balle et d'ailiers polyvalents.",
+   "quoi": "Le Jazz aurait manifesté des degrés d'intérêt variables pour plusieurs joueurs de la ligue, selon Shreyas Laddha (Salt Lake Tribune), cité par Hoops Rumors. Parmi les noms : Tre Jones et Jalen Smith (Bulls), Ousmane Dieng et Jaime Jaquez Jr. (Bucks), et Egor Demin (Nets). Brook Lopez, Rui Hachimura et Kris Dunn auraient aussi été évoqués.\nD'après les sources du journaliste, les besoins prioritaires d'Utah sont des porteurs de balle et des ailiers capables de faire le lien. Le Jazz aurait déjà discuté avec Chicago d'un échange impliquant Jones et Isaiah Collier, mais les Bulls n'auraient pas été intéressés par son offre.",
+   "contexte": "Jaquez sera agent libre restreint en 2027 si son équipe lui fait une offre de qualification. Demin a encore une option d'équipe de 9,6 millions pour 2028-29. Plusieurs équipes auraient appelé les Bulls au sujet de Jones, selon Hoops Rumors.",
+   "sources": [
+    {
+     "nom": "Hoops Rumors (d'après The Salt Lake Tribune)",
+     "url": "https://www.hoopsrumors.com/2026/12/jazz-reportedly-interested-in-jaime-jaquez-egor-demin-others.html"
+    }
+   ]
+  },
+  "maj": "2026-12-11T22:37:00+01:00"
+ },
+ {
+  "id": "herro",
+  "ang": 130,
+  "joueurs": [
+   "Tyler Herro"
+  ],
+  "origine": "Milwaukee Bucks",
+  "visees": [],
+  "insider": "Tim MacMahon",
+  "media": "ESPN",
+  "degre": "pourrait",
+  "texte": "Tyler Herro serait vu comme un candidat possible à l'échange côté Milwaukee, d'après des dirigeants interrogés par ESPN.",
+  "histo": [],
+  "a": {
+   "titre": "Davis, Herro, Randle, Powell : ce que les dirigeants confient à ESPN avant l'ouverture du marché",
+   "source": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/windhorst-macmahons-latest-davis-herro-randle-sabonis-powell.html",
+   "date": "2026-12-11",
+   "maj": "2026-12-11T22:37:00+01:00",
+   "resume": "Brian Windhorst et Tim MacMahon (ESPN) ont sondé des dirigeants de la ligue. Selon eux, Washington serait plus enclin à échanger Anthony Davis qu'à le prolonger, et Milwaukee, les Clippers et Brooklyn devraient compter parmi les vendeurs.",
+   "quoi": "À quatre jours du 15 décembre, date à partir de laquelle les joueurs signés l'été dernier deviennent échangeables, Brian Windhorst et Tim MacMahon (ESPN) ont recueilli les avis de dirigeants et de recruteurs, résumés par Hoops Rumors.\nPremier dossier : Anthony Davis. Les Wizards seraient considérés comme plus susceptibles de l'échanger que de le prolonger. Plusieurs dirigeants estiment que son prochain contrat se situerait autour de 40 à 45 millions de dollars par an, en raison de son âge (33 ans) et de son historique de blessures.\nUn directeur général de l'Ouest, cité par Windhorst, prédit que les Bucks, les Clippers et les Nets compteront parmi les vendeurs, faute de contrôler leurs propres premiers tours de draft. Selon MacMahon, Tyler Herro serait vu comme un candidat possible à l'échange côté Milwaukee.",
+   "contexte": "Davis touche 58,5 millions cette saison et dispose d'une option de 62,8 millions pour la suivante ; un dirigeant de l'Ouest cité par ESPN imagine des équipes le prendre au mot en pariant qu'il la conservera finalement. Herro est perçu par de nombreux recruteurs comme un sixième homme, et les équipes hésiteraient à le payer comme un titulaire : un dirigeant de l'Ouest dit ne pas vouloir lui offrir 30 millions. Pour Randle, tout dépendra de son option de 35,8 millions. À Sacramento, le scepticisme domine sur le nombre de prétendants sérieux pour Domantas Sabonis.",
+   "sources": [
+    {
+     "nom": "Hoops Rumors (d'après Windhorst et MacMahon, ESPN)",
+     "url": "https://www.hoopsrumors.com/2026/12/windhorst-macmahons-latest-davis-herro-randle-sabonis-powell.html"
+    },
+    {
+     "nom": "Hoops Rumors (Kings et Randle)",
+     "url": "https://www.hoopsrumors.com/2026/12/kings-interested-in-trading-for-julius-randle.html"
+    }
+   ]
+  },
+  "maj": "2026-12-11T22:37:00+01:00"
+ },
+ {
+  "id": "walker",
+  "ang": 190,
+  "joueurs": [
+   "Jarace Walker",
+   "Ben Sheppard"
+  ],
+  "origine": "Indiana Pacers",
+  "visees": [],
+  "insider": "Shams Charania",
+  "media": "ESPN",
+  "degre": "pourrait",
+  "texte": "Indiana chercherait un arrière ; Jarace Walker et Ben Sheppard, en fin de contrat, feraient partie des candidats à l'échange.",
+  "histo": [],
+  "a": {
+   "titre": "Indiana chercherait un arrière, Jarace Walker et Ben Sheppard pourraient servir de monnaie d'échange",
+   "source": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/eastern-notes-leonard-barrett-pacers-gueye-more.html",
+   "date": "2026-12-11",
+   "maj": "2026-12-11T22:37:00+01:00",
+   "resume": "Selon Shams Charania (ESPN), les Pacers seraient en quête de renfort dans le secteur arrière et au tir. Jarace Walker et Ben Sheppard, en fin de contrat, feraient partie des candidats à l'échange. Quenton Jackson, blessé au pied, serait absent 10 à 12 semaines.",
+   "quoi": "Invité vendredi du Pat McAfee Show, Shams Charania (ESPN) a expliqué que les Pacers seraient sur le marché pour trouver de l'aide sur les postes arrières et au tir, rapporte Hoops Rumors. Jarace Walker et Ben Sheppard, tous deux en fin de contrat, feraient partie des candidats à l'échange, et Indiana serait prêt à céder des seconds tours de draft.\nCe besoin s'explique par la blessure de Quenton Jackson : victime d'une fracture de Jones au pied gauche, il devait manquer 10 à 12 semaines, a annoncé le coach Rick Carlisle le 4 décembre.",
+   "contexte": "Jeudi, les Pacers ont vu s'arrêter leur série de trois victoires à Washington (106-105) et sont à 9-15, selon l'AP.",
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/eastern-notes-leonard-barrett-pacers-gueye-more.html"
+    },
+    {
+     "nom": "Indianapolis Star via Yahoo Sports",
+     "url": "https://sports.yahoo.com/nba/articles/pacers-bad-news-quenton-jackson-195551725.html"
+    },
+    {
+     "nom": "Associated Press via ESPN",
+     "url": "https://www.espn.com/nba/recap?gameId=401937109"
+    }
+   ]
+  },
+  "maj": "2026-12-11T22:37:00+01:00"
+ },
+ {
+  "id": "mcbride",
+  "ang": 250,
+  "joueurs": [
+   "Miles McBride"
+  ],
+  "origine": "New York Knicks",
+  "visees": [],
+  "insider": "Sam Amick",
+  "media": "The Athletic",
+  "degre": "pourrait",
+  "texte": "Miles McBride serait connu de tous comme disponible ; les Knicks devraient aussi chercher un pivot derrière Karl-Anthony Towns.",
+  "histo": [],
+  "a": {
+   "titre": "Les Knicks prêts à se séparer de Miles McBride ?",
+   "source": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/amick-knicks-mcbride-widely-known-to-be-available.html",
+   "date": "2026-12-11",
+   "maj": "2026-12-11T10:43:00+01:00",
+   "resume": "Selon Sam Amick (The Athletic), relayé par Hoops Rumors, Miles McBride serait notoirement disponible sur le marché, et les Knicks devraient chercher un pivot derrière Karl-Anthony Towns.",
+   "quoi": "Miles McBride serait connu de tous comme disponible, écrit Sam Amick de The Athletic en citant des sources dans la ligue, selon Hoops Rumors. Le même article indique que les Knicks devraient chercher à renforcer le poste de pivot derrière Karl-Anthony Towns avant la date limite des échanges.\nNew York veut rester sous le second tablier de la taxe, dont il n'est éloigné que d'environ 809 000 dollars : il ne peut donc pas récupérer plus de salaire qu'il n'en envoie dans un échange.",
+   "contexte": "McBride, 26 ans, sera agent libre l'été prochain. Son temps de jeu a baissé par rapport à la saison passée (26,3 minutes). Son petit salaire en fait une pièce facile à intégrer dans un échange pour les Knicks, contraints par le second tablier.",
+   "sources": [
+    {
+     "nom": "Hoops Rumors (d'après Sam Amick, The Athletic)",
+     "url": "https://www.hoopsrumors.com/2026/12/amick-knicks-mcbride-widely-known-to-be-available.html"
+    }
+   ]
+  },
+  "maj": "2026-12-11T10:43:00+01:00"
+ },
+ {
+  "id": "reid",
+  "ang": 150,
+  "joueurs": [
+   "Naz Reid"
+  ],
+  "origine": "Charlotte Hornets",
+  "visees": [
+   "Sacramento Kings",
+   "Golden State Warriors"
+  ],
+  "insider": "Sam Amick",
+  "media": "The Athletic",
+  "degre": "attendu",
+  "texte": "Naz Reid serait largement attendu sur le départ avant février ; les Kings auraient de l'intérêt. Brett Siegel (ClutchPoints) dément qu'il ait demandé son transfert.",
+  "histo": [
+   {
+    "d": "2026-12-06",
+    "degre": "intéressé",
+    "note": "Golden State aurait ouvert des discussions préliminaires (Evan Sidery)."
+   },
+   {
+    "d": "2026-12-10",
+    "degre": "attendu",
+    "note": "Largement attendu sur le départ (Sam Amick)."
+   }
+  ],
+  "a": {
+   "titre": "Naz Reid : les Kings intéressés, l'idée d'un montage avec Sabonis refait surface",
+   "source": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/hornets-reid-considered-trade-candidate-kings-have-interest.html",
+   "date": "2026-12-10",
+   "maj": "2026-12-10T22:34:00+01:00",
+   "resume": "Selon Sam Amick de The Athletic, Naz Reid serait largement attendu sur le départ avant la date limite, et Sacramento aurait de l'intérêt. Brett Siegel de ClutchPoints dément en revanche qu'il ait demandé son transfert.",
+   "quoi": "Naz Reid serait largement attendu sur le départ avant la date limite de février, selon Sam Amick de The Athletic, relayé par Hoops Rumors. Les Kings auraient un certain intérêt et seraient intéressés par une reprise des discussions autour de Domantas Sabonis en incluant Reid dans l'opération. On ignore si Charlotte s'intéresse encore à Sabonis.\nBrett Siegel de ClutchPoints affirme de son côté qu'une information selon laquelle Reid aurait demandé à être échangé est inexacte.",
+   "contexte": "Selon Hoops Rumors, Sacramento et Charlotte avaient déjà parlé de Sabonis à l'intersaison, mais les Hornets rechignaient à céder le premier tour de draft réclamé par les Kings. Reid, 27 ans, meilleur sixième homme 2024, est devenu titulaire à Charlotte et y signe ses meilleures moyennes, avec une adresse en baisse. Son contrat comprend une option joueur de 28,4 millions pour 2029-30.",
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/hornets-reid-considered-trade-candidate-kings-have-interest.html"
+    }
+   ]
+  },
+  "maj": "2026-12-10T22:34:00+01:00"
+ }
+]
