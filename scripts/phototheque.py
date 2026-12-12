@@ -23,8 +23,8 @@ UA = "NBA-Mercato-phototheque/1.0 (https://github.com/dragadu95/nba-mercato; sit
 OUT = "photos/joueurs.json"
 SPARQL = "https://query.wikidata.org/sparql"
 NBA = "Q155223"
-AUTRES_MAX = 2            # photos d'action supplémentaires par joueur (en plus de la principale)
-AUTRES_V = 1              # version du format « autres » (relance la recherche des fiches plus anciennes)
+AUTRES_MAX = 6            # photos d'action supplémentaires par joueur (en plus de la principale)
+AUTRES_V = 2              # version du format « autres » (relance la recherche des fiches plus anciennes)
 DATA = "data.json"
 MAX_PAR_PASSAGE = 220
 RECHERCHE_OK_JOURS = 30      # on revérifie une photo trouvée au bout de 30 jours
@@ -335,8 +335,12 @@ def main():
         if action_a_faire:
             photos = chercher(j)
             photo = photos[0] if photos else None
-            nf = dict(photo, verifie=aujourd.isoformat()) if photo else {"aucune": True, "verifie": aujourd.isoformat()}
-            if photo:
+            if not photo and f.get("url"):  # recherche vide ou en échec : on garde les photos déjà vérifiées
+                photo = f
+                nf = dict(f, verifie=aujourd.isoformat(), av=AUTRES_V)
+            else:
+                nf = dict(photo, verifie=aujourd.isoformat()) if photo else {"aucune": True, "verifie": aujourd.isoformat()}
+            if photos:
                 nf["autres"] = [{k: v for k, v in x.items() if k != "joueur"} for x in photos[1:1 + AUTRES_MAX]]
                 nf["av"] = AUTRES_V
         else:

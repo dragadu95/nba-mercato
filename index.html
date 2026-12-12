@@ -220,7 +220,24 @@ a{color:inherit}
 .lhero .who{display:flex;align-items:center;gap:12px}
 .lrow .av{margin-right:2px}
 .game .tp{display:flex;align-items:center;gap:8px}
-.mini .tm .av{--s:44px}
+.mini .tm{display:block;min-height:0;overflow:visible;border:0;border-radius:0;background:none;padding:3px 0 0}
+.mini .vg{display:block;width:84px}
+.mini .vg img{display:block;width:84px;height:84px;object-fit:cover;object-position:50% 18%;border-radius:10px;background:var(--card2)}
+.mini .vg small{display:block;margin-top:3px;font-size:9px;line-height:1.25;font-weight:600;color:var(--mut);white-space:normal;overflow-wrap:anywhere}
+.jchips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.jchip{display:flex;align-items:center;gap:8px;min-height:44px;padding:4px 12px 4px 6px;border:1px solid var(--line);border-radius:99px;background:var(--card);font-weight:700;font-size:14px}
+.jback{min-height:44px;font-weight:700;margin:6px 0;border:0;background:none;padding:0;color:inherit}
+.jhead .ecu-t{border:0;background:none;padding:0;color:inherit;font-weight:700;min-height:32px}
+.jhead{display:flex;align-items:center;gap:14px;margin:4px 0 8px}
+.jhead h2{font:700 30px/1.05 var(--cond)}
+.jhead p{color:var(--mut);font-weight:600}
+.jgal{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+@media (min-width:700px){.jgal{grid-template-columns:repeat(4,1fr)}}
+.jgal figure{margin:0}
+.jgal img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:12px;background:var(--card2)}
+.jgal figcaption{font-size:11px;line-height:1.3;color:var(--mut);margin-top:4px;overflow-wrap:anywhere}
+.jgal figcaption a{color:inherit}
+.rdwho .jchip{margin-left:auto;flex:none}
 .rdwho{display:flex;align-items:center;gap:12px;margin:12px 0 2px;padding:10px 12px;background:var(--card);border:1px solid var(--line);border-radius:14px}
 .rdwho b{display:block;font-size:16px}
 .rdwho small{display:block;font-size:12px;color:var(--mut);line-height:1.35}
@@ -548,6 +565,8 @@ a{color:inherit}
 
 <div id="vTeam" class="view" hidden><div class="wrap" id="tC"></div></div>
 
+<div id="vPlayer" class="view" hidden><div class="wrap" id="jC"></div></div>
+
 <div id="vSearch" class="view" hidden><div class="wrap">
   <div class="vh"><h2>Chercher</h2></div>
   <div class="search"><input class="in" id="q" type="search" placeholder="Joueur, équipe, mot-clé…" aria-label="Rechercher"></div>
@@ -654,8 +673,23 @@ const credit=(p,link)=>p&&p.credit?(link&&okUrl(p.lien)?`<a href="${esc(p.lien)}
 /* stat clé d'un grand format (1re ligne de l'encadré) */
 const keyStat=g=>{for(const l of ((g.papier&&g.papier.encadre||{}).lignes||[]).slice(0,3)){const m=/^([+\-−]?\d[\d,.]*)\s*(?::\s*)?(.*)$/.exec(l||"");if(m&&m[1].length<=6&&!/^(er\s)?(janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre)\b/i.test(m[2])){const u=/^(M\$|Md\$|%|pts?|points?)\s*:?\s*(.*)$/i.exec(m[2]);return u?{n:m[1]+(u[1]=="%"?"":" ")+u[1],t:u[2].replace(/^./,c=>c.toUpperCase())}:{n:m[1],t:m[2]}}}return null};
 
+/* vignettes et fiches joueurs : uniquement les photos de la photothèque, créditées */
+const sized=(u,w)=>String(u).replace(/\/(1280|500|480)px-/,"/"+w+"px-");
+const jImg=(p,w,alt)=>`<img src="${esc(sized(p.url,w))}" data-full="${esc(p.url)}" alt="${esc(alt||p.alt||"")}" loading="lazy" onerror="if(this.dataset.full&&this.src!=this.dataset.full){this.src=this.dataset.full;this.dataset.full=''}else{this.closest('.vg,figure').remove()}">`;
+function photosOf(n){const f=PT[n];if(!f)return[];const L=[f.portrait,f.aucune?null:f,...(Array.isArray(f.autres)?f.autres:[])],seen=new Set();
+  return L.filter(x=>x&&okUrl(x.url)&&x.credit&&!seen.has(x.lien)&&seen.add(x.lien))}
+function thumb(o){const n=(o.joueurs||[])[0],p=n&&photosOf(n)[0];if(!p)return"";
+  return `<span class="vg" title="${esc(p.credit)}">${jImg(p,250,n)}<small>${esc([p.auteur,p.licence].filter(Boolean).join(" · ").slice(0,60))}</small></span>`}
+const hasPlayer=n=>photosOf(n).length>0||items.some(o=>(o.joueurs||[]).includes(n));
+const teamOfPlayer=n=>{const c={};items.forEach(o=>{if((o.joueurs||[]).includes(n)&&(o.equipes||[]).length==1)c[o.equipes[0]]=(c[o.equipes[0]]||0)+1});return Object.keys(c).sort((a,b)=>c[b]-c[a])[0]||""};
+const jChips=L=>L.length?`<div class="jchips">${L.map(n=>`<button type="button" class="jchip" data-player="${esc(n)}">${avatar(n,teamOfPlayer(n),34)}${esc(n)}</button>`).join("")}</div>`:"";
+let curPlayer="",prevView="home";
+function playerPage(){const n=curPlayer;if(!n)return;const t=teamOfPlayer(n),P=photosOf(n),A=items.filter(o=>(o.joueurs||[]).includes(n)).sort(byDate);
+  $("jC").innerHTML=`<button type="button" class="jback" data-jback>← Retour</button><div class="jhead">${avatar(n,t,84)}<div><h2>${esc(n)}</h2>${t?`<p><button type="button" class="ecu-t" data-team="${esc(t)}">${ecu(t,20)}${esc(t)}</button></p>`:""}</div></div>`
+    +(P.length?`<h3 class="tsec">Photos · ${P.length}</h3><div class="jgal">${P.map(p=>`<figure>${jImg(p,500,n)}<figcaption>${credit(p,true)}</figcaption></figure>`).join("")}</div>`:`<p class="empty">Pas encore de photo libre pour ce joueur.</p>`)
+    +`<h3 class="tsec">Les infos · ${A.length}</h3><div class="list">${A.length?grouped(A):'<p class="empty">Pas encore d\'info sur ce joueur.</p>'}</div>`}
 function mini(o){const c=catsOf(o).filter(x=>x!="grands");
-  return `<button class="mini c-${esc(c[0]||"")}" data-o="${esc(o.id)}" type="button"><span><h4>${esc(o.titre)}</h4><span class="s">${c.slice(0,2).map(x=>esc(CL[x]||"")).join(" · ")}<span>·</span>${esc(o.source)}${o.langue=="en"?'<span class="en">EN</span>':""}${favs.has(o.id)?"<span>★</span>":""}</span></span><span class="tm">${isGrand(o)?mins(o)+" min":(o.joueurs&&o.joueurs[0]&&portraitOf(o.joueurs[0])?avatar(o.joueurs[0],(o.equipes||[])[0],44):"")}</span></button>`}
+  return `<button class="mini c-${esc(c[0]||"")}" data-o="${esc(o.id)}" type="button"><span><h4>${esc(o.titre)}</h4><span class="s">${c.slice(0,2).map(x=>esc(CL[x]||"")).join(" · ")}<span>·</span>${esc(o.source)}${o.langue=="en"?'<span class="en">EN</span>':""}${favs.has(o.id)?"<span>★</span>":""}</span></span><span class="tm">${isGrand(o)?mins(o)+" min":thumb(o)}</span></button>`}
 function gfCard(g){const p=g.papier,s=keyStat(g),M=media(g,"ph",GENRES[g.genre]||"Grand format"),ph=M.p;
   return `<button class="gf" data-o="${esc(g.id)}" data-ph type="button">${M.h}<span class="band"><span class="k">${esc(GENRES[g.genre]||"Grand format")} · ${mins(g)} min</span>${s?`<span class="big">${esc(s.n)}</span><small>${esc(s.t)}</small>`:""}</span><span class="body"><h3>${esc(g.titre)}</h3><p>${esc(g.resume)}</p><span class="m">${esc(dayLabel(dkey(g.date)))} · ${(p.sources||[]).length} sources · rédigé par Claude</span>${ph&&ph.credit?`<span class="cr">${esc(ph.credit)}</span>`:""}</span></button>`}
 
@@ -706,6 +740,7 @@ function grouped(L,fav){if(!L.length)return fav?'<p class="empty"><b>Rien de gar
 function list(){chips();const fav=cat=="fav";const L=items.filter(o=>fav?favs.has(o.id):cat=="tout"||catsOf(o).includes(cat)).sort(byDate);
   $("lT").textContent=fav?"Gardés":cat=="tout"?"Le fil":CL[cat];$("lP").textContent=L.length+" infos"+(fav?" gardées dans ce navigateur":"");$("list").innerHTML=grouped(L,fav)}
 function search(){const q=$("q").value.trim().toLowerCase(),tm=$("team").value;$("sTeam").innerHTML=tm?`<button class="teamgo ecu-t" type="button" data-team="${esc(tm)}">${ecu(tm,22)}Page de l'équipe : ${esc(shortT(tm))} →</button>`:"";if(!q&&!tm){$("slist").innerHTML='<p class="empty">Tape un nom de joueur ou choisis une équipe.</p>';return}
+  if(q.length>1){const N=[...new Set([...items.flatMap(o=>o.joueurs||[]),...Object.keys(PT)])].filter(n=>n.toLowerCase().includes(q)&&hasPlayer(n)).slice(0,8);$("sTeam").innerHTML+=jChips(N)}
   const L=items.filter(o=>(!tm||(o.equipes||[]).includes(tm))&&(!q||[o.titre,o.resume,o.source,...(o.equipes||[]),...(o.joueurs||[])].join(" ").toLowerCase().includes(q))).sort(byDate);$("slist").innerHTML=grouped(L)}
 
 /* stats */
@@ -760,6 +795,7 @@ function teamPage(){if(!curTeam){try{curTeam=localStorage.getItem("nba:team")||"
     if(P.length)h+=`<h3 class="tsec">Résultats de la saison · ${P.filter(([d,x])=>(x.dom==t?x.sDom>x.sExt:x.sExt>x.sDom)).length}-${P.filter(([d,x])=>(x.dom==t?x.sDom<x.sExt:x.sExt<x.sDom)).length}</h3><div class="list">${P.slice(0,teamAll?P.length:5).map(([d,x])=>{const me=x.dom==t?x.sDom:x.sExt,op=x.dom==t?x.sExt:x.sDom,k=feuilleKey(d,x),w=me>op;
       const inner=`<span class="h ${w?"wv":"lv"}">${w?"V":"D"}</span><span class="tm2">${x.dom==t?"contre":"à"} ${ecu(x.dom==t?x.ext:x.dom,16)} ${esc(shortT(x.dom==t?x.ext:x.dom))}<small>${esc(longDate(d))}${x.note?" · "+esc(x.note):""}${x.top?" · "+esc(x.top):""}</small></span><span class="r">${esc(me)}-${esc(op)}${k?"<small>Feuille →</small>":""}</span>`;
       return k?`<button class="cgame" type="button" data-fm="${esc(k)}">${inner}</button>`:`<div class="cgame">${inner}</div>`}).join("")}</div>${P.length>5?`<button type="button" class="tmore" data-tall aria-expanded="${teamAll}">${teamAll?"Voir seulement les 5 derniers":`Voir tous les matchs (${P.length})`}</button>`:""}`}
+  {const N=[...new Set(A.filter(o=>(o.equipes||[]).length==1).flatMap(o=>o.joueurs||[]))].filter(n=>photosOf(n).length).slice(0,10);if(N.length)h+=`<h3 class="tsec">Les joueurs dont on parle</h3>${jChips(N)}`}
   h+=`<h3 class="tsec">Les dernières infos · ${A.length}</h3><div class="list">${A.length?grouped(A):'<p class="empty">Pas encore d\'info sur cette équipe.</p>'}</div>`;
   $("tC").innerHTML=h}
 
@@ -832,21 +868,24 @@ document.addEventListener("click",e=>{
   const v=e.target.closest("[data-stvid]");if(v&&!$("sv").hidden){e.stopPropagation();const i=+v.dataset.stvid;stClose(1);go("home");setTimeout(()=>play(i),50);return}},true);
 
 /* navigation */
-const VIEWS={home:"vHome",videos:"vVideos",list:"vList",stats:"vStats",search:"vSearch",team:"vTeam"};
+const VIEWS={home:"vHome",videos:"vVideos",list:"vList",stats:"vStats",search:"vSearch",team:"vTeam",player:"vPlayer"};
 function go(v,c){view=v;if(v=="list"&&c)cat=c;if(v=="team"&&c){if(c!=curTeam)teamAll=false;curTeam=c;teamPick=false}
   Object.values(VIEWS).forEach(id=>$(id).hidden=true);$(VIEWS[v]).hidden=false;
   document.querySelectorAll(".tab").forEach(t=>{if(t.dataset.go==v)t.setAttribute("aria-current","page");else t.removeAttribute("aria-current")});
-  if(v=="list")list();if(v=="videos")vlist();if(v=="stats")stats();if(v=="search")search();if(v=="team")teamPage();scrollTo(0,0)}
+  if(v=="list")list();if(v=="videos")vlist();if(v=="stats")stats();if(v=="search")search();if(v=="team")teamPage();if(v=="player")playerPage();scrollTo(0,0)}
 document.addEventListener("click",e=>{
   if(e.target.closest("a"))return;
   const fmb=e.target.closest("[data-fm]");if(fmb){openFm(fmb.dataset.fm);return}
   const tm=e.target.closest("[data-team]");if(tm){if(!$("fmd").hidden){$("fmd").hidden=true;document.body.style.overflow=""}go("team",tm.dataset.team);return}
+  const jb=e.target.closest("[data-jback]");if(jb){if(history.state&&history.state.pl)history.back();else go(prevView);return}
+  const pl=e.target.closest("[data-player]");if(pl){if(!$("rd").hidden){hideRd();try{history.replaceState(null,"")}catch(x){}}if(view!="player"){prevView=view;try{history.pushState({pl:1},"")}catch(x){}}curPlayer=pl.dataset.player;go("player");return}
   const t=e.target.closest("[data-go]");if(t){go(t.dataset.go);return}
   const c=e.target.closest("[data-cat]");if(c){go("list",c.dataset.cat);return}
   const ch=e.target.closest("[data-c]");if(ch){cat=ch.dataset.c;list();return}
   const vp=e.target.closest("[data-vp]");if(vp){playInline(vp);return}
   const v=e.target.closest("[data-v]");if(v){play(+v.dataset.v);return}
   const o=e.target.closest("[data-o]");if(o){openRd(o.dataset.o)}});
+addEventListener("popstate",e=>{if(view=="player"&&!(e.state&&(e.state.pl||e.state.rd)))go(prevView)});
 $("q").addEventListener("input",search);$("team").addEventListener("change",search);
 $("team").innerHTML+=TEAMS.map(t=>`<option>${esc(t)}</option>`).join("");
 
@@ -875,6 +914,7 @@ function openRd(id){const o=items.find(x=>x.id==id);if(!o)return;openId=id;
     srcs=(f&&Array.isArray(f.sources)?f.sources:[]).filter(x=>x&&okUrl(x.url));if(!srcs.find(x=>x.url==o.url)&&okUrl(o.url))srcs.unshift({nom:o.source,url:o.url})}
   const ns=srcs.length;
   $("rdM").textContent=dayLabel(dkey(o.date))+" · rédigé par Claude à partir de "+(ns>1?ns+" sources":"la source citée")+(isGrand(o)?" · "+mins(o)+" min de lecture":"");
+  {const J1=(o.joueurs||[]).filter(hasPlayer);if(J1.length)h+=`<p class="rdmeta">Les joueurs : photos et infos</p>${jChips(J1)}`}
   h+=`<div class="rdsrc"><p class="rdmeta">Sources</p><ul>${srcs.map(x=>`<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.nom||"Article")}</a></li>`).join("")}</ul>${!isGrand(o)&&okUrl(o.url)?`<a class="orig" href="${esc(o.url)}" target="_blank" rel="noopener">Article d'origine (${esc(o.source)}) →</a>`:""}</div>`;
   {const j0=(o.joueurs||[])[0],pp=j0&&portraitOf(j0);if(pp)h=`<div class="rdwho">${avatar(j0,(o.equipes||[])[0],52)}<div><b>${esc(j0)}</b><small><a href="${esc(pp.lien)}" target="_blank" rel="noopener">${esc(pp.credit)}</a></small></div></div>`+h}
   $("rdC").innerHTML=h;$("rdFav").textContent=favs.has(id)?"★ Gardé":"☆ Garder";$("rdP").style.width="0";
@@ -1003,9 +1043,9 @@ function apply(j,keep){J=j||{};mergeStats();
   $("ed").innerHTML=`<b>${esc(now.toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long"}).replace(/^./,c=>c.toUpperCase()))}</b>${esc(J.quand?"Mis à jour "+J.quand:"")}`;
   $("vN").textContent=vids.length||"";
   renderGames();home();
-  if(view=="list")list();if(view=="videos")vlist();if(view=="stats")stats();if(view=="search")search();if(view=="team")teamPage();
+  if(view=="list")list();if(view=="videos")vlist();if(view=="stats")stats();if(view=="search")search();if(view=="team")teamPage();if(view=="player")playerPage();
 }
-async function loadPT(){try{const r=await fetch("photos/joueurs.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)return;const j=await r.json();if(j&&j.joueurs&&typeof j.joueurs=="object"){PT=j.joueurs;SAL=j.salles&&j.salles.equipes&&typeof j.salles.equipes=="object"?j.salles.equipes:{};if(items.length){renderGames();home();if(view=="team")teamPage();if(view=="list")list();if(view=="stats")stats()}}}catch(e){}}
+async function loadPT(){try{const r=await fetch("photos/joueurs.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)return;const j=await r.json();if(j&&j.joueurs&&typeof j.joueurs=="object"){PT=j.joueurs;SAL=j.salles&&j.salles.equipes&&typeof j.salles.equipes=="object"?j.salles.equipes:{};if(items.length){renderGames();home();if(view=="team")teamPage();if(view=="list")list();if(view=="stats")stats();if(view=="player")playerPage();if(view=="search")search()}}}catch(e){}}
 async function load(){
   loadPT();loadStats();
   try{const r=await fetch("data.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw 0;apply(await r.json())}
