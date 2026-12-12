@@ -682,22 +682,11 @@
    "pv": 3
   },
   "Anthony Black": {
-   "joueur": "Anthony Black",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/GG_Jackson%2C_Anthony_Black.jpg/1280px-GG_Jackson%2C_Anthony_Black.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "lien": "https://commons.wikimedia.org/wiki/File:GG_Jackson,_Anthony_Black.jpg",
-   "auteur": "Gamecock Central",
-   "licence": "CC BY-SA 2.0",
-   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-   "date": "2023-02-04",
-   "titre": "File:GG Jackson, Anthony Black.jpg",
-   "alt": "Anthony Black en match",
-   "credit": "Photo : Gamecock Central, CC BY-SA 2.0, via Wikimedia Commons",
-   "source": "Wikimedia Commons",
    "verifie": "2026-12-12",
-   "autres": [],
    "av": 2,
    "portrait": null,
-   "pv": 3
+   "pv": 3,
+   "aucune": true
   },
   "Anthony Davis": {
    "joueur": "Anthony Davis",
@@ -1834,47 +1823,11 @@
    "pv": 3
   },
   "Cameron Boozer": {
-   "joueur": "Cameron Boozer",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Boozer_Ngongba_Foster_Sarr_%E2%80%93_Clemson_%E2%80%93_February_14_2026.png/1280px-Boozer_Ngongba_Foster_Sarr_%E2%80%93_Clemson_%E2%80%93_February_14_2026.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "lien": "https://commons.wikimedia.org/wiki/File:Boozer_Ngongba_Foster_Sarr_%E2%80%93_Clemson_%E2%80%93_February_14_2026.png",
-   "auteur": "CIarke",
-   "licence": "CC BY 4.0",
-   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
-   "date": "2026-02-14",
-   "titre": "File:Boozer Ngongba Foster Sarr – Clemson – February 14 2026.png",
-   "alt": "Cameron Boozer en match",
-   "credit": "Photo : CIarke, CC BY 4.0, via Wikimedia Commons",
-   "source": "Wikimedia Commons",
    "verifie": "2026-12-12",
-   "autres": [
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Boozer_%E2%80%93_Clemson_%E2%80%93_February_14_2026_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "lien": "https://commons.wikimedia.org/wiki/File:Boozer_%E2%80%93_Clemson_%E2%80%93_February_14_2026_(cropped).png",
-     "auteur": "CIarke",
-     "licence": "CC BY 4.0",
-     "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
-     "date": "2026-02-14",
-     "titre": "File:Boozer – Clemson – February 14 2026 (cropped).png",
-     "alt": "Cameron Boozer en match",
-     "credit": "Photo : CIarke, CC BY 4.0, via Wikimedia Commons",
-     "source": "Wikimedia Commons"
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Boozer_%E2%80%93_Clemson_%E2%80%93_February_14_2026_%28cropped%29_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "lien": "https://commons.wikimedia.org/wiki/File:Boozer_%E2%80%93_Clemson_%E2%80%93_February_14_2026_(cropped)_(cropped).png",
-     "auteur": "CIarke",
-     "licence": "CC BY 4.0",
-     "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
-     "date": "2026-02-14",
-     "titre": "File:Boozer – Clemson – February 14 2026 (cropped) (cropped).png",
-     "alt": "Cameron Boozer en match",
-     "credit": "Photo : CIarke, CC BY 4.0, via Wikimedia Commons",
-     "source": "Wikimedia Commons"
-    }
-   ],
    "av": 2,
    "portrait": null,
-   "pv": 3
+   "pv": 3,
+   "aucune": true
   },
   "Cameron Carr": {
    "aucune": true,
@@ -1979,35 +1932,11 @@
    "pv": 3
   },
   "Christian Anderson": {
-   "joueur": "Christian Anderson",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Christian_Anderson_PG1.jpg/1280px-Christian_Anderson_PG1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "lien": "https://commons.wikimedia.org/wiki/File:Christian_Anderson_PG1.jpg",
-   "auteur": "Mrchristiana",
-   "licence": "CC BY-SA 4.0",
-   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "date": "2026-10-20",
-   "titre": "File:Christian Anderson PG1.jpg",
-   "alt": "Christian Anderson en match",
-   "credit": "Photo : Mrchristiana, CC BY-SA 4.0, via Wikimedia Commons",
-   "source": "Wikimedia Commons",
    "verifie": "2026-12-12",
-   "autres": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Christian_Anderson_Follow_thru_on_WV.jpg/1280px-Christian_Anderson_Follow_thru_on_WV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "lien": "https://commons.wikimedia.org/wiki/File:Christian_Anderson_Follow_thru_on_WV.jpg",
-     "auteur": "Runnareport",
-     "licence": "CC0",
-     "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-     "date": "2025-02",
-     "titre": "File:Christian Anderson Follow thru on WV.jpg",
-     "alt": "Christian Anderson en match",
-     "credit": "Photo : Runnareport, CC0, via Wikimedia Commons",
-     "source": "Wikimedia Commons"
-    }
-   ],
    "av": 2,
    "portrait": null,
-   "pv": 3
+   "pv": 3,
+   "aucune": true
   },
   "Christian Braun": {
    "aucune": true,
@@ -2491,35 +2420,11 @@
    "pv": 3
   },
   "Darius Acuff": {
-   "joueur": "Darius Acuff",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Darius_Acuff_2025.png/1280px-Darius_Acuff_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "lien": "https://commons.wikimedia.org/wiki/File:Darius_Acuff_2025.png",
-   "auteur": "Inside Arkansas",
-   "licence": "CC BY 4.0",
-   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
-   "date": "2025-11-06",
-   "titre": "File:Darius Acuff 2025.png",
-   "alt": "Darius Acuff en match",
-   "credit": "Photo : Inside Arkansas, CC BY 4.0, via Wikimedia Commons",
-   "source": "Wikimedia Commons",
    "verifie": "2026-12-12",
-   "autres": [
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Darius_Acuff_2025_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "lien": "https://commons.wikimedia.org/wiki/File:Darius_Acuff_2025_(cropped).png",
-     "auteur": "Inside Arkansas",
-     "licence": "CC BY 4.0",
-     "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
-     "date": "2025-11-06",
-     "titre": "File:Darius Acuff 2025 (cropped).png",
-     "alt": "Darius Acuff en match",
-     "credit": "Photo : Inside Arkansas, CC BY 4.0, via Wikimedia Commons",
-     "source": "Wikimedia Commons"
-    }
-   ],
    "av": 2,
    "portrait": null,
-   "pv": 3
+   "pv": 3,
+   "aucune": true
   },
   "Darius Acuff Jr.": {
    "aucune": true,
@@ -4458,19 +4363,7 @@
   "Guerschon Yabusele": {
    "aucune": true,
    "verifie": "2026-12-06",
-   "portrait": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Guerschon_Yabusele_Roanne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "lien": "https://commons.wikimedia.org/wiki/File:Guerschon_Yabusele_Roanne.jpg",
-    "auteur": "Fabien Zaghini",
-    "licence": "CC BY 2.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
-    "titre": "File:Guerschon Yabusele Roanne.jpg",
-    "wikidata": "Q21294876",
-    "v": 2,
-    "alt": "Portrait de Guerschon Yabusele",
-    "credit": "Photo : Fabien Zaghini, CC BY 2.0, via Wikimedia Commons",
-    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
-   },
+   "portrait": null,
    "pv": 3
   },
   "Hannes Steinbach": {
@@ -4804,19 +4697,7 @@
     }
    ],
    "av": 2,
-   "portrait": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Isaiah_Stewart_%28cropped%29.jpg/500px-Isaiah_Stewart_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "lien": "https://commons.wikimedia.org/wiki/File:Isaiah_Stewart_(cropped).jpg",
-    "auteur": "The Hoosier from Bloomington, IN, United States",
-    "licence": "CC BY-SA 2.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "titre": "File:Isaiah Stewart (cropped).jpg",
-    "wikidata": "Q61173132",
-    "v": 2,
-    "alt": "Portrait de Isaiah Stewart",
-    "credit": "Photo : The Hoosier from Bloomington, IN, United States, CC BY-SA 2.0, via Wikimedia Commons",
-    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
-   },
+   "portrait": null,
    "pv": 3
   },
   "Ivica Zubac": {
@@ -5793,19 +5674,7 @@
   "Jaren Jackson Jr.": {
    "aucune": true,
    "verifie": "2026-12-06",
-   "portrait": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/20170329_MCDAAG_Jaren_Jackson_Jr._inbounds.jpg/500px-20170329_MCDAAG_Jaren_Jackson_Jr._inbounds.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "lien": "https://commons.wikimedia.org/wiki/File:20170329_MCDAAG_Jaren_Jackson_Jr._inbounds.jpg",
-    "auteur": "TonyTheTiger",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "titre": "File:20170329 MCDAAG Jaren Jackson Jr. inbounds.jpg",
-    "wikidata": "Q28450897",
-    "v": 2,
-    "alt": "Portrait de Jaren Jackson Jr.",
-    "credit": "Photo : TonyTheTiger, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
-   },
+   "portrait": null,
    "pv": 3
   },
   "Jaron Pierre Jr.": {
@@ -6565,19 +6434,7 @@
   "Jonathan Kuminga": {
    "aucune": true,
    "verifie": "2026-12-07",
-   "portrait": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Jonathan_Kuminga_%28cropped%29_2.jpg/500px-Jonathan_Kuminga_%28cropped%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "lien": "https://commons.wikimedia.org/wiki/File:Jonathan_Kuminga_(cropped)_2.jpg",
-    "auteur": "Position Sports, Inc.",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "titre": "File:Jonathan Kuminga (cropped) 2.jpg",
-    "wikidata": "Q66391607",
-    "v": 2,
-    "alt": "Portrait de Jonathan Kuminga",
-    "credit": "Photo : Position Sports, Inc., CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
-   },
+   "portrait": null,
    "pv": 3
   },
   "Jordan Poole": {
@@ -7918,19 +7775,7 @@
     }
    ],
    "av": 2,
-   "portrait": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/LaMelo_Ball_Drew_League_2.jpg/500px-LaMelo_Ball_Drew_League_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "lien": "https://commons.wikimedia.org/wiki/File:LaMelo_Ball_Drew_League_2.jpg",
-    "auteur": "Fox Life Visuals",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "titre": "File:LaMelo Ball Drew League 2.jpg",
-    "wikidata": "Q28741203",
-    "v": 2,
-    "alt": "Portrait de LaMelo Ball",
-    "credit": "Photo : Fox Life Visuals, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
-   },
+   "portrait": null,
    "pv": 3
   },
   "Labaron Philon Jr.": {
@@ -10431,19 +10276,7 @@
     }
    ],
    "av": 2,
-   "portrait": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/RJ_Barrett_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "lien": "https://commons.wikimedia.org/wiki/File:RJ_Barrett_(cropped).jpg",
-    "auteur": "Travis from United States",
-    "licence": "CC BY-SA 2.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "titre": "File:RJ Barrett (cropped).jpg",
-    "wikidata": "Q32786169",
-    "v": 2,
-    "alt": "Portrait de RJ Barrett",
-    "credit": "Photo : Travis from United States, CC BY-SA 2.0, via Wikimedia Commons",
-    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
-   },
+   "portrait": null,
    "pv": 3
   },
   "Reece Beekman": {
@@ -10556,22 +10389,11 @@
    "pv": 3
   },
   "Robert Williams": {
-   "joueur": "Robert Williams",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Robert_Williams_%2851687558126%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "lien": "https://commons.wikimedia.org/wiki/File:Robert_Williams_(51687558126)_(cropped).jpg",
-   "auteur": "Erik Drost",
-   "licence": "CC BY 2.0",
-   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
-   "date": "2021-11-15",
-   "titre": "File:Robert Williams (51687558126) (cropped).jpg",
-   "alt": "Robert Williams en match",
-   "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
-   "source": "Wikimedia Commons",
    "verifie": "2026-12-12",
-   "autres": [],
    "av": 2,
    "portrait": null,
-   "pv": 3
+   "pv": 3,
+   "aucune": true
   },
   "Robert Williams III": {
    "joueur": "Robert Williams III",
@@ -11158,19 +10980,7 @@
     }
    ],
    "av": 2,
-   "portrait": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Sergio_de_Larrea_con_la_selecci%C3%B3n_espa%C3%B1ola.jpg/500px-Sergio_de_Larrea_con_la_selecci%C3%B3n_espa%C3%B1ola.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "lien": "https://commons.wikimedia.org/wiki/File:Sergio_de_Larrea_con_la_selecci%C3%B3n_espa%C3%B1ola.jpg",
-    "auteur": "Deriman Arca",
-    "licence": "CC0",
-    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "titre": "File:Sergio de Larrea con la selección española.jpg",
-    "wikidata": "Q118630678",
-    "v": 2,
-    "alt": "Portrait de Sergio de Larrea",
-    "credit": "Photo : Deriman Arca, CC0, via Wikimedia Commons",
-    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
-   },
+   "portrait": null,
    "pv": 3
   },
   "Shaedon Sharpe": {
@@ -11308,22 +11118,11 @@
    "pv": 3
   },
   "Spencer Jones": {
-   "joueur": "Spencer Jones",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Spencer_Jones_at_Yankee_game.jpg/1280px-Spencer_Jones_at_Yankee_game.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "lien": "https://commons.wikimedia.org/wiki/File:Spencer_Jones_at_Yankee_game.jpg",
-   "auteur": "J. Passepartout",
-   "licence": "CC BY-SA 4.0",
-   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "date": "2026-09-25",
-   "titre": "File:Spencer Jones at Yankee game.jpg",
-   "alt": "Spencer Jones en match",
-   "credit": "Photo : J. Passepartout, CC BY-SA 4.0, via Wikimedia Commons",
-   "source": "Wikimedia Commons",
    "verifie": "2026-12-12",
-   "autres": [],
    "av": 2,
    "portrait": null,
-   "pv": 3
+   "pv": 3,
+   "aucune": true
   },
   "Stephen Curry": {
    "aucune": true,
@@ -11800,126 +11599,18 @@
    "pv": 3
   },
   "Tre Johnson": {
-   "joueur": "Tre Johnson",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Tre_Johnson%2C_Jordan_Sears.jpg/1280px-Tre_Johnson%2C_Jordan_Sears.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "lien": "https://commons.wikimedia.org/wiki/File:Tre_Johnson,_Jordan_Sears.jpg",
-   "auteur": "CCS Pictures",
-   "licence": "CC BY-SA 2.0",
-   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-   "date": "2025-02-01",
-   "titre": "File:Tre Johnson, Jordan Sears.jpg",
-   "alt": "Tre Johnson en match",
-   "credit": "Photo : CCS Pictures, CC BY-SA 2.0, via Wikimedia Commons",
-   "source": "Wikimedia Commons",
    "verifie": "2026-12-12",
-   "autres": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Tre_Johnson_Media_Day.jpg/1280px-Tre_Johnson_Media_Day.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "lien": "https://commons.wikimedia.org/wiki/File:Tre_Johnson_Media_Day.jpg",
-     "auteur": "All-Pro Reels",
-     "licence": "CC BY-SA 4.0",
-     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "date": "2025-09-29",
-     "titre": "File:Tre Johnson Media Day.jpg",
-     "alt": "Tre Johnson en match",
-     "credit": "Photo : All-Pro Reels, CC BY-SA 4.0, via Wikimedia Commons",
-     "source": "Wikimedia Commons"
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Tre_Johnson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "lien": "https://commons.wikimedia.org/wiki/File:Tre_Johnson.jpg",
-     "auteur": "CCS Pictures",
-     "licence": "CC BY-SA 2.0",
-     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "date": "2025-02-01",
-     "titre": "File:Tre Johnson.jpg",
-     "alt": "Tre Johnson en match",
-     "credit": "Photo : CCS Pictures, CC BY-SA 2.0, via Wikimedia Commons",
-     "source": "Wikimedia Commons"
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/2025_Tre_Johnson_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "lien": "https://commons.wikimedia.org/wiki/File:2025_Tre_Johnson_(cropped).jpg",
-     "auteur": "All-Pro Reels",
-     "licence": "CC BY-SA 4.0",
-     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "date": "2025-09-29",
-     "titre": "File:2025 Tre Johnson (cropped).jpg",
-     "alt": "Tre Johnson en match",
-     "credit": "Photo : All-Pro Reels, CC BY-SA 4.0, via Wikimedia Commons",
-     "source": "Wikimedia Commons"
-    }
-   ],
    "av": 2,
    "portrait": null,
-   "pv": 3
+   "pv": 3,
+   "aucune": true
   },
   "Tre Jones": {
-   "joueur": "Tre Jones",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Tre_Jones_-_Keenan_Hairston.jpg/1280px-Tre_Jones_-_Keenan_Hairston.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "lien": "https://commons.wikimedia.org/wiki/File:Tre_Jones_-_Keenan_Hairston.jpg",
-   "auteur": "Keenan Hairston from Raleigh",
-   "licence": "CC BY-SA 2.0",
-   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-   "date": "2019-02-02",
-   "titre": "File:Tre Jones - Keenan Hairston.jpg",
-   "alt": "Tre Jones en match",
-   "credit": "Photo : Keenan Hairston from Raleigh, CC BY-SA 2.0, via Wikimedia Commons",
-   "source": "Wikimedia Commons",
    "verifie": "2026-12-12",
-   "autres": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Jones_%26_Stanley.jpg/1280px-Jones_%26_Stanley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "lien": "https://commons.wikimedia.org/wiki/File:Jones_%26_Stanley.jpg",
-     "auteur": "SneakinDeacon",
-     "licence": "CC BY-SA 2.0",
-     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "date": "2019-12-06",
-     "titre": "File:Jones & Stanley.jpg",
-     "alt": "Tre Jones en match",
-     "credit": "Photo : SneakinDeacon, CC BY-SA 2.0, via Wikimedia Commons",
-     "source": "Wikimedia Commons"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Tre_Jones.jpg/1280px-Tre_Jones.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "lien": "https://commons.wikimedia.org/wiki/File:Tre_Jones.jpg",
-     "auteur": "SneakinDeacon",
-     "licence": "CC BY-SA 2.0",
-     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "date": "2019-12-06",
-     "titre": "File:Tre Jones.jpg",
-     "alt": "Tre Jones en match",
-     "credit": "Photo : SneakinDeacon, CC BY-SA 2.0, via Wikimedia Commons",
-     "source": "Wikimedia Commons"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Tre_Jones_-_Keenan_Hairston_%28cropped%29.jpg/1280px-Tre_Jones_-_Keenan_Hairston_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "lien": "https://commons.wikimedia.org/wiki/File:Tre_Jones_-_Keenan_Hairston_(cropped).jpg",
-     "auteur": "Keenan Hairston from Raleigh",
-     "licence": "CC BY-SA 2.0",
-     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "date": "2019-02-02",
-     "titre": "File:Tre Jones - Keenan Hairston (cropped).jpg",
-     "alt": "Tre Jones en match",
-     "credit": "Photo : Keenan Hairston from Raleigh, CC BY-SA 2.0, via Wikimedia Commons",
-     "source": "Wikimedia Commons"
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Tre_Jones_2019_Sweet_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "lien": "https://commons.wikimedia.org/wiki/File:Tre_Jones_2019_Sweet_16.jpg",
-     "auteur": "All-Pro Reels",
-     "licence": "CC BY-SA 2.0",
-     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "date": "2019-03-29",
-     "titre": "File:Tre Jones 2019 Sweet 16.jpg",
-     "alt": "Tre Jones en match",
-     "credit": "Photo : All-Pro Reels, CC BY-SA 2.0, via Wikimedia Commons",
-     "source": "Wikimedia Commons"
-    }
-   ],
    "av": 2,
    "portrait": null,
-   "pv": 3
+   "pv": 3,
+   "aucune": true
   },
   "Trevon Brazile": {
    "joueur": "Trevon Brazile",
@@ -12537,19 +12228,7 @@
     }
    ],
    "av": 2,
-   "portrait": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Victor_Wembanyama.jpg/500px-Victor_Wembanyama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "lien": "https://commons.wikimedia.org/wiki/File:Victor_Wembanyama.jpg",
-    "auteur": "Thomas S",
-    "licence": "CC BY-SA 2.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "titre": "File:Victor Wembanyama.jpg",
-    "wikidata": "Q72941595",
-    "v": 2,
-    "alt": "Portrait de Victor Wembanyama",
-    "credit": "Photo : Thomas S, CC BY-SA 2.0, via Wikimedia Commons",
-    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
-   },
+   "portrait": null,
    "pv": 3
   },
   "Vsevolod Ishchenko": {
