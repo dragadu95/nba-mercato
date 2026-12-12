@@ -402,3 +402,23 @@ Finale 94-84, quarts 28-21 / 53-40 / 71-59, 34/98 et 15/47, rebonds offensifs 17
 
 ### Lectures refusées
 - youtube.com/watch?v=_XdTEgCNCYI (limite de débit du service de lecture, pas un refus du site). Une recherche a été rejetée par le proxy (requête refaite autrement). NBA.com game sas-vs-bos : page sans feuille de match.
+
+## 2026-12-12 23h10
+
+vérifié jusqu'à : 2026-12-12T22:36
+
+6 textes vérifiés (grand format « actu » Irving et 5 brèves : expansion, bannière Tatum, Cavaliers, Butler-Moody, contrat de Towns), environ 130 faits, plus retenir (4 lignes). Vidéos (1) et diffuseurs : inchangés depuis le passage de 11h05, non revérifiés.
+Sources ouvertes : TSN (AP Irving ; Golliver Tatum), NBA.com (Irving ; Silver ; AP Warriors), Yahoo Sports (Irving ; Fadeaway World ; Lindy's ; Fear The Sword ; ClutchPoints Towns), theScore, ESPN (expansion ; buzz Charania ; Warriors ; Towns), Front Office Sports, Cavaliers Nation, Hoops Wire, Yardbarker/Hoops Rumors, BasketNews, Heavy, RealGM, Bleacher Report. Aucun site Sports Reference ouvert, aucun fichier stats/ lu.
+
+### Corrections
+- 2026-12-11-cavaliers-charania-changement-majeur-effectif-fevrier (titre) : « avant février » → « avant la date limite des échanges » (ESPN : « ahead of the trade deadline », fixée au 11 février ; aucune source ne dit « avant février »).
+- retenir (ligne 2) : « à Las Vegas puis Seattle » → « à Las Vegas et Seattle » (NBA.com, ESPN, Front Office Sports : les deux franchises sont visées pour 2029-30 ; Las Vegas n'est prioritaire que dans la préparation).
+
+### Retraits
+- Aucun.
+
+### Non vérifié
+- Les 5 résumés de matchs du 10 : non repris (consigne : pas d'insistance sans récap trouvé).
+
+### Lectures refusées
+- Aucune.
