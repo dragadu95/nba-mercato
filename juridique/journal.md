@@ -387,3 +387,22 @@ Passage programmé. Artifact à la version 1797026416-dfd2 (publication de 22h37
 Blocage : aucun changement.
 Lectures refusées : page YouTube (limite de débit).
 Consignes du chef de projet appliquées : rumeurs au degré exact de la source (titres remis au conditionnel), Rozier et Porzingis contrôlés, pas de recherche en double. Aucune écartée.
+
+## 2026-12-12 11:20 (Paris)
+relu jusqu'à : 2026-12-12T10:35
+
+Passage programmé. Artifact à la version 1797069797-1957 (après le vérificateur), republié en 1797070846-1b3c après mes corrections.
+8 textes relus (grand format de la finale, 7 brèves), plus retenir, vidéo (1), diffuseurs et photos (aucun ajout).
+- Reprise de forme : pages comparées (AP/ESPN, deux articles Basket USA, Hoops Rumors x5, Parlons Basket). Grand format et brève Fox : plan et phrases propres, une seule citation (9 mots, attribuée). Aucun contenu payant.
+- Corrections (data.json) :
+  - 2026-12-12-raptors-davis-option-moins-chere-fischer : deux phrases presque identiques à Parlons Basket, réécrites.
+  - 2026-12-12-pelicans-nets-echange-officiel-jones-mathurin : plan calqué sur Hoops Rumors et communiqué paraphrasé ; fiche réorganisée, phrase du communiqué retirée.
+  - 2026-12-12-pelicans-salle-renovation-impasse-louisiane : la fiche reprenait presque tout l'article (enquête du Times-Picayune) ; ramenée à l'essentiel.
+  - 2026-12-12-expansion-magic-johnson-dement-seattle : information démentie écrite à l'indicatif ; passée au conditionnel.
+- Vie privée, paris, diffamation : rien. Sujets interdits : rien sur Rozier ; Porzingis seulement en rumeurs d'échange attribuées dans veille/file.json, rien sur sa santé.
+- Vidéo _XdTEgCNCYI (Prime Video Sport France) : titre vu dans la recherche, chaîne confirmée par le flux videos/recentes.json ; page YouTube refusée à la lecture. Vidéo laissée.
+- veille/file.json (maj 2026-12-12T10:01), pilotage/consignes.md et verif/preuves.json (aucun extrait de plus de 10 mots relevé) : rien à changer.
+Blocage : aucun changement (veille et publication non bloquées ; sujets Porzingis et Rozier maintenus).
+Lectures refusées : youtube.com/watch?v=_XdTEgCNCYI ; une recherche sur nola.com rejetée par le proxy (non refaite).
+
+Consignes du chef de projet appliquées : Rozier et Porzingis contrôlés, verif/journal.md lu avant correction, preuves.json contrôlé, pas de recherche en double des faits prouvés. Aucune écartée.
