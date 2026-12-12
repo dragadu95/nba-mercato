@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-12T04:20Z",
+ "maj": "2026-12-12T09:27Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,77 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "YXZX-oQJOD8",
+   "titre": "Les Boston Celtics avec le trophée de la NBA Cup 2026, un moment historique ☘️🏆",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-12T08:45:35+00:00",
+   "equipes": [
+    "Boston Celtics"
+   ],
+   "url": "https://www.youtube.com/watch?v=YXZX-oQJOD8"
+  },
+  {
+   "youtubeId": "_Xl0oQ-9wyI",
+   "titre": "WEMBANYAMA a TOUT DONNÉ pour tenter de remporter son PREMIER TITRE en NBA",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-12T08:20:15+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=_Xl0oQ-9wyI"
+  },
+  {
+   "youtubeId": "jbSO4a0BMo0",
+   "titre": "🏆☘️ LA JOIE DES CELTICS QUI CÉLÈBRENT LEUR SACRE APRÈS LE BUZZER FINAL !",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-12T08:12:58+00:00",
+   "equipes": [
+    "Boston Celtics"
+   ],
+   "url": "https://www.youtube.com/watch?v=jbSO4a0BMo0"
+  },
+  {
+   "youtubeId": "6ylvMeLQS9E",
+   "titre": "🏀😳 MÊME WEMBANYAMA NE PEUT PAS ARRÊTER PAUL GEORGE !",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-12T07:52:45+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=6ylvMeLQS9E"
+  },
+  {
+   "youtubeId": "uacPdzVgCEI",
+   "titre": "🚨🏀 LA NBA EXPLIQUE EN DIRECT UNE DÉCISION ARBITRALE !",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-12T07:41:54+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=uacPdzVgCEI"
+  },
+  {
+   "youtubeId": "eLp3QgRKmWk",
+   "titre": "🏀💥 LE DUNK DE LA SOIRÉE, VU DU PREMIER RANG !",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-12T06:54:07+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=eLp3QgRKmWk"
+  },
+  {
+   "youtubeId": "ERMkPifE6sQ",
+   "titre": "🏀🔥 WEMBANYAMA ET TATUM SE SONT LIVRÉ UN DUEL XXL POUR LA NBA CUP !",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-12T06:35:20+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=ERMkPifE6sQ"
+  },
+  {
+   "youtubeId": "_XdTEgCNCYI",
+   "titre": "🏀 CELTICS vs SPURS ⎜ LE RÉSUMÉ COMPLET DE LA FINALE DE NBA CUP ⎜ Le 12 décembre 2026",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-12T05:43:21+00:00",
+   "equipes": [
+    "Boston Celtics",
+    "San Antonio Spurs"
+   ],
+   "url": "https://www.youtube.com/watch?v=_XdTEgCNCYI"
+  },
   {
    "youtubeId": "cbgZoe02qqY",
    "titre": "Résumé : PANATHINAIKOS - OLYMPIACOS, CHOC entre les MEILLEURES ÉQUIPES d'EUROPE !",
@@ -195,79 +266,6 @@
    "publie": "2026-12-09T11:31:22+00:00",
    "equipes": [],
    "url": "https://www.youtube.com/watch?v=88VXxyjAe6s"
-  },
-  {
-   "youtubeId": "lML6VJRAI1E",
-   "titre": "👽🔥 WEMBY A DOMINÉ LES GRIZZLIES DÈS LES PREMIÈRES MINUTES !",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-09T10:33:44+00:00",
-   "equipes": [
-    "Memphis Grizzlies"
-   ],
-   "url": "https://www.youtube.com/watch?v=lML6VJRAI1E"
-  },
-  {
-   "youtubeId": "jbg5nuNf0XI",
-   "titre": "👑👽 LE POUVOIR DE DISSUASION DE VICTOR WEMBANYAMA !",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-09T09:17:23+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=jbg5nuNf0XI"
-  },
-  {
-   "youtubeId": "dcYuW2Q36zo",
-   "titre": "🎄💰 UNE BELLE PRIME DE NOËL À ALLER CHERCHER POUR LES FINALISTES DE LA NBA CUP !",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-09T08:12:42+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=dcYuW2Q36zo"
-  },
-  {
-   "youtubeId": "8yEA0OsqGIo",
-   "titre": "WEMBANYAMA sort le GRAND JEU contre MEMPHIS et envoie les SPURS en FINALE de la NBA CUP !",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-09T08:12:20+00:00",
-   "equipes": [
-    "San Antonio Spurs"
-   ],
-   "url": "https://www.youtube.com/watch?v=8yEA0OsqGIo"
-  },
-  {
-   "youtubeId": "TEEQhPEhyx8",
-   "titre": "😭🏀 LE BANC DES CELTICS A COMPLÈTEMENT VRILLÉ",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-09T07:45:33+00:00",
-   "equipes": [
-    "Boston Celtics"
-   ],
-   "url": "https://www.youtube.com/watch?v=TEEQhPEhyx8"
-  },
-  {
-   "youtubeId": "33hda3a3kU0",
-   "titre": "😮‍💨🔥 L'AURA FARMING DE JAYSON TATUM SUR CE TIR SPECTACULAIRE !",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-09T06:40:35+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=33hda3a3kU0"
-  },
-  {
-   "youtubeId": "CFWigjvd3dY",
-   "titre": "👽💥 CETTE DOMINATION DE WEMBANYAMA SOUS LE PANIER !",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-09T06:22:28+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=CFWigjvd3dY"
-  },
-  {
-   "youtubeId": "UO-7t8s7Ls0",
-   "titre": "🏀 GRIZZLIES vs SPURS | LE RÉSUMÉ COMPLET DU MATCH ⎜ Le 9 décembre 2026",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-09T06:01:12+00:00",
-   "equipes": [
-    "Memphis Grizzlies",
-    "San Antonio Spurs"
-   ],
-   "url": "https://www.youtube.com/watch?v=UO-7t8s7Ls0"
   }
  ]
 }
