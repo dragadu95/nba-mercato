@@ -375,3 +375,30 @@ Sources ouvertes : Hoops Rumors (Windhorst/MacMahon ; Kings-Randle ; Jazz), TSN/
 
 ### Lectures refusées
 - Aucune ; hoopsrumors « Eastern notes: Leonard, Barrett, Pacers » non retrouvée par recherche.
+
+## 2026-12-12 11h05
+
+### À signaler au rédacteur
+- Durées non sourcées (rappel) : « après plusieurs semaines de travail individuel » (Leonard) ne figurait dans aucune page, qui dit seulement « previously limited to individual work ».
+- Quand deux sources diffèrent sur un chiffre (minutes de Tatum : 40 selon Basket USA, 41 selon Hoops Rumors et CBS/RotoWire), prendre celui que deux sources donnent.
+
+vérifié jusqu'à : 2026-12-12T10:35
+
+8 textes vérifiés (grand format de la finale en entier, 7 brèves : Fox, échange Nets-Pelicans, salle des Pelicans, Magic Johnson, Raptors-Davis, Wolves, infirmerie de samedi), environ 170 faits, plus la fiche Leonard (consigne), retenir (4 lignes exactes), vidéo de la finale (1) et diffuseurs (aucun ajout ; retrait de l'entrée passée du 10).
+Sources ouvertes : Basket USA (971267, 971278, 971314), BeBasket (record de Wembanyama), Hoops Rumors (Cup/MVP ; Fox et infirmerie ; Pelicans-Nets ; salle des Pelicans ; Magic Johnson ; Wolves ; Eastern notes Leonard ; Pacific notes Murray), Parlons Basket (Davis), ESPN (récap AP 401909456 ; Golliver ; Leonard G League), NBA.com (live de la finale), CBS Sports (AP ; Tatum MVP RotoWire), Yahoo Sports (AFP), NBC Sports Boston, TSN (AP Raptors-Bucks). Vidéo _XdTEgCNCYI : titre et chaîne conformes au flux officiel (videos/recentes.json) et au résultat de recherche, score conforme (84-94). Aucun site Sports Reference ouvert, aucun fichier stats/ lu.
+
+### Corrections
+- 2026-12-12-finale-cup-boston-champion-rebonds-george-wembanyama (section Tatum/feuille de match) : Tatum « en 40 minutes » → « en 41 minutes » (Hoops Rumors et CBS Sports/RotoWire ; Basket USA dit 40).
+- 2026-12-11-raptors-kawhi-leonard-g-league-retour-semaines (quoi) : « après plusieurs semaines de travail individuel » → « jusque-là limité à un travail individuel » (Hoops Rumors d'après Grange ; durée non sourcée).
+
+### Retraits
+- Aucun.
+
+### Points confirmés notables
+Finale 94-84, quarts 28-21 / 53-40 / 71-59, 34/98 et 15/47, rebonds offensifs 17-5, balles perdues 5-11, George 22 (15 au 4e QT), Wembanyama 30/14 et 216 points (record), Tatum 14/18/7 et MVP (17/20 et 3/5), primes 604 985 / environ 242 000 $, 9 des 13 prochains matchs des Spurs à l'extérieur. Leonard : propos prêtés à Michael Grange confirmés (Hoops Rumors) ; Barrett 17 points (tous après la pause, AP/TSN) en 22 minutes (Grange via Hoops Rumors) ; « Mardi, aucun calendrier officiel », 19,5/7,5 et Barnes 29,1 (record en carrière) confirmés (ESPN). Au passage précédent, « deux à trois semaines » avait été retiré : Charania l'a bien dit sur NBA Today (cité par Hoops Rumors) ; la formule actuelle « prochaines semaines » reste exacte, non modifiée.
+
+### Non vérifié
+- Les 5 résumés de matchs du 10 : une recherche n'a toujours pas renvoyé leur récap, conservés tels quels.
+
+### Lectures refusées
+- youtube.com/watch?v=_XdTEgCNCYI (limite de débit du service de lecture, pas un refus du site). Une recherche a été rejetée par le proxy (requête refaite autrement). NBA.com game sas-vs-bos : page sans feuille de match.
