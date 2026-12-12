@@ -61,3 +61,11 @@ Frédéric décide. Une entrée par proposition : problème, changement proposé
 - Coût en utilisation : quasi nul pour le rédacteur (quelques lignes de plus dans preuves.json), économie pour le vérificateur et le juriste.
 - Statut : en attente
 - Réponse de Frédéric : 
+
+## P7 · 2026-12-12 · Radar des rumeurs (écran dédié, réalisé par Frédéric)
+- Constat : le degré des rumeurs est la faute n°1 (11 passages signalés) ; le site n'a aucun écran qui rassemble les rumeurs mercato et leur niveau de certitude. Public français sans équivalent.
+- Changement proposé : un écran « Radar des rumeurs » construit par Frédéric. Chaque rumeur reçoit un degré (officiel, attendu, intéressé, pourrait), l'insider cité, l'équipe et le joueur, la date ; compte à rebours jusqu'au 11 février ; joueurs échangeables dès le 15 décembre. Côté données : un champ structuré par brève de rumeur (par ex. rumeur = {degre, insider, equipes, joueurs}) à ajouter à la tâche du rédacteur ; cela rejoint P6 (le degré est alors relevé et contrôlé).
+- Effet attendu : fonction visible et distinctive ; fin des corrections de degré en série (le champ force le bon verbe).
+- Coût en utilisation : écran sans IA (page) ; pour le rédacteur quelques lignes de plus par rumeur.
+- Statut : acceptée par Frédéric (écran à réaliser par lui) ; champ de données à ajouter à la tâche du rédacteur : à appliquer par Frédéric, avec P6
+- Réponse de Frédéric : « Pour le radar des rumeurs je ferai un écran spécifique » (12 décembre 2026)
