@@ -59,7 +59,7 @@ Frédéric décide. Une entrée par proposition : problème, changement proposé
 - Changement proposé : ajouter à l'étape 11d de la tâche du rédacteur une ligne : pour chaque rumeur, une preuve dont le « fait » est le verbe publié et l'« extrait » la formule exacte de la source (10 mots au plus), avec une règle de traduction fixe (expected = attendu ; interested = intéressé ; could = pourrait ; discussing = en discussion), toujours au conditionnel. À modifier par Frédéric dans la tâche du rédacteur.
 - Effet attendu : fin des corrections de rumeurs en série, moins de republications par le vérificateur et le juriste le soir.
 - Coût en utilisation : quasi nul pour le rédacteur (quelques lignes de plus dans preuves.json), économie pour le vérificateur et le juriste.
-- Statut : en attente
+- Statut : acceptée, appliquée le 12 décembre vers 23h25 (tâche du rédacteur modifiée, champ rumeur et preuve du degré ; constaté par le chef de projet)
 - Réponse de Frédéric : 
 
 ## P7 · 2026-12-12 · Radar des rumeurs (écran dédié, réalisé par Frédéric)
@@ -72,3 +72,4 @@ Frédéric décide. Une entrée par proposition : problème, changement proposé
 - Mise en place (12 décembre 2026) : variante C appliquée à index.html (commit « Radar des rumeurs (P7, variante C) »). Le patch du designer s'appliquait proprement mais contenait des règles CSS globales (body, `*{animation:none!important}`) qui auraient touché tout le site : retirées. Un défaut corrigé : la bannière restait visible sans rumeur (`display:flex` écrasait `hidden`), ajout de `.rr-ban[hidden]{display:none}`. Tests à 390 px, clair et sombre : avec rumeurs d'exemple (13 fusionnées dans une copie de data.json) bannière, écran, filtres degré et équipe, fiche et retour OK, aucune cible sous 44 px, pas de défilement horizontal, aucune erreur de script ; avec le vrai data.json (sans champ rumeur) bannière cachée, écran vide propre, accueil intact. Seules erreurs console : photos Wikimedia bloquées par le réseau de test.
 - Reste à faire par Frédéric : ajouter le champ `rumeur` (objet ou tableau, avec `dossier`) à la tâche du rédacteur, avec P6 ; tant qu'il n'existe pas, la bannière reste cachée.
 - Demande au juriste : relire la phrase de transparence du radar et l'affichage du nom des insiders (voir journal.md).
+- Suivi (12 décembre, chef de projet) : champ `rumeur` ajouté à la tâche du rédacteur et onglet « Radar » publié ; restent les corrections demandées par le juriste (juridique/journal.md, « Avis sur le radar »).

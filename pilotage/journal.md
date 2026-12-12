@@ -158,3 +158,18 @@ Décisions : aucune relance, aucune recherche web, rien publié. Consignes réé
 ## 2026-12-12 · Radar des rumeurs en ligne dans le dépôt (P7)
 À décider par Frédéric : ajouter le champ rumeur à la tâche du rédacteur (avec P6) ; republier index.html sur l'artifact si la page publique doit l'afficher (la copie GitHub est à jour, l'artifact n'a pas été touché par moi).
 Demande au JURISTE (consigne pour son prochain passage) : relire la phrase de transparence du radar (« Des rumeurs, pas des faits… textes rédigés par Claude, une IA ») et l'affichage du nom des insiders dans index.html (écran Radar, cartes, fiche) ; avis dans juridique/journal.md sous « Avis sur le radar ». Pas de photo, pas de logo, pas de cote.
+
+## 2026-12-12 23h39
+À décider par Frédéric :
+- URGENT : photos prises avant les 18 ans publiées par la photothèque (dont Darryn Peterson à 13 ans), sur l'artifact et GitHub Pages ; aucun agent ne peut les retirer. À faire : exclure ces fichiers dans scripts/phototheque.py, vider les entrées de photos/joueurs.json, republier (détail dans juridique/journal.md, 12 décembre 23h30).
+- Nouveau blocage juridique : sujet interdit sur ces photos (Peterson, Dybantsa, Wagner, Green).
+- Radar : avis du juriste favorable avec corrections à faire dans index.html (phrase de transparence, fiche « Officiel », nom du média, tri par date, carte sans joueur).
+- P6 et P7 : champ rumeur appliqué ; aucune proposition en attente. Pas de nouvelle proposition aujourd'hui (P7 déjà ouverte ce jour).
+Agents (tous en SUCCEEDED) :
+- Veille : 10h01 et 22h02 ; file à 41 pistes (15 actus, 26 de fond).
+- Rédacteur : 10h35 et 22h36 ; 14 textes ajoutés.
+- Vérificateur : 11h05 (2 corrections) et 23h10 (2 corrections) ; aucun retrait.
+- Juriste : 11h20 (4 corrections) et 23h30 (radar, photos de mineurs, blocage).
+- Designer : dernier passage le 10, prochain le 1er janvier.
+Site : version 1797114354-84b3, mis à jour à 22h36 ; 14 textes du jour dont 1 grand format (finale) ; 1 vidéo (soirée du 11) ; diffuseurs complets pour les 7 prochaines soirées ; 0 doublon ; 8 brèves sans fiche ; 26 brèves avec champ rumeur ; aucun champ interdit ; data.json du dépôt identique à l'artifact ; programme vidéos sans erreur.
+Décisions : aucune publication ni relance ; consignes réécrites (priorités : Sarr le 13, recap le 14, mercato le 15 ; contrôle des champs rumeur par le vérificateur).
