@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Radar des rumeurs · variante C, radar lisible + liste</title>
+<meta name="description" content="Maquette de démonstration : l'écran Radar des rumeurs de NBA Mercato en radar lisible avec liste groupée, avec le degré de certitude lisible d'un coup d'œil.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+  --bg:light-dark(#f4f3ef,#0c0d0f);--card:light-dark(#fff,#16171a);--card2:light-dark(#ecebe6,#1e1f23);
+  --ink:light-dark(#111214,#f1f0ec);--mut:light-dark(#5d6066,#a0a3a9);--line:light-dark(#d9d7d0,#2f3036);
+  --o:#ff5a1f;--odeep:#c93c0a;--otxt:light-dark(#b93a0a,#ff7a45);--night:#0f1012;
+  --cond:"Barlow Condensed","Arial Narrow","Liberation Sans Narrow",sans-serif;
+  /* jauge : du gris froid au vert vif */
+  --g1:light-dark(#6f7b8d,#98a3b3);--g2:light-dark(#2f8a9b,#4fb3c4);--g3:light-dark(#2f9a55,#46c273);--g4:light-dark(#0c9c3d,#1fe064)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Manrope,Inter,system-ui,sans-serif;overflow-x:clip;padding-bottom:40px}
+h1,h2,h3,h4,p{margin:0}button{font:inherit;color:inherit;cursor:pointer}a{color:inherit}
+:focus-visible{outline:3px solid var(--o);outline-offset:2px;border-radius:8px}
+.wrap{max-width:720px;margin:0 auto;padding:0 16px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.demo{background:var(--o);color:#111;text-align:center;font:700 12px/1.3 Manrope,sans-serif;padding:5px 10px}
+.mast{background:var(--night);color:#f1f0ec;position:sticky;top:0;z-index:20}
+.mast .wrap{display:flex;align-items:center;gap:12px;min-height:56px}
+.logo{font:800 26px/1 var(--cond);text-transform:uppercase;letter-spacing:.01em}.logo span{color:var(--o)}
+.mast .ed{margin-left:auto;font-size:13px;font-weight:800;color:#ff7a45;text-transform:uppercase;letter-spacing:.06em}
+/* haut de page : compte à rebours */
+.hero{background:var(--night);color:#f1f0ec;padding:18px 0 20px}
+.hero h1{font:800 clamp(38px,11vw,54px)/.95 var(--cond);text-transform:uppercase}.hero h1 span{color:var(--o)}
+.hero .sub{color:#b8bbc1;font-size:15px;margin-top:6px}
+.cd{display:grid;grid-template-columns:1.25fr 1fr;gap:10px;margin-top:16px}
+.cdb{background:#1a1b1f;border:1px solid #2a2b30;border-radius:16px;padding:12px 14px}
+.cdb b{display:block;font:800 clamp(46px,14vw,64px)/.9 var(--cond);color:#fff}
+.cdb b small{font-size:.38em;margin-left:6px;color:#ff7a45;letter-spacing:.04em;text-transform:uppercase}
+.cdb span{display:block;font-size:13px;line-height:1.3;color:#c9cbcf;margin-top:6px}
+.cdb.s b{font-size:clamp(38px,11vw,50px)}
+.truth{margin-top:14px;font-size:14px;line-height:1.4;color:#d9dadd;border-left:4px solid var(--o);padding-left:12px}
+.truth b{color:#fff}
+/* légende des degrés */
+.leg{margin:16px 0 4px;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.lg{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px;display:grid;gap:4px}
+.lg b{font:800 20px/1 var(--cond);text-transform:uppercase;display:flex;align-items:center;justify-content:space-between;gap:6px}
+.lg span{font-size:13px;color:var(--mut);line-height:1.3}
+.legt{font:800 22px/1 var(--cond);text-transform:uppercase;margin:20px 0 0}
+/* jauge à 4 crans */
+.gauge{display:inline-block;vertical-align:middle;flex:none}
+.gauge rect{stroke-width:1.6}
+.d1{--dg:var(--g1)}.d2{--dg:var(--g2)}.d3{--dg:var(--g3)}.d4{--dg:var(--g4)}
+/* filtres */
+.filt{position:sticky;top:56px;z-index:15;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 0 8px}
+.rowx{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:2px 16px}
+.rowx::-webkit-scrollbar{display:none}
+.rowx+.rowx{margin-top:8px}
+.chip{flex:none;display:inline-flex;align-items:center;gap:8px;min-height:44px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);padding:0 14px;font-weight:800;font-size:14px;white-space:nowrap}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip.tm{padding:0 14px 0 5px}
+.chip .cn{font-weight:700;opacity:.8}
+.nb{font-size:13px;font-weight:700;color:var(--mut);margin:12px 0 2px}
+/* cartes */
+.cards{display:grid;gap:12px;margin-top:10px}
+.rc{margin:0;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--dg,var(--g1));border-radius:16px;overflow:hidden}
+.rcb{display:grid;gap:8px;width:100%;text-align:left;border:0;background:none;padding:14px 14px 12px;min-height:44px}
+.rt{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;font-size:13px;font-weight:800;color:var(--mut);text-transform:uppercase;letter-spacing:.03em}
+.rt .ar{color:var(--otxt);font-size:16px;font-weight:800}
+.rt .tt{display:inline-flex;align-items:center;gap:5px}
+.rt .nov{font-weight:700;text-transform:none;letter-spacing:0}
+.rn{font:800 28px/1 var(--cond);text-transform:uppercase}
+.rx{font-size:15px;line-height:1.45}
+.rg{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.dl{display:inline-flex;align-items:center;gap:6px;border:2px solid var(--dg);border-radius:999px;padding:3px 12px 3px 10px;font:800 15px/1.2 Manrope,sans-serif;text-transform:uppercase;letter-spacing:.03em}
+.dl i{font-style:normal;font-weight:700;color:var(--mut);text-transform:none;letter-spacing:0}
+.rh{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:12px;color:var(--mut);font-weight:700}
+.st{display:inline-flex;align-items:center;gap:5px;border-radius:8px;background:var(--card2);padding:3px 8px;color:var(--ink)}
+.st::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--dg)}
+.rm{font-size:13px;color:var(--mut);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.rm b{color:var(--ink)}
+.empty{padding:28px 16px;text-align:center;border:2px dashed var(--line);border-radius:16px;color:var(--mut)}
+.empty b{display:block;color:var(--ink);font-size:18px}
+.ecu{flex:none;display:inline-block;vertical-align:middle}.ecu text{font-family:var(--cond);font-weight:800;letter-spacing:.02em}
+/* fiche de la brève */
+.rd{position:fixed;inset:0;z-index:40;background:var(--bg);overflow-y:auto;overscroll-behavior:contain}
+.rd[hidden]{display:none}
+.rdbar{position:sticky;top:0;z-index:2;background:var(--night);color:#f1f0ec;display:flex;align-items:center;gap:10px;padding:6px 12px}
+.rdbar button{border:0;background:none;color:inherit;font-weight:700;min-height:44px;padding:0 6px}
+.rdbody{max-width:680px;margin:0 auto;padding:18px 16px 90px}
+.rdk{font-size:13px;font-weight:800;color:var(--otxt);text-transform:uppercase;letter-spacing:.05em}
+.rdbody h2{font:800 clamp(30px,8vw,42px)/1 var(--cond);margin:8px 0 10px;text-wrap:balance}
+.rdmeta{font-size:14px;color:var(--mut);font-weight:600}
+.rdlead{font-size:18px;line-height:1.5;font-weight:700;border-left:4px solid var(--o);padding-left:12px;margin:14px 0 8px}
+.rdbody h3{font:700 22px/1.1 var(--cond);margin:22px 0 6px;color:var(--otxt)}
+.rdbody p.t{font-size:17px;line-height:1.65;margin:0 0 12px}
+.box{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--dg);border-radius:14px;padding:12px 14px;margin:14px 0;display:grid;gap:8px}
+.tl{margin:6px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+.tl li{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;font-size:14px}
+.tl li b{font-weight:800}
+.rdsrc{margin-top:22px;border-top:1px solid var(--line);padding-top:12px}.rdsrc li{margin:8px 0}
+.orig{display:inline-flex;margin-top:12px;min-height:48px;align-items:center;padding:0 18px;border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:700}
+.foot{font-size:13px;color:var(--mut);margin-top:22px;line-height:1.45}
+/* radar (variante B) */
+.rad{position:relative;width:min(100%,420px);aspect-ratio:1;margin:14px auto 4px}
+.rad svg.bg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.rad .rl{position:absolute;left:50%;transform:translate(-50%,-50%);font:800 11px/1 Manrope,sans-serif;text-transform:uppercase;letter-spacing:.05em;background:var(--bg);color:var(--ink);padding:3px 7px;border-radius:999px;border:1px solid var(--line);white-space:nowrap;pointer-events:none}
+.rad .dot{position:absolute;width:44px;height:44px;margin:-22px 0 0 -22px;border:0;background:none;padding:0;display:grid;place-items:center}
+.rad .dot span{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font:800 14px/1 var(--cond);letter-spacing:.02em;border:4px solid var(--dg);box-shadow:0 0 0 2px var(--bg)}
+.rad .dot[aria-pressed=true] span{transform:scale(1.2);box-shadow:0 0 0 2px var(--bg),0 0 0 5px var(--o)}
+.rad .dot.off{opacity:.22}
+.rad .gh{position:absolute;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;border:2px dashed var(--dg);background:var(--bg)}
+.radn{text-align:center;font-size:13px;color:var(--mut);margin:0 0 6px}
+.prev{margin-top:10px}
+
+.sg{white-space:nowrap}
+/* variante C : radar lisible */
+.mv{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:2px 16px 6px;scroll-snap-type:x proximity}
+.mv::-webkit-scrollbar{display:none}
+.mvc{flex:none;scroll-snap-align:start;width:min(78vw,280px);text-align:left;border:1px solid var(--line);border-left:6px solid var(--dg);background:var(--card);border-radius:14px;padding:10px 12px;display:grid;gap:4px;min-height:44px}
+.mvc b{font:800 21px/1 var(--cond);text-transform:uppercase}
+.mvc .mm{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:13px;font-weight:800}
+.mvc .mm .st{font-size:12px}
+.mvc small{color:var(--mut);font-size:12px}
+.seg{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:6px}
+.sg4{border:1.5px solid var(--line);background:var(--card);border-radius:14px;min-height:64px;padding:8px 4px 6px;display:grid;justify-items:center;align-content:center;gap:3px;font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.02em}
+.sg4 b{font:800 24px/1 var(--cond)}.sg4{font-size:11px;padding:8px 2px 6px}
+.sg4[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.sg4[aria-pressed=true] .gauge rect{stroke:currentColor}
+.radc{position:relative;width:100%;max-width:460px;aspect-ratio:1;margin:8px auto 0}
+.radc svg.bg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.radc .bn{position:absolute;left:50%;transform:translate(-50%,-50%);font:800 10px/1 Manrope,sans-serif;letter-spacing:.09em;text-transform:uppercase;color:var(--dg);border:0;background:none;padding:0 10px;min-height:44px;display:grid;align-items:center}
+.radc .dot{position:absolute;width:44px;height:44px;margin:-22px 0 0 -22px;border:0;background:none;padding:0;display:grid;place-items:center}
+.radc .dot span{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--card);border:4px solid var(--dg);box-shadow:0 0 0 2px var(--bg)}
+.radc .dot[aria-pressed=true] span{box-shadow:0 0 0 2px var(--bg),0 0 0 5px var(--o)}
+.radc .dot.off{opacity:.2}
+.radc .dot.pulse span{animation:pl 2.4s ease-out infinite}
+@keyframes pl{0%{box-shadow:0 0 0 2px var(--bg),0 0 0 0 color-mix(in srgb,var(--dg) 70%,transparent)}80%,100%{box-shadow:0 0 0 2px var(--bg),0 0 0 12px transparent}}
+.radc .lb{position:absolute;transform:translate(-50%,-50%);font:800 12.5px/1 Manrope,sans-serif;background:var(--bg);color:var(--ink);padding:4px 7px;border-radius:8px;border:1px solid var(--line);white-space:nowrap;pointer-events:none}
+.radc .lb.off{opacity:.25}
+.radc .gh{position:absolute;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;border:2px solid var(--dg);background:var(--bg)}
+.hint{font-size:13px;color:var(--mut);text-align:center;margin:4px 0 0}
+.tg{display:flex;gap:6px;margin:14px 0 2px}
+.tg button{flex:1;min-height:44px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);font-weight:800;font-size:14px}
+.tg button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.gh3{display:flex;align-items:center;gap:10px;font:800 22px/1 var(--cond);text-transform:uppercase;margin:18px 0 0}
+.gh3 i{font-style:normal;font-size:14px;color:var(--mut);font-family:Manrope,sans-serif;font-weight:700;text-transform:none}
+.filt{position:static;border-bottom:0}
+</style>
+</head>
+<body>
+<p class="demo">Maquette de démonstration, pas en ligne</p>
+<header class="mast"><div class="wrap"><p class="logo">NBA <span>Mercato</span></p><p class="ed">Radar</p></div></header>
+<section class="hero"><div class="wrap">
+  <h1>Radar des <span>rumeurs</span></h1>
+  <p class="sub">Qui pourrait bouger avant la date limite, et avec quel degré de certitude.</p>
+  <div class="cd"><div class="cdb" id="cdA"></div><div class="cdb s" id="cdB"></div></div>
+  <p class="truth"><b>Des rumeurs, pas des faits.</b> Chaque info est attribuée à son insider et jamais confirmée avant l'annonce officielle. Textes rédigés par Claude, une IA, à partir des sources citées.</p>
+</div></section>
+<main class="wrap">
+  <h2 class="legt">Ce qui a bougé</h2>
+  <div class="mv" id="mv"></div>
+  <div class="filt"><div class="seg" id="fd" role="group" aria-label="Filtrer par degré"></div><div class="rowx" id="ft" role="group" aria-label="Filtrer par équipe" style="margin-top:8px"></div></div>
+  <h2 class="legt">Le radar</h2>
+  <p class="hint">Plus un joueur est près du centre, plus l'info est ferme. Les flèches montrent le chemin parcouru.</p>
+  <div class="radc" id="rad" role="group" aria-label="Radar : chaque rond est une rumeur, placée selon son degré"></div>
+  <div class="prev" id="prev" aria-live="polite"></div>
+  <h2 class="legt">Le détail</h2>
+  <div class="tg" role="group" aria-label="Trier la liste"><button type="button" data-sort="deg" aria-pressed="true">Par degré</button><button type="button" data-sort="rec" aria-pressed="false">Plus récentes</button></div>
+  <p class="nb" id="nb" aria-live="polite"></p>
+  <div class="cards" id="cards"></div>
+  <p class="foot">Le radar ne montre ni cote ni pari. Un degré peut monter ou baisser : la carte garde alors son historique.</p>
+</main>
+<div class="rd" id="rd" hidden role="dialog" aria-modal="true" aria-labelledby="rdT">
+  <div class="rdbar"><button id="rdX" type="button">← Retour au radar</button></div>
+  <article class="rdbody" id="rdC"></article>
+</div>
+<script>const COL={"Atlanta Hawks":["#c8102e","#fdb927"],"Boston Celtics":["#007a33","#ba9653"],"Brooklyn Nets":["#111111","#777d84"],"Charlotte Hornets":["#1d1160","#00788c"],"Chicago Bulls":["#ce1141","#111111"],"Cleveland Cavaliers":["#860038","#fdbb30"],"Dallas Mavericks":["#00538c","#b8c4ca"],"Denver Nuggets":["#0e2240","#fec524"],"Detroit Pistons":["#c8102e","#1d42ba"],"Golden State Warriors":["#1d428a","#ffc72c"],"Houston Rockets":["#ce1141","#c4ced4"],"Indiana Pacers":["#002d62","#fdbb30"],"LA Clippers":["#c8102e","#1d428a"],"Los Angeles Lakers":["#552583","#fdb927"],"Memphis Grizzlies":["#5d76a9","#12173f"],"Miami Heat":["#98002e","#f9a01b"],"Milwaukee Bucks":["#00471b","#eee1c6"],"Minnesota Timberwolves":["#0c2340","#78be20"],"New Orleans Pelicans":["#0c2340","#c8102e"],"New York Knicks":["#006bb6","#f58426"],"Oklahoma City Thunder":["#007ac1","#ef3b24"],"Orlando Magic":["#0077c0","#c4ced4"],"Philadelphia 76ers":["#006bb6","#ed174c"],"Phoenix Suns":["#1d1160","#e56020"],"Portland Trail Blazers":["#e03a3e","#111111"],"Sacramento Kings":["#5a2d81","#63727a"],"San Antonio Spurs":["#111111","#c4ced4"],"Toronto Raptors":["#ce1141","#111111"],"Utah Jazz":["#002b5c","#f9a01b"],"Washington Wizards":["#002b5c","#e31837"]};const AB={"Atlanta Hawks":"ATL","Boston Celtics":"BOS","Brooklyn Nets":"BKN","Charlotte Hornets":"CHA","Chicago Bulls":"CHI","Cleveland Cavaliers":"CLE","Dallas Mavericks":"DAL","Denver Nuggets":"DEN","Detroit Pistons":"DET","Golden State Warriors":"GSW","Houston Rockets":"HOU","Indiana Pacers":"IND","LA Clippers":"LAC","Los Angeles Lakers":"LAL","Memphis Grizzlies":"MEM","Miami Heat":"MIA","Milwaukee Bucks":"MIL","Minnesota Timberwolves":"MIN","New Orleans Pelicans":"NOP","New York Knicks":"NYK","Oklahoma City Thunder":"OKC","Orlando Magic":"ORL","Philadelphia 76ers":"PHI","Phoenix Suns":"PHX","Portland Trail Blazers":"POR","Sacramento Kings":"SAC","San Antonio Spurs":"SAS","Toronto Raptors":"TOR","Utah Jazz":"UTA","Washington Wizards":"WAS"};const DATA=[{"id": "murphy-poole", "ang": 300, "joueurs": ["Trey Murphy III", "Jordan Poole"], "origine": "New Orleans Pelicans", "visees": ["Brooklyn Nets"], "insider": "Shams Charania", "media": "ESPN", "degre": "officiel", "texte": "Échange Nets-Pelicans officialisé : Murphy et Poole à Brooklyn, Michael Porter Jr. et Terance Mann à La Nouvelle-Orléans.", "histo": [{"d": "2026-12-08", "degre": "pourrait", "note": "Les Pelicans écoutent les offres pour Murphy et Poole."}, {"d": "2026-12-11", "degre": "attendu", "note": "Accord trouvé selon Charania, pas encore annoncé."}, {"d": "2026-12-12", "degre": "officiel", "note": "Échange officialisé."}], "a": {"titre": "Échange Nets-Pelicans officialisé : Herbert Jones et Bennedict Mathurin seraient les prochains candidats au départ", "source": "Hoops Rumors", "url": "https://www.hoopsrumors.com/2026/12/more-notes-on-pelicans-nets-trade-2.html", "date": "2026-12-12", "maj": "2026-12-12T10:35:00+01:00", "resume": "L'échange entre Brooklyn et La Nouvelle-Orléans est officiel. Selon Shams Charania d'ESPN, les Pelicans n'envisagent pas d'échanger Zion Williamson, mais Herbert Jones et Bennedict Mathurin seraient considérés comme de sérieux candidats à un départ d'ici le 11 février.", "quoi": "Selon Shams Charania d'ESPN, La Nouvelle-Orléans n'entendrait pas se séparer de Zion Williamson, mais Herbert Jones et Bennedict Mathurin seraient des candidats sérieux à un départ avant la clôture des échanges, le 11 février. L'accord avec Brooklyn pourrait aussi, d'après lui, préparer un mouvement plus important.\nCet accord, bouclé vendredi, envoie Trey Murphy III et Jordan Poole aux Nets, contre Michael Porter Jr., Terance Mann et des choix de draft (Hoops Rumors). Parmi eux, un premier tour 2027 venu des Knicks, protégé top 16 : s'il n'est pas transmis, les Pelicans toucheront à la place les seconds tours de Memphis en 2029 et de Brooklyn en 2031, d'après Shamit Dua d'In The NO.", "contexte": "Les Pelicans avaient déjà cédé Dejounte Murray à Phoenix, qui a fait ses débuts avec les Suns jeudi (Hoops Rumors). Selon Brian Lewis du New York Post, des dirigeants adverses jugent plutôt l'opération favorable à Brooklyn, et Charania rapporte que chaque camp pense avoir récupéré le meilleur ailier de l'échange.", "sources": [{"nom": "Hoops Rumors", "url": "https://www.hoopsrumors.com/2026/12/more-notes-on-pelicans-nets-trade-2.html"}, {"nom": "Hoops Rumors", "url": "https://hoopsrumors.com/2026/12/pacific-notes-murray-suns-kings-buss-warriors.html"}]}, "maj": "2026-12-12T10:35:00+01:00"}, {"id": "davis", "ang": 75, "joueurs": ["Anthony Davis"], "origine": "Washington Wizards", "visees": ["Portland Trail Blazers", "Golden State Warriors", "Toronto Raptors", "Atlanta Hawks"], "insider": "Jake Fischer", "media": "via Parlons Basket", "degre": "attendu", "texte": "Selon Jake Fischer, Washington devrait finir par ouvrir la porte à un départ d'ici le 11 février ; Toronto pourrait aussi viser moins cher.", "histo": [{"d": "2026-12-06", "degre": "pourrait", "note": "Portland serait le mieux placé si Davis demandait à partir (Evan Sidery)."}, {"d": "2026-12-08", "degre": "intéressé", "note": "Warriors, Raptors et Hawks parmi les prétendants (Shams Charania)."}, {"d": "2026-12-12", "degre": "attendu", "note": "Un départ d'ici le 11 février serait attendu (Jake Fischer)."}], "a": {"titre": "Anthony Davis : Toronto pourrait aussi regarder vers moins cher, selon Jake Fischer", "source": "Parlons Basket", "url": "https://www.parlons-basket.com/2026/12/12/nba-une-autre-equipe-prete-a-tenter-sa-chance-avec-anthony-davis/", "date": "2026-12-12", "maj": "2026-12-12T10:35:00+01:00", "resume": "Les Raptors cherchent un renfort intérieur, mais selon Jake Fischer, rien ne dit qu'ils iront jusqu'à un joueur aussi coûteux qu'Anthony Davis. Myles Turner et Brook Lopez sont aussi cités.", "quoi": "Anthony Davis n'est pas forcément la priorité de Toronto : d'après Jake Fischer, dont Parlons Basket relaie les informations, le coût d'un tel joueur pourrait orienter les Raptors vers un intérieur plus abordable pour épauler Scottie Barnes. Myles Turner et Brook Lopez font partie des noms avancés.\nPour la plupart des équipes de la ligue, ajoute Fischer, Washington devrait finir par ouvrir la porte à un départ de Davis d'ici au 11 février.", "contexte": "Autre inconnue pour les dirigeants : la disponibilité de Kawhi Leonard, recruté à l'intersaison (Parlons Basket). Davis, lui, compte dix sélections au All-Star Game.", "sources": [{"nom": "Parlons Basket", "url": "https://www.parlons-basket.com/2026/12/12/nba-une-autre-equipe-prete-a-tenter-sa-chance-avec-anthony-davis/"}]}, "maj": "2026-12-12T10:35:00+01:00"}, {"id": "jones-mathurin", "ang": 215, "joueurs": ["Herbert Jones", "Bennedict Mathurin"], "origine": "New Orleans Pelicans", "visees": [], "insider": "Shams Charania", "media": "ESPN", "degre": "attendu", "texte": "Herbert Jones et Bennedict Mathurin seraient de sérieux candidats à un départ d'ici le 11 février ; Zion Williamson ne serait pas proposé.", "histo": [], "a": {"titre": "Échange Nets-Pelicans officialisé : Herbert Jones et Bennedict Mathurin seraient les prochains candidats au départ", "source": "Hoops Rumors", "url": "https://www.hoopsrumors.com/2026/12/more-notes-on-pelicans-nets-trade-2.html", "date": "2026-12-12", "maj": "2026-12-12T10:35:00+01:00", "resume": "L'échange entre Brooklyn et La Nouvelle-Orléans est officiel. Selon Shams Charania d'ESPN, les Pelicans n'envisagent pas d'échanger Zion Williamson, mais Herbert Jones et Bennedict Mathurin seraient considérés comme de sérieux candidats à un départ d'ici le 11 février.", "quoi": "Selon Shams Charania d'ESPN, La Nouvelle-Orléans n'entendrait pas se séparer de Zion Williamson, mais Herbert Jones et Bennedict Mathurin seraient des candidats sérieux à un départ avant la clôture des échanges, le 11 février. L'accord avec Brooklyn pourrait aussi, d'après lui, préparer un mouvement plus important.\nCet accord, bouclé vendredi, envoie Trey Murphy III et Jordan Poole aux Nets, contre Michael Porter Jr., Terance Mann et des choix de draft (Hoops Rumors). Parmi eux, un premier tour 2027 venu des Knicks, protégé top 16 : s'il n'est pas transmis, les Pelicans toucheront à la place les seconds tours de Memphis en 2029 et de Brooklyn en 2031, d'après Shamit Dua d'In The NO.", "contexte": "Les Pelicans avaient déjà cédé Dejounte Murray à Phoenix, qui a fait ses débuts avec les Suns jeudi (Hoops Rumors). Selon Brian Lewis du New York Post, des dirigeants adverses jugent plutôt l'opération favorable à Brooklyn, et Charania rapporte que chaque camp pense avoir récupéré le meilleur ailier de l'échange.", "sources": [{"nom": "Hoops Rumors", "url": "https://www.hoopsrumors.com/2026/12/more-notes-on-pelicans-nets-trade-2.html"}, {"nom": "Hoops Rumors", "url": "https://hoopsrumors.com/2026/12/pacific-notes-murray-suns-kings-buss-warriors.html"}]}, "maj": "2026-12-12T10:35:00+01:00"}, {"id": "randle", "ang": 105, "joueurs": ["Julius Randle"], "origine": "Brooklyn Nets", "visees": ["Sacramento Kings"], "insider": "Michael Scotto", "media": "HoopsHype", "degre": "intéressé", "texte": "Les Kings seraient intéressés par Julius Randle ; Domantas Sabonis pourrait faire le chemin inverse. Aucun accord annoncé.", "histo": [], "a": {"titre": "Sacramento serait intéressé par Julius Randle, Domantas Sabonis pourrait faire le chemin inverse", "source": "Hoops Rumors", "url": "https://www.hoopsrumors.com/2026/12/kings-interested-in-trading-for-julius-randle.html", "date": "2026-12-11", "maj": "2026-12-11T22:37:00+01:00", "resume": "Selon Michael Scotto (HoopsHype), cité par Hoops Rumors, les Kings seraient intéressés par l'ailier fort des Nets. Domantas Sabonis pourrait être envoyé à Brooklyn dans un éventuel échange.", "quoi": "Les Kings seraient intéressés par Julius Randle, selon Michael Scotto (HoopsHype), dont l'information est relayée par Hoops Rumors. Randle a joué sous les ordres de Scott Perry, l'actuel directeur général de Sacramento, à New York.\nToujours selon Scotto, Domantas Sabonis pourrait être envoyé à Brooklyn dans un éventuel échange ; il connaît le coach des Nets Jordi Fernandez, ancien assistant à Sacramento. Aucun accord n'est annoncé, et Brooklyn devrait ajouter d'autres joueurs pour équilibrer les salaires.", "contexte": "Randle est arrivé à Brooklyn en juin dans un échange à quatre équipes. Jeudi, il a marqué 32 points lors de la victoire des Nets contre New Orleans après prolongation (121-116), selon Basket USA. Les Kings (2-20) étaient derniers de la ligue au moment de l'information de Scotto. Selon un dirigeant interrogé par ESPN, la valeur de Randle dépendra de sa décision sur son option.", "sources": [{"nom": "Hoops Rumors", "url": "https://www.hoopsrumors.com/2026/12/kings-interested-in-trading-for-julius-randle.html"}, {"nom": "Hoops Rumors (d'après ESPN)", "url": "https://www.hoopsrumors.com/2026/12/windhorst-macmahons-latest-davis-herro-randle-sabonis-powell.html"}, {"nom": "Basket USA", "url": "https://www.basketusa.com/news/971032/stats-highlights-dallas-ecrase-portland-les-kings-piegent-les-wolves/"}]}, "maj": "2026-12-11T22:37:00+01:00"}, {"id": "jaquez", "ang": 190, "joueurs": ["Jaime Jaquez Jr."], "origine": "Milwaukee Bucks", "visees": ["Utah Jazz"], "insider": "Shreyas Laddha", "media": "Salt Lake Tribune", "degre": "intéressé", "texte": "Utah aurait manifesté un intérêt plus ou moins marqué pour Jaime Jaquez Jr., Egor Demin et Tre Jones.", "histo": [], "a": {"titre": "Le Jazz s'intéresserait à Jaime Jaquez Jr., Egor Demin et Tre Jones", "source": "Hoops Rumors", "url": "https://www.hoopsrumors.com/2026/12/jazz-reportedly-interested-in-jaime-jaquez-egor-demin-others.html", "date": "2026-12-11", "maj": "2026-12-11T22:37:00+01:00", "resume": "Selon Shreyas Laddha (Salt Lake Tribune), relayé par Hoops Rumors, Utah aurait manifesté un intérêt plus ou moins marqué pour plusieurs joueurs, à la recherche de porteurs de balle et d'ailiers polyvalents.", "quoi": "Le Jazz aurait manifesté des degrés d'intérêt variables pour plusieurs joueurs de la ligue, selon Shreyas Laddha (Salt Lake Tribune), cité par Hoops Rumors. Parmi les noms : Tre Jones et Jalen Smith (Bulls), Ousmane Dieng et Jaime Jaquez Jr. (Bucks), et Egor Demin (Nets). Brook Lopez, Rui Hachimura et Kris Dunn auraient aussi été évoqués.\nD'après les sources du journaliste, les besoins prioritaires d'Utah sont des porteurs de balle et des ailiers capables de faire le lien. Le Jazz aurait déjà discuté avec Chicago d'un échange impliquant Jones et Isaiah Collier, mais les Bulls n'auraient pas été intéressés par son offre.", "contexte": "Jaquez sera agent libre restreint en 2027 si son équipe lui fait une offre de qualification. Demin a encore une option d'équipe de 9,6 millions pour 2028-29. Plusieurs équipes auraient appelé les Bulls au sujet de Jones, selon Hoops Rumors.", "sources": [{"nom": "Hoops Rumors (d'après The Salt Lake Tribune)", "url": "https://www.hoopsrumors.com/2026/12/jazz-reportedly-interested-in-jaime-jaquez-egor-demin-others.html"}]}, "maj": "2026-12-11T22:37:00+01:00"}, {"id": "herro", "ang": 125, "joueurs": ["Tyler Herro"], "origine": "Milwaukee Bucks", "visees": [], "insider": "Tim MacMahon", "media": "ESPN", "degre": "pourrait", "texte": "Tyler Herro serait vu comme un candidat possible à l'échange côté Milwaukee, d'après des dirigeants interrogés par ESPN.", "histo": [], "a": {"titre": "Davis, Herro, Randle, Powell : ce que les dirigeants confient à ESPN avant l'ouverture du marché", "source": "Hoops Rumors", "url": "https://www.hoopsrumors.com/2026/12/windhorst-macmahons-latest-davis-herro-randle-sabonis-powell.html", "date": "2026-12-11", "maj": "2026-12-11T22:37:00+01:00", "resume": "Brian Windhorst et Tim MacMahon (ESPN) ont sondé des dirigeants de la ligue. Selon eux, Washington serait plus enclin à échanger Anthony Davis qu'à le prolonger, et Milwaukee, les Clippers et Brooklyn devraient compter parmi les vendeurs.", "quoi": "À quatre jours du 15 décembre, date à partir de laquelle les joueurs signés l'été dernier deviennent échangeables, Brian Windhorst et Tim MacMahon (ESPN) ont recueilli les avis de dirigeants et de recruteurs, résumés par Hoops Rumors.\nPremier dossier : Anthony Davis. Les Wizards seraient considérés comme plus susceptibles de l'échanger que de le prolonger. Plusieurs dirigeants estiment que son prochain contrat se situerait autour de 40 à 45 millions de dollars par an, en raison de son âge (33 ans) et de son historique de blessures.\nUn directeur général de l'Ouest, cité par Windhorst, prédit que les Bucks, les Clippers et les Nets compteront parmi les vendeurs, faute de contrôler leurs propres premiers tours de draft. Selon MacMahon, Tyler Herro serait vu comme un candidat possible à l'échange côté Milwaukee.", "contexte": "Davis touche 58,5 millions cette saison et dispose d'une option de 62,8 millions pour la suivante ; un dirigeant de l'Ouest cité par ESPN imagine des équipes le prendre au mot en pariant qu'il la conservera finalement. Herro est perçu par de nombreux recruteurs comme un sixième homme, et les équipes hésiteraient à le payer comme un titulaire : un dirigeant de l'Ouest dit ne pas vouloir lui offrir 30 millions. Pour Randle, tout dépendra de son option de 35,8 millions. À Sacramento, le scepticisme domine sur le nombre de prétendants sérieux pour Domantas Sabonis.", "sources": [{"nom": "Hoops Rumors (d'après Windhorst et MacMahon, ESPN)", "url": "https://www.hoopsrumors.com/2026/12/windhorst-macmahons-latest-davis-herro-randle-sabonis-powell.html"}, {"nom": "Hoops Rumors (Kings et Randle)", "url": "https://www.hoopsrumors.com/2026/12/kings-interested-in-trading-for-julius-randle.html"}]}, "maj": "2026-12-11T22:37:00+01:00"}, {"id": "walker", "ang": 165, "joueurs": ["Jarace Walker", "Ben Sheppard"], "origine": "Indiana Pacers", "visees": [], "insider": "Shams Charania", "media": "ESPN", "degre": "pourrait", "texte": "Indiana chercherait un arrière ; Jarace Walker et Ben Sheppard, en fin de contrat, feraient partie des candidats à l'échange.", "histo": [], "a": {"titre": "Indiana chercherait un arrière, Jarace Walker et Ben Sheppard pourraient servir de monnaie d'échange", "source": "Hoops Rumors", "url": "https://www.hoopsrumors.com/2026/12/eastern-notes-leonard-barrett-pacers-gueye-more.html", "date": "2026-12-11", "maj": "2026-12-11T22:37:00+01:00", "resume": "Selon Shams Charania (ESPN), les Pacers seraient en quête de renfort dans le secteur arrière et au tir. Jarace Walker et Ben Sheppard, en fin de contrat, feraient partie des candidats à l'échange. Quenton Jackson, blessé au pied, serait absent 10 à 12 semaines.", "quoi": "Invité vendredi du Pat McAfee Show, Shams Charania (ESPN) a expliqué que les Pacers seraient sur le marché pour trouver de l'aide sur les postes arrières et au tir, rapporte Hoops Rumors. Jarace Walker et Ben Sheppard, tous deux en fin de contrat, feraient partie des candidats à l'échange, et Indiana serait prêt à céder des seconds tours de draft.\nCe besoin s'explique par la blessure de Quenton Jackson : victime d'une fracture de Jones au pied gauche, il devait manquer 10 à 12 semaines, a annoncé le coach Rick Carlisle le 4 décembre.", "contexte": "Jeudi, les Pacers ont vu s'arrêter leur série de trois victoires à Washington (106-105) et sont à 9-15, selon l'AP.", "sources": [{"nom": "Hoops Rumors", "url": "https://www.hoopsrumors.com/2026/12/eastern-notes-leonard-barrett-pacers-gueye-more.html"}, {"nom": "Indianapolis Star via Yahoo Sports", "url": "https://sports.yahoo.com/nba/articles/pacers-bad-news-quenton-jackson-195551725.html"}, {"nom": "Associated Press via ESPN", "url": "https://www.espn.com/nba/recap?gameId=401937109"}]}, "maj": "2026-12-11T22:37:00+01:00"}, {"id": "mcbride", "ang": 268, "joueurs": ["Miles McBride"], "origine": "New York Knicks", "visees": [], "insider": "Sam Amick", "media": "The Athletic", "degre": "pourrait", "texte": "Miles McBride serait connu de tous comme disponible ; les Knicks devraient aussi chercher un pivot derrière Karl-Anthony Towns.", "histo": [], "a": {"titre": "Les Knicks prêts à se séparer de Miles McBride ?", "source": "Hoops Rumors", "url": "https://www.hoopsrumors.com/2026/12/amick-knicks-mcbride-widely-known-to-be-available.html", "date": "2026-12-11", "maj": "2026-12-11T10:43:00+01:00", "resume": "Selon Sam Amick (The Athletic), relayé par Hoops Rumors, Miles McBride serait notoirement disponible sur le marché, et les Knicks devraient chercher un pivot derrière Karl-Anthony Towns.", "quoi": "Miles McBride serait connu de tous comme disponible, écrit Sam Amick de The Athletic en citant des sources dans la ligue, selon Hoops Rumors. Le même article indique que les Knicks devraient chercher à renforcer le poste de pivot derrière Karl-Anthony Towns avant la date limite des échanges.\nNew York veut rester sous le second tablier de la taxe, dont il n'est éloigné que d'environ 809 000 dollars : il ne peut donc pas récupérer plus de salaire qu'il n'en envoie dans un échange.", "contexte": "McBride, 26 ans, sera agent libre l'été prochain. Son temps de jeu a baissé par rapport à la saison passée (26,3 minutes). Son petit salaire en fait une pièce facile à intégrer dans un échange pour les Knicks, contraints par le second tablier.", "sources": [{"nom": "Hoops Rumors (d'après Sam Amick, The Athletic)", "url": "https://www.hoopsrumors.com/2026/12/amick-knicks-mcbride-widely-known-to-be-available.html"}]}, "maj": "2026-12-11T10:43:00+01:00"}, {"id": "reid", "ang": 150, "joueurs": ["Naz Reid"], "origine": "Charlotte Hornets", "visees": ["Sacramento Kings", "Golden State Warriors"], "insider": "Sam Amick", "media": "The Athletic", "degre": "attendu", "texte": "Naz Reid serait largement attendu sur le départ avant février ; les Kings auraient de l'intérêt. Brett Siegel (ClutchPoints) dément qu'il ait demandé son transfert.", "histo": [{"d": "2026-12-06", "degre": "intéressé", "note": "Golden State aurait ouvert des discussions préliminaires (Evan Sidery)."}, {"d": "2026-12-10", "degre": "attendu", "note": "Largement attendu sur le départ (Sam Amick)."}], "a": {"titre": "Naz Reid : les Kings intéressés, l'idée d'un montage avec Sabonis refait surface", "source": "Hoops Rumors", "url": "https://www.hoopsrumors.com/2026/12/hornets-reid-considered-trade-candidate-kings-have-interest.html", "date": "2026-12-10", "maj": "2026-12-10T22:34:00+01:00", "resume": "Selon Sam Amick de The Athletic, Naz Reid serait largement attendu sur le départ avant la date limite, et Sacramento aurait de l'intérêt. Brett Siegel de ClutchPoints dément en revanche qu'il ait demandé son transfert.", "quoi": "Naz Reid serait largement attendu sur le départ avant la date limite de février, selon Sam Amick de The Athletic, relayé par Hoops Rumors. Les Kings auraient un certain intérêt et seraient intéressés par une reprise des discussions autour de Domantas Sabonis en incluant Reid dans l'opération. On ignore si Charlotte s'intéresse encore à Sabonis.\nBrett Siegel de ClutchPoints affirme de son côté qu'une information selon laquelle Reid aurait demandé à être échangé est inexacte.", "contexte": "Selon Hoops Rumors, Sacramento et Charlotte avaient déjà parlé de Sabonis à l'intersaison, mais les Hornets rechignaient à céder le premier tour de draft réclamé par les Kings. Reid, 27 ans, meilleur sixième homme 2024, est devenu titulaire à Charlotte et y signe ses meilleures moyennes, avec une adresse en baisse. Son contrat comprend une option joueur de 28,4 millions pour 2029-30.", "sources": [{"nom": "Hoops Rumors", "url": "https://www.hoopsrumors.com/2026/12/hornets-reid-considered-trade-candidate-kings-have-interest.html"}]}, "maj": "2026-12-10T22:34:00+01:00"}];
+const $=id=>document.getElementById(id);
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const shortT=t=>{t=String(t||"");if(t=="Portland Trail Blazers")return"Blazers";if(t=="Philadelphia 76ers")return"Sixers";return t.split(" ").pop()};
+const hsh=s=>{let h=0;for(const c of String(s))h=(h*31+c.charCodeAt(0))>>>0;return h};
+function ecu(t,size){const c=COL[t];if(!c)return"";const z=size||28,a=c[0],b=c[1],ab=AB[t]||String(t).slice(0,3).toUpperCase();
+  const m=/^#?([0-9a-f]{6})$/i.exec(a);const L=m?(()=>{const v=parseInt(m[1],16);return(.299*(v>>16)+.587*(v>>8&255)+.114*(v&255))/255})():0;const fg=L>.6?"#111":"#fff";const id="e"+hsh(t+z+Math.random());
+  return `<svg class="ecu" width="${z}" height="${Math.round(z*1.12)}" viewBox="0 0 40 45" role="img" aria-label="Écusson ${esc(shortT(t))}"><defs><clipPath id="${id}"><path d="M20 1.5 37.5 6.5V22c0 11-7.6 18.4-17.5 21.5C10.1 40.4 2.5 33 2.5 22V6.5Z"/></clipPath></defs><g clip-path="url(#${id})"><rect width="40" height="45" fill="${a}"/><path d="M-2 31 42 19V27L-2 39Z" fill="${b}"/></g><path d="M20 1.5 37.5 6.5V22c0 11-7.6 18.4-17.5 21.5C10.1 40.4 2.5 33 2.5 22V6.5Z" fill="none" stroke="${b}" stroke-width="2.2"/><text x="20" y="${ab.length>3?21:22}" text-anchor="middle" font-size="${ab.length>3?10:13}" fill="${fg}">${esc(ab)}</text></svg>`}
+const LV={"pourrait":{n:1,l:"Pourrait",d:"Hypothèse"},"intéressé":{n:2,l:"Intéressé",d:"Intérêt rapporté"},"attendu":{n:3,l:"Attendu",d:"Présenté comme probable par un insider"},"officiel":{n:4,l:"Officiel",d:"Annoncé par l'équipe"}};
+const ORDER=["pourrait","intéressé","attendu","officiel"];
+function gauge(deg,w){const n=LV[deg].n,H=[9,14,19,25],s=w||46,k=s/46;let o=`<svg class="gauge d${n}" width="${s}" height="${Math.round(27*k)}" viewBox="0 0 46 27" aria-hidden="true">`;
+  for(let i=0;i<4;i++)o+=`<rect x="${1+i*11.5}" y="${26-H[i]}" width="8.5" height="${H[i]-0.5}" rx="2.2" ${i<n?'fill="var(--dg)" stroke="var(--dg)"':'fill="none" stroke="var(--mut)" stroke-dasharray="2.5 2"'}/>`;return o+"</svg>"}
+const fmtD=d=>new Date(d+"T12:00:00+01:00").toLocaleDateString("fr-FR",{day:"numeric",month:"short",timeZone:"Europe/Paris"}).replace(".","");
+const NOW=()=>Math.max(Date.now(),0);
+function rel(iso){const m=Math.round((NOW()-new Date(iso).getTime())/60000);if(m<1)return"à l'instant";if(m<60)return`il y a ${m} min`;const h=Math.round(m/60);if(h<24)return`il y a ${h} h`;const j=Math.round(h/24);return`il y a ${j} j`}
+function jours(y,mo,d){const t=new Date().toLocaleDateString("sv-SE",{timeZone:"Europe/Paris"}).split("-").map(Number);return Math.round((Date.UTC(y,mo-1,d)-Date.UTC(t[0],t[1]-1,t[2]))/864e5)}
+function countdown(){const a=jours(2027,2,11),b=jours(2026,12,15);
+  $("cdA").innerHTML=a>0?`<b>${a}<small>jours</small></b><span>avant la date limite des échanges, le 11 février 2027</span>`:`<b>0<small>jour</small></b><span>La date limite des échanges (11 février 2027) est passée.</span>`;
+  $("cdB").innerHTML=b>0?`<b>${b}<small>jours</small></b><span>avant le 15 décembre : joueurs signés l'été dernier échangeables dès cette date</span>`:`<b>Ouvert</b><span>Les joueurs signés l'été dernier sont échangeables depuis le 15 décembre</span>`}
+const names=r=>r.joueurs.join(" · ");
+function teamLine(r){const v=r.visees;let h=`<span class="tt">${ecu(r.origine,24)}${esc(shortT(r.origine))}</span>`;
+  if(v.length){h+=`<span class="ar" aria-label="vers">→</span>`+v.map(t=>`<span class="tt">${ecu(t,24)}${esc(shortT(t))}</span>`).join("")}
+  else h+=`<span class="ar" aria-hidden="true">→</span><span class="nov">destination non citée</span>`;return h}
+function histo(r){if(r.histo.length<2)return"";return `<span class="rh"><span>Évolution :</span>`+r.histo.map((s,i)=>`<span class="sg">${i?'<span aria-hidden="true">→ </span>':""}<span class="st d${LV[s.degre].n}">${esc(fmtD(s.d))} · ${esc(s.degre)}</span></span>`).join("")+`</span>`}
+function card(r){const L=LV[r.degre];
+  return `<article class="rc d${L.n}" data-deg="${esc(r.degre)}"><button class="rcb" type="button" data-open="${esc(r.id)}" aria-label="Ouvrir la brève : ${esc(names(r))}, ${L.l}, ${L.n} sur 4">
+   <span class="rt">${teamLine(r)}</span><span class="rn">${esc(names(r))}</span><span class="rx">${esc(r.texte)}</span>
+   <span class="rg">${gauge(r.degre)}<span class="dl">${L.l}<i>${L.n}/4</i></span></span>${histo(r)}
+   <span class="rm"><span><b>${esc(r.insider)}</b> · ${esc(r.media)}</span><span>${esc(rel(r.maj))}</span></span></button></article>`}
+let fd="all",ft="all",sel="davis";
+const match=r=>(fd=="all"||r.degre==fd)&&(ft=="all"||r.origine==ft||r.visees.includes(ft));
+function teamsList(){const m={};DATA.forEach(r=>[r.origine,...r.visees].forEach(t=>m[t]=(m[t]||0)+1));return Object.keys(m).sort((a,b)=>m[b]-m[a]||a.localeCompare(b)).map(t=>[t,m[t]])}
+function filters(){$("fd").innerHTML=`<button class="chip" type="button" data-d="all" aria-pressed="${fd=="all"}">Tous les degrés</button>`+ORDER.slice().reverse().map(d=>{const n=DATA.filter(r=>r.degre==d).length;return `<button class="chip d${LV[d].n}" type="button" data-d="${d}" aria-pressed="${fd==d}">${gauge(d,30)}${LV[d].l}<span class="cn">${n}</span></button>`}).join("");
+  $("ft").innerHTML=`<button class="chip" type="button" data-t="all" aria-pressed="${ft=="all"}">Toutes les équipes</button>`+teamsList().map(([t,n])=>`<button class="chip tm" type="button" data-t="${esc(t)}" aria-pressed="${ft==t}">${ecu(t,26)}${esc(shortT(t))}<span class="cn">${n}</span></button>`).join("")}
+function list(){const L=DATA.filter(match);$("nb").textContent=L.length?`${L.length} rumeur${L.length>1?"s":""}, de la plus récente à la plus ancienne`:"";
+  $("cards").innerHTML=L.length?L.map(card).join(""):`<p class="empty"><b>Aucune rumeur pour ce filtre.</b>Essaie un autre degré ou une autre équipe.</p>`}
+function fiche(id){const r=DATA.find(x=>x.id==id);if(!r)return;const L=LV[r.degre],a=r.a;
+  const tl=r.histo.length?`<h3>Évolution du degré</h3><ul class="tl">${r.histo.map(s=>`<li class="d${LV[s.degre].n}"><span class="st">${esc(fmtD(s.d))} · <b>${esc(s.degre)}</b></span><span>${esc(s.note)}</span></li>`).join("")}</ul>`:"";
+  const paras=(a.quoi||"").split("\n").filter(Boolean).map(p=>`<p class="t">${esc(p)}</p>`).join("");
+  $("rdC").innerHTML=`<p class="rdk">Rumeur mercato · ${esc(L.l)}</p><h2 id="rdT" tabindex="-1">${esc(a.titre)}</h2><p class="rdmeta">${esc(a.source)} · ${esc(new Date(a.date+"T12:00:00+01:00").toLocaleDateString("fr-FR",{day:"numeric",month:"long",timeZone:"Europe/Paris"}))}</p>
+  <div class="box d${L.n}"><div class="rt">${teamLine(r)}</div><div class="rg">${gauge(r.degre,56)}<span class="dl">${L.l}<i>${L.n}/4 · ${esc(L.d)}</i></span></div><p class="rdmeta">Rapporté par <b>${esc(r.insider)}</b> (${esc(r.media)}) · ${esc(rel(r.maj))}</p>${tl}</div>
+  <p class="rdlead">${esc(a.resume)}</p>${paras}${a.contexte?`<h3>Contexte</h3><p class="t">${esc(a.contexte)}</p>`:""}
+  <div class="rdsrc"><h3>Sources</h3><ul>${(a.sources||[]).map(s=>`<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.nom)}</a></li>`).join("")}</ul><a class="orig" href="${esc(a.url)}" target="_blank" rel="noopener">Lire l'article d'origine →</a></div>
+  <p class="foot">Rumeur attribuée, jamais confirmée avant l'annonce officielle. Texte rédigé par Claude, une IA, à partir des sources citées.</p>`;
+  $("rd").hidden=false;$("rd").scrollTop=0;document.body.style.overflow="hidden";$("rdT").focus({preventScroll:true});try{history.pushState({rd:1},"")}catch(e){}}
+function hide(){$("rd").hidden=true;document.body.style.overflow=""}
+/* radar (variante B) */
+const RING={"pourrait":.42,"intéressé":.30,"attendu":.185,"officiel":0};
+const pos=(deg,ang)=>{const r=RING[deg],a=ang*Math.PI/180;return [50+100*r*Math.sin(a),50-100*r*Math.cos(a)]};
+function radar(){const el=$("rad");if(!el)return;
+  let bg=`<svg class="bg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">`;
+  ORDER.forEach(d=>{const r=d=="officiel"?7.5:RING[d]*100;bg+=`<circle cx="50" cy="50" r="${r}" fill="${d=="officiel"?"color-mix(in srgb,var(--g4) 14%,transparent)":"none"}" stroke="var(--line)" stroke-width=".5" ${d=="pourrait"?'stroke-dasharray="1.6 1.6"':d=="intéressé"?'stroke-dasharray="3 1.4"':""}/>`});
+  bg+=`<line x1="50" y1="50" x2="50" y2="8" stroke="var(--line)" stroke-width=".3"/></svg>`;
+  let h=bg;
+  const lab={"pourrait":.42,"intéressé":.30,"attendu":.185,"officiel":.115};
+  ORDER.forEach(d=>{h+=`<span class="rl" style="top:${50-100*lab[d]}%">${LV[d].l} ${LV[d].n}/4</span>`});
+  DATA.forEach(r=>{const dg=LV[r.degre].n;
+    r.histo.slice(0,-1).forEach(s=>{if(s.degre==r.degre)return;const [x,y]=pos(s.degre,r.ang);h+=`<span class="gh d${LV[s.degre].n}" style="left:${x}%;top:${y}%" title="${esc(fmtD(s.d))} : ${esc(s.degre)}"></span>`});
+    const [x,y]=pos(r.degre,r.ang),c=COL[r.origine]||["#333","#999"];const m=/^#?([0-9a-f]{6})$/i.exec(c[0]);const v=m?parseInt(m[1],16):0;const lum=(.299*(v>>16)+.587*(v>>8&255)+.114*(v&255))/255;
+    const nm=r.joueurs[0].split(" ");const ini=(nm[0][0]+nm[nm.length-1][0]).toUpperCase();
+    h+=`<button class="dot d${dg}" type="button" data-sel="${esc(r.id)}" aria-pressed="${r.id==sel}" aria-label="${esc(names(r))}, ${LV[r.degre].l}, ${dg} sur 4" style="left:${x}%;top:${y}%"><span style="background:${c[0]};color:${lum>.6?"#111":"#fff"}">${esc(ini)}</span></button>`});
+  el.innerHTML=h;
+  el.querySelectorAll(".dot").forEach(b=>b.classList.toggle("off",!match(DATA.find(r=>r.id==b.dataset.sel))));
+  const r=DATA.find(x=>x.id==sel);$("prev").innerHTML=r&&match(r)?card(r):""}
+function render(){filters();list();radar()}
+document.addEventListener("click",e=>{
+  const d=e.target.closest("[data-d]");if(d){fd=d.dataset.d;render();return}
+  const t=e.target.closest("[data-t]");if(t){ft=t.dataset.t;render();return}
+  const s=e.target.closest("[data-sel]");if(s){sel=s.dataset.sel;radar();return}
+  const o=e.target.closest("[data-open]");if(o){fiche(o.dataset.open);return}
+  if(e.target.closest("#rdX")){hide();return}});
+addEventListener("popstate",()=>{if(!$("rd").hidden)hide()});
+document.addEventListener("keydown",e=>{if(e.key=="Escape"&&!$("rd").hidden)hide()});
+function leg(){const e=$("leg");if(!e)return;e.innerHTML=ORDER.map(d=>`<div class="lg d${LV[d].n}"><b>${LV[d].l}${gauge(d,40)}</b><span>${LV[d].d}</span></div>`).join("")}
+/* variante C : radar lisible, mouvements, liste groupée */
+let sort="deg";
+const BAND={"pourrait":[40,50,45],"intéressé":[26,40,33],"attendu":[9.5,26,18.5],"officiel":[0,9.5,0]};
+const posC=(deg,ang)=>{const r=BAND[deg][2],a=ang*Math.PI/180;return [50+r*Math.sin(a),50-r*Math.cos(a)]};
+const lastN=r=>{const n=r.joueurs[0].replace(/\s+(Jr\.|Sr\.|II|III|IV)$/,"").split(" ");return n[n.length-1]+(r.joueurs.length>1?" +"+(r.joueurs.length-1):"")};
+function moves(){const L=DATA.filter(r=>r.histo.length>1);
+  $("mv").innerHTML=L.map(r=>{const p=r.histo[r.histo.length-2],c=LV[r.degre];return `<button class="mvc d${c.n}" type="button" data-open="${esc(r.id)}" aria-label="Ouvrir : ${esc(names(r))}, de ${esc(p.degre)} à ${esc(r.degre)}"><b>${esc(names(r))}</b><span class="mm"><span class="st d${LV[p.degre].n}">${esc(p.degre)}</span><span aria-hidden="true">→</span><span class="st d${c.n}">${esc(r.degre)}</span></span><small>${esc(r.insider)} · ${esc(rel(r.maj))}</small></button>`}).join("")}
+function filters(){$("fd").innerHTML=`<button class="sg4" type="button" data-d="all" aria-pressed="${fd=="all"}"><b>${DATA.length}</b>Tout</button>`+ORDER.slice().reverse().map(d=>{const n=DATA.filter(r=>r.degre==d).length;return `<button class="sg4 d${LV[d].n}" type="button" data-d="${d}" aria-pressed="${fd==d}">${gauge(d,32)}<b>${n}</b>${LV[d].l}</button>`}).join("");
+  $("ft").innerHTML=`<button class="chip" type="button" data-t="all" aria-pressed="${ft=="all"}">Toutes les équipes</button>`+teamsList().map(([t,n])=>`<button class="chip tm" type="button" data-t="${esc(t)}" aria-pressed="${ft==t}">${ecu(t,26)}${esc(shortT(t))}<span class="cn">${n}</span></button>`).join("")}
+function radar(){const el=$("rad");if(!el)return;const W=el.clientWidth||358,H=W;
+  const col={"pourrait":"var(--g1)","intéressé":"var(--g2)","attendu":"var(--g3)","officiel":"var(--g4)"};
+  let bg=`<svg class="bg" viewBox="0 0 100 100" aria-hidden="true"><defs><marker id="ar" viewBox="0 0 6 6" refX="4.6" refY="3" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0 6 3 0 6z" fill="var(--ink)"/></marker></defs>`;
+  [["pourrait",50,.12],["intéressé",40,.16],["attendu",26,.2],["officiel",9.5,.3]].forEach(([d,r,o])=>{bg+=`<circle cx="50" cy="50" r="${r}" fill="color-mix(in srgb,${col[d]} ${Math.round(o*100)}%,var(--bg))" stroke="${col[d]}" stroke-width=".45"/>`});
+  DATA.forEach(r=>{if(r.histo.length<2)return;const pts=r.histo.map(s=>posC(s.degre,r.ang));let d="M"+pts.map(p=>p[0].toFixed(2)+" "+p[1].toFixed(2)).join(" L");
+    bg+=`<path d="${d}" fill="none" stroke="var(--ink)" stroke-width=".55" stroke-dasharray="1.2 1.2" opacity="${match(r)?.8:.15}" marker-end="url(#ar)"/>`});
+  bg+="</svg>";let h=bg;
+  ORDER.forEach(d=>{const y=d=="officiel"?50+0:50-BAND[d][2];h+=d=="officiel"?"":`<button class="bn d${LV[d].n}" type="button" data-d="${d}" style="top:${50-(BAND[d][1]-2)}%" aria-label="Filtrer : ${LV[d].l}">${LV[d].l}</button>`});
+  const dots=[];
+  DATA.forEach(r=>{r.histo.slice(0,-1).forEach(s=>{if(s.degre==r.degre)return;const [x,y]=posC(s.degre,r.ang);h+=`<span class="gh d${LV[s.degre].n}" style="left:${x}%;top:${y}%;opacity:${match(r)?1:.2}"></span>`});
+    const [x,y]=posC(r.degre,r.ang);dots.push({r,x:x/100*W,y:y/100*H});
+    h+=`<button class="dot d${LV[r.degre].n}${match(r)?"":" off"}${r.degre=="officiel"?" pulse":""}" type="button" data-sel="${esc(r.id)}" aria-pressed="${r.id==sel}" aria-label="${esc(names(r))}, ${LV[r.degre].l}, ${LV[r.degre].n} sur 4" style="left:${x}%;top:${y}%"><span>${ecu(r.origine,24)}</span></button>`});
+  /* étiquettes sans chevauchement */
+  const boxes=[],circ=dots.map(d=>[d.x,d.y,25]);
+  ORDER.slice(0,3).forEach(d=>{const w=LV[d].l.length*7+22,y=(50-(BAND[d][1]-2))/100*H;boxes.push([W/2-w/2,y-12,w,24])});
+  const ov=(a,b)=>!(a[0]+a[2]<b[0]||b[0]+b[2]<a[0]||a[1]+a[3]<b[1]||b[1]+b[3]<a[1]);
+  dots.slice().sort((a,b)=>a.r.degre=="officiel"?-1:0).forEach(d=>{const t=lastN(d.r),w=t.length*7.4+18,hh=22;
+    const c=[[d.x,d.y+32],[d.x,d.y-32],[d.x+27+w/2,d.y],[d.x-27-w/2,d.y],[d.x+w/2+8,d.y+30],[d.x-w/2-8,d.y+30],[d.x+w/2+8,d.y-30],[d.x-w/2-8,d.y-30]];let best=null,bs=1e9;
+    c.forEach(([cx,cy])=>{const b=[cx-w/2,cy-hh/2,w,hh];let s=0;if(b[0]<-6||b[0]+w>W+6||b[1]<0||b[1]+hh>H)s+=100;
+      boxes.forEach(o=>{if(ov(b,o))s+=10});circ.forEach(([x,y,r],i)=>{if(i!=dots.indexOf(d)&&!(b[0]+w<x-r||x+r<b[0]||b[1]+hh<y-r||y+r<b[1]))s+=10});
+      if(s<bs){bs=s;best=[cx,cy,b]}});
+    boxes.push(best[2]);h+=`<span class="lb${match(d.r)?"":" off"}" style="left:${best[0]}px;top:${best[1]}px">${esc(t)}</span>`});
+  el.innerHTML=h;
+  const r=DATA.find(x=>x.id==sel);$("prev").innerHTML=r&&match(r)?card(r):`<p class="empty">Touche un rond pour voir sa rumeur.</p>`}
+function list(){const L=DATA.filter(match);$("nb").textContent="";
+  if(!L.length){$("cards").innerHTML=`<p class="empty"><b>Aucune rumeur pour ce filtre.</b>Essaie un autre degré ou une autre équipe.</p>`;return}
+  if(sort=="rec"){$("cards").innerHTML=L.map(card).join("");return}
+  $("cards").innerHTML=ORDER.slice().reverse().map(d=>{const G=L.filter(r=>r.degre==d);return G.length?`<h3 class="gh3 d${LV[d].n}">${gauge(d,34)}${LV[d].l}<i>${LV[d].d} · ${G.length}</i></h3>`+G.map(card).join(""):""}).join("")}
+function render(){filters();list();radar()}
+document.addEventListener("click",e=>{const s=e.target.closest("[data-sort]");if(s){sort=s.dataset.sort;document.querySelectorAll("[data-sort]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.sort==sort));list()}});
+let rz;addEventListener("resize",()=>{clearTimeout(rz);rz=setTimeout(radar,120)});
+moves();
+
+countdown();render();</script>
+</body>
+</html>

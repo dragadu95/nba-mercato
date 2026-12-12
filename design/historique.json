@@ -125,6 +125,12 @@
           "id": "p2-radar-circulaire",
           "titre": "Radar des rumeurs, variante B : radar circulaire (P7)",
           "statut": "proposée",
+          "retour": "Frédéric : le radar est intéressant mais doit être plus lisible ; repris dans la variante C."
+        },
+        {
+          "id": "p3-radar-lisible-et-liste",
+          "titre": "Radar des rumeurs, variante C : radar lisible + liste (mélange A + B)",
+          "statut": "proposée",
           "retour": ""
         }
       ]

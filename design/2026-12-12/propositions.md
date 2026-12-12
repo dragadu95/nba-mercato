@@ -18,4 +18,12 @@
 - Le champ `rumeur.dossier` n'existe pas dans la demande initiale : sans lui, l'évolution d'un degré ne peut pas être calculée.
 - À valider par le juriste : formulation de la phrase de transparence, et le fait de nommer les insiders (attribution déjà faite dans les brèves).
 
-**Recommandation : construire d'abord la variante A (petite, applicable tout de suite), puis ajouter le radar de la variante B quand le champ rumeur est bien rempli.**
+
+
+## Variante C : le mélange A + B (retour de Frédéric : radar intéressant mais à rendre lisible)
+`2026-12-12-p3-radar-lisible-et-liste.html`. Haut de page : compte à rebours et transparence ; « Ce qui a bougé » (rumeurs dont le degré a changé) ; 4 gros boutons de degré (légende + compteur + filtre) ; filtres par équipe ; radar à bandes colorées (gris froid → vert vif) avec écussons maison, noms des joueurs placés sans chevauchement et flèches du chemin parcouru ; carte du rond touché ; liste complète groupée par degré ou par date ; fiche de la brève au tap.
+- **Champs** : identiques à A et B (`rumeur.degre`, `insider` + média, `equipes` avec l'origine d'abord, `joueurs`, `dossier` pour l'évolution).
+- **Effort** : moyen à gros ; plafond conseillé d'environ 12 rumeurs sur le radar. Réalisable en deux temps : liste + « Ce qui a bougé » d'abord, radar ensuite, sans changer les données.
+- **Vérifié** : 390 × 844 clair et sombre, 1100 px, aucune erreur JS, aucun débordement, aucune cible tactile sous 44 px.
+
+**Recommandation : construire la variante C en deux temps (la liste d'abord, le radar ensuite).**
