@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T23:45",
+ "maj": "2026-12-12T23:30",
  "par": "juriste",
  "veille": {
   "bloque": false,
@@ -22,6 +22,11 @@
    "sujet": "Affaire fédérale des paris illégaux visant Terry Rozier et ses coaccusés (plaidoyers, peines, procès)",
    "raison": "Procédure pénale en cours aux États-Unis : Rozier plaide non coupable, procès prévu en février 2027 ; les coaccusés sont des particuliers nommés et la piste de veille ajoutait des détails sur leurs liens personnels. Risque d'atteinte à la présomption d'innocence et à la vie privée (Code civil art. 9 et 9-1, charte §3 et §4) disproportionné pour un site d'actualité rédigé par une IA. Mesure de précaution que Frédéric peut lever.",
    "depuis": "2026-12-06T23:45"
+  },
+  {
+   "sujet": "Photos montrant un joueur avant ses 18 ans, galerie automatique (photos/joueurs.json) comprise : Darryn Peterson (2 fichiers « 7th grade … AAU game », 2020), AJ Dybantsa (« AJ Dybantsa 2024.jpg »), Franz Wagner (« Franz Wagner (basketball).jpg », 2018), Jalen Green (« Jalen Green.jpg », 2019). Tant que la photothèque n'exclut pas ces fichiers, aucun agent ne remet ces quatre noms dans les champs « joueurs » de data.json ni ne choisit ces fichiers. Les infos sportives sur ces joueurs restent permises.",
+   "raison": "Charte §2 et §4 : jamais de photo d'un mineur. Dates de naissance vérifiées (Peterson 17/01/2007, Dybantsa 29/01/2007, Wagner 27/08/2001, Green 09/02/2002). Correction durable à faire dans scripts/phototheque.py (hors du champ du juriste).",
+   "depuis": "2026-12-12T23:30"
   }
  ]
 }

@@ -406,3 +406,41 @@ Blocage : aucun changement (veille et publication non bloquées ; sujets Porzing
 Lectures refusées : youtube.com/watch?v=_XdTEgCNCYI ; une recherche sur nola.com rejetée par le proxy (non refaite).
 
 Consignes du chef de projet appliquées : Rozier et Porzingis contrôlés, verif/journal.md lu avant correction, preuves.json contrôlé, pas de recherche en double des faits prouvés. Aucune écartée.
+
+## 2026-12-12 23:30 (Paris)
+relu jusqu'à : 2026-12-12T22:36
+
+Passage programmé. Artifact à la version 1797113847-0c1a, republié en 1797114354-84b3 après mes corrections (label « 23h50 », heure réelle environ 23h25).
+6 textes relus (Irving, expansion, bannière Tatum, Cavaliers, Butler-Moody, contrat de Towns), plus les champs « rumeur » (26 brèves, jamais relus), les textes anciens modifiés depuis 11h20, retenir et la vidéo (inchangée depuis 11h20).
+- Reprise de forme : pages comparées (NBA.com et Yahoo pour Irving ; NBA.com, ESPN, Front Office Sports ; TSN ; Cavaliers Nation, Fear The Sword, ESPN ; ESPN pour Towns ; Yardbarker/Hoops Rumors, BasketNews). Aucun contenu payant. Citations : deux, de moins de 10 mots, attribuées. Sources https. Vie privée, paris, diffamation : rien dans les textes. Rozier et Porzingis : rien d'interdit dans data.json ni veille/file.json.
+
+### Corrections (data.json)
+- 2026-12-11-warriors-butler-moody : « quoi » suivait de près le plan et les formules du communiqué repris par Hoops Rumors ; réécrit.
+- Radar, noms qui prêtaient à un insider un mouvement non rapporté (joueur montré partant de la mauvaise équipe) : joueurs réduits pour pelicans-nets (12/12 et 11/12), green-murray, kings-naz-reid, warriors-naz-reid, warriors-gafford, raptors-myles-turner.
+- 2026-12-03-kings-vendeurs : entrée rumeur LaVine retirée ; le radar masquait son démenti et affichait une hausse « pourrait → attendu » avec une info antérieure au démenti. La brève n'est pas modifiée.
+- Photos de mineurs : AJ Dybantsa, Franz Wagner et Jalen Green retirés du champ « joueurs » de 12 articles (textes inchangés), pour que ces photos ne s'y affichent plus. Correction partielle : voir ci-dessous.
+Retraits d'articles : aucun. Vidéos retirées : aucune.
+
+### Blocage
+- Ajouté à sujets_interdits : photos de joueurs prises avant leurs 18 ans (Peterson, Dybantsa, Wagner, Green).
+- Veille et publication non bloquées : ces photos viennent du programme automatique, pas du rédacteur ; bloquer la publication ne les retirerait pas.
+
+### URGENT, à signaler au chef de projet et à Frédéric
+La galerie automatique (photos/joueurs.json, scripts/phototheque.py) publie des photos de mineurs, dont deux de Darryn Peterson à 13 ans (« 7th grade », 23 février 2020). Je ne modifie ni ces fichiers ni le programme : elles restent en ligne (galerie des joueurs, portraits, crédits, et peut-être stats ou feuilles de match), sur l'artifact et sur GitHub Pages.
+À faire :
+1. Dans le programme, exclure ces fichiers (liste fermée), et toute photo prise avant les 18 ans (date de naissance Wikidata P569) ; écarter « AAU », « grade », « high school », « U16/U17 ».
+2. Vider les entrées concernées de photos/joueurs.json, puis republier ce fichier sur l'artifact.
+3. Vérifier les portraits sans date de jeunes joueurs (Koa Peat, Nate Ament, Isaiah Evans, Brayden Burries, Keaton Wagler, Jeremiah Fears, Stephon Castle, Derik Queen) : âge sur la photo non vérifié.
+4. Remettre ensuite les noms retirés dans data.json.
+
+### Avis sur le radar
+Favorable avec corrections demandées (index.html non modifié). Pas de cote ni de pari ; nommer les insiders et leur média est nécessaire (attribution) et ne pose pas de problème de vie privée.
+1. Phrase de transparence : « jamais confirmée avant l'annonce officielle » est ambiguë et le degré semble venir de l'insider. Proposition : « Tant que l'équipe n'a rien annoncé, ce sont des rumeurs, pas des faits. Chacune est attribuée à l'insider qui l'a rapportée. Le degré (pourrait, intéressé, attendu, officiel) est attribué par Claude, une IA, d'après la formulation de la source ; les textes sont rédigés par Claude à partir des sources citées. »
+2. Fiche d'un « Officiel » : ne pas l'intituler « Rumeur mercato » ni dire « jamais confirmée ».
+3. Média : afficher « relayé par Parlons Basket » au lieu de « non précisé (relayé par Parlons Basket) ».
+4. Historique trié par date d'ajout (ajouteLe) et non par date de l'info : trier par « date », sinon une évolution peut être fausse.
+5. Rumeur sans joueur (knicks-pivot) : carte sans nom.
+6. Rédacteur : dans « rumeur.joueurs », ne mettre que les joueurs qui iraient de la première équipe vers les suivantes.
+
+Lectures refusées : pages Wikimedia Commons (Jalen Green, AJ Dybantsa, catégorie Franz Wagner), introuvables par le service de lecture ; dates tirées des noms de fichiers et des métadonnées de la photothèque.
+Consignes du chef de projet appliquées : avis sur le radar, contrôle Rozier et Porzingis, verif/journal.md lu avant correction, pas de nouvelle recherche des faits prouvés. Aucune écartée.
