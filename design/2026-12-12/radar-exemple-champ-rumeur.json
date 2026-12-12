@@ -1,0 +1,225 @@
+{
+ "_lisez-moi": "Exemple de champ rumeur pour tester le radar : à fusionner dans les brèves correspondantes de data.json (par id). Une brève peut porter un objet ou un tableau de rumeurs. Les degrés sont ceux de ma lecture des textes, à confirmer par le rédacteur (P6).",
+ "rumeurs_par_id_de_breve": {
+  "2026-12-12-pelicans-nets-echange-officiel-jones-mathurin": [
+   {
+    "degre": "officiel",
+    "insider": "Shams Charania",
+    "media": "ESPN",
+    "equipes": [
+     "New Orleans Pelicans",
+     "Brooklyn Nets"
+    ],
+    "joueurs": [
+     "Trey Murphy III",
+     "Jordan Poole"
+    ],
+    "dossier": "murphy-poole"
+   },
+   {
+    "degre": "attendu",
+    "insider": "Shams Charania",
+    "media": "ESPN",
+    "equipes": [
+     "New Orleans Pelicans"
+    ],
+    "joueurs": [
+     "Herbert Jones",
+     "Bennedict Mathurin"
+    ],
+    "dossier": "jones-mathurin"
+   }
+  ],
+  "2026-12-12-raptors-davis-option-moins-chere-fischer": [
+   {
+    "degre": "attendu",
+    "insider": "Jake Fischer",
+    "media": "via Parlons Basket",
+    "equipes": [
+     "Washington Wizards",
+     "Portland Trail Blazers",
+     "Golden State Warriors",
+     "Toronto Raptors",
+     "Atlanta Hawks"
+    ],
+    "joueurs": [
+     "Anthony Davis"
+    ],
+    "dossier": "davis"
+   }
+  ],
+  "2026-12-11-mercato-espn-dirigeants-davis-herro-randle-powell": [
+   {
+    "degre": "pourrait",
+    "insider": "Tim MacMahon",
+    "media": "ESPN",
+    "equipes": [
+     "Milwaukee Bucks"
+    ],
+    "joueurs": [
+     "Tyler Herro"
+    ],
+    "dossier": "herro"
+   }
+  ],
+  "2026-12-11-pacers-marche-arriere-walker-sheppard-quenton-jackson": [
+   {
+    "degre": "pourrait",
+    "insider": "Shams Charania",
+    "media": "ESPN",
+    "equipes": [
+     "Indiana Pacers"
+    ],
+    "joueurs": [
+     "Jarace Walker",
+     "Ben Sheppard"
+    ],
+    "dossier": "walker"
+   }
+  ],
+  "2026-12-11-jazz-interet-jaquez-demin-tre-jones": [
+   {
+    "degre": "intéressé",
+    "insider": "Shreyas Laddha",
+    "media": "Salt Lake Tribune",
+    "equipes": [
+     "Milwaukee Bucks",
+     "Utah Jazz"
+    ],
+    "joueurs": [
+     "Jaime Jaquez Jr."
+    ],
+    "dossier": "jaquez"
+   }
+  ],
+  "2026-12-11-kings-interet-julius-randle-sabonis-nets": [
+   {
+    "degre": "intéressé",
+    "insider": "Michael Scotto",
+    "media": "HoopsHype",
+    "equipes": [
+     "Brooklyn Nets",
+     "Sacramento Kings"
+    ],
+    "joueurs": [
+     "Julius Randle"
+    ],
+    "dossier": "randle"
+   }
+  ],
+  "2026-12-11-nets-murphy-poole-pelicans-porter-echange": [
+   {
+    "degre": "attendu",
+    "insider": "Shams Charania",
+    "media": "ESPN",
+    "equipes": [
+     "New Orleans Pelicans",
+     "Brooklyn Nets"
+    ],
+    "joueurs": [
+     "Trey Murphy III",
+     "Jordan Poole"
+    ],
+    "dossier": "murphy-poole"
+   }
+  ],
+  "2026-12-11-knicks-mcbride-disponible-amick": [
+   {
+    "degre": "pourrait",
+    "insider": "Sam Amick",
+    "media": "The Athletic",
+    "equipes": [
+     "New York Knicks"
+    ],
+    "joueurs": [
+     "Miles McBride"
+    ],
+    "dossier": "mcbride"
+   }
+  ],
+  "2026-12-10-hornets-naz-reid-kings-interet-sabonis": [
+   {
+    "degre": "attendu",
+    "insider": "Sam Amick",
+    "media": "The Athletic",
+    "equipes": [
+     "Charlotte Hornets",
+     "Sacramento Kings",
+     "Golden State Warriors"
+    ],
+    "joueurs": [
+     "Naz Reid"
+    ],
+    "dossier": "reid"
+   }
+  ],
+  "2026-12-08-davis-wizards-aucune-prolongation-pretendants": [
+   {
+    "degre": "intéressé",
+    "insider": "Shams Charania",
+    "media": "ESPN",
+    "equipes": [
+     "Washington Wizards",
+     "Portland Trail Blazers",
+     "Golden State Warriors",
+     "Toronto Raptors",
+     "Atlanta Hawks"
+    ],
+    "joueurs": [
+     "Anthony Davis"
+    ],
+    "dossier": "davis"
+   }
+  ],
+  "2026-12-08-pelicans-zion-intouchable-murphy-jones-poole-offres": [
+   {
+    "degre": "pourrait",
+    "insider": "Shams Charania",
+    "media": "ESPN",
+    "equipes": [
+     "New Orleans Pelicans",
+     "Brooklyn Nets"
+    ],
+    "joueurs": [
+     "Trey Murphy III",
+     "Jordan Poole"
+    ],
+    "dossier": "murphy-poole"
+   }
+  ],
+  "2026-12-07-warriors-naz-reid-hornets": [
+   {
+    "degre": "intéressé",
+    "insider": "Evan Sidery",
+    "media": "Parlons Basket",
+    "equipes": [
+     "Charlotte Hornets",
+     "Sacramento Kings",
+     "Golden State Warriors"
+    ],
+    "joueurs": [
+     "Naz Reid"
+    ],
+    "dossier": "reid"
+   }
+  ],
+  "2026-12-06-davis-portland-pretendant": [
+   {
+    "degre": "pourrait",
+    "insider": "Evan Sidery",
+    "media": "Parlons Basket",
+    "equipes": [
+     "Washington Wizards",
+     "Portland Trail Blazers",
+     "Golden State Warriors",
+     "Toronto Raptors",
+     "Atlanta Hawks"
+    ],
+    "joueurs": [
+     "Anthony Davis"
+    ],
+    "dossier": "davis"
+   }
+  ]
+ }
+}

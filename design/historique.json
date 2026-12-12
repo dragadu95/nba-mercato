@@ -131,7 +131,7 @@
           "id": "p3-radar-lisible-et-liste",
           "titre": "Radar des rumeurs, variante C : radar lisible + liste (mélange A + B)",
           "statut": "retenue, à construire par Frédéric",
-          "retour": "Frédéric, 12 déc. : « J'aime bien ce design là, je veux le mettre en place ». Guide de construction et module de données fournis ; rien appliqué par la designer."
+          "retour": "Frédéric, 12 déc. : « J'aime bien ce design là, je veux le mettre en place » puis « Je veux qu'on le mette en place ». La designer ne modifie pas le site : patch prêt (radar-integration.patch, testé, git apply --check OK) à appliquer par Frédéric ou l'agent qui tient index.html ; données (champ rumeur) à ajouter côté rédacteur."
         }
       ]
     }

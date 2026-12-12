@@ -1,0 +1,320 @@
+diff --git a/index.html b/index.html
+index 53723f3..90f8dfc 100644
+--- a/index.html
++++ b/index.html
+@@ -16,7 +16,8 @@
+   --ink:light-dark(#111214,#f1f0ec);--mut:light-dark(#5d6066,#a0a3a9);--line:light-dark(#e2e0da,#2a2b30);
+   --o:#ff5a1f;--odeep:#c93c0a;--otxt:light-dark(#b93a0a,#ff7a45);--night:#0f1012;--blue:#1d3fbf;
+   --cond:"Barlow Condensed","Arial Narrow","Liberation Sans Narrow",sans-serif;
+-  --tabh:64px}
++  --tabh:64px;
++  --g1:light-dark(#6f7b8d,#98a3b3);--g2:light-dark(#2f8a9b,#4fb3c4);--g3:light-dark(#2f9a55,#46c273);--g4:light-dark(#0c9c3d,#1fe064)}
+ :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+ *{box-sizing:border-box;min-width:0}
+ html{scroll-padding-top:70px}
+@@ -529,6 +530,144 @@ a{color:inherit}
+ .tjump b{color:var(--otxt);margin-left:4px}
+ .tpk .pick{border-radius:18px}
+ 
++/* Radar des rumeurs */
++*{box-sizing:border-box;min-width:0}
++html{scroll-padding-top:70px}
++body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Manrope,Inter,system-ui,sans-serif;overflow-x:clip;padding-bottom:40px}
++button{font:inherit;color:inherit;cursor:pointer}
++a{color:inherit}
++*{animation:none!important;transition:none!important;scroll-behavior:auto!important}
++/* haut de page : compte à rebours */
++.rr-hero{background:var(--night);color:#f1f0ec;padding:18px 0 20px}
++.rr-hero h1{font:800 clamp(38px,11vw,54px)/.95 var(--cond);text-transform:uppercase}
++.rr-hero h1 span{color:var(--o)}
++.rr-hero .rr-sub{color:#b8bbc1;font-size:15px;margin-top:6px}
++.rr-cd{display:grid;grid-template-columns:1.25fr 1fr;gap:10px;margin-top:16px}
++.rr-cdb{background:#1a1b1f;border:1px solid #2a2b30;border-radius:16px;padding:12px 14px}
++.rr-cdb b{display:block;font:800 clamp(46px,14vw,64px)/.9 var(--cond);color:#fff}
++.rr-cdb b small{font-size:.38em;margin-left:6px;color:#ff7a45;letter-spacing:.04em;text-transform:uppercase}
++.rr-cdb span{display:block;font-size:13px;line-height:1.3;color:#c9cbcf;margin-top:6px}
++.rr-cdb.rr-s b{font-size:clamp(38px,11vw,50px)}
++.rr-truth{margin-top:14px;font-size:14px;line-height:1.4;color:#d9dadd;border-left:4px solid var(--o);padding-left:12px}
++.rr-truth b{color:#fff}
++/* légende des degrés */
++.rr-leg{margin:16px 0 4px;display:grid;grid-template-columns:1fr 1fr;gap:8px}
++.rr-lg{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px;display:grid;gap:4px}
++.rr-lg b{font:800 20px/1 var(--cond);text-transform:uppercase;display:flex;align-items:center;justify-content:space-between;gap:6px}
++.rr-lg span{font-size:13px;color:var(--mut);line-height:1.3}
++.rr-legt{font:800 22px/1 var(--cond);text-transform:uppercase;margin:20px 0 0}
++/* jauge à 4 crans */
++.rr-gauge{display:inline-block;vertical-align:middle;flex:none}
++.rr-gauge rect{stroke-width:1.6}
++.rr-d1{--dg:var(--g1)}
++.rr-d2{--dg:var(--g2)}
++.rr-d3{--dg:var(--g3)}
++.rr-d4{--dg:var(--g4)}
++/* filtres */
++.rr-filt{position:sticky;top:56px;z-index:15;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 0 8px}
++.rr-rowx{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:2px 16px}
++.rr-rowx+.rr-rowx{margin-top:8px}
++.rr-chip{flex:none;display:inline-flex;align-items:center;gap:8px;min-height:44px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);padding:0 14px;font-weight:800;font-size:14px;white-space:nowrap}
++.rr-chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
++.rr-chip.rr-tm{padding:0 14px 0 5px}
++.rr-chip .rr-cn{font-weight:700;opacity:.8}
++.rr-nb{font-size:13px;font-weight:700;color:var(--mut);margin:12px 0 2px}
++/* cartes */
++.rr-cards{display:grid;gap:12px;margin-top:10px}
++.rr-rc{margin:0;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--dg,var(--g1));border-radius:16px;overflow:hidden}
++.rr-rcb{display:grid;gap:8px;width:100%;text-align:left;border:0;background:none;padding:14px 14px 12px;min-height:44px}
++.rr-rt{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;font-size:13px;font-weight:800;color:var(--mut);text-transform:uppercase;letter-spacing:.03em}
++.rr-rt .rr-ar{color:var(--otxt);font-size:16px;font-weight:800}
++.rr-rt .rr-tt{display:inline-flex;align-items:center;gap:5px}
++.rr-rt .rr-nov{font-weight:700;text-transform:none;letter-spacing:0}
++.rr-rn{font:800 28px/1 var(--cond);text-transform:uppercase}
++.rr-rx{font-size:15px;line-height:1.45}
++.rr-rg{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
++.rr-dl{display:inline-flex;align-items:center;gap:6px;border:2px solid var(--dg);border-radius:999px;padding:3px 12px 3px 10px;font:800 15px/1.2 Manrope,sans-serif;text-transform:uppercase;letter-spacing:.03em}
++.rr-dl i{font-style:normal;font-weight:700;color:var(--mut);text-transform:none;letter-spacing:0}
++.rr-rh{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:12px;color:var(--mut);font-weight:700}
++.rr-st{display:inline-flex;align-items:center;gap:5px;border-radius:8px;background:var(--card2);padding:3px 8px;color:var(--ink)}
++.rr-st::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--dg)}
++.rr-rm{font-size:13px;color:var(--mut);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
++.rr-rm b{color:var(--ink)}
++.rr-empty{padding:28px 16px;text-align:center;border:2px dashed var(--line);border-radius:16px;color:var(--mut)}
++.rr-empty b{display:block;color:var(--ink);font-size:18px}
++/* fiche de la brève */
++.rr-rd{position:fixed;inset:0;z-index:40;background:var(--bg);overflow-y:auto;overscroll-behavior:contain}
++.rr-rd[hidden]{display:none}
++.rr-rdbar{position:sticky;top:0;z-index:2;background:var(--night);color:#f1f0ec;display:flex;align-items:center;gap:10px;padding:6px 12px}
++.rr-rdbar button{border:0;background:none;color:inherit;font-weight:700;min-height:44px;padding:0 6px}
++.rr-rdbody{max-width:680px;margin:0 auto;padding:18px 16px 90px}
++.rr-rdk{font-size:13px;font-weight:800;color:var(--otxt);text-transform:uppercase;letter-spacing:.05em}
++.rr-rdbody h2{font:800 clamp(30px,8vw,42px)/1 var(--cond);margin:8px 0 10px;text-wrap:balance}
++.rr-rdmeta{font-size:14px;color:var(--mut);font-weight:600}
++.rr-rdlead{font-size:18px;line-height:1.5;font-weight:700;border-left:4px solid var(--o);padding-left:12px;margin:14px 0 8px}
++.rr-rdbody h3{font:700 22px/1.1 var(--cond);margin:22px 0 6px;color:var(--otxt)}
++.rr-rdbody p.rr-t{font-size:17px;line-height:1.65;margin:0 0 12px}
++.rr-box{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--dg);border-radius:14px;padding:12px 14px;margin:14px 0;display:grid;gap:8px}
++.rr-tl{margin:6px 0 0;padding:0;list-style:none;display:grid;gap:8px}
++.rr-tl li{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;font-size:14px}
++.rr-tl li b{font-weight:800}
++.rr-rdsrc{margin-top:22px;border-top:1px solid var(--line);padding-top:12px}
++.rr-rdsrc li{margin:8px 0}
++.rr-orig{display:inline-flex;margin-top:12px;min-height:48px;align-items:center;padding:0 18px;border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:700}
++.rr-foot{font-size:13px;color:var(--mut);margin-top:22px;line-height:1.45}
++/* radar (variante B) */
++.rr-rad{position:relative;width:min(100%,420px);aspect-ratio:1;margin:14px auto 4px}
++.rr-rad svg.rr-bg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
++.rr-rad .rr-rl{position:absolute;left:50%;transform:translate(-50%,-50%);font:800 11px/1 Manrope,sans-serif;text-transform:uppercase;letter-spacing:.05em;background:var(--bg);color:var(--ink);padding:3px 7px;border-radius:999px;border:1px solid var(--line);white-space:nowrap;pointer-events:none}
++.rr-rad .rr-dot{position:absolute;width:44px;height:44px;margin:-22px 0 0 -22px;border:0;background:none;padding:0;display:grid;place-items:center}
++.rr-rad .rr-dot span{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font:800 14px/1 var(--cond);letter-spacing:.02em;border:4px solid var(--dg);box-shadow:0 0 0 2px var(--bg)}
++.rr-rad .rr-dot[aria-pressed=true] span{transform:scale(1.2);box-shadow:0 0 0 2px var(--bg),0 0 0 5px var(--o)}
++.rr-rad .rr-dot.rr-off{opacity:.22}
++.rr-rad .rr-gh{position:absolute;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;border:2px dashed var(--dg);background:var(--bg)}
++.rr-radn{text-align:center;font-size:13px;color:var(--mut);margin:0 0 6px}
++.rr-prev{margin-top:10px}
++.rr-sg{white-space:nowrap}
++/* variante C : radar lisible */
++.rr-mv{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:2px 16px 6px;scroll-snap-type:x proximity}
++.rr-mvc{flex:none;scroll-snap-align:start;width:min(78vw,280px);text-align:left;border:1px solid var(--line);border-left:6px solid var(--dg);background:var(--card);border-radius:14px;padding:10px 12px;display:grid;gap:4px;min-height:44px}
++.rr-mvc b{font:800 21px/1 var(--cond);text-transform:uppercase}
++.rr-mvc .rr-mm{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:13px;font-weight:800}
++.rr-mvc .rr-mm .rr-st{font-size:12px}
++.rr-mvc small{color:var(--mut);font-size:12px}
++.rr-seg{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:6px}
++.rr-sg4{border:1.5px solid var(--line);background:var(--card);border-radius:14px;min-height:64px;padding:8px 4px 6px;display:grid;justify-items:center;align-content:center;gap:3px;font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.02em}
++.rr-sg4 b{font:800 24px/1 var(--cond)}
++.rr-sg4{font-size:11px;padding:8px 2px 6px}
++.rr-sg4[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
++.rr-sg4[aria-pressed=true] .rr-gauge rect{stroke:currentColor}
++.rr-radc{position:relative;width:100%;max-width:460px;aspect-ratio:1;margin:8px auto 0}
++.rr-radc svg.rr-bg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
++.rr-radc .rr-bn{position:absolute;left:50%;transform:translate(-50%,-50%);font:800 10px/1 Manrope,sans-serif;letter-spacing:.09em;text-transform:uppercase;color:var(--dg);border:0;background:none;padding:0 10px;min-height:44px;display:grid;align-items:center}
++.rr-radc .rr-dot{position:absolute;width:44px;height:44px;margin:-22px 0 0 -22px;border:0;background:none;padding:0;display:grid;place-items:center}
++.rr-radc .rr-dot span{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--card);border:4px solid var(--dg);box-shadow:0 0 0 2px var(--bg)}
++.rr-radc .rr-dot[aria-pressed=true] span{box-shadow:0 0 0 2px var(--bg),0 0 0 5px var(--o)}
++.rr-radc .rr-dot.rr-off{opacity:.2}
++.rr-radc .rr-dot.rr-pulse span{animation:rrpl 2.4s ease-out infinite}
++0%{box-shadow:0 0 0 2px var(--bg),0 0 0 0 color-mix(in srgb,var(--dg) 70%,transparent)}
++80%,100%{box-shadow:0 0 0 2px var(--bg),0 0 0 12px transparent}
++.rr-radc .rr-lb{position:absolute;transform:translate(-50%,-50%);font:800 12.5px/1 Manrope,sans-serif;background:var(--bg);color:var(--ink);padding:4px 7px;border-radius:8px;border:1px solid var(--line);white-space:nowrap;pointer-events:none}
++.rr-radc .rr-lb.rr-off{opacity:.25}
++.rr-radc .rr-gh{position:absolute;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;border:2px solid var(--dg);background:var(--bg)}
++.rr-hint{font-size:13px;color:var(--mut);text-align:center;margin:4px 0 0}
++.rr-tg{display:flex;gap:6px;margin:14px 0 2px}
++.rr-tg button{flex:1;min-height:44px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);font-weight:800;font-size:14px}
++.rr-tg button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
++.rr-gh3{display:flex;align-items:center;gap:10px;font:800 22px/1 var(--cond);text-transform:uppercase;margin:18px 0 0}
++.rr-gh3 i{font-style:normal;font-size:14px;color:var(--mut);font-family:Manrope,sans-serif;font-weight:700;text-transform:none}
++.rr-filt{position:static;border-bottom:0}
++0%{box-shadow:0 0 0 2px var(--bg),0 0 0 0 color-mix(in srgb,var(--dg) 70%,transparent)}
++80%,100%{box-shadow:0 0 0 2px var(--bg),0 0 0 12px transparent}
++.rr-dot.rr-pulse span{animation:none!important}
++.rr-wrap{max-width:720px;margin:0 auto;padding:0 16px}
++.rr-ban{display:flex;align-items:center;gap:12px;width:100%;min-height:56px;text-align:left;border:1px solid var(--line);border-left:6px solid var(--g3);background:var(--card);border-radius:14px;padding:10px 14px;margin:12px 0 0}
++.rr-ban b{display:block;font:800 22px/1 var(--cond);text-transform:uppercase}
++.rr-ban small{display:block;font-size:13px;color:var(--mut);margin-top:3px}
++.rr-ban .rr-go{margin-left:auto;font-weight:800;color:var(--otxt);white-space:nowrap}
++.rr-st::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--dg)}
++@keyframes rrpl{0%{box-shadow:0 0 0 2px var(--bg),0 0 0 0 color-mix(in srgb,var(--dg) 70%,transparent)}80%,100%{box-shadow:0 0 0 2px var(--bg),0 0 0 12px transparent}}
++@media (prefers-reduced-motion:reduce){.rr-dot.rr-pulse span{animation:none!important}}
+ </style>
+ </head>
+ <body>
+@@ -536,6 +675,7 @@ a{color:inherit}
+ 
+ <div id="vHome" class="view">
+   <section class="stw" aria-label="La nuit en stories"><div class="wrap" id="stw"></div></section>
++  <div class="wrap"><button class="rr-ban" id="rrBan" type="button" data-go="radar" hidden><span><b>Radar des rumeurs</b><small id="rrBanT"></small></span><span class="rr-go">Voir →</span></button></div>
+   <section class="night" aria-labelledby="nH"><div class="wrap">
+     <div class="sec-h"><h2 id="nH">La nuit <span>en résultats</span></h2><button class="all" data-go="stats" type="button">Classement →</button></div>
+     <div class="hs" id="games"></div>
+@@ -565,6 +705,7 @@ a{color:inherit}
+ 
+ <div id="vTeam" class="view" hidden><div class="wrap" id="tC"></div></div>
+ 
++<div id="vRadar" class="view" hidden></div>
+ <div id="vPlayer" class="view" hidden><div class="wrap" id="jC"></div></div>
+ 
+ <div id="vSearch" class="view" hidden><div class="wrap">
+@@ -868,11 +1009,11 @@ document.addEventListener("click",e=>{
+   const v=e.target.closest("[data-stvid]");if(v&&!$("sv").hidden){e.stopPropagation();const i=+v.dataset.stvid;stClose(1);go("home");setTimeout(()=>play(i),50);return}},true);
+ 
+ /* navigation */
+-const VIEWS={home:"vHome",videos:"vVideos",list:"vList",stats:"vStats",search:"vSearch",team:"vTeam",player:"vPlayer"};
++const VIEWS={home:"vHome",videos:"vVideos",list:"vList",stats:"vStats",search:"vSearch",team:"vTeam",player:"vPlayer",radar:"vRadar"};
+ function go(v,c){view=v;if(v=="list"&&c)cat=c;if(v=="team"&&c){if(c!=curTeam)teamAll=false;curTeam=c;teamPick=false}
+   Object.values(VIEWS).forEach(id=>$(id).hidden=true);$(VIEWS[v]).hidden=false;
+   document.querySelectorAll(".tab").forEach(t=>{if(t.dataset.go==v)t.setAttribute("aria-current","page");else t.removeAttribute("aria-current")});
+-  if(v=="list")list();if(v=="videos")vlist();if(v=="stats")stats();if(v=="search")search();if(v=="team")teamPage();if(v=="player")playerPage();scrollTo(0,0)}
++  if(v=="list")list();if(v=="videos")vlist();if(v=="stats")stats();if(v=="search")search();if(v=="team")teamPage();if(v=="player")playerPage();if(v=="radar")radarPage();scrollTo(0,0)}
+ document.addEventListener("click",e=>{
+   if(e.target.closest("a"))return;
+   const fmb=e.target.closest("[data-fm]");if(fmb){openFm(fmb.dataset.fm);return}
+@@ -1042,7 +1183,7 @@ function apply(j,keep){J=j||{};mergeStats();
+   const now=new Date();
+   $("ed").innerHTML=`<b>${esc(now.toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long"}).replace(/^./,c=>c.toUpperCase()))}</b>${esc(J.quand?"Mis à jour "+J.quand:"")}`;
+   $("vN").textContent=vids.length||"";
+-  renderGames();home();
++  renderGames();home();if(window.radarRefresh)radarRefresh();
+   if(view=="list")list();if(view=="videos")vlist();if(view=="stats")stats();if(view=="search")search();if(view=="team")teamPage();if(view=="player")playerPage();
+ }
+ async function loadPT(){try{const r=await fetch("photos/joueurs.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)return;const j=await r.json();if(j&&j.joueurs&&typeof j.joueurs=="object"){PT=j.joueurs;SAL=j.salles&&j.salles.equipes&&typeof j.salles.equipes=="object"?j.salles.equipes:{};if(items.length){renderGames();home();if(view=="team")teamPage();if(view=="list")list();if(view=="stats")stats();if(view=="player")playerPage();if(view=="search")search()}}}catch(e){}}
+@@ -1053,6 +1194,121 @@ async function load(){
+ }
+ load();
+ setInterval(()=>{if(!document.hidden&&$("rd").hidden)load()},10*60*1000);
++/* Radar des rumeurs : écran et données (voir design/2026-12-12/handoff-radar.md) */
++/* Radar des rumeurs (variante C de la maquette 2026-12-12). Utilise les données du site : items (data.json),
++   COL, AB, esc, shortT, ecu. Chaque brève de rumeur porte un champ rumeur = {degre, insider, media, equipes, joueurs, dossier}. */
++(function(){
++const q=id=>document.getElementById(id);
++const LV={"pourrait":{n:1,l:"Pourrait",d:"Hypothèse"},"intéressé":{n:2,l:"Intéressé",d:"Intérêt rapporté"},"attendu":{n:3,l:"Attendu",d:"Présenté comme probable par un insider"},"officiel":{n:4,l:"Officiel",d:"Annoncé par l'équipe"}};
++const ORDER=["pourrait","intéressé","attendu","officiel"];
++const BAND={"pourrait":[40,50,45],"intéressé":[26,40,33],"attendu":[9.5,26,18.5],"officiel":[0,9.5,0]};
++let DATA=[],fd="all",ft="all",sel=null,sort="deg",open=false;
++/* --- données : brèves de rumeur -> cartes --- */
++function build(articles,max){const g={};
++  /* une brève peut porter une rumeur (objet) ou plusieurs (tableau) */
++  for(const a of articles){for(const r of [].concat((a&&a.rumeur)||[])){if(!r||!LV[r.degre])continue;const k=r.dossier||a.id;(g[k]=g[k]||[]).push({a:a,r:r})}}
++  const L=Object.entries(g).map(([k,P])=>{P.sort((x,y)=>String(x.a.ajouteLe||x.a.date).localeCompare(String(y.a.ajouteLe||y.a.date)));
++    const B=P.map(p=>p.a),d=B[B.length-1],r=P[P.length-1].r,eq=r.equipes||[],h=[];
++    P.forEach(p=>{const dg=p.r.degre;if(!h.length||h[h.length-1].degre!==dg)h.push({d:p.a.date,degre:dg,note:p.a.resume||""})});
++    return {id:k,aid:d.id,joueurs:r.joueurs||[],origine:eq[0]||"",visees:eq.slice(1),insider:r.insider||"Source non précisée",media:r.media||d.source||"",
++      degre:r.degre,texte:d.resume||d.titre,histo:h.length>1?h:[],maj:String(d.ajouteLe||d.date),
++      a:{titre:d.titre,source:d.source,url:d.url,date:d.date,resume:d.resume||"",quoi:(d.fiche&&d.fiche.quoi)||"",contexte:(d.fiche&&d.fiche.contexte)||"",sources:(d.fiche&&d.fiche.sources)||[]}}});
++  L.sort((x,y)=>y.maj.localeCompare(x.maj));const K=L.slice(0,max||12);angles(K);return K}
++function angles(L){const W=358,pts=[],cand=[];for(let a=70;a<=290;a+=5)cand.push(a);
++  const xy=(dg,an)=>{const r=BAND[dg][2]/100*W,t=an*Math.PI/180;return [W/2+r*Math.sin(t),W/2-r*Math.cos(t)]};
++  const et=r=>[...new Set([r.degre,...r.histo.map(h=>h.degre)])];
++  [...L].sort((a,b)=>et(b).length-et(a).length).forEach(r=>{let best=cand[0],bs=-1;
++    for(const a of cand){let m=1e9;for(const d of et(r)){const p=xy(d,a);for(const o of pts)m=Math.min(m,Math.hypot(p[0]-o[0],p[1]-o[1]))}if(m>bs){bs=m;best=a}}
++    r.ang=best;et(r).forEach(d=>pts.push(xy(d,best)))})}
++const parse=s=>new Date(s.length==10?s+"T12:00:00+01:00":(/(Z|[+-]\d\d:\d\d)$/.test(s)?s:s+"+01:00"));
++const rel=s=>{const m=Math.round((Date.now()-parse(s).getTime())/60000);if(m<1)return"à l'instant";if(m<60)return`il y a ${m} min`;const h=Math.round(m/60);if(h<24)return`il y a ${h} h`;return`il y a ${Math.round(h/24)} j`};
++const fmtD=d=>new Date(d+"T12:00:00+01:00").toLocaleDateString("fr-FR",{day:"numeric",month:"short",timeZone:"Europe/Paris"}).replace(".","");
++const jours=(y,mo,d)=>{const t=new Date().toLocaleDateString("sv-SE",{timeZone:"Europe/Paris"}).split("-").map(Number);return Math.round((Date.UTC(y,mo-1,d)-Date.UTC(t[0],t[1]-1,t[2]))/864e5)};
++const names=r=>r.joueurs.join(" · ");
++const lastN=r=>{const n=(r.joueurs[0]||"").replace(/\s+(Jr\.|Sr\.|II|III|IV)$/,"").split(" ");return n[n.length-1]+(r.joueurs.length>1?" +"+(r.joueurs.length-1):"")};
++function gauge(deg,w){const n=LV[deg].n,H=[9,14,19,25],s=w||46,k=s/46;let o=`<svg class="rr-gauge rr-d${n}" width="${s}" height="${Math.round(27*k)}" viewBox="0 0 46 27" aria-hidden="true">`;
++  for(let i=0;i<4;i++)o+=`<rect x="${1+i*11.5}" y="${26-H[i]}" width="8.5" height="${H[i]-0.5}" rx="2.2" ${i<n?'fill="var(--dg)" stroke="var(--dg)"':'fill="none" stroke="var(--mut)" stroke-dasharray="2.5 2"'}/>`;return o+"</svg>"}
++function teamLine(r){let h=`<span class="rr-tt">${ecu(r.origine,24)}${esc(shortT(r.origine))}</span>`;
++  h+=r.visees.length?`<span class="rr-ar" aria-label="vers">→</span>`+r.visees.map(t=>`<span class="rr-tt">${ecu(t,24)}${esc(shortT(t))}</span>`).join(""):`<span class="rr-ar" aria-hidden="true">→</span><span class="rr-nov">destination non citée</span>`;return h}
++function histo(r){if(r.histo.length<2)return"";return `<span class="rr-rh"><span>Évolution :</span>`+r.histo.map((s,i)=>`<span class="rr-sg">${i?'<span aria-hidden="true">→ </span>':""}<span class="rr-st rr-d${LV[s.degre].n}">${esc(fmtD(s.d))} · ${esc(s.degre)}</span></span>`).join("")+`</span>`}
++function card(r){const L=LV[r.degre];
++  return `<article class="rr-rc rr-d${L.n}"><button class="rr-rcb" type="button" data-rr-open="${esc(r.id)}" aria-label="Ouvrir la brève : ${esc(names(r))}, ${L.l}, ${L.n} sur 4"><span class="rr-rt">${teamLine(r)}</span><span class="rr-rn">${esc(names(r))}</span><span class="rr-rx">${esc(r.texte)}</span><span class="rr-rg">${gauge(r.degre)}<span class="rr-dl">${L.l}<i>${L.n}/4</i></span></span>${histo(r)}<span class="rr-rm"><span><b>${esc(r.insider)}</b> · ${esc(r.media)}</span><span>${esc(rel(r.maj))}</span></span></button></article>`}
++const match=r=>(fd=="all"||r.degre==fd)&&(ft=="all"||r.origine==ft||r.visees.includes(ft));
++function teamsList(){const m={};DATA.forEach(r=>[r.origine,...r.visees].forEach(t=>{if(t)m[t]=(m[t]||0)+1}));return Object.keys(m).sort((a,b)=>m[b]-m[a]||a.localeCompare(b)).map(t=>[t,m[t]])}
++/* --- écran --- */
++function shell(){q("vRadar").innerHTML=`<section class="rr-hero"><div class="rr-wrap"><h1>Radar des <span>rumeurs</span></h1><p class="rr-sub">Qui pourrait bouger avant la date limite, et avec quel degré de certitude.</p>
++  <div class="rr-cd"><div class="rr-cdb" id="rrA"></div><div class="rr-cdb rr-s" id="rrB"></div></div>
++  <p class="rr-truth"><b>Des rumeurs, pas des faits.</b> Chaque info est attribuée à son insider et jamais confirmée avant l'annonce officielle. Textes rédigés par Claude, une IA, à partir des sources citées.</p></div></section>
++  <div class="rr-wrap" id="rrMain"></div>`;
++  const a=jours(2027,2,11),b=jours(2026,12,15);
++  q("rrA").innerHTML=a>0?`<b>${a}<small>jours</small></b><span>avant la date limite des échanges, le 11 février 2027</span>`:`<b>0<small>jour</small></b><span>La date limite des échanges (11 février 2027) est passée.</span>`;
++  q("rrB").innerHTML=b>0?`<b>${b}<small>jours</small></b><span>avant le 15 décembre : joueurs signés l'été dernier échangeables dès cette date</span>`:`<b>Ouvert</b><span>Les joueurs signés l'été dernier sont échangeables depuis le 15 décembre</span>`}
++function body(){const M=q("rrMain");if(!DATA.length){M.innerHTML=`<p class="rr-empty"><b>Pas de rumeur classée pour le moment.</b>Le radar se remplit dès que les rumeurs mercato reçoivent leur degré de certitude.</p>`;return}
++  const mv=DATA.filter(r=>r.histo.length>1);
++  M.innerHTML=(mv.length?`<h2 class="rr-legt">Ce qui a bougé</h2><div class="rr-mv">${mv.map(r=>{const p=r.histo[r.histo.length-2],c=LV[r.degre];return `<button class="rr-mvc rr-d${c.n}" type="button" data-rr-open="${esc(r.id)}" aria-label="Ouvrir : ${esc(names(r))}, de ${esc(p.degre)} à ${esc(r.degre)}"><b>${esc(names(r))}</b><span class="rr-mm"><span class="rr-st rr-d${LV[p.degre].n}">${esc(p.degre)}</span><span aria-hidden="true">→</span><span class="rr-st rr-d${c.n}">${esc(r.degre)}</span></span><small>${esc(r.insider)} · ${esc(rel(r.maj))}</small></button>`}).join("")}</div>`:"")+
++  `<div class="rr-filt"><div class="rr-seg" id="rrFd" role="group" aria-label="Filtrer par degré"></div><div class="rr-rowx" id="rrFt" role="group" aria-label="Filtrer par équipe" style="margin-top:8px"></div></div>
++  <h2 class="rr-legt">Le radar</h2><p class="rr-hint">Plus un joueur est près du centre, plus l'info est ferme. Les flèches montrent le chemin parcouru.</p>
++  <div class="rr-radc" id="rrRad" role="group" aria-label="Radar : chaque rond est une rumeur, placée selon son degré"></div><div class="rr-prev" id="rrPrev" aria-live="polite"></div>
++  <h2 class="rr-legt">Le détail</h2><div class="rr-tg" role="group" aria-label="Trier la liste"><button type="button" data-rr-sort="deg" aria-pressed="${sort=="deg"}">Par degré</button><button type="button" data-rr-sort="rec" aria-pressed="${sort=="rec"}">Plus récentes</button></div>
++  <div class="rr-cards" id="rrCards"></div><p class="rr-foot">Le radar ne montre ni cote ni pari. Un degré peut monter ou baisser : la carte garde alors son historique.</p>`;
++  if(!sel||!DATA.some(r=>r.id==sel))sel=DATA[0].id;render()}
++function filters(){q("rrFd").innerHTML=`<button class="rr-sg4" type="button" data-rr-d="all" aria-pressed="${fd=="all"}"><b>${DATA.length}</b>Tout</button>`+ORDER.slice().reverse().map(d=>{const n=DATA.filter(r=>r.degre==d).length;return `<button class="rr-sg4 rr-d${LV[d].n}" type="button" data-rr-d="${d}" aria-pressed="${fd==d}">${gauge(d,32)}<b>${n}</b>${LV[d].l}</button>`}).join("");
++  q("rrFt").innerHTML=`<button class="rr-chip" type="button" data-rr-t="all" aria-pressed="${ft=="all"}">Toutes les équipes</button>`+teamsList().map(([t,n])=>`<button class="rr-chip rr-tm" type="button" data-rr-t="${esc(t)}" aria-pressed="${ft==t}">${ecu(t,26)}${esc(shortT(t))}<span class="rr-cn">${n}</span></button>`).join("")}
++const posC=(deg,ang)=>{const r=BAND[deg][2],a=ang*Math.PI/180;return [50+r*Math.sin(a),50-r*Math.cos(a)]};
++function radar(){const el=q("rrRad");if(!el)return;const W=el.clientWidth||358,H=W;
++  const col={"pourrait":"var(--g1)","intéressé":"var(--g2)","attendu":"var(--g3)","officiel":"var(--g4)"};
++  let h=`<svg class="rr-bg" viewBox="0 0 100 100" aria-hidden="true"><defs><marker id="rrar" viewBox="0 0 6 6" refX="4.6" refY="3" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0 6 3 0 6z" fill="var(--ink)"/></marker></defs>`;
++  [["pourrait",50,12],["intéressé",40,16],["attendu",26,20],["officiel",9.5,30]].forEach(([d,r,o])=>{h+=`<circle cx="50" cy="50" r="${r}" fill="color-mix(in srgb,${col[d]} ${o}%,var(--bg))" stroke="${col[d]}" stroke-width=".45"/>`});
++  DATA.forEach(r=>{if(r.histo.length<2)return;const pts=r.histo.map(s=>posC(s.degre,r.ang));h+=`<path d="M${pts.map(p=>p[0].toFixed(2)+" "+p[1].toFixed(2)).join(" L")}" fill="none" stroke="var(--ink)" stroke-width=".55" stroke-dasharray="1.2 1.2" opacity="${match(r)?.8:.15}" marker-end="url(#rrar)"/>`});
++  h+="</svg>";
++  ORDER.slice(0,3).forEach(d=>{h+=`<button class="rr-bn rr-d${LV[d].n}" type="button" data-rr-d="${d}" style="top:${50-(BAND[d][1]-2)}%" aria-label="Filtrer : ${LV[d].l}">${LV[d].l}</button>`});
++  const dots=[];
++  DATA.forEach(r=>{r.histo.slice(0,-1).forEach(s=>{if(s.degre==r.degre)return;const [x,y]=posC(s.degre,r.ang);h+=`<span class="rr-gh rr-d${LV[s.degre].n}" style="left:${x}%;top:${y}%;opacity:${match(r)?1:.2}"></span>`});
++    const [x,y]=posC(r.degre,r.ang);dots.push({r,x:x/100*W,y:y/100*H});
++    h+=`<button class="rr-dot rr-d${LV[r.degre].n}${match(r)?"":" rr-off"}${r.degre=="officiel"?" rr-pulse":""}" type="button" data-rr-sel="${esc(r.id)}" aria-pressed="${r.id==sel}" aria-label="${esc(names(r))}, ${LV[r.degre].l}, ${LV[r.degre].n} sur 4" style="left:${x}%;top:${y}%"><span>${ecu(r.origine,24)}</span></button>`});
++  const boxes=[],circ=dots.map(d=>[d.x,d.y,25]);
++  ORDER.slice(0,3).forEach(d=>{const w=LV[d].l.length*7+22,y=(50-(BAND[d][1]-2))/100*H;boxes.push([W/2-w/2,y-12,w,24])});
++  const ov=(a,b)=>!(a[0]+a[2]<b[0]||b[0]+b[2]<a[0]||a[1]+a[3]<b[1]||b[1]+b[3]<a[1]);
++  dots.slice().sort((a,b)=>a.r.degre=="officiel"?-1:0).forEach(d=>{const t=lastN(d.r),w=t.length*7.4+18,hh=22;
++    const c=[[d.x,d.y+32],[d.x,d.y-32],[d.x+27+w/2,d.y],[d.x-27-w/2,d.y],[d.x+w/2+8,d.y+30],[d.x-w/2-8,d.y+30],[d.x+w/2+8,d.y-30],[d.x-w/2-8,d.y-30]];let best=null,bs=1e9;
++    c.forEach(([cx,cy])=>{const b=[cx-w/2,cy-hh/2,w,hh];let s=0;if(b[0]<-6||b[0]+w>W+6||b[1]<0||b[1]+hh>H)s+=100;
++      boxes.forEach(o=>{if(ov(b,o))s+=10});circ.forEach(([x,y,r],i)=>{if(i!=dots.indexOf(d)&&!(b[0]+w<x-r||x+r<b[0]||b[1]+hh<y-r||y+r<b[1]))s+=10});if(s<bs){bs=s;best=[cx,cy,b]}});
++    boxes.push(best[2]);h+=`<span class="rr-lb${match(d.r)?"":" rr-off"}" style="left:${best[0]}px;top:${best[1]}px">${esc(t)}</span>`});
++  el.innerHTML=h;const r=DATA.find(x=>x.id==sel);q("rrPrev").innerHTML=r&&match(r)?card(r):`<p class="rr-empty">Touche un rond pour voir sa rumeur.</p>`}
++function list(){const L=DATA.filter(match),C=q("rrCards");
++  if(!L.length){C.innerHTML=`<p class="rr-empty"><b>Aucune rumeur pour ce filtre.</b>Essaie un autre degré ou une autre équipe.</p>`;return}
++  C.innerHTML=sort=="rec"?L.map(card).join(""):ORDER.slice().reverse().map(d=>{const G=L.filter(r=>r.degre==d);return G.length?`<h3 class="rr-gh3 rr-d${LV[d].n}">${gauge(d,34)}${LV[d].l}<i>${LV[d].d} · ${G.length}</i></h3>`+G.map(card).join(""):""}).join("")}
++function render(){filters();list();radar()}
++/* --- fiche de la brève (avec encadré rumeur) --- */
++function ensureOv(){if(q("rrOv"))return;const d=document.createElement("div");d.id="rrOv";d.className="rr-rd";d.hidden=true;d.setAttribute("role","dialog");d.setAttribute("aria-modal","true");d.setAttribute("aria-labelledby","rrT");
++  d.innerHTML=`<div class="rr-rdbar"><button id="rrX" type="button">← Retour au radar</button></div><article class="rr-rdbody" id="rrC"></article>`;document.body.appendChild(d)}
++function fiche(id){const r=DATA.find(x=>x.id==id);if(!r)return;ensureOv();const L=LV[r.degre],a=r.a;
++  const tl=r.histo.length?`<h3>Évolution du degré</h3><ul class="rr-tl">${r.histo.map(s=>`<li class="rr-d${LV[s.degre].n}"><span class="rr-st">${esc(fmtD(s.d))} · <b>${esc(s.degre)}</b></span><span>${esc(s.note)}</span></li>`).join("")}</ul>`:"";
++  q("rrC").innerHTML=`<p class="rr-rdk">Rumeur mercato · ${esc(L.l)}</p><h2 id="rrT" tabindex="-1">${esc(a.titre)}</h2><p class="rr-rdmeta">${esc(a.source)} · ${esc(new Date(a.date+"T12:00:00+01:00").toLocaleDateString("fr-FR",{day:"numeric",month:"long",timeZone:"Europe/Paris"}))}</p>
++  <div class="rr-box rr-d${L.n}"><div class="rr-rt">${teamLine(r)}</div><div class="rr-rg">${gauge(r.degre,56)}<span class="rr-dl">${L.l}<i>${L.n}/4 · ${esc(L.d)}</i></span></div><p class="rr-rdmeta">Rapporté par <b>${esc(r.insider)}</b> (${esc(r.media)}) · ${esc(rel(r.maj))}</p>${tl}</div>
++  <p class="rr-rdlead">${esc(a.resume)}</p>${(a.quoi||"").split("\n").filter(Boolean).map(p=>`<p class="rr-t">${esc(p)}</p>`).join("")}${a.contexte?`<h3>Contexte</h3><p class="rr-t">${esc(a.contexte)}</p>`:""}
++  <div class="rr-rdsrc"><h3>Sources</h3><ul>${(a.sources||[]).map(s=>`<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.nom)}</a></li>`).join("")}</ul><a class="rr-orig" href="${esc(a.url)}" target="_blank" rel="noopener">Lire l'article d'origine →</a></div>
++  <p class="rr-foot">Rumeur attribuée, jamais confirmée avant l'annonce officielle. Texte rédigé par Claude, une IA, à partir des sources citées.</p>`;
++  q("rrOv").hidden=false;q("rrOv").scrollTop=0;document.body.style.overflow="hidden";q("rrT").focus({preventScroll:true});try{history.pushState({rr:1},"")}catch(e){}}
++function hide(){const o=q("rrOv");if(o&&!o.hidden){o.hidden=true;document.body.style.overflow=""}}
++document.addEventListener("click",e=>{const v=q("vRadar");
++  if(e.target.closest("#rrX")){hide();return}
++  if(!v||v.hidden)return;
++  const d=e.target.closest("[data-rr-d]");if(d){fd=d.dataset.rrD;render();return}
++  const t=e.target.closest("[data-rr-t]");if(t){ft=t.dataset.rrT;render();return}
++  const s=e.target.closest("[data-rr-sel]");if(s){sel=s.dataset.rrSel;radar();return}
++  const o=e.target.closest("[data-rr-open]");if(o){fiche(o.dataset.rrOpen);return}
++  const so=e.target.closest("[data-rr-sort]");if(so){sort=so.dataset.rrSort;document.querySelectorAll("[data-rr-sort]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.rrSort==sort));list()}});
++addEventListener("popstate",hide);
++document.addEventListener("keydown",e=>{if(e.key=="Escape")hide()});
++let rz;addEventListener("resize",()=>{clearTimeout(rz);rz=setTimeout(()=>{if(q("vRadar")&&!q("vRadar").hidden&&q("rrRad"))radar()},120)});
++/* points d'entrée appelés par le site */
++window.radarRefresh=function(){DATA=build(typeof items!="undefined"?items:[],12);
++  const b=q("rrBan");if(b){b.hidden=!DATA.length;if(DATA.length){const n=DATA.filter(r=>r.degre=="attendu"||r.degre=="officiel").length;q("rrBanT").textContent=`${DATA.length} rumeurs suivies, dont ${n} attendue${n>1?"s":""} ou officielle${n>1?"s":""} · ${jours(2027,2,11)} jours avant la date limite`}}
++  if(q("vRadar")&&!q("vRadar").hidden)window.radarPage()};
++window.radarPage=function(){shell();body()};
++if(typeof items!="undefined"&&items.length)window.radarRefresh();
++})();
+ }
+ </script>
+ <script>try{if("serviceWorker" in navigator&&location.protocol==="https:"&&!/claude|anthropic|usercontent/.test(location.hostname))addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))}catch(e){}</script>

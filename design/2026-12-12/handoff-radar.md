@@ -2,6 +2,12 @@
 
 Frédéric a choisi la variante C le 12 décembre 2026. Je ne modifie pas le site : voici tout ce qu'il faut pour le construire. Maquette de référence : `2026-12-12-p3-radar-lisible-et-liste.html` (HTML autonome : son CSS et son JS se copient presque tels quels). Module de données prêt à l'emploi : `radar-module.js`.
 
+## 0. Prêt à appliquer : `radar-integration.patch`
+Patch complet de `index.html` (écran Radar, bannière d'entrée sur l'accueil, CSS préfixé `rr-`, code dans le bloc principal du script). Testé sur une copie avec des rumeurs d'exemple (`radar-exemple-champ-rumeur.json`) : bannière visible, écran, filtres, fiche, aller-retour, 390 px clair et sombre, aucune erreur, aucune cible sous 44 px. Vérifié avec `git apply --check` : s'applique proprement sur l'index.html actuel (rien n'a été appliqué).
+Pour l'appliquer (Frédéric, ou l'agent qui tient index.html) : `git apply design/2026-12-12/radar-integration.patch`, puis relire le diff, tester, publier.
+Sans champ `rumeur` dans data.json, la bannière reste cachée et l'écran affiche « Pas de rumeur classée pour le moment » : l'appliquer avant les données ne casse rien.
+**Constat des tests : une brève peut contenir plusieurs rumeurs** (ex. la brève du 12 déc. annonce l'échange officiel et la rumeur Jones/Mathurin). Le patch accepte donc `rumeur` en objet OU en tableau ; le rédacteur doit pouvoir écrire un tableau.
+
 ## 1. Les données (à faire en premier)
 Ajouter à la tâche du rédacteur (avec P6) un champ par brève de rumeur :
 
