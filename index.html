@@ -9,7 +9,7 @@
 <style>
 /* NBA MERCATO · « La nuit en un coup d'œil » (proposition 2 du designer, retenue par Frédéric le 5 décembre 2026)
    Accueil d'appli de sport : résultats et résumés en haut, une avec son chiffre clé, briefing, grands formats,
-   étagères par rubrique ; barre d'onglets en bas (Accueil, Vidéos, Le fil, Équipe, Stats, Chercher).
+   étagères par rubrique ; barre d'onglets en bas (Accueil, Vidéos, Radar, Le fil, Équipe, Stats, Chercher).
    Ajouts validés par Frédéric le 6 décembre 2026 : stories « La nuit en 30 secondes » (proposition 3) et onglet Équipe (proposition 4). */
 :root{color-scheme:light dark;
   --bg:light-dark(#f4f3ef,#0c0d0f);--card:light-dark(#fff,#16171a);--card2:light-dark(#ecebe6,#1e1f23);
@@ -512,6 +512,10 @@ a{color:inherit}
 /* P4 · onglet Équipe */
 .tabs .wrap{grid-template-columns:repeat(6,1fr);max-width:680px}
 .tab{font-size:10.5px}
+/* Radar des rumeurs : 7e onglet, entre Vidéos et Le fil */
+.tabs .wrap{grid-template-columns:repeat(7,1fr);max-width:760px}
+.tab{font-size:10px}
+.tab svg{width:22px;height:22px}
 .tbar{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}
 .tbar button{min-height:44px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);font-weight:800;font-size:14px;padding:0 16px}
 .tbar .stbtn{border:0;background:linear-gradient(100deg,#ff5a1f,#c93c0a);color:#111;display:inline-flex;align-items:center;gap:8px}
@@ -716,6 +720,7 @@ a{color:inherit}
 <nav class="tabs" aria-label="Navigation principale"><div class="wrap">
   <button class="tab" type="button" data-go="home" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7v9h-6v-6H9v6H3z"/></svg>Accueil</button>
   <button class="tab" type="button" data-go="videos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3z" fill="currentColor"/></svg>Vidéos<em id="vN"></em></button>
+  <button class="tab" type="button" data-go="radar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12 18.4 5.6"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg>Radar</button>
   <button class="tab" type="button" data-go="list"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>Le fil</button>
   <button class="tab" type="button" data-go="team"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 7.8 8 9 4.6-1.2 8-4.5 8-9V6z"/><path d="M9 12h6M12 9v6" stroke-linecap="round"/></svg>Équipe</button>
   <button class="tab" type="button" data-go="stats"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 20V11M12 20V5M19 20v-7"/></svg>Stats</button>
