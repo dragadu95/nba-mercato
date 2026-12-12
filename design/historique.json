@@ -102,7 +102,13 @@
           "id": "p8-playground-actions",
           "titre": "NBA Playground par actions + joueurs proches",
           "statut": "proposée",
-          "retour": "Frédéric : le but est de choisir par actions et d'avoir des joueurs similaires ; v4 = action d'abord, joueurs proches = même action (sans stats)."
+          "retour": "Frédéric : pas optimal (parcours pas naturel, joueurs proches décevants) ; remplacée par p9 (fil de clips)."
+        },
+        {
+          "id": "p9-playground-fil",
+          "titre": "NBA Playground : fil de clips",
+          "statut": "proposée",
+          "retour": ""
         }
       ]
     }

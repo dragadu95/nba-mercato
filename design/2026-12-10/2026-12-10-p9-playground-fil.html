@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>NBA Playground · fil de clips</title>
+<meta name="claude:search" content="Maquette de démonstration du Playground de NBA Mercato en fil de clips : on glisse de clip en clip, on filtre par action, on touche le joueur pour sa fiche et ses joueurs du même style.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE : direct, on regarde d'abord
+   IDEA : un fil de clips, un geste = un clip
+   PICTURE : le clip plein cadre aux couleurs de l'équipe
+   COLOUR and TYPE : noir #0b0c10, orange #ff7a1a ; Barlow Condensed + Manrope
+   LAYOUT : colonne unique (max 520 px), un clip par écran, fiche en panneau du bas */
+:root{color-scheme:dark;--bg:#0b0c10;--panel:#14161c;--panel2:#1c1f27;--ink:#f4f3ef;--mut:#a5a8b0;--line:#272a34;--o:#ff7a1a;--otxt:#ff9448;--cond:"Barlow Condensed","Arial Narrow",sans-serif}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:#050608;color:var(--ink);font:16px/1.45 Manrope,Inter,system-ui,sans-serif;overflow:hidden}
+button{font:inherit;color:inherit;cursor:pointer}a{color:inherit}h1,h2,p{margin:0}
+:focus-visible{outline:3px solid var(--o);outline-offset:2px;border-radius:10px}
+svg.i{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+.app{position:relative;max-width:520px;height:100dvh;margin:0 auto;background:var(--bg);display:flex;flex-direction:column;overflow:hidden}
+.demo{background:var(--o);color:#111;text-align:center;font:700 11px/1.3 Manrope,sans-serif;padding:4px 10px;padding-top:calc(4px + env(safe-area-inset-top))}
+.top{display:flex;align-items:center;gap:8px;padding:8px 12px 0}
+.logo{font:800 20px/1 var(--cond);text-transform:uppercase}.logo span{color:var(--o)}
+.surp{white-space:nowrap;margin-left:auto;min-height:44px;border:1.5px solid var(--o);color:var(--otxt);background:none;border-radius:999px;padding:0 14px;font-weight:800;font-size:13px;display:inline-flex;align-items:center;gap:6px}
+.surp svg{width:20px;height:20px}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:8px 12px}
+.chips::-webkit-scrollbar{display:none}
+.ac{flex:none;min-height:44px;border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:0 16px;font-weight:800;font-size:14px}
+.ac small{color:var(--mut);font-weight:700;margin-left:6px}
+.ac[aria-pressed=true]{background:var(--o);border-color:var(--o);color:#111}.ac[aria-pressed=true] small{color:#111}
+.ac[aria-disabled=true]{opacity:.5;border-style:dashed}
+.feed{flex:1;overflow-y:auto;scroll-snap-type:y mandatory;scrollbar-width:none;overscroll-behavior:contain;padding-bottom:64px}
+.feed::-webkit-scrollbar{display:none}
+.clip{scroll-snap-align:start;scroll-snap-stop:always;min-height:100%;padding:6px 12px 8px;display:flex;flex-direction:column;gap:12px;justify-content:center}
+.screen{position:relative;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:linear-gradient(130deg,var(--t1) 0 58%,var(--t2) 58%);display:grid;place-items:center}
+.screen::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 30%,rgba(0,0,0,.6))}
+.screen .wm{position:absolute;right:-4px;top:-10px;font:800 clamp(100px,30vw,170px)/1 var(--cond);opacity:.13;color:#fff}
+.go{position:relative;width:72px;height:72px;border-radius:50%;border:0;background:var(--o);display:grid;place-items:center;box-shadow:0 8px 28px rgba(0,0,0,.4)}
+.go svg{width:30px;height:30px;fill:#111;margin-left:4px}
+.screen iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#000;z-index:3}
+.tag{position:absolute;left:10px;top:10px;z-index:2;background:rgba(0,0,0,.55);border-radius:999px;padding:4px 10px;font-weight:800;font-size:12px;color:#fff}
+.meta h2{font:700 24px/1.1 var(--cond)}
+.meta p{font-size:13px;color:var(--mut);margin-top:4px}.meta a{color:var(--otxt);font-weight:700}
+.who{display:flex;align-items:center;gap:10px}
+.pj{flex:1;display:flex;align-items:center;gap:10px;min-height:56px;border:1px solid var(--line);background:var(--panel);border-radius:16px;padding:6px 12px 6px 6px;text-align:left}
+.ph{width:44px;height:44px;border-radius:50%;overflow:hidden;position:relative;display:grid;place-items:center;color:#fff;font:800 16px/1 var(--cond);background:linear-gradient(150deg,var(--t1) 0 60%,var(--t2) 60%);flex:none}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 14%}
+.pj b{display:block;font:800 20px/1 var(--cond);text-transform:uppercase}.pj small{color:var(--mut);font-size:12px}
+.pj::after{content:"›";margin-left:auto;font-size:26px;color:var(--otxt)}
+.fl{width:56px;height:56px;border-radius:16px;border:1px solid var(--line);background:var(--panel);display:grid;place-items:center}
+.fl[aria-pressed=true]{background:var(--o);color:#111;border-color:var(--o)}.fl[aria-pressed=true] svg{fill:#111}
+.hint{text-align:center;color:var(--mut);font-size:12px}
+.end{scroll-snap-align:start;min-height:60%;display:grid;place-items:center;text-align:center;color:var(--mut);padding:20px}
+.tabs{position:absolute;left:0;right:0;bottom:0;height:calc(60px + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);background:rgba(20,22,28,.96);border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;z-index:10}
+.tabs button{border:0;background:none;display:grid;justify-items:center;align-content:center;gap:2px;font-size:12px;font-weight:800;color:var(--mut)}
+.tabs button[aria-current=page]{color:var(--otxt)}
+.tabs em{font-style:normal;background:var(--o);color:#111;border-radius:999px;padding:0 6px;font-size:11px;margin-left:4px}
+.page{flex:1;overflow-y:auto;padding:12px 16px 80px}
+.page h2{font:800 30px/1 var(--cond);text-transform:uppercase}
+.item{display:flex;gap:12px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:10px;margin-top:10px}
+.item b{display:block;font:800 20px/1 var(--cond);text-transform:uppercase}.item small{color:var(--mut);font-size:12px}
+.item button{margin-left:auto;min-height:44px;border:1px solid var(--line);background:none;border-radius:999px;padding:0 14px;font-weight:700;font-size:13px}
+.empty{padding:26px 14px;text-align:center;color:var(--mut);border:2px dashed var(--line);border-radius:18px;margin-top:12px}
+details{border:1px solid var(--line);border-radius:14px;background:var(--panel);margin-top:14px}
+summary{min-height:52px;display:flex;align-items:center;padding:0 16px;font-weight:800;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+details .in{padding:0 16px 16px;font-size:14px;display:grid;gap:8px}
+.note{font-size:13px;color:var(--mut)}
+/* fiche joueur */
+.sheet{position:absolute;inset:0;z-index:30;display:flex;flex-direction:column;justify-content:flex-end;background:rgba(0,0,0,.6)}
+.sheet[hidden]{display:none}
+.sh{background:var(--bg);border-radius:24px 24px 0 0;max-height:88%;overflow-y:auto;padding:16px 16px calc(24px + env(safe-area-inset-bottom));display:grid;gap:12px;border-top:3px solid var(--t1)}
+.sh h2{font:800 38px/.95 var(--cond);text-transform:uppercase}
+.close{justify-self:end;min-height:44px;border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:0 16px;font-weight:800;font-size:14px}
+.team{color:var(--mut);font-weight:700;font-size:15px}
+.facts{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.facts li{display:flex;gap:10px}.facts li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--o);margin-top:.6em;flex:none}
+.follow{min-height:52px;border:0;border-radius:14px;background:var(--o);color:#111;font-weight:800;font-size:16px;display:flex;align-items:center;justify-content:center;gap:10px}
+.follow[aria-pressed=true]{background:var(--panel2);color:var(--ink);box-shadow:inset 0 0 0 2px var(--o)}
+.sh h3{font:800 14px/1 Manrope,sans-serif;color:var(--mut)}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.chip{display:inline-flex;align-items:center;gap:8px;min-height:48px;border:1px solid var(--line);background:var(--panel2);border-radius:999px;padding:0 14px 0 6px;font-weight:700;font-size:14px}
+.chip .ph{width:36px;height:36px;font-size:13px}
+.cred{font-size:12px;color:var(--mut)}.cred a{color:inherit}
+.toast{position:absolute;left:50%;bottom:76px;transform:translateX(-50%);background:#0b0c10;color:#fff;border:1px solid var(--o);border-radius:999px;padding:10px 16px;font-weight:700;font-size:14px;z-index:40;white-space:nowrap}
+</style>
+</head>
+<body>
+<div class="app">
+<p class="demo">Maquette de démonstration, pas en ligne</p>
+<header class="top"><p class="logo">Play<span>ground</span> <small style="font:700 12px Manrope,sans-serif;color:var(--mut);text-transform:none">NBA Mercato</small></p><button class="surp" type="button" id="surp"><svg class="i"><use href="#i-shuf"/></svg>Surprends-moi</button></header>
+
+<div id="vWatch" style="display:flex;flex-direction:column;flex:1;min-height:0">
+  <div class="chips" id="acts" role="group" aria-label="Filtrer par action"></div>
+  <main class="feed" id="feed" tabindex="0" aria-label="Fil de clips"></main>
+</div>
+
+<section id="vMine" class="page" hidden aria-label="Mes joueurs">
+  <h2>Mes joueurs</h2><p class="note">Ta liste reste dans ton navigateur : rien n'est envoyé.</p>
+  <div id="mine"></div>
+  <details><summary>À propos de cette maquette</summary><div class="in">
+    <p><b>Actions.</b> Chaque clip est rangé dans une action par NBA Mercato d'après son titre YouTube (« classement établi par NBA Mercato d'après les titres »), jamais d'après des statistiques.</p>
+    <p><b>Même style.</b> Sélection éditoriale de NBA Mercato, rédigée par une IA (Claude) : une opinion, pas un calcul. Aucune base de stats n'est utilisée.</p>
+    <p>Vidéos : chaînes officielles autorisées (Prime Video Sport France, NBA Extra - beIN SPORTS France), chargées au clic, sans lecture automatique. Photos : Wikimedia Commons, crédit dans la fiche. Pas de logo.</p>
+    <p>Actions grisées : pas encore de clip choisi et vérifié. Pour Anthony Edwards, la vidéo « Top 10 Career Dunks » est vérifiée dans ton navigateur au chargement (chaîne exactement « NBA »).</p>
+    <p class="note">Site non affilié à la NBA ni aux équipes ; NBA et les noms des franchises sont des marques de leurs propriétaires, citées pour désigner l'actualité.</p>
+  </div></details>
+</section>
+
+<nav class="tabs" aria-label="Navigation">
+  <button type="button" data-tab="Watch" aria-current="page"><svg class="i"><use href="#i-play"/></svg>Regarder</button>
+  <button type="button" data-tab="Mine"><svg class="i"><use href="#i-heart"/></svg><span>Mes joueurs<em id="cnt" hidden></em></span></button>
+</nav>
+<div class="sheet" id="sheet" hidden role="dialog" aria-modal="true" aria-label="Fiche du joueur"><div class="sh" id="sh"></div></div>
+</div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-play" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9l5 3-5 3z"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-8-5-8-11a4.5 4.5 0 018-2.5A4.5 4.5 0 0120 9c0 6-8 11-8 11z"/></symbol>
+<symbol id="i-shuf" viewBox="0 0 24 24"><path d="M3 7h4l10 10h4M3 17h4l3-3M14 10l3-3h4M18 4l3 3-3 3M18 14l3 3-3 3"/></symbol>
+</svg>
+<script>
+{
+const D={"players": [{"n": "Victor Wembanyama", "t": "San Antonio Spurs", "ab": "SAS", "ini": "VW", "c": ["#111111", "#c4ced4"], "photo": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup.jpg/1280px-Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "lien": "https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup.jpg", "credit": "Photo : Daiei Onoguchi, CC BY 4.0, via Wikimedia Commons"}, "faits": ["Les Spurs ont le meilleur bilan de la ligue", "Finale de la NBA Cup vendredi à 2 h (heure de Paris)"], "videos": [{"id": "qK9VQTMJ8hc", "titre": "Gabby Williams a un message à faire passer à Victor Wembanyama !", "chaine": "NBA Extra - beIN SPORTS France", "date": "2026-12-11", "a": []}, {"id": "QH_1AEHpcjM", "titre": "Enfin un premier titre majeur pour Wemby avec la NBA Cup ?", "chaine": "NBA Extra - beIN SPORTS France", "date": "2026-12-11", "a": []}, {"id": "-Xu_LEPsL2Q", "titre": "Enfin un titre pour Wemby avec la NBA Cup ? - PODCAST", "chaine": "NBA Extra - beIN SPORTS France", "date": "2026-12-11", "a": []}, {"id": "EYKT93L-MvI", "titre": "DOIT-ON CHANGER LES RÈGLES À CAUSE DE WEMBY ?! 👽🏀", "chaine": "Prime Video Sport France", "date": "2026-12-11", "a": []}, {"id": "lML6VJRAI1E", "titre": "WEMBY A DOMINÉ LES GRIZZLIES DÈS LES PREMIÈRES MINUTES !", "chaine": "Prime Video Sport France", "date": "2026-12-09", "a": []}, {"id": "jbg5nuNf0XI", "titre": "LE POUVOIR DE DISSUASION DE VICTOR WEMBANYAMA !", "chaine": "Prime Video Sport France", "date": "2026-12-09", "a": ["contres"]}, {"id": "8yEA0OsqGIo", "titre": "WEMBANYAMA sort le GRAND JEU contre MEMPHIS et envoie les SPURS en FINALE de la NBA CUP !", "chaine": "NBA Extra - beIN SPORTS France", "date": "2026-12-09", "a": []}, {"id": "CFWigjvd3dY", "titre": "CETTE DOMINATION DE WEMBANYAMA SOUS LE PANIER !", "chaine": "Prime Video Sport France", "date": "2026-12-09", "a": []}], "info": {"titre": "Finale de la NBA Cup : San Antonio, le meilleur bilan de la ligue et une infirmerie qui inquiète", "source": "Rédaction NBA Mercato", "date": "2026-12-11", "url": "https://www.nba.com/news/emirates-nba-cup-finalists-celtics-spurs-eye-another-trophy"}, "style": []}, {"n": "Anthony Edwards", "t": "Minnesota Timberwolves", "ab": "MIN", "ini": "AE", "c": ["#0c2340", "#78be20"], "photo": null, "faits": ["25 ans, 1,93 m", "Choix n°1 de la draft 2020 (Georgia)", "Absent depuis fin octobre : genou droit"], "videos": [], "sansVideo": "Pas de vidéo vérifiée pour l'instant.", "info": {"titre": "La semaine NBA : les bancs ont fait la loi, New York a perdu pied", "source": "Rédaction NBA Mercato", "date": "2026-12-07", "url": "https://www.nba.com/news/emirates-nba-cup-quarterfinals-celtics-pistons-grizzlies-blazers-live-updates"}, "extra": "<details><summary>Contrat et début de saison<\/summary><div class=\"in\"><div class=\"nums\"><div><b>33,3<\/b><span>points<\/span><\/div><div><b>4,8<\/b><span>rebonds<\/span><\/div><div><b>3,5<\/b><span>passes<\/span><\/div><div><b>48,1 %<\/b><span>réussite<\/span><\/div><\/div><p class=\"note\">Début de saison, environ 4 matchs avant sa blessure au genou droit (arthroscopie, jusqu'à 2 mois). Source : Yahoo Sports / Fadeaway, 27 octobre 2026.<\/p><dl class=\"dl\"><dt>Contrat<\/dt><dd>5 ans, 244,6 M$ (2024-25 à 2028-29)<\/dd><dt>2026-27<\/dt><dd>48,9 M$<\/dd><dt>Libre en<\/dt><dd>2029<\/dd><\/dl><p class=\"note\">Source : Spotrac. Taille et poids : ESPN (1,93 m, 102 kg).<\/p><\/div><\/details>", "style": ["Giannis Antetokounmpo", "Jayson Tatum"]}, {"n": "Nikola Jokic", "t": "Denver Nuggets", "ab": "DEN", "ini": "NJ", "c": ["#0e2240", "#fec524"], "photo": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Nikola_Jokic_%2851913902432%29.jpg/1280px-Nikola_Jokic_%2851913902432%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "lien": "https://commons.wikimedia.org/wiki/File:Nikola_Jokic_(51913902432).jpg", "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons"}, "faits": ["Denver a perdu 142-117 contre Golden State"], "videos": [], "sansVideo": "Pas encore de vidéo en français pour ce joueur.", "info": {"titre": "Warriors 142-117 Nuggets : Brandin Podziemski parfait, Golden State signe son record de points", "source": "Associated Press", "date": "2026-12-11", "url": "https://kdhnews.com/sports/nba/lendeborg-scores-25-curry-has-23-as-warriors-beat-nuggets-142-117-in-highest-scoring/article_dd0e12f6-1023-54c4-b1a5-76f13186ff78.html"}, "style": ["Alperen Sengun"]}, {"n": "Alperen Sengun", "t": "Houston Rockets", "ab": "HOU", "ini": "AS", "c": ["#ce1141", "#c4ced4"], "photo": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Sengun_layup_against_Pistons.jpg/1280px-Sengun_layup_against_Pistons.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "lien": "https://commons.wikimedia.org/wiki/File:Sengun_layup_against_Pistons.jpg", "credit": "Photo : Pikraken, CC BY 4.0, via Wikimedia Commons"}, "faits": ["Houston enchaîne une 7e victoire", "Élu joueur de la semaine avec Franz Wagner"], "videos": [], "sansVideo": "Pas encore de vidéo en français pour ce joueur.", "info": {"titre": "Houston enchaîne une septième victoire : 33 points pour Kevin Durant, triple-double d'Alperen Sengun", "source": "Associated Press", "date": "2026-12-11", "url": "https://www.tsn.ca/nba/article/durant-sengun-carry-rockets-past-clippers-for-7th-consecutive-win/"}, "style": ["Nikola Jokic"]}, {"n": "Jayson Tatum", "t": "Boston Celtics", "ab": "BOS", "ini": "JT", "c": ["#007a33", "#ba9653"], "photo": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Jayson_Tatum%2C_Olympic_Games_2024.jpg/1280px-Jayson_Tatum%2C_Olympic_Games_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "lien": "https://commons.wikimedia.org/wiki/File:Jayson_Tatum,_Olympic_Games_2024.jpg", "credit": "Photo : Clément Bardot, CC BY-SA 4.0, via Wikimedia Commons"}, "faits": ["Boston est en finale de la NBA Cup contre San Antonio"], "videos": [{"id": "33hda3a3kU0", "titre": "L'AURA FARMING DE JAYSON TATUM SUR CE TIR SPECTACULAIRE !", "chaine": "Prime Video Sport France", "date": "2026-12-09", "a": ["tirs"]}], "info": {"titre": "Finale de la NBA Cup : San Antonio, le meilleur bilan de la ligue et une infirmerie qui inquiète", "source": "Rédaction NBA Mercato", "date": "2026-12-11", "url": "https://www.nba.com/news/emirates-nba-cup-finalists-celtics-spurs-eye-another-trophy"}, "style": ["Anthony Edwards"]}, {"n": "Giannis Antetokounmpo", "t": "", "ab": "GA", "ini": "GA", "c": ["#222831", "#9aa3ad"], "photo": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Giannis_Antetokounmpo_%2851914619427%29.jpg/1280px-Giannis_Antetokounmpo_%2851914619427%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "lien": "https://commons.wikimedia.org/wiki/File:Giannis_Antetokounmpo_(51914619427).jpg", "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons"}, "faits": ["Incertain pour la reprise de jeudi (info du 10 décembre)"], "videos": [{"id": "KQjrBvJ-Dyk", "titre": "L'énorme poster de Giannis Antetokounmpo sur les Cavs !", "chaine": "NBA Extra - beIN SPORTS France", "date": "2026-12-11", "a": ["dunks"]}], "info": {"titre": "Miami humilie Cleveland de 50 points, la pression monte sur Kenny Atkinson", "source": "Associated Press", "date": "2026-12-11", "url": "https://www.espn.com/nba/recap?gameId=401937111"}, "style": ["Anthony Edwards"]}], "actions": [{"k": "dunks", "l": "Dunks"}, {"k": "contres", "l": "Contres"}, {"k": "passes", "l": "Passes"}, {"k": "rebonds", "l": "Rebonds"}, {"k": "interceptions", "l": "Intercept."}, {"k": "clutch", "l": "Clutch"}, {"k": "crossover", "l": "Crossover"}, {"k": "tirs", "l": "Tirs"}]};
+const $=id=>document.getElementById(id);
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const KEY="nba:playground:my",LISTE=["NBA","Prime Video Sport France","NBA Extra - beIN SPORTS France"];
+const P=D.players,A=D.actions;let act="tout",tT=null;
+const load=()=>{try{return JSON.parse(localStorage.getItem(KEY)||"{}")||{}}catch(e){return {}}};
+const save=o=>{try{localStorage.setItem(KEY,JSON.stringify(o));return true}catch(e){return false}};
+const fr=d=>new Date(d).toLocaleDateString("fr-FR",{day:"numeric",month:"long"});
+const sty=p=>`--t1:${p.c[0]};--t2:${p.c[1]}`;
+const ph=p=>`<span class="ph" style="${sty(p)}"><span aria-hidden="true">${esc(p.ini)}</span>${p.photo?`<img src="${esc(p.photo.url)}" alt="" loading="lazy" onerror="this.remove()">`:""}</span>`;
+function toast(m){let t=document.querySelector(".toast");if(!t){t=document.createElement("p");t.className="toast";t.setAttribute("role","status");document.querySelector(".app").appendChild(t)}t.textContent=m;clearTimeout(tT);tT=setTimeout(()=>t.remove(),2200)}
+const clips=()=>{const L=[];P.forEach((p,i)=>p.videos.forEach(v=>L.push({p,i,v})));return L};
+const inAct=(c,a)=>a=="tout"||(c.v.a||[]).includes(a);
+function acts(){const L=clips(),T=[{k:"tout",l:"Tout"},...A];$("acts").innerHTML=T.map(a=>{const n=L.filter(c=>inAct(c,a.k)).length;return `<button class="ac" type="button" data-a="${a.k}" aria-pressed="${a.k==act}" ${n?"":'aria-disabled="true"'}>${esc(a.l)}<small>${n?n:"bientôt"}</small></button>`}).join("")}
+function feed(){const my=load(),L=clips().filter(c=>inAct(c,act));
+  $("feed").innerHTML=L.map((c,k)=>{const p=c.p,v=c.v,on=!!(my[p.n]&&my[p.n].ajoute),a=(v.a||[])[0],al=A.find(x=>x.k==a);
+   return `<article class="clip" data-k="${k}"><div class="screen" style="${sty(p)}"><span class="wm" aria-hidden="true">${esc(p.ab)}</span>${al?`<span class="tag">${esc(al.l)}</span>`:""}<button class="go" type="button" data-go="${esc(v.id)}" data-t="${esc(v.titre)}" aria-label="Lire la vidéo"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></button></div>
+   <div class="meta"><h2>${esc(v.titre)}</h2><p>${esc(v.chaine)}${v.date?" · "+esc(fr(v.date)):""} · Vidéo YouTube · <a href="https://www.youtube.com/watch?v=${esc(v.id)}" target="_blank" rel="noopener">ouvrir sur YouTube</a></p></div>
+   <div class="who"><button class="pj" type="button" data-p="${c.i}" style="${sty(p)}" aria-label="Fiche de ${esc(p.n)}">${ph(p)}<span><b>${esc(p.n)}</b><small>${esc(p.t||"Voir la fiche")}</small></span></button><button class="fl" type="button" data-f="${c.i}" aria-pressed="${on}" aria-label="${on?"Retirer de Mes joueurs":"Suivre "+esc(p.n)}"><svg class="i"><use href="#i-heart"/></svg></button></div>
+   ${k<L.length-1?'<p class="hint">Glisse vers le haut pour le clip suivant</p>':""}</article>`}).join("")+(L.length?'<div class="end"><p>C\'est tout pour cette action aujourd\'hui. Reviens demain, ou choisis une autre action.</p></div>':'<div class="end"><p>Pas encore de clip ici.</p></div>');
+  $("feed").scrollTop=0}
+function sheet(i){const p=P[i],my=load(),on=!!(my[p.n]&&my[p.n].ajoute),L=p.videos.length;
+  if(!my[p.n]){my[p.n]={decouvert:new Date().toISOString()};save(my)}
+  const st=(p.style||[]).map(j=>P.findIndex(x=>x.n==j)).filter(j=>j>=0);
+  $("sh").style.setProperty("--t1",p.c[0]);
+  $("sh").innerHTML=`<button class="close" type="button" data-close>Fermer</button><h2>${esc(p.n)}</h2>${p.t?`<p class="team">${esc(p.t)}</p>`:""}<ul class="facts">${p.faits.map(f=>`<li>${f}</li>`).join("")}</ul><button class="follow" type="button" data-f="${i}" aria-pressed="${on}"><svg class="i" ${on?'style="fill:currentColor"':""}><use href="#i-heart"/></svg>${on?"Dans Mes joueurs":"Suivre ce joueur"}</button>
+  ${st.length?`<h3>Dans le même style</h3><div class="row">${st.map(j=>`<button class="chip" type="button" data-p="${j}" style="${sty(P[j])}">${ph(P[j])}${esc(P[j].n)}</button>`).join("")}</div><p class="note">Sélection NBA Mercato, rédigée par une IA : un avis, pas un calcul.</p>`:""}
+  ${p.info?`<h3>Sa dernière info sur NBA Mercato</h3><p><b>${esc(p.info.titre)}</b></p><p class="note">${esc(p.info.source)} · ${esc(fr(p.info.date))} · <a href="${esc(p.info.url)}" target="_blank" rel="noopener" style="color:var(--otxt)">lire la source</a></p>`:""}
+  ${p.extra||""}
+  ${p.photo?`<p class="cred"><a href="${esc(p.photo.lien)}" target="_blank" rel="noopener">${esc(p.photo.credit)}</a></p>`:`<p class="cred">Pas de photo libre vérifiée pour l'instant.</p>`}`;
+  $("sheet").hidden=false;$("sh").scrollTop=0}
+function mine(){const my=load(),K=P.filter(p=>my[p.n]&&my[p.n].ajoute);
+  $("mine").innerHTML=K.length?K.map(p=>`<div class="item" style="${sty(p)}">${ph(p)}<div><b>${esc(p.n)}</b><small>suivi depuis le ${esc(fr(my[p.n].ajoute))}</small></div><button type="button" data-p="${P.indexOf(p)}">Fiche</button></div>`).join(""):`<p class="empty">Pas encore de joueur suivi.<br>Touche le cœur à côté d'un clip pour en ajouter un.</p>`;
+  $("cnt").hidden=!K.length;$("cnt").textContent=K.length}
+function toggle(i){const p=P[i],my=load(),d=my[p.n]||{decouvert:new Date().toISOString()};if(d.ajoute)delete d.ajoute;else d.ajoute=new Date().toISOString();my[p.n]=d;toast(save(my)?(d.ajoute?p.n+" ajouté à Mes joueurs":"Retiré de Mes joueurs"):"Ton navigateur ne garde rien ici");mine();document.querySelectorAll(`[data-f="${i}"]`).forEach(b=>{b.setAttribute("aria-pressed",!!d.ajoute);if(b.classList.contains("follow"))b.innerHTML=`<svg class="i" ${d.ajoute?'style="fill:currentColor"':""}><use href="#i-heart"/></svg>`+(d.ajoute?"Dans Mes joueurs":"Suivre ce joueur")})}
+function tab(t){$("vWatch").hidden=t!="Watch";$("vWatch").style.display=t=="Watch"?"flex":"none";$("vMine").hidden=t!="Mine";document.querySelectorAll("[data-tab]").forEach(b=>{if(b.dataset.tab==t)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current")});if(t=="Mine")mine()}
+document.addEventListener("click",e=>{
+  const ac=e.target.closest("[data-a]");if(ac){if(ac.getAttribute("aria-disabled")){toast("Pas encore de clip pour cette action");return}act=ac.dataset.a;acts();feed();return}
+  const g=e.target.closest("[data-go]");if(g){const s=g.closest(".screen"),f=document.createElement("iframe");f.referrerPolicy="strict-origin-when-cross-origin";f.src="https://www.youtube-nocookie.com/embed/"+g.dataset.go+"?rel=0&playsinline=1";f.title=g.dataset.t;f.allow="encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;s.appendChild(f);return}
+  const p=e.target.closest("[data-p]");if(p){sheet(+p.dataset.p);return}
+  const f=e.target.closest("[data-f]");if(f){toggle(+f.dataset.f);return}
+  if(e.target.closest("[data-close]")||e.target===$("sheet")){$("sheet").hidden=true;return}
+  const t=e.target.closest("[data-tab]");if(t){tab(t.dataset.tab);return}
+  if(e.target.closest("#surp")){const L=clips();const c=L[Math.floor(Math.random()*L.length)];act="tout";acts();feed();const k=clips().findIndex(x=>x.v===c.v);$("feed").children[k]?.scrollIntoView({block:"start"})}
+});
+document.addEventListener("keydown",e=>{if(e.key=="Escape")$("sheet").hidden=true});
+async function check(id){const r=await fetch("https://www.youtube.com/oembed?format=json&url="+encodeURIComponent("https://www.youtube.com/watch?v="+id));if(!r.ok)return {err:1};const j=await r.json();return {titre:j.title,chaine:j.author_name}}
+const ae=P.findIndex(p=>p.n=="Anthony Edwards");
+(async()=>{try{const j=await check("nDkx_1nOVTE");if(!j.err&&LISTE.includes(j.chaine)){P[ae].videos=[{id:"nDkx_1nOVTE",titre:j.titre,chaine:j.chaine,date:"",a:["dunks"]}];acts();feed()}}catch(e){}})();
+acts();feed();mine();
+}
+</script>
+</body>
+</html>

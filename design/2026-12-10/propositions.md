@@ -86,3 +86,11 @@ Maquette : `2026-12-10-p8-playground-actions.html`. Étape 1 : choisir une actio
 **Vérifié** : pas d'erreur JS, pas de débordement à 390 et 1280 px ; filtrage par action, lecture au clic, Mes joueurs.
 **Non disponible** : similarité chiffrée de profil (aucune base de stats autorisée) ; seulement 3 clips rangés aujourd'hui (Dunks Giannis, Contres Wembanyama, Tirs Tatum) ; Edwards dans Dunks seulement si la vérification oEmbed en direct passe.
 **À valider par le juriste** : liste fermée de clips choisis un à un (chaînes autorisées, vérification nocturne), nom « NBA Playground ».
+
+## p9 · NBA Playground en fil de clips (retour de Frédéric sur p8)
+
+Maquette : `2026-12-10-p9-playground-fil.html`. Un clip par écran (défilement par accroche), pastilles d'action en haut, joueur + cœur sous le clip, fiche en panneau, « Dans le même style » = sélection éditoriale NBA Mercato rédigée par IA (avis, pas calcul), « Surprends-moi », Mes joueurs en navigateur.
+
+**Vérifié** : pas d'erreur JS, pas de débordement à 390 et 1280 px ; filtre d'action, fiche, suivi, lecture au clic (iframe youtube-nocookie).
+**Non disponible** : seulement 3 clips rangés par action ; photo et vidéo d'Edwards non vérifiables ici.
+**À valider par le juriste** : « même style » comme avis éditorial IA, liste fermée de clips, nom « NBA Playground ».
