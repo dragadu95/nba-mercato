@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-12T11:13Z",
+ "maj": "2026-12-12T21:06Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,43 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "G_mDv98CvS8",
+   "titre": "😂 LA NONCHALANCE DE MICHAEL OLISE FACE AUX MÉDIAS !",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-12T17:00:52+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=G_mDv98CvS8"
+  },
+  {
+   "youtubeId": "QZ0gdr-Z-Po",
+   "titre": "🏆🧤 L’UN DES MOMENTS FORTS DE LA CARRIÈRE D’HUGO LLORIS À TOTTENHAM !",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-12T14:56:04+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=QZ0gdr-Z-Po"
+  },
+  {
+   "youtubeId": "RGNJ7sv7Ju4",
+   "titre": "REPLAY - NBA Extra (12/12) : Les CELTICS remportent la NBA CUP, WEMBY échoue encore en FINALE",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-12T13:49:38+00:00",
+   "equipes": [
+    "Boston Celtics"
+   ],
+   "url": "https://www.youtube.com/watch?v=RGNJ7sv7Ju4"
+  },
+  {
+   "youtubeId": "6NgkStp3U7o",
+   "titre": "👀🏀 LES CELTICS ET LES KNICKS ONT CRÉÉ DES ANTAGONISTES !",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-12T11:39:42+00:00",
+   "equipes": [
+    "Boston Celtics",
+    "New York Knicks"
+   ],
+   "url": "https://www.youtube.com/watch?v=6NgkStp3U7o"
+  },
   {
    "youtubeId": "8qBVc-MIbPA",
    "titre": "👏🏀 STEVE NASH A OFFERT UN VOYAGE POUR VOIR LE NBA PARIS GAME 2027 À UN FAN !",
@@ -225,47 +262,12 @@
    "url": "https://www.youtube.com/watch?v=vxoyVpCrvQE"
   },
   {
-   "youtubeId": "s8ff9IBL0iM",
-   "titre": "Lille et Lens gagnent en Ligue des champions le même soir, ça mérite bien une petite danse 🕺",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-09T22:39:17+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=s8ff9IBL0iM"
-  },
-  {
-   "youtubeId": "GtYFxeCYpnE",
-   "titre": "La réaction de Rakan Alghamdi en réalisant que Cristiano Ronaldo était juste derrière lui… 🥹❤️",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-09T19:35:21+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=GtYFxeCYpnE"
-  },
-  {
-   "youtubeId": "t03hFhDb73Y",
-   "titre": "« Il avait gagné dix fois Roland, moi j'ai fait finale à Asnières. » 🤣",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-09T19:29:29+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=t03hFhDb73Y"
-  },
-  {
    "youtubeId": "d2oTyX8c-uM",
    "titre": "😂 La réaction de Gabby Williams quand elle a reçu un message de Michael Jordan !",
    "chaine": "NBA Extra - beIN SPORTS France",
    "publie": "2026-12-09T14:02:28+00:00",
    "equipes": [],
    "url": "https://www.youtube.com/watch?v=d2oTyX8c-uM"
-  },
-  {
-   "youtubeId": "IFs5WVLE1PQ",
-   "titre": "REPLAY - NBA Extra (09/12) : Une FINALE SPURS - CELTICS en NBA CUP !",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-09T13:53:37+00:00",
-   "equipes": [
-    "Boston Celtics",
-    "San Antonio Spurs"
-   ],
-   "url": "https://www.youtube.com/watch?v=IFs5WVLE1PQ"
   }
  ]
 }
