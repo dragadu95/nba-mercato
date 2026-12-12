@@ -1,10 +1,10 @@
 {
- "quand": "le 11 décembre à 22h37",
+ "quand": "le 12 décembre à 10h35",
  "retenir": [
-  "Finale de la NBA Cup cette nuit à 2h00 sur Prime Video : Victor Wembanyama et Dylan Harper sont incertains côté Spurs face à Boston.",
-  "Selon des dirigeants interrogés par ESPN, Washington serait plus enclin à échanger Anthony Davis qu'à le prolonger.",
-  "Kawhi Leonard s'entraîne en G League, Toronto espère son retour dans les prochaines semaines.",
-  "Houston enchaîne sept victoires, Washington a battu Indiana avec 20 contres."
+  "Boston remporte la NBA Cup en battant San Antonio 94-84 à Indianapolis, Jayson Tatum est élu MVP du tournoi.",
+  "Victor Wembanyama marque 30 points en finale et bat le record de points sur une édition de la Cup (216), mais perd une troisième finale en un an.",
+  "De'Aaron Fox est sorti blessé aux ischio-jambiers, gravité encore inconnue, avant une série de neuf matchs à l'extérieur sur treize pour les Spurs.",
+  "L'échange Nets-Pelicans est officiel ; selon Shams Charania, Herbert Jones et Bennedict Mathurin seraient les prochains candidats au départ."
  ],
  "scores": {
   "date": "2026-12-05",
@@ -30,11 +30,11 @@
  },
  "videos": [
   {
-   "titre": "Cavaliers-Heat : le résumé",
-   "youtubeId": "AfqLC9o9fWY",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "match": "Cleveland Cavaliers - Miami Heat, 89-139",
-   "date": "2026-12-10"
+   "titre": "Celtics-Spurs : le résumé de la finale de la NBA Cup",
+   "youtubeId": "_XdTEgCNCYI",
+   "chaine": "Prime Video Sport France",
+   "match": "San Antonio Spurs - Boston Celtics, 84-94",
+   "date": "2026-12-11"
   }
  ],
  "photos": [
@@ -89,6 +89,381 @@
  ],
  "articles": [
   {
+   "id": "2026-12-12-finale-cup-boston-champion-rebonds-george-wembanyama",
+   "titre": "Boston champion de la NBA Cup : comment gagner une finale à 35 % au tir",
+   "resume": "Les Celtics ont battu les Spurs 94-84 en finale à Indianapolis malgré une soirée ratée au tir. Rebonds offensifs, ballons protégés et un dernier quart-temps de Paul George ont fait la différence ; Jayson Tatum repart MVP, Victor Wembanyama avec un record et une troisième finale perdue en un an.",
+   "format": "grand",
+   "genre": "recap",
+   "papier": {
+    "chapo": "Comment gagne-t-on une finale en ratant près de deux tirs sur trois ? Boston a donné la réponse vendredi soir au Hinkle Fieldhouse d'Indianapolis : 17 rebonds offensifs contre 5, seulement cinq ballons perdus, et un dernier quart-temps confié à Paul George. Les Celtics battent San Antonio 94-84, remportent la première NBA Cup de leur histoire et privent encore Victor Wembanyama d'un trophée, malgré ses 30 points.",
+    "sections": [
+     {
+      "intertitre": "64 tirs ratés, un trophée quand même",
+      "texte": "La feuille de statistiques ressemble à celle d'un perdant. Boston a converti 34 de ses 98 tirs et 15 de ses 47 tentatives à 3 points, quand San Antonio tournait à 41 % de réussite selon l'AP. Jayson Tatum, élu MVP du tournoi, a vécu la soirée la plus paradoxale : 5 sur 21 au tir, 0 sur 7 de loin, mais 14 points, 18 rebonds et 7 passes décisives en 40 minutes.\nL'écart s'est creusé ailleurs. Les Celtics ont pris 17 rebonds offensifs, les Spurs cinq ; ils n'ont perdu que cinq ballons, contre onze en face (Basket USA, AFP). Traduit en possessions, cela donne une équipe qui a tiré bien plus souvent que son adversaire : chaque échec redevenait une seconde chance, chaque balle perdue texane une occasion de punir. Wembanyama a posé le diagnostic lui-même : « ils ont pris 17 rebonds offensifs et nous cinq », a-t-il dit, cité par Basket USA.\nBaylor Scheierman incarne ce match de besogneux. Sorti du banc, il termine avec 14 points, 10 rebonds dont 5 offensifs, et 4 sur 7 à 3 points. C'est son tir primé, à 2 min 59 de la fin du troisième quart-temps, qui a porté l'avance à 69-53, soit les 16 points d'écart maximum de la soirée (AFP, NBC Sports Boston, AP)."
+     },
+     {
+      "intertitre": "Le dernier quart-temps de Paul George",
+      "texte": "Boston menait depuis le milieu du premier quart-temps et ne l'a plus jamais lâché (AP). Les Celtics viraient en tête 53-40 à la pause, puis 71-59 avant le dernier acte (NBA.com). C'est là que San Antonio a enfin trouvé du rythme : poussés par Wembanyama et une pénétration remarquée de Stephon Castle, les Spurs, meilleur bilan de la ligue (20-5), sont revenus à trois points sur un tir en suspension du Français, à 7 min 51 de la fin (AP, NBC Sports Boston).\nPaul George a alors pris le match à son compte. Sur ses 22 points (8 sur 17, 4 sur 9 à 3 points), 15 sont tombés dans le dernier quart-temps (Hoops Rumors, Basket USA). À 3 min 58 du terme, après trois lancers francs de Derrick White obtenus sur une faute au tir à 3 points, l'ailier enchaînait un tir primé et un dunk pour porter l'écart à 84-73 (NBC Sports Boston). White, 19 points dont 4 sur 8 de loin et 5 sur 5 aux lancers, a été l'autre arme d'une équipe qui shootait mal. L'entraîneur des Spurs, Mitch Johnson, a reconnu auprès de l'AP que Boston avait imposé le ton du match."
+     },
+     {
+      "intertitre": "Wembanyama, un record et un mur",
+      "texte": "Le Français a fini avec 30 points à 12 sur 22 et 14 rebonds en 39 minutes ; il en avait déjà 18 à la pause, à 7 sur 11 (NBA.com, Basket USA). Mais il a tiré 2 sur 9 à 3 points, et son entourage n'a pas suivi : le reste de l'équipe n'a inscrit que 54 points (BeBasket). Castle a marqué 15 points à 5 sur 15, Devin Vassell 13, Dylan Harper 11 avec 7 passes à 5 sur 14, en jouant avec une cheville droite touchée en demi-finale. De'Aaron Fox n'a tenu que 19 minutes : 1 sur 8 au tir, il est sorti au début du troisième quart-temps, touché aux ischio-jambiers de la cuisse droite, et n'est pas revenu (Basket USA, Hoops Rumors).\nBoston avait aussi préparé sa riposte défensive. Mitchell Robinson, qui défendait sur Wembanyama avec New York la saison passée, est entré tôt pour l'éprouver (AFP), et NBC Sports Boston souligne son apport dans un effort collectif. Une revanche, au passage : le 29 novembre, les Spurs avaient battu les Celtics 126-105 avec 40 points, 10 rebonds et 7 contres de leur pivot (AFP).\nLe Français repart avec un record : 216 points en sept matchs, le plus gros total sur une édition de la Cup, devant les 214 de Shai Gilgeous-Alexander en 2024 (BeBasket, NBA.com). Maigre consolation. C'est sa troisième finale perdue en un an, après la NBA Cup 2025 et les Finales 2026, toutes deux face aux Knicks (AFP, Basket USA), et les Spurs sont la première équipe à atteindre deux fois la finale de la Cup pour deux défaites (ESPN)."
+     },
+     {
+      "intertitre": "Tatum, le trophée du retour",
+      "texte": "Le titre de MVP récompense tout le tournoi, pas la seule finale (Hoops Rumors). Tatum l'a obtenu avec 17 des 20 voix des médias et 3 des 5 voix des fans, après des moyennes de 27,9 points, 9,1 rebonds et 6,4 passes en sept matchs, dont 33 points et 7 tirs à 3 points en demi-finale contre Atlanta (Hoops Rumors, NBA.com, ESPN). Pour un joueur qui revient d'une blessure au tendon d'Achille subie en 2025, la symbolique est forte : il a parlé auprès de l'AFP d'une boucle bouclée.\nBoston devient le quatrième vainqueur en quatre éditions, après les Lakers (2023), Milwaukee (2024) et New York (2025), et chaque joueur des Celtics touche 604 985 dollars de prime selon l'AFP, contre environ 242 000 dollars par Spur (AP). Le résultat ne compte pas au classement : les Celtics restent à 16-8, les Spurs à 20-5."
+     },
+     {
+      "intertitre": "Ce que cette finale dit de la suite",
+      "texte": "Notre lecture : Boston n'a pas gagné malgré son adresse, mais grâce à tout le reste. Une équipe capable de remporter une finale avec 64 tirs manqués, en s'appuyant sur le rebond, la discipline avec le ballon et la profondeur de son banc, possède une base qui ne dépend pas d'un soir de réussite. C'est précisément ce que San Antonio, plus brillant mais moins dense, n'a pas pu opposer.\nPour les Spurs, la vraie question est physique. Fox s'ajoute à Keldon Johnson, absent plusieurs semaines, et Harper joue diminué ; Mitch Johnson a dit ne rien savoir encore de la gravité de la blessure de son meneur (Basket USA). Le calendrier n'aide pas : neuf des treize prochains matchs se jouent à l'extérieur, avec d'entrée trois rencontres en quatre jours, contre les LA Clippers dimanche à domicile, puis à Cleveland et à Toronto (Basket USA, AP). Boston, lui, se déplace à Brooklyn dimanche. Le trophée est rangé ; la saison régulière dira si la recette tient sur la durée."
+     }
+    ],
+    "encadre": {
+     "titre": "La finale en chiffres",
+     "lignes": [
+      "17 rebonds offensifs pour Boston, 5 pour San Antonio",
+      "5 balles perdues côté Celtics, 11 côté Spurs",
+      "34 sur 98 au tir pour les champions",
+      "15 des 22 points de Paul George dans le 4e quart-temps",
+      "14 points, 18 rebonds, 7 passes pour Jayson Tatum, MVP",
+      "216 points de Wembanyama sur la Cup, record d'une édition"
+     ]
+    },
+    "sources": [
+     {
+      "nom": "AP / ESPN",
+      "url": "https://www.espn.com/nba/recap?gameId=401909456"
+     },
+     {
+      "nom": "NBA.com",
+      "url": "https://www.nba.com/news/emirates-nba-cup-championship-spurs-celtics-live-updates"
+     },
+     {
+      "nom": "Basket USA",
+      "url": "https://www.basketusa.com/news/971267/nba-cup-boston-etouffe-les-spurs-et-prive-encore-victor-wembanyama-de-trophee/"
+     },
+     {
+      "nom": "Basket USA",
+      "url": "https://www.basketusa.com/news/971314/linfirmerie-des-spurs-continue-de-se-remplir/"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/celtics-win-2026-nba-cup-jayson-tatum-named-mvp.html"
+     },
+     {
+      "nom": "Yahoo Sports (AFP)",
+      "url": "https://sports.yahoo.com/nba/articles/celtics-beat-spurs-capture-nba-035825924.html"
+     },
+     {
+      "nom": "BeBasket",
+      "url": "https://www.bebasket.fr/malgre-la-defaite-en-finale-de-la-nba-cup-victor-wembanyama-etablit-un-nouveau-record"
+     },
+     {
+      "nom": "NBC Sports Boston",
+      "url": "https://www.nbcsportsboston.com/nba/boston-celtics/live-updates-spurs-nba-cup-championship/819053/"
+     },
+     {
+      "nom": "ESPN (Ben Golliver)",
+      "url": "https://www.espn.com/nba/story/_/id/50755606/cup-final-wembanyama-tatum-winners-losers"
+     }
+    ]
+   },
+   "categories": [
+    "matchs",
+    "francais"
+   ],
+   "equipes": [
+    "Boston Celtics",
+    "San Antonio Spurs"
+   ],
+   "joueurs": [
+    "Jayson Tatum",
+    "Victor Wembanyama",
+    "Paul George",
+    "Derrick White",
+    "Baylor Scheierman",
+    "De'Aaron Fox"
+   ],
+   "source": "Rédaction NBA Mercato",
+   "langue": "fr",
+   "url": "https://www.espn.com/nba/recap?gameId=401909456",
+   "date": "2026-12-12",
+   "une": true,
+   "ajouteLe": "2026-12-12T10:35"
+  },
+  {
+   "id": "2026-12-12-spurs-fox-ischios-finale-infirmerie",
+   "titre": "Spurs : De'Aaron Fox sorti sur une blessure aux ischio-jambiers, l'infirmerie déborde",
+   "resume": "Touché à l'arrière de la cuisse droite au début du troisième quart-temps de la finale de la NBA Cup, De'Aaron Fox n'est pas revenu. Mitch Johnson ignore encore la gravité de la blessure, et San Antonio attaque une série de neuf matchs à l'extérieur sur treize.",
+   "fiche": {
+    "quoi": "De'Aaron Fox s'est touché l'arrière de la cuisse droite après une pénétration face à Paul George, au début du troisième quart-temps de la finale perdue 94-84 contre Boston vendredi (Basket USA). Les Spurs ont annoncé une blessure aux ischio-jambiers droits et son forfait pour la fin du match, selon Marc J. Spears d'Andscape, relayé par Hoops Rumors.\nLe meneur finit avec 3 points à 1 sur 8, 5 rebonds et 5 passes en 19 minutes. Interrogé sur la gravité, l'entraîneur Mitch Johnson a répondu ne rien savoir encore (Basket USA). Aucun délai d'absence n'a été communiqué.",
+    "chiffres": [
+     "1 sur 8 au tir en 19 minutes en finale",
+     "12,7 points et 5,8 passes en 22 matchs cette saison",
+     "9 des 13 prochains matchs à l'extérieur",
+     "3 matchs en 4 jours pour commencer"
+    ],
+    "contexte": "Fox tourne cette saison à 12,7 points, 5,8 passes et 4,0 rebonds en 29,6 minutes sur 22 matchs, à 46,8 % au tir et 26,4 % à 3 points (Hoops Rumors). Il rejoint à l'infirmerie Keldon Johnson, touché lui aussi aux ischio-jambiers en demi-finale contre Memphis et absent plusieurs semaines. Dylan Harper (cheville droite) et Victor Wembanyama (contusion au genou gauche) étaient incertains avant la finale et l'ont jouée (Basket USA). San Antonio garde le meilleur bilan de la ligue, 20-5, la finale ne comptant pas au classement (AFP).",
+    "analyse": "Hoops Rumors estime qu'il ne serait pas surprenant de voir Fox manquer plusieurs matchs, et le moment est mal choisi. Basket USA rappelle que les Spurs ont déjà disputé 20 matchs depuis le 2 novembre et en joueront neuf de leurs treize prochains loin de chez eux.\nSans Fox ni Keldon Johnson, la création balle en main reposera davantage sur Stephon Castle et sur un Harper diminué. Wembanyama a lui-même fixé la priorité, la prise en charge des organismes, et la profondeur du banc texan va être testée bien avant l'échéance des échanges.",
+    "suite": "Les Spurs reçoivent les LA Clippers dimanche (AP), puis se rendent à Cleveland et à Toronto : trois matchs en quatre jours (Basket USA). Le premier rapport de blessures avant les Clippers dira si Fox est arrêté pour plusieurs rencontres.",
+    "sources": [
+     {
+      "nom": "Basket USA",
+      "url": "https://www.basketusa.com/news/971314/linfirmerie-des-spurs-continue-de-se-remplir/"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-fox-grant-holiday-lillard-larsson.html"
+     },
+     {
+      "nom": "NBA.com",
+      "url": "https://www.nba.com/news/emirates-nba-cup-championship-spurs-celtics-live-updates"
+     },
+     {
+      "nom": "AP / ESPN",
+      "url": "https://www.espn.com/nba/recap?gameId=401909456"
+     }
+    ]
+   },
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "San Antonio Spurs"
+   ],
+   "joueurs": [
+    "De'Aaron Fox",
+    "Keldon Johnson",
+    "Dylan Harper",
+    "Victor Wembanyama",
+    "Stephon Castle"
+   ],
+   "source": "Basket USA",
+   "langue": "fr",
+   "url": "https://www.basketusa.com/news/971314/linfirmerie-des-spurs-continue-de-se-remplir/",
+   "date": "2026-12-12",
+   "ajouteLe": "2026-12-12T10:35"
+  },
+  {
+   "id": "2026-12-12-pelicans-nets-echange-officiel-jones-mathurin",
+   "titre": "Échange Nets-Pelicans officialisé : Herbert Jones et Bennedict Mathurin seraient les prochains candidats au départ",
+   "resume": "L'échange entre Brooklyn et La Nouvelle-Orléans est officiel. Selon Shams Charania d'ESPN, les Pelicans n'envisagent pas d'échanger Zion Williamson, mais Herbert Jones et Bennedict Mathurin seraient considérés comme de sérieux candidats à un départ d'ici le 11 février.",
+   "fiche": {
+    "quoi": "Le transfert à quatre joueurs est bouclé depuis vendredi : Michael Porter Jr., Terance Mann et des choix de draft rejoignent La Nouvelle-Orléans, Trey Murphy III et Jordan Poole partent à Brooklyn (Hoops Rumors). Dans le communiqué des Pelicans, Joe Dumars, patron des opérations basket, présente Porter comme un shooteur d'élite qui a l'expérience du titre.\nLe premier tour 2027 venu des Knicks est protégé top 16 ; s'il n'est pas transmis, New Orleans recevra deux seconds tours, celui de Memphis en 2029 et celui de Brooklyn en 2031, selon Shamit Dua d'In The NO.\nSur ESPN, Shams Charania a indiqué que les Pelicans n'avaient pas l'intention d'échanger Zion Williamson, mais que Herbert Jones et Bennedict Mathurin seraient considérés comme de sérieux candidats à un départ avant la date limite du 11 février. Il voit aussi dans cet échange un possible préalable à une opération plus importante.",
+    "chiffres": [
+     "4 joueurs dans l'échange",
+     "Premier tour 2027 des Knicks protégé top 16",
+     "2 seconds tours en compensation : Memphis 2029, Brooklyn 2031",
+     "11 février : date limite des échanges"
+    ],
+    "contexte": "Les Pelicans avaient déjà cédé Dejounte Murray à Phoenix, qui a fait ses débuts avec les Suns jeudi (Hoops Rumors). Selon Brian Lewis du New York Post, des dirigeants adverses jugent plutôt l'opération favorable à Brooklyn, et Charania rapporte que chaque camp pense avoir récupéré le meilleur ailier de l'échange.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/more-notes-on-pelicans-nets-trade-2.html"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://hoopsrumors.com/2026/12/pacific-notes-murray-suns-kings-buss-warriors.html"
+     }
+    ]
+   },
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "New Orleans Pelicans",
+    "Brooklyn Nets"
+   ],
+   "joueurs": [
+    "Herbert Jones",
+    "Bennedict Mathurin",
+    "Michael Porter Jr.",
+    "Trey Murphy III",
+    "Zion Williamson",
+    "Jordan Poole",
+    "Terance Mann"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/more-notes-on-pelicans-nets-trade-2.html",
+   "date": "2026-12-12",
+   "ajouteLe": "2026-12-12T10:35"
+  },
+  {
+   "id": "2026-12-12-pelicans-salle-renovation-impasse-louisiane",
+   "titre": "Pelicans : la rénovation de la salle s'enlise, d'autres villes se seraient manifestées",
+   "resume": "Selon Jeff Duncan du Times-Picayune, les discussions entre les Pelicans et l'État de Louisiane sur la rénovation du Smoothie King Center sont dans l'impasse. Gayle Benson assure qu'elle ne vend pas l'équipe.",
+   "fiche": {
+    "quoi": "Les négociations entre les Pelicans et l'organisme public qui gère la salle, propriété de l'État, sont dans l'impasse et seraient devenues tendues, selon Jeff Duncan du Times-Picayune (via Hoops Rumors). Elles devaient aboutir en octobre.\nLe projet de rénovation est chiffré à 420 millions de dollars. La propriétaire Gayle Benson s'est engagée à hauteur de 150 millions, environ 35 millions viendraient de fonds d'investissement de l'État, et le désaccord porte sur les 235 millions restants. Le gouverneur Jeff Landry exige une opération neutre pour les finances publiques.",
+    "chiffres": [
+     "420 M$ : coût de la rénovation",
+     "150 M$ apportés par Gayle Benson",
+     "235 M$ encore en discussion",
+     "Bail jusqu'en juillet 2029"
+    ],
+    "contexte": "Le bail court jusqu'en juillet 2029. Selon les sources de Duncan, Louisville, Nashville, Kansas City, Raleigh-Durham et Mexico auraient manifesté leur intérêt pour l'équipe. Gayle Benson affirme qu'elle ne vend pas les Pelicans, et Adam Silver dit vouloir continuer à travailler avec elle ; le commissaire a appelé deux fois le gouverneur.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors (d'après le Times-Picayune)",
+      "url": "https://www.hoopsrumors.com/2026/12/pelicans-state-officials-in-contentious-talks-over-arena-renovation-plan.html"
+     }
+    ]
+   },
+   "categories": [
+    "coulisses"
+   ],
+   "equipes": [
+    "New Orleans Pelicans"
+   ],
+   "joueurs": [],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/pelicans-state-officials-in-contentious-talks-over-arena-renovation-plan.html",
+   "date": "2026-12-12",
+   "ajouteLe": "2026-12-12T10:35"
+  },
+  {
+   "id": "2026-12-12-expansion-magic-johnson-dement-seattle",
+   "titre": "Expansion : Magic Johnson dément vouloir monter un groupe pour Seattle",
+   "resume": "Sportico affirmait que Magic Johnson sondait des investisseurs pour une candidature à Seattle. L'intéressé a démenti sur X.",
+   "fiche": {
+    "quoi": "Selon Scott Soshnick et Eben Novy-Williams de Sportico, Magic Johnson était en contact avec des investisseurs privés et des fonds pour former un groupe candidat à une franchise d'expansion à Seattle (via Hoops Rumors). Toujours selon Sportico, il visait une offre autour de 8 milliards de dollars. Johnson a démenti l'information sur X vendredi.",
+    "chiffres": [
+     "7 milliards de dollars : seuil sous lequel le conseil des gouverneurs n'approuverait pas d'offre, selon les informations rapportées",
+     "8 milliards : la cible prêtée à Johnson par Sportico"
+    ],
+    "contexte": "Las Vegas semble promise au groupe de Nancy Walton Laurie et Bill Laurie, recommandé par le comité d'expansion. Pour Seattle, Samantha Holloway, propriétaire du Kraken (NHL), est vue de longue date comme favorite. Le conseil des gouverneurs doit se réunir en visioconférence mercredi prochain.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors (d'après Sportico)",
+      "url": "https://www.hoopsrumors.com/2026/12/magic-johnson-reportedly-looking-to-assemble-group-for-seattle-bid.html"
+     }
+    ]
+   },
+   "categories": [
+    "coulisses"
+   ],
+   "equipes": [],
+   "joueurs": [
+    "Magic Johnson"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/magic-johnson-reportedly-looking-to-assemble-group-for-seattle-bid.html",
+   "date": "2026-12-12",
+   "ajouteLe": "2026-12-12T10:35"
+  },
+  {
+   "id": "2026-12-12-raptors-davis-option-moins-chere-fischer",
+   "titre": "Anthony Davis : Toronto pourrait aussi regarder vers moins cher, selon Jake Fischer",
+   "resume": "Les Raptors cherchent un renfort intérieur, mais selon Jake Fischer, rien ne dit qu'ils iront jusqu'à un joueur aussi coûteux qu'Anthony Davis. Myles Turner et Brook Lopez sont aussi cités.",
+   "fiche": {
+    "quoi": "Toronto veut renforcer sa raquette autour de Scottie Barnes, mais d'après Jake Fischer, relayé par Parlons Basket, il n'est pas clair que les Raptors veuillent s'offrir un joueur aussi cher qu'Anthony Davis plutôt qu'un renfort moins coûteux. Myles Turner et Brook Lopez sont évoqués parmi les alternatives.\nToujours selon Fischer, la majorité des équipes s'attendent à ce que Washington finisse par rendre Davis disponible avant la date limite des échanges du 11 février.",
+    "contexte": "Kawhi Leonard, arrivé à Toronto à l'intersaison, a un état physique encore incertain, ce qui pèse sur les choix des Raptors (Parlons Basket). Davis est décuple All-Star.",
+    "sources": [
+     {
+      "nom": "Parlons Basket",
+      "url": "https://www.parlons-basket.com/2026/12/12/nba-une-autre-equipe-prete-a-tenter-sa-chance-avec-anthony-davis/"
+     }
+    ]
+   },
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Toronto Raptors",
+    "Washington Wizards"
+   ],
+   "joueurs": [
+    "Anthony Davis",
+    "Myles Turner",
+    "Brook Lopez",
+    "Scottie Barnes"
+   ],
+   "source": "Parlons Basket",
+   "langue": "fr",
+   "url": "https://www.parlons-basket.com/2026/12/12/nba-une-autre-equipe-prete-a-tenter-sa-chance-avec-anthony-davis/",
+   "date": "2026-12-12",
+   "ajouteLe": "2026-12-12T10:35"
+  },
+  {
+   "id": "2026-12-12-wolves-lamelo-ball-clark-beringer-suns",
+   "titre": "Wolves : LaMelo Ball reprend le contact, Joan Beringer incertain contre Phoenix",
+   "resume": "LaMelo Ball et Jaylen Clark ont été autorisés à reprendre le cinq contre cinq. Ball manquera encore la réception de Phoenix samedi, où Clark et le Français Joan Beringer sont incertains.",
+   "fiche": {
+    "quoi": "Les Timberwolves ont annoncé que LaMelo Ball, absent des six derniers matchs pour une entorse de la cheville gauche, pouvait reprendre le cinq contre cinq avec contact complet (communiqué relayé par Hoops Rumors). Il manquera tout de même un septième match de suite samedi contre Phoenix et reste au jour le jour.\nJaylen Clark, éloigné depuis le 14 novembre par une élongation à l'ischio-jambier droit, a reçu le même feu vert et se trouve un peu en avance sur Ball : il est incertain pour samedi. Joan Beringer, absent jeudi à Sacramento à cause d'une douleur au genou gauche, est lui aussi incertain contre les Suns.",
+    "chiffres": [
+     "6 matchs manqués par Ball",
+     "17,3 points et 5,7 passes de Ball en 19 matchs avec Minnesota",
+     "Clark absent depuis le 14 novembre"
+    ],
+    "contexte": "Ball tournait à 17,3 points, 5,7 passes, 4,4 rebonds et 1,6 interception en 28,4 minutes avant sa blessure. Clark a signé cet été un contrat de trois ans et 10 millions de dollars. Beringer, 20 ans, a déjà joué davantage de minutes cette saison que lors de son année rookie (Hoops Rumors).",
+    "sources": [
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/wolves-announce-injury-updates-on-lamelo-ball-jaylen-clark.html"
+     }
+    ]
+   },
+   "categories": [
+    "blessures",
+    "francais"
+   ],
+   "equipes": [
+    "Minnesota Timberwolves"
+   ],
+   "joueurs": [
+    "LaMelo Ball",
+    "Joan Beringer",
+    "Jaylen Clark"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/wolves-announce-injury-updates-on-lamelo-ball-jaylen-clark.html",
+   "date": "2026-12-12",
+   "ajouteLe": "2026-12-12T10:35"
+  },
+  {
+   "id": "2026-12-12-infirmerie-samedi-lillard-holiday-grant-larsson",
+   "titre": "Infirmerie de samedi : Lillard très incertain, Holiday forfait, Jerami Grant vers un retour",
+   "resume": "Portland devrait encore se passer de Damian Lillard et de Jrue Holiday samedi. À Memphis, Jerami Grant n'est plus sur le rapport médical ; à Miami, Pelle Larsson s'est tordu la cheville à l'entraînement.",
+   "fiche": {
+    "quoi": "Damian Lillard, ménagé pour son mollet droit, est annoncé très incertain (« doubtful ») samedi après six matchs manqués, et Jrue Holiday (épaule gauche) est forfait contre Atlanta, pour une troisième absence de suite (Hoops Rumors, d'après les Trail Blazers).\nÀ Memphis, Jerami Grant, absent neuf matchs pour une élongation au mollet gauche, ne figure plus sur le rapport de blessures avant la réception de Milwaukee, selon Michael Wallace de Grind City Media. À Miami, Pelle Larsson s'est fait une entorse de la cheville gauche à l'entraînement vendredi et est très incertain contre New York, selon Ira Winderman du Sun Sentinel ; Myron Gardner serait alors titularisé.",
+    "chiffres": [
+     "6 matchs manqués par Lillard",
+     "3e absence de suite pour Holiday",
+     "9 matchs manqués par Grant"
+    ],
+    "contexte": "Lillard a 36 ans. Holiday était cité parmi les premiers favoris pour le trophée de sixième homme. Larsson, lui, s'était déjà tordu la cheville droite la semaine précédente et avait rejoué lundi et jeudi (Hoops Rumors).",
+    "sources": [
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-fox-grant-holiday-lillard-larsson.html"
+     }
+    ]
+   },
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "Portland Trail Blazers",
+    "Memphis Grizzlies",
+    "Miami Heat"
+   ],
+   "joueurs": [
+    "Damian Lillard",
+    "Jrue Holiday",
+    "Jerami Grant",
+    "Pelle Larsson"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/injury-notes-fox-grant-holiday-lillard-larsson.html",
+   "date": "2026-12-12",
+   "ajouteLe": "2026-12-12T10:35"
+  },
+  {
    "id": "2026-12-11-mercato-espn-dirigeants-davis-herro-randle-powell",
    "titre": "Davis, Herro, Randle, Powell : ce que les dirigeants confient à ESPN avant l'ouverture du marché",
    "resume": "Brian Windhorst et Tim MacMahon (ESPN) ont sondé des dirigeants de la ligue. Selon eux, Washington serait plus enclin à échanger Anthony Davis qu'à le prolonger, et Milwaukee, les Clippers et Brooklyn devraient compter parmi les vendeurs.",
@@ -137,8 +512,7 @@
    "langue": "en",
    "url": "https://www.hoopsrumors.com/2026/12/windhorst-macmahons-latest-davis-herro-randle-sabonis-powell.html",
    "date": "2026-12-11",
-   "ajouteLe": "2026-12-11T22:37",
-   "une": true
+   "ajouteLe": "2026-12-11T22:37"
   },
   {
    "id": "2026-12-11-raptors-kawhi-leonard-g-league-retour-semaines",
@@ -7954,7 +8328,6 @@
   }
  ],
  "diffuseurs": {
-  "2026-12-10|Miami Heat": "beIN SPORTS 1",
   "2026-12-11|Boston Celtics": "Prime Video",
   "2026-12-11|San Antonio Spurs": "Prime Video",
   "2026-12-12|Miami Heat": "beIN SPORTS 1",
