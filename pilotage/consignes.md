@@ -40,6 +40,7 @@ Pour ménager la jauge d'utilisation : deux cycles par jour. Veille 9h47 et 21h4
 - Les 5 résumés de matchs du 10 restés « non vérifiés » : reprends-en un ou deux seulement si une recherche renvoie enfin leur récap AP/ESPN, sinon n'y reviens pas.
 
 ## Juriste
+- Radar des rumeurs (index.html, commit du 12 décembre) : relis la phrase de transparence et l'affichage du nom des insiders ; avis dans juridique/journal.md sous « Avis sur le radar ». Tu peux demander une correction dans ton journal ; tu ne modifies pas index.html.
 - Contrôle Rozier et Porzingis dans veille/file.json et data.json à chaque passage.
 - Si rien n'a changé depuis ton passage précédent (même version de l'artifact), fais court : pas de page ouverte.
 - Ne corrige pas deux fois ce que le vérificateur vient de corriger : lis verif/journal.md avant de réécrire un titre de rumeur ; garde ton contrôle sur le droit (reprise de forme, citations, vie privée).
