@@ -1,10 +1,10 @@
 {
- "maj": "2026-12-11",
+ "maj": "2026-12-12",
  "source": "Wikimedia Commons (photos d'action) et photo principale des fiches Wikidata (portraits), licences CC0, domaine public, CC BY et CC BY-SA uniquement",
  "joueurs": {
   "AJ Dybantsa": {
    "aucune": true,
-   "verifie": "2026-12-05",
+   "verifie": "2026-12-12",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/AJ_Dybantsa_2024.jpg/500px-AJ_Dybantsa_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:AJ_Dybantsa_2024.jpg",
@@ -17,7 +17,8 @@
     "alt": "Portrait de AJ Dybantsa",
     "credit": "Photo : imanisvision, CC BY 3.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
-   }
+   },
+   "pv": 3
   },
   "Aaron Gordon": {
    "joueur": "Aaron Gordon",
@@ -306,7 +307,7 @@
   },
   "Allen Graves": {
    "aucune": true,
-   "verifie": "2026-12-05",
+   "verifie": "2026-12-12",
    "portrait": null,
    "pv": 3
   },
@@ -788,6 +789,36 @@
     "v": 2,
     "alt": "Portrait de Bam Adebayo",
     "credit": "Photo : TonyTheTiger, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
+  "Baylor Scheierman": {
+   "joueur": "Baylor Scheierman",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Baylor_Scheierman_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "lien": "https://commons.wikimedia.org/wiki/File:Baylor_Scheierman_2024.jpg",
+   "auteur": "Governor Eric Holcomb",
+   "licence": "Public domain",
+   "licenceUrl": "",
+   "date": "2024-02-17",
+   "titre": "File:Baylor Scheierman 2024.jpg",
+   "alt": "Baylor Scheierman en match",
+   "credit": "Photo : Governor Eric Holcomb, Public domain, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-12",
+   "autres": [],
+   "av": 1,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Baylor_Scheierman_2024.jpg/500px-Baylor_Scheierman_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Baylor_Scheierman_2024.jpg",
+    "auteur": "Governor Eric Holcomb",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "titre": "File:Baylor Scheierman 2024.jpg",
+    "wikidata": "Q100920277",
+    "v": 2,
+    "alt": "Portrait de Baylor Scheierman",
+    "credit": "Photo : Governor Eric Holcomb, Public domain, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
    "pv": 3
@@ -1342,7 +1373,7 @@
   },
   "Caleb Wilson": {
    "aucune": true,
-   "verifie": "2026-12-05",
+   "verifie": "2026-12-12",
    "portrait": null,
    "pv": 3
   },
@@ -1821,7 +1852,7 @@
   },
   "Cooper Flagg": {
    "aucune": true,
-   "verifie": "2026-12-05",
+   "verifie": "2026-12-12",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Duke_at_UNC%2C_Mar_2025%2C_Flagg.jpg/500px-Duke_at_UNC%2C_Mar_2025%2C_Flagg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Duke_at_UNC,_Mar_2025,_Flagg.jpg",
@@ -2090,7 +2121,7 @@
   },
   "Darius Acuff Jr.": {
    "aucune": true,
-   "verifie": "2026-12-05",
+   "verifie": "2026-12-12",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Darius_Acuff_2025_%28cropped%29.png/500px-Darius_Acuff_2025_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Darius_Acuff_2025_(cropped).png",
@@ -2163,7 +2194,7 @@
   },
   "Darko Rajakovic": {
    "aucune": true,
-   "verifie": "2026-12-05",
+   "verifie": "2026-12-12",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Darko_Rajakovi%C4%87_pregame_interview.png/500px-Darko_Rajakovi%C4%87_pregame_interview.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Darko_Rajakovi%C4%87_pregame_interview.png",
@@ -2224,7 +2255,7 @@
   },
   "David Adelman": {
    "aucune": true,
-   "verifie": "2026-12-05",
+   "verifie": "2026-12-12",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/David_Adelman_interview%2C_2025.png/500px-David_Adelman_interview%2C_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:David_Adelman_interview,_2025.png",
@@ -2272,7 +2303,7 @@
   },
   "De'Aaron Fox": {
    "aucune": true,
-   "verifie": "2026-12-05",
+   "verifie": "2026-12-12",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/DeAaron_Fox_DBZ_2.jpg/500px-DeAaron_Fox_DBZ_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:DeAaron_Fox_DBZ_2.jpg",
@@ -2586,6 +2617,24 @@
    },
    "pv": 3
   },
+  "Derrick White": {
+   "aucune": true,
+   "verifie": "2026-12-12",
+   "portrait": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Derrick_White_2023.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "lien": "https://commons.wikimedia.org/wiki/File:Derrick_White_2023.png",
+    "auteur": "Boston Celtics",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "titre": "File:Derrick White 2023.png",
+    "wikidata": "Q30122669",
+    "v": 2,
+    "alt": "Portrait de Derrick White",
+    "credit": "Photo : Boston Celtics, CC BY 3.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
   "Desmond Bane": {
    "joueur": "Desmond Bane",
    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Desmond_Bane%2C_Magic_vs_Raptors.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -2831,7 +2880,7 @@
   },
   "Donovan Clingan": {
    "aucune": true,
-   "verifie": "2026-12-05",
+   "verifie": "2026-12-12",
    "portrait": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Donovan_Clingan_White_House_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "lien": "https://commons.wikimedia.org/wiki/File:Donovan_Clingan_White_House_(cropped).jpg",
@@ -2904,7 +2953,7 @@
   },
   "Doug Christie": {
    "aucune": true,
-   "verifie": "2026-12-05",
+   "verifie": "2026-12-12",
    "portrait": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Doug_Christie_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "lien": "https://commons.wikimedia.org/wiki/File:Doug_Christie_cropped.jpg",
@@ -3008,7 +3057,7 @@
   },
   "Dyson Daniels": {
    "aucune": true,
-   "verifie": "2026-12-05",
+   "verifie": "2026-12-12",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Dyson_Daniels.png/500px-Dyson_Daniels.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Dyson_Daniels.png",
@@ -3021,7 +3070,8 @@
     "alt": "Portrait de Dyson Daniels",
     "credit": "Photo : Hoop District, CC BY 3.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
-   }
+   },
+   "pv": 3
   },
   "Ebuka Okorie": {
    "aucune": true,
@@ -3385,7 +3435,7 @@
   },
   "Freddy Fauthoux": {
    "aucune": true,
-   "verifie": "2026-12-05",
+   "verifie": "2026-12-12",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Frederic_Fauthoux_mod.jpg/500px-Frederic_Fauthoux_mod.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Frederic_Fauthoux_mod.jpg",
@@ -4716,6 +4766,49 @@
    },
    "pv": 3
   },
+  "Jaylen Clark": {
+   "joueur": "Jaylen Clark",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Justin_Moore_Jaylen_Clark.jpg/1280px-Justin_Moore_Jaylen_Clark.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Justin_Moore_Jaylen_Clark.jpg",
+   "auteur": "Steve Cheng, Bruin Report Online",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2021-11-12",
+   "titre": "File:Justin Moore Jaylen Clark.jpg",
+   "alt": "Jaylen Clark en match",
+   "credit": "Photo : Steve Cheng, Bruin Report Online, CC BY 2.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-12",
+   "autres": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Jaylen_Clark_defending_Justin_Moore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "lien": "https://commons.wikimedia.org/wiki/File:Jaylen_Clark_defending_Justin_Moore.jpg",
+     "auteur": "Steve Cheng, Bruin Report Online",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+     "date": "2021-11-12",
+     "titre": "File:Jaylen Clark defending Justin Moore.jpg",
+     "alt": "Jaylen Clark en match",
+     "credit": "Photo : Steve Cheng, Bruin Report Online, CC BY 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    }
+   ],
+   "av": 1,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Jaylen_Clark_defending_Justin_Moore.jpg/500px-Jaylen_Clark_defending_Justin_Moore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Jaylen_Clark_defending_Justin_Moore.jpg",
+    "auteur": "Steve Cheng, Bruin Report Online",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "titre": "File:Jaylen Clark defending Justin Moore.jpg",
+    "wikidata": "Q106818444",
+    "v": 2,
+    "alt": "Portrait de Jaylen Clark",
+    "credit": "Photo : Steve Cheng, Bruin Report Online, CC BY 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
   "Jayson Tatum": {
    "joueur": "Jayson Tatum",
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Jayson_Tatum%2C_Olympic_Games_2024.jpg/1280px-Jayson_Tatum%2C_Olympic_Games_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4974,7 +5067,7 @@
   },
   "Joan Beringer": {
    "aucune": true,
-   "verifie": "2026-12-05",
+   "verifie": "2026-12-12",
    "portrait": null,
    "pv": 3
   },
@@ -5419,7 +5512,7 @@
   },
   "Jrue Holiday": {
    "aucune": true,
-   "verifie": "2026-12-05",
+   "verifie": "2026-12-12",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Jrue_Holiday_2021.jpg/500px-Jrue_Holiday_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Jrue_Holiday_2021.jpg",
@@ -5432,7 +5525,8 @@
     "alt": "Portrait de Jrue Holiday",
     "credit": "Photo : All-Pro Reels, CC BY-SA 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
-   }
+   },
+   "pv": 3
   },
   "Julian Strawther": {
    "joueur": "Julian Strawther",
@@ -5856,7 +5950,7 @@
   },
   "Klay Thompson": {
    "aucune": true,
-   "verifie": "2026-12-05",
+   "verifie": "2026-12-12",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Klay_Thompson_%28cropped%29.jpg/500px-Klay_Thompson_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Klay_Thompson_(cropped).jpg",
@@ -5869,7 +5963,8 @@
     "alt": "Portrait de Klay Thompson",
     "credit": "Photo : Keith Allison from Hanover, MD, USA, CC BY-SA 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
-   }
+   },
+   "pv": 3
   },
   "Koa Peat": {
    "joueur": "Koa Peat",
@@ -6554,6 +6649,24 @@
    },
    "pv": 3
   },
+  "Magic Johnson": {
+   "aucune": true,
+   "verifie": "2026-12-12",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Magic_Johnson_at_SXSW_2022_%2851958828669%29_%28cropped%29.jpg/500px-Magic_Johnson_at_SXSW_2022_%2851958828669%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Magic_Johnson_at_SXSW_2022_(51958828669)_(cropped).jpg",
+    "auteur": "Daniel Benavides from Austin, TX",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "titre": "File:Magic Johnson at SXSW 2022 (51958828669) (cropped).jpg",
+    "wikidata": "Q134183",
+    "v": 2,
+    "alt": "Portrait de Magic Johnson",
+    "credit": "Photo : Daniel Benavides from Austin, TX, CC BY 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
   "Malik Monk": {
    "joueur": "Malik Monk",
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Malik_Monk_-_51960020214_%28cropped%29.jpg/1280px-Malik_Monk_-_51960020214_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -6970,7 +7083,7 @@
   },
   "Mikel Brown Jr.": {
    "aucune": true,
-   "verifie": "2026-12-05",
+   "verifie": "2026-12-12",
    "portrait": null,
    "pv": 3
   },
@@ -7098,7 +7211,7 @@
   },
   "Moses Moody": {
    "aucune": true,
-   "verifie": "2026-12-05",
+   "verifie": "2026-12-12",
    "portrait": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Moses_Moody_White_House_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "lien": "https://commons.wikimedia.org/wiki/File:Moses_Moody_White_House_2023.jpg",
@@ -7111,7 +7224,8 @@
     "alt": "Portrait de Moses Moody",
     "credit": "Photo : The White House, Public domain, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
-   }
+   },
+   "pv": 3
   },
   "Myles Turner": {
    "joueur": "Myles Turner",
@@ -7499,7 +7613,7 @@
   },
   "Noah Penda": {
    "aucune": true,
-   "verifie": "2026-12-05",
+   "verifie": "2026-12-12",
    "portrait": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/All-Star_Game_LNB_2024_%28885%29_%28Noah_Penda%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "lien": "https://commons.wikimedia.org/wiki/File:All-Star_Game_LNB_2024_(885)_(Noah_Penda).jpg",
@@ -7827,7 +7941,7 @@
   },
   "Paolo Banchero": {
    "aucune": true,
-   "verifie": "2026-12-05",
+   "verifie": "2026-12-12",
    "portrait": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Paolo_Banchero.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "lien": "https://commons.wikimedia.org/wiki/File:Paolo_Banchero.png",
@@ -7840,7 +7954,8 @@
     "alt": "Portrait de Paolo Banchero",
     "credit": "Photo : Al Ward, CC BY 3.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
-   }
+   },
+   "pv": 3
   },
   "Pascal Siakam": {
    "joueur": "Pascal Siakam",
@@ -7942,7 +8057,7 @@
   },
   "Paul George": {
    "aucune": true,
-   "verifie": "2026-12-05",
+   "verifie": "2026-12-12",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Pacers_Paul_George_%28cropped%29.jpg/500px-Pacers_Paul_George_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Pacers_Paul_George_(cropped).jpg",
@@ -7955,7 +8070,8 @@
     "alt": "Portrait de Paul George",
     "credit": "Photo : All-Pro Reels, CC BY-SA 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
-   }
+   },
+   "pv": 3
   },
   "Payton Pritchard": {
    "joueur": "Payton Pritchard",
@@ -8074,7 +8190,7 @@
   },
   "Quenton Jackson": {
    "aucune": true,
-   "verifie": "2026-12-05",
+   "verifie": "2026-12-12",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/1_quenton_jackson.jpg/500px-1_quenton_jackson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:1_quenton_jackson.jpg",
@@ -8087,7 +8203,8 @@
     "alt": "Portrait de Quenton Jackson",
     "credit": "Photo : Chensiyuan, CC BY-SA 4.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
-   }
+   },
+   "pv": 3
   },
   "Quinten Post": {
    "joueur": "Quinten Post",
@@ -8280,7 +8397,7 @@
   },
   "Rick Carlisle": {
    "aucune": true,
-   "verifie": "2026-12-05",
+   "verifie": "2026-12-12",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Rick_Carlisle_2011-10-03.jpg/500px-Rick_Carlisle_2011-10-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Rick_Carlisle_2011-10-03.jpg",
@@ -8293,7 +8410,8 @@
     "alt": "Portrait de Rick Carlisle",
     "credit": "Photo : Danny Bollinger, CC BY 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
-   }
+   },
+   "pv": 3
   },
   "Robert Williams": {
    "joueur": "Robert Williams",
@@ -8899,7 +9017,7 @@
   },
   "Stephen Curry": {
    "aucune": true,
-   "verifie": "2026-12-05",
+   "verifie": "2026-12-12",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Stephen_Curry_Shooting_%28cropped%29_%28cropped%29.jpg/500px-Stephen_Curry_Shooting_%28cropped%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Stephen_Curry_Shooting_(cropped)_(cropped).jpg",
@@ -8912,7 +9030,8 @@
     "alt": "Portrait de Stephen Curry",
     "credit": "Photo : Cyrus Saatsaz, CC BY-SA 4.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
-   }
+   },
+   "pv": 3
   },
   "Stephon Castle": {
    "joueur": "Stephon Castle",
@@ -9617,7 +9736,7 @@
   },
   "Tyran Stokes": {
    "aucune": true,
-   "verifie": "2026-12-05",
+   "verifie": "2026-12-12",
    "portrait": null,
    "pv": 3
   },
@@ -9892,7 +10011,7 @@
   },
   "Walker Kessler": {
    "aucune": true,
-   "verifie": "2026-12-05",
+   "verifie": "2026-12-12",
    "portrait": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Walker_Kessler_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "lien": "https://commons.wikimedia.org/wiki/File:Walker_Kessler_(cropped).jpg",
@@ -9905,7 +10024,8 @@
     "alt": "Portrait de Walker Kessler",
     "credit": "Photo : Gamecock Central, CC BY 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
-   }
+   },
+   "pv": 3
   },
   "Yanic Konan Niederhauser": {
    "aucune": true,
