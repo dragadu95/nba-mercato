@@ -118,20 +118,20 @@
         {
           "id": "p1-radar-liste-de-cartes",
           "titre": "Radar des rumeurs, variante A : liste de cartes (P7)",
-          "statut": "proposée",
-          "retour": ""
+          "statut": "non retenue",
+          "retour": "Remplacée par la variante C (la liste en fait partie)."
         },
         {
           "id": "p2-radar-circulaire",
           "titre": "Radar des rumeurs, variante B : radar circulaire (P7)",
-          "statut": "proposée",
-          "retour": "Frédéric : le radar est intéressant mais doit être plus lisible ; repris dans la variante C."
+          "statut": "non retenue",
+          "retour": "Frédéric : radar intéressant mais à rendre lisible ; repris dans la variante C."
         },
         {
           "id": "p3-radar-lisible-et-liste",
           "titre": "Radar des rumeurs, variante C : radar lisible + liste (mélange A + B)",
-          "statut": "proposée",
-          "retour": ""
+          "statut": "retenue, à construire par Frédéric",
+          "retour": "Frédéric, 12 déc. : « J'aime bien ce design là, je veux le mettre en place ». Guide de construction et module de données fournis ; rien appliqué par la designer."
         }
       ]
     }
