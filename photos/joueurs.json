@@ -5,19 +5,7 @@
   "AJ Dybantsa": {
    "aucune": true,
    "verifie": "2026-12-12",
-   "portrait": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/AJ_Dybantsa_2024.jpg/500px-AJ_Dybantsa_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "lien": "https://commons.wikimedia.org/wiki/File:AJ_Dybantsa_2024.jpg",
-    "auteur": "imanisvision",
-    "licence": "CC BY 3.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
-    "titre": "File:AJ Dybantsa 2024.jpg",
-    "wikidata": "Q120562122",
-    "v": 2,
-    "alt": "Portrait de AJ Dybantsa",
-    "credit": "Photo : imanisvision, CC BY 3.0, via Wikimedia Commons",
-    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
-   },
+   "portrait": null,
    "pv": 3
   },
   "Aaron Gordon": {
@@ -2673,47 +2661,11 @@
    "pv": 3
   },
   "Darryn Peterson": {
-   "joueur": "Darryn Peterson",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/7th_grade_Darryn_peterson_AAU_game.jpg/1280px-7th_grade_Darryn_peterson_AAU_game.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "lien": "https://commons.wikimedia.org/wiki/File:7th_grade_Darryn_peterson_AAU_game.jpg",
-   "auteur": "HoopDiamonds",
-   "licence": "CC BY 4.0",
-   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
-   "date": "2/23/2020",
-   "titre": "File:7th grade Darryn peterson AAU game.jpg",
-   "alt": "Darryn Peterson en match",
-   "credit": "Photo : HoopDiamonds, CC BY 4.0, via Wikimedia Commons",
-   "source": "Wikimedia Commons",
    "verifie": "2026-12-12",
-   "autres": [
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/7th_grade_Darryn_peterson_AAU_game_full_body.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "lien": "https://commons.wikimedia.org/wiki/File:7th_grade_Darryn_peterson_AAU_game_full_body.jpg",
-     "auteur": "HoopDiamonds",
-     "licence": "CC BY 4.0",
-     "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
-     "date": "2/23/2020",
-     "titre": "File:7th grade Darryn peterson AAU game full body.jpg",
-     "alt": "Darryn Peterson en match",
-     "credit": "Photo : HoopDiamonds, CC BY 4.0, via Wikimedia Commons",
-     "source": "Wikimedia Commons"
-    }
-   ],
    "av": 2,
-   "portrait": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/7th_grade_Darryn_peterson_AAU_game_full_body.jpg/500px-7th_grade_Darryn_peterson_AAU_game_full_body.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "lien": "https://commons.wikimedia.org/wiki/File:7th_grade_Darryn_peterson_AAU_game_full_body.jpg",
-    "auteur": "HoopDiamonds",
-    "licence": "CC BY 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
-    "titre": "File:7th grade Darryn peterson AAU game full body.jpg",
-    "wikidata": "Q122973705",
-    "v": 2,
-    "alt": "Portrait de Darryn Peterson",
-    "credit": "Photo : HoopDiamonds, CC BY 4.0, via Wikimedia Commons",
-    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
-   },
-   "pv": 3
+   "portrait": null,
+   "pv": 3,
+   "aucune": true
   },
   "David Adelman": {
    "aucune": true,
@@ -4158,6 +4110,10 @@
    "pv": 3
   },
   "Franz Wagner": {
+   "verifie": "2026-12-12",
+   "av": 2,
+   "portrait": null,
+   "pv": 3,
    "joueur": "Franz Wagner",
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Franz_Wagner_layup.jpg/1280px-Franz_Wagner_layup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "lien": "https://commons.wikimedia.org/wiki/File:Franz_Wagner_layup.jpg",
@@ -4169,7 +4125,6 @@
    "alt": "Franz Wagner en match",
    "credit": "Photo : Marc-Gregor Campredon / MGoBlog, CC BY-SA 2.0, via Wikimedia Commons",
    "source": "Wikimedia Commons",
-   "verifie": "2026-12-12",
    "autres": [
     {
      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Franz_Wagner_free_throw.jpg/1280px-Franz_Wagner_free_throw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4218,35 +4173,8 @@
      "alt": "Franz Wagner en match",
      "credit": "Photo : Marc-Grégor Campredon, CC BY 2.0, via Wikimedia Commons",
      "source": "Wikimedia Commons"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Franz_Wagner_%28basketball%29.jpg/1280px-Franz_Wagner_%28basketball%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "lien": "https://commons.wikimedia.org/wiki/File:Franz_Wagner_(basketball).jpg",
-     "auteur": "Sven Mandel",
-     "licence": "CC BY-SA 4.0",
-     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "date": "2018-04-06",
-     "titre": "File:Franz Wagner (basketball).jpg",
-     "alt": "Franz Wagner en match",
-     "credit": "Photo : Sven Mandel, CC BY-SA 4.0, via Wikimedia Commons",
-     "source": "Wikimedia Commons"
     }
-   ],
-   "av": 2,
-   "portrait": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Franz_Wagner_%28basketball%29.jpg/500px-Franz_Wagner_%28basketball%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "lien": "https://commons.wikimedia.org/wiki/File:Franz_Wagner_(basketball).jpg",
-    "auteur": "Sven Mandel",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "titre": "File:Franz Wagner (basketball).jpg",
-    "wikidata": "Q53394086",
-    "v": 2,
-    "alt": "Portrait de Franz Wagner",
-    "credit": "Photo : Sven Mandel, CC BY-SA 4.0, via Wikimedia Commons",
-    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
-   },
-   "pv": 3
+   ]
   },
   "Fred VanVleet": {
    "joueur": "Fred VanVleet",
@@ -5450,6 +5378,22 @@
    "pv": 3
   },
   "Jalen Green": {
+   "verifie": "2026-12-12",
+   "av": 2,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Jalen_Green_2022_%28cropped%29.jpg/500px-Jalen_Green_2022_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Jalen_Green_2022_(cropped).jpg",
+    "auteur": "All-Pro Reels",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "titre": "File:Jalen Green 2022 (cropped).jpg",
+    "wikidata": "Q58009130",
+    "v": 2,
+    "alt": "Portrait de Jalen Green",
+    "credit": "Photo : All-Pro Reels, CC BY-SA 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3,
    "joueur": "Jalen Green",
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Jalen_Green_%2851913827472%29.jpg/1280px-Jalen_Green_%2851913827472%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "lien": "https://commons.wikimedia.org/wiki/File:Jalen_Green_(51913827472).jpg",
@@ -5461,7 +5405,6 @@
    "alt": "Jalen Green en match",
    "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
    "source": "Wikimedia Commons",
-   "verifie": "2026-12-12",
    "autres": [
     {
      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Jalen_Green_2022.jpg/1280px-Jalen_Green_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -5522,35 +5465,8 @@
      "alt": "Jalen Green en match",
      "credit": "Photo : All-Pro Reels, CC BY-SA 2.0, via Wikimedia Commons",
      "source": "Wikimedia Commons"
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Jalen_Green.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "lien": "https://commons.wikimedia.org/wiki/File:Jalen_Green.jpg",
-     "auteur": "FIBA",
-     "licence": "CC BY-SA 4.0",
-     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "date": "2019-07-01",
-     "titre": "File:Jalen Green.jpg",
-     "alt": "Jalen Green en match",
-     "credit": "Photo : FIBA, CC BY-SA 4.0, via Wikimedia Commons",
-     "source": "Wikimedia Commons"
     }
-   ],
-   "av": 2,
-   "portrait": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Jalen_Green_2022_%28cropped%29.jpg/500px-Jalen_Green_2022_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "lien": "https://commons.wikimedia.org/wiki/File:Jalen_Green_2022_(cropped).jpg",
-    "auteur": "All-Pro Reels",
-    "licence": "CC BY-SA 2.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "titre": "File:Jalen Green 2022 (cropped).jpg",
-    "wikidata": "Q58009130",
-    "v": 2,
-    "alt": "Portrait de Jalen Green",
-    "credit": "Photo : All-Pro Reels, CC BY-SA 2.0, via Wikimedia Commons",
-    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
-   },
-   "pv": 3
+   ]
   },
   "Jalen Johnson": {
    "aucune": true,
