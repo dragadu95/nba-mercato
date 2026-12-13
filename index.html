@@ -676,6 +676,7 @@ a{color:inherit}
   <section class="stw" aria-label="La nuit en stories"><div class="wrap" id="stw"></div></section>
   <div class="wrap"><button class="rr-ban" id="rrBan" type="button" data-go="radar" hidden><span><b>Radar des rumeurs</b><small id="rrBanT"></small></span><span class="rr-go">Voir →</span></button></div>
   <section class="night" aria-labelledby="nH"><div class="wrap">
+    <div id="direct" hidden><div class="sec-h"><h2>En <span>direct</span></h2></div><div class="hs" id="dG"></div><p class="clleg" id="dM" style="padding:0 16px"></p></div>
     <div class="sec-h"><h2 id="nH">La nuit <span>en résultats</span></h2><button class="all" data-go="stats" type="button">Classement →</button></div>
     <div class="hs" id="games"></div>
     <div class="player" id="player" hidden></div>
@@ -1194,6 +1195,27 @@ async function load(){
 }
 load();
 setInterval(()=>{if(!document.hidden&&$("rd").hidden)load()},10*60*1000);
+/* Scores en direct : seulement sur GitHub Pages, via le relais (voir relais/LISEZMOI.md). RELAIS vide = rien. */
+(function(){
+  const RELAIS="";
+  if(!RELAIS||!/\.github\.io$/.test(location.hostname))return;
+  const bloc=document.getElementById("direct");let minuteur,enCours=false;
+  const quart=m=>m.fini?"Terminé":/half/i.test(m.statut)?"Mi-temps":(m.periode>4?"Prolongation":m.periode+(m.periode==1?"er":"e")+" quart-temps")+(m.temps&&!/final/i.test(m.temps)?" · "+m.temps.replace(/^Q\d\s*/i,""):"");
+  const dejaPublie=m=>{const c=CAL&&(CAL.jours[m.date]||[]).find(x=>x.dom==m.dom&&x.ext==m.ext);return !!(c&&c.sExt!=null&&c.sDom!=null)};
+  function afficher(d){
+    const L=(d&&Array.isArray(d.matchs)?d.matchs:[]).filter(m=>m&&m.dom&&m.ext&&(!m.fini||!dejaPublie(m))).sort((a,b)=>a.fini-b.fini);
+    bloc.hidden=!L.length;
+    document.getElementById("dG").innerHTML=L.map(m=>`<article class="game"><p class="st"><span>${esc(quart(m))}</span><span>${m.fini?"":"● En cours"}</span></p>${trow(m.ext,+m.sExt,m.fini&&+m.sExt>+m.sDom,m.fini)}${trow(m.dom,+m.sDom,m.fini&&+m.sDom>+m.sExt,m.fini)}</article>`).join("");
+    document.getElementById("dM").textContent=L.length?"Scores : BALLDONTLIE · relevé à "+new Date(d.maj).toLocaleTimeString("fr-FR",{timeZone:"Europe/Paris",hour:"2-digit",minute:"2-digit"})+" (Paris)":"";
+    return L.some(m=>!m.fini);
+  }
+  async function tour(){
+    clearTimeout(minuteur);if(document.hidden||enCours)return;enCours=true;let vif=false;
+    try{const r=await fetch(RELAIS,{cache:"no-store"});if(!r.ok)throw 0;vif=afficher(await r.json())}catch(e){bloc.hidden=true}
+    enCours=false;minuteur=setTimeout(tour,vif?30000:180000); /* 30 s pendant un match, 3 min sinon */
+  }
+  document.addEventListener("visibilitychange",tour);tour();
+})();
 /* Radar des rumeurs : écran et données (voir design/2026-12-12/handoff-radar.md) */
 /* Radar des rumeurs (variante C de la maquette 2026-12-12). Utilise les données du site : items (data.json),
    COL, AB, esc, shortT, ecu. Chaque brève de rumeur porte un champ rumeur = {degre, insider, media, equipes, joueurs, dossier}. */
