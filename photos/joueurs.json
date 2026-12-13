@@ -731,6 +731,13 @@
    },
    "pv": 3
   },
+  "Ariel Hukporti": {
+   "verifie": "2026-12-13",
+   "av": 2,
+   "portrait": null,
+   "pv": 3,
+   "aucune": true
+  },
   "Ausar Thompson": {
    "joueur": "Ausar Thompson",
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Ausar_Thompson_free_throw_1252026.jpg/1280px-Ausar_Thompson_free_throw_1252026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -5921,6 +5928,12 @@
    },
    "pv": 3
   },
+  "Jaylin Williams": {
+   "aucune": true,
+   "verifie": "2026-12-13",
+   "portrait": null,
+   "pv": 3
+  },
   "Jayson Tatum": {
    "joueur": "Jayson Tatum",
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Jayson_Tatum%2C_Olympic_Games_2024.jpg/1280px-Jayson_Tatum%2C_Olympic_Games_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -6301,6 +6314,24 @@
    "aucune": true,
    "verifie": "2026-12-12",
    "portrait": null,
+   "pv": 3
+  },
+  "Jock Landale": {
+   "aucune": true,
+   "verifie": "2026-12-13",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Jock_Landale.jpg/500px-Jock_Landale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Jock_Landale.jpg",
+    "auteur": "Ron Sellers",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "titre": "File:Jock Landale.jpg",
+    "wikidata": "Q30226340",
+    "v": 2,
+    "alt": "Portrait de Jock Landale",
+    "credit": "Photo : Ron Sellers, CC BY 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
    "pv": 3
   },
   "Joe Mazzulla": {
@@ -7001,6 +7032,12 @@
    },
    "pv": 3
   },
+  "Karim Lopez": {
+   "aucune": true,
+   "verifie": "2026-12-13",
+   "portrait": null,
+   "pv": 3
+  },
   "Karim López": {
    "aucune": true,
    "verifie": "2026-12-13",
@@ -7180,6 +7217,49 @@
     "v": 2,
     "alt": "Portrait de Keaton Wagler",
     "credit": "Photo : Maybemintz, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
+  "Keegan Murray": {
+   "joueur": "Keegan Murray",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Keegan_Murray_dunks_vs_Maryland_at_Xfinity_Center_in_College_Park_MD%2C_January_7th_2021_%28Abdullah_Konte_-_All_Pro_Reels_Photography%29.jpg/1280px-Keegan_Murray_dunks_vs_Maryland_at_Xfinity_Center_in_College_Park_MD%2C_January_7th_2021_%28Abdullah_Konte_-_All_Pro_Reels_Photography%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Keegan_Murray_dunks_vs_Maryland_at_Xfinity_Center_in_College_Park_MD,_January_7th_2021_(Abdullah_Konte_-_All_Pro_Reels_Photography).jpg",
+   "auteur": "All-Pro Reels",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2021-01-07",
+   "titre": "File:Keegan Murray dunks vs Maryland at Xfinity Center in College Park MD, January 7th 2021 (Abdullah Konte - All Pro Reels Photography).jpg",
+   "alt": "Keegan Murray en match",
+   "credit": "Photo : All-Pro Reels, CC BY-SA 2.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-13",
+   "autres": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Keegan_Murray_dunks_vs_Maryland_at_Xfinity_Center_in_College_Park_MD%2C_January_7th_2021_%28Abdullah_Konte_-_All_Pro_Reels_Photography%29_%28cropped%29.jpg/1280px-Keegan_Murray_dunks_vs_Maryland_at_Xfinity_Center_in_College_Park_MD%2C_January_7th_2021_%28Abdullah_Konte_-_All_Pro_Reels_Photography%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Keegan_Murray_dunks_vs_Maryland_at_Xfinity_Center_in_College_Park_MD,_January_7th_2021_(Abdullah_Konte_-_All_Pro_Reels_Photography)_(cropped).jpg",
+     "auteur": "All-Pro Reels",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "date": "2021-01-07",
+     "titre": "File:Keegan Murray dunks vs Maryland at Xfinity Center in College Park MD, January 7th 2021 (Abdullah Konte - All Pro Reels Photography) (cropped).jpg",
+     "alt": "Keegan Murray en match",
+     "credit": "Photo : All-Pro Reels, CC BY-SA 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    }
+   ],
+   "av": 2,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Keegan_Murray.jpg/500px-Keegan_Murray.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Keegan_Murray.jpg",
+    "auteur": "Alexander Jonesi",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "titre": "File:Keegan Murray.jpg",
+    "wikidata": "Q106818294",
+    "v": 2,
+    "alt": "Portrait de Keegan Murray",
+    "credit": "Photo : Alexander Jonesi, CC BY-SA 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
    "pv": 3
@@ -9453,6 +9533,24 @@
    },
    "pv": 3
   },
+  "Nickeil Alexander-Walker": {
+   "aucune": true,
+   "verifie": "2026-12-13",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Nickeil_Alexander-Walker.jpg/500px-Nickeil_Alexander-Walker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Nickeil_Alexander-Walker.jpg",
+    "auteur": "SneakinDeacon from New River Valley, Va, United States",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "titre": "File:Nickeil Alexander-Walker.jpg",
+    "wikidata": "Q56513207",
+    "v": 2,
+    "alt": "Portrait de Nickeil Alexander-Walker",
+    "credit": "Photo : SneakinDeacon from New River Valley, Va, United States, CC BY-SA 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
   "Nicolas Batum": {
    "aucune": true,
    "verifie": "2026-12-13",
@@ -9905,6 +10003,49 @@
     "v": 2,
     "alt": "Portrait de Onyeka Okongwu",
     "credit": "Photo : susanswong from San Francisco, CC BY-SA 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
+  "Oscar Robertson": {
+   "joueur": "Oscar Robertson",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Eric_Holcomb_2024_NBA_All_Star_Game_Indiana_honoring_Oscar_Robertson.jpg/1280px-Eric_Holcomb_2024_NBA_All_Star_Game_Indiana_honoring_Oscar_Robertson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Eric_Holcomb_2024_NBA_All_Star_Game_Indiana_honoring_Oscar_Robertson.jpg",
+   "auteur": "Governor Eric Holcomb",
+   "licence": "Public domain",
+   "licenceUrl": "",
+   "date": "Taken on 1",
+   "titre": "File:Eric Holcomb 2024 NBA All Star Game Indiana honoring Oscar Robertson.jpg",
+   "alt": "Oscar Robertson en match",
+   "credit": "Photo : Governor Eric Holcomb, Public domain, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-13",
+   "autres": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Oscar_Robertson_2024.jpg/1280px-Oscar_Robertson_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Oscar_Robertson_2024.jpg",
+     "auteur": "Governor Eric Holcomb",
+     "licence": "Public domain",
+     "licenceUrl": "",
+     "date": "Taken on 1",
+     "titre": "File:Oscar Robertson 2024.jpg",
+     "alt": "Oscar Robertson en match",
+     "credit": "Photo : Governor Eric Holcomb, Public domain, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    }
+   ],
+   "av": 2,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Oscar_Robertson_1960.jpeg/500px-Oscar_Robertson_1960.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Oscar_Robertson_1960.jpeg",
+    "auteur": "Unknown author Unknown author",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "titre": "File:Oscar Robertson 1960.jpeg",
+    "wikidata": "Q17717",
+    "v": 2,
+    "alt": "Portrait de Oscar Robertson",
+    "credit": "Photo : Unknown author Unknown author, Public domain, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
    "pv": 3
