@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-13T03:02Z",
+ "maj": "2026-12-13T09:09Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,17 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "BVAMAeg_3YQ",
+   "titre": "Résumé : KNICKS @ HEAT, BRUNSON vs. GIANNIS, LE CHOC ULTIME à l'EST ?",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-13T08:15:28+00:00",
+   "equipes": [
+    "Miami Heat",
+    "New York Knicks"
+   ],
+   "url": "https://www.youtube.com/watch?v=BVAMAeg_3YQ"
+  },
   {
    "youtubeId": "G_mDv98CvS8",
    "titre": "😂 LA NONCHALANCE DE MICHAEL OLISE FACE AUX MÉDIAS !",
@@ -260,14 +271,6 @@
    "publie": "2026-12-10T11:00:19+00:00",
    "equipes": [],
    "url": "https://www.youtube.com/watch?v=vxoyVpCrvQE"
-  },
-  {
-   "youtubeId": "d2oTyX8c-uM",
-   "titre": "😂 La réaction de Gabby Williams quand elle a reçu un message de Michael Jordan !",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-09T14:02:28+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=d2oTyX8c-uM"
   }
  ]
 }
