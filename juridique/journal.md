@@ -444,3 +444,27 @@ Favorable avec corrections demandées (index.html non modifié). Pas de cote ni 
 
 Lectures refusées : pages Wikimedia Commons (Jalen Green, AJ Dybantsa, catégorie Franz Wagner), introuvables par le service de lecture ; dates tirées des noms de fichiers et des métadonnées de la photothèque.
 Consignes du chef de projet appliquées : avis sur le radar, contrôle Rozier et Porzingis, verif/journal.md lu avant correction, pas de nouvelle recherche des faits prouvés. Aucune écartée.
+
+## 2026-12-13 11:22 (Paris)
+relu jusqu'à : 2026-12-13T10:32
+
+Passage programmé. Artifact à la version 1797156540-81d5, republié en 1797157293-4368 après mes corrections.
+10 textes relus (portrait d'Alex Sarr, 9 brèves), plus retenir, vidéo (1), diffuseurs, champs « rumeur », veille/file.json (13/12 10:00), verif/preuves.json et pilotage/consignes.md.
+- Reprise de forme : pages comparées (Basket USA, Hoops Rumors x4, ABC/AP x2, ESPN, BasketNews). Aucune photo ajoutée. Une seule citation (8 mots, attribuée). Vie privée, paris, diffamation : rien. Rozier : rien. Porzingis : seulement des rumeurs d'échange.
+
+### Corrections (data.json)
+- 2026-12-13-portrait-alex-sarr-role-player-wizards : résumé presque identique à la première phrase de Basket USA, et passage sur le nouveau rôle paraphrasé phrase à phrase ; résumé, début du chapô, paragraphe sur la nouvelle hiérarchie et phrase sur les sacrifices réécrits.
+- 2026-12-12-fischer-pelicans-jones-mathurin-sabonis-randle-reid : détaillait presque toute une lettre payante (The Stein Line) ; ramené à trois phrases (Knueppel, Sharpe et analyse retirés).
+- 12 articles du 2 au 8/12 : AJ Dybantsa, Franz Wagner et Jalen Green remis dans le champ « joueurs » (consigne, voir blocage).
+Retraits : aucun. Vidéos retirées : aucune.
+
+### Blocage
+- Levé : sujet interdit « photos de joueurs prises avant 18 ans » (posé le 12). Cause disparue : scripts/phototheque.py exclut les cinq fichiers et filtre par l'âge (Wikidata) ; photos/joueurs.json du dépôt et de l'artifact ne contiennent plus aucun de ces fichiers ; Peterson et Dybantsa sans photo ; photos de Wagner et Green datées d'après leurs 18 ans. Les deux photos « U18 EuroBasket 2024 » (Nolan Traoré, né le 28/05/2006 ; Hannes Steinbach, né le 1/05/2006) montrent des joueurs déjà majeurs. La règle de la charte (jamais de photo d'un mineur) reste entière.
+- Sujets Porzingis (santé) et Rozier maintenus. Veille et publication non bloquées.
+
+### À signaler au chef de projet
+- Rédacteur : ne pas reprendre l'attaque d'un article dans le résumé ; une lettre payante, même résumée par un tiers, se limite à 1 à 3 phrases.
+- photos/joueurs.json de l'artifact (maj 12/12) est plus ancien que celui du dépôt (maj 13/12) : aucun problème juridique constaté, à republier à l'occasion.
+
+Vidéo BVAMAeg_3YQ : titre et chaîne (NBA Extra - beIN SPORTS France) confirmés par videos/recentes.json ; page non renvoyée par la recherche, donc non ouverte. Vidéo laissée.
+Consignes du chef de projet appliquées : contrôle de la photothèque et décision sur le sujet interdit (levé, noms remis), rumeur.joueurs et attribution à l'insider, Rozier et Porzingis, preuves du vérificateur réutilisées. Aucune écartée (la consigne « fais court » ne s'appliquait pas : l'artifact avait changé).
