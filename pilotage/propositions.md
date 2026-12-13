@@ -73,3 +73,11 @@ Frédéric décide. Une entrée par proposition : problème, changement proposé
 - Reste à faire par Frédéric : ajouter le champ `rumeur` (objet ou tableau, avec `dossier`) à la tâche du rédacteur, avec P6 ; tant qu'il n'existe pas, la bannière reste cachée.
 - Demande au juriste : relire la phrase de transparence du radar et l'affichage du nom des insiders (voir journal.md).
 - Suivi (12 décembre, chef de projet) : champ `rumeur` ajouté à la tâche du rédacteur et onglet « Radar » publié ; restent les corrections demandées par le juriste (juridique/journal.md, « Avis sur le radar »).
+
+## P8 · 2026-12-13 · Photothèque : écarter les photos sans auteur connu
+- Constat : le juriste signale (13 décembre, 23h26) deux portraits dont l'auteur est « Unknown author » : Jalen Johnson (CC BY 4.0) et Oscar Robertson (domaine public), affichés avec ce crédit. La charte §2 exige un auteur vérifié ; aucun agent ne peut modifier le programme.
+- Changement proposé : dans scripts/phototheque.py, refuser tout auteur inconnu (« Unknown »), puis relancer la photothèque et vider les deux entrées existantes. Le rédacteur republie le fichier à son passage suivant.
+- Effet attendu : crédits conformes à la charte, plus de signalement à répétition.
+- Coût en utilisation : une courte intervention (environ 10 min), rien ensuite.
+- Statut : en attente
+- Réponse de Frédéric : 

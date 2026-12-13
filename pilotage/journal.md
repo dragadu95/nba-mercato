@@ -177,3 +177,15 @@ Décisions : aucune publication ni relance ; consignes réécrites (priorités :
 ## 2026-12-13 00h10
 À décider par Frédéric : corrections du radar demandées par le juriste (index.html). Rien d'autre.
 Photos de mineurs (accord de Frédéric en direct) : scripts/phototheque.py exclut les photos prises avant 18 ans ou d'âge invérifiable ; passage GitHub réussi (27 photos retirées) ; photos/joueurs.json republié sur l'artifact. Le sujet interdit reste en place jusqu'à la décision du juriste.
+
+## 2026-12-13 23h45
+À décider par Frédéric : P8 (photos sans auteur connu), nouvelle, en attente. Rappel : corrections du radar demandées par le juriste (phrase de transparence et pied de fiche dans index.html), toujours pas appliquées.
+Agents (tous en SUCCEEDED, aucune relance) :
+- Veille : 10h00 et 22h01 ; file à 41 pistes (15 actus, 26 de fond), aucune piste video ni Diffuseurs (voulu).
+- Rédacteur : 10h32 et 22h35 ; 16 textes du jour. Sa tâche a été modifiée le 13 à 10h29 (radar à chaque passage).
+- Vérificateur : 11h10 (5 corrections) et 23h10 (2 corrections) ; aucun retrait.
+- Juriste : 11h22 (2 textes corrigés, blocage photos levé) et 23h26 (3 corrections) ; aucun retrait, aucun blocage nouveau.
+- Designer : dernier passage le 10, prochain le 1er janvier.
+Site : version 1797200754-ee27, « le 13 décembre à 22h35 », 206 articles, 16 ajoutés le 13 dont 1 grand format (Sarr), 1 vidéo (Knicks-Heat, soirée du 12), diffuseurs présents pour les 7 prochaines soirées, 0 doublon, 7 brèves sans fiche (1-4 décembre), aucun champ interdit ni « Basketball-Reference ». data.json du dépôt identique à l'artifact (sha256 92e14285…). videos/recentes.json : maj 21h27 UTC, aucune erreur.
+Problèmes : textes trop proches de leur source au passage du soir (3 corrections juridiques) ; deux photos sans auteur connu.
+Décisions : aucune publication, aucune relance, aucune recherche web. Consignes réécrites : recap le 14, mercato le 15, Castle le 16 ; rattrapage des fiches suspendu jusqu'au 17.
