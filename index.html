@@ -751,7 +751,7 @@ a{color:inherit}
     <h3>Contenus et intelligence artificielle</h3><p class="t">Les textes (brèves, fiches, grands formats) sont rédigés par Claude, une intelligence artificielle, à partir de plusieurs sources de presse citées et liées sous chaque texte. Ils reprennent des faits, jamais la forme des articles d'origine, qui restent la propriété de leurs médias. Les citations sont courtes et attribuées.</p>
     <p class="t">Les vidéos sont des intégrations YouTube des chaînes officielles des diffuseurs de la NBA en France (Prime Video Sport France, NBA Extra - beIN SPORTS France) ; elles restent hébergées par YouTube. Les photos sont soit des photos génériques de basket publiées sur Unsplash sous la licence Unsplash, soit des photos de Wikimedia Commons sous licence libre ; chacune est créditée avec un lien vers sa page d'origine. Aucun logo n'est repris : les écussons des équipes sont des dessins originaux du site (forme, couleurs et sigle), sans lien avec les logos officiels. Les scores, le classement et les statistiques sont des données factuelles, vérifiées à chaque mise à jour.</p>
     <p class="t">NBA et les noms des franchises sont des marques de leurs propriétaires. Ce site n'est ni affilié à la NBA ou aux équipes, ni approuvé par elles.</p>
-    <h3>Données personnelles</h3><p class="t">Le site ne collecte aucune donnée et ne dépose aucun traceur publicitaire. Les infos « gardées » et tes préférences d'affichage sont enregistrées uniquement dans ton navigateur. La lecture d'une vidéo charge le lecteur YouTube (mode sans cookie publicitaire, youtube-nocookie.com).</p>
+    <h3>Données personnelles</h3><p class="t">Le site ne collecte aucune donnée et ne dépose aucun traceur publicitaire. Les infos « gardées » et tes préférences d'affichage sont enregistrées uniquement dans ton navigateur. La lecture d'une vidéo charge le lecteur YouTube (mode sans cookie publicitaire, youtube-nocookie.com). Pour les scores en direct, ton navigateur interroge un relais hébergé par Cloudflare, qui reçoit ton adresse IP.</p>
     <h3>Retrait, rectification, droit de réponse</h3><p class="t">Pour demander le retrait ou la correction d'un contenu (ayant droit, personne citée), ouvre une demande sur <a href="https://github.com/dragadu95/nba-mercato/issues" target="_blank" rel="noopener">github.com/dragadu95/nba-mercato/issues</a>. Le contenu visé est retiré en attendant l'examen de la demande.</p>
   </article>
 </div>
@@ -1197,7 +1197,7 @@ load();
 setInterval(()=>{if(!document.hidden&&$("rd").hidden)load()},10*60*1000);
 /* Scores en direct : seulement sur GitHub Pages, via le relais (voir relais/LISEZMOI.md). RELAIS vide = rien. */
 (function(){
-  const RELAIS="";
+  const RELAIS="https://nba-mercato-direct.dragadu95.workers.dev/";
   if(!RELAIS||!/\.github\.io$/.test(location.hostname))return;
   const bloc=document.getElementById("direct");let minuteur,enCours=false;
   const quart=m=>m.fini?"Terminé":/half/i.test(m.statut)?"Mi-temps":(m.periode>4?"Prolongation":m.periode+(m.periode==1?"er":"e")+" quart-temps")+(m.temps&&!/final/i.test(m.temps)?" · "+m.temps.replace(/^Q\d\s*/i,""):"");
@@ -1206,7 +1206,7 @@ setInterval(()=>{if(!document.hidden&&$("rd").hidden)load()},10*60*1000);
     const L=(d&&Array.isArray(d.matchs)?d.matchs:[]).filter(m=>m&&m.dom&&m.ext&&(!m.fini||!dejaPublie(m))).sort((a,b)=>a.fini-b.fini);
     bloc.hidden=!L.length;
     document.getElementById("dG").innerHTML=L.map(m=>`<article class="game"><p class="st"><span>${esc(quart(m))}</span><span>${m.fini?"":"● En cours"}</span></p>${trow(m.ext,+m.sExt,m.fini&&+m.sExt>+m.sDom,m.fini)}${trow(m.dom,+m.sDom,m.fini&&+m.sDom>+m.sExt,m.fini)}</article>`).join("");
-    document.getElementById("dM").textContent=L.length?"Scores : BALLDONTLIE · relevé à "+new Date(d.maj).toLocaleTimeString("fr-FR",{timeZone:"Europe/Paris",hour:"2-digit",minute:"2-digit"})+" (Paris)":"";
+    document.getElementById("dM").textContent=L.length?"Scores : BALLDONTLIE (données non officielles) · relevé à "+new Date(d.maj).toLocaleTimeString("fr-FR",{timeZone:"Europe/Paris",hour:"2-digit",minute:"2-digit"})+" (Paris)":"";
     return L.some(m=>!m.fini);
   }
   async function tour(){
