@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-10",
+ "maj": "2026-12-12",
  "source": "Basketball-Reference (Sports Reference)",
  "note": "moyenne par match",
  "cats": [
@@ -38,7 +38,7 @@
      "joueur": "Giannis Antetokounmpo",
      "code": "MIA",
      "equipe": "Miami Heat",
-     "val": 28.1
+     "val": 27.9
     }
    ]
   },
@@ -52,7 +52,7 @@
      "joueur": "Karl-Anthony Towns",
      "code": "NYK",
      "equipe": "New York Knicks",
-     "val": 13.1
+     "val": 13.2
     },
     {
      "joueur": "Domantas Sabonis",
@@ -64,7 +64,7 @@
      "joueur": "Giannis Antetokounmpo",
      "code": "MIA",
      "equipe": "Miami Heat",
-     "val": 12.4
+     "val": 12.6
     },
     {
      "joueur": "Victor Wembanyama",
@@ -74,9 +74,9 @@
      "fr": true
     },
     {
-     "joueur": "Walker Kessler",
-     "code": "LAL",
-     "equipe": "Los Angeles Lakers",
+     "joueur": "Donovan Clingan",
+     "code": "POR",
+     "equipe": "Portland Trail Blazers",
      "val": 11.2
     }
    ]
@@ -88,10 +88,10 @@
    "unite": "pd/m",
    "top": [
     {
-     "joueur": "Trae Young",
-     "code": "WAS",
-     "equipe": "Washington Wizards",
-     "val": 9.1
+     "joueur": "Nikola Jokić",
+     "code": "DEN",
+     "equipe": "Denver Nuggets",
+     "val": 8.9
     },
     {
      "joueur": "Josh Giddey",
@@ -100,16 +100,16 @@
      "val": 8.9
     },
     {
-     "joueur": "Nikola Jokić",
-     "code": "DEN",
-     "equipe": "Denver Nuggets",
+     "joueur": "Trae Young",
+     "code": "WAS",
+     "equipe": "Washington Wizards",
      "val": 8.9
     },
     {
      "joueur": "Davion Mitchell",
      "code": "MIA",
      "equipe": "Miami Heat",
-     "val": 8.7
+     "val": 8.6
     },
     {
      "joueur": "Luka Dončić",
@@ -142,7 +142,7 @@
      "joueur": "Donovan Clingan",
      "code": "POR",
      "equipe": "Portland Trail Blazers",
-     "val": 2.2
+     "val": 2.1
     },
     {
      "joueur": "Walker Kessler",
@@ -168,7 +168,7 @@
      "joueur": "Dyson Daniels",
      "code": "ATL",
      "equipe": "Atlanta Hawks",
-     "val": 2.8
+     "val": 2.9
     },
     {
      "joueur": "Matisse Thybulle",
@@ -224,7 +224,7 @@
      "joueur": "Tristan Da Silva",
      "code": "ORL",
      "equipe": "Orlando Magic",
-     "val": 3.5
+     "val": 3.6
     },
     {
      "joueur": "Michael Porter Jr.",

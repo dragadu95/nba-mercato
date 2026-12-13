@@ -3,16 +3,16 @@
   {
    "equipe": "Philadelphia 76ers",
    "v": 18,
-   "d": 7
-  },
-  {
-   "equipe": "Boston Celtics",
-   "v": 16,
    "d": 8
   },
   {
    "equipe": "Miami Heat",
-   "v": 15,
+   "v": 16,
+   "d": 8
+  },
+  {
+   "equipe": "Boston Celtics",
+   "v": 16,
    "d": 8
   },
   {
@@ -22,18 +22,18 @@
   },
   {
    "equipe": "Atlanta Hawks",
-   "v": 14,
+   "v": 15,
    "d": 9
+  },
+  {
+   "equipe": "Orlando Magic",
+   "v": 12,
+   "d": 11
   },
   {
    "equipe": "New York Knicks",
    "v": 13,
-   "d": 11
-  },
-  {
-   "equipe": "Orlando Magic",
-   "v": 11,
-   "d": 11
+   "d": 12
   },
   {
    "equipe": "Toronto Raptors",
@@ -43,7 +43,7 @@
   {
    "equipe": "Cleveland Cavaliers",
    "v": 10,
-   "d": 14
+   "d": 15
   },
   {
    "equipe": "Chicago Bulls",
@@ -51,14 +51,14 @@
    "d": 14
   },
   {
-   "equipe": "Washington Wizards",
+   "equipe": "Indiana Pacers",
    "v": 9,
    "d": 15
   },
   {
-   "equipe": "Indiana Pacers",
+   "equipe": "Washington Wizards",
    "v": 9,
-   "d": 15
+   "d": 16
   },
   {
    "equipe": "Brooklyn Nets",
@@ -67,13 +67,13 @@
   },
   {
    "equipe": "Charlotte Hornets",
-   "v": 5,
+   "v": 6,
    "d": 17
   },
   {
    "equipe": "Milwaukee Bucks",
    "v": 5,
-   "d": 20
+   "d": 21
   }
  ],
  "ouest": [
@@ -94,18 +94,23 @@
   },
   {
    "equipe": "Minnesota Timberwolves",
-   "v": 18,
+   "v": 19,
    "d": 7
   },
   {
    "equipe": "Memphis Grizzlies",
-   "v": 16,
+   "v": 17,
    "d": 9
   },
   {
    "equipe": "Portland Trail Blazers",
    "v": 15,
-   "d": 9
+   "d": 10
+  },
+  {
+   "equipe": "Golden State Warriors",
+   "v": 14,
+   "d": 10
   },
   {
    "equipe": "Dallas Mavericks",
@@ -113,13 +118,8 @@
    "d": 10
   },
   {
-   "equipe": "Golden State Warriors",
-   "v": 13,
-   "d": 10
-  },
-  {
    "equipe": "Denver Nuggets",
-   "v": 12,
+   "v": 13,
    "d": 10
   },
   {
@@ -130,7 +130,7 @@
   {
    "equipe": "Phoenix Suns",
    "v": 10,
-   "d": 13
+   "d": 14
   },
   {
    "equipe": "New Orleans Pelicans",
@@ -140,7 +140,7 @@
   {
    "equipe": "Utah Jazz",
    "v": 7,
-   "d": 18
+   "d": 19
   },
   {
    "equipe": "LA Clippers",
@@ -153,6 +153,6 @@
    "d": 20
   }
  ],
- "maj": "2026-12-10",
+ "maj": "2026-12-12",
  "source": "Basketball-Reference (Sports Reference)"
 }
