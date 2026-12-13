@@ -450,3 +450,20 @@ Sources ouvertes : ABC News/AP (Heat-Knicks, Magic-Sixers, Warriors-Cavaliers, W
 
 ### Lectures refusées
 - parlons-basket.com …un-package-des-warriors-evoque-pour-valider-un-echange (validation non obtenue) ; tv-sports.fr/basket/san-antonio-spurs (robots.txt). Une recherche rejetée par le proxy, refaite autrement.
+
+## 2026-12-13 23h10
+
+vérifié jusqu'à : 2026-12-13T22:35
+
+6 brèves vérifiées (Hawks-Blazers, Jalen Johnson, échange Murphy, infirmerie, Kevin Love, statue d'Oscar Robertson), plus la fiche ajoutée à « Houston à 17-5 » et retenir (4 lignes) ; environ 120 faits. Vidéo (1) et diffuseurs : inchangés depuis le passage de 11h10, non revérifiés. Champ « rumeur » Love : insider et verbe conformes.
+Sources ouvertes : Hoops Rumors (Injury Notes ; Nets Notes ; Southwest Notes), Yahoo Sports (ClutchPoints ; récaps Hawks-Blazers), NBA.com (Jalen Johnson), ESPN (feuille de match et page du match Hawks-Blazers), Basket USA (971467), Eurohoops (2045896), AP via WSB-TV, theScore. Vus dans les résultats de recherche seulement : TSN (Rajakovic, « unacceptable »), Field Level Media / La Nación (Randle, 32 points le 10). Aucun site Sports Reference ouvert, aucun fichier stats/ lu.
+
+### Corrections
+- 2026-12-13-hawks-blazers-121-114-flemings-17-passes-record (contexte) : Alexander-Walker « a fini meilleur marqueur avec 24 points » → « meilleur marqueur d'Atlanta » (Avdija en a marqué 25 : ESPN).
+- même brève (contexte et chiffres) : Avdija « 25 points, 10 passes, 7 rebonds » → passes et rebonds retirés, 25 points conservés (la feuille ESPN donne 11 passes et 8 rebonds ; l'AP citée n'a pas pu être relue pour trancher).
+
+### Retraits
+- Aucun.
+
+### Lectures refusées
+- Aucune page refusée à la lecture. Page AP (ClickOnDetroit) non retrouvée par recherche, donc non ouverte. Les pages NBA.com de la feuille de match ne contiennent pas les statistiques. 4 recherches rejetées par le proxy, refaites autrement ou abandonnées.
