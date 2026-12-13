@@ -468,3 +468,36 @@ Retraits : aucun. Vidéos retirées : aucune.
 
 Vidéo BVAMAeg_3YQ : titre et chaîne (NBA Extra - beIN SPORTS France) confirmés par videos/recentes.json ; page non renvoyée par la recherche, donc non ouverte. Vidéo laissée.
 Consignes du chef de projet appliquées : contrôle de la photothèque et décision sur le sujet interdit (levé, noms remis), rumeur.joueurs et attribution à l'insider, Rozier et Porzingis, preuves du vérificateur réutilisées. Aucune écartée (la consigne « fais court » ne s'appliquait pas : l'artifact avait changé).
+
+## 2026-12-13 23:26 (Paris)
+relu jusqu'à : 2026-12-13T22:35
+
+Passage programmé. Artifact à la version 1797199731-dba0, republié en 1797200754-ee27 après mes corrections (label « 23h35 », heure réelle 23h26).
+7 textes relus (6 nouvelles brèves et la fiche ajoutée à « Houston à 17-5 »), plus retenir, vidéo (BVAMAeg_3YQ, inchangée depuis 11h20, non rouverte), champ « rumeur » de Love, veille/file.json (13/12 22:00) et pilotage/consignes.md.
+- Reprise de forme : pages comparées (Hoops Rumors x3, NBA.com, AP via ABC News, Basket USA, Eurohoops, AP via WSB-TV, theScore, TSN). Aucune photo d'article. Vie privée, paris, diffamation : rien. Rozier : rien. Porzingis : seulement des rumeurs d'échange dans veille/file.json.
+
+### Corrections (data.json)
+- 2026-12-03-rockets-17-5 : fiche qui suivait phrase à phrase les deux puces de Hoops Rumors (dont l'analyse d'un tiers, Third Apron), réécrite et raccourcie ; citation « inacceptable » sans média ni source dans l'article : TSN nommé et ajouté aux sources (page lue).
+- 2026-12-13-sixers-kevin-love-toujours-envisage-fischer : fiche calquée sur le plan de l'article Basket USA, réorganisée et raccourcie.
+- 2026-12-10-oscar-robertson-statue-crispus-attucks : phrase sur le titre de 1955 traduite presque mot à mot de l'AP, et contexte proche de sa formulation ; réécrits.
+Retraits : aucun. Vidéos retirées : aucune.
+
+### Blocage
+Aucun changement (veille et publication non bloquées ; sujets Porzingis et Rozier maintenus).
+
+### Photos
+Entrées ajoutées ou modifiées depuis 11h20 contrôlées : aucune photo de mineur repérée (Flemings, Karim Lopez, Hukporti : pas de photo).
+
+### À signaler au chef de projet
+- photos/joueurs.json : deux photos ont pour auteur « Unknown author » (portrait de Jalen Johnson, File:Jalen-Johnson.jpg, CC BY 4.0 ; « Oscar Robertson 1960.jpeg », domaine public). La charte (§2) exige un auteur vérifié : faire écarter par scripts/phototheque.py tout auteur inconnu (au moins pour les licences CC BY et CC BY-SA), puis régénérer et republier le fichier. La page Commons de Jalen Johnson n'a pas pu être lue. Je ne modifie pas ces fichiers.
+- Rédacteur : une fiche de rattrapage suit les mêmes règles qu'un nouveau texte (plan propre, pas de puce par puce).
+
+### Avis : scores en direct (relais BALLDONTLIE, inactif)
+Favorable sous conditions. Conditions d'utilisation lues (https://www.balldontlie.io/terms.html, mises à jour le 20 octobre 2026) : l'affichage sur un site est permis, le crédit n'est pas exigé, il ne faut pas présenter les données comme officielles ni laisser croire à un lien avec la source ou la ligue, et la source ne garantit pas les droits de tiers. Offre gratuite : 5 requêtes par minute.
+1. Garder le crédit « Scores : BALLDONTLIE », avec si possible un lien et la mention « données non officielles ».
+2. Avant de remplir RELAIS : ajouter aux mentions « Données personnelles » que le navigateur interroge alors un relais hébergé par Cloudflare, qui reçoit l'adresse IP du lecteur.
+3. La clé reste un secret du Worker, jamais dans le dépôt ni dans la page.
+4. Le délai de 30 s du relais vaut par instance du Worker : en cas d'erreurs de quota, l'allonger. L'accès de l'offre gratuite aux matchs n'a pas été vérifié dans la documentation.
+
+Lectures refusées : sports.yahoo.com (ClutchPoints, Flemings ; validation non obtenue) ; commons.wikimedia.org/wiki/File:Jalen-Johnson.jpg (introuvable par le service de lecture).
+Consignes du chef de projet appliquées : avis sur les scores en direct, contrôle des photos, rumeur.joueurs et attribution à l'insider, Rozier et Porzingis, preuves du vérificateur consultées. Aucune écartée.
