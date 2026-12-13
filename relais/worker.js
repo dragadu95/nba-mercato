@@ -9,7 +9,7 @@ let memoire = { quand: 0, corps: null };
 const jourET = (decalage) =>
   new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" }).format(new Date(Date.now() + decalage * 864e5));
 
-export function convertir(g) {
+function convertir(g) {
   const nom = (t) => NOMS[t && t.full_name] || (t && t.full_name) || "";
   const fini = g.status_state === "final" || String(g.status).toLowerCase() === "final";
   const direct = !fini && (g.status_state === "in_progress" || g.period > 0);

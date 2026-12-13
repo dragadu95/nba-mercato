@@ -1,0 +1,5 @@
+{
+  "name": "nba-mercato-direct",
+  "private": true,
+  "cloudflare": { "bindings": { "BALLDONTLIE_KEY": { "description": "Clé gratuite de ton compte balldontlie.io" } } }
+}
