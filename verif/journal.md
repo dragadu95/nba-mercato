@@ -422,3 +422,31 @@ Sources ouvertes : TSN (AP Irving ; Golliver Tatum), NBA.com (Irving ; Silver ; 
 
 ### Lectures refusées
 - Aucune.
+
+## 2026-12-13 11h10
+
+### À signaler au rédacteur
+- Champs « rumeur » : n'y mettre un insider que si la page lui prête l'affirmation elle-même. Trois cas le 12 (Sabonis vers Brooklyn prêté à Scotto, pivot des Knicks prêté à Amick, avenir de Davis prêté à Windhorst) : phrases non attribuées de Hoops Rumors.
+- Banchero : « n'a joué que deux matchs cette saison » est devenu « deux matchs depuis son entorse » ; garder le point de départ exact de la source.
+
+vérifié jusqu'à : 2026-12-13T10:32
+
+10 textes vérifiés (grand format portrait de Sarr, 9 brèves : Heat-Knicks, Magic-Sixers, Warriors-Cavaliers, Wolves-Suns, Grizzlies-Bucks, Nuggets-Jazz, Tobias Harris, Fischer, équipe type de la Cup), environ 200 faits, plus retenir (4 lignes exactes), vidéo (1) et diffuseurs (aucun ajout depuis le passage précédent), et les champs « rumeur » ajoutés le 12.
+Sources ouvertes : ABC News/AP (Heat-Knicks, Magic-Sixers, Warriors-Cavaliers, Wolves-Suns, Grizzlies-Bucks, Nuggets-Jazz), GMA (scores ; Hornets-Wizards), Hoops Rumors (Wagner ; Cavaliers ; Fischer ; Caporn ; options 2027-28 x2 ; Kings-Randle ; Jazz ; McBride ; Amick Pacers ; Fischer Green/Turner ; Stein ; Windhorst/MacMahon ; Green-Murray), NBA.com (Nuggets ; équipe type), BasketNews, Yahoo (AFP ; AP Wizards-Pacers), ESPN (Harris ; game log et feuille de Sarr), CBS Sports, Hoops Nightly, Basket USA, RealGM, NBC Washington, Spotrac, digestsports (ligne de Sarr du 10), Parlons Basket (Reid ; Davis-Portland). Vidéo BVAMAeg_3YQ : titre et chaîne conformes à videos/recentes.json, score 98-104 conforme. Aucun site Sports Reference ouvert, aucun fichier stats/ lu.
+
+### Corrections
+- 2026-12-13-magic-sixers-118-100-franz-wagner-cheville (contexte) : Banchero « n'a joué que deux matchs depuis son entorse du 23 octobre » → « blessé à la cheville droite depuis le 23 octobre, n'a disputé que deux matchs cette saison » (Hoops Rumors : « only made two appearances this season »).
+- 2026-12-12-fischer-pelicans-jones-mathurin-sabonis-randle-reid (analyse) : « Le fil rouge est la baisse des prix : les vendeurs … pourraient transiger » → positions différentes selon le dossier (la page ne parle que des exigences de La Nouvelle-Orléans ; Brooklyn demande un prix élevé pour Sharpe).
+- 2026-12-11-knicks-mcbride-disponible-amick (resume, quoi, rumeur) : recherche d'un pivot attribuée à Amick → à Hoops Rumors ; entrée rumeur « knicks-pivot » retirée (aucun insider nommé sur la page).
+- 2026-12-11-kings-interet-julius-randle-sabonis-nets (resume, quoi, rumeur) : Sabonis vers Brooklyn « selon Scotto » → Hoops Rumors ; entrée rumeur « kings-sabonis » retirée de cette brève.
+- 2026-12-11-mercato-espn-dirigeants-davis-herro-randle-powell (resume, quoi, rumeur) : « Davis plus probablement échangé » prêté à Windhorst/MacMahon → « selon Hoops Rumors » ; entrée rumeur « davis-wizards » (Windhorst) retirée de cette brève.
+
+### Retraits
+- Aucun texte.
+
+### Non vérifié
+- Rumeur Warriors-Murphy (Parlons Basket du 6) et entrées Davis/Turner/Lopez de Parlons Basket du 12 : page non lue à ce passage, conservées (extraits de preuves.json cohérents). Entrées Shams Charania (Pelicans, Porzingis, Davis, Cavaliers hors brève du jour) et Slater (Kings) : non rouvertes (limite de 5 recherches).
+- « 1h00 » de Spurs-Clippers confirmé par Hoops Nightly (la source citée, BleuBlancDunk, non retrouvée par recherche).
+
+### Lectures refusées
+- parlons-basket.com …un-package-des-warriors-evoque-pour-valider-un-echange (validation non obtenue) ; tv-sports.fr/basket/san-antonio-spurs (robots.txt). Une recherche rejetée par le proxy, refaite autrement.
