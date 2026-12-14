@@ -134,6 +134,29 @@
           "retour": "Frédéric, 12 déc. : « J'aime bien ce design là, je veux le mettre en place » puis « Je veux qu'on le mette en place ». La designer ne modifie pas le site : patch prêt (radar-integration.patch, testé, git apply --check OK) à appliquer par Frédéric ou l'agent qui tient index.html ; données (champ rumeur) à ajouter côté rédacteur."
         }
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "propositions": [
+        {
+          "id": "ux-p1-accueil-un-ecran-utile",
+          "titre": "Accueil en un écran utile : nouveautés, à la une, une seule liste",
+          "statut": "proposée",
+          "retour": ""
+        },
+        {
+          "id": "ux-p2-navigation-cinq-onglets",
+          "titre": "Navigation à 5 onglets, recherche en haut, onglet Mercato avec le radar",
+          "statut": "proposée",
+          "retour": ""
+        },
+        {
+          "id": "ux-p3-ma-nba",
+          "titre": "Ma NBA : accueil personnalisé par une équipe",
+          "statut": "proposée",
+          "retour": ""
+        }
+      ]
     }
   ]
 }
