@@ -486,3 +486,21 @@ Holmgren, Williams et Wallace absents depuis le 25 octobre (AP) ; Naz Reid aux H
 
 ### Lectures refusées
 - nba.com/news/starting-5-december-13-2026 (erreur) ; deux pages Hoops Rumors non issues d'une recherche (dates d'éligibilité, lue ensuite après recherche ; joueurs bloqués jusqu'au 15 décembre, non lue). Quatre recherches rejetées par le proxy.
+
+## 2026-12-14 23h05
+
+**À signaler au rédacteur** : ne prêter à un média que ce que la page ouverte dit (attributions ajoutées relevées aux passages des 13 et 14).
+
+vérifié jusqu'à : 2026-12-14T22:32
+
+5 brèves vérifiées (Davis-Celtics, Cavaliers-Allen, Knicks-Brunson, débuts de Tobias Harris, Pacers-Pistons), environ 90 faits, plus retenir (4 lignes exactes). Vidéos (2) et diffuseurs : inchangés depuis le passage de 11h10, non revérifiés. Champs « rumeur » : insiders et degrés conformes.
+Sources ouvertes : Hoops Rumors (Celtics-Davis ; Cavaliers Notes ; Knicks Notes), Basket USA (971834), KSAT/AP (Spurs-Clippers), ESPN (récit AP et page du match Pacers-Pistons). Aucun site Sports Reference ouvert, aucun fichier stats/ lu.
+
+### Corrections
+- 2026-12-14-davis-celtics-cinquieme-equipe-interessee (contexte) : « The Athletic présente cette piste comme une idée de chroniqueur, pas comme une négociation » (non dit par la page) → « Selon Hoops Rumors, l'article de The Athletic porte surtout sur des échanges hypothétiques » (Hoops Rumors : « largely centered around hypothetical Davis trades »).
+
+### Retraits
+- Aucun.
+
+### Lectures refusées
+- Aucune.
