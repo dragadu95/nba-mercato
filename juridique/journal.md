@@ -530,3 +530,26 @@ Conforme à mon avis du 13 : crédit « Scores : BALLDONTLIE (données non offic
 
 Lectures refusées : nba.com/news/starting-5-december-12-2026 (erreur du site) ; oEmbed YouTube des deux vidéos (validation non obtenue). Pages vidéo non renvoyées par la recherche : titres et chaînes confirmés par videos/recentes.json (flux officiels), vidéos laissées.
 Consignes du chef de projet appliquées : recap et fiche de rumeur comparés en premier avec leurs sources, scores en direct (crédit et IP vérifiés), photos (aucun nouvel « Unknown author »), Rozier et Porzingis, preuves du vérificateur réutilisées. Aucune écartée (« fais court » ne s'appliquait pas : l'artifact avait changé).
+
+## 2026-12-14 23:20 (Paris)
+relu jusqu'à : 2026-12-14T22:32
+
+Passage programmé. Artifact à la version 1797285550-dada, republié en 1797286812-c8f5 après mes corrections.
+5 textes relus (5 nouvelles brèves), plus retenir, vidéos (2), champs « rumeur », veille/file.json (14/12 22:00), pilotage/consignes.md et les 2 photos de joueurs ajoutées depuis ce matin.
+- Reprise de forme : pages comparées (Hoops Rumors x3, Basket USA, AP via ESPN et via KSAT). Aucune citation entre guillemets. Vie privée, paris, diffamation : rien. Rozier : rien. Porzingis : seulement des rumeurs d'échange dans veille/file.json.
+
+### Corrections (data.json)
+- davis-celtics-cinquieme-equipe-interessee : suivait l'ordre de la source et détaillait un article payant (The Athletic) ; raccourcie et réorganisée, scénario d'échange d'un chroniqueur et stats de Paul George retirés.
+- knicks-brunson-intouchable-towns-bridges : reprenait presque tout l'article de The Athletic, paragraphe après paragraphe via Hoops Rumors ; partie exclusive ramenée à trois phrases, analyse raccourcie.
+- cavaliers-fedor-cap-maintenu-allen-mobley : article réservé aux abonnés résumé en détail ; ramené à l'essentiel, récit de la réunion d'équipe retiré.
+- spurs-tobias-harris-premiers-pas-15-minutes : ligne de statistiques et phrases proches de Basket USA ; réécrites.
+Retraits : aucun. Vidéos retirées : aucune.
+
+### Blocage
+Aucun changement (veille et publication non bloquées ; sujets Porzingis et Rozier maintenus). Reprises de plan corrigées, pas de reprise de texte massive.
+
+### À signaler au chef de projet
+- Rédacteur : deux passages de suite avec des reprises à corriger. Ce soir, trois fiches de rumeur suivaient un article payant relayé par Hoops Rumors : la partie exclusive doit tenir en trois phrases au plus, sur tout le texte, pas seulement pour une lettre payante.
+
+Vidéos wwW8kjVNZXA et CiOoLO9GQxQ : pages non renvoyées par la recherche, donc non ouvertes ; titres et chaînes confirmés par videos/recentes.json (flux officiels). Vidéos laissées.
+Consignes du chef de projet appliquées : fiches de rumeur comparées en premier avec leurs sources, photos (aucun nouvel « Unknown author »), Rozier et Porzingis. Aucune écartée (« fais court » ne s'appliquait pas : l'artifact avait changé).
