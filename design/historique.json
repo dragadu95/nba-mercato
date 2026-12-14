@@ -163,6 +163,17 @@
           "retour": "Demandée par Frédéric après P1–P3"
         }
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "propositions": [
+        {
+          "id": "ux-p5-briefing-dans-les-stories",
+          "titre": "Le briefing vit dans les stories, retiré de l'accueil",
+          "statut": "proposée",
+          "retour": "Idée de Frédéric"
+        }
+      ]
     }
   ]
 }
