@@ -188,7 +188,7 @@
         {
           "id": "ux-p8-direct-et-resultats-fusionnes",
           "titre": "En direct et La nuit en résultats fusionnés en une rangée",
-          "statut": "proposée (patch prêt)",
+          "statut": "appliquée sur le dépôt GitHub le 15 décembre, à la demande de Frédéric",
           "retour": "Demandée par Frédéric"
         }
       ]
