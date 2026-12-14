@@ -155,6 +155,12 @@
           "titre": "Ma NBA : accueil personnalisé par une équipe",
           "statut": "proposée",
           "retour": ""
+        },
+        {
+          "id": "ux-p4-recherche-sur-laccueil",
+          "titre": "On garde l'existant : la recherche passe sur l'accueil, 6 onglets",
+          "statut": "proposée",
+          "retour": "Demandée par Frédéric après P1–P3"
         }
       ]
     }

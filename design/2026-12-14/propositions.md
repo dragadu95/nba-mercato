@@ -24,3 +24,6 @@ Carte « Ta NBA en un tap » (6 équipes populaires, « Les 30 équipes », « P
 - À valider par le juriste : rien de nouveau (pas de photo, pas de logo, pas de stat ; choix d'équipe gardé dans le navigateur).
 
 **Recommandation : P1 + P2 ensemble d'abord (gain immédiat, aucune donnée nouvelle), puis P3 pour donner une raison de revenir chaque jour.**
+
+## P4 · Variante légère demandée par Frédéric : la recherche sur l'accueil (effort petit) : `2026-12-14-p4-recherche-sur-laccueil.html`
+Le site actuel est conservé tel quel. L'onglet Chercher est retiré (7 → 6 onglets) et son champ devient une barre en haut de l'accueil, collée au défilement ; en tapant, les résultats remplacent l'accueil, la croix rétablit l'accueil ; le menu équipe n'apparaît qu'en cherchant. La fonction `search()` existante est réutilisée. Vérifié : 390 px clair et sombre, aucun débordement, aucune erreur, cibles ≥ 44 px (onglet Stats non affiché : règle Sports Reference).
