@@ -176,13 +176,13 @@
         {
           "id": "ux-p6-recherche-sans-briefing",
           "titre": "Version finale : recherche en haut de l'accueil + briefing retiré (patch prêt)",
-          "statut": "retenue, à appliquer par Frédéric",
+          "statut": "appliquée sur le dépôt GitHub le 15 décembre, à la demande de Frédéric (version publiée sur Claude à republier)",
           "retour": "Demandée par Frédéric : « enlève le briefing, ajoute la barre de recherche, c'est tout »"
         },
         {
           "id": "ux-p7-radar-style-accueil",
           "titre": "Bandeau Radar vivant sur l'accueil + badge sur l'onglet",
-          "statut": "proposée",
+          "statut": "appliquée sur le dépôt GitHub le 15 décembre, à la demande de Frédéric (version publiée sur Claude à republier)",
           "retour": "Demandée par Frédéric"
         }
       ]
