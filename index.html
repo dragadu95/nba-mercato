@@ -1,4 +1,30 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}
+.hsr{position:sticky;top:0;z-index:20;background:var(--bg,Canvas);padding-top:8px;padding-bottom:4px}
+.hsr-row{display:flex;align-items:center;gap:8px;position:relative}
+.hsr-row svg{position:absolute;left:14px;width:18px;height:18px;opacity:.6;pointer-events:none}
+.hsr-row .in{flex:1;min-height:46px;padding-left:42px;border-radius:999px}
+#hsrX{min-width:44px;min-height:44px;border:0;background:none;color:inherit;font-size:16px;cursor:pointer}
+#q::-webkit-search-cancel-button{-webkit-appearance:none;display:none}
+.hsr-more{padding:6px 0}.hsr-more .in{width:100%;min-height:44px}
+.hsr:not(.on) #sTeam:empty,.hsr:not(.on) #slist:empty{display:none}
+
+.rr-ban.rr2{display:grid;gap:8px;border-left-width:1px;border-left-color:var(--line);padding:10px 12px;min-height:44px;position:relative;overflow:hidden;background:linear-gradient(135deg,color-mix(in srgb,var(--g4) 14%,var(--card)),var(--card) 60%)}
+.rr2::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:linear-gradient(var(--g4),var(--g2))}
+.rr-ban .rr2-top{display:flex;align-items:center;gap:12px}
+.rr2-rad{width:44px;height:44px;flex:none;color:var(--ink)}
+.rr2-sw{transform-origin:20px 20px;animation:rr2s 4s linear infinite}
+@keyframes rr2s{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.rr2-sw{animation:none}}
+.rr2-t{display:block;min-width:0;flex:1}.rr2-t b{white-space:nowrap}.rr2-t b{display:block;font:800 22px/1 var(--cond);text-transform:uppercase}
+.rr2-t small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:13px;color:var(--mut);margin-top:3px}
+.rr2-j{margin-left:auto;text-align:center;flex:none;border:1px solid var(--line);border-radius:12px;padding:4px 10px;background:var(--bg)}
+.rr2-j b{display:block;font:800 22px/1 var(--cond)}.rr2-j small{display:block;font-size:10px;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
+.rr-ban .rr2-dg{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.rr2-c{display:grid;grid-template-columns:auto 1fr;align-items:center;column-gap:5px;font-size:11px;font-weight:700;white-space:nowrap;color:var(--mut);min-width:0}.rr2-c em{grid-column:1/-1;font-style:normal;margin-top:1px}
+.rr2-c b{font:800 17px/1 var(--cond);color:var(--ink)}
+.rr2-g{display:inline-flex;align-items:flex-end;gap:1.5px;height:12px;flex:none}.rr2-g s{width:3px;background:var(--line);border-radius:1px}
+.rr2-g s:nth-child(1){height:4px}.rr2-g s:nth-child(2){height:7px}.rr2-g s:nth-child(3){height:10px}.rr2-g s:nth-child(4){height:12px}.rr2-g s.on{background:var(--dg)}
+</style></head><body>
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -674,8 +700,14 @@ a{color:inherit}
 <header class="mast"><div class="wrap"><h1 class="logo">NBA <span>Mercato</span></h1><p class="ed" id="ed">Chargement…</p></div></header>
 
 <div id="vHome" class="view">
+  <div class="wrap hsr" id="hsr"><div class="hsr-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input class="in" id="q" type="search" placeholder="Chercher un joueur, une équipe…" aria-label="Rechercher"><button type="button" id="hsrX" aria-label="Effacer la recherche" hidden>✕</button></div>
+  <div class="hsr-more" id="hsrMore" hidden><select class="in" id="team" aria-label="Filtrer par équipe"><option value="">Toutes les équipes</option></select></div>
+  <div id="sTeam"></div><div class="list" id="slist"></div></div>
+  <div id="hRest">
   <section class="stw" aria-label="La nuit en stories"><div class="wrap" id="stw"></div></section>
-  <div class="wrap"><button class="rr-ban" id="rrBan" type="button" data-go="radar" hidden><span><b>Radar des rumeurs</b><small id="rrBanT"></small></span><span class="rr-go">Voir →</span></button></div>
+  <div class="wrap"><button class="rr-ban rr2" id="rrBan" type="button" data-go="radar" hidden aria-label="Radar des rumeurs : ouvrir">
+    <span class="rr2-top"><svg class="rr2-rad" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-opacity=".35"/><circle cx="20" cy="20" r="12" fill="none" stroke="currentColor" stroke-opacity=".35"/><circle cx="20" cy="20" r="6" fill="none" stroke="currentColor" stroke-opacity=".35"/><g class="rr2-sw"><path d="M20 20 L20 2 A18 18 0 0 1 36.6 13z" fill="var(--g4)" fill-opacity=".38"/><path d="M20 20 L20 2" stroke="var(--g4)" stroke-width="1.6" stroke-linecap="round"/></g><circle cx="29" cy="11" r="2.2" fill="var(--g4)"/><circle cx="12" cy="26" r="2" fill="var(--g3)"/><circle cx="26" cy="29" r="1.8" fill="var(--g2)"/></svg><span class="rr2-t"><b>Radar des rumeurs</b><small id="rrBanT"></small></span><span class="rr2-j"><b id="rrJ"></b><small>jours</small></span></span>
+    <span class="rr2-dg" id="rrDg" role="list" aria-label="Rumeurs par degré de fiabilité"></span></button></div>
   <section class="night" aria-labelledby="nH"><div class="wrap">
     <div id="direct" hidden><div class="sec-h"><h2>En <span>direct</span></h2></div><div class="hs" id="dG"></div><p class="clleg" id="dM" style="padding:0 16px"></p></div>
     <div class="sec-h"><h2 id="nH">La nuit <span>en résultats</span></h2><button class="all" data-go="stats" type="button">Classement →</button></div>
@@ -683,7 +715,7 @@ a{color:inherit}
     <div class="player" id="player" hidden></div>
   </div></section>
   <div class="wrap home" id="home"><p class="empty"><b>Chargement des infos…</b></p></div>
-</div>
+</div></div>
 
 <div id="vVideos" class="view" hidden><div class="wrap">
   <div class="vh"><h2>Vidéos de la nuit</h2><p>Résumés en français des diffuseurs officiels, lus depuis YouTube.</p></div>
@@ -709,13 +741,7 @@ a{color:inherit}
 <div id="vRadar" class="view" hidden></div>
 <div id="vPlayer" class="view" hidden><div class="wrap" id="jC"></div></div>
 
-<div id="vSearch" class="view" hidden><div class="wrap">
-  <div class="vh"><h2>Chercher</h2></div>
-  <div class="search"><input class="in" id="q" type="search" placeholder="Joueur, équipe, mot-clé…" aria-label="Rechercher"></div>
-  <div class="search"><select class="in" id="team" aria-label="Équipe"><option value="">Toutes les équipes</option></select></div>
-  <div id="sTeam"></div>
-  <div class="list" id="slist"></div>
-</div></div>
+<div id="vSearch" class="view" hidden></div>
 
 <div class="wrap"><p class="note">Infos, fiches et grands formats rédigés par Claude, une IA, à partir de plusieurs sources citées sous chaque texte. Les articles d'origine appartiennent à leurs médias ; vidéos des diffuseurs officiels, lues depuis YouTube ; photos sous licence libre, créditées.<br><button type="button" id="mlO">Mentions légales</button> · <button type="button" id="crO">Crédits photos</button></p></div>
 
@@ -726,7 +752,6 @@ a{color:inherit}
   <button class="tab" type="button" data-go="list"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>Le fil</button>
   <button class="tab" type="button" data-go="team"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 7.8 8 9 4.6-1.2 8-4.5 8-9V6z"/><path d="M9 12h6M12 9v6" stroke-linecap="round"/></svg>Équipe</button>
   <button class="tab" type="button" data-go="stats"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 20V11M12 20V5M19 20v-7"/></svg>Stats</button>
-  <button class="tab" type="button" data-go="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>Chercher</button>
 </div></nav>
 
 <div class="sv" id="sv" hidden role="dialog" aria-modal="true" aria-label="Stories de la nuit"></div>
@@ -861,11 +886,9 @@ function play(i){const v=vids[i];if(!v)return;const p=$("player");p.hidden=false
 function home(){
   const L=[...items].sort(byDate),u=L.find(o=>o.une)||L[0];
   if(!u){$("home").innerHTML='<p class="empty"><b>Les infos arrivent bientôt</b>Repasse dans quelques minutes.</p>';return}
-  const b=(Array.isArray(J.retenir)?J.retenir:[]).filter(x=>typeof x=="string"&&x).slice(0,4);
-  const G=L.filter(o=>isGrand(o)&&o!==u).slice(0,8);
+    const G=L.filter(o=>isGrand(o)&&o!==u).slice(0,8);
   const s=isGrand(u)?keyStat(u):null,M=media(u,"ph",""),ph=M.p;
   let h=`<button class="une" data-o="${esc(u.id)}" data-ph type="button">${M.h}${ph&&ph.credit?`<span class="cr">${esc(ph.credit)}</span>`:""}<span class="k">À la une · ${esc(isGrand(u)?(GENRES[u.genre]||"Grand format"):(CL[catsOf(u).filter(c=>c!="grands")[0]]||"NBA"))}</span>${s?`<span class="stat"><b>${esc(s.n)}</b><span>${esc(s.t)}</span></span>`:""}<h2>${esc(u.titre)}</h2><p>${esc(u.resume)}</p><span class="m"><span>${esc(u.source)}${isGrand(u)?" · "+mins(u)+" min":""}</span><b>${isGrand(u)?"Lire l'article":u.fiche?"Lire la fiche":"Lire"}</b></span></button>`;
-  if(b.length)h+=`<section class="brief" aria-label="Le briefing"><h3>Le briefing · ${b.length} infos</h3><ol>${b.map(x=>`<li>${esc(x)}</li>`).join("")}</ol></section>`;
   if(G.length)h+=`<section class="gfs full" aria-labelledby="gH"><div class="sec-h"><h2 id="gH">Les grands <span>formats</span></h2><em>${G.length}</em><button class="all" type="button" data-cat="grands">Tout voir →</button></div><div class="hs">${G.map(gfCard).join("")}</div></section>`;
   h+=`<div class="shelves">${SHELVES.map(c=>{const S=L.filter(o=>o!==u&&!isGrand(o)&&catsOf(o).includes(c));if(!S.length)return"";
     return `<section class="shelf" aria-labelledby="sh-${c}"><div class="sec-h"><h2 id="sh-${c}">${esc(CL[c])}</h2><em>${S.length}</em><button class="all" type="button" data-cat="${c}">Tout voir →</button></div>${S.slice(0,3).map(mini).join("")}</section>`}).join("")}</div>`;
@@ -1327,12 +1350,21 @@ document.addEventListener("keydown",e=>{if(e.key=="Escape")hide()});
 let rz;addEventListener("resize",()=>{clearTimeout(rz);rz=setTimeout(()=>{if(q("vRadar")&&!q("vRadar").hidden&&q("rrRad"))radar()},120)});
 /* points d'entrée appelés par le site */
 window.radarRefresh=function(){DATA=build(typeof items!="undefined"?items:[],12);
-  const b=q("rrBan");if(b){b.hidden=!DATA.length;if(DATA.length){const n=DATA.filter(r=>r.degre=="attendu"||r.degre=="officiel").length;q("rrBanT").textContent=`${DATA.length} rumeurs suivies, dont ${n} attendue${n>1?"s":""} ou officielle${n>1?"s":""} · ${jours(2027,2,11)} jours avant la date limite`}}
+  const b=q("rrBan");if(b){b.hidden=!DATA.length;if(DATA.length){const c=d=>DATA.filter(r=>r.degre==d).length,n=c("attendu")+c("officiel");q("rrBanT").textContent=`${DATA.length} rumeurs suivies`;q("rrJ").textContent=jours(2027,2,11);
+    q("rrDg").innerHTML=ORDER.slice().reverse().map(d=>{const L=LV[d];return `<span class="rr2-c rr-d${L.n}" role="listitem"><i class="rr2-g" aria-hidden="true">${[1,2,3,4].map(k=>`<s${k<=L.n?' class="on"':""}></s>`).join("")}</i><b>${c(d)}</b><em>${L.l}</em></span>`}).join("");
+    const tb=document.querySelector('.tab[data-go="radar"]');if(tb&&!tb.querySelector("em")){const em=document.createElement("em");tb.appendChild(em)}if(tb)tb.querySelector("em").textContent=n||""}}
   if(q("vRadar")&&!q("vRadar").hidden)window.radarPage()};
 window.radarPage=function(){shell();body()};
 if(typeof items!="undefined"&&items.length)window.radarRefresh();
 })();
 }
+</script>
+<script>
+{const q=document.getElementById("q"),tm=document.getElementById("team"),r=document.getElementById("hRest"),b=document.getElementById("hsr"),x=document.getElementById("hsrX"),m=document.getElementById("hsrMore"),sl=document.getElementById("slist"),st=document.getElementById("sTeam");
+function sync(){const on=!!(q.value.trim()||tm.value);b.classList.toggle("on",on);r.hidden=on;x.hidden=!q.value;m.hidden=!(on||document.activeElement===q);if(!on){sl.innerHTML="";st.innerHTML=""}}
+q.addEventListener("input",sync);tm.addEventListener("change",sync);q.addEventListener("focus",sync);
+x.addEventListener("click",()=>{q.value="";tm.value="";sync();q.focus()});
+sync()}
 </script>
 <script>try{if("serviceWorker" in navigator&&location.protocol==="https:"&&!/claude|anthropic|usercontent/.test(location.hostname))addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))}catch(e){}</script>
 </body>
