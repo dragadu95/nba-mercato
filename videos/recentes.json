@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14T02:33Z",
+ "maj": "2026-12-14T09:28Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,17 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "wwW8kjVNZXA",
+   "titre": "Résumé : CLIPPERS @ SPURS, un CARTON de WEMBY et une PROLONGATION dans un match de DINGUE",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-14T07:32:21+00:00",
+   "equipes": [
+    "LA Clippers",
+    "San Antonio Spurs"
+   ],
+   "url": "https://www.youtube.com/watch?v=wwW8kjVNZXA"
+  },
   {
    "youtubeId": "eKnk0zlmQ9Y",
    "titre": "😤🏀 JARED MCCAIN N’A PEUR DE RIEN POUR FAIRE GAGNER OKC !",
@@ -268,14 +279,6 @@
    "publie": "2026-12-10T22:21:05+00:00",
    "equipes": [],
    "url": "https://www.youtube.com/watch?v=dSZ_fdmhnzs"
-  },
-  {
-   "youtubeId": "Dj3NaWE7AuQ",
-   "titre": "🤩 Nadir Hifi reçoit son trophée de MVP du mois de Novembre !",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-10T21:25:45+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=Dj3NaWE7AuQ"
   }
  ]
 }
