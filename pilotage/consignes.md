@@ -30,6 +30,7 @@ Pour ménager la jauge d'utilisation : deux cycles par jour. Veille 9h47 et 21h4
 - Matchs : jamais l'attaque ni la ligne de statistiques d'un article (mêmes chiffres dans le même ordre) ; en anglais, ne traduis pas la phrase.
 - N'attribue à un média que ce que la page ouverte dit (Davis-Celtics corrigé le 14 au soir).
 - Étape 14 : la copie GitHub d'index.html a deux « <!doctype » ; retire l'enveloppe, le fichier doit n'en avoir qu'un. Aucun rattrapage de fiche jusqu'au 17.
+- Articles de plus de 12 jours : supprimés (décision de Frédéric, 15 décembre 2026 · permanente). Lance `python3 scripts/purge.py` avant de publier data.json (dépôt ET artifact) et ne réintroduis jamais un article supprimé.
 
 ## Vérificateur
 - Priorité : chaque date, règle et nom du dossier du 15.
