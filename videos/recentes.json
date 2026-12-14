@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-13T21:27Z",
+ "maj": "2026-12-14T02:33Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,61 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "eKnk0zlmQ9Y",
+   "titre": "😤🏀 JARED MCCAIN N’A PEUR DE RIEN POUR FAIRE GAGNER OKC !",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-14T00:49:57+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=eKnk0zlmQ9Y"
+  },
+  {
+   "youtubeId": "qD64PZPI-3g",
+   "titre": "🤯 ET SI LE PIVOT PARFAIT POUR CONTRER WEMBANYAMA ÉTAIT… ADAY MARA, ET NON CHET HOLMGREN À OKC ?!",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-14T00:23:49+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=qD64PZPI-3g"
+  },
+  {
+   "youtubeId": "OPLO87Untm0",
+   "titre": "🤯🏀 SHAI GILGEOUS-ALEXANDER S’EST MIS EN MODE MVP FACE AUX RAPTORS !",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-14T00:08:00+00:00",
+   "equipes": [
+    "Toronto Raptors"
+   ],
+   "url": "https://www.youtube.com/watch?v=OPLO87Untm0"
+  },
+  {
+   "youtubeId": "CiOoLO9GQxQ",
+   "titre": "THUNDER vs RAPTORS ⎜ LE RÉSUMÉ COMPLET ⎜ Le 13 décembre 2026",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-13T23:27:01+00:00",
+   "equipes": [
+    "Oklahoma City Thunder",
+    "Toronto Raptors"
+   ],
+   "url": "https://www.youtube.com/watch?v=CiOoLO9GQxQ"
+  },
+  {
+   "youtubeId": "m1FWFFKTKdQ",
+   "titre": "💪🏀 SHAI GILGEOUS-ALEXANDER DONNE TOUT POUR RÉCUPÉRER LE BALLON !",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-13T22:03:17+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=m1FWFFKTKdQ"
+  },
+  {
+   "youtubeId": "vQiV1inEIK0",
+   "titre": "🥷🏀 ADAY MARA EST ARRIVÉ COMME UN NINJA DANS LA DÉFENSE DES RAPTORS !",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-13T21:34:50+00:00",
+   "equipes": [
+    "Toronto Raptors"
+   ],
+   "url": "https://www.youtube.com/watch?v=vQiV1inEIK0"
+  },
   {
    "youtubeId": "uHJ17GCfETk",
    "titre": "INTERVIEW - GABBY WILLIAMS se confie à NBA EXTRA (Son année 2026, les Bleues, Kobe, Jordan...)",
@@ -131,59 +186,6 @@
    "publie": "2026-12-12T08:20:15+00:00",
    "equipes": [],
    "url": "https://www.youtube.com/watch?v=_Xl0oQ-9wyI"
-  },
-  {
-   "youtubeId": "jbSO4a0BMo0",
-   "titre": "🏆☘️ LA JOIE DES CELTICS QUI CÉLÈBRENT LEUR SACRE APRÈS LE BUZZER FINAL !",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-12T08:12:58+00:00",
-   "equipes": [
-    "Boston Celtics"
-   ],
-   "url": "https://www.youtube.com/watch?v=jbSO4a0BMo0"
-  },
-  {
-   "youtubeId": "6ylvMeLQS9E",
-   "titre": "🏀😳 MÊME WEMBANYAMA NE PEUT PAS ARRÊTER PAUL GEORGE !",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-12T07:52:45+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=6ylvMeLQS9E"
-  },
-  {
-   "youtubeId": "uacPdzVgCEI",
-   "titre": "🚨🏀 LA NBA EXPLIQUE EN DIRECT UNE DÉCISION ARBITRALE !",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-12T07:41:54+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=uacPdzVgCEI"
-  },
-  {
-   "youtubeId": "eLp3QgRKmWk",
-   "titre": "🏀💥 LE DUNK DE LA SOIRÉE, VU DU PREMIER RANG !",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-12T06:54:07+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=eLp3QgRKmWk"
-  },
-  {
-   "youtubeId": "ERMkPifE6sQ",
-   "titre": "🏀🔥 WEMBANYAMA ET TATUM SE SONT LIVRÉ UN DUEL XXL POUR LA NBA CUP !",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-12T06:35:20+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=ERMkPifE6sQ"
-  },
-  {
-   "youtubeId": "_XdTEgCNCYI",
-   "titre": "🏀 CELTICS vs SPURS ⎜ LE RÉSUMÉ COMPLET DE LA FINALE DE NBA CUP ⎜ Le 12 décembre 2026",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-12T05:43:21+00:00",
-   "equipes": [
-    "Boston Celtics",
-    "San Antonio Spurs"
-   ],
-   "url": "https://www.youtube.com/watch?v=_XdTEgCNCYI"
   },
   {
    "youtubeId": "cbgZoe02qqY",
