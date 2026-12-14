@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-13",
+ "maj": "2026-12-14",
  "source": "Wikimedia Commons (photos d'action) et photo principale des fiches Wikidata (portraits), licences CC0, domaine public, CC BY et CC BY-SA uniquement",
  "joueurs": {
   "AJ Dybantsa": {
@@ -143,7 +143,7 @@
   },
   "Ace Bailey": {
    "aucune": true,
-   "verifie": "2026-12-07",
+   "verifie": "2026-12-14",
    "portrait": null,
    "pv": 3
   },
@@ -573,7 +573,7 @@
   },
   "Alvydas Pazdrazdis": {
    "aucune": true,
-   "verifie": "2026-12-07",
+   "verifie": "2026-12-14",
    "portrait": null,
    "pv": 3
   },
@@ -1013,7 +1013,7 @@
   },
   "Bennedict Mathurin": {
    "aucune": true,
-   "verifie": "2026-12-07",
+   "verifie": "2026-12-14",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Bennedict_Mathurin_%28cropped%29.jpg/500px-Bennedict_Mathurin_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Bennedict_Mathurin_(cropped).jpg",
@@ -3283,7 +3283,7 @@
   },
   "Dillon Brooks": {
    "aucune": true,
-   "verifie": "2026-12-07",
+   "verifie": "2026-12-14",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/2023-08-09_Deutschland_gegen_Kanada_%28Basketball-L%C3%A4nderspiel%29_by_Sandro_Halank%E2%80%93091.jpg/500px-2023-08-09_Deutschland_gegen_Kanada_%28Basketball-L%C3%A4nderspiel%29_by_Sandro_Halank%E2%80%93091.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:2023-08-09_Deutschland_gegen_Kanada_(Basketball-L%C3%A4nderspiel)_by_Sandro_Halank%E2%80%93091.jpg",
@@ -4539,7 +4539,7 @@
   },
   "Herbert Jones": {
    "aucune": true,
-   "verifie": "2026-12-07",
+   "verifie": "2026-12-14",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Herb_Jones.jpg/500px-Herb_Jones.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Herb_Jones.jpg",
@@ -4739,6 +4739,109 @@
     "v": 2,
     "alt": "Portrait de Immanuel Quickley",
     "credit": "Photo : Thomas Savoja, CC BY 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
+  "Isaac Okoro": {
+   "joueur": "Isaac Okoro",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Isaac_Okoro_%2851176309601%29.jpg/1280px-Isaac_Okoro_%2851176309601%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Isaac_Okoro_(51176309601).jpg",
+   "auteur": "Erik Drost",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2021-05-09",
+   "titre": "File:Isaac Okoro (51176309601).jpg",
+   "alt": "Isaac Okoro en match",
+   "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-14",
+   "autres": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Isaac_Okoro_%2851176527228%29.jpg/1280px-Isaac_Okoro_%2851176527228%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Isaac_Okoro_(51176527228).jpg",
+     "auteur": "Erik Drost",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+     "date": "2021-05-09",
+     "titre": "File:Isaac Okoro (51176527228).jpg",
+     "alt": "Isaac Okoro en match",
+     "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Isaac_Okoro_%2851177386655%29.jpg/1280px-Isaac_Okoro_%2851177386655%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Isaac_Okoro_(51177386655).jpg",
+     "auteur": "Erik Drost",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+     "date": "2021-05-09",
+     "titre": "File:Isaac Okoro (51177386655).jpg",
+     "alt": "Isaac Okoro en match",
+     "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Isaac_Okoro_%2851175618087%29.jpg/1280px-Isaac_Okoro_%2851175618087%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Isaac_Okoro_(51175618087).jpg",
+     "auteur": "Erik Drost",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+     "date": "2021-05-09",
+     "titre": "File:Isaac Okoro (51175618087).jpg",
+     "alt": "Isaac Okoro en match",
+     "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Isaac_Okoro_%2851177079679%29.jpg/1280px-Isaac_Okoro_%2851177079679%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Isaac_Okoro_(51177079679).jpg",
+     "auteur": "Erik Drost",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+     "date": "2021-05-09",
+     "titre": "File:Isaac Okoro (51177079679).jpg",
+     "alt": "Isaac Okoro en match",
+     "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Isaac_Okoro_%2851176510598%29.jpg/1280px-Isaac_Okoro_%2851176510598%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Isaac_Okoro_(51176510598).jpg",
+     "auteur": "Erik Drost",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+     "date": "2021-05-09",
+     "titre": "File:Isaac Okoro (51176510598).jpg",
+     "alt": "Isaac Okoro en match",
+     "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Isaac_Okoro_%2851176286776%29.jpg/1280px-Isaac_Okoro_%2851176286776%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Isaac_Okoro_(51176286776).jpg",
+     "auteur": "Erik Drost",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+     "date": "2021-05-09",
+     "titre": "File:Isaac Okoro (51176286776).jpg",
+     "alt": "Isaac Okoro en match",
+     "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    }
+   ],
+   "av": 2,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Isaac_Okoro_%28cropped%29_2.jpg/500px-Isaac_Okoro_%28cropped%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Isaac_Okoro_(cropped)_2.jpg",
+    "auteur": "Jason Caldwell",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "titre": "File:Isaac Okoro (cropped) 2.jpg",
+    "wikidata": "Q66309754",
+    "v": 2,
+    "alt": "Portrait de Isaac Okoro",
+    "credit": "Photo : Jason Caldwell, CC BY-SA 4.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
    "pv": 3
@@ -5455,7 +5558,7 @@
   },
   "Jalen Johnson": {
    "aucune": true,
-   "verifie": "2026-12-07",
+   "verifie": "2026-12-14",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Jalen-Johnson.jpg/500px-Jalen-Johnson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Jalen-Johnson.jpg",
@@ -5643,7 +5746,7 @@
   },
   "Jamahl Mosley": {
    "aucune": true,
-   "verifie": "2026-12-07",
+   "verifie": "2026-12-14",
    "portrait": null,
    "pv": 3
   },
@@ -5773,6 +5876,24 @@
    "aucune": true,
    "verifie": "2026-12-10",
    "portrait": null,
+   "pv": 3
+  },
+  "Jared McCain": {
+   "aucune": true,
+   "verifie": "2026-12-14",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Jared_McCain_Duke_v._Michigan_State.jpg/500px-Jared_McCain_Duke_v._Michigan_State.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Jared_McCain_Duke_v._Michigan_State.jpg",
+    "auteur": "Brady Saylor",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "titre": "File:Jared McCain Duke v. Michigan State.jpg",
+    "wikidata": "Q116407947",
+    "v": 2,
+    "alt": "Portrait de Jared McCain",
+    "credit": "Photo : Brady Saylor, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
    "pv": 3
   },
   "Jaren Jackson Jr.": {
@@ -6561,9 +6682,16 @@
   },
   "Jonathan Kuminga": {
    "aucune": true,
-   "verifie": "2026-12-07",
+   "verifie": "2026-12-14",
    "portrait": null,
    "pv": 3
+  },
+  "Jordan Hawkins": {
+   "verifie": "2026-12-14",
+   "av": 2,
+   "portrait": null,
+   "pv": 3,
+   "aucune": true
   },
   "Jordan Poole": {
    "joueur": "Jordan Poole",
@@ -7266,7 +7394,7 @@
   },
   "Kel'el Ware": {
    "aucune": true,
-   "verifie": "2026-12-07",
+   "verifie": "2026-12-14",
    "portrait": null,
    "pv": 3
   },
@@ -9056,7 +9184,7 @@
   },
   "Mitchell Robinson": {
    "aucune": true,
-   "verifie": "2026-12-07",
+   "verifie": "2026-12-14",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/20170329_MCDAAG_Mitchell_Robinson_dunk_%284%29.jpg/500px-20170329_MCDAAG_Mitchell_Robinson_dunk_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:20170329_MCDAAG_Mitchell_Robinson_dunk_(4).jpg",
@@ -10549,7 +10677,7 @@
   },
   "Reed Sheppard": {
    "aucune": true,
-   "verifie": "2026-12-07",
+   "verifie": "2026-12-14",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Reed_Sheppard_Kentucky_v._Kansas.jpg/500px-Reed_Sheppard_Kentucky_v._Kansas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Reed_Sheppard_Kentucky_v._Kansas.jpg",
@@ -10931,7 +11059,7 @@
   },
   "Ryan Nembhard": {
    "aucune": true,
-   "verifie": "2026-12-07",
+   "verifie": "2026-12-14",
    "portrait": null,
    "pv": 3
   },
