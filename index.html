@@ -878,13 +878,22 @@ function renderGames(){
   const num=v=>v!==""&&v!=null&&Number.isFinite(+v)?+v:null;
   $("nH").innerHTML=games.length?`La nuit <span>en résultats</span>`:`Les <span>résultats</span>`;
   let h=games.map(m=>{const a=num(m.sExt),b=num(m.sDom),fin=a!=null&&b!=null,vi=videoFor(m);
-    return `<article class="game"><p class="st"><span>${esc(m.note||"Saison régulière")}</span><span>${fin?"Terminé":""}</span></p>${trow(m.ext,a,fin&&a>b,fin)}${trow(m.dom,b,fin&&b>a,fin)}${m.top?`<p class="tp">${(()=>{const n=byLast(String(m.top).split(/[\s,]/)[0]);return n&&portraitOf(n)?avatar(n,"",28):""})()}<span>${esc(m.top)}</span></p>`:""}${vi>=0?`<button class="pl" type="button" data-v="${vi}"><i>▶</i>Voir le résumé</button><p class="fr">${esc(vids[vi].chaine||"")}</p>`:""}${feuilleKey(s.date,m)?`<button class="fm" type="button" data-fm="${esc(feuilleKey(s.date,m))}">Feuille de match →</button>`:""}</article>`}).join("");
+    return `<article class="game" data-k="${esc(s.date+"|"+m.dom)}"><p class="st"><span>${esc(m.note||"Saison régulière")}</span><span>${fin?"Terminé":""}</span></p>${trow(m.ext,a,fin&&a>b,fin)}${trow(m.dom,b,fin&&b>a,fin)}${m.top?`<p class="tp">${(()=>{const n=byLast(String(m.top).split(/[\s,]/)[0]);return n&&portraitOf(n)?avatar(n,"",28):""})()}<span>${esc(m.top)}</span></p>`:""}${vi>=0?`<button class="pl" type="button" data-v="${vi}"><i>▶</i>Voir le résumé</button><p class="fr">${esc(vids[vi].chaine||"")}</p>`:""}${feuilleKey(s.date,m)?`<button class="fm" type="button" data-fm="${esc(feuilleKey(s.date,m))}">Feuille de match →</button>`:""}</article>`}).join("");
   const so=J.soir||{},S=Array.isArray(so.matchs)?so.matchs.filter(x=>x&&x.dom&&x.ext):[];
   const pending=(!so.date||(s.date&&so.date<s.date))?[]:S.filter(x=>!games.some(g=>g.dom==x.dom&&g.ext==x.ext&&s.date&&so.date&&s.date>=so.date));
-  h+=pending.map(m=>`<article class="game soon"><p class="st"><span>${esc(m.note||"Saison régulière")}</span><span>À venir</span></p><p class="hr">${esc(m.heure?"Cette nuit · "+m.heure:"Cette nuit")}</p>${trow(m.ext,null,false,false)}${trow(m.dom,null,false,false)}<p class="fr">${esc(m.diffuseur?m.diffuseur+" · ":"")}heure de Paris · ${esc(shortT(m.dom))} à domicile</p></article>`).join("");
+  h+=pending.map(m=>`<article class="game soon" data-k="${esc(so.date+"|"+m.dom)}"><p class="st"><span>${esc(m.note||"Saison régulière")}</span><span>À venir</span></p><p class="hr">${esc(m.heure?"Cette nuit · "+m.heure:"Cette nuit")}</p>${trow(m.ext,null,false,false)}${trow(m.dom,null,false,false)}<p class="fr">${esc(m.diffuseur?m.diffuseur+" · ":"")}heure de Paris · ${esc(shortT(m.dom))} à domicile</p></article>`).join("");
   $("nH").innerHTML=games.length?`La nuit <span>en résultats</span>`:pending.length?`Cette nuit <span>en NBA</span>`:`Les <span>résultats</span>`;
   if(J.classement)h+=`<article class="game stats"><p class="st" style="justify-content:center">${esc(s.date?nightLabel(s.date):"")}</p><p class="b">Classement<br>&amp; leaders</p><button type="button" data-go="stats">Voir les stats</button></article>`;
   $("games").innerHTML=h||`<p class="nogame">Pas de match cette nuit.</p>`;
+  dedoublonner();
+}
+/* un match ne s'affiche qu'une fois : le résultat (avec sa feuille) passe avant le direct, le direct avant « À venir » */
+function dedoublonner(){
+  const L=[...$("dG").children],R=[...$("games").querySelectorAll("[data-k]")];
+  [...L,...R].forEach(e=>e.hidden=false);
+  L.forEach(d=>{const r=R.find(x=>x.dataset.k==d.dataset.k);if(!r)return;
+    if(r.classList.contains("soon"))r.hidden=true;else if(!d.classList.contains("live"))d.hidden=true;else r.hidden=true});
+  const vu=L.some(d=>!d.hidden);$("direct").hidden=!vu;$("dM").hidden=!vu;
 }
 function play(i){const v=vids[i];if(!v)return;const p=$("player");p.hidden=false;
   const og=location.origin&&location.origin!="null"?"&origin="+encodeURIComponent(location.origin):"";
@@ -1238,8 +1247,9 @@ setInterval(()=>{if(!document.hidden&&$("rd").hidden)load()},10*60*1000);
   function afficher(d){
     const L=(d&&Array.isArray(d.matchs)?d.matchs:[]).filter(m=>m&&m.dom&&m.ext&&(!m.fini||!dejaPublie(m))).sort((a,b)=>a.fini-b.fini);
     bloc.hidden=!L.length;
-    document.getElementById("dG").innerHTML=L.map(m=>`<article class="game${m.fini?"":" live"}"><p class="st"><span>${esc(quart(m))}</span><span>${m.fini?"":"● En cours"}</span></p>${trow(m.ext,+m.sExt,m.fini&&+m.sExt>+m.sDom,m.fini)}${trow(m.dom,+m.sDom,m.fini&&+m.sDom>+m.sExt,m.fini)}</article>`).join("");
+    document.getElementById("dG").innerHTML=L.map(m=>`<article class="game${m.fini?"":" live"}" data-k="${esc(m.date+"|"+m.dom)}"><p class="st"><span>${esc(quart(m))}</span><span>${m.fini?"":"● En cours"}</span></p>${trow(m.ext,+m.sExt,m.fini&&+m.sExt>+m.sDom,m.fini)}${trow(m.dom,+m.sDom,m.fini&&+m.sDom>+m.sExt,m.fini)}</article>`).join("");
     document.getElementById("dM").hidden=!L.length;document.getElementById("dM").textContent=L.length?"Scores : BALLDONTLIE (données non officielles) · relevé à "+new Date(d.maj).toLocaleTimeString("fr-FR",{timeZone:"Europe/Paris",hour:"2-digit",minute:"2-digit"})+" (Paris)":"";
+    dedoublonner();
     return L.some(m=>!m.fini);
   }
   async function tour(){
