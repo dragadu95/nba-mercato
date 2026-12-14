@@ -38,8 +38,7 @@
     "Samedi 12 : Heat 104-98 Knicks, Magic 118-100 Sixers, Warriors 116-106 Cavaliers, Hawks 121-114 Trail Blazers (AP, Atlanta Journal-Constitution)",
     "Dimanche 13 : Spurs 111-106 Clippers après prolongation, 46 points de Wembanyama ; Celtics 115-105 Nets, 36 points de Tatum (AP, celtics.com)",
     "Dimanche 13 : Bulls 115-107 Rockets, Pelicans 122-110 Kings, Pacers 122-108 Pistons, Thunder 116-110 Raptors (Basket USA)",
-    "Stephen Curry : 47 points pour son retour à La Nouvelle-Orléans (AP via ESPN)",
-    "Washington bat Indiana 106-105 avec 20 contres (BeBasket)"
+    "Stephen Curry : 47 points pour son retour à La Nouvelle-Orléans (AP via ESPN)"
    ],
    "sources": [
     {
@@ -58,11 +57,6 @@
      "langue": "en"
     },
     {
-     "nom": "BeBasket",
-     "url": "https://www.bebasket.fr/les-wizards-signent-une-performance-defensive-inedite-en-nba-depuis-pres-de-sept-ans",
-     "langue": "fr"
-    },
-    {
      "nom": "AP / KSAT",
      "url": "https://www.ksat.com/sports/2026/12/14/wembanyama-has-46-points-15-rebounds-as-spurs-rally-to-topple-clippers-111-106-in-overtime/",
      "langue": "en"
@@ -71,6 +65,11 @@
      "nom": "Basket USA",
      "url": "https://www.basketusa.com/news/971781/stats-highlights-debuts-gagnants-pour-michael-porter-jr/",
      "langue": "fr"
+    },
+    {
+     "nom": "Atlanta Journal-Constitution",
+     "url": "https://www.ajc.com/sports/2026/12/kingstons-a-gem-hawks-guard-kingston-flemings-makes-team-nba-history/",
+     "langue": "en"
     }
    ],
    "payant": false,
