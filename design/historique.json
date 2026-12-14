@@ -172,6 +172,12 @@
           "titre": "Le briefing vit dans les stories, retiré de l'accueil",
           "statut": "proposée",
           "retour": "Idée de Frédéric"
+        },
+        {
+          "id": "ux-p6-recherche-sans-briefing",
+          "titre": "Version finale : recherche en haut de l'accueil + briefing retiré (patch prêt)",
+          "statut": "retenue, à appliquer par Frédéric",
+          "retour": "Demandée par Frédéric : « enlève le briefing, ajoute la barre de recherche, c'est tout »"
         }
       ]
     }
