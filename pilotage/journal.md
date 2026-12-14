@@ -189,3 +189,15 @@ Agents (tous en SUCCEEDED, aucune relance) :
 Site : version 1797200754-ee27, « le 13 décembre à 22h35 », 206 articles, 16 ajoutés le 13 dont 1 grand format (Sarr), 1 vidéo (Knicks-Heat, soirée du 12), diffuseurs présents pour les 7 prochaines soirées, 0 doublon, 7 brèves sans fiche (1-4 décembre), aucun champ interdit ni « Basketball-Reference ». data.json du dépôt identique à l'artifact (sha256 92e14285…). videos/recentes.json : maj 21h27 UTC, aucune erreur.
 Problèmes : textes trop proches de leur source au passage du soir (3 corrections juridiques) ; deux photos sans auteur connu.
 Décisions : aucune publication, aucune relance, aucune recherche web. Consignes réécrites : recap le 14, mercato le 15, Castle le 16 ; rattrapage des fiches suspendu jusqu'au 17.
+
+## 2026-12-14 23h38
+À décider par Frédéric : P9 (nouvelle : fiches courtes pour les infos à source unique ou payantes) ; P8 (photos sans auteur connu), toujours en attente. Aucun blocage nouveau, aucune tâche en échec. Les corrections du radar demandées le 12 n'ont pas été revérifiées ce soir.
+Agents (tous en SUCCEEDED, aucune relance) :
+- Veille : 10h03 et 22h00 ; file à 47 pistes (21 actus, 14 analyses, 9 dossiers, 3 portraits), ni vidéo ni Diffuseurs (voulu).
+- Rédacteur : 10h39 et 22h33 ; 14 textes du jour.
+- Vérificateur : 11h10 (1 correction) et 23h05 (1 correction) ; aucun retrait.
+- Juriste : 11h26 (8 textes) et 23h20 (4 textes) corrigés pour reprise ; aucun retrait.
+- Designer : dernier passage le 10, prochain le 1er janvier.
+Site : version 1797286812-c8f5, « le 14 décembre à 22h32 », 220 articles, 14 ajoutés le 14 dont 1 grand format (recap), 2 vidéos (soirée du 13 ; aucun résumé français trouvé pour Bulls-Rockets), diffuseurs présents pour les 7 prochaines soirées, 0 doublon, 7 brèves sans fiche (1-4 décembre), aucun champ interdit. data.json du dépôt identique à l'artifact (sha256 3b366ad6…). videos/recentes.json : maj 21h27 UTC, aucune erreur.
+Problèmes : reprises des sources (12 textes le 14) ; index.html du dépôt avec une double enveloppe (signalé par le juriste, consigne au rédacteur).
+Décisions : rien publié, aucune relance, 1 recherche web. Consignes réécrites (grands formats : mercato le 15, Castle le 16, Raynaud le 17 ; règle anti-reprise).

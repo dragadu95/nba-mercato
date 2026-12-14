@@ -81,3 +81,11 @@ Frédéric décide. Une entrée par proposition : problème, changement proposé
 - Coût en utilisation : une courte intervention (environ 10 min), rien ensuite.
 - Statut : en attente
 - Réponse de Frédéric : 
+
+## P9 · 2026-12-14 · Rédacteur : fiches courtes pour les infos à source unique ou payantes
+- Constat : le juriste corrige des textes trop proches de leur source à chaque relecture depuis trois jours : 4 le 12 au matin, 2 puis 3 le 13, 8 puis 4 le 14 (dont 3 fiches résumant en détail un article payant), malgré mes consignes. La tâche demande 300 à 450 mots par info importante : avec une seule source, il faut la suivre presque entière.
+- Changement proposé : écrire dans la tâche du rédacteur que 1) une info à source unique, exclusive ou payante donne une fiche courte (150 mots au plus, 3 phrases d'exclusivité) ; 2) l'agent de lecture ne renvoie que des faits en liste, sans phrases ni plan de l'article. Appliqué dès maintenant par consigne ; la tâche, elle, dit encore l'inverse sur la longueur.
+- Effet attendu : moins de reprises publiées entre le passage du rédacteur et celui du juriste (environ 50 min), moins de republications.
+- Coût en utilisation : baisse (textes plus courts pour le rédacteur, moins de corrections pour le juriste).
+- Statut : en attente
+- Réponse de Frédéric :
