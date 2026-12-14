@@ -184,6 +184,12 @@
           "titre": "Bandeau Radar vivant sur l'accueil + badge sur l'onglet",
           "statut": "appliquée sur le dépôt GitHub le 15 décembre, à la demande de Frédéric (version publiée sur Claude à republier)",
           "retour": "Demandée par Frédéric"
+        },
+        {
+          "id": "ux-p8-direct-et-resultats-fusionnes",
+          "titre": "En direct et La nuit en résultats fusionnés en une rangée",
+          "statut": "proposée (patch prêt)",
+          "retour": "Demandée par Frédéric"
         }
       ]
     }

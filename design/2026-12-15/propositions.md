@@ -9,3 +9,6 @@ Vérifié : 390 px sombre, aucune erreur JS, la story s'ouvre sur « L'essentiel
 
 ## P7 · Radar plus stylé sur l'accueil + badge dans la barre du bas : `2026-12-15-p7-radar-style-accueil.html` (effort petit)
 Bandeau de 125 px : mini-radar animé (immobile si « réduire les animations »), « 58 jours », quatre degrés avec jauge de 1 à 4 barres et nombre. Onglet Radar : badge = rumeurs attendues ou officielles. Construit sur la version « recherche en haut, briefing retiré ». Données : champs `rumeur` existants. Vérifié : 390 px clair/sombre, aucun débordement ni erreur.
+
+## P8 · « En direct » et « La nuit en résultats » fusionnés : `2026-12-15-p8-direct-et-resultats-fusionnes.html` + `direct-et-resultats-fusionnes.patch` (non appliqué)
+Une seule rangée : quand le relais renvoie un match en cours, ses cartes passent en tête (cadre orange, « En cours · 3e quart-temps »), avec une pastille « ● En direct » à côté du titre ; quand tout est fini, plus rien de la pastille ni du bloc direct : la rangée reste comme avant, alimentée par data.json. La mention BALLDONTLIE n'apparaît que s'il y a du live. Bloc de 455 px → 289 px avec du live. Les matchs du direct dans la maquette sont FICTIFS (relais simulé). Vérifié : 390 px, aucune erreur, pas de débordement ; `git apply --check` OK. Le relais ne répond que sur github.io (inchangé).

@@ -1,0 +1,50 @@
+diff --git a/index.html b/index.html
+index a5bcd23..2cc4809 100644
+--- a/index.html
++++ b/index.html
+@@ -186,6 +186,15 @@ a{color:inherit}
+ .cltab tr.po6 td{border-bottom:2px solid var(--o)}
+ .cltab tr.pi10 td{border-bottom:2px dashed var(--mut)}
+ .clleg{font-size:13px;color:var(--mut);margin-top:10px}
++.dg{display:contents}
++.dlive{display:inline-flex;align-items:center;gap:6px;font:800 13px/1 var(--cond);text-transform:uppercase;letter-spacing:.04em;color:#fff;background:var(--o);border-radius:999px;padding:5px 10px;align-self:center}
++.dlive{white-space:nowrap}
++.dlive[hidden]{display:none}
++.sec-h:has(#direct:not([hidden])) #nH span{display:none}
++.dlive i{width:8px;height:8px;border-radius:50%;background:#fff;animation:dlv 1.4s ease-in-out infinite}
++@keyframes dlv{50%{opacity:.25}}
++@media (prefers-reduced-motion:reduce){.dlive i{animation:none}}
++.game.live{border-color:var(--o);box-shadow:0 0 0 1px var(--o) inset}
+ .lcard{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;max-width:560px}
+ .lhero{border-left:4px solid var(--o);padding:16px 18px 14px;display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
+ .lhero .rk{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--mut)}
+@@ -709,9 +718,9 @@ a{color:inherit}
+     <span class="rr2-top"><svg class="rr2-rad" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-opacity=".35"/><circle cx="20" cy="20" r="12" fill="none" stroke="currentColor" stroke-opacity=".35"/><circle cx="20" cy="20" r="6" fill="none" stroke="currentColor" stroke-opacity=".35"/><g class="rr2-sw"><path d="M20 20 L20 2 A18 18 0 0 1 36.6 13z" fill="var(--g4)" fill-opacity=".38"/><path d="M20 20 L20 2" stroke="var(--g4)" stroke-width="1.6" stroke-linecap="round"/></g><circle cx="29" cy="11" r="2.2" fill="var(--g4)"/><circle cx="12" cy="26" r="2" fill="var(--g3)"/><circle cx="26" cy="29" r="1.8" fill="var(--g2)"/></svg><span class="rr2-t"><b>Radar des rumeurs</b><small id="rrBanT"></small></span><span class="rr2-j"><b id="rrJ"></b><small>jours</small></span></span>
+     <span class="rr2-dg" id="rrDg" role="list" aria-label="Rumeurs par degré de fiabilité"></span></button></div>
+   <section class="night" aria-labelledby="nH"><div class="wrap">
+-    <div id="direct" hidden><div class="sec-h"><h2>En <span>direct</span></h2></div><div class="hs" id="dG"></div><p class="clleg" id="dM" style="padding:0 16px"></p></div>
+-    <div class="sec-h"><h2 id="nH">La nuit <span>en résultats</span></h2><button class="all" data-go="stats" type="button">Classement →</button></div>
+-    <div class="hs" id="games"></div>
++    <div class="sec-h"><h2 id="nH">La nuit <span>en résultats</span></h2><span class="dlive" id="direct" hidden><i aria-hidden="true"></i>En direct</span><button class="all" data-go="stats" type="button">Classement →</button></div>
++    <div class="hs" id="nrow"><div class="dg" id="dG"></div><div class="dg" id="games"></div></div>
++    <p class="clleg" id="dM" style="padding:0 16px" hidden></p>
+     <div class="player" id="player" hidden></div>
+   </div></section>
+   <div class="wrap home" id="home"><p class="empty"><b>Chargement des infos…</b></p></div>
+@@ -1229,13 +1238,13 @@ setInterval(()=>{if(!document.hidden&&$("rd").hidden)load()},10*60*1000);
+   function afficher(d){
+     const L=(d&&Array.isArray(d.matchs)?d.matchs:[]).filter(m=>m&&m.dom&&m.ext&&(!m.fini||!dejaPublie(m))).sort((a,b)=>a.fini-b.fini);
+     bloc.hidden=!L.length;
+-    document.getElementById("dG").innerHTML=L.map(m=>`<article class="game"><p class="st"><span>${esc(quart(m))}</span><span>${m.fini?"":"● En cours"}</span></p>${trow(m.ext,+m.sExt,m.fini&&+m.sExt>+m.sDom,m.fini)}${trow(m.dom,+m.sDom,m.fini&&+m.sDom>+m.sExt,m.fini)}</article>`).join("");
+-    document.getElementById("dM").textContent=L.length?"Scores : BALLDONTLIE (données non officielles) · relevé à "+new Date(d.maj).toLocaleTimeString("fr-FR",{timeZone:"Europe/Paris",hour:"2-digit",minute:"2-digit"})+" (Paris)":"";
++    document.getElementById("dG").innerHTML=L.map(m=>`<article class="game${m.fini?"":" live"}"><p class="st"><span>${esc(quart(m))}</span><span>${m.fini?"":"● En cours"}</span></p>${trow(m.ext,+m.sExt,m.fini&&+m.sExt>+m.sDom,m.fini)}${trow(m.dom,+m.sDom,m.fini&&+m.sDom>+m.sExt,m.fini)}</article>`).join("");
++    document.getElementById("dM").hidden=!L.length;document.getElementById("dM").textContent=L.length?"Scores : BALLDONTLIE (données non officielles) · relevé à "+new Date(d.maj).toLocaleTimeString("fr-FR",{timeZone:"Europe/Paris",hour:"2-digit",minute:"2-digit"})+" (Paris)":"";
+     return L.some(m=>!m.fini);
+   }
+   async function tour(){
+     clearTimeout(minuteur);if(document.hidden||enCours)return;enCours=true;let vif=false;
+-    try{const r=await fetch(RELAIS,{cache:"no-store"});if(!r.ok)throw 0;vif=afficher(await r.json())}catch(e){bloc.hidden=true}
++    try{const r=await fetch(RELAIS,{cache:"no-store"});if(!r.ok)throw 0;vif=afficher(await r.json())}catch(e){bloc.hidden=true;document.getElementById("dG").innerHTML="";document.getElementById("dM").hidden=true}
+     enCours=false;minuteur=setTimeout(tour,vif?30000:180000); /* 30 s pendant un match, 3 min sinon */
+   }
+   document.addEventListener("visibilitychange",tour);tour();
