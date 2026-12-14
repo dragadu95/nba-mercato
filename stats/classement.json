@@ -6,22 +6,22 @@
    "d": 8
   },
   {
+   "equipe": "Boston Celtics",
+   "v": 17,
+   "d": 8
+  },
+  {
    "equipe": "Miami Heat",
    "v": 16,
    "d": 8
   },
   {
-   "equipe": "Boston Celtics",
-   "v": 16,
-   "d": 8
+   "equipe": "Atlanta Hawks",
+   "v": 15,
+   "d": 9
   },
   {
    "equipe": "Detroit Pistons",
-   "v": 15,
-   "d": 8
-  },
-  {
-   "equipe": "Atlanta Hawks",
    "v": 15,
    "d": 9
   },
@@ -38,7 +38,12 @@
   {
    "equipe": "Toronto Raptors",
    "v": 10,
-   "d": 13
+   "d": 14
+  },
+  {
+   "equipe": "Chicago Bulls",
+   "v": 10,
+   "d": 14
   },
   {
    "equipe": "Cleveland Cavaliers",
@@ -46,13 +51,8 @@
    "d": 15
   },
   {
-   "equipe": "Chicago Bulls",
-   "v": 9,
-   "d": 14
-  },
-  {
    "equipe": "Indiana Pacers",
-   "v": 9,
+   "v": 10,
    "d": 15
   },
   {
@@ -63,7 +63,7 @@
   {
    "equipe": "Brooklyn Nets",
    "v": 8,
-   "d": 15
+   "d": 16
   },
   {
    "equipe": "Charlotte Hornets",
@@ -79,13 +79,13 @@
  "ouest": [
   {
    "equipe": "San Antonio Spurs",
-   "v": 20,
+   "v": 21,
    "d": 5
   },
   {
    "equipe": "Houston Rockets",
    "v": 19,
-   "d": 5
+   "d": 6
   },
   {
    "equipe": "Los Angeles Lakers",
@@ -124,7 +124,7 @@
   },
   {
    "equipe": "Oklahoma City Thunder",
-   "v": 12,
+   "v": 13,
    "d": 12
   },
   {
@@ -134,7 +134,7 @@
   },
   {
    "equipe": "New Orleans Pelicans",
-   "v": 7,
+   "v": 8,
    "d": 18
   },
   {
@@ -145,14 +145,14 @@
   {
    "equipe": "LA Clippers",
    "v": 5,
-   "d": 18
+   "d": 19
   },
   {
    "equipe": "Sacramento Kings",
    "v": 3,
-   "d": 20
+   "d": 21
   }
  ],
- "maj": "2026-12-12",
+ "maj": "2026-12-13",
  "source": "Basketball-Reference (Sports Reference)"
 }

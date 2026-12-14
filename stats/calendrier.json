@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14T11:00",
+ "maj": "2026-12-14T22:32",
  "source": "Basketball-Reference (Sports Reference)",
  "note": "Heures de début en heure de Paris. Diffuseurs en France : voir le programme du site.",
  "jours": {
@@ -5556,12 +5556,13 @@
     "dateParis": "2026-12-13",
     "ext": "Boston Celtics",
     "dom": "Brooklyn Nets",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 115,
+    "sDom": 105,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612130BRK.html",
+    "feuille": true,
+    "top": "Tatum 36 pts, Randle 26 pts"
    },
    {
     "date": "2026-12-13",
@@ -5570,12 +5571,13 @@
     "dateParis": "2026-12-13",
     "ext": "Toronto Raptors",
     "dom": "Oklahoma City Thunder",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 110,
+    "sDom": 116,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612130OKC.html",
+    "feuille": true,
+    "top": "Barnes 24 pts, Gilgeous-Alexander 32 pts"
    },
    {
     "date": "2026-12-13",
@@ -5584,12 +5586,13 @@
     "dateParis": "2026-12-13",
     "ext": "Detroit Pistons",
     "dom": "Indiana Pacers",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 108,
+    "sDom": 122,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612130IND.html",
+    "feuille": true,
+    "top": "Jenkins 23 pts, Nesmith 32 pts"
    },
    {
     "date": "2026-12-13",
@@ -5598,12 +5601,13 @@
     "dateParis": "2026-12-14",
     "ext": "Houston Rockets",
     "dom": "Chicago Bulls",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 107,
+    "sDom": 115,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612130CHI.html",
+    "feuille": true,
+    "top": "Thompson 31 pts, Hawkins 19 pts"
    },
    {
     "date": "2026-12-13",
@@ -5612,12 +5616,13 @@
     "dateParis": "2026-12-14",
     "ext": "LA Clippers",
     "dom": "San Antonio Spurs",
-    "sExt": null,
-    "sDom": null,
-    "prolongation": "",
+    "sExt": 106,
+    "sDom": 111,
+    "prolongation": "OT",
     "note": "",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612130SAS.html",
+    "feuille": true,
+    "top": "Garland 28 pts, Wembanyama 46 pts"
    },
    {
     "date": "2026-12-13",
@@ -5626,12 +5631,13 @@
     "dateParis": "2026-12-14",
     "ext": "New Orleans Pelicans",
     "dom": "Sacramento Kings",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 122,
+    "sDom": 110,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612130SAC.html",
+    "feuille": true,
+    "top": "Porter 28 pts, Acuff 36 pts"
    }
   ],
   "2026-12-14": [
