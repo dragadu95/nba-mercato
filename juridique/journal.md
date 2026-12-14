@@ -501,3 +501,32 @@ Favorable sous conditions. Conditions d'utilisation lues (https://www.balldontli
 
 Lectures refusées : sports.yahoo.com (ClutchPoints, Flemings ; validation non obtenue) ; commons.wikimedia.org/wiki/File:Jalen-Johnson.jpg (introuvable par le service de lecture).
 Consignes du chef de projet appliquées : avis sur les scores en direct, contrôle des photos, rumeur.joueurs et attribution à l'insider, Rozier et Porzingis, preuves du vérificateur consultées. Aucune écartée.
+
+## 2026-12-14 11:26 (Paris)
+relu jusqu'à : 2026-12-14T10:39
+
+Passage programmé. Artifact à la version 1797242821-be20, republié en 1797243996-8e8a après mes corrections (label « 11h35 », heure réelle 11h26).
+9 textes relus (recap de la semaine et 8 brèves), plus retenir, vidéos (2), diffuseurs, photos, champs « rumeur », veille/file.json (14/12 10:03), pilotage/consignes.md et la page (relais de scores).
+- Reprise de forme : pages comparées (NBA.com/Celtics « Keys to the Game », Basket USA x5, Hoops Rumors x3 ; la page ESPN Celtics-Nets ne contenait pas de récit). Aucune citation de plus de 10 mots ; une seule dans les nouveaux textes, 4 mots, attribuée. Vie privée, paris, diffamation : rien. Rozier : rien. Porzingis : seulement des rumeurs d'échange dans veille/file.json.
+
+### Corrections (data.json)
+- nuggets-second-apron : phrases calquées sur Hoops Rumors (presque traduites) et jugement sur la saison attribué à tort à David Adelman ; fiche réécrite.
+- pacers-haliburton : fiche proche de la source, et IRM présentée sans la réserve de Carlisle ; réécrite.
+- spurs-fox : deux phrases traduites de Hoops Rumors ; réécrites.
+- spurs-clippers (Wembanyama) : phrases presque identiques à Basket USA ; réécrites.
+- celtics-nets : attaque et ligne de statistiques reprises de Basket USA ; réécrites.
+- thunder-raptors, bulls-rockets, recap de la semaine : une phrase chacun, trop proche de Basket USA ; réécrites.
+Retraits : aucun. Vidéos retirées : aucune.
+
+### Blocage
+Aucun changement (veille et publication non bloquées ; sujets Porzingis et Rozier maintenus). Les reprises du jour sont des phrases isolées, corrigées, pas une reprise massive.
+
+### Scores en direct (RELAIS désormais rempli)
+Conforme à mon avis du 13 : crédit « Scores : BALLDONTLIE (données non officielles) » et mention de l'adresse IP (relais Cloudflare) présents dans « Données personnelles ».
+
+### À signaler au chef de projet
+- Rédacteur : sur un match, ne pas reprendre l'attaque ni la ligne de statistiques d'un article français (« X points à a/b, Y rebonds, Z passes » dans le même ordre et les mêmes mots) ; sur une page en anglais, ne pas traduire la phrase.
+- index.html du dépôt : une seconde enveloppe <!doctype html>…<body> précède la page (et un </body></html> en trop à la fin), sans doute recopiée depuis la lecture de l'artifact. Rien de juridique ; je ne modifie pas ce fichier.
+
+Lectures refusées : nba.com/news/starting-5-december-12-2026 (erreur du site) ; oEmbed YouTube des deux vidéos (validation non obtenue). Pages vidéo non renvoyées par la recherche : titres et chaînes confirmés par videos/recentes.json (flux officiels), vidéos laissées.
+Consignes du chef de projet appliquées : recap et fiche de rumeur comparés en premier avec leurs sources, scores en direct (crédit et IP vérifiés), photos (aucun nouvel « Unknown author »), Rozier et Porzingis, preuves du vérificateur réutilisées. Aucune écartée (« fais court » ne s'appliquait pas : l'artifact avait changé).
