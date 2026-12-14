@@ -467,3 +467,22 @@ Sources ouvertes : Hoops Rumors (Injury Notes ; Nets Notes ; Southwest Notes), Y
 
 ### Lectures refusées
 - Aucune page refusée à la lecture. Page AP (ClickOnDetroit) non retrouvée par recherche, donc non ouverte. Les pages NBA.com de la feuille de match ne contiennent pas les statistiques. 4 recherches rejetées par le proxy, refaites autrement ou abandonnées.
+
+## 2026-12-14 11h10
+
+vérifié jusqu'à : 2026-12-14T10:39
+
+8 textes vérifiés (grand format recap de la semaine et 7 brèves : Spurs-Clippers, Celtics-Nets, Thunder-Raptors, Bulls-Rockets, Pelicans-Kings, Fox, Haliburton, Nuggets), environ 180 faits, plus retenir (4 lignes exactes), vidéos (2, conformes au flux officiel et aux scores) et diffuseurs (aucun ajout). Pour le recap, les faits déjà vérifiés aux passages précédents (finale, Barnes, Curry, Flemings, résultats de samedi) n'ont pas été tous rouverts.
+Sources ouvertes : ESPN (récaps Celtics-Nets, Thunder-Raptors/AP ; Porter), AP via KSAT, ABC News et CBS Sports (Spurs-Clippers), KSAT (Fox, Keldon Johnson), Basket USA (971711, 971732, 971754, 971779, 971781, 971791), Hoops Rumors (Haliburton, Nuggets, Fox, échange Nets-Pelicans via la page Porter, dates d'éligibilité), Hot Hot Hoops, BVM Sports, ABC7 NY (série du Heat). Aucun site Sports Reference ouvert, aucun fichier stats/ lu.
+
+### Corrections
+- 2026-12-14-thunder-raptors-116-110-gilgeous-alexander-mara (analyse) : « septième défaite à deux possessions ou moins, selon le même média » (aucun média nommé avant dans le texte, la fiche citant AP) → « selon Basket USA », seule source du fait.
+
+### Retraits
+- Aucun.
+
+### Points confirmés notables
+Holmgren, Williams et Wallace absents depuis le 25 octobre (AP) ; Naz Reid aux Hornets (échange de juin 2026) ; les quatre joueurs de l'échange Nets-Pelicans regroupables avant le 11 février (Hoops Rumors, article de l'échange ; sa page des dates précise que Porter et Mann ne le sont qu'à partir du 10 février) ; dix victoires du Heat à domicile, plus longue série NBA de la saison (publication de la NBA citée par Hot Hot Hoops).
+
+### Lectures refusées
+- nba.com/news/starting-5-december-13-2026 (erreur) ; deux pages Hoops Rumors non issues d'une recherche (dates d'éligibilité, lue ensuite après recherche ; joueurs bloqués jusqu'au 15 décembre, non lue). Quatre recherches rejetées par le proxy.
