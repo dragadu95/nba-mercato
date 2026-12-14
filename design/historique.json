@@ -178,6 +178,12 @@
           "titre": "Version finale : recherche en haut de l'accueil + briefing retiré (patch prêt)",
           "statut": "retenue, à appliquer par Frédéric",
           "retour": "Demandée par Frédéric : « enlève le briefing, ajoute la barre de recherche, c'est tout »"
+        },
+        {
+          "id": "ux-p7-radar-style-accueil",
+          "titre": "Bandeau Radar vivant sur l'accueil + badge sur l'onglet",
+          "statut": "proposée",
+          "retour": "Demandée par Frédéric"
         }
       ]
     }

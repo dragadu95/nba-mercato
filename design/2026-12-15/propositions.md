@@ -6,3 +6,6 @@ Idée de Frédéric. Rien n'est appliqué au site.
 Les quatre phrases du briefing (`retenir` dans data.json) sont déjà la story « L'essentiel » ; l'accueil les répète entre « À la une » et les grands formats. Proposition : supprimer ce bloc dans `home()` (la ligne qui construit `<section class="brief">`), mettre « L'essentiel » en première story (une ligne dans `buildStories`) et renommer le bouton « L'essentiel en 30 secondes ». Accueil : 5 003 → 4 562 px à 390 px.
 À peser : le texte n'est plus visible sans ouvrir la story ; compromis possible : un lien « L'essentiel du jour » sous « À la une ».
 Vérifié : 390 px sombre, aucune erreur JS, la story s'ouvre sur « L'essentiel 1/4 ». Stats non affiché (règle Sports Reference).
+
+## P7 · Radar plus stylé sur l'accueil + badge dans la barre du bas : `2026-12-15-p7-radar-style-accueil.html` (effort petit)
+Bandeau de 125 px : mini-radar animé (immobile si « réduire les animations »), « 58 jours », quatre degrés avec jauge de 1 à 4 barres et nombre. Onglet Radar : badge = rumeurs attendues ou officielles. Construit sur la version « recherche en haut, briefing retiré ». Données : champs `rumeur` existants. Vérifié : 390 px clair/sombre, aucun débordement ni erreur.
