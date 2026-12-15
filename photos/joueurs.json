@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14",
+ "maj": "2026-12-15",
  "source": "Wikimedia Commons (photos d'action) et photo principale des fiches Wikidata (portraits), licences CC0, domaine public, CC BY et CC BY-SA uniquement",
  "joueurs": {
   "AJ Dybantsa": {
@@ -744,6 +744,73 @@
     "v": 2,
     "alt": "Portrait de Andrew Nembhard",
     "credit": "Photo : Gamecock Central, CC BY 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
+  "Anfernee Simons": {
+   "joueur": "Anfernee Simons",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Anfernee_Simons.jpg/1280px-Anfernee_Simons.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Anfernee_Simons.jpg",
+   "auteur": "Frenchieinportland",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-01-16",
+   "titre": "File:Anfernee Simons.jpg",
+   "alt": "Anfernee Simons en match",
+   "credit": "Photo : Frenchieinportland, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-15",
+   "autres": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/AnferneeSimons.jpg/1280px-AnferneeSimons.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:AnferneeSimons.jpg",
+     "auteur": "Frenchieinportland",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "date": "2019-12-04",
+     "titre": "File:AnferneeSimons.jpg",
+     "alt": "Anfernee Simons en match",
+     "credit": "Photo : Frenchieinportland, CC BY-SA 4.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/AnferneeSimons_%28cropped%29.jpg/1280px-AnferneeSimons_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:AnferneeSimons_(cropped).jpg",
+     "auteur": "Frenchieinportland",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "date": "2019-12-04",
+     "titre": "File:AnferneeSimons (cropped).jpg",
+     "alt": "Anfernee Simons en match",
+     "credit": "Photo : Frenchieinportland, CC BY-SA 4.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Anfernee_Simons_%28cropped%29.jpg/1280px-Anfernee_Simons_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Anfernee_Simons_(cropped).jpg",
+     "auteur": "Frenchieinportland",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "date": "2019-01-16",
+     "titre": "File:Anfernee Simons (cropped).jpg",
+     "alt": "Anfernee Simons en match",
+     "credit": "Photo : Frenchieinportland, CC BY-SA 4.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    }
+   ],
+   "av": 2,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/AnferneeSimons_%28cropped%29.jpg/500px-AnferneeSimons_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:AnferneeSimons_(cropped).jpg",
+    "auteur": "Frenchieinportland",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "titre": "File:AnferneeSimons (cropped).jpg",
+    "wikidata": "Q49692513",
+    "v": 2,
+    "alt": "Portrait de Anfernee Simons",
+    "credit": "Photo : Frenchieinportland, CC BY-SA 4.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
    "pv": 3
@@ -1959,7 +2026,7 @@
   },
   "Cedric Coward": {
    "aucune": true,
-   "verifie": "2026-12-08",
+   "verifie": "2026-12-15",
    "portrait": null,
    "pv": 3
   },
@@ -2694,6 +2761,36 @@
    },
    "pv": 3
   },
+  "Day'Ron Sharpe": {
+   "joueur": "Day'Ron Sharpe",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Day%27Ron_Sharpe_%2851832711490%29_%28cropped%29.jpg/1280px-Day%27Ron_Sharpe_%2851832711490%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Day%27Ron_Sharpe_(51832711490)_(cropped).jpg",
+   "auteur": "Erik Drost",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-01-17",
+   "titre": "File:Day'Ron Sharpe (51832711490) (cropped).jpg",
+   "alt": "Day'Ron Sharpe en match",
+   "credit": "Photo : Erik Drost, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-15",
+   "autres": [],
+   "av": 2,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Dayron_Sharpe_%2851833854120%29_%28cropped%29.jpg/500px-Dayron_Sharpe_%2851833854120%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Dayron_Sharpe_(51833854120)_(cropped).jpg",
+    "auteur": "All-Pro Reels",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "titre": "File:Dayron Sharpe (51833854120) (cropped).jpg",
+    "wikidata": "Q103497700",
+    "v": 2,
+    "alt": "Portrait de Day'Ron Sharpe",
+    "credit": "Photo : All-Pro Reels, CC BY-SA 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
   "De'Aaron Fox": {
    "aucune": true,
    "verifie": "2026-12-12",
@@ -2738,6 +2835,49 @@
     "v": 2,
     "alt": "Portrait de De'Andre Hunter",
     "credit": "Photo : All-Pro Reels from District of Columbia, USA, CC BY-SA 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
+  "De'Anthony Melton": {
+   "joueur": "De'Anthony Melton",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/De%27Anthony_Melton.jpg/1280px-De%27Anthony_Melton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:De%27Anthony_Melton.jpg",
+   "auteur": "Frenchieinportland",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-10-27",
+   "titre": "File:De'Anthony Melton.jpg",
+   "alt": "De'Anthony Melton en match",
+   "credit": "Photo : Frenchieinportland, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-15",
+   "autres": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/De%27Anthony_Melton_%28cropped%29.jpg/1280px-De%27Anthony_Melton_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:De%27Anthony_Melton_(cropped).jpg",
+     "auteur": "Frenchieinportland",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "date": "2021-10-27",
+     "titre": "File:De'Anthony Melton (cropped).jpg",
+     "alt": "De'Anthony Melton en match",
+     "credit": "Photo : Frenchieinportland, CC BY-SA 4.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    }
+   ],
+   "av": 2,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/De%27Anthony_Melton_%28cropped%29.jpg/500px-De%27Anthony_Melton_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:De%27Anthony_Melton_(cropped).jpg",
+    "auteur": "Frenchieinportland",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "titre": "File:De'Anthony Melton (cropped).jpg",
+    "wikidata": "Q50874963",
+    "v": 2,
+    "alt": "Portrait de De'Anthony Melton",
+    "credit": "Photo : Frenchieinportland, CC BY-SA 4.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
    "pv": 3
@@ -6760,7 +6900,7 @@
   },
   "John Ukomadu": {
    "aucune": true,
-   "verifie": "2026-12-08",
+   "verifie": "2026-12-15",
    "portrait": null,
    "pv": 3
   },
@@ -7314,7 +7454,7 @@
   },
   "Julius Randle": {
    "aucune": true,
-   "verifie": "2026-12-08",
+   "verifie": "2026-12-15",
    "portrait": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Julius-Randle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "lien": "https://commons.wikimedia.org/wiki/File:Julius-Randle.jpg",
@@ -10396,6 +10536,24 @@
    },
    "pv": 3
   },
+  "P.J. Washington": {
+   "aucune": true,
+   "verifie": "2026-12-15",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/20170329_MCDAAG_P._J._Washington_Jr._listens_to_Kevin_Knox_II.jpg/500px-20170329_MCDAAG_P._J._Washington_Jr._listens_to_Kevin_Knox_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:20170329_MCDAAG_P._J._Washington_Jr._listens_to_Kevin_Knox_II.jpg",
+    "auteur": "TonyTheTiger",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "titre": "File:20170329 MCDAAG P. J. Washington Jr. listens to Kevin Knox II.jpg",
+    "wikidata": "Q29044852",
+    "v": 2,
+    "alt": "Portrait de P.J. Washington",
+    "credit": "Photo : TonyTheTiger, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
   "Pacôme Dadiet": {
    "aucune": true,
    "verifie": "2026-12-13",
@@ -11231,6 +11389,24 @@
    "aucune": true,
    "verifie": "2026-12-14",
    "portrait": null,
+   "pv": 3
+  },
+  "Ryan Rollins": {
+   "aucune": true,
+   "verifie": "2026-12-15",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Ryan_Rollins%2C_Toledo_Rockets_MBB%2C_February_2022.jpg/500px-Ryan_Rollins%2C_Toledo_Rockets_MBB%2C_February_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Ryan_Rollins,_Toledo_Rockets_MBB,_February_2022.jpg",
+    "auteur": "MrJacon000",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "titre": "File:Ryan Rollins, Toledo Rockets MBB, February 2022.jpg",
+    "wikidata": "Q112581331",
+    "v": 2,
+    "alt": "Portrait de Ryan Rollins",
+    "credit": "Photo : MrJacon000, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
    "pv": 3
   },
   "Sam Merrill": {
