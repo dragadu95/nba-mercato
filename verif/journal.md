@@ -532,3 +532,21 @@ Sources ouvertes : Hoops Rumors (listes du 15 déc. et du 15 janv., dates spéci
 
 ### Lectures refusées
 - Deux pages (MPJ Hoops Rumors, BasketNews) d'abord refusées (PROVENANCE_REQUIRED), lues après recherche.
+
+## 2026-12-15 23h05
+
+vérifié jusqu'à : 2026-12-15T22:41
+
+10 textes vérifiés (grands formats Nuggets, Lakers, Knicks-Rockets, Heat-Bulls ; brèves Kings-Gordon, Davis-Sixers, Stein Pacers/Knicks/Bucks, Lillard, Peterson, All-Star), environ 220 faits, plus retenir (4 lignes exactes), la vidéo Sixers-Magic (titre et chaîne : flux officiel dans videos/recentes.json ; score : Hoops Rumors ; youtube.com non rouvert) et le nouveau diffuseur du 25 décembre (Spurs-Knicks sur beIN SPORTS, deux pages françaises concordantes).
+Sources ouvertes : Hoops Rumors (6 pages et Peterson), ESPN (Nuggets, Lakers x2, Peterson, récap Knicks), AP via ABC News (Knicks-Rockets, Heat-Bulls), Hot Hot Hoops, Front Office Sports, Salt Lake Tribune, NBA.com x2, AP via AZFamily, BeBasket, Larry Brown Sports, KATU, Yahoo/NBC Sports Philadelphia, Athlon, Backcourt, actu-alt-plus, steinertriple-sport, Streamfix. Aucun site Sports Reference ouvert, aucun fichier stats/ lu.
+
+### Corrections
+- 2026-12-15-kings-interet-aaron-gordon-stein (résumé, contexte) : « Domantas Sabonis serait la contrepartie la plus logique / la pièce principale envoyée par les Kings » (pour Gordon) → Hoops Rumors ne le dit que pour un échange visant Randle ou Reid et juge un montage pour Gordon moins clair (hoopsrumors.com/2026/12/kings-have-registered-interest-in-aaron-gordon.html).
+- même brève (contexte) : « Rien n'indique pour l'heure que Denver veuille le céder » (contredit la fiche Nuggets : Charania, ESPN, juge Gordon déplaçable) → retiré ; reste l'avis attribué à Brett Siegel (pas de recherche active).
+- 2026-12-15-nuggets-jokic-seul-intouchable-murray-gordon (analyse) : « sous le second apron si l'échange renvoie moins de salaire » → « au moins 3,2 M$ environ de salaire en moins » (dépassement indiqué par Hoops Rumors).
+
+### Retraits
+- Aucun.
+
+### Lectures refusées
+- sabonner.beinsports.com (erreur). La page beinsports.com « Christmas Day » remontée par la recherche liste les affiches d'une ancienne saison (Bucks-Knicks…) : ne pas l'utiliser pour 2026. Deux recherches rejetées par le proxy.
