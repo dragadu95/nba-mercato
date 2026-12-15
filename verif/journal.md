@@ -504,3 +504,31 @@ Sources ouvertes : Hoops Rumors (Celtics-Davis ; Cavaliers Notes ; Knicks Notes)
 
 ### Lectures refusées
 - Aucune.
+
+## 2026-12-15 11h10
+
+vérifié jusqu'à : 2026-12-15T10:45
+
+11 textes vérifiés (dossier du 15, 9 brèves, fiche Hawks), environ 200 faits, plus retenir (4 lignes exactes). Vidéo (1, Sixers-Magic) et diffuseurs : non revérifiés à ce passage. Champs « rumeur » (Brown/Hukporti, MPJ, Sharpe/Hachimura/Murray) : insiders et degrés conformes.
+Sources ouvertes : Hoops Rumors (listes du 15 déc. et du 15 janv., dates spéciales, date limite, Fischer, Pacific Notes, MPJ), CBS Sports (résumé partiel), Hoops Wire, PhillyVoice, ESPN, AP via WRAL/WSLS/theScore, Archysport, SI, Basket USA, Field Level Media, Yardbarker, BasketballNews, Andscape, BasketNews. Aucun site Sports Reference ouvert, aucun fichier stats/ lu.
+
+### Corrections
+- wolves-jazz (chiffres) : « 61-40 : l'avance en 2e quart-temps » → score en fin de 2e quart (61-42 à la mi-temps) (ESPN, AP).
+- wolves-jazz (chiffres, quoi) : tir de Keyonte George « 115-113 à 1 min 18 » → 109-108 à 2 min 43 ; Jazz « à deux points dans la dernière minute et demie » → « à un point » (AP).
+- wolves-jazz : genou droit de Jackson Jr. précisé (déchirure du ligament interne, AP).
+- wolves-jazz : retraits car introuvés dans les sources (statistiques de Gobert hors contre décisif, 3/6 aux lancers, minutes de Beringer, « 5 succès en 7 matchs sans Ball »).
+- magic-sixers (quoi) : « 101-75 avant le dernier quart » (non trouvé) et « plus gros total de la saison » (non confirmé) retirés ; Banchero : type de blessure non précisé par la source ; lien générique hoopsrumors.com/2026 retiré des sources.
+- celtics-wizards (contexte) : « 13e défaite de suite contre Boston » retirée (aucune source).
+- nets-pistons (analyse) : « trois lancers convertis » (Demin) retiré (non confirmé).
+- mavericks-bucks (chiffres) : précisé que les 8 défaites de suite sont celles de Dallas contre Milwaukee (AP).
+- pelicans-mpj (quoi) : « n'a pas souhaité quitter les Nets » → « déçu d'être échangé » (Andscape/Hoops Rumors).
+- dossier du 15 : attribution à ClutchPoints (non vérifiée) retirée ; exemples K. Porter Jr., C. Thomas, G. Vincent (non confirmés) retirés. Le reste confirmé (88 joueurs, 13 au 15 janv., dates spéciales, CBS, Marks, Charania, 11 fév. 15 h ET).
+
+### Retraits
+- Aucun texte.
+
+### Non vérifié
+- Sources « Sports Radio Harrisburg » et « Sports Capitol DC » non retrouvées par recherche, conservées. Page CBS lue en partie (résumé). Vidéo et diffuseurs non revérifiés. « Plus tardive depuis 2016-17 » : Hoops Rumors y met l'exception 2020-21.
+
+### Lectures refusées
+- Deux pages (MPJ Hoops Rumors, BasketNews) d'abord refusées (PROVENANCE_REQUIRED), lues après recherche.

@@ -99,7 +99,7 @@
     "sections": [
      {
       "intertitre": "Ce que la règle débloque aujourd'hui",
-      "texte": "Trae Young, James Harden, LeBron James, Draymond Green : jusqu'à hier, aucun des quatre ne pouvait changer d'équipe par échange, quelle que soit l'offre. Tous avaient signé un contrat d'agent libre pendant l'été. Or un joueur dans ce cas doit attendre trois mois après sa signature ou le 15 décembre, la plus tardive des deux dates l'emportant. L'idée du règlement, rappelle ClutchPoints, est d'empêcher un club de recruter quelqu'un dans le seul but de s'en servir comme monnaie d'échange.\nLa liste tenue par Hoops Rumors compte 88 noms, très inégalement répartis. Golden State et les Lakers en ont sept chacun, New York et Philadelphie cinq, Charlotte aucun. Les plus gros salaires du groupe, d'après CBS Sports, sont ceux de Young (49,5 millions de dollars), Harden (30,6), Walker Kessler (30,1) et Green (27,7).\nPourquoi cela compte-t-il autant ? Parce qu'un échange se construit avec des salaires qui doivent se correspondre. Chaque contrat débloqué est une pièce de plus, même quand le joueur n'intéresse personne pour ses points ou ses rebonds. Selon Shams Charania, cité par Hoops Wire, près de 90 % des joueurs de la ligue sont désormais transférables."
+      "texte": "Trae Young, James Harden, LeBron James, Draymond Green : jusqu'à hier, aucun des quatre ne pouvait changer d'équipe par échange, quelle que soit l'offre. Tous avaient signé un contrat d'agent libre pendant l'été. Or un joueur dans ce cas doit attendre trois mois après sa signature ou le 15 décembre, la plus tardive des deux dates l'emportant. L'idée du règlement est d'empêcher un club de recruter quelqu'un dans le seul but de s'en servir comme monnaie d'échange.\nLa liste tenue par Hoops Rumors compte 88 noms, très inégalement répartis. Golden State et les Lakers en ont sept chacun, New York et Philadelphie cinq, Charlotte aucun. Les plus gros salaires du groupe, d'après CBS Sports, sont ceux de Young (49,5 millions de dollars), Harden (30,6), Walker Kessler (30,1) et Green (27,7).\nPourquoi cela compte-t-il autant ? Parce qu'un échange se construit avec des salaires qui doivent se correspondre. Chaque contrat débloqué est une pièce de plus, même quand le joueur n'intéresse personne pour ses points ou ses rebonds. Selon Shams Charania, cité par Hoops Wire, près de 90 % des joueurs de la ligue sont désormais transférables."
      },
      {
       "intertitre": "Le 16 décembre, l'échéance dont on parle moins",
@@ -107,7 +107,7 @@
      },
      {
       "intertitre": "Reaves, Duren, Curry : ceux que le 15 ne concerne pas",
-      "texte": "Treize joueurs ont un mois de plus à attendre, jusqu'au 15 janvier. Ils cumulent quatre critères : avoir re-signé avec leur équipe, avec plus de 20 % d'augmentation, au-dessus du salaire minimum, dans un club qui dépassait le plafond salarial. Austin Reaves (41,2 millions) et Jalen Duren (40,2) en sont les plus gros contrats selon CBS Sports ; Coby White, Tari Eason et Ayo Dosunmu figurent aussi sur la liste.\nD'autres ont une date rien qu'à eux. Le Raptor Jaden Bradley sera libre le 21 décembre, Neemias Queta le 6 janvier, Donovan Mitchell le 8 janvier. Dillon Brooks devra patienter jusqu'au 8 février, trois jours avant la fin.\nEnfin, certains ne bougeront pas du tout cette saison. Six joueurs prolongés trop tard dans l'été restent bloqués au-delà de la date limite : Stephen Curry, Jaden McDaniels, Payton Pritchard, Saddiq Bey, Oso Ighodaro et Pelle Larsson. Même sort pour les agents libres signés après le 11 novembre, comme Kevin Porter Jr. à Orlando, Cam Thomas à Utah ou Gabe Vincent à Sacramento. Et une poignée d'éligibles du jour, dont Bradley Beal, Al Horford et Jonathan Isaac, disposent d'un droit de veto."
+      "texte": "Treize joueurs ont un mois de plus à attendre, jusqu'au 15 janvier. Ils cumulent quatre critères : avoir re-signé avec leur équipe, avec plus de 20 % d'augmentation, au-dessus du salaire minimum, dans un club qui dépassait le plafond salarial. Austin Reaves (41,2 millions) et Jalen Duren (40,2) en sont les plus gros contrats selon CBS Sports ; Coby White, Tari Eason et Ayo Dosunmu figurent aussi sur la liste.\nD'autres ont une date rien qu'à eux. Le Raptor Jaden Bradley sera libre le 21 décembre, Neemias Queta le 6 janvier, Donovan Mitchell le 8 janvier. Dillon Brooks devra patienter jusqu'au 8 février, trois jours avant la fin.\nEnfin, certains ne bougeront pas du tout cette saison. Six joueurs prolongés trop tard dans l'été restent bloqués au-delà de la date limite : Stephen Curry, Jaden McDaniels, Payton Pritchard, Saddiq Bey, Oso Ighodaro et Pelle Larsson. Même sort pour les agents libres signés après le 11 novembre. Et une poignée d'éligibles du jour, dont Bradley Beal, Al Horford et Jonathan Isaac, disposent d'un droit de veto."
      },
      {
       "intertitre": "Philadelphie, cas d'école : cinq éligibles, un ou deux candidats",
@@ -212,16 +212,14 @@
    "titre": "Rudy Gobert ferme la porte à Utah, LaMelo Ball revient avec 29 points",
    "resume": "Minnesota menait de 21 points à Salt Lake City et a failli tout perdre. Un contre de Rudy Gobert sur Lauri Markkanen dans la dernière minute a sauvé la victoire des Wolves, 119-115.",
    "fiche": {
-    "quoi": "Les Minnesota Timberwolves se sont imposés 119-115 à Salt Lake City lundi soir. Ils n'ont jamais été menés, mais le Jazz est revenu à deux points dans la dernière minute et demie.\nC'est alors que Rudy Gobert est intervenu : le pivot français a contré le double-pas de Lauri Markkanen qui aurait égalisé.\nPour son premier match après sept absences dues à une entorse de la cheville gauche, LaMelo Ball a été le meilleur marqueur de la rencontre.",
+    "quoi": "Les Minnesota Timberwolves se sont imposés 119-115 à Salt Lake City lundi soir. Ils n'ont jamais été menés, mais le Jazz est revenu à un point dans les dernières minutes.\nC'est alors que Rudy Gobert est intervenu : le pivot français a contré le double-pas de Lauri Markkanen qui aurait égalisé.\nPour son premier match après sept absences dues à une entorse de la cheville gauche, LaMelo Ball a été le meilleur marqueur de la rencontre.",
     "chiffres": [
-     "61-40 : l'avance de Minnesota en deuxième quart-temps",
-     "115-113 : l'écart après un tir primé de Keyonte George à 1 min 18 de la fin",
-     "4 contres, 11 rebonds et 9 points pour Rudy Gobert",
-     "29 points et 7 passes pour LaMelo Ball",
-     "8 minutes environ pour Joan Beringer, 3 rebonds"
+     "61-40 : le score en fin de deuxième quart-temps (61-42 à la mi-temps)",
+     "109-108 : le score après un tir primé de Keyonte George à 2 min 43 de la fin",
+     "29 points et 7 passes pour LaMelo Ball"
     ],
-    "contexte": "Minnesota passe à 20 victoires et 7 défaites. L'équipe avait bien résisté sans Ball, avec cinq succès en sept matchs. Côté Jazz (7-20), Jaren Jackson Jr. a retrouvé les parquets après 22 matchs manqués à cause d'une blessure au genou droit : 13 points en 17 minutes. Keyonte George a fini avec 25 points. L'autre Français des Wolves, Joan Beringer, incertain avant le match, a joué quelques minutes.",
-    "analyse": "La soirée résume ce que Gobert apporte encore. Son total de points est modeste et il a raté la moitié de ses six lancers francs, mais l'action qui décide du match est défensive et elle est à lui.\nPour le reste, Minnesota peut s'inquiéter de sa gestion : le Jazz a inscrit 73 points après la pause, contre 42 avant. Avec Ball de retour, l'attaque a retrouvé un meneur ; c'est la défense collective qui s'est relâchée.",
+    "contexte": "Minnesota passe à 20 victoires et 7 défaites. Côté Jazz (7-20), Jaren Jackson Jr. a retrouvé les parquets après 22 matchs manqués à cause d'une déchirure du ligament interne du genou droit : 13 points en 17 minutes. Keyonte George a fini avec 25 points.",
+    "analyse": "La soirée résume ce que Gobert apporte encore. L'action qui décide du match est défensive et elle est à lui.\nPour le reste, Minnesota peut s'inquiéter de sa gestion : le Jazz a inscrit 73 points après la pause, contre 42 avant. Avec Ball de retour, l'attaque a retrouvé un meneur ; c'est la défense collective qui s'est relâchée.",
     "suite": "Les Wolves reçoivent les Lakers mercredi, pendant que le Jazz se déplace à Chicago.",
     "sources": [
      {
@@ -253,7 +251,6 @@
    "joueurs": [
     "Rudy Gobert",
     "LaMelo Ball",
-    "Joan Beringer",
     "Keyonte George",
     "Lauri Markkanen",
     "Jaren Jackson Jr."
@@ -269,7 +266,7 @@
    "titre": "Deux corrections en 48 heures : Orlando fait perdre la tête de l'Est aux Sixers",
    "resume": "Sans Franz Wagner ni Paolo Banchero, le Magic a battu Philadelphie 133-101 lundi soir. Anthony Black et Jalen Suggs ont marqué 26 points chacun ; les Sixers en sont à quatre défaites de suite.",
    "fiche": {
-    "quoi": "Déjà vainqueur samedi à Philadelphie, Orlando a remis cela chez lui avec 32 points d'écart (133-101), son plus gros total de la saison. Le match a basculé avant la pause : le Magic menait 68-52 à la mi-temps, puis 101-75 à l'entrée du dernier quart.\nLes deux arrières ont tout emporté. Anthony Black n'a manqué qu'un de ses six tirs à trois points et Jalen Suggs a frôlé le triple-double, avec 10 rebonds et 7 passes.",
+    "quoi": "Déjà vainqueur samedi à Philadelphie, Orlando a remis cela chez lui avec 32 points d'écart (133-101). Le match a basculé avant la pause : le Magic menait 68-52 à la mi-temps.\nLes deux arrières ont tout emporté. Anthony Black n'a manqué qu'un de ses six tirs à trois points et Jalen Suggs a frôlé le triple-double, avec 10 rebonds et 7 passes.",
     "chiffres": [
      "32 points d'écart",
      "26 points pour Anthony Black comme pour Jalen Suggs",
@@ -277,7 +274,7 @@
      "49 rebonds à 25 pour le Magic",
      "26 points pour Joel Embiid"
     ],
-    "contexte": "Orlando a gagné six de ses sept derniers matchs, alors que Wagner et Banchero sont tous deux arrêtés par des blessures à la cheville. En face, Jaylen Brown manquait toujours à l'appel. Tyrese Maxey s'est contenté de 15 points et LeBron James de 14. Cette quatrième défaite consécutive coûte à Philadelphie la première place de l'Est, reprise par Boston.",
+    "contexte": "Orlando a gagné six de ses sept derniers matchs, alors que Wagner (cheville) et Banchero sont tous deux arrêtés par des blessures. En face, Jaylen Brown manquait toujours à l'appel. Tyrese Maxey s'est contenté de 15 points et LeBron James de 14. Cette quatrième défaite consécutive coûte à Philadelphie la première place de l'Est, reprise par Boston.",
     "analyse": "Le chiffre le plus parlant n'est pas au tir mais au rebond : prendre presque deux fois moins de ballons que l'adversaire, avec Embiid sur le terrain, dit un problème d'engagement autant que d'effectif. L'absence de Brown pèse, elle n'explique pas tout.\nPour Orlando, la bonne nouvelle est ailleurs : privée de ses deux ailiers vedettes, l'équipe a trouvé une attaque portée par ses arrières et l'adresse extérieure. Il reste à confirmer que cette réussite à distance n'est pas celle d'un soir.",
     "suite": "Brown viserait un retour jeudi contre Dallas, selon Shams Charania (ESPN). Wagner doit être réévalué dans les prochains jours.",
     "sources": [
@@ -296,10 +293,6 @@
      {
       "nom": "ESPN",
       "url": "https://www.espn.com/nba/story/_/id/50783027/sources76ers-brown-targeting-thursday-vs-mavs-return"
-     },
-     {
-      "nom": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026"
      }
     ]
    },
@@ -336,7 +329,7 @@
      "25 points et 13 rebonds pour Anthony Davis",
      "17 points pour Alex Sarr"
     ],
-    "contexte": "Les Celtics (18-8) avaient laissé au repos Jayson Tatum et Mitchell Robinson ; Payton Pritchard était absent pour raisons personnelles. Ils profitent de la défaite des Sixers à Orlando pour passer en tête de la conférence. Washington (9-17) perd pour la treizième fois de suite contre Boston. AJ Dybantsa, qui découvrait en NBA la salle de sa ville, a marqué 15 points mais à 5 sur 17 au tir.",
+    "contexte": "Les Celtics (18-8) avaient laissé au repos Jayson Tatum et Mitchell Robinson ; Payton Pritchard était absent pour raisons personnelles. Ils profitent de la défaite des Sixers à Orlando pour passer en tête de la conférence. Washington est à 9-17. AJ Dybantsa, qui découvrait en NBA la salle de sa ville, a marqué 15 points mais à 5 sur 17 au tir.",
     "analyse": "C'est la force de ce groupe : retirer son meilleur joueur change les noms au marquoir, pas la manière de jouer. Scheierman, Luka Garza (20 points) et Neemias Queta (17) ont fourni ensemble 62 points.\nPour les Wizards, le constat est plus rude. Davis et Sarr ont fait leur part à l'intérieur, mais la défense a laissé Boston faire tourner le ballon sans jamais le ralentir.",
     "suite": "Boston défend désormais une première place de l'Est qu'il vient de récupérer ; à Washington, l'avenir d'Anthony Davis reste le grand sujet d'ici la date limite du 11 février.",
     "sources": [
@@ -442,7 +435,7 @@
      "21 points pour Noah Clowney et pour Daniss Jenkins"
     ],
     "contexte": "Les deux équipes jouaient pour le deuxième soir de suite après une défaite : Brooklyn contre Boston, Detroit contre Indiana. Trey Murphy III, ménagé pour ses genoux dans ces enchaînements, n'était pas aligné. Les Nets ont remporté quatre de leurs cinq derniers matchs. Les Pistons, partis à 10-4, sont à cinq victoires pour six défaites depuis.",
-    "analyse": "Le nom de Randle circule dans plusieurs rumeurs d'échange, vers Sacramento notamment. Une telle soirée ne change pas son contrat, mais elle rappelle ce qu'il offre : un joueur capable de se créer un tir quand tout le monde sait que le ballon va vers lui.\nDemin mérite aussi sa part : un tir important à 4,2 secondes, trois lancers convertis et la passe décisive.",
+    "analyse": "Le nom de Randle circule dans plusieurs rumeurs d'échange, vers Sacramento notamment. Une telle soirée ne change pas son contrat, mais elle rappelle ce qu'il offre : un joueur capable de se créer un tir quand tout le monde sait que le ballon va vers lui.\nDemin mérite aussi sa part : un tir important à 4,2 secondes et la passe décisive.",
     "suite": "Mercredi, Brooklyn reçoit Dallas et Detroit accueille Phoenix.",
     "sources": [
      {
@@ -488,7 +481,7 @@
      "35 points, 11 passes et 7 rebonds pour Cooper Flagg",
      "40-24 pour Dallas dans le troisième quart-temps",
      "24 points pour Ryan Rollins, meilleur marqueur des Bucks",
-     "8 défaites de suite contre Milwaukee avant ce match"
+     "8 défaites de suite de Dallas contre Milwaukee avant ce match"
     ],
     "contexte": "Dallas jouait sans Kyrie Irving, touché au pouce, et a fait débuter Santi Aldama. Le Français Zaccharie Risacher a ajouté 18 points. Les Mavericks enchaînent une deuxième victoire ; ils iront à Brooklyn mercredi, tandis que Milwaukee jouera à Houston.",
     "sources": [
@@ -583,7 +576,7 @@
    "titre": "Pelicans : Michael Porter Jr. pourrait signer un accord de longue durée",
    "resume": "Tout juste arrivé de Brooklyn, l'ailier confirme à Andscape que La Nouvelle-Orléans souhaiterait le garder sur la durée. Rien n'est signé.",
    "fiche": {
-    "quoi": "Les Pelicans espéreraient trouver un accord à long terme avec Michael Porter Jr., selon des informations de presse reprises par Hoops Rumors. Interrogé par Marc J. Spears (Andscape), le joueur reconnaît que le sujet est évoqué. Il dit aussi ne pas avoir souhaité quitter les Nets.",
+    "quoi": "Les Pelicans espéreraient trouver un accord à long terme avec Michael Porter Jr., selon des informations de presse reprises par Hoops Rumors. Interrogé par Marc J. Spears (Andscape), le joueur reconnaît que le sujet est évoqué. Il dit aussi avoir été déçu d'être échangé par les Nets.",
     "contexte": "Son contrat de 40,8 M$ s'achève cette saison. Il a droit d'ici le 30 juin à une prolongation de trois ans pouvant atteindre 154 M$, d'après Bobby Marks (ESPN) ; sans cela, il serait agent libre l'été prochain. L'entretien complet est à lire sur Andscape.",
     "sources": [
      {
