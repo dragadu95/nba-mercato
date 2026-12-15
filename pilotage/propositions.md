@@ -89,3 +89,11 @@ l'éditeur décide. Une entrée par proposition : problème, changement proposé
 - Coût en utilisation : baisse (textes plus courts pour le rédacteur, moins de corrections pour le juriste).
 - Statut : en attente
 - Réponse de l'éditeur :
+
+## P10 · 2026-12-15 · Radar : appliquer les corrections de texte demandées par le juriste
+- Constat : le 12 décembre, le juriste a rendu un avis favorable sur le radar avec des corrections (juridique/journal.md, « Avis sur le radar »). Ce soir, la phrase « jamais confirmée avant l'annonce officielle », jugée ambiguë, est toujours dans index.html (bandeau et pied de fiche). Aucun agent n'a le droit de modifier index.html.
+- Changement proposé : une courte session sur index.html : reprendre la phrase de transparence proposée par le juriste (point 1), adapter la fiche d'un « Officiel » (point 2), et vérifier les points 3 et 4 (média relayeur, tri par date de l'info).
+- Effet attendu : transparence conforme à l'avis du juriste (degré attribué par une IA), plus de mention « jamais confirmée » sur une info officielle.
+- Coût en utilisation : une intervention d'environ 10 min, rien ensuite.
+- Statut : en attente
+- Réponse de l'éditeur : 
