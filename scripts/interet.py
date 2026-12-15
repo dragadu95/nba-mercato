@@ -33,9 +33,9 @@ def note(m):
             p=j.get("pts") or 0
             if p>best:best=p;nom=j.get("joueur","")
             if p>=10 and (j.get("trb") or 0)>=10 and (j.get("ast") or 0)>=10:td=True
-    if best>=40:s+=2;tags.append(["Grosse perf individuelle","h"])
+    if best>=40:s+=2;tags.append(["Grosse perf","h"])
     elif best>=35:s+=1
-    if td:s+=2;tags.append(["Grosse perf individuelle","h"])
+    if td:s+=2;tags.append(["Grosse perf","h"])
     vu=set();tags=[t for t in tags if not(t[0] in vu or vu.add(t[0]))]
     if not tags:tags.append(["Neutre","n"])
     # trois niveaux honnêtes ; un match très déséquilibré ne dépasse jamais « Correct »
