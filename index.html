@@ -188,6 +188,12 @@ a{color:inherit}
 .cltab tr.pi10 td{border-bottom:2px dashed var(--mut)}
 .clleg{font-size:13px;color:var(--mut);margin-top:10px}
 .dg{display:contents}
+/* cartes de la nuit : chacune prend la hauteur de son contenu, plus de vide */
+#nrow{align-items:flex-start}
+#nrow .game{width:min(62vw,250px);padding:10px 12px;gap:6px}
+#nrow .row{font-size:21px}#nrow .row .sc{font-size:25px}
+#nrow .game.stats{align-self:stretch;width:min(40vw,150px);padding:10px}
+#nrow .game.stats p.b{font-size:20px}
 .dlive{display:inline-flex;align-items:center;gap:6px;font:800 13px/1 var(--cond);text-transform:uppercase;letter-spacing:.04em;color:#fff;background:var(--o);border-radius:999px;padding:5px 10px;align-self:center}
 .dlive{white-space:nowrap}
 .dlive[hidden]{display:none}
