@@ -34,6 +34,8 @@ Pour ménager la jauge d'utilisation : deux cycles par jour. Veille 9h47 et 21h4
 
 - Anonymat (décision de l'éditeur, 15 décembre 2026 · permanente) : n'écris jamais son prénom, son nom, son e-mail ni aucune information personnelle dans le dépôt (code, notes, journaux, messages de commit). Écris « l'éditeur ».
 
+- Polices : hébergées dans `polices/` (licence OFL). Ne rétablis jamais Google Fonts ni un autre CDN de polices (transfert d'IP, RGPD). Le garde-fou le vérifie.
+
 ## Vérificateur
 - Priorité : chaque date, règle et nom du dossier du 15.
 - Attributions : vérifie que le média nommé dit bien la phrase qu'on lui prête (cas le 14 à 11h10 et 23h05).
