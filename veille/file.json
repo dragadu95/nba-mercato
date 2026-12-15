@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14T22:00",
+ "maj": "2026-12-15T10:05",
  "pistes": [
   {
    "id": "2026-12-13-dossier-15-decembre-echangeables",
@@ -37,7 +37,10 @@
     "Six joueurs intransférables cette saison : Stephen Curry, Jaden McDaniels, Payton Pritchard, Saddiq Bey, Oso Ighodaro, Pelle Larsson ; Damian Lillard est le seul actif avec une clause de non-échange explicite (CBS Sports)",
     "Candidats suggérés par un chroniqueur, sans insider nommé : Tyler Herro (33 M$ expirant), Michael Porter Jr., Cameron Johnson, Derrick White, Naz Reid (Grant Hughes, Bleacher Report)",
     "Mathurin devrait devenir un candidat au départ dès qu'il sera éligible, selon Jake Fischer (The Stein Line, via BasketNews, 9 décembre)",
-    "Anthony Davis a une option joueur d'environ 63 M$ pour 2027-28, à trancher cet été (Bleacher Report)"
+    "Anthony Davis a une option joueur d'environ 63 M$ pour 2027-28, à trancher cet été (Bleacher Report)",
+    "Kevin Porter Jr. (Magic), Cam Thomas (Jazz), Gabe Vincent (Kings) et Drew Peterson (Bulls), signés après le 11 novembre, ne peuvent pas être échangés avant la date limite du 11 février (Hoops Rumors)",
+    "Brook Lopez (Clippers, contrat expirant de 9 M$) intéresserait Toronto et figure parmi les noms attendus du marché (Jake Fischer, The Stein Line, via Hoops Rumors)",
+    "Jalen Green et Dejounte Murray, arrivés par échange, ne peuvent pas être regroupés dans un autre échange avant le 3 février ; Michael Porter Jr. et Terance Mann avant le 10 février (Hoops Rumors)"
    ],
    "sources": [
     {
@@ -64,193 +67,133 @@
      "nom": "BasketNews",
      "url": "https://basketnews.com/news-260972-miami-heat-trade-rumors-former-no-6-nba-draft-pick.html",
      "langue": "en"
+    },
+    {
+     "nom": "Hoops Rumors (Fischer)",
+     "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-green-mathurin-turner-lopez-love-warriors.html",
+     "langue": "en"
     }
    ],
    "payant": false,
-   "date": "2026-12-14",
-   "vuLe": "2026-12-14T22:00"
+   "date": "2026-12-15",
+   "vuLe": "2026-12-15T10:05"
   },
   {
-   "id": "2026-12-14-celtics-interet-anthony-davis",
+   "id": "2026-12-15-celtics-wizards-134-103-scheierman",
    "type": "actu",
-   "titre": "Anthony Davis : Boston ajouté à la liste des équipes intéressées",
-   "resume": "Selon The Athletic, l'intérieur ne devrait pas prolonger à Washington, qui devrait l'échanger avant le 11 février.",
-   "importance": 4,
+   "titre": "Boston écrase Washington 134-103, Sarr et Davis battus",
+   "resume": "Les Celtics l'emportent de 31 points face aux Wizards ; Baylor Scheierman signe 25 points et 14 rebonds, Anthony Davis répond avec 25 points et 13 rebonds.",
+   "importance": 3,
    "categories": [
-    "mercato"
+    "matchs",
+    "francais"
    ],
    "equipes": [
     "Boston Celtics",
-    "Washington Wizards",
-    "Golden State Warriors",
-    "Toronto Raptors",
-    "Atlanta Hawks",
-    "Portland Trail Blazers"
+    "Washington Wizards"
    ],
    "joueurs": [
+    "Baylor Scheierman",
+    "Derrick White",
     "Anthony Davis",
-    "Paul George"
+    "Alexandre Sarr",
+    "AJ Dybantsa"
    ],
    "faits": [
-    "Davis ne devrait pas signer de prolongation à Washington et les Wizards (9-16) devraient l'échanger avant la date limite (Josh Robbins et David Aldridge, The Athletic, via Hoops Rumors)",
-    "Cinq équipes seraient intéressées : Warriors, Raptors, Hawks, Trail Blazers et Celtics (The Athletic, via Hoops Rumors)",
-    "Davis veut une grosse prolongation sur plusieurs années, de préférence chez un prétendant ; Washington hésite à s'engager autant (The Athletic, via Hoops Rumors)",
-    "Simple idée d'échange d'un chroniqueur, pas une offre : Davis contre Paul George et deux premiers tours, 2028 et 2031 (Chris Mannix, Sports Illustrated, cité par The Athletic)",
-    "Davis : 24,5 points, 10,8 rebonds et 1,5 contre en 22 matchs ; George : 18,6 points, 5,3 rebonds, 3,9 passes en 20 matchs (Hoops Rumors)",
-    "Davis et George ont tous deux une option joueur au salaire maximum pour 2027-28 (Hoops Rumors)"
+    "Score final : Boston 134, Washington 103, lundi 14 décembre (Basket USA)",
+    "Boston : Baylor Scheierman 25 points, 14 rebonds, 5 passes ; Derrick White 23 points, 9 passes ; Neemias Queta 17 points (Basket USA)",
+    "Washington : Anthony Davis 25 points et 13 rebonds ; Trae Young 17 points et 6 passes ; Alexandre Sarr 17 points ; AJ Dybantsa 15 points (Basket USA)",
+    "Premier match de AJ Dybantsa au TD Garden, selon un article lié de Basket USA (Basket USA)"
    ],
    "sources": [
     {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/celtics-interested-in-anthony-davis.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-14",
-   "vuLe": "2026-12-14T22:00"
-  },
-  {
-   "id": "2026-12-14-cavaliers-fedor-windhorst-statu-quo",
-   "type": "actu",
-   "titre": "Cavaliers : pas de grand ménage immédiat, Mobley reste protégé",
-   "resume": "Malgré la crise, Cleveland temporiserait dans les discussions et dispose de peu de marge pour agir.",
-   "importance": 4,
-   "categories": [
-    "mercato",
-    "coulisses"
-   ],
-   "equipes": [
-    "Cleveland Cavaliers"
-   ],
-   "joueurs": [
-    "Evan Mobley",
-    "Donovan Mitchell",
-    "James Harden",
-    "Jarrett Allen",
-    "Peyton Watson"
-   ],
-   "faits": [
-    "Cleveland garderait le cap dans ses échanges avec les autres équipes (Chris Fedor, Cleveland.com, via Hoops Rumors)",
-    "Les Cavaliers tiennent au duo Mitchell-Harden et ont repoussé les approches pour Mobley (Brian Windhorst, ESPN, via Parlons Basket)",
-    "Aucun premier tour échangeable et une masse salariale au-dessus du premier seuil : peu de flexibilité (Windhorst, via Parlons Basket)",
-    "Jarrett Allen et Peyton Watson seraient les départs les plus probables ; Watson n'est pas échangeable avant le 15 janvier (Parlons Basket)",
-    "Après la défaite de 50 points à Miami, une réunion d'équipe a eu lieu : Mitchell s'y serait montré réceptif, Harden plus fermé (Fedor, via Hoops Rumors)",
-    "Mobley a manqué 11 matchs (orteil), bilan 4-7 sans lui ; 0-2 depuis son retour (Hoops Rumors)",
-    "Samedi, Kenny Atkinson a sorti Watson du cinq au profit de Meleek Thomas (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/cavaliers-notes-mobley-mitchell-harden-allen-trade-talks.html",
-     "langue": "en"
-    },
-    {
-     "nom": "Parlons Basket",
-     "url": "https://www.parlons-basket.com/2026/12/14/nba-les-cavaliers-prets-a-faire-du-menage-dans-les-prochaines-semaines/",
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/resultats/boxscore_141226_bos-was/",
      "langue": "fr"
     }
    ],
    "payant": false,
-   "date": "2026-12-14",
-   "vuLe": "2026-12-14T22:00"
+   "date": "2026-12-15",
+   "vuLe": "2026-12-15T10:05"
   },
   {
-   "id": "2026-12-14-knicks-towns-brunson-intouchable-mcbride",
+   "id": "2026-12-15-magic-sixers-133-101-black-suggs",
    "type": "actu",
-   "titre": "Knicks : Brunson seul intouchable, le cas Towns reste ouvert",
-   "resume": "The Athletic décrit les priorités de New York, champion en titre à 13-12, avant la date limite des échanges.",
-   "importance": 4,
-   "categories": [
-    "mercato"
-   ],
-   "equipes": [
-    "New York Knicks"
-   ],
-   "joueurs": [
-    "Jalen Brunson",
-    "Karl-Anthony Towns",
-    "Miles McBride",
-    "Mikal Bridges",
-    "OG Anunoby",
-    "Josh Hart"
-   ],
-   "faits": [
-    "Brunson serait le seul vrai intouchable de l'effectif (James L. Edwards III, The Athletic, via Hoops Rumors)",
-    "Towns veut une prolongation, rendue incertaine par le refus du propriétaire de dépasser le second seuil ; option joueur de 61 M$ la saison prochaine (Edwards, via Hoops Rumors)",
-    "Pas d'échange de Towns attendu, mais il faudrait l'envisager faute d'accord (Edwards)",
-    "Priorité : un intérieur, puis un extérieur grand et capable de porter le ballon ; un départ de Bridges serait plus probable que ceux d'Anunoby ou Hart (Edwards)",
-    "McBride manque un deuxième match de suite (hernie sportive) et ne devrait pas accepter de prolongation (Stefan Bondy, New York Post, via Hoops Rumors)",
-    "13-12, troisième pire départ d'un champion en titre depuis 56 ans (Bondy, New York Post)",
-    "Brunson est annoncé incertain à Houston ce lundi (poignet gauche) (rapport officiel de la NBA)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-trade-candidates-brunson-towns-mcbride.html",
-     "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors (Atlantic Notes)",
-     "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-brunson-walter-barrett-sixers.html",
-     "langue": "en"
-    },
-    {
-     "nom": "NBA, rapport officiel des blessures",
-     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_02_00PM.pdf",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-14",
-   "vuLe": "2026-12-14T22:00"
-  },
-  {
-   "id": "2026-12-14-pacers-pistons-nesmith-expulsions",
-   "type": "actu",
-   "titre": "Indiana domine Detroit dans un match à dix fautes techniques",
-   "resume": "Les Pacers s'imposent 122-108 avec 32 points de Nesmith ; Ausar Thompson et Duncan Robinson sont expulsés.",
+   "titre": "Orlando balaie Philadelphie 133-101, quatrième défaite de suite des Sixers",
+   "resume": "Sans Franz Wagner ni Paolo Banchero, le Magic s'impose de 32 points ; Anthony Black et Jalen Suggs marquent 26 points chacun.",
    "importance": 3,
    "categories": [
     "matchs"
    ],
    "equipes": [
-    "Indiana Pacers",
-    "Detroit Pistons"
+    "Orlando Magic",
+    "Philadelphia 76ers"
    ],
    "joueurs": [
-    "Aaron Nesmith",
-    "Ivica Zubac",
-    "Pascal Siakam",
-    "Daniss Jenkins",
-    "Ausar Thompson",
-    "Duncan Robinson"
+    "Anthony Black",
+    "Jalen Suggs",
+    "Joel Embiid",
+    "Tyrese Maxey"
    ],
    "faits": [
-    "Pacers 122-108 Pistons (Basket USA)",
-    "Nesmith : 32 points, 6/8 à 3 points (Basket USA)",
-    "Zubac : 28 points et 16 rebonds, son meilleur match avec Indiana (Basket USA)",
-    "10 fautes techniques ; Ausar Thompson et Duncan Robinson expulsés (Basket USA)",
-    "Jenkins 23 points pour Detroit, privé de Cunningham et Duren ; Haliburton absent côté Indiana (Basket USA)",
-    "Neuf fautes techniques selon l'Indianapolis Star (via Yahoo Sports), dont huit au dernier quart ; le décompte diffère selon les médias, à vérifier sur la feuille officielle",
-    "Duncan Robinson (deux techniques) et Ausar Thompson (après un échange verbal avec Nesmith) ont été expulsés (Indianapolis Star, via Yahoo Sports)",
-    "Après le buzzer, Ron Holland a failli lancer le ballon vers les Pacers, retenu par Isaac Jones (Indianapolis Star, via Yahoo Sports)"
+    "Score final : Orlando 133, Philadelphie 101 (Basket USA, 15 décembre)",
+    "Anthony Black 26 points, 3 rebonds, 8 passes, son meilleur match de la saison selon Basket USA ; Jalen Suggs 26 points, 10 rebonds, 7 passes (Basket USA)",
+    "Joel Embiid 26 points et 9 rebonds ; Tyrese Maxey 15 points ; LeBron James 14 points et 6 passes (Basket USA)",
+    "Quatrième défaite d'affilée pour les Sixers, qui cèdent la première place de l'Est à Boston (Basket USA)",
+    "Franz Wagner et Paolo Banchero étaient absents côté Orlando ; Jaylen Brown manquait côté Philadelphie (Basket USA)"
    ],
    "sources": [
     {
      "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/971781/stats-highlights-debuts-gagnants-pour-michael-porter-jr/",
+     "url": "https://basketusa.com/news/972074/euphorique-le-magic-gifle-une-nouvelle-fois-les-sixers",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-15",
+   "vuLe": "2026-12-15T10:05"
+  },
+  {
+   "id": "2026-12-15-analyse-magic-black-suggs-sans-stars",
+   "type": "analyse",
+   "titre": "Magic : Black et Suggs portent l'équipe sans Wagner ni Banchero",
+   "resume": "Orlando a écrasé Philadelphie avec ses deux arrières en tête d'affiche, alors que la question du contrat d'Anthony Black se pose.",
+   "angle": "Anthony Black est-il en train de se faire une place durable, et à quel prix pour une franchise déjà taxée ?",
+   "importance": 3,
+   "categories": [
+    "matchs",
+    "mercato"
+   ],
+   "equipes": [
+    "Orlando Magic"
+   ],
+   "joueurs": [
+    "Anthony Black",
+    "Jalen Suggs",
+    "Franz Wagner",
+    "Paolo Banchero"
+   ],
+   "faits": [
+    "Black : 26 points, 8 passes face aux Sixers, meilleur match de sa saison (Basket USA)",
+    "Suggs : 26 points, 10 rebonds, 7 passes (Basket USA)",
+    "Wagner et Banchero absents lors de la victoire 133-101 (Basket USA)",
+    "Orlando paierait environ 43 M$ de taxe cette saison, et Black, futur agent libre protégé, pourrait forcer une décision (Tim MacMahon, ESPN)"
+   ],
+   "sources": [
+    {
+     "nom": "Basket USA",
+     "url": "https://basketusa.com/news/972074/euphorique-le-magic-gifle-une-nouvelle-fois-les-sixers",
      "langue": "fr"
     },
     {
-     "nom": "Indianapolis Star / Yahoo Sports",
-     "url": "https://sports.yahoo.com/nba/articles/pacers-pistons-assessed-nine-combined-022907711.html",
+     "nom": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
      "langue": "en"
     }
    ],
    "payant": false,
-   "date": "2026-12-14",
-   "vuLe": "2026-12-14T22:00"
+   "date": "2026-12-15",
+   "vuLe": "2026-12-15T10:05"
   },
   {
    "id": "2026-12-14-infirmerie-lundi-doncic-irving",
@@ -398,7 +341,7 @@
    ],
    "payant": false,
    "date": "2026-12-14",
-   "vuLe": "2026-12-14T22:00"
+   "vuLe": "2026-12-15T10:05"
   },
   {
    "id": "2026-12-13-dimanche-infirmerie-wembanyama-traore",
@@ -673,6 +616,55 @@
    "angle": "Ce que dit la vente de Murphy du projet des Pelicans : picks récupérés, contrats expirants et la place de Zion Williamson dans la suite."
   },
   {
+   "id": "2026-12-15-dossier-marche-herro-randle-sabonis-powell",
+   "type": "dossier",
+   "titre": "Marché : Herro, Randle, Sabonis, Powell, qui peut bouger avant le 11 février",
+   "resume": "Les dirigeants interrogés par ESPN dressent un état des lieux des profils échangeables, avec des valeurs souvent plus basses qu'attendu.",
+   "angle": "Passer en revue les vendeurs probables et les contrats difficiles à placer, pour comprendre qui peut réellement être échangé.",
+   "importance": 3,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Milwaukee Bucks",
+    "Brooklyn Nets",
+    "Sacramento Kings",
+    "Chicago Bulls",
+    "Cleveland Cavaliers",
+    "Washington Wizards"
+   ],
+   "joueurs": [
+    "Tyler Herro",
+    "Julius Randle",
+    "Domantas Sabonis",
+    "Norman Powell",
+    "Jarrett Allen"
+   ],
+   "faits": [
+    "Tyler Herro (Bucks) : 40,3 % à 3 points cette saison, 33 M$ en dernière année de contrat ; des dirigeants le voient plutôt sixième homme (Windhorst et MacMahon, ESPN)",
+    "Julius Randle (Nets) : option joueur d'environ 35 M$ pour 2027-28 ; un retour aux Kings contre Domantas Sabonis est évoqué comme piste (ESPN)",
+    "Sabonis (Kings) : 14,7 points de moyenne, 48,6 M$ la saison prochaine, jugé difficile à échanger (ESPN)",
+    "Norman Powell (Bulls) : 21 M$ cette saison, option d'équipe de 22,5 M$ ; aucun dirigeant n'imagine un premier tour, plutôt quelques seconds tours (ESPN)",
+    "Cleveland, bloqué par le second apron, n'aurait que Jarrett Allen d'échangeable de façon réaliste (ESPN)",
+    "Un dirigeant de l'Ouest cité par ESPN pense que Bucks, Clippers et Nets seront vendeurs (ESPN)"
+   ],
+   "sources": [
+    {
+     "nom": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50743336/trade-intel-davis-zion-sabonis-porzingis",
+     "langue": "en"
+    },
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/windhorst-macmahons-latest-davis-herro-randle-sabonis-powell.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-11",
+   "vuLe": "2026-12-15T10:05"
+  },
+  {
    "id": "2026-12-10-analyse-castle-tir-exterieur",
    "type": "analyse",
    "titre": "Stephon Castle, devenu une menace à 3 points",
@@ -711,51 +703,6 @@
    "payant": false,
    "date": "2026-12-10",
    "vuLe": "2026-12-10T21:55"
-  },
-  {
-   "id": "2026-12-08-blazers-davis-opinion-quick",
-   "type": "actu",
-   "titre": "Anthony Davis : les Blazers évoqués par un journaliste de The Athletic",
-   "resume": "Jason Quick pense que Portland pourrait tenter sa chance ; il s'agit de son avis, sans négociation établie.",
-   "importance": 3,
-   "categories": [
-    "mercato"
-   ],
-   "equipes": [
-    "Portland Trail Blazers",
-    "Washington Wizards"
-   ],
-   "joueurs": [
-    "Anthony Davis"
-   ],
-   "faits": [
-    "Avis personnel de Jason Quick (The Athletic), exprimé dans un podcast, relayé par Parlons Basket",
-    "Aucune négociation établie (Parlons Basket)",
-    "Sam Amick (The Athletic) ajoute Portland aux prétendants à Anthony Davis, relayé par Hoops Rumors (Hoops Rumors)",
-    "Toujours selon Amick, la réputation d'économie du propriétaire Tom Dundon est vue comme un frein majeur (Hoops Rumors)",
-    "Selon Amick, si Davis est échangé vers une équipe qui ne peut pas le prolonger tout de suite, il compte refuser son option et devenir agent libre (Hoops Rumors)",
-    "Golden State, Toronto et Atlanta cités comme prétendants par Shams Charania (ESPN)"
-   ],
-   "sources": [
-    {
-     "nom": "Parlons Basket",
-     "url": "https://www.parlons-basket.com/2026/12/08/nba-anthony-davis-sur-le-marche-avant-la-deadline-cette-franchise-se-positionne/",
-     "langue": "fr"
-    },
-    {
-     "nom": "ESPN",
-     "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
-     "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/blazers-among-potential-anthony-davis-suitors.html",
-     "langue": "en"
-    }
-   ],
-   "payant": true,
-   "date": "2026-12-10",
-   "vuLe": "2026-12-10T20:45"
   },
   {
    "id": "2026-12-10-analyse-spurs-cinq-majeur",
@@ -1638,6 +1585,43 @@
    "vuLe": "2026-12-05T21:40"
   },
   {
+   "id": "2026-12-15-knicks-rockets-113-107-bridges-30",
+   "type": "actu",
+   "titre": "Mikal Bridges à 30 points, New York bat Houston 113-107",
+   "resume": "Les Knicks s'imposent chez les Rockets malgré 27 points de Kevin Durant et un double-double de 26 points et 17 rebonds d'Amen Thompson.",
+   "importance": 2,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "New York Knicks",
+    "Houston Rockets"
+   ],
+   "joueurs": [
+    "Mikal Bridges",
+    "Kevin Durant",
+    "Amen Thompson",
+    "Karl-Anthony Towns"
+   ],
+   "faits": [
+    "Score final : Houston 107, New York 113, lundi 14 décembre (Basket USA)",
+    "Mikal Bridges : 30 points, 3 rebonds, 3 passes (Basket USA)",
+    "Landry Shamet 19 points ; Karl-Anthony Towns 17 points et 13 rebonds ; OG Anunoby et Jalen Brunson 17 points chacun (Basket USA)",
+    "Houston : Kevin Durant 27 points, Amen Thompson 26 points et 17 rebonds, Jabari Smith Jr. 17 points (Basket USA)",
+    "Les Rockets n'ont réussi que 10 tirs à 3 points sur 46 tentatives (Basket USA)"
+   ],
+   "sources": [
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/resultats/boxscore_141226_hou-nyk/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-15",
+   "vuLe": "2026-12-15T10:05"
+  },
+  {
    "id": "2026-12-14-cinq-majeurs-semaine-7-13",
    "type": "actu",
    "titre": "Semaine du 7 au 13 : Wembanyama à 37 points, Curry à 55 % de loin",
@@ -1892,6 +1876,44 @@
    "payant": false,
    "date": "2026-12-12",
    "vuLe": "2026-12-14T22:00"
+  },
+  {
+   "id": "2026-12-15-cup-equipe-type-concours-dunk-topps",
+   "type": "actu",
+   "titre": "NBA Cup : l'équipe type du tournoi, et une carte à 1 M$ pour le concours de dunks",
+   "resume": "Tatum, Wembanyama et Flagg font l'unanimité dans l'équipe du tournoi ; le vainqueur du concours de dunks 2027 recevra une carte collector.",
+   "importance": 2,
+   "categories": [
+    "matchs",
+    "coulisses"
+   ],
+   "equipes": [
+    "Boston Celtics",
+    "San Antonio Spurs",
+    "Dallas Mavericks"
+   ],
+   "joueurs": [
+    "Jayson Tatum",
+    "Victor Wembanyama",
+    "Cooper Flagg"
+   ],
+   "faits": [
+    "Jayson Tatum, Victor Wembanyama et Cooper Flagg sont unanimes (20 votes sur 20) dans l'équipe type de la Cup, annoncée par la ligue (Hoops Rumors)",
+    "Giannis Antetokounmpo 4e avec 8 votes ; Stephon Castle et Deni Avdija 5e ex aequo avec 6 votes (Hoops Rumors)",
+    "Tatum, MVP du tournoi, avec Boston vainqueur des Spurs en finale vendredi (Hoops Rumors)",
+    "Le vainqueur du concours de dunks du 20 février 2027 à Phoenix recevra une carte Topps unique estimée à 1 M$ (Shams Charania, ESPN, via Hoops Rumors)",
+    "Le vainqueur 2026, Keshad Johnson, avait touché 105 000 $ (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/and-ones-all-tournament-team-nba-cup-trade-season-more.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-12",
+   "vuLe": "2026-12-15T10:05"
   },
   {
    "id": "2026-12-11-blazers-bail-moda-center-tyle",
