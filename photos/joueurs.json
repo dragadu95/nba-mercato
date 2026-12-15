@@ -9356,6 +9356,24 @@
    "portrait": null,
    "pv": 3
   },
+  "Landry Shamet": {
+   "aucune": true,
+   "verifie": "2026-12-15",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/LandryShamet-byPhilipRomano.jpg/500px-LandryShamet-byPhilipRomano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:LandryShamet-byPhilipRomano.jpg",
+    "auteur": "PhilipRomano",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "titre": "File:LandryShamet-byPhilipRomano.jpg",
+    "wikidata": "Q44968365",
+    "v": 2,
+    "alt": "Portrait de Landry Shamet",
+    "credit": "Photo : PhilipRomano, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
   "Lauri Markkanen": {
    "aucune": true,
    "verifie": "2026-12-13",
@@ -11266,6 +11284,85 @@
    },
    "pv": 3
   },
+  "Noa Essengue": {
+   "joueur": "Noa Essengue",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Noa_Essengue_12_Ratiopharm_Ulm_EuroCup_20250128_%281%29.jpg/1280px-Noa_Essengue_12_Ratiopharm_Ulm_EuroCup_20250128_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Noa_Essengue_12_Ratiopharm_Ulm_EuroCup_20250128_(1).jpg",
+   "auteur": "Zafer",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "date": "28 January",
+   "titre": "File:Noa Essengue 12 Ratiopharm Ulm EuroCup 20250128 (1).jpg",
+   "alt": "Noa Essengue en match",
+   "credit": "Photo : Zafer, CC BY 4.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-15",
+   "autres": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Noa_Essengue_12_Ratiopharm_Ulm_EuroCup_20250128_%282%29.jpg/1280px-Noa_Essengue_12_Ratiopharm_Ulm_EuroCup_20250128_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Noa_Essengue_12_Ratiopharm_Ulm_EuroCup_20250128_(2).jpg",
+     "auteur": "Zafer",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+     "date": "28 January",
+     "titre": "File:Noa Essengue 12 Ratiopharm Ulm EuroCup 20250128 (2).jpg",
+     "alt": "Noa Essengue en match",
+     "credit": "Photo : Zafer, CC BY 4.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Noa_Essengue_12_Ratiopharm_Ulm_EuroCup_20250128_%283%29.jpg/1280px-Noa_Essengue_12_Ratiopharm_Ulm_EuroCup_20250128_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Noa_Essengue_12_Ratiopharm_Ulm_EuroCup_20250128_(3).jpg",
+     "auteur": "Zafer",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+     "date": "28 January",
+     "titre": "File:Noa Essengue 12 Ratiopharm Ulm EuroCup 20250128 (3).jpg",
+     "alt": "Noa Essengue en match",
+     "credit": "Photo : Zafer, CC BY 4.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Noa_Essengue_12_Ratiopharm_Ulm_EuroCup_20250122_%281%29.jpg/1280px-Noa_Essengue_12_Ratiopharm_Ulm_EuroCup_20250122_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Noa_Essengue_12_Ratiopharm_Ulm_EuroCup_20250122_(1).jpg",
+     "auteur": "Zafer",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+     "date": "22 January",
+     "titre": "File:Noa Essengue 12 Ratiopharm Ulm EuroCup 20250122 (1).jpg",
+     "alt": "Noa Essengue en match",
+     "credit": "Photo : Zafer, CC BY 4.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Noa_Essengue_12_Ratiopharm_Ulm_EuroCup_20250122_%282%29.jpg/1280px-Noa_Essengue_12_Ratiopharm_Ulm_EuroCup_20250122_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Noa_Essengue_12_Ratiopharm_Ulm_EuroCup_20250122_(2).jpg",
+     "auteur": "Zafer",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+     "date": "22 January",
+     "titre": "File:Noa Essengue 12 Ratiopharm Ulm EuroCup 20250122 (2).jpg",
+     "alt": "Noa Essengue en match",
+     "credit": "Photo : Zafer, CC BY 4.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Noa_Essengue_12_Ratiopharm_Ulm_EuroCup_20250122_%283%29.jpg/1280px-Noa_Essengue_12_Ratiopharm_Ulm_EuroCup_20250122_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Noa_Essengue_12_Ratiopharm_Ulm_EuroCup_20250122_(3).jpg",
+     "auteur": "Zafer",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+     "date": "22 January",
+     "titre": "File:Noa Essengue 12 Ratiopharm Ulm EuroCup 20250122 (3).jpg",
+     "alt": "Noa Essengue en match",
+     "credit": "Photo : Zafer, CC BY 4.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    }
+   ],
+   "av": 3,
+   "portrait": null,
+   "pv": 3
+  },
   "Noah Penda": {
    "aucune": true,
    "verifie": "2026-12-12",
@@ -13151,6 +13248,36 @@
     "v": 2,
     "alt": "Portrait de Steve Kerr",
     "credit": "Photo : Chensiyuan, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
+  "Svi Mykhailiuk": {
+   "joueur": "Svi Mykhailiuk",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/MAX_STRUS_shoots_over_SVI_MYKHAILIUK%2C_November_2026.jpg/1280px-MAX_STRUS_shoots_over_SVI_MYKHAILIUK%2C_November_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:MAX_STRUS_shoots_over_SVI_MYKHAILIUK,_November_2026.jpg",
+   "auteur": "Peter Zhan",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2026-11-17",
+   "titre": "File:MAX STRUS shoots over SVI MYKHAILIUK, November 2026.jpg",
+   "alt": "Svi Mykhailiuk en match",
+   "credit": "Photo : Peter Zhan, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-15",
+   "autres": [],
+   "av": 3,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Sviatoslav_Mykhailiuk_Kansas.jpg/500px-Sviatoslav_Mykhailiuk_Kansas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Sviatoslav_Mykhailiuk_Kansas.jpg",
+    "auteur": "Max Goldberg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "titre": "File:Sviatoslav Mykhailiuk Kansas.jpg",
+    "wikidata": "Q14901752",
+    "v": 2,
+    "alt": "Portrait de Svi Mykhailiuk",
+    "credit": "Photo : Max Goldberg, CC BY 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
    "pv": 3
