@@ -1,10 +1,10 @@
 {
- "quand": "le 15 décembre à 10h45",
+ "quand": "le 15 décembre à 22h41",
  "retenir": [
-  "88 joueurs signés l'été dernier deviennent échangeables ce 15 décembre ; dès le 16, les échanges en deux temps se compliquent.",
-  "Rudy Gobert a sauvé Minnesota à Utah (119-115) d'un contre dans la dernière minute.",
-  "Quatrième défaite de suite pour Philadelphie, écrasé 133-101 à Orlando : Boston prend la tête de l'Est.",
-  "Cedric Coward a marqué 44 points pour battre les Warriors de Stephen Curry, auteur de 40."
+  "Selon Shams Charania (ESPN), Nikola Jokic serait désormais le seul intouchable de Denver.",
+  "Damian Lillard attend, d'après ESPN, l'avis d'une commission de la NBA avant de rejouer avec Portland.",
+  "Philadelphie serait à surveiller pour Anthony Davis, selon Marc Stein, sans doute au prix de Joel Embiid.",
+  "Spectrum SportsNet veut cesser de payer les Lakers dès le 31 décembre ; la franchise exige le respect du contrat."
  ],
  "scores": {
   "date": "2026-12-05",
@@ -88,6 +88,547 @@
   }
  ],
  "articles": [
+  {
+   "id": "2026-12-15-nuggets-jokic-seul-intouchable-murray-gordon",
+   "titre": "Denver : seul Nikola Jokic serait intouchable, Jamal Murray ne le serait plus",
+   "resume": "Selon Shams Charania (ESPN), les Nuggets ne considéreraient plus que Nikola Jokic comme intransférable. Un départ de Jamal Murray resterait peu probable : Aaron Gordon et Cameron Johnson seraient des pistes plus réalistes.",
+   "fiche": {
+    "quoi": "Un seul nom hors de portée, et ce n'est pas un duo : d'après les sources de Shams Charania (ESPN), Nikola Jokic serait le seul joueur que Denver refuserait de mettre dans une discussion d'échange.\nPour Jamal Murray, la porte ne serait pas fermée, mais le prix demandé serait très élevé. Charania juge Aaron Gordon et Cameron Johnson plus faciles à déplacer. Brett Siegel (ClutchPoints) tempère : les Nuggets ne chercheraient pas activement à échanger ces deux derniers.",
+    "chiffres": [
+     "161,4 M$ sur trois saisons : ce qu'il reste à Jamal Murray",
+     "103,6 M$ sur trois saisons pour Aaron Gordon",
+     "23 M$ pour Cameron Johnson, en fin de contrat",
+     "25,9 points et 5,3 passes par match pour Murray (22 matchs)",
+     "3,2 M$ environ au-dessus du second seuil de la taxe (second apron)"
+    ],
+    "contexte": "Denver a perdu cinq de ses huit derniers matchs et pointe au 8e rang de l'Ouest, rappelle ESPN. L'équipe dépasse aussi le second apron, le palier salarial qui limite le plus les échanges.\nEn toile de fond, l'avenir de Jokic : le Serbe peut sortir de son contrat l'été prochain. Il aurait alors droit, à Denver, à un accord allant jusqu'à cinq ans et 359,5 M$.",
+    "analyse": "Dire que Murray n'est plus intouchable ne revient pas à le mettre en vente. Il sort ses meilleures statistiques au moment où l'équipe patine : s'en séparer n'aurait de sens que contre un renfort immédiat, et peu d'équipes peuvent aligner un tel salaire.\nLe dossier Johnson obéit à une autre logique. Son contrat expirant suffit, à lui seul, à ramener Denver sous le second apron si l'échange renvoie moins de salaire. C'est le levier le plus simple, mais il ne répond pas à la question sportive : comment convaincre Jokic que l'équipe peut encore viser le titre ?",
+    "suite": "Denver joue à Portland dans la nuit de mardi à mercredi, à 5 heures, heure de Paris. La date limite des échanges est fixée au 11 février.",
+    "sources": [
+     {
+      "nom": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50792077/sourcesjokic-nuggets-only-untouchable-trade-talks"
+     },
+     {
+      "nom": "Hoops Rumors (Charania, Siegel)",
+      "url": "https://www.hoopsrumors.com/2026/12/charania-jokic-only-untouchable-on-nuggets-roster.html"
+     },
+     {
+      "nom": "Hoops Rumors (Kings et Gordon)",
+      "url": "https://www.hoopsrumors.com/2026/12/kings-have-registered-interest-in-aaron-gordon.html"
+     }
+    ]
+   },
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Denver Nuggets"
+   ],
+   "joueurs": [
+    "Jamal Murray",
+    "Nikola Jokic",
+    "Aaron Gordon",
+    "Cameron Johnson"
+   ],
+   "source": "ESPN",
+   "langue": "en",
+   "url": "https://www.espn.com/nba/story/_/id/50792077/sourcesjokic-nuggets-only-untouchable-trade-talks",
+   "date": "2026-12-15",
+   "ajouteLe": "2026-12-15T22:41",
+   "rumeur": [
+    {
+     "degre": "pourrait",
+     "insider": "Shams Charania",
+     "media": "ESPN",
+     "equipes": [
+      "Denver Nuggets"
+     ],
+     "joueurs": [
+      "Jamal Murray"
+     ],
+     "dossier": "nuggets-jamal-murray"
+    },
+    {
+     "degre": "pourrait",
+     "insider": "Shams Charania",
+     "media": "ESPN",
+     "equipes": [
+      "Denver Nuggets"
+     ],
+     "joueurs": [
+      "Cameron Johnson"
+     ],
+     "dossier": "nuggets-cameron-johnson"
+    }
+   ],
+   "une": true
+  },
+  {
+   "id": "2026-12-15-kings-interet-aaron-gordon-stein",
+   "titre": "Aaron Gordon : Sacramento aurait fait part de son intérêt, selon Marc Stein",
+   "resume": "Les Kings feraient partie des équipes qui ont manifesté leur intérêt pour l'ailier fort des Nuggets, selon Marc Stein (The Stein Line). Domantas Sabonis serait la contrepartie la plus logique, estime Hoops Rumors.",
+   "fiche": {
+    "quoi": "Sacramento se serait positionné sur Aaron Gordon, d'après Marc Stein (The Stein Line). Denver serait de plus en plus vu, ajoute-t-il, comme une équipe qui bougera avant le 11 février.",
+    "contexte": "Pour Hoops Rumors, Domantas Sabonis serait la pièce principale envoyée par les Kings. Le site rappelle que Sacramento a aussi été associé à Julius Randle et à Naz Reid ces derniers jours. Gordon a encore trois saisons et 103,6 M$ de contrat, selon ESPN. Rien n'indique pour l'heure que Denver veuille le céder : Brett Siegel (ClutchPoints) affirme que le club n'y travaille pas activement.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors (Marc Stein)",
+      "url": "https://www.hoopsrumors.com/2026/12/kings-have-registered-interest-in-aaron-gordon.html"
+     },
+     {
+      "nom": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50792077/sourcesjokic-nuggets-only-untouchable-trade-talks"
+     },
+     {
+      "nom": "Hoops Rumors (Brett Siegel)",
+      "url": "https://www.hoopsrumors.com/2026/12/charania-jokic-only-untouchable-on-nuggets-roster.html"
+     }
+    ]
+   },
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Sacramento Kings",
+    "Denver Nuggets"
+   ],
+   "joueurs": [
+    "Aaron Gordon",
+    "Domantas Sabonis"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/kings-have-registered-interest-in-aaron-gordon.html",
+   "date": "2026-12-15",
+   "ajouteLe": "2026-12-15T22:41",
+   "rumeur": {
+    "degre": "intéressé",
+    "insider": "Marc Stein",
+    "media": "The Stein Line",
+    "equipes": [
+     "Denver Nuggets",
+     "Sacramento Kings"
+    ],
+    "joueurs": [
+     "Aaron Gordon"
+    ],
+    "dossier": "nuggets-aaron-gordon"
+   }
+  },
+  {
+   "id": "2026-12-15-sixers-anthony-davis-embiid-stein",
+   "titre": "Anthony Davis : Philadelphie serait à surveiller, et Joel Embiid au cœur du montage",
+   "resume": "Marc Stein (The Stein Line) ajoute les Sixers à la liste des équipes à suivre pour l'intérieur de Washington. Pour approcher son salaire, il faudrait sans doute inclure Joel Embiid.",
+   "fiche": {
+    "quoi": "Après Golden State, Toronto, Atlanta, Portland et Boston, un autre nom circule : Philadelphie serait une équipe à surveiller dans le dossier Davis, selon Marc Stein. L'opération passerait probablement par un départ d'Embiid, et Washington voudrait au moins deux premiers tours de draft en plus.",
+    "contexte": "C'est là que le montage se complique : les Sixers ne peuvent échanger qu'un seul premier tour, celui de 2033, note Hoops Rumors. Leur bilan reste bon (18-9), mais ils viennent de perdre quatre matchs de suite. Davis tourne à 24,5 points et 10,9 rebonds ; Embiid, à 19,6 points et 9,1 rebonds avec 40,1 % de réussite au tir (NBC Sports Philadelphia).",
+    "sources": [
+     {
+      "nom": "Hoops Rumors (Marc Stein)",
+      "url": "https://www.hoopsrumors.com/2026/12/sixers-among-teams-to-watch-for-anthony-davis.html"
+     },
+     {
+      "nom": "NBC Sports Philadelphia / Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/report-sixers-team-watch-anthony-103306356.html"
+     }
+    ]
+   },
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Philadelphia 76ers",
+    "Washington Wizards"
+   ],
+   "joueurs": [
+    "Anthony Davis",
+    "Joel Embiid"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/sixers-among-teams-to-watch-for-anthony-davis.html",
+   "date": "2026-12-15",
+   "ajouteLe": "2026-12-15T22:41",
+   "rumeur": {
+    "degre": "pourrait",
+    "insider": "Marc Stein",
+    "media": "The Stein Line",
+    "equipes": [
+     "Washington Wizards",
+     "Philadelphia 76ers"
+    ],
+    "joueurs": [
+     "Anthony Davis"
+    ],
+    "dossier": "davis-sixers"
+   }
+  },
+  {
+   "id": "2026-12-15-pacers-knicks-bucks-intentions-marche-stein",
+   "titre": "Pacers, Knicks, Bucks : qui pourrait partir, qui devrait rester",
+   "resume": "Marc Stein (The Stein Line) dessine les intentions de trois équipes de l'Est. Jarace Walker et Ben Sheppard seraient disponibles à Indiana, Miles McBride et Pacôme Dadiet les plus exposés à New York.",
+   "fiche": {
+    "quoi": "Indiana ne s'attendrait pas à recevoir d'offres pour Pascal Siakam ou Andrew Nembhard, mais Jarace Walker et Ben Sheppard seraient disponibles. À New York, Miles McBride et Pacôme Dadiet seraient les candidats les plus probables à un départ. Milwaukee, enfin, compterait agir pendant la saison.",
+    "contexte": "Ces informations de Marc Stein sont relayées par Hoops Rumors. Elles décrivent des intentions, pas des négociations. Walker et Sheppard touchent 13,5 M$ à eux deux ; les Bucks disposent de plus de 77 M$ de contrats expirants. Dadiet est l'un des Français de la ligue. Date limite des échanges : le 11 février.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors (Marc Stein)",
+      "url": "https://www.hoopsrumors.com/2026/12/steins-latest-pacers-knicks-murphy-bucks-konchar.html"
+     },
+     {
+      "nom": "Hoops Rumors (date limite)",
+      "url": "https://www.hoopsrumors.com/2026/12/kings-have-registered-interest-in-aaron-gordon.html"
+     }
+    ]
+   },
+   "categories": [
+    "mercato",
+    "francais"
+   ],
+   "equipes": [
+    "Indiana Pacers",
+    "New York Knicks",
+    "Milwaukee Bucks"
+   ],
+   "joueurs": [
+    "Miles McBride",
+    "Pacôme Dadiet",
+    "Jarace Walker",
+    "Ben Sheppard",
+    "Pascal Siakam",
+    "Andrew Nembhard"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/steins-latest-pacers-knicks-murphy-bucks-konchar.html",
+   "date": "2026-12-15",
+   "ajouteLe": "2026-12-15T22:41",
+   "rumeur": [
+    {
+     "degre": "pourrait",
+     "insider": "Marc Stein",
+     "media": "The Stein Line",
+     "equipes": [
+      "Indiana Pacers"
+     ],
+     "joueurs": [
+      "Jarace Walker"
+     ],
+     "dossier": "pacers-jarace-walker"
+    },
+    {
+     "degre": "pourrait",
+     "insider": "Marc Stein",
+     "media": "The Stein Line",
+     "equipes": [
+      "Indiana Pacers"
+     ],
+     "joueurs": [
+      "Ben Sheppard"
+     ],
+     "dossier": "pacers-ben-sheppard"
+    },
+    {
+     "degre": "pourrait",
+     "insider": "Marc Stein",
+     "media": "The Stein Line",
+     "equipes": [
+      "New York Knicks"
+     ],
+     "joueurs": [
+      "Miles McBride"
+     ],
+     "dossier": "knicks-mcbride"
+    },
+    {
+     "degre": "pourrait",
+     "insider": "Marc Stein",
+     "media": "The Stein Line",
+     "equipes": [
+      "New York Knicks"
+     ],
+     "joueurs": [
+      "Pacôme Dadiet"
+     ],
+     "dossier": "knicks-dadiet"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-15-blazers-lillard-commission-nba-avis-attendu",
+   "titre": "Damian Lillard attendrait l'avis d'une commission de la NBA avant de rejouer",
+   "resume": "Selon Shams Charania (ESPN), une commission de la ligue chargée de l'aptitude à jouer examinerait le cas du meneur de Portland, absent depuis près de trois semaines. Lillard a répondu qu'il s'exprimerait lui-même.",
+   "fiche": {
+    "quoi": "Le retour de Damian Lillard ne dépendrait plus seulement de son mollet droit. D'après ESPN, qui cite des sources anonymes, la commission d'aptitude de la NBA étudie son dossier et devrait rendre sa décision prochainement, sans date connue.\nSur X, le joueur a repris la main : « Je parlerai moi-même de ce sujet » (cité par Larry Brown Sports).",
+    "contexte": "Aucun diagnostic n'est confirmé, et nous n'avons trouvé aucune annonce du club ou de la ligue : nous ne détaillons donc pas les hypothèses médicales. Lillard était donné très incertain pour le match de mardi contre Denver. En 18 matchs cette saison, il tourne à 20,9 points et 4,2 passes. Portland occupe la 6e place de l'Ouest avec 15 victoires et 10 défaites (KATU).",
+    "sources": [
+     {
+      "nom": "Larry Brown Sports",
+      "url": "https://larrybrownsports.com/basketball/damian-lillard-addresses-concerning-report-about-his-health/782409"
+     },
+     {
+      "nom": "KATU",
+      "url": "https://katu.com/news/local/report-trail-blazers-guard-damian-lillard-under-review-due-to-new-blood-clot-in-calf-espn-source-shams-charania-injury-out-doubtful-nba-portland-oregon"
+     },
+     {
+      "nom": "Basket USA",
+      "url": "https://www.basketusa.com/news/972389/pour-damian-lillard-la-crainte-dune-nouvelle-thrombose/"
+     }
+    ]
+   },
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "Portland Trail Blazers"
+   ],
+   "joueurs": [
+    "Damian Lillard"
+   ],
+   "source": "Larry Brown Sports",
+   "langue": "en",
+   "url": "https://larrybrownsports.com/basketball/damian-lillard-addresses-concerning-report-about-his-health/782409",
+   "date": "2026-12-15",
+   "ajouteLe": "2026-12-15T22:41"
+  },
+  {
+   "id": "2026-12-15-jazz-darryn-peterson-aine-une-a-deux-semaines",
+   "titre": "Jazz : Darryn Peterson, élongation à l’aine, absent une à deux semaines",
+   "resume": "Le rookie d'Utah n'avait manqué aucun des 27 premiers matchs. Touché lundi contre Minnesota, il manquerait au moins trois rencontres, au début d'une série de quatre matchs à l'extérieur.",
+   "fiche": {
+    "quoi": "Darryn Peterson s'est blessé tôt dans le deuxième quart-temps de la défaite contre Minnesota (119-115), après dix minutes de jeu. Le diagnostic, rapporté par ESPN et confirmé par une source au Salt Lake Tribune : une élongation à l'aine, et une à deux semaines d'arrêt.",
+    "chiffres": [
+     "27 matchs joués sur 27 avant l'arrêt",
+     "15,6 points, 4 rebonds et 3,9 passes par match",
+     "30,6 minutes en moyenne",
+     "7-20 : le bilan d'Utah"
+    ],
+    "contexte": "L'infirmerie du Jazz commençait tout juste à se vider : Jaren Jackson Jr. est revenu lundi après 22 matchs d'absence, et Lauri Markkanen a lui aussi repris. Svi Mykhailiuk a pris la place de Peterson au retour des vestiaires. Utah se déplace mercredi à Chicago, vendredi à Boston, dimanche à Cleveland, puis le 23 décembre à New York.",
+    "sources": [
+     {
+      "nom": "The Salt Lake Tribune",
+      "url": "https://www.sltrib.com/sports/jazz/2026/12/15/utah-jazz-rookie-darryn-peterson/"
+     },
+     {
+      "nom": "ESPN / TSN",
+      "url": "https://www.tsn.ca/nba/article/sources-jazz-rookie-peterson-out-one-to-two-weeks-with-groin-injury-n1-50790557/"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/darryn-peterson-groin-expected-to-miss-1-2-weeks.html"
+     },
+     {
+      "nom": "ESPN (calendrier)",
+      "url": "https://www.espn.com/nba/team/schedule/_/name/utah"
+     }
+    ]
+   },
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "Utah Jazz"
+   ],
+   "joueurs": [
+    "Darryn Peterson",
+    "Jaren Jackson Jr.",
+    "Svi Mykhailiuk"
+   ],
+   "source": "The Salt Lake Tribune",
+   "langue": "en",
+   "url": "https://www.sltrib.com/sports/jazz/2026/12/15/utah-jazz-rookie-darryn-peterson/",
+   "date": "2026-12-15",
+   "ajouteLe": "2026-12-15T22:41"
+  },
+  {
+   "id": "2026-12-15-lakers-spectrum-sportsnet-droits-tv-contrat",
+   "titre": "Lakers : le diffuseur local ne veut plus payer, la franchise exige le contrat jusqu’au bout",
+   "resume": "Spectrum SportsNet a prévenu les Lakers qu'il ne réglerait plus ses droits à partir du 31 décembre et qu'il cesserait son activité. La réponse est arrivée mardi : le club réclame la totalité des sommes et envisage la justice.",
+   "fiche": {
+    "quoi": "Lundi, Spectrum SportsNet, propriété du câblo-opérateur Charter, a écrit aux Lakers : la chaîne ne compte pas verser l'échéance du 31 décembre et prépare sa fermeture. Elle diffuserait les matchs jusqu'au bout de la saison régulière, sauf rupture anticipée.\nMardi, le président des Lakers, Lon Rosen, a répondu par une lettre. Charter reste redevable de tous les paiements prévus, écrit-il, et il faut s'attendre à un procès si l'argent n'arrive pas.",
+    "chiffres": [
+     "200 M$ environ de droits par an",
+     "2031-32 : dernière saison prévue au contrat",
+     "31 décembre : première échéance menacée",
+     "12,5 Md$ : valeur retenue pour la vente du club"
+    ],
+    "contexte": "L'accord, signé en 2011 pour vingt ans, est le contrat local le plus riche de la ligue, selon The Athletic cité par Hoops Rumors. Charter le juge désormais intenable économiquement et n'a pas trouvé d'acheteur pour la chaîne, malgré une banque mandatée il y a environ un an (Front Office Sports).\nLe calendrier est délicat : la vente de la franchise par Mark Walter à Josh Kushner et Bob Iger attend encore l'accord des propriétaires de la NBA.",
+    "analyse": "Les deux camps ne parlent pas de la même chose. La chaîne raisonne en rentabilité et se dit prête à discuter ; les Lakers raisonnent en signature et refusent toute sortie avant terme. Les journalistes de Puck, qui ont révélé l'affaire, n'excluent pas une manœuvre pour renégocier à la baisse.\nL'enjeu dépasse Los Angeles. Si même le contrat local le plus cher peut vaciller, les autres franchises ont une raison de regarder de près leurs propres revenus télévisés.",
+    "suite": "Premier test le 31 décembre, jour de l'échéance. Les matchs de playoffs, diffusés par les chaînes nationales, ne sont pas concernés.",
+    "sources": [
+     {
+      "nom": "ESPN (réponse des Lakers)",
+      "url": "https://www.espn.com/nba/story/_/id/50790760/lakers-intend-hold-charter-communications-contract"
+     },
+     {
+      "nom": "ESPN (annonce de la chaîne)",
+      "url": "https://www.espn.com/nba/story/_/id/50784841/spectrum-sportsnet-plans-sever-contract-lakers-rsn-provider-season"
+     },
+     {
+      "nom": "Front Office Sports",
+      "url": "https://frontofficesports.com/article/lakers-say-spectrum-sportsnet-must-pay-200m-tv-rights-fee/"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/spectrum-sportsnet-stopping-payments-to-lakers.html"
+     }
+    ]
+   },
+   "categories": [
+    "coulisses"
+   ],
+   "equipes": [
+    "Los Angeles Lakers"
+   ],
+   "joueurs": [],
+   "source": "ESPN",
+   "langue": "en",
+   "url": "https://www.espn.com/nba/story/_/id/50790760/lakers-intend-hold-charter-communications-contract",
+   "date": "2026-12-15",
+   "ajouteLe": "2026-12-15T22:41"
+  },
+  {
+   "id": "2026-12-15-all-star-2027-phoenix-vote-ouvert-trois-equipes",
+   "titre": "All-Star 2027 : le vote est ouvert, et le monde affronte encore les États-Unis",
+   "resume": "Le All-Star Game se jouera le 21 février à Phoenix avec deux équipes américaines et une équipe du reste du monde. Les fans votent jusqu'au 19 janvier et pèsent pour moitié dans le choix des titulaires.",
+   "fiche": {
+    "quoi": "La NBA garde son tournoi à trois. Deux équipes américaines et une internationale, d'au moins huit joueurs chacune, se rencontreront toutes ; les deux meilleures joueront la finale. Quatre matchs au total, de 12 minutes.\nLe vote a commencé mardi sur l'appli NBA et NBA.com, à raison d'un bulletin par jour.",
+    "chiffres": [
+     "24 joueurs retenus, 12 par conférence",
+     "50 % du vote des titulaires pour les fans, 25 % pour les joueurs, 25 % pour les médias",
+     "6 jours où chaque vote compte triple : 22, 25 et 29 décembre, 5, 12 et 18 janvier",
+     "21 février : match à 20 h à New York, soit 2 h du matin le 22 à Paris"
+    ],
+    "contexte": "Les cinq titulaires de chaque conférence sortiront de ce vote, sans contrainte de poste ; les sept remplaçants seront choisis par les entraîneurs. L'équipe du monde doit compter huit joueurs : s'il en manque, le patron de la ligue, Adam Silver, complétera la liste.\nLe vendredi, le match des jeunes redevient un duel entre rookies et joueurs de deuxième année, à dix contre dix, sur 40 minutes.",
+    "sources": [
+     {
+      "nom": "NBA.com (vote)",
+      "url": "https://www.nba.com/news/voting-for-2027-nba-all-star-game-set-to-tip-off-on-dec-15"
+     },
+     {
+      "nom": "NBA.com (guide)",
+      "url": "https://www.nba.com/news/nba-all-star-faq-2027"
+     },
+     {
+      "nom": "AP / azfamily",
+      "url": "https://www.azfamily.com/2026/12/15/game-format-announced-2027-nba-all-star-game-phoenix/"
+     }
+    ]
+   },
+   "categories": [
+    "coulisses"
+   ],
+   "equipes": [
+    "Phoenix Suns"
+   ],
+   "joueurs": [],
+   "source": "NBA.com",
+   "langue": "en",
+   "url": "https://www.nba.com/news/voting-for-2027-nba-all-star-game-set-to-tip-off-on-dec-15",
+   "date": "2026-12-15",
+   "ajouteLe": "2026-12-15T22:41"
+  },
+  {
+   "id": "2026-12-15-knicks-rockets-113-107-bridges-troisieme-quart",
+   "titre": "Les Knicks profitent de la panne de Houston, Mikal Bridges signe sa meilleure soirée",
+   "resume": "New York a gagné 113-107 lundi à Houston, porté par un troisième quart-temps à 37-23. Mikal Bridges a marqué 30 points, son record de la saison ; les Rockets ont raté 36 de leurs 46 tirs à 3 points.",
+   "fiche": {
+    "quoi": "Menés d'un point à la pause, les Knicks ont tout renversé au retour des vestiaires : 37-23 dans le troisième quart-temps, avec un 8-0 conclu par Jalen Brunson, puis un tir de Bridges derrière l'arc pour relancer la machine.\nHouston a ensuite grignoté son retard. Brunson a redonné huit points d'air à moins de deux minutes et demie du terme, et Bridges a fini le travail d'un dunk en contre-attaque.",
+    "chiffres": [
+     "30 points pour Mikal Bridges, 6 sur 10 à 3 points",
+     "10 sur 46 à 3 points pour Houston, dont 1 sur 11 pour Jabari Smith Jr.",
+     "26 points et 17 rebonds pour Amen Thompson",
+     "27 points pour Kevin Durant",
+     "19 points pour Landry Shamet, remplaçant"
+    ],
+    "contexte": "Houston jouait sans Alperen Sengun, malade, son meilleur marqueur (22,4 points par match), ni Fred VanVleet, ménagé quand l'équipe joue deux soirs de suite. Les Rockets ont aussi perdu leur entraîneur : Ime Udoka a été expulsé tôt dans le deuxième quart-temps après deux fautes techniques.\nNew York (14-12) n'avait gagné qu'un de ses sept matchs précédents. Houston (19-7) perd pour la deuxième fois de suite après sept victoires, et pour la deuxième fois seulement à domicile.",
+    "analyse": "La victoire fait du bien, mais elle doit beaucoup à l'adversaire : à 22 % de loin, sans son pivot ni son entraîneur, Houston est resté dans le coup jusqu'aux dernières minutes. Les Knicks n'ont pas réglé tous leurs problèmes en une soirée.\nL'apport de Bridges, lui, change la physionomie de l'attaque. Avec un ailier à 6 sur 10 de loin et Shamet à cinq paniers primés, les défenses ne peuvent plus se resserrer sur Brunson et Karl-Anthony Towns.",
+    "suite": "Les Knicks jouent mercredi à La Nouvelle-Orléans. Le même soir, Houston reçoit Milwaukee.",
+    "sources": [
+     {
+      "nom": "AP / Fox Sports",
+      "url": "https://www.foxsports.com/articles/nba/mikal-bridges-scores-seasonbest-30-points-as-the-knicks-beat-the-rockets-113107"
+     },
+     {
+      "nom": "ESPN",
+      "url": "https://www.espn.com/nba/recap?gameId=401910111"
+     }
+    ]
+   },
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "New York Knicks",
+    "Houston Rockets"
+   ],
+   "joueurs": [
+    "Mikal Bridges",
+    "Jalen Brunson",
+    "Landry Shamet",
+    "Amen Thompson",
+    "Kevin Durant"
+   ],
+   "source": "AP",
+   "langue": "en",
+   "url": "https://www.foxsports.com/articles/nba/mikal-bridges-scores-seasonbest-30-points-as-the-knicks-beat-the-rockets-113107",
+   "date": "2026-12-15",
+   "ajouteLe": "2026-12-15T22:41"
+  },
+  {
+   "id": "2026-12-15-heat-bulls-125-120-giannis-triple-double-essengue",
+   "titre": "Miami prend 24 points d’avance, tremble, puis s’en remet à Bam Adebayo",
+   "resume": "Le Heat a gagné 125-120 lundi à Chicago après avoir laissé revenir les Bulls à deux points. Giannis Antetokounmpo a signé un triple-double et Noa Essengue a joué 20 minutes.",
+   "fiche": {
+    "quoi": "Miami a construit sa victoire en douze minutes : 47-24 dans le deuxième quart-temps, avec 11 points de Klay Thompson. Le reste du match a appartenu aux Bulls, vainqueurs des trois autres périodes.\nChicago a compté 24 points de retard, puis deux seulement à trois minutes de la fin. Isaac Okoro a encore ramené les siens à 122-120, avant que Bam Adebayo ne plante le tir à 3 points décisif à 1 min 14 du terme.",
+    "chiffres": [
+     "47-24 : le deuxième quart-temps de Miami",
+     "28 points, 14 rebonds et 10 passes pour Giannis Antetokounmpo",
+     "30 points pour Bam Adebayo, à 12 sur 18",
+     "34 points pour Norman Powell, son record de la saison",
+     "14 victoires sur les 16 derniers matchs du Heat"
+    ],
+    "contexte": "Le Heat (17-8) avait commencé la saison par quatre défaites. Avant lui, deux équipes seulement dans l'histoire avaient atteint 17-8 après un tel départ, selon l'AP.\nCôté français, Noa Essengue a fini avec 9 points, 2 rebonds, 2 passes et 2 interceptions. Sur ses dix dernières sorties, il tourne à 7,4 points en 14,8 minutes (BeBasket). Chicago est à 10-15.",
+    "analyse": "Miami gagne avec deux moteurs. Antetokounmpo a dicté le temps fort, Adebayo a réglé la fin : quand l'un baisse, l'autre prend le relais. L'écart fondu reste un avertissement, car l'équipe a perdu trois quart-temps sur quatre contre un adversaire au bilan négatif.\nPour Chicago, la défaite a un bon côté : Essengue s'installe. Son entraîneur l'a laissé plus de 19 minutes sur le terrain à trois reprises depuis début décembre.",
+    "suite": "Mercredi, le Heat joue à Memphis et les Bulls reçoivent Utah.",
+    "sources": [
+     {
+      "nom": "AP / WRAL",
+      "url": "https://www.wral.com/news/ap/dbf61-antetokounmpo-has-a-triple-double-in-heats-125-120-win-over-the-bulls/"
+     },
+     {
+      "nom": "Hot Hot Hoops",
+      "url": "https://hothothoops.com/2026/12/15/miami-heat-fight-off-chicago-bulls-comeback-win-125-120/"
+     },
+     {
+      "nom": "BeBasket",
+      "url": "https://www.bebasket.fr/a-chicago-noa-essengue-prend-de-plus-en-plus-d-assurance"
+     }
+    ]
+   },
+   "categories": [
+    "matchs",
+    "francais"
+   ],
+   "equipes": [
+    "Miami Heat",
+    "Chicago Bulls"
+   ],
+   "joueurs": [
+    "Giannis Antetokounmpo",
+    "Bam Adebayo",
+    "Noa Essengue",
+    "Klay Thompson",
+    "Norman Powell",
+    "Isaac Okoro"
+   ],
+   "source": "AP",
+   "langue": "en",
+   "url": "https://www.wral.com/news/ap/dbf61-antetokounmpo-has-a-triple-double-in-heats-125-120-win-over-the-bulls/",
+   "date": "2026-12-15",
+   "ajouteLe": "2026-12-15T22:41"
+  },
   {
    "id": "2026-12-15-dossier-ce-qui-change-mercato-15-decembre",
    "titre": "Mercato : 88 joueurs libérés le 15 décembre, et un piège qui se referme dès le 16",
@@ -204,7 +745,6 @@
    "langue": "fr",
    "url": "https://www.hoopsrumors.com/2026/08/players-who-cant-be-traded-until-december-15-10.html",
    "date": "2026-12-15",
-   "une": true,
    "ajouteLe": "2026-12-15T10:45"
   },
   {
@@ -11192,6 +11732,7 @@
   "2026-12-21|Cleveland Cavaliers": "beIN SPORTS 1",
   "2026-12-23|Los Angeles Lakers": "Prime Video",
   "2026-12-23|Philadelphia 76ers": "Prime Video",
+  "2026-12-25|New York Knicks": "beIN SPORTS",
   "2026-12-27|Houston Rockets": "Prime Video",
   "2026-12-31|Minnesota Timberwolves": "Prime Video",
   "2027-01-07|Los Angeles Lakers": "Prime Video",
