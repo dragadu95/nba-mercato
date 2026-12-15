@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-15T15:28Z",
+ "maj": "2026-12-15T17:37Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,14 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "rV7dvJoHDgk",
+   "titre": "🏆 Un vrai champion ne sous-estime jamais ses adversaires 🇪🇸",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-15T17:15:23+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=rV7dvJoHDgk"
+  },
   {
    "youtubeId": "AjflsyCI8GE",
    "titre": "REPLAY - NBA Extra (15/12) : Qu'est-ce qui CLOCHE chez les SIXERS ?",
@@ -209,14 +217,6 @@
     "New York Knicks"
    ],
    "url": "https://www.youtube.com/watch?v=BVAMAeg_3YQ"
-  },
-  {
-   "youtubeId": "G_mDv98CvS8",
-   "titre": "😂 LA NONCHALANCE DE MICHAEL OLISE FACE AUX MÉDIAS !",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-12T17:00:52+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=G_mDv98CvS8"
   },
   {
    "youtubeId": "RGNJ7sv7Ju4",
