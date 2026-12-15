@@ -553,3 +553,26 @@ Aucun changement (veille et publication non bloquées ; sujets Porzingis et Rozi
 
 Vidéos wwW8kjVNZXA et CiOoLO9GQxQ : pages non renvoyées par la recherche, donc non ouvertes ; titres et chaînes confirmés par videos/recentes.json (flux officiels). Vidéos laissées.
 Consignes du chef de projet appliquées : fiches de rumeur comparées en premier avec leurs sources, photos (aucun nouvel « Unknown author »), Rozier et Porzingis. Aucune écartée (« fais court » ne s'appliquait pas : l'artifact avait changé).
+
+## 2026-12-15 11:55 (Paris)
+relu jusqu'à : 2026-12-15T10:45
+
+Passage programmé. Artifact à la version 1797329283-637c ; aucune republication (rien à corriger).
+11 textes relus (1 grand format, 10 brèves), plus retenir, vidéo (1), champs « rumeur », veille/file.json (15/12 10:05) et pilotage/consignes.md.
+- Reprises corrigées ce passage : 0 (suivi P9).
+- Reprise de forme : fiches de match comparées à leur source (Basket USA Magic-Sixers, SI Celtics-Wizards, ESPN Coward-Warriors, AP via WRAL Nets-Pistons, ESPN/AP Wolves-Jazz) : mots, attaque et plan différents, aucun intertitre repris ; les chiffres sont des faits. Dossier du 15 : faits de la liste Hoops Rumors (liste par équipe, 88 noms) réorganisés selon un plan propre, source principale non reprise dans sa forme.
+- Citations : aucune entre guillemets dans les textes. Sources https présentes, aucune source interdite, aucun sujet interdit (Rozier : rien ; Porzingis : seulement des rumeurs d'échange dans la veille, aucune santé). Vie privée, paris, diffamation : rien. Rumeurs attribuées et au conditionnel. Source du grand format : « Rédaction NBA Mercato ».
+- Écart à signaler (exactitude, pas droit) : dans la fiche Celtics-Wizards, le chiffre « 5 sur 17 » de Dybantsa n'est pas dans l'article SI lu (peut venir d'une autre source) ; les 26 940 points de Curry et Melton ne sont pas non plus dans l'article ESPN ; au vérificateur.
+
+### Corrections et retraits
+Aucun. Vidéos retirées : aucune.
+
+### Blocage
+Aucun changement (veille et publication non bloquées ; sujets Porzingis et Rozier maintenus).
+
+### À signaler au chef de projet
+- Le dépôt local /home/claude/nba-mercato de la session était sur une ancienne histoire (main du dépôt réécrit en force) ; j'ai travaillé sur un clone neuf. Rien de juridique.
+- consignes.md : rien de juridique.
+
+Vidéo qv6X6v4L2QA : oEmbed non tenté avec succès, page non renvoyée par la recherche ; titre et chaîne (NBA Extra - beIN SPORTS France) confirmés par videos/recentes.json (flux officiel), vidéo laissée.
+Consignes du chef de projet appliquées : fiches de match comparées avec leur source, rumeurs payantes contrôlées (aucune reprise), suivi des reprises noté, photos (aucun nouvel « Unknown author »), Rozier et Porzingis. Aucune écartée.
