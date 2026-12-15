@@ -872,7 +872,7 @@ function teamVis(T,cls,label,seed,name){T=(T||[]).filter(t=>COL[t]).slice(0,2);i
 /* visuel d'un article : photo libre de l'article, sinon couleurs des équipes, sinon photo générique (grands formats) */
 function media(o,cls,label){const p=o&&o.photo;if(p&&okUrl(p.url))return{h:`<span class="${cls}">${phImg(p)}</span>`,p};
   const pf=(o&&o.joueurs||[]).map(j=>PT[j]).find(x=>x&&!x.aucune&&okUrl(x.url)&&x.credit);
-  if(pf){const L=[pf,...(Array.isArray(pf.autres)?pf.autres:[])].filter(x=>x&&okUrl(x.url)&&x.credit),pt=L[hsh(o.id||"")%L.length];return{h:`<span class="${cls}">${phImg(pt)}</span>`,p:pt}}
+  if(pf){const L=[pf,...(Array.isArray(pf.autres)?pf.autres:[])].filter(x=>x&&okUrl(x.url)&&x.credit),pt=(()=>{const R=L.filter(x=>anPh(x)==anPh(L[0]));return R[hsh(o.id||"")%R.length]})();return{h:`<span class="${cls}">${phImg(pt)}</span>`,p:pt}}
   const sl=(isGrand(o)||o.une)&&(o.equipes||[]).map(t=>SAL[t]).find(x=>x&&okUrl(x.url)&&x.credit);if(sl)return{h:`<span class="${cls}">${phImg(sl)}</span>`,p:sl};
   const T=(o&&o.equipes||[]).filter(t=>COL[t]);if(T.length)return{h:teamVis(T.length>1&&!/match/.test((o.categories||[]).join(" "))?T.slice(0,1):T,cls,label,o.id,(o.joueurs||[])[0]),p:null};
   if(o&&isGrand(o)&&bank.length){const b=bank[hsh(o.id)%bank.length];return{h:`<span class="${cls}">${phImg(b)}</span>`,p:b}}
@@ -1286,7 +1286,14 @@ function apply(j,keep){J=j||{};mergeStats();
   renderGames();revoir();home();if(window.radarRefresh)radarRefresh();
   if(view=="list")list();if(view=="videos")vlist();if(view=="stats")stats();if(view=="search")search();if(view=="team")teamPage();if(view=="player")playerPage();
 }
-async function loadPT(){try{const r=await fetch("photos/joueurs.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)return;const j=await r.json();if(j&&j.joueurs&&typeof j.joueurs=="object"){PT=j.joueurs;SAL=j.salles&&j.salles.equipes&&typeof j.salles.equipes=="object"?j.salles.equipes:{};if(items.length){renderGames();home();if(view=="team")teamPage();if(view=="list")list();if(view=="stats")stats();if(view=="player")playerPage();if(view=="search")search()}}}catch(e){}}
+/* photos : la plus récente d'abord, et l'année dans le crédit (jamais une vieille photo présentée comme actuelle) */
+const anPh=x=>{const m=/(19|20)\d\d/.exec(String(x&&x.date||""));return m?+m[0]:0};
+function normPT(){for(const n in PT){const v=PT[n];if(!v||v.aucune||!v.url)continue;
+  const A=Array.isArray(v.autres)?v.autres:[],main={...v};delete main.autres;delete main.portrait;
+  const L=[main,...A].filter(x=>x&&x.url);
+  L.forEach(x=>{const y=anPh(x);if(y&&x.credit&&!x._y){x.credit=x.credit.replace(/^Photo : /,"Photo "+y+" : ");x._y=1}});
+  L.sort((a,b)=>anPh(b)-anPh(a));const[h,...r]=L;Object.assign(v,h);v.autres=r}}
+async function loadPT(){try{const r=await fetch("photos/joueurs.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)return;const j=await r.json();if(j&&j.joueurs&&typeof j.joueurs=="object"){PT=j.joueurs;normPT();SAL=j.salles&&j.salles.equipes&&typeof j.salles.equipes=="object"?j.salles.equipes:{};if(items.length){renderGames();home();if(view=="team")teamPage();if(view=="list")list();if(view=="stats")stats();if(view=="player")playerPage();if(view=="search")search()}}}catch(e){}}
 async function load(){
   loadPT();loadStats();
   try{const r=await fetch("data.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw 0;apply(await r.json())}

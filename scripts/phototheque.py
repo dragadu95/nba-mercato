@@ -24,8 +24,8 @@ OUT = "photos/joueurs.json"
 SPARQL = "https://query.wikidata.org/sparql"
 NBA = "Q155223"
 CHAMPS_PHOTO = ("joueur", "url", "lien", "auteur", "licence", "licenceUrl", "date", "titre", "alt", "credit", "source")
-AUTRES_MAX = 6            # photos d'action supplémentaires par joueur (en plus de la principale)
-AUTRES_V = 2              # version du format « autres » (relance la recherche des fiches plus anciennes)
+AUTRES_MAX = 8            # photos d'action supplémentaires par joueur (en plus de la principale)
+AUTRES_V = 3              # version du format « autres » (relance la recherche des fiches plus anciennes)
 DATA = "data.json"
 MAX_PAR_PASSAGE = 220
 RECHERCHE_OK_JOURS = 30      # on revérifie une photo trouvée au bout de 30 jours
@@ -77,12 +77,22 @@ def appel(params):
 
 
 def chercher(joueur):
-    res = appel({
-        "action": "query", "generator": "search", "gsrnamespace": "6",
-        "gsrsearch": f'"{joueur}" filetype:bitmap', "gsrlimit": "25",
-        "prop": "imageinfo", "iiprop": "url|extmetadata|size|mime", "iiurlwidth": "1280",
-    })
-    pages = (res.get("query") or {}).get("pages") or []
+    # deux recherches fusionnées : les plus pertinentes, puis les fichiers ajoutés le plus récemment
+    # (les photos actuelles d'un joueur sont souvent noyées parmi les anciennes dans le classement par pertinence)
+    pages, vus = [], set()
+    for tri in ("relevance", "create_timestamp_desc"):
+        try:
+            res = appel({
+                "action": "query", "generator": "search", "gsrnamespace": "6", "gsrsort": tri,
+                "gsrsearch": f'"{joueur}" filetype:bitmap', "gsrlimit": "25",
+                "prop": "imageinfo", "iiprop": "url|extmetadata|size|mime", "iiurlwidth": "1280",
+            })
+        except Exception as e:  # la recherche récente est un plus : ne jamais bloquer la photothèque
+            print(f"  recherche {tri} ignorée pour {joueur} : {e}", file=sys.stderr)
+            continue
+        for p in (res.get("query") or {}).get("pages") or []:
+            if p.get("title") not in vus:
+                vus.add(p.get("title"));pages.append(p)
     meilleurs = []
     for p in pages:
         titre = p.get("title", "")
