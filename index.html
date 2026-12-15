@@ -1336,7 +1336,7 @@ let DATA=[],fd="all",ft="all",sel=null,sort="deg",open=false;
 function build(articles,max){const g={};
   /* une brève peut porter une rumeur (objet) ou plusieurs (tableau) */
   for(const a of articles){for(const r of [].concat((a&&a.rumeur)||[])){if(!r||!LV[r.degre])continue;const k=r.dossier||a.id;(g[k]=g[k]||[]).push({a:a,r:r})}}
-  const L=Object.entries(g).map(([k,P])=>{P.sort((x,y)=>String(x.a.ajouteLe||x.a.date).localeCompare(String(y.a.ajouteLe||y.a.date)));
+  const L=Object.entries(g).map(([k,P])=>{P.sort((x,y)=>String(x.a.date).localeCompare(String(y.a.date))||String(x.a.ajouteLe||"").localeCompare(String(y.a.ajouteLe||"")));
     const B=P.map(p=>p.a),d=B[B.length-1],r=P[P.length-1].r,eq=r.equipes||[],h=[];
     P.forEach(p=>{const dg=p.r.degre;if(!h.length||h[h.length-1].degre!==dg)h.push({d:p.a.date,degre:dg,note:p.a.resume||""})});
     return {id:k,aid:d.id,joueurs:r.joueurs||[],origine:eq[0]||"",visees:eq.slice(1),insider:r.insider||"Source non précisée",media:r.media||d.source||"",
@@ -1367,7 +1367,7 @@ function teamsList(){const m={};DATA.forEach(r=>[r.origine,...r.visees].forEach(
 /* --- écran --- */
 function shell(){q("vRadar").innerHTML=`<section class="rr-hero"><div class="rr-wrap"><h1>Radar des <span>rumeurs</span></h1><p class="rr-sub">Qui pourrait bouger avant la date limite, et avec quel degré de certitude.</p>
   <div class="rr-cd"><div class="rr-cdb" id="rrA"></div><div class="rr-cdb rr-s" id="rrB"></div></div>
-  <p class="rr-truth"><b>Des rumeurs, pas des faits.</b> Chaque info est attribuée à son insider et jamais confirmée avant l'annonce officielle. Textes rédigés par Claude, une IA, à partir des sources citées.</p></div></section>
+  <p class="rr-truth"><b>Des rumeurs, pas des faits</b>, tant que l'équipe n'a rien annoncé. Chacune est attribuée à l'insider qui l'a rapportée. Le degré (pourrait, intéressé, attendu, officiel) est attribué par Claude, une IA, d'après la formulation de la source ; les textes sont rédigés par Claude à partir des sources citées.</p></div></section>
   <div class="rr-wrap" id="rrMain"></div>`;
   const a=jours(2027,2,11),b=jours(2026,12,15);
   q("rrA").innerHTML=a>0?`<b>${a}<small>jours</small></b><span>avant la date limite des échanges, le 11 février 2027</span>`:`<b>0<small>jour</small></b><span>La date limite des échanges (11 février 2027) est passée.</span>`;
@@ -1413,11 +1413,11 @@ function ensureOv(){if(q("rrOv"))return;const d=document.createElement("div");d.
   d.innerHTML=`<div class="rr-rdbar"><button id="rrX" type="button">← Retour au radar</button></div><article class="rr-rdbody" id="rrC"></article>`;document.body.appendChild(d)}
 function fiche(id){const r=DATA.find(x=>x.id==id);if(!r)return;ensureOv();const L=LV[r.degre],a=r.a;
   const tl=r.histo.length?`<h3>Évolution du degré</h3><ul class="rr-tl">${r.histo.map(s=>`<li class="rr-d${LV[s.degre].n}"><span class="rr-st">${esc(fmtD(s.d))} · <b>${esc(s.degre)}</b></span><span>${esc(s.note)}</span></li>`).join("")}</ul>`:"";
-  q("rrC").innerHTML=`<p class="rr-rdk">Rumeur mercato · ${esc(L.l)}</p><h2 id="rrT" tabindex="-1">${esc(a.titre)}</h2><p class="rr-rdmeta">${esc(a.source)} · ${esc(new Date(a.date+"T12:00:00+01:00").toLocaleDateString("fr-FR",{day:"numeric",month:"long",timeZone:"Europe/Paris"}))}</p>
-  <div class="rr-box rr-d${L.n}"><div class="rr-rt">${teamLine(r)}</div><div class="rr-rg">${gauge(r.degre,56)}<span class="rr-dl">${L.l}<i>${L.n}/4 · ${esc(L.d)}</i></span></div><p class="rr-rdmeta">Rapporté par <b>${esc(r.insider)}</b> (${esc(r.media)}) · ${esc(rel(r.maj))}</p>${tl}</div>
+  q("rrC").innerHTML=`<p class="rr-rdk">${r.degre=="officiel"?"Mercato":"Rumeur mercato"} · ${esc(L.l)}</p><h2 id="rrT" tabindex="-1">${esc(a.titre)}</h2><p class="rr-rdmeta">${esc(a.source)} · ${esc(new Date(a.date+"T12:00:00+01:00").toLocaleDateString("fr-FR",{day:"numeric",month:"long",timeZone:"Europe/Paris"}))}</p>
+  <div class="rr-box rr-d${L.n}"><div class="rr-rt">${teamLine(r)}</div><div class="rr-rg">${gauge(r.degre,56)}<span class="rr-dl">${L.l}<i>${L.n}/4 · ${esc(L.d)}</i></span></div><p class="rr-rdmeta">Rapporté par <b>${esc(r.insider)}</b> (${esc(r.media.replace(/^non précisé \((relayé par [^)]*)\)$/,"$1"))}) · ${esc(rel(r.maj))}</p>${tl}</div>
   <p class="rr-rdlead">${esc(a.resume)}</p>${(a.quoi||"").split("\n").filter(Boolean).map(p=>`<p class="rr-t">${esc(p)}</p>`).join("")}${a.contexte?`<h3>Contexte</h3><p class="rr-t">${esc(a.contexte)}</p>`:""}
   <div class="rr-rdsrc"><h3>Sources</h3><ul>${(a.sources||[]).map(s=>`<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.nom)}</a></li>`).join("")}</ul><a class="rr-orig" href="${esc(a.url)}" target="_blank" rel="noopener">Lire l'article d'origine →</a></div>
-  <p class="rr-foot">Rumeur attribuée, jamais confirmée avant l'annonce officielle. Texte rédigé par Claude, une IA, à partir des sources citées.</p>`;
+  <p class="rr-foot">${r.degre=="officiel"?"Annonce officielle.":"Rumeur attribuée, pas un fait tant que l'équipe n'a rien annoncé."} Degré attribué et texte rédigé par Claude, une IA, à partir des sources citées.</p>`;
   q("rrOv").hidden=false;q("rrOv").scrollTop=0;document.body.style.overflow="hidden";q("rrT").focus({preventScroll:true});try{history.pushState({rr:1},"")}catch(e){}}
 function hide(){const o=q("rrOv");if(o&&!o.hidden){o.hidden=true;document.body.style.overflow=""}}
 document.addEventListener("click",e=>{const v=q("vRadar");

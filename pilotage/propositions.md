@@ -95,5 +95,5 @@ l'éditeur décide. Une entrée par proposition : problème, changement proposé
 - Changement proposé : une courte session sur index.html : reprendre la phrase de transparence proposée par le juriste (point 1), adapter la fiche d'un « Officiel » (point 2), et vérifier les points 3 et 4 (média relayeur, tri par date de l'info).
 - Effet attendu : transparence conforme à l'avis du juriste (degré attribué par une IA), plus de mention « jamais confirmée » sur une info officielle.
 - Coût en utilisation : une intervention d'environ 10 min, rien ensuite.
-- Statut : en attente
-- Réponse de l'éditeur : 
+- Statut : acceptée, appliquée le 16 décembre (bandeau, fiche « officiel », média relayeur, historique trié par date ; index.html publié et dans le dépôt). Point 5 du juriste (rumeur sans joueur) non traité.
+- Réponse de l'éditeur : « Je valide » (16 décembre 2026)
