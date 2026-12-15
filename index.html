@@ -82,7 +82,7 @@ a{color:inherit}
 .une p{font-size:15px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .une .m{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:700;margin-top:4px}
 .une .m b{margin-left:auto;background:#fff;color:#111;border-radius:999px;min-height:44px;display:inline-flex;align-items:center;padding:0 16px;white-space:nowrap}
-.une .ph{margin:-18px -18px 6px;aspect-ratio:21/9;overflow:hidden;background:rgba(0,0,0,.2)}
+.une .ph{margin:-18px -18px 6px;aspect-ratio:3/1;max-height:130px;overflow:hidden;background:rgba(0,0,0,.2)}
 .une .cr{font-size:11px;opacity:.8;margin-top:-4px}
 .brief{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 16px 6px}
 .brief h3{font:800 20px/1 var(--cond);text-transform:uppercase;margin-bottom:6px}
@@ -146,7 +146,7 @@ a{color:inherit}
 
 /* stats : classement et leaders */
 .sttabs{display:flex;gap:6px;padding:4px 0 8px}
-.sttabs button{flex:1;min-height:46px;padding:0 6px;border-radius:12px;border:1px solid var(--line);background:var(--card);font:800 clamp(15px,4.4vw,19px)/1 var(--cond);text-transform:uppercase;letter-spacing:.01em}
+.sttabs button{flex:1;min-width:0;min-height:46px;padding:0 4px;border-radius:12px;border:1px solid var(--line);background:var(--card);font:800 clamp(13px,3.8vw,17px)/1 var(--cond);text-transform:uppercase;letter-spacing:.01em}
 .sttabs button[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .stgrid{display:grid;gap:18px}
 @media (min-width:900px){.stgrid.two{grid-template-columns:1fr 1fr}}
@@ -160,6 +160,7 @@ a{color:inherit}
 .cltab tr.po6 td{border-bottom:2px solid var(--o)}
 .cltab tr.pi10 td{border-bottom:2px dashed var(--mut)}
 .clleg{font-size:13px;color:var(--mut);margin-top:10px}
+#dM{font-size:11px;margin-top:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .dg{display:contents}
 /* cartes de la nuit : chacune prend la hauteur de son contenu, plus de vide */
 /* La nuit : bandeau de pastilles (écusson + score), un appui ouvre le box score et la vidéo */
@@ -531,7 +532,7 @@ a{color:inherit}
 .mine-dot{color:var(--otxt)}
 
 /* P4 · onglet Équipe */
-.tabs .wrap{grid-template-columns:repeat(6,1fr);max-width:680px}
+.tabs .wrap{grid-template-columns:repeat(5,1fr);max-width:620px}
 .tab{font-size:10.5px}
 /* Radar des rumeurs : 7e onglet, entre Vidéos et Le fil */
 .tabs .wrap{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:1fr;max-width:680px}
@@ -726,15 +727,15 @@ a{color:inherit}
   <div id="sTeam"></div><div class="list" id="slist"></div></div>
   <div id="hRest">
   <section class="stw" aria-label="La nuit en stories"><div class="wrap" id="stw"></div></section>
-  <div class="wrap"><button class="rr-ban rr2" id="rrBan" type="button" data-go="radar" hidden aria-label="Radar des rumeurs : ouvrir">
-    <span class="rr2-top"><svg class="rr2-rad" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-opacity=".35"/><circle cx="20" cy="20" r="12" fill="none" stroke="currentColor" stroke-opacity=".35"/><circle cx="20" cy="20" r="6" fill="none" stroke="currentColor" stroke-opacity=".35"/><g class="rr2-sw"><path d="M20 20 L20 2 A18 18 0 0 1 36.6 13z" fill="var(--g4)" fill-opacity=".38"/><path d="M20 20 L20 2" stroke="var(--g4)" stroke-width="1.6" stroke-linecap="round"/></g><circle cx="29" cy="11" r="2.2" fill="var(--g4)"/><circle cx="12" cy="26" r="2" fill="var(--g3)"/><circle cx="26" cy="29" r="1.8" fill="var(--g2)"/></svg><span class="rr2-t"><b>Radar des rumeurs</b><small id="rrBanT"></small></span><span class="rr2-j"><b id="rrJ"></b><small>jours</small></span></span>
-    <span class="rr2-dg" id="rrDg" role="list" aria-label="Rumeurs par degré de fiabilité"></span></button></div>
   <section class="night" aria-labelledby="nH"><div class="wrap">
     <div class="sec-h"><h2 id="nH">La nuit <span>en résultats</span></h2><span class="dlive" id="direct" hidden><i aria-hidden="true"></i>En direct</span><button class="all" data-go="stats" type="button">Classement →</button></div>
     <div class="hs" id="nrow"><div class="dg" id="dG"></div><div class="dg" id="games"></div></div>
     <p class="clleg" id="dM" style="padding:0 16px" hidden></p>
     <div class="player" id="player" hidden></div>
   </div></section>
+  <div class="wrap"><button class="rr-ban rr2" id="rrBan" type="button" data-go="radar" hidden aria-label="Radar des rumeurs : ouvrir">
+    <span class="rr2-top"><svg class="rr2-rad" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-opacity=".35"/><circle cx="20" cy="20" r="12" fill="none" stroke="currentColor" stroke-opacity=".35"/><circle cx="20" cy="20" r="6" fill="none" stroke="currentColor" stroke-opacity=".35"/><g class="rr2-sw"><path d="M20 20 L20 2 A18 18 0 0 1 36.6 13z" fill="var(--g4)" fill-opacity=".38"/><path d="M20 20 L20 2" stroke="var(--g4)" stroke-width="1.6" stroke-linecap="round"/></g><circle cx="29" cy="11" r="2.2" fill="var(--g4)"/><circle cx="12" cy="26" r="2" fill="var(--g3)"/><circle cx="26" cy="29" r="1.8" fill="var(--g2)"/></svg><span class="rr2-t"><b>Radar des rumeurs</b><small id="rrBanT"></small></span><span class="rr2-j"><b id="rrJ"></b><small>jours</small></span></span>
+    <span class="rr2-dg" id="rrDg" role="list" aria-label="Rumeurs par degré de fiabilité"></span></button></div>
   <div class="wrap home" id="home"><p class="empty"><b>Chargement des infos…</b></p></div>
 </div></div>
 
@@ -751,13 +752,13 @@ a{color:inherit}
 
 <div id="vStats" class="view" hidden><div class="wrap">
   <div class="vh"><h2>Classement & leaders</h2><p id="stM"></p></div>
-  <div class="sttabs" role="tablist" aria-label="Classement ou leaders"><button type="button" role="tab" id="tbC" aria-controls="pC" aria-selected="true">Classement</button><button type="button" role="tab" id="tbL" aria-controls="pL" aria-selected="false" tabindex="-1">Leaders</button><button type="button" role="tab" id="tbK" aria-controls="pK" aria-selected="false" tabindex="-1">Calendrier</button></div>
+  <div class="sttabs" role="tablist" aria-label="Classement ou leaders"><button type="button" role="tab" id="tbC" aria-controls="pC" aria-selected="true">Classement</button><button type="button" role="tab" id="tbL" aria-controls="pL" aria-selected="false" tabindex="-1">Leaders</button><button type="button" role="tab" id="tbK" aria-controls="pK" aria-selected="false" tabindex="-1">Calendrier</button><button type="button" data-go="team">Équipe</button></div>
   <div id="pC" role="tabpanel" aria-labelledby="tbC"></div>
   <div id="pK" role="tabpanel" aria-labelledby="tbK" hidden></div>
   <div id="pL" role="tabpanel" aria-labelledby="tbL" hidden><div class="chips" id="ldK" role="tablist" aria-label="Catégories"></div><div id="ldB" aria-live="polite"></div><p class="clleg" id="ldM"></p></div>
 </div></div>
 
-<div id="vTeam" class="view" hidden><div class="wrap" id="tC"></div></div>
+<div id="vTeam" class="view" hidden><div class="wrap"><div class="sttabs"><button type="button" data-go="stats">← Stats</button></div></div><div class="wrap" id="tC"></div></div>
 
 <div id="vRadar" class="view" hidden></div>
 <div id="vPlayer" class="view" hidden><div class="wrap" id="jC"></div></div>
@@ -771,7 +772,6 @@ a{color:inherit}
   <button class="tab" type="button" data-go="videos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3z" fill="currentColor"/></svg>Vidéos<em id="vN"></em></button>
   <button class="tab" type="button" data-go="radar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12 18.4 5.6"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg>Radar</button>
   <button class="tab" type="button" data-go="list"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>Le fil</button>
-  <button class="tab" type="button" data-go="team"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 7.8 8 9 4.6-1.2 8-4.5 8-9V6z"/><path d="M9 12h6M12 9v6" stroke-linecap="round"/></svg>Équipe</button>
   <button class="tab" type="button" data-go="stats"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 20V11M12 20V5M19 20v-7"/></svg>Stats</button>
 </div></nav>
 
@@ -1068,7 +1068,7 @@ document.addEventListener("click",e=>{
 const VIEWS={home:"vHome",videos:"vVideos",list:"vList",stats:"vStats",search:"vSearch",team:"vTeam",player:"vPlayer",radar:"vRadar"};
 function go(v,c){view=v;if(v=="list"&&c)cat=c;if(v=="team"&&c){if(c!=curTeam)teamAll=false;curTeam=c;teamPick=false}
   Object.values(VIEWS).forEach(id=>$(id).hidden=true);$(VIEWS[v]).hidden=false;
-  document.querySelectorAll(".tab").forEach(t=>{if(t.dataset.go==v)t.setAttribute("aria-current","page");else t.removeAttribute("aria-current")});
+  document.querySelectorAll(".tab").forEach(t=>{if(t.dataset.go==v||(v=="team"&&t.dataset.go=="stats"))t.setAttribute("aria-current","page");else t.removeAttribute("aria-current")});
   if(v=="list")list();if(v=="videos")vlist();if(v=="stats")stats();if(v=="search")search();if(v=="team")teamPage();if(v=="player")playerPage();if(v=="radar")radarPage();scrollTo(0,0)}
 document.addEventListener("click",e=>{
   if(e.target.closest("a"))return;
@@ -1262,7 +1262,7 @@ setInterval(()=>{if(!document.hidden&&$("rd").hidden)load()},10*60*1000);
     const L=(d&&Array.isArray(d.matchs)?d.matchs:[]).filter(m=>m&&m.dom&&m.ext&&(!m.fini||!dejaPublie(m))).sort((a,b)=>a.fini-b.fini);
     bloc.hidden=!L.length;
     document.getElementById("dG").innerHTML=L.map(m=>`<article class="game${m.fini?"":" live"}" data-k="${esc(m.date+"|"+m.dom)}"><p class="st"><span>${esc(quart(m))}</span><span>${m.fini?"":"● En cours"}</span></p>${trow(m.ext,+m.sExt,m.fini&&+m.sExt>+m.sDom,m.fini)}${trow(m.dom,+m.sDom,m.fini&&+m.sDom>+m.sExt,m.fini)}</article>`).join("");
-    document.getElementById("dM").hidden=!L.length;document.getElementById("dM").textContent=L.length?"Scores : BALLDONTLIE (données non officielles) · relevé à "+new Date(d.maj).toLocaleTimeString("fr-FR",{timeZone:"Europe/Paris",hour:"2-digit",minute:"2-digit"})+" (Paris)":"";
+    document.getElementById("dM").hidden=!L.length;document.getElementById("dM").textContent=L.length?"Scores BALLDONTLIE (non officiels) · "+new Date(d.maj).toLocaleTimeString("fr-FR",{timeZone:"Europe/Paris",hour:"2-digit",minute:"2-digit"})+" Paris":"";
     dedoublonner();document.getElementById("nrow").scrollLeft=0;
     return L.some(m=>!m.fini);
   }
