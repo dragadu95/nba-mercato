@@ -162,11 +162,16 @@ a{color:inherit}
 .clleg{font-size:13px;color:var(--mut);margin-top:10px}
 .dg{display:contents}
 /* cartes de la nuit : chacune prend la hauteur de son contenu, plus de vide */
-#nrow{align-items:flex-start}
-#nrow .game{width:min(62vw,250px);padding:10px 12px;gap:6px}
-#nrow .row{font-size:21px}#nrow .row .sc{font-size:25px}
-#nrow .game.stats{align-self:stretch;width:min(40vw,150px);padding:10px}
-#nrow .game.stats p.b{font-size:20px}
+/* La nuit : bandeau de pastilles (écusson + score), un appui ouvre le box score et la vidéo */
+#nrow{align-items:flex-start;gap:8px}
+#nrow .game{width:auto;padding:7px 12px;gap:6px;border-radius:14px;display:flex;align-items:center;position:relative;align-self:flex-start}
+#nrow .game .st,#nrow .game .tp,#nrow .game .fr,#nrow .game .pl,#nrow .game .fm,#nrow .game .nm,#nrow .game.stats{display:none}
+#nrow .row{gap:6px;font-size:22px}#nrow .row .sc{font-size:24px}
+#nrow .game.soon .hr{display:block;font-size:16px;order:3;margin-left:2px}
+#nrow .game.soon{opacity:.85}
+#nrow .game.cl{cursor:pointer}#nrow .game.cl:active{background:#222328}
+#nrow .game .vb{position:absolute;top:-6px;right:-4px;width:20px;height:20px;border-radius:50%;background:var(--o);color:#111;font-size:9px;display:grid;place-items:center;padding-left:1px}
+.fm-vid{display:grid;gap:4px;justify-items:start;padding:12px 16px 0}.fm-vid small{color:#a0a3a9;font-size:12px}
 .dlive{display:inline-flex;align-items:center;gap:6px;font:800 13px/1 var(--cond);text-transform:uppercase;letter-spacing:.04em;color:#fff;background:var(--o);border-radius:999px;padding:5px 10px;align-self:center}
 .dlive{white-space:nowrap}
 .dlive[hidden]{display:none}
@@ -684,6 +689,33 @@ a{color:inherit}
 @keyframes rrpl{0%{box-shadow:0 0 0 2px var(--bg),0 0 0 0 color-mix(in srgb,var(--dg) 70%,transparent)}80%,100%{box-shadow:0 0 0 2px var(--bg),0 0 0 12px transparent}}
 @media (prefers-reduced-motion:reduce){.rr-dot.rr-pulse span{animation:none!important}}
 </style>
+<style>/* recherche d'accueil et bandeau radar (rétabli) */
+.hsr{position:sticky;top:0;z-index:20;background:var(--bg,Canvas);padding-top:8px;padding-bottom:4px}
+.hsr-row{display:flex;align-items:center;gap:8px;position:relative}
+.hsr-row svg{position:absolute;left:14px;width:18px;height:18px;opacity:.6;pointer-events:none}
+.hsr-row .in{flex:1;min-height:46px;padding-left:42px;border-radius:999px}
+#hsrX{min-width:44px;min-height:44px;border:0;background:none;color:inherit;font-size:16px;cursor:pointer}
+#q::-webkit-search-cancel-button{-webkit-appearance:none;display:none}
+.hsr-more{padding:6px 0}.hsr-more .in{width:100%;min-height:44px}
+.hsr:not(.on) #sTeam:empty,.hsr:not(.on) #slist:empty{display:none}
+
+.rr-ban.rr2{display:grid;gap:8px;border-left-width:1px;border-left-color:var(--line);padding:10px 12px;min-height:44px;position:relative;overflow:hidden;background:linear-gradient(135deg,color-mix(in srgb,var(--g4) 14%,var(--card)),var(--card) 60%)}
+.rr2::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:linear-gradient(var(--g4),var(--g2))}
+.rr-ban .rr2-top{display:flex;align-items:center;gap:12px}
+.rr2-rad{width:44px;height:44px;flex:none;color:var(--ink)}
+.rr2-sw{transform-origin:20px 20px;animation:rr2s 4s linear infinite}
+@keyframes rr2s{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.rr2-sw{animation:none}}
+.rr2-t{display:block;min-width:0;flex:1}.rr2-t b{white-space:nowrap}.rr2-t b{display:block;font:800 22px/1 var(--cond);text-transform:uppercase}
+.rr2-t small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:13px;color:var(--mut);margin-top:3px}
+.rr2-j{margin-left:auto;text-align:center;flex:none;border:1px solid var(--line);border-radius:12px;padding:4px 10px;background:var(--bg)}
+.rr2-j b{display:block;font:800 22px/1 var(--cond)}.rr2-j small{display:block;font-size:10px;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
+.rr-ban .rr2-dg{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.rr2-c{display:grid;grid-template-columns:auto 1fr;align-items:center;column-gap:5px;font-size:11px;font-weight:700;white-space:nowrap;color:var(--mut);min-width:0}.rr2-c em{grid-column:1/-1;font-style:normal;margin-top:1px}
+.rr2-c b{font:800 17px/1 var(--cond);color:var(--ink)}
+.rr2-g{display:inline-flex;align-items:flex-end;gap:1.5px;height:12px;flex:none}.rr2-g s{width:3px;background:var(--line);border-radius:1px}
+.rr2-g s:nth-child(1){height:4px}.rr2-g s:nth-child(2){height:7px}.rr2-g s:nth-child(3){height:10px}.rr2-g s:nth-child(4){height:12px}.rr2-g s.on{background:var(--dg)}
+</style>
 </head>
 <body>
 <header class="mast"><div class="wrap"><h1 class="logo">NBA <span>Mercato</span></h1><p class="ed" id="ed">Chargement…</p></div></header>
@@ -858,7 +890,7 @@ function renderGames(){
   const num=v=>v!==""&&v!=null&&Number.isFinite(+v)?+v:null;
   $("nH").innerHTML=games.length?`La nuit <span>en résultats</span>`:`Les <span>résultats</span>`;
   let h=games.map(m=>{const a=num(m.sExt),b=num(m.sDom),fin=a!=null&&b!=null,vi=videoFor(m);
-    return `<article class="game" data-k="${esc(s.date+"|"+m.dom)}"><p class="st"><span>${esc(m.note||"Saison régulière")}</span><span>${fin?"Terminé":""}</span></p>${trow(m.ext,a,fin&&a>b,fin)}${trow(m.dom,b,fin&&b>a,fin)}${m.top?`<p class="tp">${(()=>{const n=byLast(String(m.top).split(/[\s,]/)[0]);return n&&portraitOf(n)?avatar(n,"",28):""})()}<span>${esc(m.top)}</span></p>`:""}${vi>=0?`<button class="pl" type="button" data-v="${vi}"><i>▶</i>Voir le résumé</button><p class="fr">${esc(vids[vi].chaine||"")}</p>`:""}${feuilleKey(s.date,m)?`<button class="fm" type="button" data-fm="${esc(feuilleKey(s.date,m))}">Feuille de match →</button>`:""}</article>`}).join("");
+    const fk=feuilleKey(s.date,m);return `<article class="game${fk?" cl":""}" data-k="${esc(s.date+"|"+m.dom)}"${fk?` data-fm="${esc(fk)}" role="button" tabindex="0" aria-label="Box score : ${esc(shortT(m.ext))} – ${esc(shortT(m.dom))}"`:""}>${vi>=0?`<span class="vb" aria-hidden="true">▶</span>`:""}<p class="st"><span>${esc(m.note||"Saison régulière")}</span><span>${fin?"Terminé":""}</span></p>${trow(m.ext,a,fin&&a>b,fin)}${trow(m.dom,b,fin&&b>a,fin)}${m.top?`<p class="tp">${(()=>{const n=byLast(String(m.top).split(/[\s,]/)[0]);return n&&portraitOf(n)?avatar(n,"",28):""})()}<span>${esc(m.top)}</span></p>`:""}${vi>=0?`<button class="pl" type="button" data-v="${vi}"><i>▶</i>Voir le résumé</button><p class="fr">${esc(vids[vi].chaine||"")}</p>`:""}${feuilleKey(s.date,m)?`<button class="fm" type="button" data-fm="${esc(feuilleKey(s.date,m))}">Feuille de match →</button>`:""}</article>`}).join("");
   const so=J.soir||{},S=Array.isArray(so.matchs)?so.matchs.filter(x=>x&&x.dom&&x.ext):[];
   const pending=(!so.date||(s.date&&so.date<s.date))?[]:S.filter(x=>!games.some(g=>g.dom==x.dom&&g.ext==x.ext&&s.date&&so.date&&s.date>=so.date));
   h+=pending.map(m=>`<article class="game soon" data-k="${esc(so.date+"|"+m.dom)}"><p class="st"><span>${esc(m.note||"Saison régulière")}</span><span>À venir</span></p><p class="hr">${esc(m.heure?"Cette nuit · "+m.heure:"Cette nuit")}</p>${trow(m.ext,null,false,false)}${trow(m.dom,null,false,false)}<p class="fr">${esc(m.diffuseur?m.diffuseur+" · ":"")}heure de Paris · ${esc(shortT(m.dom))} à domicile</p></article>`).join("");
@@ -1006,7 +1038,7 @@ document.addEventListener("click",e=>{const v=$("sv");
   const r=e.target.closest("[data-stread]");if(r){const id=r.dataset.stread;e.stopPropagation();stClose(1);openRd(id);return}
   const tm=e.target.closest("[data-stteam]");if(tm){const t=tm.dataset.stteam;e.stopPropagation();stClose(1);go("team",t);return}
   const id=(e.target.closest("button")||{}).id;if(id=="stX")stClose();else if(id=="stN"||id=="stN2")stNext();else if(id=="stP"||id=="stP2")stPrev();else if(id=="stPz")stPause()},true);
-document.addEventListener("keydown",e=>{if($("sv").hidden)return;if(e.key=="Escape")stClose();else if(e.key=="ArrowRight")stNext();else if(e.key=="ArrowLeft")stPrev();else if(e.key==" "&&!e.target.closest("button")){e.preventDefault();stPause()}});
+document.addEventListener("keydown",e=>{if((e.key=="Enter"||e.key==" ")&&e.target.matches&&e.target.matches(".game.cl")){e.preventDefault();openFm(e.target.dataset.fm);return}if($("sv").hidden)return;if(e.key=="Escape")stClose();else if(e.key=="ArrowRight")stNext();else if(e.key=="ArrowLeft")stPrev();else if(e.key==" "&&!e.target.closest("button")){e.preventDefault();stPause()}});
 
 
 /* ---- P4 · onglet Équipe : l'équipe choisie est mémorisée dans le navigateur ---- */
@@ -1164,6 +1196,7 @@ function renderFm(){const m=FM;if(!m)return;
   const side=(e,i)=>{const c=COL[e.equipe]||["#3a3b40","#8d9096"],r=recOf(e.equipe);
     return `<div class="fh-t ${i==w?"w":"l"}">${COL[e.equipe]?ecu(e.equipe,60):`<span class="fh-b" style="--t1:${c[0]};--t2:${c[1]}" aria-hidden="true">${esc(AB[e.equipe]||e.code||"")}</span>`}<button type="button" class="fh-n" data-team="${esc(e.equipe)}">${esc(e.equipe)}</button><small>${r?esc(r)+" · ":""}${i?"domicile":"extérieur"}</small></div>`};
   let h=`<header class="fh" style="--c0:${c0};--c1:${c1}"><p class="fh-k">NBA${m.note?" · "+esc(m.note):""}</p><div class="fh-g">${side(ext,0)}<div class="fh-s"><p class="fh-d">${esc(nightLabel(m.date))}</p><p class="fh-sc" aria-hidden="true"><span class="${w==0?"w":""}">${esc(S[0])}</span><i>-</i><span class="${w==1?"w":""}">${esc(S[1])}</span></p><p class="fh-st">Fin du match${esc(ot)}</p></div>${side(dom,1)}</div></header>`;
+  {const vi=videoFor(m);if(vi>=0)h+=`<div class="fm-vid"><button class="pl" type="button" data-v="${vi}"><i>▶</i>Voir le résumé vidéo</button><small>${esc(vids[vi].chaine||"")}</small></div>`}
   h+=`<div class="fm-tabs" role="tablist" aria-label="Feuille de match">${[["d","Détails"],["b","Box score"],["s","Stats"]].map(([k,l])=>`<button type="button" role="tab" data-fmt="${k}" aria-selected="${fmTab==k}">${l}</button>`).join("")}</div><div class="fmb">`;
   if(fmTab=="d"){
     const Q=m.quarts&&Array.isArray(m.quarts.periodes)&&m.quarts.equipes?m.quarts:null,R=Q?T.map(e=>Q.equipes[e.equipe]||[]):null;
@@ -1230,7 +1263,7 @@ setInterval(()=>{if(!document.hidden&&$("rd").hidden)load()},10*60*1000);
     bloc.hidden=!L.length;
     document.getElementById("dG").innerHTML=L.map(m=>`<article class="game${m.fini?"":" live"}" data-k="${esc(m.date+"|"+m.dom)}"><p class="st"><span>${esc(quart(m))}</span><span>${m.fini?"":"● En cours"}</span></p>${trow(m.ext,+m.sExt,m.fini&&+m.sExt>+m.sDom,m.fini)}${trow(m.dom,+m.sDom,m.fini&&+m.sDom>+m.sExt,m.fini)}</article>`).join("");
     document.getElementById("dM").hidden=!L.length;document.getElementById("dM").textContent=L.length?"Scores : BALLDONTLIE (données non officielles) · relevé à "+new Date(d.maj).toLocaleTimeString("fr-FR",{timeZone:"Europe/Paris",hour:"2-digit",minute:"2-digit"})+" (Paris)":"";
-    dedoublonner();
+    dedoublonner();document.getElementById("nrow").scrollLeft=0;
     return L.some(m=>!m.fini);
   }
   async function tour(){
