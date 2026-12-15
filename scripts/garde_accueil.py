@@ -4,7 +4,7 @@ import sys,pathlib
 s=pathlib.Path(__file__).resolve().parent.parent.joinpath("index.html").read_text(encoding="utf-8")
 manque=[]
 if s.lower().count("<!doctype")!=1:manque.append("un seul <!doctype> attendu")
-for k in [".hsr-row svg{",".rr2-rad{","#nrow .game.cl","function dedoublonner","function renderGames","const RELAIS=","polices/manrope.woff"]:
+for k in [".hsr-row svg{",".rr2-rad{","#nrow .game.cl","function dedoublonner","function renderGames","const RELAIS=","polices/manrope.woff","function revoir","id=\"rev\""]:
     if k not in s:manque.append("manque : "+k)
 if "googleapis.com" in s or "gstatic.com" in s:manque.append("Google Fonts réapparu (polices hébergées)")
 if manque:

@@ -720,6 +720,20 @@ a{color:inherit}
 .rr2-c b{font:800 17px/1 var(--cond);color:var(--ink)}
 .rr2-g{display:inline-flex;align-items:flex-end;gap:1.5px;height:12px;flex:none}.rr2-g s{width:3px;background:var(--line);border-radius:1px}
 .rr2-g s:nth-child(1){height:4px}.rr2-g s:nth-child(2){height:7px}.rr2-g s:nth-child(3){height:10px}.rr2-g s:nth-child(4){height:12px}.rr2-g s.on{background:var(--dg)}
+/* À revoir ce matin + mode sans spoiler */
+.nsp{margin:0 0 0 auto;min-height:32px;white-space:nowrap;border-radius:99px;border:1px solid #3a3b40;background:transparent;color:#c9cbcf;font:700 11px var(--sans,inherit);padding:0 10px}
+.nsp[aria-pressed=true]{background:var(--o);border-color:var(--o);color:#111}
+.nospoil #nrow .row .sc{font-size:0}.nospoil #nrow .row .sc::after{content:"–";font-size:24px;color:#8d9096}
+.nospoil #nrow .row.win,.nospoil #nrow .row.lose{color:inherit;opacity:1}
+.rev{padding:6px 0 10px}.rvs{font-size:13px;color:var(--mut);margin:-4px 0 8px}
+.rc{flex:none;width:min(78vw,290px);scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:10px 12px;display:grid;gap:7px;align-content:start}
+.rc.top{border-color:var(--o);box-shadow:0 0 0 1px var(--o) inset}
+.rc .rh{display:flex;justify-content:space-between;align-items:center;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--mut)}.rc.top .rh{color:var(--otxt)}
+.rc .fl{letter-spacing:1px;font-size:14px}.rc .fl i{font-style:normal;opacity:.22}
+.rc .vs{display:flex;align-items:center;gap:6px;font:800 19px/1 var(--cond);text-transform:uppercase}.rc .vs em{font:600 12px var(--sans,inherit);color:var(--mut);font-style:normal}
+.rc .ac{font-weight:800;font-size:15px;line-height:1.25;margin:0}.rc .ft{display:flex;align-items:center;justify-content:space-between;gap:8px}.rc .tg{display:flex;gap:5px;min-width:0;overflow:hidden;margin:0}.rc .tg span{white-space:nowrap}.rc .bt{flex:none}.rc .tg span{font-size:11px;font-weight:700;border:1px solid var(--line);border-radius:99px;padding:2px 8px}.rc .tg span.th{background:var(--o);border-color:var(--o);color:#111}.rc .tg span.tc{border-style:dashed;color:var(--mut)}
+.rc .bt{justify-self:start;min-height:36px;border-radius:99px;border:1px solid var(--line);background:transparent;color:inherit;font-weight:700;font-size:12px;padding:0 12px}
+.rc .rv{font:800 26px/1 var(--cond);color:var(--otxt);display:flex;align-items:center;gap:10px}.rc .rv button{font-size:12px}
 </style>
 </head>
 <body>
@@ -737,6 +751,7 @@ a{color:inherit}
     <p class="clleg" id="dM" style="padding:0 16px" hidden></p>
     <div class="player" id="player" hidden></div>
   </div></section>
+  <section class="rev" id="rev" aria-labelledby="rvH" hidden><div class="wrap"><div class="sec-h"><h2 id="rvH">À revoir <span>ce matin</span></h2><button type="button" class="nsp" id="nsp" aria-pressed="false">Sans spoiler</button></div><p class="rvs">Classés par intérêt, sans le score.</p></div><div class="wrap" style="padding-right:0"><div class="hs" id="rvRow"></div></div></section>
   <div class="wrap"><button class="rr-ban rr2" id="rrBan" type="button" data-go="radar" hidden aria-label="Radar des rumeurs : ouvrir">
     <span class="rr2-top"><svg class="rr2-rad" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-opacity=".35"/><circle cx="20" cy="20" r="12" fill="none" stroke="currentColor" stroke-opacity=".35"/><circle cx="20" cy="20" r="6" fill="none" stroke="currentColor" stroke-opacity=".35"/><g class="rr2-sw"><path d="M20 20 L20 2 A18 18 0 0 1 36.6 13z" fill="var(--g4)" fill-opacity=".38"/><path d="M20 20 L20 2" stroke="var(--g4)" stroke-width="1.6" stroke-linecap="round"/></g><circle cx="29" cy="11" r="2.2" fill="var(--g4)"/><circle cx="12" cy="26" r="2" fill="var(--g3)"/><circle cx="26" cy="29" r="1.8" fill="var(--g2)"/></svg><span class="rr2-t"><b>Radar des rumeurs</b><small id="rrBanT"></small></span><span class="rr2-j"><b id="rrJ"></b><small>jours</small></span></span>
     <span class="rr2-dg" id="rrDg" role="list" aria-label="Rumeurs par degré de fiabilité"></span></button></div>
@@ -889,6 +904,24 @@ function gfCard(g){const p=g.papier,s=keyStat(g),M=media(g,"ph",GENRES[g.genre]|
 /* résultats de la nuit */
 const trow=(t,sc,w,fin)=>`<div class="row ${fin?(w?"win":"lose"):""}">${COL[t]?ecu(t,32):`<span class="ab">${esc(AB[t]||String(t).slice(0,3).toUpperCase())}</span>`}<button class="tn nm" type="button" data-team="${esc(t)}" aria-label="Page de l'équipe : ${esc(t)}">${esc(shortT(t))}</button>${sc===undefined?"":`<span class="sc">${sc==null?"":sc}</span>`}</div>`;
 function videoFor(m){return vids.findIndex(v=>{const s=String(v.match||"");return s.includes(m.dom)&&s.includes(m.ext)})}
+/* ---- À revoir ce matin : matchs de la nuit classés par intérêt, sans le score (stats/interet.json) ---- */
+let INT=null;
+const NIV={5:"À ne pas rater",4:"Très bon match",3:"Bon match",2:"Correct",1:"Peut attendre"};
+async function revoir(){
+  try{if(!INT){const r=await fetch("stats/interet.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)return;INT=await r.json()}}catch(e){return}
+  const N=(INT&&INT.nuits)||{},d=(J.scores&&J.scores.date)&&N[J.scores.date]?J.scores.date:Object.keys(N).sort().pop(),L=(N[d]||[]);
+  const R=$("rvRow");if(!L.length){$("rev").hidden=true;return}
+  R.innerHTML=L.map(x=>{const n=x.niveau,f="🔥".repeat(n),g="🔥".repeat(5-n),fk=feuilleKey(x.k.split("|")[0],{dom:x.dom,ext:x.ext});
+    return `<article class="rc${n>=4?" top":""}" data-rk="${esc(x.k)}"><p class="rh"><span>${esc(NIV[n])}</span><span class="fl" role="img" aria-label="${n} sur 5"><b>${f}</b><i>${g}</i></span></p><p class="vs">${ecu(x.ext,26)}${esc(shortT(x.ext))}<em>contre</em>${ecu(x.dom,26)}${esc(shortT(x.dom))}</p>${x.accroche?`<p class="ac">${esc(x.accroche)}</p>`:""}<div class="ft"><p class="tg">${x.tags.map(t=>`<span class="t${esc(t[1])}">${esc(t[0])}</span>`).join("")}</p><button class="bt" type="button" data-rv="${esc(x.k)}">Score</button></div></article>`}).join("");
+  $("rev").hidden=false;
+}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-rv]");if(!b)return;
+  const x=((INT&&INT.nuits)||{})[b.dataset.rv.split("|")[0]].find(y=>y.k==b.dataset.rv);if(!x)return;
+  const fk=feuilleKey(x.k.split("|")[0],{dom:x.dom,ext:x.ext});
+  b.closest(".ft").outerHTML=`<p class="rv">${esc(x.sExt)} – ${esc(x.sDom)}${fk?`<button class="bt" type="button" data-fm="${esc(fk)}">Feuille →</button>`:""}</p>`});
+(function(){const b=$("nsp");let on=false;try{on=localStorage.getItem("nba:nospoil")=="1"}catch(e){}
+  const ap=()=>{document.body.classList.toggle("nospoil",on);b.setAttribute("aria-pressed",on)};ap();
+  b.addEventListener("click",()=>{on=!on;ap();try{localStorage.setItem("nba:nospoil",on?"1":"0")}catch(e){}})})();
 function renderGames(){
   const s=J.scores||{};games=Array.isArray(s.matchs)?s.matchs.filter(x=>x&&x.dom&&x.ext):[];
   const num=v=>v!==""&&v!=null&&Number.isFinite(+v)?+v:null;
@@ -1244,7 +1277,7 @@ function apply(j,keep){J=j||{};mergeStats();
   const now=new Date();
   $("ed").innerHTML=`<b>${esc(now.toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long"}).replace(/^./,c=>c.toUpperCase()))}</b>${esc(J.quand?"Mis à jour "+J.quand:"")}`;
   $("vN").textContent=vids.length||"";
-  renderGames();home();if(window.radarRefresh)radarRefresh();
+  renderGames();revoir();home();if(window.radarRefresh)radarRefresh();
   if(view=="list")list();if(view=="videos")vlist();if(view=="stats")stats();if(view=="search")search();if(view=="team")teamPage();if(view=="player")playerPage();
 }
 async function loadPT(){try{const r=await fetch("photos/joueurs.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)return;const j=await r.json();if(j&&j.joueurs&&typeof j.joueurs=="object"){PT=j.joueurs;SAL=j.salles&&j.salles.equipes&&typeof j.salles.equipes=="object"?j.salles.equipes:{};if(items.length){renderGames();home();if(view=="team")teamPage();if(view=="list")list();if(view=="stats")stats();if(view=="player")playerPage();if(view=="search")search()}}}catch(e){}}

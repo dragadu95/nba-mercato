@@ -36,6 +36,8 @@ Pour ménager la jauge d'utilisation : deux cycles par jour. Veille 9h47 et 21h4
 
 - Polices : hébergées dans `polices/` (licence OFL). Ne rétablis jamais Google Fonts ni un autre CDN de polices (transfert d'IP, RGPD). Le garde-fou le vérifie.
 
+- « À revoir ce matin » : stats/interet.json est produit par scripts/interet.py (étape du workflow Stats). Phrases et étiquettes volontairement vagues : jamais de score, de nom de joueur ni de chiffre précis (triple-double, points). Ne les modifie pas à la main.
+
 ## Vérificateur
 - Priorité : chaque date, règle et nom du dossier du 15.
 - Attributions : vérifie que le média nommé dit bien la phrase qu'on lui prête (cas le 14 à 11h10 et 23h05).
