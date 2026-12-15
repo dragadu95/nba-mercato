@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-13",
+ "maj": "2026-12-14",
  "source": "Basketball-Reference (Sports Reference)",
  "note": "moyenne par match",
  "cats": [
@@ -64,7 +64,7 @@
      "joueur": "Giannis Antetokounmpo",
      "code": "MIA",
      "equipe": "Miami Heat",
-     "val": 12.6
+     "val": 12.7
     },
     {
      "joueur": "Victor Wembanyama",
@@ -88,28 +88,28 @@
    "unite": "pd/m",
    "top": [
     {
-     "joueur": "Josh Giddey",
-     "code": "CHI",
-     "equipe": "Chicago Bulls",
-     "val": 9.0
-    },
-    {
      "joueur": "Nikola Jokić",
      "code": "DEN",
      "equipe": "Denver Nuggets",
      "val": 8.9
     },
     {
-     "joueur": "Trae Young",
-     "code": "WAS",
-     "equipe": "Washington Wizards",
+     "joueur": "Josh Giddey",
+     "code": "CHI",
+     "equipe": "Chicago Bulls",
      "val": 8.9
     },
     {
      "joueur": "Davion Mitchell",
      "code": "MIA",
      "equipe": "Miami Heat",
-     "val": 8.6
+     "val": 8.8
+    },
+    {
+     "joueur": "Trae Young",
+     "code": "WAS",
+     "equipe": "Washington Wizards",
+     "val": 8.8
     },
     {
      "joueur": "Luka Dončić",
@@ -133,10 +133,10 @@
      "fr": true
     },
     {
-     "joueur": "Myles Turner",
-     "code": "MIL",
-     "equipe": "Milwaukee Bucks",
-     "val": 2.3
+     "joueur": "Walker Kessler",
+     "code": "LAL",
+     "equipe": "Los Angeles Lakers",
+     "val": 2.1
     },
     {
      "joueur": "Donovan Clingan",
@@ -145,15 +145,15 @@
      "val": 2.1
     },
     {
-     "joueur": "Walker Kessler",
-     "code": "LAL",
-     "equipe": "Los Angeles Lakers",
-     "val": 2.0
-    },
-    {
      "joueur": "Aday Mara",
      "code": "OKC",
      "equipe": "Oklahoma City Thunder",
+     "val": 1.6
+    },
+    {
+     "joueur": "Daniel Gafford",
+     "code": "DAL",
+     "equipe": "Dallas Mavericks",
      "val": 1.6
     }
    ]
@@ -168,13 +168,13 @@
      "joueur": "Dyson Daniels",
      "code": "ATL",
      "equipe": "Atlanta Hawks",
-     "val": 2.9
+     "val": 2.8
     },
     {
      "joueur": "Matisse Thybulle",
      "code": "LAL",
      "equipe": "Los Angeles Lakers",
-     "val": 2.2
+     "val": 2.3
     },
     {
      "joueur": "Cooper Flagg",
@@ -183,15 +183,15 @@
      "val": 2.1
     },
     {
-     "joueur": "Paul George",
-     "code": "BOS",
-     "equipe": "Boston Celtics",
-     "val": 1.9
-    },
-    {
      "joueur": "Luka Dončić",
      "code": "LAL",
      "equipe": "Los Angeles Lakers",
+     "val": 1.9
+    },
+    {
+     "joueur": "Paul George",
+     "code": "BOS",
+     "equipe": "Boston Celtics",
      "val": 1.9
     }
    ]
@@ -224,13 +224,13 @@
      "joueur": "Tristan Da Silva",
      "code": "ORL",
      "equipe": "Orlando Magic",
-     "val": 3.6
+     "val": 3.5
     },
     {
-     "joueur": "Duncan Robinson",
-     "code": "DET",
-     "equipe": "Detroit Pistons",
-     "val": 3.4
+     "joueur": "LaMelo Ball",
+     "code": "MIN",
+     "equipe": "Minnesota Timberwolves",
+     "val": 3.5
     }
    ]
   }
