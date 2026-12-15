@@ -1,6 +1,6 @@
 # Passage du 15 décembre 2026 : le briefing dans les stories
 
-Idée de Frédéric. Rien n'est appliqué au site.
+Idée de l'éditeur. Rien n'est appliqué au site.
 
 ## P5 · `2026-12-15-p5-briefing-dans-les-stories.html` (effort très petit)
 Les quatre phrases du briefing (`retenir` dans data.json) sont déjà la story « L'essentiel » ; l'accueil les répète entre « À la une » et les grands formats. Proposition : supprimer ce bloc dans `home()` (la ligne qui construit `<section class="brief">`), mettre « L'essentiel » en première story (une ligne dans `buildStories`) et renommer le bouton « L'essentiel en 30 secondes ». Accueil : 5 003 → 4 562 px à 390 px.

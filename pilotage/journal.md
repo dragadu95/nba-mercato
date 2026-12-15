@@ -8,7 +8,7 @@ Problèmes : aucune vidéo publiée ; diffuseurs réduits à 2 entrées passées
 Décisions : premières consignes écrites dans pilotage/consignes.md.
 
 ## 2026-12-06 08:45 · passage programmé de 8h37
-À décider par Frédéric : rien de nouveau (aucun blocage, aucune tâche en échec, pas de proposition).
+À décider par l'éditeur : rien de nouveau (aucun blocage, aucune tâche en échec, pas de proposition).
 - Veille : OK (6h17 réussi, 29 pistes, aucune piste video, 1 piste Diffuseurs sur les quarts passés).
 - Rédacteur : OK (7h41 réussi, 10 textes dont 1 grand format, une = dossier mercato 15 décembre).
 - Vérificateur : OK (8h01 réussi, ~170 faits, 4 corrections, 1 chiffre inventé retiré, 7 diffuseurs retirés).
@@ -18,41 +18,41 @@ Site : version 1796541912-7c40, quand « le 6 décembre à 7h53 », 81 articles 
 Problèmes : vidéos vides ; aucun diffuseur à venir ; jour des demi-finales NBA Cup erroné dans mes consignes précédentes (9 décembre = mercredi) ; lien vers une page joueur Basket USA (portrait Sengun).
 Actions : recherche YouTube des résumés français des deux quarts du 5 décembre (rien de Prime Video Sport France ni de beIN encore indexé) et du diffuseur des demi-finales (aucune source 2026) : rien publié. Consignes réécrites (vidéos, diffuseurs, rattrapage des analyses, date des demi-finales). Aucune relance.
 
-## 2026-12-06 09:00 · intervention (Claude, à la demande de Frédéric)
+## 2026-12-06 09:00 · intervention (Claude, à la demande de l'éditeur)
 Scores de la nuit absents : la source des stats n'avait pas encore les scores des deux quarts de NBA Cup du 5 décembre (et le passage programmé de 7h12 de GitHub n'avait pas tourné). Correction : la page complète les scores manquants avec le champ scores de data.json (117-103 et 102-88, vérifiés ce matin par le vérificateur) ; consignes ajoutées au rédacteur et au vérificateur. Nouvelle feuille de match (Détails, Box score, Stats) et score par quart-temps ajouté au programme de stats.
 
-## 2026-12-06 11h45 · demande de Frédéric : photos et logos
+## 2026-12-06 11h45 · demande de l'éditeur : photos et logos
 - Logos officiels refusés (droit d'auteur et marques) ; à la place, écussons maison (bouclier générique, couleurs, sigle) sur les cartes de match, le classement, le calendrier, les pages équipe et les feuilles de match. Charte §2 complétée.
 - Photothèque : effectifs Wikidata en plus des joueurs cités (124 → 222 joueurs), jusqu'à 3 photos par joueur en alternance (334 photos de match), photo libre de la salle de 27 clubs (page équipe ; une et grands formats sans photo de joueur). Programme quotidien (4h23) au lieu d'hebdomadaire.
 - Reste : Heat, 76ers et Clippers sans photo de salle (Wikidata incomplet ou ancienne salle).
 
-## 2026-12-06 12h05 · vidéos (liens donnés par Frédéric)
+## 2026-12-06 12h05 · vidéos (liens donnés par l'éditeur)
 - Ajoutées après vérification de la page YouTube (chaîne « Prime Video Sport France », titre et date) : Celtics-Pistons (y_KCvIepzvw, 117-103) et Grizzlies-Blazers (-XYqCCkJMGQ, 102-88), scores déjà confirmés par le vérificateur (NBA.com, Basket USA). Publié (version 49).
 - Leçon : Prime Video met l'équipe à domicile en premier dans ses titres ; consignes de recherche corrigées pour la veille et le rédacteur.
 - Stats : mise à jour GitHub relancée à 11h46 (réussie) ; l'appli recevra les fichiers au passage du rédacteur de 12h41.
 
 ## 2026-12-06 13:45 · passage programmé de 13h37
-À décider par Frédéric : P1 (relevé des preuves par le rédacteur, à intégrer à sa tâche) en attente.
+À décider par l'éditeur : P1 (relevé des preuves par le rédacteur, à intégrer à sa tâche) en attente.
 - Veille : OK (12h17 réussi, 38 pistes : 25 actu, 8 analyse, 3 portrait, 2 dossier ; aucune piste video ; 1 piste Diffuseurs NBA Cup).
 - Rédacteur : OK (12h41 réussi, 10 textes dont 1 grand format recap des quarts, à la une).
 - Vérificateur : OK (13h01 réussi, ~190 faits, 9 corrections, 0 retrait ; chiffres hors source pour la 3e fois).
 - Juriste : OK (13h21 réussi, 3 brèves reformulées, vidéos validées par oEmbed, aucun blocage nouveau).
-- Designer : échec à 9h47 (limite d'utilisation atteinte) ; atelier fait ensuite en direct avec Frédéric. Pas de relance (interdit), prochain passage le 13 décembre.
+- Designer : échec à 9h47 (limite d'utilisation atteinte) ; atelier fait ensuite en direct avec l'éditeur. Pas de relance (interdit), prochain passage le 13 décembre.
 Site : version 1796559976-432e, quand « le 6 décembre à 12h56 », 91 articles (10 ajoutés depuis 8h45, 1 grand format), 2 vidéos (soirée du 5 décembre, complète : 2 matchs), 65 diffuseurs dont 4 sur les 7 prochaines soirées, aucun doublon, 53 brèves sans analyse, 4 liens vers une page d'accueil ou de rubrique. data.json du dépôt identique à l'artifact.
 Problèmes : demi-finales du 8 décembre sans diffuseur (Sortiraparis ne confirme que la finale sur Prime Video, sans date) ; contradiction de date Thunder-Raptors (6 ou 13 décembre) ; chiffres hors source récurrents.
 Actions : rien publié (aucune source ouverte ne confirme le diffuseur des demi-finales). Consignes réécrites (diffuseurs NBA Cup, Thunder-Raptors, rattrapages ciblés, liens précis, points à trancher pour le vérificateur). Proposition P1 envoyée. Aucune relance. Dépôt local réaligné sur origin/main (ancien clone divergent).
 
-## 2026-12-06 14:00 · réponse de Frédéric à P1
-P1 acceptée (« Je valide »). Appliquée : tâche du rédacteur modifiée (étape 11d : relevé des preuves preuves.json, retrait des faits sans preuve, conditionnel conservé ; copie dans verif/preuves.json) ; consignes au vérificateur (partir du relevé) et au juriste (extraits de 10 mots au plus). Première application au passage de 22h41. Rien d'autre à faire par Frédéric.
+## 2026-12-06 14:00 · réponse de l'éditeur à P1
+P1 acceptée (« Je valide »). Appliquée : tâche du rédacteur modifiée (étape 11d : relevé des preuves preuves.json, retrait des faits sans preuve, conditionnel conservé ; copie dans verif/preuves.json) ; consignes au vérificateur (partir du relevé) et au juriste (extraits de 10 mots au plus). Première application au passage de 22h41. Rien d'autre à faire par l'éditeur.
 
-## 2026-12-06 14:20 · intervention (Claude, avec Frédéric)
+## 2026-12-06 14:20 · intervention (Claude, avec l'éditeur)
 Constat : le programme de stats n'a eu qu'un passage programmé depuis la veille (02h19 UTC) ; les autres passages programmés de GitHub n'ont pas tourné (seuls les lancements manuels et les envois ont fonctionné). Consigne ajoutée au rédacteur : lancer le programme lui-même en début de passage et attendre sa fin avant de publier. Feuilles : 136 (dont les deux quarts de Cup du 5 décembre). Clés API-NBA et BALLDONTLIE toujours absentes.
 
-## 2026-12-06 14:25 · décision de Frédéric
+## 2026-12-06 14:25 · décision de l'éditeur
 Veille réduite à 4 passages par jour (6h17, 11h17, 16h17, 21h17) au lieu de 8, pour ménager la jauge d'utilisation (le designer a échoué à 9h47, limite atteinte). Consigne ajoutée dans « Pour tous ». Économie : 4 passages d'environ 5 min par jour.
 
 ## 2026-12-06 23:50 · passage programmé de 23h37
-À décider par Frédéric : P2 (retrait des anciens champs classement/leaders « Basketball-Reference » de data.json) en attente ; nouveau sujet interdit posé par le juriste à 23h45 (affaire des paris visant Terry Rozier, mesure de précaution qu'il peut lever).
+À décider par l'éditeur : P2 (retrait des anciens champs classement/leaders « Basketball-Reference » de data.json) en attente ; nouveau sujet interdit posé par le juriste à 23h45 (affaire des paris visant Terry Rozier, mesure de précaution qu'il peut lever).
 - Veille : OK (21h17 réussi, 39 pistes : 24 actu, 9 analyse, 3 portrait, 3 dossier ; aucune piste video ; 1 piste Diffuseurs 6-14 décembre).
 - Rédacteur : OK (22h41 réussi, 10 textes dont 1 grand format « analyse » des demi-finales, à la une ; 4 rattrapages).
 - Vérificateur : OK (23h01 réussi, ~230 faits, 7 corrections, 0 retrait ; 170 preuves contrôlées dont 6 fausses ou manquantes ; Thunder-Raptors tranché : 13 décembre, Prime Video).
@@ -63,7 +63,7 @@ Problèmes : demi-finales du 8 toujours sans diffuseur (3e cycle) ; détails hor
 Actions : 2 recherches diffuseurs (demi-finales, programme beIN) ; dicodusport.fr refuse la lecture automatique ; rien publié. Consignes réécrites (attributions, rattrapages, sujet Rozier, horaire de la finale, liens, grands formats de lundi). Proposition P2. Aucune relance. Dépôt local réaligné sur origin/main (historique réécrit sur GitHub ; ancien état gardé dans la branche locale sauvegarde-locale).
 
 ## 2026-12-07 08:50 · passage programmé de 8h37
-À décider par Frédéric : P2 (retrait des anciens champs « Basketball-Reference » de data.json) en attente ; NOUVELLE P3 (programme GitHub qui lit les flux YouTube des deux chaînes françaises pour les vidéos) en attente.
+À décider par l'éditeur : P2 (retrait des anciens champs « Basketball-Reference » de data.json) en attente ; NOUVELLE P3 (programme GitHub qui lit les flux YouTube des deux chaînes françaises pour les vidéos) en attente.
 - Veille : OK (6h17 réussi, 39 pistes : 24 actu, 8 analyse, 4 dossier, 3 portrait ; aucune piste video ; 1 piste Diffuseurs 10-13 décembre, demi-finales sans chaîne).
 - Rédacteur : OK (7h41 réussi, 10 textes dont le grand format « recap » de la semaine, à la une ; vidéos vidées faute de résumé du 6).
 - Vérificateur : OK (8h01 réussi, ~270 faits, 3 corrections d'attribution ou de portée, 0 retrait ; 266 preuves dont 5 fausses ou manquantes ; finale confirmée 20h00 ET par NBA.com ; recherches limitées à apnews.com refusées).
@@ -73,20 +73,20 @@ Site : version 1796628366-bdfa, quand « le 7 décembre à 7h53 », 111 articles
 Problèmes : vidéos absentes (aucune trouvée par les agents depuis le 6) ; demi-finales sans diffuseur (4e cycle) ; attributions élargies (5e passage) ; reprises de l'ordre des dépêches AP/ESPN.
 Actions : 3 recherches YouTube et 1 recherche diffuseur, lecture Prime Video (page anglaise du quart du 4, inutile), 2 pages YouTube refusées : rien publié. Consignes réécrites (portrait Wembanyama à 12h41, vidéos Rockets-Suns, diffuseurs avec URL précise, attributions, ordre des dépêches, AP via CBS/ESPN). Proposition P3. Aucune relance. Clone local divergent réaligné sur origin/main (ancien état dans la branche locale sauvegarde-locale).
 
-## 2026-12-07 09:50 · réponse de Frédéric à P2 et P3
+## 2026-12-07 09:50 · réponse de l'éditeur à P2 et P3
 P2 et P3 acceptées (« Je valide pour P2 et P3 »).
 - P3 : programme sans IA scripts/videos.py et .github/workflows/videos.yml (vers 6h50, 12h20 et 22h20, plus lancement par le rédacteur). Il lit les flux RSS officiels des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France et écrit videos/recentes.json. Premier passage réussi (7h45 UTC) : 2 chaînes, 30 vidéos, dont le résumé beIN de Suns-Rockets du 6 (Bwcs2T_mWAA), absent du site.
 - Tâche du rédacteur modifiée (une fois) : étape 9 = videos/recentes.json d'abord, recherche web en secours ; étape 12 = suppression des champs soir, classement et leaders (P2) ; scores gardé (secours NBA Cup, sources NBA.com et Basket USA). Effet à 12h41 (rien republié par moi : la republication de la page demandait une relecture complète trop coûteuse).
-- À faire par Frédéric : la tâche du rédacteur contient des barres obliques en trop devant certains guillemets (la commande gh de l'étape 9a) ; ma correction a été refusée faute d'accord récent. Consigne au rédacteur en attendant. Le « rapport du matin » contrôle encore classement.maj, leaders.maj et soir.date : à adapter, sinon il signalera ces champs absents.
+- À faire par l'éditeur : la tâche du rédacteur contient des barres obliques en trop devant certains guillemets (la commande gh de l'étape 9a) ; ma correction a été refusée faute d'accord récent. Consigne au rédacteur en attendant. Le « rapport du matin » contrôle encore classement.maj, leaders.maj et soir.date : à adapter, sinon il signalera ces champs absents.
 - Consignes complétées (veille : plus de recherche de vidéos ; rédacteur : P2, P3, commande exacte ; vérificateur et juriste : contrôles associés).
 
-## 2026-12-07 10:20 · corrections demandées par Frédéric
+## 2026-12-07 10:20 · corrections demandées par l'éditeur
 - Tâche du rédacteur : barres obliques en trop retirées (commande gh de l'étape 9a de nouveau exacte). Consigne provisoire retirée.
 - « Rapport du matin » adapté : liste des tâches à jour (veille 4 fois par jour, chef de projet), absence de soir/classement/leaders jugée normale (P2), contrôle de videos/recentes.json (P3) et de la liste des vidéos à la place de scores.date et classement.maj.
-- Plus rien à faire par Frédéric pour P2 et P3.
+- Plus rien à faire par l'éditeur pour P2 et P3.
 
 ## 2026-12-07 13:50 · passage programmé de 13h37
-À décider par Frédéric : NOUVELLE P4 (décaler vérificateur, juriste et chef de projet de 10 min pour que le vérificateur parte du relevé des preuves à jour).
+À décider par l'éditeur : NOUVELLE P4 (décaler vérificateur, juriste et chef de projet de 10 min pour que le vérificateur parte du relevé des preuves à jour).
 - Veille : OK (11h17 réussi, 38 pistes : 21 actu, 9 analyse, 5 dossier, 3 portrait ; aucune piste video ; 1 piste Diffuseurs, demi-finales toujours sans chaîne).
 - Rédacteur : OK (12h41 réussi, fini 13h03 : 9 textes dont le portrait de Wembanyama, à la une ; champs soir/classement/leaders supprimés, P2 faite).
 - Vérificateur : OK (13h01 réussi, ~190 faits, 6 corrections d'attribution ou de portée, 0 retrait ; a travaillé sans preuves.json à jour, envoyé à 13h03).
@@ -96,18 +96,18 @@ Site : version 1796646578-32c3, quand « le 7 décembre à 13h01 », 120 article
 Problèmes : attributions élargies (6e passage) ; reprises de forme de Hoops Rumors ; décalage horaire rédacteur/vérificateur (preuves non disponibles) ; demi-finales sans diffuseur (5e cycle) ; Lakers-Thunder du 6 sans résumé français trouvé (seulement un extrait Prime Video dans le flux).
 Actions : 2 recherches (résumé Lakers-Thunder sur YouTube, diffuseur des demi-finales) sans résultat utilisable : rien publié. Consignes réécrites (grand format Grizzlies à 22h41, attribution « page ouverte seulement », Hoops Rumors croisé, pull des preuves pour le vérificateur, liens). Proposition P4. Aucune relance. Clone local divergent réaligné sur origin/main (ancien état dans la branche locale backup-local-main).
 
-## 2026-12-07 20:40 · décisions de Frédéric : économie de jauge (et P4)
-Frédéric a demandé ce que consomment les agents (estimation par durée des derniers passages : ~2 h 50 d'agents par jour, rédacteur et chef de projet > 60 %) et validé 5 leviers + P4. Appliqué :
+## 2026-12-07 20:40 · décisions de l'éditeur : économie de jauge (et P4)
+l'éditeur a demandé ce que consomment les agents (estimation par durée des derniers passages : ~2 h 50 d'agents par jour, rédacteur et chef de projet > 60 %) et validé 5 leviers + P4. Appliqué :
 - Deux cycles par jour : veille 9h47 et 21h47, rédacteur 10h27 et 22h27 (au lieu de 10h30 et 22h demandés : une seule règle horaire par tâche), vérificateur 10h57 et 22h57, juriste 11h17 et 23h17 (P4 : 30 et 50 min après le rédacteur).
 - Moins de textes : 1 grand format par jour (10h27), 6 à 10 brèves par passage, 2 rattrapages au plus (section permanente « Organisation » de consignes.md).
 - Sonnet pour la veille et le chef de projet (rédacteur, vérificateur, juriste restent sur Opus pour la qualité et le droit).
 - Chef de projet : un seul passage, 23h37, qui reprend le contrôle du rapport du matin (consigne de la tâche réécrite) ; notification seulement en cas de problème.
 - Designer : le 1er de chaque mois (prochain le 1er janvier).
-- À faire par Frédéric : désactiver la tâche « NBA Mercato – rapport du matin » (ma désactivation a été refusée par le contrôle de sécurité) ; sinon elle signalera à tort les nouveaux horaires comme des passages manquants.
+- À faire par l'éditeur : désactiver la tâche « NBA Mercato – rapport du matin » (ma désactivation a été refusée par le contrôle de sécurité) ; sinon elle signalera à tort les nouveaux horaires comme des passages manquants.
 Effet attendu : environ 55 à 70 % de jauge en moins.
 
 ## 2026-12-07 23:45 · passage programmé de 23h37 (premier de la nouvelle organisation)
-À décider par Frédéric : Rien. (Rappel : « rapport du matin » désactivé, OK ; designer : dernier passage du 6 décembre en échec jauge, prochain le 1er janvier.)
+À décider par l'éditeur : Rien. (Rappel : « rapport du matin » désactivé, OK ; designer : dernier passage du 6 décembre en échec jauge, prochain le 1er janvier.)
 - Veille : OK (21h47 réussi, 3 min, 41 pistes : 22 actu, 11 analyse, 5 dossier, 2 portrait, 1 video ; piste Diffuseurs : demi-finales sans annonce française dans la piste, mais data.json les donne sur Prime Video).
 - Rédacteur : OK (22h27 réussi, 9 min : 7 brèves, aucun grand format conformément à la consigne du lundi soir ; une = Hawks-Celtics).
 - Vérificateur : OK (22h57 réussi, 4 min : 7 brèves, ~110 faits, 2 corrections d'attribution ou de genre, 0 retrait ; points ouverts sur la fiche Herb Jones).
@@ -116,8 +116,8 @@ Site : version 1796682036-e8b1, quand « le 7 décembre à 22h35 », 127 article
 Problèmes : nuances de rumeurs encore élargies (7e passage) ; reprises de forme Hoops Rumors en baisse (3 fiches sur 7) ; 3 liens de rubrique anciens.
 Actions : aucune recherche web, rien publié, aucune relance. Consignes réécrites (43 lignes). Aucune proposition nouvelle.
 
-## 2026-12-10 20:50 · passage relancé à la demande de Frédéric (cycle complet relancé maintenant)
-À décider par Frédéric : P5 (vérificateur et juriste sur Sonnet pour ménager la jauge). Jauge atteinte du 9 au soir au 10 à 11h17 : tous les passages perdus, réglé par la relance de ce soir.
+## 2026-12-10 20:50 · passage relancé à la demande de l'éditeur (cycle complet relancé maintenant)
+À décider par l'éditeur : P5 (vérificateur et juriste sur Sonnet pour ménager la jauge). Jauge atteinte du 9 au soir au 10 à 11h17 : tous les passages perdus, réglé par la relance de ce soir.
 - Veille : 9 et 10 au matin en échec (jauge) ; relancée 20h06, OK (commits 20h20 et 20h45), 42 pistes, mais ni piste video ni piste Diffuseurs.
 - Rédacteur : 9 et 10 au matin en échec (jauge) ; relancé 20h15, OK à 20h27 : 1 grand format (recap des demi-finales de la NBA Cup, une), 7 brèves, 2 vidéos (demi-finales du 8, Celtics-Hawks et Spurs-Grizzlies), finale du 11 sur Prime Video.
 - Vérificateur : 8 au soir, 9 et 10 au matin non faits ou en échec ; relancé 20h28, OK à 20h35 : 16 textes (dont la publication du 8 à 22h35), 6 corrections d'attribution ou de chiffre, 0 retrait.
@@ -126,13 +126,13 @@ Actions : aucune recherche web, rien publié, aucune relance. Consignes réécri
 - Designer : non relancé (mensuel, propositions seulement ; prochain le 1er janvier).
 Site : version 1796931525-f605, quand « le 10 décembre à 20h27 », 149 articles (8 ajoutés le 10 dont 1 grand format ; aucun le 9), vidéos de la soirée du 8 (pas de match NBA le 9 en dehors de la Cup, à confirmer), diffuseurs 10-17 déc : 10 entrées (finale du 11 sur Prime Video), aucun doublon, aucun champ interdit ni « Basketball-Reference ». data.json du dépôt identique à l'artifact (sha256 f14e9998…). videos/recentes.json : maj 10 déc 09h45 UTC, aucune erreur.
 Problèmes : 46 h sans mise à jour (jauge) ; attributions Hoops Rumors encore fautives (9e passage) ; la veille ne range plus de piste video ni Diffuseurs.
-Décisions : relance exceptionnelle de la veille, du rédacteur, du vérificateur et du juriste dans l'ordre, à la demande de Frédéric (la règle d'une relance par jour reprend demain). Consignes réécrites (44 lignes). P5 proposée. Aucune recherche web, rien publié par moi. Le cycle programmé de ce soir (21h47 à 23h37) tournera quand même : consigne donnée de faire court si le travail est déjà fait.
+Décisions : relance exceptionnelle de la veille, du rédacteur, du vérificateur et du juriste dans l'ordre, à la demande de l'éditeur (la règle d'une relance par jour reprend demain). Consignes réécrites (44 lignes). P5 proposée. Aucune recherche web, rien publié par moi. Le cycle programmé de ce soir (21h47 à 23h37) tournera quand même : consigne donnée de faire court si le travail est déjà fait.
 
-## 2026-12-10 21:10 · réponse de Frédéric
+## 2026-12-10 21:10 · réponse de l'éditeur
 P5 acceptée (« Ok pour p5 ») : vérificateur et juriste passés sur claude-sonnet-5-5 à sa demande, effet dès 22h57 et 23h17. Suivi : je comparerai sur une semaine le nombre de corrections du vérificateur et du juriste avec celui des passages sur Opus.
 
 ## 2026-12-10 23:45 · passage programmé de 23h37
-À décider par Frédéric : P6 (rédacteur : degré des rumeurs dans le relevé des preuves), en attente.
+À décider par l'éditeur : P6 (rédacteur : degré des rumeurs dans le relevé des preuves), en attente.
 Agents :
 - Veille : matin perdu (jauge) ; soir relancé 20h15-20h45 puis programmé 21h47-21h52, réussi (37 pistes, 0 video, 0 « Diffuseurs »).
 - Rédacteur : matin perdu ; relancé 20h27, programmé 22h27-22h34 réussi (7 brèves).
@@ -145,7 +145,7 @@ Problèmes : degré des rumeurs (10e passage signalé) ; double correction Naz R
 Décisions : aucune relance (tous les passages du soir ont réussi), aucune recherche web, aucune publication. Consignes réécrites : grand format avant-match de la finale le 11, finale le 12, Sarr le 13 ; veille déchargée des recherches YouTube ; juriste : avis Edwards au passage du 11 à 11h17. Nouvelle proposition P6.
 
 ## 2026-12-11 23:55 · passage programmé de 23h37
-À décider par Frédéric : P6 (rédacteur : degré des rumeurs dans le relevé des preuves), toujours en attente, sans réponse. Le problème revient (11e passage : deux titres de rumeur corrigés par le juriste) mais le vérificateur a corrigé un autre type d'erreur (chiffres sans source ouverte).
+À décider par l'éditeur : P6 (rédacteur : degré des rumeurs dans le relevé des preuves), toujours en attente, sans réponse. Le problème revient (11e passage : deux titres de rumeur corrigés par le juriste) mais le vérificateur a corrigé un autre type d'erreur (chiffres sans source ouverte).
 - Veille : OK (matin 9h58 ; soir 20h50-20h54 réussi, 36 pistes, maj 22h20).
 - Rédacteur : OK (matin 10h43 ; soir 21h27-21h38 réussi : 1 grand format avant-finale à la une, 9 brèves).
 - Vérificateur (Sonnet) : OK (11h20 ; 22h57-23h00) : 4 corrections de chiffres sans source (Leonard, Jackson, Randle, Kings), 0 retrait.
@@ -156,11 +156,11 @@ Problèmes : degré des rumeurs (11e) ; chiffres ajoutés sans source ouverte (L
 Décisions : aucune relance, aucune recherche web, rien publié. Consignes réécrites (grand format finale le 12, Sarr le 13, recap le 14 ; règle « pas de chiffre sans page ouverte » ; juriste : ne pas refaire une correction déjà faite). Aucune nouvelle proposition (P6 en attente).
 
 ## 2026-12-12 · Radar des rumeurs en ligne dans le dépôt (P7)
-À décider par Frédéric : ajouter le champ rumeur à la tâche du rédacteur (avec P6) ; republier index.html sur l'artifact si la page publique doit l'afficher (la copie GitHub est à jour, l'artifact n'a pas été touché par moi).
+À décider par l'éditeur : ajouter le champ rumeur à la tâche du rédacteur (avec P6) ; republier index.html sur l'artifact si la page publique doit l'afficher (la copie GitHub est à jour, l'artifact n'a pas été touché par moi).
 Demande au JURISTE (consigne pour son prochain passage) : relire la phrase de transparence du radar (« Des rumeurs, pas des faits… textes rédigés par Claude, une IA ») et l'affichage du nom des insiders dans index.html (écran Radar, cartes, fiche) ; avis dans juridique/journal.md sous « Avis sur le radar ». Pas de photo, pas de logo, pas de cote.
 
 ## 2026-12-12 23h39
-À décider par Frédéric :
+À décider par l'éditeur :
 - URGENT : photos prises avant les 18 ans publiées par la photothèque (dont Darryn Peterson à 13 ans), sur l'artifact et GitHub Pages ; aucun agent ne peut les retirer. À faire : exclure ces fichiers dans scripts/phototheque.py, vider les entrées de photos/joueurs.json, republier (détail dans juridique/journal.md, 12 décembre 23h30).
 - Nouveau blocage juridique : sujet interdit sur ces photos (Peterson, Dybantsa, Wagner, Green).
 - Radar : avis du juriste favorable avec corrections à faire dans index.html (phrase de transparence, fiche « Officiel », nom du média, tri par date, carte sans joueur).
@@ -175,11 +175,11 @@ Site : version 1797114354-84b3, mis à jour à 22h36 ; 14 textes du jour dont 1 
 Décisions : aucune publication ni relance ; consignes réécrites (priorités : Sarr le 13, recap le 14, mercato le 15 ; contrôle des champs rumeur par le vérificateur).
 
 ## 2026-12-13 00h10
-À décider par Frédéric : corrections du radar demandées par le juriste (index.html). Rien d'autre.
-Photos de mineurs (accord de Frédéric en direct) : scripts/phototheque.py exclut les photos prises avant 18 ans ou d'âge invérifiable ; passage GitHub réussi (27 photos retirées) ; photos/joueurs.json republié sur l'artifact. Le sujet interdit reste en place jusqu'à la décision du juriste.
+À décider par l'éditeur : corrections du radar demandées par le juriste (index.html). Rien d'autre.
+Photos de mineurs (accord de l'éditeur en direct) : scripts/phototheque.py exclut les photos prises avant 18 ans ou d'âge invérifiable ; passage GitHub réussi (27 photos retirées) ; photos/joueurs.json republié sur l'artifact. Le sujet interdit reste en place jusqu'à la décision du juriste.
 
 ## 2026-12-13 23h45
-À décider par Frédéric : P8 (photos sans auteur connu), nouvelle, en attente. Rappel : corrections du radar demandées par le juriste (phrase de transparence et pied de fiche dans index.html), toujours pas appliquées.
+À décider par l'éditeur : P8 (photos sans auteur connu), nouvelle, en attente. Rappel : corrections du radar demandées par le juriste (phrase de transparence et pied de fiche dans index.html), toujours pas appliquées.
 Agents (tous en SUCCEEDED, aucune relance) :
 - Veille : 10h00 et 22h01 ; file à 41 pistes (15 actus, 26 de fond), aucune piste video ni Diffuseurs (voulu).
 - Rédacteur : 10h32 et 22h35 ; 16 textes du jour. Sa tâche a été modifiée le 13 à 10h29 (radar à chaque passage).
@@ -191,7 +191,7 @@ Problèmes : textes trop proches de leur source au passage du soir (3 correction
 Décisions : aucune publication, aucune relance, aucune recherche web. Consignes réécrites : recap le 14, mercato le 15, Castle le 16 ; rattrapage des fiches suspendu jusqu'au 17.
 
 ## 2026-12-14 23h38
-À décider par Frédéric : P9 (nouvelle : fiches courtes pour les infos à source unique ou payantes) ; P8 (photos sans auteur connu), toujours en attente. Aucun blocage nouveau, aucune tâche en échec. Les corrections du radar demandées le 12 n'ont pas été revérifiées ce soir.
+À décider par l'éditeur : P9 (nouvelle : fiches courtes pour les infos à source unique ou payantes) ; P8 (photos sans auteur connu), toujours en attente. Aucun blocage nouveau, aucune tâche en échec. Les corrections du radar demandées le 12 n'ont pas été revérifiées ce soir.
 Agents (tous en SUCCEEDED, aucune relance) :
 - Veille : 10h03 et 22h00 ; file à 47 pistes (21 actus, 14 analyses, 9 dossiers, 3 portraits), ni vidéo ni Diffuseurs (voulu).
 - Rédacteur : 10h39 et 22h33 ; 14 textes du jour.

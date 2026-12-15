@@ -16,7 +16,7 @@ Inspiration : L'Équipe (mobile d'abord), The Athletic.
 ## p2-la-nuit — La nuit en un coup d'œil (effort moyen)
 Accueil d'appli de sport : résultats et résumés vidéo en haut, une avec son chiffre clé, briefing numéroté, une étagère par rubrique, barre d'onglets en bas (Accueil, Vidéos, Le fil, Gardés, Chercher).
 Inspiration : FotMob, appli ESPN 2025, critique de Sofascore. À prévoir : un tableau « scores » dans data.json.
-Retour de Frédéric (5 déc., en réponse à la session) : « pas trop mal », compris comme visant cette maquette (6e image de la session), à confirmer.
+Retour de l'éditeur (5 déc., en réponse à la session) : « pas trop mal », compris comme visant cette maquette (6e image de la session), à confirmer.
 
 ## p3-edition-du-soir — L'édition du soir (effort gros)
 Nouvelle identité de magazine (Anton, Lora, Inter ; nuit, craie, orange, or). Les chiffres font l'affiche, sans photo. Grand format immersif avec sommaire, grille de chiffres clés et mention IA visible.

@@ -1,11 +1,11 @@
 # Consignes du chef de projet
 
-Fichier tenu par le CHEF DE PROJET de NBA Mercato, bras droit de Frédéric, qui a pouvoir de décision sur l'organisation et les priorités. Ces consignes sont OBLIGATOIRES : chaque agent lit sa section et « Pour tous » au début de son passage, les applique et dit à la fin lesquelles il a appliquées ou écartées.
+Fichier tenu par le CHEF DE PROJET de NBA Mercato, bras droit de l'éditeur, qui a pouvoir de décision sur l'organisation et les priorités. Ces consignes sont OBLIGATOIRES : chaque agent lit sa section et « Pour tous » au début de son passage, les applique et dit à la fin lesquelles il a appliquées ou écartées.
 Ces consignes ne remplacent jamais la charte (juridique/charte.md), juridique/blocage.json ni les règles absolues de chaque agent (exactitude, droit, Sports Reference) : en cas de conflit, ce sont elles qui priment.
 
 maj : 2026-12-14T23:38 · par : chef de projet (passage programmé de 23h37)
 
-## Organisation (décisions de Frédéric, 7 décembre 2026 · permanente)
+## Organisation (décisions de l'éditeur, 7 décembre 2026 · permanente)
 Pour ménager la jauge d'utilisation : deux cycles par jour. Veille 9h47 et 21h47 ; rédacteur 10h27 et 22h27 ; vérificateur 10h57 et 22h57 ; juriste 11h17 et 23h17 ; chef de projet 23h37 seulement ; designer le 1er du mois. Ces règles remplacent les horaires et quantités écrits dans vos tâches.
 - Veille : chaque passage couvre depuis le passage précédent (~12 h) ; celui de 9h47 couvre toute la nuit américaine. Vise 8 à 12 pistes d'actu et 1 à 2 pistes de fond, pas plus.
 - Rédacteur : UN grand format par JOUR, au passage de 10h27 (le lundi, le recap de la semaine). À 22h27, pas de grand format, sauf info énorme (grand format « actu »). 6 à 10 brèves par passage, pas plus : mieux vaut moins de textes, tous exacts. Rattrapage : 2 fiches au plus.
@@ -29,8 +29,10 @@ Pour ménager la jauge d'utilisation : deux cycles par jour. Veille 9h47 et 21h4
 - Info d'une seule source, exclusive ou payante : fiche courte {quoi, contexte, sources} de 150 mots au plus, partie exclusive en 3 phrases au plus sur tout le texte. Cette règle remplace la fiche de 300 à 450 mots.
 - Matchs : jamais l'attaque ni la ligne de statistiques d'un article (mêmes chiffres dans le même ordre) ; en anglais, ne traduis pas la phrase.
 - N'attribue à un média que ce que la page ouverte dit (Davis-Celtics corrigé le 14 au soir).
-- index.html : NE LE MODIFIE JAMAIS pour « retirer l'enveloppe ». Cette consigne (étape 14) a supprimé, le 15 décembre à 10h45, les styles de la recherche et du radar : le site s'est cassé. Le fichier est désormais propre (un seul « <!doctype », styles dans le <head>). Pour publier des données, ne touche que data.json, stats/, photos/, videos/. Avant tout commit, lance `python3 scripts/garde_accueil.py` : s'il échoue, n'envoie rien et préviens Frédéric. Dépôt GitHub et artifact doivent rester identiques.
-- Articles de plus de 12 jours : supprimés (décision de Frédéric, 15 décembre 2026 · permanente). Lance `python3 scripts/purge.py` avant de publier data.json (dépôt ET artifact) et ne réintroduis jamais un article supprimé.
+- index.html : NE LE MODIFIE JAMAIS pour « retirer l'enveloppe ». Cette consigne (étape 14) a supprimé, le 15 décembre à 10h45, les styles de la recherche et du radar : le site s'est cassé. Le fichier est désormais propre (un seul « <!doctype », styles dans le <head>). Pour publier des données, ne touche que data.json, stats/, photos/, videos/. Avant tout commit, lance `python3 scripts/garde_accueil.py` : s'il échoue, n'envoie rien et préviens l'éditeur. Dépôt GitHub et artifact doivent rester identiques.
+- Articles de plus de 12 jours : supprimés (décision de l'éditeur, 15 décembre 2026 · permanente). Lance `python3 scripts/purge.py` avant de publier data.json (dépôt ET artifact) et ne réintroduis jamais un article supprimé.
+
+- Anonymat (décision de l'éditeur, 15 décembre 2026 · permanente) : n'écris jamais son prénom, son nom, son e-mail ni aucune information personnelle dans le dépôt (code, notes, journaux, messages de commit). Écris « l'éditeur ».
 
 ## Vérificateur
 - Priorité : chaque date, règle et nom du dossier du 15.
@@ -40,4 +42,4 @@ Pour ménager la jauge d'utilisation : deux cycles par jour. Veille 9h47 et 21h4
 ## Juriste
 - Compare d'abord les fiches de rumeur issues d'un article payant, puis les fiches de match, avec leur source (12 reprises le 14).
 - Note dans ton journal le nombre de reprises corrigées à chaque passage (suivi de P9).
-- Photos : les deux « Unknown author » sont soumis à Frédéric (P8), ne les signale à nouveau que s'il en apparaît d'autres.
+- Photos : les deux « Unknown author » sont soumis à l'éditeur (P8), ne les signale à nouveau que s'il en apparaît d'autres.

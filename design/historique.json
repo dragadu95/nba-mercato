@@ -8,19 +8,19 @@
           "id": "p1-coup-de-propre",
           "titre": "Coup de propre",
           "statut": "non retenue",
-          "retour": "Frédéric a préféré la proposition 2 (5 déc.) ; idées réutilisables plus tard."
+          "retour": "l'éditeur a préféré la proposition 2 (5 déc.) ; idées réutilisables plus tard."
         },
         {
           "id": "p2-la-nuit",
           "titre": "La nuit en un coup d'œil",
           "statut": "retenue et appliquée",
-          "retour": "Frédéric, 5 déc. : « je préfère la proposition 2 ». Appliquée le 5 déc. avec en plus le bandeau des scores, l'onglet Stats (classement et leaders) et les photos créditées."
+          "retour": "l'éditeur, 5 déc. : « je préfère la proposition 2 ». Appliquée le 5 déc. avec en plus le bandeau des scores, l'onglet Stats (classement et leaders) et les photos créditées."
         },
         {
           "id": "p3-edition-du-soir",
           "titre": "L'édition du soir",
           "statut": "non retenue",
-          "retour": "Frédéric a préféré la proposition 2 (5 déc.) ; idées réutilisables plus tard."
+          "retour": "l'éditeur a préféré la proposition 2 (5 déc.) ; idées réutilisables plus tard."
         }
       ]
     },
@@ -37,19 +37,19 @@
           "id": "p2-mes-equipes",
           "titre": "Mes équipes",
           "statut": "idée reprise",
-          "retour": "Frédéric, 6 déc. : « avoir la possibilité de regarder son équipe aussi je trouve ça intéressant », sous forme d'une rubrique Équipe entre Le fil et Stats : reprise dans p4."
+          "retour": "l'éditeur, 6 déc. : « avoir la possibilité de regarder son équipe aussi je trouve ça intéressant », sous forme d'une rubrique Équipe entre Le fil et Stats : reprise dans p4."
         },
         {
           "id": "p3-nuit-30-secondes",
           "titre": "La nuit en 30 secondes",
           "statut": "retenue et appliquée",
-          "retour": "Frédéric, 6 déc. : « c'est génial la maquette 3 avec les stories, je valide complètement ! » À appliquer à sa demande, avec l'onglet Équipe (p4). Confirmé : « je valide la présentation des stories de la proposition 3 pour la page d'accueil ». Appliquée le 6 déc. à sa demande (commit « Accueil : stories… ; onglet Équipe »)."
+          "retour": "l'éditeur, 6 déc. : « c'est génial la maquette 3 avec les stories, je valide complètement ! » À appliquer à sa demande, avec l'onglet Équipe (p4). Confirmé : « je valide la présentation des stories de la proposition 3 pour la page d'accueil ». Appliquée le 6 déc. à sa demande (commit « Accueil : stories… ; onglet Équipe »)."
         },
         {
           "id": "p4-stories-equipe",
           "titre": "Les stories + un onglet Équipe",
           "statut": "retenue et appliquée",
-          "retour": "Frédéric, 6 déc. : « je valide […] la rubrique équipe de ta proposition 4 également ». À appliquer : stories de p3 sur l'accueil + onglet Équipe de p4. Appliquée le 6 déc. à sa demande (commit « Accueil : stories… ; onglet Équipe »)."
+          "retour": "l'éditeur, 6 déc. : « je valide […] la rubrique équipe de ta proposition 4 également ». À appliquer : stories de p3 sur l'accueil + onglet Équipe de p4. Appliquée le 6 déc. à sa demande (commit « Accueil : stories… ; onglet Équipe »)."
         }
       ]
     },
@@ -78,7 +78,7 @@
           "id": "p4-playground-edwards",
           "titre": "NBA Playground : test Anthony Edwards",
           "statut": "proposée",
-          "retour": "Frédéric, 11 déc. : veut que la rubrique ressemble visuellement à sa maquette d'intention ; reprise dans p5."
+          "retour": "l'éditeur, 11 déc. : veut que la rubrique ressemble visuellement à sa maquette d'intention ; reprise dans p5."
         },
         {
           "id": "p5-playground-v2",
@@ -96,13 +96,13 @@
           "id": "p7-playground-simple",
           "titre": "NBA Playground simple : un joueur, une vidéo, un bouton",
           "statut": "proposée",
-          "retour": "Frédéric : l'interface n'était pas assez pensée pour l'utilisateur ; v3 = parcours unique choisir / regarder / suivre, juridique rangé dans « À propos »."
+          "retour": "l'éditeur : l'interface n'était pas assez pensée pour l'utilisateur ; v3 = parcours unique choisir / regarder / suivre, juridique rangé dans « À propos »."
         },
         {
           "id": "p8-playground-actions",
           "titre": "NBA Playground par actions + joueurs proches",
           "statut": "proposée",
-          "retour": "Frédéric : pas optimal (parcours pas naturel, joueurs proches décevants) ; remplacée par p9 (fil de clips)."
+          "retour": "l'éditeur : pas optimal (parcours pas naturel, joueurs proches décevants) ; remplacée par p9 (fil de clips)."
         },
         {
           "id": "p9-playground-fil",
@@ -125,13 +125,13 @@
           "id": "p2-radar-circulaire",
           "titre": "Radar des rumeurs, variante B : radar circulaire (P7)",
           "statut": "non retenue",
-          "retour": "Frédéric : radar intéressant mais à rendre lisible ; repris dans la variante C."
+          "retour": "l'éditeur : radar intéressant mais à rendre lisible ; repris dans la variante C."
         },
         {
           "id": "p3-radar-lisible-et-liste",
           "titre": "Radar des rumeurs, variante C : radar lisible + liste (mélange A + B)",
-          "statut": "retenue, à construire par Frédéric",
-          "retour": "Frédéric, 12 déc. : « J'aime bien ce design là, je veux le mettre en place » puis « Je veux qu'on le mette en place ». La designer ne modifie pas le site : patch prêt (radar-integration.patch, testé, git apply --check OK) à appliquer par Frédéric ou l'agent qui tient index.html ; données (champ rumeur) à ajouter côté rédacteur."
+          "statut": "retenue, à construire par l'éditeur",
+          "retour": "l'éditeur, 12 déc. : « J'aime bien ce design là, je veux le mettre en place » puis « Je veux qu'on le mette en place ». La designer ne modifie pas le site : patch prêt (radar-integration.patch, testé, git apply --check OK) à appliquer par l'éditeur ou l'agent qui tient index.html ; données (champ rumeur) à ajouter côté rédacteur."
         }
       ]
     },
@@ -160,7 +160,7 @@
           "id": "ux-p4-recherche-sur-laccueil",
           "titre": "On garde l'existant : la recherche passe sur l'accueil, 6 onglets",
           "statut": "proposée",
-          "retour": "Demandée par Frédéric après P1–P3"
+          "retour": "Demandée par l'éditeur après P1–P3"
         }
       ]
     },
@@ -171,25 +171,25 @@
           "id": "ux-p5-briefing-dans-les-stories",
           "titre": "Le briefing vit dans les stories, retiré de l'accueil",
           "statut": "proposée",
-          "retour": "Idée de Frédéric"
+          "retour": "Idée de l'éditeur"
         },
         {
           "id": "ux-p6-recherche-sans-briefing",
           "titre": "Version finale : recherche en haut de l'accueil + briefing retiré (patch prêt)",
-          "statut": "appliquée sur le dépôt GitHub le 15 décembre, à la demande de Frédéric (version publiée sur Claude à republier)",
-          "retour": "Demandée par Frédéric : « enlève le briefing, ajoute la barre de recherche, c'est tout »"
+          "statut": "appliquée sur le dépôt GitHub le 15 décembre, à la demande de l'éditeur (version publiée sur Claude à republier)",
+          "retour": "Demandée par l'éditeur : « enlève le briefing, ajoute la barre de recherche, c'est tout »"
         },
         {
           "id": "ux-p7-radar-style-accueil",
           "titre": "Bandeau Radar vivant sur l'accueil + badge sur l'onglet",
-          "statut": "appliquée sur le dépôt GitHub le 15 décembre, à la demande de Frédéric (version publiée sur Claude à republier)",
-          "retour": "Demandée par Frédéric"
+          "statut": "appliquée sur le dépôt GitHub le 15 décembre, à la demande de l'éditeur (version publiée sur Claude à republier)",
+          "retour": "Demandée par l'éditeur"
         },
         {
           "id": "ux-p8-direct-et-resultats-fusionnes",
           "titre": "En direct et La nuit en résultats fusionnés en une rangée",
-          "statut": "appliquée sur le dépôt GitHub le 15 décembre, à la demande de Frédéric",
-          "retour": "Demandée par Frédéric"
+          "statut": "appliquée sur le dépôt GitHub le 15 décembre, à la demande de l'éditeur",
+          "retour": "Demandée par l'éditeur"
         }
       ]
     }

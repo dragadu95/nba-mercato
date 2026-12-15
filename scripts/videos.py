@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Vidéos NBA Mercato (proposition P3, validée par Frédéric le 7 décembre 2026).
+"""Vidéos NBA Mercato (proposition P3, validée par l'éditeur le 7 décembre 2026).
 
 Lit les flux RSS publics et officiels de YouTube des deux chaînes autorisées par la charte
 (« Prime Video Sport France » et « NBA Extra - beIN SPORTS France ») et écrit videos/recentes.json :

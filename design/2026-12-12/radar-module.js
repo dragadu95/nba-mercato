@@ -1,4 +1,4 @@
-/* Radar des rumeurs : module de données prêt à intégrer (proposition de la designer, à appliquer par Frédéric).
+/* Radar des rumeurs : module de données prêt à intégrer (proposition de la designer, à appliquer par l'éditeur).
    Entrée : la liste des brèves de data.json. Sortie : la liste DATA attendue par la maquette
    2026-12-12-p3-radar-lisible-et-liste.html (id, joueurs, origine, visees, insider, media, degre, texte, histo, a, maj, ang).
    Champ attendu sur chaque brève de rumeur :

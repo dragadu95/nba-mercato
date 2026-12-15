@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Supprime de data.json les articles de plus de 12 jours (règle de Frédéric, 15 décembre 2026).
+"""Supprime de data.json les articles de plus de 12 jours (règle de l'éditeur, 15 décembre 2026).
 
 Programme SANS IA. L'âge se compte sur le champ « date » de l'article, à l'heure de Paris.
 Un article sans date lisible est conservé.

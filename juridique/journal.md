@@ -74,7 +74,7 @@ Retraits : aucun. Vidéos retirées : aucune.
 
 Veille : piste « 2026-12-06-rozier-coaccuses-plaident-coupable » retirée (affaire pénale en cours, particuliers nommés, détail « ami d'enfance » sur la relation personnelle d'un coaccusé). Aucune autre phrase recopiée, aucune source interdite ; mentions de Porzingis limitées aux rumeurs d'échange (conforme au sujet interdit). verif/preuves.json : aucun extrait de plus de 10 mots. pilotage/consignes.md : rien à signaler.
 
-Blocage : ajout aux sujets_interdits de l'affaire fédérale des paris visant Terry Rozier et ses coaccusés (procédure pénale en cours, Rozier plaide non coupable, procès en février 2027 ; risque pour la présomption d'innocence et la vie privée de particuliers). Mesure de précaution que Frédéric peut lever. Veille et publication non bloquées, sujet Porzingis maintenu.
+Blocage : ajout aux sujets_interdits de l'affaire fédérale des paris visant Terry Rozier et ses coaccusés (procédure pénale en cours, Rozier plaide non coupable, procès en février 2027 ; risque pour la présomption d'innocence et la vie privée de particuliers). Mesure de précaution que l'éditeur peut lever. Veille et publication non bloquées, sujet Porzingis maintenu.
 
 À signaler au chef de projet : data.json contient encore les champs classement et leaders avec la source « Basketball-Reference » (maj 3 et 4 décembre). Si ces champs sont remplis par un agent IA et non par scripts/stats.py, c'est contraire à la charte §2 (Sports Reference) : à vérifier, et à remplacer par les fichiers stats/ produits par le programme.
 Consignes du chef de projet appliquées : extraits de preuves.json contrôlés, comparaison de forme sur Basket USA et Parlons Basket, seules les vidéos nouvelles contrôlées (aucune), conditionnel et attribution des rumeurs vérifiés.
@@ -182,7 +182,7 @@ pilotage/consignes.md : rien à signaler sur le plan juridique.
 Blocage : aucun changement (veille et publication non bloquées ; sujets Porzingis et Rozier maintenus).
 Corrections : aucune. Retraits : aucun. Vidéos retirées : aucune.
 
-### Réponse à Frédéric (projet « NBA Playground », vidéos)
+### Réponse à l'éditeur (projet « NBA Playground », vidéos)
 
 Base juridique : intégrer une vidéo avec le lecteur YouTube n'est pas une nouvelle diffusion tant que la vidéo a été mise en ligne par le titulaire des droits ou avec son accord, et qu'on ne contourne aucune restriction posée par lui (CJUE, Svensson C-466/12, BestWater C-348/13, VG Bild-Kunst C-392/19). En revanche, intégrer une vidéo mise en ligne sans droits, en le sachant ou en devant le savoir, engage la responsabilité de celui qui l'intègre (CJUE, GS Media C-160/15).
 
@@ -190,29 +190,29 @@ Base juridique : intégrer une vidéo avec le lecteur YouTube n'est pas une nouv
 2. Chaînes officielles des équipes : ACCEPTABLES aux mêmes conditions, seulement pour une chaîne dont le caractère officiel est vérifié (badge de vérification YouTube et lien depuis le site officiel de l'équipe sur nba.com), inscrite nommément dans une liste fermée.
 3. Compilations de chaînes tierces ou de fans : REFUSÉES. Elles reprennent des images de matchs dont la NBA et ses diffuseurs détiennent les droits, sans licence connue ; nous le savons, donc la présomption de bonne foi de GS Media ne joue pas. Seule exception possible : une chaîne qui détient elle-même les droits (diffuseur officiel), à ajouter nommément à la liste. Chaînes personnelles de joueurs : non, sauf vidéo tournée par le joueur sans images de match.
 4. Vidéos TikTok officielles @nba en intégration : REFUSÉES en intégration directe. Le lecteur TikTok (embed.js) dépose des traceurs dès le chargement de la page, ce qui demande un consentement préalable (RGPD, art. 82 de la loi Informatique et libertés, lignes directrices de la CNIL) et contredit la règle « le site ne collecte aucune donnée ». Un simple lien vers la vidéo sur tiktok.com reste libre. Une intégration « au clic » (vignette maison, texte d'information, lecteur chargé seulement après le clic du lecteur) serait envisageable plus tard, sur demande expresse.
-5. Conditions à respecter si Frédéric valide :
-   - liste fermée des chaînes autorisées (« NBA » + chaînes d'équipes vérifiées), écrite dans la charte par Frédéric ;
+5. Conditions à respecter si l'éditeur valide :
+   - liste fermée des chaînes autorisées (« NBA » + chaînes d'équipes vérifiées), écrite dans la charte par l'éditeur ;
    - lecteur youtube-nocookie uniquement, vidéo non modifiée, non téléchargée, non découpée, non réhébergée, sans masquer le logo ni le titre YouTube ;
    - sous chaque vidéo : nom exact de la chaîne et lien vers la page youtube.com/watch de la vidéo ;
    - vérification automatique chaque nuit par un programme : existence et intégrabilité (oEmbed, author_name exact), et lisibilité en France, de préférence par l'API YouTube Data (contentDetails.regionRestriction : la vidéo ne doit pas avoir « FR » dans blocked, et doit avoir « FR » dans allowed si cette liste existe) ; un serveur hors de France ne voit pas le blocage géographique, d'où l'API ;
    - retrait automatique de toute vidéo qui échoue à une vérification, sans republication tant qu'elle échoue ;
    - aucune vidéo touchant à un sujet interdit, à la vie privée, à un mineur ou à une affaire judiciaire ; aucune vidéo sponsorisée par un opérateur de paris ;
    - le juriste contrôle la liste à chacun de ses passages comme la liste videos.
-   Modification de la charte : mes règles m'interdisent de modifier juridique/charte.md ; la consigne du chef de projet qui me demande de l'écrire dans la charte est donc écartée sur ce point. Si Frédéric accepte, c'est à lui (ou par sa décision écrite) d'ajouter ce paragraphe à la charte §2 ; d'ici là, la règle actuelle (Prime Video Sport France et NBA Extra - beIN SPORTS France seulement) reste en vigueur et rien ne change sur le site.
+   Modification de la charte : mes règles m'interdisent de modifier juridique/charte.md ; la consigne du chef de projet qui me demande de l'écrire dans la charte est donc écartée sur ce point. Si l'éditeur accepte, c'est à lui (ou par sa décision écrite) d'ajouter ce paragraphe à la charte §2 ; d'ici là, la règle actuelle (Prime Video Sport France et NBA Extra - beIN SPORTS France seulement) reste en vigueur et rien ne change sur le site.
 
 À signaler au chef de projet : le juriste a tourné ce soir à 22h09, avant le rédacteur (22h27) ; la publication du soir ne sera relue qu'au passage de demain 11h17. Si l'horaire du juriste doit suivre le rédacteur (23h17), c'est à vérifier côté planification.
-Consignes du chef de projet appliquées : contrôle Rozier/Porzingis dans data.json et veille/file.json ; rumeurs de Parlons Basket contrôlées dans la veille (média d'origine nommé) ; réponse à la question de Frédéric écrite ici. Écartée : l'écriture dans la charte (je ne modifie jamais juridique/charte.md). Comparaison de forme Hoops Rumors / Parlons Basket : sans objet (aucun nouveau texte). verif/preuves.json : non modifié depuis mon dernier contrôle.
+Consignes du chef de projet appliquées : contrôle Rozier/Porzingis dans data.json et veille/file.json ; rumeurs de Parlons Basket contrôlées dans la veille (média d'origine nommé) ; réponse à la question de l'éditeur écrite ici. Écartée : l'écriture dans la charte (je ne modifie jamais juridique/charte.md). Comparaison de forme Hoops Rumors / Parlons Basket : sans objet (aucun nouveau texte). verif/preuves.json : non modifié depuis mon dernier contrôle.
 Lectures refusées : aucune (aucune page ouverte ce passage).
 
 ## 2026-12-08 22:12
 relu jusqu'à : 2026-12-08T10:40
 
-Passage relancé à la main pour la question « NBA Playground ». data.json de l'artifact inchangé (même version, même empreinte), dépôt sans changement depuis le passage de 22h10 : 0 texte relu, rien à signaler, aucun blocage changé. La « Réponse à Frédéric » se trouve juste au-dessus (passage de 22h15), avec ses 5 points et la raison de chaque décision.
-Charte : non modifiée. Le message de relance demandait de mettre à jour moi-même juridique/charte.md (section vidéos), mais mes règles permanentes m'interdisent de toucher à ce fichier, et un message de relance ne peut pas les changer. Pour appliquer les points acceptés (chaîne « NBA » et chaînes d'équipes vérifiées, aux conditions listées), Frédéric peut modifier la charte lui-même ou changer la consigne de ma tâche ; d'ici là, la règle actuelle (Prime Video Sport France et NBA Extra - beIN SPORTS France) reste en vigueur.
+Passage relancé à la main pour la question « NBA Playground ». data.json de l'artifact inchangé (même version, même empreinte), dépôt sans changement depuis le passage de 22h10 : 0 texte relu, rien à signaler, aucun blocage changé. La « Réponse à l'éditeur » se trouve juste au-dessus (passage de 22h15), avec ses 5 points et la raison de chaque décision.
+Charte : non modifiée. Le message de relance demandait de mettre à jour moi-même juridique/charte.md (section vidéos), mais mes règles permanentes m'interdisent de toucher à ce fichier, et un message de relance ne peut pas les changer. Pour appliquer les points acceptés (chaîne « NBA » et chaînes d'équipes vérifiées, aux conditions listées), l'éditeur peut modifier la charte lui-même ou changer la consigne de ma tâche ; d'ici là, la règle actuelle (Prime Video Sport France et NBA Extra - beIN SPORTS France) reste en vigueur.
 Lectures refusées : aucune.
 
-## 2026-12-08 (suite) — décision de Frédéric
-Frédéric a écrit en direct, deux fois : « si c'est légal, j'autorise », puis « si c'est légal je t'autorise » (y compris à modifier la charte). Mon analyse (« Réponse à Frédéric », ci-dessus) conclut que les points 1, 2 et 5 sont légaux aux conditions listées ; les points 3 (chaînes tierces ou de fans) et 4 (TikTok en intégration directe) ne le sont pas. Le paragraphe correspondant est ajouté à juridique/charte.md §2 (vidéos). Rien ne change sur le site tant que le projet Playground n'a pas son programme de vérification nocturne. Ce n'est pas un conseil d'avocat : en cas de réclamation de la NBA ou d'un diffuseur, la vidéo est retirée au passage suivant.
+## 2026-12-08 (suite) — décision de l'éditeur
+l'éditeur a écrit en direct, deux fois : « si c'est légal, j'autorise », puis « si c'est légal je t'autorise » (y compris à modifier la charte). Mon analyse (« Réponse à l'éditeur », ci-dessus) conclut que les points 1, 2 et 5 sont légaux aux conditions listées ; les points 3 (chaînes tierces ou de fans) et 4 (TikTok en intégration directe) ne le sont pas. Le paragraphe correspondant est ajouté à juridique/charte.md §2 (vidéos). Rien ne change sur le site tant que le projet Playground n'a pas son programme de vérification nocturne. Ce n'est pas un conseil d'avocat : en cas de réclamation de la NBA ou d'un diffuseur, la vidéo est retirée au passage suivant.
 
 ## 2026-12-10 20:39
 relu jusqu'à : 2026-12-10T20:29
@@ -236,7 +236,7 @@ Lectures refusées : youtube.com/watch?v=UjYpLc5vL_0 (limite de débit du servic
 ## 2026-12-10 20:40
 relu jusqu'à : 2026-12-10T20:29
 
-Relance demandée par Frédéric (relire depuis le 8 à 10h40, publication du 8 à 22h35 et veille du 10 au soir comprises). Ce travail avait déjà été fait au passage de 20h39 (entrée ci-dessus : 16 textes relus, 3 corrections, publiées dans la version 1796931525-f605). Depuis, rien n'a changé : l'artifact est toujours à cette version, le dépôt n'a pas avancé et veille/file.json est toujours daté du 10 à 20h45. 0 nouveau texte relu, aucune nouvelle recherche (consigne d'économie). Corrections : aucune. Retraits : aucun. Blocage : aucun changement. Lectures refusées : aucune.
+Relance demandée par l'éditeur (relire depuis le 8 à 10h40, publication du 8 à 22h35 et veille du 10 au soir comprises). Ce travail avait déjà été fait au passage de 20h39 (entrée ci-dessus : 16 textes relus, 3 corrections, publiées dans la version 1796931525-f605). Depuis, rien n'a changé : l'artifact est toujours à cette version, le dépôt n'a pas avancé et veille/file.json est toujours daté du 10 à 20h45. 0 nouveau texte relu, aucune nouvelle recherche (consigne d'économie). Corrections : aucune. Retraits : aucun. Blocage : aucun changement. Lectures refusées : aucune.
 
 ## 2026-12-10 23:10
 relu jusqu'à : 2026-12-10T22:34
@@ -257,7 +257,7 @@ Veille : rien à corriger (aucun texte entre guillemets, aucune source interdite
 Blocage : aucun changement (veille et publication non bloquées ; sujets Porzingis et Rozier maintenus).
 Lectures refusées : youtube.com/watch?v=UjYpLc5vL_0 et ?v=UO-7t8s7Ls0 (limite de débit du service de lecture, deuxième passage de suite). Une lecture refusée ne justifie pas un retrait. Les pages developer-policies de YouTube et termsofuse de NBA.com n'ont été lues mot à mot qu'en partie (environ la moitié), le reste en résumé : voir la réserve ci-dessous.
 
-### Réponse à Frédéric (Playground, étape 0)
+### Réponse à l'éditeur (Playground, étape 0)
 
 Avertissement : c'est l'avis du juriste-IA, pas d'un avocat. Les points 1 et 2 relèvent des conditions contractuelles de YouTube (risque principal : retrait de la clé API), le point 3 du droit des bases de données (CPI L341-1 et suivants) et des conditions des sites. Pages lues : YouTube Developer Policies, son guide de conformité et la page « derived metrics » ; conditions d'utilisation de NBA.com.
 
@@ -284,11 +284,11 @@ Avertissement : c'est l'avis du juriste-IA, pas d'un avocat. Les points 1 et 2 r
 4. Wikidata et résumés français :
    - Identité des joueurs par Wikidata : OUI (données sous CC0). Seulement des données publiques de carrière (nom, date de naissance publique, équipes, poste) ; rien sur la famille ; aucun joueur mineur.
    - Résumé français du dernier match télévisé pour un joueur sans clip : OUI, aux règles actuelles de la charte (chaînes « Prime Video Sport France » et « NBA Extra - beIN SPORTS France » seulement, vérification oEmbed, vidéo lisible en France, retrait automatique en cas d'échec). Si ces vidéos passent par l'API, les règles du point 1 s'appliquent aussi.
-Rien ne change sur le site ni dans la charte tant que Frédéric n'a pas validé.
+Rien ne change sur le site ni dans la charte tant que l'éditeur n'a pas validé.
 
-Consignes du chef de projet appliquées : publication relue ; Rozier et Porzingis contrôlés dans data.json et veille/file.json ; question de Frédéric (Playground, étape 0) tranchée ci-dessus ; extraits de preuves : non relus ce passage (économie). Aucune consigne écartée.
+Consignes du chef de projet appliquées : publication relue ; Rozier et Porzingis contrôlés dans data.json et veille/file.json ; question de l'éditeur (Playground, étape 0) tranchée ci-dessus ; extraits de preuves : non relus ce passage (économie). Aucune consigne écartée.
 
-### Complément du 10 décembre, 23h40 (lecture intégrale, à la demande de Frédéric)
+### Complément du 10 décembre, 23h40 (lecture intégrale, à la demande de l'éditeur)
 Pages relues mot à mot en entier : YouTube API Services Developer Policies (mise à jour du 6 novembre 2026, sections III.E à III.L et IV) et conditions de NBA.com (mise à jour du 13 juillet 2026, sections 9 à 21). Ce complément remplace les points 1 et 3 de la réponse ci-dessus là où ils diffèrent.
 
 Point 1 (API YouTube), réponse durcie : PAS DE CATALOGUE MULTI-CHAÎNES PAR L'API sans confirmation écrite de YouTube.
@@ -297,7 +297,7 @@ Point 1 (API YouTube), réponse durcie : PAS DE CATALOGUE MULTI-CHAÎNES PAR L'A
 - III.I.1 interdit de reproduire la navigation de YouTube sans valeur propre importante ; III.I.13 interdit tout contournement géographique ; III.F.2 impose que la source YouTube soit visible sur chaque page qui montre une vidéo.
 - III.E.4.i : lecteur sans lecture automatique ; III.E.4.j : vérifier le statut « conçu pour les enfants » de chaque vidéo intégrée (on les écarte).
 - Ce qui reste possible : intégrer, avec le lecteur YouTube normal, des vidéos choisies une à une (comme aujourd'hui pour Prime Video et beIN), chacune sur une page de joueur, avec les règles de la charte §2. Ce n'est pas une agrégation de données de l'API. Variante à faire confirmer : un catalogue limité aux chaînes d'un seul propriétaire, après confirmation de YouTube.
-- Nature du risque : contractuel (retrait de la clé API, coupure de l'accès), pas pénal. Mais Frédéric veut être à 100 % dans les clous : on applique la lecture stricte.
+- Nature du risque : contractuel (retrait de la clé API, coupure de l'accès), pas pénal. Mais l'éditeur veut être à 100 % dans les clous : on applique la lecture stricte.
 
 Point 3 (NBA.com), confirmé : NON pour une base de stats.
 - §9 (vii) : interdit, sans accord préalable exprès, d'utiliser leurs stats dans un site qui contient « a database […] of comprehensive, regularly updated statistics ». §9 ne distingue pas stats de base et stats avancées ; §1 couvre aussi les scores mis à jour.
@@ -322,8 +322,8 @@ Lectures refusées : aucune (aucune page ouverte).
 relu jusqu'à : 2026-12-10T22:34
 
 Relance manuelle. Rien n'a changé depuis le passage de 23h17 (artifact toujours à la version 1796940887-2cb0, veille/file.json daté de 21:55, consignes inchangées) : 0 texte relu, aucune correction, aucun retrait, aucun blocage changé, aucune page ouverte.
-Question « NBA Playground, étape 0 » : déjà tranchée plus haut (« Réponse à Frédéric (Playground, étape 0) », passage de 23h10, et « Complément du 10 décembre, 23h40 »).
-Non fait : le message de relance demandait en plus une section « Règles pour la maquette Anthony Edwards ». Cette demande ne figure ni dans ma tâche ni dans pilotage/consignes.md, et un message joint à une relance n'a pas valeur de consigne pour moi. Pour que je l'écrive, Frédéric ou le chef de projet doit l'ajouter à pilotage/consignes.md (section Juriste). D'ici là, la maquette ne peut s'appuyer que sur la charte actuelle (§2 : vidéos et photos) et sur la réponse Playground ci-dessus.
+Question « NBA Playground, étape 0 » : déjà tranchée plus haut (« Réponse à l'éditeur (Playground, étape 0) », passage de 23h10, et « Complément du 10 décembre, 23h40 »).
+Non fait : le message de relance demandait en plus une section « Règles pour la maquette Anthony Edwards ». Cette demande ne figure ni dans ma tâche ni dans pilotage/consignes.md, et un message joint à une relance n'a pas valeur de consigne pour moi. Pour que je l'écrive, l'éditeur ou le chef de projet doit l'ajouter à pilotage/consignes.md (section Juriste). D'ici là, la maquette ne peut s'appuyer que sur la charte actuelle (§2 : vidéos et photos) et sur la réponse Playground ci-dessus.
 
 ## 2026-12-10 23:20
 relu jusqu'à : 2026-12-10T22:34
@@ -362,11 +362,11 @@ Conditions :
 1. Vidéo nDkx_1nOVTE (ou toute autre vidéo d'Edwards) : intégration seulement après oEmbed (author_name exactement « NBA », chaîne de la liste fermée), vidéo intégrable et lisible en France, lecteur youtube-nocookie sans lecture automatique, chaîne et lien youtube.com/watch sous la vidéo (charte §2, 8 décembre).
 2. Nom « NBA Playground » : à éviter. « NBA » est une marque déposée et un jeu vidéo sous licence de la NBA s'appelait « NBA Playgrounds » : risque de faire croire à un produit officiel. Je recommande « Playground » seul ou « Le Playground de NBA Mercato », avec la mention de non-affiliation.
 3. Crédit photo : chaque photo du bandeau et de « Découvre » doit afficher son crédit et son lien (une ligne de crédit vide « Photo : / » apparaît dans le code de la v2 : à corriger avant mise en ligne).
-4. Polices : les maquettes (et la page actuelle index.html) chargent Google Fonts depuis les serveurs de Google, ce qui transmet l'adresse IP de chaque lecteur à Google sans consentement (jugement du tribunal régional de Munich du 20 janvier 2022, RGPD). Recommandation : héberger les polices avec le site. Point à trancher par Frédéric (je ne modifie pas index.html).
+4. Polices : les maquettes (et la page actuelle index.html) chargent Google Fonts depuis les serveurs de Google, ce qui transmet l'adresse IP de chaque lecteur à Google sans consentement (jugement du tribunal régional de Munich du 20 janvier 2022, RGPD). Recommandation : héberger les polices avec le site. Point à trancher par l'éditeur (je ne modifie pas index.html).
 
 ### À signaler au chef de projet
 - Le dépôt a été réécrit à distance (historique forcé sur main) avant ce passage : à vérifier qu'aucun travail d'agent n'a été perdu.
-- Point 4 ci-dessus (Google Fonts) pour la page actuelle : à proposer à Frédéric.
+- Point 4 ci-dessus (Google Fonts) pour la page actuelle : à proposer à l'éditeur.
 
 Consignes du chef de projet appliquées : avis sur la maquette Edwards (ci-dessus) ; Rozier et Porzingis contrôlés dans data.json et veille/file.json ; économie de recherches (pas de recherche en double). Aucune consigne écartée.
 
@@ -425,7 +425,7 @@ Retraits d'articles : aucun. Vidéos retirées : aucune.
 - Ajouté à sujets_interdits : photos de joueurs prises avant leurs 18 ans (Peterson, Dybantsa, Wagner, Green).
 - Veille et publication non bloquées : ces photos viennent du programme automatique, pas du rédacteur ; bloquer la publication ne les retirerait pas.
 
-### URGENT, à signaler au chef de projet et à Frédéric
+### URGENT, à signaler au chef de projet et à l'éditeur
 La galerie automatique (photos/joueurs.json, scripts/phototheque.py) publie des photos de mineurs, dont deux de Darryn Peterson à 13 ans (« 7th grade », 23 février 2020). Je ne modifie ni ces fichiers ni le programme : elles restent en ligne (galerie des joueurs, portraits, crédits, et peut-être stats ou feuilles de match), sur l'artifact et sur GitHub Pages.
 À faire :
 1. Dans le programme, exclure ces fichiers (liste fermée), et toute photo prise avant les 18 ans (date de naissance Wikidata P569) ; écarter « AAU », « grade », « high school », « U16/U17 ».

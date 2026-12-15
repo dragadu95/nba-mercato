@@ -25,7 +25,7 @@ Onglet Vidéos en rubrique : Résumés, Moments, Émissions, filtre par équipe 
 Inspiration : appli FanSided refaite (nov. 2026), nouveautés de l'appli NBA 2026-27.
 Maquette : 2026-12-10-p2-salle-projection.html
 
-## p3-playground-joueur — Playground : la page joueur (effort gros ; demande de Frédéric du 10 décembre)
+## p3-playground-joueur — Playground : la page joueur (effort gros ; demande de l'éditeur du 10 décembre)
 Page par joueur, aux couleurs de l'équipe : en-tête avec écusson maison et photo de la photothèque créditée (Edwards : aucune photo libre vérifiée, la page le dit) ; « Où il en est » tiré d'une fiche datée ; chiffre clé ; « Ses vidéos » (vignettes maison, lecteur youtube-nocookie au toucher, sans autoplay, mention « Sélection par joueur établie par NBA Mercato d'après les titres ») ; « Ses infos » ; « Sa saison » (bloc séparé du programme stats, marqué comme ne venant pas de YouTube, vide dans la maquette) ; « À la télé » (programme des diffuseurs). Entrée par une rangée « Playground » sur l'accueil. Ouvrir maquette#joueur=Anthony%20Edwards ou #joueur=Victor%20Wembanyama.
 Pour le juriste (avis demandé dans pilotage/consignes.md) : seules les chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France y figurent ; aucune vidéo @NBA ni d'équipe n'est intégrée (aucune n'a passé la vérification oEmbed + lisible en France) ; pour Edwards, un simple lien vers https://www.youtube.com/@NBA/search ; aucune donnée de l'API YouTube (ni vues, ni catalogue) ; aucun logo ; photos de photos/joueurs.json seulement, avec crédit et lien.
 Inspiration : Game Pulse de l'appli NBA (oct. 2026), hubs d'équipe de FanSided (nov. 2026).
@@ -40,8 +40,8 @@ Maquette : 2026-12-10-p3-playground-joueur.html
 
 Captures : 390×844, faites dans un environnement sans accès aux photos ni aux polices (cases photo vides ou initiales).
 
-## p4-playground-edwards — NBA Playground : test Anthony Edwards (passage spécial du soir, demande de Frédéric ; effort gros)
-Maquette autonome construite d'après la maquette d'intention de Frédéric et les règles du juriste (charte §2, « Réponse à Frédéric (Playground, étape 0) » et « Complément du 10 décembre »). Bandeau « NBA Playground — Regarde · Découvre · Comprends · Suis les talents NBA » ; parcours Choisir → Regarder → Découvrir → Comprendre → Suivre (puces sur téléphone, rail à gauche sur ordinateur) ; filtres joueur, franchise et saison ; catégories Dunks, Contres, Passes, Rebonds, Interceptions, Clutch, Crossover, Tirs, présentées comme étiquettes de NBA Mercato ; « Surprends-moi » ; scène vidéo à vignette maison aux couleurs des Wolves ; fiche courte et « Ajouter à My Players » ; « Découvre d'autres joueurs » ; Player Fingerprint ; suivi (My Players avec date de découverte, dernières infos, prochain match télé). Stockage dans le navigateur seulement (try/catch), rien n'est envoyé.
+## p4-playground-edwards — NBA Playground : test Anthony Edwards (passage spécial du soir, demande de l'éditeur ; effort gros)
+Maquette autonome construite d'après la maquette d'intention de l'éditeur et les règles du juriste (charte §2, « Réponse à l'éditeur (Playground, étape 0) » et « Complément du 10 décembre »). Bandeau « NBA Playground — Regarde · Découvre · Comprends · Suis les talents NBA » ; parcours Choisir → Regarder → Découvrir → Comprendre → Suivre (puces sur téléphone, rail à gauche sur ordinateur) ; filtres joueur, franchise et saison ; catégories Dunks, Contres, Passes, Rebonds, Interceptions, Clutch, Crossover, Tirs, présentées comme étiquettes de NBA Mercato ; « Surprends-moi » ; scène vidéo à vignette maison aux couleurs des Wolves ; fiche courte et « Ajouter à My Players » ; « Découvre d'autres joueurs » ; Player Fingerprint ; suivi (My Players avec date de découverte, dernières infos, prochain match télé). Stockage dans le navigateur seulement (try/catch), rien n'est envoyé.
 Maquette : 2026-12-10-p4-playground-edwards.html · captures : -edwards.png (téléphone), -edwards-2.png (téléphone, sombre), -edwards-ordi.png (ordinateur).
 
 ### Vérifié
@@ -62,8 +62,8 @@ Maquette : 2026-12-10-p4-playground-edwards.html · captures : -edwards.png (té
 - La vidéo proposée avant toute intégration : oEmbed (author_name exactement « NBA »), intégrable, lisible en France.
 - My Players et la date de découverte dans le navigateur.
 
-## p5-playground-v2 — NBA Playground v2 : le look de la maquette d'intention (11 décembre, demande de Frédéric en direct ; effort gros)
-Frédéric : « Je veux que visuellement cette rubrique playground ressemble à ça, avec bien sûr la faisabilité juridique possible. » Maquette : 2026-12-10-p5-playground-v2.html (captures -v2.png téléphone, -v2-ordi.png, -v2-clair.png).
+## p5-playground-v2 — NBA Playground v2 : le look de la maquette d'intention (11 décembre, demande de l'éditeur en direct ; effort gros)
+l'éditeur : « Je veux que visuellement cette rubrique playground ressemble à ça, avec bien sûr la faisabilité juridique possible. » Maquette : 2026-12-10-p5-playground-v2.html (captures -v2.png téléphone, -v2-ordi.png, -v2-clair.png).
 Reprend : menu latéral (Accueil, Mercato, Actualités, Playground, My Players, Surprends-moi), bandeau avec couronne et titre incliné, huit tuiles d'actions, filtres + « Surprends-moi », scène vidéo avec flèches, fiche joueur (badge DUNK, Ajouter à My Players, partage), panneau Player Fingerprint (identité, terrain des zones de tir, liens dépliables), « Découvre d'autres joueurs », parcours en 5 étapes.
 Adaptations juridiques : pas de logo NBA ni de logos d'équipes (mot « NBA Mercato », écussons maison) ; photos seulement de la photothèque Commons avec crédit et lien (bandeau : Jokic, Wembanyama ; « Découvre » : Harper, Cunningham, Tatum, Sengun ; Edwards sans photo libre : couleurs des Wolves) ; terrain sans couleurs ni légende, « Non disponible » ; « similaires » remplacés par des joueurs dont NBA Mercato parle (nombre d'infos) ; âge 25 ans (5 août 2001), poste et numéro non vérifiés donc absents, durée de vidéo non inventée ; vidéo toujours non intégrée (en attente de vérification oEmbed). À valider par le juriste : photos dans le bandeau, nom « NBA Playground », chiffres ESPN/Spotrac.
 
@@ -71,7 +71,7 @@ Adaptations juridiques : pas de logo NBA ni de logos d'équipes (mot « NBA Merc
 Même maquette que p5, avec un vrai test dans le navigateur du lecteur : au chargement, la page interroge l'oEmbed de YouTube pour nDkx_1nOVTE et n'accepte la vidéo que si author_name est dans la liste fermée (NBA, Prime Video Sport France, NBA Extra - beIN SPORTS France) ; titre YouTube affiché tel quel ; lecteur youtube-nocookie au clic, sans lecture automatique. Un champ permet de tester un autre lien YouTube (accepté ou refusé selon la chaîne, pour cette visite seulement). La lisibilité en France se juge au lecteur. À ouvrir depuis GitHub Pages (une page publiée sur claude.ai ne peut pas interroger YouTube). Aucune statistique YouTube lue ni affichée. À valider par le juriste.
 Fichier : design/2026-12-10/2026-12-10-p6-playground-test.html
 
-## p7 · NBA Playground simple (demande de Frédéric : « simple et propre »)
+## p7 · NBA Playground simple (demande de l'éditeur : « simple et propre »)
 
 Maquette : `2026-12-10-p7-playground-simple.html`. Un seul parcours : choisir un joueur (ou « Surprends-moi »), lire la vidéo (chargée au clic, sans lecture automatique), « Suivre ce joueur ». Deux onglets : Regarder / Mes joueurs (stockés dans le navigateur). Fiche courte (3 faits, dernière info NBA Mercato, volet contrat pour Edwards avec sources). Mentions et limites rangées dans « À propos de cette maquette ».
 
@@ -79,7 +79,7 @@ Maquette : `2026-12-10-p7-playground-simple.html`. Un seul parcours : choisir un
 **Non disponible** : vidéo d'Edwards (vérification oEmbed possible seulement depuis le site public), photo d'Edwards, zones de tir, rangs, catégories d'actions.
 **À valider par le juriste** : nom « NBA Playground », chiffres isolés d'Edwards (ESPN, Yahoo Sports, Spotrac), photos Commons, date de découverte en navigateur.
 
-## p8 · NBA Playground par actions + joueurs proches (retour de Frédéric)
+## p8 · NBA Playground par actions + joueurs proches (retour de l'éditeur)
 
 Maquette : `2026-12-10-p8-playground-actions.html`. Étape 1 : choisir une action (Dunks, Contres, Passes, Rebonds, Intercept., Clutch, Crossover, Tirs) ; étape 2 : joueurs ayant un clip dans cette action ; fiche avec « Joueurs proches » = autres joueurs de la même action. Classement par action établi par NBA Mercato d'après les titres (formule imposée par le juriste), sans statistique.
 
@@ -87,7 +87,7 @@ Maquette : `2026-12-10-p8-playground-actions.html`. Étape 1 : choisir une actio
 **Non disponible** : similarité chiffrée de profil (aucune base de stats autorisée) ; seulement 3 clips rangés aujourd'hui (Dunks Giannis, Contres Wembanyama, Tirs Tatum) ; Edwards dans Dunks seulement si la vérification oEmbed en direct passe.
 **À valider par le juriste** : liste fermée de clips choisis un à un (chaînes autorisées, vérification nocturne), nom « NBA Playground ».
 
-## p9 · NBA Playground en fil de clips (retour de Frédéric sur p8)
+## p9 · NBA Playground en fil de clips (retour de l'éditeur sur p8)
 
 Maquette : `2026-12-10-p9-playground-fil.html`. Un clip par écran (défilement par accroche), pastilles d'action en haut, joueur + cœur sous le clip, fiche en panneau, « Dans le même style » = sélection éditoriale NBA Mercato rédigée par IA (avis, pas calcul), « Surprends-moi », Mes joueurs en navigateur.
 

@@ -1,6 +1,6 @@
 # Mission spéciale du 12 décembre 2026 : Radar des rumeurs (P7)
 
-Écran à construire par Frédéric. Je propose, je n'applique rien : ni index.html ni data.json n'ont été touchés. Données de la maquette : 9 vraies rumeurs de data.json, classées par moi dans les 4 degrés d'après leur texte, sans changer un fait (`2026-12-12-rumeurs-donnees-maquette.json`). Aucun logo ni photo, pas de cote ni de pari. Textes : « Rumeur attribuée, jamais confirmée avant l'annonce officielle ; texte rédigé par Claude, une IA ».
+Écran à construire par l'éditeur. Je propose, je n'applique rien : ni index.html ni data.json n'ont été touchés. Données de la maquette : 9 vraies rumeurs de data.json, classées par moi dans les 4 degrés d'après leur texte, sans changer un fait (`2026-12-12-rumeurs-donnees-maquette.json`). Aucun logo ni photo, pas de cote ni de pari. Textes : « Rumeur attribuée, jamais confirmée avant l'annonce officielle ; texte rédigé par Claude, une IA ».
 
 ## Variante A : liste de cartes (effort petit)
 `2026-12-12-p1-radar-liste-de-cartes.html`. Compte à rebours (11 février 2027, et 15 décembre), phrase de transparence, légende des 4 degrés, filtres degré et équipe (écussons maison), une carte par rumeur (joueurs, origine → équipes visées, insider et média, « il y a X h », jauge à 4 barres + libellé + n/4, évolution « 8 déc · pourrait → 12 déc · attendu »), fiche de la brève au tap.
@@ -20,7 +20,7 @@
 
 
 
-## Variante C : le mélange A + B (retour de Frédéric : radar intéressant mais à rendre lisible)
+## Variante C : le mélange A + B (retour de l'éditeur : radar intéressant mais à rendre lisible)
 `2026-12-12-p3-radar-lisible-et-liste.html`. Haut de page : compte à rebours et transparence ; « Ce qui a bougé » (rumeurs dont le degré a changé) ; 4 gros boutons de degré (légende + compteur + filtre) ; filtres par équipe ; radar à bandes colorées (gris froid → vert vif) avec écussons maison, noms des joueurs placés sans chevauchement et flèches du chemin parcouru ; carte du rond touché ; liste complète groupée par degré ou par date ; fiche de la brève au tap.
 - **Champs** : identiques à A et B (`rumeur.degre`, `insider` + média, `equipes` avec l'origine d'abord, `joueurs`, `dossier` pour l'évolution).
 - **Effort** : moyen à gros ; plafond conseillé d'environ 12 rumeurs sur le radar. Réalisable en deux temps : liste + « Ce qui a bougé » d'abord, radar ensuite, sans changer les données.

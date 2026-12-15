@@ -1,6 +1,6 @@
 # Passage du 14 décembre 2026 : re-challenge du parcours (accueil et barre du bas)
 
-Demande de Frédéric : optimiser le parcours utilisateur, surtout l'accueil et les rubriques du bas ; objectif : un mélange de « trouver l'info plus vite », « revenir chaque jour » et « comprendre la fiabilité ». Rien n'a été appliqué au site.
+Demande de l'éditeur : optimiser le parcours utilisateur, surtout l'accueil et les rubriques du bas ; objectif : un mélange de « trouver l'info plus vite », « revenir chaque jour » et « comprendre la fiabilité ». Rien n'a été appliqué au site.
 
 ## Audit (site actuel, 390 px, vrai contenu)
 - 7 onglets (le Radar a été ajouté) : ~55 px chacun, libellés 11 px.
@@ -25,5 +25,5 @@ Carte « Ta NBA en un tap » (6 équipes populaires, « Les 30 équipes », « P
 
 **Recommandation : P1 + P2 ensemble d'abord (gain immédiat, aucune donnée nouvelle), puis P3 pour donner une raison de revenir chaque jour.**
 
-## P4 · Variante légère demandée par Frédéric : la recherche sur l'accueil (effort petit) : `2026-12-14-p4-recherche-sur-laccueil.html`
+## P4 · Variante légère demandée par l'éditeur : la recherche sur l'accueil (effort petit) : `2026-12-14-p4-recherche-sur-laccueil.html`
 Le site actuel est conservé tel quel. L'onglet Chercher est retiré (7 → 6 onglets) et son champ devient une barre en haut de l'accueil, collée au défilement ; en tapant, les résultats remplacent l'accueil, la croix rétablit l'accueil ; le menu équipe n'apparaît qu'en cherchant. La fonction `search()` existante est réutilisée. Vérifié : 390 px clair et sombre, aucun débordement, aucune erreur, cibles ≥ 44 px (onglet Stats non affiché : règle Sports Reference).
