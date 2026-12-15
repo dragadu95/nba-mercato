@@ -734,6 +734,13 @@ a{color:inherit}
 .rc .ac{font-weight:800;font-size:15px;line-height:1.25;margin:0}.rc .ft{display:flex;align-items:center;justify-content:space-between;gap:8px}.rc .tg{display:flex;gap:5px;min-width:0;overflow:hidden;margin:0}.rc .tg span{white-space:nowrap}.rc .bt{flex:none}.rc .tg span{font-size:11px;font-weight:700;border:1px solid var(--line);border-radius:99px;padding:2px 8px}.rc .tg span.th{background:var(--o);border-color:var(--o);color:#111}.rc .tg span.tc{border-style:dashed;color:var(--mut)}
 .rc .bt{justify-self:start;min-height:36px;border-radius:99px;border:1px solid var(--line);background:transparent;color:inherit;font-weight:700;font-size:12px;padding:0 12px}
 .rc .rv{font:800 26px/1 var(--cond);color:var(--otxt);display:flex;align-items:center;gap:10px}.rc .rv button{font-size:12px}
+/* bloc unique « La nuit » : cartes classées + scores masqués par défaut */
+.rc .rv{display:none}.rc.on .rv,body:not(.nospoil) .rc .rv{display:flex}
+.rc.on .sbtn,body:not(.nospoil) .rc .sbtn{display:none}
+.rc.cls{width:auto;min-width:130px;place-content:center;text-align:center;background:transparent;border-style:dashed}
+.rc.cls button{font:800 20px/1.05 var(--cond);text-transform:uppercase;color:var(--otxt);background:none;border:0;min-height:44px}
+body:not(.norev) #nrow .game:not(.live){display:none}
+body:not(.norev) #nrow:not(:has(.game.live,.game.soon)){display:none}
 </style>
 </head>
 <body>
@@ -746,12 +753,12 @@ a{color:inherit}
   <div id="hRest">
   <section class="stw" aria-label="La nuit en stories"><div class="wrap" id="stw"></div></section>
   <section class="night" aria-labelledby="nH"><div class="wrap">
-    <div class="sec-h"><h2 id="nH">La nuit <span>en résultats</span></h2><span class="dlive" id="direct" hidden><i aria-hidden="true"></i>En direct</span><button class="all" data-go="stats" type="button">Classement →</button></div>
+    <div class="sec-h"><h2 id="nH">La nuit</h2><span class="dlive" id="direct" hidden><i aria-hidden="true"></i>En direct</span><button type="button" class="nsp" id="nsp" aria-pressed="true">Voir les scores</button></div>
     <div class="hs" id="nrow"><div class="dg" id="dG"></div><div class="dg" id="games"></div></div>
     <p class="clleg" id="dM" style="padding:0 16px" hidden></p>
+    <div class="hs" id="rvRow" hidden></div>
     <div class="player" id="player" hidden></div>
   </div></section>
-  <section class="rev" id="rev" aria-labelledby="rvH" hidden><div class="wrap"><div class="sec-h"><h2 id="rvH">À revoir <span>ce matin</span></h2><button type="button" class="nsp" id="nsp" aria-pressed="false">Sans spoiler</button></div><p class="rvs">Classés par intérêt, sans le score.</p></div><div class="wrap" style="padding-right:0"><div class="hs" id="rvRow"></div></div></section>
   <div class="wrap"><button class="rr-ban rr2" id="rrBan" type="button" data-go="radar" hidden aria-label="Radar des rumeurs : ouvrir">
     <span class="rr2-top"><svg class="rr2-rad" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-opacity=".35"/><circle cx="20" cy="20" r="12" fill="none" stroke="currentColor" stroke-opacity=".35"/><circle cx="20" cy="20" r="6" fill="none" stroke="currentColor" stroke-opacity=".35"/><g class="rr2-sw"><path d="M20 20 L20 2 A18 18 0 0 1 36.6 13z" fill="var(--g4)" fill-opacity=".38"/><path d="M20 20 L20 2" stroke="var(--g4)" stroke-width="1.6" stroke-linecap="round"/></g><circle cx="29" cy="11" r="2.2" fill="var(--g4)"/><circle cx="12" cy="26" r="2" fill="var(--g3)"/><circle cx="26" cy="29" r="1.8" fill="var(--g2)"/></svg><span class="rr2-t"><b>Radar des rumeurs</b><small id="rrBanT"></small></span><span class="rr2-j"><b id="rrJ"></b><small>jours</small></span></span>
     <span class="rr2-dg" id="rrDg" role="list" aria-label="Rumeurs par degré de fiabilité"></span></button></div>
@@ -908,30 +915,29 @@ function videoFor(m){return vids.findIndex(v=>{const s=String(v.match||"");retur
 let INT=null;
 const NIV={5:"À ne pas rater",4:"Très bon match",3:"Bon match",2:"Correct",1:"Peut attendre"};
 async function revoir(){
-  try{if(!INT){const r=await fetch("stats/interet.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)return;INT=await r.json()}}catch(e){return}
-  const N=(INT&&INT.nuits)||{},d=(J.scores&&J.scores.date)&&N[J.scores.date]?J.scores.date:Object.keys(N).sort().pop(),L=(N[d]||[]);
-  const R=$("rvRow");if(!L.length){$("rev").hidden=true;return}
+  const R=$("rvRow");
+  try{if(!INT){const r=await fetch("stats/interet.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw 0;INT=await r.json()}}catch(e){R.hidden=true;document.body.classList.add("norev");return}
+  /* notes de la nuit affichée seulement ; sinon on garde les pastilles de résultats d'avant */
+  const L=((INT&&INT.nuits)||{})[J.scores&&J.scores.date]||[];
+  if(!L.length){R.hidden=true;document.body.classList.add("norev");return}
   R.innerHTML=L.map(x=>{const n=x.niveau,f="🔥".repeat(n),g="🔥".repeat(5-n),fk=feuilleKey(x.k.split("|")[0],{dom:x.dom,ext:x.ext});
-    return `<article class="rc${n>=4?" top":""}" data-rk="${esc(x.k)}"><p class="rh"><span>${esc(NIV[n])}</span><span class="fl" role="img" aria-label="${n} sur 5"><b>${f}</b><i>${g}</i></span></p><p class="vs">${ecu(x.ext,26)}${esc(shortT(x.ext))}<em>contre</em>${ecu(x.dom,26)}${esc(shortT(x.dom))}</p>${x.accroche?`<p class="ac">${esc(x.accroche)}</p>`:""}<div class="ft"><p class="tg">${x.tags.map(t=>`<span class="t${esc(t[1])}">${esc(t[0])}</span>`).join("")}</p><button class="bt" type="button" data-rv="${esc(x.k)}">Score</button></div></article>`}).join("");
-  $("rev").hidden=false;
+    return `<article class="rc${n>=4?" top":""}" data-rk="${esc(x.k)}"><p class="rh"><span>${esc(NIV[n])}</span><span class="fl" role="img" aria-label="${n} sur 5"><b>${f}</b><i>${g}</i></span></p><p class="vs">${ecu(x.ext,26)}${esc(shortT(x.ext))}<em>contre</em>${ecu(x.dom,26)}${esc(shortT(x.dom))}</p>${x.accroche?`<p class="ac">${esc(x.accroche)}</p>`:""}<div class="ft"><p class="tg">${x.tags.map(t=>`<span class="t${esc(t[1])}">${esc(t[0])}</span>`).join("")}</p><button class="bt sbtn" type="button" data-rv="${esc(x.k)}">Voir le score</button></div><p class="rv">${esc(x.sExt)} – ${esc(x.sDom)}${fk?`<button class="bt" type="button" data-fm="${esc(fk)}">Feuille →</button>`:""}</p></article>`}).join("")+`<article class="rc cls"><button type="button" data-go="stats">Classement<br>&amp; leaders →</button></article>`;
+  R.hidden=false;document.body.classList.remove("norev");
 }
-document.addEventListener("click",e=>{const b=e.target.closest("[data-rv]");if(!b)return;
-  const x=((INT&&INT.nuits)||{})[b.dataset.rv.split("|")[0]].find(y=>y.k==b.dataset.rv);if(!x)return;
-  const fk=feuilleKey(x.k.split("|")[0],{dom:x.dom,ext:x.ext});
-  b.closest(".ft").outerHTML=`<p class="rv">${esc(x.sExt)} – ${esc(x.sDom)}${fk?`<button class="bt" type="button" data-fm="${esc(fk)}">Feuille →</button>`:""}</p>`});
-(function(){const b=$("nsp");let on=false;try{on=localStorage.getItem("nba:nospoil")=="1"}catch(e){}
-  const ap=()=>{document.body.classList.toggle("nospoil",on);b.setAttribute("aria-pressed",on)};ap();
+document.addEventListener("click",e=>{const b=e.target.closest("[data-rv]");if(b)b.closest(".rc").classList.add("on")});
+(function(){const b=$("nsp");let on=true;try{on=localStorage.getItem("nba:nospoil")!="0"}catch(e){}
+  const ap=()=>{document.body.classList.toggle("nospoil",on);b.textContent=on?"Voir les scores":"Masquer les scores";b.setAttribute("aria-pressed",!on)};ap();
   b.addEventListener("click",()=>{on=!on;ap();try{localStorage.setItem("nba:nospoil",on?"1":"0")}catch(e){}})})();
 function renderGames(){
   const s=J.scores||{};games=Array.isArray(s.matchs)?s.matchs.filter(x=>x&&x.dom&&x.ext):[];
   const num=v=>v!==""&&v!=null&&Number.isFinite(+v)?+v:null;
-  $("nH").innerHTML=games.length?`La nuit <span>en résultats</span>`:`Les <span>résultats</span>`;
+  $("nH").innerHTML=games.length?`La nuit`:`Les <span>résultats</span>`;
   let h=games.map(m=>{const a=num(m.sExt),b=num(m.sDom),fin=a!=null&&b!=null,vi=videoFor(m);
     const fk=feuilleKey(s.date,m);return `<article class="game${fk?" cl":""}" data-k="${esc(s.date+"|"+m.dom)}"${fk?` data-fm="${esc(fk)}" role="button" tabindex="0" aria-label="Box score : ${esc(shortT(m.ext))} – ${esc(shortT(m.dom))}"`:""}>${vi>=0?`<span class="vb" aria-hidden="true">▶</span>`:""}<p class="st"><span>${esc(m.note||"Saison régulière")}</span><span>${fin?"Terminé":""}</span></p>${trow(m.ext,a,fin&&a>b,fin)}${trow(m.dom,b,fin&&b>a,fin)}${m.top?`<p class="tp">${(()=>{const n=byLast(String(m.top).split(/[\s,]/)[0]);return n&&portraitOf(n)?avatar(n,"",28):""})()}<span>${esc(m.top)}</span></p>`:""}${vi>=0?`<button class="pl" type="button" data-v="${vi}"><i>▶</i>Voir le résumé</button><p class="fr">${esc(vids[vi].chaine||"")}</p>`:""}${feuilleKey(s.date,m)?`<button class="fm" type="button" data-fm="${esc(feuilleKey(s.date,m))}">Feuille de match →</button>`:""}</article>`}).join("");
   const so=J.soir||{},S=Array.isArray(so.matchs)?so.matchs.filter(x=>x&&x.dom&&x.ext):[];
   const pending=(!so.date||(s.date&&so.date<s.date))?[]:S.filter(x=>!games.some(g=>g.dom==x.dom&&g.ext==x.ext&&s.date&&so.date&&s.date>=so.date));
   h+=pending.map(m=>`<article class="game soon" data-k="${esc(so.date+"|"+m.dom)}"><p class="st"><span>${esc(m.note||"Saison régulière")}</span><span>À venir</span></p><p class="hr">${esc(m.heure?"Cette nuit · "+m.heure:"Cette nuit")}</p>${trow(m.ext,null,false,false)}${trow(m.dom,null,false,false)}<p class="fr">${esc(m.diffuseur?m.diffuseur+" · ":"")}heure de Paris · ${esc(shortT(m.dom))} à domicile</p></article>`).join("");
-  $("nH").innerHTML=games.length?`La nuit <span>en résultats</span>`:pending.length?`Cette nuit <span>en NBA</span>`:`Les <span>résultats</span>`;
+  $("nH").innerHTML=games.length?`La nuit`:pending.length?`Cette nuit <span>en NBA</span>`:`Les <span>résultats</span>`;
   if(J.classement)h+=`<article class="game stats"><p class="st" style="justify-content:center">${esc(s.date?nightLabel(s.date):"")}</p><p class="b">Classement<br>&amp; leaders</p><button type="button" data-go="stats">Voir les stats</button></article>`;
   $("games").innerHTML=h||`<p class="nogame">Pas de match cette nuit.</p>`;
   dedoublonner();
