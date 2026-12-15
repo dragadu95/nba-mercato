@@ -1,157 +1,129 @@
 {
- "maj": "2026-12-15T10:05",
+ "maj": "2026-12-15T22:05",
  "pistes": [
   {
-   "id": "2026-12-13-dossier-15-decembre-echangeables",
-   "type": "dossier",
-   "titre": "15 décembre : les nouveaux joueurs échangeables, mode d'emploi",
-   "resume": "Mardi, la plupart des agents libres signés cet été pourront être échangés ; cela ne veut pas dire qu'ils sont sur le marché.",
-   "angle": "Le dossier de mardi : qui devient échangeable, qui reste bloqué et jusqu'à quand, et les noms réellement à suivre.",
-   "importance": 5,
+   "id": "2026-12-15-lillard-avis-medical-ligue",
+   "type": "actu",
+   "titre": "Damian Lillard attend un feu vert médical avant de rejouer",
+   "resume": "Selon ESPN, une commission médicale de la ligue doit se prononcer avant le retour du meneur de Portland, gêné au mollet droit.",
+   "importance": 4,
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "Portland Trail Blazers"
+   ],
+   "joueurs": [
+    "Damian Lillard"
+   ],
+   "faits": [
+    "Une commission d'aptitude de la NBA examine son cas et une décision serait attendue prochainement (Shams Charania, ESPN, sources anonymes)",
+    "Ni l'équipe, ni la ligue, ni le joueur n'ont fait de déclaration dans l'article lu : ne rien avancer sur la nature exacte du problème (ESPN)",
+    "Lillard n'a plus joué depuis le 25 novembre : 29 points et 7 passes dans une victoire 116-111 contre San Antonio (ESPN)",
+    "Cette saison : 20,9 points et 4,2 passes en 18 matchs ; Portland est à 14 victoires et 7 défaites sur la période citée (ESPN)",
+    "Mardi soir contre Denver, la liste de disponibilité le donne incertain pour son mollet droit (site officiel des Nuggets)"
+   ],
+   "sources": [
+    {
+     "nom": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50791460/sources-nba-reviewing-damian-lillard-possible-new-blood-clot",
+     "langue": "en"
+    },
+    {
+     "nom": "Nuggets (site officiel)",
+     "url": "https://nba.com/nuggets/news/nuggets-play-trail-blazers-on-tuesday",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-15",
+   "vuLe": "2026-12-15T22:05"
+  },
+  {
+   "id": "2026-12-15-sixers-piste-anthony-davis-stein",
+   "type": "actu",
+   "titre": "Anthony Davis : Philadelphie à surveiller, selon Marc Stein",
+   "resume": "Les Sixers s'ajouteraient aux équipes à suivre pour l'intérieur de Washington, au prix d'un montage salarial lourd.",
+   "importance": 4,
    "categories": [
     "mercato"
    ],
    "equipes": [
-    "LA Clippers",
-    "New Orleans Pelicans",
     "Philadelphia 76ers",
-    "San Antonio Spurs",
-    "Golden State Warriors",
-    "Denver Nuggets"
+    "Washington Wizards"
    ],
    "joueurs": [
-    "LeBron James",
-    "James Harden",
-    "Rui Hachimura",
-    "Bennedict Mathurin",
-    "Anfernee Simons",
-    "DeMar DeRozan",
-    "Tobias Harris",
-    "Draymond Green"
+    "Anthony Davis",
+    "Joel Embiid"
    ],
    "faits": [
-    "Un agent libre signé devient échangeable 3 mois après sa signature ou le 15 décembre, la date la plus tardive des deux ; date limite le 11 février 2027 (Hoops Rumors, ClutchPoints)",
-    "88 joueurs deviennent échangeables le 15 décembre ; plus gros salaires 2026-27 du lot : Trae Young 49,5 M$, James Harden 30,6 M$, Walker Kessler 30,1 M$, Draymond Green 27,7 M$ (Sam Quinn, CBS Sports, 14 décembre)",
-    "Parmi les éligibles du 15 : LeBron James, Klay Thompson, Rui Hachimura, DeMar DeRozan, Bennedict Mathurin, Anfernee Simons ; éligible ne signifie pas disponible (ClutchPoints via Yahoo Sports)",
-    "13 joueurs re-signés avec une forte hausse attendent le 15 janvier, dont Austin Reaves (41,2 M$) et Jalen Duren (40,2 M$) ; dates à part : Queta 6 janvier, Donovan Mitchell 8 janvier, Dillon Brooks 8 février (CBS Sports)",
-    "Six joueurs intransférables cette saison : Stephen Curry, Jaden McDaniels, Payton Pritchard, Saddiq Bey, Oso Ighodaro, Pelle Larsson ; Damian Lillard est le seul actif avec une clause de non-échange explicite (CBS Sports)",
-    "Candidats suggérés par un chroniqueur, sans insider nommé : Tyler Herro (33 M$ expirant), Michael Porter Jr., Cameron Johnson, Derrick White, Naz Reid (Grant Hughes, Bleacher Report)",
-    "Mathurin devrait devenir un candidat au départ dès qu'il sera éligible, selon Jake Fischer (The Stein Line, via BasketNews, 9 décembre)",
-    "Anthony Davis a une option joueur d'environ 63 M$ pour 2027-28, à trancher cet été (Bleacher Report)",
-    "Kevin Porter Jr. (Magic), Cam Thomas (Jazz), Gabe Vincent (Kings) et Drew Peterson (Bulls), signés après le 11 novembre, ne peuvent pas être échangés avant la date limite du 11 février (Hoops Rumors)",
-    "Brook Lopez (Clippers, contrat expirant de 9 M$) intéresserait Toronto et figure parmi les noms attendus du marché (Jake Fischer, The Stein Line, via Hoops Rumors)",
-    "Jalen Green et Dejounte Murray, arrivés par échange, ne peuvent pas être regroupés dans un autre échange avant le 3 février ; Michael Porter Jr. et Terance Mann avant le 10 février (Hoops Rumors)"
+    "Philadelphie ferait partie des équipes à surveiller pour Davis (Marc Stein, The Stein Line, via Hoops Rumors)",
+    "Égaler son salaire imposerait d'inclure Embiid, Jaylen Brown ou Maxey (Hoops Rumors)",
+    "Davis a une option joueur de 62,8 M$ pour la saison prochaine (Hoops Rumors)"
    ],
    "sources": [
     {
      "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/11/special-trade-eligibility-dates-for-2026-27.html",
+     "url": "https://www.hoopsrumors.com/2026/12/sixers-among-teams-to-watch-for-anthony-davis.html",
      "langue": "en"
     },
     {
-     "nom": "ClutchPoints / Yahoo Sports",
-     "url": "https://sports.yahoo.com/nba/articles/nba-players-most-likely-traded-193550894.html",
-     "langue": "en"
-    },
-    {
-     "nom": "Bleacher Report",
-     "url": "https://bleacherreport.com/articles/25539645-1-player-every-nba-team-most-likely-be-traded",
-     "langue": "en"
-    },
-    {
-     "nom": "CBS Sports",
-     "url": "https://www.cbssports.com/nba/news/nba-trade-candidates-rumors-deadline-december-15-2026/",
-     "langue": "en"
-    },
-    {
-     "nom": "BasketNews",
-     "url": "https://basketnews.com/news-260972-miami-heat-trade-rumors-former-no-6-nba-draft-pick.html",
-     "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors (Fischer)",
-     "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-green-mathurin-turner-lopez-love-warriors.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-15",
-   "vuLe": "2026-12-15T10:05"
-  },
-  {
-   "id": "2026-12-15-celtics-wizards-134-103-scheierman",
-   "type": "actu",
-   "titre": "Boston écrase Washington 134-103, Sarr et Davis battus",
-   "resume": "Les Celtics l'emportent de 31 points face aux Wizards ; Baylor Scheierman signe 25 points et 14 rebonds, Anthony Davis répond avec 25 points et 13 rebonds.",
-   "importance": 3,
-   "categories": [
-    "matchs",
-    "francais"
-   ],
-   "equipes": [
-    "Boston Celtics",
-    "Washington Wizards"
-   ],
-   "joueurs": [
-    "Baylor Scheierman",
-    "Derrick White",
-    "Anthony Davis",
-    "Alexandre Sarr",
-    "AJ Dybantsa"
-   ],
-   "faits": [
-    "Score final : Boston 134, Washington 103, lundi 14 décembre (Basket USA)",
-    "Boston : Baylor Scheierman 25 points, 14 rebonds, 5 passes ; Derrick White 23 points, 9 passes ; Neemias Queta 17 points (Basket USA)",
-    "Washington : Anthony Davis 25 points et 13 rebonds ; Trae Young 17 points et 6 passes ; Alexandre Sarr 17 points ; AJ Dybantsa 15 points (Basket USA)",
-    "Premier match de AJ Dybantsa au TD Garden, selon un article lié de Basket USA (Basket USA)"
-   ],
-   "sources": [
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/resultats/boxscore_141226_bos-was/",
+     "nom": "BeBasket",
+     "url": "https://www.bebasket.fr/nba-curry-depasse-derozan-coward-affole-les-compteurs-anthony-davis-vers-philadelphie-les-10-infos-du-jour",
      "langue": "fr"
     }
    ],
-   "payant": false,
+   "payant": true,
    "date": "2026-12-15",
-   "vuLe": "2026-12-15T10:05"
+   "vuLe": "2026-12-15T22:05"
   },
   {
-   "id": "2026-12-15-magic-sixers-133-101-black-suggs",
-   "type": "actu",
-   "titre": "Orlando balaie Philadelphie 133-101, quatrième défaite de suite des Sixers",
-   "resume": "Sans Franz Wagner ni Paolo Banchero, le Magic s'impose de 32 points ; Anthony Black et Jalen Suggs marquent 26 points chacun.",
-   "importance": 3,
+   "id": "2026-12-15-dossier-ouverture-marche-finances-equipes",
+   "type": "dossier",
+   "titre": "Ouverture du marché : qui a de la marge, qui est coincé",
+   "resume": "La revue des 30 équipes d'ESPN situe les contraintes salariales et les actifs de plusieurs franchises avant le 11 février.",
+   "angle": "Classer les équipes entre acheteuses possibles, vendeuses et bloquées par la taxe, avec les contrats qui peuvent servir de monnaie.",
+   "importance": 4,
    "categories": [
-    "matchs"
+    "mercato"
    ],
    "equipes": [
-    "Orlando Magic",
-    "Philadelphia 76ers"
+    "Brooklyn Nets",
+    "Milwaukee Bucks",
+    "Sacramento Kings",
+    "Cleveland Cavaliers",
+    "Denver Nuggets",
+    "LA Clippers"
    ],
    "joueurs": [
-    "Anthony Black",
-    "Jalen Suggs",
-    "Joel Embiid",
-    "Tyrese Maxey"
+    "Tyler Herro",
+    "Zach LaVine",
+    "Domantas Sabonis",
+    "Cameron Johnson"
    ],
    "faits": [
-    "Score final : Orlando 133, Philadelphie 101 (Basket USA, 15 décembre)",
-    "Anthony Black 26 points, 3 rebonds, 8 passes, son meilleur match de la saison selon Basket USA ; Jalen Suggs 26 points, 10 rebonds, 7 passes (Basket USA)",
-    "Joel Embiid 26 points et 9 rebonds ; Tyrese Maxey 15 points ; LeBron James 14 points et 6 passes (Basket USA)",
-    "Quatrième défaite d'affilée pour les Sixers, qui cèdent la première place de l'Est à Boston (Basket USA)",
-    "Franz Wagner et Paolo Banchero étaient absents côté Orlando ; Jaylen Brown manquait côté Philadelphie (Basket USA)"
+    "Brooklyn détient 11 premiers tours, dont 8 échangeables (Bobby Marks, ESPN)",
+    "Milwaukee : Herro 33 M$ et LeVert 14,8 M$ expirants, plus une exception de transfert de 25,5 M$ (Bobby Marks, ESPN)",
+    "Sacramento : LaVine 49 M$ et De'Andre Hunter 24,9 M$ en dernière année, et pas plus de 2 M$ de salaire net en plus sans payer la taxe (Bobby Marks, ESPN)",
+    "Cleveland est à 45 000 $ sous le premier seuil et n'a pas de premier tour à échanger cette année (Bobby Marks, ESPN)",
+    "Denver : taxe projetée record pour le club, Cameron Johnson (23 M$ expirant) principal contrat mobile (Bobby Marks, ESPN)",
+    "Les Clippers ont perdu 5 premiers tours après la sanction pour contournement du plafond (Bobby Marks, ESPN)"
    ],
    "sources": [
     {
-     "nom": "Basket USA",
-     "url": "https://basketusa.com/news/972074/euphorique-le-magic-gifle-une-nouvelle-fois-les-sixers",
-     "langue": "fr"
+     "nom": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+     "langue": "en"
+    },
+    {
+     "nom": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50790895/trade-deadline-players-eligible-30-teams",
+     "langue": "en"
     }
    ],
    "payant": false,
    "date": "2026-12-15",
-   "vuLe": "2026-12-15T10:05"
+   "vuLe": "2026-12-15T22:05"
   },
   {
    "id": "2026-12-15-analyse-magic-black-suggs-sans-stars",
@@ -194,6 +166,266 @@
    "payant": false,
    "date": "2026-12-15",
    "vuLe": "2026-12-15T10:05"
+  },
+  {
+   "id": "2026-12-15-kings-interet-aaron-gordon",
+   "type": "actu",
+   "titre": "Les Kings se seraient renseignés sur Aaron Gordon",
+   "resume": "Sacramento figurerait parmi les équipes intéressées par l'ailier fort de Denver, selon Marc Stein.",
+   "importance": 3,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Sacramento Kings",
+    "Denver Nuggets"
+   ],
+   "joueurs": [
+    "Aaron Gordon",
+    "Domantas Sabonis"
+   ],
+   "faits": [
+    "Les Kings feraient partie des équipes intéressées par Gordon (Marc Stein, The Stein Line, via Hoops Rumors)",
+    "Gordon touche 32 M$ cette saison (Hoops Rumors)",
+    "Denver dépasse le second seuil de la taxe d'environ 3,2 M$ (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/kings-have-registered-interest-in-aaron-gordon.html",
+     "langue": "en"
+    },
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/972287/aaron-gordon-dans-le-viseur-des-kings/",
+     "langue": "fr"
+    }
+   ],
+   "payant": true,
+   "date": "2026-12-15",
+   "vuLe": "2026-12-15T22:05"
+  },
+  {
+   "id": "2026-12-15-pacers-knicks-bucks-marche-stein",
+   "type": "actu",
+   "titre": "Pacers, Knicks, Bucks : les positions au départ du marché",
+   "resume": "Indiana garderait Siakam et Nembhard, New York chercherait un pivot et Milwaukee comptait agir, selon Marc Stein.",
+   "importance": 3,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Indiana Pacers",
+    "New York Knicks",
+    "Milwaukee Bucks"
+   ],
+   "joueurs": [
+    "Pascal Siakam",
+    "Miles McBride",
+    "Tyler Herro"
+   ],
+   "faits": [
+    "Les Pacers n'attendraient pas d'offres pour Siakam ou Nembhard cette saison ; Jarace Walker et Ben Sheppard seraient disponibles (Marc Stein, via Hoops Rumors)",
+    "Chez les Knicks, McBride et Pacôme Dadiet seraient les plus susceptibles de partir, avec un pivot recherché (Marc Stein, via Hoops Rumors)",
+    "Les Bucks ont plus de 77 M$ de contrats expirants et comptent être actifs avant le 11 février (Marc Stein, via Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/steins-latest-pacers-knicks-murphy-bucks-konchar.html",
+     "langue": "en"
+    }
+   ],
+   "payant": true,
+   "date": "2026-12-15",
+   "vuLe": "2026-12-15T22:05"
+  },
+  {
+   "id": "2026-12-15-lakers-spectrum-droits-tv",
+   "type": "actu",
+   "titre": "Lakers : le diffuseur local veut cesser de payer ses droits",
+   "resume": "Spectrum SportsNet annonce l'arrêt des paiements d'un contrat d'environ 200 M$ par an ; la franchise juge qu'il s'agit d'une violation.",
+   "importance": 3,
+   "categories": [
+    "coulisses"
+   ],
+   "equipes": [
+    "Los Angeles Lakers"
+   ],
+   "joueurs": [],
+   "faits": [
+    "Un porte-parole de Spectrum indique que les droits ne seront plus payés pour le reste de 2026-27, la diffusion s'arrêtant après la saison régulière (Hoops Rumors, d'après ESPN et The Athletic)",
+    "Le contrat vaut environ 200 M$ par an et courait jusqu'en 2031-32 ; la première échéance manquée serait celle du 31 décembre (Hoops Rumors)",
+    "Les Lakers ont répondu par lettre le 15 décembre, parlent de rupture de contrat et se disent prêts à saisir la justice (Dan Woike, The Athletic, via Hoops Rumors)",
+    "L'affaire survient alors que la vente du club à un groupe mené par Joshua Kushner et Bob Iger attend l'accord de la NBA (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/spectrum-sportsnet-stopping-payments-to-lakers.html",
+     "langue": "en"
+    },
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/972220/le-diffuseur-regional-des-lakers-menace-de-debrancher-la-prise/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-15",
+   "vuLe": "2026-12-15T22:05"
+  },
+  {
+   "id": "2026-12-15-jazz-darryn-peterson-aine",
+   "type": "actu",
+   "titre": "Jazz : Darryn Peterson absent une à deux semaines",
+   "resume": "Le rookie, numéro 2 de la draft 2026, souffre de l'aine et devrait manquer l'essentiel d'une série de quatre matchs à l'extérieur.",
+   "importance": 3,
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "Utah Jazz"
+   ],
+   "joueurs": [
+    "Darryn Peterson",
+    "Ace Bailey"
+   ],
+   "faits": [
+    "Élongation à l'aine, avec une absence estimée à une ou deux semaines (Tim MacMahon, ESPN, via Hoops Rumors)",
+    "Il est sorti en cours de match lundi contre Minnesota (Hoops Rumors)",
+    "Titulaire 27 fois en 27 matchs : 15,6 points, 4 rebonds, 3,9 passes en 30,6 minutes (Hoops Rumors)",
+    "Utah enchaîne ensuite à Chicago, Boston, Cleveland puis New York (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/darryn-peterson-groin-expected-to-miss-1-2-weeks.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-15",
+   "vuLe": "2026-12-15T22:05"
+  },
+  {
+   "id": "2026-12-15-all-star-2027-format-vote",
+   "type": "actu",
+   "titre": "All-Star 2027 : trois équipes, et le vote est ouvert",
+   "resume": "Le All-Star Game de Phoenix opposera trois équipes de huit, dont une composée de joueurs internationaux.",
+   "importance": 3,
+   "categories": [
+    "coulisses",
+    "francais"
+   ],
+   "equipes": [],
+   "joueurs": [
+    "Victor Wembanyama"
+   ],
+   "faits": [
+    "Trois équipes de huit joueurs : deux américaines et une du reste du monde (Hoops Rumors)",
+    "Matchs de 12 minutes en tournoi toutes rondes, puis finale entre les deux meilleures (Hoops Rumors)",
+    "Le match rookies contre sophomores passe à dix contre dix sur une seule rencontre de 40 minutes (Hoops Rumors)",
+    "Le vote du public court du 15 décembre au 19 janvier (BeBasket)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/and-ones-all-star-game-hood-trade-season-clark-wade.html",
+     "langue": "en"
+    },
+    {
+     "nom": "BeBasket",
+     "url": "https://www.bebasket.fr/nba-curry-depasse-derozan-coward-affole-les-compteurs-anthony-davis-vers-philadelphie-les-10-infos-du-jour",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-15",
+   "vuLe": "2026-12-15T22:05"
+  },
+  {
+   "id": "2026-12-15-spurs-cavaliers-infirmerie-mardi",
+   "type": "actu",
+   "titre": "Spurs à Cleveland : Fox et Keldon Johnson forfaits, Harper incertain",
+   "resume": "San Antonio se présente mardi soir sans deux joueurs majeurs ; Wembanyama ne figure pas sur la liste.",
+   "importance": 3,
+   "categories": [
+    "blessures",
+    "francais"
+   ],
+   "equipes": [
+    "San Antonio Spurs",
+    "Cleveland Cavaliers"
+   ],
+   "joueurs": [
+    "Victor Wembanyama",
+    "De'Aaron Fox",
+    "Keldon Johnson",
+    "Dylan Harper"
+   ],
+   "faits": [
+    "Fox et Keldon Johnson absents, ischio-jambiers droits (TalkBasket, iHeart)",
+    "Dylan Harper incertain à cause de la cheville droite (TalkBasket, iHeart)",
+    "Jayden Quaintance absent, genou (TalkBasket, iHeart)",
+    "Victor Wembanyama n'apparaît pas sur la liste (TalkBasket, iHeart)",
+    "Coup d'envoi mardi 20 h, heure de la côte est, soit 2 h du matin à Paris (iHeart)"
+   ],
+   "sources": [
+    {
+     "nom": "TalkBasket",
+     "url": "https://www.talkbasket.net/234205-nba-injury-report-harper-lillard-listed-on-tuesday-december-15",
+     "langue": "en"
+    },
+    {
+     "nom": "iHeart Sports",
+     "url": "https://sports.iheart.com/content/2026-12-15-spurs-vs-cavaliers-injury-report-dec-15/",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-15",
+   "vuLe": "2026-12-15T22:05"
+  },
+  {
+   "id": "2026-12-15-portrait-risacher-dallas-vitesse",
+   "type": "portrait",
+   "titre": "Zaccharie Risacher trouve son rythme à Dallas",
+   "resume": "Sorti du cinq de départ, l'ailier français profite du jeu rapide des Mavericks et a marqué 18 points contre Milwaukee.",
+   "angle": "Comment un changement de rôle et le jeu en transition relancent le Français à Dallas.",
+   "importance": 3,
+   "categories": [
+    "francais"
+   ],
+   "equipes": [
+    "Dallas Mavericks"
+   ],
+   "joueurs": [
+    "Zaccharie Risacher",
+    "Cooper Flagg"
+   ],
+   "faits": [
+    "18 points contre Milwaukee, sa deuxième meilleure marque avec Dallas (Basket USA)",
+    "Environ 88 % de ses paniers viennent d'une passe (Basket USA)",
+    "Il est le plus rapide des Mavericks en vitesse moyenne, 7,82 km/h, 4e de la ligue parmi les joueurs à 300 minutes (Basket USA, d'après NBA.com)",
+    "Le coach Dusty May attend d'abord de lui de la défense (Basket USA)",
+    "Cooper Flagg a délivré 11 passes dans la victoire 119-104 contre Milwaukee (BeBasket)"
+   ],
+   "sources": [
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/972192/zaccharie-risacher-donne-des-ailes-aux-mavericks/",
+     "langue": "fr"
+    },
+    {
+     "nom": "BeBasket",
+     "url": "https://www.bebasket.fr/nba-curry-depasse-derozan-coward-affole-les-compteurs-anthony-davis-vers-philadelphie-les-10-infos-du-jour",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-15",
+   "vuLe": "2026-12-15T22:05"
   },
   {
    "id": "2026-12-14-infirmerie-lundi-doncic-irving",
@@ -258,43 +490,6 @@
     {
      "nom": "Heavy",
      "url": "https://heavy.com/sports/nba/los-angeles-lakers/injury-report-vs-pelicans-december-14",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-14",
-   "vuLe": "2026-12-14T22:00"
-  },
-  {
-   "id": "2026-12-14-francais-rapport-blessures-lundi",
-   "type": "actu",
-   "titre": "Lundi soir : Traoré et Penda forfaits, Beringer incertain",
-   "resume": "Le rapport officiel de la ligue fixe le statut de plusieurs Français pour les matchs de la nuit de lundi à mardi.",
-   "importance": 3,
-   "categories": [
-    "francais",
-    "blessures"
-   ],
-   "equipes": [
-    "Brooklyn Nets",
-    "Orlando Magic",
-    "Minnesota Timberwolves"
-   ],
-   "joueurs": [
-    "Nolan Traoré",
-    "Noah Penda",
-    "Joan Beringer"
-   ],
-   "faits": [
-    "Nolan Traoré forfait à Détroit, ischio-jambiers droit (rapport officiel de la NBA, 14 décembre, 14 h heure de New York)",
-    "Noah Penda forfait contre Philadelphie, déchirure partielle aux ischio-jambiers droits (rapport officiel de la NBA)",
-    "Joan Beringer incertain à Utah, entorse du genou gauche (rapport officiel de la NBA)",
-    "Matchs dans la nuit de lundi à mardi à Paris : statuts à confronter aux feuilles de match"
-   ],
-   "sources": [
-    {
-     "nom": "NBA, rapport officiel des blessures",
-     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_02_00PM.pdf",
      "langue": "en"
     }
    ],
@@ -1093,50 +1288,6 @@
    "vuLe": "2026-12-07T11:40"
   },
   {
-   "id": "2026-12-07-dossier-noms-du-15-decembre",
-   "type": "dossier",
-   "titre": "Mercato : Mathurin, Lopez, Turner, les noms à surveiller après le 15 décembre",
-   "resume": "Jake Fischer liste les joueurs appelés à circuler entre le 15 décembre et la date limite du 11 février, de Bennedict Mathurin à Brook Lopez.",
-   "angle": "Dossier mercato : qui sera disponible et pourquoi, des Pelicans encombrés aux Raptors en quête d'intérieur, en passant par la prudence salariale des Warriors.",
-   "importance": 3,
-   "categories": [
-    "mercato"
-   ],
-   "equipes": [
-    "New Orleans Pelicans",
-    "LA Clippers",
-    "Milwaukee Bucks",
-    "Toronto Raptors",
-    "Golden State Warriors",
-    "Philadelphia 76ers"
-   ],
-   "joueurs": [
-    "Bennedict Mathurin",
-    "Brook Lopez",
-    "Myles Turner",
-    "Jakob Poeltl",
-    "Kristaps Porzingis"
-   ],
-   "faits": [
-    "Mathurin serait l'un des principaux candidats à un échange entre le 15 décembre et le 11 février, selon Jake Fischer (Hoops Rumors, d'après The Stein Line)",
-    "Brook Lopez, contrat expirant de 9 M$, attendu parmi les noms les plus chauds ; Toronto intéressé, selon Fischer (Hoops Rumors)",
-    "Myles Turner absent encore au moins cinq semaines (entorse du LCM) ; un échange Turner-Poeltl, contrats de taille proche, aurait du sens selon Fischer (Hoops Rumors)",
-    "Jalen Green devrait activer son option de 36 M$ l'été prochain, selon Fischer (Hoops Rumors)",
-    "Les Warriors rechignent à reprendre des salaires pluriannuels dans un échange de Porzingis, pour garder de la marge en 2027, selon Fischer (Hoops Rumors)",
-    "Les Sixers sont liés à Kevin Love, selon Fischer (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-green-mathurin-turner-lopez-love-warriors.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-07",
-   "vuLe": "2026-12-07T06:50"
-  },
-  {
    "type": "dossier",
    "titre": "Été 2027 : huit équipes avec de la marge salariale",
    "resume": "Hoops Rumors recense huit équipes qui devraient disposer d'espace sous le plafond à l'été 2027, projeté à 176 M$, dont Atlanta.",
@@ -1622,6 +1773,72 @@
    "vuLe": "2026-12-15T10:05"
   },
   {
+   "id": "2026-12-15-draymond-epaule-doncic-mollet",
+   "type": "actu",
+   "titre": "Draymond Green joue avec la douleur, Doncic espère rejouer en déplacement",
+   "resume": "Point santé sur deux cadres de l'Ouest : l'épaule de Green et le mollet de Doncic.",
+   "importance": 2,
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "Golden State Warriors",
+    "Los Angeles Lakers"
+   ],
+   "joueurs": [
+    "Draymond Green",
+    "Luka Doncic"
+   ],
+   "faits": [
+    "Green a manqué les matchs contre Denver et Cleveland (épaule droite) et compte jouer malgré la douleur après une infiltration (Anthony Slater, ESPN, via Hoops Rumors)",
+    "Doncic a manqué deux matchs de suite, contusion à un mollet (Hoops Rumors)",
+    "JJ Redick espère le revoir pendant le déplacement : Minnesota mercredi et vendredi, Denver samedi (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/western-notes-draymond-bassey-doncic-bailey-pullin.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-15",
+   "vuLe": "2026-12-15T22:05"
+  },
+  {
+   "id": "2026-12-15-knicks-drummond-wiseman-pivot",
+   "type": "actu",
+   "titre": "Knicks : Drummond écarté, Wiseman récupère des minutes",
+   "resume": "La doublure au poste de pivot déçoit à New York, qui chercherait du renfort à l'intérieur.",
+   "importance": 2,
+   "categories": [
+    "mercato",
+    "coulisses"
+   ],
+   "equipes": [
+    "New York Knicks"
+   ],
+   "joueurs": [
+    "Andre Drummond",
+    "James Wiseman"
+   ],
+   "faits": [
+    "Drummond n'est pas entré en jeu lundi à Houston, Mike Brown préférant James Wiseman (Basket USA)",
+    "Drummond cette saison : 3,6 points et 6,9 rebonds en 13,4 minutes sur 21 matchs (Basket USA)",
+    "Les Knicks chercheraient un renfort intérieur (The Athletic, cité par Basket USA)"
+   ],
+   "sources": [
+    {
+     "nom": "Basket USA",
+     "url": "https://basketusa.com/news/972189/andre-drummond-le-pari-rate-des-knicks",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-15",
+   "vuLe": "2026-12-15T22:05"
+  },
+  {
    "id": "2026-12-14-cinq-majeurs-semaine-7-13",
    "type": "actu",
    "titre": "Semaine du 7 au 13 : Wembanyama à 37 points, Curry à 55 % de loin",
@@ -1733,42 +1950,6 @@
    "vuLe": "2026-12-13T22:00"
   },
   {
-   "id": "2026-12-13-kings-entraineur-keegan-murray-amick",
-   "type": "actu",
-   "titre": "Kings : des candidats méfiants, Keegan Murray un peu sondé",
-   "resume": "Sam Amick fait le point sur la recherche d'un entraîneur et sur les joueurs que Sacramento pourrait lâcher.",
-   "importance": 2,
-   "categories": [
-    "coulisses",
-    "mercato"
-   ],
-   "equipes": [
-    "Sacramento Kings"
-   ],
-   "joueurs": [
-    "Keegan Murray",
-    "Malik Monk",
-    "Zach LaVine",
-    "Domantas Sabonis"
-   ],
-   "faits": [
-    "L'habitude de la franchise de limoger ses entraîneurs refroidirait des candidats (Sam Amick, The Athletic, dans l'émission de Carmichael Dave, via Hoops Rumors)",
-    "Pas de nomination définitive attendue avant le printemps après le remplacement de Doug Christie, parti à 2-19 (Hoops Rumors)",
-    "Murray susciterait un intérêt très limité sur le marché, sans équipe nommée ; il est dans la 1re année d'un contrat de 140 M$ sur 5 ans (Amick, via Hoops Rumors)",
-    "Monk, LaVine et Sabonis seraient disponibles pour la bonne offre (Amick, via Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/pacific-notes-kings-coaching-search-murray-doncic-curry.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-13",
-   "vuLe": "2026-12-14T22:00"
-  },
-  {
    "id": "2026-12-13-mavericks-gafford-trois-points-retours",
    "type": "actu",
    "titre": "Mavericks : Gafford découvre le tir à 3 points, deux rookies reprennent",
@@ -1834,48 +2015,6 @@
    "payant": false,
    "date": "2026-12-12",
    "vuLe": "2026-12-12T10:01"
-  },
-  {
-   "id": "2026-12-14-nets-sharpe-convoite-marge-2027",
-   "type": "actu",
-   "titre": "Nets : Day'Ron Sharpe convoité, Brooklyn en demande cher",
-   "resume": "Après l'arrivée de Murphy, le pivot remplaçant attire des équipes et la franchise garde une grosse marge pour l'été.",
-   "importance": 2,
-   "categories": [
-    "mercato"
-   ],
-   "equipes": [
-    "Brooklyn Nets",
-    "Utah Jazz"
-   ],
-   "joueurs": [
-    "Day'Ron Sharpe",
-    "Egor Demin",
-    "Trey Murphy III",
-    "Moritz Wagner"
-   ],
-   "faits": [
-    "Intérêt important autour de Sharpe, pour qui les Nets fixent un prix élevé (Jake Fischer, The Stein Line, via Hoops Rumors, 12 décembre)",
-    "Sharpe est à un record personnel de 4 passes par match pour 1,8 balle perdue (Hoops Rumors)",
-    "Plus de 40 M$ de marge salariale projetée l'été prochain, avec 11 premiers et 18 seconds tours (Yossi Gozlan, The Third Apron, via Hoops Rumors)",
-    "Demin a perdu sa place de titulaire, son entraîneur le soutient ; le Jazz serait un point de chute possible (Brian Lewis, New York Post, via Hoops Rumors)",
-    "Moritz Wagner a manqué six matchs, genou douloureux (New York Daily News, via Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-pelicans-sabonis-reid-knueppel-sharpe.html",
-     "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors (Nets Notes)",
-     "url": "https://www.hoopsrumors.com/2026/12/nets-notes-murphy-demin-wagner-brown.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-12",
-   "vuLe": "2026-12-14T22:00"
   },
   {
    "id": "2026-12-15-cup-equipe-type-concours-dunk-topps",
