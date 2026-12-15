@@ -29,7 +29,7 @@ Pour ménager la jauge d'utilisation : deux cycles par jour. Veille 9h47 et 21h4
 - Info d'une seule source, exclusive ou payante : fiche courte {quoi, contexte, sources} de 150 mots au plus, partie exclusive en 3 phrases au plus sur tout le texte. Cette règle remplace la fiche de 300 à 450 mots.
 - Matchs : jamais l'attaque ni la ligne de statistiques d'un article (mêmes chiffres dans le même ordre) ; en anglais, ne traduis pas la phrase.
 - N'attribue à un média que ce que la page ouverte dit (Davis-Celtics corrigé le 14 au soir).
-- Étape 14 : la copie GitHub d'index.html a deux « <!doctype » ; retire l'enveloppe, le fichier doit n'en avoir qu'un. Aucun rattrapage de fiche jusqu'au 17.
+- index.html : NE LE MODIFIE JAMAIS pour « retirer l'enveloppe ». Cette consigne (étape 14) a supprimé, le 15 décembre à 10h45, les styles de la recherche et du radar : le site s'est cassé. Le fichier est désormais propre (un seul « <!doctype », styles dans le <head>). Pour publier des données, ne touche que data.json, stats/, photos/, videos/. Avant tout commit, lance `python3 scripts/garde_accueil.py` : s'il échoue, n'envoie rien et préviens Frédéric. Dépôt GitHub et artifact doivent rester identiques.
 - Articles de plus de 12 jours : supprimés (décision de Frédéric, 15 décembre 2026 · permanente). Lance `python3 scripts/purge.py` avant de publier data.json (dépôt ET artifact) et ne réintroduis jamais un article supprimé.
 
 ## Vérificateur

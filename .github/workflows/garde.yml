@@ -1,0 +1,12 @@
+name: Garde accueil
+on:
+  push:
+    paths: [index.html, scripts/garde_accueil.py]
+  pull_request:
+    paths: [index.html]
+jobs:
+  garde:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/garde_accueil.py
