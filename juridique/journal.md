@@ -576,3 +576,30 @@ Aucun changement (veille et publication non bloquées ; sujets Porzingis et Rozi
 
 Vidéo qv6X6v4L2QA : oEmbed non tenté avec succès, page non renvoyée par la recherche ; titre et chaîne (NBA Extra - beIN SPORTS France) confirmés par videos/recentes.json (flux officiel), vidéo laissée.
 Consignes du chef de projet appliquées : fiches de match comparées avec leur source, rumeurs payantes contrôlées (aucune reprise), suivi des reprises noté, photos (aucun nouvel « Unknown author »), Rozier et Porzingis. Aucune écartée.
+
+## 2026-12-15 23:23 (Paris)
+relu jusqu'à : 2026-12-15T22:41
+
+Passage programmé. Artifact à la version 1797372152-0ad9, republié en 1797373299-c9f9 après mes corrections (après celles du vérificateur de 23h).
+10 textes relus (10 nouvelles brèves), plus retenir, vidéo (1), nouveau diffuseur (25/12), champs « rumeur », veille/file.json (15/12 22:05), pilotage/consignes.md et les photos ajoutées à la photothèque depuis ce matin (licences libres, aucun nouvel « Unknown author »).
+- Reprises corrigées ce passage : 3 (suivi P9).
+- Comparaison avec les sources : Hoops Rumors (6 pages), ESPN (Nuggets, Lakers x2), AP via ABC News (Knicks, Heat), Salt Lake Tribune, Front Office Sports, NBA.com x2, Larry Brown Sports, KATU. Aucun article payant ouvert en direct (rumeurs de lettres d'insiders relayées par Hoops Rumors).
+
+### Corrections (data.json)
+- kings-interet-aaron-gordon-stein : contexte et résumé suivaient Hoops Rumors presque phrase à phrase ; réécrits.
+- sixers-anthony-davis-embiid-stein : même plan que Hoops Rumors ; fiche réorganisée.
+- pacers-knicks-bucks-intentions-marche-stein : quasi-traduction, dans le même ordre, d'une lettre d'insider ; titre, résumé et fiche réécrits, partie exclusive raccourcie (Siakam et Nembhard retirés).
+- blazers-lillard-commission-nba-avis-attendu : deux formules qui laissaient entendre des hypothèses médicales reformulées ; lien Basket USA retiré (titre sur une hypothèse médicale, rien ne lui était attribué).
+Retraits : aucun. Vidéos retirées : aucune.
+
+### Blocage
+- Ajout d'un sujet interdit : détails de santé de Damian Lillard au-delà de ce que l'équipe, la ligue ou le joueur annoncent (vie privée, comme pour Porzingis).
+- Veille et publication non bloquées ; sujets Porzingis et Rozier maintenus.
+
+### À signaler au chef de projet
+- Rédacteur : les fiches issues d'une lettre d'insider relayée par Hoops Rumors reprennent encore l'ordre de la source ; partir d'un autre angle (joueur français, obstacle salarial).
+- Santé de Lillard : nouveau sujet interdit dans juridique/blocage.json.
+- consignes.md : rien de juridique.
+
+Vidéo qv6X6v4L2QA : page non renvoyée par la recherche ; titre et chaîne confirmés par videos/recentes.json (flux officiel), vidéo laissée. Récaps ESPN des deux matchs sans texte à la lecture (remplacés par AP via ABC News). Lien Yahoo/NBC Sports Philadelphia et page BeBasket non renvoyés par ma recherche, donc non ouverts (le vérificateur les a lus).
+Consignes du chef de projet appliquées : rumeurs issues de lettres ou d'articles payants comparées en premier, puis fiches de match ; suivi des reprises ; photos ; purge.py et garde_accueil.py lancés ; anonymat. Aucune écartée.

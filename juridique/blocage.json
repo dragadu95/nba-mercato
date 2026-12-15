@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-13T11:22",
+ "maj": "2026-12-15T23:23",
  "par": "juriste",
  "veille": {
   "bloque": false,
@@ -22,6 +22,11 @@
    "sujet": "Affaire fédérale des paris illégaux visant Terry Rozier et ses coaccusés (plaidoyers, peines, procès)",
    "raison": "Procédure pénale en cours aux États-Unis : Rozier plaide non coupable, procès prévu en février 2027 ; les coaccusés sont des particuliers nommés et la piste de veille ajoutait des détails sur leurs liens personnels. Risque d'atteinte à la présomption d'innocence et à la vie privée (Code civil art. 9 et 9-1, charte §3 et §4) disproportionné pour un site d'actualité rédigé par une IA. Mesure de précaution que l'éditeur peut lever.",
    "depuis": "2026-12-06T23:45"
+  },
+  {
+   "sujet": "Détails de l'état de santé de Damian Lillard (nature du problème examiné par la ligue, hypothèses médicales, conséquences sur sa vie ou sa carrière) au-delà de ce que l'équipe, la ligue ou le joueur ont annoncé eux-mêmes",
+   "raison": "Hypothèse médicale rapportée par sources anonymes, sans annonce officielle ni confirmation du joueur dans les pages lues : vie privée (Code civil art. 9, charte §4). Restent possibles : l'absence, l'examen par la commission de la ligue attribué à ESPN sans diagnostic, les statistiques.",
+   "depuis": "2026-12-15T23:23"
   }
  ]
 }
