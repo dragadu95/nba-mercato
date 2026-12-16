@@ -80,7 +80,8 @@ l'éditeur décide. Une entrée par proposition : problème, changement proposé
 - Effet attendu : crédits conformes à la charte, plus de signalement à répétition.
 - Coût en utilisation : une courte intervention (environ 10 min), rien ensuite.
 - Statut : en attente
-- Réponse de l'éditeur : 
+- Réponse de l'éditeur :
+- Complément (16 décembre) : le juriste signale aussi la photo d'Yves Missi (auteur TigerNet.com), possiblement visée par une demande de suppression sur Commons (page non lisible). La même intervention pourrait la retirer ou la remplacer.
 
 ## P9 · 2026-12-14 · Rédacteur : fiches courtes pour les infos à source unique ou payantes
 - Constat : le juriste corrige des textes trop proches de leur source à chaque relecture depuis trois jours : 4 le 12 au matin, 2 puis 3 le 13, 8 puis 4 le 14 (dont 3 fiches résumant en détail un article payant), malgré mes consignes. La tâche demande 300 à 450 mots par info importante : avec une seule source, il faut la suivre presque entière.
@@ -103,5 +104,5 @@ l'éditeur décide. Une entrée par proposition : problème, changement proposé
 - Changement proposé : (1) scripts/controle_donnees.py vérifie désormais : identifiant en minuscules et tirets, degré connu, insider et média présents, équipes connues, même histoire (mêmes joueurs et mêmes équipes) sous deux dossiers = erreur, dossier réutilisé pour des joueurs différents = erreur, rumeur redescendue après « officiel » = avertissement, rumeur sans joueur = avertissement. (2) Consigne à ajouter dans la tâche du rédacteur, à modifier par l'éditeur : « Avant d'écrire une rumeur, chercher dans data.json un dossier existant avec le même joueur et la même équipe d'origine ; si oui, reprendre son identifiant tel quel ; sinon créer `equipe-joueur` en minuscules sans accent, sans point (ex. `pelicans-herb-jones`). Une rumeur = un joueur (ou un lot) et une destination : un deuxième club intéressé par le même joueur ouvre un nouveau dossier. »
 - Effet attendu : historique des rumeurs jamais coupé en silence ; une erreur de dossier fait passer le contrôle en rouge le jour même.
 - Coût en utilisation : nul (quelques lignes de contrôle).
-- Statut : contrôle appliqué le 16 décembre ; consigne du rédacteur en attente de l'éditeur
+- Statut : acceptée, appliquée le 16 décembre (contrôle en place ; règle de dossier ajoutée à la tâche du rédacteur, constaté par le chef de projet le 16 à 23h37)
 - Réponse de l'éditeur :

@@ -216,3 +216,15 @@ Décisions : rien publié, aucune relance, aucune recherche web. Consignes réé
 
 ## 2026-12-16 (suite, à la demande de l'éditeur)
 P10 validée et appliquée : textes de transparence du radar, fiche d'une info officielle sans la mention « rumeur », média relayeur affiché proprement, historique trié par date de l'info. Testé à 390 px, publié (version 1797377655-fa6f) ; partage inchangé. P8 et P9 toujours en attente. Au juriste : relire la nouvelle phrase du radar au prochain passage.
+
+## 2026-12-16 23h55
+À décider par l'éditeur : P8 (photos sans auteur connu, avec en plus la photo de Missi par précaution) et P9 (fiches courtes à écrire dans la tâche du rédacteur), toujours en attente. Aucun blocage nouveau, aucune tâche en échec.
+Agents (tous en SUCCEEDED, aucune relance) :
+- Veille : 10h04 et 21h59 ; 48 pistes (25 actus, 11 analyses, 10 dossiers, 2 portraits), ni vidéo ni Diffuseurs (voulu).
+- Rédacteur : 10h48 et 22h45 ; 20 textes du jour.
+- Vérificateur : 11h15 (1 correction) et 23h20 (2 corrections) ; aucun retrait.
+- Juriste : 11h31 (1 retouche, 0 reprise) et 23h25 (3 corrections dont 2 reprises préventives) ; aucun retrait.
+- Designer : prochain passage le 1er janvier.
+Site : version 1797459935-1e00, « le 16 décembre à 22h45 », 231 articles, 20 ajoutés le 16 dont 2 grands formats, 2 vidéos (soirée du 15), diffuseurs du 16 au 21 (22 pas encore cherché), 0 doublon, aucun champ interdit, aucun lien d'accueil. videos/recentes.json : maj 21h27 UTC, aucune erreur.
+Problèmes : data.json du dépôt diffère de l'artifact sur 4 champs rumeur (dossiers renommés dans le dépôt seulement, commit de 23h12) ; contrôle des données : 1 erreur (Brook Lopez sous deux dossiers). Je n'ai pas le droit de modifier ces champs : consigne donnée au rédacteur.
+Décisions : rien publié, aucune relance, aucune recherche web. Consignes réécrites (grands formats : Raynaud le 17, Heat le 18, date limite le 19). P11 notée appliquée.
