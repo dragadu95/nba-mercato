@@ -767,7 +767,6 @@ body:not(.norev) #nrow:not(:has(.game.live,.game.soon)){display:none}
   <div class="hsr-more" id="hsrMore" hidden><select class="in" id="team" aria-label="Filtrer par équipe"><option value="">Toutes les équipes</option></select></div>
   <div id="sTeam"></div><div class="list" id="slist"></div></div>
   <div id="hRest">
-  <div class="wrap" id="monW"></div>
   <section class="stw" aria-label="La nuit en stories"><div class="wrap" id="stw"></div></section>
   <section class="night" aria-labelledby="nH"><div class="wrap">
     <div class="sec-h"><h2 id="nH">La nuit</h2><span class="dlive" id="direct" hidden><i aria-hidden="true"></i>En direct</span><button type="button" class="nsp" id="nsp" aria-pressed="true">Voir les scores</button></div>
@@ -789,6 +788,7 @@ body:not(.norev) #nrow:not(:has(.game.live,.game.soon)){display:none}
 
 <div id="vList" class="view" hidden><div class="wrap">
   <div class="vh"><h2 id="lT">Le fil</h2><p id="lP"></p></div>
+  <div id="monW"></div>
   <div class="chips" id="cats" role="toolbar" aria-label="Rubriques"></div>
   <div class="list" id="list"></div>
 </div></div>
@@ -991,7 +991,7 @@ function home(){
   let h=`<section class="gfs full" aria-labelledby="gH"><div class="sec-h"><h2 id="gH">À la <span>une</span></h2>${G.length?`<button class="all" type="button" data-cat="grands">Grands formats →</button>`:""}</div><div class="hs">${une}${G.map(gfCard).join("")}</div></section>`;
   h+=`<div class="shelves">${SHELVES.map(c=>{const S=L.filter(o=>o!==u&&!isGrand(o)&&catsOf(o).includes(c));if(!S.length)return"";
     return `<section class="shelf" aria-labelledby="sh-${c}"><div class="sec-h"><h2 id="sh-${c}">${esc(CL[c])}</h2><em>${S.length}</em><button class="all" type="button" data-cat="${c}">Tout voir →</button></div>${S.slice(0,3).map(mini).join("")}</section>`}).join("")}</div>`;
-  $("home").innerHTML=h;$("stw").innerHTML=rail();monCard();
+  $("home").innerHTML=h;$("stw").innerHTML=rail();
 }
 
 /* vidéos */
@@ -1002,7 +1002,7 @@ function playInline(b){const v=vids[+b.dataset.vp];if(!v)return;const f=document
 function chips(){const n={};CATS.forEach(([k])=>n[k]=0);items.forEach(o=>{n.tout++;catsOf(o).forEach(c=>{if(n[c]!=null)n[c]++});if(favs.has(o.id))n.fav++});
   $("cats").innerHTML=CATS.map(([k,l])=>`<button class="chip" type="button" data-c="${k}" aria-pressed="${cat==k}">${l} <span style="opacity:.6;font-size:12px">${n[k]}</span></button>`).join("")}
 function grouped(L,fav){if(!L.length)return fav?'<p class="empty"><b>Rien de gardé pour l\'instant</b>Appuie sur ☆ dans un article pour le garder.</p>':'<p class="empty"><b>Aucune info ici</b>Essaie une autre rubrique.</p>';let out="",last=null;L.forEach(o=>{const d=dkey(o.date);if(d!==last){out+=`<p class="day">${esc(dayLabel(d))}</p>`;last=d}out+=isGrand(o)?gfCard(o):mini(o)});return out}
-function list(){chips();const fav=cat=="fav";const L=items.filter(o=>fav?favs.has(o.id):cat=="tout"||catsOf(o).includes(cat)).sort(byDate);
+function list(){monCard();chips();const fav=cat=="fav";const L=items.filter(o=>fav?favs.has(o.id):cat=="tout"||catsOf(o).includes(cat)).sort(byDate);
   $("lT").textContent=fav?"Gardés":cat=="tout"?"Le fil":CL[cat];$("lP").textContent=L.length+" infos"+(fav?" gardées dans ce navigateur":"");$("list").innerHTML=grouped(L,fav)}
 function search(){const q=$("q").value.trim().toLowerCase(),tm=$("team").value;$("sTeam").innerHTML=tm?`<button class="teamgo ecu-t" type="button" data-team="${esc(tm)}">${ecu(tm,22)}Page de l'équipe : ${esc(shortT(tm))} →</button>`:"";if(!q&&!tm){$("slist").innerHTML='<p class="empty">Tape un nom de joueur ou choisis une équipe.</p>';return}
   if(q.length>1){const N=[...new Set([...items.flatMap(o=>o.joueurs||[]),...Object.keys(PT)])].filter(n=>n.toLowerCase().includes(q)&&hasPlayer(n)).slice(0,8);$("sTeam").innerHTML+=jChips(N)}
