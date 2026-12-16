@@ -844,11 +844,8 @@ const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 const okUrl=u=>/^https:\/\//.test(u||"")?u:"";
 const GEN=/\/category\/|\/page\/\d|live-updates|buzz-latest|\/tag\//,srcLink=u=>okUrl(u)&&!GEN.test(u)?u:"";
 /* mode sans spoil : on masque seulement ce qui révèle un score ou un vainqueur, aucun article n'est bloqué */
-const SPN=/\b\d{2,3}\s?[-–]\s?\d{2,3}\b/,SPW=/\b(bat|battent|battu|battus|gagne|gagnent|s'impose|s'imposent|l'emporte|l'emportent|domine|dominent|plie|plient|écrase|écrasent|élimine|éliminent|remporte|remportent|victoire|défaite|perd|perdent|chute|tombe|renverse|punit|craque)\b/i,REV=new Set(),REVS=new Set();
+const SPN=/\b\d{2,3}\s?[-–]\s?\d{2,3}\b/,SPW=/\b(bat|battent|battu|battus|gagne|gagnent|s'impose|s'imposent|l'emporte|l'emportent|domine|dominent|plie|plient|écrase|écrasent|élimine|éliminent|remporte|remportent|victoire|défaite|perd|perdent|chute|tombe|renverse|punit|craque)\b/i,REVS=new Set();
 const nsOn=()=>document.body.classList.contains("nospoil"),spT=t=>SPN.test(t||"")||SPW.test(t||""),
-  spA=o=>!!o&&(catsOf(o).includes("matchs")||o.genre=="recap")&&spT((o.titre||"")+" "+(o.resume||"")),hid=o=>nsOn()&&spA(o)&&!REV.has(o.id),
-  tt=o=>hid(o)?esc((o.equipes&&o.equipes.length==2?o.equipes[0]+" – "+o.equipes[1]+" : ":"")+"résultat masqué"):esc(o.titre),
-  rsm=o=>hid(o)?"Texte masqué pour ne pas révéler le résultat.":esc(o.resume),
   vt=v=>esc(nsOn()&&spT(v.titre)?"Résumé vidéo":v.titre),vm=v=>esc(nsOn()?String(v.match||"").replace(/\b\d{2,3}\s?[-–]\s?\d{2,3}\b/g,"•• – ••"):v.match||""),
   vth=v=>nsOn()?'style="background:#16171a"':`${vth(v)}`;
 function rerender(){try{if(view=="home")home();else if(view=="list")list();else if(view=="videos")vlist();else if(view=="search")search();else if(view=="team")teamPage();else if(view=="player")playerPage()}catch(e){}}
@@ -915,9 +912,9 @@ function playerPage(){const n=curPlayer;if(!n)return;const t=teamOfPlayer(n),P=p
     +(P.length?`<h3 class="tsec">Photos · ${P.length}</h3><div class="jgal">${P.map(p=>`<figure>${jImg(p,500,n)}<figcaption>${credit(p,true)}</figcaption></figure>`).join("")}</div>`:`<p class="empty">Pas encore de photo libre pour ce joueur.</p>`)
     +`<h3 class="tsec">Les infos · ${A.length}</h3><div class="list">${A.length?grouped(A):'<p class="empty">Pas encore d\'info sur ce joueur.</p>'}</div>`}
 function mini(o){const c=catsOf(o).filter(x=>x!="grands");
-  return `<button class="mini c-${esc(c[0]||"")}" data-o="${esc(o.id)}" type="button"><span><h4>${tt(o)}</h4><span class="s">${c.slice(0,2).map(x=>esc(CL[x]||"")).join(" · ")}<span>·</span>${esc(o.source)}${o.langue=="en"?'<span class="en">EN</span>':""}${favs.has(o.id)?"<span>★</span>":""}</span></span><span class="tm">${isGrand(o)?mins(o)+" min":thumb(o)}</span></button>`}
+  return `<button class="mini c-${esc(c[0]||"")}" data-o="${esc(o.id)}" type="button"><span><h4>${esc(o.titre)}</h4><span class="s">${c.slice(0,2).map(x=>esc(CL[x]||"")).join(" · ")}<span>·</span>${esc(o.source)}${o.langue=="en"?'<span class="en">EN</span>':""}${favs.has(o.id)?"<span>★</span>":""}</span></span><span class="tm">${isGrand(o)?mins(o)+" min":thumb(o)}</span></button>`}
 function gfCard(g){const p=g.papier,s=keyStat(g),M=media(g,"ph",GENRES[g.genre]||"Grand format"),ph=M.p;
-  return `<button class="gf" data-o="${esc(g.id)}" data-ph type="button">${M.h}<span class="band"><span class="k">${esc(GENRES[g.genre]||"Grand format")} · ${mins(g)} min</span>${s?`<span class="big">${esc(s.n)}</span><small>${esc(s.t)}</small>`:""}</span><span class="body"><h3>${tt(g)}</h3><p>${rsm(g)}</p><span class="m">${esc(dayLabel(dkey(g.date)))} · ${(p.sources||[]).length} sources · rédigé par Claude</span>${ph&&ph.credit?`<span class="cr">${esc(ph.credit)}</span>`:""}</span></button>`}
+  return `<button class="gf" data-o="${esc(g.id)}" data-ph type="button">${M.h}<span class="band"><span class="k">${esc(GENRES[g.genre]||"Grand format")} · ${mins(g)} min</span>${s?`<span class="big">${esc(s.n)}</span><small>${esc(s.t)}</small>`:""}</span><span class="body"><h3>${esc(g.titre)}</h3><p>${esc(g.resume)}</p><span class="m">${esc(dayLabel(dkey(g.date)))} · ${(p.sources||[]).length} sources · rédigé par Claude</span>${ph&&ph.credit?`<span class="cr">${esc(ph.credit)}</span>`:""}</span></button>`}
 
 /* résultats de la nuit */
 const trow=(t,sc,w,fin)=>`<div class="row ${fin?(w?"win":"lose"):""}">${COL[t]?ecu(t,32):`<span class="ab">${esc(AB[t]||String(t).slice(0,3).toUpperCase())}</span>`}<button class="tn nm" type="button" data-team="${esc(t)}" aria-label="Page de l'équipe : ${esc(t)}">${esc(shortT(t))}</button>${sc===undefined?"":`<span class="sc">${sc==null?"":sc}</span>`}</div>`;
@@ -972,7 +969,7 @@ function home(){
   if(!u){$("home").innerHTML='<p class="empty"><b>Les infos arrivent bientôt</b>Repasse dans quelques minutes.</p>';return}
     const G=L.filter(o=>isGrand(o)&&o!==u).slice(0,8);
   const s=isGrand(u)?keyStat(u):null,M=media(u,"ph",""),ph=M.p;
-  const une=`<button class="une" data-o="${esc(u.id)}" data-ph type="button">${M.h}${ph&&ph.credit?`<span class="cr">${esc(ph.credit)}</span>`:""}<span class="k">${esc(isGrand(u)?(GENRES[u.genre]||"Grand format"):(CL[catsOf(u).filter(c=>c!="grands")[0]]||"NBA"))}</span>${s?`<span class="stat"><b>${esc(s.n)}</b><span>${esc(s.t)}</span></span>`:""}<h2>${tt(u)}</h2><p>${rsm(u)}</p><span class="m"><span>${esc(u.source)}${isGrand(u)?" · "+mins(u)+" min":""}</span><b>${isGrand(u)?"Lire l'article":u.fiche?"Lire la fiche":"Lire"}</b></span></button>`;
+  const une=`<button class="une" data-o="${esc(u.id)}" data-ph type="button">${M.h}${ph&&ph.credit?`<span class="cr">${esc(ph.credit)}</span>`:""}<span class="k">${esc(isGrand(u)?(GENRES[u.genre]||"Grand format"):(CL[catsOf(u).filter(c=>c!="grands")[0]]||"NBA"))}</span>${s?`<span class="stat"><b>${esc(s.n)}</b><span>${esc(s.t)}</span></span>`:""}<h2>${esc(u.titre)}</h2><p>${esc(u.resume)}</p><span class="m"><span>${esc(u.source)}${isGrand(u)?" · "+mins(u)+" min":""}</span><b>${isGrand(u)?"Lire l'article":u.fiche?"Lire la fiche":"Lire"}</b></span></button>`;
   /* à la une et grands formats réunis en une seule rangée ; seule la une reste en orange */
   let h=`<section class="gfs full" aria-labelledby="gH"><div class="sec-h"><h2 id="gH">À la <span>une</span></h2>${G.length?`<button class="all" type="button" data-cat="grands">Grands formats →</button>`:""}</div><div class="hs">${une}${G.map(gfCard).join("")}</div></section>`;
   h+=`<div class="shelves">${SHELVES.map(c=>{const S=L.filter(o=>o!==u&&!isGrand(o)&&catsOf(o).includes(c));if(!S.length)return"";
@@ -1143,7 +1140,7 @@ $("team").innerHTML+=TEAMS.map(t=>`<option>${esc(t)}</option>`).join("");
 
 /* lecteur */
 let openId=null;
-function openRd(id){const o=items.find(x=>x.id==id);if(!o)return;openId=id;REV.add(id);
+function openRd(id){const o=items.find(x=>x.id==id);if(!o)return;openId=id;
   const par=t=>String(t||"").split(/\n+/).filter(Boolean).map(x=>`<p class="t">${esc(x)}</p>`).join("");
   const eq=(o.equipes||[]).slice(0,3).join(", ");let h="",srcs=[];
   const M=media(o,"ph",""),ph=M.p;
