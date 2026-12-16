@@ -998,6 +998,24 @@
    },
    "pv": 3
   },
+  "Anthony Edwards": {
+   "aucune": true,
+   "verifie": "2026-12-16",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Anthony_Edwards_Argentina_v_Egypt_7_July_2026-069_%28cropped%29.jpg/500px-Anthony_Edwards_Argentina_v_Egypt_7_July_2026-069_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Anthony_Edwards_Argentina_v_Egypt_7_July_2026-069_(cropped).jpg",
+    "auteur": "Bryan Berlin",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "titre": "File:Anthony Edwards Argentina v Egypt 7 July 2026-069 (cropped).jpg",
+    "wikidata": "Q60951627",
+    "v": 2,
+    "alt": "Portrait de Anthony Edwards",
+    "credit": "Photo : Bryan Berlin, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
   "Ariel Hukporti": {
    "verifie": "2026-12-13",
    "av": 2,
@@ -8902,6 +8920,12 @@
    },
    "pv": 3
   },
+  "Kris Dunn": {
+   "aucune": true,
+   "verifie": "2026-12-16",
+   "portrait": null,
+   "pv": 3
+  },
   "Kristaps Porzingis": {
    "joueur": "Kristaps Porzingis",
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Kristaps_Porzi%C5%86%C4%A3is_2022.jpg/1280px-Kristaps_Porzi%C5%86%C4%A3is_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -14538,6 +14562,36 @@
     "v": 2,
     "alt": "Portrait de Yuki Kawamura",
     "credit": "Photo : りさこ, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
+  "Yves Missi": {
+   "joueur": "Yves Missi",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Yves_Missi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "lien": "https://commons.wikimedia.org/wiki/File:Yves_Missi.jpg",
+   "auteur": "TigerNet.com",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2024-03-27",
+   "titre": "File:Yves Missi.jpg",
+   "alt": "Yves Missi en match",
+   "credit": "Photo : TigerNet.com, CC BY-SA 2.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-16",
+   "autres": [],
+   "av": 3,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Yves_Missi.jpg/500px-Yves_Missi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Yves_Missi.jpg",
+    "auteur": "TigerNet.com",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "titre": "File:Yves Missi.jpg",
+    "wikidata": "Q124370526",
+    "v": 2,
+    "alt": "Portrait de Yves Missi",
+    "credit": "Photo : TigerNet.com, CC BY-SA 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
    "pv": 3
