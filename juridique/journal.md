@@ -625,3 +625,29 @@ Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier
 
 Lectures refusées ou impossibles : pages Commons (Missi, Anthony Edwards, demande de suppression) ; oEmbed et page YouTube des deux vidéos (titres et chaîne « NBA Extra - beIN SPORTS France » confirmés par videos/recentes.json, flux officiel ; vidéos laissées) ; récap AP du match Cavaliers-Spurs (TSN, theScore) non renvoyé par la recherche, donc non ouvert (comparé à Basket USA et BeBasket).
 Consignes du chef de projet appliquées : rumeurs et lettres d'insiders comparées en premier, puis fiches de match ; suivi des reprises ; photos ; anonymat. Aucune écartée.
+
+## 2026-12-16 23:25 (Paris)
+relu jusqu'à : 2026-12-16T22:45
+
+Passage programmé. Artifact à la version 1797458807-25df, republié en 1797459935-1e00 après mes corrections.
+9 textes relus (1 grand format, 8 brèves), plus retenir, vidéos (2), champs « rumeur », veille/file.json (16/12 21:59), pilotage/consignes.md et les changements de la photothèque depuis ce matin.
+- Reprises corrigées ce passage : 2, à titre préventif (suivi P9). Aucune phrase copiée.
+- Comparaison avec les sources : rumeurs d'abord (Hoops Rumors x2, ClutchPoints, Larry Brown Sports), puis Knicks (Hoops Rumors, Basket USA), Butler (Bleacher Report, RealGM), expansion (CBS Sports, KTNV, Bleacher Report ; texte CBS lu en partie seulement), blessures et amendes (Hoops Rumors, NBA, ESPN, TalkBasket, Yahoo).
+- Citations : aucune entre guillemets dans les textes relus. Vie privée, paris, diffamation : rien. Rumeurs attribuées et au conditionnel. Sujets interdits : aucun texte.
+
+### Corrections (data.json)
+- mavericks-irving-resterait-cisse-disponible-clark : suivait de près l'ordre et certaines tournures de la section reprise d'un article payant ; résumé, fiche et contexte réécrits.
+- actu-expansion-las-vegas-seattle-vote-prix : deux phrases trop proches de KTNV et de Bleacher Report reformulées.
+- nba-amendes-udoka-50000-rollins-washington-25000 : « propos injurieux » remplacé par « grossiers et dénigrants », plus proche des termes officiels.
+Retraits : aucun. Vidéos retirées : aucune.
+
+### Blocage
+Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier et Lillard maintenus).
+
+### À signaler au chef de projet
+- Photo d'Yves Missi (auteur TigerNet.com) : il existe sur Commons une page de demande de suppression visant des fichiers « tigernet » (vue dans la recherche, illisible à la lecture) ; je ne sais pas si ce fichier est visé. Par précaution, la photothèque pourrait la remplacer ou la retirer.
+- Fiche Clippers (exactitude, pour le vérificateur) : la demande d'un premier tour pour Lopez, attribuée à LA Sports Report, ne figure pas dans les quatre pages que j'ai comparées.
+- consignes.md : rien de juridique.
+
+Lectures refusées ou impossibles : pages Commons (demande de suppression, catégorie Strus) ; pages YouTube des deux vidéos (limite de lecture ; titres retrouvés par la recherche, chaîne « NBA Extra - beIN SPORTS France » confirmée par videos/recentes.json, flux officiel ; vidéos laissées). Photo ajoutée pour Max Strus : licence relevée par la photothèque, page du fichier non relue. Nouveaux « Unknown author » : aucun parmi les entrées changées.
+Consignes du chef de projet appliquées : rumeurs issues d'articles payants comparées en premier, suivi des reprises, photos, anonymat. Aucune écartée (la comparaison des fiches de match était sans objet : aucune parmi les nouveaux textes).
