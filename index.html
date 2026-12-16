@@ -87,7 +87,7 @@ a{color:inherit}
 .une .m{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:700;margin-top:4px}
 .une .m b{margin-left:auto;background:#fff;color:#111;border-radius:999px;min-height:44px;display:inline-flex;align-items:center;padding:0 16px;white-space:nowrap}
 .une .ph{margin:-18px -18px 6px;aspect-ratio:3/1;max-height:130px;overflow:hidden;background:rgba(0,0,0,.2)}
-.une .cr{font-size:11px;opacity:.8;margin-top:-4px}
+.une .cr{font-size:11px;opacity:1;margin-top:-4px}
 .brief{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 16px 6px}
 .brief h3{font:800 20px/1 var(--cond);text-transform:uppercase;margin-bottom:6px}
 .brief ol{list-style:none;margin:0;padding:0;counter-reset:r}
@@ -109,7 +109,8 @@ a{color:inherit}
 .gf h3{font:800 28px/1.02 var(--cond);text-wrap:balance}
 .gf p{font-size:15px;color:var(--mut);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .gf .m{font-size:13px;font-weight:700;color:var(--mut)}
-.gf .cr{font-size:11px;color:var(--mut);opacity:.85}
+.gf .cr{font-size:11px;color:var(--mut)}
+.stale{color:var(--otxt);font-weight:700}
 
 /* étagères */
 .shelf{display:grid;gap:8px}
@@ -841,6 +842,7 @@ const MOIS=["janvier","février","mars","avril","mai","juin","juillet","août","
 const $=id=>document.getElementById(id);
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const okUrl=u=>/^https:\/\//.test(u||"")?u:"";
+const GEN=/\/category\/|\/page\/\d|live-updates|buzz-latest|\/tag\//,srcLink=u=>okUrl(u)&&!GEN.test(u)?u:"";
 const dkey=d=>String(d||"").slice(0,10);
 function dayLabel(s){if(!s)return"Date inconnue";const [y,m,d]=s.split("-").map(Number);const t=new Date(y,m-1,d),n=new Date();n.setHours(0,0,0,0);const k=Math.round((n-t)/864e5);if(k==0)return"Aujourd'hui";if(k==1)return"Hier";return t.toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long"})}
 const nightLabel=d=>{const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(String(d||""));if(!m)return"";const a=new Date(+m[1],+m[2]-1,+m[3]),b=new Date(+m[1],+m[2]-1,+m[3]+1);return a.getMonth()==b.getMonth()?`Nuit du ${a.getDate()} au ${b.getDate()} ${MOIS[b.getMonth()]}`:`Nuit du ${a.getDate()} ${MOIS[a.getMonth()]} au ${b.getDate()} ${MOIS[b.getMonth()]}`};
@@ -1155,7 +1157,7 @@ function openRd(id){const o=items.find(x=>x.id==id);if(!o)return;openId=id;
   const ns=srcs.length;
   $("rdM").textContent=dayLabel(dkey(o.date))+" · rédigé par Claude à partir de "+(ns>1?ns+" sources":"la source citée")+(isGrand(o)?" · "+mins(o)+" min de lecture":"");
   {const J1=(o.joueurs||[]).filter(hasPlayer);if(J1.length)h+=`<p class="rdmeta">Les joueurs : photos et infos</p>${jChips(J1)}`}
-  h+=`<div class="rdsrc"><p class="rdmeta">Sources</p><ul>${srcs.map(x=>`<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.nom||"Article")}</a></li>`).join("")}</ul>${!isGrand(o)&&okUrl(o.url)?`<a class="orig" href="${esc(o.url)}" target="_blank" rel="noopener">Article d'origine (${esc(o.source)}) →</a>`:""}</div>`;
+  h+=`<div class="rdsrc"><p class="rdmeta">Sources</p><ul>${srcs.map(x=>`<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.nom||"Article")}</a></li>`).join("")}</ul>${!isGrand(o)?(srcLink(o.url)?`<a class="orig" href="${esc(o.url)}" target="_blank" rel="noopener">Article d'origine (${esc(o.source)}) →</a>`:(o.source?`<p class="rdmeta">Source : ${esc(o.source)}</p>`:"")):""}</div>`;
   {const j0=(o.joueurs||[])[0],pp=j0&&portraitOf(j0);if(pp)h=`<div class="rdwho">${avatar(j0,(o.equipes||[])[0],52)}<div><b>${esc(j0)}</b><small><a href="${esc(pp.lien)}" target="_blank" rel="noopener">${esc(pp.credit)}</a></small></div></div>`+h}
   $("rdC").innerHTML=h;$("rdFav").textContent=favs.has(id)?"★ Gardé":"☆ Garder";$("rdP").style.width="0";
   const was=!$("rd").hidden;$("rd").hidden=false;$("rd").scrollTop=0;document.body.style.overflow="hidden";$("rdT").focus({preventScroll:true});if(!was)try{history.pushState({rd:1},"")}catch(e){}}
@@ -1281,7 +1283,8 @@ function apply(j,keep){J=j||{};mergeStats();
   bank=(Array.isArray(J.photos)?J.photos:[]).filter(p=>p&&okUrl(p.url));
   if(J.phototheque&&J.phototheque.joueurs&&typeof J.phototheque.joueurs=="object")PT=Object.assign({},J.phototheque.joueurs,PT);
   const now=new Date();
-  $("ed").innerHTML=`<b>${esc(now.toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long"}).replace(/^./,c=>c.toUpperCase()))}</b>${esc(J.quand?"Mis à jour "+J.quand:"")}`;
+  const MAJ=(()=>{try{const m=CAL&&CAL.maj&&String(CAL.maj).match(/^(\d{4})-(\d\d)-(\d\d)T(\d\d):(\d\d)/);if(!m)return{};const t=new Date(+m[1],m[2]-1,+m[3]).toLocaleDateString("fr-FR",{day:"numeric",month:"long"}),age=(Date.parse(now.toLocaleString("sv-SE",{timeZone:"Europe/Paris"}).replace(" ","T"))-Date.parse(m[0]))/36e5;return{txt:"Mis à jour le "+t+" à "+m[4]+"h"+m[5],old:age>24}}catch(e){return{}}})();
+  $("ed").innerHTML=`<b>${esc(now.toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long"}).replace(/^./,c=>c.toUpperCase()))}</b>${esc(MAJ.txt||(J.quand?"Mis à jour "+J.quand:""))}${MAJ.old?` <span class="stale">· données en retard</span>`:""}`;
   $("vN").textContent=vids.length||"";
   renderGames();revoir();home();if(window.radarRefresh)radarRefresh();
   if(view=="list")list();if(view=="videos")vlist();if(view=="stats")stats();if(view=="search")search();if(view=="team")teamPage();if(view=="player")playerPage();
@@ -1416,7 +1419,7 @@ function fiche(id){const r=DATA.find(x=>x.id==id);if(!r)return;ensureOv();const 
   q("rrC").innerHTML=`<p class="rr-rdk">${r.degre=="officiel"?"Mercato":"Rumeur mercato"} · ${esc(L.l)}</p><h2 id="rrT" tabindex="-1">${esc(a.titre)}</h2><p class="rr-rdmeta">${esc(a.source)} · ${esc(new Date(a.date+"T12:00:00+01:00").toLocaleDateString("fr-FR",{day:"numeric",month:"long",timeZone:"Europe/Paris"}))}</p>
   <div class="rr-box rr-d${L.n}"><div class="rr-rt">${teamLine(r)}</div><div class="rr-rg">${gauge(r.degre,56)}<span class="rr-dl">${L.l}<i>${L.n}/4 · ${esc(L.d)}</i></span></div><p class="rr-rdmeta">Rapporté par <b>${esc(r.insider)}</b> (${esc(r.media.replace(/^non précisé \((relayé par [^)]*)\)$/,"$1"))}) · ${esc(rel(r.maj))}</p>${tl}</div>
   <p class="rr-rdlead">${esc(a.resume)}</p>${(a.quoi||"").split("\n").filter(Boolean).map(p=>`<p class="rr-t">${esc(p)}</p>`).join("")}${a.contexte?`<h3>Contexte</h3><p class="rr-t">${esc(a.contexte)}</p>`:""}
-  <div class="rr-rdsrc"><h3>Sources</h3><ul>${(a.sources||[]).map(s=>`<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.nom)}</a></li>`).join("")}</ul><a class="rr-orig" href="${esc(a.url)}" target="_blank" rel="noopener">Lire l'article d'origine →</a></div>
+  <div class="rr-rdsrc"><h3>Sources</h3><ul>${(a.sources||[]).map(s=>`<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.nom)}</a></li>`).join("")}</ul>${srcLink(a.url)?`<a class="rr-orig" href="${esc(a.url)}" target="_blank" rel="noopener">Lire l'article d'origine →</a>`:(a.source?`<p class="rr-t">Source : ${esc(a.source)}</p>`:"")}</div>
   <p class="rr-foot">${r.degre=="officiel"?"Annonce officielle.":"Rumeur attribuée, pas un fait tant que l'équipe n'a rien annoncé."} Degré attribué et texte rédigé par Claude, une IA, à partir des sources citées.</p>`;
   q("rrOv").hidden=false;q("rrOv").scrollTop=0;document.body.style.overflow="hidden";q("rrT").focus({preventScroll:true});try{history.pushState({rr:1},"")}catch(e){}}
 function hide(){const o=q("rrOv");if(o&&!o.hidden){o.hidden=true;document.body.style.overflow=""}}

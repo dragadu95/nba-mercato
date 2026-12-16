@@ -1,7 +1,9 @@
 name: Garde accueil
 on:
   push:
-    paths: [index.html, scripts/garde_accueil.py]
+    paths: [index.html, scripts/garde_accueil.py, scripts/controle_donnees.py, data.json, stats/**]
+  schedule:
+    - cron: '40 6,18 * * *'
   pull_request:
     paths: [index.html]
 jobs:
@@ -10,3 +12,4 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 scripts/garde_accueil.py
+      - run: python3 scripts/controle_donnees.py
