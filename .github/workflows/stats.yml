@@ -7,6 +7,7 @@ on:
       - scripts/stats.py
       - scripts/scores_api.py
       - scripts/interet.py
+      - scripts/effectifs.py
       - .github/workflows/stats.yml
   schedule:
     # heures en UTC (Paris = UTC+1 en hiver). GitHub retarde ou saute parfois un passage programmé :
@@ -46,6 +47,8 @@ jobs:
         run: python3 scripts/scores_api.py
       - name: Notes « À revoir ce matin » (calcul local, sans appel externe)
         run: python3 scripts/interet.py
+      - name: Équipe actuelle de chaque joueur (dernière feuille de match)
+        run: python3 scripts/effectifs.py
       - name: Enregistrer
         run: |
           if [ -z "$(git status --porcelain stats)" ]; then echo "Rien de nouveau"; exit 0; fi

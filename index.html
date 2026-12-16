@@ -949,14 +949,20 @@ function photosOf(n){const f=PT[n];if(!f)return[];const L=[f.portrait,f.aucune?n
 function thumb(o){const n=(o.joueurs||[])[0],p=n&&photosOf(n)[0];if(!p)return"";
   return `<span class="vg" title="${esc(p.credit)}">${jImg(p,250,n)}<small>${esc([p.auteur,p.licence].filter(Boolean).join(" · ").slice(0,60))}</small></span>`}
 const hasPlayer=n=>photosOf(n).length>0||items.some(o=>(o.joueurs||[]).includes(n));
-const teamOfPlayer=n=>{const c={};items.forEach(o=>{if((o.joueurs||[]).includes(n)&&(o.equipes||[]).length==1)c[o.equipes[0]]=(c[o.equipes[0]]||0)+1});return Object.keys(c).sort((a,b)=>c[b]-c[a])[0]||""};
+let EFF={};
+/* noms écrits autrement dans les articles que dans les feuilles de match ; entraîneurs, dirigeants et légendes cités dans « joueurs » : jamais proposés comme joueurs */
+const NOMV={"cam johnson":"cameron johnson","lu dort":"luguentz dort"};
+const NONJ=new Set(["adam silver","magic johnson","oscar robertson","brad stevens","ime udoka","jamahl mosley","erik spoelstra","adam caporn","steve kerr","charles lee","j.b. bickerstaff","jb bickerstaff","taylor jenkins","doug christie","rick carlisle","freddy fauthoux","joe mazzulla","rodrigue beaubois"]);
+const kn=n=>{const k=nrm(n);return NOMV[k]||k};
+/* équipe actuelle = équipe de la dernière feuille de match (stats/effectifs.json) ; à défaut seulement, l'équipe la plus citée avec lui */
+const teamOfPlayer=n=>{const e=EFF[kn(n)];if(e&&COL[e])return e;const c={};items.forEach(o=>{if((o.joueurs||[]).includes(n)&&(o.equipes||[]).length==1)c[o.equipes[0]]=(c[o.equipes[0]]||0)+1});return Object.keys(c).sort((a,b)=>c[b]-c[a])[0]||""};
 /* suggestions de recherche : sans accents ni casse, préfixes du prénom ou du nom, surnoms courants, tolérance aux fautes */
 const nrm=t=>String(t||"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/[’']/g,"'"),
   SUF=/^(jr|sr|ii|iii|iv)\.?$/,
   ALIAS={wemby:"Victor Wembanyama",kd:"Kevin Durant",bron:"LeBron James","king james":"LeBron James",lbj:"LeBron James","greek freak":"Giannis Antetokounmpo",sga:"Shai Gilgeous-Alexander",cp3:"Chris Paul",ad:"Anthony Davis",dame:"Damian Lillard",ant:"Anthony Edwards",jokic:"Nikola Jokic",luka:"Luka Doncic",cavs:"Cleveland Cavaliers",wolves:"Minnesota Timberwolves",mavs:"Dallas Mavericks",sixers:"Philadelphia 76ers",blazers:"Portland Trail Blazers",knicks:"New York Knicks"};
 let SGN=null,SGK=-1;
 function sgNames(){if(SGN&&SGK==items.length)return SGN;const c={};items.forEach(o=>(o.joueurs||[]).forEach(n=>c[n]=(c[n]||0)+1));
-  const M={};[...new Set([...Object.keys(c),...Object.keys(PT)])].filter(hasPlayer).forEach(n=>{const k=nrm(n),x={n,k,w:k.split(/[\s-]+/),c:c[n]||0};if(!M[k]||x.c>M[k].c)M[k]=x});SGN=Object.values(M);SGK=items.length;return SGN}
+  const M={};[...new Set([...Object.keys(c),...Object.keys(PT)])].filter(n=>hasPlayer(n)&&!NONJ.has(nrm(n))).forEach(n=>{const k=kn(n),x={n,k,w:k.split(/[\s-]+/),c:c[n]||0};if(!M[k]||x.c>M[k].c)M[k]=x});SGN=Object.values(M);SGK=items.length;return SGN}
 function sgScore(q,x){const nn=x.k,w=x.w,ws=w.filter(t=>!SUF.test(t)),last=ws[ws.length-1]||"";if(nn==q)return 100;if(nn.startsWith(q))return 90;if(last.startsWith(q))return 85;if(w[0].startsWith(q))return 80;
   const qt=q.split(/\s+/);if(qt.length>1&&qt.every(t=>w.some(y=>y.startsWith(t))))return 88;if(w.some(y=>y.startsWith(q)))return 70;return q.length>=3&&nn.includes(q)?40:0}
 function lev(a,b){if(Math.abs(a.length-b.length)>2)return 9;const d=[];for(let i=0;i<=a.length;i++){d[i]=[i];for(let j=1;j<=b.length;j++)d[i][j]=i?Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]==b[j-1]?0:1)):j}return d[a.length][b.length]}
@@ -985,7 +991,7 @@ function fpPool(){if(FPP&&FPP.n==Object.keys(FEU).length)return FPP.m;const A={}
   FPP={n:Object.keys(FEU).length,m:{all:A,pool:L}};return FPP.m}
 async function fpRender(n){const box=$("fpr");if(!box)return;await ensureFeu();if(curPlayer!=n||!$("fpr"))return;
   if(!FEUok){box.hidden=true;return}
-  const {all,pool}=fpPool(),c=all[nrm(n)];
+  const {all,pool}=fpPool(),c=all[kn(n)];
   if(!c){box.hidden=true;return}
   if(!pool.includes(c)){box.innerHTML=`<h3 class="tsec">Fiche joueur</h3><p class="fpn">Pas assez de matchs pour une comparaison fiable : il faut au moins ${FPMIN.g} matchs et ${FPMIN.mn} minutes de jeu en moyenne (${c.g} match${c.g>1?"s":""} joué${c.g>1?"s":""} pour l'instant).</p>`;box.hidden=false;return}
   const rows=FPM.map(([k,l,u,d])=>{const v=c.v[k];if(v==null)return"";const lo=pool.filter(x=>x.v[k]!=null&&x.v[k]<v).length,eq=pool.filter(x=>x.v[k]!=null&&x.v[k]==v).length,tot=pool.filter(x=>x.v[k]!=null).length,pc=Math.round(100*(lo+eq/2)/tot),top=Math.max(1,100-pc);
@@ -1400,7 +1406,8 @@ function ensureFeu(force){if(FEUok&&!force)return Promise.resolve();if(FEUp)retu
   FEUp=fetch("stats/feuilles.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(f=>{if(f&&f.matchs&&typeof f.matchs=="object"){FEU=f.matchs;FEUok=true}}).catch(()=>{}).finally(()=>{FEUp=null});return FEUp}
 async function loadStats(){
   const get=async f=>{try{const r=await fetch("stats/"+f+"?t="+Date.now(),{cache:"no-store"});return r.ok?await r.json():null}catch(e){return null}};
-  const [c,cl,ld]=await Promise.all([get("calendrier.json"),get("classement.json"),get("leaders.json")]);
+  const [c,cl,ld,ef]=await Promise.all([get("calendrier.json"),get("classement.json"),get("leaders.json"),get("effectifs.json")]);
+  if(ef&&ef.joueurs&&typeof ef.joueurs=="object"){const m={};Object.keys(ef.joueurs).forEach(n=>{m[nrm(n)]=ef.joueurs[n].equipe});EFF=m}
   CAL=c&&c.jours&&typeof c.jours=="object"?c:null;SCL=cl&&Array.isArray(cl.est)?cl:null;SLD=ld&&Array.isArray(ld.cats)?ld:null;
   /* ancien format du calendrier (sans repère de feuille) : on charge les feuilles tout de suite */
   if(CAL&&!Object.values(CAL.jours).some(L=>(L||[]).some(x=>x&&"feuille" in x)))await ensureFeu(true);

@@ -65,6 +65,12 @@ try:
     if not AR:W.append("archive vidéos vide")
 except Exception as e:W.append(f"archive vidéos illisible : {e}")
 try:
+    EF=L("stats/effectifs.json")["joueurs"]
+    if len(EF)<300:E.append(f"effectifs.json incomplet : {len(EF)} joueurs")
+    for k in ("Philadelphia 76ers",):
+        pass
+except Exception as e:W.append(f"effectifs.json illisible : {e}")
+try:
     I=L("stats/interet.json");last=max(d for d,l in J.items() if any(m.get("sExt") is not None for m in l))
     if last not in I.get("nuits",{}):W.append(f"interet.json sans la nuit du {last}")
 except Exception as e:W.append(f"interet.json illisible : {e}")
