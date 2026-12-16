@@ -19,8 +19,8 @@ import urllib.request
 import xml.etree.ElementTree as ET
 
 OUT = "videos/recentes.json"
-ARCHIVE = "videos/archive.json"  # mémoire longue (45 jours) pour retrouver le résumé d'un match plus ancien
-JOURS_ARCHIVE = 45
+ARCHIVE = "videos/archive.json"  # vidéos gardées 4 jours : le site n'affiche que les 3 derniers jours de matchs
+JOURS_ARCHIVE = 4
 UA = "Mozilla/5.0 (compatible; NBA-Mercato-videos/1.0; +https://github.com/dragadu95/nba-mercato)"
 JOURS = 10
 # Chaque chaîne : nom exact attendu, et comment retrouver son identifiant (UC…) :
@@ -92,7 +92,7 @@ def equipes(titre):
 
 
 def archiver(videos):
-    """Cumule les vidéos vues dans les flux : le flux YouTube ne garde que ~15 vidéos par chaîne."""
+    """Garde les vidéos des 4 derniers jours (le site montre les 3 derniers jours de matchs)."""
     try:
         anc = json.load(open(ARCHIVE, encoding="utf-8")).get("videos", [])
     except Exception:  # noqa: BLE001
