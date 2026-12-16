@@ -14,6 +14,7 @@ import os
 import re
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -91,7 +92,22 @@ def equipes(titre):
     return [n for n, mots in EQUIPES.items() if re.search(r"\b(" + mots + r")\b", t)]
 
 
-def archiver(videos):
+def lisible(v):
+    """Contrôle oEmbed : la vidéo existe, vient bien de la chaîne attendue et accepte la lecture dans une page.
+    True / False ; None si YouTube ne répond pas (on réessaiera au passage suivant, rien n'est deviné)."""
+    url = "https://www.youtube.com/oembed?format=json&url=" + urllib.parse.quote("https://www.youtube.com/watch?v=" + v["youtubeId"], safe="")
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    try:
+        with urllib.request.urlopen(req, timeout=20) as r:
+            o = json.loads(r.read().decode("utf-8", "replace"))
+        return o.get("author_name") == v.get("chaine")
+    except urllib.error.HTTPError as e:
+        return False if e.code in (401, 403, 404) else None
+    except Exception:  # noqa: BLE001
+        return None
+
+
+def archiver(videos, controle=lisible):
     """Garde les vidéos des 4 derniers jours (le site montre les 3 derniers jours de matchs)."""
     try:
         anc = json.load(open(ARCHIVE, encoding="utf-8")).get("videos", [])
@@ -99,7 +115,13 @@ def archiver(videos):
         anc = []
     par_id = {v["youtubeId"]: v for v in anc if isinstance(v, dict) and v.get("youtubeId")}
     for v in videos:
-        par_id[v["youtubeId"]] = {k: v[k] for k in ("youtubeId", "titre", "chaine", "publie", "equipes")}
+        e = par_id.get(v["youtubeId"], {})
+        par_id[v["youtubeId"]] = {**{k: v[k] for k in ("youtubeId", "titre", "chaine", "publie", "equipes")}, **({"lecture": e["lecture"]} if "lecture" in e else {})}
+    for v in par_id.values():  # une vidéo jamais contrôlée, ou en attente de réponse, est contrôlée maintenant
+        if v.get("lecture") is None and (v.get("publie") or "")[:10] >= (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=JOURS_ARCHIVE)).strftime("%Y-%m-%d"):
+            r = controle(v)
+            if r is not None:
+                v["lecture"] = r
     limite = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=JOURS_ARCHIVE)).strftime("%Y-%m-%d")
     L = sorted((v for v in par_id.values() if (v.get("publie") or "")[:10] >= limite), key=lambda v: v["publie"], reverse=True)
     with open(ARCHIVE, "w", encoding="utf-8") as f:
