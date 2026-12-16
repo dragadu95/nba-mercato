@@ -550,3 +550,19 @@ Sources ouvertes : Hoops Rumors (6 pages et Peterson), ESPN (Nuggets, Lakers x2,
 
 ### Lectures refusées
 - sabonner.beinsports.com (erreur). La page beinsports.com « Christmas Day » remontée par la recherche liste les affiches d'une ancienne saison (Bucks-Knicks…) : ne pas l'utiliser pour 2026. Deux recherches rejetées par le proxy.
+
+## 2026-12-16 11h15
+
+vérifié jusqu'à : 2026-12-16T10:48
+
+11 textes vérifiés (analyse Castle ; Spurs-Cavaliers, Nuggets-Blazers, pivots, Doncic, Jones/Missi, Banchero/Mobley, Booker, Duren, Benson, Risacher), environ 230 faits, plus retenir (4 lignes exactes) et 2 vidéos (titre et chaîne : flux officiel dans videos/recentes.json ; scores : presse). Diffuseurs inchangés, non revérifiés. Champs « rumeur » conformes. Points signalés par le juriste le 15 confirmés : Dybantsa 5 sur 17 (Boston Globe), Curry 26 940 points, 16e (NBA.com).
+Sources ouvertes : CBS Sports, Basket USA, BeBasket, Yahoo, KATU (AP), ESPN, theScore, ABC, Denver Sports, Hoops Rumors, Lakers Nation, Lakers Daily, TalkBasket, Air Alamo, El-Balad, Boston Globe, NBA.com, FanSided. Aucun site Sports Reference ouvert, aucun fichier stats/ lu.
+
+### Corrections
+- 2026-12-16-analyse-stephon-castle-tir-trois-points : « Au 9 décembre, Castle était aussi adroit en réception-tir (40,4 %) qu'après un dribble (40,7 %) » → « Après 23 matchs, ... » (date non confirmée ; Air Alamo du 7 décembre donne les mêmes chiffres « through 23 games » : airalamo.com/stephon-castle-is-carrying-the-spurs-three-point-shooting-while-everyone-else-goes-cold).
+
+### Retraits
+- Aucun.
+
+### Lectures refusées
+- fanatik.com.tr (article Castle, URL non retrouvée par recherche), une page ABC News Nuggets-Blazers, une première lecture de BeBasket Risacher (relue ensuite après recherche).
