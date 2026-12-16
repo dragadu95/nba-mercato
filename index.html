@@ -724,6 +724,7 @@ a{color:inherit}
 
 /* Mon NBA : favoris gardés sur l'appareil, sans compte */
 .mon{margin:18px 0 6px}.mon .sec-h h2 span{color:var(--o)}
+.monbar{display:flex;justify-content:space-between;align-items:center;width:100%;min-height:44px;margin:10px 0 0;padding:0 14px;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;font-size:14px}.monbar b{font:800 16px/1 var(--cond);text-transform:uppercase}.monbar span:last-child{color:var(--otxt);font-weight:800}
 .mon-s{font-size:13px;color:var(--mut);margin:-2px 0 10px}
 .mon-cta{display:grid;gap:4px;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1px dashed var(--line);border-radius:16px;padding:14px 16px}
 .mon-cta b{font:800 20px/1 var(--cond);text-transform:uppercase}.mon-cta span{font-size:14px}.mon-cta em{font-style:normal;font-size:12px;color:var(--mut)}
@@ -766,6 +767,7 @@ body:not(.norev) #nrow:not(:has(.game.live,.game.soon)){display:none}
   <div class="hsr-more" id="hsrMore" hidden><select class="in" id="team" aria-label="Filtrer par équipe"><option value="">Toutes les équipes</option></select></div>
   <div id="sTeam"></div><div class="list" id="slist"></div></div>
   <div id="hRest">
+  <div class="wrap" id="monW"></div>
   <section class="stw" aria-label="La nuit en stories"><div class="wrap" id="stw"></div></section>
   <section class="night" aria-labelledby="nH"><div class="wrap">
     <div class="sec-h"><h2 id="nH">La nuit</h2><span class="dlive" id="direct" hidden><i aria-hidden="true"></i>En direct</span><button type="button" class="nsp" id="nsp" aria-pressed="true">Voir les scores</button></div>
@@ -774,7 +776,6 @@ body:not(.norev) #nrow:not(:has(.game.live,.game.soon)){display:none}
     <div class="hs" id="rvRow" hidden></div>
     <div class="player" id="player" hidden></div>
   </div></section>
-  <div class="wrap" id="monW"></div>
   <div class="wrap"><button class="rr-ban rr2" id="rrBan" type="button" data-go="radar" hidden aria-label="Radar des rumeurs : ouvrir">
     <span class="rr2-top"><svg class="rr2-rad" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-opacity=".35"/><circle cx="20" cy="20" r="12" fill="none" stroke="currentColor" stroke-opacity=".35"/><circle cx="20" cy="20" r="6" fill="none" stroke="currentColor" stroke-opacity=".35"/><g class="rr2-sw"><path d="M20 20 L20 2 A18 18 0 0 1 36.6 13z" fill="var(--g4)" fill-opacity=".38"/><path d="M20 20 L20 2" stroke="var(--g4)" stroke-width="1.6" stroke-linecap="round"/></g><circle cx="29" cy="11" r="2.2" fill="var(--g4)"/><circle cx="12" cy="26" r="2" fill="var(--g3)"/><circle cx="26" cy="29" r="1.8" fill="var(--g2)"/></svg><span class="rr2-t"><b>Radar des rumeurs</b><small id="rrBanT"></small></span><span class="rr2-j"><b id="rrJ"></b><small>jours</small></span></span>
     <span class="rr2-dg" id="rrDg" role="list" aria-label="Rumeurs par degré de fiabilité"></span></button></div>
@@ -1109,9 +1110,8 @@ function monGameRow(t,x,played){const opp=x.ext==t?x.dom:x.ext,k=x.dateParis+x.e
   if(nsOn()&&!MREV.has(k))return`<div class="mg"><b>${esc(shortT(t))}</b><span>contre ${esc(shortT(opp))} · résultat masqué <button type="button" class="mchip" data-mrev="${esc(k)}">Voir</button></span></div>`;
   return`<div class="mg"><b>${esc(shortT(t))}</b><span>${esc(shortT(x.ext))} ${x.sExt} – ${x.sDom} ${esc(shortT(x.dom))}</span></div>`}
 function monCard(){const el=$("monW");if(!el)return;
-  if(!monOn()){el.innerHTML=`<section class="mon"><button type="button" class="mon-cta" data-go="mon"><b>Mon NBA</b><span>Choisis tes équipes et joueurs pour retrouver ce qui s'est passé pendant ton absence.</span><em>Facultatif · rien ne quitte ton appareil</em></button></section>`;return}
-  const N=monNew(),top=(N.length?N:monItems().sort(byDate)).slice(0,3),nx=monGames().next[0];
-  el.innerHTML=`<section class="mon"><div class="sec-h"><h2>Mon <span>NBA</span></h2><button class="all" type="button" data-go="mon">Tout voir →</button></div><p class="mon-s">${MON.prev?(N.length?"Depuis ta dernière visite, "+ago(MON.prev)+" : "+N.length+" nouveauté"+(N.length>1?"s":"")+" pour toi.":"Rien de nouveau depuis ta dernière visite, "+ago(MON.prev)+"."):"Les dernières infos sur tes favoris."}</p>${nx?monGameRow(nx[0],nx[1],false):""}${top.map(mini).join("")}</section>`}
+  const N=monOn()?monNew():[],t=!monOn()?"Choisis tes favoris":MON.prev?(N.length?N.length+" nouveauté"+(N.length>1?"s":"")+" pour toi":"rien de nouveau depuis "+ago(MON.prev).replace("il y a ","")):"tes favoris";
+  el.innerHTML=`<button type="button" class="monbar" data-go="mon"><span><b>Mon NBA</b> · ${esc(t)}</span><span aria-hidden="true">→</span></button>`}
 function monPage(){const el=$("vMon");if(!el)return;const G=monGames(),N=monNew(),cats=[["mercato","Mercato"],["blessures","Blessures"],["francais","Français"],["draft","Rookies"]],
     nm=[...new Set([...Object.keys(PT),...items.flatMap(o=>o.joueurs||[])])].sort(),teams=Object.keys(COL).sort((a,b)=>shortT(a).localeCompare(shortT(b),"fr"));
   const ofc=c=>N.filter(o=>catsOf(o).includes(c)).length;
