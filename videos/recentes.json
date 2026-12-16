@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-15T21:27Z",
+ "maj": "2026-12-16T01:38Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,22 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "qmL9TA5pVVs",
+   "titre": "Résumé : Le PARIS BASKETBALL à l'épreuve du géant OLYMPIAKOS !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-15T22:02:35+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=qmL9TA5pVVs"
+  },
+  {
+   "youtubeId": "vuxuGt8JEBA",
+   "titre": "Résumé : VIRTUS BOLOGNE - ASVEL, le DÉCLIC ou une 8e DÉFAITE pour Villeurbanne ?",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-15T21:56:44+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=vuxuGt8JEBA"
+  },
   {
    "youtubeId": "ztyGtuELiAI",
    "titre": "L'INTERVIEW de David KAHN, président du PARIS BASKETBALL : HIFI, NBA, grandes ambitions !",
@@ -259,22 +275,6 @@
    "publie": "2026-12-11T18:30:37+00:00",
    "equipes": [],
    "url": "https://www.youtube.com/watch?v=ELzpyquxre0"
-  },
-  {
-   "youtubeId": "qK9VQTMJ8hc",
-   "titre": "🤝 Gabby Williams a un message à faire passer à Victor Wembanyama !",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-11T17:48:15+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=qK9VQTMJ8hc"
-  },
-  {
-   "youtubeId": "QH_1AEHpcjM",
-   "titre": "👽🏆 Enfin un premier titre majeur pour Wemby avec la NBA Cup ?",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-11T15:55:48+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=QH_1AEHpcjM"
   }
  ]
 }
