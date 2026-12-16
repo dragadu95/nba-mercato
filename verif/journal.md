@@ -566,3 +566,25 @@ Sources ouvertes : CBS Sports, Basket USA, BeBasket, Yahoo, KATU (AP), ESPN, the
 
 ### Lectures refusées
 - fanatik.com.tr (article Castle, URL non retrouvée par recherche), une page ABC News Nuggets-Blazers, une première lecture de BeBasket Risacher (relue ensuite après recherche).
+
+## 2026-12-16 23h20
+
+**À signaler au rédacteur** : avant de publier un « incertain » un soir de match, revérifier le statut : Curry était déjà forfait (annonces vers 22h35) quand la brève a été publiée à 22h45.
+
+vérifié jusqu'à : 2026-12-16T22:45
+
+9 textes vérifiés (grand format expansion ; brèves Beringer, Clippers, Mavericks, Warriors-Pacers, amendes, Butler, Peterson, Wiseman-Drummond), environ 180 faits, plus retenir (4 lignes) et les champs « rumeur » (dont le découpage par destination des fiches pivots et Jones-Missi). Vidéos et diffuseurs : inchangés, non revérifiés.
+Sources ouvertes : CBS Sports, KTNV, FOX5/KOLO, ESPN, Dunkest, Archysport, The Sporting Tribune, Bleacher Report, Al Jazeera, Spokesman-Review, Hoops Rumors, Yahoo, Lakers Daily, TalkBasket, NBC Sports, Athlon, FanDuel, NBA.com, WBBW, RealGM, ClutchPoints, Larry Brown Sports, Basket USA. Aucun site Sports Reference ouvert, aucun fichier stats/ lu.
+
+### Corrections
+- 2026-12-16-warriors-pacers-curry-coude-haliburton-incertains (titre, résumé, quoi, contexte, analyse, suite) et retenir (ligne 4) : « Curry incertain » → Curry forfait, Haliburton et Green incertains ; « la prudence coûterait un match, pas davantage » → « coûte ce match » (talkbasket.net/234575-warriors-provide-latest-update-on-steph-curry ; Yahoo et CBS concordants).
+- 2026-12-16-actu-expansion-las-vegas-seattle-vote-prix : « les Bobcats ont débuté en octobre 2004 » → « en novembre 2004 » (premier match officiel le 4 novembre 2004, Spokesman-Review).
+
+### Retraits
+- Aucun.
+
+### Non revérifié (repris du relevé de preuves)
+- Communiqués official.nba.com des amendes (dont « 10 min 15 » dans le 2e quart), communiqué NBA.com de Beringer, page ESPN 2024 (Summer League), page CBS de mars 2026. 113-107 concorde avec le grand format du 15.
+
+### Lectures refusées
+- reviewjournal.com et abc4.com (erreur), goldenstateofmind.com (robots.txt), un article Yahoo sur Butler (limite de débit), pr.nba.com (redirection). Quatre pages Clippers (PROVENANCE_REQUIRED), lues ensuite après recherche.

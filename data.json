@@ -4,7 +4,7 @@
   "Selon ESPN, les propriétaires de la NBA voteront la semaine prochaine sur une franchise à Las Vegas ; le dossier de Seattle se poursuivrait en 2027.",
   "Joan Beringer souffre d'une entorse du genou gauche : nouvel examen dans sept à dix jours.",
   "Brook Lopez et Max Strus devraient quitter les Clippers dans le mois, d'après Brett Siegel (ClutchPoints).",
-  "Stephen Curry et Tyrese Haliburton sont incertains pour Warriors-Pacers, mercredi soir."
+  "Stephen Curry est forfait pour Warriors-Pacers, mercredi soir ; Tyrese Haliburton est incertain."
  ],
  "scores": {
   "date": "2026-12-05",
@@ -122,7 +122,7 @@
      },
      {
       "intertitre": "L'Est, Gobert et les questions qui restent",
-      "texte": "Deux équipes de plus à l'Ouest, et les conférences ne tombent plus juste. Pour revenir à seize contre seize, une franchise devra traverser la carte. CBS Sports cite Memphis et Minnesota. En 2024 déjà, une analyse d'ESPN voyait dans les Timberwolves le choix le plus logique. Autrement dit, l'équipe de Rudy Gobert et de Joan Beringer pourrait un jour jouer à l'Est. Silver assure que la ligue a le temps d'y réfléchir.\nL'autre chantier concerne les effectifs. Les nouveaux venus se serviront chez les autres par une draft d'expansion, dont le format est encore en discussion. La dernière remonte à Charlotte, dont les Bobcats ont débuté en octobre 2004 : la ligue n'a pas de mode d'emploi récent.\nLa semaine prochaine, le vote dira si Las Vegas entre bien dans le club. La vraie question commencera le lendemain : où planter la première pierre, et assez vite pour que le ballon soit lancé à l'automne 2029 ?"
+      "texte": "Deux équipes de plus à l'Ouest, et les conférences ne tombent plus juste. Pour revenir à seize contre seize, une franchise devra traverser la carte. CBS Sports cite Memphis et Minnesota. En 2024 déjà, une analyse d'ESPN voyait dans les Timberwolves le choix le plus logique. Autrement dit, l'équipe de Rudy Gobert et de Joan Beringer pourrait un jour jouer à l'Est. Silver assure que la ligue a le temps d'y réfléchir.\nL'autre chantier concerne les effectifs. Les nouveaux venus se serviront chez les autres par une draft d'expansion, dont le format est encore en discussion. La dernière remonte à Charlotte, dont les Bobcats ont débuté en novembre 2004 : la ligue n'a pas de mode d'emploi récent.\nLa semaine prochaine, le vote dira si Las Vegas entre bien dans le club. La vraie question commencera le lendemain : où planter la première pierre, et assez vite pour que le ballon soit lancé à l'automne 2029 ?"
      }
     ],
     "encadre": {
@@ -172,6 +172,10 @@
      {
       "nom": "Archysport",
       "url": "https://www.archysport.com/2026/12/nba-board-of-governors-to-review-las-vegas-and-seattle-expansion-bids/"
+     },
+     {
+      "nom": "The Spokesman-Review (débuts des Bobcats, 2004)",
+      "url": "https://www.spokesman.com/stories/2004/nov/05/bobcats-make-nba-debut-with-loss-to-wizards/"
      }
     ]
    },
@@ -424,19 +428,19 @@
   },
   {
    "id": "2026-12-16-warriors-pacers-curry-coude-haliburton-incertains",
-   "titre": "Warriors-Pacers : Curry et Haliburton incertains, l'affiche suspendue à un coude et un mollet",
-   "resume": "Deux jours après ses 40 points contre Memphis, Stephen Curry est incertain à Indiana, coude droit douloureux. En face, Tyrese Haliburton l'est aussi.",
+   "titre": "Warriors-Pacers : Curry forfait à cause de son coude, Haliburton incertain avec son mollet",
+   "resume": "Deux jours après ses 40 points contre Memphis, Stephen Curry est forfait à Indiana, coude droit douloureux. En face, Tyrese Haliburton est incertain.",
    "fiche": {
-    "quoi": "Le rapport des blessures menace l'affiche de mercredi soir à Indiana. Golden State a ajouté Stephen Curry à la liste des incertains pour une inflammation du coude droit. Draymond Green y figure aussi, épaule droite touchée.\nLes Pacers ont le même souci : Tyrese Haliburton, gêné au mollet droit, avait déjà manqué leur dernière sortie.",
+    "quoi": "Le rapport des blessures a frappé l'affiche de mercredi soir à Indiana. Golden State a déclaré Stephen Curry forfait pour une inflammation du coude droit, après l'avoir d'abord annoncé incertain. Draymond Green est incertain, épaule droite touchée.\nLes Pacers ont un souci voisin : Tyrese Haliburton, gêné au mollet droit, est incertain, lui qui avait déjà manqué leur dernière sortie.",
     "chiffres": [
      "33,5 points par match pour Curry depuis son retour",
      "40 points lundi contre Memphis",
      "3-6 : le bilan des Warriors pendant ses neuf matchs d'absence",
      "Haliburton : 20,9 points et 8 passes de moyenne"
     ],
-    "contexte": "Curry sort tout juste d'une déchirure à l'oblique droit. Golden State, neuvième à l'Ouest, n'a pas beaucoup de marge pour revivre une série sans son meneur. De'Anthony Melton et Brandon Williams récupéreraient des minutes s'il déclarait forfait.",
-    "analyse": "La prudence coûterait un match, pas davantage : les deux équipes se retrouveront en février. Mais les trois victoires en neuf rencontres sans Curry rappellent combien l'attaque des Warriors dépend de lui.\nCôté Indiana, le calcul est voisin. Haliburton n'a joué que sept matchs cette saison, et un mollet douloureux incite rarement à forcer en décembre.",
-    "suite": "Décision attendue avant l'entre-deux, dans la nuit de mercredi à jeudi. Les deux équipes se recroiseront le 15 février.",
+    "contexte": "Curry sort tout juste d'une déchirure à l'oblique droit. Golden State, neuvième à l'Ouest, n'a pas beaucoup de marge pour revivre une série sans son meneur. De'Anthony Melton et Brandon Williams peuvent récupérer des minutes.",
+    "analyse": "La prudence coûte ce match, et les deux équipes se retrouveront en février. Mais les trois victoires en neuf rencontres sans Curry rappellent combien l'attaque des Warriors dépend de lui.\nCôté Indiana, le calcul est voisin. Haliburton n'a joué que sept matchs cette saison, et un mollet douloureux incite rarement à forcer en décembre.",
+    "suite": "Statuts de Haliburton et de Green à confirmer avant l'entre-deux, dans la nuit de mercredi à jeudi. Les deux équipes se recroiseront le 15 février.",
     "sources": [
      {
       "nom": "TalkBasket",
@@ -449,6 +453,10 @@
      {
       "nom": "Athlon Sports (Yahoo)",
       "url": "https://sports.yahoo.com/nba/articles/warriors-vs-pacers-injury-report-131101695.html"
+     },
+     {
+      "nom": "TalkBasket (forfait de Curry)",
+      "url": "https://www.talkbasket.net/234575-warriors-provide-latest-update-on-steph-curry"
      }
     ]
    },
