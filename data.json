@@ -1,10 +1,10 @@
 {
- "quand": "le 16 décembre à 10h48",
+ "quand": "le 16 décembre à 22h45",
  "retenir": [
-  "Victor Wembanyama marque 39 points, dont 19 dans le dernier quart-temps, et les Spurs gagnent 117-113 à Cleveland.",
-  "Nikola Jokic et Ja Morant ont été expulsés à Portland ; Denver l'a emporté 120-111 et attend un éventuel verdict de la ligue.",
-  "Selon Brett Siegel (ClutchPoints), Herbert Jones et Yves Missi préféreraient quitter les Pelicans.",
-  "Jalen Duren et Luka Doncic sont incertains pour les matchs de mercredi."
+  "Selon ESPN, les propriétaires de la NBA voteront la semaine prochaine sur une franchise à Las Vegas ; le dossier de Seattle se poursuivrait en 2027.",
+  "Joan Beringer souffre d'une entorse du genou gauche : nouvel examen dans sept à dix jours.",
+  "Brook Lopez et Max Strus devraient quitter les Clippers dans le mois, d'après Brett Siegel (ClutchPoints).",
+  "Stephen Curry et Tyrese Haliburton sont incertains pour Warriors-Pacers, mercredi soir."
  ],
  "scores": {
   "date": "2026-12-05",
@@ -96,12 +96,545 @@
  ],
  "articles": [
   {
+   "id": "2026-12-16-actu-expansion-las-vegas-seattle-vote-prix",
+   "titre": "Las Vegas d'abord, Seattle ensuite : la NBA s'apprête à passer à 32 équipes",
+   "resume": "Selon ESPN, les propriétaires voteront la semaine prochaine sur la franchise de Las Vegas, et Seattle suivrait en 2027. Deux villes, 18,5 milliards de dollars, et un paradoxe : celle qui a déjà une salle passera en second.",
+   "format": "grand",
+   "genre": "actu",
+   "papier": {
+    "chapo": "Une ville possède une salle prête, un palmarès et un nom que personne n'a oublié. L'autre n'a pas encore choisi le terrain où elle construira. C'est pourtant la seconde, Las Vegas, qui devrait entrer la première dans la NBA. Derrière cet ordre à contre-emploi se lit toute la logique d'une expansion à 18,5 milliards de dollars.",
+    "sections": [
+     {
+      "intertitre": "Un vote, une ville, une date",
+      "texte": "Mercredi 16 décembre, les propriétaires de la NBA se sont réunis à distance pour examiner les dossiers de Las Vegas et de Seattle. Le même jour, ESPN et Shams Charania ont donné la suite du programme : le conseil des gouverneurs doit voter la semaine prochaine pour approuver l'arrivée d'une équipe à Las Vegas. La franchise devrait revenir au groupe de Nancy Walton Laurie et Bill Laurie, celui que le comité d'expansion de la ligue avait déjà recommandé.\nSeattle n'est pas écartée, seulement décalée. Toujours selon ESPN, la ligue prévoit d'attribuer l'équipe à Samantha Holloway, propriétaire du Kraken, la franchise de hockey de la ville. Mais les discussions se prolongeraient en 2027, et le dossier du Nevada serait bouclé avant.\nRien n'est donc signé. Adam Silver avait d'ailleurs prévenu, avant la finale de la NBA Cup, que la réunion de cette semaine servirait à présenter et à discuter, pas à trancher. Le vote, lui, ressemble de plus en plus à une formalité : en mars, le conseil avait donné un accord unanime pour étudier des candidatures dans ces deux villes, et Bill Foley, porteur d'une offre rivale à Las Vegas, a suspendu la sienne le 11 décembre."
+     },
+     {
+      "intertitre": "Pourquoi la ville sans salle passe devant",
+      "texte": "L'explication tient en un mot : chantier. À Las Vegas, l'emplacement de la future salle n'est pas arrêté. Elle est attendue sur le Strip ou à proximité, d'après The Sporting Tribune, et Silver est allé voir plusieurs sites. Choisir un terrain, dessiner le bâtiment, obtenir les permis, construire : le commissaire parle d'un travail de plusieurs années.\nOr la NBA vise la saison 2029-30 pour ses deux nouvelles équipes. Vu de décembre 2026, cela laisse moins de trois ans pour faire sortir une arène de terre. Chaque mois perdu à Las Vegas menace le calendrier ; un mois perdu à Seattle, beaucoup moins, puisque la Climate Pledge Arena existe déjà.\nL'ordre des votes ne dit donc rien d'une préférence sportive. Il dit quel dossier est le plus fragile. La ligue avance d'abord la pièce la plus longue à fabriquer, et garde pour la fin celle qui peut s'emboîter plus vite."
+     },
+     {
+      "intertitre": "Un chèque pour trente propriétaires, zéro pour les joueurs",
+      "texte": "Les montants rapportés par ESPN donnent le vertige. La franchise de Las Vegas serait valorisée 10,5 milliards de dollars, auxquels s'ajouteraient 2,5 milliards pour la salle, soit 13 milliards. Celle de Seattle le serait à 8 milliards.\nOù va cet argent ? Aux trente équipes actuelles, à parts égales. CBS Sports a fait la division : 350 millions de dollars chacune grâce à Las Vegas, près de 267 millions de plus avec Seattle. Au total, chaque propriétaire toucherait plus de 600 millions.\nLes joueurs, eux, ne verront pas la couleur de cette somme. Comme le rappelle CBS Sports, ces droits d'entrée ne comptent pas dans les revenus liés au basket, ceux que la ligue partage avec eux. Leur gain est ailleurs : quinze places par nouvel effectif, donc trente emplois à pourvoir.\nLa contrepartie existe aussi pour les propriétaires. Accepter deux associés de plus, c'est accepter de partager ensuite les recettes communes en 32 au lieu de 30. Notre lecture : à ce prix, le chèque immédiat a clairement pesé plus lourd que la part future."
+     },
+     {
+      "intertitre": "Seattle veut aussi récupérer sa mémoire",
+      "texte": "Pour Seattle, il ne s'agit pas d'une création mais d'un retour. Les SuperSonics y ont gagné le titre en 1979 et disputé la finale en 1996, avant de partir pour Oklahoma City en 2008 et de devenir le Thunder.\nL'accord de départ avait laissé une porte ouverte : le nom, les logos et les couleurs devaient revenir au propriétaire d'une future équipe locale. Selon Bleacher Report, Silver a confirmé que la nouvelle franchise pourrait reprendre le nom SuperSonics et ses archives. Si le calendrier tient, la ville aura attendu vingt et un ans.\nLas Vegas part sans passé en NBA, mais pas sans habitudes : la ville accueille chaque année la Summer League, qui n'a cessé de grandir en dix ans. Il lui reste à trouver un nom, des couleurs et un logo."
+     },
+     {
+      "intertitre": "L'Est, Gobert et les questions qui restent",
+      "texte": "Deux équipes de plus à l'Ouest, et les conférences ne tombent plus juste. Pour revenir à seize contre seize, une franchise devra traverser la carte. CBS Sports cite Memphis et Minnesota. En 2024 déjà, une analyse d'ESPN voyait dans les Timberwolves le choix le plus logique. Autrement dit, l'équipe de Rudy Gobert et de Joan Beringer pourrait un jour jouer à l'Est. Silver assure que la ligue a le temps d'y réfléchir.\nL'autre chantier concerne les effectifs. Les nouveaux venus se serviront chez les autres par une draft d'expansion, dont le format est encore en discussion. La dernière remonte à Charlotte, dont les Bobcats ont débuté en octobre 2004 : la ligue n'a pas de mode d'emploi récent.\nLa semaine prochaine, le vote dira si Las Vegas entre bien dans le club. La vraie question commencera le lendemain : où planter la première pierre, et assez vite pour que le ballon soit lancé à l'automne 2029 ?"
+     }
+    ],
+    "encadre": {
+     "titre": "L'expansion en chiffres",
+     "lignes": [
+      "18,5 milliards de dollars pour deux franchises, selon ESPN",
+      "10,5 milliards pour Las Vegas, plus 2,5 milliards de salle",
+      "8 milliards pour Seattle",
+      "Plus de 600 millions pour chacune des 30 équipes actuelles",
+      "32 équipes visées en 2029-30",
+      "2004 : dernière arrivée, celle de Charlotte"
+     ]
+    },
+    "sources": [
+     {
+      "nom": "CBS Sports",
+      "url": "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-walmart-nancy-walton-laurie-seattle/"
+     },
+     {
+      "nom": "KTNV Las Vegas",
+      "url": "https://www.ktnv.com/sports/nba-owners-to-vote-next-week-on-las-vegas-expansion-espn-reports"
+     },
+     {
+      "nom": "KOLO / FOX5 Vegas, d'après ESPN",
+      "url": "https://www.kolotv.com/2026/12/16/nba-board-governors-meeting-review-las-vegas-seattle-expansion-bids/"
+     },
+     {
+      "nom": "Bleacher Report, d'après Shams Charania (ESPN)",
+      "url": "https://bleacherreport.com/articles/25546079-new-nba-rumors-las-vegas-seattle-expansion-team-prices-likely-ownership-groups"
+     },
+     {
+      "nom": "Dunkest",
+      "url": "https://www.dunkest.com/en/nba/news/252439/nba-expansion-adam-silver-a-vote-will-come-soon"
+     },
+     {
+      "nom": "The Sporting Tribune",
+      "url": "https://www.thesportingtribune.com/2026/12/08/nba-lasvegas-dec082026"
+     },
+     {
+      "nom": "ESPN (dossier de 2024)",
+      "url": "https://www.espn.co.uk/nba/story/_/id/41286389/nba-expansion-cities-draft-teams-leagues-line"
+     },
+     {
+      "nom": "CBS Sports (mars 2026)",
+      "url": "https://cbssports.com/nba/news/nba-expansion-seattle-supersonics-history-las-vegas"
+     },
+     {
+      "nom": "Archysport",
+      "url": "https://www.archysport.com/2026/12/nba-board-of-governors-to-review-las-vegas-and-seattle-expansion-bids/"
+     }
+    ]
+   },
+   "categories": [
+    "coulisses"
+   ],
+   "equipes": [],
+   "joueurs": [],
+   "source": "Rédaction NBA Mercato",
+   "langue": "fr",
+   "url": "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-walmart-nancy-walton-laurie-seattle/",
+   "une": true,
+   "date": "2026-12-16",
+   "ajouteLe": "2026-12-16T22:45"
+  },
+  {
+   "id": "2026-12-16-wolves-beringer-entorse-genou-gauche-reevaluation",
+   "titre": "Wolves : entorse du genou gauche pour Joan Beringer, Gobert perd sa doublure",
+   "resume": "L'IRM a parlé : le pivot français de Minnesota souffre d'une entorse et sera réexaminé dans sept à dix jours. Il manque au moins les deux matchs contre les Lakers.",
+   "fiche": {
+    "quoi": "Les Timberwolves ont annoncé une entorse de la capsule postérieure du genou gauche pour Joan Beringer. Le club fixe un nouvel examen dans sept à dix jours, sans donner de date de reprise.\nLe Français était sorti lundi à Utah au bout de huit minutes. Ce genou l'avait déjà privé des deux matchs précédents.",
+    "chiffres": [
+     "7 à 10 jours avant un nouvel examen",
+     "8 minutes jouées lundi à Utah",
+     "5,5 points, 6,4 rebonds et 1,5 contre de moyenne",
+     "18 minutes par match cette saison"
+    ],
+    "contexte": "Beringer est cette saison le premier relais de Rudy Gobert. Son absence couvre les deux rendez-vous contre les Lakers, mercredi et vendredi. Hoops Rumors estime que l'indisponibilité pourrait dépasser l'échéance fixée par le club. Minnesota reste aussi privé d'Anthony Edwards, opéré du genou droit.",
+    "analyse": "Le vrai problème de Minnesota se situe dans les minutes sans Gobert. Avec Beringer, l'équipe gardait un contreur près du cercle quand son titulaire soufflait ; il faudra bricoler.\nTrey Lyles peut dépanner au poste 5, et Johni Broome, sous contrat two-way, a joué 29 minutes sur les trois derniers matchs. La solution la plus simple serait d'allonger le temps de jeu de Gobert, ce qui n'est pas sans risque avec deux matchs contre le même adversaire en trois jours.",
+    "suite": "Lakers mercredi puis vendredi. Le nouvel examen tomberait autour de Noël.",
+    "sources": [
+     {
+      "nom": "Minnesota Timberwolves (NBA.com)",
+      "url": "https://www.nba.com/timberwolves/news/joan-beringer-injury-update"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/timberwolves-beringer-to-miss-time-due-to-knee-sprain.html"
+     },
+     {
+      "nom": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/mn-timberwolves-rule-young-big-214130636.html"
+     },
+     {
+      "nom": "Lakers Daily",
+      "url": "https://lakersdaily.com/lakers-upgrade-luka-doncic-as-timberwolves-list-6-players-on-injury-report"
+     }
+    ]
+   },
+   "categories": [
+    "blessures",
+    "francais"
+   ],
+   "equipes": [
+    "Minnesota Timberwolves"
+   ],
+   "joueurs": [
+    "Joan Beringer",
+    "Rudy Gobert"
+   ],
+   "source": "Minnesota Timberwolves",
+   "langue": "en",
+   "url": "https://www.nba.com/timberwolves/news/joan-beringer-injury-update",
+   "date": "2026-12-16",
+   "ajouteLe": "2026-12-16T22:45"
+  },
+  {
+   "id": "2026-12-16-clippers-strus-brook-lopez-echanges-attendus-siegel",
+   "titre": "Clippers : Brook Lopez et Max Strus devraient être échangés, le Heat cité pour Strus",
+   "resume": "Brett Siegel (ClutchPoints) s'attend au départ des deux vétérans dans le mois qui vient. Utah, Sacramento et Miami seraient associés à Strus, titulaire avec le Heat pendant les playoffs 2023.",
+   "fiche": {
+    "quoi": "À 5 victoires pour 19 défaites, les Clippers devraient vendre. Selon Brett Siegel (ClutchPoints), Brook Lopez et Max Strus seraient attendus ailleurs d'ici un mois. Le nom de Strus circulerait du côté du Jazz, des Kings et du Heat.\nPour Lopez, Los Angeles réclamerait un premier tour de draft, selon LA Sports Report.",
+    "chiffres": [
+     "5-19, 14e de l'Ouest",
+     "Strus : 16,7 millions de dollars, contrat expirant",
+     "Lopez : 9,2 millions, dernière année de contrat",
+     "Lopez : 13,2 points et 40,4 % à 3 points",
+     "Strus : 7,5 points à 33,3 % au tir"
+    ],
+    "contexte": "Strus n'est aux Clippers que depuis août, et sa saison est difficile. Miami le connaît mieux que personne : il avait débuté tous ses matchs de playoffs en 2023. Lopez, 38 ans, garde une vraie valeur grâce à son tir extérieur. Les deux contrats s'arrêtent en fin de saison.",
+    "analyse": "Les deux dossiers n'ont pas le même rapport de force. Lopez est un pivot adroit et peu cher sur un marché où les intérieurs sont recherchés : les Clippers peuvent attendre la meilleure offre.\nStrus, lui, tire mal et gagne presque le double. Son intérêt tient surtout à son contrat expirant et à ce qu'il a montré à Miami. Pour le Heat, qui tourne à 35,6 % de loin, ce serait miser sur la mémoire plus que sur la forme du moment.",
+    "suite": "Date limite des échanges le 11 février. Si Siegel voit juste, tout pourrait se jouer bien avant.",
+    "sources": [
+     {
+      "nom": "ClutchPoints",
+      "url": "https://clutchpoints.com/nba/miami-heat/nba-rumors-dont-rule-out-heat-making-max-strus-reunion-trade-with-clippers"
+     },
+     {
+      "nom": "Larry Brown Sports",
+      "url": "https://larrybrownsports.com/basketball/clippers-expected-trade-2-players-lopez-strus/782452"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/siegels-latest-jones-missi-nets-kyrie-strus-lopez-lakers.html"
+     },
+     {
+      "nom": "LA Sports Report (Yahoo)",
+      "url": "https://sports.yahoo.com/nba/articles/2-clippers-face-subject-rumors-233451811.html"
+     },
+     {
+      "nom": "Heavy (Yahoo)",
+      "url": "https://sports.yahoo.com/nba/articles/heat-eye-reunion-former-nba-230015862.html"
+     }
+    ]
+   },
+   "rumeur": [
+    {
+     "degre": "attendu",
+     "insider": "Brett Siegel",
+     "media": "ClutchPoints",
+     "equipes": [
+      "LA Clippers"
+     ],
+     "joueurs": [
+      "Brook Lopez"
+     ],
+     "dossier": "clippers-brook-lopez"
+    },
+    {
+     "degre": "attendu",
+     "insider": "Brett Siegel",
+     "media": "ClutchPoints",
+     "equipes": [
+      "LA Clippers"
+     ],
+     "joueurs": [
+      "Max Strus"
+     ],
+     "dossier": "clippers-strus"
+    },
+    {
+     "degre": "pourrait",
+     "insider": "Brett Siegel",
+     "media": "ClutchPoints",
+     "equipes": [
+      "LA Clippers",
+      "Miami Heat"
+     ],
+     "joueurs": [
+      "Max Strus"
+     ],
+     "dossier": "heat-strus"
+    },
+    {
+     "degre": "pourrait",
+     "insider": "Brett Siegel",
+     "media": "ClutchPoints",
+     "equipes": [
+      "LA Clippers",
+      "Utah Jazz"
+     ],
+     "joueurs": [
+      "Max Strus"
+     ],
+     "dossier": "jazz-strus"
+    },
+    {
+     "degre": "pourrait",
+     "insider": "Brett Siegel",
+     "media": "ClutchPoints",
+     "equipes": [
+      "LA Clippers",
+      "Sacramento Kings"
+     ],
+     "joueurs": [
+      "Max Strus"
+     ],
+     "dossier": "kings-strus"
+    }
+   ],
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "LA Clippers",
+    "Miami Heat",
+    "Utah Jazz",
+    "Sacramento Kings"
+   ],
+   "joueurs": [
+    "Brook Lopez",
+    "Max Strus"
+   ],
+   "source": "ClutchPoints",
+   "langue": "en",
+   "url": "https://clutchpoints.com/nba/miami-heat/nba-rumors-dont-rule-out-heat-making-max-strus-reunion-trade-with-clippers",
+   "date": "2026-12-16",
+   "ajouteLe": "2026-12-16T22:45"
+  },
+  {
+   "id": "2026-12-16-mavericks-irving-resterait-cisse-disponible-clark",
+   "titre": "Kyrie Irving devrait finir la saison à Dallas, Moussa Cisse pourrait en partir",
+   "resume": "Des rivaux pensent que les Mavericks pourraient écouter des offres pour Irving. Christian Clark (The Athletic) s'attend plutôt à de petits mouvements.",
+   "fiche": {
+    "quoi": "Dallas a gagné 12 de ses 19 matchs quand Kyrie Irving et Cooper Flagg jouaient tous les deux. De quoi refroidir les acheteurs : selon Christian Clark (The Athletic), Irving devrait rester cette saison, même si des dirigeants adverses croient que le club pourrait écouter. L'intérieur Moussa Cisse serait, lui, un candidat possible au départ.",
+    "contexte": "Brett Siegel (ClutchPoints) va dans le même sens : une équipe de l'Est aurait appelé pour Irving, et Dallas aurait aussitôt coupé court. Le détail est à lire chez The Athletic et Hoops Rumors.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors (Christian Clark, The Athletic)",
+      "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-irving-cisse-sixers-raptors-murray.html"
+     },
+     {
+      "nom": "Hoops Rumors (Brett Siegel, ClutchPoints)",
+      "url": "https://www.hoopsrumors.com/2026/12/siegels-latest-jones-missi-nets-kyrie-strus-lopez-lakers.html"
+     }
+    ]
+   },
+   "rumeur": [
+    {
+     "degre": "pourrait",
+     "insider": "Christian Clark",
+     "media": "The Athletic",
+     "equipes": [
+      "Dallas Mavericks"
+     ],
+     "joueurs": [
+      "Kyrie Irving"
+     ],
+     "dossier": "mavericks-irving"
+    },
+    {
+     "degre": "pourrait",
+     "insider": "Christian Clark",
+     "media": "The Athletic",
+     "equipes": [
+      "Dallas Mavericks"
+     ],
+     "joueurs": [
+      "Moussa Cisse"
+     ],
+     "dossier": "mavericks-cisse"
+    }
+   ],
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Dallas Mavericks"
+   ],
+   "joueurs": [
+    "Kyrie Irving",
+    "Moussa Cisse",
+    "Cooper Flagg"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-irving-cisse-sixers-raptors-murray.html",
+   "date": "2026-12-16",
+   "ajouteLe": "2026-12-16T22:45"
+  },
+  {
+   "id": "2026-12-16-warriors-pacers-curry-coude-haliburton-incertains",
+   "titre": "Warriors-Pacers : Curry et Haliburton incertains, l'affiche suspendue à un coude et un mollet",
+   "resume": "Deux jours après ses 40 points contre Memphis, Stephen Curry est incertain à Indiana, coude droit douloureux. En face, Tyrese Haliburton l'est aussi.",
+   "fiche": {
+    "quoi": "Le rapport des blessures menace l'affiche de mercredi soir à Indiana. Golden State a ajouté Stephen Curry à la liste des incertains pour une inflammation du coude droit. Draymond Green y figure aussi, épaule droite touchée.\nLes Pacers ont le même souci : Tyrese Haliburton, gêné au mollet droit, avait déjà manqué leur dernière sortie.",
+    "chiffres": [
+     "33,5 points par match pour Curry depuis son retour",
+     "40 points lundi contre Memphis",
+     "3-6 : le bilan des Warriors pendant ses neuf matchs d'absence",
+     "Haliburton : 20,9 points et 8 passes de moyenne"
+    ],
+    "contexte": "Curry sort tout juste d'une déchirure à l'oblique droit. Golden State, neuvième à l'Ouest, n'a pas beaucoup de marge pour revivre une série sans son meneur. De'Anthony Melton et Brandon Williams récupéreraient des minutes s'il déclarait forfait.",
+    "analyse": "La prudence coûterait un match, pas davantage : les deux équipes se retrouveront en février. Mais les trois victoires en neuf rencontres sans Curry rappellent combien l'attaque des Warriors dépend de lui.\nCôté Indiana, le calcul est voisin. Haliburton n'a joué que sept matchs cette saison, et un mollet douloureux incite rarement à forcer en décembre.",
+    "suite": "Décision attendue avant l'entre-deux, dans la nuit de mercredi à jeudi. Les deux équipes se recroiseront le 15 février.",
+    "sources": [
+     {
+      "nom": "TalkBasket",
+      "url": "https://www.talkbasket.net/234570-steph-curry-injury-update-ahead-of-pacers"
+     },
+     {
+      "nom": "The Big Lead (Yahoo)",
+      "url": "https://sports.yahoo.com/nba/articles/steph-curry-injury-warriors-announce-154636462.html"
+     },
+     {
+      "nom": "Athlon Sports (Yahoo)",
+      "url": "https://sports.yahoo.com/nba/articles/warriors-vs-pacers-injury-report-131101695.html"
+     }
+    ]
+   },
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "Golden State Warriors",
+    "Indiana Pacers"
+   ],
+   "joueurs": [
+    "Stephen Curry",
+    "Tyrese Haliburton",
+    "Draymond Green"
+   ],
+   "source": "TalkBasket",
+   "langue": "en",
+   "url": "https://www.talkbasket.net/234570-steph-curry-injury-update-ahead-of-pacers",
+   "date": "2026-12-16",
+   "ajouteLe": "2026-12-16T22:45"
+  },
+  {
+   "id": "2026-12-16-nba-amendes-udoka-50000-rollins-washington-25000",
+   "titre": "Cent mille dollars d'amendes pour un seul lundi : Udoka, Rollins et Washington sanctionnés",
+   "resume": "La NBA inflige 50 000 dollars à l'entraîneur de Houston et 25 000 chacun à Ryan Rollins et P.J. Washington, après deux matchs joués le même soir.",
+   "fiche": {
+    "quoi": "La note la plus lourde est pour Ime Udoka : 50 000 dollars. La ligue reproche à l'entraîneur des Rockets des propos injurieux envers les arbitres, et d'avoir tardé à quitter le terrain après ses deux fautes techniques. Il restait 10 min 15 à jouer dans le deuxième quart-temps contre New York.\nLe même soir à Dallas, Ryan Rollins et P.J. Washington s'étaient accrochés sur un rebond, Rollins entraînant son adversaire au sol. Expulsés à 3 min 05 de la fin, ils paieront 25 000 dollars chacun pour avoir envenimé la scène.",
+    "chiffres": [
+     "50 000 dollars pour Ime Udoka",
+     "25 000 dollars chacun pour Rollins et Washington",
+     "113-107 : la défaite de Houston contre New York",
+     "119-104 : la victoire de Dallas contre Milwaukee"
+    ],
+    "contexte": "C'était la première expulsion d'Udoka cette saison. Houston affiche 19 victoires pour 7 défaites et reçoit mercredi Milwaukee, qui n'en compte que 5 en 27 matchs. Washington, touché à l'annulaire gauche, est très incertain à Brooklyn.",
+    "analyse": "La hiérarchie des sommes est parlante : une colère verbale d'entraîneur coûte deux fois plus cher qu'un accrochage entre joueurs. La ligue sanctionne autant la sortie interminable que les mots.\nPour Houston, l'enjeu est surtout sportif : la défaite contre les Knicks s'est jouée en grande partie sans son coach. Aucune suspension n'accompagne ces amendes dans les communiqués.",
+    "suite": "Rockets-Bucks mercredi soir à Houston.",
+    "sources": [
+     {
+      "nom": "NBA (communiqué Udoka)",
+      "url": "https://official.nba.com/rockets-ime-udoka-fined"
+     },
+     {
+      "nom": "NBA (communiqué Rollins-Washington)",
+      "url": "https://official.nba.com/bucks-ryan-rollins-and-mavericks-p-j-washington-fined"
+     },
+     {
+      "nom": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50800997/rockets-coach-ime-udoka-fined-50k-ejection-vs-knicks"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://hoopsrumors.com/2026/12/ryan-rollins-p-j-washington-fined-25k-apiece-for-altercation.html"
+     }
+    ]
+   },
+   "categories": [
+    "coulisses"
+   ],
+   "equipes": [
+    "Houston Rockets",
+    "Dallas Mavericks",
+    "Milwaukee Bucks"
+   ],
+   "joueurs": [
+    "Ryan Rollins",
+    "P.J. Washington"
+   ],
+   "source": "NBA",
+   "langue": "en",
+   "url": "https://official.nba.com/rockets-ime-udoka-fined",
+   "date": "2026-12-16",
+   "ajouteLe": "2026-12-16T22:45"
+  },
+  {
+   "id": "2026-12-16-warriors-jimmy-butler-date-retour-en-tete",
+   "titre": "Jimmy Butler a une date de retour en tête, mais la garde pour lui",
+   "resume": "L'ailier des Warriors, opéré du genou droit, s'est confié à Nick Friedell (The Athletic). Le club, lui, n'annonce qu'un nouveau point en janvier.",
+   "fiche": {
+    "quoi": "Jimmy Butler sait quand il aimerait rejouer, sans vouloir le dire. Il l'a confié à Nick Friedell, de The Athletic, en assurant viser de nouveau le niveau des meilleurs joueurs de la ligue.",
+    "contexte": "Son ligament croisé droit a cédé le 19 janvier contre Miami, et l'absence était estimée à un an environ. Golden State prévoit de l'intégrer à une partie des entraînements collectifs, puis de refaire le point en janvier. L'entretien complet est à lire dans The Athletic.",
+    "sources": [
+     {
+      "nom": "Bleacher Report (Nick Friedell, The Athletic)",
+      "url": "https://bleacherreport.com/articles/25545940-jimmy-butler-says-im-getting-back-being-1-best-players-has-date-eyed-injury-return"
+     },
+     {
+      "nom": "RealGM",
+      "url": "https://basketball.realgm.com/wiretap/288865/Jimmy-Butler-Eyes-Earlier-Return-Vows-To-Be-One-Of-The-Best-Players-In-The-World"
+     }
+    ]
+   },
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "Golden State Warriors"
+   ],
+   "joueurs": [
+    "Jimmy Butler"
+   ],
+   "source": "Bleacher Report",
+   "langue": "en",
+   "url": "https://bleacherreport.com/articles/25545940-jimmy-butler-says-im-getting-back-being-1-best-players-has-date-eyed-injury-return",
+   "date": "2026-12-16",
+   "ajouteLe": "2026-12-16T22:45"
+  },
+  {
+   "id": "2026-12-16-jazz-peterson-adducteur-reevalue-dix-jours",
+   "titre": "Jazz : dix jours au moins sans Darryn Peterson, le club précise la blessure",
+   "resume": "Utah parle désormais d'un adducteur droit touché et réexaminera son rookie dans dix jours. Quatre matchs à l'extérieur l'attendent sans lui.",
+   "fiche": {
+    "quoi": "Le Jazz a mis fin au flou : Darryn Peterson souffre de l'adducteur droit et passera un nouvel examen dans dix jours. Mardi, ESPN évoquait une élongation à l'aine et une à deux semaines d'absence.",
+    "chiffres": [
+     "10 jours avant un nouvel examen",
+     "15,6 points, 4 rebonds et 3,9 passes de moyenne",
+     "27 matchs joués, tous comme titulaire"
+    ],
+    "contexte": "Le numéro 2 de la draft 2026 n'avait pas manqué une rencontre. Utah part pour Chicago, Boston, Cleveland et New York, mais vient de retrouver Lauri Markkanen et Jaren Jackson Jr.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors, d'après le Jazz",
+      "url": "https://www.hoopsrumors.com/2026/12/darryn-peterson-groin-expected-to-miss-1-2-weeks.html"
+     }
+    ]
+   },
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "Utah Jazz"
+   ],
+   "joueurs": [
+    "Darryn Peterson"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/darryn-peterson-groin-expected-to-miss-1-2-weeks.html",
+   "date": "2026-12-16",
+   "ajouteLe": "2026-12-16T22:45"
+  },
+  {
+   "id": "2026-12-16-knicks-wiseman-drummond-hierarchie-pivots",
+   "titre": "Knicks : James Wiseman passe devant Andre Drummond, avec un contrat encore révocable",
+   "resume": "Pour la première fois de la saison, Drummond n'a pas joué une minute, lundi à Houston. Son remplaçant dispose d'un contrat non garanti jusqu'au 10 janvier.",
+   "fiche": {
+    "quoi": "Le pivot remplaçant de New York a changé de nom. Mike Brown a laissé Andre Drummond sur le banc toute la soirée lundi à Houston, une première cette saison, et donné sa place à James Wiseman, auteur de 6 points et 6 rebonds dans la victoire.",
+    "chiffres": [
+     "6 points et 6 rebonds pour Wiseman à Houston",
+     "3,6 points et 6,9 rebonds de moyenne pour Drummond",
+     "8,6 points de retard pour 100 possessions sans Towns sur le terrain"
+    ],
+    "contexte": "Drummond était venu combler le départ de Mitchell Robinson. Le poste inquiète, car les Knicks perdent pied dès que Karl-Anthony Towns souffle. Selon The Athletic, cité par Basket USA, le club chercherait un intérieur. Wiseman a donc jusqu'au 10 janvier, date où son contrat minimum devient garanti, pour rendre cette recherche moins pressante.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-bridges-wings-wiseman-drummond-kolek.html"
+     },
+     {
+      "nom": "Basket USA",
+      "url": "https://www.basketusa.com/news/972189/andre-drummond-le-pari-rate-des-knicks/"
+     }
+    ]
+   },
+   "categories": [
+    "coulisses"
+   ],
+   "equipes": [
+    "New York Knicks"
+   ],
+   "joueurs": [
+    "James Wiseman",
+    "Andre Drummond",
+    "Karl-Anthony Towns"
+   ],
+   "source": "Basket USA",
+   "langue": "fr",
+   "url": "https://www.basketusa.com/news/972189/andre-drummond-le-pari-rate-des-knicks/",
+   "date": "2026-12-16",
+   "ajouteLe": "2026-12-16T22:45"
+  },
+  {
    "id": "2026-12-16-analyse-stephon-castle-tir-trois-points",
    "titre": "Stephon Castle, l'homme que la NBA laisse tirer, et qui ne rate plus",
    "resume": "Cent dix de ses 150 premiers tirs à 3 points ont été pris sans défenseur à proximité. Le calcul des adversaires paraissait logique l'an dernier. Il leur coûte cher depuis un mois.",
    "format": "grand",
    "genre": "analyse",
-   "une": true,
    "papier": {
     "chapo": "Pour fermer la raquette devant Victor Wembanyama, il faut bien abandonner quelqu'un. Les défenses ont choisi Stephon Castle, 28,5 % puis 33,2 % à 3 points sur ses deux premières saisons. Le calcul se tenait. Mais le meneur des Spurs tournait à 40 % après 24 matchs, et la question a changé de camp : combien de temps peut-on encore le laisser seul ?",
     "sections": [
