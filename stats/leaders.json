@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14",
+ "maj": "2026-12-15",
  "source": "Basketball-Reference (Sports Reference)",
  "note": "moyenne par match",
  "cats": [
@@ -19,7 +19,7 @@
      "joueur": "Victor Wembanyama",
      "code": "SAS",
      "equipe": "San Antonio Spurs",
-     "val": 32.2,
+     "val": 32.4,
      "fr": true
     },
     {
@@ -74,10 +74,10 @@
      "fr": true
     },
     {
-     "joueur": "Donovan Clingan",
-     "code": "POR",
-     "equipe": "Portland Trail Blazers",
-     "val": 11.2
+     "joueur": "Isaiah Hartenstein",
+     "code": "OKC",
+     "equipe": "Oklahoma City Thunder",
+     "val": 11.1
     }
    ]
   },
@@ -88,12 +88,6 @@
    "unite": "pd/m",
    "top": [
     {
-     "joueur": "Nikola Jokić",
-     "code": "DEN",
-     "equipe": "Denver Nuggets",
-     "val": 8.9
-    },
-    {
      "joueur": "Josh Giddey",
      "code": "CHI",
      "equipe": "Chicago Bulls",
@@ -103,6 +97,12 @@
      "joueur": "Davion Mitchell",
      "code": "MIA",
      "equipe": "Miami Heat",
+     "val": 8.8
+    },
+    {
+     "joueur": "Nikola Jokić",
+     "code": "DEN",
+     "equipe": "Denver Nuggets",
      "val": 8.8
     },
     {
@@ -129,7 +129,7 @@
      "joueur": "Victor Wembanyama",
      "code": "SAS",
      "equipe": "San Antonio Spurs",
-     "val": 3.7,
+     "val": 3.5,
      "fr": true
     },
     {
@@ -142,7 +142,7 @@
      "joueur": "Donovan Clingan",
      "code": "POR",
      "equipe": "Portland Trail Blazers",
-     "val": 2.1
+     "val": 2.0
     },
     {
      "joueur": "Aday Mara",

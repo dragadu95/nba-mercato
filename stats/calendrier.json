@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-16T10:52",
+ "maj": "2026-12-16T16:36",
  "source": "Basketball-Reference (Sports Reference)",
  "note": "Heures de début en heure de Paris. Diffuseurs en France : voir le programme du site.",
  "jours": {
@@ -5815,12 +5815,13 @@
     "dateParis": "2026-12-16",
     "ext": "San Antonio Spurs",
     "dom": "Cleveland Cavaliers",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 117,
+    "sDom": 113,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612150CLE.html",
+    "feuille": true,
+    "top": "Wembanyama 39 pts, Harden 24 pts"
    },
    {
     "date": "2026-12-15",
@@ -5829,12 +5830,13 @@
     "dateParis": "2026-12-16",
     "ext": "Denver Nuggets",
     "dom": "Portland Trail Blazers",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 120,
+    "sDom": 111,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612150POR.html",
+    "feuille": true,
+    "top": "Jokić 30 pts, Avdija 25 pts"
    }
   ],
   "2026-12-16": [
