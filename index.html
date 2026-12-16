@@ -924,7 +924,7 @@ let INT=null;
 const NIV={5:"À ne pas rater",4:"Très bon match",3:"Bon match",2:"Correct",1:"Peut attendre"};
 async function revoir(){
   const R=$("rvRow");
-  try{if(!INT){const r=await fetch("stats/interet.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw 0;INT=await r.json()}}catch(e){R.hidden=true;document.body.classList.add("norev");return}
+  try{if(!INT){const r=await fetch("stats/interet.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw 0;INT=await r.json();try{if($("sv").hidden)$("stw").innerHTML=rail()}catch(e){}}}catch(e){R.hidden=true;document.body.classList.add("norev");return}
   /* notes de la nuit affichée seulement ; sinon on garde les pastilles de résultats d'avant */
   const L=((INT&&INT.nuits)||{})[J.scores&&J.scores.date]||[];
   if(!L.length){R.hidden=true;document.body.classList.add("norev");return}
@@ -1056,6 +1056,22 @@ const colOf=T=>{T=(T||[]).filter(t=>COL[t]);return T.length>1?{s:`--t1:${COL[T[0
 function artFor(m){return items.filter(o=>!isGrand(o)&&(o.equipes||[]).includes(m.dom)&&(o.equipes||[]).includes(m.ext)).sort(byDate)[0]}
 function newsSlide(o,k){const c=colOf(o.equipes),j=(o.joueurs||[]).find(n=>portraitOf(n)),p=j&&portraitOf(j);
   return{c,k,h:`${p?`<div class="who"><img src="${esc(p.url)}" alt="${esc(p.alt||j)}" onerror="this.remove()"><div><b>${esc(j)}</b><p class="cr"><a href="${esc(p.lien)}" target="_blank" rel="noopener">${esc(p.credit)}</a></p></div></div>`:""}<p class="k">${esc(k)} · ${esc(dayLabel(dkey(o.date)))}</p><h2>${esc(o.titre)}</h2><p class="rs">${esc(o.resume)}</p><div class="act"><button type="button" data-stread="${esc(o.id)}">${isGrand(o)?"Lire · "+mins(o)+" min":"Lire la fiche"}</button></div><p class="ai">Rédigé par Claude (IA) à partir de ${esc(o.source)} et d'autres sources citées dans la fiche.</p>`}}
+/* Brief du matin : 5 écrans au plus, tous tirés de données du site ; un écran sans donnée sûre n'est pas affiché */
+function briefStory(L,G){const sl=[],sc=J.scores||{},last=dkey(sc.date||"");
+  const une=L.filter(o=>o.une).sort(byDate)[0]||L.filter(isGrand).sort(byDate)[0];
+  if(une){const x=newsSlide(une,"À la une");x.sp=spT(une.titre+" "+une.resume);sl.push(x)}
+  let best=null;for(const m of G){const t=String(m.top||""),re=/([^,]+?) (\d+) pts/g;let q;while(q=re.exec(t)){const v=+q[2];if(!best||v>best.v)best={v,n:q[1].trim(),m}}}
+  if(best)sl.push({c:colOf([best.m.ext,best.m.dom]),k:"Brief",sp:true,tm:[best.m.ext,best.m.dom],h:`<p class="k">Performance de la nuit</p><h2>${esc(best.n)}</h2><p class="rs">${best.v} points · ${esc(shortT(best.m.ext))} – ${esc(shortT(best.m.dom))}</p><p class="ai">Source : feuilles de match, ${esc(sc.source||"")}.</p>`});
+  const N=(INT&&INT.nuits&&INT.nuits[last])||[],top=[...N].sort((a,b)=>b.niveau-a.niveau||b.note-a.note)[0];
+  if(top)sl.push({c:colOf([top.ext,top.dom]),k:"Brief",sp:false,h:`<p class="k">Le match à revoir</p><h2>${esc(shortT(top.ext))} contre ${esc(shortT(top.dom))}</h2><p class="rs">${esc(NIV[top.niveau]||"")} · ${"🔥".repeat(top.niveau)}<br>${esc(top.accroche||"")}</p><div class="act"><button type="button" class="g" data-stteam="${esc(top.dom)}">Page ${esc(shortT(top.dom))}</button></div><p class="ai">Le score n'est pas affiché ici. Indice calculé à partir des scores par quart-temps.</p>`});
+  const hors=L.filter(o=>!isGrand(o)&&o.fiche&&(catsOf(o).includes("mercato")||catsOf(o).includes("blessures")))[0];
+  if(hors){const x=newsSlide(hors,"Hors terrain");x.sp=SPN.test(hors.titre+" "+hors.resume);sl.push(x)}
+  const su=surprise(last);
+  if(su)sl.push({c:colOf([su.w,su.l]),k:"Brief",sp:true,tm:[su.w,su.l],h:`<p class="k">Surprise de la nuit</p><h2>${esc(shortT(su.w))} s'impose contre ${esc(shortT(su.l))}</h2><p class="rs">${esc(shortT(su.w))} avait un bilan de ${su.ww}-${su.wl}, ${esc(shortT(su.l))} de ${su.lw}-${su.ll}.</p><p class="ai">Calculé sur les résultats du calendrier : écart de bilan d'au moins 25 points, 10 matchs joués minimum.</p>`});
+  return sl.slice(0,5)}
+function surprise(last){if(!CAL||!last)return null;const W={},P={};
+  Object.keys(CAL.jours).filter(d=>d<last).forEach(d=>CAL.jours[d].forEach(x=>{if(x.sExt==null||x.sDom==null)return;const w=x.sExt>x.sDom?x.ext:x.dom;W[w]=(W[w]||0)+1;P[x.ext]=(P[x.ext]||0)+1;P[x.dom]=(P[x.dom]||0)+1}));
+  let b=null;(CAL.jours[last]||[]).forEach(x=>{if(x.sExt==null||x.sDom==null)return;const w=x.sExt>x.sDom?x.ext:x.dom,l=w==x.ext?x.dom:x.ext;if((P[w]||0)<10||(P[l]||0)<10)return;const g=(W[l]||0)/P[l]-(W[w]||0)/P[w];if(g>=.25&&(!b||g>b.g))b={w,l,g,ww:W[w]||0,wl:P[w]-(W[w]||0),lw:W[l]||0,ll:P[l]-(W[l]||0)}});return b}
 function buildStories(){const L=[...items].sort(byDate),S=[];const sc=J.scores||{};
   const G=(sc.matchs||[]).filter(m=>m&&m.dom&&m.ext&&m.sExt!=null&&m.sDom!=null);
   if(G.length)S.push({id:"nuit",t:"La nuit",ic:colOf([G[0].ext,G[0].dom]),sl:G.map(m=>{const c=colOf([m.ext,m.dom]),a=artFor(m),we=+m.sExt>+m.sDom;
@@ -1065,7 +1081,8 @@ function buildStories(){const L=[...items].sort(byDate),S=[];const sc=J.scores||
   for(const [c,t] of [["mercato","Mercato"],["blessures","Blessures"],["francais","Français"],["draft","Rookies"]]){const A=L.filter(o=>!isGrand(o)&&catsOf(o).includes(c)&&o.fiche).slice(0,5);if(!A.length)continue;
     const j=A.flatMap(o=>o.joueurs||[]).find(n=>portraitOf(n));S.push({id:c,t,ic:Object.assign(colOf(A[0].equipes),{img:j&&portraitOf(j)}),sl:A.map(o=>newsSlide(o,t))})}
   const GF=L.filter(isGrand);if(GF.length)S.push({id:"grands",t:"Grands formats",ic:{s:"--t1:#0f1012",d:0,ab:"GF"},sl:GF.map(g=>{const s=keyStat(g),sl=newsSlide(g,GENRES[g.genre]||"Grand format");if(s)sl.h=`<p class="big">${esc(s.n)}</p><p class="rs" style="-webkit-line-clamp:2">${esc(s.t)}</p>`+sl.h;return sl})});
-  S.forEach(g=>g.sl.forEach((x,i)=>{if(g.id=="nuit"&&G[i])x.tm=[G[i].ext,G[i].dom];x.sp=g.id=="nuit"||(g.id=="essentiel"?spT(String(x.h).replace(/<[^>]*>/g," ")):SPN.test(String(x.h).replace(/<[^>]*>/g," ")))}));
+  {const BR=briefStory(L,G);if(BR.length)S.unshift({id:"brief",t:"Brief",ic:{s:"--t1:#ff5a1f",d:0,ab:String(BR.length)},sl:BR})}
+  S.forEach(g=>g.sl.forEach((x,i)=>{if(g.id=="nuit"&&G[i])x.tm=[G[i].ext,G[i].dom];x.sp=g.id=="brief"?!!x.sp:g.id=="nuit"||(g.id=="essentiel"?spT(String(x.h).replace(/<[^>]*>/g," ")):SPN.test(String(x.h).replace(/<[^>]*>/g," ")))}));
   return S}
 function rail(){if(!$("sv").hidden)return $("stw").innerHTML;ST=buildStories();if(!ST.length)return"";const day=dkey((J.scores||{}).date||"");
   const n=ST.reduce((a,s)=>a+s.sl.length,0);
