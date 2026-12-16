@@ -32,7 +32,7 @@ jobs:
           if [ -z "$(git status --porcelain videos)" ]; then echo "Rien de nouveau"; exit 0; fi
           git config user.name "Vidéos NBA Mercato"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add videos/recentes.json
+          git add videos/recentes.json videos/archive.json
           git commit -m "Vidéos : résumés récents des diffuseurs français (flux YouTube)"
           for i in 1 2 3; do
             git pull --rebase origin main && git push origin main && exit 0

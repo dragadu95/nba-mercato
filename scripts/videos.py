@@ -19,6 +19,8 @@ import urllib.request
 import xml.etree.ElementTree as ET
 
 OUT = "videos/recentes.json"
+ARCHIVE = "videos/archive.json"  # mémoire longue (45 jours) pour retrouver le résumé d'un match plus ancien
+JOURS_ARCHIVE = 45
 UA = "Mozilla/5.0 (compatible; NBA-Mercato-videos/1.0; +https://github.com/dragadu95/nba-mercato)"
 JOURS = 10
 # Chaque chaîne : nom exact attendu, et comment retrouver son identifiant (UC…) :
@@ -89,6 +91,22 @@ def equipes(titre):
     return [n for n, mots in EQUIPES.items() if re.search(r"\b(" + mots + r")\b", t)]
 
 
+def archiver(videos):
+    """Cumule les vidéos vues dans les flux : le flux YouTube ne garde que ~15 vidéos par chaîne."""
+    try:
+        anc = json.load(open(ARCHIVE, encoding="utf-8")).get("videos", [])
+    except Exception:  # noqa: BLE001
+        anc = []
+    par_id = {v["youtubeId"]: v for v in anc if isinstance(v, dict) and v.get("youtubeId")}
+    for v in videos:
+        par_id[v["youtubeId"]] = {k: v[k] for k in ("youtubeId", "titre", "chaine", "publie", "equipes")}
+    limite = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=JOURS_ARCHIVE)).strftime("%Y-%m-%d")
+    L = sorted((v for v in par_id.values() if (v.get("publie") or "")[:10] >= limite), key=lambda v: v["publie"], reverse=True)
+    with open(ARCHIVE, "w", encoding="utf-8") as f:
+        json.dump({"maj": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "videos": L}, f, ensure_ascii=False, separators=(",", ":"))
+    return len(L)
+
+
 def main():
     ancien = {}
     if os.path.exists(OUT):
@@ -144,6 +162,8 @@ def main():
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(sortie, f, ensure_ascii=False, indent=1)
         f.write("\n")
+    if videos:
+        print("archive :", archiver(videos), "vidéos")
     print(f"{len(videos)} vidéos, chaînes : {chaines}, erreurs : {erreurs}")
     return 0
 

@@ -17,7 +17,7 @@
 .rpr{color:var(--ink)}.rpr .fl{letter-spacing:1px;font-size:14px}.rpr .fl i{font-style:normal;opacity:.22}
 .rpr .vs{display:flex;align-items:center;gap:6px;font:800 19px/1 var(--cond);text-transform:uppercase}.rpr .vs em{font:600 12px var(--sans,inherit);color:var(--mut);font-style:normal}
 .rpr .ac{font-weight:800;font-size:15px;line-height:1.25;margin:0}.rpr .tg span{white-space:nowrap;font-size:11px;font-weight:700;border:1px solid var(--line);border-radius:99px;padding:2px 8px}.rpr .tg span.th{background:var(--o);border-color:var(--o);color:#111}.rpr .tg span.tc{border-style:dashed;color:var(--mut)}
-.rpr .bt{min-height:36px;border-radius:99px;border:1px solid var(--line);background:transparent;color:inherit;font-weight:700;font-size:12px;padding:0 12px}.rpr .rps{color:var(--otxt)}.rpr.top .rpn{color:var(--otxt)}
+.rpr .bt{min-height:36px;border-radius:99px;border:1px solid var(--line);background:transparent;color:inherit;font-weight:700;font-size:12px;padding:0 12px}.rpr .rps{color:var(--otxt)}.rpr a.bt{display:inline-flex;align-items:center;text-decoration:none}.rpx{font-size:12px;color:var(--mut)}.rpr.top .rpn{color:var(--otxt)}
 .rpl{margin:0 0 18px}.rpd{font:800 18px/1 var(--cond);text-transform:uppercase;margin:16px 2px 8px}
 .rpr{background:var(--card,#1a1b1f);border:1px solid var(--line,#2a2b30);border-radius:16px;padding:12px 14px;margin:0 0 10px}.rpr.top{border-color:#ff5a1f}
 .rpt{display:flex;justify-content:space-between;align-items:center;gap:8px}.rpn{font:800 15px/1 var(--cond);text-transform:uppercase;letter-spacing:.02em}
@@ -1063,18 +1063,28 @@ function home(){
 
 /* vidéos */
 /* ---- Smart Replay : les matchs des derniers soirs classés par intérêt, sans le score tant qu'on ne le demande pas ---- */
-let RPF="all";
+let RPF="vid",ARC=null;
+async function loadARC(){if(ARC)return ARC;try{const r=await fetch("videos/archive.json?t="+Date.now(),{cache:"no-store"});if(r.ok){const j=await r.json();ARC=(j&&Array.isArray(j.videos)?j.videos:[]).filter(v=>v&&/^[A-Za-z0-9_-]{11}$/.test(String(v.youtubeId||"")))}}catch(e){}return ARC||[]}
+/* un résumé de match : titre « Résumé / @ / vs », publié le lendemain du match avec au moins une équipe citée (une équipe ne joue qu'une fois par nuit), ou le jour même ou 2 jours après avec les deux équipes citées */
+function recapOf(d,x,A){const t0=new Date(d+"T00:00:00Z").getTime();let best=null;
+  for(const v of A){if(!/(résumé|\s@\s|\bvs\b)/i.test(v.titre||"")||/replay\s*-\s*nba extra/i.test(v.titre||""))continue;
+    const dp=(new Date(String(v.publie||"").slice(0,10)+"T00:00:00Z").getTime()-t0)/864e5;if(!(dp>=0&&dp<=2))continue;
+    const e=v.equipes||[],a=e.includes(x.ext),b=e.includes(x.dom);if(!a&&!b)continue;if(e.length>2&&!(a&&b))continue;if(dp!=1&&!(a&&b))continue;
+    const sc=(a&&b?2:1)+(/résumé/i.test(v.titre)?1:0);if(!best||sc>best.sc)best={v,sc}}
+  return best&&best.v}
 async function loadINT(){if(INT)return INT;try{const r=await fetch("stats/interet.json?t="+Date.now(),{cache:"no-store"});if(r.ok)INT=await r.json()}catch(e){}return INT}
-async function replayPage(){const box=$("rpl");if(!box)return;const I=await loadINT();if(view!="videos")return;
+async function replayPage(){const box=$("rpl");if(!box)return;const I=await loadINT(),AR=await loadARC();if(view!="videos")return;
   const N=(I&&I.nuits)||{},ds=Object.keys(N).sort().reverse();if(!ds.length){box.hidden=true;return}
   const mine=monOn()&&MON.teams.length?new Set(MON.teams):null;
-  const keep=x=>RPF=="top"?x.niveau>=4:RPF=="mon"?!!mine&&(mine.has(x.ext)||mine.has(x.dom)):true;
+  const keep=x=>RPF=="vid"?!!x.rc:RPF=="top"?x.niveau>=4:RPF=="mon"?!!mine&&(mine.has(x.ext)||mine.has(x.dom)):true;
   const chip=(k,l)=>`<button type="button" class="mchip${RPF==k?" on":""}" data-rpf="${k}" aria-pressed="${RPF==k}">${l}</button>`;
   const sp=nsOn();
+  ds.forEach(d=>N[d].forEach(x=>{x.rc=recapOf(d,x,AR)||null}));
+  const nv=ds.reduce((a,d)=>a+N[d].filter(x=>x.rc).length,0),nt=ds.reduce((a,d)=>a+N[d].length,0);
   const days=ds.map(d=>{const L=[...N[d]].filter(keep).sort((a,b)=>b.niveau-a.niveau||b.note-a.note);if(!L.length)return"";
     return `<h3 class="rpd">${esc(dayLabel(d))}</h3>`+L.map(x=>{const n=x.niveau,vi=videoFor({dom:x.dom,ext:x.ext}),fk=feuilleKey(d,{dom:x.dom,ext:x.ext});
-      return `<article class="rpr${n>=4?" top":""}"><div class="rpt"><span class="rpn">${esc(NIV[n])}</span><span class="fl" role="img" aria-label="${n} sur 5"><b>${"🔥".repeat(n)}</b><i>${"🔥".repeat(5-n)}</i></span></div><p class="vs">${ecu(x.ext,26)}${esc(shortT(x.ext))}<em>contre</em>${ecu(x.dom,26)}${esc(shortT(x.dom))}</p>${x.accroche?`<p class="ac">${esc(x.accroche)}</p>`:""}<div class="rpf"><span class="tg">${x.tags.map(t=>`<span class="t${esc(t[1])}">${esc(t[0])}</span>`).join("")}</span>${vi>=0?`<button type="button" class="bt" data-rpv="${vi}">Résumé vidéo</button>`:""}${sp?`<button type="button" class="bt" data-rps>Voir le score</button><span class="rps" hidden>${esc(x.sExt)} – ${esc(x.sDom)}</span>`:`<span class="rps">${esc(x.sExt)} – ${esc(x.sDom)}</span>`}${fk?`<button type="button" class="bt" data-fm="${esc(fk)}">Feuille →</button>`:""}</div></article>`}).join("")}).join("");
-  box.innerHTML=`<div class="vh"><h2>À revoir</h2><p>Les matchs des derniers soirs, du plus au moins intéressant, sans le score tant que tu ne le demandes pas.</p></div><div class="mchips">${chip("all","Tous")}${chip("top","À ne pas rater")}${mine?chip("mon","Mes équipes"):""}</div>${days||'<p class="empty">Aucun match pour ce filtre.</p>'}<p class="fpn">L'intérêt est estimé à partir du score par quart-temps, de la prolongation et des grosses performances. C'est un guide, pas une garantie.</p>`;box.hidden=false}
+      return `<article class="rpr${n>=4?" top":""}"><div class="rpt"><span class="rpn">${esc(NIV[n])}</span><span class="fl" role="img" aria-label="${n} sur 5"><b>${"🔥".repeat(n)}</b><i>${"🔥".repeat(5-n)}</i></span></div><p class="vs">${ecu(x.ext,26)}${esc(shortT(x.ext))}<em>contre</em>${ecu(x.dom,26)}${esc(shortT(x.dom))}</p>${x.accroche?`<p class="ac">${esc(x.accroche)}</p>`:""}<div class="rpf"><span class="tg">${x.tags.map(t=>`<span class="t${esc(t[1])}">${esc(t[0])}</span>`).join("")}</span>${vi>=0?`<button type="button" class="bt" data-rpv="${vi}">Résumé vidéo</button>`:x.rc?`<a class="bt" href="https://www.youtube.com/watch?v=${esc(x.rc.youtubeId)}" target="_blank" rel="noopener noreferrer">Résumé vidéo ↗</a>`:`<span class="rpx">Pas de vidéo</span>`}${sp?`<button type="button" class="bt" data-rps>Voir le score</button><span class="rps" hidden>${esc(x.sExt)} – ${esc(x.sDom)}</span>`:`<span class="rps">${esc(x.sExt)} – ${esc(x.sDom)}</span>`}${fk?`<button type="button" class="bt" data-fm="${esc(fk)}">Feuille →</button>`:""}</div></article>`}).join("")}).join("");
+  box.innerHTML=`<div class="vh"><h2>À revoir</h2><p>Les matchs des derniers soirs, du plus au moins intéressant, sans le score tant que tu ne le demandes pas.</p></div><div class="mchips">${chip("vid","Avec vidéo · "+nv)}${chip("all","Tous · "+nt)}${chip("top","À ne pas rater")}${mine?chip("mon","Mes équipes"):""}</div>${days||'<p class="empty">Aucun match pour ce filtre.</p>'}<p class="fpn">L'intérêt est estimé à partir du score par quart-temps, de la prolongation et des grosses performances. C'est un guide, pas une garantie.</p>`;box.hidden=false}
 function vlist(){replayPage();$("vlist").innerHTML=vids.map((v,i)=>`<div class="vc"><button class="vplay" type="button" data-vp="${i}" aria-label="Lire la vidéo : ${esc(v.titre)}" ${vth(v)}></button><p>${vt(v)}</p><small>${vm(v)} · ${esc(v.chaine||"YouTube")} · <a href="https://www.youtube.com/watch?v=${esc(v.youtubeId)}" target="_blank" rel="noopener">ouvrir sur YouTube</a></small></div>`).join("")||'<p class="empty"><b>Pas de vidéo pour l\'instant</b>Les résumés arrivent après les matchs.</p>'}
 function playInline(b){const v=vids[+b.dataset.vp];if(!v)return;const f=document.createElement("iframe");f.referrerPolicy="strict-origin-when-cross-origin";const og=location.origin&&location.origin!="null"?"&origin="+encodeURIComponent(location.origin):"";f.src="https://www.youtube-nocookie.com/embed/"+v.youtubeId+"?autoplay=1&rel=0&playsinline=1"+og;f.title=v.titre||"Vidéo";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;b.replaceWith(f)}
 

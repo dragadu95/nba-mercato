@@ -61,6 +61,10 @@ try:
     if V.get("erreurs"):W.append(f"vidéos : {V['erreurs']} erreur(s) de flux")
 except Exception as e:W.append(f"vidéos illisibles : {e}")
 try:
+    AR=L("videos/archive.json")["videos"]
+    if not AR:W.append("archive vidéos vide")
+except Exception as e:W.append(f"archive vidéos illisible : {e}")
+try:
     I=L("stats/interet.json");last=max(d for d,l in J.items() if any(m.get("sExt") is not None for m in l))
     if last not in I.get("nuits",{}):W.append(f"interet.json sans la nuit du {last}")
 except Exception as e:W.append(f"interet.json illisible : {e}")
