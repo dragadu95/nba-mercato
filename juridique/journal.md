@@ -603,3 +603,25 @@ Retraits : aucun. Vidéos retirées : aucune.
 
 Vidéo qv6X6v4L2QA : page non renvoyée par la recherche ; titre et chaîne confirmés par videos/recentes.json (flux officiel), vidéo laissée. Récaps ESPN des deux matchs sans texte à la lecture (remplacés par AP via ABC News). Lien Yahoo/NBC Sports Philadelphia et page BeBasket non renvoyés par ma recherche, donc non ouverts (le vérificateur les a lus).
 Consignes du chef de projet appliquées : rumeurs issues de lettres ou d'articles payants comparées en premier, puis fiches de match ; suivi des reprises ; photos ; purge.py et garde_accueil.py lancés ; anonymat. Aucune écartée.
+
+## 2026-12-16 11:31 (Paris)
+relu jusqu'à : 2026-12-16T10:48
+
+Passage programmé. Artifact à la version 1797415645-f8e1, republié en 1797417065-61b8 après ma correction.
+11 textes relus (1 grand format, 10 brèves), plus retenir, vidéos (2), champs « rumeur », diffuseurs (lus), veille/file.json (16/12 10:04), pilotage/consignes.md et les fiches photos modifiées de la photothèque.
+- Reprises corrigées ce passage : 0 (suivi P9).
+- Comparaison avec les sources : rumeurs relayées par Hoops Rumors d'abord (4 pages), grand format Castle (CBS Sports, Basket USA, Fanatik, Yahoo/Rookie Wire, FanSided), fiches de match (Basket USA, BeBasket x2, ESPN, KATU/AP, Denver Sports, Lakers Nation, Yardbarker). Aucune phrase reprise ni traduite, plan propre ; l'injury report des Lakers et la fiche Duren suivent de près l'ordre de faits courants, sans phrase reprise : laissés.
+- Citations : une seule (Castle, 7 mots, Basket USA nommé). Vie privée, paris, diffamation : rien. Rumeurs attribuées et au conditionnel. Sujets interdits : aucun texte (Lillard : absence seulement).
+
+### Corrections (data.json)
+- 2026-12-16-analyse-stephon-castle-tir-trois-points : « Castle l'explique lui-même à Basket USA » laissait croire à un entretien avec ce média ; remplacé par « dans des propos rapportés par Basket USA ».
+Retraits : aucun. Vidéos retirées : aucune.
+
+### Blocage
+Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier et Lillard maintenus).
+
+### À revoir au prochain passage
+- Photo d'Yves Missi (auteur TigerNet.com, CC BY-SA 2.0, lue par la photothèque) : la recherche signale une demande de suppression Commons visant des fichiers TigerNet ; je n'ai pas pu la lire ni vérifier que ce fichier est concerné. Laissée. Nouveaux « Unknown author » : aucun.
+
+Lectures refusées ou impossibles : pages Commons (Missi, Anthony Edwards, demande de suppression) ; oEmbed et page YouTube des deux vidéos (titres et chaîne « NBA Extra - beIN SPORTS France » confirmés par videos/recentes.json, flux officiel ; vidéos laissées) ; récap AP du match Cavaliers-Spurs (TSN, theScore) non renvoyé par la recherche, donc non ouvert (comparé à Basket USA et BeBasket).
+Consignes du chef de projet appliquées : rumeurs et lettres d'insiders comparées en premier, puis fiches de match ; suivi des reprises ; photos ; anonymat. Aucune écartée.
