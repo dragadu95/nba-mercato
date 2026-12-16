@@ -3,7 +3,7 @@
 import json,pathlib
 R=pathlib.Path(__file__).resolve().parent.parent
 F=json.load(open(R/"stats"/"feuilles.json",encoding="utf-8"))["matchs"]
-NUITS=3
+NUITS=7
 def note(m):
     """Un profil honnête, sans dévoiler le gagnant : très serré, offensif, à sens unique, etc."""
     a,b=m["sExt"],m["sDom"]

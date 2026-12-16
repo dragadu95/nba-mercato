@@ -14,6 +14,14 @@
 .fpr .fl{grid-area:l;font-weight:600}.fpr .fv{grid-area:v;font-family:"Barlow Condensed",var(--fh,inherit);font-size:22px;font-weight:700}.fpr .fv small{font-size:11px;font-weight:500;opacity:.65;margin-left:3px}
 .fpr .fb{grid-area:b;height:8px;border-radius:99px;background:rgba(127,127,127,.22);overflow:hidden}.fpr .fb i{display:block;height:100%;border-radius:99px;background:#ff5a1f}
 .fpr .fo{grid-area:o;font-size:12px;opacity:.7}.fpn{font-size:12px;opacity:.7;margin:8px 2px}.fpm{font-size:12.5px;margin:4px 2px 10px}.fpm summary{cursor:pointer;opacity:.85}.fpm p{opacity:.75;line-height:1.5}
+.rpr{color:var(--ink)}.rpr .fl{letter-spacing:1px;font-size:14px}.rpr .fl i{font-style:normal;opacity:.22}
+.rpr .vs{display:flex;align-items:center;gap:6px;font:800 19px/1 var(--cond);text-transform:uppercase}.rpr .vs em{font:600 12px var(--sans,inherit);color:var(--mut);font-style:normal}
+.rpr .ac{font-weight:800;font-size:15px;line-height:1.25;margin:0}.rpr .tg span{white-space:nowrap;font-size:11px;font-weight:700;border:1px solid var(--line);border-radius:99px;padding:2px 8px}.rpr .tg span.th{background:var(--o);border-color:var(--o);color:#111}.rpr .tg span.tc{border-style:dashed;color:var(--mut)}
+.rpr .bt{min-height:36px;border-radius:99px;border:1px solid var(--line);background:transparent;color:inherit;font-weight:700;font-size:12px;padding:0 12px}.rpr .rps{color:var(--otxt)}.rpr.top .rpn{color:var(--otxt)}
+.rpl{margin:0 0 18px}.rpd{font:800 18px/1 var(--cond);text-transform:uppercase;margin:16px 2px 8px}
+.rpr{background:var(--card,#1a1b1f);border:1px solid var(--line,#2a2b30);border-radius:16px;padding:12px 14px;margin:0 0 10px}.rpr.top{border-color:#ff5a1f}
+.rpt{display:flex;justify-content:space-between;align-items:center;gap:8px}.rpn{font:800 15px/1 var(--cond);text-transform:uppercase;letter-spacing:.02em}
+.rpr .vs{margin:8px 0 4px}.rpf{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px}.rpf .tg{display:flex;gap:6px;flex-wrap:wrap}.rps{font:800 18px/1 var(--cond)}
 </style>
 <style>
 /* NBA MERCATO · « La nuit en un coup d'œil » (proposition 2 du designer, retenue par l'éditeur le 5 décembre 2026)
@@ -800,7 +808,9 @@ body:not(.norev) #nrow:not(:has(.game.live,.game.soon)){display:none}
 </div></div>
 
 <div id="vVideos" class="view" hidden><div class="wrap">
-  <div class="vh"><h2>Vidéos de la nuit</h2><p>Résumés en français des diffuseurs officiels, lus depuis YouTube.</p></div>
+  
+  <section id="rpl" class="rpl" hidden></section>
+  <div class="vh" id="vhN"><h2>Vidéos de la nuit</h2></div>
   <div class="vlist" id="vlist"></div>
 </div></div>
 
@@ -995,7 +1005,7 @@ const trow=(t,sc,w,fin)=>`<div class="row ${fin?(w?"win":"lose"):""}">${COL[t]?e
 function videoFor(m){return vids.findIndex(v=>{const s=String(v.match||"");return s.includes(m.dom)&&s.includes(m.ext)})}
 /* ---- À revoir ce matin : matchs de la nuit classés par intérêt, sans le score (stats/interet.json) ---- */
 let INT=null;
-const NIV={5:"À ne pas rater",4:"Très bon match",3:"Bon match",2:"Correct",1:"Peut attendre"};
+const NIV={5:"Incontournable",4:"Excellent match",3:"Bon match",2:"Résumé suffisant",1:"Peut attendre"};
 async function revoir(){
   const R=$("rvRow");
   try{if(!INT){const r=await fetch("stats/interet.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw 0;INT=await r.json();try{if($("sv").hidden)$("stw").innerHTML=rail()}catch(e){}}}catch(e){R.hidden=true;document.body.classList.add("norev");return}
@@ -1052,7 +1062,20 @@ function home(){
 }
 
 /* vidéos */
-function vlist(){$("vlist").innerHTML=vids.map((v,i)=>`<div class="vc"><button class="vplay" type="button" data-vp="${i}" aria-label="Lire la vidéo : ${esc(v.titre)}" ${vth(v)}></button><p>${vt(v)}</p><small>${vm(v)} · ${esc(v.chaine||"YouTube")} · <a href="https://www.youtube.com/watch?v=${esc(v.youtubeId)}" target="_blank" rel="noopener">ouvrir sur YouTube</a></small></div>`).join("")||'<p class="empty"><b>Pas de vidéo pour l\'instant</b>Les résumés arrivent après les matchs.</p>'}
+/* ---- Smart Replay : les matchs des derniers soirs classés par intérêt, sans le score tant qu'on ne le demande pas ---- */
+let RPF="all";
+async function loadINT(){if(INT)return INT;try{const r=await fetch("stats/interet.json?t="+Date.now(),{cache:"no-store"});if(r.ok)INT=await r.json()}catch(e){}return INT}
+async function replayPage(){const box=$("rpl");if(!box)return;const I=await loadINT();if(view!="videos")return;
+  const N=(I&&I.nuits)||{},ds=Object.keys(N).sort().reverse();if(!ds.length){box.hidden=true;return}
+  const mine=monOn()&&MON.teams.length?new Set(MON.teams):null;
+  const keep=x=>RPF=="top"?x.niveau>=4:RPF=="mon"?!!mine&&(mine.has(x.ext)||mine.has(x.dom)):true;
+  const chip=(k,l)=>`<button type="button" class="mchip${RPF==k?" on":""}" data-rpf="${k}" aria-pressed="${RPF==k}">${l}</button>`;
+  const sp=nsOn();
+  const days=ds.map(d=>{const L=[...N[d]].filter(keep).sort((a,b)=>b.niveau-a.niveau||b.note-a.note);if(!L.length)return"";
+    return `<h3 class="rpd">${esc(dayLabel(d))}</h3>`+L.map(x=>{const n=x.niveau,vi=videoFor({dom:x.dom,ext:x.ext}),fk=feuilleKey(d,{dom:x.dom,ext:x.ext});
+      return `<article class="rpr${n>=4?" top":""}"><div class="rpt"><span class="rpn">${esc(NIV[n])}</span><span class="fl" role="img" aria-label="${n} sur 5"><b>${"🔥".repeat(n)}</b><i>${"🔥".repeat(5-n)}</i></span></div><p class="vs">${ecu(x.ext,26)}${esc(shortT(x.ext))}<em>contre</em>${ecu(x.dom,26)}${esc(shortT(x.dom))}</p>${x.accroche?`<p class="ac">${esc(x.accroche)}</p>`:""}<div class="rpf"><span class="tg">${x.tags.map(t=>`<span class="t${esc(t[1])}">${esc(t[0])}</span>`).join("")}</span>${vi>=0?`<button type="button" class="bt" data-rpv="${vi}">Résumé vidéo</button>`:""}${sp?`<button type="button" class="bt" data-rps>Voir le score</button><span class="rps" hidden>${esc(x.sExt)} – ${esc(x.sDom)}</span>`:`<span class="rps">${esc(x.sExt)} – ${esc(x.sDom)}</span>`}${fk?`<button type="button" class="bt" data-fm="${esc(fk)}">Feuille →</button>`:""}</div></article>`}).join("")}).join("");
+  box.innerHTML=`<div class="vh"><h2>À revoir</h2><p>Les matchs des derniers soirs, du plus au moins intéressant, sans le score tant que tu ne le demandes pas.</p></div><div class="mchips">${chip("all","Tous")}${chip("top","À ne pas rater")}${mine?chip("mon","Mes équipes"):""}</div>${days||'<p class="empty">Aucun match pour ce filtre.</p>'}<p class="fpn">L'intérêt est estimé à partir du score par quart-temps, de la prolongation et des grosses performances. C'est un guide, pas une garantie.</p>`;box.hidden=false}
+function vlist(){replayPage();$("vlist").innerHTML=vids.map((v,i)=>`<div class="vc"><button class="vplay" type="button" data-vp="${i}" aria-label="Lire la vidéo : ${esc(v.titre)}" ${vth(v)}></button><p>${vt(v)}</p><small>${vm(v)} · ${esc(v.chaine||"YouTube")} · <a href="https://www.youtube.com/watch?v=${esc(v.youtubeId)}" target="_blank" rel="noopener">ouvrir sur YouTube</a></small></div>`).join("")||'<p class="empty"><b>Pas de vidéo pour l\'instant</b>Les résumés arrivent après les matchs.</p>'}
 function playInline(b){const v=vids[+b.dataset.vp];if(!v)return;const f=document.createElement("iframe");f.referrerPolicy="strict-origin-when-cross-origin";const og=location.origin&&location.origin!="null"?"&origin="+encodeURIComponent(location.origin):"";f.src="https://www.youtube-nocookie.com/embed/"+v.youtubeId+"?autoplay=1&rel=0&playsinline=1"+og;f.title=v.titre||"Vidéo";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;b.replaceWith(f)}
 
 /* le fil */
@@ -1298,6 +1321,9 @@ document.addEventListener("click",e=>{
   const c=e.target.closest("[data-cat]");if(c){go("list",c.dataset.cat);return}
   const ch=e.target.closest("[data-c]");if(ch){cat=ch.dataset.c;list();return}
   const vp=e.target.closest("[data-vp]");if(vp){playInline(vp);return}
+  const rf=e.target.closest("[data-rpf]");if(rf){RPF=rf.dataset.rpf;replayPage();return}
+  const rs=e.target.closest("[data-rps]");if(rs){rs.hidden=true;const sp=rs.nextElementSibling;if(sp)sp.hidden=false;return}
+  const rv=e.target.closest("[data-rpv]");if(rv){const t=document.querySelector(`#vlist [data-vp="${rv.dataset.rpv}"]`);if(t){t.scrollIntoView({block:"center",behavior:"smooth"});playInline(t)}return}
   const v=e.target.closest("[data-v]");if(v){play(+v.dataset.v);return}
   const o=e.target.closest("[data-o]");if(o){openRd(o.dataset.o)}});
 addEventListener("popstate",e=>{if(view=="player"&&!(e.state&&(e.state.pl||e.state.rd)))go(prevView)});
