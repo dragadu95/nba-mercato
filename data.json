@@ -323,16 +323,64 @@
      "media": "ClutchPoints",
      "equipes": [
       "LA Clippers",
-      "Toronto Raptors",
-      "San Antonio Spurs",
-      "Philadelphia 76ers",
-      "Golden State Warriors",
+      "Toronto Raptors"
+     ],
+     "joueurs": [
+      "Brook Lopez"
+     ],
+     "dossier": "raptors-brook-lopez"
+    },
+    {
+     "degre": "intéressé",
+     "insider": "Brett Siegel",
+     "media": "ClutchPoints",
+     "equipes": [
+      "LA Clippers",
+      "San Antonio Spurs"
+     ],
+     "joueurs": [
+      "Brook Lopez"
+     ],
+     "dossier": "spurs-brook-lopez"
+    },
+    {
+     "degre": "intéressé",
+     "insider": "Brett Siegel",
+     "media": "ClutchPoints",
+     "equipes": [
+      "LA Clippers",
+      "Philadelphia 76ers"
+     ],
+     "joueurs": [
+      "Brook Lopez"
+     ],
+     "dossier": "sixers-brook-lopez"
+    },
+    {
+     "degre": "intéressé",
+     "insider": "Brett Siegel",
+     "media": "ClutchPoints",
+     "equipes": [
+      "LA Clippers",
+      "Golden State Warriors"
+     ],
+     "joueurs": [
+      "Brook Lopez"
+     ],
+     "dossier": "warriors-brook-lopez"
+    },
+    {
+     "degre": "intéressé",
+     "insider": "Brett Siegel",
+     "media": "ClutchPoints",
+     "equipes": [
+      "LA Clippers",
       "Atlanta Hawks"
      ],
      "joueurs": [
       "Brook Lopez"
      ],
-     "dossier": "clippers-brook-lopez"
+     "dossier": "hawks-brook-lopez"
     },
     {
      "degre": "pourrait",
@@ -358,7 +406,7 @@
      "joueurs": [
       "Jalen Smith"
      ],
-     "dossier": "bulls-jalen-smith"
+     "dossier": "knicks-jalen-smith"
     },
     {
      "degre": "pourrait",
@@ -371,7 +419,7 @@
      "joueurs": [
       "Kris Dunn"
      ],
-     "dossier": "clippers-kris-dunn"
+     "dossier": "knicks-kris-dunn"
     },
     {
      "degre": "pourrait",
@@ -384,7 +432,7 @@
      "joueurs": [
       "Yves Missi"
      ],
-     "dossier": "pelicans-missi"
+     "dossier": "knicks-missi"
     },
     {
      "degre": "pourrait",
@@ -503,6 +551,18 @@
    },
    "rumeur": [
     {
+     "degre": "pourrait",
+     "insider": "Brett Siegel",
+     "media": "ClutchPoints",
+     "equipes": [
+      "New Orleans Pelicans"
+     ],
+     "joueurs": [
+      "Herbert Jones"
+     ],
+     "dossier": "pelicans-herb-jones"
+    },
+    {
      "degre": "intéressé",
      "insider": "Brett Siegel",
      "media": "ClutchPoints",
@@ -513,7 +573,7 @@
      "joueurs": [
       "Herbert Jones"
      ],
-     "dossier": "pelicans-herb-jones"
+     "dossier": "lakers-herb-jones"
     },
     {
      "degre": "pourrait",
