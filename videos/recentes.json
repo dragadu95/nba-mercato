@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-16T16:20Z",
+ "maj": "2026-12-16T19:28Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,32 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "frk9e53psd4",
+   "titre": "Les Spurs doivent-ils encore revoir certaines choses dans leur effectif ?",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-16T18:58:05+00:00",
+   "equipes": [
+    "San Antonio Spurs"
+   ],
+   "url": "https://www.youtube.com/watch?v=frk9e53psd4"
+  },
+  {
+   "youtubeId": "2q8rV8JuigQ",
+   "titre": "🔥 Evan Fournier à l'Olympiakos, le choix qui a tout changé !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-16T18:02:44+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=2q8rV8JuigQ"
+  },
+  {
+   "youtubeId": "Es1Fc-REIl4",
+   "titre": "🏀 THE CLUTCH HOUR S1-EP3 | Podcast NBA : Kevin Séraphin, Maximilien Le Liard & Clément Halberstadt",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-16T17:30:37+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=Es1Fc-REIl4"
+  },
   {
    "youtubeId": "QLwwn7q6hN0",
    "titre": "😜 NOUVEAU MEME DÉBLOQUÉ GRÂCE À WEMBANYAMA ! 👽",
@@ -227,27 +253,6 @@
    "url": "https://www.youtube.com/watch?v=qD64PZPI-3g"
   },
   {
-   "youtubeId": "OPLO87Untm0",
-   "titre": "🤯🏀 SHAI GILGEOUS-ALEXANDER S’EST MIS EN MODE MVP FACE AUX RAPTORS !",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-14T00:08:00+00:00",
-   "equipes": [
-    "Toronto Raptors"
-   ],
-   "url": "https://www.youtube.com/watch?v=OPLO87Untm0"
-  },
-  {
-   "youtubeId": "CiOoLO9GQxQ",
-   "titre": "THUNDER vs RAPTORS ⎜ LE RÉSUMÉ COMPLET ⎜ Le 13 décembre 2026",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-13T23:27:01+00:00",
-   "equipes": [
-    "Oklahoma City Thunder",
-    "Toronto Raptors"
-   ],
-   "url": "https://www.youtube.com/watch?v=CiOoLO9GQxQ"
-  },
-  {
    "youtubeId": "uHJ17GCfETk",
    "titre": "INTERVIEW - GABBY WILLIAMS se confie à NBA EXTRA (Son année 2026, les Bleues, Kobe, Jordan...)",
    "chaine": "NBA Extra - beIN SPORTS France",
@@ -265,17 +270,6 @@
     "Philadelphia 76ers"
    ],
    "url": "https://www.youtube.com/watch?v=jlwZ1ZCn1I4"
-  },
-  {
-   "youtubeId": "BVAMAeg_3YQ",
-   "titre": "Résumé : KNICKS @ HEAT, BRUNSON vs. GIANNIS, LE CHOC ULTIME à l'EST ?",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-13T08:15:28+00:00",
-   "equipes": [
-    "Miami Heat",
-    "New York Knicks"
-   ],
-   "url": "https://www.youtube.com/watch?v=BVAMAeg_3YQ"
   }
  ]
 }
