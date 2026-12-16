@@ -31,6 +31,31 @@ for a in A:
         if t not in teams:E.append(f"équipe inconnue : {a['id']} {t}")
     if GEN.search(a.get("url") or ""):
         (E if d>="2026-12-17" else W).append(f"lien source générique : {a['id']}")
+# --- Radar : identifiant de dossier stable (une histoire = un dossier, jamais deux) ---
+LVR={"pourrait":1,"intéressé":2,"attendu":3,"officiel":4}
+DS={}
+for a in sorted(A,key=lambda a:(a.get("date") or "",a["id"])):
+    r=a.get("rumeur")
+    for x in ([] if not r else (r if isinstance(r,list) else [r])):
+        k=x.get("dossier")
+        if not k or not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*",k):E.append(f"rumeur sans identifiant de dossier valide : {a['id']} ({k!r})");continue
+        if x.get("degre") not in LVR:E.append(f"degré de rumeur inconnu : {a['id']} ({x.get('degre')!r})")
+        if not x.get("insider") or not x.get("media"):E.append(f"rumeur sans insider ou média : {a['id']} {k}")
+        if not x.get("joueurs"):W.append(f"rumeur sans joueur (équipe seule) : {a['id']} {k}")
+        for t in x.get("equipes",[]):
+            if t not in teams:E.append(f"rumeur : équipe inconnue : {a['id']} {t}")
+        DS.setdefault(k,[]).append((a["id"],(a.get("date") or "")[:10],x))
+for k,L2 in DS.items():
+    pj=[set(x["joueurs"]) for _,_,x in L2]
+    if len(L2)>1 and all(pj) and not set.intersection(*pj) and all(not (pj[i]&pj[i+1]) for i in range(len(pj)-1)):
+        E.append(f"dossier réutilisé pour des joueurs différents : {k}")
+    dg=[LVR.get(x["degre"],0) for _,_,x in L2]
+    if 4 in dg and dg[-1]<4 and dg.index(4)<len(dg)-1:W.append(f"rumeur redescendue après « officiel » : {k}")
+Q={}
+for k,L2 in DS.items():
+    for _,_,x in L2:Q.setdefault((tuple(sorted(x["joueurs"])),tuple(sorted(x["equipes"]))),set()).add(k)
+for key,ks in Q.items():
+    if len(ks)>1:E.append(f"même histoire sous deux dossiers : {sorted(ks)} ({', '.join(key[0])})")
 try:
     V=L("videos/recentes.json")
     if V.get("erreurs"):W.append(f"vidéos : {V['erreurs']} erreur(s) de flux")

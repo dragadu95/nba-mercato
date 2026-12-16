@@ -97,3 +97,11 @@ l'éditeur décide. Une entrée par proposition : problème, changement proposé
 - Coût en utilisation : une intervention d'environ 10 min, rien ensuite.
 - Statut : acceptée, appliquée le 16 décembre (bandeau, fiche « officiel », média relayeur, historique trié par date ; index.html publié et dans le dépôt). Point 5 du juriste (rumeur sans joueur) non traité.
 - Réponse de l'éditeur : « Je valide » (16 décembre 2026)
+
+## P11 · 2026-12-16 · Radar 2.0 : identifiant de dossier stable, contrôlé chaque jour
+- Constat : le champ `dossier` fait déjà office d'identifiant stable (77 rumeurs, 49 dossiers, 15 dossiers suivis sur plusieurs brèves, aucun doublon, aucun identifiant mal formé au 16 décembre). Mais rien ne le vérifie : si le rédacteur écrit « pelicans-herbert-jones » au lieu de « pelicans-herb-jones », l'historique se coupe sans alerte. Deux rumeurs d'équipe sans joueur existent (« cavaliers-changement-majeur », point 5 du juriste).
+- Changement proposé : (1) scripts/controle_donnees.py vérifie désormais : identifiant en minuscules et tirets, degré connu, insider et média présents, équipes connues, même histoire (mêmes joueurs et mêmes équipes) sous deux dossiers = erreur, dossier réutilisé pour des joueurs différents = erreur, rumeur redescendue après « officiel » = avertissement, rumeur sans joueur = avertissement. (2) Consigne à ajouter dans la tâche du rédacteur, à modifier par l'éditeur : « Avant d'écrire une rumeur, chercher dans data.json un dossier existant avec le même joueur et la même équipe d'origine ; si oui, reprendre son identifiant tel quel ; sinon créer `equipe-joueur` en minuscules sans accent, sans point (ex. `pelicans-herb-jones`). Une rumeur = un joueur (ou un lot) et une destination : un deuxième club intéressé par le même joueur ouvre un nouveau dossier. »
+- Effet attendu : historique des rumeurs jamais coupé en silence ; une erreur de dossier fait passer le contrôle en rouge le jour même.
+- Coût en utilisation : nul (quelques lignes de contrôle).
+- Statut : contrôle appliqué le 16 décembre ; consigne du rédacteur en attente de l'éditeur
+- Réponse de l'éditeur :
