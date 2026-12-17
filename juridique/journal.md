@@ -675,3 +675,7 @@ Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier
 
 Lectures refusées (contrôle de permissions de la session, sans nouvel essai) : Hoops Rumors (échange Gordon), TalkBasket (Mavericks-Nets), CBS Miami (Grizzlies-Heat) ; les textes ont été comparés à d'autres sources. Vidéos : pages non renvoyées par la recherche, titres et chaîne « NBA Extra - beIN SPORTS France » confirmés par videos/recentes.json (flux officiel), vidéos laissées. Portrait Raynaud : 3 sources sur 10 rouvertes, les 7 autres figurent au relevé de preuves du vérificateur.
 Consignes du chef de projet appliquées : rumeurs comparées en premier, puis fiches de match ; suivi des reprises ; photos (aucun nouvel « Unknown author ») ; anonymat ; garde_accueil.py lancé. Aucune écartée.
+
+## 2026-12-17 18:03 (Paris) · hors passage, à la demande de l'éditeur
+- Audio du jour : à la demande de l'éditeur (« que ce soit propre »), retrait de tout ce qui venait des fichiers stats/ (source Sports Reference, charte §2) et était lu par une voix produite par une IA : récap des résultats (scripts/recap_audio.py supprimé) et bloc « Le match à revoir » (stats/interet.json). Le brief d'actus sans score, tiré de data.json, reste. Page : libellé « Actus sans score » et mention « Voix de synthèse ».
+- À retenir par tous les agents : ne pas réintroduire dans l'audio de données issues de stats/.

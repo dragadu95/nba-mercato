@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Texte du brief audio du matin, SANS SPOIL : aucun score, aucun résultat, aucune performance chiffrée du match.
-Contenu : à la une (si elle ne révèle pas de résultat), mercato et blessures récents, match à revoir (indice d'intérêt, sans score).
+Contenu : à la une (si elle ne révèle pas de résultat), mercato et blessures récents, tirés de data.json seulement.
+Ne lit JAMAIS les fichiers stats/ (source Sports Reference, interdite à un usage par une IA : charte §2), la voix étant produite par une IA.
 Écrit audio/brief.txt ; le workflow audio.yml en fait un fichier MP3 avec une voix libre (Piper)."""
 import json, pathlib, re, sys, datetime as dt, zoneinfo
 
@@ -9,10 +10,6 @@ from prononciation import prononcer, inconnus
 
 R = pathlib.Path(__file__).resolve().parent.parent
 D = json.load(open(R / "data.json", encoding="utf-8"))
-try:
-    INT = json.load(open(R / "stats" / "interet.json", encoding="utf-8")).get("nuits", {})
-except Exception:  # noqa: BLE001
-    INT = {}
 PARIS = zoneinfo.ZoneInfo("Europe/Paris")
 now = dt.datetime.now(PARIS)
 SPN = re.compile(r"\b\d{2,3}\s?[-–]\s?\d{2,3}\b")
@@ -50,23 +47,13 @@ hors = [o for o in recent if o is not une and ("mercato" in cats(o) or "blessure
 if hors:
     blocs.append(("Côté mercato et blessures", [parle(o["titre"] + ". " + o.get("resume", "")) for o in hors]))
 
-nuits = sorted(INT)
-if nuits:
-    N = INT[nuits[-1]]
-    top = sorted(N, key=lambda x: (x["niveau"], x["note"]), reverse=True)[:1]
-    LV = {5: "Un match incontournable", 4: "Un excellent match", 3: "Un bon match", 2: "Un match dont le résumé suffit", 1: "Un match qui peut attendre"}
-    for x in top:
-        acc = x.get("accroche", "").strip().rstrip(".")
-        if sans_spoil(acc) and x["niveau"] >= 3:
-            blocs.append(("Le match à revoir", [parle(f"À revoir : {x['ext'].split()[-1]} contre {x['dom'].split()[-1]}. {LV[x['niveau']]}, {acc[:1].lower() + acc[1:]}.")]))
-
 mois = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"]
 jours = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"]
 txt = [f"Le brief NBA Mercato du {jours[now.weekday()]} {now.day} {mois[now.month - 1]}."]
 for titre, L in blocs:
     txt.append(f"{titre}.")
     txt += L
-txt.append("Voilà pour le brief. Place maintenant aux résultats de la nuit.")
+txt.append("Voilà pour le brief. À bientôt sur NBA Mercato.")
 out = R / "audio"
 out.mkdir(exist_ok=True)
 lu = prononcer("\n\n".join(txt))

@@ -1278,10 +1278,10 @@ function buildStories(){const L=[...items].sort(byDate),S=[];const sc=J.scores||
 let AUM=null,AUE=null;
 const mmss=t=>{t=Math.max(0,Math.round(t||0));return Math.floor(t/60)+":"+String(t%60).padStart(2,"0")};
 function aubHtml(){if(!AUM)return"";
-  const act=AUE&&!AUE.paused,d=AUE&&isFinite(AUE.duration)?AUE.duration:AUM.duree,c=AUE?AUE.currentTime:0,cp=AUM.coupure,pct=x=>Math.min(100,Math.max(0,x/d*100)).toFixed(1);
-  return `<div class="aub"><button type="button" class="aubt" data-aub="1" aria-pressed="${act}"><i aria-hidden="true">${act?"❚❚":"▶"}</i><span><b>${act?"En lecture":"Écouter le brief du jour"}</b><small>${act?mmss(c)+" / "+mmss(d):"Actus sans score, puis les résultats · "+mmss(d)}</small></span></button>`+
-  (cp?`<div class="aubp"><div class="aubf" style="width:${pct(c)}%"></div><i class="aubm" style="left:${pct(cp)}%"></i></div><div class="aubl"><button type="button" data-aubs="0">Début</button><button type="button" data-aubs="1">Passer aux résultats (${mmss(cp)}) ▸ scores</button></div>`:"")+
-  `<small class="aubc">Voix : SIWIS (CC BY 4.0), générée avec Piper</small></div>`}
+  const act=AUE&&!AUE.paused,d=AUE&&isFinite(AUE.duration)?AUE.duration:AUM.duree,c=AUE?AUE.currentTime:0,pct=x=>Math.min(100,Math.max(0,x/d*100)).toFixed(1);
+  return `<div class="aub"><button type="button" class="aubt" data-aub="1" aria-pressed="${act}"><i aria-hidden="true">${act?"❚❚":"▶"}</i><span><b>${act?"En lecture":"Écouter le brief du jour"}</b><small>${act?mmss(c)+" / "+mmss(d):"Actus sans score · "+mmss(d)}</small></span></button>`+
+  `<div class="aubp"><div class="aubf" style="width:${pct(c)}%"></div></div>`+
+  `<small class="aubc">Voix de synthèse : SIWIS (CC BY 4.0), générée avec Piper</small></div>`}
 async function loadAUM(){const pd=new Date().toLocaleDateString("sv-SE",{timeZone:"Europe/Paris"});
   try{const r=await fetch("audio/brief.json?t="+Date.now(),{cache:"no-store"});if(r.ok){const m=await r.json();if(m&&m.date==pd)AUM={date:m.date,coupure:m.coupure||0,duree:m.duree||Math.max(20,(m.mots||60)/2.8)}}}catch(e){}
   aubRefresh()}

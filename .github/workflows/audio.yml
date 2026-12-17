@@ -21,38 +21,30 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Écrire le texte du brief (sans spoil) et du récap (avec résultats)
+      - name: Écrire le texte du brief (sans score)
         run: |
           python3 scripts/brief_audio.py
-          python3 scripts/recap_audio.py
       - name: Installer la voix (Piper, voix SIWIS, licence CC BY 4.0)
         run: |
           sudo apt-get install -y -qq ffmpeg
           pip install piper-tts
           python3 -m piper.download_voices fr_FR-siwis-medium --data-dir voix
-      - name: Lire les deux parties et les assembler en un seul MP3
+      - name: Lire le texte et produire le MP3
         run: |
           python3 -m piper -m fr_FR-siwis-medium --data-dir voix -f audio/p1.wav < audio/brief.txt
-          python3 -m piper -m fr_FR-siwis-medium --data-dir voix -f audio/p2.wav < audio/recap.txt
-          ffmpeg -y -loglevel error -f lavfi -i anullsrc=r=22050:cl=mono -t 1.2 audio/pause.wav
-          ffmpeg -y -loglevel error -i audio/p1.wav -ac 1 -ar 22050 audio/p1m.wav
-          ffmpeg -y -loglevel error -i audio/p2.wav -ac 1 -ar 22050 audio/p2m.wav
-          printf "file 'p1m.wav'\nfile 'pause.wav'\nfile 'p2m.wav'\n" > audio/liste.txt
-          ffmpeg -y -loglevel error -f concat -safe 0 -i audio/liste.txt -ac 1 -ar 22050 -b:a 40k audio/brief.mp3
-          D1=$(ffprobe -v error -show_entries format=duration -of csv=p=0 audio/p1m.wav)
+          ffmpeg -y -loglevel error -i audio/p1.wav -ac 1 -ar 22050 -b:a 40k audio/brief.mp3
           DT=$(ffprobe -v error -show_entries format=duration -of csv=p=0 audio/brief.mp3)
-          python3 - "$D1" "$DT" <<'PY'
+          python3 - "$DT" <<'PY'
           import json, sys
           j = json.load(open("audio/brief.json", encoding="utf-8"))
-          j["coupure"] = round(float(sys.argv[1]) + 0.6, 1)
-          j["duree"] = round(float(sys.argv[2]), 1)
+          j["duree"] = round(float(sys.argv[1]), 1)
           json.dump(j, open("audio/brief.json", "w", encoding="utf-8"), ensure_ascii=False)
           PY
-          rm -f audio/*.wav audio/liste.txt
+          rm -f audio/*.wav
           ls -la audio
       - name: Enregistrer
         run: |
           git config user.name "nba-mercato-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add audio/brief.txt audio/brief_ecrit.txt audio/brief.json audio/brief.mp3 audio/recap.txt audio/recap_ecrit.txt audio/recap.json
+          git add audio/brief.txt audio/brief_ecrit.txt audio/brief.json audio/brief.mp3
           if git diff --cached --quiet; then echo "rien à publier"; else git commit -m "Brief audio du jour" && git pull --rebase origin main && git push; fi
