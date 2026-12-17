@@ -21,8 +21,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Écrire le texte du brief (sans spoil)
-        run: python3 scripts/brief_audio.py
+      - name: Écrire le texte du brief (sans spoil) et du récap (avec résultats)
+        run: |
+          python3 scripts/brief_audio.py
+          python3 scripts/recap_audio.py
       - name: Installer la voix (Piper, voix SIWIS, licence CC BY 4.0)
         run: |
           sudo apt-get install -y -qq ffmpeg
@@ -33,10 +35,13 @@ jobs:
           python3 -m piper -m fr_FR-siwis-medium --data-dir voix -f audio/brief.wav < audio/brief.txt
           ffmpeg -y -loglevel error -i audio/brief.wav -ac 1 -ar 22050 -b:a 40k audio/brief.mp3
           rm -f audio/brief.wav
+          python3 -m piper -m fr_FR-siwis-medium --data-dir voix -f audio/recap.wav < audio/recap.txt
+          ffmpeg -y -loglevel error -i audio/recap.wav -ac 1 -ar 22050 -b:a 40k audio/recap.mp3
+          rm -f audio/recap.wav
           ls -la audio
       - name: Enregistrer
         run: |
           git config user.name "nba-mercato-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add audio/brief.txt audio/brief_ecrit.txt audio/brief.json audio/brief.mp3
+          git add audio/brief.txt audio/brief_ecrit.txt audio/brief.json audio/brief.mp3 audio/recap.txt audio/recap_ecrit.txt audio/recap.json audio/recap.mp3
           if git diff --cached --quiet; then echo "rien à publier"; else git commit -m "Brief audio du jour" && git pull --rebase origin main && git push; fi
