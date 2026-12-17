@@ -588,3 +588,30 @@ Sources ouvertes : CBS Sports, KTNV, FOX5/KOLO, ESPN, Dunkest, Archysport, The S
 
 ### Lectures refusées
 - reviewjournal.com et abc4.com (erreur), goldenstateofmind.com (robots.txt), un article Yahoo sur Butler (limite de débit), pr.nba.com (redirection). Quatre pages Clippers (PROVENANCE_REQUIRED), lues ensuite après recherche.
+
+## 2026-12-17 11h10
+
+**À signaler au rédacteur** : les attributions et les détails ajoutés reviennent (LA Sports Report pour Lopez, formule de Sports Illustrated renforcée, « ménisque » et « 4e de l'Ouest » non confirmés par les pages lues).
+
+vérifié jusqu'à : 2026-12-17T10:44
+
+9 nouveaux textes vérifiés (portrait Raynaud ; brèves Gordon, Lakers-Wolves, Spurs-Raptors, Haliburton, Celtics-Wizards, Mavericks-Nets, Grizzlies-Heat, Naz Reid) et la demande d'un premier tour pour Lopez (signalée par le juriste), environ 250 faits, plus retenir (4 lignes, exactes), 2 vidéos (titre et chaîne : flux officiel dans videos/recentes.json ; scores : presse) et les diffuseurs nouveaux ou changés des 22 et 25 décembre (AgendaTV-Basket, qui note « Bein1 » ; autres pages sans numéro de chaîne). Les 4 dossiers de rumeur à remplacer (Pelicans, Nets, Pacers) et le dossier clippers-brook-lopez sont bien à jour dans l'artifact.
+Sources ouvertes : NBA.com et sites des franchises, ESPN, AP (ABC, CBS Miami, theScore, Journal Gazette), Hoops Rumors, TalkBasket, Basket USA, BeBasket, Medicine Hat News, Libnanews, SI, Yahoo, ClutchPoints, NBC Sports Bay Area, Roundtable, Eurohoops, Wikipedia, Sports Radio Service, Sactown Sports, Dallas Sports Journal, DigestSports, TheTicket/WBBW, Heavy, AgendaTV-Basket, BleuBlancDunk, Streamfix, steinertriple-sport. Aucun site Sports Reference ouvert, aucun fichier stats/ lu.
+
+### Corrections
+- 2026-12-17-spurs-raptors-106-93-wembanyama-huit-contres-barnes-genou (titre) : « en 27 minutes » → « en moins de 27 minutes » (26 min 56, libnanews.com/wembanyama-mene-les-spurs-a-toronto ; Basket USA : 26).
+- 2026-12-17-portrait-maxime-raynaud-kings-remplacant-sabonis : « Sabonis, touché au ménisque à l'automne 2025 » → « blessure au genou de Sabonis, la saison passée » (SI, Sactown Sports : genou) ; « SI juge qu'il apporte davantage de points que Sabonis » → « un peu plus de potentiel offensif » (si.com/nba/kings/onsi/kings-2nd-biggest-question-of-the-season-slowly-getting-answered).
+- 2026-12-17-grizzlies-heat-113-106-coward-17-points-dernier-quart-giannis-serie : « quatre des cinq derniers matchs sans Jerome ni Boozer » → absence confirmée pour ce match seulement (theticket.com).
+- 2026-12-17-mavericks-nets-124-118-flagg-35-points-irving-genou-washington-doigt : « 4e de l'Ouest » retiré (non confirmé).
+- 2026-12-17-hornets-naz-reid-raptors-blazers-interet-scotto : « le besoin d'un grand est connu » à Toronto retiré (non sourcé).
+- 2026-12-16-clippers-strus-brook-lopez-echanges-attendus-siegel : premier tour réclamé « selon LA Sports Report » → « selon Marc Stein (The Stein Line) » ; source TalkBasket ajoutée (talkbasket.net/233195-clippers-seek-first-round-pick-in-brook-lopez-trade).
+
+### Retraits
+- Aucun.
+
+### Non revérifié
+- Liens non ouverts à ce passage : BasketSession et Yahoo (Gordon), Inside Basket, beIN SPORTS et Yahoo (Celtics), Bleacher Report (Haliburton). Diffuseurs Atlanta-Denver et Miami-Clippers repris du relevé de preuves.
+
+### Lectures refusées
+- Sans validation obtenue : ESPN (Haliburton, au premier essai), Medicine Hat News (Haliburton), Bleacher Report, ESPN et The Sports Leader et SI (au premier essai, Mavericks et Grizzlies), Sports Radio Service (au premier essai), Wikipedia (au premier essai), Yahoo (Lopez, au premier essai), La Team Basket ; la plupart relues ensuite après recherche ou remplacées.
+- robots.txt ou erreur : Beaumont Enterprise, Legion Report, Athlon, demokratis.co.id, NBC Sports, Ouest-France, actu-alt-plus ; limite de débit sur un article Yahoo (Raynaud).
