@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-16T22:00",
+ "maj": "2026-12-17T02:47",
  "source": "Basketball-Reference (Sports Reference)",
  "note": "Heures de début en heure de Paris. Diffuseurs en France : voir le programme du site.",
  "jours": {
@@ -5424,6 +5424,23 @@
     "box": "/boxscores/202612100LAC.html",
     "feuille": true,
     "top": "Durant 33 pts, Garland 22 pts"
+   }
+  ],
+  "2026-12-11": [
+   {
+    "date": "2026-12-11",
+    "heureET": "8:00p",
+    "heure": "02h00",
+    "dateParis": "2026-12-12",
+    "ext": "San Antonio Spurs",
+    "dom": "Boston Celtics",
+    "sExt": 84,
+    "sDom": 94,
+    "prolongation": "",
+    "note": "NBA Cup",
+    "box": "/boxscores/202612110BOS.html",
+    "feuille": true,
+    "top": "Wembanyama 30 pts, George 22 pts"
    }
   ],
   "2026-12-12": [
