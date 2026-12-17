@@ -1,61 +1,6 @@
 {
- "maj": "2026-12-17T10:01",
+ "maj": "2026-12-17T21:55",
  "pistes": [
-  {
-   "id": "2026-12-17-echange-gordon-clippers-hachimura-nuggets",
-   "type": "actu",
-   "titre": "Aaron Gordon envoyé aux Clippers, Hachimura, Jones et Dunn à Denver",
-   "resume": "Échange à cinq joueurs annoncé mercredi soir : Denver cède Gordon, Nnaji et des choix de draft et allège nettement sa facture fiscale.",
-   "importance": 5,
-   "categories": [
-    "mercato"
-   ],
-   "equipes": [
-    "Denver Nuggets",
-    "LA Clippers"
-   ],
-   "joueurs": [
-    "Aaron Gordon",
-    "Rui Hachimura",
-    "Derrick Jones Jr.",
-    "Kris Dunn",
-    "Zeke Nnaji"
-   ],
-   "faits": [
-    "Les Clippers reçoivent Gordon, Zeke Nnaji, un premier tour 2031 (via Cleveland) et un second tour 2032 (via Sacramento) ; Denver reçoit Hachimura, Derrick Jones Jr. et Kris Dunn (NBA.com, AP)",
-    "L'échange a été révélé par Shams Charania (ESPN)",
-    "La taxe de luxe projetée de Denver passerait de 75,3 à 29 millions de dollars, selon Bobby Marks (ESPN, via Hoops Rumors)",
-    "Denver était la seule équipe au-dessus du second apron (Basket USA)",
-    "Gordon, 31 ans, tourne à 10 points cette saison ; il avait prolongé 4 ans pour 133 millions de dollars en 2024 (NBA.com)",
-    "Hachimura tourne à 14,4 points et 6,3 rebonds, Jones à 44,4 % à 3 points (NBA.com)",
-    "Denver est 7e à l'Ouest avec 14 victoires et 10 défaites (NBA.com)"
-   ],
-   "sources": [
-    {
-     "nom": "NBA.com",
-     "url": "https://www.nba.com/news/nuggets-clippers-aaron-gordon-trade",
-     "langue": "en"
-    },
-    {
-     "nom": "ESPN",
-     "url": "https://www.espn.com/nba/story/_/id/50805584/sources-nuggets-trading-gordon-clippers-three-players",
-     "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/nuggets-to-trade-aaron-gordon-to-clippers-in-five-player-deal.html",
-     "langue": "en"
-    },
-    {
-     "nom": "Basket USA",
-     "url": "https://basketusa.com/news/974038/aaron-gordon-aux-clippers-rui-hachimura-et-kris-dunn-aux-nuggets",
-     "langue": "fr"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-17",
-   "vuLe": "2026-12-17T10:01"
-  },
   {
    "id": "2026-12-17-dossier-nuggets-apres-gordon-finances-jokic",
    "type": "dossier",
@@ -112,126 +57,50 @@
    "vuLe": "2026-12-17T10:01"
   },
   {
-   "id": "2026-12-17-doncic-31-points-premier-quart-lakers-wolves",
+   "id": "2026-12-17-davis-wizards-pas-de-discussions-sixers",
    "type": "actu",
-   "titre": "Doncic : 31 points dans le premier quart-temps, record des Lakers",
-   "resume": "De retour après deux matchs manqués, Luka Doncic a fini à 42 points dans la victoire 121-118 à Minnesota.",
+   "titre": "Anthony Davis : pas de discussions sérieuses entre Wizards et Sixers",
+   "resume": "The Athletic ne voit pas d'échange Davis-Embiid probable, et l'agent d'Embiid réaffirme son engagement envers Philadelphie. Washington demanderait cher.",
    "importance": 4,
    "categories": [
-    "matchs"
+    "mercato"
    ],
    "equipes": [
-    "Los Angeles Lakers",
-    "Minnesota Timberwolves"
+    "Washington Wizards",
+    "Philadelphia 76ers"
    ],
    "joueurs": [
-    "Luka Doncic",
-    "Austin Reaves",
-    "LaMelo Ball"
+    "Anthony Davis",
+    "Joel Embiid"
    ],
    "faits": [
-    "31 points au premier quart-temps, record de franchise sur un quart ; l'ancien, 30 points, datait de Kobe Bryant en décembre 2005 (NBA.com)",
-    "Doncic termine à 42 points, à 8 sur 16 à 3 points (Basket USA)",
-    "Il revenait d'une contusion au mollet droit (NBA.com)",
-    "Austin Reaves ajoute 35 points et 10 rebonds (Basket USA)",
-    "Ayo Dosunmu marque 28 points et LaMelo Ball 22 à 8 sur 27 pour Minnesota (Basket USA)",
-    "Les Lakers passent à 20 victoires et 6 défaites (Basket USA)"
+    "Pas de discussions sérieuses Sixers-Wizards à ce stade (Tony Jones, The Athletic)",
+    "Les Wizards réclameraient deux premiers tours (Chris Mannix, SI.com)",
+    "Philadelphie n'a qu'un premier tour échangeable, celui de 2033 (Hoops Rumors)",
+    "L'agent Bernie Lee réaffirme l'engagement d'Embiid envers les Sixers (ESPN)",
+    "Les équipes s'attendent à un échange de Davis cette saison, sans discussions significatives avant le 11 février (Shams Charania, ESPN)",
+    "Nick Nurse dit que les Sixers ne cherchent pas à échanger de joueurs (ESPN, Basket USA)"
    ],
    "sources": [
     {
-     "nom": "NBA.com",
-     "url": "https://www.nba.com/news/luka-doncic-lakers-record-1st-quarter",
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-davis-embiid-kings-nets-pacers-pistons-celtics.html",
      "langue": "en"
-    },
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/974054/luka-doncic-efface-kobe-bryant-des-tablettes-et-les-lakers-resistent-aux-wolves/",
-     "langue": "fr"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-17",
-   "vuLe": "2026-12-17T10:01"
-  },
-  {
-   "id": "2026-12-17-wembanyama-26-points-8-contres-toronto",
-   "type": "actu",
-   "titre": "Wembanyama : 26 points, 16 rebonds et 8 contres à Toronto",
-   "resume": "Les Spurs s'imposent 106-93 au lendemain de leur match à Cleveland et enchaînent un sixième succès.",
-   "importance": 4,
-   "categories": [
-    "francais",
-    "matchs"
-   ],
-   "equipes": [
-    "San Antonio Spurs",
-    "Toronto Raptors"
-   ],
-   "joueurs": [
-    "Victor Wembanyama",
-    "Stephon Castle",
-    "Dylan Harper",
-    "Jakob Poeltl"
-   ],
-   "faits": [
-    "Victoire 106-93 et bilan de 23 victoires pour 5 défaites (ESPN)",
-    "Wembanyama : 26 points, 16 rebonds et 8 contres en 26 minutes (Basket USA)",
-    "Stephon Castle 21 points, Dylan Harper 17 (Basket USA)",
-    "Jakob Poeltl marque 24 points pour Toronto, battu pour la 3e fois de suite (Basket USA)",
-    "La veille à Cleveland, Wembanyama avait inscrit 39 points (Basket USA)"
-   ],
-   "sources": [
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/974024/avec-26-points-16-rebonds-et-8-contres-victor-wembanyama-ecoeure-les-raptors/",
-     "langue": "fr"
     },
     {
      "nom": "ESPN",
-     "url": "https://www.espn.com/nba/recap?gameId=401910123",
+     "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
      "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-17",
-   "vuLe": "2026-12-17T10:01"
-  },
-  {
-   "id": "2026-12-17-haliburton-sorti-pacers-warriors-oubre",
-   "type": "actu",
-   "titre": "Pacers : Haliburton sort touché à la jambe gauche, Oubre marque 33 points",
-   "resume": "Indiana domine Golden State 129-106, mais son meneur a quitté le match au troisième quart-temps.",
-   "importance": 4,
-   "categories": [
-    "blessures",
-    "matchs"
-   ],
-   "equipes": [
-    "Indiana Pacers",
-    "Golden State Warriors"
-   ],
-   "joueurs": [
-    "Tyrese Haliburton",
-    "Kelly Oubre Jr.",
-    "Brandin Podziemski"
-   ],
-   "faits": [
-    "Haliburton est sorti au 3e quart-temps après un contact, jambe gauche touchée ; ESPN évoque les ischio-jambiers (Basket USA)",
-    "Deuxième alerte physique de la semaine, après le mollet droit (Basket USA)",
-    "Oubre : 33 points, 8 sur 12 à 3 points (Basket USA)",
-    "Stephen Curry était absent, coude droit (Basket USA)",
-    "Podziemski meilleur marqueur des Warriors avec 26 points (Basket USA)"
-   ],
-   "sources": [
+    },
     {
      "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/974034/kelly-oubre-jr-ecoeure-les-warriors-tyrese-haliburton-se-blesse/",
+     "url": "https://www.basketusa.com/news/974023/nick-nurse-ne-veut-pas-entendre-parler-dun-transfert-de-joel-embiid/",
      "langue": "fr"
     }
    ],
    "payant": false,
    "date": "2026-12-17",
-   "vuLe": "2026-12-17T10:01"
+   "vuLe": "2026-12-17T21:55"
   },
   {
    "id": "2026-12-07-analyse-heat-giannis-adebayo",
@@ -387,124 +256,6 @@
    "angle": "Classer les équipes selon ce qu'elles peuvent réellement mettre sur la table avant le 11 février."
   },
   {
-   "id": "2026-12-17-barnes-genou-droit-raptors-spurs",
-   "type": "actu",
-   "titre": "Raptors : Scottie Barnes sorti, genou droit touché",
-   "resume": "L'ailier de Toronto n'a pas terminé le match contre San Antonio ; la gravité n'était pas connue dans la nuit.",
-   "importance": 3,
-   "categories": [
-    "blessures"
-   ],
-   "equipes": [
-    "Toronto Raptors"
-   ],
-   "joueurs": [
-    "Scottie Barnes"
-   ],
-   "faits": [
-    "Barnes est tombé en fin de troisième quart-temps (Basket USA)",
-    "Il n'est pas revenu en jeu (Basket USA)",
-    "Aucun diagnostic communiqué au moment de la publication (Basket USA)",
-    "Toronto a perdu 106-93 et reste à 10 victoires pour 16 défaites (ESPN)"
-   ],
-   "sources": [
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/974024/avec-26-points-16-rebonds-et-8-contres-victor-wembanyama-ecoeure-les-raptors/",
-     "langue": "fr"
-    },
-    {
-     "nom": "ESPN",
-     "url": "https://www.espn.com/nba/recap?gameId=401910123",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-17",
-   "vuLe": "2026-12-17T10:01"
-  },
-  {
-   "id": "2026-12-17-tatum-36-points-celtics-wizards-coulibaly",
-   "type": "actu",
-   "titre": "Tatum décide Celtics-Wizards, septième victoire de suite pour Boston",
-   "resume": "Jayson Tatum inscrit 36 points et le tir à 3 points décisif contre Washington (119-114).",
-   "importance": 3,
-   "categories": [
-    "matchs",
-    "francais"
-   ],
-   "equipes": [
-    "Boston Celtics",
-    "Washington Wizards"
-   ],
-   "joueurs": [
-    "Jayson Tatum",
-    "Anthony Davis",
-    "Bilal Coulibaly"
-   ],
-   "faits": [
-    "Boston s'impose 119-114, 7e succès de suite (Basket USA)",
-    "Tatum : 36 points, 7 rebonds, 6 passes ; 3 points décisif à une vingtaine de secondes de la fin (Basket USA)",
-    "Anthony Davis : 31 points et 19 rebonds (Basket USA)",
-    "Bilal Coulibaly réussit 3 interceptions (Basket USA)",
-    "Washington menait 68-62 à la mi-temps (Basket USA)"
-   ],
-   "sources": [
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/974035/jayson-tatum-a-le-dernier-mot-face-a-anthony-davis/",
-     "langue": "fr"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-17",
-   "vuLe": "2026-12-17T10:01"
-  },
-  {
-   "id": "2026-12-17-flagg-35-points-dallas-brooklyn-risacher",
-   "type": "actu",
-   "titre": "Flagg marque 35 points à Brooklyn, Risacher en inscrit 13",
-   "resume": "Dallas gagne 124-118 et signe un troisième succès de suite ; Kyrie Irving est sorti avec une gêne au genou gauche.",
-   "importance": 3,
-   "categories": [
-    "matchs",
-    "francais"
-   ],
-   "equipes": [
-    "Dallas Mavericks",
-    "Brooklyn Nets"
-   ],
-   "joueurs": [
-    "Cooper Flagg",
-    "Zaccharie Risacher",
-    "Kyrie Irving",
-    "Julius Randle",
-    "Naji Marshall"
-   ],
-   "faits": [
-    "Flagg : 35 points, 18 lancers francs réussis sur 20 (ESPN)",
-    "Risacher : 13 points ; Naji Marshall : 24 points en sortie de banc (ESPN)",
-    "Irving a quitté le match après 20 minutes, gêne au genou gauche (ESPN)",
-    "Julius Randle : 28 points pour Brooklyn (ESPN)",
-    "Les Nets s'arrêtent après trois victoires de suite (ESPN)"
-   ],
-   "sources": [
-    {
-     "nom": "ESPN",
-     "url": "https://www.espn.com/nba/recap?gameId=401910122",
-     "langue": "en"
-    },
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/974099/mvp-de-la-nuit-pour-cooper-flagg-le-triple-double-attendra-encore/",
-     "langue": "fr"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-17",
-   "vuLe": "2026-12-17T10:01"
-  },
-  {
    "id": "2026-12-17-portrait-flagg-record-lebron-avant-20-ans",
    "type": "portrait",
    "titre": "Cooper Flagg, à un match de 30 points d'un record de LeBron James",
@@ -545,81 +296,43 @@
    "vuLe": "2026-12-17T10:01"
   },
   {
-   "id": "2026-12-17-coward-grizzlies-heat-antetokounmpo",
+   "id": "2026-12-17-kings-nets-sabonis-randle-variantes",
    "type": "actu",
-   "titre": "Coward enflamme la fin de match, Memphis bat le Heat",
-   "resume": "Cedric Coward marque 17 de ses 27 points au dernier quart-temps ; la série à 20 points d'Antetokounmpo s'arrête.",
-   "importance": 3,
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Memphis Grizzlies",
-    "Miami Heat"
-   ],
-   "joueurs": [
-    "Cedric Coward",
-    "Bam Adebayo",
-    "Giannis Antetokounmpo",
-    "Cam Spencer"
-   ],
-   "faits": [
-    "Memphis gagne 113-106, 3e victoire de suite (Basket USA)",
-    "Coward : 27 points dont 17 au dernier quart-temps, 10 rebonds (Basket USA)",
-    "Cam Spencer : 20 points et 11 passes (Basket USA)",
-    "Adebayo : 30 points (Basket USA)",
-    "Antetokounmpo : 12 points et 19 rebonds, fin d'une série de 20 matchs à 20 points ou plus (Basket USA)"
-   ],
-   "sources": [
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/974037/cedric-coward-finit-en-trombe-pour-dompter-le-heat/",
-     "langue": "fr"
-    },
-    {
-     "nom": "ESPN",
-     "url": "https://www.espn.com/nba/recap/_/gameId/401910125",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-17",
-   "vuLe": "2026-12-17T10:01"
-  },
-  {
-   "id": "2026-12-17-raptors-blazers-interet-naz-reid",
-   "type": "actu",
-   "titre": "Naz Reid : Raptors et Blazers auraient manifesté leur intérêt",
-   "resume": "Selon Michael Scotto (HoopsHype), Toronto et Portland se seraient signalés pour l'intérieur de Charlotte.",
+   "titre": "Kings et Nets discutent de variantes autour de Sabonis et Randle",
+   "resume": "Sacramento et Brooklyn auraient exploré plusieurs montages sans accord imminent, d'après Hoops Rumors.",
    "importance": 3,
    "categories": [
     "mercato"
    ],
    "equipes": [
-    "Charlotte Hornets",
-    "Toronto Raptors",
-    "Portland Trail Blazers"
+    "Sacramento Kings",
+    "Brooklyn Nets"
    ],
    "joueurs": [
-    "Naz Reid",
-    "Jakob Poeltl"
+    "Domantas Sabonis",
+    "Julius Randle"
    ],
    "faits": [
-    "L'intérêt est rapporté par Michael Scotto de HoopsHype (Hoops Rumors)",
-    "Kings et Nuggets avaient déjà été associés à Reid (Hoops Rumors)",
-    "Reid n'aurait pas demandé à partir (Hoops Rumors)",
-    "Il tourne à 17,1 points et 8,5 rebonds sur 24 matchs (Hoops Rumors)"
+    "Pas d'accord imminent (Hoops Rumors)",
+    "Sabonis : 48,6 M$ la saison prochaine, dernière année (ESPN)",
+    "Randle : option joueur de 35 M$ pour 2027-28 (ESPN)",
+    "Scott Perry, ancien des Knicks, est aujourd'hui aux Kings (Basket USA)"
    ],
    "sources": [
     {
      "nom": "Hoops Rumors",
-     "url": "https://hoopsrumors.com/2026/12/raptors-blazers-among-teams-interested-in-naz-reid.html",
+     "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-davis-embiid-kings-nets-pacers-pistons-celtics.html",
+     "langue": "en"
+    },
+    {
+     "nom": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50743336/trade-intel-davis-zion-sabonis-porzingis",
      "langue": "en"
     }
    ],
    "payant": false,
    "date": "2026-12-17",
-   "vuLe": "2026-12-17T10:01"
+   "vuLe": "2026-12-17T21:55"
   },
   {
    "id": "2026-12-16-infirmerie-mercredi-doncic-duren",
@@ -783,6 +496,45 @@
    "vuLe": "2026-12-15T10:05"
   },
   {
+   "id": "2026-12-17-pacers-walker-sheppard-disponibles",
+   "type": "actu",
+   "titre": "Pacers : Jarace Walker et Ben Sheppard disponibles, Siakam et Nembhard non",
+   "resume": "Indiana n'attend pas d'offres pour Siakam ni Nembhard mais considère Walker et Sheppard comme disponibles, éventuellement en package pour un ailier vétéran.",
+   "importance": 3,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Indiana Pacers"
+   ],
+   "joueurs": [
+    "Jarace Walker",
+    "Ben Sheppard",
+    "Pascal Siakam"
+   ],
+   "faits": [
+    "Pas d'offres attendues pour Siakam ni Andrew Nembhard cette saison (Marc Stein, via Hoops Rumors)",
+    "Walker et Sheppard pèsent ensemble 13,5 M$ (Hoops Rumors)",
+    "Des seconds tours seraient aussi proposés (Shams Charania, ESPN)",
+    "Walker et Sheppard sont en dernière année de rookie scale (Dustin Dopirak, Indy Star)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/steins-latest-pacers-knicks-murphy-bucks-konchar.html",
+     "langue": "en"
+    },
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-davis-embiid-kings-nets-pacers-pistons-celtics.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-15",
+   "vuLe": "2026-12-17T21:55"
+  },
+  {
    "id": "2026-12-14-infirmerie-lundi-doncic-irving",
    "type": "actu",
    "titre": "Lundi : Doncic et Edwards forfaits, Tatum au repos, Irving très incertain",
@@ -851,54 +603,6 @@
    "payant": false,
    "date": "2026-12-14",
    "vuLe": "2026-12-14T22:00"
-  },
-  {
-   "id": "2026-12-14-portrait-maxime-raynaud-retour-kings",
-   "type": "portrait",
-   "titre": "Maxime Raynaud monte en puissance après sa blessure",
-   "resume": "Le pivot français des Kings signe son meilleur match depuis son retour et forme un début de duo avec Darius Acuff Jr.",
-   "angle": "Ce que le retour de Raynaud change pour des Kings en bout de classement, et sa place si Sabonis s'en va.",
-   "importance": 3,
-   "categories": [
-    "francais"
-   ],
-   "equipes": [
-    "Sacramento Kings"
-   ],
-   "joueurs": [
-    "Maxime Raynaud",
-    "Darius Acuff Jr.",
-    "Domantas Sabonis"
-   ],
-   "faits": [
-    "16 points à 6 sur 7, dont 2 sur 2 à 3 points, 6 rebonds, 5 passes et 1 contre en 24 minutes contre les Pelicans (BeBasket)",
-    "Ses 5 passes égalent son record en NBA (BeBasket)",
-    "Quatrième match depuis sa blessure : rotule droite luxée, deux mois d'absence (BeBasket, Basket USA)",
-    "Darius Acuff Jr. a inscrit 36 points dans le même match, dont 7 tirs à 3 points (Basket USA)",
-    "Sacramento, battu 122-110, est à 3-21, dernier de l'Ouest (BeBasket)",
-    "Temps de jeu en hausse sur ses quatre matchs depuis le retour : 11, 15, 18 puis 24 minutes (BeBasket)",
-    "11 points à 5 sur 8 en 18 minutes dans la victoire 109-106 contre Minnesota le 10 décembre (BeBasket)"
-   ],
-   "sources": [
-    {
-     "nom": "BeBasket",
-     "url": "https://www.bebasket.fr/la-montee-en-puissance-de-maxime-raynaud-qui-egale-un-de-ses-records-en-nba",
-     "langue": "fr"
-    },
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/971823/maxime-raynaud-peaufine-ses-automatismes-avec-darius-acuff-jr/",
-     "langue": "fr"
-    },
-    {
-     "nom": "BeBasket",
-     "url": "https://www.bebasket.fr/4-francais-a-plus-de-10-points-et-plusieurs-confrontations-directes-les-tricolores-ont-anime-la-nuit-nba",
-     "langue": "fr"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-14",
-   "vuLe": "2026-12-16T10:04"
   },
   {
    "id": "2026-12-13-dimanche-infirmerie-wembanyama-traore",
@@ -1557,38 +1261,6 @@
    "vuLe": "2026-12-17T10:01"
   },
   {
-   "id": "2026-12-17-pj-washington-doigt-absence",
-   "type": "actu",
-   "titre": "Mavericks : P.J. Washington absent au moins une semaine",
-   "resume": "Entorse d'un doigt de la main gauche, avec un nouvel examen dans 7 à 10 jours.",
-   "importance": 2,
-   "categories": [
-    "blessures"
-   ],
-   "equipes": [
-    "Dallas Mavericks"
-   ],
-   "joueurs": [
-    "P.J. Washington"
-   ],
-   "faits": [
-    "Entorse du 4e doigt de la main gauche confirmée par IRM, annoncée par l'entraîneur Dusty May (Hoops Rumors, d'après le Dallas Morning News)",
-    "Réévaluation dans 7 à 10 jours (Hoops Rumors)",
-    "La blessure date de l'altercation de lundi avec Ryan Rollins (Hoops Rumors)",
-    "14 points et 7,6 rebonds de moyenne (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://hoopsrumors.com/2026/12/pj-washington-to-miss-at-least-a-week-with-finger-sprain.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-17",
-   "vuLe": "2026-12-17T10:01"
-  },
-  {
    "id": "2026-12-16-jokic-morant-suites-sanction",
    "type": "actu",
    "titre": "Jokic-Morant : Denver conteste l'expulsion, la ligue doit encore trancher",
@@ -1699,6 +1371,39 @@
    "payant": false,
    "date": "2026-12-16",
    "vuLe": "2026-12-16T21:59"
+  },
+  {
+   "id": "2026-12-17-lakers-cibles-smith-gafford-sharpe",
+   "type": "actu",
+   "titre": "Lakers : Jalen Smith, Gafford et Sharpe cités comme cibles",
+   "resume": "D'après Brett Siegel, Los Angeles viserait trois pivots ; Brook Lopez intéresse aussi plusieurs équipes.",
+   "importance": 2,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Los Angeles Lakers"
+   ],
+   "joueurs": [
+    "Jalen Smith",
+    "Daniel Gafford",
+    "Day'Ron Sharpe"
+   ],
+   "faits": [
+    "Cibles : Jalen Smith (Bulls), Daniel Gafford (Mavericks), Day'Ron Sharpe (Nets) (Brett Siegel, ClutchPoints)",
+    "Brook Lopez : Raptors, Spurs, Sixers, Warriors, Hawks intéressés (Siegel)",
+    "Max Strus : Jazz, Kings, Heat (Siegel)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/siegels-latest-jones-missi-nets-kyrie-strus-lopez-lakers.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-15",
+   "vuLe": "2026-12-17T21:55"
   },
   {
    "id": "2026-12-14-cinq-majeurs-semaine-7-13",
