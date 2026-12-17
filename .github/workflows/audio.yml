@@ -1,0 +1,41 @@
+name: Brief audio (voix libre Piper)
+
+on:
+  schedule:
+    - cron: "15 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: audio
+  cancel-in-progress: false
+
+jobs:
+  audio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Écrire le texte du brief (sans spoil)
+        run: python3 scripts/brief_audio.py
+      - name: Installer la voix (Piper, voix SIWIS, licence CC BY 4.0)
+        run: |
+          pip install piper-tts
+          python3 -m piper.download_voices fr_FR-siwis-medium --data-dir voix
+      - name: Lire le texte et le compresser en MP3
+        run: |
+          python3 -m piper -m fr_FR-siwis-medium --data-dir voix -f audio/brief.wav < audio/brief.txt
+          ffmpeg -y -loglevel error -i audio/brief.wav -ac 1 -ar 22050 -b:a 40k audio/brief.mp3
+          rm -f audio/brief.wav
+          ls -la audio
+      - name: Enregistrer
+        run: |
+          git config user.name "nba-mercato-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add audio/brief.txt audio/brief.json audio/brief.mp3
+          if git diff --cached --quiet; then echo "rien à publier"; else git commit -m "Brief audio du jour" && git pull --rebase origin main && git push; fi
