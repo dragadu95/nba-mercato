@@ -22,7 +22,7 @@
 .rpr{background:var(--card,#1a1b1f);border:1px solid var(--line,#2a2b30);border-radius:16px;padding:12px 14px;margin:0 0 10px}.rpr.top{border-color:#ff5a1f}
 .rpt{display:flex;justify-content:space-between;align-items:center;gap:8px}.rpn{font:800 15px/1 var(--cond);text-transform:uppercase;letter-spacing:.02em}
 .rpr .vs{margin:8px 0 4px}.rpf{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px}.rpf .tg{display:flex;gap:6px;flex-wrap:wrap}.rps{font:800 18px/1 var(--cond)}
-.aub{margin:10px 0 0}.aubt{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:var(--card,#1a1b1f);border:1px solid var(--line);border-radius:16px;padding:12px 14px;color:var(--ink);min-height:56px}
+.aub{margin:10px 0 0;display:grid;gap:8px}.aubp{position:relative;height:6px;border-radius:3px;background:rgba(128,128,128,.3)}.aubf{height:100%;border-radius:3px;background:var(--o)}.aubm{position:absolute;top:-4px;width:2px;height:14px;background:#fff;opacity:.8}.aubl{display:flex;justify-content:space-between;gap:8px}.aubl button{background:none;border:0;color:inherit;font:inherit;font-size:12px;opacity:.75;padding:4px 0;cursor:pointer}.aubt{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:var(--card,#1a1b1f);border:1px solid var(--line);border-radius:16px;padding:12px 14px;color:var(--ink);min-height:56px}
 .aubt i{font-style:normal;width:36px;height:36px;border-radius:50%;background:var(--o);color:#111;display:grid;place-items:center;font-size:14px;flex:none}.aubt span{display:grid;gap:2px}.aubt b{font-size:15px}.aubt small{color:var(--mut);font-size:12px}.aubc{display:block;margin:6px 4px 0;font-size:11px;color:var(--mut)}
 </style>
 <style>
@@ -1277,12 +1277,18 @@ function buildStories(){const L=[...items].sort(byDate),S=[];const sc=J.scores||
 /* ---- Brief audio du matin : fichier MP3 généré chaque jour (voix libre Piper), sans score ---- */
 let AUM=null,AUE=null;
 const mmss=t=>{t=Math.max(0,Math.round(t||0));return Math.floor(t/60)+":"+String(t%60).padStart(2,"0")};
-function aubHtml(){if(!AUM)return"";const pl=AUE&&!AUE.paused,d=AUE&&isFinite(AUE.duration)?AUE.duration:AUM.duree;
-  return `<div class="aub"><button type="button" class="aubt" data-aub aria-pressed="${pl}"><i aria-hidden="true">${pl?"❚❚":"▶"}</i><span><b>${pl?"En lecture":"Écouter le brief du matin"}</b><small>${pl?mmss(AUE.currentTime)+" / "+mmss(d):"Sans aucun score · "+mmss(d)}</small></span></button><small class="aubc">Voix : SIWIS (CC BY 4.0), générée avec Piper</small></div>`}
-async function loadAUM(){try{const r=await fetch("audio/brief.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)return;const m=await r.json(),pd=new Date().toLocaleDateString("sv-SE",{timeZone:"Europe/Paris"});if(m&&m.date==pd){AUM={date:m.date,duree:Math.max(30,(m.mots||150)/2.8)};
-    try{if($("sv").hidden)$("stw").innerHTML=rail()}catch(e){}}}catch(e){}}
+function aubHtml(){if(!AUM)return"";
+  const act=AUE&&!AUE.paused,d=AUE&&isFinite(AUE.duration)?AUE.duration:AUM.duree,c=AUE?AUE.currentTime:0,cp=AUM.coupure,pct=x=>Math.min(100,Math.max(0,x/d*100)).toFixed(1);
+  return `<div class="aub"><button type="button" class="aubt" data-aub="1" aria-pressed="${act}"><i aria-hidden="true">${act?"❚❚":"▶"}</i><span><b>${act?"En lecture":"Écouter le brief du jour"}</b><small>${act?mmss(c)+" / "+mmss(d):"Actus sans score, puis les résultats · "+mmss(d)}</small></span></button>`+
+  (cp?`<div class="aubp"><div class="aubf" style="width:${pct(c)}%"></div><i class="aubm" style="left:${pct(cp)}%"></i></div><div class="aubl"><button type="button" data-aubs="0">Début</button><button type="button" data-aubs="1">Passer aux résultats (${mmss(cp)}) ▸ scores</button></div>`:"")+
+  `<small class="aubc">Voix : SIWIS (CC BY 4.0), générée avec Piper</small></div>`}
+async function loadAUM(){const pd=new Date().toLocaleDateString("sv-SE",{timeZone:"Europe/Paris"});
+  try{const r=await fetch("audio/brief.json?t="+Date.now(),{cache:"no-store"});if(r.ok){const m=await r.json();if(m&&m.date==pd)AUM={date:m.date,coupure:m.coupure||0,duree:m.duree||Math.max(20,(m.mots||60)/2.8)}}}catch(e){}
+  aubRefresh()}
 function aubRefresh(){try{if($("sv").hidden)$("stw").innerHTML=rail()}catch(e){}}
-function aubToggle(){if(!AUE){AUE=new Audio("audio/brief.mp3?d="+(AUM?AUM.date:""));AUE.preload="auto";["play","pause","ended","loadedmetadata"].forEach(ev=>AUE.addEventListener(ev,aubRefresh));AUE.addEventListener("timeupdate",()=>{const s=document.querySelector(".aubt small");if(s&&!AUE.paused)s.textContent=mmss(AUE.currentTime)+" / "+mmss(AUE.duration)});AUE.addEventListener("error",()=>{AUM=null;AUE=null;aubRefresh()})}
+function aubSeek(r){if(!AUM)return;if(!AUE)aubToggle();const go=()=>{AUE.currentTime=r?AUM.coupure:0;if(AUE.paused)AUE.play().catch(()=>{})};if(AUE.readyState>0)go();else AUE.addEventListener("loadedmetadata",go,{once:true})}
+function aubToggle(){if(!AUM)return;
+  if(!AUE){AUE=new Audio("audio/brief.mp3?d="+AUM.date);AUE.preload="auto";["play","pause","ended","loadedmetadata"].forEach(ev=>AUE.addEventListener(ev,aubRefresh));AUE.addEventListener("timeupdate",()=>{if(AUE.paused)return;const s=document.querySelector(".aubt small"),f=document.querySelector(".aubf");if(s)s.textContent=mmss(AUE.currentTime)+" / "+mmss(AUE.duration);if(f&&AUE.duration)f.style.width=(AUE.currentTime/AUE.duration*100).toFixed(1)+"%"});AUE.addEventListener("error",()=>{AUM=null;AUE=null;aubRefresh()})}
   if(AUE.paused){if(AUE.ended)AUE.currentTime=0;AUE.play().catch(()=>{})}else AUE.pause()}
 function rail(){const r=rail0();return $("sv").hidden?r+aubHtml():r}
 function rail0(){if(!$("sv").hidden)return $("stw").innerHTML;ST=buildStories();if(!ST.length)return"";const day=dkey((J.scores||{}).date||"");
@@ -1317,7 +1323,7 @@ function stOpen(i){stLast=document.activeElement;stI=i;slI=0;stPaused=false;$("s
 function stClose(stay){clearTimeout(stT);AU=false;auStop();if($("sv").hidden)return;$("sv").hidden=true;$("sv").innerHTML="";document.body.style.overflow="";home();if(history.state&&history.state.st)try{stay?history.replaceState(null,""):history.back()}catch(e){}if(!stay&&stLast&&stLast.focus)try{stLast.focus()}catch(e){}}
 addEventListener("popstate",()=>{if(!$("sv").hidden){clearTimeout(stT);AU=false;auStop();$("sv").hidden=true;$("sv").innerHTML="";document.body.style.overflow="";home()}});
 function stPause(){stPaused=!stPaused;if(stPaused){clearTimeout(stT);stLeft=Math.max(0,stLeft-(Date.now()-stT0));const b=$("stbar");if(b){const w=getComputedStyle(b).width;b.style.transition="none";b.style.width=w}}else stTimer(stLeft||DUR);const p=$("stPz");if(p){p.textContent=stPaused?"▶":"❚❚";p.setAttribute("aria-label",stPaused?"Reprendre":"Pause")}}
-document.addEventListener("click",e=>{const ab=e.target.closest&&e.target.closest("[data-aub]");if(ab){aubToggle();return}const v=$("sv");
+document.addEventListener("click",e=>{const ab=e.target.closest&&e.target.closest("[data-aub]");if(ab){aubToggle();return}const as=e.target.closest&&e.target.closest("[data-aubs]");if(as){aubSeek(as.dataset.aubs=="1");return}const v=$("sv");
   const o=e.target.closest("[data-st]");if(o){e.stopPropagation();stOpen(+o.dataset.st);return}
   if(v.hidden||!v.contains(e.target))return;
   if(e.target.closest("a"))return;
