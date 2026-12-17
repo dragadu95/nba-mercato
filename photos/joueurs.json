@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-16",
+ "maj": "2026-12-17",
  "source": "Wikimedia Commons (photos d'action) et photo principale des fiches Wikidata (portraits), licences CC0, domaine public, CC BY et CC BY-SA uniquement",
  "joueurs": {
   "AJ Dybantsa": {
@@ -1420,7 +1420,7 @@
   },
   "Brad Stevens": {
    "aucune": true,
-   "verifie": "2026-12-10",
+   "verifie": "2026-12-17",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Brad_Stevens_2017.jpg/500px-Brad_Stevens_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Brad_Stevens_2017.jpg",
@@ -2207,7 +2207,7 @@
   },
   "Carter Bryant": {
    "aucune": true,
-   "verifie": "2026-12-10",
+   "verifie": "2026-12-17",
    "portrait": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Carter_Bryant_warm_up%2C_Game_4_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "lien": "https://commons.wikimedia.org/wiki/File:Carter_Bryant_warm_up,_Game_4_(cropped).png",
@@ -6833,9 +6833,33 @@
    "pv": 3
   },
   "Jarace Walker": {
-   "aucune": true,
-   "verifie": "2026-12-10",
-   "portrait": null,
+   "joueur": "Jarace Walker",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/JaraceWalker.RobertJosephCruz.RJCPictures.jpg/1280px-JaraceWalker.RobertJosephCruz.RJCPictures.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:JaraceWalker.RobertJosephCruz.RJCPictures.jpg",
+   "auteur": "Rje cruz",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "Taken on 5",
+   "titre": "File:JaraceWalker.RobertJosephCruz.RJCPictures.jpg",
+   "alt": "Jarace Walker en match",
+   "credit": "Photo : Rje cruz, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-17",
+   "autres": [],
+   "av": 3,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/JaraceWalker.RobertJosephCruz.RJCPictures.jpg/500px-JaraceWalker.RobertJosephCruz.RJCPictures.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:JaraceWalker.RobertJosephCruz.RJCPictures.jpg",
+    "auteur": "Rje cruz",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "titre": "File:JaraceWalker.RobertJosephCruz.RJCPictures.jpg",
+    "wikidata": "Q114655492",
+    "v": 2,
+    "alt": "Portrait de Jarace Walker",
+    "credit": "Photo : Rje cruz, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
    "pv": 3
   },
   "Jared McCain": {
@@ -11711,8 +11735,93 @@
    "pv": 3
   },
   "Obi Toppin": {
-   "aucune": true,
-   "verifie": "2026-12-10",
+   "joueur": "Obi Toppin",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Obi_Toppin_%2851915394863%29.jpg/1280px-Obi_Toppin_%2851915394863%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Obi_Toppin_(51915394863).jpg",
+   "auteur": "Erik Drost",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2022-02-19",
+   "titre": "File:Obi Toppin (51915394863).jpg",
+   "alt": "Obi Toppin en match",
+   "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-17",
+   "autres": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Obi_Toppin_%2851915399348%29.jpg/1280px-Obi_Toppin_%2851915399348%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Obi_Toppin_(51915399348).jpg",
+     "auteur": "Erik Drost",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+     "date": "2022-02-19",
+     "titre": "File:Obi Toppin (51915399348).jpg",
+     "alt": "Obi Toppin en match",
+     "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Obi_Toppin_%2851914334132%29.jpg/1280px-Obi_Toppin_%2851914334132%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Obi_Toppin_(51914334132).jpg",
+     "auteur": "Erik Drost",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+     "date": "2022-02-19",
+     "titre": "File:Obi Toppin (51914334132).jpg",
+     "alt": "Obi Toppin en match",
+     "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Obi_Toppin_%2851915304371%29.jpg/1280px-Obi_Toppin_%2851915304371%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Obi_Toppin_(51915304371).jpg",
+     "auteur": "Erik Drost",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+     "date": "2022-02-19",
+     "titre": "File:Obi Toppin (51915304371).jpg",
+     "alt": "Obi Toppin en match",
+     "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Obi_Toppin_%282022_All-Star_Weekend%29.jpg/1280px-Obi_Toppin_%282022_All-Star_Weekend%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Obi_Toppin_(2022_All-Star_Weekend).jpg",
+     "auteur": "Erik Drost",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+     "date": "2022-02-19",
+     "titre": "File:Obi Toppin (2022 All-Star Weekend).jpg",
+     "alt": "Obi Toppin en match",
+     "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Obi_Toppin_%282022_All-Star_Weekend%29_%28cropped%29.jpg/1280px-Obi_Toppin_%282022_All-Star_Weekend%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Obi_Toppin_(2022_All-Star_Weekend)_(cropped).jpg",
+     "auteur": "Erik Drost",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+     "date": "2022-02-19",
+     "titre": "File:Obi Toppin (2022 All-Star Weekend) (cropped).jpg",
+     "alt": "Obi Toppin en match",
+     "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Obi_Toppin.jpg/1280px-Obi_Toppin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Obi_Toppin.jpg",
+     "auteur": "Rikster2",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "date": "2020-01-25",
+     "titre": "File:Obi Toppin.jpg",
+     "alt": "Obi Toppin en match",
+     "credit": "Photo : Rikster2, CC BY-SA 4.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    }
+   ],
+   "av": 3,
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Obi_Toppin.jpg/500px-Obi_Toppin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Obi_Toppin.jpg",
@@ -14520,7 +14629,7 @@
   },
   "Yanic Konan Niederhauser": {
    "aucune": true,
-   "verifie": "2026-12-10",
+   "verifie": "2026-12-17",
    "portrait": null,
    "pv": 3
   },
