@@ -682,5 +682,5 @@ Consignes du chef de projet appliquées : rumeurs comparées en premier, puis fi
 
 ## 2026-12-17 18:27 (Paris) · hors passage, décisions de l'éditeur (P8 et P9)
 - P8 approuvée : 19 photos retirées de photos/joueurs.json (auteur inconnu ou TigerNet) ; scripts/phototheque.py les refuse désormais. Le point « photos Missi et Unknown author » est clos.
-- P9 approuvée : règle des fiches courtes (source unique ou payante) à inscrire dans la tâche du rédacteur.
+- P9 approuvée : règle déjà appliquée par consigne ; son inscription dans la tâche du rédacteur reste à faire par l'éditeur (paragraphe fourni).
 - Au chef de projet : P8 et P9 sont décidées, mettre à jour pilotage/propositions.md (le juriste n'y touche pas).
