@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-17T11:57Z",
+ "maj": "2026-12-17T17:15Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,38 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "hHvmx54Jc7A",
+   "titre": "PRIME TIMEOUT | SAISON 2 - ÉPISODE 2, en compagnie de Narcisse Ngoy & Simon Darnauzan 🇫🇷 🏀",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-17T17:04:25+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=hHvmx54Jc7A"
+  },
+  {
+   "youtubeId": "0cBTJE0e40E",
+   "titre": "🇪🇸 Valence, nouvelle place forte du basket espagnol au détriment du Real et du Barça ?",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-17T16:06:00+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=0cBTJE0e40E"
+  },
+  {
+   "youtubeId": "gtqRY1RzHOo",
+   "titre": "REPLAY - NBA Extra (17/12) : WEMBY en BLOCK party, DONCIC plus fort que KOBE !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-17T14:51:33+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=gtqRY1RzHOo"
+  },
+  {
+   "youtubeId": "6zzCJHyCWN0",
+   "titre": "🇫🇷🏀 FRENCHIES NIGHT : les Français à l’honneur en NBA ⎜ Le 17 décembre 2026",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-17T12:11:46+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=6zzCJHyCWN0"
+  },
   {
    "youtubeId": "VlVYdX1q7YQ",
    "titre": "Résumé : LAKERS @ WOLVES, DONCIC en mode HISTORIQUE et un MONEY TIME irrespirable !",
@@ -181,16 +213,6 @@
    "url": "https://www.youtube.com/watch?v=rV7dvJoHDgk"
   },
   {
-   "youtubeId": "AjflsyCI8GE",
-   "titre": "REPLAY - NBA Extra (15/12) : Qu'est-ce qui CLOCHE chez les SIXERS ?",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-15T14:06:09+00:00",
-   "equipes": [
-    "Philadelphia 76ers"
-   ],
-   "url": "https://www.youtube.com/watch?v=AjflsyCI8GE"
-  },
-  {
    "youtubeId": "_VNgEDzcI-E",
    "titre": "🇫🇷🏀 LA FRANCE A FAIT TREMBLER LES PARQUETS NBA CETTE NUIT ! 🔥",
    "chaine": "Prime Video Sport France",
@@ -225,17 +247,6 @@
    "url": "https://www.youtube.com/watch?v=bw8iQbZb_uo"
   },
   {
-   "youtubeId": "qv6X6v4L2QA",
-   "titre": "Résumé : SIXERS @ MAGIC, Philadelphie doit se VENGER d'Orlando",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-15T07:10:26+00:00",
-   "equipes": [
-    "Orlando Magic",
-    "Philadelphia 76ers"
-   ],
-   "url": "https://www.youtube.com/watch?v=qv6X6v4L2QA"
-  },
-  {
    "youtubeId": "hfyHYYyV6Rs",
    "titre": "Quand Victor Wembanyama décide de prendre les choses en main",
    "chaine": "Prime Video Sport France",
@@ -250,22 +261,6 @@
    "publie": "2026-12-14T13:32:11+00:00",
    "equipes": [],
    "url": "https://www.youtube.com/watch?v=jJ_ez4fN3Io"
-  },
-  {
-   "youtubeId": "eKnk0zlmQ9Y",
-   "titre": "😤🏀 JARED MCCAIN N’A PEUR DE RIEN POUR FAIRE GAGNER OKC !",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-14T00:49:57+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=eKnk0zlmQ9Y"
-  },
-  {
-   "youtubeId": "qD64PZPI-3g",
-   "titre": "🤯 ET SI LE PIVOT PARFAIT POUR CONTRER WEMBANYAMA ÉTAIT… ADAY MARA, ET NON CHET HOLMGREN À OKC ?!",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-14T00:23:49+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=qD64PZPI-3g"
   }
  ]
 }
