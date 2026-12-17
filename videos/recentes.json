@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-17T17:15Z",
+ "maj": "2026-12-17T21:27Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,22 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "3SBW5Nv5zqA",
+   "titre": "Résumé : ASVEL – DUBAÏ, fin du CAUCHEMAR pour les joueurs de TONY PAKER ?",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-17T21:12:46+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=3SBW5Nv5zqA"
+  },
+  {
+   "youtubeId": "RTdft5YKbcA",
+   "titre": "🇫🇷 PRIME TIMEOUT VOUS PRÉSENTE NARCISSE NGOY, LA NOUVELLE PÉPITE DU BASKET FRANÇAIS ! 🔥",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-17T17:27:58+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=RTdft5YKbcA"
+  },
   {
    "youtubeId": "hHvmx54Jc7A",
    "titre": "PRIME TIMEOUT | SAISON 2 - ÉPISODE 2, en compagnie de Narcisse Ngoy & Simon Darnauzan 🇫🇷 🏀",
@@ -197,14 +213,6 @@
    "url": "https://www.youtube.com/watch?v=vuxuGt8JEBA"
   },
   {
-   "youtubeId": "ztyGtuELiAI",
-   "titre": "L'INTERVIEW de David KAHN, président du PARIS BASKETBALL : HIFI, NBA, grandes ambitions !",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-15T19:45:22+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=ztyGtuELiAI"
-  },
-  {
    "youtubeId": "rV7dvJoHDgk",
    "titre": "🏆 Un vrai champion ne sous-estime jamais ses adversaires 🇪🇸",
    "chaine": "Prime Video Sport France",
@@ -253,14 +261,6 @@
    "publie": "2026-12-14T14:53:19+00:00",
    "equipes": [],
    "url": "https://www.youtube.com/watch?v=hfyHYYyV6Rs"
-  },
-  {
-   "youtubeId": "jJ_ez4fN3Io",
-   "titre": "🥵👽 8ᵉ match à 40+ points cette saison pour Victor Wembanyama !",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-14T13:32:11+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=jJ_ez4fN3Io"
   }
  ]
 }
