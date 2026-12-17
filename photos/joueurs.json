@@ -5764,35 +5764,11 @@
    "pv": 3
   },
   "Isaiah Stewart": {
-   "joueur": "Isaiah Stewart",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Isaiah_Stewart_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "lien": "https://commons.wikimedia.org/wiki/File:Isaiah_Stewart_2022.jpg",
-   "auteur": "All-Pro Reels",
-   "licence": "CC BY-SA 2.0",
-   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-   "date": "2022-02-14",
-   "titre": "File:Isaiah Stewart 2022.jpg",
-   "alt": "Isaiah Stewart en match",
-   "credit": "Photo : All-Pro Reels, CC BY-SA 2.0, via Wikimedia Commons",
-   "source": "Wikimedia Commons",
    "verifie": "2026-12-15",
-   "autres": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Isaiah_Stewart_vs._Cal.jpg/1280px-Isaiah_Stewart_vs._Cal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "lien": "https://commons.wikimedia.org/wiki/File:Isaiah_Stewart_vs._Cal.jpg",
-     "auteur": "Ron Sellers",
-     "licence": "CC BY 2.0",
-     "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
-     "date": "2020-01-11",
-     "titre": "File:Isaiah Stewart vs. Cal.jpg",
-     "alt": "Isaiah Stewart en match",
-     "credit": "Photo : Ron Sellers, CC BY 2.0, via Wikimedia Commons",
-     "source": "Wikimedia Commons"
-    }
-   ],
    "av": 3,
    "portrait": null,
-   "pv": 3
+   "pv": 3,
+   "aucune": true
   },
   "Ivica Zubac": {
    "joueur": "Ivica Zubac",
