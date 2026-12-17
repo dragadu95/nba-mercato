@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-17T01:48Z",
+ "maj": "2026-12-17T09:27Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,36 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "VlVYdX1q7YQ",
+   "titre": "Résumé : LAKERS @ WOLVES, DONCIC en mode HISTORIQUE et un MONEY TIME irrespirable !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-17T08:28:34+00:00",
+   "equipes": [
+    "Los Angeles Lakers",
+    "Minnesota Timberwolves"
+   ],
+   "url": "https://www.youtube.com/watch?v=VlVYdX1q7YQ"
+  },
+  {
+   "youtubeId": "dqiTaegHsGg",
+   "titre": "WEMBANYAMA en mode ALIEN : 26 PTS, 16 REB et 8 CONTRES en seulement 27 MINUTES !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-17T07:51:07+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=dqiTaegHsGg"
+  },
+  {
+   "youtubeId": "YrWAXMLLg4Y",
+   "titre": "Résumé : WIZARDS @ CELTICS, DAVIS et TATUM pour un MONEY TIME sous haute tension !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-17T07:26:06+00:00",
+   "equipes": [
+    "Boston Celtics",
+    "Washington Wizards"
+   ],
+   "url": "https://www.youtube.com/watch?v=YrWAXMLLg4Y"
+  },
   {
    "youtubeId": "axnNwyBUlCU",
    "titre": "Résumé : PANATHINAIKOS – ETOILE ROUGE, Francisco et Yabusele pour poursuivre la série de victoires ?",
@@ -214,43 +244,12 @@
    "url": "https://www.youtube.com/watch?v=hfyHYYyV6Rs"
   },
   {
-   "youtubeId": "UOYyMiRVYv8",
-   "titre": "🔥 Wembanyama était en feu cette nuit : 46 points contre les Clippers !",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-14T14:32:22+00:00",
-   "equipes": [
-    "LA Clippers"
-   ],
-   "url": "https://www.youtube.com/watch?v=UOYyMiRVYv8"
-  },
-  {
-   "youtubeId": "Hr7njFDbOgY",
-   "titre": "REPLAY - NBA Extra (14/12) : WEMBY STRATOSPHÉRIQUE, les Spurs se rassurent",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-14T14:26:08+00:00",
-   "equipes": [
-    "San Antonio Spurs"
-   ],
-   "url": "https://www.youtube.com/watch?v=Hr7njFDbOgY"
-  },
-  {
    "youtubeId": "jJ_ez4fN3Io",
    "titre": "🥵👽 8ᵉ match à 40+ points cette saison pour Victor Wembanyama !",
    "chaine": "Prime Video Sport France",
    "publie": "2026-12-14T13:32:11+00:00",
    "equipes": [],
    "url": "https://www.youtube.com/watch?v=jJ_ez4fN3Io"
-  },
-  {
-   "youtubeId": "wwW8kjVNZXA",
-   "titre": "Résumé : CLIPPERS @ SPURS, un CARTON de WEMBY et une PROLONGATION dans un match de DINGUE",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-14T07:32:21+00:00",
-   "equipes": [
-    "LA Clippers",
-    "San Antonio Spurs"
-   ],
-   "url": "https://www.youtube.com/watch?v=wwW8kjVNZXA"
   },
   {
    "youtubeId": "eKnk0zlmQ9Y",
