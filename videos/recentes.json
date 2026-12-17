@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-16T21:27Z",
+ "maj": "2026-12-17T01:48Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,14 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "axnNwyBUlCU",
+   "titre": "Résumé : PANATHINAIKOS – ETOILE ROUGE, Francisco et Yabusele pour poursuivre la série de victoires ?",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-16T21:26:49+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=axnNwyBUlCU"
+  },
   {
    "youtubeId": "OJDBYyQ9FK4",
    "titre": "FOURNIER, le CHOIX qui a tout CHANGÉ - EuroLeague Extra #2",
@@ -259,14 +267,6 @@
    "publie": "2026-12-14T00:23:49+00:00",
    "equipes": [],
    "url": "https://www.youtube.com/watch?v=qD64PZPI-3g"
-  },
-  {
-   "youtubeId": "uHJ17GCfETk",
-   "titre": "INTERVIEW - GABBY WILLIAMS se confie à NBA EXTRA (Son année 2026, les Bleues, Kobe, Jordan...)",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-13T16:00:14+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=uHJ17GCfETk"
   }
  ]
 }
