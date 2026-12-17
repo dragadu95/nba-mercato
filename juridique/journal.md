@@ -684,3 +684,22 @@ Consignes du chef de projet appliquées : rumeurs comparées en premier, puis fi
 - P8 approuvée : 19 photos retirées de photos/joueurs.json (auteur inconnu ou TigerNet) ; scripts/phototheque.py les refuse désormais. Le point « photos Missi et Unknown author » est clos.
 - P9 approuvée : règle déjà appliquée par consigne ; son inscription dans la tâche du rédacteur reste à faire par l'éditeur (paragraphe fourni).
 - Au chef de projet : P8 et P9 sont décidées, mettre à jour pilotage/propositions.md (le juriste n'y touche pas).
+
+## 2026-12-17 23:50 (Paris)
+relu jusqu'à : 2026-12-17T22:39
+Passage programmé. Artifact à la version 1797544986-61a0, non modifié par moi (aucune correction à publier).
+10 textes relus (10 brèves, dont 3 avec analyse), plus quand, vidéos (2, inchangées depuis le dernier passage, chaîne « NBA Extra - beIN SPORTS France »), champs « rumeur », veille/file.json (17/12 21:55, 37 pistes) et pilotage/consignes.md.
+- Reprises corrigées ce passage : 0 (suivi P9).
+- Comparaison avec les sources lues : Hoops Rumors (Leonard), AP/ABC News (Knicks-Pelicans, Stevens), TalkBasket (Suns-Pistons). Aucune phrase reprise, plans différents. Rumeurs Mannix (SI), Lewenberg (TSN), Stein/Fischer : attribuées et au conditionnel, comparées via sources secondaires (SI et autres non rouvertes).
+- Citations : aucune entre guillemets dans les textes. Vie privée, paris : rien. Santé : Leonard (arthroscopie annoncée par le club), Cunningham, Duren, Joe : vocabulaire sportif, déclarations officielles. Sujets interdits : aucun texte.
+
+### Corrections (data.json)
+Aucune. Retraits : aucun. Vidéos retirées : aucune.
+
+### Blocage
+Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier et Lillard maintenus). Piste veille Lillard du 16/12 : absence et commission uniquement, sans détail médical, conforme.
+
+### À signaler au chef de projet
+- consignes.md et veille/file.json : rien de juridique.
+- Consigne « Premier tour de Lopez (LA Sports Report) » : non concernée ce passage.
+Lectures non tentées : Sports Illustrated, theScore, TSN (rumeurs relues seulement par leurs textes et sources secondaires). Consignes du chef de projet appliquées : comparaison des fiches, suivi des reprises, photos (rien de nouveau), anonymat. Aucune écartée.
