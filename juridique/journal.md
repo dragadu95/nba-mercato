@@ -651,3 +651,27 @@ Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier
 
 Lectures refusées ou impossibles : pages Commons (demande de suppression, catégorie Strus) ; pages YouTube des deux vidéos (limite de lecture ; titres retrouvés par la recherche, chaîne « NBA Extra - beIN SPORTS France » confirmée par videos/recentes.json, flux officiel ; vidéos laissées). Photo ajoutée pour Max Strus : licence relevée par la photothèque, page du fichier non relue. Nouveaux « Unknown author » : aucun parmi les entrées changées.
 Consignes du chef de projet appliquées : rumeurs issues d'articles payants comparées en premier, suivi des reprises, photos, anonymat. Aucune écartée (la comparaison des fiches de match était sans objet : aucune parmi les nouveaux textes).
+
+## 2026-12-17 11:25 (Paris)
+relu jusqu'à : 2026-12-17T10:44
+
+Passage programmé. Artifact à la version 1797502239-ac65, republié en 1797503112-92b2 après ma correction.
+9 textes relus (1 grand format, 8 brèves), plus retenir, vidéos (2), champs « rumeur », veille/file.json (17/12 10:01), pilotage/consignes.md et les fiches photos nouvelles ou modifiées de la photothèque.
+- Reprises corrigées ce passage : 0 (suivi P9).
+- Comparaison avec les sources : rumeur Naz Reid d'abord (Hoops Rumors), puis échange Gordon (NBA.com/AP, BasketSession), portrait Raynaud (BeBasket, Sports Illustrated x2), Basket USA x2, ESPN x2, Bleacher Report, theScore/AP, Sports Illustrated (Grizzlies), Medicine Hat News, Hoops Rumors (Washington). Aucune phrase reprise ni plan calqué.
+- Citations : une seule (Raynaud, 5 mots, BeBasket nommé). Vie privée, paris : rien. Sujets interdits : aucun texte.
+
+### Corrections (data.json)
+- 2026-12-17-celtics-wizards-119-114-tatum-trois-points-davis-19-rebonds : l'analyse affirmait sans attribution que plusieurs clubs suivraient la situation d'Anthony Davis ; rumeur retirée.
+Retraits : aucun. Vidéos retirées : aucune.
+
+### Blocage
+Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier et Lillard maintenus).
+
+### À signaler au chef de projet (et à l'éditeur)
+- Récap audio (nouveau, scripts/recap_audio.py et audio.yml) : les scores viennent de stats/feuilles.json (source Sports Reference) et sont lus par Piper, une voix produite par un réseau de neurones. La charte §2 réserve ces fichiers à un programme sans IA et la page dit « sans traitement par une IA ». Point à trancher par l'éditeur ; prudence conseillée : retirer la partie « résultats » de l'audio tant que ce n'est pas décidé. Je ne peux modifier ni les scripts ni le workflow. Je n'ai lu ni les fichiers stats/ ni le texte du récap.
+- Brief audio : la mention « Voix : SIWIS (CC BY 4.0), générée avec Piper » est présente ; écrire « voix de synthèse » serait plus clair pour le lecteur.
+- consignes.md : rien de juridique.
+
+Lectures refusées (contrôle de permissions de la session, sans nouvel essai) : Hoops Rumors (échange Gordon), TalkBasket (Mavericks-Nets), CBS Miami (Grizzlies-Heat) ; les textes ont été comparés à d'autres sources. Vidéos : pages non renvoyées par la recherche, titres et chaîne « NBA Extra - beIN SPORTS France » confirmés par videos/recentes.json (flux officiel), vidéos laissées. Portrait Raynaud : 3 sources sur 10 rouvertes, les 7 autres figurent au relevé de preuves du vérificateur.
+Consignes du chef de projet appliquées : rumeurs comparées en premier, puis fiches de match ; suivi des reprises ; photos (aucun nouvel « Unknown author ») ; anonymat ; garde_accueil.py lancé. Aucune écartée.
