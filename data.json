@@ -1,10 +1,10 @@
 {
- "quand": "le 16 décembre à 22h45",
+ "quand": "le 17 décembre à 10h44",
  "retenir": [
-  "Selon ESPN, les propriétaires de la NBA voteront la semaine prochaine sur une franchise à Las Vegas ; le dossier de Seattle se poursuivrait en 2027.",
-  "Joan Beringer souffre d'une entorse du genou gauche : nouvel examen dans sept à dix jours.",
-  "Brook Lopez et Max Strus devraient quitter les Clippers dans le mois, d'après Brett Siegel (ClutchPoints).",
-  "Stephen Curry est forfait pour Warriors-Pacers, mercredi soir ; Tyrese Haliburton est incertain."
+  "Aaron Gordon quitte Denver pour les Clippers ; Rui Hachimura, Derrick Jones Jr. et Kris Dunn rejoignent Nikola Jokic.",
+  "Luka Doncic a marqué 31 points dans le premier quart-temps à Minnesota, un record pour les Lakers.",
+  "Tyrese Haliburton est de nouveau touché à l'ischio-jambier gauche : une IRM est prévue dans les prochains jours.",
+  "Victor Wembanyama aligne 26 points, 16 rebonds et 8 contres à Toronto ; les Spurs sont à 23-5."
  ],
  "scores": {
   "date": "2026-12-05",
@@ -30,18 +30,18 @@
  },
  "videos": [
   {
-   "titre": "Spurs-Cavaliers en vidéo",
-   "youtubeId": "BG13IqtfDRc",
+   "titre": "Lakers-Timberwolves : le résumé",
+   "youtubeId": "VlVYdX1q7YQ",
    "chaine": "NBA Extra - beIN SPORTS France",
-   "match": "San Antonio Spurs - Cleveland Cavaliers, 117-113",
-   "date": "2026-12-15"
+   "match": "Los Angeles Lakers - Minnesota Timberwolves, 121-118",
+   "date": "2026-12-16"
   },
   {
-   "titre": "Nuggets-Trail Blazers : le résumé",
-   "youtubeId": "UMEW6shdrxY",
+   "titre": "Wizards-Celtics : le résumé",
+   "youtubeId": "YrWAXMLLg4Y",
    "chaine": "NBA Extra - beIN SPORTS France",
-   "match": "Denver Nuggets - Portland Trail Blazers, 120-111",
-   "date": "2026-12-15"
+   "match": "Washington Wizards - Boston Celtics, 114-119",
+   "date": "2026-12-16"
   }
  ],
  "photos": [
@@ -95,6 +95,585 @@
   }
  ],
  "articles": [
+  {
+   "id": "2026-12-17-echange-aaron-gordon-clippers-hachimura-jones-dunn-nuggets",
+   "titre": "Denver se sépare d'Aaron Gordon, champion en 2023, et allège lourdement sa taxe",
+   "resume": "C'est officiel : les Nuggets envoient Aaron Gordon et Zeke Nnaji aux Clippers. Rui Hachimura, Derrick Jones Jr. et Kris Dunn font le chemin inverse. Los Angeles récupère aussi deux choix de draft, dont un premier tour 2031.",
+   "fiche": {
+    "quoi": "Les Nuggets ont officialisé l'opération mercredi 16 décembre, révélée par Shams Charania (ESPN). Deux joueurs partent à Los Angeles, trois arrivent dans le Colorado.\nAux Clippers : Aaron Gordon, Zeke Nnaji, le premier tour 2031 de Cleveland, sans protection, et le second tour 2032 de Sacramento. À Denver : Rui Hachimura, Derrick Jones Jr. et Kris Dunn.\nUne autre formule, Gordon contre Naz Reid, avait été discutée avec Charlotte selon Sam Amick (The Athletic).",
+    "chiffres": [
+     "De 75,3 à 29 M$ : taxe de luxe projetée de Denver, selon Bobby Marks (ESPN)",
+     "Gordon : 10 points et 4,9 rebonds de moyenne cette saison",
+     "Hachimura : 14,4 points, 41,4 % à 3 points",
+     "Jones Jr. : 11 points, 44,4 % à 3 points",
+     "Gordon à Denver : 351 matchs, 53 % au tir"
+    ],
+    "contexte": "Gordon, 31 ans, était arrivé d'Orlando en mars 2021 et avait gagné le titre en 2023 aux côtés de Nikola Jokic. Son corps l'a lâché la saison dernière : il n'a joué que 36 matchs. Son contrat court encore, avec 34,5 millions de dollars la saison prochaine et une option joueur de 37,1 millions pour 2028-29.\nDenver était la seule équipe de la ligue au-dessus du second apron, le seuil salarial le plus contraignant. Les trois arrivants n'ont aucun salaire garanti après cette saison. Les Nuggets occupaient la 7e place de l'Ouest, à 14-10, au moment de l'échange.",
+    "analyse": "Sur le parquet, Denver échange un titulaire historique contre de la quantité. Hachimura et Jones sont tous deux au-dessus de 41 % à 3 points : c'est exactement ce que réclame une attaque où Jokic distribue. Dunn et Jones doivent aussi relever une défense classée 22e. Ce que l'équipe perd est plus difficile à mesurer : des années de complicité avec Jokic, sur les coupes et près du cercle.\nLe calcul des Clippers est presque inverse. Ils n'ont gagné que cinq matchs, prennent un contrat long et un joueur au physique incertain, et se font payer pour cela par un premier tour sans protection. Si Gordon reste en bonne santé, ils ont un cadre. Sinon, le choix de Cleveland sera la vraie contrepartie.",
+    "suite": "Denver reçoit Atlanta dans la nuit de jeudi à vendredi (3h, beIN SPORTS 1). Selon Hoops Rumors, les deux clubs pourront regrouper les salaires reçus dans un autre échange avant le 11 février.",
+    "sources": [
+     {
+      "nom": "Denver Nuggets (communiqué)",
+      "url": "https://www.nba.com/nuggets/news/nuggets-acquire-rui-hachimura-derrick-jones-jr-and-kris-dunn"
+     },
+     {
+      "nom": "NBA.com (AP)",
+      "url": "https://www.nba.com/news/nuggets-clippers-aaron-gordon-trade"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/nuggets-to-trade-aaron-gordon-to-clippers-in-five-player-deal.html"
+     },
+     {
+      "nom": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50423627/2026-27-nba-trade-grades-contracts-new-deals-rosters-teams"
+     },
+     {
+      "nom": "Yahoo Sports (ClutchPoints)",
+      "url": "https://sports.yahoo.com/nba/articles/nuggets-clippers-trade-grades-aaron-064355259.html"
+     },
+     {
+      "nom": "BasketSession",
+      "url": "https://basketsession.com/NBA/aaron-gordon-trade-aux-clippers-la-fin-dune-epoque-a-denver-790003"
+     }
+    ]
+   },
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Denver Nuggets",
+    "LA Clippers"
+   ],
+   "joueurs": [
+    "Aaron Gordon",
+    "Rui Hachimura",
+    "Derrick Jones Jr.",
+    "Kris Dunn",
+    "Zeke Nnaji"
+   ],
+   "source": "NBA.com (AP)",
+   "langue": "en",
+   "url": "https://www.nba.com/news/nuggets-clippers-aaron-gordon-trade",
+   "date": "2026-12-17",
+   "une": true,
+   "rumeur": [
+    {
+     "degre": "officiel",
+     "insider": "Shams Charania",
+     "media": "ESPN",
+     "equipes": [
+      "Denver Nuggets",
+      "LA Clippers"
+     ],
+     "joueurs": [
+      "Aaron Gordon",
+      "Zeke Nnaji"
+     ],
+     "dossier": "nuggets-aaron-gordon"
+    },
+    {
+     "degre": "officiel",
+     "insider": "Shams Charania",
+     "media": "ESPN",
+     "equipes": [
+      "LA Clippers",
+      "Denver Nuggets"
+     ],
+     "joueurs": [
+      "Rui Hachimura",
+      "Derrick Jones Jr.",
+      "Kris Dunn"
+     ],
+     "dossier": "clippers-hachimura"
+    }
+   ],
+   "ajouteLe": "2026-12-17T10:44"
+  },
+  {
+   "id": "2026-12-17-lakers-wolves-121-118-doncic-31-points-quart-temps-record",
+   "titre": "31 points en douze minutes : Luka Doncic prend un record à Kobe Bryant",
+   "resume": "Absent depuis deux matchs, Luka Doncic est revenu par un premier quart-temps unique dans l'histoire des Lakers. Los Angeles a ensuite dilapidé ses 20 points d'avance avant de s'imposer 121-118 à Minneapolis.",
+   "fiche": {
+    "quoi": "Le mollet de Luka Doncic inquiétait. Sa réponse a duré douze minutes : sept tirs primés, 31 points, et un tableau qui affichait 49-30 pour les Lakers. Aucun joueur de la franchise n'avait autant marqué dans un quart-temps.\nMinnesota est pourtant revenu. À dix points à la pause (67-57), les Wolves ont égalisé dès le début de la seconde période, puis pris l'avantage à 1 min 43 de la fin sur un tir très lointain de LaMelo Ball. Doncic et Austin Reaves ont répondu sur la ligne des lancers, et le dernier tir de Ball, au buzzer, n'est pas rentré.",
+    "chiffres": [
+     "Doncic : 42 points, 13 sur 28 au tir, 8 sur 16 à 3 points",
+     "Ancien record : 30 points, Kobe Bryant, 20 décembre 2005",
+     "Reaves : 35 points et 10 rebonds",
+     "Ball : 22 points et 17 passes, mais 8 sur 27 au tir",
+     "Ayo Dosunmu : 28 points et 10 rebonds"
+    ],
+    "contexte": "Bryant avait établi sa marque au troisième quart-temps d'un match contre Dallas. Doncic, lui, sortait de deux forfaits pour une contusion au mollet. Les Lakers montent à 20 victoires pour 6 défaites. Les Wolves, diminués, en restent à 20-8 et jouaient sans Anthony Edwards, absent de la feuille de match.",
+    "analyse": "Le record fera la une, mais la suite du match en dit plus long sur les Lakers. Une fois Doncic revenu à un rendement humain, et gêné par les fautes après la pause, l'avance a fondu : Minnesota a remporté le troisième quart-temps 36-28. Sans les 35 points de Reaves, la soirée historique se terminait en défaite.\nPour les Wolves, le bilan est frustrant. Ball a créé, avec 17 passes, et manqué 19 tirs, dont les derniers. Une équipe privée d'Edwards a besoin de lui dans les deux rôles, et il n'a réussi que le premier.",
+    "suite": "Revanche immédiate : les deux équipes se retrouvent vendredi, dans la même salle.",
+    "sources": [
+     {
+      "nom": "Basket USA",
+      "url": "https://www.basketusa.com/news/974054/luka-doncic-efface-kobe-bryant-des-tablettes-et-les-lakers-resistent-aux-wolves/"
+     },
+     {
+      "nom": "TalkBasket",
+      "url": "https://www.talkbasket.net/234662-luka-doncic-scores-historic-31-in-first-quarter-as-lakers-beat-wolves"
+     },
+     {
+      "nom": "Yahoo Sports (California Post)",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-survive-blowing-another-20-060842291.html"
+     }
+    ]
+   },
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Los Angeles Lakers",
+    "Minnesota Timberwolves"
+   ],
+   "joueurs": [
+    "Luka Doncic",
+    "Austin Reaves",
+    "LaMelo Ball",
+    "Ayo Dosunmu"
+   ],
+   "source": "Basket USA",
+   "langue": "fr",
+   "url": "https://www.basketusa.com/news/974054/luka-doncic-efface-kobe-bryant-des-tablettes-et-les-lakers-resistent-aux-wolves/",
+   "date": "2026-12-17",
+   "ajouteLe": "2026-12-17T10:44"
+  },
+  {
+   "id": "2026-12-17-spurs-raptors-106-93-wembanyama-huit-contres-barnes-genou",
+   "titre": "Huit contres en 27 minutes : Wembanyama éteint Toronto, Barnes se fait peur",
+   "resume": "Au lendemain de ses 39 points à Cleveland, Victor Wembanyama ajoute 26 points, 16 rebonds et 8 contres à Toronto. Les Spurs gagnent 106-93. Scottie Barnes, touché au genou droit, n'a pas rejoué mais était disponible selon son équipe.",
+   "fiche": {
+    "quoi": "Les Raptors ont mené un quart-temps, 28-23. Puis Victor Wembanyama a fermé le cercle : cinq contres dans le seul deuxième quart, et San Antonio virait en tête à la pause, 56-50.\nLe match s'est joué au retour des vestiaires, remporté 31-23 par les Spurs. Score final : 106-93, une sixième victoire de suite.\nEn fin de troisième quart-temps, Scottie Barnes est mal retombé sur le genou droit en défendant sur Jordan McLaughlin. Il est revenu s'asseoir sur le banc, sans reprendre le jeu.",
+    "chiffres": [
+     "Wembanyama : 26 points, 16 rebonds, 8 contres, 10 sur 20 au tir",
+     "Stephon Castle : 21 points et 8 passes",
+     "Dylan Harper : 17 points et 7 passes",
+     "Jakob Poeltl : 24 points, son meilleur total de la saison",
+     "Rebonds : 49-38 pour San Antonio"
+    ],
+    "contexte": "Les Spurs présentent 23 victoires pour 5 défaites. Harper, incertain avant la rencontre, a tenu sa place. Toronto a perdu trois matchs de suite et tombe à 10-16, son bilan le plus négatif de la saison. Jamison Battle (dos) et Collin Murray-Boyles (tibia) manquaient à l'appel.",
+    "analyse": "San Antonio n'a réussi que 10 de ses 37 tirs à 3 points et gagne de treize points sur la route, au deuxième soir de suite. C'est la mesure de ce que Wembanyama apporte sans marquer : lui-même n'a mis que deux de ses sept tentatives de loin, mais Toronto ne pouvait plus finir près du cercle.\nLes Raptors ont eu Poeltl, précieux face à lui, et presque rien autour. Avec 16 ballons perdus, qui ont donné 22 points, ils ont offert aux Spurs l'attaque que leur adresse leur refusait.",
+    "suite": "Vendredi, San Antonio reçoit Chicago et Toronto accueille Golden State. La présence de Barnes sera à surveiller.",
+    "sources": [
+     {
+      "nom": "Basket USA",
+      "url": "https://www.basketusa.com/news/974024/avec-26-points-16-rebonds-et-8-contres-victor-wembanyama-ecoeure-les-raptors/"
+     },
+     {
+      "nom": "Medicine Hat News (La Presse canadienne)",
+      "url": "https://medicinehatnews.com/sports/national-sports/2026/12/16/wembanyama-dominant-as-spurs-top-raptors-106-93-barnes-avoids-knee-injury/"
+     },
+     {
+      "nom": "Libnanews",
+      "url": "https://libnanews.com/wembanyama-mene-les-spurs-a-toronto"
+     }
+    ]
+   },
+   "categories": [
+    "francais",
+    "matchs"
+   ],
+   "equipes": [
+    "San Antonio Spurs",
+    "Toronto Raptors"
+   ],
+   "joueurs": [
+    "Victor Wembanyama",
+    "Stephon Castle",
+    "Dylan Harper",
+    "Jakob Poeltl",
+    "Scottie Barnes"
+   ],
+   "source": "Basket USA",
+   "langue": "fr",
+   "url": "https://www.basketusa.com/news/974024/avec-26-points-16-rebonds-et-8-contres-victor-wembanyama-ecoeure-les-raptors/",
+   "date": "2026-12-17",
+   "ajouteLe": "2026-12-17T10:44"
+  },
+  {
+   "id": "2026-12-17-haliburton-ischio-jambiers-gauche-irm-pacers-warriors-129-106",
+   "titre": "Haliburton de nouveau touché à l'ischio-jambier gauche, Indiana attend l'IRM",
+   "resume": "Tyrese Haliburton a quitté la victoire 129-106 contre Golden State au troisième quart-temps. Son entraîneur Rick Carlisle parle de l'ischio-jambier gauche, le même qui l'avait privé de 16 matchs cet automne.",
+   "fiche": {
+    "quoi": "À 7 min 06 de la fin du troisième quart-temps, Tyrese Haliburton a fait signe à son banc, après une faute subie en pénétration. Il a filé au vestiaire et n'est pas revenu.\nRick Carlisle a indiqué que son meneur avait de nouveau senti l'ischio-jambier gauche. Une IRM est prévue dans les prochains jours, et l'entraîneur ne donne aucun délai de retour (ESPN, Bleacher Report).\nLe match, lui, était déjà bien engagé : Indiana l'emporte 129-106, porté par Kelly Oubre Jr.",
+    "chiffres": [
+     "Haliburton : 13 points et 6 passes en 19 minutes",
+     "8e match de sa saison seulement",
+     "Oubre : 33 points, 12 sur 18 au tir, 8 sur 12 à 3 points",
+     "Brandin Podziemski : 26 points pour Golden State",
+     "Pacers : 11-15, cinq victoires sur les six derniers matchs"
+    ],
+    "contexte": "Haliburton a manqué toute la saison 2025-26. Cet automne, il avait joué quatre matchs en octobre avant seize absences. Il avait aussi laissé passer la rencontre de dimanche contre Detroit, pour une gêne au mollet droit cette fois. Les Warriors jouaient sans Stephen Curry, arrêté par une inflammation du coude droit ; ses examens n'ont pas montré de lésion structurelle (AP).",
+    "analyse": "Le moment est cruel pour Indiana. Le club vient de gagner cinq fois en six matchs et occupe la 8e place de l'Est. En huit sorties, Haliburton tourne à 20 points et 7,9 passes : il avait retrouvé son rendement avant de retrouver sa continuité.\nUne nouvelle absence longue relancerait une question de fond : jouer la qualification ou écouter les offres avant le 11 février. La soirée d'Oubre montre qu'il reste des ressources, mais l'attaque des Pacers est construite autour d'un seul organisateur.",
+    "suite": "Indiana reçoit Portland dès jeudi. Le résultat de l'IRM dira s'il faut compter en jours ou en semaines.",
+    "sources": [
+     {
+      "nom": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50804751/pacers-tyrese-haliburton-exits-vs-warriors-sore-left-leg"
+     },
+     {
+      "nom": "Medicine Hat News (AP)",
+      "url": "https://medicinehatnews.com/sports/national-sports/2026/12/16/kelly-oubre-jr-scores-33-as-haliburton-leaves-early-and-pacers-rout-short-handed-warriors-129-106/"
+     },
+     {
+      "nom": "Bleacher Report",
+      "url": "https://bleacherreport.com/articles/25546162-tyrese-haliburton-injured-latest-updates-pacers-star-after-aggravating-hamstring-vs-warriors"
+     },
+     {
+      "nom": "ClutchPoints",
+      "url": "https://clutchpoints.com/nba/indiana-pacers/pacers-news-rick-carlisle-provides-initial-update-tyrese-haliburton-hamstring-injury"
+     }
+    ]
+   },
+   "categories": [
+    "blessures",
+    "matchs"
+   ],
+   "equipes": [
+    "Indiana Pacers",
+    "Golden State Warriors"
+   ],
+   "joueurs": [
+    "Tyrese Haliburton",
+    "Kelly Oubre Jr.",
+    "Brandin Podziemski"
+   ],
+   "source": "ESPN",
+   "langue": "en",
+   "url": "https://www.espn.com/nba/story/_/id/50804751/pacers-tyrese-haliburton-exits-vs-warriors-sore-left-leg",
+   "date": "2026-12-17",
+   "ajouteLe": "2026-12-17T10:44"
+  },
+  {
+   "id": "2026-12-17-celtics-wizards-119-114-tatum-trois-points-davis-19-rebonds",
+   "titre": "Davis avait mis Washington devant, Tatum a repris la victoire à 22 secondes",
+   "resume": "Boston, privé de trois cadres, a battu les Wizards 119-114 en marquant les sept derniers points. Jayson Tatum finit à 36 points, Anthony Davis à 31 points et 19 rebonds. Septième succès de suite pour les Celtics.",
+   "fiche": {
+    "quoi": "Washington tenait sa surprise. À 52 secondes de la fin, Anthony Davis donnait deux points d'avance aux Wizards au TD Garden, 114-112.\nJayson Tatum a manqué sa première réponse. Mike Conley a récupéré le rebond et lui a rendu le ballon : cette fois, le tir à 3 points est entré, à 22,7 secondes du terme. Davis a échoué sur l'action suivante, puis Sam Hauser et Baylor Scheierman ont mis les Celtics à l'abri.",
+    "chiffres": [
+     "Tatum : 36 points, 7 rebonds, 6 passes, 14 points au dernier quart-temps",
+     "Davis : 31 points et 19 rebonds",
+     "Neemias Queta : 18 points et 11 rebonds",
+     "AJ Dybantsa : 19 points ; Trae Young : 17 points et 12 passes",
+     "Bilal Coulibaly : 6 points et 3 interceptions"
+    ],
+    "contexte": "Paul George (genou gauche), Derrick White (repos) et Payton Pritchard manquaient à Boston, qui monte à 19-8. Les Wizards, battus pour la troisième fois de rang, sont à 9-18. Les deux équipes s'étaient déjà affrontées lundi, et Boston avait alors gagné de 31 points, 134-103. Alex Sarr n'a joué que 18 minutes mercredi, pour 5 points et 8 rebonds.",
+    "analyse": "Deux matchs en trois jours, deux histoires opposées. Lundi, la circulation du ballon avait suffi sans Tatum. Mercredi, il a fallu son talent individuel, et son entêtement : il a raté neuf de ses treize tirs à 3 points, mais pris sans hésiter celui qui comptait.\nDavis a fait, lui, un match de joueur que tout le monde regarde, au moment où plusieurs clubs suivraient sa situation. Washington n'en tire rien au classement, mais l'écart avec Boston est passé de 31 points à 5 en deux jours. Il reste à apprendre à finir.",
+    "suite": "Vendredi, Boston reçoit Utah et Washington accueille New York.",
+    "sources": [
+     {
+      "nom": "theScore (AP)",
+      "url": "https://www.thescore.com/nba/news/3686151/tatums-heroics-helps-celtics-extend-win-streak-to-7"
+     },
+     {
+      "nom": "Inside Basket",
+      "url": "https://www.insidebasket.com/actu/boston-renverse-washington-dans-les-dernieres-secondes-tatum-fait-plier-les-wizards-au-td-garden.html"
+     },
+     {
+      "nom": "beIN SPORTS",
+      "url": "https://www.beinsports.com/fr-fr/basketball/nba/articles-video/nba-les-celtics-de-boston-s-en-sortent-dans-le-money-time-face-aux-wizards-de-washington-2026-12-17"
+     },
+     {
+      "nom": "Yahoo Sports (ClutchPoints)",
+      "url": "https://sports.yahoo.com/nba/articles/jayson-tatum-leads-celtics-big-041846219.html"
+     }
+    ]
+   },
+   "categories": [
+    "matchs",
+    "francais"
+   ],
+   "equipes": [
+    "Boston Celtics",
+    "Washington Wizards"
+   ],
+   "joueurs": [
+    "Jayson Tatum",
+    "Anthony Davis",
+    "Neemias Queta",
+    "Bilal Coulibaly",
+    "Alex Sarr"
+   ],
+   "source": "theScore (AP)",
+   "langue": "en",
+   "url": "https://www.thescore.com/nba/news/3686151/tatums-heroics-helps-celtics-extend-win-streak-to-7",
+   "date": "2026-12-17",
+   "ajouteLe": "2026-12-17T10:44"
+  },
+  {
+   "id": "2026-12-17-mavericks-nets-124-118-flagg-35-points-irving-genou-washington-doigt",
+   "titre": "Dallas gagne à Brooklyn grâce à Flagg, mais perd Irving et Washington en route",
+   "resume": "Cooper Flagg a marqué 35 points, dont 18 sur la ligne des lancers, pour une troisième victoire de suite (124-118). Kyrie Irving est sorti avec une gêne au genou gauche. P.J. Washington manquera au moins une semaine.",
+   "fiche": {
+    "quoi": "Dallas a tout connu à Brooklyn : 18 points d'avance dans le premier quart-temps, trois de retard à la pause (61-58), puis une victoire 124-118.\nCooper Flagg a fait la différence en provoquant les fautes. Il a tenté 20 lancers francs et en a réussi 18. Naji Marshall, sorti du banc, a ajouté 24 points.\nKyrie Irving, lui, n'a joué que 20 minutes. Le club l'a déclaré forfait pour la fin du match, genou gauche douloureux.",
+    "chiffres": [
+     "Flagg : 35 points, 13 passes, 7 rebonds, 8 sur 16 au tir",
+     "Zaccharie Risacher : 13 points",
+     "Julius Randle : 28 points pour Brooklyn",
+     "Tirs à 3 points : 20 réussis pour les Nets, 10 pour Dallas",
+     "Raquette : 54-32 pour les Mavericks"
+    ],
+    "contexte": "Avant la rencontre, l'entraîneur Dusty May avait annoncé l'absence de P.J. Washington : entorse du quatrième doigt de la main gauche, nouvel examen dans sept à dix jours (Dallas Morning News, relayé par Hoops Rumors). L'ailier s'est blessé lundi lors de son altercation avec Ryan Rollins. Morez Johnson Jr. a été titularisé pour la première fois en NBA, avec 12 points et 9 rebonds. Dallas est 4e de l'Ouest à 15-10 ; les Nets (9-17) voient leur série de trois succès s'arrêter.",
+    "analyse": "Un match perdu de trente points derrière l'arc et gagné quand même : c'est rare, et c'est Flagg qui l'explique. En attaquant le cercle sans relâche, il a vidé la défense de Brooklyn de ses solutions et placé ses coéquipiers face à des espaces.\nL'inquiétude porte sur la suite. Sans Washington, et peut-être sans Irving, la création reposerait presque entièrement sur un joueur de 19 ans. Risacher et Marshall vont gagner des minutes ; le rôle du Français, plutôt finisseur, pourrait s'élargir.",
+    "suite": "Dallas joue dès jeudi à Philadelphie, puis reçoit Chicago samedi. Le statut d'Irving est la première chose à vérifier.",
+    "sources": [
+     {
+      "nom": "ESPN (AP)",
+      "url": "https://www.espn.com/nba/recap?gameId=401910122"
+     },
+     {
+      "nom": "Dallas Sports Journal",
+      "url": "https://dallassportsjournal.com/mavericks-beat-nets-cooper-flagg-kyrie-irving-knee-soreness/"
+     },
+     {
+      "nom": "TalkBasket",
+      "url": "https://www.talkbasket.net/234646-cooper-flagg-powers-mavericks-past-nets-with-35-points"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/pj-washington-to-miss-at-least-a-week-with-finger-sprain.html"
+     }
+    ]
+   },
+   "categories": [
+    "matchs",
+    "blessures"
+   ],
+   "equipes": [
+    "Dallas Mavericks",
+    "Brooklyn Nets"
+   ],
+   "joueurs": [
+    "Cooper Flagg",
+    "Kyrie Irving",
+    "P.J. Washington",
+    "Zaccharie Risacher",
+    "Naji Marshall",
+    "Julius Randle"
+   ],
+   "source": "ESPN (AP)",
+   "langue": "en",
+   "url": "https://www.espn.com/nba/recap?gameId=401910122",
+   "date": "2026-12-17",
+   "ajouteLe": "2026-12-17T10:44"
+  },
+  {
+   "id": "2026-12-17-grizzlies-heat-113-106-coward-17-points-dernier-quart-giannis-serie",
+   "titre": "Coward encore décisif, et la série de Giannis s'arrête à vingt matchs",
+   "resume": "Cedric Coward a marqué 17 de ses 27 points dans le dernier quart-temps pour faire tomber Miami, 113-106. Giannis Antetokounmpo n'en a inscrit que 12, après vingt matchs de suite à 20 points ou plus.",
+   "fiche": {
+    "quoi": "Deux jours après ses 44 points contre Golden State, Cedric Coward avait mal commencé, avec un seul tir réussi sur cinq au premier quart-temps. Il a gardé le meilleur pour la fin.\nMiami venait d'égaliser à 100 sur un tir primé de Ryan Conwell quand l'arrière de Memphis a répondu de la même façon, à moins de quatre minutes du terme. Les Grizzlies n'ont plus été rejoints et gagnent 113-106.",
+    "chiffres": [
+     "Coward : 27 points, dont 17 au dernier quart-temps",
+     "Bam Adebayo : 30 points",
+     "Giannis Antetokounmpo : 12 points",
+     "Cam Spencer : 11 passes décisives",
+     "Rebonds offensifs : 13 pour Memphis, 10 pour Miami"
+    ],
+    "contexte": "Memphis, à 19-9, a gagné quatre de ses cinq derniers matchs sans Ty Jerome ni Cameron Boozer, blessés. Le Heat restait sur trois victoires de suite et quatorze succès en seize rencontres. Il menait de deux points à la pause, une situation dans laquelle il n'avait pas encore perdu cette saison (12-0).",
+    "analyse": "La défaite de Miami tient en une répartition. Adebayo a porté l'attaque, mais Antetokounmpo a été contenu loin de ses habitudes, et le Heat n'a pas trouvé de troisième marqueur régulier pour compenser. Une soirée isolée ne remet pas en cause ses vingt matchs précédents.\nChez les Grizzlies, la bonne nouvelle est la répétition. Coward a porté deux victoires en trois jours, une fois au volume, une fois au moment juste. Une équipe sans hiérarchie offensive claire est peut-être en train de trouver la sienne.",
+    "suite": "Vendredi, Memphis reçoit Houston. Miami accueille les Clippers, un match diffusé en France sur Prime Video à 1h dans la nuit de vendredi à samedi.",
+    "sources": [
+     {
+      "nom": "CBS Miami (AP)",
+      "url": "https://www.cbsnews.com/miami/news/coward-scores-27-points-to-help-the-grizzlies-beat-the-heat-113-106/"
+     },
+     {
+      "nom": "The Sports Leader",
+      "url": "https://www.thesportsleader.com/2026/12/16/cedric-cowards-fourth-quarter-surge-lifts-grizzlies-past-heat/"
+     },
+     {
+      "nom": "Sports Illustrated",
+      "url": "https://www.si.com/nba/grizzlies/onsi/winners-and-losers-as-coward-leads-grizzlies-past-giannis-bam-and-the-heat-01ma0wa8fm2e"
+     }
+    ]
+   },
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Memphis Grizzlies",
+    "Miami Heat"
+   ],
+   "joueurs": [
+    "Cedric Coward",
+    "Giannis Antetokounmpo",
+    "Bam Adebayo",
+    "Cam Spencer"
+   ],
+   "source": "CBS Miami (AP)",
+   "langue": "en",
+   "url": "https://www.cbsnews.com/miami/news/coward-scores-27-points-to-help-the-grizzlies-beat-the-heat-113-106/",
+   "date": "2026-12-17",
+   "ajouteLe": "2026-12-17T10:44"
+  },
+  {
+   "id": "2026-12-17-hornets-naz-reid-raptors-blazers-interet-scotto",
+   "titre": "Naz Reid : Toronto et Portland se seraient renseignés à leur tour",
+   "resume": "Selon Michael Scotto (HoopsHype), les Raptors et les Trail Blazers auraient montré un certain intérêt pour l'intérieur de Charlotte, déjà suivi par d'autres clubs.",
+   "fiche": {
+    "quoi": "La liste s'allonge autour de Naz Reid. Michael Scotto y ajoute Toronto et Portland, dans une information de HoopsHype relayée par Hoops Rumors. Il s'agirait d'un intérêt, pas d'une négociation.",
+    "contexte": "Sacramento avait déjà été associé au joueur. Denver aussi : d'après Sam Amick (The Athletic), un échange contre Aaron Gordon avait été discuté avec les Hornets. Cette piste est dépassée, puisque Gordon est parti aux Clippers mercredi soir. Pour les Raptors, battus trois fois de suite, le besoin d'un grand est connu. Le détail est à lire chez HoopsHype et Hoops Rumors.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/raptors-blazers-among-teams-interested-in-naz-reid.html"
+     },
+     {
+      "nom": "Hoops Rumors (piste Gordon-Reid)",
+      "url": "https://www.hoopsrumors.com/2026/12/nuggets-hornets-have-discussed-gordon-reid-swap.html"
+     }
+    ]
+   },
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Charlotte Hornets",
+    "Toronto Raptors",
+    "Portland Trail Blazers"
+   ],
+   "joueurs": [
+    "Naz Reid"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/raptors-blazers-among-teams-interested-in-naz-reid.html",
+   "date": "2026-12-17",
+   "rumeur": [
+    {
+     "degre": "intéressé",
+     "insider": "Michael Scotto",
+     "media": "HoopsHype",
+     "equipes": [
+      "Charlotte Hornets",
+      "Toronto Raptors"
+     ],
+     "joueurs": [
+      "Naz Reid"
+     ],
+     "dossier": "raptors-naz-reid"
+    },
+    {
+     "degre": "intéressé",
+     "insider": "Michael Scotto",
+     "media": "HoopsHype",
+     "equipes": [
+      "Charlotte Hornets",
+      "Portland Trail Blazers"
+     ],
+     "joueurs": [
+      "Naz Reid"
+     ],
+     "dossier": "blazers-naz-reid"
+    }
+   ],
+   "ajouteLe": "2026-12-17T10:44"
+  },
+  {
+   "id": "2026-12-17-portrait-maxime-raynaud-kings-remplacant-sabonis",
+   "titre": "Maxime Raynaud, le pivot que Sacramento a déjà sous la main",
+   "resume": "Onze minutes à Phoenix, quinze à Denver, dix-huit contre Minnesota, vingt-quatre contre La Nouvelle-Orléans. De retour après vingt matchs d'absence, le Français regagne du terrain chez la pire équipe de l'Ouest, au moment où l'avenir de Domantas Sabonis s'y discute.",
+   "format": "grand",
+   "genre": "portrait",
+   "papier": {
+    "chapo": "Les Kings ont gagné trois matchs et cherchent un avenir. Ils cherchent aussi, selon plusieurs médias américains, une porte de sortie pour Domantas Sabonis. La solution de rechange porte le numéro 42, a été choisie au second tour et sort d'une blessure au genou. Reste à savoir si Maxime Raynaud est prêt à devenir autre chose qu'un très bon remplaçant.",
+    "sections": [
+     {
+      "intertitre": "Deux minutes trente-deux avant la pause",
+      "texte": "Le 10 octobre, sur le parquet de Golden State, Maxime Raynaud dispute un match de préparation. Il reste 2 min 32 à jouer dans le deuxième quart-temps quand il doit sortir. L'examen révèle une subluxation de la rotule droite : l'os a glissé hors de son axe, sans gros dégât. Les Kings parlent d'un nouveau point deux semaines plus tard. Il en faudra bien davantage, puisque le pivot manquera les vingt premiers matchs de la saison.\nL'arrêt tombe mal. En trois rencontres amicales, Raynaud tournait à 11,7 points et 7,7 rebonds. Il avait aussi transformé son corps pendant l'été. Au média day, il disait peser environ 265 livres, soit 120 kilos, contre 240 à 245 à la fin de sa première saison. L'idée était simple : tenir le choc contre les pivots les plus lourds sans perdre sa mobilité.\nLe chemin du retour est passé par Stockton, l'équipe réserve des Kings, fin novembre, le temps de quelques séances et d'une opposition entre partenaires. Début décembre, à Phoenix, il rejouait en NBA."
+     },
+     {
+      "intertitre": "Le 42e choix qui a débordé son rang",
+      "texte": "Pour comprendre l'attente, il faut revenir à la saison passée. Sorti de Stanford après quatre ans d'université, Raynaud est appelé en 42e position de la draft 2025. À ce rang, beaucoup de joueurs passent leur première année entre le bout du banc et la ligue de développement. Lui dispute 74 matchs, dont 56 comme titulaire, et termine à 12,5 points et 7,5 rebonds de moyenne.\nLa blessure de Sabonis, touché au ménisque à l'automne 2025, avait libéré des minutes. Il ne les a plus rendues. En mars, il est élu meilleur débutant du mois à l'Ouest, avec 17,9 points et 8,5 rebonds par match, et établit son record à 32 points contre San Antonio. La ligue le place ensuite dans le deuxième cinq des débutants. Aucun autre joueur choisi au second tour n'y figure, ni dans le premier.\nSon jeu n'a rien de spectaculaire. Il repose sur la finition près du cercle, 57,1 % de réussite au tir, et sur le sens du placement au rebond. Le tir à 3 points, lui, restait un chantier : 32,4 % sur l'année."
+     },
+     {
+      "intertitre": "Vingt-quatre minutes, et une idée de duo",
+      "texte": "Le meilleur aperçu du Raynaud version 2026 date de dimanche. Contre La Nouvelle-Orléans, il entre pour un Sabonis vite rattrapé par les fautes : le Lituanien sort pour six fautes après 19 minutes. Le Français en joue 24 et rate un seul de ses sept tirs. Bilan : 16 points, dont deux tirs primés, 6 rebonds et 5 passes, autant que son record en NBA.\nCes passes racontent quelque chose. Sacramento a confié son attaque à Darius Acuff Jr., un débutant qui tourne autour de 25 points par match et en a mis 36 ce soir-là. Sa menace attire les intérieurs adverses loin du cercle. Celui qui pose l'écran se retrouve alors libre, au milieu du terrain, avec une seconde pour choisir : finir, ou trouver le tireur. Raynaud sait faire les deux. Sports Illustrated juge même qu'il apporte davantage de points que Sabonis dans ce rôle de poseur d'écran qui plonge vers le cercle.\nLe genou, lui, suit. « Mon genou ne me fait pas mal », assurait-il après la rencontre, des propos rapportés par BeBasket. Il disait aussi rester très attentif à ses routines de préparation."
+     },
+     {
+      "intertitre": "Oklahoma City, la piqûre de rappel",
+      "texte": "Mercredi, le Thunder a rappelé la taille de la marche. Les Kings ont perdu 113-102, et Raynaud a terminé avec 10 points et 9 rebonds. La ligne est honnête, le film l'est moins. En fin de deuxième quart-temps, il perd deux ballons sur deux possessions consécutives, et Oklahoma City s'échappe sur un 9-0 avant la pause. En face, Aday Mara, pivot lui aussi, empile 21 points, 8 rebonds et 5 contres.\nIl faut lire cette soirée pour ce qu'elle est : un cinquième match après près de deux mois sans jouer. Il a aussi participé au retour des Kings au troisième quart-temps, quand l'écart est redescendu à huit points. Et Acuff n'a réussi que cinq de ses vingt tirs. Quand le meneur ne fait plus peur, l'espace du pivot se referme avec lui.\nLa vraie réserve est défensive. Sports Illustrated relevait dès l'automne les difficultés du Français lorsqu'il doit s'écarter du cercle. C'est la première question que lui poseront les bonnes équipes, et les vingt minutes d'un remplaçant ne suffisent pas à y répondre."
+     },
+     {
+      "intertitre": "La place de Sabonis, un sujet qui n'est pas le sien",
+      "texte": "Le reste se joue dans les bureaux. Selon Sam Amick (The Athletic), relayé par NBC Sports Bay Area, Sacramento serait ouvert à un échange de Sabonis, à condition d'obtenir en retour un intérieur à son goût, comme Naz Reid ou Julius Randle. La nuance compte : dans ce scénario, les Kings remplaceraient un grand par un autre, pas forcément par Raynaud.\nL'argument du Français est pourtant dans les chiffres. Sabonis est sous contrat jusqu'en 2028, avec 48,6 millions de dollars la dernière année. Raynaud, lui, a signé pour trois ans à l'été 2025, avec un salaire de second tour. Pour une équipe à 3-22, qui construit autour d'un meneur débutant, disposer d'un pivot productif à ce prix est une rareté.\nC'est là que se situe le risque pour Sacramento : aller chercher ailleurs une réponse que son banc possède peut-être déjà. La suite du mois doit servir à le vérifier. Vendredi, les Kings jouent à La Nouvelle-Orléans, face à l'équipe contre laquelle Raynaud a livré son match le plus complet depuis son retour. La date limite des échanges, elle, tombe le 11 février. D'ici là, chaque minute donnée au Français vaut mieux qu'un rapport de recruteur."
+     }
+    ],
+    "encadre": {
+     "titre": "Raynaud en chiffres",
+     "lignes": [
+      "20 matchs manqués en début de saison",
+      "11, 15, 18 puis 24 minutes : ses quatre premiers matchs depuis le retour",
+      "16 points à 6 sur 7, 5 passes contre La Nouvelle-Orléans",
+      "10 points et 9 rebonds à Oklahoma City",
+      "Saison 2025-26 : 74 matchs, 12,5 points, 7,5 rebonds",
+      "Record : 32 points contre San Antonio, en mars",
+      "Draft 2025 : 42e choix"
+     ]
+    },
+    "sources": [
+     {
+      "nom": "BeBasket",
+      "url": "https://www.bebasket.fr/la-montee-en-puissance-de-maxime-raynaud-qui-egale-un-de-ses-records-en-nba"
+     },
+     {
+      "nom": "Sports Illustrated (bilan du retour)",
+      "url": "https://www.si.com/nba/kings/onsi/kings-2nd-biggest-question-of-the-season-slowly-getting-answered"
+     },
+     {
+      "nom": "Sports Illustrated (été 2026)",
+      "url": "https://www.si.com/nba/kings/onsi/how-2026-offseason-will-shape-a-critical-year-for-maxime-raynaud"
+     },
+     {
+      "nom": "Sacramento Kings (communiqué médical)",
+      "url": "https://www.nba.com/kings/news/maxime-raynaud-medical-update"
+     },
+     {
+      "nom": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/nba-news/2019660/maxime-raynaud-injury-update-sacramento-kings-nba/"
+     },
+     {
+      "nom": "Roundtable",
+      "url": "https://roundtable.io/sports/nba/kings/players/maxime-raynaud-spends-short-stint-with-stockton-kings"
+     },
+     {
+      "nom": "NBC Sports Bay Area",
+      "url": "https://www.nbcsportsbayarea.com/nba/sacramento-kings/domantas-sabonis-trade-speculation/1987346/"
+     },
+     {
+      "nom": "ABC News (AP)",
+      "url": "https://abcnews.com/Sports/wireStory/thunder-beats-kings-113-102-3rd-straight-victory-138994397"
+     },
+     {
+      "nom": "Sports Radio Service",
+      "url": "https://sportsradioservice.com/2026/12/16/sacramento-kings-post-game-wrap-up-kings-lose-their-grip-as-thunder-close-contest-into-113-102/"
+     },
+     {
+      "nom": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Maxime_Raynaud"
+     }
+    ]
+   },
+   "categories": [
+    "francais"
+   ],
+   "equipes": [
+    "Sacramento Kings"
+   ],
+   "joueurs": [
+    "Maxime Raynaud",
+    "Domantas Sabonis",
+    "Darius Acuff Jr."
+   ],
+   "source": "Rédaction NBA Mercato",
+   "langue": "fr",
+   "url": "https://www.bebasket.fr/la-montee-en-puissance-de-maxime-raynaud-qui-egale-un-de-ses-records-en-nba",
+   "date": "2026-12-17",
+   "ajouteLe": "2026-12-17T10:44"
+  },
   {
    "id": "2026-12-16-actu-expansion-las-vegas-seattle-vote-prix",
    "titre": "Las Vegas d'abord, Seattle ensuite : la NBA s'apprête à passer à 32 équipes",
@@ -187,7 +766,6 @@
    "source": "Rédaction NBA Mercato",
    "langue": "fr",
    "url": "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-walmart-nancy-walton-laurie-seattle/",
-   "une": true,
    "date": "2026-12-16",
    "ajouteLe": "2026-12-16T22:45"
   },
@@ -11357,8 +11935,6 @@
   }
  ],
  "diffuseurs": {
-  "2026-12-15|Cleveland Cavaliers": "beIN SPORTS 1",
-  "2026-12-15|Portland Trail Blazers": "beIN SPORTS 1",
   "2026-12-16|Boston Celtics": "beIN SPORTS 1",
   "2026-12-16|Minnesota Timberwolves": "beIN SPORTS 2",
   "2026-12-17|Denver Nuggets": "beIN SPORTS 1",
@@ -11367,9 +11943,15 @@
   "2026-12-20|Miami Heat": "beIN SPORTS 1",
   "2026-12-20|Toronto Raptors": "beIN SPORTS 3",
   "2026-12-21|Cleveland Cavaliers": "beIN SPORTS 1",
+  "2026-12-22|Golden State Warriors": "beIN SPORTS 1",
+  "2026-12-22|Oklahoma City Thunder": "beIN SPORTS 1",
   "2026-12-23|Los Angeles Lakers": "Prime Video",
   "2026-12-23|Philadelphia 76ers": "Prime Video",
-  "2026-12-25|New York Knicks": "beIN SPORTS",
+  "2026-12-25|Boston Celtics": "beIN SPORTS 1",
+  "2026-12-25|Golden State Warriors": "beIN SPORTS 1",
+  "2026-12-25|Los Angeles Lakers": "beIN SPORTS 1",
+  "2026-12-25|Minnesota Timberwolves": "beIN SPORTS 1",
+  "2026-12-25|New York Knicks": "beIN SPORTS 1",
   "2026-12-27|Houston Rockets": "Prime Video",
   "2026-12-31|Minnesota Timberwolves": "Prime Video",
   "2027-01-07|Los Angeles Lakers": "Prime Video",
