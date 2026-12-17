@@ -1278,13 +1278,18 @@ function rail(){if(!$("sv").hidden)return $("stw").innerHTML;ST=buildStories();i
 /* ---- Écoute : lecture à voix haute des stories avec la synthèse vocale du téléphone (gratuit, rien n'est envoyé) ---- */
 let AU=false,AUV=null;
 const auOK=()=>"speechSynthesis" in window&&typeof SpeechSynthesisUtterance=="function";
-function auVoice(){if(AUV)return AUV;const V=speechSynthesis.getVoices().filter(v=>/^fr/i.test(v.lang));AUV=V.find(v=>/fr[-_]FR/i.test(v.lang)&&(v.localService||/premium|enhanced|améliorée/i.test(v.name)))||V.find(v=>/fr[-_]FR/i.test(v.lang))||V[0]||null;return AUV}
+function auVoice(){if(AUV)return AUV;const V=speechSynthesis.getVoices().filter(v=>/^fr/i.test(v.lang));
+  const sc=v=>{const n=(v.name+" "+(v.voiceURI||"")).toLowerCase();let x=0;if(/fr[-_]fr/i.test(v.lang))x+=4;else if(/fr[-_](ca|be|ch)/i.test(v.lang))x+=1;
+    if(/premium|enhanced|améliorée|amelioree|neural|natural|online|wavenet|studio/.test(n))x+=12;if(/google/.test(n))x+=5;if(/compact|eloquence|espeak|novelty|grandma|grandpa|rocko|shelley|flo |sandy|reed/.test(n))x-=10;if(v.localService)x+=1;return x};
+  AUV=V.sort((a,b)=>sc(b)-sc(a))[0]||null;return AUV}
+if(auOK()){try{speechSynthesis.onvoiceschanged=()=>{AUV=null}}catch(e){}}
 function auText(s,sl,hide){const d=document.createElement("div");
-  if(hide){return (s.t||"")+". "+(sl.tm?shortT(sl.tm[0])+" contre "+shortT(sl.tm[1])+". Résultat masqué.":"Résultat masqué.")}
+  if(hide){return (slI==0?(s.t||"")+". ":"")+(sl.tm?shortT(sl.tm[0])+" contre "+shortT(sl.tm[1])+". Résultat masqué.":"Résultat masqué.")}
   d.innerHTML=sl.h;d.querySelectorAll("button,a,small,.act,.wm,svg,img").forEach(x=>x.remove());
-  return (s.t?s.t+". ":"")+[...d.querySelectorAll("p,h1,h2,h3,li")].map(x=>x.textContent.trim()).filter(Boolean).join(". ").replace(/[\p{Extended_Pictographic}\u{FE0F}]/gu,"").replace(/\s·\s/g,", ").replace(/\s+/g," ").replace(/\.\s*\./g,".")}
+  return (s.t&&slI==0?s.t+". ":"")+[...d.querySelectorAll("p,h1,h2,h3,li")].filter(x=>!x.classList.contains("cr")&&!x.closest(".who")).map(x=>x.textContent.trim()).filter(t=>t&&!/^(rédigé par|source\s*:|photo\s*:|crédit|indice calculé|le score n'est pas affiché)/i.test(t)).join(". ").replace(/[\p{Extended_Pictographic}\u{FE0F}]/gu,"").replace(/\s·\s/g,", ").replace(/\s+/g," ").replace(/\.\s*\./g,".")}
 function auStop(){try{speechSynthesis.cancel()}catch(e){}}
-function auSay(txt){auStop();if(!txt)return stNext();const u=new SpeechSynthesisUtterance(txt),v=auVoice();u.lang=v?v.lang:"fr-FR";if(v)u.voice=v;u.rate=1;let fin=false;const nx=()=>{if(fin)return;fin=true;if(AU&&!$("sv").hidden&&!stPaused)setTimeout(stNext,350)};u.onend=nx;u.onerror=e=>{if(e&&(e.error=="canceled"||e.error=="interrupted"))return;AU=false;auBtn();nx()};speechSynthesis.speak(u)}
+function auSay(txt){auStop();if(!txt)return stNext();const v=auVoice(),P=(txt.match(/[^.!?:;]+[.!?:;]?/g)||[txt]).map(x=>x.trim()).filter(x=>x.length>1);let fin=false;const nx=()=>{if(fin)return;fin=true;if(AU&&!$("sv").hidden&&!stPaused)setTimeout(stNext,450)};
+  P.forEach((t,i)=>{const u=new SpeechSynthesisUtterance(t);u.lang=v?v.lang:"fr-FR";if(v)u.voice=v;u.rate=.96;u.pitch=1;if(i==P.length-1)u.onend=nx;u.onerror=e=>{if(e&&(e.error=="canceled"||e.error=="interrupted"))return;AU=false;auBtn();nx()};speechSynthesis.speak(u)})}
 function auBtn(){const b=$("stAu");if(b){b.setAttribute("aria-pressed",AU);b.textContent=AU?"🔊":"🔈";b.setAttribute("aria-label",AU?"Arrêter la lecture à voix haute":"Écouter à voix haute")}}
 function stShow(){const s=ST[stI],sl=s&&s.sl[slI];if(!sl)return stClose();const v=$("sv"),hideS=nsOn()&&sl.sp&&!REVS.has(stI+":"+slI),bodyS=hideS?`<p class="k">${esc(s.t)}</p>${sl.tm?`<h2>${esc(shortT(sl.tm[0]))} – ${esc(shortT(sl.tm[1]))}</h2><p class="rs">Résultat masqué. Tu peux l'afficher ou passer au suivant.</p>`:`<h2>Résultat masqué</h2><p class="rs">Cet écran révèle un score. Tu peux l'afficher ou passer au suivant.</p>`}<div class="act"><button type="button" data-strev>Afficher</button></div>`:sl.h;
   try{SEENS.add(dkey((J.scores||{}).date||"")+s.id);localStorage.setItem("nba:stseen",JSON.stringify([...SEENS]))}catch(e){}
