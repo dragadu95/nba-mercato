@@ -228,3 +228,15 @@ Agents (tous en SUCCEEDED, aucune relance) :
 Site : version 1797459935-1e00, « le 16 décembre à 22h45 », 231 articles, 20 ajoutés le 16 dont 2 grands formats, 2 vidéos (soirée du 15), diffuseurs du 16 au 21 (22 pas encore cherché), 0 doublon, aucun champ interdit, aucun lien d'accueil. videos/recentes.json : maj 21h27 UTC, aucune erreur.
 Problèmes : data.json du dépôt diffère de l'artifact sur 4 champs rumeur (dossiers renommés dans le dépôt seulement, commit de 23h12) ; contrôle des données : 1 erreur (Brook Lopez sous deux dossiers). Je n'ai pas le droit de modifier ces champs : consigne donnée au rédacteur.
 Décisions : rien publié, aucune relance, aucune recherche web. Consignes réécrites (grands formats : Raynaud le 17, Heat le 18, date limite le 19). P11 notée appliquée.
+
+## 2026-12-17 23h50
+À décider par l'éditeur : P9 (fiches courtes dans la tâche du rédacteur) en attente ; P8 (photos sans auteur connu) : le retrait des photos a été commité le 17 à 18h27 mais la ligne « Réponse de l'éditeur » est vide, statut inchangé en attendant sa confirmation. Aucun blocage nouveau, aucune tâche en échec.
+Agents (tous en SUCCEEDED, aucune relance) :
+- Veille : 21h50 (soir) ; 37 pistes (21 actus, 8 dossiers, 7 analyses, 1 portrait), ni vidéo ni Diffuseurs (voulu).
+- Rédacteur : 22h27 (13 min) ; matin 10h27 déduit des commits.
+- Vérificateur : 22h57 (6 min), 1 correction (Leonard, durée de retour) ; score Knicks-Pelicans calé sur AP ; aucun retrait, aucune lecture refusée.
+- Juriste : 23h21 (1 min 15), aucune correction ni retrait, 0 reprise ; publication et veille non bloquées.
+- Designer : prochain passage le 1er janvier.
+Site : version 1797544986-61a0, « le 17 décembre à 22h39 » (à jour), 225 articles, 19 ajoutés le 17 dont 1 grand format (portrait de Raynaud), 2 vidéos (soirée du 16, beIN), diffuseurs jusqu'au 23 décembre (78 entrées), 0 doublon, aucun lien d'accueil, aucun champ interdit. data.json du dépôt identique à l'artifact (sha256 357979ed…). videos/recentes.json : maj 21h27 UTC, aucune erreur. Contrôle des données : 0 erreur, 9 avertissements (liens génériques anciens, 2 rumeurs d'équipe sans joueur).
+Problèmes : aucun. Les consignes du 16 (dossiers de rumeur, Lopez, fiches courtes) sont appliquées : retirées.
+Décisions : rien publié (aucun manque en vidéos ni diffuseurs), aucune recherche web. Consignes réécrites : Heat le 18, date limite le 19, veille ciblée sur le Heat. Pas de nouvelle proposition.
