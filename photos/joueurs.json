@@ -13317,47 +13317,11 @@
    "pv": 3
   },
   "Sergio de Larrea": {
-   "joueur": "Sergio de Larrea",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Sergio_de_Larrea_5_Valencia_Basket_Euroleague_20260116_%281%29.jpg/1280px-Sergio_de_Larrea_5_Valencia_Basket_Euroleague_20260116_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "lien": "https://commons.wikimedia.org/wiki/File:Sergio_de_Larrea_5_Valencia_Basket_Euroleague_20260116_(1).jpg",
-   "auteur": "Zafer",
-   "licence": "CC BY 4.0",
-   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
-   "date": "16 January",
-   "titre": "File:Sergio de Larrea 5 Valencia Basket Euroleague 20260116 (1).jpg",
-   "alt": "Sergio de Larrea en match",
-   "credit": "Photo : Zafer, CC BY 4.0, via Wikimedia Commons",
-   "source": "Wikimedia Commons",
    "verifie": "2026-12-15",
-   "autres": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Sergio_de_Larrea_5_Valencia_Basket_Euroleague_20260116_%282%29.jpg/1280px-Sergio_de_Larrea_5_Valencia_Basket_Euroleague_20260116_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "lien": "https://commons.wikimedia.org/wiki/File:Sergio_de_Larrea_5_Valencia_Basket_Euroleague_20260116_(2).jpg",
-     "auteur": "Zafer",
-     "licence": "CC BY 4.0",
-     "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
-     "date": "16 January",
-     "titre": "File:Sergio de Larrea 5 Valencia Basket Euroleague 20260116 (2).jpg",
-     "alt": "Sergio de Larrea en match",
-     "credit": "Photo : Zafer, CC BY 4.0, via Wikimedia Commons",
-     "source": "Wikimedia Commons"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Sergio_de_Larrea_5_Valencia_Basket_Euroleague_20260116_%283%29.jpg/1280px-Sergio_de_Larrea_5_Valencia_Basket_Euroleague_20260116_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "lien": "https://commons.wikimedia.org/wiki/File:Sergio_de_Larrea_5_Valencia_Basket_Euroleague_20260116_(3).jpg",
-     "auteur": "Zafer",
-     "licence": "CC BY 4.0",
-     "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
-     "date": "16 January",
-     "titre": "File:Sergio de Larrea 5 Valencia Basket Euroleague 20260116 (3).jpg",
-     "alt": "Sergio de Larrea en match",
-     "credit": "Photo : Zafer, CC BY 4.0, via Wikimedia Commons",
-     "source": "Wikimedia Commons"
-    }
-   ],
    "av": 3,
    "portrait": null,
-   "pv": 3
+   "pv": 3,
+   "aucune": true
   },
   "Shaedon Sharpe": {
    "joueur": "Shaedon Sharpe",
