@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-15",
+ "maj": "2026-12-16",
  "source": "Basketball-Reference (Sports Reference)",
  "note": "moyenne par match",
  "cats": [
@@ -13,32 +13,32 @@
      "joueur": "Luka Dončić",
      "code": "LAL",
      "equipe": "Los Angeles Lakers",
-     "val": 35.9
+     "val": 36.1
     },
     {
      "joueur": "Victor Wembanyama",
      "code": "SAS",
      "equipe": "San Antonio Spurs",
-     "val": 32.4,
+     "val": 32.2,
      "fr": true
     },
     {
      "joueur": "Shai Gilgeous-Alexander",
      "code": "OKC",
      "equipe": "Oklahoma City Thunder",
-     "val": 31.3
+     "val": 31.2
     },
     {
      "joueur": "Scottie Barnes",
      "code": "TOR",
      "equipe": "Toronto Raptors",
-     "val": 28.7
+     "val": 28.1
     },
     {
      "joueur": "Giannis Antetokounmpo",
      "code": "MIA",
      "equipe": "Miami Heat",
-     "val": 27.9
+     "val": 27.2
     }
    ]
   },
@@ -52,32 +52,32 @@
      "joueur": "Karl-Anthony Towns",
      "code": "NYK",
      "equipe": "New York Knicks",
-     "val": 13.2
-    },
-    {
-     "joueur": "Domantas Sabonis",
-     "code": "SAC",
-     "equipe": "Sacramento Kings",
-     "val": 12.9
+     "val": 13.1
     },
     {
      "joueur": "Giannis Antetokounmpo",
      "code": "MIA",
      "equipe": "Miami Heat",
-     "val": 12.7
+     "val": 13.0
+    },
+    {
+     "joueur": "Domantas Sabonis",
+     "code": "SAC",
+     "equipe": "Sacramento Kings",
+     "val": 12.8
     },
     {
      "joueur": "Victor Wembanyama",
      "code": "SAS",
      "equipe": "San Antonio Spurs",
-     "val": 12.4,
+     "val": 12.5,
      "fr": true
     },
     {
-     "joueur": "Isaiah Hartenstein",
-     "code": "OKC",
-     "equipe": "Oklahoma City Thunder",
-     "val": 11.1
+     "joueur": "Anthony Davis",
+     "code": "WAS",
+     "equipe": "Washington Wizards",
+     "val": 11.2
     }
    ]
   },
@@ -88,15 +88,21 @@
    "unite": "pd/m",
    "top": [
     {
-     "joueur": "Josh Giddey",
-     "code": "CHI",
-     "equipe": "Chicago Bulls",
+     "joueur": "Trae Young",
+     "code": "WAS",
+     "equipe": "Washington Wizards",
      "val": 8.9
     },
     {
      "joueur": "Davion Mitchell",
      "code": "MIA",
      "equipe": "Miami Heat",
+     "val": 8.9
+    },
+    {
+     "joueur": "Josh Giddey",
+     "code": "CHI",
+     "equipe": "Chicago Bulls",
      "val": 8.8
     },
     {
@@ -106,16 +112,10 @@
      "val": 8.8
     },
     {
-     "joueur": "Trae Young",
-     "code": "WAS",
-     "equipe": "Washington Wizards",
-     "val": 8.8
-    },
-    {
-     "joueur": "Luka Dončić",
-     "code": "LAL",
-     "equipe": "Los Angeles Lakers",
-     "val": 7.9
+     "joueur": "Franz Wagner",
+     "code": "ORL",
+     "equipe": "Orlando Magic",
+     "val": 7.7
     }
    ]
   },
@@ -129,14 +129,14 @@
      "joueur": "Victor Wembanyama",
      "code": "SAS",
      "equipe": "San Antonio Spurs",
-     "val": 3.5,
+     "val": 3.7,
      "fr": true
     },
     {
      "joueur": "Walker Kessler",
      "code": "LAL",
      "equipe": "Los Angeles Lakers",
-     "val": 2.1
+     "val": 2.2
     },
     {
      "joueur": "Donovan Clingan",
@@ -148,7 +148,7 @@
      "joueur": "Aday Mara",
      "code": "OKC",
      "equipe": "Oklahoma City Thunder",
-     "val": 1.6
+     "val": 1.8
     },
     {
      "joueur": "Daniel Gafford",
@@ -180,19 +180,19 @@
      "joueur": "Cooper Flagg",
      "code": "DAL",
      "equipe": "Dallas Mavericks",
-     "val": 2.1
-    },
-    {
-     "joueur": "Luka Dončić",
-     "code": "LAL",
-     "equipe": "Los Angeles Lakers",
-     "val": 1.9
+     "val": 2.2
     },
     {
      "joueur": "Paul George",
      "code": "BOS",
      "equipe": "Boston Celtics",
      "val": 1.9
+    },
+    {
+     "joueur": "Luka Dončić",
+     "code": "LAL",
+     "equipe": "Los Angeles Lakers",
+     "val": 1.8
     }
    ]
   },
@@ -206,13 +206,13 @@
      "joueur": "Luka Dončić",
      "code": "LAL",
      "equipe": "Los Angeles Lakers",
-     "val": 4.6
+     "val": 4.7
     },
     {
      "joueur": "Desmond Bane",
      "code": "ORL",
      "equipe": "Orlando Magic",
-     "val": 4.1
+     "val": 4.2
     },
     {
      "joueur": "Klay Thompson",
@@ -221,16 +221,16 @@
      "val": 3.6
     },
     {
-     "joueur": "Tristan Da Silva",
-     "code": "ORL",
-     "equipe": "Orlando Magic",
-     "val": 3.5
-    },
-    {
      "joueur": "LaMelo Ball",
      "code": "MIN",
      "equipe": "Minnesota Timberwolves",
-     "val": 3.5
+     "val": 3.6
+    },
+    {
+     "joueur": "Tristan Da Silva",
+     "code": "ORL",
+     "equipe": "Orlando Magic",
+     "val": 3.4
     }
    ]
   }
