@@ -1,10 +1,10 @@
 {
- "quand": "le 17 décembre à 10h44",
+ "quand": "le 17 décembre à 22h39",
  "retenir": [
-  "Aaron Gordon quitte Denver pour les Clippers ; Rui Hachimura, Derrick Jones Jr. et Kris Dunn rejoignent Nikola Jokic.",
-  "Luka Doncic a marqué 31 points dans le premier quart-temps à Minnesota, un record pour les Lakers.",
-  "Tyrese Haliburton est de nouveau touché à l'ischio-jambier gauche : une IRM est prévue dans les prochains jours.",
-  "Victor Wembanyama aligne 26 points, 16 rebonds et 8 contres à Toronto ; les Spurs sont à 23-5."
+  "Kawhi Leonard a été opéré du genou gauche : Toronto, 11e de l'Est, sera privé de lui jusqu'après la pause du All-Star Game.",
+  "Nikola Jokic et Ja Morant s'en tirent avec 25 000 dollars d'amende chacun après leur accrochage de Portland.",
+  "Boston se serait renseigné sur Anthony Davis, selon Chris Mannix (Sports Illustrated) ; les Sixers n'auraient rien engagé de sérieux.",
+  "Les Celtics prolongent Brad Stevens, leur président des opérations basket, pour plusieurs années."
  ],
  "scores": {
   "date": "2026-12-05",
@@ -96,6 +96,602 @@
  ],
  "articles": [
   {
+   "id": "2026-12-17-raptors-kawhi-leonard-arthroscopie-genou-gauche-all-star",
+   "titre": "Deux matchs et puis plus rien : Kawhi Leonard opéré, Toronto sans lui jusqu'après le All-Star",
+   "resume": "Les Raptors ont annoncé jeudi que Kawhi Leonard avait subi une arthroscopie du genou gauche. Il n'a joué que deux matchs cette saison et son état ne sera réévalué publiquement qu'après la pause de février.",
+   "fiche": {
+    "quoi": "Toronto attendait un retour, c'est une opération qui tombe. Les Raptors ont annoncé jeudi 17 décembre que Kawhi Leonard était passé par une arthroscopie du genou gauche, destinée à traiter un gonflement.\nLe club ne donnera pas de nouvelles de sa convalescence avant la fin de la pause du All-Star Game, en février. Il s'attend toutefois à le revoir avant la fin de la saison régulière.\nToronto précise que le joueur avait terminé un premier traitement début novembre, puis enchaîné six semaines de travail, avec des oppositions à plein contact. Le gonflement est revenu.",
+    "chiffres": [
+     "2 matchs joués cette saison, le dernier le 23 octobre",
+     "2 victoires en 2 matchs avec lui",
+     "10-16 : le bilan actuel de Toronto",
+     "115 M$ sur deux ans : sa prolongation"
+    ],
+    "contexte": "Leonard est arrivé des Clippers en septembre, dans un échange qui a coûté cher : Brandon Ingram, deux premiers tours, deux seconds tours et un échange de choix. Les Raptors l'ont ensuite prolongé pour deux ans et 115 millions de dollars, jusqu'en 2028-29.\nLa suite n'a pas ressemblé au projet. Après deux succès avec lui pour ouvrir la saison, Toronto est tombé à 10-16, au 11e rang de l'Est, hors des places de play-in, et reste sur trois défaites de suite.",
+    "analyse": "La date qui compte n'est pas seulement celle de son retour, mais celle du 11 février. Le marché fermera avant la prochaine mise au point du club : la direction devra donc choisir sa route sans avoir revu son joueur majeur sur un parquet. Or, selon Josh Lewenberg (TSN), elle préférait justement attendre Leonard avant de tenter un gros coup.\nLes deux options ont un prix. Acheter, c'est engager ce qu'il reste de choix de draft pour une équipe 11e. Patienter, c'est risquer de laisser filer la saison alors que le premier échange a déjà vidé une partie du coffre. Avec dix victoires en 26 matchs, le temps ne joue pas pour Toronto.",
+    "suite": "Les Raptors reçoivent Houston dimanche (21h30, beIN SPORTS 3). La date limite des échanges tombe le 11 février, avant les prochaines nouvelles de Leonard.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/kawhi-leonard-knee-undergoes-arthroscopic-surgery-out-through-all-star-break.html"
+     },
+     {
+      "nom": "NBC10 Philadelphia",
+      "url": "https://www.nbcphiladelphia.com/nba/kawhi-leonard-out-2-months-knee-surgery-raptors/4514169/"
+     },
+     {
+      "nom": "Yahoo Sports (NBC Sports)",
+      "url": "https://sports.yahoo.com/nba/articles/raptors-kawhi-leonard-underwent-arthroscopic-202538287.html"
+     },
+     {
+      "nom": "Hoops Wire",
+      "url": "https://hoopswire.com/raptors-kawhi-leonard-undergoes-knee-surgery-out-until-after-all-star-break"
+     },
+     {
+      "nom": "theScore",
+      "url": "https://www.thescore.com/nba/news/3685997/report-raptors-among-teams-willing-to-go-all-in-on-nuggets-murray"
+     }
+    ]
+   },
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "Toronto Raptors"
+   ],
+   "joueurs": [
+    "Kawhi Leonard"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/kawhi-leonard-knee-undergoes-arthroscopic-surgery-out-through-all-star-break.html",
+   "date": "2026-12-17",
+   "une": true,
+   "ajouteLe": "2026-12-17T22:39"
+  },
+  {
+   "id": "2026-12-17-nba-amendes-jokic-morant-25000-dollars",
+   "titre": "Jokic et Morant : 25 000 dollars chacun, et la ligue s'arrête là",
+   "resume": "La NBA a tranché jeudi sur l'accrochage de Portland : une amende identique pour Nikola Jokic et Ja Morant.",
+   "fiche": {
+    "quoi": "L'affaire se règle au portefeuille. La ligue a infligé jeudi 25 000 dollars d'amende à Nikola Jokic et autant à Ja Morant, sur décision de James Jones, responsable des opérations basket.\nElle retient l'accrochage sur une remise en jeu, à 2 min 45 de la fin, puis la poussée de Morant qui envoie Jokic vers le banc de Portland. Selon NBC Sports et Hoops Rumors, la ligue a aussi requalifié après coup un geste antérieur de Jokic en faute flagrante de niveau 1.",
+    "contexte": "Les deux joueurs avaient été expulsés mardi 15 décembre au Moda Center, où Denver s'est imposé 120-111. Les Nuggets attendaient de savoir si leur pivot serait sanctionné plus lourdement, au lendemain de l'échange d'Aaron Gordon.",
+    "sources": [
+     {
+      "nom": "NBA.com (communiqué)",
+      "url": "https://www.nba.com/news/nuggets-center-nikola-jokic-and-trail-blazers-guard-ja-morant-fined"
+     },
+     {
+      "nom": "NBC Sports",
+      "url": "https://www.nbcsports.com/nba/news/nikola-jokic-ja-morant-each-fined-25-000-by-nba-for-altercation-tuesday"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/nikola-jokic-ja-morant-fined-25k-by-nba.html"
+     }
+    ]
+   },
+   "categories": [
+    "coulisses"
+   ],
+   "equipes": [
+    "Denver Nuggets",
+    "Portland Trail Blazers"
+   ],
+   "joueurs": [
+    "Nikola Jokic",
+    "Ja Morant"
+   ],
+   "source": "NBA.com",
+   "langue": "en",
+   "url": "https://www.nba.com/news/nuggets-center-nikola-jokic-and-trail-blazers-guard-ja-morant-fined",
+   "date": "2026-12-17",
+   "ajouteLe": "2026-12-17T22:39"
+  },
+  {
+   "id": "2026-12-17-wizards-davis-celtics-prix-sixers-pas-de-discussions",
+   "titre": "Anthony Davis : Boston se renseignerait, Philadelphie n'aurait rien engagé de sérieux",
+   "resume": "Selon Chris Mannix (Sports Illustrated), les Celtics auraient passé des appels au sujet de l'intérieur de Washington. Côté Sixers, The Athletic ne voit pas de vraies discussions.",
+   "fiche": {
+    "quoi": "Chris Mannix (Sports Illustrated) rapporte que Boston se serait renseigné sur Anthony Davis, sans exclure un intérêt de pure forme. Atlanta, Toronto et Golden State auraient montré un intérêt, ou seraient sur le point de le faire. Washington demanderait deux premiers tours de draft.",
+    "contexte": "À Philadelphie, la piste refroidit. D'après Tony Jones (The Athletic), relayé par Hoops Rumors, rien n'indique des discussions sérieuses avec les Wizards, et un montage avec Joel Embiid ne lui paraît pas probable. Nick Nurse a écarté l'idée que les Sixers cherchent à échanger leur pivot. Davis a une option joueur d'environ 62 millions de dollars pour la saison prochaine.",
+    "sources": [
+     {
+      "nom": "Sports Illustrated",
+      "url": "https://www.si.com/nba/chris-mannix-nba-notebook-celtics-among-teams-interested-anthony-davis-trade"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-davis-embiid-kings-nets-pacers-pistons-celtics.html"
+     },
+     {
+      "nom": "TSN (ESPN)",
+      "url": "https://www.tsn.ca/nba/article/nurse-says-76ers-arent-looking-to-trade-embiid-amid-davis-rumour-n1-50801114/"
+     }
+    ]
+   },
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Washington Wizards",
+    "Boston Celtics",
+    "Philadelphia 76ers"
+   ],
+   "joueurs": [
+    "Anthony Davis",
+    "Joel Embiid"
+   ],
+   "source": "Sports Illustrated",
+   "langue": "en",
+   "url": "https://www.si.com/nba/chris-mannix-nba-notebook-celtics-among-teams-interested-anthony-davis-trade",
+   "date": "2026-12-17",
+   "rumeur": [
+    {
+     "degre": "intéressé",
+     "insider": "Chris Mannix",
+     "media": "Sports Illustrated",
+     "equipes": [
+      "Washington Wizards",
+      "Boston Celtics"
+     ],
+     "joueurs": [
+      "Anthony Davis"
+     ],
+     "dossier": "davis-celtics"
+    },
+    {
+     "degre": "pourrait",
+     "insider": "Chris Mannix",
+     "media": "Sports Illustrated",
+     "equipes": [
+      "Washington Wizards",
+      "Toronto Raptors"
+     ],
+     "joueurs": [
+      "Anthony Davis"
+     ],
+     "dossier": "davis-raptors"
+    },
+    {
+     "degre": "pourrait",
+     "insider": "Chris Mannix",
+     "media": "Sports Illustrated",
+     "equipes": [
+      "Washington Wizards",
+      "Atlanta Hawks"
+     ],
+     "joueurs": [
+      "Anthony Davis"
+     ],
+     "dossier": "hawks-anthony-davis"
+    },
+    {
+     "degre": "pourrait",
+     "insider": "Chris Mannix",
+     "media": "Sports Illustrated",
+     "equipes": [
+      "Washington Wizards",
+      "Golden State Warriors"
+     ],
+     "joueurs": [
+      "Anthony Davis"
+     ],
+     "dossier": "warriors-anthony-davis"
+    }
+   ],
+   "ajouteLe": "2026-12-17T22:39"
+  },
+  {
+   "id": "2026-12-17-kings-nets-sabonis-randle-discussions-en-cours",
+   "titre": "Sabonis contre Randle : Kings et Nets continueraient de chercher la formule",
+   "resume": "Plusieurs versions d'un échange seraient à l'étude entre Sacramento et Brooklyn, sans accord proche, selon Chris Mannix (Sports Illustrated).",
+   "fiche": {
+    "quoi": "Le dossier Domantas Sabonis-Julius Randle resterait ouvert. Selon Chris Mannix (Sports Illustrated), Sacramento et Brooklyn discuteraient encore de plusieurs variantes, mais rien ne serait imminent.",
+    "chiffres": [
+     "Sabonis : 13,8 points, 12,8 rebonds, 4,7 passes",
+     "Randle : 22,9 points, 6,2 rebonds, 4,3 passes",
+     "Sabonis : 48,6 M$ la saison prochaine",
+     "Randle : option joueur de 35,8 M$"
+    ],
+    "contexte": "Les deux équipes perdent beaucoup : 3-22 pour les Kings et 9-17 pour les Nets dans le relevé de TalkBasket. Scott Perry, le manager général de Sacramento, connaît bien Randle, qu'il avait signé aux Knicks.",
+    "sources": [
+     {
+      "nom": "Sports Illustrated",
+      "url": "https://www.si.com/nba/chris-mannix-nba-notebook-celtics-among-teams-interested-anthony-davis-trade"
+     },
+     {
+      "nom": "TalkBasket",
+      "url": "https://www.talkbasket.net/234764-kings-nets-keep-sabonis-randle-trade-talks-alive"
+     },
+     {
+      "nom": "Hoops Wire",
+      "url": "https://hoopswire.com/kings-nets-continue-talks-involving-domantas-sabonis-julius-randle"
+     }
+    ]
+   },
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Sacramento Kings",
+    "Brooklyn Nets"
+   ],
+   "joueurs": [
+    "Domantas Sabonis",
+    "Julius Randle"
+   ],
+   "source": "Sports Illustrated",
+   "langue": "en",
+   "url": "https://www.si.com/nba/chris-mannix-nba-notebook-celtics-among-teams-interested-anthony-davis-trade",
+   "date": "2026-12-17",
+   "rumeur": [
+    {
+     "degre": "intéressé",
+     "insider": "Chris Mannix",
+     "media": "Sports Illustrated",
+     "equipes": [
+      "Sacramento Kings",
+      "Brooklyn Nets"
+     ],
+     "joueurs": [
+      "Domantas Sabonis"
+     ],
+     "dossier": "kings-sabonis"
+    },
+    {
+     "degre": "intéressé",
+     "insider": "Chris Mannix",
+     "media": "Sports Illustrated",
+     "equipes": [
+      "Brooklyn Nets",
+      "Sacramento Kings"
+     ],
+     "joueurs": [
+      "Julius Randle"
+     ],
+     "dossier": "kings-randle"
+    }
+   ],
+   "ajouteLe": "2026-12-17T22:39"
+  },
+  {
+   "id": "2026-12-17-raptors-jamal-murray-tout-miser-lewenberg",
+   "titre": "Jamal Murray : Toronto pourrait tout miser si Denver ouvrait la porte",
+   "resume": "Les Raptors feraient partie des équipes prêtes à un très gros effort pour le meneur canadien, à condition que les Nuggets le rendent disponible, selon Josh Lewenberg (TSN).",
+   "fiche": {
+    "quoi": "Josh Lewenberg (TSN) cite Toronto parmi plusieurs équipes qui seraient prêtes à tout miser sur Jamal Murray, si Denver le mettait sur le marché. Les Raptors auraient toutefois préféré attendre le retour de Kawhi Leonard avant un grand mouvement.",
+    "chiffres": [
+     "Murray : 25,6 points, 4,3 rebonds, 5,1 passes",
+     "50,1 M$ cette saison, 53,8 M$ la suivante",
+     "57,5 M$ en 2028-29"
+    ],
+    "contexte": "Cette condition tombe mal : Leonard vient d'être opéré du genou gauche et son club ne redonnera pas de nouvelles avant la fin de la pause du All-Star Game. Rien ne dit non plus que Denver ouvrira la porte. Selon Shams Charania (ESPN), seul Nikola Jokic y serait intouchable, ce qui ne met pas pour autant Murray en vente.",
+    "sources": [
+     {
+      "nom": "theScore",
+      "url": "https://www.thescore.com/nba/news/3685997/report-raptors-among-teams-willing-to-go-all-in-on-nuggets-murray"
+     },
+     {
+      "nom": "Larry Brown Sports",
+      "url": "https://larrybrownsports.com/basketball/jamal-murray-linked-team-trade-rumors-raptors/782597"
+     },
+     {
+      "nom": "Heavy",
+      "url": "https://heavy.com/sports/nba/toronto-raptors/raptors-jamal-murray-trade-update-nuggets/"
+     }
+    ]
+   },
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Denver Nuggets",
+    "Toronto Raptors"
+   ],
+   "joueurs": [
+    "Jamal Murray"
+   ],
+   "source": "theScore",
+   "langue": "en",
+   "url": "https://www.thescore.com/nba/news/3685997/report-raptors-among-teams-willing-to-go-all-in-on-nuggets-murray",
+   "date": "2026-12-17",
+   "rumeur": {
+    "degre": "pourrait",
+    "insider": "Josh Lewenberg",
+    "media": "TSN",
+    "equipes": [
+     "Denver Nuggets",
+     "Toronto Raptors"
+    ],
+    "joueurs": [
+     "Jamal Murray"
+    ],
+    "dossier": "raptors-jamal-murray"
+   },
+   "ajouteLe": "2026-12-17T22:39"
+  },
+  {
+   "id": "2026-12-17-hornets-naz-reid-warriors-kings-blazers-mannix",
+   "titre": "Naz Reid : Golden State serait aussi sur les rangs",
+   "resume": "Chris Mannix (Sports Illustrated) cite les Warriors, les Trail Blazers et les Kings parmi les équipes qui auraient un certain intérêt pour l'intérieur de Charlotte.",
+   "fiche": {
+    "quoi": "Golden State apparaît à son tour dans le dossier Naz Reid. Chris Mannix (Sports Illustrated) prête un certain intérêt aux Warriors, à Portland et à Sacramento.",
+    "contexte": "Portland et Sacramento avaient déjà été associés au joueur ces derniers jours. Toujours selon Mannix, Denver s'y était intéressé avant de conclure son échange avec les Clippers.",
+    "sources": [
+     {
+      "nom": "Sports Illustrated",
+      "url": "https://www.si.com/nba/chris-mannix-nba-notebook-celtics-among-teams-interested-anthony-davis-trade"
+     }
+    ]
+   },
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Charlotte Hornets",
+    "Golden State Warriors",
+    "Sacramento Kings",
+    "Portland Trail Blazers"
+   ],
+   "joueurs": [
+    "Naz Reid"
+   ],
+   "source": "Sports Illustrated",
+   "langue": "en",
+   "url": "https://www.si.com/nba/chris-mannix-nba-notebook-celtics-among-teams-interested-anthony-davis-trade",
+   "date": "2026-12-17",
+   "rumeur": [
+    {
+     "degre": "intéressé",
+     "insider": "Chris Mannix",
+     "media": "Sports Illustrated",
+     "equipes": [
+      "Charlotte Hornets",
+      "Golden State Warriors"
+     ],
+     "joueurs": [
+      "Naz Reid"
+     ],
+     "dossier": "warriors-naz-reid"
+    },
+    {
+     "degre": "intéressé",
+     "insider": "Chris Mannix",
+     "media": "Sports Illustrated",
+     "equipes": [
+      "Charlotte Hornets",
+      "Sacramento Kings"
+     ],
+     "joueurs": [
+      "Naz Reid"
+     ],
+     "dossier": "kings-naz-reid"
+    },
+    {
+     "degre": "intéressé",
+     "insider": "Chris Mannix",
+     "media": "Sports Illustrated",
+     "equipes": [
+      "Charlotte Hornets",
+      "Portland Trail Blazers"
+     ],
+     "joueurs": [
+      "Naz Reid"
+     ],
+     "dossier": "blazers-naz-reid"
+    }
+   ],
+   "ajouteLe": "2026-12-17T22:39"
+  },
+  {
+   "id": "2026-12-17-nuggets-cameron-johnson-apres-gordon-clippers",
+   "titre": "Après Gordon, Cameron Johnson pourrait être le prochain nom sur la table à Denver",
+   "resume": "Marc Stein s'attend à des discussions autour de l'ailier des Nuggets. Il aurait déjà figuré dans certaines versions de l'échange avec les Clippers, selon Jake Fischer.",
+   "fiche": {
+    "quoi": "Denver pourrait ne pas en avoir fini. Invité du podcast DNVR Nuggets, Marc Stein a dit s'attendre à des discussions sur Cameron Johnson. Selon Jake Fischer (HoopsHype), plusieurs montages étudiés avec les Clippers l'auraient inclus, avant un accord bouclé sans lui ; les Clippers l'apprécieraient de longue date.",
+    "contexte": "Johnson touche environ 23 millions de dollars dans un contrat qui se termine en fin de saison. Marc Stein le jugeait déjà, en début de semaine, plus facile à échanger qu'Aaron Gordon. Les Nuggets ont finalement envoyé ce dernier aux Clippers mercredi soir contre Rui Hachimura, Derrick Jones Jr. et Kris Dunn. Le marché ferme le 11 février.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/more-notes-on-nuggets-clippers-trade.html"
+     },
+     {
+      "nom": "Yahoo Sports (HoopsHype)",
+      "url": "https://sports.yahoo.com/nba/articles/were-several-structures-discussed-between-032829307.html"
+     },
+     {
+      "nom": "Sports Illustrated (On SI)",
+      "url": "https://www.si.com/nba/nuggets/onsi/nuggets-trade-deadline-plans-are-becoming-clear-with-2-starters-available"
+     }
+    ]
+   },
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Denver Nuggets",
+    "LA Clippers"
+   ],
+   "joueurs": [
+    "Cameron Johnson"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/more-notes-on-nuggets-clippers-trade.html",
+   "date": "2026-12-17",
+   "rumeur": [
+    {
+     "degre": "pourrait",
+     "insider": "Marc Stein",
+     "media": "DNVR Nuggets",
+     "equipes": [
+      "Denver Nuggets"
+     ],
+     "joueurs": [
+      "Cameron Johnson"
+     ],
+     "dossier": "nuggets-cameron-johnson"
+    },
+    {
+     "degre": "intéressé",
+     "insider": "Jake Fischer",
+     "media": "HoopsHype",
+     "equipes": [
+      "Denver Nuggets",
+      "LA Clippers"
+     ],
+     "joueurs": [
+      "Cameron Johnson"
+     ],
+     "dossier": "clippers-cameron-johnson"
+    }
+   ],
+   "ajouteLe": "2026-12-17T22:39"
+  },
+  {
+   "id": "2026-12-17-celtics-brad-stevens-prolongation-contrat",
+   "titre": "Boston prolonge Brad Stevens, six jours après la NBA Cup",
+   "resume": "Le président des opérations basket des Celtics a signé une prolongation de plusieurs années. Le club n'a donné ni la durée ni le montant.",
+   "fiche": {
+    "quoi": "Les Celtics ont annoncé jeudi la prolongation de Brad Stevens, leur président des opérations basket. Le contrat porte sur plusieurs années ; les termes n'ont pas été communiqués. L'annonce arrive six jours après la victoire en finale de la NBA Cup contre San Antonio.",
+    "chiffres": [
+     "19-8 : le meilleur bilan de l'Est",
+     "6e saison à la tête du secteur basket",
+     "2 titres de dirigeant de l'année"
+    ],
+    "contexte": "Stevens a entraîné Boston pendant huit saisons avant de passer dans les bureaux en 2021. Il a été élu dirigeant de l'année pour les saisons 2023-24 et 2025-26. Bill Chisholm, le propriétaire majoritaire, et Wyc Grousbeck ont tous deux salué cette prolongation. La stabilité compte : le 11 février approche et le nom d'Anthony Davis circule autour de Boston.",
+    "sources": [
+     {
+      "nom": "ABC News (AP)",
+      "url": "https://abcnews.com/Sports/wireStory/celtics-sign-president-basketball-operations-brad-stevens-multiyear-139007536"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/celtics-announce-contract-extension-for-brad-stevens.html"
+     },
+     {
+      "nom": "CBS Sports",
+      "url": "https://www.cbssports.com/nba/news/brad-stevens-signs-contract-extension-celtics-president-basketball-operations/"
+     }
+    ]
+   },
+   "categories": [
+    "coulisses"
+   ],
+   "equipes": [
+    "Boston Celtics"
+   ],
+   "joueurs": [],
+   "source": "ABC News (AP)",
+   "langue": "en",
+   "url": "https://abcnews.com/Sports/wireStory/celtics-sign-president-basketball-operations-brad-stevens-multiyear-139007536",
+   "date": "2026-12-17",
+   "ajouteLe": "2026-12-17T22:39"
+  },
+  {
+   "id": "2026-12-17-suns-pistons-120-108-booker-40-points-duren-retour",
+   "titre": "Booker plante 40 points en trois quart-temps, Detroit retrouve Duren mais pas la victoire",
+   "resume": "Phoenix s'impose 120-108 chez les Pistons. Devin Booker n'a pas eu besoin de marquer dans le dernier quart-temps. Jalen Duren a rejoué 17 minutes après 23 matchs d'absence.",
+   "fiche": {
+    "quoi": "Le travail était fait avant le dernier acte. Devin Booker a marqué ses 40 points dans les trois premiers quart-temps à Detroit, dont 16 dans le troisième, et Phoenix a gagné 120-108 mercredi.\nLes Suns menaient déjà 64-48 à la pause et de 18 points après trois périodes. Dillon Brooks a ajouté 28 points, Khaman Maluach 15 sans rater un seul de ses six tirs.\nEn face, Jalen Duren jouait pour la première fois depuis sa blessure aux ischio-jambiers.",
+    "chiffres": [
+     "Booker : 40 points, 13 sur 29 au tir",
+     "Brooks : 28 points",
+     "Maluach : 15 points, 6 sur 6 au tir",
+     "Duren : 11 points, 6 rebonds en 17 minutes",
+     "Phoenix : 49 % au tir"
+    ],
+    "contexte": "Phoenix remonte à 12-14, 11e de l'Ouest. Detroit, à 15-11, perd pour la troisième fois de suite. Les Pistons étaient toujours privés de Cade Cunningham, touché au genou et absent pour un dixième match consécutif, ainsi que d'Isaiah Joe, malade. Duncan Robinson a terminé meilleur marqueur de Detroit avec 17 points.",
+    "analyse": "Booker a pris 29 tirs : ce n'est pas une soirée d'adresse parfaite, c'est une soirée de volume assumé, dans une équipe qui a eu besoin de lui pour creuser l'écart, puis plus du tout pour le garder. Le soutien de Brooks et les finitions de Maluach font la différence avec un simple récital.\nPour Detroit, le résultat pèse moins que le retour. Duren a réussi d'entrée le premier tir à 3 points de sa carrière, mais n'a converti qu'un de ses six essais à 2 points : le rythme manque encore. Tant que Cunningham reste dehors, son temps de jeu sera le meilleur indicateur à suivre.",
+    "suite": "Les deux équipes rejouent vendredi : Phoenix à Milwaukee, Detroit à domicile contre Cleveland.",
+    "sources": [
+     {
+      "nom": "TalkBasket",
+      "url": "https://www.talkbasket.net/234641-devin-booker-drops-40-as-suns-beat-pistons"
+     },
+     {
+      "nom": "Yahoo Sports (AP)",
+      "url": "https://sports.yahoo.com/nba/articles/phoenix-visits-milwaukee-following-bookers-100412172.html"
+     },
+     {
+      "nom": "CBS Sports (calendrier)",
+      "url": "https://www.cbssports.com/nba/teams/CLE/cleveland-cavaliers/schedule/"
+     }
+    ]
+   },
+   "categories": [
+    "matchs",
+    "blessures"
+   ],
+   "equipes": [
+    "Phoenix Suns",
+    "Detroit Pistons"
+   ],
+   "joueurs": [
+    "Devin Booker",
+    "Jalen Duren",
+    "Dillon Brooks",
+    "Khaman Maluach"
+   ],
+   "source": "TalkBasket",
+   "langue": "en",
+   "url": "https://www.talkbasket.net/234641-devin-booker-drops-40-as-suns-beat-pistons",
+   "date": "2026-12-17",
+   "ajouteLe": "2026-12-17T22:39"
+  },
+  {
+   "id": "2026-12-17-knicks-pelicans-114-113-brunson-29-secondes-zion-28-points",
+   "titre": "Brunson à 29 secondes de la fin : New York sort vivant de La Nouvelle-Orléans",
+   "resume": "Les Knicks gagnent 114-113 chez les Pelicans malgré un troisième quart-temps à 44 points encaissés. Jalen Brunson finit à 25 points et 12 passes, Zion Williamson à 28 points.",
+   "fiche": {
+    "quoi": "Un tir à 4 mètres, puis un ballon qui rebondit sur le cercle : voilà ce qui sépare New York d'une mauvaise soirée. Jalen Brunson a donné l'avantage aux Knicks à 29 secondes de la fin, et Jalen Green a manqué le dernier tir des Pelicans dans le corner. Score final : 114-113, mercredi à La Nouvelle-Orléans.\nBrunson avait déjà remis son équipe devant à 1 min 08 du terme, avant deux lancers francs de Zion Williamson.",
+    "chiffres": [
+     "Brunson : 25 points, 12 passes",
+     "Anunoby : 20 points, 10 rebonds",
+     "Towns : 16 points, 11 rebonds",
+     "Williamson : 28 points, meilleur total du match",
+     "44 points des Pelicans dans le troisième quart-temps"
+    ],
+    "contexte": "New York menait 57-48 à la pause avant de subir. Landry Shamet a apporté 17 points en sortie de banc et Josh Hart 18. L'entraîneur Mike Brown a aussi gagné deux contestations vidéo dans les trois dernières minutes et demie. Les Knicks sont à 15-12, 6es de l'Est, avec trois victoires en quatre matchs.",
+    "analyse": "Le résultat est bon, la manière moins. Laisser 44 points en douze minutes à une équipe du bas de tableau, c'est rendre en un quart-temps toute l'avance construite en deux. La différence s'est faite sur la gestion de la fin de match, entre le sang-froid de Brunson et les contestations bien choisies de Brown.\nPour les Pelicans, la frustration est claire : Williamson a été le meilleur marqueur de la rencontre et l'équipe a eu le ballon du match entre les mains. Sans Trey Murphy III, parti à Brooklyn, la marge d'erreur est mince dans ce genre de fin.",
+    "suite": "New York joue à Washington vendredi, avant un déplacement à Cleveland lundi (1h dans la nuit de lundi à mardi, beIN SPORTS 1).",
+    "sources": [
+     {
+      "nom": "ABC News (AP)",
+      "url": "https://abcnews.com/Sports/wireStory/jalen-brunsons-25-points-clutch-play-lift-knicks-138995290"
+     },
+     {
+      "nom": "ESPN",
+      "url": "https://www.espn.com/nba/recap/_/gameId/401910126"
+     },
+     {
+      "nom": "CBS Sports (calendrier)",
+      "url": "https://www.cbssports.com/nba/teams/NY/new-york-knicks/schedule/"
+     }
+    ]
+   },
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "New York Knicks",
+    "New Orleans Pelicans"
+   ],
+   "joueurs": [
+    "Jalen Brunson",
+    "Zion Williamson",
+    "OG Anunoby",
+    "Karl-Anthony Towns",
+    "Josh Hart"
+   ],
+   "source": "ABC News (AP)",
+   "langue": "en",
+   "url": "https://abcnews.com/Sports/wireStory/jalen-brunsons-25-points-clutch-play-lift-knicks-138995290",
+   "date": "2026-12-17",
+   "ajouteLe": "2026-12-17T22:39"
+  },
+  {
    "id": "2026-12-17-echange-aaron-gordon-clippers-hachimura-jones-dunn-nuggets",
    "titre": "Denver se sépare d'Aaron Gordon, champion en 2023, et allège lourdement sa taxe",
    "resume": "C'est officiel : les Nuggets envoient Aaron Gordon et Zeke Nnaji aux Clippers. Rui Hachimura, Derrick Jones Jr. et Kris Dunn font le chemin inverse. Los Angeles récupère aussi deux choix de draft, dont un premier tour 2031.",
@@ -156,7 +752,6 @@
    "langue": "en",
    "url": "https://www.nba.com/news/nuggets-clippers-aaron-gordon-trade",
    "date": "2026-12-17",
-   "une": true,
    "rumeur": [
     {
      "degre": "officiel",
@@ -11956,7 +12551,12 @@
   "2026-12-25|Los Angeles Lakers": "beIN SPORTS 1",
   "2026-12-25|Minnesota Timberwolves": "beIN SPORTS 1",
   "2026-12-25|New York Knicks": "beIN SPORTS 1",
+  "2026-12-26|Atlanta Hawks": "beIN SPORTS 1",
   "2026-12-27|Houston Rockets": "Prime Video",
+  "2026-12-28|Boston Celtics": "beIN SPORTS 1",
+  "2026-12-28|Denver Nuggets": "beIN SPORTS 1",
+  "2026-12-29|Dallas Mavericks": "beIN SPORTS 1",
+  "2026-12-30|Phoenix Suns": "beIN SPORTS 1",
   "2026-12-31|Minnesota Timberwolves": "Prime Video",
   "2027-01-07|Los Angeles Lakers": "Prime Video",
   "2027-01-07|Toronto Raptors": "Prime Video",
