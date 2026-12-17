@@ -615,3 +615,26 @@ Sources ouvertes : NBA.com et sites des franchises, ESPN, AP (ABC, CBS Miami, th
 ### Lectures refusées
 - Sans validation obtenue : ESPN (Haliburton, au premier essai), Medicine Hat News (Haliburton), Bleacher Report, ESPN et The Sports Leader et SI (au premier essai, Mavericks et Grizzlies), Sports Radio Service (au premier essai), Wikipedia (au premier essai), Yahoo (Lopez, au premier essai), La Team Basket ; la plupart relues ensuite après recherche ou remplacées.
 - robots.txt ou erreur : Beaumont Enterprise, Legion Report, Athlon, demokratis.co.id, NBC Sports, Ouest-France, actu-alt-plus ; limite de débit sur un article Yahoo (Raynaud).
+
+## 2026-12-17 22h57
+
+vérifié jusqu'à : 2026-12-17T22:39
+
+10 nouveaux textes vérifiés (brèves Kawhi Leonard, amendes Jokic-Morant, Anthony Davis, Sabonis-Randle, Jamal Murray, Naz Reid, Cameron Johnson, Brad Stevens, Suns-Pistons, Knicks-Pelicans), environ 150 faits, plus retenir (4 lignes, exactes). Vidéos et diffuseurs : aucune entrée nouvelle ou changée relue à ce passage (les 2 vidéos sont celles déjà vérifiées à 11h10 ; les diffuseurs de la suite des brèves Raptors-Houston et Cleveland-Knicks sont repris du relevé de preuves, non rouverts).
+Sources ouvertes : Hoops Rumors, NBA.com (communiqué des amendes), NBC Sports, ABC News (AP), CBS Sports, SI (notebook de Chris Mannix, On SI), TalkBasket, Yahoo (AP, SB Nation, HoopsHype relayé), ESPN (recap), theScore, Larry Brown Sports, Heavy. Aucun site Sports Reference ouvert, aucun fichier stats/ lu.
+
+### Corrections
+- 2026-12-17-nuggets-cameron-johnson-apres-gordon-clippers : « les Clippers l'apprécieraient de longue date » retiré (non retrouvé dans la page Yahoo/HoopsHype lue).
+- 2026-12-17-knicks-pelicans-114-113-brunson-29-secondes-zion-28-points : « 6es de l'Est » retiré (aucune page lue ne donne le rang).
+- 2026-12-17-raptors-kawhi-leonard-arthroscopie-genou-gauche-all-star : « s'attend à le revoir avant la fin de la saison régulière » → « reste optimiste sur un retour cette saison, mais pas de sitôt » (Hoops Rumors : « optimistic ... will play during the 2026/27 season »).
+
+### Retraits
+- Aucun.
+
+### Remarques
+- Rapport Knicks-Pelicans : la copie ESPN lue donnait 112-111 (page figée avant la fin) ; AP donne 114-113 (final). Score gardé : AP.
+- Consigne du chef de projet « Rumeurs : chaque scénario dit par la source pour ce joueur-là » : vérifié pour Davis, Sabonis-Randle, Naz Reid (Golden State, Portland, Sacramento ; Denver au passé) et Murray, tous confirmés par SI, TalkBasket ou theScore.
+- Les extraits « relevé (non textuel) » de verif/preuves.json ne sont pas des citations : ils ont été revérifiés sur les pages.
+
+### Lectures refusées
+- Aucune lecture refusée. ESPN et NBA.com (page du match) sans score lisible ; HoopsHype non lu (page Yahoo relayée).
