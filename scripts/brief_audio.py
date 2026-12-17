@@ -2,7 +2,10 @@
 """Texte du brief audio du matin, SANS SPOIL : aucun score, aucun résultat, aucune performance chiffrée du match.
 Contenu : à la une (si elle ne révèle pas de résultat), mercato et blessures récents, match à revoir (indice d'intérêt, sans score).
 Écrit audio/brief.txt ; le workflow audio.yml en fait un fichier MP3 avec une voix libre (Piper)."""
-import json, pathlib, re, datetime as dt, zoneinfo
+import json, pathlib, re, sys, datetime as dt, zoneinfo
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from prononciation import prononcer, inconnus
 
 R = pathlib.Path(__file__).resolve().parent.parent
 D = json.load(open(R / "data.json", encoding="utf-8"))
@@ -66,6 +69,11 @@ for titre, L in blocs:
 txt.append("C'est tout pour ce brief. Les détails sont sur NBA Mercato. À demain.")
 out = R / "audio"
 out.mkdir(exist_ok=True)
-(out / "brief.txt").write_text("\n\n".join(txt) + "\n", encoding="utf-8")
+lu = prononcer("\n\n".join(txt))
+(out / "brief.txt").write_text(lu + "\n", encoding="utf-8")        # texte lu par la voix (noms à l'américaine)
+(out / "brief_ecrit.txt").write_text("\n\n".join(txt) + "\n", encoding="utf-8")  # texte d'origine
+ino = inconnus("\n\n".join(txt))
+if ino:
+    print("À vérifier à l'oreille (absents du dictionnaire) :", ", ".join(ino))
 (out / "brief.json").write_text(json.dumps({"date": now.date().isoformat(), "mots": len(" ".join(txt).split()), "blocs": [b[0] for b in blocs]}, ensure_ascii=False), encoding="utf-8")
 print(f"brief.txt : {len(' '.join(txt).split())} mots, blocs : {[b[0] for b in blocs]}")
