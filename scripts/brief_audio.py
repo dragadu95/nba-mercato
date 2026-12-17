@@ -62,7 +62,7 @@ if nuits:
 
 mois = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"]
 jours = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"]
-txt = [f"Le brief NBA Mercato du {jours[now.weekday()]} {now.day} {mois[now.month - 1]}. Sans aucun score : tu gardes la surprise."]
+txt = [f"Le brief NBA Mercato du {jours[now.weekday()]} {now.day} {mois[now.month - 1]}."]
 for titre, L in blocs:
     txt.append(f"{titre}.")
     txt += L
