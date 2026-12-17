@@ -21,7 +21,7 @@ def gn(t):
 mois = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"]
 jours = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"]
 d0 = dt.date.fromisoformat(nuit)
-txt = [f"Les résultats de la nuit. Les matchs du {jours[d0.weekday()]} {d0.day} {mois[d0.month - 1]}."]
+txt = [f"Voici les scores. Les matchs du {jours[d0.weekday()]} {d0.day} {mois[d0.month - 1]}."]
 OUV = ["", "Ensuite, ", "Autre résultat : ", "Plus tard dans la nuit, ", "Et pour finir, "]
 for i, m in enumerate(G):
     w, l = (m["ext"], m["dom"]) if m["sExt"] > m["sDom"] else (m["dom"], m["ext"])

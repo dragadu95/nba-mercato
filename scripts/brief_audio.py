@@ -58,7 +58,7 @@ if nuits:
     for x in top:
         acc = x.get("accroche", "").strip().rstrip(".")
         if sans_spoil(acc) and x["niveau"] >= 3:
-            blocs.append(("Le match à revoir", [parle(f"{x['ext'].split()[-1]} contre {x['dom'].split()[-1]}. {LV[x['niveau']]} : {acc[:1].lower() + acc[1:]}.")]))
+            blocs.append(("Le match à revoir", [parle(f"À revoir : {x['ext'].split()[-1]} contre {x['dom'].split()[-1]}. {LV[x['niveau']]}, {acc[:1].lower() + acc[1:]}.")]))
 
 mois = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"]
 jours = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"]
@@ -66,7 +66,7 @@ txt = [f"Le brief NBA Mercato du {jours[now.weekday()]} {now.day} {mois[now.mont
 for titre, L in blocs:
     txt.append(f"{titre}.")
     txt += L
-txt.append("Fin du brief, sans aucun score. Les résultats de la nuit, eux, arrivent juste après.")
+txt.append("Voilà pour le brief. Place maintenant aux résultats de la nuit.")
 out = R / "audio"
 out.mkdir(exist_ok=True)
 lu = prononcer("\n\n".join(txt))

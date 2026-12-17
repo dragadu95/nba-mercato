@@ -22,7 +22,7 @@ D = {
     "Giannis": "Yannisse", "Antetokounmpo": "Antétokounmpo", "Michael": "Maïkeul", "Porter": "Porteur", "Scottie": "Scotti", "Barnes": "Barnze", "Alperen": "Alpérène",
     "Sengun": "Chenngoune", "Naz": "Naze", "Reid": "Ride", "Dejounte": "Dédjaounte", "Murray": "Meurré", "Tyrese": "Taïrice", "Haliburton": "Halibeurtone", "James": "Djéïmse",
     "Harden": "Hardeune", "Donovan": "Donovane", "Mitchell": "Mitchèle", "Tobias": "Tobaïasse", "Harris": "Haririse", "De'Aaron": "Dé Aaronne", "Fox": "Foxe", "Keldon": "Kèldone",
-    "Johnson": "Djonnsone", "Cam": "Came", "Spencer": "Spènnceur", "RJ": "Ar Djéï", "Barrett": "Barète", "Green": "Grine", "Brook": "Brouk", "Lopez": "Lopèze", "Jamal": "Djamale",
+    "Johnson": "Djonnsone", "Cam": "Came", "Spencer": "Spènnceur", "RJ": "Ar Djéï", "Barrett": "Barète", "Green": "Grine", "Brook": "Brouk", "Lopez": "Lôpèze", "Jamal": "Djamale",
     "Deni": "Dénni", "Luka": "Louka", "Doncic": "Dontchitche", "Dončić": "Dontchitche", "Austin": "Aostine", "Reaves": "Rivze", "Herbert": "Heurbeurte", "Jones": "Djonnze",
     "Cade": "Kéïde", "Cunningham": "Keuningueme", "LeBron": "Lebrone", "Bennedict": "Bénédikte", "Jarrett": "Djarète", "Allen": "Alène", "Jordan": "Djordane", "Poole": "Poule",
     "Domantas": "Domantasse", "Sabonis": "Sabonisse", "Rudy": "Roudi", "Gobert": "Gobère", "Kyrie": "Kaïri", "Irving": "Eurvinngue", "Ja": "Djâ", "Morant": "Morante", "Daniel": "Dannieul",
