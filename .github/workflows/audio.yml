@@ -25,6 +25,7 @@ jobs:
         run: python3 scripts/brief_audio.py
       - name: Installer la voix (Piper, voix SIWIS, licence CC BY 4.0)
         run: |
+          sudo apt-get install -y -qq ffmpeg
           pip install piper-tts
           python3 -m piper.download_voices fr_FR-siwis-medium --data-dir voix
       - name: Lire le texte et le compresser en MP3
