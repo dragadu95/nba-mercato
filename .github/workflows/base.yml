@@ -1,0 +1,32 @@
+name: Base de données (historique)
+
+on:
+  schedule:
+    - cron: "50 6 * * *"
+    - cron: "50 18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: base
+  cancel-in-progress: false
+
+jobs:
+  base:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Mettre à jour l'historique (ajoute, ne supprime jamais) et contrôler
+        run: python3 -I scripts/migration_base.py /tmp/base.db
+      - name: Enregistrer
+        run: |
+          git config user.name "nba-mercato-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add base/historique.sql
+          if git diff --cached --quiet; then echo "rien de nouveau"; else git commit -m "Base : historique du jour" && git pull --rebase origin main && git push; fi
