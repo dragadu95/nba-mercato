@@ -1361,7 +1361,7 @@ const VIEWS={home:"vHome",videos:"vVideos",list:"vList",stats:"vStats",search:"v
 function go(v,c){view=v;if(v=="list"&&c)cat=c;if(v=="team"&&c){if(c!=curTeam)teamAll=false;curTeam=c;teamPick=false}
   Object.values(VIEWS).forEach(id=>$(id).hidden=true);$(VIEWS[v]).hidden=false;
   document.querySelectorAll(".tab").forEach(t=>{if(t.dataset.go==v||(v=="team"&&t.dataset.go=="stats"))t.setAttribute("aria-current","page");else t.removeAttribute("aria-current")});
-  if(v=="list")list();if(v=="videos")vlist();if(v=="stats")stats();if(v=="search")search();if(v=="team")teamPage();if(v=="player")playerPage();if(v=="radar")radarPage();if(v=="mon")monPage();scrollTo(0,0)}
+  if(v=="list")list();if(v=="videos")vlist();if(v=="stats")stats();if(v=="search")search();if(v=="team")teamPage();if(v=="player")playerPage();if(v=="radar")radarPage();if(v=="mon")monPage();scrollTo(0,0);dlSet()}
 document.addEventListener("click",e=>{
   if(e.target.closest("a"))return;
   const fmb=e.target.closest("[data-fm]");if(fmb){openFm(fmb.dataset.fm);return}
@@ -1414,8 +1414,8 @@ function openRd(id){const o=items.find(x=>x.id==id);if(!o)return;openId=id;
   h+=`<div class="rdsrc"><p class="rdmeta">Sources</p><ul>${srcs.map(x=>`<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.nom||"Article")}</a></li>`).join("")}</ul>${!isGrand(o)?(srcLink(o.url)?`<a class="orig" href="${esc(o.url)}" target="_blank" rel="noopener">Article d'origine (${esc(o.source)}) →</a>`:(o.source?`<p class="rdmeta">Source : ${esc(o.source)}</p>`:"")):""}</div>`;
   {const j0=(o.joueurs||[])[0],pp=j0&&portraitOf(j0);if(pp)h=`<div class="rdwho">${avatar(j0,(o.equipes||[])[0],52)}<div><b>${esc(j0)}</b><small><a href="${esc(pp.lien)}" target="_blank" rel="noopener">${esc(pp.credit)}</a></small></div></div>`+h}
   $("rdC").innerHTML=h;$("rdFav").textContent=favs.has(id)?"★ Gardé":"☆ Garder";$("rdP").style.width="0";
-  const was=!$("rd").hidden;$("rd").hidden=false;$("rd").scrollTop=0;document.body.style.overflow="hidden";$("rdT").focus({preventScroll:true});if(!was)try{history.pushState({rd:1},"")}catch(e){}}
-function hideRd(){$("rd").hidden=true;openId=null;document.body.style.overflow=""}
+  const was=!$("rd").hidden;$("rd").hidden=false;$("rd").scrollTop=0;document.body.style.overflow="hidden";$("rdT").focus({preventScroll:true});if(!was)try{history.pushState({rd:1},"")}catch(e){}dlSet()}
+function hideRd(){$("rd").hidden=true;openId=null;document.body.style.overflow="";dlSet()}
 $("rdX").addEventListener("click",()=>{if(history.state&&history.state.rd)history.back();else hideRd()});
 addEventListener("popstate",()=>{if(!$("rd").hidden)hideRd()});
 $("rd").addEventListener("scroll",()=>{const r=$("rd");$("rdP").style.width=(100*r.scrollTop/Math.max(1,r.scrollHeight-r.clientHeight))+"%"});
@@ -1552,11 +1552,26 @@ function normPT(){for(const n in PT){const v=PT[n];if(!v||v.aucune||!v.url)conti
   L.forEach(x=>{const y=anPh(x);if(y&&x.credit&&!x._y){x.credit=x.credit.replace(/^Photo : /,"Photo "+y+" : ");x._y=1}});
   L.sort((a,b)=>anPh(b)-anPh(a));const[h,...r]=L;Object.assign(v,h);v.autres=r}}
 async function loadPT(){try{const r=await fetch("photos/joueurs.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)return;const j=await r.json();if(j&&j.joueurs&&typeof j.joueurs=="object"){PT=j.joueurs;normPT();SAL=j.salles&&j.salles.equipes&&typeof j.salles.equipes=="object"?j.salles.equipes:{};if(items.length){renderGames();home();if(view=="team")teamPage();if(view=="list")list();if(view=="stats")stats();if(view=="player")playerPage();if(view=="search")search()}}}catch(e){}}
+
+/* Liens profonds : #/joueur/nom, #/equipe/nom, #/article/id. Partageables, le bouton retour fonctionne. */
+const slugD=t=>String(t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"");
+const TITRE0=document.title;
+function dlHash(){if(!$("rd").hidden&&openId)return"#/article/"+openId;
+  if(view=="player"&&curPlayer)return"#/joueur/"+slugD(curPlayer);
+  if(view=="team"&&curTeam&&!teamPick)return"#/equipe/"+slugD(curTeam);return""}
+function dlSet(){try{const h=dlHash(),u=location.pathname+location.search+h;if(location.hash!=h&&(h||location.hash))history.replaceState(history.state,"",u);
+  document.title=(!$("rd").hidden&&openId?((items.find(x=>x.id==openId)||{}).titre||"")+" · NBA Mercato":view=="player"&&curPlayer?curPlayer+" · NBA Mercato":view=="team"&&curTeam&&!teamPick?curTeam+" · NBA Mercato":TITRE0)}catch(e){}}
+function dlOpen(){const m=/^#\/(joueur|equipe|article)\/(.+)$/.exec(location.hash);if(!m)return false;const k=m[1],v=decodeURIComponent(m[2]);
+  if(k=="article"){if(!items.find(x=>x.id==v))return false;openRd(v);return true}
+  if(k=="equipe"){const t=TEAMS.find(x=>slugD(x)==v);if(!t)return false;go("team",t);return true}
+  const names=new Set([...Object.keys(PT||{}),...items.flatMap(o=>o.joueurs||[])]);const n=[...names].find(x=>slugD(x)==v);if(!n)return false;prevView="home";curPlayer=n;go("player");return true}
+let dlFait=false;
 async function load(){
   loadPT();loadStats();loadAUM();
-  try{const r=await fetch("data.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw 0;apply(await r.json())}
+  try{const r=await fetch("data.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw 0;apply(await r.json());if(!dlFait){dlFait=true;try{dlOpen()}catch(e){}}}
   catch(e){if(items.length)return;$("ed").textContent="";$("home").innerHTML='<p class="empty"><b>Les infos arrivent bientôt</b>Repasse dans quelques minutes.</p>'}
 }
+addEventListener("hashchange",()=>{try{if(location.hash!=dlHash())dlOpen()}catch(e){}});
 load();
 setInterval(()=>{if(!document.hidden&&$("rd").hidden)load()},10*60*1000);
 /* Scores en direct : seulement sur GitHub Pages, via le relais (voir relais/LISEZMOI.md). RELAIS vide = rien. */

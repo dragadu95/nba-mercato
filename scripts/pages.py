@@ -1,0 +1,124 @@
+#!/usr/bin/env python3
+"""Pages statiques pour Google et les partages : une page lisible par article, joueur et équipe, avec balises
+(titre, description, Open Graph, adresse canonique, données structurées), plus sitemap.xml et robots.txt.
+Aucun score de match n'est écrit dans les pages joueur/équipe (anti-spoil). Aucune photo (licences gérées dans l'appli).
+Usage : python3 scripts/pages.py   (lit data.json et stats/*.json ; écrit article/, joueur/, equipe/, sitemap.xml, robots.txt)"""
+import json, pathlib, html, re, unicodedata, shutil, os, datetime as dt
+
+R = pathlib.Path(__file__).resolve().parent.parent
+BASE = os.environ.get("NBA_BASE", "https://dragadu95.github.io/nba-mercato/").rstrip("/") + "/"
+J = lambda p: json.load(open(R / p, encoding="utf-8"))
+D, FE, CL, EFF = J("data.json"), J("stats/feuilles.json"), J("stats/classement.json"), J("stats/effectifs.json")
+esc = lambda t: html.escape(str(t if t is not None else ""), quote=True)
+def slug(t):
+    t = unicodedata.normalize("NFD", str(t)); t = "".join(c for c in t if not unicodedata.combining(c)).lower()
+    return re.sub(r"[^a-z0-9]+", "-", t).strip("-")
+ok_url = lambda u: isinstance(u, str) and re.match(r"^https?://", u) and len(u.split("/")) > 3 and len(u.split("/", 3)[3]) > 12
+A = sorted(D["articles"], key=lambda a: (a["date"], a.get("ajouteLe") or ""), reverse=True)
+CSS = ("body{margin:0;font:17px/1.55 system-ui,-apple-system,Segoe UI,sans-serif;background:#0e0f12;color:#ececf1}"
+       "main{max-width:720px;margin:0 auto;padding:20px 18px 60px}a{color:#ff8a3d}h1{font-size:28px;line-height:1.2}h2{font-size:20px;margin-top:28px}"
+       ".m{color:#9a9aa6;font-size:14px}.app{display:inline-block;margin:14px 0;padding:10px 16px;border-radius:12px;background:#ff6a13;color:#fff;text-decoration:none;font-weight:600}"
+       "ul{padding-left:20px}header a.l{color:#ececf1;text-decoration:none;font-weight:700}"
+       "@media(prefers-color-scheme:light){body{background:#fff;color:#16171a}header a.l{color:#16171a}.m{color:#5b5d66}}")
+
+def page(url, titre, desc, corps, jsonld=None, typ="website"):
+    full = BASE + url
+    ld = f'<script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>' if jsonld else ""
+    return f'''<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{esc(titre)} · NBA Mercato</title><meta name="description" content="{esc(desc[:300])}">
+<link rel="canonical" href="{esc(full)}">
+<meta property="og:type" content="{typ}"><meta property="og:site_name" content="NBA Mercato"><meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="{esc(titre)}"><meta property="og:description" content="{esc(desc[:300])}"><meta property="og:url" content="{esc(full)}">
+<meta name="twitter:card" content="summary"><link rel="icon" href="{BASE}icon-192.png">
+{ld}<style>{CSS}</style></head><body><main><header><a class="l" href="{BASE}">NBA Mercato</a></header>
+{corps}
+<p><a class="app" href="{BASE}#/{url.rstrip('/')}">Ouvrir dans l'appli NBA Mercato</a></p>
+<p class="m">NBA Mercato · actualité NBA, mercato, rumeurs et statistiques en français. Synthèses rédigées par une IA à partir de sources citées.</p>
+</main></body></html>'''
+
+def ul(L): return "<ul>" + "".join(f"<li>{x}</li>" for x in L) + "</ul>" if L else ""
+def paras(t): return "".join(f"<p>{esc(p)}</p>" for p in str(t or "").split("\n") if p.strip())
+def lien_art(a): return f'<a href="{BASE}article/{esc(a["id"])}/">{esc(a["titre"])}</a> <span class="m">· {esc(a["date"])}</span>'
+
+files = {}
+# --- articles
+for a in A:
+    f, p = a.get("fiche") or {}, a.get("papier") or {}
+    c = f'<p class="m">{esc(a["date"])} · {esc(", ".join(a.get("categories", [])))}</p><h1>{esc(a["titre"])}</h1>'
+    if p:
+        c += f"<p><b>{esc(p.get('chapo',''))}</b></p>"
+        for s in p.get("sections", []): c += f"<h2>{esc(s.get('intertitre',''))}</h2>{paras(s.get('texte'))}"
+        e = p.get("encadre") or {}
+        if e: c += f"<h2>{esc(e.get('titre',''))}</h2>" + ul([esc(x) for x in e.get("lignes", [])])
+        src = p.get("sources", [])
+    else:
+        c += paras(a.get("resume"))
+        if f.get("quoi"): c += "<h2>Ce qui s'est passé</h2>" + paras(f["quoi"])
+        if f.get("chiffres"): c += "<h2>Les chiffres clés</h2>" + ul([esc(x) for x in f["chiffres"] if isinstance(x, str)])
+        if f.get("contexte"): c += "<h2>Le contexte</h2>" + paras(f["contexte"])
+        if f.get("analyse"): c += "<h2>L'analyse</h2>" + paras(f["analyse"])
+        if f.get("suite"): c += "<h2>La suite</h2>" + paras(f["suite"])
+        src = f.get("sources", [])
+    src = [s for s in src if s and ok_url(s.get("url"))]
+    if not src and ok_url(a.get("url")): src = [{"nom": a.get("source") or "Source", "url": a["url"]}]
+    if src: c += "<h2>Sources</h2>" + ul([f'<a href="{esc(s["url"])}" rel="noopener nofollow" target="_blank">{esc(s.get("nom") or "Article")}</a>' for s in src])
+    elif a.get("source"): c += f'<p class="m">Source : {esc(a["source"])}</p>'
+    liens = [f'<a href="{BASE}joueur/{slug(x)}/">{esc(x)}</a>' for x in a.get("joueurs", [])] + [f'<a href="{BASE}equipe/{slug(x)}/">{esc(x)}</a>' for x in a.get("equipes", [])]
+    if liens: c += "<h2>Sur le même sujet</h2>" + ul(liens)
+    desc = (a.get("resume") or p.get("chapo") or "")
+    ld = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": a["titre"][:110], "datePublished": a["date"], "inLanguage": "fr",
+          "mainEntityOfPage": BASE + f'article/{a["id"]}/', "publisher": {"@type": "Organization", "name": "NBA Mercato", "url": BASE}, "description": desc[:300]}
+    files[f'article/{a["id"]}/index.html'] = page(f'article/{a["id"]}/', a["titre"], desc, c, ld, "article")
+
+# --- joueurs (moyennes de saison seulement : aucun score de match)
+S = {}
+for m in FE["matchs"].values():
+    for e in m["equipes"]:
+        for x in e["joueurs"]:
+            if not x.get("mp") or x["mp"] in ("", "0:00"): continue
+            s = S.setdefault(x["joueur"], {"g": 0, "pts": 0, "trb": 0, "ast": 0})
+            s["g"] += 1
+            for k in ("pts", "trb", "ast"): s[k] += x.get(k) or 0
+noms = set(EFF["joueurs"]) | {x for a in A for x in a.get("joueurs", [])}
+for n in sorted(noms):
+    t = (EFF["joueurs"].get(n) or {}).get("equipe"); s = S.get(n)
+    arts = [a for a in A if n in a.get("joueurs", [])][:12]
+    c = f"<h1>{esc(n)}</h1>"
+    c += f'<p class="m">{esc(t)}</p>' if t else ""
+    if s and s["g"]:
+        c += f'<h2>Moyennes de la saison</h2><p>{s["pts"]/s["g"]:.1f} points, {s["trb"]/s["g"]:.1f} rebonds et {s["ast"]/s["g"]:.1f} passes décisives en {s["g"]} matchs joués.</p>'
+    if arts: c += "<h2>L'actualité</h2>" + ul([lien_art(a) for a in arts])
+    if t: c += f'<p>Équipe : <a href="{BASE}equipe/{slug(t)}/">{esc(t)}</a></p>'
+    desc = f"{n}" + (f" ({t})" if t else "") + (f" : {s['pts']/s['g']:.1f} pts, {s['trb']/s['g']:.1f} reb, {s['ast']/s['g']:.1f} pds en {s['g']} matchs." if s and s["g"] else ".") + " Actualité et statistiques."
+    ld = {"@context": "https://schema.org", "@type": "Person", "name": n, "jobTitle": "Basketteur", "url": BASE + f"joueur/{slug(n)}/"}
+    if t: ld["memberOf"] = {"@type": "SportsTeam", "name": t, "sport": "Basketball"}
+    files[f"joueur/{slug(n)}/index.html"] = page(f"joueur/{slug(n)}/", n, desc, c, ld, "profile")
+
+# --- équipes
+rec = {r["equipe"]: r for conf in ("est", "ouest") for r in CL[conf]}
+for t in sorted(rec):
+    r = rec[t]
+    joueurs = sorted([n for n, e in EFF["joueurs"].items() if e.get("equipe") == t and S.get(n, {}).get("g", 0) >= 5], key=lambda n: -S[n]["pts"] / S[n]["g"])
+    arts = [a for a in A if t in a.get("equipes", [])][:15]
+    c = f'<h1>{esc(t)}</h1><p>Bilan de la saison : {r["v"]} victoires, {r["d"]} défaites.</p>'
+    if joueurs: c += "<h2>Joueurs de la rotation</h2>" + ul([f'<a href="{BASE}joueur/{slug(n)}/">{esc(n)}</a>' for n in joueurs[:15]])
+    if arts: c += "<h2>L'actualité</h2>" + ul([lien_art(a) for a in arts])
+    ld = {"@context": "https://schema.org", "@type": "SportsTeam", "name": t, "sport": "Basketball", "url": BASE + f"equipe/{slug(t)}/"}
+    files[f"equipe/{slug(t)}/index.html"] = page(f"equipe/{slug(t)}/", t, f"{t} : {r['v']} victoires, {r['d']} défaites. Actualité, mercato, rumeurs et effectif.", c, ld)
+
+# --- écriture : on remplace entièrement les dossiers générés (jamais le reste du site)
+for d in ("article", "joueur", "equipe"):
+    shutil.rmtree(R / d, ignore_errors=True)
+for k, v in files.items():
+    q = R / k; q.parent.mkdir(parents=True, exist_ok=True); q.write_text(v, encoding="utf-8")
+today = dt.date.today().isoformat()
+sm = [f"<url><loc>{BASE}</loc><lastmod>{today}</lastmod></url>"]
+for k in sorted(files):
+    u = BASE + k.replace("index.html", "")
+    d = next((a["date"] for a in A if k == f'article/{a["id"]}/index.html'), today)
+    sm.append(f"<url><loc>{esc(u)}</loc><lastmod>{d}</lastmod></url>")
+(R / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(sm) + "\n</urlset>\n", encoding="utf-8")
+(R / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n", encoding="utf-8")
+n = {k: sum(1 for x in files if x.startswith(k + "/")) for k in ("article", "joueur", "equipe")}
+print("pages :", n, "| taille :", round(sum(len(v) for v in files.values()) / 1e6, 2), "Mo | sitemap :", len(sm), "adresses")
