@@ -38,5 +38,5 @@ jobs:
         run: |
           git config user.name "nba-mercato-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add audio/brief.txt audio/brief.json audio/brief.mp3
+          git add audio/brief.txt audio/brief_ecrit.txt audio/brief.json audio/brief.mp3
           if git diff --cached --quiet; then echo "rien à publier"; else git commit -m "Brief audio du jour" && git pull --rebase origin main && git push; fi
