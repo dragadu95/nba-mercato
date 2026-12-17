@@ -66,7 +66,7 @@ txt = [f"Le brief NBA Mercato du {jours[now.weekday()]} {now.day} {mois[now.mont
 for titre, L in blocs:
     txt.append(f"{titre}.")
     txt += L
-txt.append("C'est tout pour ce brief. Les détails sont sur NBA Mercato. À demain.")
+txt.append("Fin du brief, sans aucun score. Les résultats de la nuit, eux, arrivent juste après.")
 out = R / "audio"
 out.mkdir(exist_ok=True)
 lu = prononcer("\n\n".join(txt))
