@@ -13,7 +13,7 @@ D = {
     "Bulls": "Boulze", "Bucks": "Beuxe", "Pacers": "Péïceurze", "Pistons": "Pistonnze", "Hawks": "Hauxe", "Hornets": "Hornètse", "Magic": "Madjique", "Wizards": "Ouizeurdze",
     "Raptors": "Raptorze", "Pelicans": "Pélicanze", "Grizzlies": "Grizliz", "Timberwolves": "Timbeur-ououlvze", "Wolves": "Ououlvze", "Thunder": "Teunndeur", "Jazz": "Djazze",
     "Kings": "Kingze", "Clippers": "Clipeurze", "Nuggets": "Neguètse", "Blazers": "Bléïzeurze", "Suns": "Seunnze", "Rockets": "Rokètse", "Mavericks": "Mavriqueze", "Cavs": "Cavse",
-    "NBA": "Ènne Bé A", "ESPN": "Eu Esse Pé Ènne", "All-Star": "Aule-Starre", "play-offs": "pléï-offse", "playoffs": "pléï-offse", "Cup": "Keupe", "The Athletic": "Zi Athlétique",
+    "NBA": "Ènne Bi Éï", "brief": "brîfe", "Brief": "Brîfe", "ESPN": "Eu Esse Pé Ènne", "All-Star": "Aule-Starre", "play-offs": "pléï-offse", "playoffs": "pléï-offse", "Cup": "Keupe", "The Athletic": "Zi Athlétique",
     "ClutchPoints": "Cleutche Poïntse", "Hoops Rumors": "Houpse Roumeurze",
     # joueurs et personnalités (prénoms et noms)
     "Wembanyama": "Vembanyama", "Tatum": "Téïteum", "Jayson": "Djéïsone", "Jaylen": "Djéïlenne", "Davis": "Dévisse", "Anthony": "Anthoni", "Dylan": "Dilane", "Harper": "Harpeur",
