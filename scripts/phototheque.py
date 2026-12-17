@@ -40,6 +40,9 @@ INTERDITS = {  # liste fermée (relecture juridique du 12 décembre 2026)
     "File:Franz Wagner (basketball).jpg",
     "File:Jalen Green.jpg",
 }
+# AUTEURS REFUSÉS (décision de l'éditeur, 17 décembre 2026) : auteur inconnu (charte §2 : auteur vérifié exigé)
+# et fichiers TigerNet (demande de suppression signalée sur Commons, précaution).
+AUTEUR_REFUSE = re.compile(r"unknown|inconnu|anonymous|anonyme|tiger[ _]?net", re.I)
 MOIS = {m: i for i, m in enumerate("january february march april may june july august september october november december".split(), 1)}
 PLUSIEURS = re.compile(r"\b(and|et|und|y|with|avec|mit|&)\b|,.+,", re.I)
 
@@ -54,6 +57,38 @@ def licence_ok(nom):
     if not n or re.search(r"\bNC\b|\bND\b|non-?commercial|no ?deriv", n, re.I):
         return False
     return bool(re.match(r"^(CC0|CC-?0|Public domain|PD\b|PDM|CC BY(-SA)?( \d(\.\d)?)?\b)", n, re.I))
+
+
+def auteur_ok(auteur, titre=""):
+    return not AUTEUR_REFUSE.search(auteur or "") and not re.search(r"tiger[ _]?net", titre or "", re.I)
+
+
+def retirer_auteurs(fiches, equipes):
+    """Retire des fiches et des salles les photos déjà enregistrées dont l'auteur est refusé."""
+    ok = lambda x: auteur_ok(x.get("auteur"), x.get("titre"))
+    retirees = 0
+    for j, f in fiches.items():
+        pt = f.get("portrait")
+        if pt and not ok(pt):
+            f["portrait"] = None
+            retirees += 1
+        if f.get("aucune"):
+            continue
+        toutes = [{k: v for k, v in f.items() if k in CHAMPS_PHOTO}] + (f.get("autres") or [])
+        gardees = [x for x in toutes if ok(x)]
+        if len(gardees) == len(toutes):
+            continue
+        retirees += len(toutes) - len(gardees)
+        reste = {k: v for k, v in f.items() if k not in CHAMPS_PHOTO and k != "autres"}
+        if gardees:
+            reste.update(gardees[0], joueur=j, autres=gardees[1:])
+        else:
+            reste["aucune"] = True
+        fiches[j] = reste
+    for nom in [n for n, x in equipes.items() if not ok(x)]:
+        del equipes[nom]
+        retirees += 1
+    return retirees
 
 
 def texte(v):
@@ -106,7 +141,7 @@ def chercher(joueur):
         larg, haut = ii.get("width", 0), ii.get("height", 0)
         if ii.get("mime") not in ("image/jpeg", "image/png"):
             continue
-        if not licence_ok(lic) or not auteur:
+        if not licence_ok(lic) or not auteur or not auteur_ok(auteur, titre):
             continue
         if EXCLUS.search(titre) or EXCLUS.search(desc[:200]):
             continue
@@ -212,7 +247,7 @@ def portrait(joueur):
         meta = ii.get("extmetadata") or {}
         lic = (meta.get("LicenseShortName") or {}).get("value", "")
         auteur = texte((meta.get("Artist") or {}).get("value", ""))
-        if not licence_ok(lic) or not auteur or ii.get("mime") not in ("image/jpeg", "image/png"):
+        if not licence_ok(lic) or not auteur or not auteur_ok(auteur, fichier) or ii.get("mime") not in ("image/jpeg", "image/png"):
             return None
         return {
             "url": ii.get("thumburl") or ii.get("url"),
@@ -411,7 +446,7 @@ SELECT ?equipeNom ?salleNom ?image ?debut WHERE {{
         meta = ii.get("extmetadata") or {}
         lic = (meta.get("LicenseShortName") or {}).get("value", "")
         auteur = texte((meta.get("Artist") or {}).get("value", ""))
-        if not licence_ok(lic) or not auteur or ii.get("mime") not in ("image/jpeg", "image/png"):
+        if not licence_ok(lic) or not auteur or not auteur_ok(auteur, fichier) or ii.get("mime") not in ("image/jpeg", "image/png"):
             continue
         salle = l["salleNom"]["value"]
         if (nom, salle) in SALLES_QUITTEES:
@@ -506,6 +541,7 @@ def main():
         print(len(sb.get("equipes") or {}), "salles avec photo libre")
     except Exception as e:
         print("salles indisponibles", e, file=sys.stderr)
+    print(retirer_auteurs(fiches, sb.get("equipes") or {}), "photos retirées (auteur refusé)")
     base = {
         "maj": aujourd.isoformat(),
         "source": "Wikimedia Commons (photos d'action) et photo principale des fiches Wikidata (portraits), licences CC0, domaine public, CC BY et CC BY-SA uniquement",

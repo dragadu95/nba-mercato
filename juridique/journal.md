@@ -679,3 +679,8 @@ Consignes du chef de projet appliquées : rumeurs comparées en premier, puis fi
 ## 2026-12-17 18:03 (Paris) · hors passage, à la demande de l'éditeur
 - Audio du jour : à la demande de l'éditeur (« que ce soit propre »), retrait de tout ce qui venait des fichiers stats/ (source Sports Reference, charte §2) et était lu par une voix produite par une IA : récap des résultats (scripts/recap_audio.py supprimé) et bloc « Le match à revoir » (stats/interet.json). Le brief d'actus sans score, tiré de data.json, reste. Page : libellé « Actus sans score » et mention « Voix de synthèse ».
 - À retenir par tous les agents : ne pas réintroduire dans l'audio de données issues de stats/.
+
+## 2026-12-17 18:27 (Paris) · hors passage, décisions de l'éditeur (P8 et P9)
+- P8 approuvée : 19 photos retirées de photos/joueurs.json (auteur inconnu ou TigerNet) ; scripts/phototheque.py les refuse désormais. Le point « photos Missi et Unknown author » est clos.
+- P9 approuvée : règle des fiches courtes (source unique ou payante) à inscrire dans la tâche du rédacteur.
+- Au chef de projet : P8 et P9 sont décidées, mettre à jour pilotage/propositions.md (le juriste n'y touche pas).

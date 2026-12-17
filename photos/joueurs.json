@@ -1188,34 +1188,11 @@
    "pv": 3
   },
   "Baba Miller": {
-   "joueur": "Baba Miller",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Baba_Miller_Joseph_Girard.jpg/1280px-Baba_Miller_Joseph_Girard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "lien": "https://commons.wikimedia.org/wiki/File:Baba_Miller_Joseph_Girard.jpg",
-   "auteur": "TigerNet.com",
-   "licence": "CC BY-SA 2.0",
-   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-   "date": "2024-02-26",
-   "titre": "File:Baba Miller Joseph Girard.jpg",
-   "alt": "Baba Miller en match",
-   "credit": "Photo : TigerNet.com, CC BY-SA 2.0, via Wikimedia Commons",
-   "source": "Wikimedia Commons",
    "verifie": "2026-12-15",
-   "autres": [],
    "av": 3,
-   "portrait": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Baba_Miller_2024.jpg/500px-Baba_Miller_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "lien": "https://commons.wikimedia.org/wiki/File:Baba_Miller_2024.jpg",
-    "auteur": "TigerNet.com",
-    "licence": "CC BY-SA 2.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "titre": "File:Baba Miller 2024.jpg",
-    "wikidata": "Q110255266",
-    "v": 2,
-    "alt": "Portrait de Baba Miller",
-    "credit": "Photo : TigerNet.com, CC BY-SA 2.0, via Wikimedia Commons",
-    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
-   },
-   "pv": 3
+   "portrait": null,
+   "pv": 3,
+   "aucune": true
   },
   "Bam Adebayo": {
    "joueur": "Bam Adebayo",
@@ -1317,19 +1294,7 @@
   "Bennett Stirtz": {
    "aucune": true,
    "verifie": "2026-12-13",
-   "portrait": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Bennett_Stirtz.jpg/500px-Bennett_Stirtz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "lien": "https://commons.wikimedia.org/wiki/File:Bennett_Stirtz.jpg",
-    "auteur": "TigerNet.com",
-    "licence": "CC BY 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
-    "titre": "File:Bennett Stirtz.jpg",
-    "wikidata": "Q133066148",
-    "v": 2,
-    "alt": "Portrait de Bennett Stirtz",
-    "credit": "Photo : TigerNet.com, CC BY 4.0, via Wikimedia Commons",
-    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
-   },
+   "portrait": null,
    "pv": 3
   },
   "Bilal Coulibaly": {
@@ -5403,19 +5368,7 @@
   "Herbert Jones": {
    "aucune": true,
    "verifie": "2026-12-14",
-   "portrait": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Herb_Jones.jpg/500px-Herb_Jones.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "lien": "https://commons.wikimedia.org/wiki/File:Herb_Jones.jpg",
-    "auteur": "TigerNet.com",
-    "licence": "CC BY-SA 2.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "titre": "File:Herb Jones.jpg",
-    "wikidata": "Q100983694",
-    "v": 2,
-    "alt": "Portrait de Herbert Jones",
-    "credit": "Photo : TigerNet.com, CC BY-SA 2.0, via Wikimedia Commons",
-    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
-   },
+   "portrait": null,
    "pv": 3
   },
   "Hugo González": {
@@ -5734,34 +5687,11 @@
    "pv": 3
   },
   "Isaiah Evans": {
-   "joueur": "Isaiah Evans",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Isaiah_Evans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "lien": "https://commons.wikimedia.org/wiki/File:Isaiah_Evans.jpg",
-   "auteur": "TigerNet.com",
-   "licence": "CC BY 4.0",
-   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
-   "date": "2026-03-13",
-   "titre": "File:Isaiah Evans.jpg",
-   "alt": "Isaiah Evans en match",
-   "credit": "Photo : TigerNet.com, CC BY 4.0, via Wikimedia Commons",
-   "source": "Wikimedia Commons",
    "verifie": "2026-12-15",
-   "autres": [],
    "av": 3,
-   "portrait": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Isaiah_Evans.jpg/500px-Isaiah_Evans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "lien": "https://commons.wikimedia.org/wiki/File:Isaiah_Evans.jpg",
-    "auteur": "TigerNet.com",
-    "licence": "CC BY 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
-    "titre": "File:Isaiah Evans.jpg",
-    "wikidata": "Q124691154",
-    "v": 2,
-    "alt": "Portrait de Isaiah Evans",
-    "credit": "Photo : TigerNet.com, CC BY 4.0, via Wikimedia Commons",
-    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
-   },
-   "pv": 3
+   "portrait": null,
+   "pv": 3,
+   "aucune": true
   },
   "Isaiah Stewart": {
    "verifie": "2026-12-15",
@@ -6519,19 +6449,7 @@
   "Jalen Johnson": {
    "aucune": true,
    "verifie": "2026-12-14",
-   "portrait": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Jalen-Johnson.jpg/500px-Jalen-Johnson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "lien": "https://commons.wikimedia.org/wiki/File:Jalen-Johnson.jpg",
-    "auteur": "Unknown author Unknown author",
-    "licence": "CC BY 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
-    "titre": "File:Jalen-Johnson.jpg",
-    "wikidata": "Q66187310",
-    "v": 2,
-    "alt": "Portrait de Jalen Johnson",
-    "credit": "Photo : Unknown author Unknown author, CC BY 4.0, via Wikimedia Commons",
-    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
-   },
+   "portrait": null,
    "pv": 3
   },
   "Jalen Smith": {
@@ -10162,34 +10080,11 @@
    "pv": 3
   },
   "Maliq Brown": {
-   "joueur": "Maliq Brown",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Maliq_Brown.jpg/1280px-Maliq_Brown.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "lien": "https://commons.wikimedia.org/wiki/File:Maliq_Brown.jpg",
-   "auteur": "TigerNet.com",
-   "licence": "CC BY 4.0",
-   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
-   "date": "2026-03-13",
-   "titre": "File:Maliq Brown.jpg",
-   "alt": "Maliq Brown en match",
-   "credit": "Photo : TigerNet.com, CC BY 4.0, via Wikimedia Commons",
-   "source": "Wikimedia Commons",
    "verifie": "2026-12-15",
-   "autres": [],
    "av": 3,
-   "portrait": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Maliq_Brown.jpg/500px-Maliq_Brown.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "lien": "https://commons.wikimedia.org/wiki/File:Maliq_Brown.jpg",
-    "auteur": "TigerNet.com",
-    "licence": "CC BY 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
-    "titre": "File:Maliq Brown.jpg",
-    "wikidata": "Q123248782",
-    "v": 2,
-    "alt": "Portrait de Maliq Brown",
-    "credit": "Photo : TigerNet.com, CC BY 4.0, via Wikimedia Commons",
-    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
-   },
-   "pv": 3
+   "portrait": null,
+   "pv": 3,
+   "aucune": true
   },
   "Malique Lewis": {
    "aucune": true,
@@ -11968,19 +11863,7 @@
     }
    ],
    "av": 3,
-   "portrait": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Oscar_Robertson_1960.jpeg/500px-Oscar_Robertson_1960.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "lien": "https://commons.wikimedia.org/wiki/File:Oscar_Robertson_1960.jpeg",
-    "auteur": "Unknown author Unknown author",
-    "licence": "Public domain",
-    "licenceUrl": "",
-    "titre": "File:Oscar Robertson 1960.jpeg",
-    "wikidata": "Q17717",
-    "v": 2,
-    "alt": "Portrait de Oscar Robertson",
-    "credit": "Photo : Unknown author Unknown author, Public domain, via Wikimedia Commons",
-    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
-   },
+   "portrait": null,
    "pv": 3
   },
   "Otega Oweh": {
@@ -12257,34 +12140,11 @@
    "pv": 3
   },
   "Pelle Larsson": {
-   "joueur": "Pelle Larsson",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Pelle_Larsson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "lien": "https://commons.wikimedia.org/wiki/File:Pelle_Larsson.jpg",
-   "auteur": "TigerNet.com",
-   "licence": "CC BY-SA 2.0",
-   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-   "date": "2024-03-28",
-   "titre": "File:Pelle Larsson.jpg",
-   "alt": "Pelle Larsson en match",
-   "credit": "Photo : TigerNet.com, CC BY-SA 2.0, via Wikimedia Commons",
-   "source": "Wikimedia Commons",
    "verifie": "2026-12-15",
-   "autres": [],
    "av": 3,
-   "portrait": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Pelle_Larsson.jpg/500px-Pelle_Larsson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "lien": "https://commons.wikimedia.org/wiki/File:Pelle_Larsson.jpg",
-    "auteur": "TigerNet.com",
-    "licence": "CC BY-SA 2.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "titre": "File:Pelle Larsson.jpg",
-    "wikidata": "Q106819095",
-    "v": 2,
-    "alt": "Portrait de Pelle Larsson",
-    "credit": "Photo : TigerNet.com, CC BY-SA 2.0, via Wikimedia Commons",
-    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
-   },
-   "pv": 3
+   "portrait": null,
+   "pv": 3,
+   "aucune": true
   },
   "Peyton Watson": {
    "joueur": "Peyton Watson",
@@ -12335,47 +12195,11 @@
    "pv": 3
   },
   "Quinten Post": {
-   "joueur": "Quinten Post",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Quinten_Post.jpg/1280px-Quinten_Post.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "lien": "https://commons.wikimedia.org/wiki/File:Quinten_Post.jpg",
-   "auteur": "TigerNet.com",
-   "licence": "CC BY-SA 2.0",
-   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-   "date": "2024-03-13",
-   "titre": "File:Quinten Post.jpg",
-   "alt": "Quinten Post en match",
-   "credit": "Photo : TigerNet.com, CC BY-SA 2.0, via Wikimedia Commons",
-   "source": "Wikimedia Commons",
    "verifie": "2026-12-15",
-   "autres": [
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Quinten_Post_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "lien": "https://commons.wikimedia.org/wiki/File:Quinten_Post_(cropped).jpg",
-     "auteur": "TigerNet.com",
-     "licence": "CC BY-SA 2.0",
-     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "date": "2024-03-13",
-     "titre": "File:Quinten Post (cropped).jpg",
-     "alt": "Quinten Post en match",
-     "credit": "Photo : TigerNet.com, CC BY-SA 2.0, via Wikimedia Commons",
-     "source": "Wikimedia Commons"
-    }
-   ],
    "av": 3,
-   "portrait": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Quinten_Post_%28cropped%29.jpg/500px-Quinten_Post_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "lien": "https://commons.wikimedia.org/wiki/File:Quinten_Post_(cropped).jpg",
-    "auteur": "TigerNet.com",
-    "licence": "CC BY-SA 2.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "titre": "File:Quinten Post (cropped).jpg",
-    "wikidata": "Q100903059",
-    "v": 2,
-    "alt": "Portrait de Quinten Post",
-    "credit": "Photo : TigerNet.com, CC BY-SA 2.0, via Wikimedia Commons",
-    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
-   },
-   "pv": 3
+   "portrait": null,
+   "pv": 3,
+   "aucune": true
   },
   "RJ Barrett": {
    "joueur": "RJ Barrett",
@@ -13277,19 +13101,7 @@
     }
    ],
    "av": 3,
-   "portrait": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Scottie_Barnes_Florida_State.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "lien": "https://commons.wikimedia.org/wiki/File:Scottie_Barnes_Florida_State.jpg",
-    "auteur": "TigerNet.com",
-    "licence": "CC BY-SA 2.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "titre": "File:Scottie Barnes Florida State.jpg",
-    "wikidata": "Q66459298",
-    "v": 2,
-    "alt": "Portrait de Scottie Barnes",
-    "credit": "Photo : TigerNet.com, CC BY-SA 2.0, via Wikimedia Commons",
-    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
-   },
+   "portrait": null,
    "pv": 3
   },
   "Sergio de Larrea": {
@@ -14822,34 +14634,11 @@
    "pv": 3
   },
   "Yves Missi": {
-   "joueur": "Yves Missi",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Yves_Missi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "lien": "https://commons.wikimedia.org/wiki/File:Yves_Missi.jpg",
-   "auteur": "TigerNet.com",
-   "licence": "CC BY-SA 2.0",
-   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-   "date": "2024-03-27",
-   "titre": "File:Yves Missi.jpg",
-   "alt": "Yves Missi en match",
-   "credit": "Photo : TigerNet.com, CC BY-SA 2.0, via Wikimedia Commons",
-   "source": "Wikimedia Commons",
    "verifie": "2026-12-16",
-   "autres": [],
    "av": 3,
-   "portrait": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Yves_Missi.jpg/500px-Yves_Missi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "lien": "https://commons.wikimedia.org/wiki/File:Yves_Missi.jpg",
-    "auteur": "TigerNet.com",
-    "licence": "CC BY-SA 2.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "titre": "File:Yves Missi.jpg",
-    "wikidata": "Q124370526",
-    "v": 2,
-    "alt": "Portrait de Yves Missi",
-    "credit": "Photo : TigerNet.com, CC BY-SA 2.0, via Wikimedia Commons",
-    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
-   },
-   "pv": 3
+   "portrait": null,
+   "pv": 3,
+   "aucune": true
   },
   "Zaccharie Risacher": {
    "joueur": "Zaccharie Risacher",
@@ -14882,32 +14671,7 @@
    "pv": 3
   },
   "Zach Edey": {
-   "joueur": "Zach Edey",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Zach_Edey.jpg/1280px-Zach_Edey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "lien": "https://commons.wikimedia.org/wiki/File:Zach_Edey.jpg",
-   "auteur": "MGoBlog",
-   "licence": "CC BY-SA 2.0",
-   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-   "date": "2021-01-22",
-   "titre": "File:Zach Edey.jpg",
-   "alt": "Zach Edey en match",
-   "credit": "Photo : MGoBlog, CC BY-SA 2.0, via Wikimedia Commons",
-   "source": "Wikimedia Commons",
    "verifie": "2026-12-15",
-   "autres": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Zach_Edey_defending_Jonathan_Baehre.jpg/1280px-Zach_Edey_defending_Jonathan_Baehre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "lien": "https://commons.wikimedia.org/wiki/File:Zach_Edey_defending_Jonathan_Baehre.jpg",
-     "auteur": "TigerNet.com",
-     "licence": "CC BY-SA 2.0",
-     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "date": "2020-11-26",
-     "titre": "File:Zach Edey defending Jonathan Baehre.jpg",
-     "alt": "Zach Edey en match",
-     "credit": "Photo : TigerNet.com, CC BY-SA 2.0, via Wikimedia Commons",
-     "source": "Wikimedia Commons"
-    }
-   ],
    "av": 3,
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Zach_Edey_2_%28cropped%29.jpg/500px-Zach_Edey_2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -14922,7 +14686,19 @@
     "credit": "Photo : Alexander Jonesi, CC BY-SA 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
-   "pv": 3
+   "pv": 3,
+   "joueur": "Zach Edey",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Zach_Edey.jpg/1280px-Zach_Edey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Zach_Edey.jpg",
+   "auteur": "MGoBlog",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2021-01-22",
+   "titre": "File:Zach Edey.jpg",
+   "alt": "Zach Edey en match",
+   "credit": "Photo : MGoBlog, CC BY-SA 2.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "autres": []
   },
   "Zach LaVine": {
    "joueur": "Zach LaVine",
