@@ -669,3 +669,29 @@ Sources ouvertes : AP (ESPN, Medicine Hat News, infonews, Fox Sports), ESPN, Tal
 
 ### Lectures refusées
 - Fox Sports et CBS (Heat, au premier essai, relues après recherche), Yahoo « duo » Adebayo-Giannis, ESPN extensions (page vide), hoopshype non tenté.
+
+## 2026-12-18 22h57
+
+vérifié jusqu'à : 2026-12-18T22:40
+
+9 nouveaux textes vérifiés (Haliburton, Curry-Green à Toronto, Davis-Celtics, Cavaliers-Allen, Booker, Gobert, Diabaté, Naz Reid, Essengue), environ 110 faits, plus retenir (4 lignes) et la vidéo Hawks-Nuggets (titre et chaîne confirmés par YouTube, score 122-115 déjà prouvé par AP). Diffuseurs : aucune entrée nouvelle. Sources ouvertes : Hoops Rumors, Yahoo (NBC Sports, ClutchPoints, Sportsnaut), ESPN, TalkBasket, Dallas Sports Journal, Heavy, Basket USA, CBS Sports (RotoWire et récap AP Bulls-Jazz), BeBasket, Denver Sports, Hoops Wire. Aucun site Sports Reference ouvert, aucun fichier stats/ lu. Consignes du chef de projet : appliquées (AP prioritaire, scénarios de rumeur attribués, vidéos/diffuseurs nouveaux seulement, formulations de blessure recoupées).
+
+### À signaler au rédacteur
+- Chiffres ajoutés sans page ouverte (bilans 14-12 des Warriors et 20-8 des Wolves, 12-14 des Suns, 37,6 % de Reid, Ishbia/ESPN dans l'article Booker, Charania dans l'article Curry) : ne publier que ce qui figure dans une page lue. Heavy donne 14-10 pour les Warriors.
+
+### Corrections
+- haliburton-… : phrase sur McConnell, Nembhard, Smith et Siakam retirée (non retrouvée).
+- warriors-raptors-… : « 14-12 : le bilan des Warriors » retiré (Heavy dit 14-10 ; incohérent) ; propos attribués à Charania (douleur persistante, Golden State s'attend à ce qu'il joue) remplacés par « Il restait au jour le jour » (TalkBasket).
+- suns-booker-… : phrase sur Ishbia, ESPN et le bilan 12-14 retirée (absente des pages lues).
+- gobert-… : « 14 suivants » → « 14 derniers matchs » (Basket USA) ; bilan 20-8 des Wolves retiré (non retrouvé).
+- hornets-naz-reid-… : « 37,6 % au tir » retiré (non retrouvé).
+- cavaliers-… : « recruté cet été » retiré pour Peyton Watson (non retrouvé).
+
+### Retraits
+- Aucun texte retiré.
+
+### Confirmés
+- Haliburton (8 matchs, 19,9/7,9, 5-3 et 6-13, 11-16, IRM vendredi, tournée de cinq matchs dans l'Ouest : Hoops Rumors, Yahoo/NBC) ; Curry et Green (TalkBasket, DSJ, Hoops Rumors) ; Davis-Celtics (Yahoo/ClutchPoints, Sportsnaut) ; Cavaliers (ESPN) ; Gobert (Basket USA) ; Diabaté (Basket USA, CBS) ; Reid (Denver Sports, Hoops Wire) ; Essengue (CBS, BeBasket, AP via CBS : 131-96, 3 pts et 1 reb en 8 min) ; Caruso forfait (Hoops Rumors).
+
+### Lectures refusées
+- Aucune. Recherches avec plusieurs domaines dont apnews.com rejetées par le proxy (erreur 400) : refaites sans filtre.
