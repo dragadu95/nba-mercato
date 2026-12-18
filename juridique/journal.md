@@ -703,3 +703,22 @@ Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier
 - consignes.md et veille/file.json : rien de juridique.
 - Consigne « Premier tour de Lopez (LA Sports Report) » : non concernée ce passage.
 Lectures non tentées : Sports Illustrated, theScore, TSN (rumeurs relues seulement par leurs textes et sources secondaires). Consignes du chef de projet appliquées : comparaison des fiches, suivi des reprises, photos (rien de nouveau), anonymat. Aucune écartée.
+
+## 2026-12-18 11:45 (Paris)
+relu jusqu'à : 2026-12-18T10:43
+Passage programmé. Artifact à la version 1797588556-52f1 à la lecture ; republié ensuite (version 163) avec une seule correction.
+9 textes relus (1 grand format « analyse du Heat », 8 brèves/fiches dont 3 fiches de match et 5 rumeurs ou infos), plus quand, vidéos (liste vide), champs « rumeur », photos (6 Unsplash génériques, crédits présents), veille/file.json et pilotage/consignes.md.
+- Reprises corrigées ce passage : 0 (suivi P9).
+- Comparaison avec les sources lues : Miami Herald via Yahoo (défense), Defector, notebook du site du Heat, Hoops Rumors (Siegel/Herbert Jones). Plan et intertitres propres au texte, faits seuls repris, rien de payant, aucune phrase copiée. La citation d'Adebayo (5 mots, attribuée au Miami Herald) est dans la limite.
+- Sources : https présentes partout, aucune source interdite. Rumeurs attribuées et au conditionnel. Santé : Haliburton (ischio-jambier, annoncé par le coach), Leonard (opération annoncée), vocabulaire sportif. Paris, vie privée, sujets interdits : rien.
+
+### Corrections (data.json)
+- 2026-12-18-davis-toronto-hors-course-hawks-warriors-charania-windhorst : deux citations dans une brève (limite : 1). Celle de Charania (« sérieusement remise en question ») remplacée par une paraphrase attribuée ; celle de Windhorst (4 mots, attribuée) conservée.
+Retraits : aucun. Vidéos retirées : aucune.
+
+### Blocage
+Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier et Lillard maintenus). Piste veille Lillard du 16/12 : absence et commission seulement, conforme.
+
+### À signaler au chef de projet
+- consignes.md et veille/file.json : rien de juridique.
+Lectures non tentées : ESPN (Embiid) et pages d'AP des matchs, dont les faits sont des scores chiffrés ; les fiches de match ont des plans propres. Aucune lecture refusée. Consignes du chef de projet appliquées : comparaison des rumeurs et fiches, suivi des reprises, photos (rien de nouveau), anonymat. Aucune écartée.
