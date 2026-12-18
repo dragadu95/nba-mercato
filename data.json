@@ -1,10 +1,10 @@
 {
- "quand": "le 17 décembre à 22h39",
+ "quand": "le 18 décembre à 10h43",
  "retenir": [
-  "Kawhi Leonard a été opéré du genou gauche : Toronto, 11e de l'Est, sera privé de lui jusqu'après la pause du All-Star Game.",
-  "Nikola Jokic et Ja Morant s'en tirent avec 25 000 dollars d'amende chacun après leur accrochage de Portland.",
-  "Boston se serait renseigné sur Anthony Davis, selon Chris Mannix (Sports Illustrated) ; les Sixers n'auraient rien engagé de sérieux.",
-  "Les Celtics prolongent Brad Stevens, leur président des opérations basket, pour plusieurs années."
+  "Miami, 3e de l'Est, défend comme une équipe du top 10 quand Antetokounmpo et Adebayo jouent ensemble, et souffre dès que l'un d'eux sort.",
+  "Cooper Flagg réussit le premier triple-double de sa carrière à Philadelphie, mais les Sixers gagnent 111-108.",
+  "Atlanta efface 19 points de retard et s'impose 122-115 à Denver, privé de ses trois recrues.",
+  "Toronto sortirait de la course à Anthony Davis après l'opération de Kawhi Leonard, selon ESPN."
  ],
  "scores": {
   "date": "2026-12-05",
@@ -30,18 +30,11 @@
  },
  "videos": [
   {
-   "titre": "Lakers-Timberwolves : le résumé",
-   "youtubeId": "VlVYdX1q7YQ",
+   "titre": "Hawks-Nuggets : le résumé",
+   "youtubeId": "x2SqRY5LR5Y",
    "chaine": "NBA Extra - beIN SPORTS France",
-   "match": "Los Angeles Lakers - Minnesota Timberwolves, 121-118",
-   "date": "2026-12-16"
-  },
-  {
-   "titre": "Wizards-Celtics : le résumé",
-   "youtubeId": "YrWAXMLLg4Y",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "match": "Washington Wizards - Boston Celtics, 114-119",
-   "date": "2026-12-16"
+   "match": "Atlanta Hawks - Denver Nuggets, 122-115",
+   "date": "2026-12-17"
   }
  ],
  "photos": [
@@ -96,6 +89,554 @@
  ],
  "articles": [
   {
+   "id": "2026-12-18-analyse-heat-antetokounmpo-adebayo-minutes-ensemble",
+   "titre": "Le Heat gagne à deux géants : que se passe-t-il quand l'un des deux s'assoit ?",
+   "resume": "Parti à 0-4, Miami est troisième de l'Est. Avec Giannis Antetokounmpo et Bam Adebayo ensemble, l'équipe défend comme une des dix meilleures de la ligue. Dès que l'un sort, elle s'effondre. Analyse d'un équilibre à tenir jusqu'en avril.",
+   "format": "grand",
+   "genre": "analyse",
+   "papier": {
+    "chapo": "Dix-sept victoires, neuf défaites et une troisième place à l'Est : le pari Antetokounmpo paie déjà. Mais Miami n'est une grande équipe que par morceaux. Tout dépend de qui est sur le terrain, et surtout de qui est assis.",
+    "sections": [
+     {
+      "intertitre": "Un départ raté, puis le tri",
+      "texte": "Fin octobre, le projet avait l'air d'une mauvaise blague. Quatre matchs, quatre défaites, puis un bilan de 3-6 après neuf rencontres. À ce moment-là, selon les pages d'analyse du site officiel du Heat, l'équipe pointait au 20e rang de la ligue en attaque et au 26e en défense.\nDepuis, la courbe s'est retournée. Miami a remporté 14 de ses 17 derniers matchs et gagné ses dix dernières sorties à domicile. Il n'a plus perdu deux fois de suite depuis les 24 et 26 octobre. La défaite de mercredi à Memphis, 113-106, n'y change rien pour l'instant.\nL'effectif explique une partie du délai. Pour obtenir Giannis Antetokounmpo et Bobby Portis, l'échange bouclé le 6 juillet a coûté Tyler Herro, Kel'el Ware, Jaime Jaquez Jr. et Kasparas Jakucionis, plus trois premiers tours de draft. Quatre joueurs partis d'un coup, et un système à redessiner autour d'un homme habitué à tenir le ballon."
+     },
+     {
+      "intertitre": "Giannis touche moins le ballon, et l'attaque tourne mieux",
+      "texte": "Voilà le premier renversement. Après vingt matchs, la part des possessions conclues par Antetokounmpo (son usage) était tombée à 32,9 %, son plus bas niveau depuis 2020-21, et il recevait près de 15 ballons de moins pour 100 possessions que la saison passée. Environ 55 % de ses paniers à deux points venaient d'une passe. Le Grec ne construit plus tout : il pose des écrans, plonge vers le cercle, punit les défenseurs trop petits.\nIl n'y a rien perdu. Il tourne à 27,2 points, 13 rebonds et 5,3 passes. Autour de lui, Davion Mitchell est devenu le vrai meneur du groupe, avec 8,9 passes par match. Sur ses 175 premières passes décisives, 49 ont servi Antetokounmpo.\nLe rendement suit. Le 10 décembre, Miami possédait la cinquième attaque de la ligue, à 116,2 points pour 100 possessions. Sur jeu placé, quand la défense adverse est en place, seule une équipe faisait mieux trois jours plus tard selon les données de Cleaning the Glass citées par Defector. C'est le point le plus surprenant : on attendait un rouleau compresseur en contre-attaque. Or le Heat court souvent, mais n'est que 28e à l'efficacité en transition."
+     },
+     {
+      "intertitre": "Deux défenses dans le même maillot",
+      "texte": "« C'est mauvais, non ? » a lâché Bam Adebayo au Miami Herald, le 10 décembre, devant les classements défensifs de son équipe. Il avait raison sur le total. Les adversaires réussissaient alors 38,1 % de leurs tirs à 3 points, le deuxième taux le plus élevé de la ligue. Trois jours plus tard, Miami était 18e en défense : mieux qu'en novembre, loin des standards de la maison.\nMais ce total additionne deux équipes différentes. Pendant les 388 minutes partagées par Antetokounmpo et Adebayo, recensées par le quotidien, la défense aurait occupé la neuvième place de la ligue. Le site du Heat arrivait début décembre à un constat voisin : environ dixième avec les deux, parmi les cinq pires dès que l'un d'eux s'assoit.\nLa raison tient en une phrase : derrière eux, personne ne protège le cercle. À deux, ils peuvent changer sur les écrans, car il reste toujours un grand pour couvrir le panier. Seul, chacun doit choisir entre suivre le porteur et garder la raquette. Erik Spoelstra a d'ailleurs expliqué que beaucoup d'erreurs venaient justement de ces changements de marquage.\nLe coach se retrouve devant un dilemme classique. S'il décale leurs temps de jeu, il garde toujours une star en attaque, mais multiplie les minutes où sa défense plie. S'il les aligne ensemble, il gagne ces séquences et laisse les autres à son banc."
+     },
+     {
+      "intertitre": "Le banc, ou le prix à payer",
+      "texte": "Le banc de Miami n'aide pas beaucoup son entraîneur. Le 10 décembre, Heat On SI jugeait la deuxième unité de Miami la moins efficace de la ligue. Après la défaite à Memphis, Ira Winderman, du South Florida Sun-Sentinel, ne voyait qu'un remplaçant en réussite régulière : Ryan Conwell, un choix de second tour.\nLe cas Andrew Wiggins résume le problème. Titulaire lors des neuf premiers matchs, il sort désormais du banc et plafonne à 8,5 points par match, le plus faible total de sa carrière, pour un salaire de 30,2 millions de dollars.\nLes fins de match ont masqué ces trous. Au 15 décembre, le Heat affichait neuf victoires et deux défaites dans les rencontres serrées. Adebayo y tirait à 61,9 %, et Mitchell prend davantage le jeu à son compte dans le dernier quart-temps. Ce bilan flatte : une réussite pareille tient rarement six mois. Autre alerte, les lancers francs d'Antetokounmpo, à 61,5 % à la même date."
+     },
+     {
+      "intertitre": "Peu d'argent, beaucoup d'échéances",
+      "texte": "Corriger cela par un échange sera délicat. Le Heat est soumis à un plafond strict et ne peut ajouter qu'environ 2,5 millions de dollars à sa masse salariale cette saison, d'après le Miami Herald. Pour faire entrer un renfort, il faudra donc faire sortir un salaire comparable. Le nom de Max Strus, aujourd'hui aux Clippers, a été associé à Miami par Brett Siegel (ClutchPoints), sans négociation confirmée.\nLe calendrier offre d'abord un test facile : les Clippers, 5-20 et cinq défaites de suite, sont à Miami dans la nuit de vendredi à samedi (1h, Prime Video). Le vrai examen tombe le 25 décembre à Boston. Puis viendra le 6 janvier, date à partir de laquelle Antetokounmpo pourra signer une prolongation, jusqu'à 275 millions de dollars sur quatre ans selon ESPN.\nMon avis : Miami a déjà trouvé son cinq de fin de match, et peu d'équipes de l'Est en ont un aussi solide. Il lui manque une dizaine de minutes par soir. Spoelstra peut les voler en alignant ses deux géants plus longtemps ensemble, ou ses dirigeants peuvent les acheter avant le 11 février. La première solution ne coûte rien, sauf des jambes. Seront-elles encore fraîches en avril ?"
+     }
+    ],
+    "encadre": {
+     "titre": "Le Heat en chiffres",
+     "lignes": [
+      "9e défense de la ligue avec Antetokounmpo et Adebayo ensemble (388 minutes, au 10 décembre)",
+      "17-9, 3e de l'Est, après un départ à 0-4",
+      "27,2 points, 13 rebonds et 5,3 passes pour Antetokounmpo",
+      "10-0 quand les deux marquent au moins 20 points (au 15 décembre)",
+      "9-2 dans les matchs serrés (au 15 décembre)",
+      "26e, puis 20e, puis 18e : la défense en novembre, le 2 et le 13 décembre",
+      "2,5 M$ : la marge salariale restante, selon le Miami Herald"
+     ]
+    },
+    "sources": [
+     {
+      "nom": "Fox Sports (AP)",
+      "url": "https://www.foxsports.com/articles/nba/los-angeles-takes-on-miami-aims-to-break-5game-skid"
+     },
+     {
+      "nom": "CBS Sports (Field Level Media)",
+      "url": "https://www.cbssports.com/nba/news/giannis-antetokounmpo-heat-seek-bounce-back-vs-reeling-clippers/"
+     },
+     {
+      "nom": "Miami Heat, notebook 106",
+      "url": "https://www.nba.com/heat/news/coup-notebook-106-halfcourt-offense-antetokounmpo-mitchell-adebayo-defense-20-games"
+     },
+     {
+      "nom": "Miami Heat, notebook 105",
+      "url": "https://www.nba.com/heat/news/coup-notebook-105-giannis-bam-connection-early-returns-defense-offense"
+     },
+     {
+      "nom": "Miami Herald / Yahoo Sports (défense)",
+      "url": "https://sports.yahoo.com/nba/articles/heat-defense-bottom-league-various-162816504.html"
+     },
+     {
+      "nom": "Miami Herald / Yahoo Sports (contrats)",
+      "url": "https://sports.yahoo.com/nba/articles/know-mitchell-contract-situation-impact-152801645.html"
+     },
+     {
+      "nom": "South Florida Sun-Sentinel / Yahoo Sports (fins de match)",
+      "url": "https://sports.yahoo.com/nba/articles/heat-winning-clutch-even-learning-161000255.html"
+     },
+     {
+      "nom": "South Florida Sun-Sentinel / Yahoo Sports (banc)",
+      "url": "https://sports.yahoo.com/nba/articles/winderman-view-heat-bench-loss-033100404.html"
+     },
+     {
+      "nom": "South Florida Sun-Sentinel / Yahoo Sports (duo)",
+      "url": "https://sports.yahoo.com/nba/articles/antetokounmpo-adebayo-showing-breadth-games-143000387.html"
+     },
+     {
+      "nom": "Defector",
+      "url": "https://defector.com/the-miami-heat-are-winning-but-not-in-the-way-you-might-expect"
+     },
+     {
+      "nom": "Heat On SI / Yahoo Sports (Adebayo)",
+      "url": "https://sports.yahoo.com/nba/articles/bam-adebayo-made-superstar-leap-023046625.html"
+     },
+     {
+      "nom": "Heat On SI / Yahoo Sports (calendrier)",
+      "url": "https://sports.yahoo.com/nba/articles/why-easts-one-seed-may-143017446.html"
+     },
+     {
+      "nom": "Sports Illustrated (échange)",
+      "url": "https://www.si.com/nba/heat/onsi/miami-heat-officially-complete-blockbuster-giannis-antetokounmpo-trade-01kww9qqm5z1"
+     },
+     {
+      "nom": "ESPN (échange)",
+      "url": "https://www.espn.com/nba/story/_/id/49149967/bucks-trading-giannis-antetokounmpo-bobby-portis-heat-tyler-herro-kelel-ware-jaime-jaquez-jr-kasparas-jakucionis-picks"
+     },
+     {
+      "nom": "Roundtable / Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/miami-heat-los-angeles-clippers-013021898.html"
+     },
+     {
+      "nom": "HoopsNightly",
+      "url": "https://hoopsnightly.com/teams/heat/salary-cap"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/siegels-latest-jones-missi-nets-kyrie-strus-lopez-lakers.html"
+     },
+     {
+      "nom": "AgendaTV-Basket",
+      "url": "https://www.agendatv-basket.com/competition/programme-tv-nba"
+     }
+    ]
+   },
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Miami Heat"
+   ],
+   "joueurs": [
+    "Giannis Antetokounmpo",
+    "Bam Adebayo",
+    "Davion Mitchell",
+    "Andrew Wiggins",
+    "Ryan Conwell"
+   ],
+   "source": "Rédaction NBA Mercato",
+   "langue": "fr",
+   "url": "https://sports.yahoo.com/nba/articles/heat-defense-bottom-league-various-162816504.html",
+   "date": "2026-12-18",
+   "une": true,
+   "ajouteLe": "2026-12-18T10:43"
+  },
+  {
+   "id": "2026-12-18-sixers-mavericks-111-108-flagg-premier-triple-double-embiid-maxey",
+   "titre": "Flagg signe son premier triple-double et perd dix ballons : les Sixers en profitent",
+   "resume": "Philadelphie a battu Dallas 111-108 jeudi et met fin à quatre défaites de suite. Cooper Flagg a réussi 19 points, 13 rebonds et 13 passes, mais Tyrese Maxey a eu le dernier mot à 53 secondes de la fin.",
+   "fiche": {
+    "quoi": "Cooper Flagg a rempli toutes les cases, y compris la mauvaise. À 19 ans, l'ailier de Dallas a réussi le premier triple-double de sa carrière, avec aussi dix ballons perdus. Philadelphie l'emporte 111-108.\nLes Sixers menaient 59-55 à la pause et 88-85 avant le dernier quart-temps. Les Mavericks sont repassés devant, puis Tyrese Maxey a planté un tir de 8 mètres à 53,5 secondes du terme pour un 108-104. Daniel Gafford a ramené Dallas à deux points deux fois, sans suite.",
+    "chiffres": [
+     "Flagg : 19 points, 13 rebonds, 13 passes, 7 sur 20 au tir",
+     "Maxey : 31 points",
+     "Joel Embiid : 30 points, à 11 sur 19",
+     "Santi Aldama : 23 points, meilleur marqueur de Dallas",
+     "Rebonds : 53-31 pour les Mavericks",
+     "Zaccharie Risacher : 12 points"
+    ],
+    "contexte": "Flagg devient le sixième joueur de moins de 20 ans à réussir un triple-double en NBA, après LaMelo Ball, Cameron Boozer, Luka Doncic, Markelle Fultz et Josh Giddey. Dallas, à 15-11, jouait son deuxième match en deux soirs et se passait de Kyrie Irving et de P.J. Washington.\nPhiladelphie (19-9) a retrouvé Jaylen Brown et Dean Wade, absents huit matchs chacun pour une blessure à un ischio-jambier. Brown a repris en douceur : 6 points, à 3 sur 11. Le cinq de départ habituel n'avait plus joué ensemble depuis le 10 novembre. LeBron James a ajouté 21 points.",
+    "analyse": "Perdre avec 22 rebonds de plus que l'adversaire demande un effort particulier. Les 18 ballons perdus de Dallas, dont dix par le seul Flagg, l'expliquent en grande partie. Sans Irving, le jeune ailier doit tout créer, et la défense adverse le sait. Ses 13 passes montrent qu'il lit le jeu ; ses pertes, qu'il le lit encore sous pression.\nPour les Sixers, le résultat compte plus que la manière. Embiid a fait la différence avant la pause, Maxey à la fin, James entre les deux. C'est la répartition sur laquelle l'équipe était bâtie, et qu'elle n'avait plus vue au complet depuis cinq semaines.",
+    "suite": "Dallas reçoit Chicago samedi, dernier match de Flagg avant ses 20 ans, le 21 décembre. S'il marque 30 points, il égalera les vingt matchs à 30 points de LeBron James au même âge. Philadelphie joue lundi à Charlotte.",
+    "sources": [
+     {
+      "nom": "Dallas Mavericks",
+      "url": "https://nba.com/mavs/news/flagg-registered-first-career-triple-double-but-sixers-edged-mavs-111-108"
+     },
+     {
+      "nom": "ESPN (AP)",
+      "url": "https://www.espn.ph/nba/recap/_/gameId/401910131"
+     },
+     {
+      "nom": "AP / RiverBender",
+      "url": "https://www.riverbender.com/sports-news/details.cfm?id=528136"
+     },
+     {
+      "nom": "AP / Medicine Hat News",
+      "url": "https://medicinehatnews.com/sports/national-sports/2026/12/17/maxey-and-embiid-power-76ers-past-mavericks-spoiling-flaggs-1st-triple-double/"
+     },
+     {
+      "nom": "Field Level Media / WBBW",
+      "url": "https://www.wbbw.com/2026/12/18/nba-roundup-hawks-erase-17-point-2nd-half-deficit-dump-nuggets/"
+     }
+    ]
+   },
+   "categories": [
+    "matchs",
+    "francais"
+   ],
+   "equipes": [
+    "Philadelphia 76ers",
+    "Dallas Mavericks"
+   ],
+   "joueurs": [
+    "Cooper Flagg",
+    "Tyrese Maxey",
+    "Joel Embiid",
+    "LeBron James",
+    "Zaccharie Risacher",
+    "Jaylen Brown"
+   ],
+   "source": "AP",
+   "langue": "en",
+   "url": "https://www.riverbender.com/sports-news/details.cfm?id=528136",
+   "date": "2026-12-18",
+   "ajouteLe": "2026-12-18T10:43"
+  },
+  {
+   "id": "2026-12-18-hawks-nuggets-122-115-alexander-walker-32-points-jokic-dix-pertes",
+   "titre": "Menés de 19 points à Denver, les Hawks font craquer Jokic et gagnent 122-115",
+   "resume": "Au lendemain de l'échange d'Aaron Gordon, les Nuggets ont laissé filer une avance de 19 points. Nickeil Alexander-Walker a marqué 32 points, Nikola Jokic a perdu dix ballons.",
+   "fiche": {
+    "quoi": "Denver menait 62-43 dans le deuxième quart-temps. Atlanta a répondu par une série de 13-2 avant la pause, puis a encore comblé 17 points de retard au troisième quart-temps pour revenir à 91 partout. Les Hawks ont pris le large dans la dernière période et s'imposent 122-115.\nNickeil Alexander-Walker termine avec 32 points. En face, Jamal Murray en a marqué 33 et Nikola Jokic 29, mais le Serbe a égalé son record personnel de ballons perdus.",
+    "chiffres": [
+     "100-79 pour Atlanta après le premier quart-temps",
+     "Alexander-Walker : 32 points",
+     "Murray : 33 points, 10 passes",
+     "Jokic : 29 points, 9 passes, 10 ballons perdus",
+     "Kingston Flemings : 19 points"
+    ],
+    "contexte": "Les Nuggets jouaient sans leurs trois recrues des Clippers : Rui Hachimura, Derrick Jones Jr. et Kris Dunn n'étaient pas encore disponibles. Aaron Gordon et Zeke Nnaji, eux, étaient déjà partis. Denver est à 14-11 et n'a que cinq victoires en dix matchs à domicile.\nAtlanta, à 16-10, compte déjà dix succès à l'extérieur et boucle son voyage avec deux victoires en trois matchs.",
+    "analyse": "Juger les Nuggets sur cette soirée serait sévère : il leur manquait trois joueurs de rotation. Le score du premier quart-temps (36-22) rappelle leur plafond, la suite rappelle leur profondeur du moment. Quand Jokic doit tout porter, même lui finit par forcer des passes.\nLes Hawks, eux, confirment un trait de caractère. Ils ont remonté deux écarts dans le même match, en altitude, avec un rookie à 19 points. Leur réussite loin de chez eux n'est pas un hasard de calendrier.",
+    "suite": "Samedi, Denver reçoit les Lakers. Atlanta accueille Orlando le même soir.",
+    "sources": [
+     {
+      "nom": "ESPN (AP)",
+      "url": "https://www.espn.com/nba/recap?gameId=401910132"
+     },
+     {
+      "nom": "AP / Denver7",
+      "url": "https://www.denver7.com/sports/nuggets/alexander-walker-scores-32-hawks-rally-to-beat-nuggets-122-115"
+     },
+     {
+      "nom": "TalkBasket",
+      "url": "https://talkbasket.net/234864-alexander-walker-delivers-as-hawks-stun-nuggets"
+     },
+     {
+      "nom": "Field Level Media / WBBW",
+      "url": "https://www.wbbw.com/2026/12/18/nba-roundup-hawks-erase-17-point-2nd-half-deficit-dump-nuggets/"
+     },
+     {
+      "nom": "BasketballSphere",
+      "url": "https://basketballsphere.com/en/morning-brief-hawks-nuggets-embiid-76ers/"
+     }
+    ]
+   },
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Atlanta Hawks",
+    "Denver Nuggets"
+   ],
+   "joueurs": [
+    "Nickeil Alexander-Walker",
+    "Nikola Jokic",
+    "Jamal Murray",
+    "Kingston Flemings"
+   ],
+   "source": "AP",
+   "langue": "en",
+   "url": "https://www.denver7.com/sports/nuggets/alexander-walker-scores-32-hawks-rally-to-beat-nuggets-122-115",
+   "date": "2026-12-18",
+   "ajouteLe": "2026-12-18T10:43"
+  },
+  {
+   "id": "2026-12-18-blazers-pacers-108-100-morant-avdija-camara",
+   "titre": "Portland respire : Morant distribue, Camara dégaine, Indiana ne mène jamais",
+   "resume": "Les Blazers ont gagné 108-100 jeudi à Indianapolis et mettent fin à quatre défaites de suite. Ja Morant a compilé 21 points et 13 passes face à des Pacers privés de Tyrese Haliburton.",
+   "fiche": {
+    "quoi": "Portland a pris les commandes d'entrée, 27-16 après douze minutes, et ne les a jamais rendues. À la pause, l'écart était de 15 points (62-47). Les Pacers sont revenus par à-coups, sans jamais passer devant, et s'inclinent 108-100.\nJa Morant a mené le jeu avec 13 passes. Toumani Camara a fait le reste de loin, avec six tirs à 3 points réussis sur dix.",
+    "chiffres": [
+     "Morant : 21 points, 13 passes",
+     "Deni Avdija : 22 points, 10 rebonds, 7 passes",
+     "Camara : 18 points, 6 sur 10 à 3 points",
+     "Aaron Nesmith : 22 points pour Indiana",
+     "Pacers : 10 sur 35 à 3 points",
+     "Rebonds : 46-35 pour Portland"
+    ],
+    "contexte": "Les Pacers (11-16) restaient sur cinq victoires en six matchs, mais jouaient sans Haliburton, blessé la veille à un ischio-jambier contre Golden State. Pascal Siakam a marqué 18 points, Ivica Zubac 16 avec 10 rebonds. Portland (16-11) était privé de Jrue Holiday, son principal remplaçant.",
+    "analyse": "Indiana sans son meneur redevient une équipe ordinaire, et le tir extérieur le montre. Le club attend un examen de Haliburton : d'ici là, sa bonne série reste fragile.\nPour Portland, la soirée valide une idée simple. Quand Morant passe avant de tirer, Avdija et Camara trouvent de l'espace. Un succès contre un adversaire diminué ne règle pas tout, mais il arrive au bon moment, au début d'une tournée de six matchs à l'Est.",
+    "suite": "Les Blazers jouent samedi à Charlotte, un match diffusé à minuit sur beIN SPORTS 1. Les Pacers vont chez les Clippers dimanche.",
+    "sources": [
+     {
+      "nom": "AP / iNFOnews",
+      "url": "https://infonews.ca/news/8013370/trail-blazers-beat-the-pacers-108-100-to-end-a-4-game-losing-streak/"
+     },
+     {
+      "nom": "TalkBasket",
+      "url": "https://www.talkbasket.net/234858-trail-blazers-beat-pacers-as-ja-morant-posts-21-points-13-assists"
+     },
+     {
+      "nom": "Field Level Media / WBBW",
+      "url": "https://www.wbbw.com/2026/12/18/nba-roundup-hawks-erase-17-point-2nd-half-deficit-dump-nuggets/"
+     },
+     {
+      "nom": "AgendaTV-Basket",
+      "url": "https://www.agendatv-basket.com/competition/programme-tv-nba"
+     },
+     {
+      "nom": "ClutchPoints",
+      "url": "https://clutchpoints.com/nba/indiana-pacers/pacers-news-rick-carlisle-provides-initial-update-tyrese-haliburton-hamstring-injury"
+     }
+    ]
+   },
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Portland Trail Blazers",
+    "Indiana Pacers"
+   ],
+   "joueurs": [
+    "Ja Morant",
+    "Deni Avdija",
+    "Toumani Camara",
+    "Aaron Nesmith"
+   ],
+   "source": "AP",
+   "langue": "en",
+   "url": "https://infonews.ca/news/8013370/trail-blazers-beat-the-pacers-108-100-to-end-a-4-game-losing-streak/",
+   "date": "2026-12-18",
+   "ajouteLe": "2026-12-18T10:43"
+  },
+  {
+   "id": "2026-12-18-embiid-dement-echange-sixers-davis",
+   "titre": "Joel Embiid coupe court : il ne se voit pas quitter Philadelphie",
+   "resume": "Après ses 30 points contre Dallas, le pivot des Sixers a répondu lui-même aux rumeurs nées du dossier Anthony Davis. Son entraîneur et son agent avaient déjà écarté un départ.",
+   "fiche": {
+    "quoi": "« Je ne vais pas être transféré » : interrogé jeudi soir après la victoire contre Dallas, Joel Embiid a été clair, rapporte ESPN. Il rappelle qu'il aurait pu choisir de partir de lui-même et met en avant sa loyauté, tout en admettant ne pas avoir été assez bon.",
+    "contexte": "La rumeur vient de Marc Stein (The Stein Line), pour qui un échange avec Washington autour d'Anthony Davis obligerait sans doute à inclure Embiid. Depuis, Nick Nurse et l'agent du joueur, Bernie Lee, ont pris position contre un départ. Tony Jones (The Athletic) ne voit aucun signe de discussions sérieuses entre les deux clubs. Les Sixers sont à 19-9.",
+    "sources": [
+     {
+      "nom": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50816045/joel-embiid-declares-not-getting-traded-sixers-win"
+     },
+     {
+      "nom": "Basket USA",
+      "url": "https://www.basketusa.com/news/974421/joel-embiid-je-ne-vais-pas-me-faire-transferer/"
+     },
+     {
+      "nom": "ESPN (NBA buzz)",
+      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-davis-embiid-kings-nets-pacers-pistons-celtics.html"
+     }
+    ]
+   },
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Philadelphia 76ers"
+   ],
+   "joueurs": [
+    "Joel Embiid"
+   ],
+   "source": "ESPN",
+   "langue": "en",
+   "url": "https://www.espn.com/nba/story/_/id/50816045/joel-embiid-declares-not-getting-traded-sixers-win",
+   "date": "2026-12-18",
+   "ajouteLe": "2026-12-18T10:43"
+  },
+  {
+   "id": "2026-12-18-davis-toronto-hors-course-hawks-warriors-charania-windhorst",
+   "titre": "Anthony Davis : l'opération de Leonard sortirait Toronto de la course",
+   "resume": "Shams Charania et Brian Windhorst (ESPN) doutent que les Raptors poursuivent la piste après le forfait de Kawhi Leonard. Atlanta et Golden State feraient partie des prétendants les plus avancés, Portland resterait intéressé.",
+   "fiche": {
+    "quoi": "Toronto était l'un des favoris pour accueillir Anthony Davis. Depuis l'opération du genou de Kawhi Leonard, Brian Windhorst (ESPN) juge la piste abandonnée ; Shams Charania (ESPN) la dit seulement très compromise. Charania rangeait la veille Atlanta et Golden State, avec Toronto, parmi les principaux prétendants.",
+    "contexte": "Toujours selon Charania, les équipes rivales s'attendent à ce que le dossier finisse par un échange, peut-être au cours de janvier, et aucune discussion de prolongation n'est en cours à Washington. Portland figure aussi parmi les cinq équipes les plus intéressées, d'après Josh Robbins et David Aldridge (The Athletic), cités par Heavy. Davis, lui, n'a pas souhaité commenter.",
+    "sources": [
+     {
+      "nom": "Heavy (Portland)",
+      "url": "https://heavy.com/sports/nba/portland-trail-blazers/blazers-anthony-davis-trade-competition-naz-reid/"
+     },
+     {
+      "nom": "Heavy / Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/hawks-trade-target-anthony-davis-175809373.html"
+     },
+     {
+      "nom": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals"
+     }
+    ]
+   },
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Washington Wizards",
+    "Toronto Raptors",
+    "Atlanta Hawks",
+    "Golden State Warriors",
+    "Portland Trail Blazers"
+   ],
+   "joueurs": [
+    "Anthony Davis",
+    "Kawhi Leonard"
+   ],
+   "source": "Heavy",
+   "langue": "en",
+   "url": "https://heavy.com/sports/nba/portland-trail-blazers/blazers-anthony-davis-trade-competition-naz-reid/",
+   "date": "2026-12-18",
+   "rumeur": [
+    {
+     "degre": "attendu",
+     "insider": "Shams Charania",
+     "media": "ESPN",
+     "equipes": [
+      "Washington Wizards"
+     ],
+     "joueurs": [
+      "Anthony Davis"
+     ],
+     "dossier": "davis-wizards"
+    },
+    {
+     "degre": "pourrait",
+     "insider": "Shams Charania",
+     "media": "ESPN",
+     "equipes": [
+      "Washington Wizards",
+      "Atlanta Hawks"
+     ],
+     "joueurs": [
+      "Anthony Davis"
+     ],
+     "dossier": "hawks-anthony-davis"
+    },
+    {
+     "degre": "pourrait",
+     "insider": "Shams Charania",
+     "media": "ESPN",
+     "equipes": [
+      "Washington Wizards",
+      "Golden State Warriors"
+     ],
+     "joueurs": [
+      "Anthony Davis"
+     ],
+     "dossier": "warriors-anthony-davis"
+    },
+    {
+     "degre": "intéressé",
+     "insider": "Josh Robbins",
+     "media": "The Athletic",
+     "equipes": [
+      "Washington Wizards",
+      "Portland Trail Blazers"
+     ],
+     "joueurs": [
+      "Anthony Davis"
+     ],
+     "dossier": "blazers-anthony-davis"
+    }
+   ],
+   "ajouteLe": "2026-12-18T10:43"
+  },
+  {
+   "id": "2026-12-18-nba-doha-macao-2027-blazers-pacers-qsi",
+   "titre": "La NBA jouera à Doha dès 2027, avec le propriétaire du PSG comme partenaire",
+   "resume": "La ligue a annoncé jeudi un match de présaison annuel au Qatar, en accord avec Qatar Sports Investments. Elle a aussi désigné Portland et Indiana pour ses deux matchs de 2027 à Macao.",
+   "fiche": {
+    "quoi": "Deux annonces le même jour. À Doha, la Lusail Sports Arena accueillera un match de présaison par an à partir de 2027, dans le cadre d'un accord de plusieurs années avec Qatar Sports Investments (QSI), propriétaire du Paris Saint-Germain. Les équipes seront connues plus tard.\nÀ Macao, les Portland Trail Blazers du Chinois Yang Hansen affronteront deux fois les Indiana Pacers.",
+    "chiffres": [
+     "2027 : premier match prévu à Doha",
+     "9 et 11 octobre 2027 : Blazers-Pacers à Macao"
+    ],
+    "contexte": "La ligue avait signé en décembre 2024 un accord de cinq ans avec Macao, à raison de deux matchs par an. Avec le Qatar, l'enjeu dépasse la présaison : la NBA travaille à une ligue européenne de 16 équipes, qu'elle espère lancer à l'automne 2027.",
+    "sources": [
+     {
+      "nom": "ESPN (AP)",
+      "url": "https://www.espn.com/nba/story/_/id/50813789/nba-hold-preseason-games-doha-amid-europe-league-ambitions"
+     },
+     {
+      "nom": "Fox Sports (AP)",
+      "url": "https://www.foxsports.com/articles/nba/nba-strikes-doha-deal-with-psg-owner-qatar-sports-investments-amid-europe-league-ambitions"
+     },
+     {
+      "nom": "Basket USA",
+      "url": "https://www.basketusa.com/news/974456/les-blazers-de-yang-hansen-et-les-pacers-joueront-en-chine-en-2027/"
+     }
+    ]
+   },
+   "categories": [
+    "coulisses"
+   ],
+   "equipes": [
+    "Portland Trail Blazers",
+    "Indiana Pacers"
+   ],
+   "joueurs": [
+    "Yang Hansen"
+   ],
+   "source": "ESPN (AP)",
+   "langue": "en",
+   "url": "https://www.espn.com/nba/story/_/id/50813789/nba-hold-preseason-games-doha-amid-europe-league-ambitions",
+   "date": "2026-12-18",
+   "ajouteLe": "2026-12-18T10:43"
+  },
+  {
+   "id": "2026-12-18-clippers-aaron-gordon-nouvel-echange-windhorst",
+   "titre": "À peine arrivé, Aaron Gordon pourrait déjà repartir des Clippers",
+   "resume": "Brian Windhorst (ESPN) s'attend à voir Los Angeles étudier un nouvel échange de l'ailier avant le 11 février. Gordon est annoncé absent vendredi à Miami.",
+   "fiche": {
+    "quoi": "Les Clippers pourraient étudier un nouvel échange d'Aaron Gordon avant la date limite : c'est une prévision de Brian Windhorst (ESPN), relayée par Hoops Rumors, pas une négociation en cours. Le club peut déjà échanger le joueur seul. Pour l'associer à d'autres salaires, il devra attendre le 10 février.",
+    "contexte": "Gordon est arrivé de Denver mercredi soir avec Zeke Nnaji, dans un échange à cinq joueurs. Les deux sont annoncés absents à Miami. Les Clippers sont à 5-20 et restent sur cinq défaites. Les deux clubs devraient rester actifs d'ici au 11 février.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://hoopsrumors.com/2026/12/more-notes-on-nuggets-clippers-trade.html"
+     },
+     {
+      "nom": "Fox Sports (AP)",
+      "url": "https://www.foxsports.com/articles/nba/los-angeles-takes-on-miami-aims-to-break-5game-skid"
+     },
+     {
+      "nom": "CBS Sports",
+      "url": "https://www.cbssports.com/nba/news/giannis-antetokounmpo-heat-seek-bounce-back-vs-reeling-clippers/"
+     },
+     {
+      "nom": "ESPN (blessures)",
+      "url": "https://www.espn.com/nba/injuries"
+     }
+    ]
+   },
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "LA Clippers"
+   ],
+   "joueurs": [
+    "Aaron Gordon",
+    "Zeke Nnaji"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://hoopsrumors.com/2026/12/more-notes-on-nuggets-clippers-trade.html",
+   "date": "2026-12-17",
+   "rumeur": {
+    "degre": "pourrait",
+    "insider": "Brian Windhorst",
+    "media": "ESPN",
+    "equipes": [
+     "LA Clippers"
+    ],
+    "joueurs": [
+     "Aaron Gordon"
+    ],
+    "dossier": "clippers-aaron-gordon"
+   },
+   "ajouteLe": "2026-12-18T10:43"
+  },
+  {
    "id": "2026-12-17-raptors-kawhi-leonard-arthroscopie-genou-gauche-all-star",
    "titre": "Deux matchs et puis plus rien : Kawhi Leonard opéré, Toronto sans lui jusqu'après le All-Star",
    "resume": "Les Raptors ont annoncé jeudi que Kawhi Leonard avait subi une arthroscopie du genou gauche. Il n'a joué que deux matchs cette saison et son état ne sera réévalué publiquement qu'après la pause de février.",
@@ -146,7 +687,6 @@
    "langue": "en",
    "url": "https://www.hoopsrumors.com/2026/12/kawhi-leonard-knee-undergoes-arthroscopic-surgery-out-through-all-star-break.html",
    "date": "2026-12-17",
-   "une": true,
    "ajouteLe": "2026-12-17T22:39"
   },
   {
@@ -2252,6 +2792,119 @@
    "url": "https://lakersnation.com/lakers-injury-report-luka-doncic-questionable-vs-timberwolves/",
    "date": "2026-12-16",
    "ajouteLe": "2026-12-16T10:48"
+  },
+  {
+   "id": "2026-12-18-pelicans-herbert-jones-warriors-bulls-wizards-thunder-pacers",
+   "titre": "Herbert Jones : cinq autres clubs suivraient l'ailier des Pelicans",
+   "resume": "Outre les Lakers, Golden State, Chicago, Washington et Oklahoma City se seraient manifestés depuis un an, selon Brett Siegel (ClutchPoints). Indiana pourrait aussi se placer.",
+   "fiche": {
+    "quoi": "Beaucoup, dans la ligue, pensent que Herbert Jones serait le prochain joueur échangé par La Nouvelle-Orléans, écrit Brett Siegel (ClutchPoints). Warriors, Bulls, Wizards et Thunder auraient manifesté leur intérêt au cours de l'année écoulée, comme les Lakers. Les Pacers seraient vus comme un candidat supplémentaire.",
+    "contexte": "Les Pelicans ont déjà laissé partir Dejounte Murray et Trey Murphy III ce mois-ci. Jones chercherait un rôle plus important. L'intérêt ancien d'un club ne vaut pas offre : aucune négociation n'est décrite. Le reste des informations de Siegel est à lire à la source.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors (Brett Siegel, ClutchPoints)",
+      "url": "https://www.hoopsrumors.com/2026/12/siegels-latest-jones-missi-nets-kyrie-strus-lopez-lakers.html"
+     }
+    ]
+   },
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "New Orleans Pelicans",
+    "Golden State Warriors",
+    "Chicago Bulls",
+    "Washington Wizards",
+    "Oklahoma City Thunder",
+    "Indiana Pacers"
+   ],
+   "joueurs": [
+    "Herbert Jones"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/siegels-latest-jones-missi-nets-kyrie-strus-lopez-lakers.html",
+   "date": "2026-12-15",
+   "rumeur": [
+    {
+     "degre": "pourrait",
+     "insider": "Brett Siegel",
+     "media": "ClutchPoints",
+     "equipes": [
+      "New Orleans Pelicans"
+     ],
+     "joueurs": [
+      "Herbert Jones"
+     ],
+     "dossier": "pelicans-herb-jones"
+    },
+    {
+     "degre": "intéressé",
+     "insider": "Brett Siegel",
+     "media": "ClutchPoints",
+     "equipes": [
+      "New Orleans Pelicans",
+      "Golden State Warriors"
+     ],
+     "joueurs": [
+      "Herbert Jones"
+     ],
+     "dossier": "warriors-herb-jones"
+    },
+    {
+     "degre": "intéressé",
+     "insider": "Brett Siegel",
+     "media": "ClutchPoints",
+     "equipes": [
+      "New Orleans Pelicans",
+      "Chicago Bulls"
+     ],
+     "joueurs": [
+      "Herbert Jones"
+     ],
+     "dossier": "bulls-herb-jones"
+    },
+    {
+     "degre": "intéressé",
+     "insider": "Brett Siegel",
+     "media": "ClutchPoints",
+     "equipes": [
+      "New Orleans Pelicans",
+      "Washington Wizards"
+     ],
+     "joueurs": [
+      "Herbert Jones"
+     ],
+     "dossier": "wizards-herb-jones"
+    },
+    {
+     "degre": "intéressé",
+     "insider": "Brett Siegel",
+     "media": "ClutchPoints",
+     "equipes": [
+      "New Orleans Pelicans",
+      "Oklahoma City Thunder"
+     ],
+     "joueurs": [
+      "Herbert Jones"
+     ],
+     "dossier": "thunder-herb-jones"
+    },
+    {
+     "degre": "pourrait",
+     "insider": "Brett Siegel",
+     "media": "ClutchPoints",
+     "equipes": [
+      "New Orleans Pelicans",
+      "Indiana Pacers"
+     ],
+     "joueurs": [
+      "Herbert Jones"
+     ],
+     "dossier": "pacers-herb-jones"
+    }
+   ],
+   "ajouteLe": "2026-12-18T10:43"
   },
   {
    "id": "2026-12-16-pelicans-herbert-jones-missi-envie-depart",
@@ -11635,8 +12288,6 @@
   }
  ],
  "diffuseurs": {
-  "2026-12-16|Boston Celtics": "beIN SPORTS 1",
-  "2026-12-16|Minnesota Timberwolves": "beIN SPORTS 2",
   "2026-12-17|Denver Nuggets": "beIN SPORTS 1",
   "2026-12-18|Miami Heat": "Prime Video",
   "2026-12-19|Charlotte Hornets": "beIN SPORTS 1",
@@ -11712,6 +12363,7 @@
   "2027-04-08|Miami Heat": "Prime Video",
   "2027-04-08|Oklahoma City Thunder": "Prime Video",
   "2027-04-09|New York Knicks": "Prime Video",
-  "2027-04-09|San Antonio Spurs": "Prime Video"
+  "2027-04-09|San Antonio Spurs": "Prime Video",
+  "2026-12-29|Los Angeles Lakers": "beIN SPORTS 1"
  }
 }
