@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18T00:43Z",
+ "maj": "2026-12-18T09:27Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,17 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "x2SqRY5LR5Y",
+   "titre": "Résumé : HAWKS @ NUGGETS, un scénario RENVERSANT et un MONEY TIME sous tension !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-18T07:29:13+00:00",
+   "equipes": [
+    "Atlanta Hawks",
+    "Denver Nuggets"
+   ],
+   "url": "https://www.youtube.com/watch?v=x2SqRY5LR5Y"
+  },
   {
    "youtubeId": "MU55hGT9m5c",
    "titre": "Résumé : REAL MADRID – VALENCE, un exploit de Théo MALEDON et des Merengue ?",
@@ -203,14 +214,6 @@
     "San Antonio Spurs"
    ],
    "url": "https://www.youtube.com/watch?v=BG13IqtfDRc"
-  },
-  {
-   "youtubeId": "qmL9TA5pVVs",
-   "titre": "Résumé : Le PARIS BASKETBALL à l'épreuve du géant OLYMPIAKOS !",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-15T22:02:35+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=qmL9TA5pVVs"
   },
   {
    "youtubeId": "rV7dvJoHDgk",
