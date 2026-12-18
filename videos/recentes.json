@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18T09:27Z",
+ "maj": "2026-12-18T11:39Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,22 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "1JF3hhAiGcA",
+   "titre": "🤯🏀 Tyrese Maxey avec UN TIR ULTRA CLUTCH DANS LE MONEY TIME",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-18T10:01:19+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=1JF3hhAiGcA"
+  },
+  {
+   "youtubeId": "w7OjNUZLMqM",
+   "titre": "🤩 LeBron James est \"un grand fan\" de Cooper Flagg !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-18T09:25:43+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=w7OjNUZLMqM"
+  },
   {
    "youtubeId": "x2SqRY5LR5Y",
    "titre": "Résumé : HAWKS @ NUGGETS, un scénario RENVERSANT et un MONEY TIME sous tension !",
@@ -205,17 +221,6 @@
    "url": "https://www.youtube.com/watch?v=UMEW6shdrxY"
   },
   {
-   "youtubeId": "BG13IqtfDRc",
-   "titre": "SPURS @ CAVALIERS, un WEMBY mega CLUTCH sauve San Antonio ?",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-16T06:53:27+00:00",
-   "equipes": [
-    "Cleveland Cavaliers",
-    "San Antonio Spurs"
-   ],
-   "url": "https://www.youtube.com/watch?v=BG13IqtfDRc"
-  },
-  {
    "youtubeId": "rV7dvJoHDgk",
    "titre": "🏆 Un vrai champion ne sous-estime jamais ses adversaires 🇪🇸",
    "chaine": "Prime Video Sport France",
@@ -256,14 +261,6 @@
     "Minnesota Timberwolves"
    ],
    "url": "https://www.youtube.com/watch?v=bw8iQbZb_uo"
-  },
-  {
-   "youtubeId": "hfyHYYyV6Rs",
-   "titre": "Quand Victor Wembanyama décide de prendre les choses en main",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-14T14:53:19+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=hfyHYYyV6Rs"
   }
  ]
 }
