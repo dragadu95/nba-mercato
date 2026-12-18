@@ -240,3 +240,15 @@ Agents (tous en SUCCEEDED, aucune relance) :
 Site : version 1797544986-61a0, « le 17 décembre à 22h39 » (à jour), 225 articles, 19 ajoutés le 17 dont 1 grand format (portrait de Raynaud), 2 vidéos (soirée du 16, beIN), diffuseurs jusqu'au 23 décembre (78 entrées), 0 doublon, aucun lien d'accueil, aucun champ interdit. data.json du dépôt identique à l'artifact (sha256 357979ed…). videos/recentes.json : maj 21h27 UTC, aucune erreur. Contrôle des données : 0 erreur, 9 avertissements (liens génériques anciens, 2 rumeurs d'équipe sans joueur).
 Problèmes : aucun. Les consignes du 16 (dossiers de rumeur, Lopez, fiches courtes) sont appliquées : retirées.
 Décisions : rien publié (aucun manque en vidéos ni diffuseurs), aucune recherche web. Consignes réécrites : Heat le 18, date limite le 19, veille ciblée sur le Heat. Pas de nouvelle proposition.
+
+## 2026-12-18 23h50
+À décider par l'éditeur : P9 (fiches courtes dans la tâche du rédacteur) en attente ; P8 (photos sans auteur connu) : retrait déjà commité le 17, ligne « Réponse » vide, statut inchangé. Aucun blocage nouveau, aucune tâche en échec.
+Agents (tous en SUCCEEDED, aucune relance) :
+- Veille : 20h50 (soir) ; 28 pistes (17 actus, 7 dossiers, 3 analyses, 1 portrait), ni vidéo ni Diffuseurs (voulu).
+- Rédacteur : 21h27 (13 min) ; matin 10h43 déduit des commits.
+- Vérificateur : 22h57 (4 min), 6 corrections (bilans et attributions sans page ouverte retirés), aucun retrait.
+- Juriste : 22h21 (1 min 20), aucune correction ni retrait, 0 reprise ; publication et veille non bloquées.
+- Designer : prochain passage le 1er janvier.
+Site : version 1797631256-d4a6, « le 18 décembre à 22h40 » (à jour), 225 articles, 18 ajoutés le 18 dont 1 grand format, 1 vidéo (Hawks-Nuggets du 17, seul match couvert par un résumé français), diffuseurs du 18 au 23 décembre et au-delà (77 entrées), 0 doublon, aucun champ interdit. data.json du dépôt identique à l'artifact (sha256 9ce3806c…). videos/recentes.json : maj 21h27 UTC, aucune erreur. Contrôle des données : 0 erreur, 8 avertissements.
+Problèmes : le rédacteur a ajouté des chiffres sans page ouverte (6 retirés par le vérificateur) : consigne donnée. Horaire Heat-Clippers discordant entre sources (non modifié).
+Décisions : rien publié (aucun manque en vidéos ni diffuseurs), aucune relance, aucune recherche web. Consignes réécrites : dossier date limite le 19, portrait ou recap le 20, recap le 21. Pas de nouvelle proposition.
