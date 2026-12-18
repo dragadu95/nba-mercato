@@ -10900,6 +10900,36 @@
    "pv": 3,
    "aucune": true
   },
+  "Moussa Diabaté": {
+   "joueur": "Moussa Diabaté",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Josh_Mballa_Moussa_Diabate.jpg/1280px-Josh_Mballa_Moussa_Diabate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Josh_Mballa_Moussa_Diabate.jpg",
+   "auteur": "MGoBlog",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2021-11-15",
+   "titre": "File:Josh Mballa Moussa Diabate.jpg",
+   "alt": "Moussa Diabaté en match",
+   "credit": "Photo : MGoBlog, CC BY-SA 2.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-18",
+   "autres": [],
+   "av": 3,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Moussa_Diabate.jpg/500px-Moussa_Diabate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Moussa_Diabate.jpg",
+    "auteur": "MGoBlog",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "titre": "File:Moussa Diabate.jpg",
+    "wikidata": "Q97495355",
+    "v": 2,
+    "alt": "Portrait de Moussa Diabaté",
+    "credit": "Photo : MGoBlog, CC BY-SA 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
   "Myles Turner": {
    "joueur": "Myles Turner",
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Myles_Turner_%2839916223764%29.jpg/1280px-Myles_Turner_%2839916223764%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -13502,6 +13532,49 @@
     "v": 2,
     "alt": "Portrait de Svi Mykhailiuk",
     "credit": "Photo : Max Goldberg, CC BY 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
+  "T.J. McConnell": {
+   "joueur": "T.J. McConnell",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/T.J._McConnell%2C_Bradley_Beal.jpg/1280px-T.J._McConnell%2C_Bradley_Beal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:T.J._McConnell,_Bradley_Beal.jpg",
+   "auteur": "Keith Allison",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2018-02-25",
+   "titre": "File:T.J. McConnell, Bradley Beal.jpg",
+   "alt": "T.J. McConnell en match",
+   "credit": "Photo : Keith Allison, CC BY-SA 2.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-18",
+   "autres": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/T.J._McConnell%2C_Bradley_Beal_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "lien": "https://commons.wikimedia.org/wiki/File:T.J._McConnell,_Bradley_Beal_(cropped).jpg",
+     "auteur": "Keith Allison",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "date": "2018-02-25",
+     "titre": "File:T.J. McConnell, Bradley Beal (cropped).jpg",
+     "alt": "T.J. McConnell en match",
+     "credit": "Photo : Keith Allison, CC BY-SA 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    }
+   ],
+   "av": 3,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/T._J._McConnell_looking_up.jpg/500px-T._J._McConnell_looking_up.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:T._J._McConnell_looking_up.jpg",
+    "auteur": "Beaverbasketball",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "titre": "File:T. J. McConnell looking up.jpg",
+    "wikidata": "Q16228369",
+    "v": 2,
+    "alt": "Portrait de T.J. McConnell",
+    "credit": "Photo : Beaverbasketball, CC BY 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
    "pv": 3
