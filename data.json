@@ -1,10 +1,10 @@
 {
- "quand": "le 18 décembre à 10h43",
+ "quand": "le 18 décembre à 22h40",
  "retenir": [
-  "Miami, 3e de l'Est, défend comme une équipe du top 10 quand Antetokounmpo et Adebayo jouent ensemble, et souffre dès que l'un d'eux sort.",
-  "Cooper Flagg réussit le premier triple-double de sa carrière à Philadelphie, mais les Sixers gagnent 111-108.",
-  "Atlanta efface 19 points de retard et s'impose 122-115 à Denver, privé de ses trois recrues.",
-  "Toronto sortirait de la course à Anthony Davis après l'opération de Kawhi Leonard, selon ESPN."
+  "Tyrese Haliburton devrait être absent longtemps : l'ischio-jambier gauche a encore lâché, selon Shams Charania (ESPN).",
+  "Stephen Curry est incertain à Toronto cette nuit, Draymond Green est forfait.",
+  "Charlotte aurait refusé Aaron Gordon et un premier tour contre Naz Reid, selon Brett Siegel (ClutchPoints).",
+  "Devin Booker met fin aux doutes : il veut gagner à Phoenix."
  ],
  "scores": {
   "date": "2026-12-05",
@@ -28,7 +28,15 @@
    }
   ]
  },
- "videos": [],
+ "videos": [
+  {
+   "titre": "Hawks-Nuggets : le résumé",
+   "youtubeId": "x2SqRY5LR5Y",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "match": "Atlanta Hawks - Denver Nuggets, 122-115",
+   "date": "2026-12-17"
+  }
+ ],
  "photos": [
   {
    "url": "https://images.unsplash.com/photo-1546519638-68e109498ffc?fm=jpg&q=70&w=1200&auto=format&fit=crop",
@@ -80,6 +88,332 @@
   }
  ],
  "articles": [
+  {
+   "id": "2026-12-18-haliburton-absence-prolongee-ischio-jambier-gauche-charania",
+   "titre": "Haliburton rechute : Indiana se prépare à une longue absence",
+   "resume": "Selon Shams Charania (ESPN), Tyrese Haliburton devrait manquer une période prolongée après sa rechute à l'ischio-jambier gauche. Il n'a disputé que huit matchs cette saison.",
+   "fiche": {
+    "quoi": "La réponse redoutée est tombée vendredi. Tyrese Haliburton s'est de nouveau blessé à l'ischio-jambier gauche et devrait rester longtemps à l'écart, selon Shams Charania (ESPN). Les Pacers poursuivent leurs examens : une IRM était programmée vendredi.\nAucune date n'est avancée. ESPN rappelle seulement que ce type de blessure se soigne en général en plusieurs semaines, et la franchise n'a pas publié de calendrier.",
+    "chiffres": [
+     "8 matchs joués cette saison",
+     "19,9 points et 7,9 passes de moyenne",
+     "Avec lui : 5 victoires, 3 défaites",
+     "Sans lui : 6 victoires, 13 défaites",
+     "5 semaines d'arrêt lors de la première alerte"
+    ],
+    "contexte": "Le meneur avait manqué toute la saison 2025-26 après une rupture du tendon d'Achille droit. Cet automne, il a joué quatre fois, s'est blessé le 26 octobre, puis est revenu le 1er décembre. Quatre matchs plus tard, la même cuisse a lâché, mercredi, dans la victoire 129-106 contre Golden State.\nSa fragilité à cet endroit n'est pas nouvelle : en 2023-24, la jambe gauche lui avait déjà coûté dix matchs de saison régulière et deux de playoffs. T.J. McConnell, Andrew Nembhard et le débutant Braden Smith doivent se partager la création, avec Pascal Siakam.",
+    "analyse": "Les deux bilans résument le problème mieux qu'un long discours. Avec Haliburton, Indiana gagne plus souvent qu'elle ne perd ; sans lui, elle laisse filer deux matchs sur trois. L'échantillon reste mince, huit rencontres, mais l'écart va toujours dans le même sens.\nL'autre enjeu est au bureau. Une équipe qui perd son organisateur à la mi-décembre n'a que quelques semaines pour choisir entre tenir et vendre. Hoops Rumors estime que les Pacers pourraient pencher vers la vente si les résultats ne suivent pas. C'est une hypothèse de travail, pas une décision du club.",
+    "suite": "Les Pacers, à 11-16, partent pour cinq matchs dans l'Ouest. Les résultats de l'IRM doivent préciser la durée de l'arrêt ; la date limite des échanges tombe le 11 février.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/tyrese-haliburton-hamstring-facing-another-extended-absence.html"
+     },
+     {
+      "nom": "NBC Sports, via Yahoo",
+      "url": "https://sports.yahoo.com/nba/articles/tyrese-haliburton-reportedly-strains-left-204411192.html"
+     },
+     {
+      "nom": "TalkBasket",
+      "url": "https://www.talkbasket.net/235021-tyrese-haliburton-receives-update-on-hamstring-injury"
+     }
+    ]
+   },
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "Indiana Pacers"
+   ],
+   "joueurs": [
+    "Tyrese Haliburton",
+    "T.J. McConnell",
+    "Andrew Nembhard",
+    "Pascal Siakam",
+    "Braden Smith"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/tyrese-haliburton-hamstring-facing-another-extended-absence.html",
+   "date": "2026-12-18",
+   "une": true,
+   "ajouteLe": "2026-12-18T22:40"
+  },
+  {
+   "id": "2026-12-18-warriors-raptors-curry-coude-incertain-green-forfait",
+   "titre": "Curry a repris le tir à Toronto mais reste incertain ; Draymond Green, lui, ne jouera pas",
+   "resume": "Stephen Curry reste incertain pour Raptors-Warriors, dans la nuit de vendredi à samedi. Draymond Green est forfait, et Toronto doit se passer de Scottie Barnes et Kawhi Leonard.",
+   "fiche": {
+    "quoi": "Stephen Curry a participé vendredi à la séance de tirs des Warriors à Toronto, un manchon sur le coude droit. Le rapport de l'après-midi le laissait pourtant incertain, pour une inflammation douloureuse.\nDraymond Green n'a plus cette chance : d'abord incertain, il a été déclaré forfait pour une gêne abdominale à gauche (Anthony Slater, ESPN). De'Anthony Melton est incertain, genou gauche ; Jimmy Butler et Moses Moody sont absents.",
+    "chiffres": [
+     "29,4 points de moyenne pour Curry en 14 matchs",
+     "48,9 % à 3 points",
+     "40 points lors de sa dernière sortie, contre Memphis",
+     "14-12 : le bilan des Warriors"
+    ],
+    "contexte": "Curry a manqué la défaite 129-106 de mercredi à Indiana. L'IRM n'a montré aucune lésion structurelle. Selon Shams Charania (ESPN), la douleur persiste et Golden State s'attend à ce qu'il joue avec, en réévaluant la situation chaque jour. Steve Kerr disait jeudi son meneur en progrès.\nEn face, les Raptors n'ont ni Scottie Barnes, contusion au genou droit, ni Kawhi Leonard, opéré du genou gauche. Jamison Battle et Collin Murray-Boyles sont incertains.",
+    "analyse": "Le coude droit est celui du tir : c'est ce qui rend l'affaire délicate malgré une IRM rassurante. Un joueur qui tourne à presque 49 % de loin peut absorber une petite baisse d'adresse, mais la question est celle de la répétition, pas d'un seul match.\nLe forfait de Green change aussi l'équation. Sans lui ni Butler, Golden State perd deux de ses relais à la création ; faire jouer Curry diminué reviendrait à lui demander davantage au pire moment. L'infirmerie adverse peut inciter à la prudence.",
+    "suite": "Coup d'envoi à 1 heure, heure de Paris. Le statut de Curry sera fixé avant l'entre-deux.",
+    "sources": [
+     {
+      "nom": "TalkBasket (rapport des blessures)",
+      "url": "https://www.talkbasket.net/234934-nba-injury-report-curry-doncic-listed-on-friday-december-18"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/pacific-notes-booker-clippers-green-butler.html"
+     },
+     {
+      "nom": "Dallas Sports Journal",
+      "url": "https://dallassportsjournal.com/stephen-curry-shootaround-questionable-warriors-raptors-elbow/"
+     },
+     {
+      "nom": "Heavy",
+      "url": "https://heavy.com/sports/nba/golden-state-warriors/stephen-curry-injury-update-warriors-raptors/"
+     },
+     {
+      "nom": "TalkBasket (Curry)",
+      "url": "https://www.talkbasket.net/234805-warriors-provide-injury-update-on-steph-curry-4"
+     }
+    ]
+   },
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "Golden State Warriors",
+    "Toronto Raptors"
+   ],
+   "joueurs": [
+    "Stephen Curry",
+    "Draymond Green",
+    "De'Anthony Melton",
+    "Jimmy Butler"
+   ],
+   "source": "TalkBasket",
+   "langue": "en",
+   "url": "https://www.talkbasket.net/234934-nba-injury-report-curry-doncic-listed-on-friday-december-18",
+   "date": "2026-12-18",
+   "ajouteLe": "2026-12-18T22:40"
+  },
+  {
+   "id": "2026-12-18-celtics-anthony-davis-jay-king-peu-probable",
+   "titre": "Anthony Davis à Boston ? Jay King n'y croit pas",
+   "resume": "Le journaliste de The Athletic ne voit pas les Celtics conclure un gros échange cette saison. Chris Mannix (Sports Illustrated) avait évoqué des appels au sujet de Davis, avec un intérêt qui pourrait rester limité.",
+   "fiche": {
+    "quoi": "Jay King, qui suit les Celtics pour The Athletic, ne s'attend pas à voir Anthony Davis débarquer à Boston, ni à un autre échange d'envergure cette saison. Son raisonnement : l'équipe gagne et plusieurs de ses cadres ont encore de la marge. L'article complet est à lire chez The Athletic.",
+    "contexte": "Boston est à 19-8. Chris Mannix (Sports Illustrated) avait rapporté que le club s'était renseigné sur l'intérieur de Washington, tout en précisant que cet intérêt pourrait être limité à ce stade. Davis, 33 ans, possède une option joueur de 62 millions de dollars pour la saison prochaine.",
+    "sources": [
+     {
+      "nom": "ClutchPoints, via Yahoo",
+      "url": "https://sports.yahoo.com/nba/articles/nba-rumors-celtics-insider-drops-181943906.html"
+     },
+     {
+      "nom": "Sportsnaut, via Yahoo",
+      "url": "https://sports.yahoo.com/nba/articles/boston-celtics-insider-pours-ice-144309394.html"
+     }
+    ]
+   },
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Boston Celtics",
+    "Washington Wizards"
+   ],
+   "joueurs": [
+    "Anthony Davis"
+   ],
+   "source": "ClutchPoints",
+   "langue": "en",
+   "url": "https://sports.yahoo.com/nba/articles/nba-rumors-celtics-insider-drops-181943906.html",
+   "date": "2026-12-18",
+   "rumeur": {
+    "degre": "pourrait",
+    "insider": "Chris Mannix",
+    "media": "Sports Illustrated",
+    "equipes": [
+     "Washington Wizards",
+     "Boston Celtics"
+    ],
+    "joueurs": [
+     "Anthony Davis"
+    ],
+    "dossier": "davis-celtics"
+   },
+   "ajouteLe": "2026-12-18T22:40"
+  },
+  {
+   "id": "2026-12-18-cavaliers-pire-defense-jarrett-allen-windhorst",
+   "titre": "Cleveland ne défend plus, et Jarrett Allen serait sa meilleure monnaie d'échange",
+   "resume": "Deux victoires sur dix matchs, la pire défense de la ligue sur la période : les Cavaliers glissent. Pour Brian Windhorst (ESPN), Jarrett Allen serait le joueur le plus attirant qu'ils pourraient envisager de céder.",
+   "fiche": {
+    "quoi": "Cleveland traverse une série de deux victoires pour huit défaites. Sur ces dix matchs, aucune défense de la ligue n'encaisse autant. Dans ce contexte, Brian Windhorst (ESPN) juge que Jarrett Allen serait probablement le plus séduisant des joueurs dont le club pourrait envisager de se séparer. Aucune négociation n'est rapportée.",
+    "chiffres": [
+     "10e à l'Est, cinq matchs sous l'équilibre",
+     "121,4 points encaissés pour 100 possessions sur dix matchs",
+     "117,6 sur la saison, 27e défense",
+     "115,5 marqués, 8e attaque"
+    ],
+    "contexte": "Les Cavaliers ont peu de souplesse : ils se trouvent à moins de 100 000 dollars du premier « apron », un plafond de masse salariale qu'ils ne peuvent pas franchir. Peyton Watson, recruté cet été, a perdu sa place de titulaire.",
+    "sources": [
+     {
+      "nom": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50810719/trade-deadline-nuggets-clippers-gordon-cavaliers"
+     }
+    ]
+   },
+   "categories": [
+    "mercato",
+    "matchs"
+   ],
+   "equipes": [
+    "Cleveland Cavaliers"
+   ],
+   "joueurs": [
+    "Jarrett Allen",
+    "Peyton Watson"
+   ],
+   "source": "ESPN",
+   "langue": "en",
+   "url": "https://www.espn.com/nba/story/_/id/50810719/trade-deadline-nuggets-clippers-gordon-cavaliers",
+   "date": "2026-12-18",
+   "rumeur": {
+    "degre": "pourrait",
+    "insider": "Brian Windhorst",
+    "media": "ESPN",
+    "equipes": [
+     "Cleveland Cavaliers"
+    ],
+    "joueurs": [
+     "Jarrett Allen"
+    ],
+    "dossier": "cavaliers-jarrett-allen"
+   },
+   "ajouteLe": "2026-12-18T22:40"
+  },
+  {
+   "id": "2026-12-18-suns-booker-mise-au-point-rester-phoenix",
+   "titre": "Booker lève le doute : partir de Phoenix ne lui a « jamais traversé l'esprit »",
+   "resume": "Lundi, Devin Booker avait parlé de titre sans nommer Phoenix. Vendredi, l'arrière des Suns a dissipé le malentendu : c'est là qu'il veut tout accomplir.",
+   "fiche": {
+    "quoi": "Quatre jours après une réponse qui avait nourri les spéculations, Devin Booker a précisé sa pensée auprès de Duane Rankin (The Arizona Republic). S'il n'avait pas cité Phoenix lundi, c'était un malentendu. Demander un échange ne lui est jamais venu à l'idée, assure-t-il, et c'est avec les Suns qu'il veut gagner.",
+    "contexte": "Sa déclaration de lundi suivait une victoire contre Atlanta. Le propriétaire Mat Ishbia a répété à plusieurs reprises qu'il n'échangerait pas Booker, et ESPN rapporte que la franchise ne cherche pas à le transférer. Reste le terrain : avec 12 victoires et 14 défaites, les Suns sont encore loin du titre dont parle leur arrière.",
+    "sources": [
+     {
+      "nom": "The Arizona Republic, via Yahoo",
+      "url": "https://sports.yahoo.com/nba/articles/devin-booker-sets-record-straight-182854910.html"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/pacific-notes-booker-clippers-green-butler.html"
+     }
+    ]
+   },
+   "categories": [
+    "coulisses"
+   ],
+   "equipes": [
+    "Phoenix Suns"
+   ],
+   "joueurs": [
+    "Devin Booker"
+   ],
+   "source": "The Arizona Republic",
+   "langue": "en",
+   "url": "https://sports.yahoo.com/nba/articles/devin-booker-sets-record-straight-182854910.html",
+   "date": "2026-12-18",
+   "ajouteLe": "2026-12-18T22:40"
+  },
+  {
+   "id": "2026-12-18-gobert-adresse-remontee-wolves-lakers",
+   "titre": "Rudy Gobert et le panier : quatre soirées à zéro, puis une lente remontée",
+   "resume": "Meilleur pourcentage de la ligue la saison passée, le pivot français a raté son début d'exercice près du cercle. Il le reconnaît, et ses quatorze derniers matchs vont mieux.",
+   "fiche": {
+    "quoi": "Rudy Gobert a terminé quatre de ses douze premiers matchs sans marquer un seul panier : 0 sur 22 au total, dont un 0 sur 9 à Cleveland. Le Français des Wolves admet, dans des propos rapportés par Basket USA, qu'il doit être bien plus efficace.",
+    "chiffres": [
+     "46,4 % au tir sur ses 12 premiers matchs",
+     "55,4 % sur les 14 suivants (51 sur 92)",
+     "51,6 % sur la saison, contre 68,2 % la saison passée",
+     "8,7 points et 10 rebonds de moyenne"
+    ],
+    "contexte": "Hors de ces quatre soirées, son début de saison était normal : 32 sur 47, soit 68,1 %. Minnesota, 20 victoires et 8 défaites, reçoit les Lakers dans la nuit de vendredi à samedi, à 2 heures à Paris. Anthony Edwards et Joan Beringer sont forfaits ; côté Lakers, Luka Doncic est incertain, mollet droit.",
+    "sources": [
+     {
+      "nom": "Basket USA",
+      "url": "https://www.basketusa.com/news/974594/rudy-gobert-je-me-dois-detre-beaucoup-plus-efficace/"
+     },
+     {
+      "nom": "ClutchPoints",
+      "url": "https://clutchpoints.com/nba/nba-stories/lakers-vs-timberwolves-injury-report-luka-doncic-among-4-players-questionable-rematch"
+     },
+     {
+      "nom": "Heavy",
+      "url": "https://heavy.com/sports/nba/los-angeles-lakers/lakers-timberwolves-playing-status-changes/"
+     }
+    ]
+   },
+   "categories": [
+    "francais",
+    "matchs"
+   ],
+   "equipes": [
+    "Minnesota Timberwolves",
+    "Los Angeles Lakers"
+   ],
+   "joueurs": [
+    "Rudy Gobert",
+    "Joan Beringer",
+    "Luka Doncic"
+   ],
+   "source": "Basket USA",
+   "langue": "fr",
+   "url": "https://www.basketusa.com/news/974594/rudy-gobert-je-me-dois-detre-beaucoup-plus-efficace/",
+   "date": "2026-12-18",
+   "ajouteLe": "2026-12-18T22:40"
+  },
+  {
+   "id": "2026-12-18-diabate-hornets-double-double-moyenne-rebonds-offensifs",
+   "titre": "Moussa Diabaté, dix points, dix rebonds : le Français de Charlotte s'installe",
+   "resume": "L'intérieur des Hornets est en double-double de moyenne et personne ne prend plus de rebonds offensifs que lui. Il vient d'en signer quatre en cinq matchs.",
+   "fiche": {
+    "quoi": "Moussa Diabaté tourne à 10,5 points et 10,6 rebonds par match. Sa spécialité : la deuxième chance. Avec 5,6 rebonds offensifs de moyenne, il est en tête de la ligue dans ce domaine, relève Basket USA. Mercredi, contre les Clippers (109-86), il a réussi son dixième double-double de la saison, le quatrième en cinq matchs.",
+    "contexte": "Cette production arrive pendant que l'avenir d'un autre intérieur de Charlotte, Naz Reid, alimente les rumeurs. Les Hornets jouent à Oklahoma City vendredi, sans Alex Caruso en face, puis reçoivent Portland samedi : match à minuit, heure de Paris, sur beIN SPORTS 1.",
+    "sources": [
+     {
+      "nom": "Basket USA",
+      "url": "https://www.basketusa.com/news/974617/en-double-double-de-moyenne-moussa-diabate-impressionne-son-coach/"
+     },
+     {
+      "nom": "CBS Sports (RotoWire)",
+      "url": "https://www.cbssports.com/fantasy/basketball/news/hornets-moussa-diabate-third-straight-double-double/"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-clarkson-reed-green-gillespie-kennard-caruso-murray.html"
+     },
+     {
+      "nom": "AgendaTV-Basket",
+      "url": "https://www.agendatv-basket.com/"
+     }
+    ]
+   },
+   "categories": [
+    "francais",
+    "matchs"
+   ],
+   "equipes": [
+    "Charlotte Hornets"
+   ],
+   "joueurs": [
+    "Moussa Diabaté"
+   ],
+   "source": "Basket USA",
+   "langue": "fr",
+   "url": "https://www.basketusa.com/news/974617/en-double-double-de-moyenne-moussa-diabate-impressionne-son-coach/",
+   "date": "2026-12-18",
+   "ajouteLe": "2026-12-18T22:40"
+  },
   {
    "id": "2026-12-18-analyse-heat-antetokounmpo-adebayo-minutes-ensemble",
    "titre": "Le Heat gagne à deux géants : que se passe-t-il quand l'un des deux s'assoit ?",
@@ -213,7 +547,6 @@
    "langue": "fr",
    "url": "https://sports.yahoo.com/nba/articles/heat-defense-bottom-league-various-162816504.html",
    "date": "2026-12-18",
-   "une": true,
    "ajouteLe": "2026-12-18T10:43"
   },
   {
@@ -569,6 +902,96 @@
    "url": "https://www.espn.com/nba/story/_/id/50813789/nba-hold-preseason-games-doha-amid-europe-league-ambitions",
    "date": "2026-12-18",
    "ajouteLe": "2026-12-18T10:43"
+  },
+  {
+   "id": "2026-12-17-hornets-naz-reid-refus-gordon-premier-tour-siegel",
+   "titre": "Naz Reid : Charlotte aurait dit non à Aaron Gordon et à un premier tour",
+   "resume": "Avant d'envoyer Aaron Gordon aux Clippers, Denver l'aurait proposé aux Hornets avec un premier tour 2031, selon Brett Siegel (ClutchPoints). Charlotte aurait quitté la table.",
+   "fiche": {
+    "quoi": "Denver aurait d'abord tenté sa chance à Charlotte. D'après Brett Siegel (ClutchPoints), les Nuggets offraient Aaron Gordon et un premier tour de draft 2031 contre Naz Reid. Les Hornets auraient arrêté les discussions, convaincus que leur intérieur vaut plus cher.",
+    "contexte": "Gordon est finalement parti aux Clippers mercredi. Reid, lui, tourne à 16,7 points et 8,4 rebonds, mais à 37,6 % au tir seulement. Toronto, Portland et Sacramento ont aussi été associés à son nom ces derniers jours. Charlotte a jusqu'au 11 février pour obtenir mieux, et pourrait aussi ne rien faire.",
+    "sources": [
+     {
+      "nom": "Denver Sports",
+      "url": "https://denversports.com/nba/denver-nuggets/report-hornets-turned-down-nuggets-offer-of-aaron-gordon-for-naz-reid-before-clippers-trade"
+     },
+     {
+      "nom": "Hoops Wire",
+      "url": "https://hoopswire.com/hornets-turned-down-nuggets-offer-of-aaron-gordon-first-round-pick-for-naz-reid"
+     },
+     {
+      "nom": "Basket USA",
+      "url": "https://www.basketusa.com/news/974582/les-hornets-font-monter-les-encheres-pour-naz-reid/"
+     }
+    ]
+   },
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Charlotte Hornets",
+    "Denver Nuggets"
+   ],
+   "joueurs": [
+    "Naz Reid",
+    "Aaron Gordon"
+   ],
+   "source": "Denver Sports",
+   "langue": "en",
+   "url": "https://denversports.com/nba/denver-nuggets/report-hornets-turned-down-nuggets-offer-of-aaron-gordon-for-naz-reid-before-clippers-trade",
+   "date": "2026-12-17",
+   "rumeur": {
+    "degre": "pourrait",
+    "insider": "Brett Siegel",
+    "media": "ClutchPoints",
+    "equipes": [
+     "Charlotte Hornets"
+    ],
+    "joueurs": [
+     "Naz Reid"
+    ],
+    "dossier": "hornets-naz-reid"
+   },
+   "ajouteLe": "2026-12-18T22:40"
+  },
+  {
+   "id": "2026-12-18-essengue-probable-spurs-bulls",
+   "titre": "Noa Essengue devrait tenir sa place à San Antonio",
+   "resume": "Sorti après huit minutes mercredi, l'ailier français de Chicago est annoncé probable pour le match de vendredi chez les Spurs.",
+   "fiche": {
+    "quoi": "Plus de peur que de mal pour Noa Essengue. Touché mercredi contre Utah, il est annoncé probable vendredi à San Antonio et ne devrait pas manquer d'autre match, selon CBS Sports. Les Bulls avaient parlé de douleurs dans le bas du dos ; CBS mentionne désormais la nuque.",
+    "chiffres": [
+     "3 points et 1 rebond en 8 minutes mercredi",
+     "8 points et 3 rebonds sur ses six matchs précédents"
+    ],
+    "contexte": "Chicago avait écrasé le Jazz 131-96, sa plus large victoire depuis février 2023, selon BeBasket. Le Français sortait d'une bonne période, avec 18 minutes de moyenne sur six matchs. Les Bulls comptent 11 victoires et 15 défaites.",
+    "sources": [
+     {
+      "nom": "CBS Sports (RotoWire)",
+      "url": "https://www.cbssports.com/fantasy/basketball/news/bulls-noa-essengue-probable-for-friday-544141/"
+     },
+     {
+      "nom": "BeBasket",
+      "url": "https://bebasket.fr/en-pleine-progression-avec-chicago-noa-essengue-touche-au-dos"
+     }
+    ]
+   },
+   "categories": [
+    "francais",
+    "blessures"
+   ],
+   "equipes": [
+    "Chicago Bulls",
+    "San Antonio Spurs"
+   ],
+   "joueurs": [
+    "Noa Essengue"
+   ],
+   "source": "CBS Sports",
+   "langue": "en",
+   "url": "https://www.cbssports.com/fantasy/basketball/news/bulls-noa-essengue-probable-for-friday-544141/",
+   "date": "2026-12-17",
+   "ajouteLe": "2026-12-18T22:40"
   },
   {
    "id": "2026-12-18-clippers-aaron-gordon-nouvel-echange-windhorst",
@@ -4079,22 +4502,25 @@
    "titre": "Cooper Flagg prend feu après la pause, Dallas enfonce Milwaukee",
    "resume": "Menés à la mi-temps, les Mavericks ont battu les Bucks 119-104 grâce aux 35 points et 11 passes de Cooper Flagg. C'est la quatrième défaite de suite de Milwaukee.",
    "fiche": {
-    "quoi": "Milwaukee menait 52-48 à la pause lundi à Dallas. Le troisième quart-temps a tout changé : 40-24 pour les Mavericks, dont 17 points de Cooper Flagg.\nUne altercation en fin de match a valu une expulsion à P.J. Washington et à Ryan Rollins.",
+    "quoi": "Milwaukee menait 52-48 à la pause, lundi à Dallas. Douze minutes plus tard, le match avait changé de camp : 40-24 pour les Mavericks dans le troisième quart-temps, dont 17 points et 5 passes de Cooper Flagg.\nLe tournant tient en une séquence : un 16-2 qui a transformé sept points de retard en avance de sept, 66-59. Dallas a ensuite compté jusqu'à 20 points de marge. En fin de match, une altercation a valu l'expulsion à P.J. Washington et à Ryan Rollins.",
     "chiffres": [
-     "35 points, 11 passes et 7 rebonds pour Cooper Flagg",
-     "40-24 pour Dallas dans le troisième quart-temps",
-     "24 points pour Ryan Rollins, meilleur marqueur des Bucks",
-     "8 défaites de suite de Dallas contre Milwaukee avant ce match"
+     "Cooper Flagg : 35 points, 11 passes, 7 rebonds",
+     "7 tirs réussis sur 9 pour Flagg au troisième quart-temps",
+     "Zaccharie Risacher : 18 points",
+     "Daniel Gafford et Walter Clayton Jr. : 16 points chacun",
+     "Ryan Rollins : 24 points, meilleur marqueur des Bucks"
     ],
-    "contexte": "Dallas jouait sans Kyrie Irving, touché au pouce, et a fait débuter Santi Aldama. Le Français Zaccharie Risacher a ajouté 18 points. Les Mavericks enchaînent une deuxième victoire ; ils iront à Brooklyn mercredi, tandis que Milwaukee jouera à Houston.",
+    "contexte": "Dallas jouait sans Kyrie Irving, pouce fracturé à la main qui ne tire pas, et Santi Aldama a débuté à sa place. Les Mavericks enchaînent une deuxième victoire après trois défaites et montent à 14-10. Ils n'avaient plus battu Milwaukee depuis le 3 avril 2022, soit huit revers de suite.\nPour les Bucks, c'est une quatrième défaite consécutive et un bilan de 5-22, dont une seule victoire en treize déplacements. Brayden Burries a marqué 21 points, Nate Ament 19.",
+    "analyse": "Le troisième quart-temps raconte les deux rôles de Flagg. Il a marqué, mais il a aussi fait marquer : cinq passes sur la période, onze au total, dans une équipe privée de son meneur habituel. C'est cette double menace qui a fait céder la défense des Bucks.\nLa soirée vaut aussi pour Zaccharie Risacher. Le Français a commencé la seconde période sur le terrain et apporté l'élan du retour, selon AP. Avec quatre coéquipiers à 14 points ou plus autour de Flagg, Dallas n'a pas eu besoin d'un exploit solitaire.",
+    "suite": "Dallas devait enchaîner mercredi à Brooklyn, Milwaukee le même soir à Houston. Les deux équipes se retrouveront à Milwaukee fin mars.",
     "sources": [
      {
-      "nom": "AP, via WRAL",
-      "url": "https://www.wral.com/news/ap/740d8-cooper-flagg-has-35-points-11-assists-and-7-rebounds-as-the-mavericks-beat-the-bucks-119-104/"
+      "nom": "AP, via TSN",
+      "url": "https://www.tsn.ca/nba/article/flagg-has-35-points-11-assists-seven-rebounds-as-mavericks-beat-bucks/"
      },
      {
-      "nom": "Basket USA",
-      "url": "https://basketusa.com/news/972134/stats-highlights-cooper-flagg-a-reveille-les-mavs"
+      "nom": "ESPN (AP)",
+      "url": "https://www.espn.com/nba/recap?gameId=401910109"
      }
     ]
    },
