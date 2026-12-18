@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-17T21:27Z",
+ "maj": "2026-12-18T00:43Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,14 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "MU55hGT9m5c",
+   "titre": "Résumé : REAL MADRID – VALENCE, un exploit de Théo MALEDON et des Merengue ?",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-17T22:16:27+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=MU55hGT9m5c"
+  },
   {
    "youtubeId": "3SBW5Nv5zqA",
    "titre": "Résumé : ASVEL – DUBAÏ, fin du CAUCHEMAR pour les joueurs de TONY PAKER ?",
@@ -203,14 +211,6 @@
    "publie": "2026-12-15T22:02:35+00:00",
    "equipes": [],
    "url": "https://www.youtube.com/watch?v=qmL9TA5pVVs"
-  },
-  {
-   "youtubeId": "vuxuGt8JEBA",
-   "titre": "Résumé : VIRTUS BOLOGNE - ASVEL, le DÉCLIC ou une 8e DÉFAITE pour Villeurbanne ?",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-15T21:56:44+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=vuxuGt8JEBA"
   },
   {
    "youtubeId": "rV7dvJoHDgk",
