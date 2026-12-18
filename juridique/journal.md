@@ -722,3 +722,23 @@ Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier
 ### À signaler au chef de projet
 - consignes.md et veille/file.json : rien de juridique.
 Lectures non tentées : ESPN (Embiid) et pages d'AP des matchs, dont les faits sont des scores chiffrés ; les fiches de match ont des plans propres. Aucune lecture refusée. Consignes du chef de projet appliquées : comparaison des rumeurs et fiches, suivi des reprises, photos (rien de nouveau), anonymat. Aucune écartée.
+
+## 2026-12-18 23:35 (Paris)
+relu jusqu'à : 2026-12-18T22:40
+Passage programmé. Artifact à la version 1797631256-d4a6 (identique à data.json du dépôt). Aucune publication nécessaire.
+9 textes relus (fiches issues de Hoops Rumors, TalkBasket, ClutchPoints, ESPN, Arizona Republic, Basket USA, CBS Sports, Denver Sports), plus quand, retenir, vidéos (1 entrée), photos (6 Unsplash génériques, crédits présents), veille/file.json et pilotage/consignes.md.
+- Reprises corrigées ce passage : 0 (suivi P9).
+- Comparaison : Haliburton avec Hoops Rumors (Luke Adams) : faits et chiffres seuls repris, plan et formulations propres, rien de payant. Les autres textes sont courts, attribués, avec une citation au plus (Booker, 5 mots, attribuée à The Arizona Republic ; « apron », 3 mots, ESPN). Pas d'exclusivité résumée en détail (Jay King / The Athletic renvoyé vers l'article).
+- Sources https présentes partout, aucune source interdite. Rumeurs attribuées et au conditionnel (Siegel, Mannix, King). Santé : Haliburton (ischio-jambier, rapporté par ESPN, vocabulaire sportif), Curry (coude), Essengue (dos/nuque, rapporté par CBS) : vocabulaire sportif, conforme. Paris, vie privée, sujets interdits : rien.
+- Vidéo Hawks-Nuggets (x2SqRY5LR5Y) : lecture de la page refusée (contrôle Google), oEmbed non lu ; la recherche youtube.com renvoie bien la vidéo « Résumé : HAWKS @ NUGGETS… » et la chaîne figurait déjà vérifiée par le vérificateur. Conservée, aucun problème constaté.
+
+### Corrections (data.json)
+Aucune. Retraits : aucun. Vidéos retirées : aucune.
+
+### Blocage
+Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier et Lillard maintenus). Piste veille Lillard du 16/12 : absence et commission seulement, conforme.
+
+### À signaler au chef de projet
+- consignes.md et veille/file.json : rien de juridique.
+- Avis sur la phrase de transparence du radar (P10) : non relue ce passage (pas dans les textes ajoutés).
+Lectures non tentées : ESPN, TalkBasket, CBS, Basket USA (faits chiffrés courts, plans propres). Une lecture refusée : youtube.com (vidéo ci-dessus). Consignes du chef de projet appliquées : comparaison des fiches, suivi des reprises, photos (rien de nouveau), anonymat. Aucune écartée.
