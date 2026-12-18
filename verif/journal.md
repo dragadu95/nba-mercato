@@ -638,3 +638,34 @@ Sources ouvertes : Hoops Rumors, NBA.com (communiqué des amendes), NBC Sports, 
 
 ### Lectures refusées
 - Aucune lecture refusée. ESPN et NBA.com (page du match) sans score lisible ; HoopsHype non lu (page Yahoo relayée).
+
+## 2026-12-18 10h57
+
+vérifié jusqu'à : 2026-12-18T10:43
+
+9 nouveaux textes vérifiés (analyse du Heat, Sixers-Mavericks, Hawks-Nuggets, Blazers-Pacers, Embiid, Davis-Toronto, Doha-Macao, Gordon-Clippers, Herbert Jones), environ 190 faits, plus retenir (4 lignes) et la vidéo nouvelle.
+Sources ouvertes : AP (ESPN, Medicine Hat News, infonews, Fox Sports), ESPN, TalkBasket, WBBW, CBS Sports (dont notes RotoWire), NBA.com (Heat notebooks 105 et 106, page des Blazers), Hoops Rumors, Heavy, Yahoo (Miami Herald, Sun-Sentinel), Defector, AgendaTV-Basket. Aucun site Sports Reference ouvert, aucun fichier stats/ lu.
+
+### À signaler au rédacteur
+- Chiffres ajoutés sans page ouverte (liste Sixers-Mavs : 7/20, rebonds 53-31, Risacher, Brown ; Blazers-Pacers : passes d'Avdija, série des Pacers, tournée de six matchs ; nom de l'agent d'Embiid) : ne publier que ce qui figure dans une page lue.
+- Le 100-79 « après le premier quart-temps » (Hawks-Nuggets) contredisait le 36-22 de l'analyse du même texte.
+
+### Corrections
+- 2026-12-18-hawks-nuggets-… : « 100-79 pour Atlanta après le premier quart-temps » → « 36-22 pour Denver » (ESPN/AP : Denver 36-22 au premier quart). « boucle son voyage avec deux victoires en trois matchs » retiré (non retrouvé).
+- 2026-12-18-sixers-mavericks-… : « tir de 8 mètres à 53,5 secondes » → « tir à 3 points tardif » (AP) ; « Gafford à deux points deux fois » → une fois, 108-106 à 14 s ; « sixième joueur de moins de 20 ans … après Ball, Boozer, Doncic, Fultz, Giddey » → « sixième adolescent » (AP) ; retirés car non retrouvés : « met fin à quatre défaites de suite », Flagg 7/20, rebonds 53-31, Risacher 12 pts, Brown 6 pts à 3/11, absences d'Irving et Washington, 18 ballons perdus de Dallas.
+- 2026-12-18-blazers-pacers-… : retirés (non retrouvés) : Avdija 7 passes, « cinq victoires en six matchs » des Pacers, « contre Golden State », « tournée de six matchs à l'Est ».
+- 2026-12-18-nba-doha-macao-… : « accord de cinq ans signé en décembre 2024 avec Macao, deux matchs par an » retiré (absent des pages ; dates 9 et 11 octobre 2027 confirmées par NBA.com/Blazers).
+- 2026-12-18-embiid-dement-… : nom de l'agent retiré ; « Tony Jones (The Athletic) ne voit aucun signe de discussions » retiré (page non rouverte).
+- 2026-12-18-davis-toronto-… : « abandonnée » / « très compromise » → citations exactes de Windhorst (« completely off the table ») et Charania (« throws it well into question ») ; « les rivales s'attendent à un échange en janvier » → « le dossier pourrait évoluer en janvier » ; « aucune discussion de prolongation » retiré (non retrouvé) ; degré de la rumeur davis-wizards « attendu » → « pourrait ».
+- 2026-12-18-analyse-heat-… : Mitchell 8,9 → 8,8 passes (Miami Herald) ; « 5e attaque, 116,2 » → « 6e attaque début décembre » (notebook 106) ; « Heat On SI : banc le moins efficace » retiré ; Winderman « seul remplaçant régulier » → « principal espoir de la deuxième unité » ; Wiggins « titulaire 9 matchs, plus bas de carrière » retiré (8,5 pts et 30,2 M$ confirmés) ; Adebayo 61,9 %, « Mitchell au dernier quart » et « 10-0 quand les deux marquent 20 » retirés (absents de la page) ; 275 M$ précisé « s'il renonce à son option » (ESPN).
+- Vidéo Hawks-Nuggets (x2SqRY5LR5Y) retirée : introuvable par recherche YouTube, titre et chaîne non confirmés.
+
+### Retraits
+- Aucun texte retiré.
+
+### Non revérifié
+- Serie « pas de défaite consécutive depuis les 24 et 26 octobre », Clippers 5-20 et 17-9 du Heat : confirmés par Fox/AP. Non rouverts : Spoelstra sur les switchs (confirmé), Heat On SI, article Sun-Sentinel « duo », ESPN (extensions, page vide), Hoops Rumors Siegel-Strus, Basket USA (Embiid, Macao), match de Noël à Boston.
+- Diffuseurs : Clippers-Heat (1h, Prime Video), Blazers-Charlotte (minuit, beIN SPORTS 1) et Lakers 29 décembre (beIN SPORTS 1) confirmés par AgendaTV-Basket. Remarque : AP/Fox donne 20h ET pour Heat-Clippers, soit 2h à Paris, alors qu'AgendaTV indique 1h ; non modifié.
+
+### Lectures refusées
+- Fox Sports et CBS (Heat, au premier essai, relues après recherche), Yahoo « duo » Adebayo-Giannis, ESPN extensions (page vide), hoopshype non tenté.
