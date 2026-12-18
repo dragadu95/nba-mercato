@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18T02:31",
+ "maj": "2026-12-18T11:46",
  "source": "Basketball-Reference (Sports Reference)",
  "note": "Heures de début en heure de Paris. Diffuseurs en France : voir le programme du site.",
  "jours": {
@@ -6061,12 +6061,13 @@
     "dateParis": "2026-12-18",
     "ext": "Portland Trail Blazers",
     "dom": "Indiana Pacers",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 108,
+    "sDom": 100,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612170IND.html",
+    "feuille": true,
+    "top": "Avdija 22 pts, Nesmith 22 pts"
    },
    {
     "date": "2026-12-17",
@@ -6075,12 +6076,13 @@
     "dateParis": "2026-12-18",
     "ext": "Dallas Mavericks",
     "dom": "Philadelphia 76ers",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 108,
+    "sDom": 111,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612170PHI.html",
+    "feuille": true,
+    "top": "Aldama 23 pts, Maxey 31 pts"
    },
    {
     "date": "2026-12-17",
@@ -6089,12 +6091,13 @@
     "dateParis": "2026-12-18",
     "ext": "Atlanta Hawks",
     "dom": "Denver Nuggets",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 122,
+    "sDom": 115,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612170DEN.html",
+    "feuille": true,
+    "top": "Alexander-Walker 32 pts, Murray 33 pts"
    }
   ],
   "2026-12-18": [

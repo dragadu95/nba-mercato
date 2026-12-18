@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-16",
+ "maj": "2026-12-17",
  "source": "Basketball-Reference (Sports Reference)",
  "note": "moyenne par match",
  "cats": [
@@ -100,15 +100,15 @@
      "val": 8.9
     },
     {
-     "joueur": "Josh Giddey",
-     "code": "CHI",
-     "equipe": "Chicago Bulls",
-     "val": 8.8
-    },
-    {
      "joueur": "Nikola Jokić",
      "code": "DEN",
      "equipe": "Denver Nuggets",
+     "val": 8.8
+    },
+    {
+     "joueur": "Josh Giddey",
+     "code": "CHI",
+     "equipe": "Chicago Bulls",
      "val": 8.8
     },
     {
@@ -142,7 +142,7 @@
      "joueur": "Donovan Clingan",
      "code": "POR",
      "equipe": "Portland Trail Blazers",
-     "val": 2.0
+     "val": 2.1
     },
     {
      "joueur": "Aday Mara",
@@ -154,7 +154,7 @@
      "joueur": "Daniel Gafford",
      "code": "DAL",
      "equipe": "Dallas Mavericks",
-     "val": 1.6
+     "val": 1.5
     }
    ]
   },
@@ -168,7 +168,7 @@
      "joueur": "Dyson Daniels",
      "code": "ATL",
      "equipe": "Atlanta Hawks",
-     "val": 2.8
+     "val": 2.9
     },
     {
      "joueur": "Matisse Thybulle",

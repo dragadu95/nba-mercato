@@ -7,7 +7,7 @@
   },
   {
    "equipe": "Philadelphia 76ers",
-   "v": 18,
+   "v": 19,
    "d": 9
   },
   {
@@ -17,7 +17,7 @@
   },
   {
    "equipe": "Atlanta Hawks",
-   "v": 15,
+   "v": 16,
    "d": 10
   },
   {
@@ -41,12 +41,12 @@
    "d": 15
   },
   {
-   "equipe": "Indiana Pacers",
+   "equipe": "Cleveland Cavaliers",
    "v": 11,
-   "d": 15
+   "d": 16
   },
   {
-   "equipe": "Cleveland Cavaliers",
+   "equipe": "Indiana Pacers",
    "v": 11,
    "d": 16
   },
@@ -103,18 +103,18 @@
    "d": 9
   },
   {
+   "equipe": "Portland Trail Blazers",
+   "v": 16,
+   "d": 11
+  },
+  {
    "equipe": "Dallas Mavericks",
    "v": 15,
-   "d": 10
+   "d": 11
   },
   {
    "equipe": "Denver Nuggets",
    "v": 14,
-   "d": 10
-  },
-  {
-   "equipe": "Portland Trail Blazers",
-   "v": 15,
    "d": 11
   },
   {
@@ -153,6 +153,6 @@
    "d": 22
   }
  ],
- "maj": "2026-12-16",
+ "maj": "2026-12-17",
  "source": "Basketball-Reference (Sports Reference)"
 }
