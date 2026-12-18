@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-17",
+ "maj": "2026-12-18",
  "source": "Wikimedia Commons (photos d'action) et photo principale des fiches Wikidata (portraits), licences CC0, domaine public, CC BY et CC BY-SA uniquement",
  "joueurs": {
   "AJ Dybantsa": {
@@ -821,6 +821,121 @@
    },
    "pv": 3
   },
+  "Andrew Wiggins": {
+   "joueur": "Andrew Wiggins",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Andrew_Wiggins_%2851913749042%29.jpg/1280px-Andrew_Wiggins_%2851913749042%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Andrew_Wiggins_(51913749042).jpg",
+   "auteur": "Erik Drost",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2022-02-19",
+   "titre": "File:Andrew Wiggins (51913749042).jpg",
+   "alt": "Andrew Wiggins en match",
+   "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-18",
+   "autres": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Andrew_Wiggins_%2851914810658%29.jpg/1280px-Andrew_Wiggins_%2851914810658%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Andrew_Wiggins_(51914810658).jpg",
+     "auteur": "Erik Drost",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+     "date": "2022-02-19",
+     "titre": "File:Andrew Wiggins (51914810658).jpg",
+     "alt": "Andrew Wiggins en match",
+     "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Andrew_Wiggins_%2851915123964%29.jpg/1280px-Andrew_Wiggins_%2851915123964%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Andrew_Wiggins_(51915123964).jpg",
+     "auteur": "Erik Drost",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+     "date": "2022-02-19",
+     "titre": "File:Andrew Wiggins (51915123964).jpg",
+     "alt": "Andrew Wiggins en match",
+     "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Andrew_Wiggins_%2851914683751%29.jpg/1280px-Andrew_Wiggins_%2851914683751%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Andrew_Wiggins_(51914683751).jpg",
+     "auteur": "Erik Drost",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+     "date": "2022-02-19",
+     "titre": "File:Andrew Wiggins (51914683751).jpg",
+     "alt": "Andrew Wiggins en match",
+     "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Andrew_Wiggins_%2851915387420%29.jpg/1280px-Andrew_Wiggins_%2851915387420%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Andrew_Wiggins_(51915387420).jpg",
+     "auteur": "Erik Drost",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+     "date": "2022-02-19",
+     "titre": "File:Andrew Wiggins (51915387420).jpg",
+     "alt": "Andrew Wiggins en match",
+     "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Andrew_Wiggins_%2851914779231%29.jpg/1280px-Andrew_Wiggins_%2851914779231%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Andrew_Wiggins_(51914779231).jpg",
+     "auteur": "Erik Drost",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+     "date": "2022-02-19",
+     "titre": "File:Andrew Wiggins (51914779231).jpg",
+     "alt": "Andrew Wiggins en match",
+     "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Andrew_Wiggins_2022.jpg/1280px-Andrew_Wiggins_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Andrew_Wiggins_2022.jpg",
+     "auteur": "Erik Drost",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+     "date": "2022-02-19",
+     "titre": "File:Andrew Wiggins 2022.jpg",
+     "alt": "Andrew Wiggins en match",
+     "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Wiggins10-20190120.jpg/1280px-Wiggins10-20190120.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Wiggins10-20190120.jpg",
+     "auteur": "SusanLesch",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+     "date": "Taken on 2",
+     "titre": "File:Wiggins10-20190120.jpg",
+     "alt": "Andrew Wiggins en match",
+     "credit": "Photo : SusanLesch, CC BY 4.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    }
+   ],
+   "av": 3,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Andrew_Wiggins_2022.jpg/500px-Andrew_Wiggins_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Andrew_Wiggins_2022.jpg",
+    "auteur": "Erik Drost",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "titre": "File:Andrew Wiggins 2022.jpg",
+    "wikidata": "Q4758911",
+    "v": 2,
+    "alt": "Portrait de Andrew Wiggins",
+    "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
   "Anfernee Simons": {
    "joueur": "Anfernee Simons",
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Anfernee_Simons.jpg/1280px-Anfernee_Simons.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -1171,7 +1286,7 @@
   },
   "Ayo Dosunmu": {
    "aucune": true,
-   "verifie": "2026-12-11",
+   "verifie": "2026-12-18",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Ayo_Dosunmu_with_the_Chicago_Bulls_in_January_1%2C_2022.jpg/500px-Ayo_Dosunmu_with_the_Chicago_Bulls_in_January_1%2C_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Ayo_Dosunmu_with_the_Chicago_Bulls_in_January_1,_2022.jpg",
@@ -1269,7 +1384,7 @@
   },
   "Ben Sheppard": {
    "aucune": true,
-   "verifie": "2026-12-11",
+   "verifie": "2026-12-18",
    "portrait": null,
    "pv": 3
   },
@@ -1536,7 +1651,7 @@
   },
   "Brandin Podziemski": {
    "aucune": true,
-   "verifie": "2026-12-11",
+   "verifie": "2026-12-18",
    "portrait": null,
    "pv": 3
   },
@@ -2919,9 +3034,9 @@
    "alt": "Davion Mitchell en match",
    "credit": "Photo : LockedIN Magazine, CC BY-SA 2.0, via Wikimedia Commons",
    "source": "Wikimedia Commons",
-   "verifie": "2026-12-06",
+   "verifie": "2026-12-18",
    "autres": [],
-   "av": 1,
+   "av": 3,
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Davion_Mitchell.jpg/500px-Davion_Mitchell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Davion_Mitchell.jpg",
@@ -5938,7 +6053,7 @@
   },
   "Jabari Smith Jr.": {
    "aucune": true,
-   "verifie": "2026-12-11",
+   "verifie": "2026-12-18",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Jabari_Smith_Jr.jpg/500px-Jabari_Smith_Jr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Jabari_Smith_Jr.jpg",
@@ -6740,7 +6855,7 @@
   },
   "Jamison Battle": {
    "aucune": true,
-   "verifie": "2026-12-11",
+   "verifie": "2026-12-18",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Jamison_Battle.jpg/500px-Jamison_Battle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Jamison_Battle.jpg",
@@ -14473,6 +14588,12 @@
     "credit": "Photo : Gamecock Central, CC BY 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
+   "pv": 3
+  },
+  "Yang Hansen": {
+   "aucune": true,
+   "verifie": "2026-12-18",
+   "portrait": null,
    "pv": 3
   },
   "Yanic Konan Niederhauser": {
