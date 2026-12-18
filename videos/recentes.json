@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18T11:39Z",
+ "maj": "2026-12-18T16:50Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,30 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "d0dlPRlKRa0",
+   "titre": "Las Vegas, Seattle : la NBA dans une nouvelle ère",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-18T16:30:30+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=d0dlPRlKRa0"
+  },
+  {
+   "youtubeId": "GUMJfncs3hA",
+   "titre": "REPLAY - NBA Extra (18/12) : Philly RÉSISTE à FLAGG et retrouve la VICTOIRE",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-18T14:22:38+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=GUMJfncs3hA"
+  },
+  {
+   "youtubeId": "oFTesAsaVXQ",
+   "titre": "🥹❤️ VOUS NE VERREZ RIEN DE PLUS BEAU CETTE SEMAINE !",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-18T13:33:49+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=oFTesAsaVXQ"
+  },
   {
    "youtubeId": "1JF3hhAiGcA",
    "titre": "🤯🏀 Tyrese Maxey avec UN TIR ULTRA CLUTCH DANS LE MONEY TIME",
@@ -187,14 +211,6 @@
    "url": "https://www.youtube.com/watch?v=8ryLsoKEfP0"
   },
   {
-   "youtubeId": "flpLFWeXzyo",
-   "titre": "On CLASSE le TOP 20 des joueurs actuels !",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-16T11:16:46+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=flpLFWeXzyo"
-  },
-  {
    "youtubeId": "4qCbr62WdiM",
    "titre": "😳🥊 LE TON EST MONTÉ ENTRE JA MORANT ET NIKOLA JOKIĆ !",
    "chaine": "Prime Video Sport France",
@@ -209,16 +225,6 @@
    "publie": "2026-12-16T09:20:00+00:00",
    "equipes": [],
    "url": "https://www.youtube.com/watch?v=0e6WGCK5QGc"
-  },
-  {
-   "youtubeId": "UMEW6shdrxY",
-   "titre": "Résumé NUGGETS @ BLAZZERS, une FIN de MATCH ÉLECTRIQUE !",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-16T07:48:02+00:00",
-   "equipes": [
-    "Denver Nuggets"
-   ],
-   "url": "https://www.youtube.com/watch?v=UMEW6shdrxY"
   },
   {
    "youtubeId": "rV7dvJoHDgk",
@@ -251,16 +257,6 @@
    "publie": "2026-12-15T10:13:46+00:00",
    "equipes": [],
    "url": "https://www.youtube.com/watch?v=9VOgra-qZDo"
-  },
-  {
-   "youtubeId": "bw8iQbZb_uo",
-   "titre": "🇫🇷🚫 LE CONTRE COMPLÈTEMENT FOU DE RUDY GOBERT QUI OFFRE LA VICTOIRE AUX TIMBERWOLVES !",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-15T08:28:41+00:00",
-   "equipes": [
-    "Minnesota Timberwolves"
-   ],
-   "url": "https://www.youtube.com/watch?v=bw8iQbZb_uo"
   }
  ]
 }
