@@ -1,97 +1,39 @@
 {
- "maj": "2026-12-19T10:20",
+ "maj": "2026-12-19T22:05",
  "pistes": [
   {
-   "id": "2026-12-19-bulls-spurs-111-107",
+   "id": "2026-12-19-mitchell-lca-lci-thunder-saison-finie",
    "type": "actu",
-   "titre": "Chicago surprend San Antonio, 111-107, malgré 28 points de Wembanyama",
-   "resume": "Les Spurs, sur une série de victoires, ont chuté à domicile contre les Bulls.",
+   "titre": "Ajay Mitchell : ligaments croisé et collatéral rompus, saison terminée",
+   "resume": "Le Thunder annonce la fin de saison de son arrière après la défaite contre Charlotte. Une blessure de plus pour une équipe déjà décimée, qui pourrait se poser des questions avant la date limite.",
    "importance": 4,
    "categories": [
-    "matchs",
-    "francais"
-   ],
-   "equipes": [
-    "Chicago Bulls",
-    "San Antonio Spurs"
-   ],
-   "joueurs": [
-    "Victor Wembanyama",
-    "Dylan Harper"
-   ],
-   "faits": [
-    "Score final : San Antonio 107, Chicago 111, vendredi 18 décembre (Basket USA, feuille de match)",
-    "Wembanyama 28 points, 13 rebonds, 5 contres ; Dylan Harper 25 points (Basket USA)",
-    "Norman Powell 24 points et Josh Giddey 13 points, 10 rebonds, 10 passes pour Chicago (Basket USA)",
-    "San Antonio visait une 7e victoire de suite selon l'avant-match de Basket USA (Basket USA, programme du soir)"
-   ],
-   "sources": [
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/974641/programme-du-soir-les-wolves-veulent-leur-revanche-sur-les-lakers/",
-     "langue": "fr"
-    },
-    {
-     "nom": "Basket USA (feuille de match)",
-     "url": "https://www.basketusa.com/resultats/boxscore_181226_sas-chi/",
-     "langue": "fr"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-19",
-   "vuLe": "2026-12-19T10:00"
-  },
-  {
-   "id": "2026-12-19-dossier-vendeurs-11-fevrier-clippers-bucks-pelicans",
-   "type": "dossier",
-   "titre": "Date limite du 11 février : qui vend, avec quelles marges",
-   "resume": "Panorama des équipes vendeuses et de leurs contrats libérables.",
-   "angle": "Le tableau des vendeurs probables et de ce qu'ils peuvent libérer avant le 11 février.",
-   "importance": 4,
-   "categories": [
+    "blessures",
     "mercato"
    ],
    "equipes": [
-    "Los Angeles Clippers",
-    "Milwaukee Bucks",
-    "New Orleans Pelicans",
-    "Houston Rockets",
-    "Indiana Pacers"
+    "Oklahoma City Thunder",
+    "Charlotte Hornets"
    ],
    "joueurs": [
-    "Max Strus",
-    "Brook Lopez",
-    "Herbert Jones",
-    "Tyler Herro",
-    "Kyle Kuzma"
+    "Ajay Mitchell"
    ],
    "faits": [
-    "Clippers 5-20 : Strus, Lopez et Dick disponibles (ESPN, MacMahon)",
-    "Bucks : plus de 77 M$ de contrats expirants dont Herro 33 M$ et Kuzma 20,5 M$ (Marc Stein, via Hoops Rumors)",
-    "Pelicans : Herbert Jones vu comme le prochain sur le départ ; Warriors, Lakers, Bulls, Wizards, Thunder cités (Brett Siegel, via Hoops Rumors)",
-    "Pacers : Jarace Walker et Ben Sheppard disponibles, 13,5 M$ à eux deux ; pas d'offre attendue pour Siakam ou Nembhard (Stein)",
-    "Rockets : Capela le plus susceptible (Guillory, The Athletic)"
+    "Rupture du ligament croisé antérieur et du ligament collatéral interne du genou gauche (CBS Sports)",
+    "Le Thunder annonce que sa saison est terminée (CBS Sports)",
+    "Blessure survenue vendredi soir dans la défaite 121-109 contre Charlotte (CBS Sports)",
+    "Le Thunder avait déjà perdu 117-113 contre les Lakers le 6 décembre et passait à 11-12 (CBS Sports, article du 9 décembre)"
    ],
    "sources": [
     {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/steins-latest-pacers-knicks-murphy-bucks-konchar.html",
-     "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/siegels-latest-jones-missi-nets-kyrie-strus-lopez-lakers.html",
-     "langue": "en"
-    },
-    {
-     "nom": "ESPN",
-     "url": "https://www.espn.com/nba/story/_/id/50810719/trade-deadline-nuggets-clippers-gordon-cavaliers",
+     "nom": "CBS Sports",
+     "url": "https://www.cbssports.com/nba/news/ajay-mitchell-knee-injury-thunder-trade-options/",
      "langue": "en"
     }
    ],
    "payant": false,
    "date": "2026-12-19",
-   "vuLe": "2026-12-19T10:00"
+   "vuLe": "2026-12-19T22:00"
   },
   {
    "id": "2026-12-17-dossier-nuggets-apres-gordon-finances-jokic",
@@ -150,296 +92,6 @@
    "vuLe": "2026-12-18T22:05"
   },
   {
-   "id": "2026-12-15-dossier-ouverture-marche-finances-equipes",
-   "type": "dossier",
-   "titre": "Ouverture du marché : qui a de la marge, qui est coincé",
-   "resume": "La revue des 30 équipes d'ESPN situe les contraintes salariales et les actifs de plusieurs franchises avant le 11 février.",
-   "angle": "Classer les équipes entre acheteuses possibles, vendeuses et bloquées par la taxe, avec les contrats qui peuvent servir de monnaie.",
-   "importance": 4,
-   "categories": [
-    "mercato"
-   ],
-   "equipes": [
-    "Brooklyn Nets",
-    "Milwaukee Bucks",
-    "Sacramento Kings",
-    "Cleveland Cavaliers",
-    "Denver Nuggets",
-    "LA Clippers"
-   ],
-   "joueurs": [
-    "Tyler Herro",
-    "Zach LaVine",
-    "Domantas Sabonis",
-    "Cameron Johnson"
-   ],
-   "faits": [
-    "Brooklyn détient 11 premiers tours, dont 8 échangeables (Bobby Marks, ESPN)",
-    "Milwaukee : Herro 33 M$ et LeVert 14,8 M$ expirants, plus une exception de transfert de 25,5 M$ (Bobby Marks, ESPN)",
-    "Sacramento : LaVine 49 M$ et De'Andre Hunter 24,9 M$ en dernière année, et pas plus de 2 M$ de salaire net en plus sans payer la taxe (Bobby Marks, ESPN)",
-    "Cleveland est à 45 000 $ sous le premier seuil et n'a pas de premier tour à échanger cette année (Bobby Marks, ESPN)",
-    "Denver : taxe projetée record pour le club, Cameron Johnson (23 M$ expirant) principal contrat mobile (Bobby Marks, ESPN)",
-    "Les Clippers ont perdu 5 premiers tours après la sanction pour contournement du plafond (Bobby Marks, ESPN)"
-   ],
-   "sources": [
-    {
-     "nom": "ESPN",
-     "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
-     "langue": "en"
-    },
-    {
-     "nom": "ESPN",
-     "url": "https://www.espn.com/nba/story/_/id/50790895/trade-deadline-players-eligible-30-teams",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-15",
-   "vuLe": "2026-12-15T22:05"
-  },
-  {
-   "id": "2026-12-16-dossier-atouts-marche-equipes-marks",
-   "type": "dossier",
-   "titre": "Date limite : les atouts et contraintes des vendeurs et acheteurs",
-   "resume": "La fenêtre des échanges est grande ouverte jusqu'au 11 février ; choix de draft, contrats expirants et seuils de taxe dessinent qui peut agir.",
-   "importance": 4,
-   "categories": [
-    "mercato"
-   ],
-   "equipes": [
-    "Brooklyn Nets",
-    "Golden State Warriors",
-    "LA Clippers",
-    "Milwaukee Bucks",
-    "Sacramento Kings",
-    "Cleveland Cavaliers",
-    "Denver Nuggets"
-   ],
-   "joueurs": [
-    "Tyler Herro",
-    "Domantas Sabonis",
-    "Zach LaVine",
-    "Brook Lopez"
-   ],
-   "faits": [
-    "Nets : 11 premiers tours, dont 8 échangeables (Bobby Marks, ESPN)",
-    "Warriors : jusqu à 3 premiers tours échangeables, mais plafonnés au second seuil (Bobby Marks, ESPN)",
-    "Clippers : Brook Lopez (9,2 M$), Derrick Jones Jr. (10,5 M$), Max Strus et Rui Hachimura en fin de contrat (Bobby Marks, ESPN)",
-    "Bucks : Tyler Herro (33 M$, dernière année) et 4 premiers tours échangeables (Bobby Marks, ESPN)",
-    "Kings : environ 50 M$ de marge possible cet été ; LaVine en fin de contrat (Bobby Marks, ESPN)",
-    "Cavaliers : cinq joueurs pèsent 86 % de la masse salariale (Bobby Marks, ESPN)",
-    "88 joueurs signés cet été sont devenus échangeables le 15 décembre (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "ESPN (Bobby Marks)",
-     "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
-     "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/88-nba-players-newly-eligible-to-be-traded.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-15",
-   "vuLe": "2026-12-16T10:04",
-   "angle": "Classer les équipes selon ce qu'elles peuvent réellement mettre sur la table avant le 11 février."
-  },
-  {
-   "id": "2026-12-19-wizards-knicks-108-105",
-   "type": "actu",
-   "titre": "Washington bat encore New York, 108-105, malgré l'absence d'Anthony Davis",
-   "resume": "Les Wizards ont mené toute la rencontre à domicile et gagné de trois points. Alexandre Sarr a compté 18 points.",
-   "importance": 3,
-   "categories": [
-    "matchs",
-    "francais"
-   ],
-   "equipes": [
-    "Washington Wizards",
-    "New York Knicks"
-   ],
-   "joueurs": [
-    "Alexandre Sarr",
-    "Jalen Brunson"
-   ],
-   "faits": [
-    "Score final : Washington 108, New York 105, match du vendredi 18 décembre (Basket USA)",
-    "Sarr 18 points, 5 rebonds, 2 contres ; KyShawn George 18 points et 6 passes ; Trae Young 10 passes (Basket USA)",
-    "Brunson 28 points et Karl-Anthony Towns 23 points, 15 rebonds pour New York (Basket USA)",
-    "Anthony Davis a été déclaré absent au dernier moment pour Washington, dos (Basket USA)",
-    "Washington a mené tout le match ; deuxième victoire sur les Knicks en décembre (Basket USA)",
-    "Les Wizards coupent une série de 9 défaites de suite à domicile face aux Knicks, depuis mars 2020 (Basket USA)"
-   ],
-   "sources": [
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/974646/au-forceps-les-wizards-font-encore-chuter-les-knicks/",
-     "langue": "fr"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-19",
-   "vuLe": "2026-12-19T10:00"
-  },
-  {
-   "id": "2026-12-19-hornets-thunder-121-109",
-   "type": "actu",
-   "titre": "Charlotte s'impose 121-109 contre Oklahoma City, sa quatrième victoire de suite",
-   "resume": "Les Hornets ont creusé l'écart en seconde période. Oklahoma City a perdu Ajay Mitchell sur blessure au genou.",
-   "importance": 3,
-   "categories": [
-    "matchs",
-    "blessures"
-   ],
-   "equipes": [
-    "Charlotte Hornets",
-    "Oklahoma City Thunder"
-   ],
-   "joueurs": [
-    "Grayson Allen",
-    "Ajay Mitchell",
-    "Ryan Kalkbrenner"
-   ],
-   "faits": [
-    "Score final : Charlotte 121, Oklahoma City 109, vendredi 18 décembre (Basket USA)",
-    "Grayson Allen 28 points d'après le tableau (le texte de la page écrit 26) ; Ryan Kalkbrenner 16 points, 13 rebonds dont 9 offensifs (Basket USA)",
-    "Shai Gilgeous-Alexander 20 points à 5 tirs réussis sur 21 ; Jared McCain 23 points (Basket USA)",
-    "Charlotte jouait sans Coby White ni Kon Knueppel, et Brandon Miller est sorti à la mi-temps selon le texte (Basket USA)",
-    "Ajay Mitchell blessé au genou gauche avant la mi-temps, sorti sur civière, pas de diagnostic annoncé (Basket USA, Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/974666/les-hornets-passent-la-4e-face-au-malheureux-thunder/",
-     "langue": "fr"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/thunders-ajay-mitchell-suffers-apparent-left-knee-injury.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-19",
-   "vuLe": "2026-12-19T10:00"
-  },
-  {
-   "id": "2026-12-19-infirmerie-vendredi-duren-heat-brazile",
-   "type": "actu",
-   "titre": "Infirmerie du vendredi : Duren retiré à la dernière minute, Heat sans Mitchell ni Wiggins",
-   "resume": "Plusieurs absences de dernière minute ont été signalées le 18 décembre, d'après les notes de Hoops Rumors.",
-   "importance": 3,
-   "categories": [
-    "blessures"
-   ],
-   "equipes": [
-    "Detroit Pistons",
-    "Miami Heat",
-    "Orlando Magic",
-    "Denver Nuggets",
-    "Phoenix Suns"
-   ],
-   "joueurs": [
-    "Jalen Duren",
-    "Davion Mitchell",
-    "Wendell Carter Jr.",
-    "Trevon Brazile",
-    "Dillon Brooks"
-   ],
-   "faits": [
-    "Jalen Duren, annoncé titulaire, retiré avant le coup d'envoi pour tension aux ischio-jambiers des deux côtés (Hoops Rumors, d'après le Detroit Free Press)",
-    "Davion Mitchell (ischio-jambiers) et Andrew Wiggins (raisons personnelles) absents contre les Clippers, selon le Heat (Hoops Rumors)",
-    "Wendell Carter Jr. out contre Brooklyn, entorse de la cheville gauche (Hoops Rumors, d'après l'Orlando Sentinel)",
-    "Trevon Brazile absent samedi contre les Lakers, entorse du pouce droit, selon Denver (Hoops Rumors)",
-    "Dillon Brooks, genou gauche, non précisé par les Suns (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/injury-notes-duren-heat-carter-brazile-brooks-more.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-19",
-   "vuLe": "2026-12-19T10:00"
-  },
-  {
-   "id": "2026-12-19-haliburton-reevalue-trois-semaines",
-   "type": "actu",
-   "titre": "Haliburton : nouvelle évaluation dans environ trois semaines",
-   "resume": "Le meneur d'Indiana entame une rééducation après sa rechute à l'ischio-jambier gauche.",
-   "importance": 3,
-   "categories": [
-    "blessures"
-   ],
-   "equipes": [
-    "Indiana Pacers"
-   ],
-   "joueurs": [
-    "Tyrese Haliburton"
-   ],
-   "faits": [
-    "Réévaluation dans environ trois semaines, selon Dustin Dopirak (Indianapolis Star), cité par Hoops Rumors",
-    "Shams Charania (ESPN) évoque une absence prolongée (Hoops Rumors)",
-    "Haliburton n'a joué que 8 matchs cette saison (Hoops Rumors)",
-    "Indiana 5-3 avec lui, 6-13 sans lui, selon le décompte de Hoops Rumors"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/tyrese-haliburton-hamstring-facing-another-extended-absence.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-19",
-   "vuLe": "2026-12-19T10:00"
-  },
-  {
-   "id": "2026-12-19-clippers-gordon-dimanche-lue-redden",
-   "type": "actu",
-   "titre": "Clippers : Aaron Gordon devrait jouer dimanche face à Indiana",
-   "resume": "Le directeur général Trent Redden a donné des précisions sur l'échange avec Denver.",
-   "importance": 3,
-   "categories": [
-    "mercato"
-   ],
-   "equipes": [
-    "Los Angeles Clippers",
-    "Denver Nuggets"
-   ],
-   "joueurs": [
-    "Aaron Gordon",
-    "Max Strus",
-    "Brook Lopez"
-   ],
-   "faits": [
-    "Gordon devrait jouer dimanche contre Indiana, avec un suivi médical, selon Trent Redden (Hoops Rumors)",
-    "Gordon touche 71,6 M$ sur deux saisons ; Zeke Nnaji 7,5 M$ garantis en 2027-28 ; option d'équipe de 14 M$ pour Rui Hachimura (Hoops Rumors)",
-    "Strus, Lopez et Gradey Dick restent disponibles à l'échange selon Tim MacMahon (ESPN, via Hoops Rumors)",
-    "Redden dit que Denver a poussé pour conclure avant la date butoir du 16 décembre (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/clippers-notes-trade-gordon-griffin-wagler-beal-more.html",
-     "langue": "en"
-    },
-    {
-     "nom": "ESPN",
-     "url": "https://www.espn.com/nba/story/_/id/50810719/trade-deadline-nuggets-clippers-gordon-cavaliers",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-19",
-   "vuLe": "2026-12-19T10:00"
-  },
-  {
    "id": "2026-12-19-dossier-denver-taxe-marges-windhorst",
    "type": "dossier",
    "titre": "Denver après Gordon : taxe et expirants",
@@ -480,65 +132,123 @@
    "vuLe": "2026-12-19T10:00"
   },
   {
-   "id": "2026-12-18-clippers-5-20-expirants-lopez-strus",
+   "id": "2026-12-19-knicks-tout-echangeable-sauf-brunson-towns",
    "type": "actu",
-   "titre": "Clippers 5-20 après Gordon : Lopez, Strus et Dick sur le marché ?",
-   "resume": "Les Clippers, 5-20, ont plusieurs contrats expirants qui intéressent d'autres équipes. Siegel (ClutchPoints) cite Toronto, San Antonio, Philadelphie, Golden State et Atlanta pour Brook Lopez.",
+   "titre": "Knicks : tout le monde échangeable sauf Brunson et Towns, selon Haynes",
+   "resume": "Après sept défaites sur leurs dix derniers matchs, New York serait prêt à bouger pour compléter sa rotation. Miles McBride, blessé, est cité parmi les candidats à un départ.",
    "importance": 3,
    "categories": [
     "mercato"
    ],
    "equipes": [
-    "LA Clippers",
-    "Toronto Raptors",
-    "San Antonio Spurs",
-    "Philadelphia 76ers",
-    "Golden State Warriors",
-    "Atlanta Hawks",
-    "Utah Jazz",
-    "Sacramento Kings",
-    "Miami Heat"
+    "New York Knicks"
    ],
    "joueurs": [
-    "Brook Lopez",
-    "Max Strus",
-    "Gradey Dick",
-    "Aaron Gordon"
+    "Jalen Brunson",
+    "Karl-Anthony Towns",
+    "Miles McBride"
    ],
    "faits": [
-    "Bilan de 5-20 (ESPN)",
-    "Contrats expirants : Max Strus 16,6 M$, Brook Lopez 9,2 M$, Gradey Dick 7,1 M$ (ESPN)",
-    "Selon Brett Siegel (ClutchPoints), cinq équipes ont discuté avec LA au sujet de Lopez : Raptors, Spurs, 76ers, Warriors, Hawks (Hoops Rumors)",
-    "Jazz, Kings et Heat seraient liés à Strus, selon Siegel (Hoops Rumors)",
-    "Brian Windhorst (ESPN) s'attend à ce que les Clippers cherchent à rééchanger Gordon avant le 11 février (Hoops Rumors)",
-    "Gordon devrait jouer dimanche contre Indiana (Hoops Rumors)"
+    "Selon Chris Haynes, les Knicks sont prêts à échanger tout le monde sauf Jalen Brunson et Karl-Anthony Towns (Hoops Rumors, qui relaie Haynes)",
+    "Besoins cités : un pivot de réserve, un meneur de réserve et un ailier scoreur (Hoops Rumors)",
+    "New York a perdu 7 de ses 10 derniers matchs, après la défaite 108-105 contre Washington, et se trouve 7e à l'Est (Hoops Rumors)",
+    "Miles McBride, absent sur quatre matchs de suite avec une hernie sportive, sera agent libre sans restriction l'été prochain (Hoops Rumors, via le New York Post)",
+    "Selon Marc Stein, McBride et Pacome Dadiet sont les candidats les plus probables à un échange, New York hésitant à céder Tyler Kolek (Hoops Rumors, 15 décembre)"
    ],
    "sources": [
     {
-     "nom": "ESPN",
-     "url": "https://www.espn.com/nba/story/_/id/50810719/trade-deadline-nuggets-clippers-gordon-cavaliers",
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/new-york-notes-brown-knicks-trade-targets-mcbride-nets-trade-targets-murphy.html",
      "langue": "en"
     },
     {
-     "nom": "Hoops Rumors",
-     "url": "https://hoopsrumors.com/2026/12/siegels-latest-jones-missi-nets-kyrie-strus-lopez-lakers.html",
-     "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://hoopsrumors.com/2026/12/more-notes-on-nuggets-clippers-trade.html",
-     "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/clippers-notes-trade-gordon-griffin-wagler-beal-more.html",
+     "nom": "Hoops Rumors (Stein)",
+     "url": "https://www.hoopsrumors.com/2026/12/steins-latest-pacers-knicks-murphy-bucks-konchar.html",
      "langue": "en"
     }
    ],
    "payant": false,
-   "date": "2026-12-18",
-   "angle": "",
-   "vuLe": "2026-12-19T10:00"
+   "date": "2026-12-19",
+   "vuLe": "2026-12-19T22:00"
+  },
+  {
+   "id": "2026-12-19-suggs-45-points-magic-nets",
+   "type": "actu",
+   "titre": "Jalen Suggs inscrit 45 points, record personnel, et le Magic bat Brooklyn",
+   "resume": "L'arrière d'Orlando a porté son équipe à Brooklyn. Les Nets, eux, ont récemment recruté Trey Murphy III pour renforcer leur défense.",
+   "importance": 3,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Orlando Magic",
+    "Brooklyn Nets"
+   ],
+   "joueurs": [
+    "Jalen Suggs",
+    "Trey Murphy III"
+   ],
+   "faits": [
+    "Jalen Suggs : 45 points (record en carrière), 7 rebonds et 7 passes (Hoops Rumors)",
+    "Orlando s'impose 101-97 contre Brooklyn vendredi (Hoops Rumors)",
+    "Suggs a encore trois saisons de contrat ; Anthony Black sera agent libre restreint (Hoops Rumors, via le New York Post)",
+    "Basket USA confirme les 45 points de Suggs dans son programme du soir (Basket USA)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/new-york-notes-brown-knicks-trade-targets-mcbride-nets-trade-targets-murphy.html",
+     "langue": "en"
+    },
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/974870/programme-du-soir-a-denver-les-lakers-visent-la-passe-de-quatre/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-19",
+   "vuLe": "2026-12-19T22:00"
+  },
+  {
+   "id": "2026-12-19-analyse-thunder-vendeur-apres-mitchell",
+   "type": "analyse",
+   "titre": "Le Thunder doit-il devenir vendeur ?",
+   "resume": "Sous les 50 % de victoires début décembre puis privé de Mitchell, Oklahoma City voit se poser la question d'une saison sacrifiée.",
+   "angle": "Passer en revue ce que le Thunder peut vendre et à quel prix, sans toucher à Shai Gilgeous-Alexander, et ce que cela dit de la fragilité d'un effectif construit pour durer.",
+   "importance": 3,
+   "categories": [
+    "mercato",
+    "blessures"
+   ],
+   "equipes": [
+    "Oklahoma City Thunder"
+   ],
+   "joueurs": [
+    "Ajay Mitchell",
+    "Shai Gilgeous-Alexander"
+   ],
+   "faits": [
+    "Mitchell est out pour la saison avec une double rupture ligamentaire au genou gauche (CBS Sports, 19 décembre)",
+    "Le Thunder était passé à 11-12 début décembre, sous 50 % pour la première fois depuis près de quatre ans (CBS Sports, 9 décembre)",
+    "Sam Quinn (CBS Sports) défend l'idée d'une vente à la date limite, Gilgeous-Alexander exclu",
+    "Date limite des échanges : 11 février (ESPN)"
+   ],
+   "sources": [
+    {
+     "nom": "CBS Sports (Mitchell)",
+     "url": "https://www.cbssports.com/nba/news/ajay-mitchell-knee-injury-thunder-trade-options/",
+     "langue": "en"
+    },
+    {
+     "nom": "CBS Sports (vendeurs)",
+     "url": "https://www.cbssports.com/nba/news/thunder-trade-deadline-sellers-blow-it-up-injuries/",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-19",
+   "vuLe": "2026-12-19T22:00"
   },
   {
    "id": "2026-12-17-portrait-flagg-record-lebron-avant-20-ans",
@@ -991,69 +701,6 @@
    "vuLe": "2026-12-10T20:20"
   },
   {
-   "id": "2026-12-19-knicks-diawara-shamet-wiseman",
-   "type": "actu",
-   "titre": "Knicks : Diawara et Shamet touchés au mollet, Wiseman devant Drummond",
-   "resume": "Deux joueurs de rotation sont indisponibles à New York.",
-   "importance": 2,
-   "categories": [
-    "blessures"
-   ],
-   "equipes": [
-    "New York Knicks"
-   ],
-   "joueurs": [
-    "Mohamed Diawara",
-    "Landry Shamet",
-    "James Wiseman"
-   ],
-   "faits": [
-    "Mohamed Diawara, élongation du mollet gauche, réévalué dans une semaine, annonce du club (Hoops Rumors, d'après The Athletic)",
-    "Landry Shamet absent à Washington, mollet droit ; 11,6 points de moyenne, 45,1 % à trois points (Hoops Rumors)",
-    "Mike Brown a préféré Wiseman à Drummond comme pivot de réserve lors des deux derniers matchs (Hoops Rumors, Daily News et Post)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-diawara-shamet-drummond-wiseman-defense.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-19",
-   "vuLe": "2026-12-19T10:00"
-  },
-  {
-   "id": "2026-12-19-rockets-capela-plus-susceptible-echange",
-   "type": "actu",
-   "titre": "Rockets : Clint Capela vu comme le joueur le plus susceptible de partir",
-   "resume": "William Guillory (The Athletic) désigne Capela comme candidat à l'échange.",
-   "importance": 2,
-   "categories": [
-    "mercato"
-   ],
-   "equipes": [
-    "Houston Rockets"
-   ],
-   "joueurs": [
-    "Clint Capela"
-   ],
-   "faits": [
-    "Capela désigné « le plus susceptible » d'être échangé par William Guillory (The Athletic, via Hoops Rumors)",
-    "Pistes secondaires : Tari Eason et Reed Sheppard (résumé non vérifié mot à mot, Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/southwest-notes-rockets-cisse-nunez-alvarado.html",
-     "langue": "en"
-    }
-   ],
-   "payant": true,
-   "date": "2026-12-19",
-   "vuLe": "2026-12-19T10:00"
-  },
-  {
    "id": "2026-12-19-analyse-hornets-quatre-victoires-sans-white-knueppel",
    "type": "analyse",
    "titre": "Charlotte gagne sans ses deux arrières : la recette des Hornets",
@@ -1088,6 +735,41 @@
    "payant": false,
    "date": "2026-12-19",
    "vuLe": "2026-12-19T10:00"
+  },
+  {
+   "id": "2026-12-19-lakers-nuggets-doncic-incertain",
+   "type": "actu",
+   "titre": "Lakers à Denver : Doncic incertain, Hachimura face à son ancienne équipe",
+   "resume": "Les Lakers visent une quatrième victoire de suite chez les Nuggets, avec un Doncic touché au mollet droit sur un deuxième match en deux soirs.",
+   "importance": 2,
+   "categories": [
+    "matchs",
+    "blessures"
+   ],
+   "equipes": [
+    "Los Angeles Lakers",
+    "Denver Nuggets"
+   ],
+   "joueurs": [
+    "Luka Doncic",
+    "Rui Hachimura"
+   ],
+   "faits": [
+    "Match à Denver à 3h00 heure de Paris dans la nuit de samedi à dimanche (Basket USA)",
+    "Luka Doncic, récemment touché au mollet droit, est incertain pour ce deuxième match consécutif (Basket USA)",
+    "Rui Hachimura, arrivé à Denver dans l'échange Gordon, pourrait affronter son ancienne équipe (Basket USA)",
+    "Charlotte-Portland à minuit : seul diffuseur cité, beIN Sports 1 (Basket USA)"
+   ],
+   "sources": [
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/974870/programme-du-soir-a-denver-les-lakers-visent-la-passe-de-quatre/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-19",
+   "vuLe": "2026-12-19T22:00"
   },
   {
    "id": "2026-12-17-autres-resultats-cavaliers-booker-rockets-bulls",
