@@ -252,3 +252,15 @@ Agents (tous en SUCCEEDED, aucune relance) :
 Site : version 1797631256-d4a6, « le 18 décembre à 22h40 » (à jour), 225 articles, 18 ajoutés le 18 dont 1 grand format, 1 vidéo (Hawks-Nuggets du 17, seul match couvert par un résumé français), diffuseurs du 18 au 23 décembre et au-delà (77 entrées), 0 doublon, aucun champ interdit. data.json du dépôt identique à l'artifact (sha256 9ce3806c…). videos/recentes.json : maj 21h27 UTC, aucune erreur. Contrôle des données : 0 erreur, 8 avertissements.
 Problèmes : le rédacteur a ajouté des chiffres sans page ouverte (6 retirés par le vérificateur) : consigne donnée. Horaire Heat-Clippers discordant entre sources (non modifié).
 Décisions : rien publié (aucun manque en vidéos ni diffuseurs), aucune relance, aucune recherche web. Consignes réécrites : dossier date limite le 19, portrait ou recap le 20, recap le 21. Pas de nouvelle proposition.
+
+## 2026-12-19 23h50
+À décider par l'éditeur : P9 (fiches courtes dans la tâche du rédacteur) et P8 (photos sans auteur connu) toujours en attente, lignes « Réponse » vides. Aucun blocage nouveau (restent Porzingis, Rozier, Lillard), aucune tâche en échec.
+Agents (tous SUCCEEDED, aucune relance) :
+- Veille : 20h50 (soir) ; 25 pistes (15 actus, 5 dossiers, 4 analyses, 1 portrait), ni vidéo ni Diffuseurs (voulu) ; matin 9h54 déduit des commits.
+- Rédacteur : matin 10h46, soir 22h47 (commits ; page de la tâche non relue pour économiser).
+- Vérificateur : 11h02 et 22h57 (4 min) ; 7 textes corrigés (chiffres sans page ouverte retirés), aucun retrait, aucune lecture refusée.
+- Juriste : 11h27 et 22h21 (1 min 30), 0 correction, 0 reprise ; publication et veille non bloquées.
+- Designer : prochain passage le 1er janvier.
+Site : version 1797717679-37bc, « le 19 décembre à 22h47 » (à jour), 215 articles, 20 ajoutés le 19 dont 1 grand format (dossier date limite), 1 vidéo (Warriors-Raptors du 18, Prime Video), diffuseurs jusqu'au 31 décembre (77 entrées, rien à ajouter pour les 7 prochains jours), 0 doublon, aucun champ interdit. data.json du dépôt identique à l'artifact (sha256 71080af7…). videos/recentes.json : maj 21h27 UTC, aucune erreur.
+Problèmes : chiffres sans page ouverte repartis le 19 (2e jour de suite, consigne renforcée) ; phrase de transparence du radar (P10) toujours non relue par le juriste.
+Décisions : rien publié, aucune recherche web, aucune relance. Consignes réécrites (portrait ou recap le 20, recap le 21, analyse d'équipe le 22 ; points à recouper donnés au vérificateur). Pas de nouvelle proposition.
