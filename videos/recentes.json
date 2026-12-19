@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18T21:27Z",
+ "maj": "2026-12-19T00:38Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,14 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "9aqdy1aADw0",
+   "titre": "Résumé : BASKONIA - PARIS BASKETBALL, Paris doit se relancer !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-18T21:34:08+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=9aqdy1aADw0"
+  },
   {
    "youtubeId": "n6zDOURJ5V4",
    "titre": "🤯🏀 YAXEL LENDEBORG, LE ROOKIE SURPRISE DE LA SAISON ?",
@@ -185,14 +193,6 @@
     "San Antonio Spurs"
    ],
    "url": "https://www.youtube.com/watch?v=frk9e53psd4"
-  },
-  {
-   "youtubeId": "2q8rV8JuigQ",
-   "titre": "🔥 Evan Fournier à l'Olympiakos, le choix qui a tout changé !",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-16T18:02:44+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=2q8rV8JuigQ"
   },
   {
    "youtubeId": "Es1Fc-REIl4",
