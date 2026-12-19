@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-17",
+ "maj": "2026-12-18",
  "source": "Basketball-Reference (Sports Reference)",
  "note": "moyenne par match",
  "cats": [
@@ -13,20 +13,20 @@
      "joueur": "Luka Dončić",
      "code": "LAL",
      "equipe": "Los Angeles Lakers",
-     "val": 36.1
+     "val": 36.4
     },
     {
      "joueur": "Victor Wembanyama",
      "code": "SAS",
      "equipe": "San Antonio Spurs",
-     "val": 32.2,
+     "val": 32.0,
      "fr": true
     },
     {
      "joueur": "Shai Gilgeous-Alexander",
      "code": "OKC",
      "equipe": "Oklahoma City Thunder",
-     "val": 31.2
+     "val": 30.7
     },
     {
      "joueur": "Scottie Barnes",
@@ -35,10 +35,10 @@
      "val": 28.1
     },
     {
-     "joueur": "Giannis Antetokounmpo",
-     "code": "MIA",
-     "equipe": "Miami Heat",
-     "val": 27.2
+     "joueur": "Jayson Tatum",
+     "code": "BOS",
+     "equipe": "Boston Celtics",
+     "val": 27.4
     }
    ]
   },
@@ -52,7 +52,7 @@
      "joueur": "Karl-Anthony Towns",
      "code": "NYK",
      "equipe": "New York Knicks",
-     "val": 13.1
+     "val": 13.2
     },
     {
      "joueur": "Giannis Antetokounmpo",
@@ -64,13 +64,13 @@
      "joueur": "Domantas Sabonis",
      "code": "SAC",
      "equipe": "Sacramento Kings",
-     "val": 12.8
+     "val": 13.0
     },
     {
      "joueur": "Victor Wembanyama",
      "code": "SAS",
      "equipe": "San Antonio Spurs",
-     "val": 12.5,
+     "val": 12.6,
      "fr": true
     },
     {
@@ -100,22 +100,22 @@
      "val": 8.9
     },
     {
-     "joueur": "Nikola Jokić",
-     "code": "DEN",
-     "equipe": "Denver Nuggets",
-     "val": 8.8
-    },
-    {
      "joueur": "Josh Giddey",
      "code": "CHI",
      "equipe": "Chicago Bulls",
      "val": 8.8
     },
     {
-     "joueur": "Franz Wagner",
-     "code": "ORL",
-     "equipe": "Orlando Magic",
-     "val": 7.7
+     "joueur": "Nikola Jokić",
+     "code": "DEN",
+     "equipe": "Denver Nuggets",
+     "val": 8.8
+    },
+    {
+     "joueur": "Luka Dončić",
+     "code": "LAL",
+     "equipe": "Los Angeles Lakers",
+     "val": 7.8
     }
    ]
   },
@@ -148,7 +148,7 @@
      "joueur": "Aday Mara",
      "code": "OKC",
      "equipe": "Oklahoma City Thunder",
-     "val": 1.8
+     "val": 1.7
     },
     {
      "joueur": "Daniel Gafford",
@@ -186,7 +186,7 @@
      "joueur": "Paul George",
      "code": "BOS",
      "equipe": "Boston Celtics",
-     "val": 1.9
+     "val": 2.0
     },
     {
      "joueur": "Luka Dončić",
@@ -206,7 +206,7 @@
      "joueur": "Luka Dončić",
      "code": "LAL",
      "equipe": "Los Angeles Lakers",
-     "val": 4.7
+     "val": 4.8
     },
     {
      "joueur": "Desmond Bane",
@@ -224,7 +224,7 @@
      "joueur": "LaMelo Ball",
      "code": "MIN",
      "equipe": "Minnesota Timberwolves",
-     "val": 3.6
+     "val": 3.5
     },
     {
      "joueur": "Tristan Da Silva",
