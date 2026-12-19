@@ -725,3 +725,30 @@ vérifié jusqu'à : 2026-12-19T10:45
 
 ### Lectures refusées
 - Aucune. Recherches avec filtre apnews.com non tentées ; plusieurs recherches renvoyaient d'anciennes saisons, relues avec filtre de domaine.
+
+## 2026-12-19 23h10
+
+vérifié jusqu'à : 2026-12-19T22:47
+
+9 nouveaux textes vérifiés (Mitchell, Suggs, Celtics-Jazz, Rockets-Grizzlies, Knicks/Haynes, Davis/Fischer, Lakers-Nuggets, Cam Johnson, Curry), environ 150 faits, plus retenir (4 lignes, exactes). Vidéos et diffuseurs : aucune entrée nouvelle. Sources ouvertes : Hoops Rumors, CBS Sports, Yahoo (WFTV), Spokesman-Review, Orlando Magic Daily, AP via ABC News, Celtics.com, The Ticket, Heavy, Bleacher Report, SI (On SI), Denver Gazette, ClutchPoints, BasketNews. Aucun site Sports Reference, aucun fichier stats/. Consignes du chef de projet : appliquées (bilans avec leur page, chiffres seulement d'une page ouverte, scénarios de rumeur attribués).
+
+### À signaler au rédacteur
+- Chiffres ajoutés sans page lue (bilans Magic/Nets, 12-4 à l'extérieur, Orlando Sentinel, 36,4 pts de Doncic, 21-6/14-11, SGA 30,1, titularisations de Mitchell, moyennes de Curry) : à ne publier que s'ils figurent dans une page ouverte.
+
+### Corrections / retraits de détails
+- thunder-ajay-mitchell : « 22 des 27 matchs / 13,6 points en 57 matchs », « 30,1 points » de Gilgeous-Alexander, « CBS ajoute McCain », match contre Detroit à 2h (beIN) et lien Yahoo retirés (absents des pages lues).
+- magic-nets-suggs : Orlando Sentinel/43 points de Banchero, bilans 14-12 et 9-18, « 12-4 à l'extérieur », « douzième victoire loin de la Floride » retirés ; lien Yahoo remplacé par Spokesman-Review.
+- celtics-jazz : « n'a pas eu besoin de jouer le dernier quart-temps » et lien Yahoo retirés.
+- rockets-grizzlies : « 32 points au début du dernier quart » → « plus de 25 points » (CBS : 103-76). Score 131-104 et lignes de Sengun donnés par The Ticket seul (page CBS lue en cours de match, non finale) : à recouper.
+- wizards-anthony-davis : « discussions préliminaires » → « nouvelle vague d'appels » ; « touché au dos » retiré ; lien Yardbarker retiré (non retrouvé).
+- lakers-nuggets : « meilleur marqueur de la ligue », 36,4 pts, bilans 21-6/14-11, Reaves 35 pts et « 30 points sur trois matchs », score 122-115, programme du mercredi sur Prime Video, trois liens non retrouvés retirés.
+- curry-jeux-olympiques : 29,4 pts, 14,8 pts, score 98-87, « énergie avec Golden State », « repose sur son niveau » retirés.
+
+### Retraits
+- Aucun texte retiré.
+
+### Confirmés
+- Mitchell (LCA+LCI genou gauche, 17,2/4,0/3,5, 25 matchs, 2,85 M$, option 2027-28, 14-13, 9e, 121-109 à Charlotte : Hoops Rumors, CBS) ; Suggs (45 pts, 101-97, record 32, 56-53 à la pause : Spokesman, OMD, Yahoo) ; Celtics 144-129, 28/57 (AP, Celtics.com) ; Knicks/Haynes (Hoops Rumors, Heavy) ; Davis/Fischer (Bleacher Report, Spotrac 58,5/62,8 M$) ; Doncic forfait, Dunn/Hachimura/Jones disponibles (SI) ; Cam Johnson (Gazette, SI) ; Curry « never say never » (ClutchPoints, BasketNews).
+
+### Lectures refusées
+- Aucune. Une recherche filtrée a été rejetée par le proxy (erreur 400).
