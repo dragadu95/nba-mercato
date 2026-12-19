@@ -1,10 +1,10 @@
 {
- "maj": "2026-12-18",
+ "maj": "2026-12-19",
  "source": "Wikimedia Commons (photos d'action) et photo principale des fiches Wikidata (portraits), licences CC0, domaine public, CC BY et CC BY-SA uniquement",
  "joueurs": {
   "AJ Dybantsa": {
    "aucune": true,
-   "verifie": "2026-12-12",
+   "verifie": "2026-12-19",
    "portrait": null,
    "pv": 3
   },
@@ -247,7 +247,7 @@
   },
   "Adam Silver": {
    "aucune": true,
-   "verifie": "2026-12-12",
+   "verifie": "2026-12-19",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Adam_Silver_%2815847004771%29.jpg/500px-Adam_Silver_%2815847004771%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Adam_Silver_(15847004771).jpg",
@@ -453,7 +453,7 @@
   },
   "Allen Graves": {
    "aucune": true,
-   "verifie": "2026-12-12",
+   "verifie": "2026-12-19",
    "portrait": null,
    "pv": 3
   },
@@ -1004,8 +1004,8 @@
    "pv": 3
   },
   "Anthony Black": {
-   "verifie": "2026-12-12",
-   "av": 2,
+   "verifie": "2026-12-19",
+   "av": 3,
    "portrait": null,
    "pv": 3,
    "aucune": true
@@ -2160,7 +2160,7 @@
   },
   "Caleb Wilson": {
    "aucune": true,
-   "verifie": "2026-12-12",
+   "verifie": "2026-12-19",
    "portrait": null,
    "pv": 3
   },
@@ -2243,8 +2243,8 @@
    "pv": 3
   },
   "Cameron Boozer": {
-   "verifie": "2026-12-12",
-   "av": 2,
+   "verifie": "2026-12-19",
+   "av": 3,
    "portrait": null,
    "pv": 3,
    "aucune": true
@@ -2352,8 +2352,8 @@
    "pv": 3
   },
   "Christian Anderson": {
-   "verifie": "2026-12-12",
-   "av": 2,
+   "verifie": "2026-12-19",
+   "av": 3,
    "portrait": null,
    "pv": 3,
    "aucune": true
@@ -2372,6 +2372,24 @@
     "v": 2,
     "alt": "Portrait de Christian Braun",
     "credit": "Photo : Pbritti, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
+  "Clint Capela": {
+   "aucune": true,
+   "verifie": "2026-12-19",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Clint_Capela_2016.jpg/500px-Clint_Capela_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Clint_Capela_2016.jpg",
+    "auteur": "Erik Drost",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "titre": "File:Clint Capela 2016.jpg",
+    "wikidata": "Q2979330",
+    "v": 2,
+    "alt": "Portrait de Clint Capela",
+    "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
    "pv": 3
@@ -2579,7 +2597,7 @@
   },
   "Cooper Flagg": {
    "aucune": true,
-   "verifie": "2026-12-12",
+   "verifie": "2026-12-19",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Duke_at_UNC%2C_Mar_2025%2C_Flagg.jpg/500px-Duke_at_UNC%2C_Mar_2025%2C_Flagg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Duke_at_UNC,_Mar_2025,_Flagg.jpg",
@@ -2836,7 +2854,7 @@
   },
   "Darius Acuff Jr.": {
    "aucune": true,
-   "verifie": "2026-12-12",
+   "verifie": "2026-12-19",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Darius_Acuff_2025_%28cropped%29.png/500px-Darius_Acuff_2025_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Darius_Acuff_2025_(cropped).png",
@@ -2998,8 +3016,8 @@
    "pv": 3
   },
   "Darryn Peterson": {
-   "verifie": "2026-12-12",
-   "av": 2,
+   "verifie": "2026-12-19",
+   "av": 3,
    "portrait": null,
    "pv": 3,
    "aucune": true
@@ -3084,7 +3102,7 @@
   },
   "De'Aaron Fox": {
    "aucune": true,
-   "verifie": "2026-12-12",
+   "verifie": "2026-12-19",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/DeAaron_Fox_DBZ_2.jpg/500px-DeAaron_Fox_DBZ_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:DeAaron_Fox_DBZ_2.jpg",
@@ -3677,7 +3695,7 @@
   },
   "Derrick White": {
    "aucune": true,
-   "verifie": "2026-12-12",
+   "verifie": "2026-12-19",
    "portrait": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Derrick_White_2023.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "lien": "https://commons.wikimedia.org/wiki/File:Derrick_White_2023.png",
@@ -5104,6 +5122,24 @@
    },
    "pv": 3
   },
+  "Gary Payton II": {
+   "aucune": true,
+   "verifie": "2026-12-19",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Gary_Payton_II_Wizards_%28cropped%29.jpg/500px-Gary_Payton_II_Wizards_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Gary_Payton_II_Wizards_(cropped).jpg",
+    "auteur": "AlexanderJonesi",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "titre": "File:Gary Payton II Wizards (cropped).jpg",
+    "wikidata": "Q19979256",
+    "v": 2,
+    "alt": "Portrait de Gary Payton II",
+    "credit": "Photo : AlexanderJonesi, CC BY-SA 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
   "Giannis Antetokounmpo": {
    "joueur": "Giannis Antetokounmpo",
    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Giannis_Antetokounmpo_Free_Throw_2026_Denver.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -5282,6 +5318,30 @@
     "v": 2,
     "alt": "Portrait de Goga Bitadze",
     "credit": "Photo : Daiei Onoguchi, CC BY 4.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
+  "Gradey Dick": {
+   "aucune": true,
+   "verifie": "2026-12-19",
+   "portrait": null,
+   "pv": 3
+  },
+  "Grayson Allen": {
+   "aucune": true,
+   "verifie": "2026-12-19",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Grayson_Allen_Utah_%28cropped%29.jpg/500px-Grayson_Allen_Utah_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Grayson_Allen_Utah_(cropped).jpg",
+    "auteur": "Frenchieinportland",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "titre": "File:Grayson Allen Utah (cropped).jpg",
+    "wikidata": "Q19864618",
+    "v": 2,
+    "alt": "Portrait de Grayson Allen",
+    "credit": "Photo : Frenchieinportland, CC BY-SA 4.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
    "pv": 3
@@ -6126,6 +6186,24 @@
     "v": 2,
     "alt": "Portrait de Jaden Bradley",
     "credit": "Photo : Gamecock Central, CC BY 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
+  "Jaden McDaniels": {
+   "aucune": true,
+   "verifie": "2026-12-19",
+   "portrait": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Jaden_McDaniels_Washington.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "lien": "https://commons.wikimedia.org/wiki/File:Jaden_McDaniels_Washington.jpg",
+    "auteur": "Ron Sellers from Alameda, USA",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "titre": "File:Jaden McDaniels Washington.jpg",
+    "wikidata": "Q60950296",
+    "v": 2,
+    "alt": "Portrait de Jaden McDaniels",
+    "credit": "Photo : Ron Sellers from Alameda, USA, CC BY 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
    "pv": 3
@@ -7516,7 +7594,7 @@
   },
   "Joan Beringer": {
    "aucune": true,
-   "verifie": "2026-12-12",
+   "verifie": "2026-12-19",
    "portrait": null,
    "pv": 3
   },
@@ -8274,8 +8352,20 @@
    "pv": 3
   },
   "Jrue Holiday": {
-   "aucune": true,
-   "verifie": "2026-12-12",
+   "joueur": "Jrue Holiday",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Jrue-Holiday.jpg/1280px-Jrue-Holiday.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Jrue-Holiday.jpg",
+   "auteur": "MxMcPhoto",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2026-11-07",
+   "titre": "File:Jrue-Holiday.jpg",
+   "alt": "Jrue Holiday en match",
+   "credit": "Photo : MxMcPhoto, CC BY 4.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-19",
+   "autres": [],
+   "av": 3,
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Jrue_Holiday_2021.jpg/500px-Jrue_Holiday_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Jrue_Holiday_2021.jpg",
@@ -8961,14 +9051,14 @@
   },
   "Klay Thompson": {
    "aucune": true,
-   "verifie": "2026-12-12",
+   "verifie": "2026-12-19",
    "portrait": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Klay_Thompson_%28cropped%29.jpg/500px-Klay_Thompson_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "lien": "https://commons.wikimedia.org/wiki/File:Klay_Thompson_(cropped).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Klay_Thompson_%28cropped2%29.jpg/500px-Klay_Thompson_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Klay_Thompson_(cropped2).jpg",
     "auteur": "Keith Allison from Hanover, MD, USA",
     "licence": "CC BY-SA 2.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "titre": "File:Klay Thompson (cropped).jpg",
+    "titre": "File:Klay Thompson (cropped2).jpg",
     "wikidata": "Q29342",
     "v": 2,
     "alt": "Portrait de Klay Thompson",
@@ -10141,7 +10231,7 @@
   },
   "Magic Johnson": {
    "aucune": true,
-   "verifie": "2026-12-12",
+   "verifie": "2026-12-19",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Magic_Johnson_at_SXSW_2022_%2851958828669%29_%28cropped%29.jpg/500px-Magic_Johnson_at_SXSW_2022_%2851958828669%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Magic_Johnson_at_SXSW_2022_(51958828669)_(cropped).jpg",
@@ -10689,7 +10779,7 @@
   },
   "Mikel Brown Jr.": {
    "aucune": true,
-   "verifie": "2026-12-12",
+   "verifie": "2026-12-19",
    "portrait": null,
    "pv": 3
   },
@@ -10877,7 +10967,7 @@
   },
   "Moses Moody": {
    "aucune": true,
-   "verifie": "2026-12-12",
+   "verifie": "2026-12-19",
    "portrait": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Moses_Moody_White_House_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "lien": "https://commons.wikimedia.org/wiki/File:Moses_Moody_White_House_2023.jpg",
@@ -11653,7 +11743,7 @@
   },
   "Noah Penda": {
    "aucune": true,
-   "verifie": "2026-12-12",
+   "verifie": "2026-12-19",
    "portrait": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/All-Star_Game_LNB_2024_%28885%29_%28Noah_Penda%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "lien": "https://commons.wikimedia.org/wiki/File:All-Star_Game_LNB_2024_(885)_(Noah_Penda).jpg",
@@ -12115,7 +12205,7 @@
   },
   "Paolo Banchero": {
    "aucune": true,
-   "verifie": "2026-12-12",
+   "verifie": "2026-12-19",
    "portrait": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Paolo_Banchero.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "lien": "https://commons.wikimedia.org/wiki/File:Paolo_Banchero.png",
@@ -12230,8 +12320,45 @@
    "pv": 3
   },
   "Paul George": {
-   "aucune": true,
-   "verifie": "2026-12-12",
+   "joueur": "Paul George",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/1_paul_george_2026.jpg/1280px-1_paul_george_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:1_paul_george_2026.jpg",
+   "auteur": "Chensiyuan",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2026-04-02",
+   "titre": "File:1 paul george 2026.jpg",
+   "alt": "Paul George en match",
+   "credit": "Photo : Chensiyuan, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-19",
+   "autres": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/1_paul_george_2026_%28cropped%29.jpg/1280px-1_paul_george_2026_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:1_paul_george_2026_(cropped).jpg",
+     "auteur": "Chensiyuan",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "date": "2026-04-02",
+     "titre": "File:1 paul george 2026 (cropped).jpg",
+     "alt": "Paul George en match",
+     "credit": "Photo : Chensiyuan, CC BY-SA 4.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/1_paul_george_2026_%28cropped%29_%28cropped%29.jpg/1280px-1_paul_george_2026_%28cropped%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:1_paul_george_2026_(cropped)_(cropped).jpg",
+     "auteur": "Chensiyuan",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "date": "2026-04-02",
+     "titre": "File:1 paul george 2026 (cropped) (cropped).jpg",
+     "alt": "Paul George en match",
+     "credit": "Photo : Chensiyuan, CC BY-SA 4.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    }
+   ],
+   "av": 3,
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Pacers_Paul_George_%28cropped%29.jpg/500px-Pacers_Paul_George_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Pacers_Paul_George_(cropped).jpg",
@@ -12341,7 +12468,7 @@
   },
   "Quenton Jackson": {
    "aucune": true,
-   "verifie": "2026-12-12",
+   "verifie": "2026-12-19",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/1_quenton_jackson.jpg/500px-1_quenton_jackson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:1_quenton_jackson.jpg",
@@ -13000,6 +13127,24 @@
    },
    "pv": 3
   },
+  "Ryan Kalkbrenner": {
+   "aucune": true,
+   "verifie": "2026-12-19",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Ryan_Kalkbrenner_2024.jpg/500px-Ryan_Kalkbrenner_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Ryan_Kalkbrenner_2024.jpg",
+    "auteur": "Governor Eric Holcomb",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "titre": "File:Ryan Kalkbrenner 2024.jpg",
+    "wikidata": "Q106818559",
+    "v": 2,
+    "alt": "Portrait de Ryan Kalkbrenner",
+    "credit": "Photo : Governor Eric Holcomb, Public domain, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
   "Ryan Nembhard": {
    "aucune": true,
    "verifie": "2026-12-14",
@@ -13417,7 +13562,7 @@
   },
   "Stephen Curry": {
    "aucune": true,
-   "verifie": "2026-12-12",
+   "verifie": "2026-12-19",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Stephen_Curry_Shooting_%28cropped%29_%28cropped%29.jpg/500px-Stephen_Curry_Shooting_%28cropped%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Stephen_Curry_Shooting_(cropped)_(cropped).jpg",
@@ -13674,6 +13819,12 @@
     "credit": "Photo : Nathan Lowe, CC BY-SA 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
+   "pv": 3
+  },
+  "Tidjane Salaün": {
+   "aucune": true,
+   "verifie": "2026-12-19",
+   "portrait": null,
    "pv": 3
   },
   "Tobi Lawal": {
@@ -13987,15 +14138,15 @@
    "pv": 3
   },
   "Tre Johnson": {
-   "verifie": "2026-12-12",
-   "av": 2,
+   "verifie": "2026-12-19",
+   "av": 3,
    "portrait": null,
    "pv": 3,
    "aucune": true
   },
   "Tre Jones": {
-   "verifie": "2026-12-12",
-   "av": 2,
+   "verifie": "2026-12-19",
+   "av": 3,
    "portrait": null,
    "pv": 3,
    "aucune": true
@@ -14596,11 +14747,95 @@
    "pv": 3
   },
   "Victor Wembanyama": {
-   "verifie": "2026-12-12",
-   "av": 2,
+   "joueur": "Victor Wembanyama",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup.jpg/1280px-Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup.jpg",
+   "auteur": "Daiei Onoguchi",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2025-12-14",
+   "titre": "File:Victor Wembanyama San Antonio Spurs 2025 NBA Cup.jpg",
+   "alt": "Victor Wembanyama en match",
+   "credit": "Photo : Daiei Onoguchi, CC BY 4.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-19",
+   "autres": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "lien": "https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup_(cropped).jpg",
+     "auteur": "Daiei Onoguchi",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+     "date": "2025-12-14",
+     "titre": "File:Victor Wembanyama San Antonio Spurs 2025 NBA Cup (cropped).jpg",
+     "alt": "Victor Wembanyama en match",
+     "credit": "Photo : Daiei Onoguchi, CC BY 4.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup_%28cropped_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "lien": "https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup_(cropped_2).jpg",
+     "auteur": "Daiei Onoguchi",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+     "date": "2025-12-14",
+     "titre": "File:Victor Wembanyama San Antonio Spurs 2025 NBA Cup (cropped 2).jpg",
+     "alt": "Victor Wembanyama en match",
+     "credit": "Photo : Daiei Onoguchi, CC BY 4.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/San_Antonio_at_Toronto_-_Wembanyama_2024.jpg/1280px-San_Antonio_at_Toronto_-_Wembanyama_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:San_Antonio_at_Toronto_-_Wembanyama_2024.jpg",
+     "auteur": "H4stings",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "date": "Taken on 1",
+     "titre": "File:San Antonio at Toronto - Wembanyama 2024.jpg",
+     "alt": "Victor Wembanyama en match",
+     "credit": "Photo : H4stings, CC BY-SA 4.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Victor_Wembanyama_San_Antonio_Spurs_2024.jpg/1280px-Victor_Wembanyama_San_Antonio_Spurs_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2024.jpg",
+     "auteur": "Frenchieinportland",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+     "date": "2024-12-13",
+     "titre": "File:Victor Wembanyama San Antonio Spurs 2024.jpg",
+     "alt": "Victor Wembanyama en match",
+     "credit": "Photo : Frenchieinportland, CC BY 4.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/San_Antonio_at_Toronto_-_Wembanyama_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "lien": "https://commons.wikimedia.org/wiki/File:San_Antonio_at_Toronto_-_Wembanyama_2024_(cropped).jpg",
+     "auteur": "H4stings",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "date": "2024-02-12",
+     "titre": "File:San Antonio at Toronto - Wembanyama 2024 (cropped).jpg",
+     "alt": "Victor Wembanyama en match",
+     "credit": "Photo : H4stings, CC BY-SA 4.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Victor_Wembanyama_NBA_Paris_Game.jpg/1280px-Victor_Wembanyama_NBA_Paris_Game.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_NBA_Paris_Game.jpg",
+     "auteur": "Thomas S",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "date": "2023-01-19",
+     "titre": "File:Victor Wembanyama NBA Paris Game.jpg",
+     "alt": "Victor Wembanyama en match",
+     "credit": "Photo : Thomas S, CC BY-SA 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    }
+   ],
+   "av": 3,
    "portrait": null,
-   "pv": 3,
-   "aucune": true
+   "pv": 3
   },
   "Vsevolod Ishchenko": {
    "joueur": "Vsevolod Ishchenko",
@@ -14647,7 +14882,7 @@
   },
   "Walker Kessler": {
    "aucune": true,
-   "verifie": "2026-12-12",
+   "verifie": "2026-12-19",
    "portrait": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Walker_Kessler_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "lien": "https://commons.wikimedia.org/wiki/File:Walker_Kessler_(cropped).jpg",
