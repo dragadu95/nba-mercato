@@ -1,10 +1,10 @@
 {
- "quand": "le 19 décembre à 10h45",
+ "quand": "le 19 décembre à 22h47",
  "retenir": [
-  "Ajay Mitchell (Thunder) est sorti porté, touché au genou gauche ; aucun diagnostic n'est annoncé.",
-  "Chicago fait tomber les Spurs, 111-107, malgré 28 points de Victor Wembanyama.",
-  "Luka Doncic (42) et Austin Reaves (35) portent les Lakers à Minnesota, 131-116.",
-  "Stephen Curry devient le 15e marqueur de l'histoire, dans une défaite à Toronto."
+  "Ajay Mitchell (Thunder) est forfait pour le reste de la saison : deux ligaments rompus au genou gauche.",
+  "Jalen Suggs inscrit 45 points, son record, et le Magic gagne à Brooklyn (101-97).",
+  "Boston enchaîne une huitième victoire avec 28 tirs à 3 points, à un du record NBA.",
+  "Les Knicks pourraient échanger tout le monde sauf Brunson et Towns, selon Chris Haynes."
  ],
  "scores": {
   "date": "2026-12-05",
@@ -88,6 +88,423 @@
   }
  ],
  "articles": [
+  {
+   "id": "2026-12-19-thunder-ajay-mitchell-saison-terminee-ligaments",
+   "titre": "Ligaments rompus : la saison d'Ajay Mitchell est terminée",
+   "resume": "Le Thunder a annoncé samedi une rupture du ligament croisé antérieur et du ligament collatéral interne du genou gauche. Oklahoma City perd son deuxième créateur alors que l'infirmerie était déjà pleine.",
+   "fiche": {
+    "quoi": "Le verdict redouté est tombé par communiqué, au lendemain de la défaite à Charlotte (121-109). Ajay Mitchell souffre d'une double rupture au genou gauche, ligament croisé antérieur et ligament collatéral interne.\nL'arrière belge ne rejouera pas cette saison. Il sera opéré, à une date que le Thunder n'a pas encore fixée. Sa blessure remonte à la fin du deuxième quart-temps, vendredi soir.",
+    "chiffres": [
+     "17,2 points, 4 passes et 3,5 rebonds de moyenne",
+     "25 matchs joués, 28,9 minutes par soir",
+     "2,85 millions de dollars de salaire cette saison",
+     "14 victoires, 13 défaites : le bilan du Thunder"
+    ],
+    "contexte": "Mitchell vivait la meilleure saison de sa carrière. Il avait débuté 22 des 27 matchs de son équipe, contre 13,6 points de moyenne en 57 matchs l'an dernier. Son contrat prévoit pour 2027-28 une option d'équipe du même montant que son salaire actuel.\nLa liste des absents s'allonge. Jalen Williams a été opéré de la cheville gauche, Cason Wallace de l'épaule gauche, Thomas Sorber une nouvelle fois du genou. Chet Holmgren n'est pas attendu avant janvier au plus tôt. Oklahoma City pointe au neuvième rang de l'Ouest, selon Hoops Rumors.",
+    "analyse": "Le chiffre qui mesure la chute : 132 victoires pour 32 défaites sur les deux saisons précédentes, et une équipe à peine au-dessus de l'équilibre aujourd'hui. Sans Williams ni Wallace, Mitchell était devenu l'homme qui soulageait Shai Gilgeous-Alexander à la création. Les défenses pourront désormais concentrer encore davantage leurs efforts sur le meneur, qui tourne à 30,1 points par match.\nLa solution viendra d'abord des jeunes. Nikola Topic et Bennett Stirtz pourraient récupérer des minutes et des ballons, d'après Hoops Rumors ; CBS Sports ajoute Jared McCain. C'est une occasion pour eux, mais aussi beaucoup de responsabilités d'un coup.",
+    "suite": "Le Thunder communiquera de nouveau après l'opération. Oklahoma City reçoit Detroit dans la nuit de mardi à mercredi, à 2h, heure de Paris, sur beIN SPORTS 1. La date limite des échanges tombe le 11 février.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/ajay-mitchell-suffers-season-ending-torn-left-acl-mcl.html"
+     },
+     {
+      "nom": "CBS Sports",
+      "url": "https://www.cbssports.com/nba/news/ajay-mitchell-knee-injury-thunder-trade-options/"
+     },
+     {
+      "nom": "CBS Sports (RotoWire)",
+      "url": "https://www.cbssports.com/fantasy/basketball/news/thunders-ajay-mitchell-suffers-season-ending-knee-injury/"
+     },
+     {
+      "nom": "ClutchPoints, via Yahoo",
+      "url": "https://sports.yahoo.com/nba/articles/thunder-ajay-mitchell-dealt-crushing-203021255.html"
+     }
+    ]
+   },
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "Oklahoma City Thunder"
+   ],
+   "joueurs": [
+    "Ajay Mitchell",
+    "Shai Gilgeous-Alexander",
+    "Nikola Topic"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/ajay-mitchell-suffers-season-ending-torn-left-acl-mcl.html",
+   "date": "2026-12-19",
+   "une": true,
+   "ajouteLe": "2026-12-19T22:47"
+  },
+  {
+   "id": "2026-12-19-magic-nets-101-97-suggs-45-points-record",
+   "titre": "45 points : Jalen Suggs pulvérise son record et sauve le Magic à Brooklyn",
+   "resume": "Privé de Franz Wagner, Paolo Banchero et Wendell Carter Jr., Orlando s'en remet à son meneur et gagne 101-97. Son précédent record était de 32 points.",
+   "fiche": {
+    "quoi": "Orlando perdait 56-53 à la pause, et encore, le pire avait été évité : Jalen Suggs venait d'inscrire 19 points dans le seul deuxième quart-temps. Il a fini à 45, sa meilleure marque en carrière.\nÀ 95 partout, c'est encore lui qui a redonné l'avantage au Magic à 50 secondes de la fin. Ses lancers francs ont ensuite scellé la victoire, 101-97, au Barclays Center.",
+    "chiffres": [
+     "Jalen Suggs : 45 points, 7 rebonds, 7 passes",
+     "17 tirs réussis sur 28, 8 lancers francs sur 11",
+     "Goga Bitadze : 11 points, 12 rebonds",
+     "Orlando : 9 sur 34 à 3 points",
+     "12 victoires, 4 défaites : le Magic à l'extérieur"
+    ],
+    "contexte": "Suggs tourne à 12,4 points de moyenne cette saison, avec 40,4 % de réussite au tir. Selon l'Orlando Sentinel, aucun joueur du Magic n'avait dépassé 40 points depuis les 43 de Paolo Banchero en mars 2025. Orlando affiche 14 victoires pour 12 défaites, Brooklyn 9 pour 18.\nCôté mercato, Brian Lewis (New York Post), relayé par Hoops Rumors, décrit l'idée répandue qu'Orlando devrait céder Suggs pour ne pas risquer de perdre Anthony Black, agent libre restreint l'été prochain. Il avance, sous forme d'hypothèse, que les Nets pourraient viser l'un des deux.",
+    "analyse": "Cette soirée dit deux choses. D'abord, qu'Orlando sait gagner moche : 39,6 % au tir, Desmond Bane à 4 sur 14, et pourtant une douzième victoire loin de la Floride. Ensuite, que Suggs peut porter une attaque quand elle n'a plus ni Wagner ni Banchero, en réussissant 14 de ses 19 tirs à deux points quand l'adresse de loin le fuyait (3 sur 9).\nDifficile d'en faire une norme, vu ses moyennes. Mais un joueur sous contrat pour trois saisons encore vient de rappeler à toute la ligue ce qu'il vaut, au moment où son nom circule.",
+    "suite": "Le Magic enchaîne dès cette nuit à Atlanta, à 1h, heure de Paris.",
+    "sources": [
+     {
+      "nom": "Orlando Sentinel, via Yahoo",
+      "url": "https://sports.yahoo.com/nba/articles/magic-escape-nets-win-behind-033800808.html"
+     },
+     {
+      "nom": "The Spokesman-Review",
+      "url": "https://www.spokesman.com/stories/2026/dec/18/gonzaga-product-jalen-suggs-has-career-night-for-m/"
+     },
+     {
+      "nom": "Orlando Magic Daily",
+      "url": "https://orlandomagicdaily.com/jalen-suggs-scores-career-high-45-points-orlando-magic-beat-nets-12182026"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/new-york-notes-brown-knicks-trade-targets-mcbride-nets-trade-targets-murphy.html"
+     }
+    ]
+   },
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Orlando Magic",
+    "Brooklyn Nets"
+   ],
+   "joueurs": [
+    "Jalen Suggs",
+    "Goga Bitadze",
+    "Desmond Bane"
+   ],
+   "source": "Orlando Sentinel",
+   "langue": "en",
+   "url": "https://sports.yahoo.com/nba/articles/magic-escape-nets-win-behind-033800808.html",
+   "date": "2026-12-19",
+   "rumeur": {
+    "degre": "pourrait",
+    "insider": "Brian Lewis",
+    "media": "New York Post",
+    "equipes": [
+     "Orlando Magic",
+     "Brooklyn Nets"
+    ],
+    "joueurs": [
+     "Jalen Suggs"
+    ],
+    "dossier": "magic-jalen-suggs"
+   },
+   "ajouteLe": "2026-12-19T22:47"
+  },
+  {
+   "id": "2026-12-19-celtics-jazz-144-129-28-tirs-trois-points-tatum",
+   "titre": "À un tir du record NBA : Boston plante 28 paniers à 3 points et enchaîne",
+   "resume": "Jayson Tatum (35 points, 11 passes) et les Celtics écartent Utah, 144-129. C'est leur huitième victoire de suite.",
+   "fiche": {
+    "quoi": "Utah a pourtant mené 23-16 en début de match. Puis Boston s'est mis à tout rentrer : 8 tirs à 3 points sur 10 dans le deuxième quart-temps et 71-51 à la pause.\nL'écart a grimpé jusqu'à 39 points. Score final 144-129 au TD Garden, avec 28 paniers primés, un seul de moins que le record de la ligue.",
+    "chiffres": [
+     "28 sur 57 à 3 points pour Boston",
+     "Jayson Tatum : 35 points, 11 passes, 6 rebonds en 30 minutes",
+     "Paul George : 23 points",
+     "20 ballons perdus par Utah, 34 points encaissés derrière",
+     "Brice Sensabaugh : 20 points pour le Jazz"
+    ],
+    "contexte": "Le record de 29 tirs à 3 points appartient à Boston lui-même, à égalité avec Milwaukee et Memphis. Les Celtics signent leur plus longue série de la saison, sans Neemias Queta, touché au genou droit.\nUtah perd pour la quatrième fois de suite et jouait encore sans Darryn Peterson, gêné par un adducteur droit.",
+    "analyse": "Le plus parlant n'est pas l'adresse, c'est la répartition : neuf Celtics ont réussi au moins deux tirs à 3 points. Une défense peut choisir de lâcher un tireur, pas neuf. Tatum, à 7 sur 11 de loin, a donné le ton et n'a même pas eu besoin de jouer le dernier quart-temps.\nLe Jazz, lui, a tiré à 54,7 % et encaissé quand même une correction. L'explication tient aux ballons perdus : 20 contre 7, et 34 points à 4 sur ces pertes de balle.",
+    "suite": "Boston reçoit Detroit dimanche. Utah joue le même jour à Cleveland.",
+    "sources": [
+     {
+      "nom": "AP, via ABC News",
+      "url": "https://abcnews.com/Sports/wireStory/tatum-scores-35-celtics-hit-season-high-28-139054306"
+     },
+     {
+      "nom": "NBA.com / Celtics",
+      "url": "https://www.nba.com/celtics/news/game-recap-keys-20261218-utabos"
+     },
+     {
+      "nom": "Celtics Wire, via Yahoo",
+      "url": "https://sports.yahoo.com/nba/articles/celtics-nearly-made-franchise-history-203146852.html"
+     }
+    ]
+   },
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Boston Celtics",
+    "Utah Jazz"
+   ],
+   "joueurs": [
+    "Jayson Tatum",
+    "Paul George",
+    "Brice Sensabaugh"
+   ],
+   "source": "AP",
+   "langue": "en",
+   "url": "https://abcnews.com/Sports/wireStory/tatum-scores-35-celtics-hit-season-high-28-139054306",
+   "date": "2026-12-19",
+   "ajouteLe": "2026-12-19T22:47"
+  },
+  {
+   "id": "2026-12-19-rockets-grizzlies-131-104-sengun-smart",
+   "titre": "Memphis rate 16 de ses 17 premiers tirs, Houston n'en demandait pas tant",
+   "resume": "Les Rockets s'imposent 131-104 chez les Grizzlies sans avoir été menés une seule fois. Alperen Sengun compile 25 points et 7 passes.",
+   "fiche": {
+    "quoi": "Un panier sur les 17 premiers tirs : le match des Grizzlies était presque fini avant d'avoir commencé. Houston menait 67-49 à la pause, puis de 32 points au début du dernier quart-temps, pour l'emporter 131-104 à Memphis.",
+    "chiffres": [
+     "Alperen Sengun : 25 points, 7 passes, 5 rebonds, 10 sur 17 au tir",
+     "Marcus Smart : 22 points en sortie de banc",
+     "Kevin Durant et Amen Thompson : 16 points chacun",
+     "Cam Spencer : 25 points pour Memphis",
+     "Cedric Coward : 11 points"
+    ],
+    "contexte": "C'est la neuvième victoire des Rockets en onze matchs. Memphis restait sur trois succès de suite, portés par un Cedric Coward à 32 points de moyenne sur cette période. Les Grizzlies jouaient sans Ty Jerome (ischio-jambiers droits) ni Cameron Boozer, touché à la cheville et absent depuis le 21 novembre.",
+    "sources": [
+     {
+      "nom": "The Ticket",
+      "url": "https://www.theticket.com/2026/12/18/rockets-overwhelm-cold-shooting-grizzlies-for-ninth-win-in-11-games/"
+     },
+     {
+      "nom": "CBS Sports",
+      "url": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261218_HOU@MEM/"
+     }
+    ]
+   },
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Houston Rockets",
+    "Memphis Grizzlies"
+   ],
+   "joueurs": [
+    "Alperen Sengun",
+    "Marcus Smart",
+    "Kevin Durant",
+    "Amen Thompson",
+    "Cam Spencer",
+    "Cedric Coward"
+   ],
+   "source": "The Ticket",
+   "langue": "en",
+   "url": "https://www.theticket.com/2026/12/18/rockets-overwhelm-cold-shooting-grizzlies-for-ninth-win-in-11-games/",
+   "date": "2026-12-19",
+   "ajouteLe": "2026-12-19T22:47"
+  },
+  {
+   "id": "2026-12-19-knicks-prets-a-echanger-sauf-brunson-towns-haynes",
+   "titre": "Knicks : tout l'effectif pourrait bouger, sauf Brunson et Towns, selon Chris Haynes",
+   "resume": "New York a perdu sept de ses dix derniers matchs et serait prêt à ouvrir largement la porte, d'après l'insider de NBA on Prime. La priorité citée : un pivot remplaçant.",
+   "fiche": {
+    "quoi": "Seuls Jalen Brunson et Karl-Anthony Towns seraient à l'abri. Chris Haynes affirme que les Knicks sont disposés à échanger n'importe quel autre joueur, et qu'ils cherchent un pivot pour leur banc. Ses propos sont relayés par Hoops Rumors et Heavy.",
+    "contexte": "L'info tombe au lendemain d'une défaite 108-105 contre des Wizards privés d'Anthony Davis, après laquelle l'entraîneur Mike Brown a publiquement critiqué ses titulaires. New York est septième de l'Est, donc en position de play-in, avec 15 victoires et 13 défaites. Miles McBride, gêné par une hernie sportive, vient de manquer quatre matchs de suite ; il sera agent libre en fin de saison. Aucune négociation précise n'est rapportée à ce stade.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/new-york-notes-brown-knicks-trade-targets-mcbride-nets-trade-targets-murphy.html"
+     },
+     {
+      "nom": "Heavy",
+      "url": "https://heavy.com/sports/nba/new-york-knicks/notice-by-bombshell-nba-trade-report"
+     }
+    ]
+   },
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "New York Knicks"
+   ],
+   "joueurs": [
+    "Jalen Brunson",
+    "Karl-Anthony Towns",
+    "Miles McBride"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/new-york-notes-brown-knicks-trade-targets-mcbride-nets-trade-targets-murphy.html",
+   "date": "2026-12-19",
+   "rumeur": {
+    "degre": "pourrait",
+    "insider": "Chris Haynes",
+    "media": "NBA on Prime",
+    "equipes": [
+     "New York Knicks"
+    ],
+    "joueurs": [],
+    "dossier": "knicks-changement-majeur"
+   },
+   "ajouteLe": "2026-12-19T22:47"
+  },
+  {
+   "id": "2026-12-19-wizards-anthony-davis-nouveaux-appels-fischer",
+   "titre": "Anthony Davis : le téléphone sonne davantage à Washington, mais rien ne presserait",
+   "resume": "Selon Jake Fischer (The Stein Line), les Wizards ont reçu une nouvelle vague d'appels cette semaine. Le dossier pourrait durer jusqu'en février.",
+   "fiche": {
+    "quoi": "Jake Fischer décrit des discussions encore préliminaires. Atlanta et Golden State auraient de solides arguments, même si les Warriors pourraient renoncer à un échange en cours de saison ; Davis serait aussi ouvert à Toronto, tandis que Boston préférerait attendre l'été. L'article complet est à lire sur The Stein Line.",
+    "contexte": "Davis gagne 58,5 millions de dollars cette saison et dispose d'une option joueur à 62,8 millions pour la suivante. Touché au dos, il n'a pas joué vendredi contre New York, un match que Washington a gagné 108-105 pour porter son bilan à 10-18. Les échanges ferment le 11 février.",
+    "sources": [
+     {
+      "nom": "Bleacher Report",
+      "url": "https://bleacherreport.com/articles/25547022-new-anthony-davis-trade-rumors-celtics-hawks-links-wizards-desired-return-amid-increased-calls"
+     },
+     {
+      "nom": "Fastbreak Journal, via Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/washington_wizards_get_big_update_on_anthony_davis_rumors/s1_17908_44735824"
+     }
+    ]
+   },
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Washington Wizards"
+   ],
+   "joueurs": [
+    "Anthony Davis"
+   ],
+   "source": "Bleacher Report",
+   "langue": "en",
+   "url": "https://bleacherreport.com/articles/25547022-new-anthony-davis-trade-rumors-celtics-hawks-links-wizards-desired-return-amid-increased-calls",
+   "date": "2026-12-19",
+   "rumeur": [
+    {
+     "degre": "pourrait",
+     "insider": "Jake Fischer",
+     "media": "The Stein Line",
+     "equipes": [
+      "Washington Wizards"
+     ],
+     "joueurs": [
+      "Anthony Davis"
+     ],
+     "dossier": "davis-wizards"
+    },
+    {
+     "degre": "pourrait",
+     "insider": "Jake Fischer",
+     "media": "The Stein Line",
+     "equipes": [
+      "Washington Wizards",
+      "Atlanta Hawks"
+     ],
+     "joueurs": [
+      "Anthony Davis"
+     ],
+     "dossier": "hawks-anthony-davis"
+    },
+    {
+     "degre": "pourrait",
+     "insider": "Jake Fischer",
+     "media": "The Stein Line",
+     "equipes": [
+      "Washington Wizards",
+      "Golden State Warriors"
+     ],
+     "joueurs": [
+      "Anthony Davis"
+     ],
+     "dossier": "warriors-anthony-davis"
+    },
+    {
+     "degre": "pourrait",
+     "insider": "Jake Fischer",
+     "media": "The Stein Line",
+     "equipes": [
+      "Washington Wizards",
+      "Toronto Raptors"
+     ],
+     "joueurs": [
+      "Anthony Davis"
+     ],
+     "dossier": "davis-raptors"
+    },
+    {
+     "degre": "pourrait",
+     "insider": "Jake Fischer",
+     "media": "The Stein Line",
+     "equipes": [
+      "Washington Wizards",
+      "Boston Celtics"
+     ],
+     "joueurs": [
+      "Anthony Davis"
+     ],
+     "dossier": "davis-celtics"
+    }
+   ],
+   "ajouteLe": "2026-12-19T22:47"
+  },
+  {
+   "id": "2026-12-19-lakers-nuggets-doncic-forfait-debuts-hachimura-dunn",
+   "titre": "Doncic forfait à Denver, où Hachimura pourrait faire ses débuts contre ses anciens équipiers",
+   "resume": "Touché au mollet droit, le meilleur marqueur de la ligue ne joue pas cette nuit chez les Nuggets. En face, les trois recrues venues des Clippers sont annoncées disponibles.",
+   "fiche": {
+    "quoi": "Les Lakers se présentent à Denver cette nuit, à 3h, heure de Paris, sans Luka Doncic. Une contusion au mollet droit le laisse au repos pour ce deuxième match en deux soirs, au lendemain de ses 42 points et 11 passes à Minnesota.\nLes Nuggets, eux, pourraient lancer Rui Hachimura, Kris Dunn et Derrick Jones Jr. Incertains samedi matin, les trois hommes sont passés disponibles dans l'après-midi, selon Sports Illustrated.",
+    "chiffres": [
+     "36,4 points par match : Luka Doncic, premier de la NBA",
+     "21-6 pour les Lakers, 14-11 pour les Nuggets",
+     "Austin Reaves : 35 points vendredi à Minnesota",
+     "3 victoires, 1 défaite : les Lakers sans Doncic cette saison"
+    ],
+    "contexte": "Hachimura, Dunn et Jones sont arrivés dans l'échange qui a envoyé Aaron Gordon aux Clippers. Ils n'avaient pas joué jeudi, lors de la défaite de Denver contre Atlanta (122-115). Hachimura retrouve un club dont il a porté le maillot.\nBronny James manque aussi côté Lakers. Trevon Brazile, touché au pouce droit, est forfait pour Denver.",
+    "analyse": "Sans Doncic, la création repose sur Austin Reaves, auteur d'au moins 30 points lors de ses trois derniers matchs. Un bon test pour des Nuggets classés 22es de la ligue en défense, selon Hoops Rumors, et qui attendent du renfort de leurs trois recrues.\nReste l'inconnue des automatismes. Intégrer trois joueurs de rotation d'un coup, autour de Nikola Jokic, prend du temps ; les premières minutes diront surtout qui finit les matchs désormais que Gordon n'est plus là.",
+    "suite": "Les deux équipes se retrouvent très vite : Denver se déplace chez les Lakers dans la nuit de mercredi à jeudi, à 4h, heure de Paris, sur Prime Video.",
+    "sources": [
+     {
+      "nom": "NBA.com / Nuggets",
+      "url": "https://www.nba.com/nuggets/news/nuggets-face-lakers-at-hone"
+     },
+     {
+      "nom": "Sports Illustrated (On SI)",
+      "url": "https://www.si.com/nba/nuggets/onsi/nuggets-vs-lakers-injury-report-newcomers-upgraded-luka-doncic-downgraded"
+     },
+     {
+      "nom": "The Sporting Tribune, via Yahoo",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-nuggets-watch-without-luka-205608665.html"
+     },
+     {
+      "nom": "Basket USA",
+      "url": "https://www.basketusa.com/news/974870/programme-du-soir-a-denver-les-lakers-visent-la-passe-de-quatre/"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/nuggets-notes-gordon-hachimura-jones-dunn-johnson.html"
+     }
+    ]
+   },
+   "categories": [
+    "blessures",
+    "matchs"
+   ],
+   "equipes": [
+    "Los Angeles Lakers",
+    "Denver Nuggets"
+   ],
+   "joueurs": [
+    "Luka Doncic",
+    "Rui Hachimura",
+    "Austin Reaves",
+    "Kris Dunn",
+    "Derrick Jones Jr.",
+    "Nikola Jokic"
+   ],
+   "source": "Sports Illustrated",
+   "langue": "en",
+   "url": "https://www.si.com/nba/nuggets/onsi/nuggets-vs-lakers-injury-report-newcomers-upgraded-luka-doncic-downgraded",
+   "date": "2026-12-19",
+   "ajouteLe": "2026-12-19T22:47"
+  },
   {
    "id": "2026-12-19-dossier-date-limite-vendeurs-acheteurs-loterie",
    "titre": "Date limite : pourquoi les vendeurs se font rares, et qui a vraiment de quoi acheter",
@@ -187,7 +604,6 @@
    "langue": "fr",
    "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
    "date": "2026-12-19",
-   "une": true,
    "ajouteLe": "2026-12-19T10:45"
   },
   {
@@ -681,6 +1097,98 @@
    "url": "https://www.cbssports.com/fantasy/basketball/news/pacers-tyrese-haliburton-to-be-re-evaluated-in-about-three-weeks/",
    "date": "2026-12-19",
    "ajouteLe": "2026-12-19T10:45"
+  },
+  {
+   "id": "2026-12-18-nuggets-cameron-johnson-croyait-partir-gordon",
+   "titre": "Cameron Johnson a cru partir à la place d'Aaron Gordon, et pourrait encore bouger",
+   "resume": "L'ailier de Denver raconte à la Denver Gazette une soirée passée à attendre son sort. Son contrat expirant en fait toujours un candidat à un échange, selon Hoops Rumors.",
+   "fiche": {
+    "quoi": "Mercredi soir, pendant une bonne partie de la soirée, Cameron Johnson a pensé être celui qui ferait ses valises. C'est finalement Aaron Gordon qui est parti. Johnson dit avoir suivi l'affaire par son agent et n'avoir pas parlé avec la direction depuis.",
+    "contexte": "L'ailier de 30 ans est dans la dernière année d'un contrat à environ 23 millions de dollars. Il pourrait donc encore être échangé avant le 11 février, note Hoops Rumors. Jeudi, il a joué contre Atlanta : 8 points en 27 minutes. Denver l'avait obtenu de Brooklyn à l'intersaison 2025, contre Michael Porter Jr. et un premier tour de draft.",
+    "sources": [
+     {
+      "nom": "Denver Gazette",
+      "url": "https://gazette.com/2026/12/18/cam-johnson-nuggets-gordon-trade-rumors/"
+     },
+     {
+      "nom": "Sports Illustrated (On SI)",
+      "url": "https://www.si.com/nba/nuggets/onsi/nuggets-cameron-johnson-addresses-trade-rumors-after-aaron-gordon-deal"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/nuggets-notes-gordon-hachimura-jones-dunn-johnson.html"
+     }
+    ]
+   },
+   "categories": [
+    "mercato",
+    "coulisses"
+   ],
+   "equipes": [
+    "Denver Nuggets"
+   ],
+   "joueurs": [
+    "Cameron Johnson",
+    "Aaron Gordon"
+   ],
+   "source": "Denver Gazette",
+   "langue": "en",
+   "url": "https://gazette.com/2026/12/18/cam-johnson-nuggets-gordon-trade-rumors/",
+   "date": "2026-12-18",
+   "rumeur": {
+    "degre": "pourrait",
+    "insider": "Luke Adams",
+    "media": "Hoops Rumors",
+    "equipes": [
+     "Denver Nuggets"
+    ],
+    "joueurs": [
+     "Cameron Johnson"
+    ],
+    "dossier": "nuggets-cameron-johnson"
+   },
+   "ajouteLe": "2026-12-19T22:47"
+  },
+  {
+   "id": "2026-12-18-curry-jeux-olympiques-2028-porte-ouverte",
+   "titre": "Los Angeles 2028 : Stephen Curry ne dit plus non",
+   "resume": "Le meneur des Warriors laisse la porte ouverte à un retour avec Team USA. Aucun engagement, mais il veut garder le choix.",
+   "fiche": {
+    "quoi": "Interrogé dans le podcast Dubs Talk de NBC Sports Bay Area, Stephen Curry n'a pas écarté l'idée de rejouer pour les États-Unis à Los Angeles. « Never say never », résume-t-il dans des propos rapportés par ClutchPoints. Il ne promet rien : il souhaite seulement que la décision lui appartienne, et qu'elle repose sur son niveau.",
+    "chiffres": [
+     "29,4 points par match cette saison",
+     "14,8 points de moyenne aux Jeux de Paris en 2024"
+    ],
+    "contexte": "Curry aurait 40 ans lors des Jeux de 2028. Son seul tournoi olympique, à Paris, s'était conclu par une victoire 98-87 en finale contre la France, avec plusieurs tirs à 3 points décisifs de sa part. Il rappelle que l'énergie dépensée avec Golden State passera d'abord.",
+    "sources": [
+     {
+      "nom": "ClutchPoints",
+      "url": "https://clutchpoints.com/nba/golden-state-warriors/warriors-news-stephen-curry-door-open-2028-olympics"
+     },
+     {
+      "nom": "Bleacher Report",
+      "url": "https://bleacherreport.com/articles/25546655-steph-curry-open-2028-olympics-return-team-usa-truly-never-say-never-conversation"
+     },
+     {
+      "nom": "BasketNews",
+      "url": "https://basketnews.com/news-261476-stephen-curry-teases-team-usa-return-for-2028-olympics.html"
+     }
+    ]
+   },
+   "categories": [
+    "coulisses"
+   ],
+   "equipes": [
+    "Golden State Warriors"
+   ],
+   "joueurs": [
+    "Stephen Curry"
+   ],
+   "source": "ClutchPoints",
+   "langue": "en",
+   "url": "https://clutchpoints.com/nba/golden-state-warriors/warriors-news-stephen-curry-door-open-2028-olympics",
+   "date": "2026-12-18",
+   "ajouteLe": "2026-12-19T22:47"
   },
   {
    "id": "2026-12-19-rockets-capela-candidat-echange-guillory",
@@ -11798,6 +12306,7 @@
   "2027-04-08|Oklahoma City Thunder": "Prime Video",
   "2027-04-09|New York Knicks": "Prime Video",
   "2027-04-09|San Antonio Spurs": "Prime Video",
-  "2026-12-29|Los Angeles Lakers": "beIN SPORTS 1"
+  "2026-12-29|Los Angeles Lakers": "beIN SPORTS 1",
+  "2026-12-27|San Antonio Spurs": "beIN SPORTS 2"
  }
 }
