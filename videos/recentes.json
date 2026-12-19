@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-19T09:27Z",
+ "maj": "2026-12-19T11:04Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,22 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "iQPo1bKrddQ",
+   "titre": "Profitons-en pendant qu'on le peut encore… Des joueurs comme Steph, il n'y en a pas deux ! 🤩🏀",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-19T10:07:44+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=iQPo1bKrddQ"
+  },
+  {
+   "youtubeId": "AKJfLyDqSZU",
+   "titre": "Son rire 😂",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-19T09:32:32+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=AKJfLyDqSZU"
+  },
   {
    "youtubeId": "XokfiuHB8c8",
    "titre": "Ou comment empêcher l’adversaire de prendre le moindre rebond 😂",
@@ -244,22 +260,6 @@
    "publie": "2026-12-16T14:54:21+00:00",
    "equipes": [],
    "url": "https://www.youtube.com/watch?v=QLwwn7q6hN0"
-  },
-  {
-   "youtubeId": "8ryLsoKEfP0",
-   "titre": "🤯🏀 C’EST COMPLÈTEMENT FOU D’ÊTRE AUSSI TECHNIQUE AVEC UN TEL GABARIT !",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-16T13:38:28+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=8ryLsoKEfP0"
-  },
-  {
-   "youtubeId": "4qCbr62WdiM",
-   "titre": "😳🥊 LE TON EST MONTÉ ENTRE JA MORANT ET NIKOLA JOKIĆ !",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-16T11:09:14+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=4qCbr62WdiM"
   }
  ]
 }
