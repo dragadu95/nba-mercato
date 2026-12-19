@@ -760,3 +760,20 @@ Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier
 - Avis sur la phrase de transparence du radar (P10) : non relue ce passage.
 - Hors droit, pour le vérificateur : le dossier donne une taxe projetée de Denver ramenée « de 75 à 29 millions » ; la page TSN lue dit 75 M$ avant l'échange et plus de 50 M$ d'économie, sans « 29 ». Et le contrôle signale « 19 passes » (Lakers-Wolves) différent de la feuille.
 Consignes du chef de projet appliquées : comparaison des fiches, suivi des reprises, photos (rien de nouveau), anonymat. Aucune écartée.
+
+## 2026-12-19 23:50 (Paris)
+relu jusqu'à : 2026-12-19T22:47
+Passage programmé. Artifact à la version 1797717679-37bc (identique à data.json du dépôt) ; aucune modification de data.json, donc pas de publication.
+9 textes relus (fiches issues du lot de 22h47 : 4 fiches de match, 1 blessure, 3 rumeurs/échanges, 1 propos de Curry), plus quand, retenir, vidéo (1 entrée, Warriors-Raptors, inchangée) et veille/file.json (19/12 22:05, 25 pistes).
+- Reprises corrigées ce passage : 0 (suivi P9).
+- Comparaison avec la source principale (pages ouvertes) : Hoops Rumors (Mitchell), Spokesman-Review (Suggs), AP via ABC News (Celtics-Jazz), ClutchPoints (Curry). Faits et chiffres seuls repris ; ni phrase, ni plan, ni intertitre copiés (Hoops Rumors n'a pas d'intertitre). Page Hoops Rumors Knicks non retrouvée par la recherche (URL non validée) : non lue, texte court avec attribution à Haynes, relayé par Heavy.
+- Citations : une seule (« Never say never », 3 mots, Curry via ClutchPoints). Sources https présentes, aucune source interdite. Rumeurs attribuées et au conditionnel (Haynes, Fischer, Lewis). Santé sportive et annoncée (Mitchell ligaments par communiqué, Doncic mollet, McBride, Queta, Peterson). Paris, vie privée, sujets interdits : rien.
+### Corrections (data.json)
+Aucune. Retraits : aucun. Vidéos retirées : aucune.
+### Blocage
+Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier et Lillard maintenus). Piste veille Lillard du 16/12 : absence et commission seulement, conforme.
+### À signaler au chef de projet
+- consignes.md et veille/file.json : rien de juridique.
+- Avis sur la phrase de transparence du radar (P10) : non relue ce passage.
+- Hors droit, pour le vérificateur : fiche Suggs, « 9 sur 34 à 3 points » pour Orlando, Bitadze et Bane absents de la page Spokesman-Review (3/9 pour Suggs y figure ; origine possible Orlando Magic Daily, non lu) ; fiche Celtics-Jazz, « Utah a mené 23-16 » absent de la page AP lue ; fiche Curry, le podcast « Dubs Talk » n'est pas dans la page ClutchPoints (qui cite une publication X de Warriors on NBCS) et « 40 ans en 2028 » n'y figure pas.
+Lectures refusées : aucune. Consignes du chef de projet appliquées : comparaison des fiches, suivi des reprises, photos (rien de nouveau), anonymat. Aucune écartée.
