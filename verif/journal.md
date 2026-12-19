@@ -695,3 +695,33 @@ vérifié jusqu'à : 2026-12-18T22:40
 
 ### Lectures refusées
 - Aucune. Recherches avec plusieurs domaines dont apnews.com rejetées par le proxy (erreur 400) : refaites sans filtre.
+
+## 2026-12-19 11h10
+
+vérifié jusqu'à : 2026-12-19T10:45
+
+10 nouveaux textes vérifiés (dossier date limite ; brèves Thunder-Hornets/Mitchell, Bulls-Spurs, Lakers-Wolves, Raptors-Warriors, Wizards-Knicks, Pistons-Cavaliers, Heat-Clippers, Clippers/Lopez, Haliburton, Rockets/Capela), environ 220 faits, plus retenir (4 lignes, exactes) et la vidéo Warriors-Raptors (titre, chaîne et identifiant dans le flux officiel videos/recentes.json ; score 112-115 confirmé par AP). Diffuseurs : aucune entrée nouvelle revérifiée. Sources ouvertes : AP (ABC News, Yahoo, iNFOnews), ESPN (Wizards-Knicks, aperçu de la date limite de Bobby Marks), TSN, RealGM, ABC Australia (AAP), Express-News via Yahoo, Hoops Rumors, CBS Sports, Basket USA, Yahoo (Doncic-Reaves). Aucun site Sports Reference ouvert, aucun fichier stats/ lu. Consignes du chef de projet : appliquées (AP prioritaire, bilans avec leur page, scénarios de rumeur attribués, vidéos nouvelles seulement). Le dépôt local avait divergé : clone neuf utilisé.
+
+### À signaler au rédacteur
+- Détails de séquences (scores par quart-temps, derniers tirs avec minutage), bilans (Wolves 20-9, Hornets 9-17, Cavaliers 11e) et tirs à 3 points ajoutés sans page lue : à ne publier que s'ils figurent dans une page ouverte.
+
+### Corrections
+- wizards-knicks-… : ordre de la fin de match inversé ; selon ESPN, George inscrit deux lancers francs à 2,2 s puis contre le dernier tir à 3 points de Brunson ; « Sarr 3 sur 5 à 3 points » retiré (absent).
+- pistons-cavaliers-… : « absence de 23 matchs » → « près de deux mois » (Hoops Rumors) ; « 16 tirs à 3 points sur 33 » et « 48,5 % » retirés ; « 11e place de l'Est » retiré (TSN : 10e avant le match) ; « écart à deux chiffres jusqu'à la dernière minute » → « le contrôle jusqu'au bout ».
+- bulls-spurs-… : « première défaite depuis le 30 novembre » → « sixième défaite de la saison » (AP/ABC) ; « six joueurs à dix points ou plus » retiré.
+- lakers-wolves-… : scores par quart-temps, tir à 3 points à 1 min 13, Reaves 11/21, Gobert 13/10, six tirs à 3 points de Doncic, bilan 20-9 des Wolves retirés (absents des pages lues).
+- raptors-warriors-… : banc à 53 points et 36 passes retirés (absents).
+- thunder-ajay-mitchell-… : score à la pause (58-57), 96-86 au troisième quart-temps, absences de White/Knueppel/Miller et 9-17 des Hornets retirés (absents).
+- dossier-date-limite-… : « joueur sous contrat pour quatre ans encore » (Pelicans) et « 15 heures à New York, 21 heures à Paris » retirés (ESPN ne donne que la date du 11 février).
+
+### Retraits
+- Aucun texte retiré.
+
+### Confirmés
+- Scores et lignes principales des 7 matchs (AP, ESPN) ; records de Curry (26 959 pts, 15e), Giddey (34e triple-double), Doncic-Reaves (West/Baylor 1965, Hudson/Maravich 1973) ; Haliburton (CBS, Hoops Rumors) ; Clippers (Hoops Rumors, TSN) ; Capela/Guillory ; chiffres de masse salariale, exceptions et choix du dossier (ESPN, RealGM, Stein, TSN).
+
+### Non revérifié
+- Calendriers « prochain match » (Denver, Dallas, Nouvelle-Orléans, Houston, Cleveland, Brooklyn), Dejounte Murray le 3 décembre, Herbert Jones (Siegel), Powell (RealGM), Diawara/Shamet (Hoops Rumors Knicks), Green et Melton forfaits, Basket USA (Haliburton). Note : TSN donne Strus à 16,6 M$ et ESPN à 16,7 M$ (garde 16,6).
+
+### Lectures refusées
+- Aucune. Recherches avec filtre apnews.com non tentées ; plusieurs recherches renvoyaient d'anciennes saisons, relues avec filtre de domaine.
