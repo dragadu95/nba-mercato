@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-19T11:04Z",
+ "maj": "2026-12-19T15:57Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,24 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "aydU3X8-xN4",
+   "titre": "REPLAY - NBA Extra (19/12) : Les SPURS surpris, DONCIC-REAVES régalent, SUGGS bat son record !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-19T14:53:22+00:00",
+   "equipes": [
+    "San Antonio Spurs"
+   ],
+   "url": "https://www.youtube.com/watch?v=aydU3X8-xN4"
+  },
+  {
+   "youtubeId": "1NG59qsVphI",
+   "titre": "🇫🇷🏀 FRENCHIES NIGHT : les Français à l’honneur en NBA ⎜ Le 19 décembre 2026",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-19T12:38:44+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=1NG59qsVphI"
+  },
   {
    "youtubeId": "iQPo1bKrddQ",
    "titre": "Profitons-en pendant qu'on le peut encore… Des joueurs comme Steph, il n'y en a pas deux ! 🤩🏀",
@@ -228,14 +246,6 @@
    "url": "https://www.youtube.com/watch?v=axnNwyBUlCU"
   },
   {
-   "youtubeId": "OJDBYyQ9FK4",
-   "titre": "FOURNIER, le CHOIX qui a tout CHANGÉ - EuroLeague Extra #2",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-16T19:34:24+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=OJDBYyQ9FK4"
-  },
-  {
    "youtubeId": "frk9e53psd4",
    "titre": "Les Spurs doivent-ils encore revoir certaines choses dans leur effectif ?",
    "chaine": "Prime Video Sport France",
@@ -252,14 +262,6 @@
    "publie": "2026-12-16T17:30:37+00:00",
    "equipes": [],
    "url": "https://www.youtube.com/watch?v=Es1Fc-REIl4"
-  },
-  {
-   "youtubeId": "QLwwn7q6hN0",
-   "titre": "😜 NOUVEAU MEME DÉBLOQUÉ GRÂCE À WEMBANYAMA ! 👽",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-16T14:54:21+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=QLwwn7q6hN0"
   }
  ]
 }
