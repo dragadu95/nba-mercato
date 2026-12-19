@@ -20642,6 +20642,8 @@ INSERT INTO "videos" VALUES('wwW8kjVNZXA','Résumé : CLIPPERS @ SPURS, un CARTO
 INSERT INTO "videos" VALUES('eKnk0zlmQ9Y','😤🏀 JARED MCCAIN N’A PEUR DE RIEN POUR FAIRE GAGNER OKC !','Prime Video Sport France',NULL,'2026-12-14',NULL,1,1);
 INSERT INTO "videos" VALUES('qD64PZPI-3g','🤯 ET SI LE PIVOT PARFAIT POUR CONTRER WEMBANYAMA ÉTAIT… ADAY MARA, ET NON CHET HOLMGREN À OKC ?!','Prime Video Sport France',NULL,'2026-12-14',NULL,1,1);
 INSERT INTO "videos" VALUES('OPLO87Untm0','🤯🏀 SHAI GILGEOUS-ALEXANDER S’EST MIS EN MODE MVP FACE AUX RAPTORS !','Prime Video Sport France',NULL,'2026-12-14',NULL,1,1);
+INSERT INTO "videos" VALUES('aydU3X8-xN4','REPLAY - NBA Extra (19/12) : Les SPURS surpris, DONCIC-REAVES régalent, SUGGS bat son record !','NBA Extra - beIN SPORTS France',NULL,'2026-12-19',NULL,1,1);
+INSERT INTO "videos" VALUES('1NG59qsVphI','🇫🇷🏀 FRENCHIES NIGHT : les Français à l’honneur en NBA ⎜ Le 19 décembre 2026','Prime Video Sport France',NULL,'2026-12-19',NULL,1,1);
 INSERT INTO "videos" VALUES('iQPo1bKrddQ','Profitons-en pendant qu''on le peut encore… Des joueurs comme Steph, il n''y en a pas deux ! 🤩🏀','Prime Video Sport France',NULL,'2026-12-19',NULL,1,1);
 INSERT INTO "videos" VALUES('AKJfLyDqSZU','Son rire 😂','Prime Video Sport France',NULL,'2026-12-19',NULL,1,1);
 INSERT INTO "videos" VALUES('XokfiuHB8c8','Ou comment empêcher l’adversaire de prendre le moindre rebond 😂','Prime Video Sport France',NULL,'2026-12-19',NULL,1,1);
