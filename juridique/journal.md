@@ -742,3 +742,21 @@ Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier
 - consignes.md et veille/file.json : rien de juridique.
 - Avis sur la phrase de transparence du radar (P10) : non relue ce passage (pas dans les textes ajoutés).
 Lectures non tentées : ESPN, TalkBasket, CBS, Basket USA (faits chiffrés courts, plans propres). Une lecture refusée : youtube.com (vidéo ci-dessus). Consignes du chef de projet appliquées : comparaison des fiches, suivi des reprises, photos (rien de nouveau), anonymat. Aucune écartée.
+
+## 2026-12-19 11:27 (Paris)
+relu jusqu'à : 2026-12-19T10:45
+Passage programmé. Artifact à la version 1797674546-451d ; aucune modification de data.json, donc pas de publication.
+11 textes relus (1 grand format « dossier date limite », 10 brèves/fiches : 6 fiches de match, 2 rumeurs, 2 blessures), plus quand, retenir, vidéo (1 entrée), veille/file.json (19/12 10:20) et pilotage/consignes.md.
+- Reprises corrigées ce passage : 0 (suivi P9).
+- Comparaison : dossier avec ESPN (Bobby Marks, plan par catégories d'équipes, intertitres différents) et TSN (Windhorst/MacMahon, trois intertitres en questions) : faits et chiffres seuls repris, aucune phrase, plan et intertitres propres, aucune citation. Page RealGM non lue (lecture refusée) ; ESPN lue en partie (39 856 caractères sur 102 190). Fiches de match courtes, faits et chiffres, plans propres.
+- Citations : aucune dans les 11 textes. Sources https présentes, aucune source interdite. Rumeurs attribuées et au conditionnel (MacMahon, Guillory, Siegel, Stein). Santé : sportive et annoncée (Mitchell genou, Duren ischio-jambiers, Haliburton, Ingram/Jackson contusion à la tête). Paris, vie privée, sujets interdits : rien.
+### Corrections (data.json)
+Aucune. Retraits : aucun. Vidéos retirées : aucune.
+Vidéo Warriors-Raptors (1HlJqit1YhY, « Prime Video Sport France ») : oEmbed refusé (permission) et page de repli non lue (limite de débit) ; vidéo laissée, aucun problème constaté.
+### Blocage
+Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier et Lillard maintenus).
+### À signaler au chef de projet
+- consignes.md et veille/file.json : rien de juridique.
+- Avis sur la phrase de transparence du radar (P10) : non relue ce passage.
+- Hors droit, pour le vérificateur : le dossier donne une taxe projetée de Denver ramenée « de 75 à 29 millions » ; la page TSN lue dit 75 M$ avant l'échange et plus de 50 M$ d'économie, sans « 29 ». Et le contrôle signale « 19 passes » (Lakers-Wolves) différent de la feuille.
+Consignes du chef de projet appliquées : comparaison des fiches, suivi des reprises, photos (rien de nouveau), anonymat. Aucune écartée.
