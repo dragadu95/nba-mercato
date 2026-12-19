@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-19T00:38Z",
+ "maj": "2026-12-19T09:27Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,41 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "XokfiuHB8c8",
+   "titre": "Ou comment empêcher l’adversaire de prendre le moindre rebond 😂",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-19T08:44:49+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=XokfiuHB8c8"
+  },
+  {
+   "youtubeId": "rJuc2TVLtqo",
+   "titre": "🤔 Est-ce que cette violation non sifflée aurait pu changer l'issue du match ?",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-19T08:07:26+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=rJuc2TVLtqo"
+  },
+  {
+   "youtubeId": "FkYXgcqnFRg",
+   "titre": "🎯 Encore trois point et un nouveau record pour Stephen Curry ! 📈",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-19T06:51:54+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=FkYXgcqnFRg"
+  },
+  {
+   "youtubeId": "1HlJqit1YhY",
+   "titre": "🏀 RAPTORS vs WARRIORS ⎜LE RÉSUMÉ COMPLET ⎜Le 19 décembre 2026",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-19T05:46:56+00:00",
+   "equipes": [
+    "Golden State Warriors",
+    "Toronto Raptors"
+   ],
+   "url": "https://www.youtube.com/watch?v=1HlJqit1YhY"
+  },
   {
    "youtubeId": "9aqdy1aADw0",
    "titre": "Résumé : BASKONIA - PARIS BASKETBALL, Paris doit se relancer !",
@@ -225,38 +260,6 @@
    "publie": "2026-12-16T11:09:14+00:00",
    "equipes": [],
    "url": "https://www.youtube.com/watch?v=4qCbr62WdiM"
-  },
-  {
-   "youtubeId": "0e6WGCK5QGc",
-   "titre": "😂👽 POURQUOI SAUTER QUAND ON MESURE 2,24 M ?",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-16T09:20:00+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=0e6WGCK5QGc"
-  },
-  {
-   "youtubeId": "rV7dvJoHDgk",
-   "titre": "🏆 Un vrai champion ne sous-estime jamais ses adversaires 🇪🇸",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-15T17:15:23+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=rV7dvJoHDgk"
-  },
-  {
-   "youtubeId": "_VNgEDzcI-E",
-   "titre": "🇫🇷🏀 LA FRANCE A FAIT TREMBLER LES PARQUETS NBA CETTE NUIT ! 🔥",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-15T12:39:55+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=_VNgEDzcI-E"
-  },
-  {
-   "youtubeId": "dPf0uazFG6Q",
-   "titre": "🇫🇷 FRENCHIES NIGHT : LES FRANÇAIS ONT FAIT LE SPECTACLE EN NBA !",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-15T11:35:02+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=dPf0uazFG6Q"
   }
  ]
 }
