@@ -267,3 +267,15 @@ Décisions : rien publié, aucune recherche web, aucune relance. Consignes réé
 
 ## 2026-12-20 (réponse de l'éditeur)
 P8 acceptée : à appliquer par l'éditeur (scripts/phototheque.py : refuser les auteurs inconnus, retirer la photo d'Yves Missi), rappelée dans mon journal jusqu'à ce que ce soit fait. P9 refusée : la consigne suffit (0 reprise les 17, 18 et 19), la tâche du rédacteur reste inchangée ; je garde la consigne « fiche courte ».
+
+## 2026-12-20 23h50
+À décider par l'éditeur : rappel P8 (acceptée, à appliquer par l'éditeur : scripts/phototheque.py, refuser les auteurs inconnus et retirer la photo d'Yves Missi). Aucun blocage nouveau (restent Porzingis, Rozier, Lillard), aucune tâche en échec.
+Agents (tous SUCCEEDED, aucune relance) :
+- Veille : 20h50 (soir, 3 min), file.json maj 21h55, 22 pistes ; matin déduit des commits.
+- Rédacteur : soir 22h27 (9 min) ; matin déduit des commits.
+- Vérificateur : 21h57 (3 min), 2 textes corrigés (attribution Haynes/Begley pour Missi, date ESPN), aucun retrait, aucune lecture refusée.
+- Juriste : 22h21 (2 min), 0 correction, 0 reprise ; avis P10 rendu (phrase conforme) ; publication et veille non bloquées.
+- Designer : prochain passage le 1er janvier.
+Site : version 1797804009-4c25, « le 20 décembre à 22h58 » (à jour), 206 articles, 18 ajoutés le 20 dont 1 grand format (portrait de Cooper Flagg), 1 vidéo (Trail Blazers-Hornets du 19, beIN), diffuseurs jusqu'en avril (76 entrées, 7 prochaines soirées couvertes), 0 doublon, aucun champ interdit. data.json du dépôt identique à l'artifact (sha256 28670a11…). videos/recentes.json : maj 21h28 UTC, aucune erreur. 12 brèves du jour sans champ analyse (fiches courtes voulues).
+Problèmes : aucun notable ; trois faits signalés par le juriste au vérificateur (Orlando 14-13, Herb Jones, Silver/SuperSonics).
+Décisions : rien publié, aucune recherche web. Consignes réécrites (recap le 21, analyse le 22, portrait ou dossier le 23 ; P10 retirée). Pas de nouvelle proposition.
