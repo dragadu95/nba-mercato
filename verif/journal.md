@@ -771,3 +771,23 @@ vérifié jusqu'à : 2026-12-20T10:38
 
 ### Lectures refusées
 - Aucune. Plusieurs recherches avec plusieurs domaines filtrés rejetées par le proxy (400), refaites avec un seul domaine.
+
+## 2026-12-20 22h57
+
+vérifié jusqu'à : 2026-12-20T22:58
+
+8 nouveaux textes vérifiés (Bitadze, Herbert Jones, Jalen Smith, Missi/Knicks, expansion Seattle, Nuggets Dunn/Jones, Lakers 9 matchs, Spurs-Pelicans), environ 90 faits, plus retenir (4 lignes, exactes). Vidéos et diffuseurs : rien de nouveau. Sources ouvertes : Hoops Rumors (3), TSN, NBA.com Pelicans (2), Basket USA (3) ; recherches : Nuggets-Clippers (AP, Denver7). Aucun site Sports Reference, aucun fichier stats/. Consignes du chef de projet : appliquées (chiffres d'une page ouverte, bilans avec page, scénarios de rumeur attribués).
+
+### Corrections
+- knicks-yves-missi-interet-haynes-begley : l'intérêt des Knicks pour Missi est rapporté par Ian Begley (SNY.tv), pas par Chris Haynes (Haynes ne parle que de Murphy et de l'ouverture à tout échange sauf Brunson/Towns). Titre, résumé, quoi et champ rumeur corrigés (source : Hoops Rumors du 20/12).
+- nuggets-dunn-jones-defense-adelman : « datée du 17 décembre par ESPN » reformulé en « annoncée le 17 décembre » (page ESPN non retrouvée ; date confirmée par AP/NY1, Denver7) ; lien ESPN transactions retiré.
+
+### Retraits
+- Aucun texte retiré.
+
+### Confirmés
+- Bitadze (HR, TSN : pectoral gauche, 5,7/6,1/1,1, 25 matchs, 7,6 M$, 14-13, +6,6/-2,8) ; Jones/Smith (HR : Siegel, Lowe, 14,9 M$, 67,6 M$, 12,8/7,5/2,4, Splitter) ; Seattle (Basket USA : 8 Md$, 6,5-7, 13 Md$ dont 10,5, 2029-30) ; Nuggets, Lakers (Basket USA ; 22-6 NBA.com) ; Spurs-Pelicans (NBA.com : 18 h CT, 23-6/8-21, absents, 114-91 le 21/11, 50 pts, 20/29).
+- Non confirmé mais laissé : « équipes dont Knicks et Lakers » pour Jalen Smith (Lakers : HR 15/12 ; Knicks : titre HR).
+
+### Lectures refusées
+- Aucune.
