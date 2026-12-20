@@ -49,11 +49,11 @@ if hors:
 
 mois = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"]
 jours = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"]
-txt = [f"Le brief NBA Mercato du {jours[now.weekday()]} {now.day} {mois[now.month - 1]}."]
+txt = [f"Le brief Pick and Scroll du {jours[now.weekday()]} {now.day} {mois[now.month - 1]}."]
 for titre, L in blocs:
     txt.append(f"{titre}.")
     txt += L
-txt.append("Voilà pour le brief. À bientôt sur NBA Mercato.")
+txt.append("Voilà pour le brief. À bientôt sur Pick and Scroll.")
 out = R / "audio"
 out.mkdir(exist_ok=True)
 lu = prononcer("\n\n".join(txt))
