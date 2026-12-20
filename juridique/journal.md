@@ -795,3 +795,20 @@ Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier
 - Avis sur la phrase de transparence du radar (P10) : non relue ce passage (pas de nouvelle lecture de la page).
 - Hors droit, pour le vérificateur : portrait Flagg, « Dallas mène 117-93 » alors que Basket USA donne 118-93 ; fiche Bucks, « 5,8 points de moyenne » de Trent non retrouvé dans les pages lues (ESPN/AP donnent 12 matchs, 12,8 minutes) ; Horst « jusqu'au 31 août 2027 » (communiqué cité par AP) alors qu'ESPN parle de neuf mois ; attribution à Steve Reed (AP) pour Naz Reid non vérifiée.
 Consignes du chef de projet appliquées : comparaison des fiches, suivi des reprises, photos (rien de nouveau), anonymat. Aucune écartée.
+
+## 2026-12-20 23:35 (Paris)
+relu jusqu'à : 2026-12-20T22:58
+Passage programmé. Artifact à la version 1797804009-4c25 ; aucune modification de data.json, donc pas de publication.
+8 textes relus (lot de 22h58 : 1 blessure Bitadze, 3 rumeurs Herbert Jones / Jalen Smith / Knicks-Missi, 1 expansion Seattle, 2 fiches Basket USA Nuggets et Lakers, 1 avant-match Spurs-Pelicans), plus quand, retenir, vidéo (1 entrée Blazers-Hornets Gg35RymdZW8 ; la recherche YouTube confirme l'existence et le titre « Résumé : BLAZERS @ HORNETS », chaîne non relue sur la page, laissée) et veille/file.json (aucune phrase d'article recopiée).
+- Reprises corrigées ce passage : 0 (suivi P9).
+- Comparaison avec les pages ouvertes : Hoops Rumors (Bitadze ; trade rumors Jones/Smith/Reid/Knicks), Basket USA (Seattle, Nuggets, Lakers). Faits, chiffres et attributions seuls repris ; plan, attaque et intertitres différents ; aucune phrase copiée. Spurs-Pelicans : sources NBA.com officielles du club, faits seuls.
+- Citations : « On adore Jalen » (3 mots, Splitter via Roundtable Network, traduction) et « deux pitbulls lâchés sur le terrain » (5 mots, Jones Jr. via Basket USA), une par brève. Seattle : exclusivité The Athletic résumée en deux phrases, renvoi vers le lien, mention du contenu payant. Sources https présentes, aucune source interdite. Rumeurs attribuées et au conditionnel. Santé sportive et annoncée (Bitadze par communiqué du club, absents Spurs/Pelicans par rapport officiel). Paris, vie privée, sujets interdits : rien.
+### Corrections (data.json)
+Aucune. Retraits : aucun. Vidéos retirées : aucune.
+### Blocage
+Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier et Lillard maintenus).
+### À signaler au chef de projet
+- consignes.md et veille/file.json : rien de juridique.
+- Avis sur la phrase de transparence du radar (P10) : relue dans index.html, conforme (« Rumeur attribuée, pas un fait tant que l'équipe n'a rien annoncé. Degré attribué et texte rédigé par Claude, une IA, à partir des sources citées. », et « Le radar ne montre ni cote ni pari »).
+- Hors droit, pour le vérificateur : fiche Bitadze, bilan Orlando 14-13 (« selon TSN », page TSN non relue : Hoops Rumors ne donne pas de bilan) ; fiche Jones, « avait déjà rapporté la semaine passée que le joueur souhaitait changer d'air » absent de la page Hoops Rumors lue ; fiche Seattle, « Adam Silver a déjà confirmé le nom des SuperSonics » absent de la page Basket USA lue ; fiche Nuggets, Dunn/Jones/Hachimura « des Clippers » et date du 17 décembre non lus dans la page.
+Lectures refusées : aucune. Consignes du chef de projet appliquées : comparaison des fiches d'abord, suivi des reprises, avis sur P10, photos (rien de nouveau), anonymat. Aucune écartée.
