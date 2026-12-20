@@ -752,3 +752,22 @@ vérifié jusqu'à : 2026-12-19T22:47
 
 ### Lectures refusées
 - Aucune. Une recherche filtrée a été rejetée par le proxy (erreur 400).
+
+## 2026-12-20 10h57
+
+vérifié jusqu'à : 2026-12-20T10:38
+
+10 nouveaux textes vérifiés (portrait Flagg, sanctions Bucks, direction Bucks, Lakers-Nuggets, Blazers-Hornets, Hawks-Magic, Barnes, Rollins, Jokic/Warriors, Naz Reid), environ 200 faits, plus retenir (4 lignes, exactes). Vidéo (Blazers-Hornets 119-108) : match et score confirmés par TalkBasket ; page YouTube introuvable par recherche, non rouverte. Diffuseurs : aucune entrée nouvelle ; horaires TV cités (Barnes 21h30 beIN, Mavs à Golden State 4h30 beIN, Lakers-Nuggets 4h Prime Video) confirmés par la page Bleu Blanc Dunk. Sources ouvertes : KSAT (AP), ESPN (2), Hoops Rumors (3), ABC News (AP, 2), ClutchPoints, TalkBasket, Yahoo, TSN, Eurohoops, Basket USA, Dallas Sports Journal (4). Aucun site Sports Reference, aucun fichier stats/. Consignes du chef de projet : appliquées (bilans avec leur page, chiffres seulement d'une page ouverte, score AP recoupé, scénarios de rumeur attribués).
+
+### Corrections / retraits de détails
+- bucks-direction-horst-interimaire-jassar : « recruté en avril » (Jenkins) et « conseiller du club » (Thorn) retirés (absents des pages lues).
+- raptors-scottie-barnes-absent-rockets-hyperextension : moyennes 28,1/6,8/5,6 et « 20 matchs » retirées de la liste de chiffres : Yahoo (20 matchs, 6,8, 5,6) et TSN (19 matchs, 6,9, 5,7) divergent, pas d'AP.
+
+### Retraits
+- Aucun texte retiré.
+
+### Confirmés
+- Bucks : 2031/2032, 15 M$, Horst jusqu'au 31 août 2027, 64 M$ ramenés à 15,2 M$, Newton, Klutch 750 000 $, Clippers, 5-24 (AP, ESPN). Lakers 114-106, Hawks 99-91 (AP), Blazers 119-108 (TalkBasket, Eurohoops), bilans et rangs (Eurohoops), Flagg 48 pts, 128-107, 2 165/2 362 pts, tableau de saison (Basket USA, DSJ), rumeurs Rollins/Jokic/Reid (Hoops Rumors).
+
+### Lectures refusées
+- Aucune. Plusieurs recherches avec plusieurs domaines filtrés rejetées par le proxy (400), refaites avec un seul domaine.
