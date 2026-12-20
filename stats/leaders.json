@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18",
+ "maj": "2026-12-19",
  "source": "Basketball-Reference (Sports Reference)",
  "note": "moyenne par match",
  "cats": [
@@ -103,13 +103,13 @@
      "joueur": "Josh Giddey",
      "code": "CHI",
      "equipe": "Chicago Bulls",
-     "val": 8.8
+     "val": 8.7
     },
     {
      "joueur": "Nikola Jokić",
      "code": "DEN",
      "equipe": "Denver Nuggets",
-     "val": 8.8
+     "val": 8.7
     },
     {
      "joueur": "Luka Dončić",
@@ -142,7 +142,7 @@
      "joueur": "Donovan Clingan",
      "code": "POR",
      "equipe": "Portland Trail Blazers",
-     "val": 2.1
+     "val": 2.0
     },
     {
      "joueur": "Aday Mara",

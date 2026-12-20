@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-20T02:04",
+ "maj": "2026-12-20T11:23",
  "source": "Basketball-Reference (Sports Reference)",
  "note": "Heures de début en heure de Paris. Diffuseurs en France : voir le programme du site.",
  "jours": {
@@ -6290,12 +6290,13 @@
     "dateParis": "2026-12-20",
     "ext": "Portland Trail Blazers",
     "dom": "Charlotte Hornets",
-    "sExt": null,
-    "sDom": null,
-    "prolongation": "",
+    "sExt": 119,
+    "sDom": 108,
+    "prolongation": "OT",
     "note": "",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612190CHO.html",
+    "feuille": true,
+    "top": "Morant 31 pts, White 30 pts"
    },
    {
     "date": "2026-12-19",
@@ -6304,12 +6305,13 @@
     "dateParis": "2026-12-20",
     "ext": "Orlando Magic",
     "dom": "Atlanta Hawks",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 91,
+    "sDom": 99,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612190ATL.html",
+    "feuille": true,
+    "top": "Bane 22 pts, Alexander-Walker 24 pts"
    },
    {
     "date": "2026-12-19",
@@ -6318,12 +6320,13 @@
     "dateParis": "2026-12-20",
     "ext": "Chicago Bulls",
     "dom": "Dallas Mavericks",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 107,
+    "sDom": 128,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612190DAL.html",
+    "feuille": true,
+    "top": "Jones 23 pts, Flagg 48 pts"
    },
    {
     "date": "2026-12-19",
@@ -6332,12 +6335,13 @@
     "dateParis": "2026-12-20",
     "ext": "Los Angeles Lakers",
     "dom": "Denver Nuggets",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 114,
+    "sDom": 106,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612190DEN.html",
+    "feuille": true,
+    "top": "Reaves 27 pts, Murray 29 pts"
    }
   ],
   "2026-12-20": [

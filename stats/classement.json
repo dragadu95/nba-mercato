@@ -17,7 +17,7 @@
   },
   {
    "equipe": "Atlanta Hawks",
-   "v": 16,
+   "v": 17,
    "d": 10
   },
   {
@@ -26,19 +26,19 @@
    "d": 11
   },
   {
-   "equipe": "Orlando Magic",
-   "v": 14,
-   "d": 12
-  },
-  {
    "equipe": "New York Knicks",
    "v": 15,
    "d": 13
   },
   {
+   "equipe": "Orlando Magic",
+   "v": 14,
+   "d": 13
+  },
+  {
    "equipe": "Chicago Bulls",
    "v": 12,
-   "d": 15
+   "d": 16
   },
   {
    "equipe": "Toronto Raptors",
@@ -61,12 +61,12 @@
    "d": 18
   },
   {
-   "equipe": "Charlotte Hornets",
+   "equipe": "Brooklyn Nets",
    "v": 9,
-   "d": 17
+   "d": 18
   },
   {
-   "equipe": "Brooklyn Nets",
+   "equipe": "Charlotte Hornets",
    "v": 9,
    "d": 18
   },
@@ -84,7 +84,7 @@
   },
   {
    "equipe": "Los Angeles Lakers",
-   "v": 21,
+   "v": 22,
    "d": 6
   },
   {
@@ -104,18 +104,18 @@
   },
   {
    "equipe": "Portland Trail Blazers",
-   "v": 16,
+   "v": 17,
    "d": 11
   },
   {
    "equipe": "Dallas Mavericks",
-   "v": 15,
+   "v": 16,
    "d": 11
   },
   {
    "equipe": "Denver Nuggets",
    "v": 14,
-   "d": 11
+   "d": 12
   },
   {
    "equipe": "Oklahoma City Thunder",
@@ -153,6 +153,6 @@
    "d": 22
   }
  ],
- "maj": "2026-12-18",
+ "maj": "2026-12-19",
  "source": "Basketball-Reference (Sports Reference)"
 }
