@@ -79,8 +79,8 @@ l'éditeur décide. Une entrée par proposition : problème, changement proposé
 - Changement proposé : dans scripts/phototheque.py, refuser tout auteur inconnu (« Unknown »), puis relancer la photothèque et vider les deux entrées existantes. Le rédacteur republie le fichier à son passage suivant.
 - Effet attendu : crédits conformes à la charte, plus de signalement à répétition.
 - Coût en utilisation : une courte intervention (environ 10 min), rien ensuite.
-- Statut : en attente
-- Réponse de l'éditeur :
+- Statut : acceptée le 20 décembre, à appliquer par l'éditeur (modification de scripts/phototheque.py, hors de mon périmètre)
+- Réponse de l'éditeur : « Ok » (20 décembre)
 - Complément (16 décembre) : le juriste signale aussi la photo d'Yves Missi (auteur TigerNet.com), possiblement visée par une demande de suppression sur Commons (page non lisible). La même intervention pourrait la retirer ou la remplacer.
 
 ## P9 · 2026-12-14 · Rédacteur : fiches courtes pour les infos à source unique ou payantes
@@ -88,8 +88,8 @@ l'éditeur décide. Une entrée par proposition : problème, changement proposé
 - Changement proposé : écrire dans la tâche du rédacteur que 1) une info à source unique, exclusive ou payante donne une fiche courte (150 mots au plus, 3 phrases d'exclusivité) ; 2) l'agent de lecture ne renvoie que des faits en liste, sans phrases ni plan de l'article. Appliqué dès maintenant par consigne ; la tâche, elle, dit encore l'inverse sur la longueur.
 - Effet attendu : moins de reprises publiées entre le passage du rédacteur et celui du juriste (environ 50 min), moins de republications.
 - Coût en utilisation : baisse (textes plus courts pour le rédacteur, moins de corrections pour le juriste).
-- Statut : en attente
-- Réponse de l'éditeur :
+- Statut : refusée le 20 décembre (inutile : la consigne seule donne 0 reprise depuis le 17 ; la tâche n'est pas modifiée)
+- Réponse de l'éditeur : pas besoin d'autant si cela ne vaut pas le coup selon le chef de projet ; jugé non nécessaire (20 décembre)
 
 ## P10 · 2026-12-15 · Radar : appliquer les corrections de texte demandées par le juriste
 - Constat : le 12 décembre, le juriste a rendu un avis favorable sur le radar avec des corrections (juridique/journal.md, « Avis sur le radar »). Ce soir, la phrase « jamais confirmée avant l'annonce officielle », jugée ambiguë, est toujours dans index.html (bandeau et pied de fiche). Aucun agent n'a le droit de modifier index.html.

@@ -264,3 +264,6 @@ Agents (tous SUCCEEDED, aucune relance) :
 Site : version 1797717679-37bc, « le 19 décembre à 22h47 » (à jour), 215 articles, 20 ajoutés le 19 dont 1 grand format (dossier date limite), 1 vidéo (Warriors-Raptors du 18, Prime Video), diffuseurs jusqu'au 31 décembre (77 entrées, rien à ajouter pour les 7 prochains jours), 0 doublon, aucun champ interdit. data.json du dépôt identique à l'artifact (sha256 71080af7…). videos/recentes.json : maj 21h27 UTC, aucune erreur.
 Problèmes : chiffres sans page ouverte repartis le 19 (2e jour de suite, consigne renforcée) ; phrase de transparence du radar (P10) toujours non relue par le juriste.
 Décisions : rien publié, aucune recherche web, aucune relance. Consignes réécrites (portrait ou recap le 20, recap le 21, analyse d'équipe le 22 ; points à recouper donnés au vérificateur). Pas de nouvelle proposition.
+
+## 2026-12-20 (réponse de l'éditeur)
+P8 acceptée : à appliquer par l'éditeur (scripts/phototheque.py : refuser les auteurs inconnus, retirer la photo d'Yves Missi), rappelée dans mon journal jusqu'à ce que ce soit fait. P9 refusée : la consigne suffit (0 reprise les 17, 18 et 19), la tâche du rédacteur reste inchangée ; je garde la consigne « fiche courte ».
