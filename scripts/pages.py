@@ -6,7 +6,7 @@ Usage : python3 scripts/pages.py   (lit data.json et stats/*.json ; écrit artic
 import json, pathlib, html, re, unicodedata, shutil, os, datetime as dt
 
 R = pathlib.Path(__file__).resolve().parent.parent
-BASE = os.environ.get("NBA_BASE", "https://dragadu95.github.io/nba-mercato/").rstrip("/") + "/"
+BASE = os.environ.get("NBA_BASE", "https://pickandscroll.fr/").rstrip("/") + "/"
 J = lambda p: json.load(open(R / p, encoding="utf-8"))
 D, FE, CL, EFF = J("data.json"), J("stats/feuilles.json"), J("stats/classement.json"), J("stats/effectifs.json")
 esc = lambda t: html.escape(str(t if t is not None else ""), quote=True)
@@ -26,15 +26,15 @@ def page(url, titre, desc, corps, jsonld=None, typ="website"):
     ld = f'<script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>' if jsonld else ""
     return f'''<!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{esc(titre)} · NBA Mercato</title><meta name="description" content="{esc(desc[:300])}">
+<title>{esc(titre)} · Pick & Scroll</title><meta name="description" content="{esc(desc[:300])}">
 <link rel="canonical" href="{esc(full)}">
-<meta property="og:type" content="{typ}"><meta property="og:site_name" content="NBA Mercato"><meta property="og:locale" content="fr_FR">
+<meta property="og:type" content="{typ}"><meta property="og:site_name" content="Pick & Scroll"><meta property="og:locale" content="fr_FR">
 <meta property="og:title" content="{esc(titre)}"><meta property="og:description" content="{esc(desc[:300])}"><meta property="og:url" content="{esc(full)}">
 <meta name="twitter:card" content="summary"><link rel="icon" href="{BASE}icon-192.png">
-{ld}<style>{CSS}</style></head><body><main><header><a class="l" href="{BASE}">NBA Mercato</a></header>
+{ld}<style>{CSS}</style></head><body><main><header><a class="l" href="{BASE}">Pick & Scroll</a></header>
 {corps}
-<p><a class="app" href="{BASE}#/{url.rstrip('/')}">Ouvrir dans l'appli NBA Mercato</a></p>
-<p class="m">NBA Mercato · actualité NBA, mercato, rumeurs et statistiques en français. Synthèses rédigées par une IA à partir de sources citées.</p>
+<p><a class="app" href="{BASE}#/{url.rstrip('/')}">Ouvrir dans l'appli Pick & Scroll</a></p>
+<p class="m">Pick & Scroll · actualité NBA, mercato, rumeurs et statistiques en français. Synthèses rédigées par une IA à partir de sources citées.</p>
 </main></body></html>'''
 
 def ul(L): return "<ul>" + "".join(f"<li>{x}</li>" for x in L) + "</ul>" if L else ""
@@ -68,7 +68,7 @@ for a in A:
     if liens: c += "<h2>Sur le même sujet</h2>" + ul(liens)
     desc = (a.get("resume") or p.get("chapo") or "")
     ld = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": a["titre"][:110], "datePublished": a["date"], "inLanguage": "fr",
-          "mainEntityOfPage": BASE + f'article/{a["id"]}/', "publisher": {"@type": "Organization", "name": "NBA Mercato", "url": BASE}, "description": desc[:300]}
+          "mainEntityOfPage": BASE + f'article/{a["id"]}/', "publisher": {"@type": "Organization", "name": "Pick & Scroll", "url": BASE}, "description": desc[:300]}
     files[f'article/{a["id"]}/index.html'] = page(f'article/{a["id"]}/', a["titre"], desc, c, ld, "article")
 
 # --- joueurs (moyennes de saison seulement : aucun score de match)

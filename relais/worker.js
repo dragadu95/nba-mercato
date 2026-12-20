@@ -1,7 +1,7 @@
 // Relais « scores en direct » de NBA Mercato (Cloudflare Worker, offre gratuite). Aucune IA.
 // Il garde la clé BALLDONTLIE secrète et interroge la source au plus une fois toutes les 30 s,
 // quel que soit le nombre de lecteurs. Secret à créer : BALLDONTLIE_KEY.
-const SITE = "https://dragadu95.github.io";
+const SITES = ["https://dragadu95.github.io", "https://pickandscroll.fr", "https://www.pickandscroll.fr"];
 const DUREE = 30; // secondes
 const NOMS = { "Los Angeles Clippers": "LA Clippers", "LA Lakers": "Los Angeles Lakers" };
 let memoire = { quand: 0, corps: null };
@@ -21,12 +21,12 @@ function convertir(g) {
   };
 }
 
-function reponse(corps, statut = 200) {
+function reponse(corps, statut = 200, origine = "") {
   return new Response(corps, {
     status: statut,
     headers: {
       "content-type": "application/json; charset=utf-8",
-      "access-control-allow-origin": SITE,
+      "access-control-allow-origin": (SITES.includes(origine) ? origine : SITES[0]),
       "cache-control": `public, max-age=${DUREE}`,
     },
   });
@@ -34,8 +34,8 @@ function reponse(corps, statut = 200) {
 
 export default {
   async fetch(requete, env) {
-    if (requete.method !== "GET") return reponse('{"erreur":"GET seulement"}', 405);
-    if (memoire.corps && Date.now() - memoire.quand < DUREE * 1000) return reponse(memoire.corps);
+    if (requete.method !== "GET") return reponse('{"erreur":"GET seulement"}', 405, requete.headers.get("origin") || "");
+    if (memoire.corps && Date.now() - memoire.quand < DUREE * 1000) return reponse(memoire.corps, 200, requete.headers.get("origin") || "");
     memoire.quand = Date.now(); // réservé tout de suite : pas deux appels simultanés à la source
     try {
       const q = new URLSearchParams([["dates[]", jourET(-1)], ["dates[]", jourET(0)], ["per_page", "100"]]);
@@ -45,8 +45,8 @@ export default {
       memoire.corps = JSON.stringify({ maj: new Date().toISOString(), matchs });
     } catch (e) {
       console.log(String(e));
-      if (!memoire.corps) return reponse('{"erreur":"source indisponible","matchs":[]}', 502);
+      if (!memoire.corps) return reponse('{"erreur":"source indisponible","matchs":[]}', 502, requete.headers.get("origin") || "");
     }
-    return reponse(memoire.corps); // en cas de panne : derniers scores connus, datés par « maj »
+    return reponse(memoire.corps, 200, requete.headers.get("origin") || ""); // en cas de panne : derniers scores connus, datés par « maj »
   },
 };
