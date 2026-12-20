@@ -1,151 +1,6 @@
 {
- "maj": "2026-12-20T09:55",
+ "maj": "2026-12-20T21:55",
  "pistes": [
-  {
-   "id": "2026-12-20-bucks-sanctions-trent-horst-cap",
-   "type": "actu",
-   "titre": "Bucks sanctionnés pour contournement du cap autour du contrat de Gary Trent Jr.",
-   "resume": "La NBA estime que Milwaukee a conclu un contrat irrégulier avec Trent. Sanctions : deux premiers tours, amende et suspension du général manager.",
-   "importance": 5,
-   "categories": [
-    "mercato",
-    "coulisses"
-   ],
-   "equipes": [
-    "Milwaukee Bucks"
-   ],
-   "joueurs": [
-    "Gary Trent Jr.",
-    "Jon Horst"
-   ],
-   "faits": [
-    "Premiers tours 2031 et 2032 retirés aux Bucks, amende de 15 M$ (Hoops Rumors, d'après le communiqué de la NBA)",
-    "Jon Horst, GM, suspendu 8,5 mois (Hoops Rumors)",
-    "Le contrat de Trent, 4 ans/64 M$ signé en juillet, est ramené à 1 an/15,2 M$ (Hoops Rumors)",
-    "Selon Shams Charania (ESPN), Trent et les Bucks devraient discuter d'une séparation ; le contrat modifié ne peut être ni échangé ni racheté (Hoops Rumors)",
-    "Les Bucks acceptent les conclusions de l'enquête (Hoops Rumors)",
-    "Trent : 12 matchs cette saison, 5,8 points de moyenne (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://hoopsrumors.com/2026/12/bucks-found-guilty-of-salary-cap-circumvention.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-20",
-   "vuLe": "2026-12-20T09:55"
-  },
-  {
-   "id": "2026-12-20-bucks-avenir-horst-gm-interimaire",
-   "type": "actu",
-   "titre": "Bucks : l'avenir de Jon Horst en question, un GM intérimaire se prépare",
-   "resume": "Après les sanctions, Milwaukee réévalue sa direction basket. Un intérim serait nommé dans la semaine, selon Marc Stein.",
-   "importance": 4,
-   "categories": [
-    "coulisses",
-    "mercato"
-   ],
-   "equipes": [
-    "Milwaukee Bucks"
-   ],
-   "joueurs": [
-    "Jon Horst"
-   ],
-   "faits": [
-    "Les Bucks évaluent leur organisation basket, dont le poste de Horst (Shams Charania, ESPN, via Hoops Rumors)",
-    "Un GM intérimaire serait nommé dans la semaine (Marc Stein, via Hoops Rumors)",
-    "Taylor Jenkins aurait un poids important dans les décisions avant la date limite du 11 février (Hoops Rumors)",
-    "Samer Jassar pourrait voir son rôle s'élargir (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://hoopsrumors.com/2026/12/bucks-evaluating-future-of-general-manager-jon-horst.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-20",
-   "vuLe": "2026-12-20T09:55"
-  },
-  {
-   "id": "2026-12-20-flagg-48-points-mavericks-bulls",
-   "type": "actu",
-   "titre": "Cooper Flagg inscrit 48 points, Dallas écrase Chicago",
-   "resume": "Flagg signe un match à 48 points à 18/24 et Dallas s'impose largement face aux Bulls. Il reste à quelques jours de ses 20 ans.",
-   "importance": 4,
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Dallas Mavericks",
-    "Chicago Bulls"
-   ],
-   "joueurs": [
-    "Cooper Flagg"
-   ],
-   "faits": [
-    "Dallas bat Chicago 128-107 le 19 décembre (Basket USA)",
-    "Flagg : 48 points à 18/24, 7 rebonds, 8 passes, 3 interceptions, 2 contres en 33 minutes (Basket USA)",
-    "Sa meilleure marque restait 51 points en avril contre Orlando (Basket USA)",
-    "6 matchs à 40 points ou plus avant 20 ans, deux fois plus que LeBron James, deuxième (Basket USA)",
-    "26,6 points de moyenne cette saison sur 26 matchs (Basket USA)"
-   ],
-   "sources": [
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/974939/le-mvp-de-la-nuit-cooper-flagg-ne-courait-pas-apres-les-50-points/",
-     "langue": "fr"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-20",
-   "vuLe": "2026-12-20T09:55"
-  },
-  {
-   "id": "2026-12-20-dossier-bucks-dead-money-apres-sanctions",
-   "type": "dossier",
-   "titre": "Bucks : dead money et avenir du marché après les sanctions",
-   "resume": "Le dead money de Trent et du waive-and-stretch de Lillard pèse lourd jusqu'en 2029-30, et les Bucks perdent deux premiers tours.",
-   "angle": "Que peut encore faire Milwaukee avant le 11 février avec un cap plombé, sans premiers tours 2031-2032 et un front office en transition ?",
-   "importance": 4,
-   "categories": [
-    "mercato",
-    "coulisses"
-   ],
-   "equipes": [
-    "Milwaukee Bucks",
-    "Portland Trail Blazers"
-   ],
-   "joueurs": [
-    "Gary Trent Jr.",
-    "Jon Horst"
-   ],
-   "faits": [
-    "Dead money lié au contrat de Trent et au waive-and-stretch de Lillard : 37,7 M$ en 2027-28 (Keith Smith, Spotrac, via Hoops Rumors)",
-    "37,7 M$ en 2028-29 puis 37,3 M$ en 2029-30 (Keith Smith, via Hoops Rumors)",
-    "Portland contrôle les premiers tours des Bucks après ces trois saisons (Hoops Rumors)",
-    "Giannis Antetokounmpo a été échangé à Miami cet été, Milwaukee avait fini à 32 victoires (Hoops Rumors)",
-    "Date limite des échanges : 11 février (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://hoopsrumors.com/2026/12/bucks-found-guilty-of-salary-cap-circumvention.html",
-     "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://hoopsrumors.com/2026/12/bucks-evaluating-future-of-general-manager-jon-horst.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-20",
-   "vuLe": "2026-12-20T09:55"
-  },
   {
    "id": "2026-12-17-dossier-nuggets-apres-gordon-finances-jokic",
    "type": "dossier",
@@ -203,40 +58,268 @@
    "vuLe": "2026-12-18T22:05"
   },
   {
-   "id": "2026-12-20-lakers-nuggets-114-106-sans-doncic",
+   "id": "2026-12-20-knicks-ouverts-tout-sauf-brunson-towns",
    "type": "actu",
-   "titre": "Les Lakers gagnent à Denver sans Doncic, pour la première des Nuggets remaniés",
-   "resume": "Quatrième succès de suite pour Los Angeles, à Denver, malgré l'absence de Luka Doncic (mollet). Les recrues des Nuggets débutaient.",
+   "titre": "Knicks : tout le monde échangeable sauf Brunson et Towns, selon Haynes",
+   "resume": "Selon Chris Haynes (NBA on Prime), New York écouterait des offres pour tous ses joueurs hormis Jalen Brunson et Karl-Anthony Towns. Le club chercherait un pivot, un meneur de rotation et un ailier scoreur.",
    "importance": 3,
    "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "New York Knicks",
+    "Brooklyn Nets",
+    "New Orleans Pelicans"
+   ],
+   "joueurs": [
+    "Jalen Brunson",
+    "Karl-Anthony Towns",
+    "Yves Missi",
+    "Trey Murphy III"
+   ],
+   "faits": [
+    "Haynes (NBA on Prime) : seuls Brunson et Towns seraient intouchables, les besoins ciblés étant un pivot, un meneur et un ailier scoreur (Hoops Rumors, page du 20 décembre)",
+    "Ian Begley (SNY.tv) : les Knicks s'intéressent au pivot des Pelicans Yves Missi (Hoops Rumors)",
+    "Jared Schwartz (New York Post) : un échange pour Trey Murphy, finalement parti aux Nets, aurait imposé d'envoyer Anunoby, Hart ou Bridges pour les salaires (Hoops Rumors)",
+    "Marc Stein (The Stein Line) : Miles McBride et Pacome Dadiet seraient les plus susceptibles de bouger, New York étant réticent à céder Tyler Kolek (Hoops Rumors, 15 déc.)",
+    "Tout ceci reste de la rumeur rapportée, aucun échange acté"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-h-jones-pelicans-j-smith-reid-knicks.html",
+     "langue": "en"
+    },
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/steins-latest-pacers-knicks-murphy-bucks-konchar.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-20",
+   "vuLe": "2026-12-20T21:55"
+  },
+  {
+   "id": "2026-12-20-herbert-jones-pelicans-depart-fevrier",
+   "type": "actu",
+   "titre": "Pelicans : Herbert Jones serait échangé avant la date limite, selon ClutchPoints",
+   "resume": "Brett Siegel (ClutchPoints) assure que l'ailier sera échangé d'ici le 11 février, Zach Lowe (The Ringer) allant dans le même sens. La Nouvelle-Orléans réclamerait au moins deux premiers tours.",
+   "importance": 3,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "New Orleans Pelicans"
+   ],
+   "joueurs": [
+    "Herbert Jones"
+   ],
+   "faits": [
+    "Siegel (ClutchPoints) : Jones serait échangé avant le 11 février et voudrait partir (Hoops Rumors)",
+    "Zach Lowe (The Ringer) partage ce point de vue (Hoops Rumors)",
+    "Les Pelicans demanderaient au moins deux premiers tours (Hoops Rumors)",
+    "Salaire de 14,9 M$ cette saison, extension de 3 ans et 67,6 M$ qui débute ensuite, option joueur la dernière année (Hoops Rumors)",
+    "Cette saison : 32,4 % au tir et 29,9 % à trois points ; Hoops Rumors doute de la valeur du retour",
+    "Pelicans 8-21 avant leur match contre les Spurs (NBA.com, page Pelicans du 19 déc.)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-h-jones-pelicans-j-smith-reid-knicks.html",
+     "langue": "en"
+    },
+    {
+     "nom": "NBA.com (Pelicans)",
+     "url": "https://www.nba.com/pelicans/news/pelicans-vs-spurs-injury-report-game-preview-12-20-2026",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-20",
+   "vuLe": "2026-12-20T21:55"
+  },
+  {
+   "id": "2026-12-20-davis-marche-embiid-pas-a-vendre",
+   "type": "actu",
+   "titre": "Anthony Davis : marché actif mais pas de départ avant février, Embiid se dit non concerné",
+   "resume": "Windhorst (ESPN) ne voit aucun transfert de Davis avant le 11 février, tandis que Jake Fischer évoque un afflux de demandes préliminaires. Joel Embiid a écarté lui-même toute idée de départ de Philadelphie.",
+   "importance": 3,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Washington Wizards",
+    "Philadelphia 76ers",
+    "Golden State Warriors",
+    "Atlanta Hawks",
+    "Toronto Raptors",
+    "Boston Celtics"
+   ],
+   "joueurs": [
+    "Anthony Davis",
+    "Joel Embiid"
+   ],
+   "faits": [
+    "Brian Windhorst (ESPN) : pas de transfert de Davis avant le 11 février, les deux camps ne bougeant pas en décembre (Hoops Rumors, 19 déc.)",
+    "Jake Fischer (The Stein Line) : demandes préliminaires nombreuses, Warriors, Hawks, Raptors et Celtics cités ; les Celtics préféreraient attendre l'été si Davis refuse son option (Hoops Rumors)",
+    "Chris Mannix (SI.com) : Washington réclamerait deux premiers tours, alors que les Sixers n'en ont qu'un éligible, en 2033 (Hoops Rumors, 17 déc.)",
+    "Embiid, 30 points en 31 minutes dans la victoire 111-108 contre Dallas, a rejeté les rumeurs d'échange (Hoops Rumors, 18 déc., d'après Kyle Neubeck et Keith Pompey)",
+    "Contrat d'Embiid : près de 58 M$ cette saison, 62,6 M$ garantis en 2027-28 (Hoops Rumors)",
+    "Sixers 19-9, Celtics 19-8 (Hoops Rumors, 18 déc.)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-ad-jokic-warriors-d-jones-embiid-rollins.html",
+     "langue": "en"
+    },
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://hoopsrumors.com/2026/12/sixers-embiid-im-not-getting-traded.html",
+     "langue": "en"
+    },
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-davis-embiid-kings-nets-pacers-pistons-celtics.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-20",
+   "vuLe": "2026-12-20T21:55"
+  },
+  {
+   "id": "2026-12-20-spurs-pelicans-avant-match-fox-harris",
+   "type": "actu",
+   "titre": "Spurs-Pelicans : Fox, Harris et Keldon Johnson absents côté San Antonio",
+   "resume": "Les Spurs (23-6) se déplacent à La Nouvelle-Orléans (8-21) dimanche soir sans trois joueurs. Wembanyama est dans le groupe habituel.",
+   "importance": 3,
+   "categories": [
+    "matchs",
+    "blessures",
+    "francais"
+   ],
+   "equipes": [
+    "San Antonio Spurs",
+    "New Orleans Pelicans"
+   ],
+   "joueurs": [
+    "Victor Wembanyama",
+    "De'Aaron Fox",
+    "Tobias Harris",
+    "Keldon Johnson"
+   ],
+   "faits": [
+    "Match dimanche 20 décembre, 18 h CT, au Smoothie King Center (NBA.com, page Pelicans)",
+    "Spurs 23-6, Pelicans 8-21 (NBA.com, page Pelicans du 19 déc.)",
+    "Spurs absents : Fox (ischio-jambier droit), Harris (gestion du mollet gauche), Keldon Johnson (ischio-jambier droit), Jayden Quaintance (opéré du genou droit) (NBA.com)",
+    "Pelicans absents : Bennedict Mathurin (fasciite plantaire), Karlo Matkovic (tendon d'Achille) ; Trendon Watford incertain (NBA.com)"
+   ],
+   "sources": [
+    {
+     "nom": "NBA.com (Pelicans)",
+     "url": "https://www.nba.com/pelicans/news/pelicans-vs-spurs-injury-report-game-preview-12-20-2026",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-20",
+   "vuLe": "2026-12-20T21:55"
+  },
+  {
+   "id": "2026-12-20-portrait-wembanyama-semaine-spurs",
+   "type": "portrait",
+   "titre": "Victor Wembanyama : une semaine de stats lourdes malgré une défaite à domicile",
+   "resume": "En trois matchs, le Français a signé 39, 26 et 28 points avec des contres en rafale, mais les Spurs ont chuté face à Chicago.",
+   "angle": "Portrait d'un Wembanyama dominant des deux côtés du terrain dans une équipe 23-6 mais fragilisée par les absences de Fox et Harris.",
+   "importance": 3,
+   "categories": [
+    "francais",
     "matchs"
    ],
    "equipes": [
-    "Los Angeles Lakers",
-    "Denver Nuggets"
+    "San Antonio Spurs"
    ],
    "joueurs": [
-    "Austin Reaves",
-    "Jamal Murray"
+    "Victor Wembanyama"
    ],
    "faits": [
-    "Lakers 114, Nuggets 106 le 19 décembre (Basket USA)",
-    "Reaves 27 points et 8 passes, Quentin Grimes 25 points (Basket USA)",
-    "Jamal Murray 29 points et 10 passes pour Denver (Basket USA)",
-    "Rui Hachimura 9 points, Derrick Jones Jr. 12 points pour leurs débuts denverois (Basket USA)",
-    "Doncic absent, douleur au mollet droit (Basket USA)",
-    "Les Lakers mènent 61-60 à la pause et finissent sur un 11-2 (Basket USA)"
+    "16 déc. : 39 points et 12 rebonds, dont 15 points de suite dans le money time, victoire 117-113 sur Cleveland (Basket USA)",
+    "17 déc. : 26 points, 16 rebonds et 8 contres, victoire 106-93 sur Toronto (Basket USA)",
+    "18-19 déc. : 28 points, 13 rebonds et 5 contres dans la défaite 111-107 à domicile contre Chicago (Basket USA)",
+    "Spurs 23-6 avant le match à La Nouvelle-Orléans (NBA.com, page Pelicans du 19 déc.)",
+    "Absents côté Spurs ce dimanche : Fox, Harris, Keldon Johnson (NBA.com)"
    ],
    "sources": [
     {
      "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/974931/les-lakers-gachent-la-premiere-des-nuggets-new-look/",
+     "url": "https://www.basketusa.com/news/972412/victor-wembanyama-plante-15-points-de-suite-pour-repousser-les-cavaliers/",
+     "langue": "fr"
+    },
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/974024/avec-26-points-16-rebonds-et-8-contres-victor-wembanyama-ecoeure-les-raptors/",
+     "langue": "fr"
+    },
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/974680/les-spurs-surpris-a-domicile-par-les-bulls/",
+     "langue": "fr"
+    },
+    {
+     "nom": "NBA.com (Pelicans)",
+     "url": "https://www.nba.com/pelicans/news/pelicans-vs-spurs-injury-report-game-preview-12-20-2026",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-20",
+   "vuLe": "2026-12-20T21:55"
+  },
+  {
+   "id": "2026-12-20-analyse-knicks-sept-defaites-sur-dix",
+   "type": "analyse",
+   "titre": "Knicks : sept défaites sur dix et un effectif à rééquilibrer",
+   "resume": "New York, 7e à l'Est, cherche un pivot, un meneur et un ailier alors que McBride est absent.",
+   "angle": "Analyse d'une équipe en perte de régularité : quels besoins de rotation, et quel prix pour les combler avant le 11 février.",
+   "importance": 3,
+   "categories": [
+    "matchs",
+    "mercato"
+   ],
+   "equipes": [
+    "New York Knicks"
+   ],
+   "joueurs": [
+    "Jalen Brunson",
+    "Karl-Anthony Towns",
+    "Miles McBride",
+    "Tyler Kolek"
+   ],
+   "faits": [
+    "Défaite 108-105 contre Washington, sans Anthony Davis (Hoops Rumors, 19 déc., d'après ESPN)",
+    "7 défaites sur les 10 derniers matchs, 7e place à l'Est, en zone de play-in (Hoops Rumors, d'après ESPN)",
+    "Le coach Mike Brown pointe le manque de constance des titulaires (Hoops Rumors, d'après ESPN)",
+    "Miles McBride absent 4 matchs de suite, hernie sportive, agent libre en fin de saison (Hoops Rumors, d'après le New York Post)",
+    "Victoire 114-113 à La Nouvelle-Orléans le 17 déc., Brunson décisif dans la dernière minute (Basket USA)",
+    "Besoins : pivot, meneur de rotation, ailier scoreur (Haynes, NBA on Prime)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/new-york-notes-brown-knicks-trade-targets-mcbride-nets-trade-targets-murphy.html",
+     "langue": "en"
+    },
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/974046/jalen-brunson-sauve-les-knicks-a-la-nouvelle-orleans/",
      "langue": "fr"
     }
    ],
    "payant": false,
    "date": "2026-12-20",
-   "vuLe": "2026-12-20T09:55"
+   "vuLe": "2026-12-20T21:55"
   },
   {
    "id": "2026-12-19-dossier-denver-taxe-marges-windhorst",
@@ -317,46 +400,6 @@
    "payant": false,
    "date": "2026-12-19",
    "vuLe": "2026-12-19T22:00"
-  },
-  {
-   "id": "2026-12-17-portrait-flagg-record-lebron-avant-20-ans",
-   "type": "portrait",
-   "titre": "Cooper Flagg, à un match de 30 points d'un record de LeBron James",
-   "resume": "Le Maverick aura 20 ans lundi et peut encore égaler une marque de précocité de LeBron James.",
-   "angle": "Comment Flagg pèse sur le jeu de Dallas à 19 ans, au-delà des points.",
-   "importance": 3,
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Dallas Mavericks"
-   ],
-   "joueurs": [
-    "Cooper Flagg",
-    "LeBron James"
-   ],
-   "faits": [
-    "19e match à au moins 30 points en NBA, à une unité du record de LeBron James avant 20 ans (Basket USA)",
-    "Flagg aura 20 ans le 21 décembre (Basket USA)",
-    "Il peut égaler la marque au prochain match, contre les Lakers (Basket USA)",
-    "Cette saison : 26 points de moyenne en 24 matchs (Basket USA)",
-    "35 points contre Brooklyn avec 18 lancers réussis sur 20 (ESPN)"
-   ],
-   "sources": [
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/974099/mvp-de-la-nuit-pour-cooper-flagg-le-triple-double-attendra-encore/",
-     "langue": "fr"
-    },
-    {
-     "nom": "ESPN",
-     "url": "https://www.espn.com/nba/recap?gameId=401910122",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-17",
-   "vuLe": "2026-12-17T10:01"
   },
   {
    "id": "2026-12-16-infirmerie-mercredi-doncic-duren",
@@ -610,55 +653,6 @@
    "angle": "Ce que dit la vente de Murphy du projet des Pelicans : picks récupérés, contrats expirants et la place de Zion Williamson dans la suite."
   },
   {
-   "id": "2026-12-15-dossier-marche-herro-randle-sabonis-powell",
-   "type": "dossier",
-   "titre": "Marché : Herro, Randle, Sabonis, Powell, qui peut bouger avant le 11 février",
-   "resume": "Les dirigeants interrogés par ESPN dressent un état des lieux des profils échangeables, avec des valeurs souvent plus basses qu'attendu.",
-   "angle": "Passer en revue les vendeurs probables et les contrats difficiles à placer, pour comprendre qui peut réellement être échangé.",
-   "importance": 3,
-   "categories": [
-    "mercato"
-   ],
-   "equipes": [
-    "Milwaukee Bucks",
-    "Brooklyn Nets",
-    "Sacramento Kings",
-    "Chicago Bulls",
-    "Cleveland Cavaliers",
-    "Washington Wizards"
-   ],
-   "joueurs": [
-    "Tyler Herro",
-    "Julius Randle",
-    "Domantas Sabonis",
-    "Norman Powell",
-    "Jarrett Allen"
-   ],
-   "faits": [
-    "Tyler Herro (Bucks) : 40,3 % à 3 points cette saison, 33 M$ en dernière année de contrat ; des dirigeants le voient plutôt sixième homme (Windhorst et MacMahon, ESPN)",
-    "Julius Randle (Nets) : option joueur d'environ 35 M$ pour 2027-28 ; un retour aux Kings contre Domantas Sabonis est évoqué comme piste (ESPN)",
-    "Sabonis (Kings) : 14,7 points de moyenne, 48,6 M$ la saison prochaine, jugé difficile à échanger (ESPN)",
-    "Norman Powell (Bulls) : 21 M$ cette saison, option d'équipe de 22,5 M$ ; aucun dirigeant n'imagine un premier tour, plutôt quelques seconds tours (ESPN)",
-    "Cleveland, bloqué par le second apron, n'aurait que Jarrett Allen d'échangeable de façon réaliste (ESPN)",
-    "Un dirigeant de l'Ouest cité par ESPN pense que Bucks, Clippers et Nets seront vendeurs (ESPN)"
-   ],
-   "sources": [
-    {
-     "nom": "ESPN",
-     "url": "https://www.espn.com/nba/story/_/id/50743336/trade-intel-davis-zion-sabonis-porzingis",
-     "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/windhorst-macmahons-latest-davis-herro-randle-sabonis-powell.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-11",
-   "vuLe": "2026-12-15T10:05"
-  },
-  {
    "id": "2026-12-10-analyse-spurs-cinq-majeur",
    "type": "analyse",
    "titre": "Spurs : le cinq majeur le plus efficace de la ligue",
@@ -703,68 +697,36 @@
    "vuLe": "2026-12-10T20:20"
   },
   {
-   "id": "2026-12-20-trail-blazers-hornets-119-108",
+   "id": "2026-12-20-jalen-smith-bulls-extension",
    "type": "actu",
-   "titre": "Portland s'impose à Charlotte 119-108 en prolongation",
-   "resume": "Morant et Camara portent les Blazers dans une rencontre qui a dû aller en prolongation.",
+   "titre": "Bulls : Jalen Smith en pleine forme, Chicago pourrait le garder",
+   "resume": "Le pivot réalise sa meilleure saison et ses 9,4 M$ expirent en 2027. Selon Zach Lowe, des rivaux pensent que Chicago le gardera, voire le prolongera.",
    "importance": 2,
    "categories": [
-    "matchs"
+    "mercato"
    ],
    "equipes": [
-    "Portland Trail Blazers",
-    "Charlotte Hornets"
+    "Chicago Bulls"
    ],
    "joueurs": [
-    "Ja Morant",
-    "Toumani Camara"
+    "Jalen Smith"
    ],
    "faits": [
-    "Portland 119, Charlotte 108 après prolongation (titre Basket USA)",
-    "Coby White et Naz Reid cumulent 58 points côté Hornets (Basket USA)"
+    "12,8 points, 7,5 rebonds et 2,4 passes en 25,5 minutes, des sommets en carrière (Hoops Rumors)",
+    "Salaire de 9,4 M$, agent libre en 2027, éligible à une extension (Hoops Rumors)",
+    "Lowe (The Ringer) : des équipes rivales pensent que Chicago le conservera ou le prolongera (Hoops Rumors)",
+    "Le coach Tiago Splitter dit l'apprécier (Hoops Rumors)"
    ],
    "sources": [
     {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/category/news/resumes/",
-     "langue": "fr"
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-h-jones-pelicans-j-smith-reid-knicks.html",
+     "langue": "en"
     }
    ],
    "payant": false,
    "date": "2026-12-20",
-   "vuLe": "2026-12-20T09:55"
-  },
-  {
-   "id": "2026-12-20-hawks-magic-99-91-alexander-walker",
-   "type": "actu",
-   "titre": "Atlanta bat Orlando 99-91, Alexander-Walker décisif",
-   "resume": "Nickeil Alexander-Walker fait la différence dans le money time face au Magic.",
-   "importance": 2,
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Atlanta Hawks",
-    "Orlando Magic"
-   ],
-   "joueurs": [
-    "Nickeil Alexander-Walker",
-    "Desmond Bane"
-   ],
-   "faits": [
-    "Atlanta 99, Orlando 91 (Basket USA)",
-    "24 points pour Alexander-Walker dans le final (titre Basket USA)"
-   ],
-   "sources": [
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/category/news/resumes/",
-     "langue": "fr"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-20",
-   "vuLe": "2026-12-20T09:55"
+   "vuLe": "2026-12-20T21:55"
   },
   {
    "id": "2026-12-19-analyse-hornets-quatre-victoires-sans-white-knueppel",
