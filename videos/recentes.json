@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-20T11:14Z",
+ "maj": "2026-12-20T16:13Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,16 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "wU7aOUwdFkQ",
+   "titre": "REPLAY - NBA Extra (20/12) : COOPER FLAGG égale LEBRON, lourde SANCTION pour les BUCKS !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-20T14:22:12+00:00",
+   "equipes": [
+    "Milwaukee Bucks"
+   ],
+   "url": "https://www.youtube.com/watch?v=wU7aOUwdFkQ"
+  },
   {
    "youtubeId": "FhOnQ-G-q_c",
    "titre": "😂🎄 MICHAEL OLISE NE CHANGERA JAMAIS : PAS UN SOURIRE !",
@@ -252,14 +262,6 @@
     "Minnesota Timberwolves"
    ],
    "url": "https://www.youtube.com/watch?v=VlVYdX1q7YQ"
-  },
-  {
-   "youtubeId": "dqiTaegHsGg",
-   "titre": "WEMBANYAMA en mode ALIEN : 26 PTS, 16 REB et 8 CONTRES en seulement 27 MINUTES !",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-17T07:51:07+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=dqiTaegHsGg"
   }
  ]
 }
