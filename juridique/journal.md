@@ -777,3 +777,21 @@ Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier
 - Avis sur la phrase de transparence du radar (P10) : non relue ce passage.
 - Hors droit, pour le vérificateur : fiche Suggs, « 9 sur 34 à 3 points » pour Orlando, Bitadze et Bane absents de la page Spokesman-Review (3/9 pour Suggs y figure ; origine possible Orlando Magic Daily, non lu) ; fiche Celtics-Jazz, « Utah a mené 23-16 » absent de la page AP lue ; fiche Curry, le podcast « Dubs Talk » n'est pas dans la page ClutchPoints (qui cite une publication X de Warriors on NBCS) et « 40 ans en 2028 » n'y figure pas.
 Lectures refusées : aucune. Consignes du chef de projet appliquées : comparaison des fiches, suivi des reprises, photos (rien de nouveau), anonymat. Aucune écartée.
+
+## 2026-12-20 11:28 (Paris)
+relu jusqu'à : 2026-12-20T10:38
+Passage programmé. Artifact à la version 1797761429-04dd (identique à data.json du dépôt) ; aucune modification de data.json, donc pas de publication.
+10 textes relus (lot de 10h38 : 1 portrait grand format Flagg, 2 fiches Bucks sanctions/direction, 4 fiches de match, 1 blessure Barnes, 3 rumeurs Rollins/Jokic-Warriors/Naz Reid), plus quand, retenir, vidéo (1 entrée, Blazers-Hornets Gg35RymdZW8, « NBA Extra - beIN SPORTS France ») et veille/file.json (aucune phrase recopiée).
+- Reprises corrigées ce passage : 0 (suivi P9).
+- Comparaison avec les sources ouvertes : Basket USA (Flagg ; attaque, plan et intertitre différents, une seule citation de 2 mots attribuée), Dallas Sports Journal (recap Bulls ; faits seuls), AP/KSAT et deux articles ESPN (Bucks ; faits, chiffres et réactions paraphrasées, aucun plan ni intertitre repris), TalkBasket (Blazers-Hornets ; faits seuls), Hoops Rumors (Horst, Rollins, Jokic/Warriors ; attributions conformes, texte propre). Page Naz Reid (Hoops Rumors) non lue (lecture refusée) ; page DSJ « records » non lue (refusée) ; oEmbed de la vidéo refusé, vidéo laissée (aucun problème constaté).
+- Sanctions Bucks : sujet judiciaire/disciplinaire rapporté d'après la ligue (AP, ESPN), termes exacts, réaction du club et de Trent mentionnée ; aucun « coupable » sur une personne. Conforme.
+- Citations : une seule (« J'étais fatigué », Flagg via Basket USA). Sources https présentes, aucune source interdite. Rumeurs attribuées et au conditionnel. Santé sportive et annoncée (Barnes, Leonard, Poeltl, Wiggins, Doncic, Banchero/Wagner). Paris, vie privée, sujets interdits : rien.
+### Corrections (data.json)
+Aucune. Retraits : aucun. Vidéos retirées : aucune.
+### Blocage
+Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier et Lillard maintenus).
+### À signaler au chef de projet
+- consignes.md et veille/file.json : rien de juridique.
+- Avis sur la phrase de transparence du radar (P10) : non relue ce passage (pas de nouvelle lecture de la page).
+- Hors droit, pour le vérificateur : portrait Flagg, « Dallas mène 117-93 » alors que Basket USA donne 118-93 ; fiche Bucks, « 5,8 points de moyenne » de Trent non retrouvé dans les pages lues (ESPN/AP donnent 12 matchs, 12,8 minutes) ; Horst « jusqu'au 31 août 2027 » (communiqué cité par AP) alors qu'ESPN parle de neuf mois ; attribution à Steve Reed (AP) pour Naz Reid non vérifiée.
+Consignes du chef de projet appliquées : comparaison des fiches, suivi des reprises, photos (rien de nouveau), anonymat. Aucune écartée.
