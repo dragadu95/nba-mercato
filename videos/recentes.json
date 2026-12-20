@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-20T09:27Z",
+ "maj": "2026-12-20T11:14Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,14 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "FhOnQ-G-q_c",
+   "titre": "😂🎄 MICHAEL OLISE NE CHANGERA JAMAIS : PAS UN SOURIRE !",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-20T10:30:41+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=FhOnQ-G-q_c"
+  },
   {
    "youtubeId": "oT6SVUhupTM",
    "titre": "48 POINTS à 19 ANS : COOPER FLAGG efface encore LEBRON JAMES des tablettes !",
@@ -252,16 +260,6 @@
    "publie": "2026-12-17T07:51:07+00:00",
    "equipes": [],
    "url": "https://www.youtube.com/watch?v=dqiTaegHsGg"
-  },
-  {
-   "youtubeId": "frk9e53psd4",
-   "titre": "Les Spurs doivent-ils encore revoir certaines choses dans leur effectif ?",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-16T18:58:05+00:00",
-   "equipes": [
-    "San Antonio Spurs"
-   ],
-   "url": "https://www.youtube.com/watch?v=frk9e53psd4"
   }
  ]
 }
