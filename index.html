@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>NBA Mercato</title><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#111214"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="NBA Mercato"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png">
+<title>Pick &amp; Scroll · l'actu NBA</title><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#111214"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="NBA Mercato"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png">
 <link rel="preload" href="polices/manrope.woff" as="font" type="font/woff" crossorigin><link rel="preload" href="polices/barlow-800.woff" as="font" type="font/woff" crossorigin>
 <style>/* polices hébergées sur le site (licence SIL OFL) : aucune requête vers Google */
 @font-face{font-family:"Manrope";font-style:normal;font-weight:400 800;font-display:swap;src:url(polices/manrope.woff) format("woff")}
@@ -788,7 +788,7 @@ body:not(.norev) #nrow:not(:has(.game.live,.game.soon)){display:none}
 </style>
 </head>
 <body>
-<header class="mast"><div class="wrap"><h1 class="logo">NBA <span>Mercato</span></h1><p class="ed" id="ed">Chargement…</p></div></header>
+<header class="mast"><div class="wrap"><h1 class="logo">Pick <span>&amp; Scroll</span></h1><p class="ed" id="ed">Chargement…</p></div></header>
 
 <div id="vHome" class="view">
   <div class="wrap hsr" id="hsr"><div class="hsr-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input class="in" id="q" type="search" placeholder="Chercher un joueur, une équipe…" aria-label="Rechercher"><button type="button" id="hsrX" aria-label="Effacer la recherche" hidden>✕</button></div>
@@ -867,7 +867,7 @@ body:not(.norev) #nrow:not(:has(.game.live,.game.soon)){display:none}
   <div class="rdbar"><button id="mlX" type="button">← Retour</button></div>
   <article class="rdbody">
     <h2 id="mlT" tabindex="-1">Mentions légales</h2>
-    <h3>Éditeur</h3><p class="t">NBA Mercato est un site d'information non commercial, édité à titre non professionnel par un particulier, qui a choisi de rester anonyme comme le permet la loi pour la confiance dans l'économie numérique (art. 1-1, II) ; ses coordonnées sont connues de l'hébergeur.</p>
+    <h3>Éditeur</h3><p class="t">Pick &amp; Scroll est un site d'information non commercial, édité à titre non professionnel par un particulier, qui a choisi de rester anonyme comme le permet la loi pour la confiance dans l'économie numérique (art. 1-1, II) ; ses coordonnées sont connues de l'hébergeur.</p>
     <h3>Hébergement</h3><p class="t">Version publique : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis (github.com).<br>Version appli : Anthropic PBC, San Francisco, États-Unis (anthropic.com), dans Claude.</p>
     <h3>Contenus et intelligence artificielle</h3><p class="t">Les textes (brèves, fiches, grands formats) sont rédigés par Claude, une intelligence artificielle, à partir de plusieurs sources de presse citées et liées sous chaque texte. Ils reprennent des faits, jamais la forme des articles d'origine, qui restent la propriété de leurs médias. Les citations sont courtes et attribuées.</p>
     <p class="t">Les vidéos sont des intégrations YouTube des chaînes officielles des diffuseurs de la NBA en France (Prime Video Sport France, NBA Extra - beIN SPORTS France) ; elles restent hébergées par YouTube. Les photos sont soit des photos génériques de basket publiées sur Unsplash sous la licence Unsplash, soit des photos de Wikimedia Commons sous licence libre ; chacune est créditée avec un lien vers sa page d'origine. Aucun logo n'est repris : les écussons des équipes sont des dessins originaux du site (forme, couleurs et sigle), sans lien avec les logos officiels. Les scores, le classement et les statistiques sont des données factuelles, vérifiées à chaque mise à jour.</p>
@@ -1560,7 +1560,7 @@ function dlHash(){if(!$("rd").hidden&&openId)return"#/article/"+openId;
   if(view=="player"&&curPlayer)return"#/joueur/"+slugD(curPlayer);
   if(view=="team"&&curTeam&&!teamPick)return"#/equipe/"+slugD(curTeam);return""}
 function dlSet(){try{const h=dlHash(),u=location.pathname+location.search+h;if(location.hash!=h&&(h||location.hash))history.replaceState(history.state,"",u);
-  document.title=(!$("rd").hidden&&openId?((items.find(x=>x.id==openId)||{}).titre||"")+" · NBA Mercato":view=="player"&&curPlayer?curPlayer+" · NBA Mercato":view=="team"&&curTeam&&!teamPick?curTeam+" · NBA Mercato":TITRE0)}catch(e){}}
+  document.title=(!$("rd").hidden&&openId?((items.find(x=>x.id==openId)||{}).titre||"")+" · Pick &amp; Scroll":view=="player"&&curPlayer?curPlayer+" · Pick &amp; Scroll":view=="team"&&curTeam&&!teamPick?curTeam+" · Pick &amp; Scroll":TITRE0)}catch(e){}}
 function dlOpen(){const m=/^#\/(joueur|equipe|article)\/(.+)$/.exec(location.hash);if(!m)return false;const k=m[1],v=decodeURIComponent(m[2]);
   if(k=="article"){if(!items.find(x=>x.id==v))return false;openRd(v);return true}
   if(k=="equipe"){const t=TEAMS.find(x=>slugD(x)==v);if(!t)return false;go("team",t);return true}
@@ -1577,7 +1577,7 @@ setInterval(()=>{if(!document.hidden&&$("rd").hidden)load()},10*60*1000);
 /* Scores en direct : seulement sur GitHub Pages, via le relais (voir relais/LISEZMOI.md). RELAIS vide = rien. */
 (function(){
   const RELAIS="https://nba-mercato-direct.dragadu95.workers.dev/";
-  if(!RELAIS||!/\.github\.io$/.test(location.hostname))return;
+  if(!RELAIS||!/(\.github\.io|pickandscroll\.fr)$/.test(location.hostname))return;
   const bloc=document.getElementById("direct");let minuteur,enCours=false;
   const quart=m=>m.fini?"Terminé":/half/i.test(m.statut)?"Mi-temps":(m.periode>4?"Prolongation":m.periode+(m.periode==1?"er":"e")+" quart-temps")+(m.temps&&!/final/i.test(m.temps)?" · "+m.temps.replace(/^Q\d\s*/i,""):"");
   const dejaPublie=m=>{const c=CAL&&(CAL.jours[m.date]||[]).find(x=>x.dom==m.dom&&x.ext==m.ext);return !!(c&&c.sExt!=null&&c.sDom!=null)};
