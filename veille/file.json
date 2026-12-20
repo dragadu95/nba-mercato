@@ -1,39 +1,150 @@
 {
- "maj": "2026-12-19T22:05",
+ "maj": "2026-12-20T09:55",
  "pistes": [
   {
-   "id": "2026-12-19-mitchell-lca-lci-thunder-saison-finie",
+   "id": "2026-12-20-bucks-sanctions-trent-horst-cap",
    "type": "actu",
-   "titre": "Ajay Mitchell : ligaments croisé et collatéral rompus, saison terminée",
-   "resume": "Le Thunder annonce la fin de saison de son arrière après la défaite contre Charlotte. Une blessure de plus pour une équipe déjà décimée, qui pourrait se poser des questions avant la date limite.",
-   "importance": 4,
+   "titre": "Bucks sanctionnés pour contournement du cap autour du contrat de Gary Trent Jr.",
+   "resume": "La NBA estime que Milwaukee a conclu un contrat irrégulier avec Trent. Sanctions : deux premiers tours, amende et suspension du général manager.",
+   "importance": 5,
    "categories": [
-    "blessures",
-    "mercato"
+    "mercato",
+    "coulisses"
    ],
    "equipes": [
-    "Oklahoma City Thunder",
-    "Charlotte Hornets"
+    "Milwaukee Bucks"
    ],
    "joueurs": [
-    "Ajay Mitchell"
+    "Gary Trent Jr.",
+    "Jon Horst"
    ],
    "faits": [
-    "Rupture du ligament croisé antérieur et du ligament collatéral interne du genou gauche (CBS Sports)",
-    "Le Thunder annonce que sa saison est terminée (CBS Sports)",
-    "Blessure survenue vendredi soir dans la défaite 121-109 contre Charlotte (CBS Sports)",
-    "Le Thunder avait déjà perdu 117-113 contre les Lakers le 6 décembre et passait à 11-12 (CBS Sports, article du 9 décembre)"
+    "Premiers tours 2031 et 2032 retirés aux Bucks, amende de 15 M$ (Hoops Rumors, d'après le communiqué de la NBA)",
+    "Jon Horst, GM, suspendu 8,5 mois (Hoops Rumors)",
+    "Le contrat de Trent, 4 ans/64 M$ signé en juillet, est ramené à 1 an/15,2 M$ (Hoops Rumors)",
+    "Selon Shams Charania (ESPN), Trent et les Bucks devraient discuter d'une séparation ; le contrat modifié ne peut être ni échangé ni racheté (Hoops Rumors)",
+    "Les Bucks acceptent les conclusions de l'enquête (Hoops Rumors)",
+    "Trent : 12 matchs cette saison, 5,8 points de moyenne (Hoops Rumors)"
    ],
    "sources": [
     {
-     "nom": "CBS Sports",
-     "url": "https://www.cbssports.com/nba/news/ajay-mitchell-knee-injury-thunder-trade-options/",
+     "nom": "Hoops Rumors",
+     "url": "https://hoopsrumors.com/2026/12/bucks-found-guilty-of-salary-cap-circumvention.html",
      "langue": "en"
     }
    ],
    "payant": false,
-   "date": "2026-12-19",
-   "vuLe": "2026-12-19T22:00"
+   "date": "2026-12-20",
+   "vuLe": "2026-12-20T09:55"
+  },
+  {
+   "id": "2026-12-20-bucks-avenir-horst-gm-interimaire",
+   "type": "actu",
+   "titre": "Bucks : l'avenir de Jon Horst en question, un GM intérimaire se prépare",
+   "resume": "Après les sanctions, Milwaukee réévalue sa direction basket. Un intérim serait nommé dans la semaine, selon Marc Stein.",
+   "importance": 4,
+   "categories": [
+    "coulisses",
+    "mercato"
+   ],
+   "equipes": [
+    "Milwaukee Bucks"
+   ],
+   "joueurs": [
+    "Jon Horst"
+   ],
+   "faits": [
+    "Les Bucks évaluent leur organisation basket, dont le poste de Horst (Shams Charania, ESPN, via Hoops Rumors)",
+    "Un GM intérimaire serait nommé dans la semaine (Marc Stein, via Hoops Rumors)",
+    "Taylor Jenkins aurait un poids important dans les décisions avant la date limite du 11 février (Hoops Rumors)",
+    "Samer Jassar pourrait voir son rôle s'élargir (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://hoopsrumors.com/2026/12/bucks-evaluating-future-of-general-manager-jon-horst.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-20",
+   "vuLe": "2026-12-20T09:55"
+  },
+  {
+   "id": "2026-12-20-flagg-48-points-mavericks-bulls",
+   "type": "actu",
+   "titre": "Cooper Flagg inscrit 48 points, Dallas écrase Chicago",
+   "resume": "Flagg signe un match à 48 points à 18/24 et Dallas s'impose largement face aux Bulls. Il reste à quelques jours de ses 20 ans.",
+   "importance": 4,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Dallas Mavericks",
+    "Chicago Bulls"
+   ],
+   "joueurs": [
+    "Cooper Flagg"
+   ],
+   "faits": [
+    "Dallas bat Chicago 128-107 le 19 décembre (Basket USA)",
+    "Flagg : 48 points à 18/24, 7 rebonds, 8 passes, 3 interceptions, 2 contres en 33 minutes (Basket USA)",
+    "Sa meilleure marque restait 51 points en avril contre Orlando (Basket USA)",
+    "6 matchs à 40 points ou plus avant 20 ans, deux fois plus que LeBron James, deuxième (Basket USA)",
+    "26,6 points de moyenne cette saison sur 26 matchs (Basket USA)"
+   ],
+   "sources": [
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/974939/le-mvp-de-la-nuit-cooper-flagg-ne-courait-pas-apres-les-50-points/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-20",
+   "vuLe": "2026-12-20T09:55"
+  },
+  {
+   "id": "2026-12-20-dossier-bucks-dead-money-apres-sanctions",
+   "type": "dossier",
+   "titre": "Bucks : dead money et avenir du marché après les sanctions",
+   "resume": "Le dead money de Trent et du waive-and-stretch de Lillard pèse lourd jusqu'en 2029-30, et les Bucks perdent deux premiers tours.",
+   "angle": "Que peut encore faire Milwaukee avant le 11 février avec un cap plombé, sans premiers tours 2031-2032 et un front office en transition ?",
+   "importance": 4,
+   "categories": [
+    "mercato",
+    "coulisses"
+   ],
+   "equipes": [
+    "Milwaukee Bucks",
+    "Portland Trail Blazers"
+   ],
+   "joueurs": [
+    "Gary Trent Jr.",
+    "Jon Horst"
+   ],
+   "faits": [
+    "Dead money lié au contrat de Trent et au waive-and-stretch de Lillard : 37,7 M$ en 2027-28 (Keith Smith, Spotrac, via Hoops Rumors)",
+    "37,7 M$ en 2028-29 puis 37,3 M$ en 2029-30 (Keith Smith, via Hoops Rumors)",
+    "Portland contrôle les premiers tours des Bucks après ces trois saisons (Hoops Rumors)",
+    "Giannis Antetokounmpo a été échangé à Miami cet été, Milwaukee avait fini à 32 victoires (Hoops Rumors)",
+    "Date limite des échanges : 11 février (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://hoopsrumors.com/2026/12/bucks-found-guilty-of-salary-cap-circumvention.html",
+     "langue": "en"
+    },
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://hoopsrumors.com/2026/12/bucks-evaluating-future-of-general-manager-jon-horst.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-20",
+   "vuLe": "2026-12-20T09:55"
   },
   {
    "id": "2026-12-17-dossier-nuggets-apres-gordon-finances-jokic",
@@ -92,6 +203,42 @@
    "vuLe": "2026-12-18T22:05"
   },
   {
+   "id": "2026-12-20-lakers-nuggets-114-106-sans-doncic",
+   "type": "actu",
+   "titre": "Les Lakers gagnent à Denver sans Doncic, pour la première des Nuggets remaniés",
+   "resume": "Quatrième succès de suite pour Los Angeles, à Denver, malgré l'absence de Luka Doncic (mollet). Les recrues des Nuggets débutaient.",
+   "importance": 3,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Los Angeles Lakers",
+    "Denver Nuggets"
+   ],
+   "joueurs": [
+    "Austin Reaves",
+    "Jamal Murray"
+   ],
+   "faits": [
+    "Lakers 114, Nuggets 106 le 19 décembre (Basket USA)",
+    "Reaves 27 points et 8 passes, Quentin Grimes 25 points (Basket USA)",
+    "Jamal Murray 29 points et 10 passes pour Denver (Basket USA)",
+    "Rui Hachimura 9 points, Derrick Jones Jr. 12 points pour leurs débuts denverois (Basket USA)",
+    "Doncic absent, douleur au mollet droit (Basket USA)",
+    "Les Lakers mènent 61-60 à la pause et finissent sur un 11-2 (Basket USA)"
+   ],
+   "sources": [
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/974931/les-lakers-gachent-la-premiere-des-nuggets-new-look/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-20",
+   "vuLe": "2026-12-20T09:55"
+  },
+  {
    "id": "2026-12-19-dossier-denver-taxe-marges-windhorst",
    "type": "dossier",
    "titre": "Denver après Gordon : taxe et expirants",
@@ -130,85 +277,6 @@
    "payant": false,
    "date": "2026-12-19",
    "vuLe": "2026-12-19T10:00"
-  },
-  {
-   "id": "2026-12-19-knicks-tout-echangeable-sauf-brunson-towns",
-   "type": "actu",
-   "titre": "Knicks : tout le monde échangeable sauf Brunson et Towns, selon Haynes",
-   "resume": "Après sept défaites sur leurs dix derniers matchs, New York serait prêt à bouger pour compléter sa rotation. Miles McBride, blessé, est cité parmi les candidats à un départ.",
-   "importance": 3,
-   "categories": [
-    "mercato"
-   ],
-   "equipes": [
-    "New York Knicks"
-   ],
-   "joueurs": [
-    "Jalen Brunson",
-    "Karl-Anthony Towns",
-    "Miles McBride"
-   ],
-   "faits": [
-    "Selon Chris Haynes, les Knicks sont prêts à échanger tout le monde sauf Jalen Brunson et Karl-Anthony Towns (Hoops Rumors, qui relaie Haynes)",
-    "Besoins cités : un pivot de réserve, un meneur de réserve et un ailier scoreur (Hoops Rumors)",
-    "New York a perdu 7 de ses 10 derniers matchs, après la défaite 108-105 contre Washington, et se trouve 7e à l'Est (Hoops Rumors)",
-    "Miles McBride, absent sur quatre matchs de suite avec une hernie sportive, sera agent libre sans restriction l'été prochain (Hoops Rumors, via le New York Post)",
-    "Selon Marc Stein, McBride et Pacome Dadiet sont les candidats les plus probables à un échange, New York hésitant à céder Tyler Kolek (Hoops Rumors, 15 décembre)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/new-york-notes-brown-knicks-trade-targets-mcbride-nets-trade-targets-murphy.html",
-     "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors (Stein)",
-     "url": "https://www.hoopsrumors.com/2026/12/steins-latest-pacers-knicks-murphy-bucks-konchar.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-19",
-   "vuLe": "2026-12-19T22:00"
-  },
-  {
-   "id": "2026-12-19-suggs-45-points-magic-nets",
-   "type": "actu",
-   "titre": "Jalen Suggs inscrit 45 points, record personnel, et le Magic bat Brooklyn",
-   "resume": "L'arrière d'Orlando a porté son équipe à Brooklyn. Les Nets, eux, ont récemment recruté Trey Murphy III pour renforcer leur défense.",
-   "importance": 3,
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Orlando Magic",
-    "Brooklyn Nets"
-   ],
-   "joueurs": [
-    "Jalen Suggs",
-    "Trey Murphy III"
-   ],
-   "faits": [
-    "Jalen Suggs : 45 points (record en carrière), 7 rebonds et 7 passes (Hoops Rumors)",
-    "Orlando s'impose 101-97 contre Brooklyn vendredi (Hoops Rumors)",
-    "Suggs a encore trois saisons de contrat ; Anthony Black sera agent libre restreint (Hoops Rumors, via le New York Post)",
-    "Basket USA confirme les 45 points de Suggs dans son programme du soir (Basket USA)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/new-york-notes-brown-knicks-trade-targets-mcbride-nets-trade-targets-murphy.html",
-     "langue": "en"
-    },
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/974870/programme-du-soir-a-denver-les-lakers-visent-la-passe-de-quatre/",
-     "langue": "fr"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-19",
-   "vuLe": "2026-12-19T22:00"
   },
   {
    "id": "2026-12-19-analyse-thunder-vendeur-apres-mitchell",
@@ -452,72 +520,6 @@
    "vuLe": "2026-12-15T10:05"
   },
   {
-   "id": "2026-12-17-pacers-walker-sheppard-disponibles",
-   "type": "actu",
-   "titre": "Pacers : Jarace Walker et Ben Sheppard disponibles, Siakam et Nembhard non",
-   "resume": "Indiana n'attend pas d'offres pour Siakam ni Nembhard mais considère Walker et Sheppard comme disponibles, éventuellement en package pour un ailier vétéran.",
-   "importance": 3,
-   "categories": [
-    "mercato"
-   ],
-   "equipes": [
-    "Indiana Pacers"
-   ],
-   "joueurs": [
-    "Jarace Walker",
-    "Ben Sheppard",
-    "Pascal Siakam"
-   ],
-   "faits": [
-    "Pas d'offres attendues pour Siakam ni Andrew Nembhard cette saison (Marc Stein, via Hoops Rumors)",
-    "Walker et Sheppard pèsent ensemble 13,5 M$ (Hoops Rumors)",
-    "Des seconds tours seraient aussi proposés (Shams Charania, ESPN)",
-    "Walker et Sheppard sont en dernière année de rookie scale (Dustin Dopirak, Indy Star)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/steins-latest-pacers-knicks-murphy-bucks-konchar.html",
-     "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-davis-embiid-kings-nets-pacers-pistons-celtics.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-15",
-   "vuLe": "2026-12-17T21:55"
-  },
-  {
-   "id": "2026-12-18-all-star-2027-format-rookies-sophomores",
-   "type": "actu",
-   "titre": "All-Star 2027 : même format à trois équipes, Rookies contre Sophomores en un match de 40 minutes",
-   "resume": "La NBA reconduit le format à trois équipes de huit joueurs pour le All-Star Game 2027 et organise un seul match entre rookies et sophomores.",
-   "importance": 3,
-   "categories": [
-    "coulisses"
-   ],
-   "equipes": [],
-   "joueurs": [],
-   "faits": [
-    "Trois équipes de huit : deux américaines, une reste du monde (Hoops Rumors)",
-    "Matchs de 12 minutes en round-robin puis finale entre les deux meilleures (Hoops Rumors)",
-    "Rookies contre Sophomores : 10 contre 10, un seul match de 40 minutes, choix par les assistants (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/and-ones-all-star-game-hood-trade-season-clark-wade.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-15",
-   "vuLe": "2026-12-18T10:20"
-  },
-  {
    "id": "2026-12-12-dossier-nets-apres-murphy-marge",
    "type": "dossier",
    "titre": "Nets : après l'arrivée de Murphy, quelle marge pour la suite ?",
@@ -701,6 +703,70 @@
    "vuLe": "2026-12-10T20:20"
   },
   {
+   "id": "2026-12-20-trail-blazers-hornets-119-108",
+   "type": "actu",
+   "titre": "Portland s'impose à Charlotte 119-108 en prolongation",
+   "resume": "Morant et Camara portent les Blazers dans une rencontre qui a dû aller en prolongation.",
+   "importance": 2,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Portland Trail Blazers",
+    "Charlotte Hornets"
+   ],
+   "joueurs": [
+    "Ja Morant",
+    "Toumani Camara"
+   ],
+   "faits": [
+    "Portland 119, Charlotte 108 après prolongation (titre Basket USA)",
+    "Coby White et Naz Reid cumulent 58 points côté Hornets (Basket USA)"
+   ],
+   "sources": [
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/category/news/resumes/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-20",
+   "vuLe": "2026-12-20T09:55"
+  },
+  {
+   "id": "2026-12-20-hawks-magic-99-91-alexander-walker",
+   "type": "actu",
+   "titre": "Atlanta bat Orlando 99-91, Alexander-Walker décisif",
+   "resume": "Nickeil Alexander-Walker fait la différence dans le money time face au Magic.",
+   "importance": 2,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Atlanta Hawks",
+    "Orlando Magic"
+   ],
+   "joueurs": [
+    "Nickeil Alexander-Walker",
+    "Desmond Bane"
+   ],
+   "faits": [
+    "Atlanta 99, Orlando 91 (Basket USA)",
+    "24 points pour Alexander-Walker dans le final (titre Basket USA)"
+   ],
+   "sources": [
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/category/news/resumes/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-20",
+   "vuLe": "2026-12-20T09:55"
+  },
+  {
    "id": "2026-12-19-analyse-hornets-quatre-victoires-sans-white-knueppel",
    "type": "analyse",
    "titre": "Charlotte gagne sans ses deux arrières : la recette des Hornets",
@@ -735,41 +801,6 @@
    "payant": false,
    "date": "2026-12-19",
    "vuLe": "2026-12-19T10:00"
-  },
-  {
-   "id": "2026-12-19-lakers-nuggets-doncic-incertain",
-   "type": "actu",
-   "titre": "Lakers à Denver : Doncic incertain, Hachimura face à son ancienne équipe",
-   "resume": "Les Lakers visent une quatrième victoire de suite chez les Nuggets, avec un Doncic touché au mollet droit sur un deuxième match en deux soirs.",
-   "importance": 2,
-   "categories": [
-    "matchs",
-    "blessures"
-   ],
-   "equipes": [
-    "Los Angeles Lakers",
-    "Denver Nuggets"
-   ],
-   "joueurs": [
-    "Luka Doncic",
-    "Rui Hachimura"
-   ],
-   "faits": [
-    "Match à Denver à 3h00 heure de Paris dans la nuit de samedi à dimanche (Basket USA)",
-    "Luka Doncic, récemment touché au mollet droit, est incertain pour ce deuxième match consécutif (Basket USA)",
-    "Rui Hachimura, arrivé à Denver dans l'échange Gordon, pourrait affronter son ancienne équipe (Basket USA)",
-    "Charlotte-Portland à minuit : seul diffuseur cité, beIN Sports 1 (Basket USA)"
-   ],
-   "sources": [
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/974870/programme-du-soir-a-denver-les-lakers-visent-la-passe-de-quatre/",
-     "langue": "fr"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-19",
-   "vuLe": "2026-12-19T22:00"
   },
   {
    "id": "2026-12-17-autres-resultats-cavaliers-booker-rockets-bulls",
@@ -922,70 +953,6 @@
    "date": "2026-12-16",
    "angle": "",
    "vuLe": "2026-12-18T22:05"
-  },
-  {
-   "id": "2026-12-17-lakers-cibles-smith-gafford-sharpe",
-   "type": "actu",
-   "titre": "Lakers : Jalen Smith, Gafford et Sharpe cités comme cibles",
-   "resume": "D'après Brett Siegel, Los Angeles viserait trois pivots ; Brook Lopez intéresse aussi plusieurs équipes.",
-   "importance": 2,
-   "categories": [
-    "mercato"
-   ],
-   "equipes": [
-    "Los Angeles Lakers"
-   ],
-   "joueurs": [
-    "Jalen Smith",
-    "Daniel Gafford",
-    "Day'Ron Sharpe"
-   ],
-   "faits": [
-    "Cibles : Jalen Smith (Bulls), Daniel Gafford (Mavericks), Day'Ron Sharpe (Nets) (Brett Siegel, ClutchPoints)",
-    "Brook Lopez : Raptors, Spurs, Sixers, Warriors, Hawks intéressés (Siegel)",
-    "Max Strus : Jazz, Kings, Heat (Siegel)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/siegels-latest-jones-missi-nets-kyrie-strus-lopez-lakers.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-15",
-   "vuLe": "2026-12-17T21:55"
-  },
-  {
-   "id": "2026-12-16-kings-part-minoritaire-en-vente",
-   "type": "actu",
-   "titre": "Kings : 5 % de la franchise mis en vente",
-   "resume": "Un actionnaire minoritaire cherche à céder sa part ; l'opération ne touche pas le contrôle de l'équipe.",
-   "importance": 1,
-   "categories": [
-    "coulisses"
-   ],
-   "equipes": [
-    "Sacramento Kings"
-   ],
-   "joueurs": [
-    "Vivek Ranadive"
-   ],
-   "faits": [
-    "Chris Kelly vend sa participation de 5 % (Sportico, via Hoops Rumors)",
-    "Vivek Ranadive reste actionnaire majoritaire (Hoops Rumors)",
-    "Sportico évalue les Kings à 5,71 milliards de dollars (via Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors (Sportico)",
-     "url": "https://www.hoopsrumors.com/2026/12/kings-minority-shareholder-selling-5-stake-in-team.html",
-     "langue": "en"
-    }
-   ],
-   "payant": true,
-   "date": "2026-12-15",
-   "vuLe": "2026-12-16T10:04"
   }
  ]
 }

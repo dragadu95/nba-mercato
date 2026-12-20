@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-19",
+ "maj": "2026-12-20",
  "source": "Wikimedia Commons (photos d'action) et photo principale des fiches Wikidata (portraits), licences CC0, domaine public, CC BY et CC BY-SA uniquement",
  "joueurs": {
   "AJ Dybantsa": {
@@ -368,7 +368,7 @@
   },
   "Alex Karaban": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Alex_Karaban_White_House_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "lien": "https://commons.wikimedia.org/wiki/File:Alex_Karaban_White_House_(cropped).jpg",
@@ -386,7 +386,7 @@
   },
   "Alex Morales": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": null,
    "pv": 3
   },
@@ -435,7 +435,7 @@
   },
   "Alexandre Sarr": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/2025_Washington_Wizards_Media_Day_13.jpg/500px-2025_Washington_Wizards_Media_Day_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:2025_Washington_Wizards_Media_Day_13.jpg",
@@ -1132,8 +1132,8 @@
    "pv": 3
   },
   "Ariel Hukporti": {
-   "verifie": "2026-12-13",
-   "av": 2,
+   "verifie": "2026-12-20",
+   "av": 3,
    "portrait": null,
    "pv": 3,
    "aucune": true
@@ -1408,7 +1408,7 @@
   },
   "Bennett Stirtz": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": null,
    "pv": 3
   },
@@ -1518,7 +1518,7 @@
   },
   "Braden Smith": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": null,
    "pv": 3
   },
@@ -1943,7 +1943,7 @@
   },
   "Bruce Brown Jr.": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Bruce_Brown_Jr.jpg/500px-Bruce_Brown_Jr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Bruce_Brown_Jr.jpg",
@@ -1961,13 +1961,13 @@
   },
   "Bruce Thornton": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": null,
    "pv": 3
   },
   "Bryce Hopkins": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": null,
    "pv": 3
   },
@@ -2239,7 +2239,7 @@
   },
   "Cam Spencer": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/SpencerWH.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "lien": "https://commons.wikimedia.org/wiki/File:SpencerWH.jpg",
@@ -2294,7 +2294,7 @@
   },
   "Cameron Carr": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": null,
    "pv": 3
   },
@@ -2390,7 +2390,7 @@
   },
   "Chris Cenac Jr.": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": null,
    "pv": 3
   },
@@ -2403,7 +2403,7 @@
   },
   "Christian Braun": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Christian_Braun_2023_parade_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "lien": "https://commons.wikimedia.org/wiki/File:Christian_Braun_2023_parade_(cropped).jpg",
@@ -2701,7 +2701,7 @@
   },
   "Dailyn Swain": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": null,
    "pv": 3
   },
@@ -3466,7 +3466,7 @@
   },
   "Deandre Ayton": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Deande_Ayton_Bahamas.jpg/500px-Deande_Ayton_Bahamas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Deande_Ayton_Bahamas.jpg",
@@ -4525,7 +4525,7 @@
   },
   "Ebuka Okorie": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": null,
    "pv": 3
   },
@@ -4701,7 +4701,7 @@
   },
   "Emanuel Sharp": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": null,
    "pv": 3
   },
@@ -5183,6 +5183,49 @@
    },
    "pv": 3
   },
+  "Gary Trent Jr.": {
+   "joueur": "Gary Trent Jr.",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Gary_Trent_Jr.jpg/1280px-Gary_Trent_Jr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Gary_Trent_Jr.jpg",
+   "auteur": "Frenchieinportland",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-01-16",
+   "titre": "File:Gary Trent Jr.jpg",
+   "alt": "Gary Trent Jr. en match",
+   "credit": "Photo : Frenchieinportland, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-20",
+   "autres": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Gary_Trent_Jr_%28cropped%29.jpg/1280px-Gary_Trent_Jr_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Gary_Trent_Jr_(cropped).jpg",
+     "auteur": "Frenchieinportland",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "date": "2019-01-16",
+     "titre": "File:Gary Trent Jr (cropped).jpg",
+     "alt": "Gary Trent Jr. en match",
+     "credit": "Photo : Frenchieinportland, CC BY-SA 4.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    }
+   ],
+   "av": 3,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/20170329_MCDAAG_Gary_Trent_Jr._on_the_move_%282%29.jpg/500px-20170329_MCDAAG_Gary_Trent_Jr._on_the_move_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:20170329_MCDAAG_Gary_Trent_Jr._on_the_move_(2).jpg",
+    "auteur": "TonyTheTiger",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "titre": "File:20170329 MCDAAG Gary Trent Jr. on the move (2).jpg",
+    "wikidata": "Q29045079",
+    "v": 2,
+    "alt": "Portrait de Gary Trent Jr.",
+    "credit": "Photo : TonyTheTiger, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
   "Giannis Antetokounmpo": {
    "joueur": "Giannis Antetokounmpo",
    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Giannis_Antetokounmpo_Free_Throw_2026_Denver.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -5518,7 +5561,7 @@
   },
   "Hannes Steinbach": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Hannes_Steinbach_at_the_2024_U18_EuroBasket.jpg/500px-Hannes_Steinbach_at_the_2024_U18_EuroBasket.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Hannes_Steinbach_at_the_2024_U18_EuroBasket.jpg",
@@ -5579,7 +5622,7 @@
   },
   "Henri Veesaar": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": null,
    "pv": 3
   },
@@ -5975,7 +6018,7 @@
   },
   "Izaiyah Nelson": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": null,
    "pv": 3
   },
@@ -6174,7 +6217,7 @@
   },
   "Jack Kayil": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/2025-10-08_ALBA_Berlin_gegen_%C3%89lan_Chalon_%28Basketball_Champions_League_2025-26%29_by_Sandro_Halank%E2%80%93157.jpg/500px-2025-10-08_ALBA_Berlin_gegen_%C3%89lan_Chalon_%28Basketball_Champions_League_2025-26%29_by_Sandro_Halank%E2%80%93157.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:2025-10-08_ALBA_Berlin_gegen_%C3%89lan_Chalon_(Basketball_Champions_League_2025-26)_by_Sandro_Halank%E2%80%93157.jpg",
@@ -6866,7 +6909,7 @@
   },
   "Jamal Cain": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": null,
    "pv": 3
   },
@@ -7042,13 +7085,13 @@
   },
   "Jaren Jackson Jr.": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": null,
    "pv": 3
   },
   "Jaron Pierre Jr.": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": null,
    "pv": 3
   },
@@ -7109,13 +7152,13 @@
   },
   "Jase Richardson": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": null,
    "pv": 3
   },
   "Jayden Quaintance": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": null,
    "pv": 3
   },
@@ -7231,7 +7274,7 @@
   },
   "Jaylin Williams": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": null,
    "pv": 3
   },
@@ -7492,7 +7535,7 @@
   },
   "Jevon Carter": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Jevon_Carter_2022.jpg/500px-Jevon_Carter_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Jevon_Carter_2022.jpg",
@@ -7643,7 +7686,7 @@
   },
   "Jock Landale": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Jock_Landale.jpg/500px-Jock_Landale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Jock_Landale.jpg",
@@ -8390,7 +8433,7 @@
   },
   "Joshua Jefferson": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": null,
    "pv": 3
   },
@@ -8487,13 +8530,13 @@
   },
   "Karim Lopez": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": null,
    "pv": 3
   },
   "Karim López": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": null,
    "pv": 3
   },
@@ -9088,7 +9131,7 @@
   },
   "Kingston Flemings": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": null,
    "pv": 3
   },
@@ -9596,7 +9639,7 @@
   },
   "Lajae Jones": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": null,
    "pv": 3
   },
@@ -9620,7 +9663,7 @@
   },
   "Lauri Markkanen": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Lauri_Markkanen%2C_Cavaliers_vs_Rockets_on_December_15%2C_2021_%28cropped%29.jpg/500px-Lauri_Markkanen%2C_Cavaliers_vs_Rockets_on_December_15%2C_2021_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Lauri_Markkanen,_Cavaliers_vs_Rockets_on_December_15,_2021_(cropped).jpg",
@@ -10354,13 +10397,13 @@
   },
   "Malique Lewis": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": null,
    "pv": 3
   },
   "Marcus Morris Sr.": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Marcus_Morris.jpg/500px-Marcus_Morris.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Marcus_Morris.jpg",
@@ -10536,7 +10579,7 @@
   },
   "Matas Buzelis": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Matas_Buzelis_Jan_14_2026.jpg/500px-Matas_Buzelis_Jan_14_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Matas_Buzelis_Jan_14_2026.jpg",
@@ -10755,7 +10798,7 @@
   },
   "Meleek Thomas": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": null,
    "pv": 3
   },
@@ -10944,7 +10987,7 @@
   },
   "Mohamed Diawara": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": null,
    "pv": 3
   },
@@ -11526,7 +11569,7 @@
   },
   "Nickeil Alexander-Walker": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Nickeil_Alexander-Walker.jpg/500px-Nickeil_Alexander-Walker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Nickeil_Alexander-Walker.jpg",
@@ -11544,7 +11587,7 @@
   },
   "Nicolas Batum": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Nicolas_Batum_2012.jpg/500px-Nicolas_Batum_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Nicolas_Batum_2012.jpg",
@@ -11744,7 +11787,7 @@
   },
   "Nikola Jović": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Nikola-Jovic-2024.jpg/500px-Nikola-Jovic-2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Nikola-Jovic-2024.jpg",
@@ -12145,8 +12188,20 @@
   },
   "Ochai Agbaji": {
    "aucune": true,
-   "verifie": "2026-12-13",
-   "portrait": null,
+   "verifie": "2026-12-20",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Ochai_Agbaji.png/500px-Ochai_Agbaji.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Ochai_Agbaji.png",
+    "auteur": "Hoop District",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "titre": "File:Ochai Agbaji.png",
+    "wikidata": "Q58092211",
+    "v": 2,
+    "alt": "Portrait de Ochai Agbaji",
+    "credit": "Photo : Hoop District, CC BY 3.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
    "pv": 3
   },
   "Onyeka Okongwu": {
@@ -12225,7 +12280,7 @@
   },
   "Otega Oweh": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Otega_Oweh_%28250714-Z-OO829-1196%29_%28cropped%29.jpg/500px-Otega_Oweh_%28250714-Z-OO829-1196%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Otega_Oweh_(250714-Z-OO829-1196)_(cropped).jpg",
@@ -12291,7 +12346,7 @@
   },
   "Pacôme Dadiet": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/2023-10-07_ratiopharm_Ulm_gegen_ALBA_Berlin_%28Basketball-Bundesliga_2023-24%29_by_Sandro_Halank%E2%80%93067.jpg/500px-2023-10-07_ratiopharm_Ulm_gegen_ALBA_Berlin_%28Basketball-Bundesliga_2023-24%29_by_Sandro_Halank%E2%80%93067.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:2023-10-07_ratiopharm_Ulm_gegen_ALBA_Berlin_(Basketball-Bundesliga_2023-24)_by_Sandro_Halank%E2%80%93067.jpg",
@@ -12566,6 +12621,24 @@
     "v": 2,
     "alt": "Portrait de Peyton Watson",
     "credit": "Photo : Steve Cheng, Bruin Report Online, CC BY 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
+  "Quentin Grimes": {
+   "aucune": true,
+   "verifie": "2026-12-20",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Quentin_Grimes_%28cropped%29.jpg/500px-Quentin_Grimes_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Quentin_Grimes_(cropped).jpg",
+    "auteur": "Gamecock Central",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "titre": "File:Quentin Grimes (cropped).jpg",
+    "wikidata": "Q55138272",
+    "v": 2,
+    "alt": "Portrait de Quentin Grimes",
+    "credit": "Photo : Gamecock Central, CC BY 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
    "pv": 3
@@ -13830,7 +13903,7 @@
   },
   "Tarris Reed Jr.": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Tarris_Reed.jpg/500px-Tarris_Reed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Tarris_Reed.jpg",
@@ -13933,7 +14006,7 @@
   },
   "Tobi Lawal": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": null,
    "pv": 3
   },
@@ -14287,13 +14360,13 @@
   },
   "Trey Kaufman-Renn": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": null,
    "pv": 3
   },
   "Trey Murphy III": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": null,
    "pv": 3
   },
@@ -14494,7 +14567,7 @@
   },
   "Tyler Nickel": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": null,
    "pv": 3
   },
@@ -14640,7 +14713,7 @@
   },
   "Ugonna Onyenso": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": null,
    "pv": 3
   },
@@ -15000,6 +15073,12 @@
     "credit": "Photo : Gamecock Central, CC BY 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
+   "pv": 3
+  },
+  "Wendell Carter Jr.": {
+   "aucune": true,
+   "verifie": "2026-12-20",
+   "portrait": null,
    "pv": 3
   },
   "Yang Hansen": {
@@ -15525,7 +15604,7 @@
   },
   "Zuby Ejiofor": {
    "aucune": true,
-   "verifie": "2026-12-13",
+   "verifie": "2026-12-20",
    "portrait": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Zuby_Ejiofor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "lien": "https://commons.wikimedia.org/wiki/File:Zuby_Ejiofor.jpg",
