@@ -107,6 +107,37 @@ def lisible(v):
         return None
 
 
+def verifier_api(videos, cle):
+    """Contrôle complet (facultatif) par l'API YouTube Data, gratuite dans son quota : intégration autorisée,
+    lecture permise en France, durée réelle. Sans clé YOUTUBE_API_KEY, rien n'est deviné : on garde l'oEmbed."""
+    if not cle:
+        return 0
+    ids, fait = list(videos), 0
+    for i in range(0, len(ids), 50):
+        lot = ids[i:i + 50]
+        rep = get("https://www.googleapis.com/youtube/v3/videos?part=status,contentDetails&id=" + ",".join(lot)
+                  + "&key=" + urllib.parse.quote(cle), essais=1)
+        if not rep:
+            continue
+        trouvees = {x["id"]: x for x in json.loads(rep).get("items", [])}
+        for vid in lot:
+            v, x = videos[vid], trouvees.get(vid)
+            v["verifie"] = "api"
+            if x is None:  # supprimée ou privée
+                v["lecture"] = False
+                continue
+            details = x.get("contentDetails", {})
+            zone = details.get("regionRestriction", {})
+            en_france = "FR" not in zone.get("blocked", []) and ("allowed" not in zone or "FR" in zone["allowed"])
+            v["lecture"] = bool(x.get("status", {}).get("embeddable")) and en_france
+            m = re.fullmatch(r"PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", details.get("duration", ""))
+            if m:
+                h, mn, sec = (int(g or 0) for g in m.groups())
+                v["duree"] = h * 3600 + mn * 60 + sec
+            fait += 1
+    return fait
+
+
 def archiver(videos, controle=lisible):
     """Garde les vidéos des 4 derniers jours (le site montre les 3 derniers jours de matchs)."""
     try:
@@ -116,12 +147,13 @@ def archiver(videos, controle=lisible):
     par_id = {v["youtubeId"]: v for v in anc if isinstance(v, dict) and v.get("youtubeId")}
     for v in videos:
         e = par_id.get(v["youtubeId"], {})
-        par_id[v["youtubeId"]] = {**{k: v[k] for k in ("youtubeId", "titre", "chaine", "publie", "equipes")}, **({"lecture": e["lecture"]} if "lecture" in e else {})}
+        par_id[v["youtubeId"]] = {**{k: v[k] for k in ("youtubeId", "titre", "chaine", "publie", "equipes")}, **{k: e[k] for k in ("lecture", "verifie", "duree") if k in e}}
     for v in par_id.values():  # une vidéo jamais contrôlée, ou en attente de réponse, est contrôlée maintenant
         if v.get("lecture") is None and (v.get("publie") or "")[:10] >= (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=JOURS_ARCHIVE)).strftime("%Y-%m-%d"):
             r = controle(v)
             if r is not None:
                 v["lecture"] = r
+    print("contrôle API :", verifier_api(par_id, os.environ.get("YOUTUBE_API_KEY", "")), "vidéos")
     limite = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=JOURS_ARCHIVE)).strftime("%Y-%m-%d")
     L = sorted((v for v in par_id.values() if (v.get("publie") or "")[:10] >= limite), key=lambda v: v["publie"], reverse=True)
     with open(ARCHIVE, "w", encoding="utf-8") as f:

@@ -26,6 +26,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Lire les flux des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: python3 scripts/videos.py
       - name: Enregistrer la liste
         run: |
