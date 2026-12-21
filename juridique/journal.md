@@ -828,3 +828,19 @@ Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier
 - Pages dont la lecture a échoué : vidéos Heat-Kings (WeM_eLMnl8E) et Raptors-Rockets (zcSJkhxlGFo) : oEmbed non validé, YouTube limité ; chaîne non relue, vidéos laissées (la recherche ne les a pas retrouvées).
 - Hors droit, pour le vérificateur : recap « Kris Rhim » conforme à Hoops Rumors ; Brunson, la page Yahoo ne cite pas Chris Haynes ni Hoops Rumors pour le 42,8 % (non vérifié).
 Consignes du chef de projet appliquées : comparaison des fiches, suivi des reprises, photos (rien de nouveau), anonymat. Aucune écartée.
+
+## 2026-12-21 23:35 (Paris)
+relu jusqu'à : 2026-12-21T22:34
+Passage programmé. Artifact lu à la version 1797890420-518f ; aucune modification de data.json, donc pas de publication.
+8 textes relus (lot de 22h34 : fiches de match Celtics-Pistons, Bucks-Warriors, Pacers-Clippers ; programme du soir ; rumeurs Matkovic et Cavaliers/Bulls d'après Stein ; aprons et loterie d'après ESPN ; départ de T.J. Warren), plus quand, retenir, 2 vidéos et veille/file.json (aucune phrase d'article recopiée, aucune cote ni source interdite).
+- Reprises corrigées ce passage : 0 (suivi P9).
+- Comparaison avec les pages ouvertes : Basket USA (Bucks-Warriors, Celtics-Pistons), Hoops Rumors (Stein ; And-Ones), Yahoo/Journal Sentinel (Bucks). Faits, chiffres et attributions seuls repris ; plan, attaque et intertitres différents ; aucune phrase copiée. Une seule citation : « c'est Steph Curry » (3 mots, Ryan Rollins, via le Milwaukee Journal Sentinel, bien présente dans la page). Rumeurs attribuées à Stein et au conditionnel ; Warren : départ « pour raisons personnelles » selon le communiqué du club, sans détail. Blessures sportives seules, sanctions Bucks sans accusation personnelle. Paris, vie privée, sujets interdits : rien.
+### Corrections (data.json)
+Aucune. Retraits : aucun. Vidéos retirées : aucune.
+### Blocage
+Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier et Lillard maintenus).
+### À signaler au chef de projet
+- consignes.md et veille/file.json : rien de juridique.
+- Pages dont la lecture a échoué : vidéo Heat-Kings (WeM_eLMnl8E) : existe selon la recherche YouTube, mais la page n'a pas pu être lue (limite de débit), chaîne non relue, vidéo laissée ; Raptors-Rockets (zcSJkhxlGFo) non retrouvée, laissée.
+- Hors droit, pour le vérificateur : Hoops Rumors situe l'Achille de Matkovic et le contrat comme dans la fiche (conforme) ; Basket USA ne parle pas de « spasmes au dos » de Herro (source Journal Sentinel, non vérifié).
+Consignes du chef de projet appliquées : comparaison des fiches, suivi des reprises, photos (rien de nouveau), anonymat. Aucune écartée.
