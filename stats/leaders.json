@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-19",
+ "maj": "2026-12-20",
  "source": "Basketball-Reference (Sports Reference)",
  "note": "moyenne par match",
  "cats": [
@@ -19,14 +19,14 @@
      "joueur": "Victor Wembanyama",
      "code": "SAS",
      "equipe": "San Antonio Spurs",
-     "val": 32.0,
+     "val": 31.9,
      "fr": true
     },
     {
      "joueur": "Shai Gilgeous-Alexander",
      "code": "OKC",
      "equipe": "Oklahoma City Thunder",
-     "val": 30.7
+     "val": 30.9
     },
     {
      "joueur": "Scottie Barnes",
@@ -38,7 +38,7 @@
      "joueur": "Jayson Tatum",
      "code": "BOS",
      "equipe": "Boston Celtics",
-     "val": 27.4
+     "val": 27.7
     }
    ]
   },
@@ -55,29 +55,29 @@
      "val": 13.2
     },
     {
-     "joueur": "Giannis Antetokounmpo",
-     "code": "MIA",
-     "equipe": "Miami Heat",
-     "val": 13.0
-    },
-    {
      "joueur": "Domantas Sabonis",
      "code": "SAC",
      "equipe": "Sacramento Kings",
-     "val": 13.0
+     "val": 13.1
+    },
+    {
+     "joueur": "Giannis Antetokounmpo",
+     "code": "MIA",
+     "equipe": "Miami Heat",
+     "val": 12.9
     },
     {
      "joueur": "Victor Wembanyama",
      "code": "SAS",
      "equipe": "San Antonio Spurs",
-     "val": 12.6,
+     "val": 12.5,
      "fr": true
     },
     {
      "joueur": "Anthony Davis",
      "code": "WAS",
      "equipe": "Washington Wizards",
-     "val": 11.2
+     "val": 11.1
     }
    ]
   },
@@ -129,7 +129,7 @@
      "joueur": "Victor Wembanyama",
      "code": "SAS",
      "equipe": "San Antonio Spurs",
-     "val": 3.7,
+     "val": 3.8,
      "fr": true
     },
     {
@@ -151,9 +151,9 @@
      "val": 1.7
     },
     {
-     "joueur": "Daniel Gafford",
-     "code": "DAL",
-     "equipe": "Dallas Mavericks",
+     "joueur": "Anthony Davis",
+     "code": "WAS",
+     "equipe": "Washington Wizards",
      "val": 1.5
     }
    ]
@@ -186,7 +186,7 @@
      "joueur": "Paul George",
      "code": "BOS",
      "equipe": "Boston Celtics",
-     "val": 2.0
+     "val": 1.9
     },
     {
      "joueur": "Luka Dončić",

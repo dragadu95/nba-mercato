@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-21T02:20",
+ "maj": "2026-12-21T13:18",
  "source": "Basketball-Reference (Sports Reference)",
  "note": "Heures de début en heure de Paris. Diffuseurs en France : voir le programme du site.",
  "jours": {
@@ -6352,12 +6352,13 @@
     "dateParis": "2026-12-20",
     "ext": "Washington Wizards",
     "dom": "Brooklyn Nets",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 102,
+    "sDom": 105,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612200BRK.html",
+    "feuille": true,
+    "top": "Davis 23 pts, Murphy 22 pts"
    },
    {
     "date": "2026-12-20",
@@ -6366,12 +6367,13 @@
     "dateParis": "2026-12-20",
     "ext": "Houston Rockets",
     "dom": "Toronto Raptors",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 106,
+    "sDom": 108,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612200TOR.html",
+    "feuille": true,
+    "top": "Şengün 26 pts, Murray-Boyles 20 pts"
    },
    {
     "date": "2026-12-20",
@@ -6380,12 +6382,13 @@
     "dateParis": "2026-12-20",
     "ext": "Phoenix Suns",
     "dom": "Memphis Grizzlies",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 105,
+    "sDom": 96,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612200MEM.html",
+    "feuille": true,
+    "top": "Booker 35 pts, Coward 31 pts"
    },
    {
     "date": "2026-12-20",
@@ -6394,12 +6397,13 @@
     "dateParis": "2026-12-21",
     "ext": "Utah Jazz",
     "dom": "Cleveland Cavaliers",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 115,
+    "sDom": 119,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612200CLE.html",
+    "feuille": true,
+    "top": "Bailey 24 pts, Mitchell 28 pts"
    },
    {
     "date": "2026-12-20",
@@ -6408,12 +6412,13 @@
     "dateParis": "2026-12-21",
     "ext": "Sacramento Kings",
     "dom": "Miami Heat",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 107,
+    "sDom": 119,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612200MIA.html",
+    "feuille": true,
+    "top": "Acuff 25 pts, Antetokounmpo 33 pts"
    },
    {
     "date": "2026-12-20",
@@ -6422,12 +6427,13 @@
     "dateParis": "2026-12-21",
     "ext": "Oklahoma City Thunder",
     "dom": "Atlanta Hawks",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 120,
+    "sDom": 110,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612200ATL.html",
+    "feuille": true,
+    "top": "Gilgeous-Alexander 34 pts, Okongwu 28 pts"
    },
    {
     "date": "2026-12-20",
@@ -6436,12 +6442,13 @@
     "dateParis": "2026-12-21",
     "ext": "San Antonio Spurs",
     "dom": "New Orleans Pelicans",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 109,
+    "sDom": 96,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612200NOP.html",
+    "feuille": true,
+    "top": "Wembanyama 27 pts, Williamson 17 pts"
    },
    {
     "date": "2026-12-20",
@@ -6450,12 +6457,13 @@
     "dateParis": "2026-12-21",
     "ext": "Detroit Pistons",
     "dom": "Boston Celtics",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 115,
+    "sDom": 118,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612200BOS.html",
+    "feuille": true,
+    "top": "Jenkins 23 pts, Tatum 35 pts"
    },
    {
     "date": "2026-12-20",
@@ -6464,12 +6472,13 @@
     "dateParis": "2026-12-21",
     "ext": "Golden State Warriors",
     "dom": "Milwaukee Bucks",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 116,
+    "sDom": 101,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612200MIL.html",
+    "feuille": true,
+    "top": "Curry 31 pts, Trent 26 pts"
    },
    {
     "date": "2026-12-20",
@@ -6478,12 +6487,13 @@
     "dateParis": "2026-12-21",
     "ext": "Indiana Pacers",
     "dom": "LA Clippers",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 132,
+    "sDom": 124,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "feuille": false
+    "box": "/boxscores/202612200LAC.html",
+    "feuille": true,
+    "top": "Siakam 24 pts, Strus 25 pts"
    }
   ],
   "2026-12-21": [
