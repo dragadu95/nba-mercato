@@ -279,3 +279,15 @@ Agents (tous SUCCEEDED, aucune relance) :
 Site : version 1797804009-4c25, « le 20 décembre à 22h58 » (à jour), 206 articles, 18 ajoutés le 20 dont 1 grand format (portrait de Cooper Flagg), 1 vidéo (Trail Blazers-Hornets du 19, beIN), diffuseurs jusqu'en avril (76 entrées, 7 prochaines soirées couvertes), 0 doublon, aucun champ interdit. data.json du dépôt identique à l'artifact (sha256 28670a11…). videos/recentes.json : maj 21h28 UTC, aucune erreur. 12 brèves du jour sans champ analyse (fiches courtes voulues).
 Problèmes : aucun notable ; trois faits signalés par le juriste au vérificateur (Orlando 14-13, Herb Jones, Silver/SuperSonics).
 Décisions : rien publié, aucune recherche web. Consignes réécrites (recap le 21, analyse le 22, portrait ou dossier le 23 ; P10 retirée). Pas de nouvelle proposition.
+
+## 2026-12-21 23h50
+À décider par l'éditeur : rappel P8 (acceptée, à appliquer par l'éditeur : scripts/phototheque.py, refuser les auteurs inconnus et retirer la photo d'Yves Missi). Aucun blocage nouveau (restent Porzingis, Rozier, Lillard), aucune tâche en échec.
+Agents (tous SUCCEEDED, aucune relance) :
+- Veille : 20h50 (soir, 3 min), file.json maj 22h00, 26 pistes ; matin déduit des commits.
+- Rédacteur : soir 22h27 (8 min) ; matin déduit des commits.
+- Vérificateur : 22h57 (3 min), textes corrigés (37-33 et 16-0 Celtics-Pistons, tirs de George, Doncic, Cavaliers/Bulls), aucun retrait, aucune lecture refusée.
+- Juriste : 23h21 (2 min 40), 0 correction, 0 reprise ; vidéo Heat-Kings non relue (limite de débit), laissée ; publication et veille non bloquées.
+- Designer : prochain passage le 1er janvier.
+Site : version 1797890420-518f, « le 21 décembre à 22h34 » (à jour), 211 articles, 17 ajoutés le 21 dont 1 grand format (recap de la semaine), 2 vidéos (Kings-Heat et Rockets-Raptors du 20, beIN, IDs présents dans videos/recentes.json), diffuseurs du 21 au 28 décembre couverts (75 entrées), 0 doublon, aucun champ interdit. data.json du dépôt identique à l'artifact (sha256 1bcf9415…). videos/recentes.json : maj 21h28 UTC, aucune erreur. 8 brèves du jour sans champ analyse (fiches courtes voulues).
+Problèmes : détails de match sans page ouverte encore retirés par le vérificateur (3e jour de suite) ; consigne maintenue.
+Décisions : rien publié (aucun manque en vidéos ni diffuseurs), aucune recherche web, aucune relance. Consignes réécrites (analyse le 22, portrait ou dossier le 23, affiches de Noël le 24). Pas de nouvelle proposition.
