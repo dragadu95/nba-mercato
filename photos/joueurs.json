@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-20",
+ "maj": "2026-12-21",
  "source": "Wikimedia Commons (photos d'action) et photo principale des fiches Wikidata (portraits), licences CC0, domaine public, CC BY et CC BY-SA uniquement",
  "joueurs": {
   "AJ Dybantsa": {
@@ -713,7 +713,7 @@
   },
   "Alvydas Pazdrazdis": {
    "aucune": true,
-   "verifie": "2026-12-14",
+   "verifie": "2026-12-21",
    "portrait": null,
    "pv": 3
   },
@@ -1390,7 +1390,7 @@
   },
   "Bennedict Mathurin": {
    "aucune": true,
-   "verifie": "2026-12-14",
+   "verifie": "2026-12-21",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Bennedict_Mathurin_%28cropped%29.jpg/500px-Bennedict_Mathurin_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Bennedict_Mathurin_(cropped).jpg",
@@ -3968,7 +3968,7 @@
   },
   "Dillon Brooks": {
    "aucune": true,
-   "verifie": "2026-12-14",
+   "verifie": "2026-12-21",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/2023-08-09_Deutschland_gegen_Kanada_%28Basketball-L%C3%A4nderspiel%29_by_Sandro_Halank%E2%80%93091.jpg/500px-2023-08-09_Deutschland_gegen_Kanada_%28Basketball-L%C3%A4nderspiel%29_by_Sandro_Halank%E2%80%93091.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:2023-08-09_Deutschland_gegen_Kanada_(Basketball-L%C3%A4nderspiel)_by_Sandro_Halank%E2%80%93091.jpg",
@@ -5628,7 +5628,7 @@
   },
   "Herbert Jones": {
    "aucune": true,
-   "verifie": "2026-12-14",
+   "verifie": "2026-12-21",
    "portrait": null,
    "pv": 3
   },
@@ -6727,7 +6727,7 @@
   },
   "Jalen Johnson": {
    "aucune": true,
-   "verifie": "2026-12-14",
+   "verifie": "2026-12-21",
    "portrait": null,
    "pv": 3
   },
@@ -7067,7 +7067,7 @@
   },
   "Jared McCain": {
    "aucune": true,
-   "verifie": "2026-12-14",
+   "verifie": "2026-12-21",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Jared_McCain_Duke_v._Michigan_State.jpg/500px-Jared_McCain_Duke_v._Michigan_State.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Jared_McCain_Duke_v._Michigan_State.jpg",
@@ -7953,16 +7953,15 @@
   },
   "Jonathan Kuminga": {
    "aucune": true,
-   "verifie": "2026-12-14",
+   "verifie": "2026-12-21",
    "portrait": null,
    "pv": 3
   },
   "Jordan Hawkins": {
-   "verifie": "2026-12-14",
-   "av": 2,
+   "aucune": true,
+   "verifie": "2026-12-21",
    "portrait": null,
-   "pv": 3,
-   "aucune": true
+   "pv": 3
   },
   "Jordan Poole": {
    "joueur": "Jordan Poole",
@@ -8463,6 +8462,36 @@
     "v": 2,
     "alt": "Portrait de Jrue Holiday",
     "credit": "Photo : All-Pro Reels, CC BY-SA 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
+  "Julian Champagnie": {
+   "joueur": "Julian Champagnie",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Julian_Champagnie_San_Antonio_Spurs_2024.jpg/1280px-Julian_Champagnie_San_Antonio_Spurs_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Julian_Champagnie_San_Antonio_Spurs_2024.jpg",
+   "auteur": "Frenchieinportland",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2024-12-13",
+   "titre": "File:Julian Champagnie San Antonio Spurs 2024.jpg",
+   "alt": "Julian Champagnie en match",
+   "credit": "Photo : Frenchieinportland, CC BY 4.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-21",
+   "autres": [],
+   "av": 3,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Julian_Champagnie_San_Antonio_Spurs_2024.jpg/500px-Julian_Champagnie_San_Antonio_Spurs_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Julian_Champagnie_San_Antonio_Spurs_2024.jpg",
+    "auteur": "Frenchieinportland",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "titre": "File:Julian Champagnie San Antonio Spurs 2024.jpg",
+    "wikidata": "Q100768908",
+    "v": 2,
+    "alt": "Portrait de Julian Champagnie",
+    "credit": "Photo : Frenchieinportland, CC BY 4.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
    "pv": 3
@@ -10924,6 +10953,24 @@
    "portrait": null,
    "pv": 3
   },
+  "Miles Bridges": {
+   "aucune": true,
+   "verifie": "2026-12-21",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/20160330_MCDAAG_Miles_Bridges_dunk_%284%29.jpg/500px-20160330_MCDAAG_Miles_Bridges_dunk_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:20160330_MCDAAG_Miles_Bridges_dunk_(4).jpg",
+    "auteur": "TonyTheTiger",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "titre": "File:20160330 MCDAAG Miles Bridges dunk (4).jpg",
+    "wikidata": "Q27925506",
+    "v": 2,
+    "alt": "Portrait de Miles Bridges",
+    "credit": "Photo : TonyTheTiger, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
   "Miles McBride": {
    "joueur": "Miles McBride",
    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Knicks_vs_Nets_%28Claxton_%26_McBride%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -10969,7 +11016,7 @@
   },
   "Mitchell Robinson": {
    "aucune": true,
-   "verifie": "2026-12-14",
+   "verifie": "2026-12-21",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/20170329_MCDAAG_Mitchell_Robinson_dunk_%284%29.jpg/500px-20170329_MCDAAG_Mitchell_Robinson_dunk_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:20170329_MCDAAG_Mitchell_Robinson_dunk_(4).jpg",
