@@ -791,3 +791,22 @@ vérifié jusqu'à : 2026-12-20T22:58
 
 ### Lectures refusées
 - Aucune.
+
+## 2026-12-21 10h57
+
+vérifié jusqu'à : 2026-12-21T10:50
+
+9 nouveaux textes vérifiés (recap de la semaine ; brèves Spurs-Pelicans, Heat-Kings, Thunder-Hawks, Suns-Grizzlies, Brunson, Embiid, Raptors-Rockets, Nets-Wizards), environ 170 faits, plus retenir (4 lignes, exactes) et les 2 vidéos (matchs et scores 107-119 et 106-108 conformes aux récaps AP/ESPN ; titre et chaîne : flux officiel). Diffuseurs : rien de nouveau. Sources ouvertes : AP (ABC News x2, KOCO, Yahoo), TSN, ESPN (Spurs, Heat, Raptors), NBC New York (Noël), Yahoo (NY Post, Roundtable, HoopsHype), Hoops Rumors (4), Dallas Sports Journal (2). Aucun site Sports Reference, aucun fichier stats/. Consignes du chef de projet : appliquées (AP prioritaire, bilans avec leur page, scénarios attribués) ; Haynes/Knicks revérifié.
+
+### Corrections
+- 2026-12-21-knicks-brunson-poignet-premier-forfait-cavaliers (contexte) : « septièmes de l'Est » retiré (non confirmé ; ESPN ne donne que le rang de division, 3e de l'Atlantique).
+- 2026-12-21-suns-grizzlies-105-96-booker-35-quatre-victoires (quoi) : « Bridges (19 points, dont 14 dans ce quart) » → « (19 points) » (14 au 3e quart non retrouvé) ; « première période » → « première mi-temps » (AP : 12 points d'avance en première mi-temps).
+
+### Retraits
+- Aucun texte retiré.
+
+### Confirmés
+- Spurs-Pelicans (AP, ESPN : 24-6, 13-2, 8-22, 4-13, 23e double-double, 53-47) ; Heat-Kings (AP, ESPN : 19-9, 12-3, 4-23, 36-23, 30-34, mars 2011, Wembanyama avril 2024) ; Thunder-Hawks (AP : 34/25, 17-2, 54-52, 21-9, 15/48, absents) ; Raptors-Rockets (AP, ESPN : 12-16, 21-8, 31-20, 72-56) ; Nets-Wizards (NY Post, AP : 18,6 s, 3-10, 10-18) ; Brunson (NY Post : 42,8 %, 7 sur 10, absents) ; Embiid (Hoops Rumors : 21/28, 20,1/8,8/4,3, 41,1 %, 19-9) ; recap : Gordon (HR : 75,3 → 29 M$), Flagg (DSJ : 18/24, 10/12, 33 min, 20e match comme LeBron), affiches de Noël (NBC New York), Mitchell/Bucks (passages précédents).
+
+### Lectures refusées
+- Aucune.
