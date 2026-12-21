@@ -1857,7 +1857,7 @@ if(typeof items!="undefined"&&items.length)window.radarRefresh();
 })();
 /* ---- My Catch Up ---- */
 (function(){
-const KEY="nba:catchup",box=$("cu"),VID=360; /* résumé : 6 min tant que la durée réelle n'est pas connue */
+const KEY="nba:catchup",box=$("cu"),VID=180; /* résumé : 3 min tant que la durée réelle n'est pas connue, pour que le programme ne repose pas sur une vidéo */
 const MODES={2:["Express","L’incontournable"],5:["L’essentiel","Brief, actus, performances"],15:["Highlights","L’essentiel et les résumés vidéo"],30:["Immersion","Dossiers, mercato, stats"]};
 let S={min:5,boost:true,used:false,run:null,seen:{},stats:{},last:""};
 try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)||"{}"))}catch(e){}
@@ -1912,7 +1912,7 @@ function candidats(m){
   const recent=items.filter(o=>{if(isGrand(o)||!d)return false;const k=nDays(dkey(o.date),d);return k>=-1&&k<=2});
   recent.forEach(o=>(o.joueurs||[]).forEach(p=>POP[p]=(POP[p]||0)+1));
   const fav=o=>!!S.boost&&((o.equipes||[]).some(t=>MON.teams.includes(t))||(o.joueurs||[]).some(p=>MON.players.includes(p)));
-  const lect=o=>{const f=o.fiche||{};if(m<=5)return Math.min(sec(o._t+" "+o._r),25);if(m==15)return Math.min(sec([o._t,o._r,f.quoi].join(" ")),75);return Math.min(sec([o._r,f.quoi,f.contexte,f.analyse,[].concat(f.chiffres||[]).join(" ")].join(" ")),150)};
+  const lect=o=>{const f=o.fiche||{};if(m==2)return Math.min(sec(o._t+" "+o._r),25);if(m==5)return Math.min(sec([o._t,o._r,f.quoi].join(" ")),45);if(m==15)return Math.min(sec([o._t,o._r,f.quoi,f.contexte].join(" ")),100);return Math.min(sec([o._r,f.quoi,f.contexte,f.analyse,[].concat(f.chiffres||[]).join(" ")].join(" ")),150)};
   /* les comptes rendus de match font doublon avec les cartes de match, sauf pour un favori */
   const news=recent.filter(o=>!catsOf(o).includes("matchs")||(fav(o)&&!M.some(y=>(o.equipes||[]).includes(y.x.dom)&&(o.equipes||[]).includes(y.x.ext)))).map(o=>{const f=fav(o),c=catsOf(o);
     return{id:o.id,type:"news",o,fav:f,cat:c.includes("blessures")?"Blessures":c.includes("mercato")?"Mercato":c.includes("francais")?"Français":"Actus",score:newsScore(o,d,f),sec:lect(o)}}).sort((a,b)=>b.score-a.score||byDate(a.o,b.o));
@@ -1945,7 +1945,15 @@ function compose(m,C,out){
   if(m==5){add(C.brief);cartes(3,4);add(C.perfs);actus(7)}
   if(m==15){add(C.brief);videos(1,3);cartes(3,3);add(C.perfs);actus(6);videos(2,3);actus(3);if(!C.video.length){C.stats.slice(0,2).forEach(add);C.grands.slice(0,1).forEach(add)}}
   if(m==30){add(C.brief);videos(2,3);C.grands.slice(0,3).forEach(add);C.stats.forEach(add);cartes(4,2);add(C.perfs);actus(9);videos(3,3)}
+  completer(m,C,out,budget,add);
   return out}
+/* le temps annoncé n'est pas atteint : on élargit, toujours avec du contenu réel et sans répétition */
+function completer(m,C,out,budget,add){
+  const tot=()=>out.reduce((a,i)=>a+i.sec,0),manque=()=>tot()<budget*.95,a=(it,grp)=>{if(it&&manque()&&add(it)&&grp)it.grp=grp};
+  const actu=min=>{for(const c of C.news){if(!manque())return;if(c.score<min||(m==2&&C.flash&&C.flash.N.some(n=>n.id==c.id))||out.some(x=>x.type=="news"&&doublon(x,c)))continue;a(c,c.fav?"Tes favoris":"L’actu")}};
+  const carte=()=>C.match.forEach(y=>{if(!pris(out,{id:"v-"+y.x.k}))a(y)});
+  if(m==2){actu(30);actu(8);return}
+  actu(18);carte();if(m>5){C.stats.forEach(x=>a(x));C.grands.slice(0,m==15?2:5).forEach(x=>a(x))}actu(0)}
 const RANG=["La nuit en bref","Brief audio","À la une","Les matchs","Résumés vidéo","Performances","Les chiffres des matchs","Tes favoris","L’actu","Grands formats"];
 const range=L=>L.sort((a,b)=>RANG.indexOf(a.grp)-RANG.indexOf(b.grp));
 function build(){return range(compose(S.min,candidats(S.min),[]))}
@@ -2005,7 +2013,7 @@ function body(i){
   const o=i.o,f=o.fiche||{},masked=nsOn()&&!shown.has(o.id)&&szSens(o),ch=(f.chiffres&&Array.isArray(f.chiffres)?f.chiffres:[]).filter(x=>typeof x=="string"&&!hide(x)).slice(0,4);
   const t0=(o.equipes||[])[0];
   return`<div class="cu-news" style="--a:${t0?col(t0)[0]:"#ff5a1f"};--b:${t0?col(t0)[1]:"#3a1608"}" data-ab="${esc(t0?AB[t0]||"":"NBA")}"><span class="cu-k">${esc(rub(o))}${i.fav?" · ★ Favori":""}</span><h2>${esc(titre(o))}</h2></div><p>${esc(o.resume)}</p>${masked?`<button type="button" class="cu-rev" data-cu="reveal" data-v="${esc(o.id)}">Afficher ce texte (peut révéler un résultat)</button>`:""}
-  ${i.type=="news"&&R().min==15&&!masked?par("Les faits",f.quoi):""}
+  ${i.type=="news"&&(R().min==5||R().min==15)&&!masked?par("Les faits",f.quoi)+(R().min==15?par("Le contexte",f.contexte):""):""}
   ${i.type=="news"&&R().min==30&&!masked?par("Les faits",f.quoi)+(ch.length?`<ul>${ch.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:"")+par("Le contexte",f.contexte)+par("L’analyse",f.analyse):""}
   <p><button type="button" class="cu-gh" data-cu="read" data-v="${esc(o.id)}">${i.type=="grand"?"Lire le grand format ("+mins(o)+" min)":"Lire la fiche complète"}${nsOn()?" · résultats possibles":""} →</button></p><p class="cu-s">Source : ${esc(o.source||"Pick & Scroll")}</p>`}
 function play(){const i=prog[R().idx],segs=prog.map((x,k)=>`<i class="${k==R().idx?"cur":R().done[x.id]=="ok"?"ok":R().done[x.id]?"skip":""}"></i>`).join("");
