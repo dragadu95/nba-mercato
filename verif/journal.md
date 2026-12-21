@@ -810,3 +810,26 @@ vérifié jusqu'à : 2026-12-21T10:50
 
 ### Lectures refusées
 - Aucune.
+
+## 2026-12-21 23h
+
+vérifié jusqu'à : 2026-12-21T22:34
+
+8 nouveaux textes vérifiés (Celtics-Pistons, Bucks-Warriors, Pacers-Clippers, programme du soir Gordon, Matkovic/Stein, Cavaliers-Bulls/Stein, aprons et loterie, T.J. Warren), environ 150 faits, plus retenir (4 lignes, exactes). Vidéos et diffuseurs : rien de nouveau. Sources ouvertes : AP (ABC News x3), NBA.com (sites des Celtics, Pistons, Pacers), Yahoo (Milwaukee Journal Sentinel, Sporting Tribune), Hoops Rumors (3), Basket USA (programme du soir). Aucun site Sports Reference, aucun fichier stats/. Consignes du chef de projet : appliquées (AP prioritaire, bilans avec page, scénarios attribués) ; aucune écartée.
+
+### À signaler au rédacteur
+- Détails de séquences et de tirs (série de 16-0, score après un quart-temps, bilans aux tirs, total de passes adverses) ajoutés sans page lue : à ne publier que s'ils figurent dans une page ouverte.
+
+### Corrections
+- celtics-pistons-118-115 : « série de 16-0 et avantage de 37-33 » → « 37 points dans le premier quart-temps » (NBA.com Pistons ; 37-33 et 16-0 absents) ; George « 12 sur 18, 6 sur 11 à trois points » retiré (absent) ; « deux tirs à trois points consécutifs dans la dernière minute » → « décisifs dans les dernières minutes » (Celtics.com : égalité à 1 min 10, Pistons.com : 1 min 44) ; « 32 passes décisives adverses » retiré (absent).
+- programme-gordon-debuts… : Doncic « ménagé samedi » → « n'a pas joué la seconde mi-temps samedi à Denver » (NBA.com Pacers) ; « retrouve le terrain après deux matchs à 42 points » reformulé.
+- cavaliers-bulls-immobiles… : « longtemps cités comme candidats au départ » retiré (absent de Hoops Rumors).
+
+### Retraits
+- Aucun texte retiré.
+
+### Confirmés
+- Scores et lignes principales des 3 matchs (AP, NBA.com, Yahoo/Journal Sentinel) ; Matkovic, Cavaliers, Bulls, Powell/Smith (Hoops Rumors d'après Stein) ; Warren, Butler, Scariolo, Perry, quatre échanges (Hoops Rumors) ; programme (Basket USA, NBA.com Pacers).
+
+### Lectures refusées
+- Aucune.
