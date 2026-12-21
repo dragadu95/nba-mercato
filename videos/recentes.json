@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-21T09:28Z",
+ "maj": "2026-12-21T13:36Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,22 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "h6J9UeW-20k",
+   "titre": "🫣⛔ L'énorme CONTRE de Giannis sur Maxime Raynaud !!!",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-21T09:36:35+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=h6J9UeW-20k"
+  },
+  {
+   "youtubeId": "HEwKg1PGiEc",
+   "titre": "😎 Wemby enchaîne les double-doubles et les dunks monstrueux, même Castle n'est pas épargné ! 😂",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-21T09:27:48+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=HEwKg1PGiEc"
+  },
   {
    "youtubeId": "WeM_eLMnl8E",
    "titre": "Résumé : KINGS @ HEAT, GIANNIS et ADEBAYO font parler leur PUISSANCE !",
@@ -225,22 +241,6 @@
     "Denver Nuggets"
    ],
    "url": "https://www.youtube.com/watch?v=x2SqRY5LR5Y"
-  },
-  {
-   "youtubeId": "MU55hGT9m5c",
-   "titre": "Résumé : REAL MADRID – VALENCE, un exploit de Théo MALEDON et des Merengue ?",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-17T22:16:27+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=MU55hGT9m5c"
-  },
-  {
-   "youtubeId": "3SBW5Nv5zqA",
-   "titre": "Résumé : ASVEL – DUBAÏ, fin du CAUCHEMAR pour les joueurs de TONY PAKER ?",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-17T21:12:46+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=3SBW5Nv5zqA"
   },
   {
    "youtubeId": "RTdft5YKbcA",
