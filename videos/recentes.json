@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-21T00:27Z",
+ "maj": "2026-12-21T09:28Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,36 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "WeM_eLMnl8E",
+   "titre": "Résumé : KINGS @ HEAT, GIANNIS et ADEBAYO font parler leur PUISSANCE !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-21T07:50:32+00:00",
+   "equipes": [
+    "Miami Heat",
+    "Sacramento Kings"
+   ],
+   "url": "https://www.youtube.com/watch?v=WeM_eLMnl8E"
+  },
+  {
+   "youtubeId": "FuSuavYeArc",
+   "titre": "WEMBANYAMA régale avec un nouveau DOUBLE-DOUBLE et des DUNKS monstrueux !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-21T07:34:56+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=FuSuavYeArc"
+  },
+  {
+   "youtubeId": "zcSJkhxlGFo",
+   "titre": "Résumé : ROCKETS @ RAPTORS, un rookie défie DURANT et SENGUN !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-21T07:23:45+00:00",
+   "equipes": [
+    "Houston Rockets",
+    "Toronto Raptors"
+   ],
+   "url": "https://www.youtube.com/watch?v=zcSJkhxlGFo"
+  },
   {
    "youtubeId": "wU7aOUwdFkQ",
    "titre": "REPLAY - NBA Extra (20/12) : COOPER FLAGG égale LEBRON, lourde SANCTION pour les BUCKS !",
@@ -229,39 +259,12 @@
    "url": "https://www.youtube.com/watch?v=hHvmx54Jc7A"
   },
   {
-   "youtubeId": "0cBTJE0e40E",
-   "titre": "🇪🇸 Valence, nouvelle place forte du basket espagnol au détriment du Real et du Barça ?",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-17T16:06:00+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=0cBTJE0e40E"
-  },
-  {
-   "youtubeId": "gtqRY1RzHOo",
-   "titre": "REPLAY - NBA Extra (17/12) : WEMBY en BLOCK party, DONCIC plus fort que KOBE !",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-17T14:51:33+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=gtqRY1RzHOo"
-  },
-  {
    "youtubeId": "6zzCJHyCWN0",
    "titre": "🇫🇷🏀 FRENCHIES NIGHT : les Français à l’honneur en NBA ⎜ Le 17 décembre 2026",
    "chaine": "Prime Video Sport France",
    "publie": "2026-12-17T12:11:46+00:00",
    "equipes": [],
    "url": "https://www.youtube.com/watch?v=6zzCJHyCWN0"
-  },
-  {
-   "youtubeId": "VlVYdX1q7YQ",
-   "titre": "Résumé : LAKERS @ WOLVES, DONCIC en mode HISTORIQUE et un MONEY TIME irrespirable !",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-17T08:28:34+00:00",
-   "equipes": [
-    "Los Angeles Lakers",
-    "Minnesota Timberwolves"
-   ],
-   "url": "https://www.youtube.com/watch?v=VlVYdX1q7YQ"
   }
  ]
 }
