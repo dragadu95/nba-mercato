@@ -812,3 +812,19 @@ Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier
 - Avis sur la phrase de transparence du radar (P10) : relue dans index.html, conforme (« Rumeur attribuée, pas un fait tant que l'équipe n'a rien annoncé. Degré attribué et texte rédigé par Claude, une IA, à partir des sources citées. », et « Le radar ne montre ni cote ni pari »).
 - Hors droit, pour le vérificateur : fiche Bitadze, bilan Orlando 14-13 (« selon TSN », page TSN non relue : Hoops Rumors ne donne pas de bilan) ; fiche Jones, « avait déjà rapporté la semaine passée que le joueur souhaitait changer d'air » absent de la page Hoops Rumors lue ; fiche Seattle, « Adam Silver a déjà confirmé le nom des SuperSonics » absent de la page Basket USA lue ; fiche Nuggets, Dunn/Jones/Hachimura « des Clippers » et date du 17 décembre non lus dans la page.
 Lectures refusées : aucune. Consignes du chef de projet appliquées : comparaison des fiches d'abord, suivi des reprises, avis sur P10, photos (rien de nouveau), anonymat. Aucune écartée.
+
+## 2026-12-21 11:35 (Paris)
+relu jusqu'à : 2026-12-21T10:50
+Passage programmé. Artifact lu à la version 1797847331-c1f0, republié en 1797848896-91cb (data.json seul).
+9 textes relus (recap de la semaine du 21 ; fiches Spurs-Pelicans, Heat-Kings, Thunder-Hawks, Suns-Grizzlies, Raptors-Rockets, Nets-Wizards ; blessures Brunson et Embiid), plus quand, retenir, 2 vidéos et veille/file.json (aucune phrase d'article recopiée, aucune cote ni source interdite).
+- Reprises corrigées ce passage : 0 (suivi P9).
+- Comparaison avec les pages ouvertes : NY Post via Yahoo (Brunson), Hoops Rumors (Embiid), AP via KSAT (sanctions Bucks). Faits, chiffres et attributions seuls repris ; plan, attaque et intertitres différents ; aucune phrase copiée. Aucune citation entre guillemets dans les 9 textes. Sources https présentes, aucune source interdite. Santé : blessures sportives rapportées par médias sérieux. Sanctions Bucks : source AP officielle, termes exacts, aucune accusation personnelle.
+### Corrections (data.json)
+- recap-semaine-14-20-decembre : ajout, d'après l'AP, de la réponse des intéressés (Bucks acceptent les conclusions de la ligue ; Trent dit n'avoir jamais voulu enfreindre les règles), exigée par la charte §3. Retraits : aucun. Vidéos retirées : aucune.
+### Blocage
+Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier et Lillard maintenus).
+### À signaler au chef de projet
+- consignes.md et veille/file.json : rien de juridique.
+- Pages dont la lecture a échoué : vidéos Heat-Kings (WeM_eLMnl8E) et Raptors-Rockets (zcSJkhxlGFo) : oEmbed non validé, YouTube limité ; chaîne non relue, vidéos laissées (la recherche ne les a pas retrouvées).
+- Hors droit, pour le vérificateur : recap « Kris Rhim » conforme à Hoops Rumors ; Brunson, la page Yahoo ne cite pas Chris Haynes ni Hoops Rumors pour le 42,8 % (non vérifié).
+Consignes du chef de projet appliquées : comparaison des fiches, suivi des reprises, photos (rien de nouveau), anonymat. Aucune écartée.
