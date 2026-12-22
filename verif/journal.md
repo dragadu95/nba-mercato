@@ -833,3 +833,26 @@ vérifié jusqu'à : 2026-12-21T22:34
 
 ### Lectures refusées
 - Aucune.
+
+## 2026-12-22 11h
+
+vérifié jusqu'à : 2026-12-22T10:39
+
+9 nouveaux textes vérifiés (analyse des Celtics, Lakers-Pacers, Cavaliers-Knicks, Spurs-Bucks, Knicks/Brunson/pivots, Kyrie Irving, Anthony Davis, Nike-Durant, Banchero/Boozer), environ 190 faits, plus retenir (4 lignes). Vidéo (bP0JkTgu-vo, présente dans videos/recentes.json) et diffuseurs : rien de nouveau. Sources ouvertes : Hoops Rumors (7 pages), Basket USA (5), NBA.com sites des Celtics et des Pistons, Boston.com (2), TSN (2), AP via YourValley, AFP via Kuwait Times (2). Aucun site Sports Reference, aucun fichier stats/. Consignes du chef de projet : appliquées (bilans avec page, rumeurs attribuées, pas de chiffre sans page) ; aucune écartée.
+Limite : les scores des trois matchs du soir (Lakers-Pacers, Cavaliers-Knicks, Spurs-Bucks) reposent sur Basket USA ; aucun récap AP/ESPN n'a pu être retrouvé par recherche (Cavaliers-Knicks recoupé par le titre de la vidéo beIN, 100-107). Knicks 15-14 cohérent avec Hoops Rumors (15-13 avant le match).
+
+### À signaler au rédacteur
+- Détails de tirs ou de séquences non présents dans la page citée (« trois tirs de suite » de George, « deuxième contre Detroit », 18,2 points de moyenne tirés d'un tableau de stats) ; une projection (« pourrait devenir la deuxième option ») présentée comme un fait ; une piste attribuée à Hoops Rumors alors qu'elle venait de Jay King.
+
+### Corrections
+- analyse-celtics : « devait devenir la deuxième option… ; il tourne à 18,2 points » → « pourrait devenir la deuxième option » (Basket USA, portrait : projection ; 18,2 absent du texte) ; « dont trois de suite au début du troisième quart-temps » retiré (absent) ; « la deuxième contre Detroit » retiré (absent) ; échange de regroupement attribué à Hoops Rumors → « selon le même article » (Jay King, Hoops Rumors).
+- lakers-pacers : « interception / a fait dévier la passe de Nembhard » → « a volé le ballon à Nembhard » (Basket USA) dans résumé, fiche, analyse et retenir.
+
+### Retraits
+- Aucun texte retiré.
+
+### Confirmés
+- Tous les chiffres des matchs et des notes d'actu (Hoops Rumors, Basket USA, NBA.com Celtics/Pistons, Boston.com, TSN, AP, AFP) ; citation de Tatum (AFP, Jazz) ; « Il est notre MVP » (George, Basket USA) ; Haynes (Hoops Rumors, 19 déc.) ; Clark (Hoops Rumors, 16 déc.).
+
+### Lectures refusées
+- Aucune définitive (premières tentatives refusées faute d'URL issue d'une recherche, relancées après recherche) ; nba.com Starting 5 du 21 décembre : erreur client, non lue.
