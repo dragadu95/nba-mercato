@@ -806,6 +806,11 @@ body:has(#vHome:not([hidden])) .note{color:var(--mut)}
 #vHome #rrBan .rr2-c b{font-size:20px}
 #vHome #rrBan::after{content:"Voir le radar →";display:block;text-align:center;background:#35d07f;color:#06210f;border-radius:12px;padding:8px;font-weight:800;font-size:14px}
 #vHome #rrBan.rr-ban[hidden]{display:none}
+/* articles déjà lus */
+.mini.lu h4{color:var(--mut)}.mini.lu::before{background:var(--line)}
+.mini.lu img{filter:grayscale(1);opacity:.5}
+.mini.lu .s::after{content:"✓ Lu";font-weight:800}
+.gf.lu,.une.lu{filter:grayscale(1);opacity:.6}
 </style>
 </head>
 <body>
@@ -894,7 +899,7 @@ body:has(#vHome:not([hidden])) .note{color:var(--mut)}
     <h3>Contenus et intelligence artificielle</h3><p class="t">Les textes (brèves, fiches, grands formats) sont rédigés par Claude, une intelligence artificielle, à partir de plusieurs sources de presse citées et liées sous chaque texte. Ils reprennent des faits, jamais la forme des articles d'origine, qui restent la propriété de leurs médias. Les citations sont courtes et attribuées.</p>
     <p class="t">Les vidéos sont des intégrations YouTube des chaînes officielles des diffuseurs de la NBA en France (Prime Video Sport France, NBA Extra - beIN SPORTS France) ; elles restent hébergées par YouTube. Les photos sont soit des photos génériques de basket publiées sur Unsplash sous la licence Unsplash, soit des photos de Wikimedia Commons sous licence libre ; chacune est créditée avec un lien vers sa page d'origine. Aucun logo n'est repris : les écussons des équipes sont des dessins originaux du site (forme, couleurs et sigle), sans lien avec les logos officiels. Les scores, le classement et les statistiques sont des données factuelles, vérifiées à chaque mise à jour.</p>
     <p class="t">NBA et les noms des franchises sont des marques de leurs propriétaires. Ce site n'est ni affilié à la NBA ou aux équipes, ni approuvé par elles.</p>
-    <h3>Données personnelles</h3><p class="t">Le site ne collecte aucune donnée et ne dépose aucun traceur publicitaire. Les infos « gardées » et tes préférences d'affichage sont enregistrées uniquement dans ton navigateur. My Catch Up garde aussi dans ton navigateur ta progression et quelques compteurs d'usage, qui ne sont envoyés à personne. La lecture d'une vidéo charge le lecteur YouTube (mode sans cookie publicitaire, youtube-nocookie.com). Pour les scores en direct, ton navigateur interroge un relais hébergé par Cloudflare, qui reçoit ton adresse IP.</p>
+    <h3>Données personnelles</h3><p class="t">Le site ne collecte aucune donnée et ne dépose aucun traceur publicitaire. Les infos « gardées », la liste des articles déjà lus et tes préférences d'affichage sont enregistrées uniquement dans ton navigateur. My Catch Up garde aussi dans ton navigateur ta progression et quelques compteurs d'usage, qui ne sont envoyés à personne. La lecture d'une vidéo charge le lecteur YouTube (mode sans cookie publicitaire, youtube-nocookie.com). Pour les scores en direct, ton navigateur interroge un relais hébergé par Cloudflare, qui reçoit ton adresse IP.</p>
     <h3>Retrait, rectification, droit de réponse</h3><p class="t">Pour demander le retrait ou la correction d'un contenu (ayant droit, personne citée), ouvre une demande sur <a href="https://github.com/dragadu95/nba-mercato/issues" target="_blank" rel="noopener">github.com/dragadu95/nba-mercato/issues</a>. Le contenu visé est retiré en attendant l'examen de la demande.</p>
   </article>
 </div>
@@ -1061,6 +1066,9 @@ const byDate=(a,b)=>String(b.date).localeCompare(String(a.date))||String(b.ajout
 const shortT=t=>{t=String(t||"");if(t=="Portland Trail Blazers")return"Blazers";if(t=="Philadelphia 76ers")return"Sixers";return t.split(" ").pop()};
 let PT={},SAL={},J={},items=[],vids=[],games=[],bank=[],favs=new Set(),cat="tout",view="home",stTab="c",ldCat=0;
 try{favs=new Set(JSON.parse(localStorage.getItem("nba:fav")||"[]"))}catch(e){}
+/* articles déjà lus : gardés sur l'appareil seulement, grisés dans les listes */
+let LUS=new Set();try{LUS=new Set(JSON.parse(localStorage.getItem("nba:lus")||"[]"))}catch(e){}
+const marqueLu=id=>{LUS.delete(id);LUS.add(id);try{localStorage.setItem("nba:lus",JSON.stringify([...LUS].slice(-1500)))}catch(e){}document.querySelectorAll("[data-o]").forEach(x=>{if(x.dataset.o==id)x.classList.add("lu")})};
 try{const t=localStorage.getItem("nba:cltab");stTab=t=="l"||t=="k"?t:"c"}catch(e){}
 
 /* photos (charte, section 2) */
@@ -1176,9 +1184,9 @@ function playerPage(){const n=curPlayer;if(!n)return;const t=teamOfPlayer(n),P=p
     +'<div id="fpr" class="fprw"><p class="fpn">Calcul de la fiche…</p></div>'+(P.length?`<h3 class="tsec">Photos · ${P.length}</h3><div class="jgal">${P.map(p=>`<figure>${jImg(p,500,n)}<figcaption>${credit(p,true)}</figcaption></figure>`).join("")}</div>`:`<p class="empty">Pas encore de photo libre pour ce joueur.</p>`)
     +`<h3 class="tsec">Les infos · ${A.length}</h3><div class="list">${A.length?grouped(A):'<p class="empty">Pas encore d\'info sur ce joueur.</p>'}</div>`;fpRender(n)}
 function mini(o){const c=catsOf(o).filter(x=>x!="grands");
-  return `<button class="mini c-${esc(c[0]||"")}" data-o="${esc(o.id)}" type="button"><span><h4>${esc(o.titre)}</h4><span class="s">${c.slice(0,2).map(x=>esc(CL[x]||"")).join(" · ")}<span>·</span>${esc(o.source)}${o.langue=="en"?'<span class="en">EN</span>':""}${favs.has(o.id)?"<span>★</span>":""}</span></span><span class="tm">${isGrand(o)?mins(o)+" min":thumb(o)}</span></button>`}
+  return `<button class="mini c-${esc(c[0]||"")}${LUS.has(o.id)?" lu":""}" data-o="${esc(o.id)}" type="button"><span><h4>${esc(o.titre)}</h4><span class="s">${c.slice(0,2).map(x=>esc(CL[x]||"")).join(" · ")}<span>·</span>${esc(o.source)}${o.langue=="en"?'<span class="en">EN</span>':""}${favs.has(o.id)?"<span>★</span>":""}</span></span><span class="tm">${isGrand(o)?mins(o)+" min":thumb(o)}</span></button>`}
 function gfCard(g){const p=g.papier,s=nsOn()&&!RV.has(g.id)&&(g.genre=="recap"||g.genre=="portrait"||szSens(g))?null:keyStat(g),M=media(g,"ph",GENRES[g.genre]||"Grand format"),ph=M.p;
-  return `<button class="gf" data-o="${esc(g.id)}" data-ph type="button">${M.h}<span class="band"><span class="k">${esc(GENRES[g.genre]||"Grand format")} · ${mins(g)} min</span>${s?`<span class="big">${esc(s.n)}</span><small>${esc(s.t)}</small>`:""}</span><span class="body"><h3>${esc(g.titre)}</h3><p>${esc(g.resume)}</p><span class="m">${esc(dayLabel(dkey(g.date)))} · ${(p.sources||[]).length} sources · rédigé par Claude</span>${ph&&ph.credit?`<span class="cr">${esc(ph.credit)}</span>`:""}</span></button>`}
+  return `<button class="gf${LUS.has(g.id)?" lu":""}" data-o="${esc(g.id)}" data-ph type="button">${M.h}<span class="band"><span class="k">${esc(GENRES[g.genre]||"Grand format")} · ${mins(g)} min</span>${s?`<span class="big">${esc(s.n)}</span><small>${esc(s.t)}</small>`:""}</span><span class="body"><h3>${esc(g.titre)}</h3><p>${esc(g.resume)}</p><span class="m">${esc(dayLabel(dkey(g.date)))} · ${(p.sources||[]).length} sources · rédigé par Claude</span>${ph&&ph.credit?`<span class="cr">${esc(ph.credit)}</span>`:""}</span></button>`}
 
 /* résultats de la nuit */
 const trow=(t,sc,w,fin)=>`<div class="row ${fin?(w?"win":"lose"):""}">${COL[t]?ecu(t,32):`<span class="ab">${esc(AB[t]||String(t).slice(0,3).toUpperCase())}</span>`}<button class="tn nm" type="button" data-team="${esc(t)}" aria-label="Page de l'équipe : ${esc(t)}">${esc(shortT(t))}</button>${sc===undefined?"":`<span class="sc">${sc==null?"":sc}</span>`}</div>`;
@@ -1233,7 +1241,7 @@ function home(){
   if(!u){$("home").innerHTML='<p class="empty"><b>Les infos arrivent bientôt</b>Repasse dans quelques minutes.</p>';return}
     const G=L.filter(o=>isGrand(o)&&o!==u).slice(0,8);
   const s=isGrand(u)&&!(nsOn()&&(u.genre=="recap"||u.genre=="portrait"||szSens(u)))?keyStat(u):null,M=media(u,"ph",""),ph=M.p;
-  const une=`<button class="une" data-o="${esc(u.id)}" data-ph type="button">${M.h}${ph&&ph.credit?`<span class="cr">${esc(ph.credit)}</span>`:""}<span class="k">${esc(isGrand(u)?(GENRES[u.genre]||"Grand format"):(CL[catsOf(u).filter(c=>c!="grands")[0]]||"NBA"))}</span>${s?`<span class="stat"><b>${esc(s.n)}</b><span>${esc(s.t)}</span></span>`:""}<h2>${esc(u.titre)}</h2><p>${esc(u.resume)}</p><span class="m"><span>${esc(u.source)}${isGrand(u)?" · "+mins(u)+" min":""}</span><b>${isGrand(u)?"Lire l'article":u.fiche?"Lire la fiche":"Lire"}</b></span></button>`;
+  const une=`<button class="une${LUS.has(u.id)?" lu":""}" data-o="${esc(u.id)}" data-ph type="button">${M.h}${ph&&ph.credit?`<span class="cr">${esc(ph.credit)}</span>`:""}<span class="k">${esc(isGrand(u)?(GENRES[u.genre]||"Grand format"):(CL[catsOf(u).filter(c=>c!="grands")[0]]||"NBA"))}</span>${s?`<span class="stat"><b>${esc(s.n)}</b><span>${esc(s.t)}</span></span>`:""}<h2>${esc(u.titre)}</h2><p>${esc(u.resume)}</p><span class="m"><span>${esc(u.source)}${isGrand(u)?" · "+mins(u)+" min":""}</span><b>${isGrand(u)?"Lire l'article":u.fiche?"Lire la fiche":"Lire"}</b></span></button>`;
   /* à la une et grands formats réunis en une seule rangée ; seule la une reste en orange */
   let h=`<section class="gfs full" aria-labelledby="gH"><div class="sec-h"><h2 id="gH">À la <span>une</span></h2>${G.length?`<button class="all" type="button" data-cat="grands">Grands formats →</button>`:""}</div><div class="hs">${une}${G.map(gfCard).join("")}</div></section>`;
   h+=`<div class="shelves">${SHELVES.map(c=>{const S=L.filter(o=>o!==u&&!isGrand(o)&&catsOf(o).includes(c));if(!S.length)return"";
@@ -1566,6 +1574,7 @@ let openId=null;
 function openRd(id){const o=items.find(x=>x.id==id);if(!o)return;openId=id;
   if(nsOn()&&!RV.has(id)&&szSens(o)){$("rdT").textContent=o.titre;$("rdK").textContent=(o.equipes||[]).slice(0,3).join(", ");$("rdM").textContent="";$("rdC").innerHTML=szBox(id,"","Ce texte et ses résultats sont");$("rdFav").textContent=favs.has(id)?"★ Gardé":"☆ Garder";
     const was=!$("rd").hidden;$("rd").hidden=false;document.body.style.overflow="hidden";if(!was)try{history.pushState({rd:1},"")}catch(e){}dlSet();return}
+  marqueLu(o.id);
   const par=t=>String(t||"").split(/\n+/).filter(Boolean).map(x=>`<p class="t">${esc(x)}</p>`).join("");
   const eq=(o.equipes||[]).slice(0,3).join(", ");let h="",srcs=[];
   const M=media(o,"ph",""),ph=M.p;
