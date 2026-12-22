@@ -789,6 +789,12 @@ a{color:inherit}
 .rc.cls button{font:800 20px/1.05 var(--cond);text-transform:uppercase;color:var(--otxt);background:none;border:0;min-height:44px}
 body:not(.norev) #nrow .game:not(.live){display:none}
 body:not(.norev) #nrow:not(:has(.game.live,.game.soon)){display:none}
+/* accueil : bas de page en nuit, dans la continuité de My Catch Up ; radar sombre à halo vert */
+body:has(#vHome:not([hidden])){background:#0f1012}
+#home,#hsr,#vHome .ed,body:has(#vHome:not([hidden])) .note{color-scheme:dark;color:var(--ink)}
+body:has(#vHome:not([hidden])) .note{color:var(--mut)}
+#home .mini,#hsr .mini{background:#1a1b20;border-color:#2a2b31}
+#rrBan.rr-ban.rr2{color-scheme:dark;color:#fff;background:radial-gradient(circle at 8% 20%,#1f6b46 0,#14231d 34%,#17181d 70%);border-color:#2f8f63;box-shadow:0 14px 34px -18px #35c07a}
 </style>
 </head>
 <body>
