@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-22T08:49",
+ "maj": "2026-12-22T09:14",
  "source": "Basketball-Reference (Sports Reference)",
  "note": "Heures de début en heure de Paris. Diffuseurs en France : voir le programme du site.",
  "jours": {
@@ -6504,12 +6504,13 @@
     "dateParis": "2026-12-22",
     "ext": "Philadelphia 76ers",
     "dom": "Charlotte Hornets",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 96,
+    "sDom": 107,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": false,
+    "sourceScore": "BALLDONTLIE"
    },
    {
     "date": "2026-12-21",
@@ -6518,12 +6519,13 @@
     "dateParis": "2026-12-22",
     "ext": "New York Knicks",
     "dom": "Cleveland Cavaliers",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 100,
+    "sDom": 107,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": false,
+    "sourceScore": "BALLDONTLIE"
    },
    {
     "date": "2026-12-21",
@@ -6532,12 +6534,13 @@
     "dateParis": "2026-12-22",
     "ext": "Sacramento Kings",
     "dom": "Orlando Magic",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 103,
+    "sDom": 136,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": false,
+    "sourceScore": "BALLDONTLIE"
    },
    {
     "date": "2026-12-21",
@@ -6546,12 +6549,13 @@
     "dateParis": "2026-12-22",
     "ext": "Portland Trail Blazers",
     "dom": "Brooklyn Nets",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 95,
+    "sDom": 112,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": false,
+    "sourceScore": "BALLDONTLIE"
    },
    {
     "date": "2026-12-21",
@@ -6560,12 +6564,13 @@
     "dateParis": "2026-12-22",
     "ext": "Chicago Bulls",
     "dom": "Miami Heat",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 122,
+    "sDom": 128,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": false,
+    "sourceScore": "BALLDONTLIE"
    },
    {
     "date": "2026-12-21",
@@ -6574,12 +6579,13 @@
     "dateParis": "2026-12-22",
     "ext": "Phoenix Suns",
     "dom": "Minnesota Timberwolves",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 119,
+    "sDom": 113,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": false,
+    "sourceScore": "BALLDONTLIE"
    },
    {
     "date": "2026-12-21",
@@ -6588,12 +6594,13 @@
     "dateParis": "2026-12-22",
     "ext": "Memphis Grizzlies",
     "dom": "New Orleans Pelicans",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 102,
+    "sDom": 90,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": false,
+    "sourceScore": "BALLDONTLIE"
    },
    {
     "date": "2026-12-21",
@@ -6602,12 +6609,13 @@
     "dateParis": "2026-12-22",
     "ext": "Milwaukee Bucks",
     "dom": "San Antonio Spurs",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 103,
+    "sDom": 118,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": false,
+    "sourceScore": "BALLDONTLIE"
    },
    {
     "date": "2026-12-21",
@@ -6616,12 +6624,13 @@
     "dateParis": "2026-12-22",
     "ext": "Indiana Pacers",
     "dom": "Los Angeles Lakers",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 108,
+    "sDom": 109,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": false,
+    "sourceScore": "BALLDONTLIE"
    },
    {
     "date": "2026-12-21",
@@ -6630,12 +6639,13 @@
     "dateParis": "2026-12-22",
     "ext": "Denver Nuggets",
     "dom": "LA Clippers",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 126,
+    "sDom": 88,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": false,
+    "sourceScore": "BALLDONTLIE"
    }
   ],
   "2026-12-22": [
