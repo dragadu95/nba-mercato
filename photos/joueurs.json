@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-21",
+ "maj": "2026-12-22",
  "source": "Wikimedia Commons (photos d'action) et photo principale des fiches Wikidata (portraits), licences CC0, domaine public, CC BY et CC BY-SA uniquement",
  "joueurs": {
   "AJ Dybantsa": {
@@ -1303,11 +1303,10 @@
    "pv": 3
   },
   "Baba Miller": {
-   "verifie": "2026-12-15",
-   "av": 3,
+   "aucune": true,
+   "verifie": "2026-12-22",
    "portrait": null,
-   "pv": 3,
-   "aucune": true
+   "pv": 3
   },
   "Bam Adebayo": {
    "joueur": "Bam Adebayo",
@@ -2348,7 +2347,7 @@
   },
   "Cedric Coward": {
    "aucune": true,
-   "verifie": "2026-12-15",
+   "verifie": "2026-12-22",
    "portrait": null,
    "pv": 3
   },
@@ -5948,18 +5947,16 @@
    "pv": 3
   },
   "Isaiah Evans": {
-   "verifie": "2026-12-15",
-   "av": 3,
+   "aucune": true,
+   "verifie": "2026-12-22",
    "portrait": null,
-   "pv": 3,
-   "aucune": true
+   "pv": 3
   },
   "Isaiah Stewart": {
-   "verifie": "2026-12-15",
-   "av": 3,
+   "aucune": true,
+   "verifie": "2026-12-22",
    "portrait": null,
-   "pv": 3,
-   "aucune": true
+   "pv": 3
   },
   "Ivica Zubac": {
    "joueur": "Ivica Zubac",
@@ -6381,6 +6378,49 @@
     "v": 2,
     "alt": "Portrait de Jaime Jaquez Jr.",
     "credit": "Photo : Steve Cheng, Bruin Report Online, CC BY 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
+  "Jake LaRavia": {
+   "joueur": "Jake LaRavia",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Jake_LaRavia.jpg/1280px-Jake_LaRavia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Jake_LaRavia.jpg",
+   "auteur": "SneakinDeacon",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2021-12-04",
+   "titre": "File:Jake LaRavia.jpg",
+   "alt": "Jake LaRavia en match",
+   "credit": "Photo : SneakinDeacon, CC BY-SA 2.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-22",
+   "autres": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Jake_LaRavia_%28cropped%29.jpg/1280px-Jake_LaRavia_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Jake_LaRavia_(cropped).jpg",
+     "auteur": "SneakinDeacon",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "date": "2021-12-04",
+     "titre": "File:Jake LaRavia (cropped).jpg",
+     "alt": "Jake LaRavia en match",
+     "credit": "Photo : SneakinDeacon, CC BY-SA 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    }
+   ],
+   "av": 3,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Jake_LaRavia_%28cropped%29.jpg/500px-Jake_LaRavia_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Jake_LaRavia_(cropped).jpg",
+    "auteur": "SneakinDeacon",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "titre": "File:Jake LaRavia (cropped).jpg",
+    "wikidata": "Q100874540",
+    "v": 2,
+    "alt": "Portrait de Jake LaRavia",
+    "credit": "Photo : SneakinDeacon, CC BY-SA 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
    "pv": 3
@@ -8541,7 +8581,7 @@
   },
   "Julius Randle": {
    "aucune": true,
-   "verifie": "2026-12-15",
+   "verifie": "2026-12-22",
    "portrait": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Julius-Randle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "lien": "https://commons.wikimedia.org/wiki/File:Julius-Randle.jpg",
@@ -9729,7 +9769,7 @@
   },
   "Landry Shamet": {
    "aucune": true,
-   "verifie": "2026-12-15",
+   "verifie": "2026-12-22",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/LandryShamet-byPhilipRomano.jpg/500px-LandryShamet-byPhilipRomano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:LandryShamet-byPhilipRomano.jpg",
@@ -10473,11 +10513,10 @@
    "pv": 3
   },
   "Maliq Brown": {
-   "verifie": "2026-12-15",
-   "av": 3,
+   "aucune": true,
+   "verifie": "2026-12-22",
    "portrait": null,
-   "pv": 3,
-   "aucune": true
+   "pv": 3
   },
   "Malique Lewis": {
    "aucune": true,
@@ -12545,7 +12584,7 @@
   },
   "P.J. Washington": {
    "aucune": true,
-   "verifie": "2026-12-15",
+   "verifie": "2026-12-22",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/20170329_MCDAAG_P._J._Washington_Jr._listens_to_Kevin_Knox_II.jpg/500px-20170329_MCDAAG_P._J._Washington_Jr._listens_to_Kevin_Knox_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:20170329_MCDAAG_P._J._Washington_Jr._listens_to_Kevin_Knox_II.jpg",
@@ -12806,11 +12845,10 @@
    "pv": 3
   },
   "Pelle Larsson": {
-   "verifie": "2026-12-15",
-   "av": 3,
+   "aucune": true,
+   "verifie": "2026-12-22",
    "portrait": null,
-   "pv": 3,
-   "aucune": true
+   "pv": 3
   },
   "Peyton Watson": {
    "joueur": "Peyton Watson",
@@ -12879,11 +12917,10 @@
    "pv": 3
   },
   "Quinten Post": {
-   "verifie": "2026-12-15",
-   "av": 3,
+   "aucune": true,
+   "verifie": "2026-12-22",
    "portrait": null,
-   "pv": 3,
-   "aucune": true
+   "pv": 3
   },
   "RJ Barrett": {
    "joueur": "RJ Barrett",
@@ -13547,7 +13584,7 @@
   },
   "Ryan Rollins": {
    "aucune": true,
-   "verifie": "2026-12-15",
+   "verifie": "2026-12-22",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Ryan_Rollins%2C_Toledo_Rockets_MBB%2C_February_2022.jpg/500px-Ryan_Rollins%2C_Toledo_Rockets_MBB%2C_February_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Ryan_Rollins,_Toledo_Rockets_MBB,_February_2022.jpg",
@@ -13807,11 +13844,47 @@
    "pv": 3
   },
   "Sergio de Larrea": {
-   "verifie": "2026-12-15",
+   "joueur": "Sergio de Larrea",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Sergio_de_Larrea_5_Valencia_Basket_Euroleague_20260116_%281%29.jpg/1280px-Sergio_de_Larrea_5_Valencia_Basket_Euroleague_20260116_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Sergio_de_Larrea_5_Valencia_Basket_Euroleague_20260116_(1).jpg",
+   "auteur": "Zafer",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "date": "16 January",
+   "titre": "File:Sergio de Larrea 5 Valencia Basket Euroleague 20260116 (1).jpg",
+   "alt": "Sergio de Larrea en match",
+   "credit": "Photo : Zafer, CC BY 4.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-22",
+   "autres": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Sergio_de_Larrea_5_Valencia_Basket_Euroleague_20260116_%282%29.jpg/1280px-Sergio_de_Larrea_5_Valencia_Basket_Euroleague_20260116_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Sergio_de_Larrea_5_Valencia_Basket_Euroleague_20260116_(2).jpg",
+     "auteur": "Zafer",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+     "date": "16 January",
+     "titre": "File:Sergio de Larrea 5 Valencia Basket Euroleague 20260116 (2).jpg",
+     "alt": "Sergio de Larrea en match",
+     "credit": "Photo : Zafer, CC BY 4.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Sergio_de_Larrea_5_Valencia_Basket_Euroleague_20260116_%283%29.jpg/1280px-Sergio_de_Larrea_5_Valencia_Basket_Euroleague_20260116_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Sergio_de_Larrea_5_Valencia_Basket_Euroleague_20260116_(3).jpg",
+     "auteur": "Zafer",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+     "date": "16 January",
+     "titre": "File:Sergio de Larrea 5 Valencia Basket Euroleague 20260116 (3).jpg",
+     "alt": "Sergio de Larrea en match",
+     "credit": "Photo : Zafer, CC BY 4.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    }
+   ],
    "av": 3,
    "portrait": null,
-   "pv": 3,
-   "aucune": true
+   "pv": 3
   },
   "Shaedon Sharpe": {
    "joueur": "Shaedon Sharpe",
