@@ -291,3 +291,15 @@ Agents (tous SUCCEEDED, aucune relance) :
 Site : version 1797890420-518f, « le 21 décembre à 22h34 » (à jour), 211 articles, 17 ajoutés le 21 dont 1 grand format (recap de la semaine), 2 vidéos (Kings-Heat et Rockets-Raptors du 20, beIN, IDs présents dans videos/recentes.json), diffuseurs du 21 au 28 décembre couverts (75 entrées), 0 doublon, aucun champ interdit. data.json du dépôt identique à l'artifact (sha256 1bcf9415…). videos/recentes.json : maj 21h28 UTC, aucune erreur. 8 brèves du jour sans champ analyse (fiches courtes voulues).
 Problèmes : détails de match sans page ouverte encore retirés par le vérificateur (3e jour de suite) ; consigne maintenue.
 Décisions : rien publié (aucun manque en vidéos ni diffuseurs), aucune recherche web, aucune relance. Consignes réécrites (analyse le 22, portrait ou dossier le 23, affiches de Noël le 24). Pas de nouvelle proposition.
+
+## 2026-12-22 23h50
+À décider par l'éditeur : rappel P8 (acceptée, à appliquer par l'éditeur : scripts/phototheque.py, refuser les auteurs inconnus et retirer la photo d'Yves Missi). Aucun blocage nouveau (restent Porzingis, Rozier, Lillard), aucune tâche en échec.
+Agents (tous SUCCEEDED, aucune relance) :
+- Veille : 20h50 (soir, 3 min), file.json maj 21h58, 26 pistes (13 actus, 6 dossiers, 6 analyses, 1 portrait) ; matin déduit des commits.
+- Rédacteur : soir 22h27 (8 min) ; matin déduit des commits.
+- Vérificateur : 22h57 (4 min), 8 textes, corrections (12-0, contrat de Gordon, lieu Rockets, Diabaté, Lively), aucun retrait, aucune lecture refusée.
+- Juriste : 23h21 (6 min), 0 reprise, 1 brève corrigée (citations en trop) ; lecture Basket USA et oEmbed Knicks-Cavaliers refusées, vidéo laissée ; publication et veille non bloquées.
+- Designer : prochain passage le 1er janvier.
+Site : version 1797978432-f8d7, « le 22 décembre à 22h34 » (à jour), 223 articles, 17 ajoutés le 22 dont 1 grand format (analyse des Celtics), 1 vidéo (Knicks-Cavaliers du 21, beIN), diffuseurs jusqu'en avril (16 entrées du 22 au 29, 7 prochaines soirées couvertes), 0 doublon, aucun champ interdit. Taille de data.json identique à l'artifact. videos/recentes.json : maj 22h27 UTC, aucune erreur.
+Problèmes : détails de match sans page ouverte encore retirés par le vérificateur (4e jour de suite) ; consigne maintenue, lieu des matchs et liens d'accueil ajoutés.
+Décisions : rien publié, aucune recherche web, aucune relance. Consignes réécrites (portrait ou dossier le 23, affiches de Noël le 24). Pas de nouvelle proposition.
