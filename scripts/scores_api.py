@@ -7,7 +7,9 @@ deux dernières soirées que Basketball-Reference n'a pas encore publiés (score
 quart-temps, box score). Rien n'est appelé si tout est déjà à jour.
 Offre gratuite : 100 requêtes par jour et 10 par minute ; ce programme en fait au plus
 une vingtaine par passage, avec 7 secondes entre deux appels.
-La clé est lue dans le secret GitHub API_SPORTS_KEY ; sans clé, le programme ne fait rien.
+La clé est lue dans le secret GitHub API_SPORTS_KEY ; sans clé, API-NBA n'est pas appelée.
+Dernier secours, sans clé : le relais des scores en direct du site (relais/worker.js, source BALLDONTLIE),
+qui ne donne que les scores finaux de la veille et du jour (ni quarts-temps ni feuille de match).
 """
 import datetime as dt
 import json
@@ -25,6 +27,7 @@ DOSSIER = "stats"
 PAUSE = 7.0
 MAX_APPELS = 25
 NOMS = {"Los Angeles Clippers": "LA Clippers", "LA Lakers": "Los Angeles Lakers"}
+RELAIS = "https://nba-mercato-direct.dragadu95.workers.dev/"
 _dernier = [0.0]
 _appels = [0]
 
@@ -135,11 +138,34 @@ def box(game_id, equipes):
     return res
 
 
+def lire_relais():
+    try:
+        req = urllib.request.Request(RELAIS, headers={"User-Agent": "PickAndScroll-stats/1.0", "Accept": "application/json"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return json.load(r).get("matchs") or []
+    except Exception as e:
+        print("échec relais", e, file=sys.stderr)
+        return []
+
+
+def completer_relais(restants, matchs):
+    """Ajoute les scores finaux du relais aux matchs qui n'en ont pas ; renvoie le nombre ajouté."""
+    finis = {(g.get("date"), nom(g.get("ext")), nom(g.get("dom"))): g for g in matchs if g.get("fini") is True}
+    ajoutes = 0
+    for d, x in restants:
+        g = finis.get((d, x["ext"], x["dom"]))
+        if not g:
+            continue
+        pe, ph = num(g.get("sExt")), num(g.get("sDom"))
+        if not pe or not ph or pe == ph:  # un match NBA terminé n'est ni à 0 ni à égalité
+            continue
+        x["sExt"], x["sDom"], x["sourceScore"] = pe, ph, "BALLDONTLIE"
+        ajoutes += 1
+    return ajoutes
+
+
 def main():
     cle_api, cle_bdl = os.environ.get("API_SPORTS_KEY"), os.environ.get("BALLDONTLIE_KEY")
-    if not cle_api and not cle_bdl:
-        print("Pas de clé API_SPORTS_KEY ni BALLDONTLIE_KEY : rien à faire")
-        return
     cal = charger("calendrier.json", None)
     if not cal or not isinstance(cal.get("jours"), dict):
         print("calendrier absent : rien à faire")
@@ -245,6 +271,12 @@ def main():
             if len(per) >= 4:
                 x["quarts"] = {"periodes": [p.upper() if p[0] == "q" else ("Prol." if p == "ot1" else "Prol. " + p[2]) for p in per],
                                "equipes": {x["ext"]: [num(g["visitor_" + p]) for p in per], x["dom"]: [num(g["home_" + p]) for p in per]}}
+    # dernier secours, sans clé : le relais des scores en direct du site
+    restants = [(d, x) for d, L in manque.items() for x in L if x.get("sExt") is None or x.get("sDom") is None]
+    if restants:
+        n = completer_relais(restants, lire_relais())
+        print(f"Relais du direct : {n} scores ajoutés sur {len(restants)} manquants")
+        faits_s += n
     if faits_s:
         ecrire("calendrier.json", cal)
     if faits_f:
