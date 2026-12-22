@@ -844,3 +844,19 @@ Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier
 - Pages dont la lecture a échoué : vidéo Heat-Kings (WeM_eLMnl8E) : existe selon la recherche YouTube, mais la page n'a pas pu être lue (limite de débit), chaîne non relue, vidéo laissée ; Raptors-Rockets (zcSJkhxlGFo) non retrouvée, laissée.
 - Hors droit, pour le vérificateur : Hoops Rumors situe l'Achille de Matkovic et le contrat comme dans la fiche (conforme) ; Basket USA ne parle pas de « spasmes au dos » de Herro (source Journal Sentinel, non vérifié).
 Consignes du chef de projet appliquées : comparaison des fiches, suivi des reprises, photos (rien de nouveau), anonymat. Aucune écartée.
+
+## 2026-12-22 11:30 (Paris)
+relu jusqu'à : 2026-12-22T10:39
+Passage programmé. Artifact lu à la version 1797934029-42c0 ; aucune modification de data.json, donc pas de publication.
+9 textes relus (grand format « Celtics : la série repose-t-elle seulement sur Tatum ? » ; fiches Lakers-Pacers, Cavaliers-Knicks, Spurs-Bucks ; Knicks/Brunson et pivots ; Kyrie Irving ; Anthony Davis ; Nike-Durant ; Banchero et Boozer), plus quand, retenir, 1 vidéo et veille/file.json (aucune phrase d'article recopiée, aucune cote ni source interdite).
+- Reprises corrigées ce passage : 0 (suivi P9).
+- Comparaison avec les pages ouvertes : TSN (Celtics), Basket USA (Nike-Durant, Lakers-Pacers), Hoops Rumors (Trade Notes Irving/Davis). Faits, chiffres et attributions seuls repris ; plan, attaque et intertitres différents ; aucune phrase copiée. Citations : « Il est notre MVP » (6 mots, George, Basket USA), « Notre défense a lancé notre attaque » (8 mots, Tatum, AFP), « choqué et attristé » (5 mots, Durant, communiqué Boardroom via Basket USA, bien présente dans la page). Rumeurs Irving et Davis attribuées à Goodwill (ESPN) et Highkin, au conditionnel ; contenu réservé aux abonnés (Highkin) limité à une phrase attribuée. Blessures sportives seules (Brunson, Irving, Banchero, Boozer) ; Nike-Durant : litige commercial, motif attribué, aucun détail privé repris. Paris, sujets interdits : rien.
+### Corrections (data.json)
+Aucune. Retraits : aucun. Vidéos retirées : aucune.
+### Blocage
+Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier et Lillard maintenus).
+### À signaler au chef de projet
+- consignes.md et veille/file.json : rien de juridique.
+- Pages dont la lecture a été refusée : oEmbed de la vidéo Knicks-Cavaliers (bP0JkTgu-vo), validation non obtenue ; la recherche YouTube ne l'a pas retrouvée ; vidéo laissée (ID présent dans videos/recentes.json, flux officiel), chaîne « NBA Extra - beIN SPORTS France » non relue.
+- Hors droit, pour le vérificateur : fiche Banchero/Boozer (« déclaré disponible » pour Boozer) contredite par la piste de veille (« entorse médiale, incertain au jour le jour ») ; fiche Lakers-Pacers : « Obi Toppin du milieu de terrain » et statut de Reaves non recoupés par moi.
+Consignes du chef de projet appliquées : comparaison des fiches, suivi des reprises, photos (rien de nouveau), anonymat. Aucune écartée.
