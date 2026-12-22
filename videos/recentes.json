@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-22T13:00Z",
+ "maj": "2026-12-22T18:02Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,22 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "CwH8rDvTHSw",
+   "titre": "REPLAY - NBA Extra (22/12) : BOOKER en PATRON, DONCIC fait le BOULOT !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-22T15:15:33+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=CwH8rDvTHSw"
+  },
+  {
+   "youtubeId": "K3pX3DIN5X8",
+   "titre": "❤️ Mikel Merino a une famille en or",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-22T13:21:30+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=K3pX3DIN5X8"
+  },
   {
    "youtubeId": "aylLNeWRLRA",
    "titre": "😳💥 RYAN DUNN A ENVOYÉ JONATHAN KUMINGA SUR UN POSTER MONUMENTAL !",
@@ -229,14 +245,6 @@
    "url": "https://www.youtube.com/watch?v=1HlJqit1YhY"
   },
   {
-   "youtubeId": "9aqdy1aADw0",
-   "titre": "Résumé : BASKONIA - PARIS BASKETBALL, Paris doit se relancer !",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-18T21:34:08+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=9aqdy1aADw0"
-  },
-  {
    "youtubeId": "n6zDOURJ5V4",
    "titre": "🤯🏀 YAXEL LENDEBORG, LE ROOKIE SURPRISE DE LA SAISON ?",
    "chaine": "Prime Video Sport France",
@@ -259,14 +267,6 @@
    "publie": "2026-12-18T10:01:19+00:00",
    "equipes": [],
    "url": "https://www.youtube.com/watch?v=1JF3hhAiGcA"
-  },
-  {
-   "youtubeId": "RTdft5YKbcA",
-   "titre": "🇫🇷 PRIME TIMEOUT VOUS PRÉSENTE NARCISSE NGOY, LA NOUVELLE PÉPITE DU BASKET FRANÇAIS ! 🔥",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-17T17:27:58+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=RTdft5YKbcA"
   }
  ]
 }
