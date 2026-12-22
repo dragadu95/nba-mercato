@@ -1,6 +1,38 @@
 {
- "maj": "2026-12-21T22:00",
+ "maj": "2026-12-22T10:05",
  "pistes": [
+  {
+   "id": "2026-12-22-spurs-wembanyama-repos-lundi",
+   "type": "actu",
+   "titre": "Spurs : Wembanyama ménagé sur un match de lundi",
+   "resume": "Selon Tom Orsborn du San Antonio Express-News, relayé par Hoops Rumors, le pivot français a été mis au repos.",
+   "importance": 4,
+   "categories": [
+    "francais",
+    "matchs"
+   ],
+   "equipes": [
+    "San Antonio Spurs"
+   ],
+   "joueurs": [
+    "Victor Wembanyama",
+    "Dereck Lively II"
+   ],
+   "faits": [
+    "Wembanyama mis au repos lors d'un match de lundi (Tom Orsborn, Express-News, via Hoops Rumors)",
+    "Dereck Lively II autorisé au contact complet (Grant Afseth, DSJ, via Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors (Southwest Notes)",
+     "url": "https://www.hoopsrumors.com/",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-21",
+   "vuLe": "2026-12-22T10:05"
+  },
   {
    "id": "2026-12-17-dossier-nuggets-apres-gordon-finances-jokic",
    "type": "dossier",
@@ -58,45 +90,47 @@
    "vuLe": "2026-12-18T22:05"
   },
   {
-   "id": "2026-12-21-pacers-clippers-132-124-furphy",
+   "id": "2026-12-22-lakers-pacers-109-108-doncic-laravia",
    "type": "actu",
-   "titre": "Pacers-Clippers : Indiana s'impose 132-124, Furphy de retour de blessure",
-   "resume": "Indiana domine les Clippers dans un match très offensif ; Johnny Furphy devait faire sa rentrée après sa rupture du LCA.",
+   "titre": "Lakers-Pacers : Los Angeles s'impose 109-108, Doncic à 39 points",
+   "resume": "Cinquième victoire de suite des Lakers, décidée par une interception de Jake LaRavia dans les dernières secondes.",
    "importance": 3,
    "categories": [
-    "matchs",
-    "blessures"
+    "matchs"
    ],
    "equipes": [
-    "Indiana Pacers",
-    "LA Clippers"
+    "Los Angeles Lakers",
+    "Indiana Pacers"
    ],
    "joueurs": [
-    "Pascal Siakam",
-    "Johnny Furphy",
-    "Max Strus"
+    "Luka Doncic",
+    "Walker Kessler",
+    "Jake LaRavia",
+    "Aaron Nesmith"
    ],
    "faits": [
-    "Score final 132-124 pour Indiana (Basket USA, boxscore)",
-    "Pascal Siakam 24 points, Andrew Nembhard 21 points et 10 passes (Basket USA)",
-    "Clippers : Max Strus 25 points (7/11 à 3 points), Brandon Ingram 22 points, Brook Lopez 21 points (Basket USA)",
-    "Furphy devait faire ses débuts de saison contre les Clippers, minutes limitées prévues par Rick Carlisle (Hoops Rumors, d'après l'Indianapolis Star)"
+    "Score final : Lakers 109, Pacers 108, match du 21 décembre (Basket USA)",
+    "Luka Doncic : 39 points, 6 rebonds, 7 passes, 14 tirs réussis sur 31 (Basket USA)",
+    "Walker Kessler : 17 points et 20 rebonds dont 7 offensifs (Basket USA)",
+    "Pour Indiana : Aaron Nesmith 23 points, Pascal Siakam 22 points (Basket USA)",
+    "LaRavia prend le ballon à Andrew Nembhard à 5,7 secondes de la fin (Basket USA)",
+    "Tyrese Haliburton toujours absent côté Pacers (Basket USA)"
    ],
    "sources": [
     {
      "nom": "Basket USA",
-     "url": "https://www.basketusa.com/resultats/boxscore_201226_lac-ind/",
+     "url": "https://www.basketusa.com/news/975386/jake-laravia-sauve-luka-doncic-et-les-lakers-face-aux-pacers/",
      "langue": "fr"
     },
     {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/",
-     "langue": "en"
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/975423/le-mvp-de-la-nuit-luka-doncic-demarre-encore-au-quart-de-tour/",
+     "langue": "fr"
     }
    ],
    "payant": false,
-   "date": "2026-12-21",
-   "vuLe": "2026-12-21T10:00"
+   "date": "2026-12-22",
+   "vuLe": "2026-12-22T10:05"
   },
   {
    "id": "2026-12-21-lakers-doncic-42-spectrum-droits",
@@ -132,237 +166,6 @@
    "payant": false,
    "date": "2026-12-21",
    "vuLe": "2026-12-21T10:00"
-  },
-  {
-   "id": "2026-12-21-celtics-pistons-118-115-tatum-george",
-   "type": "actu",
-   "titre": "Boston bat Detroit 118-115 : Tatum et George à 30 points chacun",
-   "resume": "Les Celtics signent leur neuvième victoire de suite en saison régulière face à des Pistons privés de Duren et Cunningham. Tatum et George ont marqué chacun 30 points ou plus pour la première fois ensemble.",
-   "importance": 3,
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Boston Celtics",
-    "Detroit Pistons"
-   ],
-   "joueurs": [
-    "Jayson Tatum",
-    "Paul George",
-    "Daniss Jenkins",
-    "Mitchell Robinson"
-   ],
-   "faits": [
-    "Celtics 118, Pistons 115, le 20 décembre (NBA.com/Celtics)",
-    "Neuvième victoire de suite en saison régulière, dixième avec la finale de la Cup (NBA.com/Celtics)",
-    "Jayson Tatum : 35 points, 9 rebonds ; quatrième match de suite à 35 points ou plus (NBA.com/Celtics)",
-    "Paul George : 30 points ; première fois que lui et Tatum font 30+ ensemble (NBA.com/Celtics)",
-    "Detroit ouvre sur 16-0 ; Daniss Jenkins 23 points (Basket USA)",
-    "Mitchell Robinson : 12 points, 11 rebonds, 5 contres (NBA.com/Celtics)",
-    "Rebonds : 52 à 37 pour Boston (NBA.com/Celtics)",
-    "Pistons sans Jalen Duren ni Cade Cunningham (Basket USA)"
-   ],
-   "sources": [
-    {
-     "nom": "NBA.com (site des Celtics)",
-     "url": "https://www.nba.com/celtics/news/game-recap-keys-20261220-detbos",
-     "langue": "en"
-    },
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/975090/paul-george-fait-le-show-jayson-tatum-a-le-dernier-mot/",
-     "langue": "fr"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-21",
-   "videos": [],
-   "vuLe": "2026-12-21T22:00"
-  },
-  {
-   "id": "2026-12-21-warriors-bucks-116-101-curry",
-   "type": "actu",
-   "titre": "Golden State renverse Milwaukee 116-101, Curry à 31 points",
-   "resume": "Menés à la pause, les Warriors dominent le troisième quart-temps et enfoncent des Bucks à sept défaites de suite, au lendemain des sanctions de la ligue.",
-   "importance": 3,
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Golden State Warriors",
-    "Milwaukee Bucks"
-   ],
-   "joueurs": [
-    "Stephen Curry",
-    "Yaxel Lendeborg",
-    "Gary Trent Jr.",
-    "Ryan Rollins"
-   ],
-   "faits": [
-    "Warriors 116, Bucks 101, le 20 décembre (Basket USA)",
-    "Troisième quart-temps remporté 36-22 par Golden State (Basket USA)",
-    "Stephen Curry : 31 points, 6/11 à trois points (Basket USA)",
-    "Yaxel Lendeborg : 26 points ; Brandin Podziemski : 15 (Basket USA)",
-    "Bucks : septième défaite de suite, 5 victoires pour 25 défaites (Basket USA)",
-    "Gary Trent Jr. 26 points, Ryan Rollins 24 points et 7 rebonds (Basket USA)",
-    "Bucks sans Tyler Herro, Myles Turner ni Jaime Jaquez Jr. (Basket USA)"
-   ],
-   "sources": [
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/975088/stephen-curry-et-les-warriors-enfoncent-un-peu-plus-les-bucks/",
-     "langue": "fr"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-21",
-   "videos": [],
-   "vuLe": "2026-12-21T22:00"
-  },
-  {
-   "id": "2026-12-21-cavaliers-stein-atkinson-mobley-allen",
-   "type": "actu",
-   "titre": "Cavaliers : ni Atkinson limogé ni Mobley ou Mitchell échangés, selon Stein",
-   "resume": "Marc Stein rapporte que Cleveland ne veut pas toucher à son noyau et qu'aucun signe ferme n'indique que Jarrett Allen soit sur le marché. La marge de manœuvre de la franchise reste limitée.",
-   "importance": 3,
-   "categories": [
-    "mercato"
-   ],
-   "equipes": [
-    "Cleveland Cavaliers"
-   ],
-   "joueurs": [
-    "Kenny Atkinson",
-    "Evan Mobley",
-    "Donovan Mitchell",
-    "Jarrett Allen"
-   ],
-   "faits": [
-    "Les Cavaliers ne veulent pas renvoyer Kenny Atkinson (Marc Stein via Hoops Rumors)",
-    "Ils ne comptent échanger ni Evan Mobley ni Donovan Mitchell (Marc Stein via Hoops Rumors)",
-    "Pas d'indication ferme que Jarrett Allen soit proposé (Marc Stein via Hoops Rumors)",
-    "Pas de premier tour échangeable et plafond dur au premier apron (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/steins-latest-bulls-matkovic-cavaliers-embiid-nuggets.html",
-     "langue": "en"
-    }
-   ],
-   "payant": true,
-   "date": "2026-12-21",
-   "videos": [],
-   "vuLe": "2026-12-21T22:00"
-  },
-  {
-   "id": "2026-12-21-echanges-aprons-loterie-freinent",
-   "type": "actu",
-   "titre": "Aprons et loterie : ce qui freine les échanges depuis octobre",
-   "resume": "Selon ESPN, des dirigeants pensent que la taxe de luxe et le nouveau format de la loterie ont pesé sur quatre échanges de début de saison, avec trois conclus en décembre.",
-   "importance": 3,
-   "categories": [
-    "mercato"
-   ],
-   "equipes": [],
-   "joueurs": [],
-   "faits": [
-    "Brian Windhorst et Tim MacMahon (ESPN) rapportent l'avis de dirigeants de la ligue (via Hoops Rumors)",
-    "Quatre échanges concernés : trois en décembre et celui de Nique Clifford le mois dernier (Hoops Rumors)",
-    "Date limite des échanges : 11 février (ESPN)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/and-ones-early-trades-warren-butler-scariolo-perry.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-21",
-   "videos": [],
-   "vuLe": "2026-12-21T22:00"
-  },
-  {
-   "id": "2026-12-21-avant-match-clippers-nuggets-gordon",
-   "type": "actu",
-   "titre": "Programme du soir : Gordon attendu aux Clippers contre Denver",
-   "resume": "Dix matchs lundi soir, dont les débuts attendus d'Aaron Gordon avec Los Angeles face à ses anciens coéquipiers, Rui Hachimura et Kris Dunn étant passés chez les Nuggets.",
-   "importance": 3,
-   "categories": [
-    "matchs",
-    "mercato"
-   ],
-   "equipes": [
-    "Los Angeles Clippers",
-    "Denver Nuggets",
-    "Miami Heat",
-    "San Antonio Spurs",
-    "Milwaukee Bucks"
-   ],
-   "joueurs": [
-    "Aaron Gordon",
-    "Rui Hachimura",
-    "Victor Wembanyama",
-    "Giannis Antetokounmpo"
-   ],
-   "faits": [
-    "Clippers-Denver à 4h30 (Paris) : Aaron Gordon devrait débuter (Basket USA)",
-    "Rui Hachimura et Kris Dunn évoluent désormais à Denver (Basket USA)",
-    "San Antonio-Milwaukee à 2h00 : les Bucks avaient mené de 26 points avant de perdre 132-125 le 30 novembre (Basket USA)",
-    "Miami-Chicago à 1h30 : le Heat vise une 13e victoire de suite à domicile (Basket USA)",
-    "Minnesota-Phoenix à 2h00 : Suns à la recherche d'un cinquième succès, Wolves sans Anthony Edwards (Basket USA)"
-   ],
-   "sources": [
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/975354/programme-du-soir-les-debuts-daaron-gordon-aux-clippers-face-aux-nuggets/",
-     "langue": "fr"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-21",
-   "videos": [],
-   "vuLe": "2026-12-21T22:00"
-  },
-  {
-   "id": "2026-12-21-avant-match-lakers-pacers",
-   "type": "actu",
-   "titre": "Lakers-Pacers : Los Angeles (22-6) reçoit des Pacers sans Haliburton",
-   "resume": "Les Lakers, deuxièmes meilleur bilan de la ligue, accueillent Indiana avec un Luka Doncic en tête des marqueurs.",
-   "importance": 3,
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Los Angeles Lakers",
-    "Indiana Pacers"
-   ],
-   "joueurs": [
-    "Luka Doncic",
-    "Austin Reaves",
-    "Walker Kessler",
-    "Pascal Siakam",
-    "Tyrese Haliburton"
-   ],
-   "faits": [
-    "Bilans : Lakers 22-6, Pacers 12-16 (NBA.com/Pacers, 21 décembre)",
-    "Luka Doncic : 36,4 points de moyenne, premier marqueur de la NBA devant Shai Gilgeous-Alexander (32,0) (NBA.com/Pacers)",
-    "Austin Reaves : 25,9 points ; Walker Kessler : 12,6 points, 11,1 rebonds (NBA.com/Pacers)",
-    "Pacers battus Clippers 132-124 la veille, Siakam 24 points (NBA.com/Pacers)",
-    "Tyrese Haliburton absent trois semaines au moins (NBA.com/Pacers)"
-   ],
-   "sources": [
-    {
-     "nom": "NBA.com (site des Pacers)",
-     "url": "https://www.nba.com/pacers/news/preview-pacers-lakers-261221",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-21",
-   "videos": [],
-   "vuLe": "2026-12-21T22:00"
   },
   {
    "id": "2026-12-21-analyse-celtics-neuf-victoires-duo-tatum-george",
@@ -407,6 +210,146 @@
    "date": "2026-12-21",
    "videos": [],
    "vuLe": "2026-12-21T22:00"
+  },
+  {
+   "id": "2026-12-22-nike-durant-futures-league",
+   "type": "actu",
+   "titre": "Nike mettrait fin à son partenariat avec Kevin Durant",
+   "resume": "Selon Shams Charania d'ESPN, relayé par Hoops Rumors, la rupture serait liée à l'investissement de Durant dans la Futures League.",
+   "importance": 3,
+   "categories": [
+    "coulisses"
+   ],
+   "equipes": [
+    "Houston Rockets"
+   ],
+   "joueurs": [
+    "Kevin Durant",
+    "LeBron James"
+   ],
+   "faits": [
+    "Nike met fin au partenariat avec Kevin Durant (Shams Charania, ESPN, via Hoops Rumors)",
+    "Motif rapporté : son investissement dans la Futures League (Charania, via Hoops Rumors)",
+    "LeBron James serait aussi en discussion avec Nike sur le sujet (Charania, via Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors (Rockets Notes)",
+     "url": "https://www.hoopsrumors.com/",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-21",
+   "vuLe": "2026-12-22T10:05"
+  },
+  {
+   "id": "2026-12-22-knicks-brunson-cortisone-pivot",
+   "type": "actu",
+   "titre": "Knicks : Brunson reçoit une infiltration au poignet, quatre pistes de pivot",
+   "resume": "Jalen Brunson manque le match de lundi ; New York cible un pivot de réserve parmi quatre noms.",
+   "importance": 3,
+   "categories": [
+    "blessures",
+    "mercato"
+   ],
+   "equipes": [
+    "New York Knicks"
+   ],
+   "joueurs": [
+    "Jalen Brunson",
+    "Yves Missi",
+    "Jalen Smith",
+    "Moussa Diabaté",
+    "Brook Lopez"
+   ],
+   "faits": [
+    "Infiltration de cortisone au poignet gauche, Brunson out lundi, suivi au jour le jour (Stefan Bondy, New York Post, via Hoops Rumors)",
+    "Quatre cibles au poste de pivot de réserve : Missi, Smith, Diabaté, Lopez (Hoops Rumors)",
+    "Le cinq majeur est à moins 21 sur 180 minutes (Fred Katz, The Athletic, via Hoops Rumors)",
+    "Brunson et Towns exclus de la liste des échangeables (Chris Haynes, via Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors (Knicks Notes)",
+     "url": "https://www.hoopsrumors.com/",
+     "langue": "en"
+    },
+    {
+     "nom": "Hoops Rumors (New York Notes)",
+     "url": "https://www.hoopsrumors.com/2026/12/new-york-notes-brown-knicks-trade-targets-mcbride-nets-trade-targets-murphy.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-21",
+   "vuLe": "2026-12-22T10:05"
+  },
+  {
+   "id": "2026-12-22-mavericks-kyrie-irving-option",
+   "type": "actu",
+   "titre": "Kyrie Irving : option à 42,4 M$ et destinations évoquées",
+   "resume": "Dallas pourrait être confronté à une option de joueur en 2027/28 ; Heat, Pistons et Raptors cités comme destinations.",
+   "importance": 3,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Dallas Mavericks",
+    "Miami Heat",
+    "Detroit Pistons",
+    "Toronto Raptors"
+   ],
+   "joueurs": [
+    "Kyrie Irving"
+   ],
+   "faits": [
+    "Option de joueur de 42,4 M$ pour 2027/28 (Hoops Rumors)",
+    "Heat, Pistons, Raptors cités comme destinations possibles (Vincent Goodwill, ESPN, via Hoops Rumors)",
+    "Il aura 35 ans en mars (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/trade-notes-kyrie-ad-h-jones-trail-blazers.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-21",
+   "vuLe": "2026-12-22T10:05"
+  },
+  {
+   "id": "2026-12-22-wizards-anthony-davis-blazers",
+   "type": "actu",
+   "titre": "Anthony Davis : Washington s'attendrait à un échange, Portland sceptique",
+   "resume": "Selon Vincent Goodwill d'ESPN, un départ serait probable ; Sean Highkin doute de l'intérêt de Portland.",
+   "importance": 3,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Washington Wizards",
+    "Portland Trail Blazers"
+   ],
+   "joueurs": [
+    "Anthony Davis"
+   ],
+   "faits": [
+    "Échange jugé probable (Vincent Goodwill, ESPN, via Hoops Rumors)",
+    "Défense en baisse selon des dirigeants adverses (Goodwill, via Hoops Rumors)",
+    "Portland : environ 8,3 M$ sous la taxe, exception de 15 M$ ; Joe Cronin préfère l'intersaison (Sean Highkin, The Rose Garden Report)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/trade-notes-kyrie-ad-h-jones-trail-blazers.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-21",
+   "vuLe": "2026-12-22T10:05"
   },
   {
    "id": "2026-12-20-davis-marche-embiid-pas-a-vendre",
@@ -719,6 +662,42 @@
    "vuLe": "2026-12-15T10:05"
   },
   {
+   "id": "2026-12-22-pacers-marche-walker-sheppard",
+   "type": "dossier",
+   "titre": "Pacers : Siakam et Nembhard intouchables, Walker et Sheppard disponibles",
+   "resume": "Selon Marc Stein, Indiana garde ses deux cadres et propose des jeunes à 13,5 M$.",
+   "importance": 3,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Indiana Pacers"
+   ],
+   "joueurs": [
+    "Pascal Siakam",
+    "Andrew Nembhard",
+    "Jarace Walker",
+    "Ben Sheppard"
+   ],
+   "faits": [
+    "Siakam et Nembhard non échangeables en 2026/27 (Marc Stein)",
+    "Walker et Sheppard disponibles, 13,5 M$ à eux deux (Stein, via Hoops Rumors)",
+    "Seconds tours offerts (Shams Charania, ESPN)",
+    "Bilan de 10-15 au moment du papier du 15 décembre (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/steins-latest-pacers-knicks-murphy-bucks-konchar.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-15",
+   "vuLe": "2026-12-22T10:05",
+   "angle": "Indiana sans Haliburton : vendeur ou patient avant le 11 février ?"
+  },
+  {
    "id": "2026-12-12-dossier-nets-apres-murphy-marge",
    "type": "dossier",
    "titre": "Nets : après l'arrivée de Murphy, quelle marge pour la suite ?",
@@ -758,57 +737,6 @@
    "vuLe": "2026-12-12T22:02"
   },
   {
-   "id": "2026-12-11-dossier-pelicans-apres-murphy",
-   "type": "dossier",
-   "titre": "Pelicans : après Murphy, jusqu'où ira le démontage ?",
-   "resume": "New Orleans (7-18) a cédé Murray puis Murphy ; Herbert Jones, Mathurin et désormais Porter Jr. sont les prochains noms à surveiller.",
-   "importance": 3,
-   "categories": [
-    "mercato"
-   ],
-   "equipes": [
-    "New Orleans Pelicans"
-   ],
-   "joueurs": [
-    "Herbert Jones",
-    "Bennedict Mathurin",
-    "Zion Williamson",
-    "Michael Porter Jr."
-   ],
-   "faits": [
-    "Les Pelicans avaient déjà envoyé Dejounte Murray aux Suns contre Jalen Green et des seconds tours (Arizona Sports)",
-    "Selon Marc Stein, Murphy et Herbert Jones suscitaient le plus d'intérêt, Mathurin et Poole étant les joueurs que New Orleans préférait céder (Hoops Rumors)",
-    "Porter Jr. arrive en fin de contrat (179,3 millions sur 5 ans) et sera libre cet été (ESPN)",
-    "Shams Charania écrivait le 8 décembre que les Pelicans écoutaient des offres pour Murphy, Jones, Poole et Mathurin (ESPN)"
-   ],
-   "sources": [
-    {
-     "nom": "ESPN",
-     "url": "https://www.espn.com/nba/story/_/id/50748959/sources-nets-acquiring-poole-murphy-pelicans-porter-two-1st-round-picks",
-     "langue": "en"
-    },
-    {
-     "nom": "ESPN",
-     "url": "https://www.espn.com/nba/story/_/id/50700327/shams-nba-pass-trade-buzz-expansion",
-     "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/steins-latest-lopez-j-smith-reid-pelicans-lively.html",
-     "langue": "en"
-    },
-    {
-     "nom": "Arizona Sports",
-     "url": "https://arizonasports.com/nba/phoenix-suns/dejounte-murray-debut-suns",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-11",
-   "vuLe": "2026-12-11T09:58",
-   "angle": "Ce que dit la vente de Murphy du projet des Pelicans : picks récupérés, contrats expirants et la place de Zion Williamson dans la suite."
-  },
-  {
    "id": "2026-12-21-banchero-26e-match-boozer",
    "type": "actu",
    "titre": "Magic : Banchero rate un 26e match de suite ; Boozer touché à Memphis",
@@ -839,39 +767,6 @@
    "payant": false,
    "date": "2026-12-21",
    "vuLe": "2026-12-21T10:00"
-  },
-  {
-   "id": "2026-12-21-pelicans-matkovic-interet-stein",
-   "type": "actu",
-   "titre": "Pelicans : Karlo Matkovic suscite de l'intérêt, selon Stein",
-   "resume": "Selon des sources de la ligue citées par Marc Stein, plusieurs équipes s'intéressent à l'ailier fort croate de La Nouvelle-Orléans, bientôt agent libre protégé.",
-   "importance": 2,
-   "categories": [
-    "mercato"
-   ],
-   "equipes": [
-    "New Orleans Pelicans"
-   ],
-   "joueurs": [
-    "Karlo Matkovic"
-   ],
-   "faits": [
-    "Intérêt rapporté par Marc Stein, sources de la ligue (via Hoops Rumors)",
-    "Matkovic, 25 ans, contrat expirant de 2,3 M$ (Hoops Rumors)",
-    "Agent libre avec restriction à venir (Hoops Rumors)",
-    "Une tendinite à l'Achille gauche est mentionnée (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/steins-latest-bulls-matkovic-cavaliers-embiid-nuggets.html",
-     "langue": "en"
-    }
-   ],
-   "payant": true,
-   "date": "2026-12-21",
-   "videos": [],
-   "vuLe": "2026-12-21T22:00"
   },
   {
    "id": "2026-12-21-domon-top5-marqueurs-ncaa",
@@ -969,91 +864,6 @@
    ],
    "payant": false,
    "date": "2026-12-19",
-   "videos": [],
-   "vuLe": "2026-12-21T22:00"
-  },
-  {
-   "id": "2026-12-17-autres-resultats-cavaliers-booker-rockets-bulls",
-   "type": "actu",
-   "titre": "Le reste de la nuit : Cleveland se relance, Booker marque 40 points",
-   "resume": "Les Cavaliers mettent fin à une série noire, les Suns battent Detroit et Chicago écrase Utah.",
-   "importance": 2,
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Cleveland Cavaliers",
-    "Phoenix Suns",
-    "Houston Rockets",
-    "Chicago Bulls",
-    "Oklahoma City Thunder",
-    "Charlotte Hornets"
-   ],
-   "joueurs": [
-    "Devin Booker",
-    "James Harden",
-    "Evan Mobley",
-    "Aday Mara"
-   ],
-   "faits": [
-    "Cleveland bat Orlando 130-112 après 4 défaites de suite ; Harden 26 points, Mobley 24 (Basket USA)",
-    "Phoenix bat Detroit 120-108 avec 40 points de Booker (Basket USA)",
-    "Houston bat Milwaukee 122-111, 5e revers de suite des Bucks (ESPN)",
-    "Chicago bat Utah 131-96 (Basket USA)",
-    "Oklahoma City bat Sacramento 113-102 ; Aday Mara : 21 points et 5 contres (Basket USA)",
-    "Charlotte bat les Clippers 109-86 (Basket USA)"
-   ],
-   "sources": [
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/974091/stats-highlights-cleveland-renoue-enfin-avec-le-succes/",
-     "langue": "fr"
-    },
-    {
-     "nom": "ESPN",
-     "url": "https://www.espn.com/nba/recap?gameId=401910128",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-17",
-   "vuLe": "2026-12-17T10:01"
-  },
-  {
-   "id": "2026-12-21-ex-nba-europe-warren-butler-perry",
-   "type": "actu",
-   "titre": "Ex-NBA en Europe : Warren quitte Paris, Butler et Perry changent de club",
-   "resume": "T.J. Warren a quitté Paris Basketball, selon le club. Jared Butler rejoint le Hapoel Tel-Aviv, que Sergio Scariolo vient de prendre en main, et Reggie Perry file à Besiktas.",
-   "importance": 1,
-   "categories": [
-    "coulisses",
-    "francais"
-   ],
-   "equipes": [
-    "Paris Basketball"
-   ],
-   "joueurs": [
-    "T.J. Warren",
-    "Jared Butler",
-    "Reggie Perry",
-    "Sergio Scariolo"
-   ],
-   "faits": [
-    "Départ de T.J. Warren annoncé par le club parisien, raisons personnelles (Hoops Rumors)",
-    "Warren : 12,0 points en 17,3 minutes sur 12 matchs d'EuroLeague (Eurohoops via Hoops Rumors)",
-    "Jared Butler : rachat avec le Crvena Zvezda puis signature au Hapoel Tel-Aviv (Eurohoops via Hoops Rumors)",
-    "Sergio Scariolo nommé entraîneur du Hapoel dimanche (Eurohoops via Hoops Rumors)",
-    "Reggie Perry quitte Bosna pour Besiktas (Eurohoops via Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/and-ones-early-trades-warren-butler-scariolo-perry.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-21",
    "videos": [],
    "vuLe": "2026-12-21T22:00"
   }
