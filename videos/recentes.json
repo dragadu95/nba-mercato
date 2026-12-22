@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-22T02:43Z",
+ "maj": "2026-12-22T09:27Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,27 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "kSQUjxPDe4E",
+   "titre": "🚨 Obi Toppin au buzzer du milieu de terrain contre les Lakers !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-22T09:21:26+00:00",
+   "equipes": [
+    "Los Angeles Lakers"
+   ],
+   "url": "https://www.youtube.com/watch?v=kSQUjxPDe4E"
+  },
+  {
+   "youtubeId": "bP0JkTgu-vo",
+   "titre": "Résumé : KNICKS @ CAVALIERS, 107 TIRS À 3 POINTS tentés et un record de la saison !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-22T07:16:05+00:00",
+   "equipes": [
+    "Cleveland Cavaliers",
+    "New York Knicks"
+   ],
+   "url": "https://www.youtube.com/watch?v=bP0JkTgu-vo"
+  },
   {
    "youtubeId": "31mdYCVdH2o",
    "titre": "Killian HAYES et le BARÇA face à l'ASVEL, le CHOC DES URGENCES - EuroLeague Extra #3",
@@ -206,22 +227,6 @@
    "publie": "2026-12-18T18:18:13+00:00",
    "equipes": [],
    "url": "https://www.youtube.com/watch?v=n6zDOURJ5V4"
-  },
-  {
-   "youtubeId": "ziXmR0HHuLs",
-   "titre": "🤩 Seattle va faire son grand retour en NBA !",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-18T17:27:21+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=ziXmR0HHuLs"
-  },
-  {
-   "youtubeId": "d0dlPRlKRa0",
-   "titre": "Las Vegas, Seattle : la NBA dans une nouvelle ère",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-18T16:30:30+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=d0dlPRlKRa0"
   },
   {
    "youtubeId": "oFTesAsaVXQ",
