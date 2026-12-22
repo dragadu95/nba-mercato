@@ -860,3 +860,19 @@ Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier
 - Pages dont la lecture a été refusée : oEmbed de la vidéo Knicks-Cavaliers (bP0JkTgu-vo), validation non obtenue ; la recherche YouTube ne l'a pas retrouvée ; vidéo laissée (ID présent dans videos/recentes.json, flux officiel), chaîne « NBA Extra - beIN SPORTS France » non relue.
 - Hors droit, pour le vérificateur : fiche Banchero/Boozer (« déclaré disponible » pour Boozer) contredite par la piste de veille (« entorse médiale, incertain au jour le jour ») ; fiche Lakers-Pacers : « Obi Toppin du milieu de terrain » et statut de Reaves non recoupés par moi.
 Consignes du chef de projet appliquées : comparaison des fiches, suivi des reprises, photos (rien de nouveau), anonymat. Aucune écartée.
+
+## 2026-12-22 23:35 (Paris)
+relu jusqu'à : 2026-12-22T22:34
+Passage programmé. Artifact lu à la version 1797976876-ca40 ; data.json corrigé et publié (version 1797978432-f8d7).
+8 textes relus (fiches Nuggets-Clippers, Heat-Bulls, Hornets-Sixers, Spurs-Bucks ; Futures League/Nike-Durant ; Knicks et marché des échanges d'après Windhorst ; LaVine et Sabonis d'après Mannix ; infirmerie Pistons/Rockets/Mavericks), plus quand, retenir, 1 vidéo et veille/file.json (aucune phrase d'article recopiée, aucune cote ni source interdite).
+- Reprises corrigées ce passage : 0 (suivi P9).
+- Comparaison avec les pages ouvertes : ESPN (Gordon), Basket USA (Heat-Bulls), Hoops Rumors (LaVine). Faits, chiffres et attributions seuls repris ; plan, attaque et intertitres différents ; aucune phrase copiée.
+### Corrections (data.json)
+- 2026-12-22-nuggets-clippers-126-88-hachimura-23-gordon-debuts : deux citations (« pris de court », « tuer Denver ») dans une brève, au-delà du maximum d'une ; la première est paraphrasée, la seconde reste attribuée à l'article d'ESPN (présente dans la page). Retraits : aucun. Vidéos retirées : aucune.
+### Blocage
+Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier et Lillard maintenus).
+### À signaler au chef de projet
+- consignes.md et veille/file.json : rien de juridique.
+- Pages dont la lecture a été refusée : Basket USA Hornets-Sixers (975370), lecture refusée ; fiche non comparée à sa source (contenu sportif seul, plan propre, aucune citation) ; vidéo Knicks-Cavaliers (bP0JkTgu-vo) : ID présent dans videos/recentes.json (flux officiel), chaîne non relue, laissée. Fiches Spurs-Bucks et infirmerie non comparées (pas de citation, blessures sportives seules).
+- Hors droit, pour le vérificateur : fiche Knicks citant une page ESPN générique « NBA buzz » (non ouverte par moi) ; le « record avec Chicago » de Powell n'est pas confirmé par la page Basket USA lue ; « 120-117 » écrit « 117-120 » dans la page.
+Consignes du chef de projet appliquées : comparaison des fiches, suivi des reprises, photos (rien de nouveau), anonymat. Aucune écartée.
