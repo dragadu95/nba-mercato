@@ -30,14 +30,15 @@
    Accueil d'appli de sport : résultats et résumés en haut, une avec son chiffre clé, briefing, grands formats,
    étagères par rubrique ; barre d'onglets en bas (Accueil, Vidéos, Radar, Le fil, Équipe, Stats, Chercher).
    Ajouts validés par l'éditeur le 6 décembre 2026 : stories « La nuit en 30 secondes » (proposition 3) et onglet Équipe (proposition 4). */
-:root{color-scheme:light dark;
-  --bg:light-dark(#f4f3ef,#0c0d0f);--card:light-dark(#fff,#16171a);--card2:light-dark(#ecebe6,#1e1f23);
-  --ink:light-dark(#111214,#f1f0ec);--mut:light-dark(#5d6066,#a0a3a9);--line:light-dark(#e2e0da,#2a2b30);
+:root{color-scheme:dark;
+  --bg:light-dark(#f4f3ef,#0f1012);--card:light-dark(#fff,#1a1b20);--card2:light-dark(#ecebe6,#1e1f23);
+  --ink:light-dark(#111214,#f1f0ec);--mut:light-dark(#5d6066,#a0a3a9);--line:light-dark(#e2e0da,#2a2b31);
   --o:#ff5a1f;--odeep:#c93c0a;--otxt:light-dark(#b93a0a,#ff7a45);--night:#0f1012;--blue:#1d3fbf;
   --cond:"Barlow Condensed","Arial Narrow","Liberation Sans Narrow",sans-serif;
   --tabh:64px;
   --g1:light-dark(#6f7b8d,#98a3b3);--g2:light-dark(#2f8a9b,#4fb3c4);--g3:light-dark(#2f9a55,#46c273);--g4:light-dark(#0c9c3d,#1fe064)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+/* toutes les pages en nuit, comme l'accueil ; les cartes des matchs de la nuit restent claires */
+#vHome #nrow,#vHome #rvRow{color-scheme:light;--card:#fff;--card2:#ecebe6;--ink:#111214;--mut:#5d6066;--line:#e2e0da;--otxt:#b93a0a;color:var(--ink)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:70px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,Inter,system-ui,sans-serif;overflow-x:clip;padding-bottom:calc(var(--tabh) + env(safe-area-inset-bottom))}
