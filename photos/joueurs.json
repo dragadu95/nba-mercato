@@ -3675,6 +3675,12 @@
    },
    "pv": 3
   },
+  "Dereck Lively II": {
+   "aucune": true,
+   "verifie": "2026-12-22",
+   "portrait": null,
+   "pv": 3
+  },
   "Derik Queen": {
    "joueur": "Derik Queen",
    "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Derik_Queen_%2854424016534%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -14114,6 +14120,49 @@
     "v": 2,
     "alt": "Portrait de Steve Kerr",
     "credit": "Photo : Chensiyuan, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
+  "Steven Adams": {
+   "joueur": "Steven Adams",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Steven_Adams_%2851813714196%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "lien": "https://commons.wikimedia.org/wiki/File:Steven_Adams_(51813714196).jpg",
+   "auteur": "Erik Drost",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2022-01-04",
+   "titre": "File:Steven Adams (51813714196).jpg",
+   "alt": "Steven Adams en match",
+   "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-22",
+   "autres": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Steven_Adams_%2851665800185%29.jpg/1280px-Steven_Adams_%2851665800185%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Steven_Adams_(51665800185).jpg",
+     "auteur": "All-Pro Reels",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "date": "2021-11-05",
+     "titre": "File:Steven Adams (51665800185).jpg",
+     "alt": "Steven Adams en match",
+     "credit": "Photo : All-Pro Reels, CC BY-SA 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    }
+   ],
+   "av": 3,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Steven_Adams_%2832049572304%29.jpg/500px-Steven_Adams_%2832049572304%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Steven_Adams_(32049572304).jpg",
+    "auteur": "Keith Allison from Hanover, MD, USA",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "titre": "File:Steven Adams (32049572304).jpg",
+    "wikidata": "Q7614435",
+    "v": 2,
+    "alt": "Portrait de Steven Adams",
+    "credit": "Photo : Keith Allison from Hanover, MD, USA, CC BY-SA 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
    "pv": 3
