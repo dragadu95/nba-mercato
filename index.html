@@ -1063,11 +1063,14 @@ function teamVis(T,cls,label,seed,name){T=(T||[]).filter(t=>COL[t]).slice(0,2);i
 /* visuel d'un article : photo libre de l'article, sinon couleurs des équipes, sinon photo générique (grands formats) */
 /* choix d'une photo par article : parmi les photos libres des joueurs cités, les récentes d'abord et la moins déjà utilisée */
 let PHC={k:"",m:new Map()};
-const phAn=x=>+((/20\d\d/.exec(String(x&&x.date||""))||[0])[0]);
-function phPool(o){const J=o&&o.joueurs||[];
-  for(const j of J){const f=PT[j];if(!f||f.aucune)continue;const L=photosOf(j).filter(x=>!f.portrait||x.lien!=f.portrait.lien);
-    if(L.length){const max=Math.max(...L.map(phAn));return L.filter(x=>phAn(x)>=max-1).sort((a,b)=>String(b.date||"").localeCompare(String(a.date||"")))}}
-  for(const j of J){const q=portraitOf(j);if(q&&q.credit)return[q]}
+/* année d'une photo (date, sinon année écrite dans le titre du fichier) ; les photos universitaires passent en dernier */
+const phAn=x=>{if(!x)return 0;const m=/20[12]\d/.exec(String(x.date||""))||/(?:^|\D)(20[12]\d)(?=\D|\d{4}\D|$)/.exec(String(x.titre||""));return m?+(m[1]||m[0]):0};
+const phFac=x=>/villanova|ucla|duke|kentucky|kansas|gonzaga|arkansas|alabama|michigan|arizona|baylor|auburn|tennessee|uconn|connecticut|north carolina|wildcats|bruins|ncaa|college|university|nike hoop|mcdonald/i.test(x&&x.titre||"")||/neon tommy/i.test(x&&x.auteur||"");
+const phRang=x=>phFac(x)?0:phAn(x)||1;
+/* les plus récentes d'abord ; à défaut, les autres */
+function phPool(o){for(const j of o&&o.joueurs||[]){const L=photosOf(j);if(!L.length)continue;
+    const max=Math.max(...L.map(phRang)),R=L.filter(x=>phRang(x)>=Math.max(max-1,Math.min(max,1))),q=portraitOf(j),A=R.filter(x=>!q||x.lien!=q.lien);
+    return(A.length?A:R).sort((a,b)=>phRang(b)-phRang(a))}
   return[]}
 function libreOf(o){const k=items.length+"|"+Object.keys(PT).length;
   if(PHC.k!==k){const m=new Map(),n=new Map();
@@ -1098,8 +1101,8 @@ const sized=(u,w)=>String(u).replace(/\/(1280|500|480)px-/,"/"+w+"px-");
 const jImg=(p,w,alt)=>`<img src="${esc(sized(p.url,w))}" data-full="${esc(p.url)}" alt="${esc(alt||p.alt||"")}" loading="lazy" onerror="if(this.dataset.full&&this.src!=this.dataset.full){this.src=this.dataset.full;this.dataset.full=''}else{this.closest('.vg,figure').remove()}">`;
 function photosOf(n){const f=PT[n];if(!f)return[];const L=[f.portrait,f.aucune?null:f,...(Array.isArray(f.autres)?f.autres:[])],seen=new Set();
   return L.filter(x=>x&&okUrl(x.url)&&x.credit&&!seen.has(x.lien)&&seen.add(x.lien))}
-/* petite vignette : le portrait (visage bien visible) quand il existe */
-function thumb(o){let p=libreOf(o);const q=portraitOf(p&&p.joueur||(o.joueurs||[])[0]);if(q&&q.credit)p=q;const n=p&&(p.joueur||(o.joueurs||[])[0]);if(!p)return"";
+/* petite vignette : le portrait (visage bien visible) s'il est au moins aussi récent que la photo en match */
+function thumb(o){let p=libreOf(o);const q=p&&portraitOf(p.joueur||(o.joueurs||[])[0]);if(q&&q.credit&&phRang(q)>=phRang(p))p=q;const n=p&&(p.joueur||(o.joueurs||[])[0]);if(!p)return"";
   return `<span class="vg" title="${esc(p.credit)}">${jImg(p,250,n)}<small>${esc([p.auteur,p.licence].filter(Boolean).join(" · ").slice(0,60))}</small></span>`}
 const hasPlayer=n=>photosOf(n).length>0||items.some(o=>(o.joueurs||[]).includes(n));
 let EFF={};
