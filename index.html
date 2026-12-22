@@ -795,6 +795,16 @@ body:has(#vHome:not([hidden])){background:#0f1012}
 body:has(#vHome:not([hidden])) .note{color:var(--mut)}
 #home .mini,#hsr .mini{background:#1a1b20;border-color:#2a2b31}
 #rrBan.rr-ban.rr2{color-scheme:dark;color:#fff;background:radial-gradient(circle at 8% 20%,#1f6b46 0,#14231d 34%,#17181d 70%);border-color:#2f8f63;box-shadow:0 14px 34px -18px #35c07a}
+/* radar des rumeurs mis en avant */
+#vHome #rrBan.rr-ban.rr2{margin-top:18px;padding:16px 14px 14px;gap:14px;border:2px solid #35d07f;border-radius:20px;background:radial-gradient(circle at 12% 18%,#238a58 0,#143526 38%,#121a17 75%);box-shadow:0 0 0 4px #35d07f22,0 18px 40px -16px #35d07f}
+#vHome #rrBan .rr2-rad{width:76px;height:76px;color:#7dffb8;filter:drop-shadow(0 0 8px #35d07f)}
+#vHome #rrBan .rr2-t b{font-size:30px;line-height:.95;white-space:normal;font-style:italic}
+#vHome #rrBan .rr2-t small{font-size:14px;color:#cfeedd;white-space:normal}
+#vHome #rrBan .rr2-j{background:#0c1410}
+#vHome #rrBan .rr2-c{background:#ffffff0f;border-radius:10px;padding:7px 8px}
+#vHome #rrBan .rr2-c b{font-size:22px}
+#vHome #rrBan::after{content:"Voir le radar →";display:block;text-align:center;background:#35d07f;color:#06210f;border-radius:12px;padding:11px;font-weight:800;font-size:15px}
+#vHome #rrBan.rr-ban[hidden]{display:none}
 </style>
 </head>
 <body>
