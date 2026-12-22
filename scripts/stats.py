@@ -320,6 +320,7 @@ def main():
                 a = next((y for y in ancien.get(d, []) if y.get("dom") == x["dom"] and y.get("ext") == x["ext"]), None)
                 if a and a.get("sExt") is not None and a.get("sDom") is not None:
                     x["sExt"], x["sDom"], x["sourceScore"] = a["sExt"], a["sDom"], a.get("sourceScore", "")
+                    x["prolongation"] = x["prolongation"] or a.get("prolongation", "")
                     if a.get("quarts"):
                         x["quarts"] = a["quarts"]
     # feuilles de match de toute la saison (gardées), lues petit à petit

@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Note d'intérêt « À revoir ce matin » : calculée à partir des feuilles de match, sans dévoiler le gagnant."""
+"""Note d'intérêt « À revoir ce matin » : calculée à partir des feuilles de match, sans dévoiler le gagnant.
+Tant qu'une feuille manque (le matin), la note vient du seul score final du calendrier."""
 import json,pathlib
 R=pathlib.Path(__file__).resolve().parent.parent
 F=json.load(open(R/"stats"/"feuilles.json",encoding="utf-8"))["matchs"]
@@ -70,10 +71,27 @@ def note(m):
     else:acc="Match sans relief particulier"
     if acc in ("Match sans relief particulier","Victoire nette, peu de suspense"):niv=min(niv,2)
     return {"accroche":acc,"k":m["date"]+"|"+m["dom"],"ext":m["ext"],"dom":m["dom"],"sExt":a,"sDom":b,"note":s,"niveau":niv,"tags":tags[:2]}
-dates=sorted({m["date"] for m in F.values() if m.get("date")})[-NUITS:]
+def note_provisoire(m):
+    """Sans quarts-temps ni joueurs : l'accroche ne dit rien du déroulé du match."""
+    x=note(dict(m,equipes=[]))
+    if not x or (m.get("quarts") or {}).get("equipes"):return x
+    marge=abs(m["sExt"]-m["sDom"]);tot=m["sExt"]+m["sDom"]
+    if m.get("prolongation"):acc="Décidé en prolongation"
+    elif marge<=3:acc="Score final très serré"
+    elif marge<=6:acc="Score final serré"
+    elif marge>=18:acc="Large écart au score final"
+    elif tot>=240:acc="Beaucoup de points des deux côtés"
+    elif tot<=205:acc="Peu de points au score final"
+    else:acc="Écart net au score final" if marge>=10 else "Match sans relief particulier au score"
+    return dict(x,accroche=acc,final=True)
+CAL=json.load(open(R/"stats"/"calendrier.json",encoding="utf-8"))["jours"]
+def joue(m):return m.get("sExt") is not None and m.get("sDom") is not None
+dates=sorted({m["date"] for m in F.values() if m.get("date")}|{d for d,L in CAL.items() if any(joue(x) for x in L)})[-NUITS:]
 out={"nuits":{}}
 for d in dates:
     L=[x for x in (note(m) for m in F.values() if m.get("date")==d) if x]
+    faits={x["k"] for x in L}
+    L+=[x for x in (note_provisoire(m) for m in CAL.get(d,[]) if joue(m) and d+"|"+m["dom"] not in faits) if x]
     L.sort(key=lambda x:-x["note"]);out["nuits"][d]=L
 (R/"stats"/"interet.json").write_text(json.dumps(out,ensure_ascii=False,separators=(",",":")),encoding="utf-8")
 print("interet.json :",{d:len(v) for d,v in out["nuits"].items()})

@@ -160,6 +160,9 @@ def completer_relais(restants, matchs):
         if not pe or not ph or pe == ph:  # un match NBA terminé n'est ni à 0 ni à égalité
             continue
         x["sExt"], x["sDom"], x["sourceScore"] = pe, ph, "BALLDONTLIE"
+        periode = num(g.get("periode")) or 4
+        if periode > 4:
+            x["prolongation"] = "OT" if periode == 5 else f"{periode - 4}OT"
         ajoutes += 1
     return ajoutes
 
