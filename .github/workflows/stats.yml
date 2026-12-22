@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
     paths:
+      - data.json   # nouveaux articles : tout se met à jour en même temps
       - scripts/stats.py
       - scripts/scores_api.py
       - scripts/interet.py
