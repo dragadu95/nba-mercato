@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-22T18:02Z",
+ "maj": "2026-12-22T21:28Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,46 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "G_YM0tP_1vM",
+   "titre": "Résumé : ASVEL - Barça, match de FOLIE à l'ASTROBALLE",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-22T21:06:28+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=G_YM0tP_1vM"
+  },
+  {
+   "youtubeId": "lFLLXparkso",
+   "titre": "Résumé : BESIKTAS - FENERBAHCE, un DERBY d'ISTANBUL en EUROLEAGUE",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-22T19:02:07+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=lFLLXparkso"
+  },
+  {
+   "youtubeId": "tLTdlz6DhGA",
+   "titre": "🤔 Faut-il vraiment s'inquiéter pour les Sixers ?",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-22T18:21:33+00:00",
+   "equipes": [
+    "Philadelphia 76ers"
+   ],
+   "url": "https://www.youtube.com/watch?v=tLTdlz6DhGA"
+  },
+  {
+   "youtubeId": "e9Y2T-CvQbQ",
+   "titre": "La PREVIEW d'un NBA CHRISTMAS DAY de FOLIE (Spurs, Knicks, Lakers, Celtics, Warriors...)",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-22T18:17:50+00:00",
+   "equipes": [
+    "Boston Celtics",
+    "Golden State Warriors",
+    "Los Angeles Lakers",
+    "New York Knicks",
+    "San Antonio Spurs"
+   ],
+   "url": "https://www.youtube.com/watch?v=e9Y2T-CvQbQ"
+  },
   {
    "youtubeId": "CwH8rDvTHSw",
    "titre": "REPLAY - NBA Extra (22/12) : BOOKER en PATRON, DONCIC fait le BOULOT !",
@@ -131,16 +171,6 @@
    "url": "https://www.youtube.com/watch?v=zcSJkhxlGFo"
   },
   {
-   "youtubeId": "wU7aOUwdFkQ",
-   "titre": "REPLAY - NBA Extra (20/12) : COOPER FLAGG égale LEBRON, lourde SANCTION pour les BUCKS !",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-20T14:22:12+00:00",
-   "equipes": [
-    "Milwaukee Bucks"
-   ],
-   "url": "https://www.youtube.com/watch?v=wU7aOUwdFkQ"
-  },
-  {
    "youtubeId": "FhOnQ-G-q_c",
    "titre": "😂🎄 MICHAEL OLISE NE CHANGERA JAMAIS : PAS UN SOURIRE !",
    "chaine": "Prime Video Sport France",
@@ -149,41 +179,12 @@
    "url": "https://www.youtube.com/watch?v=FhOnQ-G-q_c"
   },
   {
-   "youtubeId": "oT6SVUhupTM",
-   "titre": "48 POINTS à 19 ANS : COOPER FLAGG efface encore LEBRON JAMES des tablettes !",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-20T08:51:29+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=oT6SVUhupTM"
-  },
-  {
    "youtubeId": "T3QrrdT2ULo",
    "titre": "😂🎤 BEST OF des punchlines de Kylian Mbappé",
    "chaine": "Prime Video Sport France",
    "publie": "2026-12-20T08:41:50+00:00",
    "equipes": [],
    "url": "https://www.youtube.com/watch?v=T3QrrdT2ULo"
-  },
-  {
-   "youtubeId": "Gg35RymdZW8",
-   "titre": "Résumé : BLAZERS @ HORNETS, un MONEY TIME irrespirable et une PROLONGATION explosive !",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-20T08:27:28+00:00",
-   "equipes": [
-    "Charlotte Hornets",
-    "Portland Trail Blazers"
-   ],
-   "url": "https://www.youtube.com/watch?v=Gg35RymdZW8"
-  },
-  {
-   "youtubeId": "aydU3X8-xN4",
-   "titre": "REPLAY - NBA Extra (19/12) : Les SPURS surpris, DONCIC-REAVES régalent, SUGGS bat son record !",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-19T14:53:22+00:00",
-   "equipes": [
-    "San Antonio Spurs"
-   ],
-   "url": "https://www.youtube.com/watch?v=aydU3X8-xN4"
   },
   {
    "youtubeId": "1NG59qsVphI",
