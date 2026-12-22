@@ -856,3 +856,27 @@ Limite : les scores des trois matchs du soir (Lakers-Pacers, Cavaliers-Knicks, S
 
 ### Lectures refusées
 - Aucune définitive (premières tentatives refusées faute d'URL issue d'une recherche, relancées après recherche) ; nba.com Starting 5 du 21 décembre : erreur client, non lue.
+
+## 2026-12-22 23h
+
+vérifié jusqu'à : 2026-12-22T22:34
+
+8 nouveaux textes vérifiés (Nuggets-Clippers, Heat-Bulls, Hornets-Sixers, Spurs/Bryant, Futures League/Nike, Knicks/Windhorst, LaVine/Mannix, infirmerie), environ 150 faits, plus retenir (4 lignes). Vidéo et diffuseurs : rien de nouveau (videos/recentes.json). Sources ouvertes : ESPN (5 pages), Basket USA (6), Hoops Rumors (4). Aucun site Sports Reference, aucun fichier stats/. Consignes du chef de projet : appliquées ; aucune écartée.
+Limite : les scores des matchs reposent sur ESPN et Basket USA ; les recherches n'ont pas fourni de récap AP.
+
+### À signaler au rédacteur
+- Détails absents de la page citée (« 12-0 d'entrée », contrat de Gordon évoqué par ESPN, « prenait ce départ personnellement ») ; lien d'accueil hoopsrumors.com cité comme source (inutile, à remplacer par la page exacte) ; match à l'extérieur présenté comme à domicile (Rockets à Philadelphie).
+
+### Corrections
+- nuggets-clippers : « 12-0 d'entrée » retiré (absent d'ESPN) ; « ESPN évoque le contrat de Gordon comme pièce possible » retiré (absent) ; « prenait ce départ personnellement » → « vouloir tuer Denver à chaque rencontre » (ESPN) ; analyse : « avant même la fin du premier quart » → « dès le premier quart (32-20) ».
+- hornets-sixers : Diabaté placé côté Philadelphie → côté Charlotte (coup de coude d'Adem Bona, Basket USA) ; source « Hoops Rumors » page d'accueil retirée.
+- blessures : Lively « selon Dusty May » → « selon un communiqué des Mavericks » (Hoops Rumors) ; « Rockets reçoivent Philadelphie » → « sont à Philadelphie mercredi » (Hoops Rumors, Rockets Notes) ; sources remplacées par les trois pages exactes.
+
+### Retraits
+- Aucun texte retiré.
+
+### Confirmés
+- Heat-Bulls (Basket USA, tous chiffres), Spurs/Bryant (Basket USA), Futures League et Durant (3 pages ESPN), Knicks (ESPN buzz du 22 déc., Basket USA, ESPN), LaVine (Hoops Rumors d'après Mannix).
+
+### Lectures refusées
+- Aucune.
