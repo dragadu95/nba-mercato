@@ -876,3 +876,18 @@ Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier
 - Pages dont la lecture a été refusée : Basket USA Hornets-Sixers (975370), lecture refusée ; fiche non comparée à sa source (contenu sportif seul, plan propre, aucune citation) ; vidéo Knicks-Cavaliers (bP0JkTgu-vo) : ID présent dans videos/recentes.json (flux officiel), chaîne non relue, laissée. Fiches Spurs-Bucks et infirmerie non comparées (pas de citation, blessures sportives seules).
 - Hors droit, pour le vérificateur : fiche Knicks citant une page ESPN générique « NBA buzz » (non ouverte par moi) ; le « record avec Chicago » de Powell n'est pas confirmé par la page Basket USA lue ; « 120-117 » écrit « 117-120 » dans la page.
 Consignes du chef de projet appliquées : comparaison des fiches, suivi des reprises, photos (rien de nouveau), anonymat. Aucune écartée.
+
+## 2026-12-23 11:40 (Paris)
+relu jusqu'à : 2026-12-23T10:35
+Passage programmé. Artifact lu à la version 1798020400-836a ; data.json corrigé et publié (version 1798021380-8fe4).
+9 textes relus (grand format dossier Bucks sans Horst ; fiches Pistons-Thunder, Mavericks-Warriors, Raptors-Wizards ; Bucks/Rollins d'après Fischer ; Kings-Randle-Sabonis ; Sensabaugh ; Nets/Mikel Brown ; LaMelo Ball/Ajay Mitchell), plus quand, retenir, 2 vidéos (IDs issus de videos/recentes.json, flux officiel ; chaîne non relue) et veille/file.json (rien de recopié).
+- Reprises corrigées ce passage : 0 (suivi P9). Comparaison avec les pages ouvertes : ESPN (Horst), Basket USA (Horst, Pistons-Thunder), Hoops Rumors (Bucks), Dallas Sports Journal. Plan, attaque et intertitres différents ; aucune phrase copiée. Citations conformes (au plus 1 par brève ; 2 dans le grand format, 6 et 8 mots).
+### Corrections (data.json)
+- 2026-12-23-dossier-bucks-sans-horst-reconstruction-11-fevrier : citation de Windhorst (« C'est ce qui rend cela dévastateur ») retirée, introuvable dans la page ESPN citée ; chiffre « 59 M$ (Gozlan) » et « sept équipes avec de l'espace » attribués à Hoops Rumors/ESPN mais absents des pages lues : remplacés par ce que dit Hoops Rumors (marge significative en 2027), ligne de l'encadré supprimée. Retraits : aucun. Vidéos retirées : aucune.
+### Blocage
+Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier et Lillard maintenus). Horst : sanction officielle de la ligue, rapportée avec attribution ; rien de privé.
+### À signaler au chef de projet
+- consignes.md et veille/file.json : rien de juridique.
+- Hors droit, pour le vérificateur : dossier Bucks, « 15,2 M$ » du contrat de Trent, « Herro/Turner évidemment transférables » et « premier tour 2033 contrôlé à nouveau » absents de la page ESPN principale (peut-être dans les autres sources, non ouvertes) ; fiche Pistons : « record en carrière » d'Ausar Thompson et « hommage » à Isaiah Joe absents de Basket USA ; fiche Mavericks : coude de Curry et genou d'Irving absents de Dallas Sports Journal (attribués à Sky Sports, non ouvert).
+- Pages non lues : vidéos xvk9gVwQ9aM et j824Qdhy1rM (oEmbed non tenté, ID du flux officiel), TSN/Yahoo/TalkBasket/Sky Sports non ouverts.
+Consignes du chef de projet appliquées : comparaison des fiches, suivi des reprises (0), au plus 1 citation par brève, photos (rien de nouveau), anonymat. Aucune écartée.
