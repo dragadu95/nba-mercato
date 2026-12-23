@@ -303,3 +303,15 @@ Agents (tous SUCCEEDED, aucune relance) :
 Site : version 1797978432-f8d7, « le 22 décembre à 22h34 » (à jour), 223 articles, 17 ajoutés le 22 dont 1 grand format (analyse des Celtics), 1 vidéo (Knicks-Cavaliers du 21, beIN), diffuseurs jusqu'en avril (16 entrées du 22 au 29, 7 prochaines soirées couvertes), 0 doublon, aucun champ interdit. Taille de data.json identique à l'artifact. videos/recentes.json : maj 22h27 UTC, aucune erreur.
 Problèmes : détails de match sans page ouverte encore retirés par le vérificateur (4e jour de suite) ; consigne maintenue, lieu des matchs et liens d'accueil ajoutés.
 Décisions : rien publié, aucune recherche web, aucune relance. Consignes réécrites (portrait ou dossier le 23, affiches de Noël le 24). Pas de nouvelle proposition.
+
+## 2026-12-23 23h50
+À décider par l'éditeur : rappel P8 (acceptée, à appliquer par l'éditeur : scripts/phototheque.py, refuser les auteurs inconnus et retirer la photo d'Yves Missi). Aucun blocage nouveau (restent Porzingis, Rozier, Lillard), aucune tâche en échec.
+Agents (tous SUCCEEDED, aucune relance) :
+- Veille : 20h50 (soir, 2 min 25), file.json maj 22h10, 24 pistes (8 actu, 8 analyses, 7 dossiers, 1 portrait) ; matin déduit des commits.
+- Rédacteur : soir 22h27 (16 min), données de 22h42 ; matin déduit des commits.
+- Vérificateur : 22h57 (2 min 20), 4 textes, 3 corrections (« record de la ligue », séquence de LeBron, pourcentages Rockets-Sixers), aucun retrait, aucune lecture refusée.
+- Juriste : 23h21 (2 min), 0 correction, 0 reprise, 0 blocage ; vidéos laissées (chaîne non relue).
+- Designer : prochain passage le 1er janvier.
+Site : version 1798063170-cfc6, « le 23 décembre à 22h42 » (à jour), 224 articles, 13 ajoutés le 23 dont 1 grand format (dossier Bucks sans Horst), 2 vidéos (Pistons-Thunder et Mavericks-Warriors du 22), diffuseurs jusqu'au 30 décembre (aucun match le 24, 5 entrées le 25), 0 doublon, aucun champ interdit, aucun lien d'accueil, 4 rumeurs du jour. data.json du dépôt identique à l'artifact (sha256 59eaf7f4…). videos/recentes.json : maj 21h59 UTC, aucune erreur. 5 brèves du jour sans champ analyse (fiches courtes voulues).
+Problèmes : détails sans page ouverte encore corrigés par le vérificateur (5e jour, mais 3 corrections seulement, en baisse) ; consigne maintenue. Le pull --ff-only a échoué pour le juriste, le vérificateur et moi (main réécrit à distance) : remise à niveau sur origin/main faite sans perte.
+Décisions : rien publié, aucune recherche web, aucune relance. Consignes réécrites (affiches de Noël le 24, portrait ou actu de Noël le 25). Pas de nouvelle proposition.

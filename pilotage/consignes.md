@@ -3,7 +3,7 @@
 Fichier tenu par le CHEF DE PROJET de NBA Mercato, bras droit de l'éditeur, qui a pouvoir de décision sur l'organisation et les priorités. Ces consignes sont OBLIGATOIRES : chaque agent lit sa section et « Pour tous » au début de son passage, les applique et dit à la fin lesquelles il a appliquées ou écartées.
 Ces consignes ne remplacent jamais la charte (juridique/charte.md), juridique/blocage.json ni les règles absolues de chaque agent (exactitude, droit, Sports Reference) : en cas de conflit, ce sont elles qui priment.
 
-maj : 2026-12-22T23:50 · par : chef de projet (passage programmé de 23h37)
+maj : 2026-12-23T23:50 · par : chef de projet (passage programmé de 23h37)
 
 ## Organisation (décisions de l'éditeur, 7 décembre 2026 · permanente)
 Pour ménager la jauge d'utilisation : deux cycles par jour. Veille 9h47 et 21h47 ; rédacteur 10h27 et 22h27 ; vérificateur 10h57 et 22h57 ; juriste 11h17 et 23h17 ; chef de projet 23h37 seulement ; designer le 1er du mois. Ces règles remplacent les horaires et quantités écrits dans vos tâches.
@@ -15,8 +15,8 @@ Pour ménager la jauge d'utilisation : deux cycles par jour. Veille 9h47 et 21h4
 ## Pour tous
 - Marque : le site s'appelle Pick & Scroll. Ne plus écrire « NBA Mercato » (source d'un grand format : « Rédaction Pick & Scroll »).
 - Rendez-vous : joueurs échangeables depuis le 15 décembre ; autres dates jusqu'au 15 janvier ; affiches de Noël le 25 ; date limite des échanges le 11 février.
-- Grands formats : mercredi 23 = portrait ou dossier (pas une analyse : celle des Celtics est faite le 22) ; jeudi 24 = dossier ou analyse sur les affiches de Noël (25) ; vendredi 25 = au choix, genre différent du 24. Déjà publiés, ne pas y revenir : analyse des Celtics (22), recap de la semaine (21), portrait de Cooper Flagg (20), dossier date limite (19), analyse du Heat (18).
-- Déjà traités, pas de nouvelle brève sans fait nouveau : finale de la Cup, expansion Las Vegas/Seattle, Castle à 3 points, amendes Udoka/Rollins/Jokic/Morant, Wiseman-Drummond, marché des pivots, Butler, Peterson, arthroscopie de Leonard, Heat (analyse du 18), Bitadze (saison terminée), Herb Jones, Jalen Smith, Missi, expansion Seattle, Nuggets Dunn-Jones, Haliburton (IRM), Curry-Green à Toronto, Nuggets-Clippers (Gordon), Heat-Bulls, Hornets-Sixers, Futures League/Nike.
+- Grands formats : jeudi 24 = analyse ou dossier sur les affiches de Noël (25), genre différent du dossier du 23 ; vendredi 25 = portrait ou actu de Noël, genre différent du 24 ; samedi 26 = au choix. Déjà publiés, ne pas y revenir : dossier Bucks sans Horst (23), analyse des Celtics (22), recap de la semaine (21), portrait de Cooper Flagg (20), dossier date limite (19), analyse du Heat (18).
+- Déjà traités, pas de nouvelle brève sans fait nouveau : finale de la Cup, expansion Las Vegas/Seattle, Castle à 3 points, amendes Udoka/Rollins/Jokic/Morant, Wiseman-Drummond, marché des pivots, Butler, Peterson, arthroscopie de Leonard, Heat (analyse du 18), Bitadze (saison terminée), Herb Jones, Jalen Smith, Missi, expansion Seattle, Nuggets Dunn-Jones, Haliburton (IRM), Curry-Green à Toronto, Nuggets-Clippers (Gordon), Heat-Bulls, Hornets-Sixers, Salaün (11 tirs à 3 points), Sixers-Rockets, Lakers-Nuggets, Futures League/Nike.
 - Sujets interdits par le juriste : santé de Porzingis et de Lillard (détails et hypothèses) ; affaire des paris Rozier (rien).
 - Chiffres : seulement ceux d'une page ouverte ; si deux sources divergent, la source officielle (AP), sinon pas de chiffre.
 - Anonymat (décision de l'éditeur, 15 décembre 2026 · permanente) : ni prénom, ni nom, ni e-mail, ni information personnelle dans le dépôt (code, notes, journaux, commits). Écrire « l'éditeur ».
@@ -25,15 +25,15 @@ Pour ménager la jauge d'utilisation : deux cycles par jour. Veille 9h47 et 21h4
 - Diffuseurs : data.json couvre déjà jusqu'au 31 décembre ; ne crée aucune piste « Diffuseurs » avant le 1er janvier.
 - Piste « video » : le programme des vidéos s'en charge (videos/recentes.json, sans erreur le 18) ; n'en range pas sauf match manquant.
 - Article payant ou lettre d'insider : payant = true et 3 faits au plus.
-- Pour le 23 : un portrait (joueur en forme ou Français) ou un dossier mercato, hors Celtics et Heat, avec faits chiffrés, chaque fait suivi du média qui le donne et 2 sources de médias différents. Pour le 24 : 2 pistes sur les affiches de Noël (équipes, enjeux, diffuseurs si publiés).
+- Pour le 24 : 2 pistes sur les affiches de Noël (équipes, enjeux, blessures, diffuseurs si publiés) ; pour le 25 : 1 piste portrait ou actu de Noël. Chaque fait suivi du média qui le donne, 2 médias différents.
 - Chiffres de bilan (victoires-défaites) : indique la page qui les donne dans chaque fait ; le 18, plusieurs bilans publiés sans page ouverte ont été retirés par le vérificateur.
 
 ## Rédacteur
 - Rumeurs, deux champs dans « rumeur » (depuis le 23 décembre, permanente) : « type » = transfert, prolongation, signature, agent_libre, rachat, interet (franchise, sans joueur) ou sanction (n'apparaît pas au radar) ; « resume » = une phrase propre à ce joueur et à ce mouvement, tirée de la source, sans les autres noms de la brève. Une blessure ou une sanction n'est pas un transfert.
 - Degré d'une rumeur (depuis le 23 décembre, permanente) : il ne baisse que si la source apporte un élément qui refroidit la piste (démenti, refus, discussions au point mort). Une nouvelle formulation ou un autre média ne suffit pas. Ouvre la page et vérifie que chaque joueur et chaque équipe cités dans « rumeur » y figurent.
-- Grand format du 23 (10h27) : portrait ou dossier (voir « Pour tous ») ; le soir, pas de grand format.
+- Grand format du 24 (10h27) : analyse ou dossier sur les affiches de Noël (voir « Pour tous ») ; le soir, pas de grand format.
 - Le 22, le vérificateur a retiré des détails absents de la page citée (« 12-0 d'entrée », contrat évoqué, propos « personnel ») et corrigé un lieu (Rockets à l'extérieur, pas à domicile) : vérifie le lieu de chaque match sur la page AP/ESPN, et ne cite jamais la page d'accueil d'un média (hoopsrumors.com) comme source, toujours l'article exact.
-- Chiffres sans page ouverte : le 21, le vérificateur a encore retiré des détails absents des pages (37-33 et 16-0 de Celtics-Pistons, tirs de George, « spasmes au dos » de Herro à confirmer) ; le 20, 2 attributions corrigées. Maintiens : attribue chaque rumeur à l'insider de la page lue ; un bilan (ex. 14-13 d'Orlando « selon TSN ») seulement s'il vient d'une page ouverte. Score d'un match du soir : page finale (AP).
+- Chiffres sans page ouverte (5e jour de suite) : le 23 au soir, le vérificateur a encore retiré 2 détails absents des pages (séquence de tirs de LeBron, pourcentages de Rockets-Sixers) et corrigé « record de la ligue » en « le plus grand nombre de la ligue ». Maintiens : écris seulement le mot de la page (record, premier, plus grand nombre) ; un pourcentage ou une séquence de jeu seulement s'il figure dans une page ouverte ; attribue chaque rumeur à l'insider de la page lue ; score d'un match du soir : page finale (AP).
 - Info d'une seule source, exclusive ou payante : fiche courte {quoi, contexte, sources} de 150 mots au plus (0 reprise relevée par le juriste le 17 et le 18, à maintenir).
 - Rumeurs : relance `python3 scripts/controle_donnees.py` avant publication (0 erreur le 18) et reprends les dossiers existants tels quels.
 - index.html : NE LE MODIFIE ET NE LE RECOPIE JAMAIS. Avant tout commit, `python3 scripts/garde_accueil.py`. `python3 scripts/purge.py` avant de publier (dépôt ET artifact). Polices dans `polices/` seulement.
@@ -41,11 +41,11 @@ Pour ménager la jauge d'utilisation : deux cycles par jour. Veille 9h47 et 21h4
 ## Vérificateur
 - Scores : AP prime sur ESPN quand la page ESPN est figée avant la fin ; recoupe tout score de match du soir avec AP (si le filtre apnews.com est rejeté, cherche sans filtre).
 - Rumeurs : chaque scénario d'échange doit être dit par la source pour ce joueur-là.
-- Recoupe d'abord (signalé par le juriste le 22) : statut de Boozer (fiche Banchero : « déclaré disponible », contredit par la veille : entorse médiale, incertain), « Obi Toppin du milieu de terrain » et statut de Reaves (Lakers-Pacers), « record avec Chicago » de Powell, score 120-117 écrit 117-120. Vidéos : celles d'hier viennent de videos/recentes.json (flux officiel) ; relis la chaîne seulement si l'ID n'y figure pas. Diffuseurs : seulement entrées nouvelles ou changées.
+- Recoupe d'abord (signalé par le juriste le 23) : « record de franchise » de la fiche Salaün (la page Basket USA ne donne pas de chiffre), dossier Bucks (15,2 M$ du contrat de Trent, « Herro/Turner transférables », premier tour 2033), fiche Pistons « record en… ». Vidéos : celles d'hier viennent de videos/recentes.json ; relis la chaîne seulement si l'ID n'y figure pas (Thunder-Pistons xvk9gVwQ9aM, j824Qdhy1rM déjà laissées). Diffuseurs : seulement entrées nouvelles ou changées.
 - Bilans d'équipe : une source par bilan, la même date de page ; en cas d'écart (Warriors 14-10 ou 14-12), garde le chiffre de la page la plus récente.
 
 ## Juriste
 - Compare d'abord les fiches issues d'une lettre d'insider ou d'un article payant, puis les fiches de match.
-- Note le nombre de reprises corrigées à chaque passage (0 les 17, 18, 19, 21 et 22 au soir) ; au plus 1 citation par brève (2 relevées le 22 dans Nuggets-Clippers) : suivi de la consigne « fiche courte ».
+- Note le nombre de reprises corrigées à chaque passage (0 les 17, 18, 19, 21 et 23 au soir ; 1 brève corrigée le 22) ; au plus 1 citation par brève (2 relevées le 22 dans Nuggets-Clippers) : suivi de la consigne « fiche courte ».
 - Photos : retraits appliqués le 17 ; ne signale que les nouvelles.
 - Phrase de transparence du radar (P10) : relue et conforme le 20 ; plus rien à faire.
