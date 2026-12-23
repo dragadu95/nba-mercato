@@ -849,7 +849,13 @@ body{padding-bottom:calc(var(--tabh) + env(safe-area-inset-bottom) + 60px)}
   <div class="hsr-more" id="hsrMore" hidden><select class="in" id="team" aria-label="Filtrer par équipe"><option value="">Toutes les équipes</option></select></div>
   <div id="sTeam"></div><div class="list" id="slist"></div></div>
   <div id="hRest">
-  <section class="stw" aria-label="La nuit en stories"><div class="wrap" id="stw"></div></section>
+  <section class="stw" aria-label="La nuit en stories"><div class="wrap" id="stw"><!-- affiché dès l'ouverture, remplacé quand les infos arrivent -->
+<div class="mcu"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="96"/><circle cx="100" cy="100" r="62"/><circle cx="100" cy="100" r="26"/><path d="M4 100H196"/></svg>
+  <span class="k"><span>My Catch <i>Up</i></span></span>
+  <span class="h">Ta nuit NBA,<em>à ton rythme.</em></span>
+  <span class="n" style="min-height:30px">Les infos de la nuit arrivent…</span>
+  <span class="q">Tu as combien de temps ?<span class="mcu-perso">⚙ Réglages</span></span>
+  <span class="m"><button type="button" disabled><b>2<u>min</u></b><small>Express</small></button><button type="button" disabled class="on"><b>5<u>min</u></b><small>Essentiel</small></button><button type="button" disabled><b>15<u>min</u></b><small>Highlights</small></button><button type="button" disabled><b>30<u>min</u></b><small>Immersion</small></button></span><button type="button" class="mcu-go" disabled><i>▶</i>Lancer mes 5 min</button></div></div></section>
   <section class="night" aria-labelledby="nH"><div class="wrap">
     <div class="sec-h"><h2 id="nH">La nuit</h2><span class="dlive" id="direct" hidden><i aria-hidden="true"></i>En direct</span><button type="button" class="nsp" id="nsp" aria-pressed="true">Voir les scores</button></div>
     <div class="szcfg" id="szCfg" hidden><label>Protéger <select id="szP"><option value="1">la dernière nuit</option><option value="2">les 48 dernières heures</option><option value="n">un nombre de nuits…</option><option value="0">tout</option></select></label><label id="szNl" hidden><input id="szN" type="number" min="3" max="12" inputmode="numeric" aria-label="Nombre de nuits protégées, de 3 à 12"> nuits</label><details id="szM"><summary>Matchs concernés</summary><div id="szML"></div></details></div>
@@ -1547,7 +1553,7 @@ function aubToggle(){if(!AUM)return;
   if(!AUE){AUE=new Audio("audio/brief.mp3?d="+AUM.date);AUE.preload="auto";["play","pause","ended","loadedmetadata"].forEach(ev=>AUE.addEventListener(ev,aubRefresh));AUE.addEventListener("timeupdate",()=>{if(AUE.paused)return;const s=document.querySelector(".aubt small"),f=document.querySelector(".aubf");if(s)s.textContent=mmss(AUE.currentTime)+" / "+mmss(AUE.duration);if(f&&AUE.duration)f.style.width=(AUE.currentTime/AUE.duration*100).toFixed(1)+"%"});AUE.addEventListener("error",()=>{AUM=null;AUE=null;aubRefresh()})}
   if(AUE.paused){if(AUE.ended)AUE.currentTime=0;AUE.play().catch(()=>{})}else AUE.pause()}
 function rail(){return rail0()}
-function rail0(){if(!$("sv").hidden)return $("stw").innerHTML;ST=buildStories();if(!ST.length)return"";const day=dkey((J.scores||{}).date||"");
+function rail0(){if(!$("sv").hidden)return $("stw").innerHTML;ST=buildStories();if(!ST.length)return document.body.classList.contains("boot")?$("stw").innerHTML:"";const day=dkey((J.scores||{}).date||"");
   const n=ST.reduce((a,s)=>a+s.sl.length,0);
   return `${window.catchUpBanner?catchUpBanner():""}<div class="sec-h st-h"><h2>En stories</h2></div><div class="strail" role="list" aria-label="Stories">${ST.map((s,i)=>`<div role="listitem"><button type="button" class="sb${SEENS.has(day+s.id)?" seen":""}" data-st="${i}" aria-label="Story ${esc(s.t)}, ${s.sl.length} écrans"><span class="ring"><span class="in${s.ic.d?" duo":""}" style="${s.ic.s}">${s.ic.img?`<img src="${esc(vign(s.ic.img.url,250))}" loading="lazy" alt="" onerror="this.remove()">`:""}${esc(s.ic.ab||"")}</span></span>${esc(s.t)}</button></div>`).join("")}</div>`}
 /* ---- Écoute : lecture à voix haute des stories avec la synthèse vocale du téléphone (gratuit, rien n'est envoyé) ---- */
