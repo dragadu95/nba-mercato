@@ -829,6 +829,9 @@ body:has(#vHome:not([hidden])) .note{color:var(--mut)}
 .mf-f{min-height:32px;padding:0;border:0;background:none;color:var(--otxt);font-weight:800;font-size:12px;white-space:nowrap}
 .shb{min-height:40px;border-radius:99px;border:1px solid var(--line);background:transparent;color:inherit;font:700 13px var(--sans,inherit);padding:0 16px}
 .szpill{position:fixed;right:12px;bottom:calc(var(--tabh) + env(safe-area-inset-bottom) + 10px);z-index:24;display:flex;align-items:center;gap:8px;min-height:44px;padding:0 6px 0 14px;border-radius:99px;border:1px solid #3a3b40;background:#17181c;color:#f1f0ec;font-weight:700;font-size:13px;box-shadow:0 6px 18px rgba(0,0,0,.4)}
+.szg{flex:none;width:44px;height:44px;margin-left:8px;border-radius:99px;border:1px solid var(--line);background:transparent;color:inherit;font-size:18px;cursor:pointer}.szg[hidden]{display:none}.szcfg[hidden]{display:none!important}.szg[aria-expanded=true]{border-color:var(--o);color:var(--o)}
+.more{display:block;width:100%;min-height:48px;margin:16px 0 4px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-weight:700;font-size:15px;cursor:pointer}
+.szpill{transition:opacity .2s,transform .2s,visibility .2s}.szpill.off{opacity:0;visibility:hidden;transform:translateY(12px);pointer-events:none}
 .szpill i{font-style:normal}.szpill.mini i{display:none}.szpill.mini{padding-left:10px}
 .szpill b{padding:6px 12px;border-radius:99px;background:var(--o);color:#111;font-size:13px}
 .szpill[aria-pressed=false] b{background:#2c2e34;color:#f1f0ec}
@@ -857,7 +860,7 @@ body{padding-bottom:calc(var(--tabh) + env(safe-area-inset-bottom) + 60px)}
   <span class="q">Tu as combien de temps ?<span class="mcu-perso">⚙ Réglages</span></span>
   <span class="m"><button type="button" disabled><b>2<u>min</u></b><small>Express</small></button><button type="button" disabled class="on"><b>5<u>min</u></b><small>Essentiel</small></button><button type="button" disabled><b>15<u>min</u></b><small>Highlights</small></button><button type="button" disabled><b>30<u>min</u></b><small>Immersion</small></button></span><button type="button" class="mcu-go" disabled><i>▶</i>Lancer mes 5 min</button></div></div></section>
   <section class="night" aria-labelledby="nH"><div class="wrap">
-    <div class="sec-h"><h2 id="nH">La nuit</h2><span class="dlive" id="direct" hidden><i aria-hidden="true"></i>En direct</span><button type="button" class="nsp" id="nsp" aria-pressed="true">Voir les scores</button></div>
+    <div class="sec-h"><h2 id="nH">La nuit</h2><span class="dlive" id="direct" hidden><i aria-hidden="true"></i>En direct</span><button type="button" class="nsp" id="nsp" aria-pressed="true">Voir les scores</button><button type="button" class="szg" id="szG" aria-expanded="false" aria-controls="szCfg" aria-label="Réglages de la Safe Zone" hidden>⚙</button></div>
     <div class="szcfg" id="szCfg" hidden><label>Protéger <select id="szP"><option value="1">la dernière nuit</option><option value="2">les 48 dernières heures</option><option value="n">un nombre de nuits…</option><option value="0">tout</option></select></label><label id="szNl" hidden><input id="szN" type="number" min="3" max="12" inputmode="numeric" aria-label="Nombre de nuits protégées, de 3 à 12"> nuits</label><details id="szM"><summary>Matchs concernés</summary><div id="szML"></div></details></div>
     <div class="hs" id="nrow"><div class="dg" id="dG"></div><div class="dg" id="games"></div></div>
     <p class="clleg" id="dM" style="padding:0 16px" hidden></p>
@@ -904,7 +907,7 @@ body{padding-bottom:calc(var(--tabh) + env(safe-area-inset-bottom) + 60px)}
 </main>
 <div class="wrap"><p class="note"><b>Pick &amp; Scroll — La NBA ne dort jamais. Toi, si.</b></p><p class="note">Infos, fiches et grands formats rédigés par Claude, une IA, à partir de plusieurs sources citées sous chaque texte. Les articles d'origine appartiennent à leurs médias ; vidéos des diffuseurs officiels, lues depuis YouTube ; photos sous licence libre, créditées.<br><button type="button" id="mlO">Mentions légales</button> · <button type="button" id="crO">Crédits photos</button></p></div>
 
-<button type="button" class="szpill" id="szPill" aria-pressed="true"></button>
+<button type="button" class="szpill off" id="szPill" aria-pressed="true"></button>
 <nav class="tabs" aria-label="Navigation principale"><div class="wrap">
   <button class="tab" type="button" data-go="home" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7v9h-6v-6H9v6H3z"/></svg>Accueil</button>
   <button class="tab" type="button" data-go="list"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>Le fil</button>
@@ -1262,9 +1265,12 @@ async function revoir(){
 }
 document.addEventListener("click",e=>{const b=e.target.closest("[data-rv]");if(b){const c=b.closest(".rc");c.classList.add("on");RV.add(c.dataset.rk)}});
 (function(){const b=$("nsp");let on=true;try{on=localStorage.getItem("nba:nospoil")!="0"}catch(e){}
-  const ap=()=>{document.body.classList.toggle("nospoil",on);b.textContent=on?"🛡 Safe Zone activée":"Safe Zone désactivée";b.setAttribute("aria-pressed",!on);const f=$("szPill");f.innerHTML=on?"<span>🛡 <i>Scores masqués</i></span><b>Afficher</b>":"<span>Scores visibles</span><b>Masquer</b>";f.setAttribute("aria-pressed",on)};ap();$("szPill").addEventListener("click",()=>b.click());addEventListener("scroll",()=>$("szPill").classList.toggle("mini",scrollY>240),{passive:true});
+  const ap=()=>{document.body.classList.toggle("nospoil",on);b.textContent=on?"🛡 Safe Zone activée":"Safe Zone désactivée";b.setAttribute("aria-pressed",!on);const f=$("szPill");f.innerHTML=on?"<span>🛡 <i>Scores masqués</i></span><b>Afficher</b>":"<span>Scores visibles</span><b>Masquer</b>";f.setAttribute("aria-pressed",on)};ap();$("szPill").addEventListener("click",()=>b.click());/* il n'apparaît que lorsqu'on remonte la page : il ne recouvre plus la lecture */
+  let y0=scrollY;addEventListener("scroll",()=>{const y=scrollY,d=y-y0;if(Math.abs(d)<6&&y>300)return;y0=y;$("szPill").classList.toggle("off",y<=300||d>0||["mon","radar","search"].includes(view))},{passive:true});
   b.addEventListener("click",()=>{on=!on;RV.clear();ap();try{localStorage.setItem("nba:nospoil",on?"1":"0")}catch(e){}rerender();szSuite()})})();
-function szCfg(){const box=$("szCfg");if(!box)return;box.hidden=!nsOn();if(box.hidden)return;
+let SZO=false;
+document.addEventListener("click",e=>{if(e.target.closest("#szG")){SZO=!SZO;szCfg()}});
+function szCfg(){const box=$("szCfg");if(!box)return;const g=$("szG");g.hidden=!nsOn();g.setAttribute("aria-expanded",SZO);box.hidden=!nsOn()||!SZO;if(!nsOn())return;
   const sel=$("szP"),perso=SZP>2;if(document.activeElement!==$("szN")){sel.value=perso?"n":String(SZP);$("szN").value=perso?SZP:3}$("szNl").hidden=!perso;
   if(!CAL){$("szML").innerHTML="<p>Calendrier en cours de chargement.</p>";return}
   const ref=dkey((J.scores||{}).date||""),N=Object.keys(CAL.jours).filter(d=>d<=ref&&szDans(d)&&CAL.jours[d].some(x=>x.sExt!=null)).sort().reverse();
@@ -1361,8 +1367,10 @@ function parMatch(L,fav){if(!L.length||!CAL)return grouped(L,fav);
   const days={},day=d=>days[d]||(days[d]={gf:[],m:[],r:[]});
   M.forEach(v=>day(v.jour).m.push(v));rest.forEach(o=>day(dkey(o.date))[isGrand(o)?"gf":"r"].push(o));
   return Object.keys(days).sort().reverse().map(d=>{const D=days[d];return `<p class="day">${esc(dayLabel(d))}</p>`+D.gf.map(gfCard).join("")+D.m.map(v=>`<section class="mf">${matchHead(v.g)}${v.A.map(o=>mini(o,true)).join("")}</section>`).join("")+(D.r.length&&D.m.length?'<p class="mf-a">Autres infos</p>':"")+D.r.map(mini).join("")}).join("")}
-function list(){chips();const fav=cat=="fav";const L=items.filter(o=>fav?favs.has(o.id):cat=="tout"||catsOf(o).includes(cat)).sort(byDate);
-  $("lT").textContent=fav?"Gardés":cat=="tout"?"Le fil":CL[cat];$("lP").textContent=L.length+" infos"+(fav?" gardées dans ce navigateur":"");$("list").innerHTML=parMatch(L,fav);if(view=="list")dlSet()}
+let LIM=30,LIMC="";
+document.addEventListener("click",e=>{if(e.target.closest("#plus")){LIM+=30;list()}});
+function list(){chips();if(LIMC!==cat){LIMC=cat;LIM=30}const fav=cat=="fav";const L=items.filter(o=>fav?favs.has(o.id):cat=="tout"||catsOf(o).includes(cat)).sort(byDate);
+  $("lT").textContent=fav?"Gardés":cat=="tout"?"Le fil":CL[cat];$("lP").textContent=L.length+" infos"+(fav?" gardées dans ce navigateur":"");$("list").innerHTML=parMatch(L.slice(0,LIM),fav)+(L.length>LIM?`<button type="button" class="more" id="plus">Voir plus (${L.length-LIM} restantes)</button>`:"");if(view=="list")dlSet()}
 function search(){const q=$("q").value.trim().toLowerCase(),tm=$("team").value;$("sTeam").innerHTML=tm?`<button class="teamgo ecu-t" type="button" data-team="${esc(tm)}">${ecu(tm,22)}Page de l'équipe : ${esc(shortT(tm))} →</button>`:"";if(!q&&!tm){$("slist").innerHTML='<p class="empty">Tape un nom de joueur ou choisis une équipe.</p>';return}
   if(q.length>=1)$("sTeam").innerHTML+=sgHtml($("q").value);
   const L=items.filter(o=>(!tm||(o.equipes||[]).includes(tm))&&(!q||[o._t,o._r,o.source,...(o.equipes||[]),...(o.joueurs||[])].join(" ").toLowerCase().includes(q))).sort(byDate);
