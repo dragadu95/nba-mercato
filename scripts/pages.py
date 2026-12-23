@@ -184,7 +184,8 @@ for k, (joueur, L) in DOS.items():
     nom = joueur or " · ".join(L[0][1].get("equipes", [])[:1]) + " : joueur non cité"
     c = f'<h1>{esc(nom)} : le dossier mercato</h1><p>Des rumeurs attribuées, pas des faits tant que l\'équipe n\'a rien annoncé.</p>'
     for a, x in L[:12]:
-        c += (f'<h2>{esc(a["date"][:10])} · {esc(x.get("degre", ""))}</h2><p>{esc(x.get("resume") or "")}</p>'
+        c += (f'<h2>{esc(a["date"][:10])} · {esc(x.get("degre", ""))}</h2>'
+              f'{"<p>" + esc(x["resume"]) + "</p>" if x.get("resume") else ""}'
               f'<p class="m">{esc(x.get("insider", ""))} ({esc(x.get("media", ""))})</p>' + liste([a]))
     ph = portrait(joueur) if joueur else None
     if ph: c = c.replace("</h1>", "</h1>" + figure(joueur, ph), 1)
