@@ -36,7 +36,7 @@ def page(url, titre, desc, corps, jsonld=None, typ="website", apercu=None, canon
 {corps}
 <p><a class="app" href="{BASE}#/{(appli or url).rstrip('/')}">Ouvrir dans l'appli Pick & Scroll</a></p>
 <p class="m">Pick & Scroll · actualité NBA, mercato, rumeurs et statistiques en français. Synthèses rédigées par une IA à partir de sources citées.</p>
-</main>{GARDE_FIN}</body></html>'''
+</main>{GARDE_FIN}{MESURE}</body></html>'''
 
 fr = lambda v: str(v).replace(".", ",")
 RESULTAT = re.compile(r"\b\d{2,3}\s?[-–]\s?\d{2,3}\b|\b[2-9]\d points\b|triple-double|\b(bat|battent|battus?|victoires?|défaites?|s.imposent?|l.emportent?|domine(nt)?|renversent?|enchaîne(nt)?|arrachent?|écrasent?|sacrés?|champions?)\b", re.I)
@@ -61,6 +61,8 @@ if(p&&age>p){el.classList.add("ok");return}var b=document.createElement("button"
 b.textContent="🛡 "+(el.getAttribute("data-quoi")||"Résultat masqué")+" · Afficher (révèle le résultat)";
 b.onclick=function(){el.classList.add("ok");b.remove();var h=el.querySelector("h1");if(h)document.title=h.textContent+" · Pick & Scroll"};
 if(el.tagName=="LI"){var li=document.createElement("li");li.appendChild(b);el.parentNode.insertBefore(li,el);b.onclick=function(){el.classList.add("ok");li.remove()}}else el.parentNode.insertBefore(b,el)})})()</script>"""
+# audience des pages ouvertes en direct (Google, partages) : mêmes règles que l'appli
+MESURE = """<script>if(/pickandscroll\\.fr$/.test(location.hostname)&&!navigator.doNotTrack&&!navigator.globalPrivacyControl){var s=document.createElement("script");s.async=true;s.setAttribute("data-website-id","76a8a5ec-e60d-43a8-a8fa-112a1db46d59");s.src="https://cloud.umami.is/script.js";document.head.appendChild(s)}</script>"""
 def voile(a, c, quoi=None):
     return f'<div data-sp="{esc(a["date"][:10])}" data-quoi="{esc(quoi or "Résultat masqué")}">{c}</div>' if sensible(a) else c
 def li_art(a):

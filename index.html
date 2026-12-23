@@ -937,7 +937,7 @@ body{padding-bottom:calc(var(--tabh) + env(safe-area-inset-bottom) + 60px)}
     <h3>Contenus et intelligence artificielle</h3><p class="t">Les textes (brèves, fiches, grands formats) sont rédigés par Claude, une intelligence artificielle, à partir de plusieurs sources de presse citées et liées sous chaque texte. Ils reprennent des faits, jamais la forme des articles d'origine, qui restent la propriété de leurs médias. Les citations sont courtes et attribuées.</p>
     <p class="t">Les vidéos sont des intégrations YouTube des chaînes officielles des diffuseurs de la NBA en France (Prime Video Sport France, NBA Extra - beIN SPORTS France) ; elles restent hébergées par YouTube. Les photos sont soit des photos génériques de basket publiées sur Unsplash sous la licence Unsplash, soit des photos de Wikimedia Commons sous licence libre ; chacune est créditée avec un lien vers sa page d'origine. Aucun logo n'est repris : les écussons des équipes sont des dessins originaux du site (forme, couleurs et sigle), sans lien avec les logos officiels. Les scores, le classement et les statistiques sont des données factuelles, vérifiées à chaque mise à jour.</p>
     <p class="t">NBA et les noms des franchises sont des marques de leurs propriétaires. Ce site n'est ni affilié à la NBA ou aux équipes, ni approuvé par elles.</p>
-    <h3>Données personnelles</h3><p class="t">Le site ne collecte aucune donnée et ne dépose aucun traceur publicitaire. Les infos « gardées », la liste des articles déjà lus et tes préférences d'affichage sont enregistrées uniquement dans ton navigateur. My Catch Up garde aussi dans ton navigateur ta progression et quelques compteurs d'usage, qui ne sont envoyés à personne. La lecture d'une vidéo charge le lecteur YouTube (mode sans cookie publicitaire, youtube-nocookie.com). Pour les scores en direct, ton navigateur interroge un relais hébergé par Cloudflare, qui reçoit ton adresse IP.</p>
+    <h3>Données personnelles</h3><p class="t">Le site ne dépose ni cookie ni traceur publicitaire. L'audience est mesurée avec Umami, sans cookie : pages vues, provenance, type d'appareil, pays et quelques actions (partage, My Catch Up). Aucune mesure si ton navigateur demande à ne pas être suivi. Les infos « gardées », la liste des articles déjà lus et tes préférences d'affichage sont enregistrées uniquement dans ton navigateur. My Catch Up garde aussi dans ton navigateur ta progression et quelques compteurs d'usage, comptés aussi de façon anonyme dans la mesure d'audience. La lecture d'une vidéo charge le lecteur YouTube (mode sans cookie publicitaire, youtube-nocookie.com). Pour les scores en direct, ton navigateur interroge un relais hébergé par Cloudflare, qui reçoit ton adresse IP.</p>
     <h3>Retrait, rectification, droit de réponse</h3><p class="t">Pour demander le retrait ou la correction d'un contenu (ayant droit, personne citée), ouvre une demande sur <a href="https://github.com/dragadu95/nba-mercato/issues" target="_blank" rel="noopener">github.com/dragadu95/nba-mercato/issues</a>. Le contenu visé est retiré en attendant l'examen de la demande.</p>
   </article>
 </div>
@@ -2102,12 +2102,12 @@ const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 let VDISPO=null; /* des résumés vidéo existent-ils pour cette nuit ? (inconnu tant que le programme n'est pas ouvert) */
 const modeTxt=k=>k==15&&VDISPO===false?"L’essentiel, les matchs et leurs chiffres":MODES[k][1];
 let screen="setup",prog=[],AR=[],timer=null,note="";const shown=RV;
-/* Suivi sans traceur : des compteurs dans ce navigateur. Aucun envoi tant que GC est vide (compte GoatCounter, sans cookie). */
-const GC="";
-const MESURE=!!GC&&/pickandscroll\.fr$/.test(location.hostname)&&!navigator.doNotTrack&&!navigator.globalPrivacyControl,FILE=[];
-const compter=o=>{if(!MESURE)return;try{if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count(o);else FILE.push(o)}catch(e){}};
-if(MESURE){window.goatcounter={no_onload:true};const s=document.createElement("script");s.async=true;s.dataset.goatcounter=GC;s.src="https://gc.zgo.at/count.js";s.onload=()=>FILE.splice(0).forEach(compter);document.head.append(s);compter({path:location.pathname})}
-window.cuPing=n=>{S.stats[n]=(S.stats[n]||0)+1;save();compter({path:"cu/"+n,event:true})};
+/* Audience : Umami, sans cookie. Rien n'est envoyé hors de pickandscroll.fr ni si le navigateur demande à ne pas être suivi. */
+const UMAMI="76a8a5ec-e60d-43a8-a8fa-112a1db46d59";
+const MESURE=/pickandscroll\.fr$/.test(location.hostname)&&!navigator.doNotTrack&&!navigator.globalPrivacyControl,FILE=[];
+const compter=n=>{if(!MESURE)return;try{if(window.umami)window.umami.track(n);else FILE.push(n)}catch(e){}};
+if(MESURE){const s=document.createElement("script");s.async=true;s.dataset.websiteId=UMAMI;s.src="https://cloud.umami.is/script.js";s.onload=()=>FILE.splice(0).forEach(compter);document.head.append(s)}
+window.cuPing=n=>{S.stats[n]=(S.stats[n]||0)+1;save();compter("cu/"+n)};
 const today=()=>new Date().toLocaleDateString("sv-SE",{timeZone:"Europe/Paris"});
 function visit(){const t=today();if(S.last==t)return;const k=S.last?nDays(t,S.last):0;if(k==1)cuPing("programme-j1");if(S.first&&nDays(t,S.first)==7)cuPing("programme-j7");S.first=S.first||t;S.last=t;save()}
 const night=()=>dkey((J.scores||{}).date||"");
