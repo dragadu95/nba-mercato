@@ -1197,6 +1197,7 @@ const NIV={5:"Incontournable",4:"Excellent match",3:"Bon match",2:"Résumé suff
 async function revoir(){
   const R=$("rvRow");
   try{if(!INT){const r=await fetch("stats/interet.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw 0;INT=await r.json();try{if($("sv").hidden)$("stw").innerHTML=rail()}catch(e){}}}catch(e){R.hidden=true;document.body.classList.add("norev");return}
+  intProv();
   /* notes de la nuit affichée seulement ; sinon on garde les pastilles de résultats d'avant */
   const L=((INT&&INT.nuits)||{})[J.scores&&J.scores.date]||[];
   if(!L.length){R.hidden=true;document.body.classList.add("norev");return}
@@ -1229,6 +1230,7 @@ function dedoublonner(){
   L.forEach(d=>{const r=R.find(x=>x.dataset.k==d.dataset.k);if(!r)return;
     if(r.classList.contains("soon"))r.hidden=true;else if(!d.classList.contains("live"))d.hidden=true;else r.hidden=true});
   const vu=L.some(d=>!d.hidden);$("direct").hidden=!vu;$("dM").hidden=!vu;
+  if(!vu&&nuitProv()){$("dM").hidden=false;$("dM").textContent="Scores provisoires BALLDONTLIE (non officiels) · statistiques à venir"}
 }
 function play(i){const v=vids[i];if(!v)return;const p=$("player");p.hidden=false;
   const og=location.origin&&location.origin!="null"?"&origin="+encodeURIComponent(location.origin):"";
@@ -1260,7 +1262,7 @@ function recapOf(d,x,A){const t0=new Date(d+"T00:00:00Z").getTime();let best=nul
     const e=v.equipes||[],a=e.includes(x.ext),b=e.includes(x.dom);if(!a&&!b)continue;if(e.length>2&&!(a&&b))continue;if(dp!=1&&!(a&&b))continue;
     const sc=(a&&b?2:1)+(/résumé/i.test(v.titre)?1:0);if(!best||sc>best.sc)best={v,sc}}
   return best&&best.v}
-async function loadINT(){if(INT)return INT;try{const r=await fetch("stats/interet.json?t="+Date.now(),{cache:"no-store"});if(r.ok)INT=await r.json()}catch(e){}return INT}
+async function loadINT(){if(INT)return INT;try{const r=await fetch("stats/interet.json?t="+Date.now(),{cache:"no-store"});if(r.ok)INT=await r.json()}catch(e){}intProv();return INT}
 async function replayPage(){const box=$("rpl");if(!box)return;const I=await loadINT(),AR=await loadARC();if(view!="videos")return;
   const RPJ=3,N0=(I&&I.nuits)||{},td=new Date();td.setHours(0,0,0,0);const ds=Object.keys(N0).filter(d=>{const [y,m,j]=d.split("-").map(Number);return Math.round((td-new Date(y,m-1,j))/864e5)<=RPJ}).sort().reverse(),N={};ds.forEach(d=>N[d]=N0[d]);if(!ds.length){box.hidden=true;return}
   const mine=monOn()&&MON.teams.length?new Set(MON.teams):null;
@@ -1634,10 +1636,32 @@ async function loadStats(){
   /* ancien format du calendrier (sans repère de feuille) : on charge les feuilles tout de suite */
   if(CAL&&!Object.values(CAL.jours).some(L=>(L||[]).some(x=>x&&"feuille" in x)))await ensureFeu(true);
   if(items.length)apply(J,true)}
+/* Nuit provisoire : dès que le relais a tous les scores finaux d'une nuit que les stats n'ont pas encore, le site l'affiche */
+let DIRECT=[];
+function promouvoir(){
+  if(!CAL||!DIRECT.length)return false;let change=false;const vu=String((J.scores||{}).date||"");
+  for(const d of [...new Set(DIRECT.map(m=>m.date))].sort()){const L=CAL.jours[d];if(!L||!L.length||d<=vu)continue;
+    const R=L.map(x=>x.sExt!=null&&x.sDom!=null?null:DIRECT.find(m=>m.date==d&&m.fini&&m.dom==x.dom&&m.ext==x.ext));
+    if(!L.every((x,i)=>(x.sExt!=null&&x.sDom!=null)||R[i])||!R.some(Boolean))continue;
+    L.forEach((x,i)=>{const m=R[i];if(!m)return;x.sExt=+m.sExt;x.sDom=+m.sDom;x.prov=true;if(m.periode>4)x.prolongation=true});change=true}
+  return change}
+/* notes d'intérêt sur le seul score final : mêmes seuils que scripts/interet.py (note_provisoire) */
+function noteProv(d,x){const a=+x.sExt,b=+x.sDom,m=Math.abs(a-b),t=a+b,ot=!!x.prolongation,off=t>=240,dfn=t<=205,tags=[];let s=0;
+  if(ot){s+=3;tags.push(["Prolongation","h"])}
+  if(m<=3){s+=3;tags.push(["Très serré","h"])}else if(m<=6){s+=2;tags.push(["Serré","h"])}else if(m<=10)s+=1;else if(m>=25){s-=3;tags.push(["À sens unique","c"])}else if(m>=18){s-=2;tags.push(["À sens unique","c"])}
+  if(off){s+=1;tags.push(["Offensif","h"])}else if(dfn)tags.push(["Défensif","n"]);
+  if(!tags.length)tags.push(["Neutre","n"]);
+  let n=s>=6?5:s>=4?4:s>=2?3:s>=0?2:1;if(m<=3||ot)n=Math.max(n,3);if(m>=25)n=1;else if(m>=18)n=Math.min(n,2);
+  if(!ot&&m>6&&m<18&&!off&&!dfn)n=Math.min(n,2);
+  const accroche=ot?"Décidé en prolongation":m<=3?"Score final très serré":m<=6?"Score final serré":m>=18?"Large écart au score final":off?"Beaucoup de points des deux côtés":dfn?"Peu de points au score final":m>=10?"Écart net au score final":"Match sans relief particulier au score";
+  return{accroche,k:d+"|"+x.dom,ext:x.ext,dom:x.dom,sExt:a,sDom:b,note:s,niveau:n,tags:tags.slice(0,2),final:true}}
+const nuitProv=()=>{const d=(J.scores||{}).date,L=CAL&&CAL.jours[d];return L&&L.some(x=>x.prov)?d:""};
+function intProv(){const d=nuitProv();if(!d||!INT)return;const N=INT.nuits||(INT.nuits={});if(!N[d])N[d]=CAL.jours[d].map(x=>noteProv(d,x)).sort((a,b)=>b.niveau-a.niveau||b.note-a.note)}
 function mergeStats(){
   if(SCL&&(!J.classement||String(SCL.maj||"")>=String(J.classement.maj||"")))J.classement=SCL;
   if(SLD&&(!J.leaders||String(SLD.maj||"")>=String(J.leaders.maj||"")))J.leaders=SLD;
   if(!CAL)return;
+  promouvoir();
   /* scores manquants dans les stats (ex. matchs de NBA Cup pas encore mis à jour par la source) : on prend ceux de la rédaction, vérifiés */
   {const o=J.scores||{},L=CAL.jours[o.date];if(L&&Array.isArray(o.matchs))L.forEach(x=>{if(x.sExt!=null&&x.sDom!=null)return;const m=o.matchs.find(m=>m&&m.dom==x.dom&&m.ext==x.ext);if(m&&Number.isFinite(+m.sExt)&&Number.isFinite(+m.sDom)&&m.sExt!==""&&m.sDom!==""){x.sExt=+m.sExt;x.sDom=+m.sDom}})}
   const days=Object.keys(CAL.jours).sort(),done=days.filter(d=>CAL.jours[d].length&&CAL.jours[d].every(x=>x.sExt!=null&&x.sDom!=null));
@@ -1645,7 +1669,7 @@ function mergeStats(){
   if(last&&String(last)>=String(old.date||"")){
     J.scores={date:last,source:CAL.source,matchs:CAL.jours[last].map(x=>{const o=(old.date==last&&(old.matchs||[]).find(m=>m.dom==x.dom))||{};
       let top=o.top||x.top||"";if(!top){const fe=FEU[last+"|"+x.dom];if(fe){top=fe.equipes.map(e=>{const b=[...e.joueurs].filter(j=>j.pts!=null).sort((a,b)=>b.pts-a.pts)[0];return b?b.joueur.split(" ").filter(w=>!/^(jr|sr|ii|iii|iv)\.?$/i.test(w)).pop()+" "+b.pts+" pts":""}).filter(Boolean).join(", ")}}
-      return{ext:x.ext,dom:x.dom,sExt:x.sExt,sDom:x.sDom,note:o.note||[x.note,x.prolongation?"Prolongation":""].filter(Boolean).join(" · "),top}})}}
+      return{ext:x.ext,dom:x.dom,sExt:x.sExt,sDom:x.sDom,note:o.note||[x.note,x.prolongation?"Prolongation":"",x.prov?"Provisoire":""].filter(Boolean).join(" · "),top}})}}
   const next=days.find(d=>CAL.jours[d].some(x=>x.sExt==null)&&(!J.scores||d>String(J.scores.date||"")));
   if(next){const os=J.soir||{};J.soir={date:next,source:CAL.source,matchs:CAL.jours[next].filter(x=>x.sExt==null).map(x=>{const o=(os.date==next&&(os.matchs||[]).find(m=>m.dom==x.dom))||{};const dv=(J.diffuseurs||{})[next+"|"+x.dom]||o.diffuseur||"";return{ext:x.ext,dom:x.dom,heure:x.heure,note:o.note||x.note||"",diffuseur:dv}})}}
 }
@@ -1771,7 +1795,9 @@ setInterval(()=>{if(!document.hidden&&$("rd").hidden)load()},10*60*1000);
   const dejaPublie=m=>{const c=CAL&&(CAL.jours[m.date]||[]).find(x=>x.dom==m.dom&&x.ext==m.ext);return !!(c&&c.sExt!=null&&c.sDom!=null)};
   function afficher(d){
     const L=(d&&Array.isArray(d.matchs)?d.matchs:[]).filter(m=>m&&m.dom&&m.ext&&(!m.fini||!dejaPublie(m))).sort((a,b)=>a.fini-b.fini);
-    bloc.hidden=!L.length;
+    DIRECT=Array.isArray(d&&d.matchs)?d.matchs.filter(m=>m&&m.date&&m.dom&&m.ext&&Number.isFinite(+m.sExt)&&Number.isFinite(+m.sDom)):[];
+    if(items.length&&promouvoir()){apply(J,true);return afficher(d)}
+    bloc.hidden=!L.length;bloc.lastChild.textContent=L.some(m=>!m.fini)?"En direct":"Terminé";
     document.getElementById("dG").innerHTML=L.map(m=>`<article class="game${m.fini?"":" live"}" data-k="${esc(m.date+"|"+m.dom)}"><p class="st"><span>${esc(quart(m))}</span><span>${m.fini?"":"● En cours"}</span></p>${trow(m.ext,+m.sExt,m.fini&&+m.sExt>+m.sDom,m.fini)}${trow(m.dom,+m.sDom,m.fini&&+m.sDom>+m.sExt,m.fini)}</article>`).join("");
     document.getElementById("dM").hidden=!L.length;document.getElementById("dM").textContent=L.length?"Scores BALLDONTLIE (non officiels) · "+new Date(d.maj).toLocaleTimeString("fr-FR",{timeZone:"Europe/Paris",hour:"2-digit",minute:"2-digit"})+" Paris":"";
     dedoublonner();document.getElementById("nrow").scrollLeft=0;
