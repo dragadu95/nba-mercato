@@ -30,7 +30,7 @@ jobs:
         run: |
           git config user.name "nba-mercato-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add article joueur equipe fil radar stats/index.html sitemap.xml robots.txt
+          git add a article joueur equipe fil radar stats/index.html sitemap.xml robots.txt
           if git diff --cached --quiet; then echo "rien de nouveau"; exit 0; fi
           git commit -m "Pages du jour"
           # un autre robot peut écrire sur main au même moment : on reprend et on réessaie

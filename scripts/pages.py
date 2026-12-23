@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Pages statiques pour Google et les partages : une page lisible par article, joueur et équipe, avec balises
 (titre, description, Open Graph, adresse canonique, données structurées), plus sitemap.xml et robots.txt.
-Aucun score de match n'est écrit dans les pages joueur/équipe (anti-spoil). Aucune photo (licences gérées dans l'appli).
-Usage : python3 scripts/pages.py   (lit data.json et stats/*.json ; écrit article/, joueur/, equipe/, sitemap.xml, robots.txt)"""
+Anti-spoil : les articles qui donnent un résultat ont une adresse neutre (a/<code>/) et sont masqués à l'ouverture quand la Safe Zone est active.
+Photos : seulement les portraits sous licence libre de photos/, toujours avec leur crédit.
+Usage : python3 scripts/pages.py   (lit data.json et stats/*.json ; écrit a/, article/, radar/, joueur/, equipe/, sitemap.xml, robots.txt)"""
 import json, pathlib, html, re, unicodedata, shutil, os, datetime as dt
 
 R = pathlib.Path(__file__).resolve().parent.parent
@@ -21,27 +22,67 @@ CSS = ("body{margin:0;font:17px/1.55 system-ui,-apple-system,Segoe UI,sans-serif
        "ul{padding-left:20px}header a.l{color:#ececf1;text-decoration:none;font-weight:700}"
        "@media(prefers-color-scheme:light){body{background:#fff;color:#16171a}header a.l{color:#16171a}.m{color:#5b5d66}}")
 
-def page(url, titre, desc, corps, jsonld=None, typ="website", apercu=None):
-    full = BASE + url
+def page(url, titre, desc, corps, jsonld=None, typ="website", apercu=None, canon=None, image=None, appli=None, onglet=None):
+    full = BASE + (canon or url)
     ld = f'<script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>' if jsonld else ""
     return f'''<!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{esc(titre)} · Pick & Scroll</title><meta name="description" content="{esc(desc[:300])}">
+<title>{esc(onglet[0] if onglet else titre)} · Pick & Scroll</title><meta name="description" content="{esc((onglet[1] if onglet else desc)[:300])}">
 <link rel="canonical" href="{esc(full)}">
 <meta property="og:type" content="{typ}"><meta property="og:site_name" content="Pick & Scroll"><meta property="og:locale" content="fr_FR">
 <meta property="og:title" content="{esc((apercu or (titre, desc))[0])}"><meta property="og:description" content="{esc((apercu or (titre, desc))[1][:300])}"><meta property="og:url" content="{esc(full)}">
-<meta property="og:image" content="{BASE}og.png"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="{BASE}icon-192.png">
-{ld}<style>{CSS}</style></head><body><main><header><a class="l" href="{BASE}">Pick & Scroll</a></header>
+<meta property="og:image" content="{esc(image or BASE + "og.png")}"><meta name="twitter:card" content="{"summary" if image else "summary_large_image"}"><link rel="icon" href="{BASE}icon-192.png">
+{ld}<style>{CSS}</style>{GARDE_TETE}</head><body><main><header><a class="l" href="{BASE}">Pick & Scroll</a></header>
 {corps}
-<p><a class="app" href="{BASE}#/{url.rstrip('/')}">Ouvrir dans l'appli Pick & Scroll</a></p>
+<p><a class="app" href="{BASE}#/{(appli or url).rstrip('/')}">Ouvrir dans l'appli Pick & Scroll</a></p>
 <p class="m">Pick & Scroll · actualité NBA, mercato, rumeurs et statistiques en français. Synthèses rédigées par une IA à partir de sources citées.</p>
-</main></body></html>'''
+</main>{GARDE_FIN}</body></html>'''
 
 fr = lambda v: str(v).replace(".", ",")
 RESULTAT = re.compile(r"\b\d{2,3}\s?[-–]\s?\d{2,3}\b|\b[2-9]\d points\b|triple-double|\b(bat|battent|battus?|victoires?|défaites?|s.imposent?|l.emportent?|domine(nt)?|renversent?|enchaîne(nt)?|arrachent?|écrasent?|sacrés?|champions?)\b", re.I)
+def code_a(i):
+    h = 2166136261
+    for c in str(i).encode(): h = ((h ^ c) * 16777619) & 0xffffffff
+    return f"{h:08x}"
+# mêmes règles que la Safe Zone de l'appli (SZS, SZR, SPN, SPW, SZM dans index.html), en un peu plus prudent
+SZ = re.compile(r"\b\d{2,3}\s?[-–]\s?\d{2,3}\b|victoires?|défaites?|succès|revers\b|l'emport|s'impos|\bbattus?\b|\bbattent\b|\ba battu\b", re.I)
+SZ_MATCH = re.compile(r"\b(bat|battent|battus?|gagne|gagnent|s'impose|s'imposent|l'emporte|l'emportent|domine|dominent|plie|plient|écrase|écrasent|élimine|éliminent|remporte|remportent|victoire|défaite|perd|perdent|chute|tombe|renverse|punit|craque)\b|renvers|enchaîn|domin|écras|\bchut|\bperd|\bgagn|puni|élan|arrach|craqu|\b\d{1,2}-\d{1,2}\b|\b\d+ (points|rebonds|passes)\b", re.I)
+def sensible(a):
+    t = f'{a["titre"]} {a.get("resume") or ""}'.replace("’", "'")
+    return ("matchs" in a.get("categories", []) or a.get("genre") == "recap" or bool(SZ.search(t)) or bool(SZ_MATCH.search(t) and "matchs" in a.get("categories", []))
+            or bool(RESULTAT.search(re.sub(r"^\d{4}-\d\d-\d\d-?", "", a["id"]) + " " + t)))
+def url_art(a): return f'a/{code_a(a["id"])}/' if sensible(a) else f'article/{a["id"]}/'
+# Safe Zone sur les pages ouvertes en direct : mêmes réglages que l'appli (activée par défaut, 48 h)
+CSS += "html.sz [data-sp]:not(.ok){display:none}.szb{display:block;margin:6px 0;padding:8px 12px;border:1px solid #ff6a13;border-radius:10px;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}li .szb{font-size:15px}"
+GARDE_TETE = '<script>try{if(localStorage.getItem("nba:nospoil")!="0")document.documentElement.className="sz"}catch(e){document.documentElement.className="sz"}</script>'
+GARDE_FIN = """<script>(function(){if(document.documentElement.className!="sz")return;var p=2;try{var v=localStorage.getItem("nba:szp");if(v!=null&&!isNaN(+v))p=+v}catch(e){}
+var t=document.title;if(document.querySelector("[data-sp] h1"))setTimeout(function(){if(document.querySelector("[data-sp]:not(.ok) h1"))document.title="Actu NBA · résultat masqué · Pick & Scroll"},0);[].forEach.call(document.querySelectorAll("[data-sp]"),function(el){var age=Math.floor((Date.now()-Date.parse(el.getAttribute("data-sp")))/864e5);
+if(p&&age>p){el.classList.add("ok");return}var b=document.createElement("button");b.className="szb";b.type="button";
+b.textContent="🛡 "+(el.getAttribute("data-quoi")||"Résultat masqué")+" · Afficher (révèle le résultat)";
+b.onclick=function(){el.classList.add("ok");b.remove();var h=el.querySelector("h1");if(h)document.title=h.textContent+" · Pick & Scroll"};
+if(el.tagName=="LI"){var li=document.createElement("li");li.appendChild(b);el.parentNode.insertBefore(li,el);b.onclick=function(){el.classList.add("ok");li.remove()}}else el.parentNode.insertBefore(b,el)})})()</script>"""
+def voile(a, c, quoi=None):
+    return f'<div data-sp="{esc(a["date"][:10])}" data-quoi="{esc(quoi or "Résultat masqué")}">{c}</div>' if sensible(a) else c
+def li_art(a):
+    x = f'<a href="{BASE}{url_art(a)}">{esc(a["titre"])}</a> <span class="m">· {esc(a["date"])}</span>'
+    q = " et ".join(a.get("equipes", [])[:2]) or "Résultat masqué"
+    return f'<li data-sp="{esc(a["date"][:10])}" data-quoi="{esc(q)}">{x}</li>' if sensible(a) else f"<li>{x}</li>"
+def liste(arts): return "<ul>" + "".join(li_art(a) for a in arts) + "</ul>" if arts else ""
+PT = J("photos/joueurs.json")["joueurs"]
+try: CHOIX = J("photos/choisis.json")["joueurs"]
+except FileNotFoundError: CHOIX = {}
+def portrait(n):
+    # même choix que l'appli (portraitOf) : le portrait vérifié, sinon la photo choisie à la main
+    f = PT.get(n) or {}
+    e = f.get("portrait") or {}
+    if not e.get("url") and n in CHOIX:
+        e = next((x for x in [f] + (f.get("autres") or []) if x.get("lien") == CHOIX[n]["lien"]), {})
+    return e if e.get("url") and e.get("credit") and e.get("lien") else None
+def figure(n, ph):
+    return (f'<figure style="margin:14px 0"><img src="{esc(ph["url"])}" alt="{esc(n)}" loading="lazy" style="display:block;max-width:100%;max-height:360px;border-radius:14px">'
+            f'<figcaption class="m"><a href="{esc(ph["lien"])}" rel="noopener" target="_blank">{esc(ph["credit"])}</a></figcaption></figure>')
 def ul(L): return "<ul>" + "".join(f"<li>{x}</li>" for x in L) + "</ul>" if L else ""
 def paras(t): return "".join(f"<p>{esc(p)}</p>" for p in str(t or "").split("\n") if p.strip())
-def lien_art(a): return f'<a href="{BASE}article/{esc(a["id"])}/">{esc(a["titre"])}</a> <span class="m">· {esc(a["date"])}</span>'
 
 files = {}
 # --- articles
@@ -71,12 +112,21 @@ for a in A:
     desc = (a.get("resume") or p.get("chapo") or "")
     ld = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": a["titre"][:110], "datePublished": a["date"], "inLanguage": "fr",
           "mainEntityOfPage": BASE + f'article/{a["id"]}/', "publisher": {"@type": "Organization", "name": "Pick & Scroll", "url": BASE}, "description": desc[:300]}
-    # aperçu de partage (messageries, réseaux) : neutre quand le titre ou le résumé donne un résultat
-    ap = None
-    if "matchs" in a.get("categories", []) or a.get("genre") == "recap" or RESULTAT.search(f'{a["titre"]} {desc}'):
+    # résultat dans l'article : aperçu neutre, texte masqué à l'ouverture, adresse de référence sans score.
+    # Le titre d'onglet et la description redeviennent complets après 7 jours (référencement).
+    ap = onglet = image = None
+    if sensible(a):
         eq = " et ".join(a.get("equipes", [])[:2])
         ap = ((f"{eq} : " if eq else "") + "une actu NBA à lire, sans spoiler", "Ouvre l'article quand tu veux connaître le résultat.")
-    files[f'article/{a["id"]}/index.html'] = page(f'article/{a["id"]}/', a["titre"], desc, c, ld, "article", ap)
+        if (dt.date.today() - dt.date.fromisoformat(a["date"][:10])).days <= 7: onglet = ap
+        ld["mainEntityOfPage"] = BASE + url_art(a)
+    else:
+        for n in a.get("joueurs", [])[:1]:
+            ph = portrait(n)
+            if ph: image = ph["url"]; c += figure(n, ph)
+    c = voile(a, c, " et ".join(a.get("equipes", [])[:2]) or None)
+    for u in (f'article/{a["id"]}/', f'a/{code_a(a["id"])}/'):
+        files[u + "index.html"] = page(u, a["titre"], desc, c, ld, "article", ap, url_art(a), image, f"article/{code_a(a['id'])}", onglet)
 
 # --- joueurs (moyennes de saison seulement : aucun score de match)
 # moyennes : la source unique (scripts/agregats.py), la même que les fiches et les leaders de l'appli
@@ -92,12 +142,14 @@ for n in sorted(noms):
     c += f'<p class="m">{esc(t)}</p>' if t else ""
     if s:
         c += f'<h2>Moyennes de la saison régulière</h2><p>{fr(s["v"]["pts"])} points, {fr(s["v"]["trb"])} rebonds et {fr(s["v"]["ast"])} passes décisives en {s["g"]} matchs joués.</p>'
-    if arts: c += "<h2>L'actualité</h2>" + ul([lien_art(a) for a in arts])
+    if arts: c += "<h2>L'actualité</h2>" + liste(arts)
     if t: c += f'<p>Équipe : <a href="{BASE}equipe/{slug(t)}/">{esc(t)}</a></p>'
     desc = f"{n}" + (f" ({t})" if t else "") + (f" : {fr(s['v']['pts'])} pts, {fr(s['v']['trb'])} reb, {fr(s['v']['ast'])} pds en {s['g']} matchs." if s else ".") + " Actualité et statistiques."
     ld = {"@context": "https://schema.org", "@type": "Person", "name": n, "jobTitle": "Basketteur", "url": BASE + f"joueur/{slug(n)}/"}
     if t: ld["memberOf"] = {"@type": "SportsTeam", "name": t, "sport": "Basketball"}
-    files[f"joueur/{slug(n)}/index.html"] = page(f"joueur/{slug(n)}/", n, desc, c, ld, "profile")
+    ph = portrait(n)
+    if ph: c = c.replace("</h1>", "</h1>" + figure(n, ph), 1); ld["image"] = ph["url"]
+    files[f"joueur/{slug(n)}/index.html"] = page(f"joueur/{slug(n)}/", n, desc, c, ld, "profile", image=ph and ph["url"])
 
 # --- équipes
 rec = {r["equipe"]: r for conf in ("est", "ouest") for r in CL[conf]}
@@ -107,28 +159,51 @@ for t in sorted(rec):
     arts = [a for a in A if t in a.get("equipes", [])][:15]
     c = f'<h1>{esc(t)}</h1><p>Bilan de la saison : {r["v"]} victoires, {r["d"]} défaites.</p>'
     if joueurs: c += "<h2>Joueurs de la rotation</h2>" + ul([f'<a href="{BASE}joueur/{slug(n)}/">{esc(n)}</a>' for n in joueurs[:15]])
-    if arts: c += "<h2>L'actualité</h2>" + ul([lien_art(a) for a in arts])
+    if arts: c += "<h2>L'actualité</h2>" + liste(arts)
     ld = {"@context": "https://schema.org", "@type": "SportsTeam", "name": t, "sport": "Basketball", "url": BASE + f"equipe/{slug(t)}/"}
     files[f"equipe/{slug(t)}/index.html"] = page(f"equipe/{slug(t)}/", t, f"{t} : {r['v']} victoires, {r['d']} défaites. Actualité, mercato, rumeurs et effectif.", c, ld)
 
 # --- rubriques de l'appli : une adresse lisible par Google et pour les partages (aucun score)
 files["fil/index.html"] = page("fil/", "Le fil de l'actu NBA", "Toute l'actualité NBA en français : matchs, mercato, blessures, Français.",
-    "<h1>Le fil de l'actu NBA</h1>" + ul([lien_art(a) for a in A if "matchs" not in a.get("categories", [])][:40]))
+    "<h1>Le fil de l'actu NBA</h1>" + liste([a for a in A if "matchs" not in a.get("categories", [])][:40]))
 files["radar/index.html"] = page("radar/", "Radar des rumeurs NBA", "Les rumeurs de transferts NBA, attribuées à leur source et classées par degré de certitude.",
-    "<h1>Radar des rumeurs NBA</h1><p>Des rumeurs, pas des faits, tant que l'équipe n'a rien annoncé.</p>" + ul([lien_art(a) for a in A if a.get("rumeur")][:40]))
+    "<h1>Radar des rumeurs NBA</h1><p>Des rumeurs, pas des faits, tant que l'équipe n'a rien annoncé.</p>" + liste([a for a in A if a.get("rumeur")][:40]))
 files["stats/index.html"] = page("stats/", "Stats NBA : calendrier, classement, leaders", "Calendrier à l'heure de Paris, classement et leaders NBA.",
     "<h1>Stats NBA</h1><p>Calendrier à l'heure de Paris, classement et leaders.</p><h2>Les équipes</h2>" + ul([f'<a href="{BASE}equipe/{slug(t)}/">{esc(t)}</a>' for t in sorted(rec)]))
 
+# --- un dossier mercato = une page, avec la même clé que le Radar de l'appli : le joueur, sinon le nom du dossier
+DOS = {}
+for a in A:
+    r = a.get("rumeur")
+    for x in ([] if not r else r if isinstance(r, list) else [r]):
+        if not x.get("degre"): continue
+        for n in x.get("joueurs") or [""]:
+            k = slug(n) if n else str(x.get("dossier") or code_a(a["id"]))
+            if re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", k): DOS.setdefault(k, (n, []))[1].append((a, x))
+for k, (joueur, L) in DOS.items():
+    nom = joueur or " · ".join(L[0][1].get("equipes", [])[:1]) + " : joueur non cité"
+    c = f'<h1>{esc(nom)} : le dossier mercato</h1><p>Des rumeurs attribuées, pas des faits tant que l\'équipe n\'a rien annoncé.</p>'
+    for a, x in L[:12]:
+        c += (f'<h2>{esc(a["date"][:10])} · {esc(x.get("degre", ""))}</h2><p>{esc(x.get("resume") or "")}</p>'
+              f'<p class="m">{esc(x.get("insider", ""))} ({esc(x.get("media", ""))})</p>' + liste([a]))
+    ph = portrait(joueur) if joueur else None
+    if ph: c = c.replace("</h1>", "</h1>" + figure(joueur, ph), 1)
+    desc = L[0][1].get("resume") or ""
+    if not desc or RESULTAT.search(desc): desc = f"Les rumeurs sur {nom}, avec leur degré de certitude et leurs sources."
+    files[f"radar/{k}/index.html"] = page(f"radar/{k}/", f"{nom} : rumeurs mercato", desc, c, image=ph and ph["url"])
+
 # --- écriture : on remplace entièrement les dossiers générés (jamais le reste du site)
-for d in ("article", "joueur", "equipe", "fil", "radar"):
+for d in ("a", "article", "joueur", "equipe", "fil", "radar"):
     shutil.rmtree(R / d, ignore_errors=True)
 for k, v in files.items():
     q = R / k; q.parent.mkdir(parents=True, exist_ok=True); q.write_text(v, encoding="utf-8")
 today = dt.date.today().isoformat()
 sm = [f"<url><loc>{BASE}</loc><lastmod>{today}</lastmod></url>"]
+DATES = {url_art(a) + "index.html": a["date"] for a in A}
 for k in sorted(files):
+    if (k.startswith("a/") or k.startswith("article/")) and k not in DATES: continue  # une seule adresse par article
     u = BASE + k.replace("index.html", "")
-    d = next((a["date"] for a in A if k == f'article/{a["id"]}/index.html'), today)
+    d = DATES.get(k, today)
     sm.append(f"<url><loc>{esc(u)}</loc><lastmod>{d}</lastmod></url>")
 (R / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(sm) + "\n</urlset>\n", encoding="utf-8")
 (R / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n", encoding="utf-8")

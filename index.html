@@ -1864,13 +1864,15 @@ async function loadPT(){try{const c=await fetch("photos/choisis.json").then(r=>r
 /* Liens profonds : #/joueur/nom, #/equipe/nom, #/article/id. Partageables, le bouton retour fonctionne. */
 const slugD=t=>String(t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"");
 const TITRE0=document.title;
+/* identifiant neutre d'un article (mêmes lettres que scripts/pages.py) : les adresses ne contiennent jamais le titre, donc jamais le score */
+function codeA(id){let h=2166136261;for(const c of new TextEncoder().encode(String(id))){h^=c;h=Math.imul(h,16777619)}return(h>>>0).toString(16).padStart(8,"0")}
 const STU={c:"classement",l:"leaders",k:"calendrier"},VUT={list:"Le fil",videos:"Vidéos",radar:"Radar des rumeurs",stats:"Stats",mon:"Mon NBA",team:"Équipe"};
 let fmKey="";
 /* Partage : la page statique (avec aperçu) quand elle ne peut rien dévoiler, sinon le lien direct dans l'appli (aperçu neutre) */
 const SITE="https://pickandscroll.fr/";
 function lienPartage(k){
   if(k=="article"){const o=items.find(x=>x.id==openId);if(!o)return null;const s=szSens(o);
-    return{url:s?SITE+"#/article/"+o.id:SITE+"article/"+o.id+"/",title:s?"Pick & Scroll · une info NBA (sans spoiler)":o._t}}
+    return{url:SITE+"a/"+codeA(o.id)+"/",title:s?"Pick & Scroll · une info NBA (sans spoiler)":o._t}}
   if(k=="match"&&fmKey){const [d,h]=fmKey.split("|");return{url:SITE+"#/match/"+d+"/"+slugD(h),title:"Pick & Scroll · feuille de match ("+shortT(h)+")"}}
   if(k=="joueur"&&curPlayer)return{url:SITE+"joueur/"+slugD(curPlayer)+"/",title:curPlayer+" · Pick & Scroll"};
   return null}
@@ -1879,7 +1881,8 @@ async function partager(b){const l=lienPartage(b.dataset.share)||(b.dataset.url?
   try{if(navigator.share){await navigator.share({title:l.title,url:l.url});window.cuPing&&cuPing("partage-"+(b.dataset.share||"dossier"));return}}catch(e){if(e&&e.name=="AbortError")return}
   try{await navigator.clipboard.writeText(l.url);dit("Lien copié ✓");window.cuPing&&cuPing("partage-"+(b.dataset.share||"dossier"))}catch(e){prompt("Copie ce lien :",l.url)}}
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-share]");if(b)partager(b)});
-function dlHash(){if(!$("rd").hidden&&openId)return"#/article/"+openId;
+function dlHash(){if(!$("rd").hidden&&openId)return"#/article/"+codeA(openId);
+  if($("rrOv")&&!$("rrOv").hidden&&window.radarCle)return"#/radar/"+window.radarCle;
   if(!$("fmd").hidden&&fmKey){const [d,h]=fmKey.split("|");return"#/match/"+d+"/"+slugD(h)}
   if(view=="player"&&curPlayer)return"#/joueur/"+slugD(curPlayer);
   if(view=="team")return"#/equipe"+(curTeam&&!teamPick?"/"+slugD(curTeam):"");
@@ -1887,13 +1890,16 @@ function dlHash(){if(!$("rd").hidden&&openId)return"#/article/"+openId;
   if(view=="stats")return"#/stats/"+STU[stTab];
   return view=="videos"?"#/videos":view=="radar"?"#/radar":view=="mon"?"#/mon-nba":""}
 function dlSet(){try{if(!dlFait)return;const h=dlHash(),u=location.pathname+location.search+h;if(location.hash!=h&&(h||location.hash))history.replaceState(history.state,"",u);
-  const n=!$("rd").hidden&&openId?(items.find(x=>x.id==openId)||{}).titre:view=="player"?curPlayer:view=="team"&&curTeam&&!teamPick?curTeam:VUT[view];
+  const ov=$("rrOv"),o=!$("rd").hidden&&openId&&items.find(x=>x.id==openId);
+  /* onglet, historique et partage du navigateur : jamais le titre d'un résultat tant que la Safe Zone est active */
+  const n=o?(nsOn()&&szSens(o)?"Une info NBA (sans spoiler)":o.titre):ov&&!ov.hidden?$("rrT").textContent+" · dossier mercato":view=="player"?curPlayer:view=="team"&&curTeam&&!teamPick?curTeam:VUT[view];
   document.title=n?n+" · Pick & Scroll":TITRE0}catch(e){}}
 function dlOpen(){const m=/^#\/([a-z-]+)(?:\/(.+))?$/.exec(location.hash);if(!m)return false;const k=m[1],v=decodeURIComponent(m[2]||"");
-  if(k=="article"){if(!items.find(x=>x.id==v))return false;openRd(v);return true}
+  if(k=="article"){const o=items.find(x=>x.id==v||codeA(x.id)==v);if(!o)return false;openRd(o.id);return true}
   if(k=="match"){const [d,h]=v.split("/"),t=TEAMS.find(x=>slugD(x)==h);if(!t||!/^\d{4}-\d{2}-\d{2}$/.test(d))return false;openFm(d+"|"+t);return true}
   if(!$("rd").hidden)hideRd();$("fmd").hidden=true;document.body.style.overflow="";
   if(k=="fil"){go("list",CL[v]?v:"tout");return true}
+  if(k=="radar"&&v){go("radar");return !window.radarDossier||window.radarDossier(v)}
   if(k=="videos"||k=="radar"){go(k);return true}
   if(k=="mon-nba"){go("mon");return true}
   if(k=="stats"){const t=Object.keys(STU).find(x=>STU[x]==v);go("stats");if(t){stVoulu=t;setTab(t,true)}return true}
@@ -1968,7 +1974,7 @@ function resumeDe(p,joueur,type){const a=p.a,r=p.r,origine=shortT((r.equipes||[]
 function build(articles,max){const g={};
   /* une brève peut porter une rumeur (objet) ou plusieurs (tableau) */
   for(const a of articles){for(const r of [].concat((a&&a.rumeur)||[])){if(!r||!LV[r.degre])continue;const t=typeDe(r);if(!TY[t])continue; /* sanction, blessure : pas un mouvement */
-    const J2=(r.joueurs||[]).length?r.joueurs:[""];for(const j of J2){const k=j?slugD(j):(r.dossier||a.id),G=g[k]||(g[k]={joueur:j,P:{}});
+    const J2=(r.joueurs||[]).length?r.joueurs:[""];for(const j of J2){const k=j?slugD(j):(r.dossier||codeA(a.id)),G=g[k]||(g[k]={joueur:j,P:{}});
       const pk=t+"|"+(r.equipes||[]).join(">");(G.P[pk]=G.P[pk]||[]).push({a:a,r:r,t:t})}}}
   const quand=p=>String(p.a.date)+String(p.a.ajouteLe||"");
   const L=Object.entries(g).map(([id,G])=>{const pistes=Object.values(G.P).map(P=>{P.sort((x,y)=>quand(x).localeCompare(quand(y)));
@@ -2053,16 +2059,16 @@ function render(){filters();list();radar()}
 /* --- fiche de la brève (avec encadré rumeur) --- */
 function ensureOv(){if(q("rrOv"))return;const d=document.createElement("div");d.id="rrOv";d.className="rr-rd";d.hidden=true;d.setAttribute("role","dialog");d.setAttribute("aria-modal","true");d.setAttribute("aria-labelledby","rrT");
   d.innerHTML=`<div class="rr-rdbar"><button id="rrX" type="button">← Retour au radar</button></div><article class="rr-rdbody" id="rrC"></article>`;document.body.appendChild(d)}
-function fiche(id){const r=DATA.find(x=>x.id==id);if(!r)return;ensureOv();const n=r.pistes.length;
+function fiche(id){const r=typeof id=="object"?id:DATA.find(x=>x.id==id);if(!r)return;ensureOv();const n=r.pistes.length;
   const bloc=p=>{const L=LV[p.degre];return`<div class="rr-box rr-d${L.n}"><p class="rr-ty">${esc(TY[p.type])}</p><div class="rr-rt">${teamLine(p)}</div><div class="rr-rg">${gauge(p.degre,56)}<span class="rr-dl">${L.l}<i>${L.n}/4 · ${esc(L.d)}</i></span></div><p class="rr-t">${esc(p.texte)}</p>
     <h3>Sources</h3><ul class="rr-srcs">${p.src.map(x=>`<li><button type="button" data-rr-art="${esc(x.aid)}"><b>${esc(x.insider)}</b> (${esc(x.media.replace(/^non précisé \((relayé par [^)]*)\)$/,"$1"))}) · ${esc(fmtD(x.date))}<span>${esc(x.titre)}</span></button></li>`).join("")}</ul></div>`};
   const vu=new Set(),ch=r.pistes.flatMap(p=>p.etapes.map(e=>({d:e.d,degre:e.degre,note:e.note,type:p.type}))).sort((a,b)=>String(b.d).localeCompare(String(a.d))).filter(e=>{const k=e.d+"|"+e.note;return!vu.has(k)&&vu.add(k)});
   const chrono=ch.length>1?`<div class="rr-box"><h3>Chronologie du dossier</h3><ul class="rr-tl">${ch.map(e=>`<li class="rr-d${LV[e.degre].n}"><span class="rr-st">${esc(fmtD(e.d))} · <b>${esc(e.degre)}</b></span><span>${esc(e.note)}</span></li>`).join("")}</ul></div>`:"";
   const regle=n>1?`<p class="rr-rdmeta">Niveau du dossier : <b>${esc(r.degre)}</b>, le plus ferme des pistes mises à jour ces 7 derniers jours. Chaque piste garde son propre degré.</p>`:"";
-  q("rrC").innerHTML=`<p class="rr-rdk">${r.joueurs.length?"Dossier joueur":"Dossier franchise"} · ${n} piste${n>1?"s":""}</p><h2 id="rrT" tabindex="-1">${esc(names(r))}</h2><p class="rr-rdmeta">Dernière information ${esc(rel(r.maj))}</p>${regle}<p><button type="button" class="shb" data-share="dossier" data-url="${r.joueurs.length?"joueur/"+slugD(r.joueurs[0])+"/":"radar/"}" data-titre="${esc(names(r))} · Radar Pick & Scroll">↗ Partager ce dossier</button></p>${r.pistes.map(bloc).join("")}
+  q("rrC").innerHTML=`<p class="rr-rdk">${r.joueurs.length?"Dossier joueur":"Dossier franchise"} · ${n} piste${n>1?"s":""}</p><h2 id="rrT" tabindex="-1">${esc(names(r))}</h2><p class="rr-rdmeta">Dernière information ${esc(rel(r.maj))}</p>${regle}<p><button type="button" class="shb" data-share="dossier" data-url="radar/${esc(r.id)}/" data-titre="${esc(names(r))} · Radar Pick & Scroll">↗ Partager ce dossier</button></p>${r.pistes.map(bloc).join("")}
   ${chrono}<p class="rr-foot">Rumeurs attribuées, pas des faits tant que l'équipe n'a rien annoncé. Degrés et résumés établis par Claude, une IA, à partir des sources citées.</p>`;
-  q("rrOv").hidden=false;q("rrOv").scrollTop=0;document.body.style.overflow="hidden";q("rrT").focus({preventScroll:true});try{history.pushState({rr:1},"")}catch(e){}}
-function hide(){const o=q("rrOv");if(o&&!o.hidden){o.hidden=true;document.body.style.overflow=""}}
+  q("rrOv").hidden=false;q("rrOv").scrollTop=0;document.body.style.overflow="hidden";q("rrT").focus({preventScroll:true});try{history.pushState({rr:1},"")}catch(e){}window.radarCle=r.id;dlSet()}
+function hide(){const o=q("rrOv");if(o&&!o.hidden){o.hidden=true;document.body.style.overflow="";dlSet()}}
 document.addEventListener("click",e=>{const v=q("vRadar");
   if(e.target.closest("#rrX")){hide();return}
   const art=e.target.closest("[data-rr-art]");if(art){hide();openRd(art.dataset.rrArt);return}
@@ -2082,6 +2088,8 @@ window.radarRefresh=function(){DATA=build(typeof items!="undefined"?items:[],12)
     const tb=document.querySelector('.tab[data-go="radar"]');if(tb&&!tb.querySelector("em")){const em=document.createElement("em");tb.appendChild(em)}if(tb)tb.querySelector("em").textContent=n||""}}
   if(q("vRadar")&&!q("vRadar").hidden)window.radarPage()};
 window.radarPage=function(){shell();body()};
+/* lien partagé : le dossier s'ouvre même s'il n'est plus parmi les 12 suivis */
+window.radarDossier=function(id){const r=DATA.find(x=>x.id==id)||build(items,999).find(x=>x.id==id);if(!r)return false;fiche(r);return true};
 if(typeof items!="undefined"&&items.length)window.radarRefresh();
 })();
 /* ---- My Catch Up ---- */
