@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23T03:32",
+ "maj": "2026-12-23T10:38",
  "source": "Basketball-Reference (Sports Reference)",
  "note": "Heures de début en heure de Paris. Diffuseurs en France : voir le programme du site.",
  "jours": {
@@ -6656,12 +6656,13 @@
     "dateParis": "2026-12-23",
     "ext": "Toronto Raptors",
     "dom": "Washington Wizards",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 102,
+    "sDom": 109,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": false,
+    "sourceScore": "BALLDONTLIE"
    },
    {
     "date": "2026-12-22",
@@ -6670,12 +6671,13 @@
     "dateParis": "2026-12-23",
     "ext": "Detroit Pistons",
     "dom": "Oklahoma City Thunder",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 127,
+    "sDom": 117,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": false,
+    "sourceScore": "BALLDONTLIE"
    },
    {
     "date": "2026-12-22",
@@ -6684,12 +6686,13 @@
     "dateParis": "2026-12-23",
     "ext": "Dallas Mavericks",
     "dom": "Golden State Warriors",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 128,
+    "sDom": 118,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": false,
+    "sourceScore": "BALLDONTLIE"
    }
   ],
   "2026-12-23": [
