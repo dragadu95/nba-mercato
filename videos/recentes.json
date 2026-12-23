@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23T01:27Z",
+ "maj": "2026-12-23T09:27Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,28 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "xvk9gVwQ9aM",
+   "titre": "Résumé : THUNDER @ PISTONS, OKC va enfin enchaîner ?",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-23T08:16:23+00:00",
+   "equipes": [
+    "Detroit Pistons",
+    "Oklahoma City Thunder"
+   ],
+   "url": "https://www.youtube.com/watch?v=xvk9gVwQ9aM"
+  },
+  {
+   "youtubeId": "j824Qdhy1rM",
+   "titre": "Résumé : MAVS @ WARRIORS, COOPER FLAGG encore DÉCISIF ?",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-23T07:09:12+00:00",
+   "equipes": [
+    "Dallas Mavericks",
+    "Golden State Warriors"
+   ],
+   "url": "https://www.youtube.com/watch?v=j824Qdhy1rM"
+  },
   {
    "youtubeId": "G_YM0tP_1vM",
    "titre": "Résumé : ASVEL - Barça, match de FOLIE à l'ASTROBALLE",
@@ -150,25 +172,6 @@
     "Sacramento Kings"
    ],
    "url": "https://www.youtube.com/watch?v=WeM_eLMnl8E"
-  },
-  {
-   "youtubeId": "FuSuavYeArc",
-   "titre": "WEMBANYAMA régale avec un nouveau DOUBLE-DOUBLE et des DUNKS monstrueux !",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-21T07:34:56+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=FuSuavYeArc"
-  },
-  {
-   "youtubeId": "zcSJkhxlGFo",
-   "titre": "Résumé : ROCKETS @ RAPTORS, un rookie défie DURANT et SENGUN !",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-21T07:23:45+00:00",
-   "equipes": [
-    "Houston Rockets",
-    "Toronto Raptors"
-   ],
-   "url": "https://www.youtube.com/watch?v=zcSJkhxlGFo"
   },
   {
    "youtubeId": "FhOnQ-G-q_c",
