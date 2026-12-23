@@ -880,3 +880,30 @@ Limite : les scores des matchs reposent sur ESPN et Basket USA ; les recherches 
 
 ### Lectures refusées
 - Aucune.
+
+## 2026-12-23 11h
+
+vérifié jusqu'à : 2026-12-23T10:35
+
+9 textes vérifiés (dossier Bucks, Pistons-Thunder, Mavericks-Warriors, Wizards-Raptors, Rollins, Kings/Randle, Sensabaugh, Nets, LaMelo Ball/Mitchell), environ 180 faits, plus retenir (4 lignes). Vidéo et diffuseurs : rien de nouveau. Sources ouvertes : ESPN, Bleacher Report, Hoops Rumors, TalkBasket, Yahoo (SB Nation, HoopsHype), AP via TSN/ESPN, Dallas Sports Journal, Sky Sports, NerdSports, LewLew, Arizona Sports. Aucun site Sports Reference, aucun fichier stats/. Consignes du chef de projet : appliquées ; aucune écartée.
+
+### À signaler au rédacteur
+- Sky Sports (article Mavs-Warriors) cité comme source de Pistons-Thunder et de Wizards-Raptors : il ne parle pas de ces matchs. Détails absents des pages (Cunningham « 13e match », tendinopathie, 7-6 sans lui, « dix joueurs », cheville de J. Williams, 6 passes de Jenkins, contrat Jenkins 6 ans/60 M$, Mannix/Toronto) : ne citer que ce qu'une page ouverte donne.
+
+### Corrections
+- thunder-pistons : retrait de « 6 passes » (Jenkins), « 13e match / tendinopathie », « 7-6 depuis l'absence », « dix joueurs », « cheville en octobre » (absents des pages lues) ; absences du Thunder remplacées par Holmgren, Wallace, J. Williams, Mitchell (TalkBasket) ; source Sky Sports retirée, TalkBasket ajoutée.
+- wizards-raptors : source Sky Sports hors sujet retirée, TSN (AP) ajoutée ; faits confirmés (ESPN/AP, TSN, NerdSports).
+- dossier Bucks : contrat de Jenkins « six ans et 60 millions » retiré (aucune page lue ne le donne).
+- kings-randle : phrase Mannix/Toronto retirée (absente de la page).
+- sensabaugh : « en quatrième saison » retiré (non confirmé).
+- nets-mikel-brown : « 7-6 quand Brown est titulaire » précisé en « dans les matchs que Brown a joués depuis qu'il est titulaire » (Hoops Rumors).
+
+### Retraits
+- Aucun texte retiré.
+
+### Confirmés
+- Mavericks-Warriors (Dallas Sports Journal, Sky Sports, TalkBasket) ; Wizards-Raptors (ESPN/AP) ; dossier Bucks : renvoi, sanctions, 5-26, comité, rumeurs (ESPN, Bleacher Report, Hoops Rumors) ; LaMelo Ball (Arizona Sports).
+- Limites : Basket USA, Yahoo (Journal Sentinel), BVM Sports et le podcast de Lowe non lus ; la page de Hoops Rumors sur Sensabaugh lue via un agrégateur ; Bleacher Report évoque un GM par intérim « cette semaine », Hoops Rumors dit qu'il n'y en aura pas : formulation du dossier conservée (Hoops Rumors).
+
+### Lectures refusées
+- Basket USA (Pistons-Thunder, renvoi de Horst), Yahoo Detroit News, Yahoo Journal Sentinel, BVM Sports, hoopsrumors.com page Northwest Notes : refus de validation, non réessayées ; faits retrouvés par d'autres pages.
