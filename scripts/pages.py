@@ -21,7 +21,7 @@ CSS = ("body{margin:0;font:17px/1.55 system-ui,-apple-system,Segoe UI,sans-serif
        "ul{padding-left:20px}header a.l{color:#ececf1;text-decoration:none;font-weight:700}"
        "@media(prefers-color-scheme:light){body{background:#fff;color:#16171a}header a.l{color:#16171a}.m{color:#5b5d66}}")
 
-def page(url, titre, desc, corps, jsonld=None, typ="website"):
+def page(url, titre, desc, corps, jsonld=None, typ="website", apercu=None):
     full = BASE + url
     ld = f'<script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>' if jsonld else ""
     return f'''<!DOCTYPE html>
@@ -29,7 +29,7 @@ def page(url, titre, desc, corps, jsonld=None, typ="website"):
 <title>{esc(titre)} · Pick & Scroll</title><meta name="description" content="{esc(desc[:300])}">
 <link rel="canonical" href="{esc(full)}">
 <meta property="og:type" content="{typ}"><meta property="og:site_name" content="Pick & Scroll"><meta property="og:locale" content="fr_FR">
-<meta property="og:title" content="{esc(titre)}"><meta property="og:description" content="{esc(desc[:300])}"><meta property="og:url" content="{esc(full)}">
+<meta property="og:title" content="{esc((apercu or (titre, desc))[0])}"><meta property="og:description" content="{esc((apercu or (titre, desc))[1][:300])}"><meta property="og:url" content="{esc(full)}">
 <meta property="og:image" content="{BASE}og.png"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="{BASE}icon-192.png">
 {ld}<style>{CSS}</style></head><body><main><header><a class="l" href="{BASE}">Pick & Scroll</a></header>
 {corps}
@@ -38,6 +38,7 @@ def page(url, titre, desc, corps, jsonld=None, typ="website"):
 </main></body></html>'''
 
 fr = lambda v: str(v).replace(".", ",")
+RESULTAT = re.compile(r"\b\d{2,3}\s?[-–]\s?\d{2,3}\b|\b[2-9]\d points\b|triple-double|\b(bat|battent|battus?|victoires?|défaites?|s.imposent?|l.emportent?|domine(nt)?|renversent?|enchaîne(nt)?|arrachent?|écrasent?|sacrés?|champions?)\b", re.I)
 def ul(L): return "<ul>" + "".join(f"<li>{x}</li>" for x in L) + "</ul>" if L else ""
 def paras(t): return "".join(f"<p>{esc(p)}</p>" for p in str(t or "").split("\n") if p.strip())
 def lien_art(a): return f'<a href="{BASE}article/{esc(a["id"])}/">{esc(a["titre"])}</a> <span class="m">· {esc(a["date"])}</span>'
@@ -70,7 +71,12 @@ for a in A:
     desc = (a.get("resume") or p.get("chapo") or "")
     ld = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": a["titre"][:110], "datePublished": a["date"], "inLanguage": "fr",
           "mainEntityOfPage": BASE + f'article/{a["id"]}/', "publisher": {"@type": "Organization", "name": "Pick & Scroll", "url": BASE}, "description": desc[:300]}
-    files[f'article/{a["id"]}/index.html'] = page(f'article/{a["id"]}/', a["titre"], desc, c, ld, "article")
+    # aperçu de partage (messageries, réseaux) : neutre quand le titre ou le résumé donne un résultat
+    ap = None
+    if "matchs" in a.get("categories", []) or a.get("genre") == "recap" or RESULTAT.search(f'{a["titre"]} {desc}'):
+        eq = " et ".join(a.get("equipes", [])[:2])
+        ap = ((f"{eq} : " if eq else "") + "une actu NBA à lire, sans spoiler", "Ouvre l'article quand tu veux connaître le résultat.")
+    files[f'article/{a["id"]}/index.html'] = page(f'article/{a["id"]}/', a["titre"], desc, c, ld, "article", ap)
 
 # --- joueurs (moyennes de saison seulement : aucun score de match)
 # moyennes : la source unique (scripts/agregats.py), la même que les fiches et les leaders de l'appli

@@ -53,6 +53,12 @@ for k,L2 in DS.items():
         E.append(f"dossier réutilisé pour des joueurs différents : {k}")
     dg=[LVR.get(x["degre"],0) for _,_,x in L2]
     if 4 in dg and dg[-1]<4 and dg.index(4)<len(dg)-1:W.append(f"rumeur redescendue après « officiel » : {k}")
+    # une baisse de degré doit venir d'un élément nouveau qui refroidit la piste : on la signale pour relecture
+    der={}
+    for i,d,x in sorted(L2,key=lambda t:t[1]):
+        cle=(tuple(sorted(x.get("joueurs") or [])),tuple(sorted(x.get("equipes") or [])));n=LVR.get(x["degre"],0)
+        if cle[0] and n<der.get(cle,0) and (dt.date.today()-dt.date.fromisoformat(d)).days<=3:W.append(f"degré de rumeur en baisse, à vérifier sur la source : {i} {k}")
+        der[cle]=n
 Q={}
 for k,L2 in DS.items():
     for _,_,x in L2:Q.setdefault((tuple(sorted(x["joueurs"])),tuple(sorted(x["equipes"]))),set()).add(k)

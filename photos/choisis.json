@@ -1,0 +1,35 @@
+{
+ "note": "Portraits choisis à la main quand la photothèque n'en a pas. Le robot ne modifie pas ce fichier ; une photo retirée de la photothèque disparaît aussi d'ici.",
+ "joueurs": {
+  "Victor Wembanyama": {
+   "lien": "https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2024.jpg",
+   "x": 50,
+   "y": 18,
+   "zoom": 2.0
+  },
+  "LaMelo Ball": {
+   "lien": "https://commons.wikimedia.org/wiki/File:LaMelo_Ball_(51914959337).jpg",
+   "x": 50,
+   "y": 24,
+   "zoom": 4
+  },
+  "Scottie Barnes": {
+   "lien": "https://commons.wikimedia.org/wiki/File:Scottie_Barnes_(51915249518).jpg",
+   "x": 54,
+   "y": 32,
+   "zoom": 4.5
+  },
+  "RJ Barrett": {
+   "lien": "https://commons.wikimedia.org/wiki/File:RJ_Barrett_Knicks_(cropped).jpg",
+   "x": 53,
+   "y": 27,
+   "zoom": 1.7
+  },
+  "Franz Wagner": {
+   "lien": "https://commons.wikimedia.org/wiki/File:Franz_Wagner_free_throw.jpg",
+   "x": 81,
+   "y": 43,
+   "zoom": 3.5
+  }
+ }
+}
