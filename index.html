@@ -814,10 +814,15 @@ body:has(#vHome:not([hidden])) .note{color:var(--mut)}
 </style>
 <style>
 .mf{display:grid;gap:8px;border:1px solid var(--line);border-radius:18px;padding:10px;margin-bottom:4px}
-.mf-h{display:grid;gap:4px;padding:0 4px}.mf-d,.mf-a{font-size:12px;font-weight:700;color:var(--mut)}.mf-a{margin-top:6px}
-.mf-r{display:flex;align-items:center;flex-wrap:wrap;gap:2px 10px}.mf-r em{font-style:normal;font-size:12px;color:var(--mut)}
-.mf-t{display:flex;align-items:center;gap:6px;min-height:40px;padding:0;border:0;background:none;font:800 19px/1 var(--cond);text-transform:uppercase}.mf-t b{font-size:22px;color:var(--otxt)}
-.mf-f{justify-self:start;min-height:36px;padding:0;border:0;background:none;color:var(--otxt);font-weight:800;font-size:13px}
+.mf-h{display:grid;gap:2px;padding:0 4px}.mf-d,.mf-a{font-size:12px;font-weight:700;color:var(--mut)}.mf-a{margin-top:6px}.mf-d{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.mf-r{display:flex;align-items:center;flex-wrap:wrap;gap:2px 8px}.mf-r em{font-style:normal;font-size:12px;color:var(--mut)}
+.mf-t{display:flex;align-items:center;gap:5px;min-height:40px;padding:0;border:0;background:none;font:800 18px/1 var(--cond);text-transform:uppercase}.mf-t b{font-size:21px;color:var(--otxt)}
+.mf-f{min-height:32px;padding:0;border:0;background:none;color:var(--otxt);font-weight:800;font-size:12px;white-space:nowrap}
+.szpill{position:fixed;right:12px;bottom:calc(var(--tabh) + env(safe-area-inset-bottom) + 10px);z-index:24;display:flex;align-items:center;gap:8px;min-height:44px;padding:0 6px 0 14px;border-radius:99px;border:1px solid #3a3b40;background:#17181c;color:#f1f0ec;font-weight:700;font-size:13px;box-shadow:0 6px 18px rgba(0,0,0,.4)}
+.szpill b{padding:6px 12px;border-radius:99px;background:var(--o);color:#111;font-size:13px}
+.szpill[aria-pressed=false] b{background:#2c2e34;color:#f1f0ec}
+body{padding-bottom:calc(var(--tabh) + env(safe-area-inset-bottom) + 60px)}
+.szbox{flex-wrap:wrap}.szbox .szoff{background:none;border:0;color:var(--otxt);text-decoration:underline;font-weight:700;padding:0;min-height:36px}
 .eqg{display:grid;grid-template-columns:repeat(auto-fill,minmax(62px,1fr));gap:6px}
 .eqc{position:relative;display:grid;justify-items:center;gap:4px;padding:10px 2px 8px;border:1.5px solid var(--line);border-radius:12px;font-size:11px;font-weight:700;text-align:center;cursor:pointer}
 .eqc input{position:absolute;top:4px;right:4px;width:15px;height:15px;margin:0;accent-color:#ff5a1f}
@@ -878,6 +883,7 @@ body:has(#vHome:not([hidden])) .note{color:var(--mut)}
 
 <div class="wrap"><p class="note">Infos, fiches et grands formats rédigés par Claude, une IA, à partir de plusieurs sources citées sous chaque texte. Les articles d'origine appartiennent à leurs médias ; vidéos des diffuseurs officiels, lues depuis YouTube ; photos sous licence libre, créditées.<br><button type="button" id="mlO">Mentions légales</button> · <button type="button" id="crO">Crédits photos</button></p></div>
 
+<button type="button" class="szpill" id="szPill" aria-pressed="true"></button>
 <nav class="tabs" aria-label="Navigation principale"><div class="wrap">
   <button class="tab" type="button" data-go="home" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7v9h-6v-6H9v6H3z"/></svg>Accueil</button>
   <button class="tab" type="button" data-go="list"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>Le fil</button>
@@ -1047,7 +1053,8 @@ function szWrap(o){if(o._sz)return o;const t=o.titre,r=o.resume,c=Array.isArray(
     titre:{get:()=>mt&&hid()?o.titre_sr||label():t,enumerable:true,configurable:true},
     resume:{get:()=>mr&&hid()?o.resume_sr||"Résumé masqué par la Safe Zone.":r,enumerable:true,configurable:true}});
   return o}
-const szBox=(key,html,quoi)=>!nsOn()||RV.has(key)?html:`<div class="szbox"><span>🛡 ${quoi||"Résultats"} masqués par la Safe Zone</span><button type="button" data-sz="${esc(key)}">Afficher</button></div>`;
+const szBox=(key,html,quoi)=>!nsOn()||RV.has(key)?html:`<div class="szbox"><span>🛡 ${quoi||"Résultats"} masqués par la Safe Zone</span><button type="button" data-sz="${esc(key)}">Afficher</button><button type="button" class="szoff" data-szoff>Désactiver la Safe Zone partout</button></div>`;
+document.addEventListener("click",e=>{if(e.target.closest&&e.target.closest("[data-szoff]")){e.stopPropagation();$("nsp").click();return}},true);
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-sz]");if(!b)return;e.stopPropagation();RV.add(b.dataset.sz);
   if(!$("rd").hidden&&openId)openRd(openId);else{rerender();if(view=="stats")stats();if(view=="home"){renderGames()}}},true);
 /* Vidéos : le lecteur YouTube signale lui-même une vidéo bloquée (droits, pays, intégration). On la retient 3 jours. */
@@ -1194,8 +1201,8 @@ function playerPage(){const n=curPlayer;if(!n)return;const t=teamOfPlayer(n),P=p
   $("jC").innerHTML=`<button type="button" class="jback" data-jback>← Retour</button><div class="jhead">${avatar(n,t,84)}<div><h2>${esc(n)}</h2>${t?`<p><button type="button" class="ecu-t" data-team="${esc(t)}">${ecu(t,20)}${esc(t)}</button></p>`:""}</div></div>`
     +'<div id="fpr" class="fprw"><p class="fpn">Calcul de la fiche…</p></div>'+(P.length?`<h3 class="tsec">Photos · ${P.length}</h3><div class="jgal">${P.map(p=>`<figure>${jImg(p,500,n)}<figcaption>${credit(p,true)}</figcaption></figure>`).join("")}</div>`:`<p class="empty">Pas encore de photo libre pour ce joueur.</p>`)
     +`<h3 class="tsec">Les infos · ${A.length}</h3><div class="list">${A.length?grouped(A):'<p class="empty">Pas encore d\'info sur ce joueur.</p>'}</div>`;fpRender(n)}
-function mini(o){const c=catsOf(o).filter(x=>x!="grands");
-  return `<button class="mini c-${esc(c[0]||"")}${LUS.has(o.id)?" lu":""}" data-o="${esc(o.id)}" type="button"><span><h4>${esc(o.titre)}</h4><span class="s">${c.slice(0,2).map(x=>esc(CL[x]||"")).join(" · ")}<span>·</span>${esc(o.source)}${o.langue=="en"?'<span class="en">EN</span>':""}${favs.has(o.id)?"<span>★</span>":""}</span></span><span class="tm">${isGrand(o)?mins(o)+" min":thumb(o)}</span></button>`}
+function mini(o,enMatch){const c=catsOf(o).filter(x=>x!="grands"),ti=enMatch===true&&!o.titre_sr&&o._t!==undefined&&o.titre!==o._t?(c.includes("matchs")?"Résumé du match (masqué)":"Titre masqué"):o.titre;
+  return `<button class="mini c-${esc(c[0]||"")}${LUS.has(o.id)?" lu":""}" data-o="${esc(o.id)}" type="button"><span><h4>${esc(ti)}</h4><span class="s">${c.slice(0,2).map(x=>esc(CL[x]||"")).join(" · ")}<span>·</span>${esc(o.source)}${o.langue=="en"?'<span class="en">EN</span>':""}${favs.has(o.id)?"<span>★</span>":""}</span></span><span class="tm">${isGrand(o)?mins(o)+" min":thumb(o)}</span></button>`}
 function gfCard(g){const p=g.papier,s=nsOn()&&!RV.has(g.id)&&(g.genre=="recap"||g.genre=="portrait"||szSens(g))?null:keyStat(g),M=media(g,"ph",GENRES[g.genre]||"Grand format"),ph=M.p;
   return `<button class="gf${LUS.has(g.id)?" lu":""}" data-o="${esc(g.id)}" data-ph type="button">${M.h}<span class="band"><span class="k">${esc(GENRES[g.genre]||"Grand format")} · ${mins(g)} min</span>${s?`<span class="big">${esc(s.n)}</span><small>${esc(s.t)}</small>`:""}</span><span class="body"><h3>${esc(g.titre)}</h3><p>${esc(g.resume)}</p><span class="m">${esc(dayLabel(dkey(g.date)))} · ${(p.sources||[]).length} sources · rédigé par Claude</span>${ph&&ph.credit?`<span class="cr">${esc(ph.credit)}</span>`:""}</span></button>`}
 
@@ -1218,8 +1225,9 @@ async function revoir(){
 }
 document.addEventListener("click",e=>{const b=e.target.closest("[data-rv]");if(b){const c=b.closest(".rc");c.classList.add("on");RV.add(c.dataset.rk)}});
 (function(){const b=$("nsp");let on=true;try{on=localStorage.getItem("nba:nospoil")!="0"}catch(e){}
-  const ap=()=>{document.body.classList.toggle("nospoil",on);b.textContent=on?"🛡 Safe Zone activée":"Safe Zone désactivée";b.setAttribute("aria-pressed",!on)};ap();
-  b.addEventListener("click",()=>{on=!on;RV.clear();ap();try{localStorage.setItem("nba:nospoil",on?"1":"0")}catch(e){}rerender()})})();
+  const ap=()=>{document.body.classList.toggle("nospoil",on);b.textContent=on?"🛡 Safe Zone activée":"Safe Zone désactivée";b.setAttribute("aria-pressed",!on);const f=$("szPill");f.innerHTML=on?"<span>🛡 Scores masqués</span><b>Afficher</b>":"<span>Scores visibles</span><b>Masquer</b>";f.setAttribute("aria-pressed",on)};ap();$("szPill").addEventListener("click",()=>b.click());
+  b.addEventListener("click",()=>{on=!on;RV.clear();ap();try{localStorage.setItem("nba:nospoil",on?"1":"0")}catch(e){}rerender();szSuite()})})();
+function szSuite(){try{if(view=="stats")stats();if(window.radarRefresh)radarRefresh();if(!$("rd").hidden&&openId)openRd(openId);if(!$("fmd").hidden&&fmKey)openFm(fmKey)}catch(e){}}
 function renderGames(){
   const s=J.scores||{};games=Array.isArray(s.matchs)?s.matchs.filter(x=>x&&x.dom&&x.ext):[];
   const num=v=>v!==""&&v!=null&&Number.isFinite(+v)?+v:null;
@@ -1302,18 +1310,22 @@ function matchDe(o,idx){if(isGrand(o)||o.rumeur)return null;const c=catsOf(o),e=
   (idx[e[0]]||[]).forEach(g=>{if(e[1]&&g.x.dom!=e[1]&&g.x.ext!=e[1])return;const d=Math.abs(t-Date.parse(g.x.dateParis))/864e5;if(d<bd){bd=d;best=g}});return best}
 function matchHead(g){const x=g.x,fk=feuilleKey(g.d,x),sc=!nsOn()&&x.sExt!=null&&x.sDom!=null;
   const eq=(t,v)=>`<button type="button" class="mf-t" data-team="${esc(t)}">${ecu(t,24)}<span>${esc(shortT(t))}</span>${sc?`<b>${v}</b>`:""}</button>`;
-  return `<header class="mf-h"><p class="mf-d">${esc(nightLabel(g.d))}</p><div class="mf-r">${eq(x.ext,x.sExt)}<em>chez</em>${eq(x.dom,x.sDom)}</div>${fk?`<button type="button" class="mf-f" data-fm="${esc(fk)}">Feuille de match →</button>`:""}</header>`}
+  return `<header class="mf-h"><p class="mf-d"><span>${esc(nightLabel(g.d))}</span>${fk?`<button type="button" class="mf-f" data-fm="${esc(fk)}">Feuille de match →</button>`:""}</p><div class="mf-r">${eq(x.ext,x.sExt)}<em>chez</em>${eq(x.dom,x.sDom)}</div></header>`}
 function parMatch(L,fav){if(!L.length||!CAL)return grouped(L,fav);
   const idx={};Object.keys(CAL.jours).forEach(d=>(CAL.jours[d]||[]).forEach(x=>[x.dom,x.ext].forEach(t=>(idx[t]=idx[t]||[]).push({d,x}))));
   const M=new Map(),rest=[];L.forEach(o=>{const g=matchDe(o,idx);if(!g){rest.push(o);return}const k=g.d+"|"+g.x.dom;if(!M.has(k))M.set(k,{g,A:[],jour:dkey(o.date)});M.get(k).A.push(o)});
   const days={},day=d=>days[d]||(days[d]={gf:[],m:[],r:[]});
   M.forEach(v=>day(v.jour).m.push(v));rest.forEach(o=>day(dkey(o.date))[isGrand(o)?"gf":"r"].push(o));
-  return Object.keys(days).sort().reverse().map(d=>{const D=days[d];return `<p class="day">${esc(dayLabel(d))}</p>`+D.gf.map(gfCard).join("")+D.m.map(v=>`<section class="mf">${matchHead(v.g)}${v.A.map(mini).join("")}</section>`).join("")+(D.r.length&&D.m.length?'<p class="mf-a">Autres infos</p>':"")+D.r.map(mini).join("")}).join("")}
+  return Object.keys(days).sort().reverse().map(d=>{const D=days[d];return `<p class="day">${esc(dayLabel(d))}</p>`+D.gf.map(gfCard).join("")+D.m.map(v=>`<section class="mf">${matchHead(v.g)}${v.A.map(o=>mini(o,true)).join("")}</section>`).join("")+(D.r.length&&D.m.length?'<p class="mf-a">Autres infos</p>':"")+D.r.map(mini).join("")}).join("")}
 function list(){chips();const fav=cat=="fav";const L=items.filter(o=>fav?favs.has(o.id):cat=="tout"||catsOf(o).includes(cat)).sort(byDate);
   $("lT").textContent=fav?"Gardés":cat=="tout"?"Le fil":CL[cat];$("lP").textContent=L.length+" infos"+(fav?" gardées dans ce navigateur":"");$("list").innerHTML=parMatch(L,fav);if(view=="list")dlSet()}
 function search(){const q=$("q").value.trim().toLowerCase(),tm=$("team").value;$("sTeam").innerHTML=tm?`<button class="teamgo ecu-t" type="button" data-team="${esc(tm)}">${ecu(tm,22)}Page de l'équipe : ${esc(shortT(tm))} →</button>`:"";if(!q&&!tm){$("slist").innerHTML='<p class="empty">Tape un nom de joueur ou choisis une équipe.</p>';return}
   if(q.length>=1)$("sTeam").innerHTML+=sgHtml($("q").value);
-  const L=items.filter(o=>(!tm||(o.equipes||[]).includes(tm))&&(!q||[o._t,o._r,o.source,...(o.equipes||[]),...(o.joueurs||[])].join(" ").toLowerCase().includes(q))).sort(byDate);$("slist").innerHTML=grouped(L)}
+  const L=items.filter(o=>(!tm||(o.equipes||[]).includes(tm))&&(!q||[o._t,o._r,o.source,...(o.equipes||[]),...(o.joueurs||[])].join(" ").toLowerCase().includes(q))).sort(byDate);
+  /* surnoms (wemby, steph…) : les infos du joueur ou de l'équipe reconnus, même si le surnom n'est pas écrit */
+  if(q){const R=sgFind(q),al=ALIAS[R.q],noms=al?[al]:(!L.length&&!R.fz&&R.p.length?[R.p[0]]:[]);
+    if(noms.length)items.forEach(o=>{if(!L.includes(o)&&(!tm||(o.equipes||[]).includes(tm))&&[...(o.joueurs||[]),...(o.equipes||[])].some(n=>noms.includes(n)))L.push(o)});L.sort(byDate)}
+  $("slist").innerHTML=L.length||!q?grouped(L):($("sTeam").querySelector(".sg")?"":grouped(L))}
 
 /* stats */
 const fmt=v=>{const n=+v;return Number.isFinite(n)?n.toFixed(1).replace(".",","):esc(v)};
