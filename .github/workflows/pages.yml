@@ -31,4 +31,12 @@ jobs:
           git config user.name "nba-mercato-bot"
           git config user.email "actions@users.noreply.github.com"
           git add article joueur equipe fil radar stats/index.html sitemap.xml robots.txt
-          if git diff --cached --quiet; then echo "rien de nouveau"; else git commit -m "Pages du jour" && git pull --rebase origin main && git push; fi
+          if git diff --cached --quiet; then echo "rien de nouveau"; exit 0; fi
+          git commit -m "Pages du jour"
+          # un autre robot peut écrire sur main au même moment : on reprend et on réessaie
+          for essai in 1 2 3 4 5; do
+            git pull --rebase origin main && git push && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep $((essai * 10))
+          done
+          exit 1
