@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-22",
+ "maj": "2026-12-23",
  "source": "Wikimedia Commons (photos d'action) et photo principale des fiches Wikidata (portraits), licences CC0, domaine public, CC BY et CC BY-SA uniquement",
  "joueurs": {
   "AJ Dybantsa": {
@@ -1114,8 +1114,117 @@
    "pv": 3
   },
   "Anthony Edwards": {
-   "aucune": true,
-   "verifie": "2026-12-16",
+   "joueur": "Anthony Edwards",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Anthony_Edwards_Argentina_v_Egypt_7_July_2026-069.jpg/1280px-Anthony_Edwards_Argentina_v_Egypt_7_July_2026-069.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Anthony_Edwards_Argentina_v_Egypt_7_July_2026-069.jpg",
+   "auteur": "Bryan Berlin",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2026-07-07",
+   "titre": "File:Anthony Edwards Argentina v Egypt 7 July 2026-069.jpg",
+   "alt": "Anthony Edwards en match",
+   "credit": "Photo : Bryan Berlin, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-23",
+   "autres": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Anthony_Edwards_Argentina_v_Egypt_7_July_2026-070.jpg/1280px-Anthony_Edwards_Argentina_v_Egypt_7_July_2026-070.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Anthony_Edwards_Argentina_v_Egypt_7_July_2026-070.jpg",
+     "auteur": "Bryan Berlin",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "date": "2026-07-07",
+     "titre": "File:Anthony Edwards Argentina v Egypt 7 July 2026-070.jpg",
+     "alt": "Anthony Edwards en match",
+     "credit": "Photo : Bryan Berlin, CC BY-SA 4.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Anthony_Edwards_Kentavious_Caldwell-Pope_%2851734745028%29.jpg/1280px-Anthony_Edwards_Kentavious_Caldwell-Pope_%2851734745028%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Anthony_Edwards_Kentavious_Caldwell-Pope_(51734745028).jpg",
+     "auteur": "All-Pro Reels",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "date": "2021-12-01",
+     "titre": "File:Anthony Edwards Kentavious Caldwell-Pope (51734745028).jpg",
+     "alt": "Anthony Edwards en match",
+     "credit": "Photo : All-Pro Reels, CC BY-SA 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Anthony_Edwards_Kentavious_Caldwell-Pope_%2851734745028%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "lien": "https://commons.wikimedia.org/wiki/File:Anthony_Edwards_Kentavious_Caldwell-Pope_(51734745028)_(cropped).jpg",
+     "auteur": "All-Pro Reels",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "date": "2021-12-01",
+     "titre": "File:Anthony Edwards Kentavious Caldwell-Pope (51734745028) (cropped).jpg",
+     "alt": "Anthony Edwards en match",
+     "credit": "Photo : All-Pro Reels, CC BY-SA 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Anthony_Edwards_Kentavious_Caldwell-Pope_%2851734745028%29_%28cropped%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "lien": "https://commons.wikimedia.org/wiki/File:Anthony_Edwards_Kentavious_Caldwell-Pope_(51734745028)_(cropped)_(cropped).jpg",
+     "auteur": "All-Pro Reels",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "date": "2021-12-01",
+     "titre": "File:Anthony Edwards Kentavious Caldwell-Pope (51734745028) (cropped) (cropped).jpg",
+     "alt": "Anthony Edwards en match",
+     "credit": "Photo : All-Pro Reels, CC BY-SA 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Anthony_Edwards_Georgia.jpg/1280px-Anthony_Edwards_Georgia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Anthony_Edwards_Georgia.jpg",
+     "auteur": "Gamecock Central",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+     "date": "2020-02-26",
+     "titre": "File:Anthony Edwards Georgia.jpg",
+     "alt": "Anthony Edwards en match",
+     "credit": "Photo : Gamecock Central, CC BY 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Anthony_Edwards_Georgia_2.jpg/1280px-Anthony_Edwards_Georgia_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Anthony_Edwards_Georgia_2.jpg",
+     "auteur": "Gamecock Central",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+     "date": "2020-02-12",
+     "titre": "File:Anthony Edwards Georgia 2.jpg",
+     "alt": "Anthony Edwards en match",
+     "credit": "Photo : Gamecock Central, CC BY 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Anthony_Edwards.jpg/1280px-Anthony_Edwards.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Anthony_Edwards.jpg",
+     "auteur": "CCS Pictures",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "date": "2020-03-07",
+     "titre": "File:Anthony Edwards.jpg",
+     "alt": "Anthony Edwards en match",
+     "credit": "Photo : CCS Pictures, CC BY-SA 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Anthony_Edwards_%28cropped%29.jpg/1280px-Anthony_Edwards_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Anthony_Edwards_(cropped).jpg",
+     "auteur": "CCS Pictures",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "date": "2020-03-07",
+     "titre": "File:Anthony Edwards (cropped).jpg",
+     "alt": "Anthony Edwards en match",
+     "credit": "Photo : CCS Pictures, CC BY-SA 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    }
+   ],
+   "av": 3,
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Anthony_Edwards_Argentina_v_Egypt_7_July_2026-069_%28cropped%29.jpg/500px-Anthony_Edwards_Argentina_v_Egypt_7_July_2026-069_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Anthony_Edwards_Argentina_v_Egypt_7_July_2026-069_(cropped).jpg",
@@ -1379,6 +1488,12 @@
     "credit": "Photo : Governor Eric Holcomb, Public domain, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
+   "pv": 3
+  },
+  "Ben Saraf": {
+   "aucune": true,
+   "verifie": "2026-12-23",
+   "portrait": null,
    "pv": 3
   },
   "Ben Sheppard": {
@@ -4237,6 +4352,24 @@
    },
    "pv": 3
   },
+  "Drake Powell": {
+   "aucune": true,
+   "verifie": "2026-12-23",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/UNC_vs_NCSU_%28Feb_2024%29_27_%28Powell%29.jpg/500px-UNC_vs_NCSU_%28Feb_2024%29_27_%28Powell%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:UNC_vs_NCSU_(Feb_2024)_27_(Powell).jpg",
+    "auteur": "Hameltion",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "titre": "File:UNC vs NCSU (Feb 2024) 27 (Powell).jpg",
+    "wikidata": "Q124746740",
+    "v": 2,
+    "alt": "Portrait de Drake Powell",
+    "credit": "Photo : Hameltion, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
   "Draymond Green": {
    "joueur": "Draymond Green",
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Draymond_Green_%2851913848277%29.jpg/1280px-Draymond_Green_%2851913848277%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4507,7 +4640,19 @@
     }
    ],
    "av": 3,
-   "portrait": null,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Dylan_Harper_in_2026_%28cropped%29.jpg/500px-Dylan_Harper_in_2026_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Dylan_Harper_in_2026_(cropped).jpg",
+    "auteur": "Petsbikes",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "titre": "File:Dylan Harper in 2026 (cropped).jpg",
+    "wikidata": "Q120753257",
+    "v": 2,
+    "alt": "Portrait de Dylan Harper",
+    "credit": "Photo : Petsbikes, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
    "pv": 3
   },
   "Dyson Daniels": {
@@ -7059,7 +7204,7 @@
   },
   "James Wiseman": {
    "aucune": true,
-   "verifie": "2026-12-16",
+   "verifie": "2026-12-23",
    "portrait": null,
    "pv": 3
   },
@@ -9315,8 +9460,20 @@
   },
   "Kris Dunn": {
    "aucune": true,
-   "verifie": "2026-12-16",
-   "portrait": null,
+   "verifie": "2026-12-23",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Kris_Dunn.jpg/500px-Kris_Dunn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Kris_Dunn.jpg",
+    "auteur": "Ken Jancef",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "titre": "File:Kris Dunn.jpg",
+    "wikidata": "Q6437162",
+    "v": 2,
+    "alt": "Portrait de Kris Dunn",
+    "credit": "Photo : Ken Jancef, CC BY-SA 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
    "pv": 3
   },
   "Kristaps Porzingis": {
@@ -10767,6 +10924,24 @@
    },
    "pv": 3
   },
+  "Max Christie": {
+   "aucune": true,
+   "verifie": "2026-12-23",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Max_Christie.jpg/500px-Max_Christie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Max_Christie.jpg",
+    "auteur": "AlexanderJonesi",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "titre": "File:Max Christie.jpg",
+    "wikidata": "Q107302659",
+    "v": 2,
+    "alt": "Portrait de Max Christie",
+    "credit": "Photo : AlexanderJonesi, CC BY-SA 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3
+  },
   "Max Strus": {
    "joueur": "Max Strus",
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/MAX_STRUS_shoots_over_SVI_MYKHAILIUK%2C_November_2026.jpg/1280px-MAX_STRUS_shoots_over_SVI_MYKHAILIUK%2C_November_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -11272,11 +11447,10 @@
    "pv": 3
   },
   "Moussa Cisse": {
-   "verifie": "2026-12-16",
-   "av": 3,
+   "aucune": true,
+   "verifie": "2026-12-23",
    "portrait": null,
-   "pv": 3,
-   "aucune": true
+   "pv": 3
   },
   "Moussa Diabaté": {
    "joueur": "Moussa Diabaté",
@@ -15519,11 +15693,10 @@
    "pv": 3
   },
   "Yves Missi": {
-   "verifie": "2026-12-16",
-   "av": 3,
+   "aucune": true,
+   "verifie": "2026-12-23",
    "portrait": null,
-   "pv": 3,
-   "aucune": true
+   "pv": 3
   },
   "Zaccharie Risacher": {
    "joueur": "Zaccharie Risacher",
