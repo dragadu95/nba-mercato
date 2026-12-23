@@ -907,3 +907,25 @@ vérifié jusqu'à : 2026-12-23T10:35
 
 ### Lectures refusées
 - Basket USA (Pistons-Thunder, renvoi de Horst), Yahoo Detroit News, Yahoo Journal Sentinel, BVM Sports, hoopsrumors.com page Northwest Notes : refus de validation, non réessayées ; faits retrouvés par d'autres pages.
+
+## 2026-12-23 23h
+
+vérifié jusqu'à : 2026-12-23T22:42
+
+4 textes vérifiés (Salaün, Sixers-Rockets, Lakers-Nuggets, programme des quinze matchs), environ 70 faits, plus retenir (4 lignes). Vidéo et diffuseurs : rien de nouveau. Sources ouvertes : Basket USA (3 pages), NBA.com Sixers, TalkBasket, The Sports Cast, Bleacher Report, TSN (AP). Hoops Rumors : résultats de recherche seulement (rumeurs sur Davis). Aucun site Sports Reference, aucun fichier stats/. Consignes du chef de projet : appliquées ; aucune écartée.
+Limite : le dépôt local avait été réécrit en amont (mise à jour sans avance rapide) ; remis sur origin/main avant tout travail.
+
+### À signaler au rédacteur
+- Détail de séquence absent des pages (« auteur de ses quatre premières tentatives » de LeBron) ; pourcentages du premier match Rockets-Sixers sans page ouverte ; « record de la ligue » alors que la page dit « le plus grand nombre de la ligue ».
+
+### Corrections
+- sixers-rockets : « record de la ligue » (7 matchs sous dix balles perdues) → « le plus grand nombre de la ligue » (NBA.com) ; « auteur de ses quatre premières tentatives » retiré (absent de Basket USA) ; « tiré à 59,3 % et 48,6 % à 3 points » retiré (non confirmé).
+
+### Retraits
+- Aucun texte retiré.
+
+### Confirmés
+- Salaün (Basket USA, tous chiffres) ; programme du soir (Basket USA, 15 matchs, Prime Video) ; blessures Sixers/Rockets/Lakers/Nuggets/Brunson/Davis (NBA.com, TalkBasket, The Sports Cast) ; Raptors-Rockets 108-106 et lignes de Şengün, VanVleet, Durant (TSN/AP) ; Hornets-Sixers 107-96 et 5 sur 10 de LeBron (Basket USA).
+
+### Lectures refusées
+- Aucune.
