@@ -1,87 +1,45 @@
 {
- "maj": "2026-12-22T21:58",
+ "maj": "2026-12-23T10:20",
  "pistes": [
   {
-   "id": "2026-12-22-lebron-banchero-futures-league",
-   "type": "actu",
-   "titre": "Futures League : LeBron James et Paolo Banchero devraient se retirer, selon ESPN",
-   "resume": "Au lendemain de la rupture entre Nike et Kevin Durant, ESPN rapporte que LeBron James et Paolo Banchero devraient retirer leur soutien à la ligue de jeunes et rester chez Nike.",
+   "id": "2026-12-23-analyse-noel-spurs-knicks-wembanyama-brunson",
+   "type": "analyse",
+   "titre": "Noël : Spurs-Knicks, Wembanyama face à Brunson au Garden",
+   "resume": "Ouverture de la journée de Noël à midi ET au Madison Square Garden.",
+   "angle": "Comment Wembanyama et les Spurs abordent-ils un Garden qui attend une réponse de Brunson et des Knicks en difficulté ?",
    "importance": 4,
    "categories": [
-    "coulisses"
+    "matchs",
+    "francais"
    ],
    "equipes": [
-    "Los Angeles Lakers",
-    "Orlando Magic"
-   ],
-   "joueurs": [
-    "LeBron James",
-    "Paolo Banchero",
-    "Kevin Durant"
-   ],
-   "faits": [
-    "Nike a annoncé lundi 21 décembre la fin de son partenariat avec Kevin Durant, après son investissement dans la Futures League (Basket USA, ESPN)",
-    "LeBron James devrait retirer son soutien à ce circuit et conserver sa relation avec Nike, selon Shams Charania (ESPN) ; les discussions se poursuivaient lundi",
-    "Un porte-parole de James se dit fier d'être un athlète Nike (ESPN)",
-    "Paolo Banchero devrait aussi se retirer et signer avec Jordan Brand, selon Shams Charania (ESPN, 22 décembre)",
-    "La Futures League, annoncée en novembre, doit démarrer en avril pour environ 120 joueurs de moins de 18 ans (ESPN)"
-   ],
-   "sources": [
-    {
-     "nom": "ESPN",
-     "url": "https://espn.com/nba/story/_/id/50858715/sources-lebron-expected-remove-backing-youth-circuit",
-     "langue": "en"
-    },
-    {
-     "nom": "Basket USA",
-     "url": "https://basketusa.com/news/975373/nike-rompt-le-contrat-a-vie-de-kevin-durant",
-     "langue": "fr"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-22",
-   "vuLe": "2026-12-22T21:58"
-  },
-  {
-   "id": "2026-12-22-knicks-hart-urgence-windhorst",
-   "type": "actu",
-   "titre": "Knicks : Josh Hart réclame de l'urgence, le marché des échanges sondé",
-   "resume": "Après la défaite à Cleveland, Josh Hart juge l'équipe trop moyenne et évoque de possibles échanges ; Brian Windhorst (ESPN) dit les Knicks actifs sur le marché.",
-   "importance": 4,
-   "categories": [
-    "mercato",
-    "matchs"
-   ],
-   "equipes": [
+    "San Antonio Spurs",
     "New York Knicks"
    ],
    "joueurs": [
-    "Josh Hart",
-    "Jalen Brunson",
-    "Karl-Anthony Towns"
+    "Victor Wembanyama",
+    "Jalen Brunson"
    ],
    "faits": [
-    "Les Knicks sont à 15-14 après leur défaite à Cleveland (Basket USA, page du 22 décembre)",
-    "Josh Hart prévient que des échanges sont probables si rien ne change et dit surtout s'inquiéter de son propre niveau (Basket USA)",
-    "Hart tourne à 8,1 points, 37,8 % aux tirs et 32,1 % à trois points en 24 matchs, contre 12,0 points, 50,8 % et 41,3 % la saison passée (Basket USA)",
-    "Brian Windhorst rapporte que New York a perdu 8 de ses 11 derniers matchs, est 7e à l'Est et sonde le marché sans proposer ses joueurs (ESPN, NBA buzz du 22 décembre)",
-    "Ni Hart ni Karl-Anthony Towns n'ont été prolongés l'été dernier (Basket USA)"
+    "Spurs-Knicks à 12h ET au Madison Square Garden, premier des cinq matchs de Noël (FOX Sports, NBC New York)",
+    "Diffusion aux États-Unis sur ABC/ESPN pour les cinq matchs (FOX Sports, NBC New York)",
+    "Brunson, désigné athlète de l'année par TIME (NBC New York)"
    ],
    "sources": [
     {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/975419/josh-hart-agite-le-spectre-des-transferts-a-new-york/",
-     "langue": "fr"
+     "nom": "NBC New York",
+     "url": "https://www.nbcnewyork.com/nba/nba-christmas-schedule-2026-games-times-teams-watch/6585441/",
+     "langue": "en"
     },
     {
-     "nom": "ESPN",
-     "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-regular-season-buzz-latest-live-updates-news-intel-trades-deals",
+     "nom": "FOX Sports",
+     "url": "https://www.foxsports.com/stories/nba/2026-nba-christmas-games-schedule-matchups-start-times",
      "langue": "en"
     }
    ],
    "payant": false,
-   "date": "2026-12-22",
-   "vuLe": "2026-12-22T21:58"
+   "date": "2026-12-23",
+   "vuLe": "2026-12-23T10:20"
   },
   {
    "id": "2026-12-22-dossier-affiches-noel-2026",
@@ -119,7 +77,8 @@
     "Heat-Celtics 14h30 ET (20h30 Paris), premier Noël de Giannis avec Miami ; Erik Spoelstra 9-0 à Noël (NBA.com)",
     "76ers-Lakers 17h ET (23h Paris), retour de LeBron James à Los Angeles, qui serait son 21e Noël (NBA.com)",
     "Thunder-Timberwolves 20h ET (2h Paris) puis Nuggets-Warriors 22h30 ET (4h30 Paris) (NBA.com, BeBasket)",
-    "Diffuseur américain : ABC/ESPN pour les cinq ; aucun diffuseur français mentionné (NBA.com, BeBasket)"
+    "Diffuseur américain : ABC/ESPN pour les cinq ; aucun diffuseur français mentionné (NBA.com, BeBasket)",
+    "Selon NBC New York, Jalen Brunson a été désigné athlète de l'année par TIME (NBC New York)"
    ],
    "sources": [
     {
@@ -131,11 +90,96 @@
      "nom": "BeBasket",
      "url": "https://www.bebasket.fr/pourquoi-le-christmas-day-occupe-une-place-a-part-en-nba",
      "langue": "fr"
+    },
+    {
+     "nom": "NBC New York",
+     "url": "https://www.nbcnewyork.com/nba/nba-christmas-schedule-2026-games-times-teams-watch/6585441/",
+     "langue": "en"
+    },
+    {
+     "nom": "FOX Sports",
+     "url": "https://www.foxsports.com/stories/nba/2026-nba-christmas-games-schedule-matchups-start-times",
+     "langue": "en"
     }
    ],
    "payant": false,
    "date": "2026-12-22",
-   "vuLe": "2026-12-22T21:58"
+   "vuLe": "2026-12-23T10:20"
+  },
+  {
+   "id": "2026-12-23-bucks-horst-limoge-gm-par-interim",
+   "type": "actu",
+   "titre": "Milwaukee se sépare de son GM Jon Horst, un comité assure l'intérim",
+   "resume": "Les Bucks n'ont pas de GM par intérim ; la recherche d'un dirigeant permanent n'a pas de calendrier clair avant le 11 février.",
+   "importance": 4,
+   "categories": [
+    "coulisses",
+    "mercato"
+   ],
+   "equipes": [
+    "Milwaukee Bucks"
+   ],
+   "joueurs": [
+    "Jon Horst",
+    "Tyler Herro",
+    "Ryan Rollins"
+   ],
+   "faits": [
+    "Horst renvoyé mardi, sans GM par intérim, selon Jim Owczarski (Journal Sentinel) et Marc Stein (relayés par Hoops Rumors)",
+    "Milt Newton, Dave Dean et Samer Jassar se partagent les tâches ; Edens et Haslam ont le dernier mot (Hoops Rumors)",
+    "Brian Windhorst (ESPN) s'attend à des reprises de contrats contre des choix de draft (Hoops Rumors)",
+    "Ryan Rollins serait le Buck le plus susceptible de partir avant le 11 février, selon Jake Fischer (Hoops Rumors)",
+    "Pas de négociations sérieuses de prolongation pour Herro ni Jaquez, selon Michael Scotto (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/bucks-rumors-front-office-herro-jaquez-rollins.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-22",
+   "vuLe": "2026-12-23T10:20"
+  },
+  {
+   "id": "2026-12-23-dossier-davis-warriors-options-2027",
+   "type": "dossier",
+   "titre": "Davis, Jokic, Towns : le pari de Golden State sur 2027",
+   "resume": "Les options de joueur 2027-28 de trois stars nourrissent les scénarios des Warriors ; Washington ne serait pas pressé de vendre Davis.",
+   "angle": "Quelles stars pourraient vraiment bouger en 2027 et que cela change-t-il pour les prétendants de la date limite ?",
+   "importance": 4,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Golden State Warriors",
+    "Washington Wizards",
+    "Denver Nuggets"
+   ],
+   "joueurs": [
+    "Anthony Davis",
+    "Nikola Jokic",
+    "Karl-Anthony Towns"
+   ],
+   "faits": [
+    "Davis, Jokic et Towns ont chacun une option joueur au salaire maximum pour 2027-28 (Hoops Rumors)",
+    "Brian Windhorst (ESPN) ne voit pas de départ de Davis avant le 11 février (Hoops Rumors)",
+    "Jake Fischer (The Stein Line) : Warriors, Hawks, Raptors cités pour Davis, demandes préliminaires nombreuses (Hoops Rumors)",
+    "Shams Charania (ESPN) juge un départ de Jokic en 2027 très improbable (Hoops Rumors)",
+    "Les Warriors rêveraient d'un grand nom puis de re-signer Butler et Green, selon Fischer (Hoops Rumors)",
+    "Rollins (Bucks) très courtisé, option de 4 M$ probablement déclinée (Fischer, Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-ad-jokic-warriors-d-jones-embiid-rollins.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-19",
+   "vuLe": "2026-12-23T10:20"
   },
   {
    "id": "2026-12-17-dossier-nuggets-apres-gordon-finances-jokic",
@@ -194,127 +238,76 @@
    "vuLe": "2026-12-18T22:05"
   },
   {
-   "id": "2026-12-22-nuggets-clippers-126-88-hachimura",
+   "id": "2026-12-22-pistons-thunder-127-117-robinson",
    "type": "actu",
-   "titre": "Denver écrase les Clippers 126-88, Hachimura à 23 points contre son ancienne équipe",
-   "resume": "Premier match d'Aaron Gordon avec les Clippers : défaite de 38 points, la pire de l'histoire de l'Intuit Dome selon ESPN.",
+   "titre": "Detroit s'impose à Oklahoma City 127-117 grâce à ses tirs à trois points",
+   "resume": "Sans Cunningham ni Duren, les Pistons gagnent chez le Thunder, qui reste dominé malgré 31 points de Gilgeous-Alexander.",
    "importance": 3,
    "categories": [
     "matchs"
    ],
    "equipes": [
-    "Denver Nuggets",
-    "LA Clippers"
+    "Detroit Pistons",
+    "Oklahoma City Thunder"
    ],
    "joueurs": [
-    "Rui Hachimura",
-    "Aaron Gordon",
-    "Nikola Jokic"
+    "Duncan Robinson",
+    "Shai Gilgeous-Alexander",
+    "Daniss Jenkins"
    ],
    "faits": [
-    "Score final : Denver 126, Clippers 88 (ESPN)",
-    "Rui Hachimura : 23 points à 8/13 dont 4/7 à trois points, 21 points à la pause (ESPN)",
-    "Nikola Jokic : 13 points et 12 rebonds ; Jamal Murray : 15 points (ESPN)",
-    "Aaron Gordon : 13 points et 7 rebonds pour ses débuts avec les Clippers (ESPN)",
-    "Les Clippers tirent à 33,3 %, subissent une 8e défaite de suite et sont 1-15 depuis le 17 novembre (ESPN)",
-    "Wagler : 1/17 au tir pour sa première titularisation à Los Angeles (Basket USA)"
+    "Score final : Detroit 127, Oklahoma City 117, à Oklahoma City (Basket USA)",
+    "Duncan Robinson 22 points, Daniss Jenkins 21 points, John Collins 17 points (Basket USA)",
+    "Detroit à 20 sur 42 à trois points, 36 passes décisives (Basket USA)",
+    "Shai Gilgeous-Alexander 31 points à 10 sur 27 aux tirs ; Isaiah Hartenstein 19 points et 12 rebonds (Basket USA)",
+    "Detroit toujours sans Cade Cunningham ni Jalen Duren (Basket USA)"
+   ],
+   "sources": [
+    {
+     "nom": "Basket USA",
+     "url": "https://basketusa.com/news/975778/les-pistons-font-tomber-la-pluie-a-oklahoma-city",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-23",
+   "vuLe": "2026-12-23T10:20"
+  },
+  {
+   "id": "2026-12-22-wizards-raptors-109-102-quickley-40",
+   "type": "actu",
+   "titre": "Washington bat Toronto 109-102 malgré les 40 points de Quickley",
+   "resume": "Les Wizards signent un dernier quart décisif (31-19) à domicile ; Toronto, sans Barnes, perd sa place dans la course.",
+   "importance": 3,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Washington Wizards",
+    "Toronto Raptors"
+   ],
+   "joueurs": [
+    "Immanuel Quickley",
+    "AJ Dybantsa",
+    "Anthony Davis"
+   ],
+   "faits": [
+    "Score final : Washington 109, Toronto 102, à Washington (ESPN)",
+    "Immanuel Quickley 40 points (égale son record) dont 16 sur 16 aux lancers francs (ESPN)",
+    "AJ Dybantsa 23 points, Kyshawn George 23 points, Anthony Davis 15 points et 16 rebonds (ESPN)",
+    "Washington gagne le 4e quart 31-19 ; tirs à 53 % contre 37 % pour Toronto (ESPN)",
+    "Bilans selon la page ESPN : Toronto 12-17, Washington 11-19 ; Scottie Barnes forfait (ESPN)"
    ],
    "sources": [
     {
      "nom": "ESPN",
-     "url": "https://www.espn.com/nba/recap/_/gameId/401910168",
-     "langue": "en"
-    },
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/category/news/",
-     "langue": "fr"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-22",
-   "vuLe": "2026-12-22T21:58"
-  },
-  {
-   "id": "2026-12-22-heat-bulls-128-122-powell-40",
-   "type": "actu",
-   "titre": "Le Heat résiste à Chicago 128-122 malgré les 40 points de Norman Powell",
-   "resume": "13e victoire de suite à domicile pour Miami, qui a mené de 18 points avant de trembler ; Klay Thompson atteint 3000 paniers à trois points.",
-   "importance": 3,
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Miami Heat",
-    "Chicago Bulls"
-   ],
-   "joueurs": [
-    "Norman Powell",
-    "Giannis Antetokounmpo",
-    "Bam Adebayo",
-    "Klay Thompson"
-   ],
-   "faits": [
-    "Heat 128, Bulls 122 : 13e victoire d'affilée de Miami à domicile (Basket USA)",
-    "Norman Powell : 40 points dont 17/19 aux lancers, son record avec Chicago (Basket USA)",
-    "Giannis Antetokounmpo 24 points, Bam Adebayo 24, Pelle Larsson 20, Klay Thompson 18 (Basket USA)",
-    "Miami a eu jusqu'à +18 (104-86) avant un 34-13 de Chicago qui a repris l'avantage à deux minutes de la fin (Basket USA)",
-    "Klay Thompson passe la barre des 3000 paniers à trois points en carrière (Basket USA)",
-    "Le Heat a gagné 20 de ses 25 derniers matchs et est deuxième à l'Est (Basket USA)"
-   ],
-   "sources": [
-    {
-     "nom": "Basket USA",
-     "url": "https://basketusa.com/news/975409/norman-powell-40-points-a-fait-trembler-le-heat",
-     "langue": "fr"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-22",
-   "vuLe": "2026-12-22T21:58"
-  },
-  {
-   "id": "2026-12-22-hornets-sixers-107-96-coby-white",
-   "type": "actu",
-   "titre": "Charlotte bat Philadelphie 107-96 avec un Coby White en feu au quatrième quart",
-   "resume": "Les Hornets dominent au rebond (54-26) et signent leur cinquième victoire en six matchs, face à des Sixers sans Joel Embiid.",
-   "importance": 3,
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Charlotte Hornets",
-    "Philadelphia 76ers"
-   ],
-   "joueurs": [
-    "Coby White",
-    "Grayson Allen",
-    "Naz Reid",
-    "Jaylen Brown"
-   ],
-   "faits": [
-    "Score : Hornets 107, Sixers 96 (Basket USA, Hoops Rumors)",
-    "Coby White : 18 points dont 15 dans le dernier quart-temps (Basket USA)",
-    "Grayson Allen 22 points (5/8 à trois points), Naz Reid 17 points et 16 rebonds (Basket USA)",
-    "Rebonds : 54 pour Charlotte contre 26 pour Philadelphie (Hoops Rumors)",
-    "Côté Sixers : Jaylen Brown 25 points, LeBron James 21 points et 9 passes, Tyrese Maxey 18 points (Basket USA)",
-    "Joel Embiid est sorti sur entorse de cheville et contusion osseuse, à réévaluer dans environ une semaine (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/975370/coby-white-prend-feu-et-charlotte-enfonce-philadelphie/",
-     "langue": "fr"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/",
+     "url": "https://www.espn.com/nba/recap?gameId=401910169",
      "langue": "en"
     }
    ],
    "payant": false,
-   "date": "2026-12-22",
-   "vuLe": "2026-12-22T21:58"
+   "date": "2026-12-23",
+   "vuLe": "2026-12-23T10:20"
   },
   {
    "id": "2026-12-22-dossier-knicks-marche-urgence",
@@ -402,6 +395,38 @@
    "payant": false,
    "date": "2026-12-22",
    "vuLe": "2026-12-22T21:58"
+  },
+  {
+   "id": "2026-12-22-kings-randle-sabonis-nets-scotto",
+   "type": "actu",
+   "titre": "Kings : Randle toujours visé, les Nets hésitent devant le contrat de Sabonis",
+   "resume": "Selon Michael Scotto, Sacramento voudrait toujours Julius Randle mais le salaire de Sabonis freine Brooklyn.",
+   "importance": 3,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Sacramento Kings",
+    "Brooklyn Nets"
+   ],
+   "joueurs": [
+    "Domantas Sabonis",
+    "Julius Randle"
+   ],
+   "faits": [
+    "Les Kings veulent toujours Randle, les Nets hésitent à reprendre le contrat plus cher de Sabonis, selon Michael Scotto (HoopsHype, relayé par Hoops Rumors)",
+    "Terance Mann, que Sacramento ne voulait pas, a depuis été échangé à La Nouvelle-Orléans (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://hoopsrumors.com/2026/12/nets-notes-brown-jefferson-randle-sabonis-saraf.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-22",
+   "vuLe": "2026-12-23T10:20"
   },
   {
    "id": "2026-12-21-lakers-doncic-42-spectrum-droits",
@@ -707,6 +732,43 @@
    "vuLe": "2026-12-19T22:00"
   },
   {
+   "id": "2026-12-23-dossier-sixers-pivot-marche",
+   "type": "dossier",
+   "titre": "Pivots : les Sixers et Toronto cherchent, au moins huit équipes sur le marché",
+   "resume": "Philadelphie cherche un pivot de rotation, concurrence nombreuse, Cisse (Dallas) et Hayes (Utah) cités.",
+   "angle": "Qui peut offrir un pivot de rotation à bas prix avant le 11 février ?",
+   "importance": 3,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Philadelphia 76ers",
+    "Dallas Mavericks",
+    "Toronto Raptors",
+    "Utah Jazz"
+   ],
+   "joueurs": [
+    "Moussa Cisse",
+    "Jaxson Hayes"
+   ],
+   "faits": [
+    "Les Sixers cherchent un pivot de rotation ; 8 à 12 équipes aussi, un second tour ne suffira sans doute pas (Chris Hine, Philadelphia Inquirer via Hoops Rumors)",
+    "Cisse et Hayes cités par Adam Aaronson (PhillyVoice via Hoops Rumors)",
+    "Dallas verrait Cisse comme candidat au transfert (Christian Clark, The Athletic via Hoops Rumors)",
+    "Toronto cherche un grand, un ailier tireur ou un meneur, selon Michael Grange (Sportsnet) (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-irving-cisse-sixers-raptors-murray.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-16",
+   "vuLe": "2026-12-23T10:20"
+  },
+  {
    "id": "2026-12-15-analyse-magic-black-suggs-sans-stars",
    "type": "analyse",
    "titre": "Magic : Black et Suggs portent l'équipe sans Wagner ni Banchero",
@@ -785,78 +847,6 @@
    "angle": "Indiana sans Haliburton : vendeur ou patient avant le 11 février ?"
   },
   {
-   "id": "2026-12-12-dossier-nets-apres-murphy-marge",
-   "type": "dossier",
-   "titre": "Nets : après l'arrivée de Murphy, quelle marge pour la suite ?",
-   "resume": "Brooklyn a récupéré Trey Murphy III et Jordan Poole tout en gardant de la marge salariale et des choix de draft.",
-   "angle": "Ce que Brooklyn peut encore faire avec sa marge et ses choix, et où s'insèrent Murphy et les jeunes.",
-   "importance": 3,
-   "categories": [
-    "mercato"
-   ],
-   "equipes": [
-    "Brooklyn Nets"
-   ],
-   "joueurs": [
-    "Trey Murphy III",
-    "Jordan Poole",
-    "Egor Demin",
-    "Mikel Brown Jr.",
-    "Julius Randle"
-   ],
-   "faits": [
-    "Échange officiel : Porter, Mann et des choix aux Pelicans contre Murphy et Poole (Hoops Rumors)",
-    "Plus de 40 M$ de marge attendus l'été prochain, peut-être presque le double en 2028 (Yossi Gozlan, The Third Apron, via Hoops Rumors)",
-    "Encore 11 premiers tours et 18 seconds tours en stock (Hoops Rumors)",
-    "Murphy : 87 M$ sur trois ans ; Poole : 34 M$ en fin de contrat (Hoops Rumors)",
-    "Charania évoque un mouvement qui pourrait en préparer un plus gros (« setup move ») (Hoops Rumors)",
-    "Demin a perdu sa place dans le cinq ; le rookie Mikel Brown Jr. a mis 29 points en prolongation contre les Pelicans (Brian Lewis, New York Post, et Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/nets-notes-murphy-demin-wagner-brown.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-12",
-   "vuLe": "2026-12-12T22:02"
-  },
-  {
-   "id": "2026-12-22-carter-bryant-record-spurs",
-   "type": "actu",
-   "titre": "Carter Bryant, double record à 19 points et 5 interceptions pour sa 2e titularisation",
-   "resume": "Sans Wembanyama ni Vassell, le rookie des Spurs profite de ses minutes dans la victoire 118-103 contre Milwaukee.",
-   "importance": 2,
-   "categories": [
-    "matchs",
-    "draft"
-   ],
-   "equipes": [
-    "San Antonio Spurs"
-   ],
-   "joueurs": [
-    "Carter Bryant"
-   ],
-   "faits": [
-    "Spurs 118, Bucks 103 ; Bryant 19 points, 8 rebonds et 5 interceptions en 27 minutes (Basket USA)",
-    "Il tire 7/9 dont 4/5 à trois points et inscrit 10 des 12 premiers points de son équipe (Basket USA)",
-    "Mitch Johnson reconnaît qu'il aurait dû le faire jouer davantage (Basket USA)",
-    "Bryant, 14e choix de la draft 2025, avait débuté pour la première fois à Cleveland (Basket USA)"
-   ],
-   "sources": [
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/975498/deuxieme-titularisation-et-double-record-pour-carter-bryant/",
-     "langue": "fr"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-22",
-   "vuLe": "2026-12-22T21:58"
-  },
-  {
    "id": "2026-12-22-autres-resultats-magic-kings-nets",
    "type": "actu",
    "titre": "Autres résultats : Orlando 136-103 à Sacramento, Nets vainqueurs de Portland, Suns à Minnesota",
@@ -900,71 +890,106 @@
    "vuLe": "2026-12-22T21:58"
   },
   {
-   "id": "2026-12-22-celtics-stevens-prolongation",
+   "id": "2026-12-22-jazz-sensabaugh-marche-lowe",
    "type": "actu",
-   "titre": "Celtics : la prolongation de Brad Stevens annoncée publiquement",
-   "resume": "Boston a rendu publique la prolongation de son président du basket, un jour sans match.",
+   "titre": "Brice Sensabaugh attire des équipes, le Jazz voudrait un premier tour",
+   "resume": "L'ailier du Jazz, en fin de contrat, serait courtisé ; Utah aurait des exigences élevées.",
    "importance": 2,
    "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Utah Jazz"
+   ],
+   "joueurs": [
+    "Brice Sensabaugh",
+    "Darryn Peterson"
+   ],
+   "faits": [
+    "Des équipes appellent Utah, selon Zach Lowe (The Ringer, podcast) ; beaucoup d'intérêt confirmé par Shreya Laddha (Salt Lake Tribune)",
+    "Le Jazz voudrait un choix de premier tour (Hoops Rumors, d'après Lowe)",
+    "12,3 points en 20,9 minutes, 41,6 % à trois points sur 30 matchs (Hoops Rumors)",
+    "Agent libre protégé l'été prochain (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/northwest-notes-sensabaugh-peterson-ball-mitchell-okc.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-22",
+   "vuLe": "2026-12-23T10:20"
+  },
+  {
+   "id": "2026-12-22-nets-mikel-brown-gestion-charge",
+   "type": "actu",
+   "titre": "Nets : Mikel Brown Jr. ménagé, Jefferson et Saraf rappelés",
+   "resume": "Brooklyn gère son meneur recrue en back-to-back et rappelle trois jeunes de la G League.",
+   "importance": 2,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Brooklyn Nets"
+   ],
+   "joueurs": [
+    "Mikel Brown Jr.",
+    "Joshua Jefferson",
+    "Ben Saraf"
+   ],
+   "faits": [
+    "Brown absent contre Portland, 5e match manqué pour gestion de la charge (Howie Kussoy, NY Post, via Hoops Rumors)",
+    "Brooklyn 7-6 dans les matchs où Brown est titulaire ; 17,5 points et 4,2 passes (NY Post via Hoops Rumors)",
+    "Jefferson : 26 minutes, 6 points, 9 rebonds pour son 2e match NBA (Hoops Rumors)",
+    "Saraf et Drake Powell rappelés lundi (Brian Lewis, NY Post via Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://hoopsrumors.com/2026/12/nets-notes-brown-jefferson-randle-sabonis-saraf.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-22",
+   "vuLe": "2026-12-23T10:20"
+  },
+  {
+   "id": "2026-12-22-ball-flagrant-maluach-mitchell-thunder",
+   "type": "actu",
+   "titre": "LaMelo Ball sanctionné d'une faute flagrante 1 après coup ; Ajay Mitchell, prolongation en vue",
+   "resume": "Deux notes du Nord-Ouest : sanction de la ligue pour Ball, et le Thunder veut prolonger Mitchell l'été prochain.",
+   "importance": 2,
+   "categories": [
+    "matchs",
     "coulisses"
    ],
    "equipes": [
-    "Boston Celtics"
+    "Minnesota Timberwolves",
+    "Oklahoma City Thunder",
+    "Phoenix Suns"
    ],
    "joueurs": [
-    "Brad Stevens"
+    "LaMelo Ball",
+    "Khaman Maluach",
+    "Ajay Mitchell"
    ],
    "faits": [
-    "La prolongation de contrat de Brad Stevens a été annoncée un jour sans match (Hoops Rumors, notes Atlantic du 21 décembre)",
-    "Le propriétaire Bill Chisholm explique avoir voulu informer lui-même les supporters (Hoops Rumors)",
-    "Les termes du contrat ne figurent pas dans la page lue (Hoops Rumors)"
+    "La NBA requalifie en faute flagrante 1 un geste de Ball sur Khaman Maluach (Gilbert McGregor, PHNX Sports via Hoops Rumors)",
+    "OKC veut prolonger Mitchell l'été prochain, sa blessure pouvant compliquer les discussions (Joe Mussatto, The Oklahoman via Hoops Rumors)"
    ],
    "sources": [
     {
      "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/",
+     "url": "https://www.hoopsrumors.com/2026/12/northwest-notes-sensabaugh-peterson-ball-mitchell-okc.html",
      "langue": "en"
     }
    ],
    "payant": false,
-   "date": "2026-12-21",
-   "vuLe": "2026-12-22T21:58"
-  },
-  {
-   "id": "2026-12-22-blessures-smith-duren-cunningham-lively",
-   "type": "actu",
-   "titre": "Blessures : Jabari Smith Jr. incertain, Duren et Cunningham absents, Lively II de retour au contact",
-   "resume": "Tour d'horizon des absences relevé par Hoops Rumors le 21 décembre.",
-   "importance": 2,
-   "categories": [
-    "blessures"
-   ],
-   "equipes": [
-    "Houston Rockets",
-    "Detroit Pistons",
-    "Dallas Mavericks"
-   ],
-   "joueurs": [
-    "Jabari Smith Jr.",
-    "Jalen Duren",
-    "Cade Cunningham",
-    "Dereck Lively II"
-   ],
-   "faits": [
-    "Jabari Smith Jr. : entorse à la cheville droite, pas de mise à jour officielle ; rapport attendu mardi avant Houston-Philadelphie de mercredi (Hoops Rumors)",
-    "Jalen Duren (ischio-jambier droit) reste écarté mardi ; Cade Cunningham (genou droit) est aussi absent (Hoops Rumors)",
-    "Dereck Lively II est autorisé au contact complet après son opération au pied (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-21",
-   "vuLe": "2026-12-22T21:58"
+   "date": "2026-12-22",
+   "vuLe": "2026-12-23T10:20"
   },
   {
    "id": "2026-12-21-domon-top5-marqueurs-ncaa",
