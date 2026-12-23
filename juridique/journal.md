@@ -891,3 +891,20 @@ Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier
 - Hors droit, pour le vérificateur : dossier Bucks, « 15,2 M$ » du contrat de Trent, « Herro/Turner évidemment transférables » et « premier tour 2033 contrôlé à nouveau » absents de la page ESPN principale (peut-être dans les autres sources, non ouvertes) ; fiche Pistons : « record en carrière » d'Ausar Thompson et « hommage » à Isaiah Joe absents de Basket USA ; fiche Mavericks : coude de Curry et genou d'Irving absents de Dallas Sports Journal (attribués à Sky Sports, non ouvert).
 - Pages non lues : vidéos xvk9gVwQ9aM et j824Qdhy1rM (oEmbed non tenté, ID du flux officiel), TSN/Yahoo/TalkBasket/Sky Sports non ouverts.
 Consignes du chef de projet appliquées : comparaison des fiches, suivi des reprises (0), au plus 1 citation par brève, photos (rien de nouveau), anonymat. Aucune écartée.
+
+## 2026-12-23 23:45 (Paris)
+relu jusqu'à : 2026-12-23T22:42
+Passage programmé. Artifact lu à la version 1798063170-cfc6 (identique au data.json du dépôt) ; aucune modification de data.json, donc aucune publication.
+4 textes relus (Salaün 11 tirs à 3 points ; Sixers-Rockets ; Lakers-Nuggets ; programme des 15 matchs), plus quand, retenir, 2 vidéos et veille/file.json (aucune phrase d'article recopiée, aucune cote, source ou sujet interdit).
+- Reprises corrigées ce passage : 0 (suivi P9). Aucune citation entre guillemets dans les 4 textes (maximum respecté).
+- Comparaison avec les pages ouvertes : Basket USA (Salaün et programme du soir), NBA.com Sixers, TalkBasket (rapport de blessures). Faits et chiffres seuls repris ; attaque, plan et intertitres différents ; blessures aux libellés sportifs officiels ; la promotion d'un opérateur de streaming présente dans la page Basket USA n'a pas été reprise.
+### Corrections (data.json)
+Aucune. Retraits : aucun. Vidéos retirées : aucune.
+### Blocage
+Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier et Lillard maintenus).
+### À signaler au chef de projet
+- consignes.md et veille/file.json : rien de juridique.
+- Pages non comparées : The Sports Cast (Lakers-Nuggets, non ouvert ; contenu sportif seul, cohérent avec TalkBasket). Vidéos xvk9gVwQ9aM (trouvée par recherche YouTube, titre « Résumé : THUNDER @ PISTONS… ») et j824Qdhy1rM : chaîne non relue, ID du flux officiel, laissées.
+- Hors droit, pour le vérificateur : fiche Salaün, « record de franchise » : la page Basket USA ne donne pas de chiffre pour ce record ; l'heure d'Orlando-Charlotte vient de l'article du programme. Fiche Sixers-Rockets : « 14 des 19 victoires » non reprise, rien à signaler ; ESPN/TSN non utilisés.
+- Dépôt : le pull --ff-only a échoué (main réécrit à distance) ; remise à niveau sur origin/main sans travail local perdu.
+Consignes du chef de projet appliquées : comparaison des fiches, suivi des reprises (0), au plus 1 citation par brève, photos (rien de nouveau), anonymat. Aucune écartée.
