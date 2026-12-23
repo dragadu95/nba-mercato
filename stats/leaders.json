@@ -1,7 +1,7 @@
 {
  "maj": "2026-12-22",
  "source": "Basketball-Reference (Sports Reference)",
- "note": "moyenne par match",
+ "note": "moyenne par match, saison régulière",
  "cats": [
   {
    "id": "pts",
@@ -190,8 +190,8 @@
     },
     {
      "joueur": "Kris Dunn",
-     "code": "TOT",
-     "equipe": "TOT",
+     "code": "DEN",
+     "equipe": "Denver Nuggets",
      "val": 1.8
     }
    ]

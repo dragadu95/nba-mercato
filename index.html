@@ -277,6 +277,8 @@ a{color:inherit}
 .jhead{display:flex;align-items:center;gap:14px;margin:4px 0 8px}
 .jhead h2{font:700 30px/1.05 var(--cond)}
 .jhead p{color:var(--mut);font-weight:600}
+.etat{display:inline-block;margin:0 0 10px;font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px;border:1px solid currentColor}
+.etat.ok{color:var(--mut)}.etat.att,.etat.ko{color:var(--ink)}
 .jgal{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
 @media (min-width:700px){.jgal{grid-template-columns:repeat(4,1fr)}}
 .jgal figure{margin:0}
@@ -856,6 +858,7 @@ body{padding-bottom:calc(var(--tabh) + env(safe-area-inset-bottom) + 60px)}
   
   <section id="rpl" class="rpl" hidden></section>
   <div class="vh" id="vhN"><h2>Vidéos de la nuit</h2></div>
+  <p class="fpn" id="vMaj" hidden></p>
   <div class="vlist" id="vlist"></div>
 </div></div>
 
@@ -1053,7 +1056,7 @@ function szWrap(o){if(o._sz)return o;const t=o.titre,r=o.resume,c=Array.isArray(
     titre:{get:()=>mt&&hid()?o.titre_sr||label():t,enumerable:true,configurable:true},
     resume:{get:()=>mr&&hid()?o.resume_sr||"Résumé masqué par la Safe Zone.":r,enumerable:true,configurable:true}});
   return o}
-const szBox=(key,html,quoi)=>!nsOn()||RV.has(key)?html:`<div class="szbox"><span>🛡 ${quoi||"Résultats"} masqués par la Safe Zone</span><button type="button" data-sz="${esc(key)}">Afficher</button><button type="button" class="szoff" data-szoff>Désactiver la Safe Zone partout</button></div>`;
+const szBox=(key,html,quoi)=>!nsOn()||RV.has(key)?html:`<div class="szbox"><span>🛡 ${quoi||"Résultats"} masqué${/statistiques/.test(quoi||"")?"es":"s"} par la Safe Zone</span><button type="button" data-sz="${esc(key)}">Afficher</button><button type="button" class="szoff" data-szoff>Désactiver la Safe Zone partout</button></div>`;
 document.addEventListener("click",e=>{if(e.target.closest&&e.target.closest("[data-szoff]")){e.stopPropagation();$("nsp").click();return}},true);
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-sz]");if(!b)return;e.stopPropagation();RV.add(b.dataset.sz);
   if(!$("rd").hidden&&openId)openRd(openId);else{rerender();if(view=="stats")stats();if(view=="home"){renderGames()}}},true);
@@ -1145,7 +1148,7 @@ const keyStat=g=>{for(const l of ((g.papier&&g.papier.encadre||{}).lignes||[]).s
 const sized=(u,w)=>String(u).replace(/\/(1280|500|480)px-/,"/"+w+"px-");
 const jImg=(p,w,alt)=>`<img src="${esc(sized(p.url,w))}" data-full="${esc(p.url)}" alt="${esc(alt||p.alt||"")}" loading="lazy" onerror="if(this.dataset.full&&this.src!=this.dataset.full){this.src=this.dataset.full;this.dataset.full=''}else{this.closest('.vg,figure').remove()}">`;
 function photosOf(n){const f=PT[n];if(!f)return[];const L=[f.portrait,f.aucune?null:f,...(Array.isArray(f.autres)?f.autres:[])],seen=new Set();
-  return L.filter(x=>x&&okUrl(x.url)&&x.credit&&!seen.has(x.lien)&&seen.add(x.lien))}
+  return L.filter(x=>{if(!x||!okUrl(x.url)||!x.credit)return false;const k=String(x.titre||x.lien).replace(/_/g," ").replace(/\s*\((cropped[^)]*|\d)\)/gi,"").toLowerCase();return!seen.has(k)&&seen.add(k)})}
 /* petite vignette : le portrait (visage bien visible) s'il est au moins aussi récent que la photo en match */
 function thumb(o){if(szImg(o))return"";let p=libreOf(o);const q=p&&portraitOf(p.joueur||(o.joueurs||[])[0]);if(q&&q.credit&&phRang(q)>=phRang(p))p=q;const n=p&&(p.joueur||(o.joueurs||[])[0]);if(!p)return"";
   return `<span class="vg" title="${esc(p.credit)}">${jImg(p,250,n)}<small>${esc([p.auteur,p.licence].filter(Boolean).join(" · ").slice(0,60))}</small></span>`}
@@ -1183,22 +1186,17 @@ let curPlayer="",prevView="home";
 /* ---- Fiche joueur : percentiles calculés dans le navigateur sur les feuilles de match (aucune note inventée) ---- */
 const FPMIN={g:8,mn:15};
 const FPM=[["pts","Points","pts/m",1],["trb","Rebonds","reb/m",1],["ast","Passes","pd/m",1],["stl","Interceptions","int/m",1],["blk","Contres","ct/m",1],["t3","Adresse à 3 points","%",0],["t2","Adresse à 2 points","%",0]];
-let FPP=null;
-function fpPool(){if(FPP&&FPP.n==Object.keys(FEU).length)return FPP.m;const A={};
-  Object.values(FEU).forEach(m=>(m.equipes||[]).forEach(e=>(e.joueurs||[]).forEach(j=>{const mp=String(j.mp||"");if(mp.indexOf(":")<0)return;const q=mp.split(":"),mn=+q[0]+(+q[1])/60;if(!(mn>0))return;
-    const c=A[nrm(j.joueur)]||(A[nrm(j.joueur)]={nom:j.joueur,g:0,mn:0,pts:0,trb:0,ast:0,stl:0,blk:0,fga:0,fg:0,fg3:0,fg3a:0});c.g++;c.mn+=mn;["pts","trb","ast","stl","blk","fga","fg","fg3","fg3a"].forEach(k=>c[k]+=j[k]||0)})));
-  const L=Object.values(A).filter(c=>c.g>=FPMIN.g&&c.mn/c.g>=FPMIN.mn);
-  L.forEach(c=>{c.v={pts:c.pts/c.g,trb:c.trb/c.g,ast:c.ast/c.g,stl:c.stl/c.g,blk:c.blk/c.g,t3:c.fg3a>=25?100*c.fg3/c.fg3a:null,t2:(c.fga-c.fg3a)>=40?100*(c.fg-c.fg3)/(c.fga-c.fg3a):null}});
-  FPP={n:Object.keys(FEU).length,m:{all:A,pool:L}};return FPP.m}
-async function fpRender(n){const box=$("fpr");if(!box)return;await ensureFeu();if(curPlayer!=n||!$("fpr"))return;
-  if(!FEUok){box.hidden=true;return}
+let MOY=null,MOYp=null;
+function ensureMoy(){if(MOY)return Promise.resolve();if(!MOYp)MOYp=fetch("stats/moyennes.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.joueurs)MOY=j}).catch(()=>{}).finally(()=>{MOYp=null});return MOYp}
+async function fpRender(n){const box=$("fpr");if(!box)return;await ensureMoy();if(curPlayer!=n||!$("fpr"))return;
+  if(!MOY){box.innerHTML='<p class="fpn">Statistiques indisponibles pour le moment.</p>';return}
   if(nsOn()&&!RV.has("player|"+n)){box.innerHTML=szBox("player|"+n,"","Les statistiques sont");box.hidden=false;return}
-  const {all,pool}=fpPool(),c=all[kn(n)];
+  const c=MOY.joueurs[kn(n)],pool=Object.values(MOY.joueurs).filter(x=>x.g>=FPMIN.g&&x.mn>=FPMIN.mn);
   if(!c){box.hidden=true;return}
   if(!pool.includes(c)){box.innerHTML=`<h3 class="tsec">Fiche joueur</h3><p class="fpn">Pas assez de matchs pour une comparaison fiable : il faut au moins ${FPMIN.g} matchs et ${FPMIN.mn} minutes de jeu en moyenne (${c.g} match${c.g>1?"s":""} joué${c.g>1?"s":""} pour l'instant).</p>`;box.hidden=false;return}
   const rows=FPM.map(([k,l,u,d])=>{const v=c.v[k];if(v==null)return"";const lo=pool.filter(x=>x.v[k]!=null&&x.v[k]<v).length,eq=pool.filter(x=>x.v[k]!=null&&x.v[k]==v).length,tot=pool.filter(x=>x.v[k]!=null).length,pc=Math.round(100*(lo+eq/2)/tot),top=Math.max(1,100-pc);
     return `<div class="fpr"><span class="fl">${l}</span><span class="fv">${v.toFixed(d?1:1).replace(".",",")}<small>${u}</small></span><span class="fb" role="img" aria-label="${l} : mieux que ${pc} % des joueurs"><i style="width:${Math.max(3,pc)}%"></i></span><span class="fo">${pc>=50?"Top "+top+" %":"Mieux que "+pc+" %"}</span></div>`}).join("");
-  box.innerHTML=`<h3 class="tsec">Fiche joueur</h3><div class="fp">${rows}</div><p class="fpn">Saison 2026-27 · ${c.g} matchs · ${(c.mn/c.g).toFixed(0)} min par match. Comparé à ${pool.length} joueurs de rotation.</p><details class="fpm"><summary>Comment c'est calculé</summary><p>Moyennes par match tirées des feuilles de match de la saison (source : Basketball-Reference). Chaque barre indique la part des ${pool.length} joueurs comparés qui font moins bien que lui. Sont comparés les joueurs ayant disputé au moins ${FPMIN.g} matchs à ${FPMIN.mn} minutes de moyenne ou plus. Le poste n'est pas disponible dans nos données : la comparaison se fait donc sur l'ensemble de la ligue, un pivot est naturellement devant aux rebonds et aux contres. L'adresse à 3 points est le pourcentage de tirs à trois points réussis (au moins 25 tentés sur la saison pour être comparé) et l'adresse à 2 points celui des tirs à deux points (au moins 40 tentés). Les lancers francs ne sont pas comptés. Aucune note globale n'est calculée.</p></details>`;box.hidden=false}
+  box.innerHTML=`<h3 class="tsec">Fiche joueur</h3><div class="fp">${rows}</div><p class="fpn">Saison 2026-27 · ${c.g} matchs · ${Math.round(c.mn)} min par match · matchs jusqu'au ${esc(longDate(MOY.maj))}. Comparé à ${pool.length} joueurs de rotation.</p><details class="fpm"><summary>Comment c'est calculé</summary><p>Moyennes par match de la saison régulière (la finale de la NBA Cup ne compte pas), les mêmes que dans les Leaders (source : Basketball-Reference). Chaque barre indique la part des ${pool.length} joueurs comparés qui font moins bien que lui. Sont comparés les joueurs ayant disputé au moins ${FPMIN.g} matchs à ${FPMIN.mn} minutes de moyenne ou plus. Le poste n'est pas disponible dans nos données : la comparaison se fait donc sur l'ensemble de la ligue, un pivot est naturellement devant aux rebonds et aux contres. L'adresse à 3 points est le pourcentage de tirs à trois points réussis (au moins 25 tentés sur la saison pour être comparé) et l'adresse à 2 points celui des tirs à deux points (au moins 40 tentés). Les lancers francs ne sont pas comptés. Aucune note globale n'est calculée.</p></details>`;box.hidden=false}
 function playerPage(){const n=curPlayer;if(!n)return;const t=teamOfPlayer(n),P=photosOf(n),A=items.filter(o=>(o.joueurs||[]).includes(n)).sort(byDate);
   $("jC").innerHTML=`<button type="button" class="jback" data-jback>← Retour</button><div class="jhead">${avatar(n,t,84)}<div><h2>${esc(n)}</h2>${t?`<p><button type="button" class="ecu-t" data-team="${esc(t)}">${ecu(t,20)}${esc(t)}</button></p>`:""}</div></div>`
     +'<div id="fpr" class="fprw"><p class="fpn">Calcul de la fiche…</p></div>'+(P.length?`<h3 class="tsec">Photos · ${P.length}</h3><div class="jgal">${P.map(p=>`<figure>${jImg(p,500,n)}<figcaption>${credit(p,true)}</figcaption></figure>`).join("")}</div>`:`<p class="empty">Pas encore de photo libre pour ce joueur.</p>`)
@@ -1298,7 +1296,7 @@ async function replayPage(){const box=$("rpl");if(!box)return;const I=await load
     return `<h3 class="rpd">${esc(dayLabel(d))}</h3>`+L.map(x=>{const n=x.niveau,vi=videoFor({dom:x.dom,ext:x.ext}),fk=feuilleKey(d,{dom:x.dom,ext:x.ext});
       return `<article class="rpr${n>=4?" top":""}"><div class="rpt"><span class="rpn">${esc(NIV[n])}</span><span class="fl" role="img" aria-label="${n} sur 5"><b>${"🔥".repeat(n)}</b><i>${"🔥".repeat(5-n)}</i></span></div><p class="vs">${ecu(x.ext,26)}${esc(shortT(x.ext))}<em>contre</em>${ecu(x.dom,26)}${esc(shortT(x.dom))}</p>${x.accroche?`<p class="ac">${esc(x.accroche)}</p>`:""}<div class="rpf"><span class="tg">${x.tags.map(t=>`<span class="t${esc(t[1])}">${esc(t[0])}</span>`).join("")}</span>${vi>=0?`<button type="button" class="bt" data-rpv="${vi}">Résumé vidéo</button>`:x.rc&&x.rc.lecture===true?`<button type="button" class="bt" data-rpe="${esc(x.rc.youtubeId)}" data-t="${esc(x.rc.titre||"")}">Résumé vidéo</button>`:x.rc?`<a class="bt" href="https://www.youtube.com/watch?v=${esc(x.rc.youtubeId)}" target="_blank" rel="noopener noreferrer">Résumé vidéo ↗</a>`:`<span class="rpx">Pas de vidéo</span>`}${sp?`<button type="button" class="bt" data-rps>Voir le score</button><span class="rps" hidden>${esc(x.sExt)} – ${esc(x.sDom)}</span>`:`<span class="rps">${esc(x.sExt)} – ${esc(x.sDom)}</span>`}${fk?`<button type="button" class="bt" data-fm="${esc(fk)}">Feuille →</button>`:""}</div></article>`}).join("")}).join("");
   box.innerHTML=`<div class="vh"><h2>À revoir</h2><p>Les matchs des 3 derniers jours, du plus au moins intéressant, sans le score tant que tu ne le demandes pas.</p></div><div class="mchips">${chip("vid","Avec vidéo · "+nv)}${chip("all","Tous · "+nt)}${chip("top","À ne pas rater")}${mine?chip("mon","Mes équipes"):""}</div>${days||'<p class="empty">Aucun match pour ce filtre.</p>'}<p class="fpn">L'intérêt est estimé à partir du score par quart-temps, de la prolongation et des grosses performances ; tant que la feuille de match manque, à partir du seul score final. C'est un guide, pas une garantie.</p>`;box.hidden=false}
-function vlist(){replayPage();$("vlist").innerHTML=vids.map((v,i)=>`<div class="vc"><button class="vplay" type="button" data-vp="${i}" aria-label="Lire la vidéo : ${esc(v.titre)}" ${vth(v)}></button><p>${vt(v)}</p><small>${vm(v)} · ${esc(v.chaine||"YouTube")} · <a href="https://www.youtube.com/watch?v=${esc(v.youtubeId)}" target="_blank" rel="noopener">ouvrir sur YouTube</a></small></div>`).join("")||'<p class="empty"><b>Pas de vidéo pour l\'instant</b>Les résumés arrivent après les matchs.</p>'}
+function vlist(){replayPage();{const m=QUAL&&QUAL.jeux&&QUAL.jeux.videos,e=$("vMaj");if(e){e.hidden=!(m&&m.maj);if(!e.hidden)e.textContent="Liste des vidéos relevée le "+fraiche(m.maj)+(m.statut=="en_retard"?" (en retard)":"")}}$("vlist").innerHTML=vids.map((v,i)=>`<div class="vc"><button class="vplay" type="button" data-vp="${i}" aria-label="Lire la vidéo : ${esc(v.titre)}" ${vth(v)}></button><p>${vt(v)}</p><small>${vm(v)} · ${esc(v.chaine||"YouTube")} · <a href="https://www.youtube.com/watch?v=${esc(v.youtubeId)}" target="_blank" rel="noopener">ouvrir sur YouTube</a></small></div>`).join("")||'<p class="empty"><b>Pas de vidéo pour l\'instant</b>Les résumés arrivent après les matchs.</p>'}
 function playInline(b){const v=vids[+b.dataset.vp];if(!v)return;const f=document.createElement("iframe");f.referrerPolicy="strict-origin-when-cross-origin";const og=location.origin&&location.origin!="null"?"&origin="+encodeURIComponent(location.origin):"";f.src="https://www.youtube-nocookie.com/embed/"+v.youtubeId+"?autoplay=1&rel=0&playsinline=1&enablejsapi=1"+og;f.title=v.titre||"Vidéo";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;b.replaceWith(f)}
 
 /* le fil */
@@ -1334,7 +1332,7 @@ const fmt=v=>{const n=+v;return Number.isFinite(n)?n.toFixed(1).replace(".",",")
 function stats(){
   const c=J.classement,l=J.leaders,hasL=!!(l&&Array.isArray(l.cats)&&l.cats.length);
   $("tbL").hidden=!hasL;$("tbK").hidden=!CAL;
-  const parts=[];if(c&&c.maj)parts.push("Classement après les matchs du "+longDate(c.maj));if(hasL&&l.maj)parts.push("leaders jusqu'au "+longDate(l.maj));$("stM").textContent=parts.join(" · ");
+  const parts=[];if(c&&c.maj)parts.push("Classement après les matchs du "+longDate(c.maj));if(hasL&&l.maj)parts.push("leaders jusqu'au "+longDate(l.maj));if(CAL&&CAL.maj)parts.push("scores mis à jour le "+fraiche(CAL.maj));$("stM").textContent=parts.join(" · ");
   const tab=(n,L)=>{if(!Array.isArray(L)||!L.length)return"";const R=L.filter(x=>x&&x.equipe);
     return `<table class="cltab"><caption>Conférence ${n}</caption><thead><tr><th>#</th><th>Équipe</th><th>V</th><th>D</th><th>%</th></tr></thead><tbody>${R.map((x,i)=>{const v=+x.v||0,d=+x.d||0;return `<tr class="${i==5?"po6":i==9?"pi10":""}"><td>${i+1}</td><td><button type="button" class="ecu-t" data-team="${esc(x.equipe)}">${ecu(x.equipe,20)}${esc(x.equipe)}</button></td><td>${v}</td><td>${d}</td><td>${v+d?(v/(v+d)).toFixed(3).replace(/^0/,""):"–"}</td></tr>`}).join("")}</tbody></table>`};
   $("pC").innerHTML=c?`<div class="stgrid two">${tab("Est",c.est)}${tab("Ouest",c.ouest)}</div><p class="clleg">Trait orange : qualifiés directs pour les playoffs (1 à 6). Pointillés : fin du play-in (7 à 10).${c.source?" Source : "+esc(c.source)+".":""}</p>`:'<p class="empty"><b>Classement bientôt disponible</b></p>';
@@ -1658,7 +1656,17 @@ $("mlX").addEventListener("click",()=>{$("ml").hidden=true;document.body.style.o
 document.addEventListener("keydown",e=>{if(e.key!="Escape")return;if(!$("rd").hidden)$("rdX").click();else if(!$("ml").hidden)$("mlX").click();else if(!$("crd").hidden)$("crX").click();else if(!$("fmd").hidden)$("fmX").click()});
 
 /* stats automatiques (stats/*.json, programme sans IA, source Basketball-Reference) */
-let CAL=null,FEU={},SCL=null,SLD=null;
+let CAL=null,FEU={},SCL=null,SLD=null,QUAL=null;
+/* date de fraîcheur propre à un jeu de données (« 2026-12-23T15:56 » → « 23 décembre à 15h56 » ; « …Z » est converti à l'heure de Paris) */
+function fraiche(v){const t=String(v||"");if(t.length<10)return"";if(t.length==10)return longDate(t);
+  if(/Z$|[+-]\d\d:\d\d$/.test(t)){const d=new Date(t);if(isNaN(d))return"";return d.toLocaleDateString("fr-FR",{timeZone:"Europe/Paris",day:"numeric",month:"long"})+" à "+d.toLocaleTimeString("fr-FR",{timeZone:"Europe/Paris",hour:"2-digit",minute:"2-digit"}).replace(":","h")}
+  return longDate(t.slice(0,10))+" à "+t.slice(11,16).replace(":","h")}
+/* état d'une soirée : on ne la dit « confirmée » que si chaque match a son score et une feuille complète */
+function etatSoiree(d){const L=(CAL&&CAL.jours[d]||[]).filter(x=>!/postpon|ppd/i.test(x.note||""));if(!L.length)return null;
+  const n=L.filter(x=>x.sExt!=null&&x.sDom!=null).length;if(!n)return (d<String((J.scores||{}).date||""))?["ko","Résultats indisponibles"]:null;
+  if(n<L.length)return["att","Soirée incomplète : "+n+" score"+(n>1?"s":"")+" sur "+L.length];
+  const q=QUAL&&QUAL.soirees&&QUAL.soirees[d];if(L.some(x=>x.prov)||(q&&q.statut!="confirmee")||(!q&&L.some(x=>!x.feuille)))return["att","Scores provisoires, feuilles à compléter"];
+  return["ok","Résultats confirmés"]}
 const feuilleKey=(d,m)=>{if(!d||!m)return"";const k=d+"|"+m.dom;if(FEU[k])return k;const L=CAL&&CAL.jours&&CAL.jours[d];return L&&L.some(x=>x&&x.dom==m.dom&&(x.feuille||x.quarts))?k:""};
 /* feuilles de match de toute la saison : fichier lourd, chargé seulement à l'ouverture d'une feuille */
 let FEUok=false,FEUp=null;
@@ -1666,7 +1674,8 @@ function ensureFeu(force){if(FEUok&&!force)return Promise.resolve();if(FEUp)retu
   FEUp=fetch("stats/feuilles.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(f=>{if(f&&f.matchs&&typeof f.matchs=="object"){FEU=f.matchs;FEUok=true}}).catch(()=>{}).finally(()=>{FEUp=null});return FEUp}
 async function loadStats(){
   const get=async f=>{try{const r=await fetch("stats/"+f+"?t="+Date.now(),{cache:"no-store"});return r.ok?await r.json():null}catch(e){return null}};
-  const [c,cl,ld,ef]=await Promise.all([get("calendrier.json"),get("classement.json"),get("leaders.json"),get("effectifs.json")]);
+  const [c,cl,ld,ef,q]=await Promise.all([get("calendrier.json"),get("classement.json"),get("leaders.json"),get("effectifs.json"),get("qualite.json")]);
+  if(q&&q.jeux)QUAL=q;
   if(ef&&ef.joueurs&&typeof ef.joueurs=="object"){const m={};Object.keys(ef.joueurs).forEach(n=>{m[nrm(n)]=ef.joueurs[n].equipe});EFF=m}
   CAL=c&&c.jours&&typeof c.jours=="object"?c:null;SCL=cl&&Array.isArray(cl.est)?cl:null;SLD=ld&&Array.isArray(ld.cats)?ld:null;
   /* ancien format du calendrier (sans repère de feuille) : on charge les feuilles tout de suite */
@@ -1720,7 +1729,7 @@ function renderCal(){if(!CAL)return;
   if(!all.includes(calDay)){const s0=J.scores&&J.scores.date;calDay=all.includes(s0)?s0:(all.find(d=>CAL.jours[d].some(x=>x.sExt==null))||all[all.length-1])}
   const block=d=>{const L=CAL.jours[d];if(!L.length)return"";
     const veil=nsOn()&&!RV.has("cal|"+d)&&L.some(x=>x.sExt!=null);
-    return `${veil?szBox("cal|"+d,"","Les scores de cette soirée sont"):""}<h3 class="cday">${esc(nightLabel(d))}<small>${esc(new Date(d+"T12:00").toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long"}))} aux États-Unis · ${L.length} match${L.length>1?"s":""}</small></h3>`+L.map(x=>{const fin=x.sExt!=null&&x.sDom!=null,k=fin&&!veil?feuilleKey(d,x):"";
+    return `${veil?szBox("cal|"+d,"","Les scores de cette soirée sont"):""}<h3 class="cday">${esc(nightLabel(d))}<small>${esc(new Date(d+"T12:00").toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long"}))} aux États-Unis · ${L.length} match${L.length>1?"s":""}</small></h3>${(e=>e?`<p class="etat ${e[0]}">${e[1]}</p>`:"")(etatSoiree(d))}`+L.map(x=>{const fin=x.sExt!=null&&x.sDom!=null,k=fin&&!veil?feuilleKey(d,x):"";
       const dv=(J.diffuseurs||{})[d+"|"+x.dom]||((J.soir||{}).date==d?(((J.soir.matchs||[]).find(m=>m.dom==x.dom)||{}).diffuseur||""):"");
       const inner=`<span class="h">${fin?"FIN":esc(x.heure||"")}</span><span class="tm2">${ecu(x.ext,16)} ${esc(shortT(x.ext))} <span style="color:var(--mut)">@</span> ${ecu(x.dom,16)} ${esc(shortT(x.dom))}<small>${esc([x.note,x.prolongation?"Prolongation":"",fin&&!veil&&x.top?x.top:"",!fin&&x.dateParis&&x.dateParis!=d?"le "+new Date(x.dateParis+"T12:00").toLocaleDateString("fr-FR",{weekday:"short",day:"numeric"})+" (Paris)":"",!fin?(dv||"NBA League Pass"):""].filter(Boolean).join(" · "))}</small></span><span class="r">${fin?veil?"••":`${x.sExt}-${x.sDom}${k?"<small>Feuille →</small>":""}`:""}</span>`;
       return k?`<button class="cgame" type="button" data-fm="${esc(k)}">${inner}</button>`:`<div class="cgame">${inner}</div>`}).join("")};

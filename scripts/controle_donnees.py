@@ -102,6 +102,21 @@ try:
     I=L("stats/interet.json");last=max(d for d,l in J.items() if any(m.get("sExt") is not None for m in l))
     if last not in I.get("nuits",{}):W.append(f"interet.json sans la nuit du {last}")
 except Exception as e:W.append(f"interet.json illisible : {e}")
+# --- Source unique : moyennes et leaders doivent redonner exactement le calcul fait sur les feuilles ---
+try:
+    sys.path.insert(0,"scripts");import agregats as AG
+    Ju,eq=AG.cumuls(AG.reguliers(F,J));maj=max(f["date"] for f in F.values())
+    M=L("stats/moyennes.json");LD=L("stats/leaders.json")
+    if M["maj"]!=maj or LD["maj"]!=maj:E.append(f"moyennes/leaders pas à la date des feuilles ({maj}) : {M['maj']} / {LD['maj']}")
+    if M["joueurs"]!=AG.moyennes(Ju,maj)["joueurs"]:E.append("moyennes.json différent des feuilles de match")
+    for c in LD["cats"]:
+        k={x[0]:x[4] for x in AG.CATS}[c["id"]]
+        for t in c["top"]:
+            m=Ju.get(AG.cle_nom(t["joueur"]))
+            if not m or t["val"]!=AG.moyenne(m[k],m["g"]):E.append(f"leaders différent de la fiche : {t['joueur']} {c['id']} {t['val']}")
+    for d,n in AG.soirees(J,F,now).items():
+        if n["statut"]!="confirmee":W.append(f"soirée {n['statut']} : {d} ({', '.join(n['manque'])})")
+except Exception as e:E.append(f"contrôle des moyennes impossible : {e}")
 print("chiffres contrôlés :",nverif)
 for w in W:print("AVERTISSEMENT",w)
 for e in E:print("ERREUR",e)

@@ -8,7 +8,7 @@ Source : Basketball-Reference (Sports Reference). Conditions respectées :
  - données factuelles affichées telles quelles sur le site, avec la mention de la source ;
  - aucune IA ne lit ces pages (les conditions de Sports Reference l'interdisent) : les agents
    du site utilisent seulement les fichiers produits ici.
-Fichiers produits dans stats/ : calendrier.json, feuilles.json, classement.json, leaders.json.
+Fichiers produits dans stats/ : calendrier.json, feuilles.json, classement.json.
 """
 import datetime as dt
 import json
@@ -47,12 +47,17 @@ def page(chemin):
     if attente > 0:
         time.sleep(attente)
     req = urllib.request.Request(BASE + chemin, headers={"User-Agent": UA})
-    try:
-        with urllib.request.urlopen(req, timeout=40) as r:
-            html = r.read().decode("utf-8", "replace")
-    except Exception as e:
-        print("échec", chemin, e, file=sys.stderr)
-        html = ""
+    html = ""
+    for essai in range(3):  # nouvelles tentatives espacées ; inutile d'insister sur un refus ou une page absente
+        try:
+            with urllib.request.urlopen(req, timeout=40) as r:
+                html = r.read().decode("utf-8", "replace")
+            break
+        except Exception as e:
+            print("échec", chemin, e, "(essai", essai + 1, ")", file=sys.stderr)
+            if getattr(e, "code", None) in (403, 404, 429) or essai == 2:
+                break
+            time.sleep(PAUSE * 3 * (essai + 1))
     _dernier[0] = time.time()
     if not html:
         return None
@@ -193,6 +198,9 @@ def feuille(lien):
                 continue
             raison = cell(tr, "reason")
             ligne = {"joueur": j, "titulaire": titu}
+            c = tr.find(attrs={"data-stat": "player"})
+            if c and c.get("data-append-csv"):
+                ligne["id"] = c["data-append-csv"]  # identifiant stable du joueur chez la source
             if raison:
                 ligne["absent"] = raison
             else:
@@ -251,60 +259,10 @@ def classement():
     return res if len(res.get("est", [])) == 15 and len(res.get("ouest", [])) == 15 else None
 
 
-# ---------- leaders ----------
-CATS = [
-    ("pts", "Points", "Points par match", "pts/m", "pts_per_g"),
-    ("reb", "Rebonds", "Rebonds par match", "reb/m", "trb_per_g"),
-    ("pd", "Passes", "Passes décisives par match", "pd/m", "ast_per_g"),
-    ("ct", "Contres", "Contres par match", "ct/m", "blk_per_g"),
-    ("int", "Interceptions", "Interceptions par match", "int/m", "stl_per_g"),
-    ("3pts", "3 pts", "Tirs à 3 points réussis par match", "3pts/m", "fg3_per_g"),
-]
+# ---------- leaders : calculés par scripts/agregats.py à partir des feuilles ----------
 FRANCAIS = {"Victor Wembanyama", "Zaccharie Risacher", "Alexandre Sarr", "Bilal Coulibaly", "Joan Beringer", "Maxime Raynaud",
             "Noah Penda", "Rudy Gobert", "Nolan Traoré", "Tidjane Salaün", "Guerschon Yabusele", "Moussa Diabaté",
             "Ousmane Dieng", "Mouhamed Gueye", "Pacôme Dadiet", "Yanic Konan Niederhäuser", "Noa Essengue", "Nicolas Batum"}
-
-
-def leaders():
-    soup = page(f"/leagues/NBA_{SAISON}_leaders.html")
-    if not soup:
-        return None
-    cats = []
-    for cid, n, lib, u, sid in CATS:
-        bloc = soup.find(id=f"leaders_{sid}")
-        if not bloc:
-            print("leaders introuvables :", sid, file=sys.stderr)
-            continue
-        top = []
-        lignes = [w.parent for w in bloc.select("span.who")] or bloc.find_all("tr")
-        for tr in lignes:
-            a = tr.find("a", href=re.compile(r"/players/"))
-            val = tr.find(class_="value")
-            if not a or not val:
-                continue
-            txt = tr.get_text(" ", strip=True)
-            code = ""
-            ta = tr.find("a", href=re.compile(r"/teams/")) or tr.find(class_="desc")
-            if ta:
-                code = ta.get_text(strip=True)
-            else:
-                m = re.search(r"\b([A-Z]{3})\b", txt.replace(a.get_text(strip=True), ""))
-                code = m.group(1) if m else ""
-            v = num(val.get_text(strip=True))
-            if v is None:
-                continue
-            j = a.get_text(strip=True)
-            ligne = {"joueur": j, "code": code, "equipe": CODES.get(code, code), "val": v}
-            if j in FRANCAIS:
-                ligne["fr"] = True
-            top.append(ligne)
-            if len(top) == 5:
-                break
-        if len(top) == 5:
-            cats.append({"id": cid, "nom": n, "libelle": lib, "unite": u, "top": top})
-        else:
-            print("leaders illisibles :", sid, len(top), re.sub(r"\s+", " ", str(bloc))[:1200], file=sys.stderr)
-    return cats if len(cats) == 6 else None
 
 
 def main():
@@ -324,7 +282,11 @@ def main():
                     if a.get("quarts"):
                         x["quarts"] = a["quarts"]
     # feuilles de match de toute la saison (gardées), lues petit à petit
-    f = charger("feuilles.json", {"matchs": {}})
+    f = charger("feuilles.json", None)
+    if f is None:
+        if os.path.exists(os.path.join(DOSSIER, "feuilles.json")):
+            sys.exit("feuilles.json illisible : rien n'est écrit, les données en ligne restent en place")
+        f = {"matchs": {}}
     deja = f.get("matchs", {})
     faits = 0
     derniere_soiree = None
@@ -372,15 +334,11 @@ def main():
     ecrire("feuilles.json", {"maj": maintenant.astimezone(PARIS).strftime("%Y-%m-%dT%H:%M"), "source": SOURCE, "matchs": deja},
            compact=True)
     print(f"calendrier : {sum(len(v) for v in jours.values())} matchs sur {len(jours)} jours ; {faits} feuilles lues ; {len(deja)} feuilles en tout")
-    # classement et leaders (après la dernière soirée terminée)
+    # classement (après la dernière soirée terminée)
     c = classement()
     if c:
         ecrire("classement.json", dict(c, maj=derniere_soiree or aujourdhui_et.isoformat(), source=SOURCE))
         print("classement OK")
-    l = leaders()
-    if l:
-        ecrire("leaders.json", {"maj": derniere_soiree or aujourdhui_et.isoformat(), "source": SOURCE, "note": "moyenne par match", "cats": l})
-        print("leaders OK")
 
 
 if __name__ == "__main__":

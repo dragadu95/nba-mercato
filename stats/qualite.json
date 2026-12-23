@@ -1,0 +1,106 @@
+{
+ "genere": "2026-12-23T17:22",
+ "jeux": {
+  "articles": {
+   "maj": "2026-12-23T10:35",
+   "statut": "a_jour"
+  },
+  "calendrier": {
+   "maj": "2026-12-23T15:56",
+   "statut": "a_jour"
+  },
+  "feuilles": {
+   "maj": "2026-12-23T15:56",
+   "statut": "a_jour"
+  },
+  "classement": {
+   "maj": "2026-12-22",
+   "statut": "a_jour"
+  },
+  "videos": {
+   "maj": "2026-12-23T12:44Z",
+   "statut": "a_jour"
+  },
+  "audio": {
+   "maj": "2026-12-23",
+   "statut": "a_jour"
+  },
+  "photos": {
+   "maj": "2026-12-23",
+   "statut": "a_jour"
+  }
+ },
+ "soirees": {
+  "2026-12-13": {
+   "statut": "confirmee",
+   "matchs": 6,
+   "scores": 6,
+   "feuilles": 6,
+   "manque": []
+  },
+  "2026-12-14": {
+   "statut": "confirmee",
+   "matchs": 11,
+   "scores": 11,
+   "feuilles": 11,
+   "manque": []
+  },
+  "2026-12-15": {
+   "statut": "confirmee",
+   "matchs": 2,
+   "scores": 2,
+   "feuilles": 2,
+   "manque": []
+  },
+  "2026-12-16": {
+   "statut": "confirmee",
+   "matchs": 13,
+   "scores": 13,
+   "feuilles": 13,
+   "manque": []
+  },
+  "2026-12-17": {
+   "statut": "confirmee",
+   "matchs": 3,
+   "scores": 3,
+   "feuilles": 3,
+   "manque": []
+  },
+  "2026-12-18": {
+   "statut": "confirmee",
+   "matchs": 12,
+   "scores": 12,
+   "feuilles": 12,
+   "manque": []
+  },
+  "2026-12-19": {
+   "statut": "confirmee",
+   "matchs": 4,
+   "scores": 4,
+   "feuilles": 4,
+   "manque": []
+  },
+  "2026-12-20": {
+   "statut": "confirmee",
+   "matchs": 10,
+   "scores": 10,
+   "feuilles": 10,
+   "manque": []
+  },
+  "2026-12-21": {
+   "statut": "confirmee",
+   "matchs": 10,
+   "scores": 10,
+   "feuilles": 10,
+   "manque": []
+  },
+  "2026-12-22": {
+   "statut": "confirmee",
+   "matchs": 3,
+   "scores": 3,
+   "feuilles": 3,
+   "manque": []
+  }
+ },
+ "anomalies": []
+}

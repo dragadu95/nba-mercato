@@ -200,6 +200,11 @@ def main():
                            "equipes": equipes(titre), "url": f"https://www.youtube.com/watch?v={vid}"})
     for nom, cid in connu.items():
         chaines.setdefault(nom, cid)
+    # flux en panne : on garde les dernières vidéos valides de cette chaîne au lieu de les faire disparaître
+    lues = {v["chaine"] for v in videos}
+    for v in ancien.get("videos", []):
+        if v.get("chaine") not in lues and any(v.get("chaine", "") in e for e in erreurs):
+            videos.append(v)
     if not videos and not chaines:
         print("Aucune chaîne lisible : fichier inchangé.", file=sys.stderr)
         print("\n".join(erreurs), file=sys.stderr)

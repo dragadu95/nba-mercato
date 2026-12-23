@@ -96,6 +96,9 @@ def texte(v):
     return re.sub(r"\s+", " ", html.unescape(v)).strip()
 
 
+ECHECS = [0]  # requêtes restées sans réponse : on ne conclut jamais « aucune photo » sur une panne
+
+
 def appel(params):
     params = dict(params, format="json", formatversion="2")
     url = API + "?" + urllib.parse.urlencode(params)
@@ -107,6 +110,7 @@ def appel(params):
         except Exception as e:  # réseau : on réessaie
             if essai == 2:
                 print("échec", url, e, file=sys.stderr)
+                ECHECS[0] += 1
                 return {}
             time.sleep(3)
 
@@ -197,6 +201,7 @@ def appel_wd(params):
         except Exception as e:
             if essai == 2:
                 print("échec", url, e, file=sys.stderr)
+                ECHECS[0] += 1
                 return {}
             time.sleep(3)
 
@@ -313,15 +318,21 @@ def photo_permise(titre, date, naissance):
 
 
 def naissances(fiches):
-    """Date de naissance (P569) de chaque joueur ayant une photo. Échec réseau = arrêt sans rien écrire."""
+    """Date de naissance (P569) de chaque joueur ayant une photo, gardée dans la fiche (« ne ») : elle ne change pas.
+    Un joueur dont la date n'a pas pu être lue est absent du résultat : ses photos déjà validées restent en place."""
     qids, res = {}, {}
     for j, f in fiches.items():
         pt = f.get("portrait") or {}
-        if pt.get("wikidata"):
+        if f.get("ne"):
+            res[j] = dt.date.fromisoformat(f["ne"])
+        elif pt.get("wikidata"):
             qids[j] = pt["wikidata"]
         elif not f.get("aucune"):
+            avant = ECHECS[0]
             trouve = fiche_wd(j)
-            res[j] = date_naissance(trouve[1]) if trouve else None
+            d = date_naissance(trouve[1]) if trouve else None
+            if d or ECHECS[0] == avant:
+                res[j] = d
             time.sleep(0.5)
     ids = sorted(set(qids.values()))
     entites = {}
@@ -332,6 +343,9 @@ def naissances(fiches):
         entites.update(r["entities"])
     for j, q in qids.items():
         res[j] = date_naissance((entites.get(q) or {}).get("claims", {}))
+    for j, d in res.items():
+        if d:
+            fiches[j]["ne"] = d.isoformat()
     return res
 
 
@@ -354,6 +368,8 @@ def retirer_mineurs(fiches, nes, dates):
     """Retire de toutes les fiches les photos prises avant 18 ans (ou dont l'âge est invérifiable)."""
     retirees = 0
     for j, f in fiches.items():
+        if j not in nes:  # âge non relu à cause d'une panne : rien n'est retiré (les nouvelles photos sont écartées dans main)
+            continue
         def ok(x):
             t = x.get("titre", "")
             return photo_permise(t, dates.get(t) or x.get("date"), nes.get(j))
@@ -497,6 +513,7 @@ def main():
     except Exception:
         base = {"joueurs": {}}
     fiches = base.get("joueurs", {})
+    anciennes = dict(fiches)
     faits = 0
     for j in liste:
         f = fiches.get(j) or {}
@@ -508,6 +525,7 @@ def main():
         if faits >= MAX_PAR_PASSAGE:
             break
         faits += 1
+        echecs_avant = ECHECS[0]
         if action_a_faire:
             photos = chercher(j)
             photo = photos[0] if photos else None
@@ -523,17 +541,27 @@ def main():
             photo = None if f.get("aucune") else f
             nf = dict(f)
         pt = portrait(j)
+        if not pt and ECHECS[0] > echecs_avant:
+            pt = f.get("portrait")  # panne : on garde le portrait déjà vérifié
+        if nf.get("aucune") and ECHECS[0] > echecs_avant:
+            nf["verifie"] = "2000-01-01"  # à rechercher de nouveau au prochain passage
+        if f.get("ne"):
+            nf["ne"] = f["ne"]
         nf["portrait"] = pt
         nf["pv"] = 3
         fiches[j] = nf
         print(("OK  " if not nf.get("aucune") else "--  ") + ("PORTRAIT  " if pt else "sans portrait  ") + j + ("  " + pt["licence"] + "  " + pt["titre"] if pt else ""))
         time.sleep(1)
+    nouveaux = {j for j, f in fiches.items() if f.get("url") and f.get("url") != (anciennes.get(j) or {}).get("url")}
     titres = set()
     for f in fiches.values():
         for x in [f, f.get("portrait") or {}] + (f.get("autres") or []):
             if x.get("titre"):
                 titres.add(x["titre"])
-    n = retirer_mineurs(fiches, naissances(fiches), dates_commons(titres))
+    nes = naissances(fiches)
+    for j in nouveaux - set(nes):  # âge invérifiable pour une photo jamais validée : on revient à la fiche précédente
+        fiches[j] = anciennes.get(j) or {"aucune": True, "verifie": "2000-01-01", "portrait": None, "pv": 3}
+    n = retirer_mineurs(fiches, nes, dates_commons(titres))
     print(n, "photos retirées (moins de 18 ans ou âge invérifiable)")
     sb = base.get("salles") or {}
     try:

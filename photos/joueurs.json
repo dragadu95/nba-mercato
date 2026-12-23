@@ -6104,10 +6104,11 @@
    "pv": 3
   },
   "Isaiah Stewart": {
-   "aucune": true,
    "verifie": "2026-12-22",
    "portrait": null,
-   "pv": 3
+   "pv": 3,
+   "av": 3,
+   "aucune": true
   },
   "Ivica Zubac": {
    "joueur": "Ivica Zubac",
@@ -15441,7 +15442,91 @@
    "av": 3,
    "portrait": null,
    "pv": 3,
-   "aucune": true
+   "joueur": "Victor Wembanyama",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup.jpg/1280px-Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup.jpg",
+   "auteur": "Daiei Onoguchi",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2025-12-14",
+   "titre": "File:Victor Wembanyama San Antonio Spurs 2025 NBA Cup.jpg",
+   "alt": "Victor Wembanyama en match",
+   "credit": "Photo : Daiei Onoguchi, CC BY 4.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "autres": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "lien": "https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup_(cropped).jpg",
+     "auteur": "Daiei Onoguchi",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+     "date": "2025-12-14",
+     "titre": "File:Victor Wembanyama San Antonio Spurs 2025 NBA Cup (cropped).jpg",
+     "alt": "Victor Wembanyama en match",
+     "credit": "Photo : Daiei Onoguchi, CC BY 4.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup_%28cropped_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "lien": "https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup_(cropped_2).jpg",
+     "auteur": "Daiei Onoguchi",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+     "date": "2025-12-14",
+     "titre": "File:Victor Wembanyama San Antonio Spurs 2025 NBA Cup (cropped 2).jpg",
+     "alt": "Victor Wembanyama en match",
+     "credit": "Photo : Daiei Onoguchi, CC BY 4.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/San_Antonio_at_Toronto_-_Wembanyama_2024.jpg/1280px-San_Antonio_at_Toronto_-_Wembanyama_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:San_Antonio_at_Toronto_-_Wembanyama_2024.jpg",
+     "auteur": "H4stings",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "date": "Taken on 1",
+     "titre": "File:San Antonio at Toronto - Wembanyama 2024.jpg",
+     "alt": "Victor Wembanyama en match",
+     "credit": "Photo : H4stings, CC BY-SA 4.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Victor_Wembanyama_San_Antonio_Spurs_2024.jpg/1280px-Victor_Wembanyama_San_Antonio_Spurs_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2024.jpg",
+     "auteur": "Frenchieinportland",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+     "date": "2024-12-13",
+     "titre": "File:Victor Wembanyama San Antonio Spurs 2024.jpg",
+     "alt": "Victor Wembanyama en match",
+     "credit": "Photo : Frenchieinportland, CC BY 4.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/San_Antonio_at_Toronto_-_Wembanyama_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "lien": "https://commons.wikimedia.org/wiki/File:San_Antonio_at_Toronto_-_Wembanyama_2024_(cropped).jpg",
+     "auteur": "H4stings",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "date": "2024-02-12",
+     "titre": "File:San Antonio at Toronto - Wembanyama 2024 (cropped).jpg",
+     "alt": "Victor Wembanyama en match",
+     "credit": "Photo : H4stings, CC BY-SA 4.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Victor_Wembanyama_NBA_Paris_Game.jpg/1280px-Victor_Wembanyama_NBA_Paris_Game.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_NBA_Paris_Game.jpg",
+     "auteur": "Thomas S",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "date": "2023-01-19",
+     "titre": "File:Victor Wembanyama NBA Paris Game.jpg",
+     "alt": "Victor Wembanyama en match",
+     "credit": "Photo : Thomas S, CC BY-SA 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    }
+   ]
   },
   "Vsevolod Ishchenko": {
    "joueur": "Vsevolod Ishchenko",
