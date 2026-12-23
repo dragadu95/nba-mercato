@@ -22,7 +22,7 @@
   },
   {
    "equipe": "Detroit Pistons",
-   "v": 16,
+   "v": 17,
    "d": 12
   },
   {
@@ -43,7 +43,7 @@
   {
    "equipe": "Toronto Raptors",
    "v": 12,
-   "d": 16
+   "d": 17
   },
   {
    "equipe": "Chicago Bulls",
@@ -61,14 +61,14 @@
    "d": 18
   },
   {
+   "equipe": "Washington Wizards",
+   "v": 11,
+   "d": 19
+  },
+  {
    "equipe": "Charlotte Hornets",
    "v": 10,
    "d": 18
-  },
-  {
-   "equipe": "Washington Wizards",
-   "v": 10,
-   "d": 19
   },
   {
    "equipe": "Milwaukee Bucks",
@@ -104,7 +104,7 @@
   },
   {
    "equipe": "Dallas Mavericks",
-   "v": 16,
+   "v": 17,
    "d": 11
   },
   {
@@ -120,12 +120,12 @@
   {
    "equipe": "Oklahoma City Thunder",
    "v": 15,
-   "d": 13
+   "d": 14
   },
   {
    "equipe": "Golden State Warriors",
    "v": 15,
-   "d": 13
+   "d": 14
   },
   {
    "equipe": "Phoenix Suns",
@@ -153,6 +153,6 @@
    "d": 24
   }
  ],
- "maj": "2026-12-21",
+ "maj": "2026-12-22",
  "source": "Basketball-Reference (Sports Reference)"
 }

@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23T10:38",
+ "maj": "2026-12-23T11:07",
  "source": "Basketball-Reference (Sports Reference)",
  "note": "Heures de début en heure de Paris. Diffuseurs en France : voir le programme du site.",
  "jours": {
@@ -6660,9 +6660,9 @@
     "sDom": 109,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "feuille": false,
-    "sourceScore": "BALLDONTLIE"
+    "box": "/boxscores/202612220WAS.html",
+    "feuille": true,
+    "top": "Quickley 40 pts, George 23 pts"
    },
    {
     "date": "2026-12-22",
@@ -6675,9 +6675,9 @@
     "sDom": 117,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "feuille": false,
-    "sourceScore": "BALLDONTLIE"
+    "box": "/boxscores/202612220OKC.html",
+    "feuille": true,
+    "top": "Robinson 22 pts, Gilgeous-Alexander 31 pts"
    },
    {
     "date": "2026-12-22",
@@ -6690,9 +6690,9 @@
     "sDom": 118,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "feuille": false,
-    "sourceScore": "BALLDONTLIE"
+    "box": "/boxscores/202612220GSW.html",
+    "feuille": true,
+    "top": "Flagg 29 pts, Podziemski 29 pts"
    }
   ],
   "2026-12-23": [
