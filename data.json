@@ -1,10 +1,10 @@
 {
- "quand": "le 23 décembre à 10h35",
+ "quand": "le 23 décembre à 22h42",
  "retenir": [
-  "Milwaukee a renvoyé son manager général Jon Horst trois jours après sa suspension : un comité gère l'intérim à sept semaines de la date limite.",
-  "Sans Cade Cunningham, Detroit a gagné 127-117 à Oklahoma City avec 20 tirs à trois points, son record de la saison.",
-  "Cooper Flagg (29 points) et Zaccharie Risacher (20) ont mené Dallas à une victoire 128-118 chez des Warriors privés de Stephen Curry.",
-  "Immanuel Quickley a égalé son record avec 40 points, mais Toronto a perdu 109-102 à Washington."
+  "Tidjane Salaün a réussi ses 11 derniers tirs à 3 points, un record des Hornets : deux de plus cette nuit à Orlando et il égalerait la marque NBA.",
+  "Philadelphie reçoit Houston sans LeBron James ni Joel Embiid, forfaits, dans le duel des troisièmes de conférence diffusé sur Prime Video.",
+  "Luka Dončić ne figure pas sur le rapport de blessures pour Lakers-Nuggets, l'autre affiche de la nuit sur Prime Video.",
+  "Quinze matchs avant la trêve de Noël, avec Jalen Brunson et Anthony Davis incertains."
  ],
  "scores": {
   "date": "2026-12-05",
@@ -96,6 +96,200 @@
  ],
  "articles": [
   {
+   "id": "2026-12-23-salaun-11-tirs-a-3-consecutifs-record-nba-orlando",
+   "titre": "Tidjane Salaün, 11 tirs à 3 points d'affilée : le record NBA à deux paniers, ce soir à Orlando",
+   "resume": "L'ailier français des Hornets n'a plus manqué un tir à 3 points depuis une semaine : 11 réussites de suite, un record de franchise. S'il réussit ses deux premières tentatives à Orlando cette nuit, il rejoindra les trois joueurs qui détiennent la marque NBA sur une saison, 13.",
+   "une": true,
+   "fiche": {
+    "quoi": "Avec un 2 sur 2 de loin lundi dans la victoire de Charlotte contre Philadelphie (107-96), Tidjane Salaün a porté sa série à 11 tirs à 3 points réussis consécutivement, rapporte Basket USA. Aucun joueur des Hornets n'avait fait mieux : il efface la marque que partageaient Bryce Drew, Raymond Felton, Anthony Tolliver et Marvin Williams.\nLe record NBA de tirs à 3 points consécutifs sur une saison est de 13. Il appartient à Brent Price (1995-96), Terry Mills (1996-97) et Shake Milton (2019-20). Le Français peut l'égaler dès cette nuit, à Orlando (coup d'envoi à 1h00, heure de Paris), s'il convertit ses deux premières tentatives. Son dernier échec de loin remonte à une semaine, contre les Clippers.",
+    "chiffres": [
+     "11 tirs à 3 points réussis d'affilée, record des Hornets",
+     "13 : record NBA sur une saison (Price, Mills, Milton)",
+     "14 sur 16 à 3 points sur ses cinq derniers matchs à domicile",
+     "46,9 % à 3 points cette saison (30 sur 64), contre 33,3 % avant ses cinq derniers matchs à domicile",
+     "5,6 points et 3,0 rebonds en 13,2 minutes, sur 24 matchs"
+    ],
+    "contexte": "Salaün, 13,2 minutes de moyenne sur 24 matchs, tient un rôle de joueur de rotation à Charlotte. Selon Basket USA, son pourcentage à 3 points est passé de 33,3 % à 46,9 % grâce à un 14 sur 16 lors de ses cinq derniers matchs à domicile. Son adresse globale atteint 51,7 % aux tirs. Les Hornets se déplacent ce mercredi à Orlando, l'un des quinze matchs d'une soirée chargée avant Noël.",
+    "analyse": "La série dit autant de la sélection de tirs que de l'adresse. Avec 64 tentatives en 24 matchs, moins de trois par rencontre, Salaün tire peu, mais chaque réussite compte pour un ailier de rotation qui doit justifier ses minutes. Passer d'un tiers de réussite à près de la moitié en quelques matchs change la façon dont les défenses vont le traiter.\nC'est là que se joue la suite : un shooteur à 47 % ne laisse plus d'espace, et les tirs faciles se raréfient. Le record NBA est à portée, mais l'enjeu de fond pour le Français est ailleurs : installer ce tir dans la durée pour gagner une place stable dans la rotation de Charlotte.",
+    "suite": "Orlando-Charlotte, cette nuit à 1h00 (heure de Paris) : deux tirs réussis d'entrée suffiraient pour égaler la marque NBA, un troisième pour la battre. Un premier échec mettrait fin à la série.",
+    "sources": [
+     {
+      "nom": "Basket USA (record en vue)",
+      "url": "https://www.basketusa.com/news/975551/tidjane-salaun-a-deux-paniers-a-3-points-dun-record-nba/"
+     },
+     {
+      "nom": "Basket USA (programme du soir)",
+      "url": "https://www.basketusa.com/news/976063/programme-du-soir-un-record-nba-au-pied-du-sapin-pour-tidjane-salaun/"
+     }
+    ]
+   },
+   "categories": [
+    "francais",
+    "matchs"
+   ],
+   "equipes": [
+    "Charlotte Hornets",
+    "Orlando Magic"
+   ],
+   "joueurs": [
+    "Tidjane Salaün"
+   ],
+   "source": "Basket USA",
+   "langue": "fr",
+   "url": "https://www.basketusa.com/news/975551/tidjane-salaun-a-deux-paniers-a-3-points-dun-record-nba/",
+   "date": "2026-12-23",
+   "ajouteLe": "2026-12-23T22:42"
+  },
+  {
+   "id": "2026-12-23-sixers-rockets-sans-lebron-james-ni-embiid-prime-video",
+   "titre": "Sixers-Rockets sans LeBron James ni Joel Embiid : le duel des troisièmes de conférence sur Prime Video",
+   "resume": "Philadelphie (19-10) reçoit Houston (21-8) cette nuit à 1h30 sans ses deux stars, forfaits. Les Rockets, meilleure attaque de la ligue, avaient écrasé les Sixers 131-93 fin novembre.",
+   "fiche": {
+    "quoi": "Les Philadelphia 76ers accueillent les Houston Rockets ce mercredi à 19h30 heure de la côte Est (1h30 jeudi à Paris), à la Xfinity Mobile Arena. Le match est diffusé en France sur Prime Video.\nLe rapport de blessures publié par la franchise est lourd côté Sixers : Joel Embiid (entorse de la cheville gauche avec contusion osseuse), LeBron James (gestion d'un problème au bas du dos) et Ariel Hukporti (tendon d'Achille droit) sont forfaits. Houston sera privé de Jabari Smith Jr. (entorse de la cheville droite), tandis que Tari Eason et Marcus Smart sont incertains.",
+    "chiffres": [
+     "Sixers 19-10, Rockets 21-8 : troisièmes de leur conférence",
+     "131-93 pour Houston lors du premier duel, le 28 novembre à Houston",
+     "121,2 : la note offensive des Rockets, la meilleure de la NBA",
+     "57,1 % à 3 points pour LeBron James sur ses dix derniers matchs",
+     "7 matchs avec moins de dix balles perdues pour Philadelphie, record de la ligue"
+    ],
+    "contexte": "Les deux équipes sortent d'une défaite. Philadelphie a perdu lundi 107-96 contre Charlotte, malgré un 5 sur 10 à 3 points de LeBron James, auteur de ses quatre premières tentatives. Houston s'est incliné 108-106 dimanche à Toronto, avec 26 points, 10 rebonds et 7 passes d'Alperen Şengün, 22 points de Fred VanVleet et 21 de Kevin Durant. Lors du premier match, les Rockets avaient tiré à 59,3 % aux tirs et 48,6 % à 3 points face à des Sixers déjà privés de James, Embiid et Jaylen Brown.",
+    "analyse": "Sans James ni Embiid, Philadelphie retrouve le scénario du 28 novembre, qui avait viré à la correction. La différence, cette fois, c'est le terrain : les Sixers jouent chez eux et peuvent s'appuyer sur leur soin du ballon, une arme utile face à une attaque de Houston qui punit chaque possession offerte.\nLa clé sera la raquette. Privés d'Embiid et d'Hukporti, les Sixers devront contenir Şengün, qui crée autant qu'il marque. C'est un bon test, avant Noël, de la profondeur d'un effectif qui vit au rythme des absences de ses stars.",
+    "suite": "Les Sixers enchaînent avec un déplacement chez les Los Angeles Lakers le 25 décembre, l'une des affiches de Noël. Le statut de James et d'Embiid pour ce match sera la question des prochaines heures.",
+    "sources": [
+     {
+      "nom": "NBA.com / Sixers (présentation du match)",
+      "url": "https://www.nba.com/sixers/news/sixers-vs-rockets-holiday-game-preview-injury-report-and-how-to-watch-12-23-2026"
+     },
+     {
+      "nom": "TalkBasket (rapport de blessures)",
+      "url": "https://www.talkbasket.net/235861-nba-injury-report-lebron-embiid-listed-on-wednesday-december-23"
+     },
+     {
+      "nom": "The Sports Cast",
+      "url": "https://thesportscast.net/2026/12/23/76ers-news-rumors-december-23-2026/"
+     },
+     {
+      "nom": "Basket USA (programme du soir)",
+      "url": "https://www.basketusa.com/news/976063/programme-du-soir-un-record-nba-au-pied-du-sapin-pour-tidjane-salaun/"
+     }
+    ]
+   },
+   "categories": [
+    "matchs",
+    "blessures"
+   ],
+   "equipes": [
+    "Philadelphia 76ers",
+    "Houston Rockets"
+   ],
+   "joueurs": [
+    "Joel Embiid",
+    "LeBron James",
+    "Alperen Şengün"
+   ],
+   "source": "NBA.com",
+   "langue": "en",
+   "url": "https://www.nba.com/sixers/news/sixers-vs-rockets-holiday-game-preview-injury-report-and-how-to-watch-12-23-2026",
+   "date": "2026-12-23",
+   "ajouteLe": "2026-12-23T22:42"
+  },
+  {
+   "id": "2026-12-23-lakers-nuggets-doncic-disponible-revanche-prime-video",
+   "titre": "Lakers-Nuggets : Luka Dončić absent du rapport de blessures pour la revanche, sur Prime Video",
+   "resume": "Quatre jours après leur victoire contre Denver sans Luka Dončić, les Lakers (23-6) reçoivent les Nuggets (15-12) cette nuit à 4h00. Le Slovène ne figure pas sur le rapport de blessures du matin.",
+   "fiche": {
+    "quoi": "Les Los Angeles Lakers reçoivent les Denver Nuggets ce mercredi à 22h00 heure de la côte Est (4h00 jeudi à Paris) à la Crypto.com Arena, un match diffusé en France sur Prime Video. Selon The Sports Cast, Luka Dončić n'apparaissait pas sur le rapport de blessures de la NBA publié en fin de matinée, après avoir joué lundi contre Indiana.\nCôté Lakers, Quentin Grimes est disponible avec une attelle au doigt et Adou Thiero est incertain (contusion à l'œil gauche). Denver sera privé de Trevon Brazile (pouce).",
+    "chiffres": [
+     "Lakers 23-6, en quête d'une sixième victoire de suite",
+     "Nuggets 15-12",
+     "114-109 pour les Lakers samedi, sans Dončić",
+     "38 points d'écart pour Denver contre les Clippers lors de son dernier match"
+    ],
+    "contexte": "Les Lakers ont battu Denver 114-109 samedi sans Dončić. Depuis, les Nuggets ont intégré Rui Hachimura, Derrick Jones Jr. et Kris Dunn, arrivés des Clippers dans l'échange d'Aaron Gordon, et ont écrasé leur ancienne équipe de 38 points.",
+    "analyse": "Le match de samedi s'était joué sans le meilleur marqueur des Lakers ; celui-ci devrait offrir une lecture plus juste du rapport de forces, avec Dončić et un Denver remanié. La profondeur apportée par Hachimura, Jones Jr. et Dunn a sauté aux yeux contre les Clippers : face aux Lakers, le test est d'un autre calibre.\nPour Los Angeles, l'enjeu est de prolonger une série de cinq victoires avant de recevoir les Sixers à Noël. Pour Denver, il s'agit de montrer que l'échange de Gordon renforce vraiment l'équipe face à un prétendant de l'Ouest.",
+    "suite": "Les Lakers reçoivent Philadelphie le 25 décembre (23h00 à Paris). Le statut de Dončić reste à confirmer avant le coup d'envoi, le rapport du matin n'étant qu'une photographie.",
+    "sources": [
+     {
+      "nom": "The Sports Cast",
+      "url": "https://thesportscast.net/2026/12/23/lakers-news-rumors-december-23-2026/"
+     },
+     {
+      "nom": "Basket USA (programme du soir)",
+      "url": "https://www.basketusa.com/news/976063/programme-du-soir-un-record-nba-au-pied-du-sapin-pour-tidjane-salaun/"
+     },
+     {
+      "nom": "Hoops Rumors (échange Gordon)",
+      "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-ad-jokic-warriors-d-jones-embiid-rollins.html"
+     }
+    ]
+   },
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Los Angeles Lakers",
+    "Denver Nuggets"
+   ],
+   "joueurs": [
+    "Luka Dončić",
+    "Rui Hachimura",
+    "Kris Dunn",
+    "Derrick Jones Jr."
+   ],
+   "source": "The Sports Cast",
+   "langue": "en",
+   "url": "https://thesportscast.net/2026/12/23/lakers-news-rumors-december-23-2026/",
+   "date": "2026-12-23",
+   "ajouteLe": "2026-12-23T22:42"
+  },
+  {
+   "id": "2026-12-23-programme-15-matchs-brunson-davis-incertains",
+   "titre": "Quinze matchs avant Noël : Jalen Brunson et Anthony Davis incertains",
+   "resume": "La NBA joue à plein cette nuit avec quinze rencontres, de 1h00 à 4h30 (heure de Paris). Jalen Brunson (poignet) et Anthony Davis (dos) sont annoncés incertains.",
+   "fiche": {
+    "quoi": "Quinze matchs sont au programme de la nuit de mercredi à jeudi, de 1h00 (Atlanta-Detroit, Orlando-Charlotte, Washington-Cleveland) à 4h30 (LA Clippers-Golden State), selon Basket USA. Deux sont diffusés en France sur Prime Video : Philadelphie-Houston (1h30) et Los Angeles Lakers-Denver (4h00).\nSelon le rapport de blessures de la NBA relayé par TalkBasket, Jalen Brunson est incertain pour la réception de l'Utah (douleur au poignet gauche) et Anthony Davis l'est aussi pour Washington-Cleveland (douleur au milieu du dos).",
+    "chiffres": [
+     "15 matchs, de 1h00 à 4h30 (heure de Paris)",
+     "2 matchs sur Prime Video : Philadelphie-Houston et Lakers-Denver"
+    ],
+    "contexte": "Brunson avait reçu une injection de cortisone dans son poignet de tir, déjà opéré, et manqué le match de lundi contre Cleveland, selon Stefan Bondy du New York Post cité par Bleacher Report. Davis, dont l'avenir à Washington alimente les rumeurs d'échange, est lui aussi suivi au jour le jour.",
+    "sources": [
+     {
+      "nom": "Basket USA (programme du soir)",
+      "url": "https://www.basketusa.com/news/976063/programme-du-soir-un-record-nba-au-pied-du-sapin-pour-tidjane-salaun/"
+     },
+     {
+      "nom": "TalkBasket (rapport de blessures)",
+      "url": "https://www.talkbasket.net/235861-nba-injury-report-lebron-embiid-listed-on-wednesday-december-23"
+     },
+     {
+      "nom": "Bleacher Report (Brunson)",
+      "url": "https://bleacherreport.com/articles/25548046-jalen-brunson-injury-update-latest-rumors-knicks-stars-return-timeline-and-treatment-wrist"
+     }
+    ]
+   },
+   "categories": [
+    "matchs",
+    "blessures"
+   ],
+   "equipes": [
+    "New York Knicks",
+    "Washington Wizards",
+    "Utah Jazz",
+    "Cleveland Cavaliers"
+   ],
+   "joueurs": [
+    "Jalen Brunson",
+    "Anthony Davis"
+   ],
+   "source": "Basket USA",
+   "langue": "fr",
+   "url": "https://www.basketusa.com/news/976063/programme-du-soir-un-record-nba-au-pied-du-sapin-pour-tidjane-salaun/",
+   "date": "2026-12-23",
+   "ajouteLe": "2026-12-23T22:42"
+  },
+  {
    "id": "2026-12-23-dossier-bucks-sans-horst-reconstruction-11-fevrier",
    "titre": "Bucks : sans manager général, qui va piloter la vente avant le 11 février ?",
    "resume": "Renvoyé trois jours après sa suspension, Jon Horst laisse Milwaukee à 5-26, sans premier tour à lui avant 2033 et sans dirigeant en titre. Un comité et deux propriétaires doivent désormais décider du sort de Tyler Herro, Myles Turner ou Ryan Rollins.",
@@ -114,11 +308,10 @@
     "Myles Turner",
     "Gary Trent Jr."
    ],
-   "source": "Rédaction Pick & Scroll",
+   "source": "Rédaction NBA Mercato",
    "langue": "fr",
    "url": "https://www.espn.com/nba/story/_/id/50862295/embattled-bucks-fire-gm-horst-10-seasons-sources-say",
    "date": "2026-12-23",
-   "une": true,
    "ajouteLe": "2026-12-23T10:35",
    "papier": {
     "chapo": "Jon Horst a été renvoyé mardi, trois jours après avoir été suspendu par la NBA. Milwaukee se retrouve sans manager général, dernier de l'Est à 5-26, avec sept semaines pour décider qui vendre avant la date limite des échanges. La vraie question n'est plus le passé de Horst, mais l'identité de ceux qui vont signer les prochains échanges, et pour quel projet.",
@@ -342,16 +535,28 @@
    "titre": "Bucks : Ryan Rollins serait le premier sur la liste des départs, selon Jake Fischer",
    "resume": "Au lendemain du renvoi de Jon Horst, Jake Fischer (The Stein Line) désigne Ryan Rollins comme le joueur de Milwaukee le plus susceptible d'être échangé avant le 11 février. Brian Windhorst (ESPN) s'attend à ce que les Bucks absorbent des contrats contre des choix de draft.",
    "fiche": {
-    "quoi": "Selon Jake Fischer (The Stein Line), cité par Hoops Rumors, Ryan Rollins serait le Buck le plus susceptible de partir avant la date limite du 11 février. Brian Windhorst (ESPN) s'attend de son côté à ce que Milwaukee récupère des contrats indésirables pour obtenir des choix de draft. Michael Scotto (HoopsHype) précise qu'aucune discussion sérieuse de prolongation n'a eu lieu avec Tyler Herro ni Jaime Jaquez Jr.",
-    "contexte": "Milwaukee a renvoyé mardi son manager général Jon Horst ; un comité formé de Milt Newton, Dave Dean et Samer Jassar assure l'intérim, les propriétaires gardant le dernier mot. L'équipe est à 5-26. Voir notre dossier du jour sur la situation des Bucks.",
+    "quoi": "Selon Jake Fischer (The Stein Line), relayé par Hoops Rumors et Bleacher Report, Ryan Rollins serait le joueur de Milwaukee le plus susceptible d'être échangé dans les prochaines semaines, avant la date limite du 11 février. Fischer avait déjà fait état d'un intérêt « considérable » d'autres équipes pour le meneur.\nBrian Windhorst (ESPN) s'attend de son côté à ce que les Bucks acceptent des contrats dont d'autres équipes veulent se débarrasser, en échange de choix de draft. Michael Scotto (HoopsHype) indique qu'aucune discussion sérieuse de prolongation n'a été engagée avec Tyler Herro ni avec Jaime Jaquez Jr.",
+    "chiffres": [
+     "4 millions de dollars : le salaire de Rollins cette saison",
+     "4 millions : son option joueur pour 2027-28, qu'il devrait refuser selon Fischer",
+     "11 février : date limite des échanges",
+     "64 millions sur quatre ans : le contrat de Gary Trent Jr. au cœur de l'enquête de la ligue"
+    ],
+    "contexte": "Milwaukee a renvoyé son manager général Jon Horst et ne nommera pas d'intérimaire : un comité formé de Milt Newton, Dave Dean et Samer Jassar assure la fonction, la propriété gardant le dernier mot, selon Jim Owczarski (Milwaukee Journal Sentinel) et Marc Stein, cités par Hoops Rumors. Herro peut être prolongé jusqu'au 30 juin, alors que la fenêtre de Jaquez s'est refermée en octobre ; tous deux arrivent en fin de contrat.",
+    "analyse": "Le cas Rollins tient à son contrat. Avec une option joueur au même montant que son salaire, il est presque certain, selon Fischer, de la refuser pour tester le marché l'été prochain : le garder jusqu'au 11 février, c'est risquer de le perdre sans contrepartie. L'équipe qui l'obtiendrait récupérerait aussi ses droits Bird, donc la possibilité de dépasser le plafond pour le reconduire, ce qui explique l'intérêt rapporté.\nLe reste du tableau va dans le même sens. Une direction collégiale, aucune négociation sérieuse avec Herro ou Jaquez et la perspective, selon Windhorst, d'absorber des contrats contre des choix de draft : tout indique que Milwaukee prépare la suite plutôt que de chercher à sauver sa saison.",
+    "suite": "Rollins reste le premier nom à surveiller d'ici au 11 février. Les décisions sur Herro et Jaquez, comme le choix d'un nouveau manager général, diront jusqu'où va la reconstruction.",
     "sources": [
      {
-      "nom": "Hoops Rumors",
+      "nom": "Hoops Rumors (Bucks, 22 décembre)",
       "url": "https://www.hoopsrumors.com/2026/12/bucks-rumors-front-office-herro-jaquez-rollins.html"
      },
      {
-      "nom": "ESPN",
-      "url": "https://www.espn.com/nba/story/_/id/50862295/embattled-bucks-fire-gm-horst-10-seasons-sources-say"
+      "nom": "Bleacher Report",
+      "url": "https://bleacherreport.com/articles/25548366-new-nba-rumors-reveal-most-probable-bucks-player-be-traded-ahead-nba-deadline"
+     },
+     {
+      "nom": "Hoops Rumors (19 décembre)",
+      "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-ad-jokic-warriors-d-jones-embiid-rollins.html"
      }
     ]
    },
@@ -371,7 +576,7 @@
    "date": "2026-12-23",
    "ajouteLe": "2026-12-23T10:35",
    "rumeur": {
-    "degre": "intéressé",
+    "degre": "pourrait",
     "insider": "Jake Fischer",
     "media": "The Stein Line",
     "equipes": [
@@ -380,9 +585,7 @@
     "joueurs": [
      "Ryan Rollins"
     ],
-    "dossier": "bucks-ryan-rollins",
-    "type": "transfert",
-    "resume": "Selon Jake Fischer, Ryan Rollins est désormais le joueur des Bucks le plus susceptible d'être échangé avant le 11 février."
+    "dossier": "bucks-ryan-rollins"
    }
   },
   {
@@ -427,8 +630,7 @@
      "joueurs": [
       "Julius Randle"
      ],
-     "dossier": "kings-randle",
-     "type": "transfert"
+     "dossier": "kings-randle"
     },
     {
      "degre": "pourrait",
@@ -441,8 +643,7 @@
      "joueurs": [
       "Domantas Sabonis"
      ],
-     "dossier": "kings-sabonis",
-     "type": "transfert"
+     "dossier": "kings-sabonis"
     }
    ]
   },
@@ -489,8 +690,7 @@
     "joueurs": [
      "Brice Sensabaugh"
     ],
-    "dossier": "jazz-brice-sensabaugh",
-    "type": "transfert"
+    "dossier": "jazz-brice-sensabaugh"
    }
   },
   {
@@ -573,8 +773,7 @@
     "joueurs": [
      "Ajay Mitchell"
     ],
-    "dossier": "thunder-ajay-mitchell",
-    "type": "prolongation"
+    "dossier": "thunder-ajay-mitchell"
    }
   },
   {
@@ -834,8 +1033,7 @@
      "New York Knicks"
     ],
     "joueurs": [],
-    "dossier": "knicks-changement-majeur",
-    "type": "interet"
+    "dossier": "knicks-changement-majeur"
    },
    "ajouteLe": "2026-12-22T22:34"
   },
@@ -887,8 +1085,7 @@
      "joueurs": [
       "Zach LaVine"
      ],
-     "dossier": "heat-zach-lavine",
-     "type": "rachat"
+     "dossier": "heat-zach-lavine"
     },
     {
      "degre": "intéressé",
@@ -901,8 +1098,7 @@
      "joueurs": [
       "Domantas Sabonis"
      ],
-     "dossier": "raptors-sabonis",
-     "type": "transfert"
+     "dossier": "raptors-sabonis"
     }
    ],
    "ajouteLe": "2026-12-22T22:34"
@@ -926,7 +1122,7 @@
     "Mitchell Robinson",
     "Payton Pritchard"
    ],
-   "source": "Rédaction Pick & Scroll",
+   "source": "Rédaction NBA Mercato",
    "langue": "fr",
    "url": "https://www.nba.com/celtics/news/game-recap-keys-20261220-detbos",
    "date": "2026-12-22",
@@ -1279,8 +1475,7 @@
      "joueurs": [
       "Yves Missi"
      ],
-     "dossier": "knicks-missi",
-     "type": "transfert"
+     "dossier": "knicks-missi"
     },
     {
      "degre": "pourrait",
@@ -1293,8 +1488,7 @@
      "joueurs": [
       "Jalen Smith"
      ],
-     "dossier": "knicks-jalen-smith",
-     "type": "transfert"
+     "dossier": "knicks-jalen-smith"
     },
     {
      "degre": "pourrait",
@@ -1307,8 +1501,7 @@
      "joueurs": [
       "Moussa Diabaté"
      ],
-     "dossier": "knicks-moussa-diabate",
-     "type": "transfert"
+     "dossier": "knicks-moussa-diabate"
     },
     {
      "degre": "pourrait",
@@ -1321,8 +1514,7 @@
      "joueurs": [
       "Brook Lopez"
      ],
-     "dossier": "knicks-brook-lopez",
-     "type": "transfert"
+     "dossier": "knicks-brook-lopez"
     }
    ],
    "ajouteLe": "2026-12-22T10:39"
@@ -1379,8 +1571,7 @@
      "joueurs": [
       "Kyrie Irving"
      ],
-     "dossier": "heat-kyrie-irving",
-     "type": "transfert"
+     "dossier": "heat-kyrie-irving"
     },
     {
      "degre": "pourrait",
@@ -1393,8 +1584,7 @@
      "joueurs": [
       "Kyrie Irving"
      ],
-     "dossier": "pistons-kyrie-irving",
-     "type": "transfert"
+     "dossier": "pistons-kyrie-irving"
     },
     {
      "degre": "pourrait",
@@ -1407,8 +1597,7 @@
      "joueurs": [
       "Kyrie Irving"
      ],
-     "dossier": "raptors-kyrie-irving",
-     "type": "transfert"
+     "dossier": "raptors-kyrie-irving"
     }
    ],
    "ajouteLe": "2026-12-22T10:39"
@@ -1460,8 +1649,7 @@
      "joueurs": [
       "Anthony Davis"
      ],
-     "dossier": "davis-wizards",
-     "type": "transfert"
+     "dossier": "davis-wizards"
     },
     {
      "degre": "pourrait",
@@ -1474,8 +1662,7 @@
      "joueurs": [
       "Anthony Davis"
      ],
-     "dossier": "blazers-anthony-davis",
-     "type": "transfert"
+     "dossier": "blazers-anthony-davis"
     }
    ],
    "ajouteLe": "2026-12-22T10:39"
@@ -1800,8 +1987,7 @@
     "joueurs": [
      "Karlo Matkovic"
     ],
-    "dossier": "pelicans-karlo-matkovic",
-    "type": "transfert"
+    "dossier": "pelicans-karlo-matkovic"
    },
    "ajouteLe": "2026-12-21T22:34"
   },
@@ -2009,7 +2195,7 @@
     "Joel Embiid",
     "Jalen Brunson"
    ],
-   "source": "Rédaction Pick & Scroll",
+   "source": "Rédaction NBA Mercato",
    "langue": "fr",
    "url": "https://abcnews.com/Sports/wireStory/wembanyamas-27-points-12-rebounds-lead-spurs-past-139082649",
    "date": "2026-12-21",
@@ -2458,8 +2644,7 @@
     "joueurs": [
      "Herbert Jones"
     ],
-    "dossier": "pelicans-herb-jones",
-    "type": "transfert"
+    "dossier": "pelicans-herb-jones"
    },
    "categories": [
     "mercato"
@@ -2500,8 +2685,7 @@
     "joueurs": [
      "Jalen Smith"
     ],
-    "dossier": "bulls-jalen-smith",
-    "type": "transfert"
+    "dossier": "bulls-jalen-smith"
    },
    "categories": [
     "mercato"
@@ -2547,8 +2731,7 @@
     "joueurs": [
      "Yves Missi"
     ],
-    "dossier": "knicks-missi",
-    "type": "transfert"
+    "dossier": "knicks-missi"
    },
    "categories": [
     "mercato"
@@ -2786,7 +2969,7 @@
    "joueurs": [
     "Cooper Flagg"
    ],
-   "source": "Rédaction Pick & Scroll",
+   "source": "Rédaction NBA Mercato",
    "langue": "fr",
    "url": "https://www.basketusa.com/news/974939/le-mvp-de-la-nuit-cooper-flagg-ne-courait-pas-apres-les-50-points/",
    "date": "2026-12-20",
@@ -2837,8 +3020,7 @@
     "joueurs": [
      "Gary Trent Jr."
     ],
-    "dossier": "bucks-gary-trent-jr",
-    "type": "sanction"
+    "dossier": "bucks-gary-trent-jr"
    },
    "categories": [
     "coulisses",
@@ -3115,8 +3297,7 @@
     "joueurs": [
      "Ryan Rollins"
     ],
-    "dossier": "bucks-ryan-rollins",
-    "type": "transfert"
+    "dossier": "bucks-ryan-rollins"
    },
    "categories": [
     "mercato"
@@ -3159,8 +3340,7 @@
      "joueurs": [
       "Nikola Jokic"
      ],
-     "dossier": "warriors-nikola-jokic",
-     "type": "transfert"
+     "dossier": "warriors-nikola-jokic"
     },
     {
      "degre": "pourrait",
@@ -3174,8 +3354,7 @@
       "Derrick Jones Jr.",
       "Kris Dunn"
      ],
-     "dossier": "nuggets-hachimura-jones-dunn",
-     "type": "transfert"
+     "dossier": "nuggets-hachimura-jones-dunn"
     }
    ],
    "categories": [
@@ -3225,8 +3404,7 @@
     "joueurs": [
      "Naz Reid"
     ],
-    "dossier": "hornets-naz-reid",
-    "type": "transfert"
+    "dossier": "hornets-naz-reid"
    },
    "categories": [
     "mercato"
@@ -3347,8 +3525,7 @@
     "joueurs": [
      "Jalen Suggs"
     ],
-    "dossier": "magic-jalen-suggs",
-    "type": "transfert"
+    "dossier": "magic-jalen-suggs"
    },
    "ajouteLe": "2026-12-19T22:47"
   },
@@ -3487,8 +3664,7 @@
      "New York Knicks"
     ],
     "joueurs": [],
-    "dossier": "knicks-changement-majeur",
-    "type": "interet"
+    "dossier": "knicks-changement-majeur"
    },
    "ajouteLe": "2026-12-19T22:47"
   },
@@ -3530,8 +3706,7 @@
      "joueurs": [
       "Anthony Davis"
      ],
-     "dossier": "davis-wizards",
-     "type": "transfert"
+     "dossier": "davis-wizards"
     },
     {
      "degre": "pourrait",
@@ -3544,8 +3719,7 @@
      "joueurs": [
       "Anthony Davis"
      ],
-     "dossier": "hawks-anthony-davis",
-     "type": "transfert"
+     "dossier": "hawks-anthony-davis"
     },
     {
      "degre": "pourrait",
@@ -3558,8 +3732,7 @@
      "joueurs": [
       "Anthony Davis"
      ],
-     "dossier": "warriors-anthony-davis",
-     "type": "transfert"
+     "dossier": "warriors-anthony-davis"
     },
     {
      "degre": "pourrait",
@@ -3572,8 +3745,7 @@
      "joueurs": [
       "Anthony Davis"
      ],
-     "dossier": "davis-raptors",
-     "type": "transfert"
+     "dossier": "davis-raptors"
     },
     {
      "degre": "pourrait",
@@ -3586,8 +3758,7 @@
      "joueurs": [
       "Anthony Davis"
      ],
-     "dossier": "davis-celtics",
-     "type": "transfert"
+     "dossier": "davis-celtics"
     }
    ],
    "ajouteLe": "2026-12-19T22:47"
@@ -3731,7 +3902,7 @@
     "Zach LaVine",
     "Herbert Jones"
    ],
-   "source": "Rédaction Pick & Scroll",
+   "source": "Rédaction NBA Mercato",
    "langue": "fr",
    "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
    "date": "2026-12-19",
@@ -4156,8 +4327,7 @@
      "joueurs": [
       "Brook Lopez"
      ],
-     "dossier": "clippers-brook-lopez",
-     "type": "transfert"
+     "dossier": "clippers-brook-lopez"
     },
     {
      "degre": "pourrait",
@@ -4169,8 +4339,7 @@
      "joueurs": [
       "Max Strus"
      ],
-     "dossier": "clippers-strus",
-     "type": "transfert"
+     "dossier": "clippers-strus"
     },
     {
      "degre": "pourrait",
@@ -4182,8 +4351,7 @@
      "joueurs": [
       "Gradey Dick"
      ],
-     "dossier": "clippers-gradey-dick",
-     "type": "transfert"
+     "dossier": "clippers-gradey-dick"
     }
    ],
    "ajouteLe": "2026-12-19T10:45"
@@ -4279,8 +4447,7 @@
     "joueurs": [
      "Cameron Johnson"
     ],
-    "dossier": "nuggets-cameron-johnson",
-    "type": "transfert"
+    "dossier": "nuggets-cameron-johnson"
    },
    "ajouteLe": "2026-12-19T22:47"
   },
@@ -4362,8 +4529,7 @@
     "joueurs": [
      "Clint Capela"
     ],
-    "dossier": "rockets-capela",
-    "type": "transfert"
+    "dossier": "rockets-capela"
    },
    "ajouteLe": "2026-12-19T10:45"
   },
@@ -4516,8 +4682,7 @@
     "joueurs": [
      "Anthony Davis"
     ],
-    "dossier": "davis-celtics",
-    "type": "transfert"
+    "dossier": "davis-celtics"
    },
    "ajouteLe": "2026-12-18T22:40"
   },
@@ -4566,8 +4731,7 @@
     "joueurs": [
      "Jarrett Allen"
     ],
-    "dossier": "cavaliers-jarrett-allen",
-    "type": "transfert"
+    "dossier": "cavaliers-jarrett-allen"
    },
    "ajouteLe": "2026-12-18T22:40"
   },
@@ -4822,7 +4986,7 @@
     "Andrew Wiggins",
     "Ryan Conwell"
    ],
-   "source": "Rédaction Pick & Scroll",
+   "source": "Rédaction NBA Mercato",
    "langue": "fr",
    "url": "https://sports.yahoo.com/nba/articles/heat-defense-bottom-league-various-162816504.html",
    "date": "2026-12-18",
@@ -5096,8 +5260,7 @@
      "joueurs": [
       "Anthony Davis"
      ],
-     "dossier": "davis-wizards",
-     "type": "transfert"
+     "dossier": "davis-wizards"
     },
     {
      "degre": "pourrait",
@@ -5110,8 +5273,7 @@
      "joueurs": [
       "Anthony Davis"
      ],
-     "dossier": "hawks-anthony-davis",
-     "type": "transfert"
+     "dossier": "hawks-anthony-davis"
     },
     {
      "degre": "pourrait",
@@ -5124,8 +5286,7 @@
      "joueurs": [
       "Anthony Davis"
      ],
-     "dossier": "warriors-anthony-davis",
-     "type": "transfert"
+     "dossier": "warriors-anthony-davis"
     },
     {
      "degre": "intéressé",
@@ -5138,8 +5299,7 @@
      "joueurs": [
       "Anthony Davis"
      ],
-     "dossier": "blazers-anthony-davis",
-     "type": "transfert"
+     "dossier": "blazers-anthony-davis"
     }
    ],
    "ajouteLe": "2026-12-18T10:43"
@@ -5233,8 +5393,7 @@
     "joueurs": [
      "Naz Reid"
     ],
-    "dossier": "hornets-naz-reid",
-    "type": "transfert"
+    "dossier": "hornets-naz-reid"
    },
    "ajouteLe": "2026-12-18T22:40"
   },
@@ -5327,8 +5486,7 @@
     "joueurs": [
      "Aaron Gordon"
     ],
-    "dossier": "clippers-aaron-gordon",
-    "type": "transfert"
+    "dossier": "clippers-aaron-gordon"
    },
    "ajouteLe": "2026-12-18T10:43"
   },
@@ -5474,8 +5632,7 @@
      "joueurs": [
       "Anthony Davis"
      ],
-     "dossier": "davis-celtics",
-     "type": "transfert"
+     "dossier": "davis-celtics"
     },
     {
      "degre": "pourrait",
@@ -5488,8 +5645,7 @@
      "joueurs": [
       "Anthony Davis"
      ],
-     "dossier": "davis-raptors",
-     "type": "transfert"
+     "dossier": "davis-raptors"
     },
     {
      "degre": "pourrait",
@@ -5502,8 +5658,7 @@
      "joueurs": [
       "Anthony Davis"
      ],
-     "dossier": "hawks-anthony-davis",
-     "type": "transfert"
+     "dossier": "hawks-anthony-davis"
     },
     {
      "degre": "pourrait",
@@ -5516,8 +5671,7 @@
      "joueurs": [
       "Anthony Davis"
      ],
-     "dossier": "warriors-anthony-davis",
-     "type": "transfert"
+     "dossier": "warriors-anthony-davis"
     }
    ],
    "ajouteLe": "2026-12-17T22:39"
@@ -5577,8 +5731,7 @@
      "joueurs": [
       "Domantas Sabonis"
      ],
-     "dossier": "kings-sabonis",
-     "type": "transfert"
+     "dossier": "kings-sabonis"
     },
     {
      "degre": "intéressé",
@@ -5591,8 +5744,7 @@
      "joueurs": [
       "Julius Randle"
      ],
-     "dossier": "kings-randle",
-     "type": "transfert"
+     "dossier": "kings-randle"
     }
    ],
    "ajouteLe": "2026-12-17T22:39"
@@ -5649,8 +5801,7 @@
     "joueurs": [
      "Jamal Murray"
     ],
-    "dossier": "raptors-jamal-murray",
-    "type": "transfert"
+    "dossier": "raptors-jamal-murray"
    },
    "ajouteLe": "2026-12-17T22:39"
   },
@@ -5696,8 +5847,7 @@
      "joueurs": [
       "Naz Reid"
      ],
-     "dossier": "warriors-naz-reid",
-     "type": "transfert"
+     "dossier": "warriors-naz-reid"
     },
     {
      "degre": "intéressé",
@@ -5710,8 +5860,7 @@
      "joueurs": [
       "Naz Reid"
      ],
-     "dossier": "kings-naz-reid",
-     "type": "transfert"
+     "dossier": "kings-naz-reid"
     },
     {
      "degre": "intéressé",
@@ -5724,8 +5873,7 @@
      "joueurs": [
       "Naz Reid"
      ],
-     "dossier": "blazers-naz-reid",
-     "type": "transfert"
+     "dossier": "blazers-naz-reid"
     }
    ],
    "ajouteLe": "2026-12-17T22:39"
@@ -5777,8 +5925,7 @@
      "joueurs": [
       "Cameron Johnson"
      ],
-     "dossier": "nuggets-cameron-johnson",
-     "type": "transfert"
+     "dossier": "nuggets-cameron-johnson"
     },
     {
      "degre": "intéressé",
@@ -5791,8 +5938,7 @@
      "joueurs": [
       "Cameron Johnson"
      ],
-     "dossier": "clippers-cameron-johnson",
-     "type": "transfert"
+     "dossier": "clippers-cameron-johnson"
     }
    ],
    "ajouteLe": "2026-12-17T22:39"
@@ -6013,8 +6159,7 @@
       "Aaron Gordon",
       "Zeke Nnaji"
      ],
-     "dossier": "nuggets-aaron-gordon",
-     "type": "transfert"
+     "dossier": "nuggets-aaron-gordon"
     },
     {
      "degre": "officiel",
@@ -6029,8 +6174,7 @@
       "Derrick Jones Jr.",
       "Kris Dunn"
      ],
-     "dossier": "clippers-hachimura",
-     "type": "transfert"
+     "dossier": "clippers-hachimura"
     }
    ],
    "ajouteLe": "2026-12-17T10:44"
@@ -6399,8 +6543,7 @@
      "joueurs": [
       "Naz Reid"
      ],
-     "dossier": "raptors-naz-reid",
-     "type": "transfert"
+     "dossier": "raptors-naz-reid"
     },
     {
      "degre": "intéressé",
@@ -6413,8 +6556,7 @@
      "joueurs": [
       "Naz Reid"
      ],
-     "dossier": "blazers-naz-reid",
-     "type": "transfert"
+     "dossier": "blazers-naz-reid"
     }
    ],
    "ajouteLe": "2026-12-17T10:44"
@@ -6515,7 +6657,7 @@
     "Domantas Sabonis",
     "Darius Acuff Jr."
    ],
-   "source": "Rédaction Pick & Scroll",
+   "source": "Rédaction NBA Mercato",
    "langue": "fr",
    "url": "https://www.bebasket.fr/la-montee-en-puissance-de-maxime-raynaud-qui-egale-un-de-ses-records-en-nba",
    "date": "2026-12-17",
@@ -6610,7 +6752,7 @@
    ],
    "equipes": [],
    "joueurs": [],
-   "source": "Rédaction Pick & Scroll",
+   "source": "Rédaction NBA Mercato",
    "langue": "fr",
    "url": "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-walmart-nancy-walton-laurie-seattle/",
    "date": "2026-12-16",
@@ -6721,8 +6863,7 @@
      "joueurs": [
       "Brook Lopez"
      ],
-     "dossier": "clippers-brook-lopez",
-     "type": "transfert"
+     "dossier": "clippers-brook-lopez"
     },
     {
      "degre": "attendu",
@@ -6734,8 +6875,7 @@
      "joueurs": [
       "Max Strus"
      ],
-     "dossier": "clippers-strus",
-     "type": "transfert"
+     "dossier": "clippers-strus"
     },
     {
      "degre": "pourrait",
@@ -6748,8 +6888,7 @@
      "joueurs": [
       "Max Strus"
      ],
-     "dossier": "heat-strus",
-     "type": "transfert"
+     "dossier": "heat-strus"
     },
     {
      "degre": "pourrait",
@@ -6762,8 +6901,7 @@
      "joueurs": [
       "Max Strus"
      ],
-     "dossier": "jazz-strus",
-     "type": "transfert"
+     "dossier": "jazz-strus"
     },
     {
      "degre": "pourrait",
@@ -6776,8 +6914,7 @@
      "joueurs": [
       "Max Strus"
      ],
-     "dossier": "kings-strus",
-     "type": "transfert"
+     "dossier": "kings-strus"
     }
    ],
    "categories": [
@@ -6828,8 +6965,7 @@
      "joueurs": [
       "Kyrie Irving"
      ],
-     "dossier": "mavericks-irving",
-     "type": "transfert"
+     "dossier": "mavericks-irving"
     },
     {
      "degre": "pourrait",
@@ -6841,8 +6977,7 @@
      "joueurs": [
       "Moussa Cisse"
      ],
-     "dossier": "mavericks-cisse",
-     "type": "transfert"
+     "dossier": "mavericks-cisse"
     }
    ],
    "categories": [
@@ -7159,7 +7294,7 @@
     "Stephon Castle",
     "Victor Wembanyama"
    ],
-   "source": "Rédaction Pick & Scroll",
+   "source": "Rédaction NBA Mercato",
    "langue": "fr",
    "url": "https://www.cbssports.com/nba/news/stephon-castle-improved-shooting-spurs-victor-wembanyama-celtics-nba-cup/",
    "date": "2026-12-16",
@@ -7305,8 +7440,7 @@
      "joueurs": [
       "Brook Lopez"
      ],
-     "dossier": "clippers-brook-lopez",
-     "type": "transfert"
+     "dossier": "clippers-brook-lopez"
     },
     {
      "degre": "intéressé",
@@ -7319,8 +7453,7 @@
      "joueurs": [
       "Brook Lopez"
      ],
-     "dossier": "spurs-brook-lopez",
-     "type": "transfert"
+     "dossier": "spurs-brook-lopez"
     },
     {
      "degre": "intéressé",
@@ -7333,8 +7466,7 @@
      "joueurs": [
       "Brook Lopez"
      ],
-     "dossier": "sixers-brook-lopez",
-     "type": "transfert"
+     "dossier": "sixers-brook-lopez"
     },
     {
      "degre": "intéressé",
@@ -7347,8 +7479,7 @@
      "joueurs": [
       "Brook Lopez"
      ],
-     "dossier": "warriors-brook-lopez",
-     "type": "transfert"
+     "dossier": "warriors-brook-lopez"
     },
     {
      "degre": "intéressé",
@@ -7361,8 +7492,7 @@
      "joueurs": [
       "Brook Lopez"
      ],
-     "dossier": "hawks-brook-lopez",
-     "type": "transfert"
+     "dossier": "hawks-brook-lopez"
     },
     {
      "degre": "pourrait",
@@ -7375,8 +7505,7 @@
      "joueurs": [
       "Brook Lopez"
      ],
-     "dossier": "knicks-brook-lopez",
-     "type": "transfert"
+     "dossier": "knicks-brook-lopez"
     },
     {
      "degre": "pourrait",
@@ -7389,8 +7518,7 @@
      "joueurs": [
       "Jalen Smith"
      ],
-     "dossier": "knicks-jalen-smith",
-     "type": "transfert"
+     "dossier": "knicks-jalen-smith"
     },
     {
      "degre": "pourrait",
@@ -7403,8 +7531,7 @@
      "joueurs": [
       "Kris Dunn"
      ],
-     "dossier": "knicks-kris-dunn",
-     "type": "transfert"
+     "dossier": "knicks-kris-dunn"
     },
     {
      "degre": "pourrait",
@@ -7417,8 +7544,7 @@
      "joueurs": [
       "Yves Missi"
      ],
-     "dossier": "knicks-missi",
-     "type": "transfert"
+     "dossier": "knicks-missi"
     },
     {
      "degre": "pourrait",
@@ -7431,8 +7557,7 @@
      "joueurs": [
       "Jalen Smith"
      ],
-     "dossier": "lakers-jalen-smith",
-     "type": "transfert"
+     "dossier": "lakers-jalen-smith"
     },
     {
      "degre": "pourrait",
@@ -7445,8 +7570,7 @@
      "joueurs": [
       "Daniel Gafford"
      ],
-     "dossier": "lakers-gafford",
-     "type": "transfert"
+     "dossier": "lakers-gafford"
     },
     {
      "degre": "pourrait",
@@ -7459,8 +7583,7 @@
      "joueurs": [
       "Day'Ron Sharpe"
      ],
-     "dossier": "lakers-sharpe",
-     "type": "transfert"
+     "dossier": "lakers-sharpe"
     }
    ],
    "categories": [
@@ -7567,8 +7690,7 @@
      "joueurs": [
       "Herbert Jones"
      ],
-     "dossier": "pelicans-herb-jones",
-     "type": "transfert"
+     "dossier": "pelicans-herb-jones"
     },
     {
      "degre": "intéressé",
@@ -7581,8 +7703,7 @@
      "joueurs": [
       "Herbert Jones"
      ],
-     "dossier": "warriors-herb-jones",
-     "type": "transfert"
+     "dossier": "warriors-herb-jones"
     },
     {
      "degre": "intéressé",
@@ -7595,8 +7716,7 @@
      "joueurs": [
       "Herbert Jones"
      ],
-     "dossier": "bulls-herb-jones",
-     "type": "transfert"
+     "dossier": "bulls-herb-jones"
     },
     {
      "degre": "intéressé",
@@ -7609,8 +7729,7 @@
      "joueurs": [
       "Herbert Jones"
      ],
-     "dossier": "wizards-herb-jones",
-     "type": "transfert"
+     "dossier": "wizards-herb-jones"
     },
     {
      "degre": "intéressé",
@@ -7623,8 +7742,7 @@
      "joueurs": [
       "Herbert Jones"
      ],
-     "dossier": "thunder-herb-jones",
-     "type": "transfert"
+     "dossier": "thunder-herb-jones"
     },
     {
      "degre": "pourrait",
@@ -7637,8 +7755,7 @@
      "joueurs": [
       "Herbert Jones"
      ],
-     "dossier": "pacers-herb-jones",
-     "type": "transfert"
+     "dossier": "pacers-herb-jones"
     }
    ],
    "ajouteLe": "2026-12-18T10:43"
@@ -7668,8 +7785,7 @@
      "joueurs": [
       "Herbert Jones"
      ],
-     "dossier": "pelicans-herb-jones",
-     "type": "transfert"
+     "dossier": "pelicans-herb-jones"
     },
     {
      "degre": "intéressé",
@@ -7682,8 +7798,7 @@
      "joueurs": [
       "Herbert Jones"
      ],
-     "dossier": "lakers-herb-jones",
-     "type": "transfert"
+     "dossier": "lakers-herb-jones"
     },
     {
      "degre": "pourrait",
@@ -7695,8 +7810,7 @@
      "joueurs": [
       "Yves Missi"
      ],
-     "dossier": "pelicans-missi",
-     "type": "transfert"
+     "dossier": "pelicans-missi"
     }
    ],
    "categories": [
@@ -7742,8 +7856,7 @@
      "joueurs": [
       "Paolo Banchero"
      ],
-     "dossier": "magic-banchero",
-     "type": "transfert"
+     "dossier": "magic-banchero"
     },
     {
      "degre": "intéressé",
@@ -7756,8 +7869,7 @@
      "joueurs": [
       "Evan Mobley"
      ],
-     "dossier": "cavaliers-mobley",
-     "type": "transfert"
+     "dossier": "cavaliers-mobley"
     }
    ],
    "categories": [
@@ -7972,8 +8084,7 @@
      "joueurs": [
       "Jamal Murray"
      ],
-     "dossier": "nuggets-jamal-murray",
-     "type": "transfert"
+     "dossier": "nuggets-jamal-murray"
     },
     {
      "degre": "pourrait",
@@ -7985,8 +8096,7 @@
      "joueurs": [
       "Cameron Johnson"
      ],
-     "dossier": "nuggets-cameron-johnson",
-     "type": "transfert"
+     "dossier": "nuggets-cameron-johnson"
     }
    ]
   },
@@ -8038,8 +8148,7 @@
     "joueurs": [
      "Aaron Gordon"
     ],
-    "dossier": "nuggets-aaron-gordon",
-    "type": "transfert"
+    "dossier": "nuggets-aaron-gordon"
    }
   },
   {
@@ -8087,8 +8196,7 @@
     "joueurs": [
      "Anthony Davis"
     ],
-    "dossier": "davis-sixers",
-    "type": "transfert"
+    "dossier": "davis-sixers"
    }
   },
   {
@@ -8140,8 +8248,7 @@
      "joueurs": [
       "Jarace Walker"
      ],
-     "dossier": "pacers-jarace-walker",
-     "type": "transfert"
+     "dossier": "pacers-jarace-walker"
     },
     {
      "degre": "pourrait",
@@ -8153,8 +8260,7 @@
      "joueurs": [
       "Ben Sheppard"
      ],
-     "dossier": "pacers-ben-sheppard",
-     "type": "transfert"
+     "dossier": "pacers-ben-sheppard"
     },
     {
      "degre": "pourrait",
@@ -8166,8 +8272,7 @@
      "joueurs": [
       "Miles McBride"
      ],
-     "dossier": "knicks-mcbride",
-     "type": "transfert"
+     "dossier": "knicks-mcbride"
     },
     {
      "degre": "pourrait",
@@ -8179,8 +8284,7 @@
      "joueurs": [
       "Pacôme Dadiet"
      ],
-     "dossier": "knicks-dadiet",
-     "type": "transfert"
+     "dossier": "knicks-dadiet"
     }
    ]
   },
@@ -8566,7 +8670,7 @@
     "Ariel Hukporti",
     "Anfernee Simons"
    ],
-   "source": "Rédaction Pick & Scroll",
+   "source": "Rédaction NBA Mercato",
    "langue": "fr",
    "url": "https://www.hoopsrumors.com/2026/08/players-who-cant-be-traded-until-december-15-10.html",
    "date": "2026-12-15",
@@ -8935,8 +9039,7 @@
     "joueurs": [
      "Ariel Hukporti"
     ],
-    "dossier": "sixers-hukporti",
-    "type": "transfert"
+    "dossier": "sixers-hukporti"
    },
    "ajouteLe": "2026-12-15T10:45"
   },
@@ -8981,8 +9084,7 @@
     "joueurs": [
      "Michael Porter Jr."
     ],
-    "dossier": "pelicans-porter-prolongation",
-    "type": "prolongation"
+    "dossier": "pelicans-porter-prolongation"
    },
    "ajouteLe": "2026-12-15T10:45"
   },
@@ -9044,8 +9146,7 @@
      "joueurs": [
       "Day'Ron Sharpe"
      ],
-     "dossier": "nets-sharpe",
-     "type": "transfert"
+     "dossier": "nets-sharpe"
     },
     {
      "degre": "pourrait",
@@ -9057,8 +9158,7 @@
      "joueurs": [
       "Rui Hachimura"
      ],
-     "dossier": "clippers-hachimura",
-     "type": "transfert"
+     "dossier": "clippers-hachimura"
     },
     {
      "degre": "intéressé",
@@ -9070,8 +9170,7 @@
      "joueurs": [
       "Keegan Murray"
      ],
-     "dossier": "kings-keegan-murray",
-     "type": "transfert"
+     "dossier": "kings-keegan-murray"
     }
    ],
    "ajouteLe": "2026-12-15T10:45"
@@ -9171,8 +9270,7 @@
      "joueurs": [
       "Anthony Davis"
      ],
-     "dossier": "davis-celtics",
-     "type": "transfert"
+     "dossier": "davis-celtics"
     },
     {
      "degre": "attendu",
@@ -9189,8 +9287,7 @@
      "joueurs": [
       "Anthony Davis"
      ],
-     "dossier": "davis-wizards",
-     "type": "transfert"
+     "dossier": "davis-wizards"
     }
    ],
    "ajouteLe": "2026-12-14T22:32"
@@ -9241,8 +9338,7 @@
     "joueurs": [
      "Jarrett Allen"
     ],
-    "dossier": "cavaliers-jarrett-allen",
-    "type": "transfert"
+    "dossier": "cavaliers-jarrett-allen"
    },
    "ajouteLe": "2026-12-14T22:32"
   },
@@ -9294,8 +9390,7 @@
      "joueurs": [
       "Karl-Anthony Towns"
      ],
-     "dossier": "knicks-towns",
-     "type": "transfert"
+     "dossier": "knicks-towns"
     },
     {
      "degre": "pourrait",
@@ -9307,8 +9402,7 @@
      "joueurs": [
       "Mikal Bridges"
      ],
-     "dossier": "knicks-bridges",
-     "type": "transfert"
+     "dossier": "knicks-bridges"
     }
    ],
    "ajouteLe": "2026-12-14T22:32"
@@ -9466,7 +9560,7 @@
     "Stephen Curry",
     "Kingston Flemings"
    ],
-   "source": "Rédaction Pick & Scroll",
+   "source": "Rédaction NBA Mercato",
    "langue": "fr",
    "url": "https://www.espn.com/nba/recap?gameId=401909456",
    "date": "2026-12-14",
@@ -9905,8 +9999,7 @@
      "joueurs": [
       "Cameron Johnson"
      ],
-     "dossier": "nuggets-cameron-johnson",
-     "type": "transfert"
+     "dossier": "nuggets-cameron-johnson"
     },
     {
      "degre": "pourrait",
@@ -9919,8 +10012,7 @@
      "joueurs": [
       "Naz Reid"
      ],
-     "dossier": "nuggets-naz-reid",
-     "type": "transfert"
+     "dossier": "nuggets-naz-reid"
     }
    ]
   },
@@ -10200,7 +10292,7 @@
     "Anthony Davis",
     "Bilal Coulibaly"
    ],
-   "source": "Rédaction Pick & Scroll",
+   "source": "Rédaction NBA Mercato",
    "langue": "fr",
    "url": "https://www.basketusa.com/news/970864/les-wizards-voient-alex-sarr-comme-un-role-player-delite/",
    "date": "2026-12-13",
@@ -10362,8 +10454,7 @@
      "Cleveland Cavaliers"
     ],
     "joueurs": [],
-    "dossier": "cavaliers-changement-majeur",
-    "type": "interet"
+    "dossier": "cavaliers-changement-majeur"
    },
    "ajouteLe": "2026-12-13T10:32"
   },
@@ -10597,8 +10688,7 @@
     "joueurs": [
      "Kevin Love"
     ],
-    "dossier": "sixers-kevin-love",
-    "type": "agent_libre"
+    "dossier": "sixers-kevin-love"
    },
    "ajouteLe": "2026-12-13T22:35"
   },
@@ -10647,8 +10737,7 @@
      "joueurs": [
       "Naz Reid"
      ],
-     "dossier": "hornets-naz-reid",
-     "type": "transfert"
+     "dossier": "hornets-naz-reid"
     },
     {
      "degre": "pourrait",
@@ -10660,8 +10749,7 @@
      "joueurs": [
       "Herbert Jones"
      ],
-     "dossier": "pelicans-herb-jones",
-     "type": "transfert"
+     "dossier": "pelicans-herb-jones"
     },
     {
      "degre": "pourrait",
@@ -10673,8 +10761,7 @@
      "joueurs": [
       "Bennedict Mathurin"
      ],
-     "dossier": "pelicans-mathurin",
-     "type": "transfert"
+     "dossier": "pelicans-mathurin"
     },
     {
      "degre": "pourrait",
@@ -10687,8 +10774,7 @@
      "joueurs": [
       "Domantas Sabonis"
      ],
-     "dossier": "kings-sabonis",
-     "type": "transfert"
+     "dossier": "kings-sabonis"
     },
     {
      "degre": "pourrait",
@@ -10701,8 +10787,7 @@
      "joueurs": [
       "Julius Randle"
      ],
-     "dossier": "kings-randle",
-     "type": "transfert"
+     "dossier": "kings-randle"
     }
    ],
    "ajouteLe": "2026-12-13T10:32"
@@ -10985,7 +11070,7 @@
     "Baylor Scheierman",
     "De'Aaron Fox"
    ],
-   "source": "Rédaction Pick & Scroll",
+   "source": "Rédaction NBA Mercato",
    "langue": "fr",
    "url": "https://www.espn.com/nba/recap?gameId=401909456",
    "date": "2026-12-12",
@@ -11102,8 +11187,7 @@
       "Trey Murphy III",
       "Jordan Poole"
      ],
-     "dossier": "pelicans-murphy-poole",
-     "type": "transfert"
+     "dossier": "pelicans-murphy-poole"
     },
     {
      "degre": "pourrait",
@@ -11115,8 +11199,7 @@
      "joueurs": [
       "Herbert Jones"
      ],
-     "dossier": "pelicans-herb-jones",
-     "type": "transfert"
+     "dossier": "pelicans-herb-jones"
     },
     {
      "degre": "pourrait",
@@ -11128,8 +11211,7 @@
      "joueurs": [
       "Bennedict Mathurin"
      ],
-     "dossier": "pelicans-mathurin",
-     "type": "transfert"
+     "dossier": "pelicans-mathurin"
     }
    ]
   },
@@ -11239,8 +11321,7 @@
      "joueurs": [
       "Anthony Davis"
      ],
-     "dossier": "davis-wizards",
-     "type": "transfert"
+     "dossier": "davis-wizards"
     },
     {
      "degre": "pourrait",
@@ -11253,8 +11334,7 @@
      "joueurs": [
       "Anthony Davis"
      ],
-     "dossier": "davis-raptors",
-     "type": "transfert"
+     "dossier": "davis-raptors"
     },
     {
      "degre": "pourrait",
@@ -11267,8 +11347,7 @@
      "joueurs": [
       "Myles Turner"
      ],
-     "dossier": "raptors-myles-turner",
-     "type": "transfert"
+     "dossier": "raptors-myles-turner"
     },
     {
      "degre": "pourrait",
@@ -11281,8 +11360,7 @@
      "joueurs": [
       "Brook Lopez"
      ],
-     "dossier": "clippers-brook-lopez",
-     "type": "transfert"
+     "dossier": "clippers-brook-lopez"
     }
    ]
   },
@@ -11418,8 +11496,7 @@
      "Cleveland Cavaliers"
     ],
     "joueurs": [],
-    "dossier": "cavaliers-changement-majeur",
-    "type": "interet"
+    "dossier": "cavaliers-changement-majeur"
    }
   },
   {
@@ -11527,8 +11604,7 @@
      "joueurs": [
       "Tyler Herro"
      ],
-     "dossier": "bucks-tyler-herro",
-     "type": "transfert"
+     "dossier": "bucks-tyler-herro"
     }
    ]
   },
@@ -11644,8 +11720,7 @@
      "Jarace Walker",
      "Ben Sheppard"
     ],
-    "dossier": "pacers-walker-sheppard",
-    "type": "transfert"
+    "dossier": "pacers-walker-sheppard"
    }
   },
   {
@@ -11922,8 +11997,7 @@
       "Tre Jones",
       "Jalen Smith"
      ],
-     "dossier": "jazz-tre-jones",
-     "type": "transfert"
+     "dossier": "jazz-tre-jones"
     },
     {
      "degre": "intéressé",
@@ -11937,8 +12011,7 @@
       "Jaime Jaquez Jr.",
       "Ousmane Dieng"
      ],
-     "dossier": "jazz-jaquez",
-     "type": "transfert"
+     "dossier": "jazz-jaquez"
     },
     {
      "degre": "intéressé",
@@ -11951,8 +12024,7 @@
      "joueurs": [
       "Egor Demin"
      ],
-     "dossier": "jazz-demin",
-     "type": "transfert"
+     "dossier": "jazz-demin"
     }
    ]
   },
@@ -12012,8 +12084,7 @@
      "joueurs": [
       "Julius Randle"
      ],
-     "dossier": "kings-randle",
-     "type": "transfert"
+     "dossier": "kings-randle"
     }
    ]
   },
@@ -12124,7 +12195,7 @@
     "Mitchell Robinson",
     "Keldon Johnson"
    ],
-   "source": "Rédaction Pick & Scroll",
+   "source": "Rédaction NBA Mercato",
    "langue": "fr",
    "url": "https://www.nba.com/news/emirates-nba-cup-finalists-celtics-spurs-eye-another-trophy",
    "date": "2026-12-11",
@@ -12191,8 +12262,7 @@
      "Trey Murphy III",
      "Jordan Poole"
     ],
-    "dossier": "pelicans-murphy-poole",
-    "type": "transfert"
+    "dossier": "pelicans-murphy-poole"
    }
   },
   {
@@ -12509,8 +12579,7 @@
      "joueurs": [
       "Miles McBride"
      ],
-     "dossier": "knicks-mcbride",
-     "type": "transfert"
+     "dossier": "knicks-mcbride"
     }
    ]
   }
