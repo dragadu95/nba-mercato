@@ -1122,7 +1122,9 @@ function libreOf(o){const k=items.length+"|"+Object.keys(PT).length;
       if(best){n.set(best.lien,(n.get(best.lien)||0)+1);m.set(a.id,best)}}
     PHC={k,m}}
   return o&&(PHC.m.get(o.id)||phPool(o)[0])||null}
-function media(o,cls,label){const p=o&&o.photo;if(p&&okUrl(p.url))return{h:`<span class="${cls}">${phImg(p)}</span>`,p};
+/* Safe Zone : la photo d'un joueur peut trahir le match, on la remplace par les couleurs des équipes */
+const szImg=o=>!!o&&nsOn()&&!RV.has(o.id)&&(o.genre=="recap"||szSens(o));
+function media(o,cls,label){if(szImg(o))return{h:teamVis((o.equipes||[]).slice(0,2),cls,label,o.id),p:null};const p=o&&o.photo;if(p&&okUrl(p.url))return{h:`<span class="${cls}">${phImg(p)}</span>`,p};
   const pt=libreOf(o);if(pt)return{h:`<span class="${cls}">${phImg(pt)}</span>`,p:pt};
   const sl=(isGrand(o)||o.une)&&(o.equipes||[]).map(t=>SAL[t]).find(x=>x&&okUrl(x.url)&&x.credit);if(sl)return{h:`<span class="${cls}">${phImg(sl)}</span>`,p:sl};
   const T=(o&&o.equipes||[]).filter(t=>COL[t]);if(T.length)return{h:teamVis(T.length>1&&!/match/.test((o.categories||[]).join(" "))?T.slice(0,1):T,cls,label,o.id,(o.joueurs||[])[0]),p:null};
@@ -1145,7 +1147,7 @@ const jImg=(p,w,alt)=>`<img src="${esc(sized(p.url,w))}" data-full="${esc(p.url)
 function photosOf(n){const f=PT[n];if(!f)return[];const L=[f.portrait,f.aucune?null:f,...(Array.isArray(f.autres)?f.autres:[])],seen=new Set();
   return L.filter(x=>x&&okUrl(x.url)&&x.credit&&!seen.has(x.lien)&&seen.add(x.lien))}
 /* petite vignette : le portrait (visage bien visible) s'il est au moins aussi récent que la photo en match */
-function thumb(o){let p=libreOf(o);const q=p&&portraitOf(p.joueur||(o.joueurs||[])[0]);if(q&&q.credit&&phRang(q)>=phRang(p))p=q;const n=p&&(p.joueur||(o.joueurs||[])[0]);if(!p)return"";
+function thumb(o){if(szImg(o))return"";let p=libreOf(o);const q=p&&portraitOf(p.joueur||(o.joueurs||[])[0]);if(q&&q.credit&&phRang(q)>=phRang(p))p=q;const n=p&&(p.joueur||(o.joueurs||[])[0]);if(!p)return"";
   return `<span class="vg" title="${esc(p.credit)}">${jImg(p,250,n)}<small>${esc([p.auteur,p.licence].filter(Boolean).join(" · ").slice(0,60))}</small></span>`}
 const hasPlayer=n=>photosOf(n).length>0||items.some(o=>(o.joueurs||[]).includes(n));
 let EFF={};
