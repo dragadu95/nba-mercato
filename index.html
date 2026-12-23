@@ -1254,7 +1254,9 @@ function home(){
 /* vidéos */
 /* ---- Smart Replay : les matchs des derniers soirs classés par intérêt, sans le score tant qu'on ne le demande pas ---- */
 let RPF="vid",ARC=null;
-async function loadARC(){if(ARC)return ARC;try{const r=await fetch("videos/archive.json?t="+Date.now(),{cache:"no-store"});if(r.ok){const j=await r.json();ARC=(j&&Array.isArray(j.videos)?j.videos:[]).filter(v=>v&&/^[A-Za-z0-9_-]{11}$/.test(String(v.youtubeId||"")))}}catch(e){}return ARC||[]}
+async function loadARC(){if(ARC)return avecDirect();try{const r=await fetch("videos/archive.json?t="+Date.now(),{cache:"no-store"});if(r.ok){const j=await r.json();ARC=(j&&Array.isArray(j.videos)?j.videos:[]).filter(v=>v&&/^[A-Za-z0-9_-]{11}$/.test(String(v.youtubeId||"")))}}catch(e){}return avecDirect()}
+/* résumés publiés depuis la dernière mise à jour : ceux que le relais lit sur les flux des chaînes */
+function avecDirect(){const A=ARC||[],vu=new Set(A.map(v=>v.youtubeId));return A.concat(DIRV.filter(v=>!vu.has(v.youtubeId)))}
 /* un résumé de match : titre « Résumé / @ / vs », publié le lendemain du match avec au moins une équipe citée (une équipe ne joue qu'une fois par nuit), ou le jour même ou 2 jours après avec les deux équipes citées */
 function recapOf(d,x,A){const t0=new Date(d+"T00:00:00Z").getTime();let best=null;
   for(const v of A){if(!/(résumé|\s@\s|\bvs\b)/i.test(v.titre||"")||/replay\s*-\s*nba extra/i.test(v.titre||""))continue;
@@ -1637,23 +1639,28 @@ async function loadStats(){
   if(CAL&&!Object.values(CAL.jours).some(L=>(L||[]).some(x=>x&&"feuille" in x)))await ensureFeu(true);
   if(items.length)apply(J,true)}
 /* Nuit provisoire : dès que le relais a tous les scores finaux d'une nuit que les stats n'ont pas encore, le site l'affiche */
-let DIRECT=[];
+let DIRECT=[],DIRV=[];
 function promouvoir(){
   if(!CAL||!DIRECT.length)return false;let change=false;const vu=String((J.scores||{}).date||"");
   for(const d of [...new Set(DIRECT.map(m=>m.date))].sort()){const L=CAL.jours[d];if(!L||!L.length||d<=vu)continue;
     const R=L.map(x=>x.sExt!=null&&x.sDom!=null?null:DIRECT.find(m=>m.date==d&&m.fini&&m.dom==x.dom&&m.ext==x.ext));
     if(!L.every((x,i)=>(x.sExt!=null&&x.sDom!=null)||R[i])||!R.some(Boolean))continue;
-    L.forEach((x,i)=>{const m=R[i];if(!m)return;x.sExt=+m.sExt;x.sDom=+m.sDom;x.prov=true;if(m.periode>4)x.prolongation=true});change=true}
+    L.forEach((x,i)=>{const m=R[i];if(!m)return;x.sExt=+m.sExt;x.sDom=+m.sDom;x.prov=true;x.q=m.q;if(m.periode>4)x.prolongation=true});change=true}
   return change}
 /* notes d'intérêt sur le seul score final : mêmes seuils que scripts/interet.py (note_provisoire) */
 function noteProv(d,x){const a=+x.sExt,b=+x.sDom,m=Math.abs(a-b),t=a+b,ot=!!x.prolongation,off=t>=240,dfn=t<=205,tags=[];let s=0;
+  /* avec les quarts-temps (relais) : remontée et changements de meneur, comme scripts/interet.py */
+  const q=x.q&&Array.isArray(x.q.ext)&&Array.isArray(x.q.dom)&&x.q.ext.length==x.q.dom.length?x.q:null;let rem=0,ch=0;
+  if(q){let ce=0,cd=0,av=0;q.ext.forEach((v,i)=>{ce+=v;cd+=q.dom[i];const l=Math.sign(ce-cd);rem=Math.max(rem,a>b?cd-ce:ce-cd);if(l&&av&&l!=av)ch++;av=l})}
   if(ot){s+=3;tags.push(["Prolongation","h"])}
   if(m<=3){s+=3;tags.push(["Très serré","h"])}else if(m<=6){s+=2;tags.push(["Serré","h"])}else if(m<=10)s+=1;else if(m>=25){s-=3;tags.push(["À sens unique","c"])}else if(m>=18){s-=2;tags.push(["À sens unique","c"])}
+  if(rem>=12){s+=2;tags.push(["Grosse remontée","h"])}else if(rem>=8){s+=1;tags.push(["Remontée","h"])}if(ch>=2)s+=1;
   if(off){s+=1;tags.push(["Offensif","h"])}else if(dfn)tags.push(["Défensif","n"]);
   if(!tags.length)tags.push(["Neutre","n"]);
   let n=s>=6?5:s>=4?4:s>=2?3:s>=0?2:1;if(m<=3||ot)n=Math.max(n,3);if(m>=25)n=1;else if(m>=18)n=Math.min(n,2);
-  if(!ot&&m>6&&m<18&&!off&&!dfn)n=Math.min(n,2);
-  const accroche=ot?"Décidé en prolongation":m<=3?"Score final très serré":m<=6?"Score final serré":m>=18?"Large écart au score final":off?"Beaucoup de points des deux côtés":dfn?"Peu de points au score final":m>=10?"Écart net au score final":"Match sans relief particulier au score";
+  if(!ot&&m>6&&m<18&&!off&&!dfn&&rem<8)n=Math.min(n,2);
+  const rang=t=>["Prolongation","Très serré","Remontée","Grosse perf","Serré","Offensif","Défensif","À sens unique","Neutre"].findIndex(k=>t[0].includes(k));tags.sort((y,z)=>rang(y)-rang(z));
+  const accroche=ot&&rem>=12?"Prolongation et grosse remontée : à voir en entier":rem>=12?"Grosse remontée : ça vaut le détour":ot?"Décidé en prolongation":rem>=8&&m<18?"Le match a bien basculé en cours de route":m<=3&&ch>=2?"Le match a basculé plusieurs fois, final serré":m<=3?"Score final très serré":m<=6?"Score final serré":m>=18?"Large écart au score final":off?"Beaucoup de points des deux côtés":dfn?"Peu de points au score final":m>=10?"Écart net au score final":"Match sans relief particulier au score";
   return{accroche,k:d+"|"+x.dom,ext:x.ext,dom:x.dom,sExt:a,sDom:b,note:s,niveau:n,tags:tags.slice(0,2),final:true}}
 const nuitProv=()=>{const d=(J.scores||{}).date,L=CAL&&CAL.jours[d];return L&&L.some(x=>x.prov)?d:""};
 function intProv(){const d=nuitProv();if(!d||!INT)return;const N=INT.nuits||(INT.nuits={});if(!N[d])N[d]=CAL.jours[d].map(x=>noteProv(d,x)).sort((a,b)=>b.niveau-a.niveau||b.note-a.note)}
@@ -1796,6 +1803,8 @@ setInterval(()=>{if(!document.hidden&&$("rd").hidden)load()},10*60*1000);
   function afficher(d){
     const L=(d&&Array.isArray(d.matchs)?d.matchs:[]).filter(m=>m&&m.dom&&m.ext&&(!m.fini||!dejaPublie(m))).sort((a,b)=>a.fini-b.fini);
     DIRECT=Array.isArray(d&&d.matchs)?d.matchs.filter(m=>m&&m.date&&m.dom&&m.ext&&Number.isFinite(+m.sExt)&&Number.isFinite(+m.sDom)):[];
+    const nv=(Array.isArray(d&&d.videos)?d.videos:[]).filter(v=>v&&/^[A-Za-z0-9_-]{11}$/.test(String(v.youtubeId||""))&&Array.isArray(v.equipes));
+    const neuf=nv.map(v=>v.youtubeId).join()!=DIRV.map(v=>v.youtubeId).join();DIRV=nv;if(neuf&&view=="videos")vlist();
     if(items.length&&promouvoir()){apply(J,true);return afficher(d)}
     bloc.hidden=!L.length;bloc.lastChild.textContent=L.some(m=>!m.fini)?"En direct":"Terminé";
     document.getElementById("dG").innerHTML=L.map(m=>`<article class="game${m.fini?"":" live"}" data-k="${esc(m.date+"|"+m.dom)}"><p class="st"><span>${esc(quart(m))}</span><span>${m.fini?"":"● En cours"}</span></p>${trow(m.ext,+m.sExt,m.fini&&+m.sExt>+m.sDom,m.fini)}${trow(m.dom,+m.sDom,m.fini&&+m.sDom>+m.sExt,m.fini)}</article>`).join("");
