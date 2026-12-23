@@ -107,8 +107,16 @@ for t in sorted(rec):
     ld = {"@context": "https://schema.org", "@type": "SportsTeam", "name": t, "sport": "Basketball", "url": BASE + f"equipe/{slug(t)}/"}
     files[f"equipe/{slug(t)}/index.html"] = page(f"equipe/{slug(t)}/", t, f"{t} : {r['v']} victoires, {r['d']} défaites. Actualité, mercato, rumeurs et effectif.", c, ld)
 
+# --- rubriques de l'appli : une adresse lisible par Google et pour les partages (aucun score)
+files["fil/index.html"] = page("fil/", "Le fil de l'actu NBA", "Toute l'actualité NBA en français : matchs, mercato, blessures, Français.",
+    "<h1>Le fil de l'actu NBA</h1>" + ul([lien_art(a) for a in A if "matchs" not in a.get("categories", [])][:40]))
+files["radar/index.html"] = page("radar/", "Radar des rumeurs NBA", "Les rumeurs de transferts NBA, attribuées à leur source et classées par degré de certitude.",
+    "<h1>Radar des rumeurs NBA</h1><p>Des rumeurs, pas des faits, tant que l'équipe n'a rien annoncé.</p>" + ul([lien_art(a) for a in A if a.get("rumeur")][:40]))
+files["stats/index.html"] = page("stats/", "Stats NBA : calendrier, classement, leaders", "Calendrier à l'heure de Paris, classement et leaders NBA.",
+    "<h1>Stats NBA</h1><p>Calendrier à l'heure de Paris, classement et leaders.</p><h2>Les équipes</h2>" + ul([f'<a href="{BASE}equipe/{slug(t)}/">{esc(t)}</a>' for t in sorted(rec)]))
+
 # --- écriture : on remplace entièrement les dossiers générés (jamais le reste du site)
-for d in ("article", "joueur", "equipe"):
+for d in ("article", "joueur", "equipe", "fil", "radar"):
     shutil.rmtree(R / d, ignore_errors=True)
 for k, v in files.items():
     q = R / k; q.parent.mkdir(parents=True, exist_ok=True); q.write_text(v, encoding="utf-8")
