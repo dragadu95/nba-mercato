@@ -24,7 +24,7 @@ CSS = ("body{margin:0;font:17px/1.55 system-ui,-apple-system,Segoe UI,sans-serif
 
 def page(url, titre, desc, corps, jsonld=None, typ="website", apercu=None, canon=None, image=None, appli=None, onglet=None):
     full = BASE + (canon or url)
-    ld = f'<script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>' if jsonld else ""
+    ld = f'<script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False).replace("<", chr(92) + "u003c")}</script>' if jsonld else ""
     return f'''<!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(onglet[0] if onglet else titre)} · Pick & Scroll</title><meta name="description" content="{esc((onglet[1] if onglet else desc)[:300])}">

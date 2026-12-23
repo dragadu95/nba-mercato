@@ -6,10 +6,15 @@ on:
     - cron: '40 6,18 * * *'
   pull_request:
     paths: [index.html]
+permissions:
+  contents: read
 jobs:
   garde:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - run: python3 scripts/garde_accueil.py
+      - run: python3 -I scripts/garde_secrets.py
+        env:
+          TERMES_PRIVES: ${{ secrets.TERMES_PRIVES }}
       - run: python3 scripts/controle_donnees.py
