@@ -40,6 +40,8 @@ for a in sorted(A,key=lambda a:(a.get("date") or "",a["id"])):
         k=x.get("dossier")
         if not k or not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*",k):E.append(f"rumeur sans identifiant de dossier valide : {a['id']} ({k!r})");continue
         if x.get("degre") not in LVR:E.append(f"degré de rumeur inconnu : {a['id']} ({x.get('degre')!r})")
+        if not x.get("type"):W.append(f"rumeur sans type de mouvement : {a['id']} {k}")
+        elif x["type"] not in ("transfert","prolongation","signature","agent_libre","rachat","interet","sanction"):E.append(f"type de mouvement inconnu : {a['id']} ({x['type']!r})")
         if not x.get("insider") or not x.get("media"):E.append(f"rumeur sans insider ou média : {a['id']} {k}")
         if not x.get("joueurs"):W.append(f"rumeur sans joueur (équipe seule) : {a['id']} {k}")
         for t in x.get("equipes",[]):

@@ -619,6 +619,9 @@ a{color:inherit}
 .rr-nb{font-size:13px;font-weight:700;color:var(--mut);margin:12px 0 2px}
 /* cartes */
 .rr-cards{display:grid;gap:12px;margin-top:10px}
+.rr-ty{display:block;font:700 11px var(--sans,inherit);letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
+.rr-pis{list-style:none;margin:8px 0 0;padding:8px 0 0;border-top:1px solid var(--line)}.rr-pi{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center;padding:3px 0;font-size:12px}.rr-pi .rr-ty{display:inline}
+.rr-srcs{list-style:none;padding:0;margin:0}.rr-srcs button{display:block;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);color:inherit;font:inherit;font-size:13px;padding:10px 0}.rr-srcs button span{display:block;color:var(--mut)}
 .rr-rc{margin:0;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--dg,var(--g1));border-radius:16px;overflow:hidden}
 .rr-rcb{display:grid;gap:8px;width:100%;text-align:left;border:0;background:none;padding:14px 14px 12px;min-height:44px}
 .rr-rt{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;font-size:13px;font-weight:800;color:var(--mut);text-transform:uppercase;letter-spacing:.03em}
@@ -1904,16 +1907,40 @@ const LV={"pourrait":{n:1,l:"Pourrait",d:"Hypothèse"},"intéressé":{n:2,l:"Int
 const ORDER=["pourrait","intéressé","attendu","officiel"];
 const BAND={"pourrait":[40,50,45],"intéressé":[26,40,33],"attendu":[9.5,26,18.5],"officiel":[0,9.5,0]};
 let DATA=[],fd="all",ft="all",sel=null,sort="deg",open=false;
-/* --- données : brèves de rumeur -> cartes --- */
+/* --- données : une fiche par joueur, une piste par mouvement et destination --- */
+const TY={transfert:"Transfert",prolongation:"Prolongation",signature:"Signature",agent_libre:"Agent libre",rachat:"Rachat de contrat",interet:"Intérêt d'une franchise"};
+/* sans type écrit par la rédaction : on ne devine que les cas sûrs */
+const typeDe=r=>r.type||(!(r.joueurs||[]).length?"interet":/prolongation/.test(r.dossier||"")?"prolongation":"transfert");
+const arrivee=t=>t=="agent_libre"||t=="signature";
+const nomF=n=>{const p=String(n||"").replace(/\s+(Jr\.|Sr\.|II|III|IV)$/,"").split(" ");return p[p.length-1]};
+const et=L=>L.length>1?L.slice(0,-1).join(", ")+" et "+L[L.length-1]:L[0]||"";
+/* résumé propre au joueur et au mouvement : celui de la rédaction, sinon une phrase de l'article qui ne parle que de lui, sinon les faits classés, sans rien ajouter */
+const leT=t=>(/^(Heat|Magic|Thunder|Jazz)$/.test(t)?"le ":"les ")+t;
+function resumeDe(p,joueur,type){const a=p.a,r=p.r,origine=shortT((r.equipes||[])[0]||""),dest=(r.equipes||[]).slice(1).map(shortT);
+  if(r.resume&&(r.joueurs||[]).length<2)return r.resume;
+  if(joueur){const nom=nomF(joueur),autres=(Array.isArray(a.joueurs)?a.joueurs:[]).filter(x=>x!=joueur).map(nomF),f=a.fiche||{};
+    const P=[a._r||a.resume,f.quoi,f.contexte].filter(Boolean).join(" ").split(/(?<=[.!?])\s+(?=[A-ZÉÀ«])/).filter(x=>x.includes(nom)&&!autres.some(n=>x.includes(n)));
+    const mieux=P.find(x=>dest.some(d=>x.includes(d)))||(dest.length?null:P[0]);if(mieux)return mieux}
+  if(type=="interet")return origine+" : intérêt général sur le marché, sans joueur nommé.";
+  if(type=="prolongation")return joueur+" : une prolongation avec "+origine+" est évoquée.";
+  if(arrivee(type))return joueur+" : une signature chez "+et((dest.length?dest:[origine]).map(leT))+" est évoquée.";
+  if(type=="rachat")return joueur+" ("+origine+") : un rachat de contrat est évoqué"+(dest.length?", avec "+et(dest.map(leT))+" comme suite possible.":".");
+  return joueur+" ("+origine+") : "+(dest.length?"un transfert vers "+et(dest.map(leT))+" est évoqué.":"son nom circule sur le marché, sans destination citée.")}
 function build(articles,max){const g={};
   /* une brève peut porter une rumeur (objet) ou plusieurs (tableau) */
-  for(const a of articles){for(const r of [].concat((a&&a.rumeur)||[])){if(!r||!LV[r.degre])continue;const k=r.dossier||a.id;(g[k]=g[k]||[]).push({a:a,r:r})}}
-  const L=Object.entries(g).map(([k,P])=>{P.sort((x,y)=>String(x.a.date).localeCompare(String(y.a.date))||String(x.a.ajouteLe||"").localeCompare(String(y.a.ajouteLe||"")));
-    const B=P.map(p=>p.a),d=B[B.length-1],r=P[P.length-1].r,eq=r.equipes||[],h=[];
-    P.forEach(p=>{const dg=p.r.degre;if(!h.length||h[h.length-1].degre!==dg)h.push({d:p.a.date,degre:dg,note:p.a.resume||""})});
-    return {id:k,aid:d.id,joueurs:r.joueurs||[],origine:eq[0]||"",visees:eq.slice(1),insider:r.insider||"Source non précisée",media:r.media||d.source||"",
-      degre:r.degre,texte:d.resume||d.titre,histo:h.length>1?h:[],maj:String(d.ajouteLe||d.date),
-      a:{titre:d.titre,source:d.source,url:d.url,date:d.date,resume:d.resume||"",quoi:(d.fiche&&d.fiche.quoi)||"",contexte:(d.fiche&&d.fiche.contexte)||"",sources:(d.fiche&&d.fiche.sources)||[]}}});
+  for(const a of articles){for(const r of [].concat((a&&a.rumeur)||[])){if(!r||!LV[r.degre])continue;const t=typeDe(r);if(!TY[t])continue; /* sanction, blessure : pas un mouvement */
+    const J2=(r.joueurs||[]).length?r.joueurs:[""];for(const j of J2){const k=j?slugD(j):(r.dossier||a.id),G=g[k]||(g[k]={joueur:j,P:{}});
+      const pk=t+"|"+(r.equipes||[]).join(">");(G.P[pk]=G.P[pk]||[]).push({a:a,r:r,t:t})}}}
+  const quand=p=>String(p.a.date)+String(p.a.ajouteLe||"");
+  const L=Object.entries(g).map(([id,G])=>{const pistes=Object.values(G.P).map(P=>{P.sort((x,y)=>quand(x).localeCompare(quand(y)));
+      const d=P[P.length-1],r=d.r,eq=r.equipes||[],h=[];P.forEach(p=>{const dg=p.r.degre;if(!h.length||h[h.length-1].degre!==dg)h.push({d:p.a.date,degre:dg,note:resumeDe(p,G.joueur,p.t)})});
+      const src=[],vu=new Set();P.slice().reverse().forEach(p=>{const n=p.r.insider||"",k=n+"|"+p.a.id;if(!vu.has(k)){vu.add(k);src.push({insider:n||"Source non précisée",media:p.r.media||p.a.source||"",date:p.a.date,aid:p.a.id,titre:p.a.titre})}});
+      return{type:d.t,origine:arrivee(d.t)||d.t=="interet"?"":eq[0]||"",visees:arrivee(d.t)||d.t=="interet"?(eq.length>1?eq.slice(1):eq):eq.slice(1),club:eq[0]||"",
+        degre:r.degre,texte:resumeDe(d,G.joueur,d.t),histo:h.length>1?h:[],src,insider:src[0].insider,media:src[0].media,maj:String(d.a.ajouteLe||d.a.date)}});
+    /* la piste mise en avant : la plus récente, et à date égale la plus ferme */
+    pistes.sort((x,y)=>y.maj.slice(0,10).localeCompare(x.maj.slice(0,10))||LV[y.degre].n-LV[x.degre].n||y.maj.localeCompare(x.maj));
+    const m=pistes[0],visees=[...new Set(pistes.flatMap(p=>p.visees))];
+    return{id,joueurs:G.joueur?[G.joueur]:[],pistes,type:m.type,origine:m.origine||m.club,visees:visees.filter(t=>t!=(m.origine||"")),insider:m.insider,media:m.media,degre:m.degre,texte:m.texte,histo:m.histo,maj:pistes.map(p=>p.maj).sort().pop()}});
   L.sort((x,y)=>y.maj.localeCompare(x.maj));const K=L.slice(0,max||12);angles(K);return K}
 function angles(L){const W=358,pts=[],cand=[];for(let a=70;a<=290;a+=5)cand.push(a);
   const xy=(dg,an)=>{const r=BAND[dg][2]/100*W,t=an*Math.PI/180;return [W/2+r*Math.sin(t),W/2-r*Math.cos(t)]};
@@ -1929,13 +1956,16 @@ const names=r=>r.joueurs.length?r.joueurs.join(" · "):shortT(r.origine)+" : jou
 const lastN=r=>{if(!r.joueurs.length)return shortT(r.origine);const n=(r.joueurs[0]||"").replace(/\s+(Jr\.|Sr\.|II|III|IV)$/,"").split(" ");return n[n.length-1]+(r.joueurs.length>1?" +"+(r.joueurs.length-1):"")};
 function gauge(deg,w){const n=LV[deg].n,H=[9,14,19,25],s=w||46,k=s/46;let o=`<svg class="rr-gauge rr-d${n}" width="${s}" height="${Math.round(27*k)}" viewBox="0 0 46 27" aria-hidden="true">`;
   for(let i=0;i<4;i++)o+=`<rect x="${1+i*11.5}" y="${26-H[i]}" width="8.5" height="${H[i]-0.5}" rx="2.2" ${i<n?'fill="var(--dg)" stroke="var(--dg)"':'fill="none" stroke="var(--mut)" stroke-dasharray="2.5 2"'}/>`;return o+"</svg>"}
-function teamLine(r){let h=`<span class="rr-tt">${ecu(r.origine,24)}${esc(shortT(r.origine))}</span>`;
-  h+=r.visees.length?`<span class="rr-ar" aria-label="vers">→</span>`+r.visees.map(t=>`<span class="rr-tt">${ecu(t,24)}${esc(shortT(t))}</span>`).join(""):`<span class="rr-ar" aria-hidden="true">→</span><span class="rr-nov">destination non citée</span>`;return h}
+function teamLine(r){const tt=t=>`<span class="rr-tt">${ecu(t,24)}${esc(shortT(t))}</span>`;
+  if(r.type=="prolongation"||r.type=="interet")return tt(r.club||r.origine)+`<span class="rr-nov">${r.type=="prolongation"?"prolongation":"sur le marché"}</span>`;
+  if(arrivee(r.type))return`<span class="rr-ar" aria-hidden="true">→</span>`+r.visees.map(tt).join("");
+  return tt(r.club||r.origine)+(r.visees.length?`<span class="rr-ar" aria-label="vers">→</span>`+r.visees.map(tt).join(""):`<span class="rr-ar" aria-hidden="true">→</span><span class="rr-nov">destination non citée</span>`)}
+const piste=p=>`<li class="rr-pi rr-d${LV[p.degre].n}"><span class="rr-ty">${esc(TY[p.type])}</span><span class="rr-rt">${teamLine(p)}</span><span class="rr-st">${esc(p.degre)}</span></li>`;
 function histo(r){if(r.histo.length<2)return"";return `<span class="rr-rh"><span>Évolution :</span>`+r.histo.map((s,i)=>`<span class="rr-sg">${i?'<span aria-hidden="true">→ </span>':""}<span class="rr-st rr-d${LV[s.degre].n}">${esc(fmtD(s.d))} · ${esc(s.degre)}</span></span>`).join("")+`</span>`}
-function card(r){const L=LV[r.degre];
-  return `<article class="rr-rc rr-d${L.n}"><button class="rr-rcb" type="button" data-rr-open="${esc(r.id)}" aria-label="Ouvrir la brève : ${esc(names(r))}, ${L.l}, ${L.n} sur 4"><span class="rr-rt">${teamLine(r)}</span><span class="rr-rn">${esc(names(r))}</span><span class="rr-rx">${esc(r.texte)}</span><span class="rr-rg">${gauge(r.degre)}<span class="rr-dl">${L.l}<i>${L.n}/4</i></span></span>${histo(r)}<span class="rr-rm"><span><b>${esc(r.insider)}</b> · ${esc(r.media)}</span><span>${esc(rel(r.maj))}</span></span></button></article>`}
-const match=r=>(fd=="all"||r.degre==fd)&&(ft=="all"||r.origine==ft||r.visees.includes(ft));
-function teamsList(){const m={};DATA.forEach(r=>[r.origine,...r.visees].forEach(t=>{if(t)m[t]=(m[t]||0)+1}));return Object.keys(m).sort((a,b)=>m[b]-m[a]||a.localeCompare(b)).map(t=>[t,m[t]])}
+function card(r){const L=LV[r.degre],n=r.pistes.length,plus=r.pistes.slice(1,4);
+  return `<article class="rr-rc rr-d${L.n}"><button class="rr-rcb" type="button" data-rr-open="${esc(r.id)}" aria-label="Ouvrir le dossier : ${esc(names(r))}, ${n} piste${n>1?"s":""}, ${L.l}, ${L.n} sur 4"><span class="rr-ty">${esc(TY[r.type])}${n>1?` · ${n} pistes`:""}</span><span class="rr-rn">${esc(names(r))}</span><span class="rr-rt">${teamLine(r.pistes[0])}</span><span class="rr-rx">${esc(r.texte)}</span><span class="rr-rg">${gauge(r.degre)}<span class="rr-dl">${L.l}<i>${L.n}/4</i></span></span>${plus.length?`<ul class="rr-pis">${plus.map(piste).join("")}${n>4?`<li class="rr-pi">+ ${n-4} autre${n>5?"s":""}</li>`:""}</ul>`:""}${histo(r)}<span class="rr-rm"><span><b>${esc(r.insider)}</b> · ${esc(r.media)}</span><span>${esc(rel(r.maj))}</span></span></button></article>`}
+const match=r=>(fd=="all"||r.degre==fd)&&(ft=="all"||r.origine==ft||r.pistes.some(p=>p.club==ft||p.visees.includes(ft)));
+function teamsList(){const m={};DATA.forEach(r=>[...new Set([r.origine,...r.visees])].forEach(t=>{if(t)m[t]=(m[t]||0)+1}));return Object.keys(m).sort((a,b)=>m[b]-m[a]||a.localeCompare(b)).map(t=>[t,m[t]])}
 /* --- écran --- */
 function shell(){q("vRadar").innerHTML=`<section class="rr-hero"><div class="rr-wrap"><h1>Radar des <span>rumeurs</span></h1><p class="rr-sub">Qui pourrait bouger avant la date limite, et avec quel degré de certitude.</p>
   <div class="rr-cd"><div class="rr-cdb" id="rrA"></div><div class="rr-cdb rr-s" id="rrB"></div></div>
@@ -1983,17 +2013,17 @@ function render(){filters();list();radar()}
 /* --- fiche de la brève (avec encadré rumeur) --- */
 function ensureOv(){if(q("rrOv"))return;const d=document.createElement("div");d.id="rrOv";d.className="rr-rd";d.hidden=true;d.setAttribute("role","dialog");d.setAttribute("aria-modal","true");d.setAttribute("aria-labelledby","rrT");
   d.innerHTML=`<div class="rr-rdbar"><button id="rrX" type="button">← Retour au radar</button></div><article class="rr-rdbody" id="rrC"></article>`;document.body.appendChild(d)}
-function fiche(id){const r=DATA.find(x=>x.id==id);if(!r)return;ensureOv();const L=LV[r.degre],a=r.a;
-  const tl=r.histo.length?`<h3>Évolution du degré</h3><ul class="rr-tl">${r.histo.map(s=>`<li class="rr-d${LV[s.degre].n}"><span class="rr-st">${esc(fmtD(s.d))} · <b>${esc(s.degre)}</b></span><span>${esc(s.note)}</span></li>`).join("")}</ul>`:"";
-  q("rrC").innerHTML=`<p class="rr-rdk">${r.degre=="officiel"?"Mercato":"Rumeur mercato"} · ${esc(L.l)}</p><h2 id="rrT" tabindex="-1">${esc(a.titre)}</h2><p class="rr-rdmeta">${esc(a.source)} · ${esc(new Date(a.date+"T12:00:00+01:00").toLocaleDateString("fr-FR",{day:"numeric",month:"long",timeZone:"Europe/Paris"}))}</p>
-  <div class="rr-box rr-d${L.n}"><div class="rr-rt">${teamLine(r)}</div><div class="rr-rg">${gauge(r.degre,56)}<span class="rr-dl">${L.l}<i>${L.n}/4 · ${esc(L.d)}</i></span></div><p class="rr-rdmeta">Rapporté par <b>${esc(r.insider)}</b> (${esc(r.media.replace(/^non précisé \((relayé par [^)]*)\)$/,"$1"))}) · ${esc(rel(r.maj))}</p>${tl}</div>
-  <p class="rr-rdlead">${esc(a.resume)}</p>${(a.quoi||"").split("\n").filter(Boolean).map(p=>`<p class="rr-t">${esc(p)}</p>`).join("")}${a.contexte?`<h3>Contexte</h3><p class="rr-t">${esc(a.contexte)}</p>`:""}
-  <div class="rr-rdsrc"><h3>Sources</h3><ul>${(a.sources||[]).map(s=>`<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.nom)}</a></li>`).join("")}</ul>${srcLink(a.url)?`<a class="rr-orig" href="${esc(a.url)}" target="_blank" rel="noopener">Lire l'article d'origine →</a>`:(a.source?`<p class="rr-t">Source : ${esc(a.source)}</p>`:"")}</div>
-  <p class="rr-foot">${r.degre=="officiel"?"Annonce officielle.":"Rumeur attribuée, pas un fait tant que l'équipe n'a rien annoncé."} Degré attribué et texte rédigé par Claude, une IA, à partir des sources citées.</p>`;
+function fiche(id){const r=DATA.find(x=>x.id==id);if(!r)return;ensureOv();const n=r.pistes.length;
+  const bloc=p=>{const L=LV[p.degre];return`<div class="rr-box rr-d${L.n}"><p class="rr-ty">${esc(TY[p.type])}</p><div class="rr-rt">${teamLine(p)}</div><div class="rr-rg">${gauge(p.degre,56)}<span class="rr-dl">${L.l}<i>${L.n}/4 · ${esc(L.d)}</i></span></div><p class="rr-t">${esc(p.texte)}</p>
+    ${p.histo.length?`<h3>Évolution du degré</h3><ul class="rr-tl">${p.histo.map(s=>`<li class="rr-d${LV[s.degre].n}"><span class="rr-st">${esc(fmtD(s.d))} · <b>${esc(s.degre)}</b></span><span>${esc(s.note)}</span></li>`).join("")}</ul>`:""}
+    <h3>Sources</h3><ul class="rr-srcs">${p.src.map(x=>`<li><button type="button" data-rr-art="${esc(x.aid)}"><b>${esc(x.insider)}</b> (${esc(x.media.replace(/^non précisé \((relayé par [^)]*)\)$/,"$1"))}) · ${esc(fmtD(x.date))}<span>${esc(x.titre)}</span></button></li>`).join("")}</ul></div>`};
+  q("rrC").innerHTML=`<p class="rr-rdk">${r.joueurs.length?"Dossier joueur":"Dossier franchise"} · ${n} piste${n>1?"s":""}</p><h2 id="rrT" tabindex="-1">${esc(names(r))}</h2><p class="rr-rdmeta">Dernière information ${esc(rel(r.maj))}</p>${r.pistes.map(bloc).join("")}
+  <p class="rr-foot">Rumeurs attribuées, pas des faits tant que l'équipe n'a rien annoncé. Degrés et résumés établis par Claude, une IA, à partir des sources citées.</p>`;
   q("rrOv").hidden=false;q("rrOv").scrollTop=0;document.body.style.overflow="hidden";q("rrT").focus({preventScroll:true});try{history.pushState({rr:1},"")}catch(e){}}
 function hide(){const o=q("rrOv");if(o&&!o.hidden){o.hidden=true;document.body.style.overflow=""}}
 document.addEventListener("click",e=>{const v=q("vRadar");
   if(e.target.closest("#rrX")){hide();return}
+  const art=e.target.closest("[data-rr-art]");if(art){hide();openRd(art.dataset.rrArt);return}
   if(!v||v.hidden)return;
   const d=e.target.closest("[data-rr-d]");if(d){fd=d.dataset.rrD;render();return}
   const t=e.target.closest("[data-rr-t]");if(t){ft=t.dataset.rrT;render();return}

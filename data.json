@@ -380,7 +380,8 @@
     "joueurs": [
      "Ryan Rollins"
     ],
-    "dossier": "bucks-ryan-rollins"
+    "dossier": "bucks-ryan-rollins",
+    "type": "transfert"
    }
   },
   {
@@ -425,7 +426,8 @@
      "joueurs": [
       "Julius Randle"
      ],
-     "dossier": "kings-randle"
+     "dossier": "kings-randle",
+     "type": "transfert"
     },
     {
      "degre": "pourrait",
@@ -438,7 +440,8 @@
      "joueurs": [
       "Domantas Sabonis"
      ],
-     "dossier": "kings-sabonis"
+     "dossier": "kings-sabonis",
+     "type": "transfert"
     }
    ]
   },
@@ -485,7 +488,8 @@
     "joueurs": [
      "Brice Sensabaugh"
     ],
-    "dossier": "jazz-brice-sensabaugh"
+    "dossier": "jazz-brice-sensabaugh",
+    "type": "transfert"
    }
   },
   {
@@ -568,7 +572,8 @@
     "joueurs": [
      "Ajay Mitchell"
     ],
-    "dossier": "thunder-ajay-mitchell"
+    "dossier": "thunder-ajay-mitchell",
+    "type": "prolongation"
    }
   },
   {
@@ -828,7 +833,8 @@
      "New York Knicks"
     ],
     "joueurs": [],
-    "dossier": "knicks-changement-majeur"
+    "dossier": "knicks-changement-majeur",
+    "type": "interet"
    },
    "ajouteLe": "2026-12-22T22:34"
   },
@@ -880,7 +886,8 @@
      "joueurs": [
       "Zach LaVine"
      ],
-     "dossier": "heat-zach-lavine"
+     "dossier": "heat-zach-lavine",
+     "type": "rachat"
     },
     {
      "degre": "intéressé",
@@ -893,7 +900,8 @@
      "joueurs": [
       "Domantas Sabonis"
      ],
-     "dossier": "raptors-sabonis"
+     "dossier": "raptors-sabonis",
+     "type": "transfert"
     }
    ],
    "ajouteLe": "2026-12-22T22:34"
@@ -1270,7 +1278,8 @@
      "joueurs": [
       "Yves Missi"
      ],
-     "dossier": "knicks-missi"
+     "dossier": "knicks-missi",
+     "type": "transfert"
     },
     {
      "degre": "pourrait",
@@ -1283,7 +1292,8 @@
      "joueurs": [
       "Jalen Smith"
      ],
-     "dossier": "knicks-jalen-smith"
+     "dossier": "knicks-jalen-smith",
+     "type": "transfert"
     },
     {
      "degre": "pourrait",
@@ -1296,7 +1306,8 @@
      "joueurs": [
       "Moussa Diabaté"
      ],
-     "dossier": "knicks-moussa-diabate"
+     "dossier": "knicks-moussa-diabate",
+     "type": "transfert"
     },
     {
      "degre": "pourrait",
@@ -1309,7 +1320,8 @@
      "joueurs": [
       "Brook Lopez"
      ],
-     "dossier": "knicks-brook-lopez"
+     "dossier": "knicks-brook-lopez",
+     "type": "transfert"
     }
    ],
    "ajouteLe": "2026-12-22T10:39"
@@ -1366,7 +1378,8 @@
      "joueurs": [
       "Kyrie Irving"
      ],
-     "dossier": "heat-kyrie-irving"
+     "dossier": "heat-kyrie-irving",
+     "type": "transfert"
     },
     {
      "degre": "pourrait",
@@ -1379,7 +1392,8 @@
      "joueurs": [
       "Kyrie Irving"
      ],
-     "dossier": "pistons-kyrie-irving"
+     "dossier": "pistons-kyrie-irving",
+     "type": "transfert"
     },
     {
      "degre": "pourrait",
@@ -1392,7 +1406,8 @@
      "joueurs": [
       "Kyrie Irving"
      ],
-     "dossier": "raptors-kyrie-irving"
+     "dossier": "raptors-kyrie-irving",
+     "type": "transfert"
     }
    ],
    "ajouteLe": "2026-12-22T10:39"
@@ -1444,7 +1459,8 @@
      "joueurs": [
       "Anthony Davis"
      ],
-     "dossier": "davis-wizards"
+     "dossier": "davis-wizards",
+     "type": "transfert"
     },
     {
      "degre": "pourrait",
@@ -1457,7 +1473,8 @@
      "joueurs": [
       "Anthony Davis"
      ],
-     "dossier": "blazers-anthony-davis"
+     "dossier": "blazers-anthony-davis",
+     "type": "transfert"
     }
    ],
    "ajouteLe": "2026-12-22T10:39"
@@ -1782,7 +1799,8 @@
     "joueurs": [
      "Karlo Matkovic"
     ],
-    "dossier": "pelicans-karlo-matkovic"
+    "dossier": "pelicans-karlo-matkovic",
+    "type": "transfert"
    },
    "ajouteLe": "2026-12-21T22:34"
   },
@@ -2439,7 +2457,8 @@
     "joueurs": [
      "Herbert Jones"
     ],
-    "dossier": "pelicans-herb-jones"
+    "dossier": "pelicans-herb-jones",
+    "type": "transfert"
    },
    "categories": [
     "mercato"
@@ -2480,7 +2499,8 @@
     "joueurs": [
      "Jalen Smith"
     ],
-    "dossier": "bulls-jalen-smith"
+    "dossier": "bulls-jalen-smith",
+    "type": "transfert"
    },
    "categories": [
     "mercato"
@@ -2526,7 +2546,8 @@
     "joueurs": [
      "Yves Missi"
     ],
-    "dossier": "knicks-missi"
+    "dossier": "knicks-missi",
+    "type": "transfert"
    },
    "categories": [
     "mercato"
@@ -2815,7 +2836,8 @@
     "joueurs": [
      "Gary Trent Jr."
     ],
-    "dossier": "bucks-gary-trent-jr"
+    "dossier": "bucks-gary-trent-jr",
+    "type": "sanction"
    },
    "categories": [
     "coulisses",
@@ -3092,7 +3114,8 @@
     "joueurs": [
      "Ryan Rollins"
     ],
-    "dossier": "bucks-ryan-rollins"
+    "dossier": "bucks-ryan-rollins",
+    "type": "transfert"
    },
    "categories": [
     "mercato"
@@ -3135,7 +3158,8 @@
      "joueurs": [
       "Nikola Jokic"
      ],
-     "dossier": "warriors-nikola-jokic"
+     "dossier": "warriors-nikola-jokic",
+     "type": "transfert"
     },
     {
      "degre": "pourrait",
@@ -3149,7 +3173,8 @@
       "Derrick Jones Jr.",
       "Kris Dunn"
      ],
-     "dossier": "nuggets-hachimura-jones-dunn"
+     "dossier": "nuggets-hachimura-jones-dunn",
+     "type": "transfert"
     }
    ],
    "categories": [
@@ -3199,7 +3224,8 @@
     "joueurs": [
      "Naz Reid"
     ],
-    "dossier": "hornets-naz-reid"
+    "dossier": "hornets-naz-reid",
+    "type": "transfert"
    },
    "categories": [
     "mercato"
@@ -3320,7 +3346,8 @@
     "joueurs": [
      "Jalen Suggs"
     ],
-    "dossier": "magic-jalen-suggs"
+    "dossier": "magic-jalen-suggs",
+    "type": "transfert"
    },
    "ajouteLe": "2026-12-19T22:47"
   },
@@ -3459,7 +3486,8 @@
      "New York Knicks"
     ],
     "joueurs": [],
-    "dossier": "knicks-changement-majeur"
+    "dossier": "knicks-changement-majeur",
+    "type": "interet"
    },
    "ajouteLe": "2026-12-19T22:47"
   },
@@ -3501,7 +3529,8 @@
      "joueurs": [
       "Anthony Davis"
      ],
-     "dossier": "davis-wizards"
+     "dossier": "davis-wizards",
+     "type": "transfert"
     },
     {
      "degre": "pourrait",
@@ -3514,7 +3543,8 @@
      "joueurs": [
       "Anthony Davis"
      ],
-     "dossier": "hawks-anthony-davis"
+     "dossier": "hawks-anthony-davis",
+     "type": "transfert"
     },
     {
      "degre": "pourrait",
@@ -3527,7 +3557,8 @@
      "joueurs": [
       "Anthony Davis"
      ],
-     "dossier": "warriors-anthony-davis"
+     "dossier": "warriors-anthony-davis",
+     "type": "transfert"
     },
     {
      "degre": "pourrait",
@@ -3540,7 +3571,8 @@
      "joueurs": [
       "Anthony Davis"
      ],
-     "dossier": "davis-raptors"
+     "dossier": "davis-raptors",
+     "type": "transfert"
     },
     {
      "degre": "pourrait",
@@ -3553,7 +3585,8 @@
      "joueurs": [
       "Anthony Davis"
      ],
-     "dossier": "davis-celtics"
+     "dossier": "davis-celtics",
+     "type": "transfert"
     }
    ],
    "ajouteLe": "2026-12-19T22:47"
@@ -4122,7 +4155,8 @@
      "joueurs": [
       "Brook Lopez"
      ],
-     "dossier": "clippers-brook-lopez"
+     "dossier": "clippers-brook-lopez",
+     "type": "transfert"
     },
     {
      "degre": "pourrait",
@@ -4134,7 +4168,8 @@
      "joueurs": [
       "Max Strus"
      ],
-     "dossier": "clippers-strus"
+     "dossier": "clippers-strus",
+     "type": "transfert"
     },
     {
      "degre": "pourrait",
@@ -4146,7 +4181,8 @@
      "joueurs": [
       "Gradey Dick"
      ],
-     "dossier": "clippers-gradey-dick"
+     "dossier": "clippers-gradey-dick",
+     "type": "transfert"
     }
    ],
    "ajouteLe": "2026-12-19T10:45"
@@ -4242,7 +4278,8 @@
     "joueurs": [
      "Cameron Johnson"
     ],
-    "dossier": "nuggets-cameron-johnson"
+    "dossier": "nuggets-cameron-johnson",
+    "type": "transfert"
    },
    "ajouteLe": "2026-12-19T22:47"
   },
@@ -4324,7 +4361,8 @@
     "joueurs": [
      "Clint Capela"
     ],
-    "dossier": "rockets-capela"
+    "dossier": "rockets-capela",
+    "type": "transfert"
    },
    "ajouteLe": "2026-12-19T10:45"
   },
@@ -4477,7 +4515,8 @@
     "joueurs": [
      "Anthony Davis"
     ],
-    "dossier": "davis-celtics"
+    "dossier": "davis-celtics",
+    "type": "transfert"
    },
    "ajouteLe": "2026-12-18T22:40"
   },
@@ -4526,7 +4565,8 @@
     "joueurs": [
      "Jarrett Allen"
     ],
-    "dossier": "cavaliers-jarrett-allen"
+    "dossier": "cavaliers-jarrett-allen",
+    "type": "transfert"
    },
    "ajouteLe": "2026-12-18T22:40"
   },
@@ -5055,7 +5095,8 @@
      "joueurs": [
       "Anthony Davis"
      ],
-     "dossier": "davis-wizards"
+     "dossier": "davis-wizards",
+     "type": "transfert"
     },
     {
      "degre": "pourrait",
@@ -5068,7 +5109,8 @@
      "joueurs": [
       "Anthony Davis"
      ],
-     "dossier": "hawks-anthony-davis"
+     "dossier": "hawks-anthony-davis",
+     "type": "transfert"
     },
     {
      "degre": "pourrait",
@@ -5081,7 +5123,8 @@
      "joueurs": [
       "Anthony Davis"
      ],
-     "dossier": "warriors-anthony-davis"
+     "dossier": "warriors-anthony-davis",
+     "type": "transfert"
     },
     {
      "degre": "intéressé",
@@ -5094,7 +5137,8 @@
      "joueurs": [
       "Anthony Davis"
      ],
-     "dossier": "blazers-anthony-davis"
+     "dossier": "blazers-anthony-davis",
+     "type": "transfert"
     }
    ],
    "ajouteLe": "2026-12-18T10:43"
@@ -5188,7 +5232,8 @@
     "joueurs": [
      "Naz Reid"
     ],
-    "dossier": "hornets-naz-reid"
+    "dossier": "hornets-naz-reid",
+    "type": "transfert"
    },
    "ajouteLe": "2026-12-18T22:40"
   },
@@ -5281,7 +5326,8 @@
     "joueurs": [
      "Aaron Gordon"
     ],
-    "dossier": "clippers-aaron-gordon"
+    "dossier": "clippers-aaron-gordon",
+    "type": "transfert"
    },
    "ajouteLe": "2026-12-18T10:43"
   },
@@ -5427,7 +5473,8 @@
      "joueurs": [
       "Anthony Davis"
      ],
-     "dossier": "davis-celtics"
+     "dossier": "davis-celtics",
+     "type": "transfert"
     },
     {
      "degre": "pourrait",
@@ -5440,7 +5487,8 @@
      "joueurs": [
       "Anthony Davis"
      ],
-     "dossier": "davis-raptors"
+     "dossier": "davis-raptors",
+     "type": "transfert"
     },
     {
      "degre": "pourrait",
@@ -5453,7 +5501,8 @@
      "joueurs": [
       "Anthony Davis"
      ],
-     "dossier": "hawks-anthony-davis"
+     "dossier": "hawks-anthony-davis",
+     "type": "transfert"
     },
     {
      "degre": "pourrait",
@@ -5466,7 +5515,8 @@
      "joueurs": [
       "Anthony Davis"
      ],
-     "dossier": "warriors-anthony-davis"
+     "dossier": "warriors-anthony-davis",
+     "type": "transfert"
     }
    ],
    "ajouteLe": "2026-12-17T22:39"
@@ -5526,7 +5576,8 @@
      "joueurs": [
       "Domantas Sabonis"
      ],
-     "dossier": "kings-sabonis"
+     "dossier": "kings-sabonis",
+     "type": "transfert"
     },
     {
      "degre": "intéressé",
@@ -5539,7 +5590,8 @@
      "joueurs": [
       "Julius Randle"
      ],
-     "dossier": "kings-randle"
+     "dossier": "kings-randle",
+     "type": "transfert"
     }
    ],
    "ajouteLe": "2026-12-17T22:39"
@@ -5596,7 +5648,8 @@
     "joueurs": [
      "Jamal Murray"
     ],
-    "dossier": "raptors-jamal-murray"
+    "dossier": "raptors-jamal-murray",
+    "type": "transfert"
    },
    "ajouteLe": "2026-12-17T22:39"
   },
@@ -5642,7 +5695,8 @@
      "joueurs": [
       "Naz Reid"
      ],
-     "dossier": "warriors-naz-reid"
+     "dossier": "warriors-naz-reid",
+     "type": "transfert"
     },
     {
      "degre": "intéressé",
@@ -5655,7 +5709,8 @@
      "joueurs": [
       "Naz Reid"
      ],
-     "dossier": "kings-naz-reid"
+     "dossier": "kings-naz-reid",
+     "type": "transfert"
     },
     {
      "degre": "intéressé",
@@ -5668,7 +5723,8 @@
      "joueurs": [
       "Naz Reid"
      ],
-     "dossier": "blazers-naz-reid"
+     "dossier": "blazers-naz-reid",
+     "type": "transfert"
     }
    ],
    "ajouteLe": "2026-12-17T22:39"
@@ -5720,7 +5776,8 @@
      "joueurs": [
       "Cameron Johnson"
      ],
-     "dossier": "nuggets-cameron-johnson"
+     "dossier": "nuggets-cameron-johnson",
+     "type": "transfert"
     },
     {
      "degre": "intéressé",
@@ -5733,7 +5790,8 @@
      "joueurs": [
       "Cameron Johnson"
      ],
-     "dossier": "clippers-cameron-johnson"
+     "dossier": "clippers-cameron-johnson",
+     "type": "transfert"
     }
    ],
    "ajouteLe": "2026-12-17T22:39"
@@ -5954,7 +6012,8 @@
       "Aaron Gordon",
       "Zeke Nnaji"
      ],
-     "dossier": "nuggets-aaron-gordon"
+     "dossier": "nuggets-aaron-gordon",
+     "type": "transfert"
     },
     {
      "degre": "officiel",
@@ -5969,7 +6028,8 @@
       "Derrick Jones Jr.",
       "Kris Dunn"
      ],
-     "dossier": "clippers-hachimura"
+     "dossier": "clippers-hachimura",
+     "type": "transfert"
     }
    ],
    "ajouteLe": "2026-12-17T10:44"
@@ -6338,7 +6398,8 @@
      "joueurs": [
       "Naz Reid"
      ],
-     "dossier": "raptors-naz-reid"
+     "dossier": "raptors-naz-reid",
+     "type": "transfert"
     },
     {
      "degre": "intéressé",
@@ -6351,7 +6412,8 @@
      "joueurs": [
       "Naz Reid"
      ],
-     "dossier": "blazers-naz-reid"
+     "dossier": "blazers-naz-reid",
+     "type": "transfert"
     }
    ],
    "ajouteLe": "2026-12-17T10:44"
@@ -6658,7 +6720,8 @@
      "joueurs": [
       "Brook Lopez"
      ],
-     "dossier": "clippers-brook-lopez"
+     "dossier": "clippers-brook-lopez",
+     "type": "transfert"
     },
     {
      "degre": "attendu",
@@ -6670,7 +6733,8 @@
      "joueurs": [
       "Max Strus"
      ],
-     "dossier": "clippers-strus"
+     "dossier": "clippers-strus",
+     "type": "transfert"
     },
     {
      "degre": "pourrait",
@@ -6683,7 +6747,8 @@
      "joueurs": [
       "Max Strus"
      ],
-     "dossier": "heat-strus"
+     "dossier": "heat-strus",
+     "type": "transfert"
     },
     {
      "degre": "pourrait",
@@ -6696,7 +6761,8 @@
      "joueurs": [
       "Max Strus"
      ],
-     "dossier": "jazz-strus"
+     "dossier": "jazz-strus",
+     "type": "transfert"
     },
     {
      "degre": "pourrait",
@@ -6709,7 +6775,8 @@
      "joueurs": [
       "Max Strus"
      ],
-     "dossier": "kings-strus"
+     "dossier": "kings-strus",
+     "type": "transfert"
     }
    ],
    "categories": [
@@ -6760,7 +6827,8 @@
      "joueurs": [
       "Kyrie Irving"
      ],
-     "dossier": "mavericks-irving"
+     "dossier": "mavericks-irving",
+     "type": "transfert"
     },
     {
      "degre": "pourrait",
@@ -6772,7 +6840,8 @@
      "joueurs": [
       "Moussa Cisse"
      ],
-     "dossier": "mavericks-cisse"
+     "dossier": "mavericks-cisse",
+     "type": "transfert"
     }
    ],
    "categories": [
@@ -7235,7 +7304,8 @@
      "joueurs": [
       "Brook Lopez"
      ],
-     "dossier": "clippers-brook-lopez"
+     "dossier": "clippers-brook-lopez",
+     "type": "transfert"
     },
     {
      "degre": "intéressé",
@@ -7248,7 +7318,8 @@
      "joueurs": [
       "Brook Lopez"
      ],
-     "dossier": "spurs-brook-lopez"
+     "dossier": "spurs-brook-lopez",
+     "type": "transfert"
     },
     {
      "degre": "intéressé",
@@ -7261,7 +7332,8 @@
      "joueurs": [
       "Brook Lopez"
      ],
-     "dossier": "sixers-brook-lopez"
+     "dossier": "sixers-brook-lopez",
+     "type": "transfert"
     },
     {
      "degre": "intéressé",
@@ -7274,7 +7346,8 @@
      "joueurs": [
       "Brook Lopez"
      ],
-     "dossier": "warriors-brook-lopez"
+     "dossier": "warriors-brook-lopez",
+     "type": "transfert"
     },
     {
      "degre": "intéressé",
@@ -7287,7 +7360,8 @@
      "joueurs": [
       "Brook Lopez"
      ],
-     "dossier": "hawks-brook-lopez"
+     "dossier": "hawks-brook-lopez",
+     "type": "transfert"
     },
     {
      "degre": "pourrait",
@@ -7300,7 +7374,8 @@
      "joueurs": [
       "Brook Lopez"
      ],
-     "dossier": "knicks-brook-lopez"
+     "dossier": "knicks-brook-lopez",
+     "type": "transfert"
     },
     {
      "degre": "pourrait",
@@ -7313,7 +7388,8 @@
      "joueurs": [
       "Jalen Smith"
      ],
-     "dossier": "knicks-jalen-smith"
+     "dossier": "knicks-jalen-smith",
+     "type": "transfert"
     },
     {
      "degre": "pourrait",
@@ -7326,7 +7402,8 @@
      "joueurs": [
       "Kris Dunn"
      ],
-     "dossier": "knicks-kris-dunn"
+     "dossier": "knicks-kris-dunn",
+     "type": "transfert"
     },
     {
      "degre": "pourrait",
@@ -7339,7 +7416,8 @@
      "joueurs": [
       "Yves Missi"
      ],
-     "dossier": "knicks-missi"
+     "dossier": "knicks-missi",
+     "type": "transfert"
     },
     {
      "degre": "pourrait",
@@ -7352,7 +7430,8 @@
      "joueurs": [
       "Jalen Smith"
      ],
-     "dossier": "lakers-jalen-smith"
+     "dossier": "lakers-jalen-smith",
+     "type": "transfert"
     },
     {
      "degre": "pourrait",
@@ -7365,7 +7444,8 @@
      "joueurs": [
       "Daniel Gafford"
      ],
-     "dossier": "lakers-gafford"
+     "dossier": "lakers-gafford",
+     "type": "transfert"
     },
     {
      "degre": "pourrait",
@@ -7378,7 +7458,8 @@
      "joueurs": [
       "Day'Ron Sharpe"
      ],
-     "dossier": "lakers-sharpe"
+     "dossier": "lakers-sharpe",
+     "type": "transfert"
     }
    ],
    "categories": [
@@ -7485,7 +7566,8 @@
      "joueurs": [
       "Herbert Jones"
      ],
-     "dossier": "pelicans-herb-jones"
+     "dossier": "pelicans-herb-jones",
+     "type": "transfert"
     },
     {
      "degre": "intéressé",
@@ -7498,7 +7580,8 @@
      "joueurs": [
       "Herbert Jones"
      ],
-     "dossier": "warriors-herb-jones"
+     "dossier": "warriors-herb-jones",
+     "type": "transfert"
     },
     {
      "degre": "intéressé",
@@ -7511,7 +7594,8 @@
      "joueurs": [
       "Herbert Jones"
      ],
-     "dossier": "bulls-herb-jones"
+     "dossier": "bulls-herb-jones",
+     "type": "transfert"
     },
     {
      "degre": "intéressé",
@@ -7524,7 +7608,8 @@
      "joueurs": [
       "Herbert Jones"
      ],
-     "dossier": "wizards-herb-jones"
+     "dossier": "wizards-herb-jones",
+     "type": "transfert"
     },
     {
      "degre": "intéressé",
@@ -7537,7 +7622,8 @@
      "joueurs": [
       "Herbert Jones"
      ],
-     "dossier": "thunder-herb-jones"
+     "dossier": "thunder-herb-jones",
+     "type": "transfert"
     },
     {
      "degre": "pourrait",
@@ -7550,7 +7636,8 @@
      "joueurs": [
       "Herbert Jones"
      ],
-     "dossier": "pacers-herb-jones"
+     "dossier": "pacers-herb-jones",
+     "type": "transfert"
     }
    ],
    "ajouteLe": "2026-12-18T10:43"
@@ -7580,7 +7667,8 @@
      "joueurs": [
       "Herbert Jones"
      ],
-     "dossier": "pelicans-herb-jones"
+     "dossier": "pelicans-herb-jones",
+     "type": "transfert"
     },
     {
      "degre": "intéressé",
@@ -7593,7 +7681,8 @@
      "joueurs": [
       "Herbert Jones"
      ],
-     "dossier": "lakers-herb-jones"
+     "dossier": "lakers-herb-jones",
+     "type": "transfert"
     },
     {
      "degre": "pourrait",
@@ -7605,7 +7694,8 @@
      "joueurs": [
       "Yves Missi"
      ],
-     "dossier": "pelicans-missi"
+     "dossier": "pelicans-missi",
+     "type": "transfert"
     }
    ],
    "categories": [
@@ -7651,7 +7741,8 @@
      "joueurs": [
       "Paolo Banchero"
      ],
-     "dossier": "magic-banchero"
+     "dossier": "magic-banchero",
+     "type": "transfert"
     },
     {
      "degre": "intéressé",
@@ -7664,7 +7755,8 @@
      "joueurs": [
       "Evan Mobley"
      ],
-     "dossier": "cavaliers-mobley"
+     "dossier": "cavaliers-mobley",
+     "type": "transfert"
     }
    ],
    "categories": [
@@ -7879,7 +7971,8 @@
      "joueurs": [
       "Jamal Murray"
      ],
-     "dossier": "nuggets-jamal-murray"
+     "dossier": "nuggets-jamal-murray",
+     "type": "transfert"
     },
     {
      "degre": "pourrait",
@@ -7891,7 +7984,8 @@
      "joueurs": [
       "Cameron Johnson"
      ],
-     "dossier": "nuggets-cameron-johnson"
+     "dossier": "nuggets-cameron-johnson",
+     "type": "transfert"
     }
    ]
   },
@@ -7943,7 +8037,8 @@
     "joueurs": [
      "Aaron Gordon"
     ],
-    "dossier": "nuggets-aaron-gordon"
+    "dossier": "nuggets-aaron-gordon",
+    "type": "transfert"
    }
   },
   {
@@ -7991,7 +8086,8 @@
     "joueurs": [
      "Anthony Davis"
     ],
-    "dossier": "davis-sixers"
+    "dossier": "davis-sixers",
+    "type": "transfert"
    }
   },
   {
@@ -8043,7 +8139,8 @@
      "joueurs": [
       "Jarace Walker"
      ],
-     "dossier": "pacers-jarace-walker"
+     "dossier": "pacers-jarace-walker",
+     "type": "transfert"
     },
     {
      "degre": "pourrait",
@@ -8055,7 +8152,8 @@
      "joueurs": [
       "Ben Sheppard"
      ],
-     "dossier": "pacers-ben-sheppard"
+     "dossier": "pacers-ben-sheppard",
+     "type": "transfert"
     },
     {
      "degre": "pourrait",
@@ -8067,7 +8165,8 @@
      "joueurs": [
       "Miles McBride"
      ],
-     "dossier": "knicks-mcbride"
+     "dossier": "knicks-mcbride",
+     "type": "transfert"
     },
     {
      "degre": "pourrait",
@@ -8079,7 +8178,8 @@
      "joueurs": [
       "Pacôme Dadiet"
      ],
-     "dossier": "knicks-dadiet"
+     "dossier": "knicks-dadiet",
+     "type": "transfert"
     }
    ]
   },
@@ -8834,7 +8934,8 @@
     "joueurs": [
      "Ariel Hukporti"
     ],
-    "dossier": "sixers-hukporti"
+    "dossier": "sixers-hukporti",
+    "type": "transfert"
    },
    "ajouteLe": "2026-12-15T10:45"
   },
@@ -8879,7 +8980,8 @@
     "joueurs": [
      "Michael Porter Jr."
     ],
-    "dossier": "pelicans-porter-prolongation"
+    "dossier": "pelicans-porter-prolongation",
+    "type": "prolongation"
    },
    "ajouteLe": "2026-12-15T10:45"
   },
@@ -8941,7 +9043,8 @@
      "joueurs": [
       "Day'Ron Sharpe"
      ],
-     "dossier": "nets-sharpe"
+     "dossier": "nets-sharpe",
+     "type": "transfert"
     },
     {
      "degre": "pourrait",
@@ -8953,7 +9056,8 @@
      "joueurs": [
       "Rui Hachimura"
      ],
-     "dossier": "clippers-hachimura"
+     "dossier": "clippers-hachimura",
+     "type": "transfert"
     },
     {
      "degre": "intéressé",
@@ -8965,7 +9069,8 @@
      "joueurs": [
       "Keegan Murray"
      ],
-     "dossier": "kings-keegan-murray"
+     "dossier": "kings-keegan-murray",
+     "type": "transfert"
     }
    ],
    "ajouteLe": "2026-12-15T10:45"
@@ -9065,7 +9170,8 @@
      "joueurs": [
       "Anthony Davis"
      ],
-     "dossier": "davis-celtics"
+     "dossier": "davis-celtics",
+     "type": "transfert"
     },
     {
      "degre": "attendu",
@@ -9082,7 +9188,8 @@
      "joueurs": [
       "Anthony Davis"
      ],
-     "dossier": "davis-wizards"
+     "dossier": "davis-wizards",
+     "type": "transfert"
     }
    ],
    "ajouteLe": "2026-12-14T22:32"
@@ -9133,7 +9240,8 @@
     "joueurs": [
      "Jarrett Allen"
     ],
-    "dossier": "cavaliers-jarrett-allen"
+    "dossier": "cavaliers-jarrett-allen",
+    "type": "transfert"
    },
    "ajouteLe": "2026-12-14T22:32"
   },
@@ -9185,7 +9293,8 @@
      "joueurs": [
       "Karl-Anthony Towns"
      ],
-     "dossier": "knicks-towns"
+     "dossier": "knicks-towns",
+     "type": "transfert"
     },
     {
      "degre": "pourrait",
@@ -9197,7 +9306,8 @@
      "joueurs": [
       "Mikal Bridges"
      ],
-     "dossier": "knicks-bridges"
+     "dossier": "knicks-bridges",
+     "type": "transfert"
     }
    ],
    "ajouteLe": "2026-12-14T22:32"
@@ -9794,7 +9904,8 @@
      "joueurs": [
       "Cameron Johnson"
      ],
-     "dossier": "nuggets-cameron-johnson"
+     "dossier": "nuggets-cameron-johnson",
+     "type": "transfert"
     },
     {
      "degre": "pourrait",
@@ -9807,7 +9918,8 @@
      "joueurs": [
       "Naz Reid"
      ],
-     "dossier": "nuggets-naz-reid"
+     "dossier": "nuggets-naz-reid",
+     "type": "transfert"
     }
    ]
   },
@@ -10249,7 +10361,8 @@
      "Cleveland Cavaliers"
     ],
     "joueurs": [],
-    "dossier": "cavaliers-changement-majeur"
+    "dossier": "cavaliers-changement-majeur",
+    "type": "interet"
    },
    "ajouteLe": "2026-12-13T10:32"
   },
@@ -10483,7 +10596,8 @@
     "joueurs": [
      "Kevin Love"
     ],
-    "dossier": "sixers-kevin-love"
+    "dossier": "sixers-kevin-love",
+    "type": "agent_libre"
    },
    "ajouteLe": "2026-12-13T22:35"
   },
@@ -10532,7 +10646,8 @@
      "joueurs": [
       "Naz Reid"
      ],
-     "dossier": "hornets-naz-reid"
+     "dossier": "hornets-naz-reid",
+     "type": "transfert"
     },
     {
      "degre": "pourrait",
@@ -10544,7 +10659,8 @@
      "joueurs": [
       "Herbert Jones"
      ],
-     "dossier": "pelicans-herb-jones"
+     "dossier": "pelicans-herb-jones",
+     "type": "transfert"
     },
     {
      "degre": "pourrait",
@@ -10556,7 +10672,8 @@
      "joueurs": [
       "Bennedict Mathurin"
      ],
-     "dossier": "pelicans-mathurin"
+     "dossier": "pelicans-mathurin",
+     "type": "transfert"
     },
     {
      "degre": "pourrait",
@@ -10569,7 +10686,8 @@
      "joueurs": [
       "Domantas Sabonis"
      ],
-     "dossier": "kings-sabonis"
+     "dossier": "kings-sabonis",
+     "type": "transfert"
     },
     {
      "degre": "pourrait",
@@ -10582,7 +10700,8 @@
      "joueurs": [
       "Julius Randle"
      ],
-     "dossier": "kings-randle"
+     "dossier": "kings-randle",
+     "type": "transfert"
     }
    ],
    "ajouteLe": "2026-12-13T10:32"
@@ -10982,7 +11101,8 @@
       "Trey Murphy III",
       "Jordan Poole"
      ],
-     "dossier": "pelicans-murphy-poole"
+     "dossier": "pelicans-murphy-poole",
+     "type": "transfert"
     },
     {
      "degre": "pourrait",
@@ -10994,7 +11114,8 @@
      "joueurs": [
       "Herbert Jones"
      ],
-     "dossier": "pelicans-herb-jones"
+     "dossier": "pelicans-herb-jones",
+     "type": "transfert"
     },
     {
      "degre": "pourrait",
@@ -11006,7 +11127,8 @@
      "joueurs": [
       "Bennedict Mathurin"
      ],
-     "dossier": "pelicans-mathurin"
+     "dossier": "pelicans-mathurin",
+     "type": "transfert"
     }
    ]
   },
@@ -11116,7 +11238,8 @@
      "joueurs": [
       "Anthony Davis"
      ],
-     "dossier": "davis-wizards"
+     "dossier": "davis-wizards",
+     "type": "transfert"
     },
     {
      "degre": "pourrait",
@@ -11129,7 +11252,8 @@
      "joueurs": [
       "Anthony Davis"
      ],
-     "dossier": "davis-raptors"
+     "dossier": "davis-raptors",
+     "type": "transfert"
     },
     {
      "degre": "pourrait",
@@ -11142,7 +11266,8 @@
      "joueurs": [
       "Myles Turner"
      ],
-     "dossier": "raptors-myles-turner"
+     "dossier": "raptors-myles-turner",
+     "type": "transfert"
     },
     {
      "degre": "pourrait",
@@ -11155,7 +11280,8 @@
      "joueurs": [
       "Brook Lopez"
      ],
-     "dossier": "clippers-brook-lopez"
+     "dossier": "clippers-brook-lopez",
+     "type": "transfert"
     }
    ]
   },
@@ -11291,7 +11417,8 @@
      "Cleveland Cavaliers"
     ],
     "joueurs": [],
-    "dossier": "cavaliers-changement-majeur"
+    "dossier": "cavaliers-changement-majeur",
+    "type": "interet"
    }
   },
   {
@@ -11399,7 +11526,8 @@
      "joueurs": [
       "Tyler Herro"
      ],
-     "dossier": "bucks-tyler-herro"
+     "dossier": "bucks-tyler-herro",
+     "type": "transfert"
     }
    ]
   },
@@ -11515,7 +11643,8 @@
      "Jarace Walker",
      "Ben Sheppard"
     ],
-    "dossier": "pacers-walker-sheppard"
+    "dossier": "pacers-walker-sheppard",
+    "type": "transfert"
    }
   },
   {
@@ -11792,7 +11921,8 @@
       "Tre Jones",
       "Jalen Smith"
      ],
-     "dossier": "jazz-tre-jones"
+     "dossier": "jazz-tre-jones",
+     "type": "transfert"
     },
     {
      "degre": "intéressé",
@@ -11806,7 +11936,8 @@
       "Jaime Jaquez Jr.",
       "Ousmane Dieng"
      ],
-     "dossier": "jazz-jaquez"
+     "dossier": "jazz-jaquez",
+     "type": "transfert"
     },
     {
      "degre": "intéressé",
@@ -11819,7 +11950,8 @@
      "joueurs": [
       "Egor Demin"
      ],
-     "dossier": "jazz-demin"
+     "dossier": "jazz-demin",
+     "type": "transfert"
     }
    ]
   },
@@ -11879,7 +12011,8 @@
      "joueurs": [
       "Julius Randle"
      ],
-     "dossier": "kings-randle"
+     "dossier": "kings-randle",
+     "type": "transfert"
     }
    ]
   },
@@ -12057,7 +12190,8 @@
      "Trey Murphy III",
      "Jordan Poole"
     ],
-    "dossier": "pelicans-murphy-poole"
+    "dossier": "pelicans-murphy-poole",
+    "type": "transfert"
    }
   },
   {
@@ -12374,7 +12508,8 @@
      "joueurs": [
       "Miles McBride"
      ],
-     "dossier": "knicks-mcbride"
+     "dossier": "knicks-mcbride",
+     "type": "transfert"
     }
    ]
   }

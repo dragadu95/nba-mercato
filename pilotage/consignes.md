@@ -28,6 +28,7 @@ Pour ménager la jauge d'utilisation : deux cycles par jour. Veille 9h47 et 21h4
 - Chiffres de bilan (victoires-défaites) : indique la page qui les donne dans chaque fait ; le 18, plusieurs bilans publiés sans page ouverte ont été retirés par le vérificateur.
 
 ## Rédacteur
+- Rumeurs, deux champs dans « rumeur » (depuis le 23 décembre, permanente) : « type » = transfert, prolongation, signature, agent_libre, rachat, interet (franchise, sans joueur) ou sanction (n'apparaît pas au radar) ; « resume » = une phrase propre à ce joueur et à ce mouvement, tirée de la source, sans les autres noms de la brève. Une blessure ou une sanction n'est pas un transfert.
 - Grand format du 23 (10h27) : portrait ou dossier (voir « Pour tous ») ; le soir, pas de grand format.
 - Le 22, le vérificateur a retiré des détails absents de la page citée (« 12-0 d'entrée », contrat évoqué, propos « personnel ») et corrigé un lieu (Rockets à l'extérieur, pas à domicile) : vérifie le lieu de chaque match sur la page AP/ESPN, et ne cite jamais la page d'accueil d'un média (hoopsrumors.com) comme source, toujours l'article exact.
 - Chiffres sans page ouverte : le 21, le vérificateur a encore retiré des détails absents des pages (37-33 et 16-0 de Celtics-Pistons, tirs de George, « spasmes au dos » de Herro à confirmer) ; le 20, 2 attributions corrigées. Maintiens : attribue chaque rumeur à l'insider de la page lue ; un bilan (ex. 14-13 d'Orlando « selon TSN ») seulement s'il vient d'une page ouverte. Score d'un match du soir : page finale (AP).
