@@ -784,6 +784,7 @@ a{color:inherit}
 .rc .bt{justify-self:start;min-height:36px;border-radius:99px;border:1px solid var(--line);background:transparent;color:inherit;font-weight:700;font-size:12px;padding:0 12px}
 .rc .rv{font:800 26px/1 var(--cond);color:var(--otxt);display:flex;align-items:center;gap:10px}.rc .rv button{font-size:12px}
 /* bloc unique « La nuit » : cartes classées + scores masqués par défaut */
+.szcfg{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;font-size:12.5px;color:var(--mut);padding:0 16px 10px}.szcfg select,.szcfg input{font:inherit;color:var(--ink);background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:7px 8px;min-height:36px}.szcfg input{width:64px}.szcfg details{flex:1 1 100%}.szcfg summary{cursor:pointer;min-height:32px;display:flex;align-items:center}.szcfg details p{margin:4px 0 8px}
 .szbox{display:flex;line-height:1.35;gap:12px;align-items:center;justify-content:space-between;background:var(--card2);border-radius:14px;padding:12px 14px;margin:10px 0;font-size:14px}.szbox button{flex:none}.szbox button,.szrow{border:0;border-radius:10px;background:var(--o);color:#fff;font-weight:700;padding:10px 14px;min-height:40px}.szrow{display:block;width:100%;background:transparent;color:var(--o);padding:6px}body:not(.nospoil) .szrow{display:none}
 .vko{display:flex;flex-direction:column;gap:6px;align-items:center;justify-content:center;text-align:center;aspect-ratio:16/9;width:100%;border-radius:14px;background:#16171a;color:#fff;padding:16px;font-size:14px}.vko a{color:#ff7a3d;font-weight:700}
 .rc .rv{display:none}.rc.on .rv,body:not(.nospoil) .rc .rv{display:flex}
@@ -842,6 +843,7 @@ body{padding-bottom:calc(var(--tabh) + env(safe-area-inset-bottom) + 60px)}
   <section class="stw" aria-label="La nuit en stories"><div class="wrap" id="stw"></div></section>
   <section class="night" aria-labelledby="nH"><div class="wrap">
     <div class="sec-h"><h2 id="nH">La nuit</h2><span class="dlive" id="direct" hidden><i aria-hidden="true"></i>En direct</span><button type="button" class="nsp" id="nsp" aria-pressed="true">Voir les scores</button></div>
+    <div class="szcfg" id="szCfg" hidden><label>Protéger <select id="szP"><option value="1">la dernière nuit</option><option value="2">les 48 dernières heures</option><option value="n">un nombre de nuits…</option><option value="0">tout</option></select></label><label id="szNl" hidden><input id="szN" type="number" min="3" max="12" inputmode="numeric" aria-label="Nombre de nuits protégées, de 3 à 12"> nuits</label><details id="szM"><summary>Matchs concernés</summary><div id="szML"></div></details></div>
     <div class="hs" id="nrow"><div class="dg" id="dG"></div><div class="dg" id="games"></div></div>
     <p class="clleg" id="dM" style="padding:0 16px" hidden></p>
     <div class="hs" id="rvRow" hidden></div>
@@ -1038,20 +1040,30 @@ const GEN=/\/category\/|\/page\/\d|live-updates|buzz-latest|\/tag\//,srcLink=u=>
 /* mode sans spoil : on masque seulement ce qui révèle un score ou un vainqueur, aucun article n'est bloqué */
 const SPN=/\b\d{2,3}\s?[-–]\s?\d{2,3}\b/,SPW=/\b(bat|battent|battu|battus|gagne|gagnent|s'impose|s'imposent|l'emporte|l'emportent|domine|dominent|plie|plient|écrase|écrasent|élimine|éliminent|remporte|remportent|victoire|défaite|perd|perdent|chute|tombe|renverse|punit|craque)\b/i,REVS=new Set();
 const nsOn=()=>document.body.classList.contains("nospoil"),spT=t=>SPN.test(t||"")||SPW.test(t||""),
-  vt=v=>esc(nsOn()&&spT(v.titre)?"Résumé vidéo":v.titre),vm=v=>esc(nsOn()?String(v.match||"").replace(/\b\d{2,3}\s?[-–]\s?\d{2,3}\b/g,"•• – ••"):v.match||""),
-  vth=v=>nsOn()?'style="background:#16171a"':`style="background-image:url(https://i.ytimg.com/vi/${esc(v.youtubeId)}/hqdefault.jpg)"`;
+  vt=v=>esc(szProt(v.publie||v.date)&&spT(v.titre)?"Résumé vidéo":v.titre),vm=v=>esc(szProt(v.publie||v.date)?String(v.match||"").replace(/\b\d{2,3}\s?[-–]\s?\d{2,3}\b/g,"•• – ••"):v.match||""),
+  vth=v=>szProt(v.publie||v.date)?'style="background:#16171a"':`style="background-image:url(https://i.ytimg.com/vi/${esc(v.youtubeId)}/hqdefault.jpg)"`;
 /* Safe Zone : un article qui annonce un résultat est masqué partout (ses champs titre et resume changent de valeur).
    Les infos sans rapport avec un résultat (blessures, mercato, coulisses) restent lisibles. RV : ce qui a été révélé, un par un. */
 const RV=new Set();let SZRAW=0;
 const SZS=/\b\d{2,3}\s?[-–]\s?\d{2,3}\b/,SZR=/(victoires?|défaites?|succès|revers\b|l'emport|s'impos|\bbattus?\b|\bbattent\b|\ba battu\b)/i,
   SZM=/(renvers|enchaîn|domin|écras|\bchut|\bperd|\bgagn|puni|élan|arrach|craqu|\b\d{1,2}-\d{1,2}\b|\b\d+ (points|rebonds|passes)\b)/i;
 function szText(o,t){t=String(t||"");const res=(Array.isArray(o.categories)&&o.categories.includes("matchs"))||o.genre=="recap";return SZS.test(t)||SZR.test(t)||(res&&(spT(t)||SZM.test(t)))}
+/* Période protégée : « 1 » la dernière nuit, « 2 » les 48 dernières heures, « 3 » à « 12 » au choix, « 0 » tout.
+   Au-delà, les anciens dossiers restent lisibles. Sans nuit de référence connue, on protège tout. */
+let SZP=2;try{const v=localStorage.getItem("nba:szp");if(v!=null&&/^\d{1,2}$/.test(v))SZP=Math.min(12,+v)}catch(e){}
+function szLimite(){const n=dkey((J.scores||{}).date||"");if(!SZP||n.length!=10)return"";return new Date(Date.parse(n)-(SZP-1)*864e5).toISOString().slice(0,10)}
+const szDans=d=>{const l=szLimite();return!l||!d||dkey(d)>=l};
+const szProt=d=>nsOn()&&szDans(d);
 const szRaw=f=>{SZRAW++;try{return f()}finally{SZRAW--}};
 const szSens=o=>szRaw(()=>szText(o,o.titre)||szText(o,o.resume));
 function szWrap(o){if(o._sz)return o;const t=o.titre,r=o.resume,c=Array.isArray(o.categories)?o.categories:[],res=c.includes("matchs")||o.genre=="recap";
   const lt=szText(o,t),lr=szText(o,r),mt=res?lt||lr:lt,mr=res?lt||lr:lr;
-  const label=()=>{const e=(o.equipes||[]).slice(0,2).map(shortT).join(" – ");return(o.genre=="recap"?"Récap":c.includes("matchs")?"Match":"Actu")+(e?" · "+e:"")+" (titre masqué)"};
-  const hid=()=>!SZRAW&&nsOn()&&!RV.has(o.id);
+  const label=()=>{const e=(o.equipes||[]).slice(0,2).map(shortT).join(" – ");
+    if(o.genre=="recap")return"La semaine NBA : le récap, à ouvrir quand tu veux (titre masqué)";
+    if(c.includes("matchs"))return(e||"Match")+" : le compte rendu de la nuit (titre masqué)";
+    if(isGrand(o))return(GENRES[o.genre]||"Grand format")+(e?" · "+e:"")+" : des résultats sont cités (titre masqué)";
+    return(e||"NBA")+" : une info qui cite un résultat (titre masqué)"};
+  const hid=()=>!SZRAW&&szProt(o.date)&&!RV.has(o.id);
   Object.defineProperties(o,{_sz:{value:1},_t:{value:t},_r:{value:r},
     titre:{get:()=>mt&&hid()?o.titre_sr||label():t,enumerable:true,configurable:true},
     resume:{get:()=>mr&&hid()?o.resume_sr||"Résumé masqué par la Safe Zone.":r,enumerable:true,configurable:true}});
@@ -1126,7 +1138,7 @@ function libreOf(o){const k=items.length+"|"+Object.keys(PT).length;
     PHC={k,m}}
   return o&&(PHC.m.get(o.id)||phPool(o)[0])||null}
 /* Safe Zone : la photo d'un joueur peut trahir le match, on la remplace par les couleurs des équipes */
-const szImg=o=>!!o&&nsOn()&&!RV.has(o.id)&&(o.genre=="recap"||szSens(o));
+const szImg=o=>!!o&&szProt(o.date)&&!RV.has(o.id)&&(o.genre=="recap"||szSens(o));
 function media(o,cls,label){if(szImg(o))return{h:teamVis((o.equipes||[]).slice(0,2),cls,label,o.id),p:null};const p=o&&o.photo;if(p&&okUrl(p.url))return{h:`<span class="${cls}">${phImg(p)}</span>`,p};
   const pt=libreOf(o);if(pt)return{h:`<span class="${cls}">${phImg(pt)}</span>`,p:pt};
   const sl=(isGrand(o)||o.une)&&(o.equipes||[]).map(t=>SAL[t]).find(x=>x&&okUrl(x.url)&&x.credit);if(sl)return{h:`<span class="${cls}">${phImg(sl)}</span>`,p:sl};
@@ -1203,7 +1215,7 @@ function playerPage(){const n=curPlayer;if(!n)return;const t=teamOfPlayer(n),P=p
     +`<h3 class="tsec">Les infos · ${A.length}</h3><div class="list">${A.length?grouped(A):'<p class="empty">Pas encore d\'info sur ce joueur.</p>'}</div>`;fpRender(n)}
 function mini(o,enMatch){const c=catsOf(o).filter(x=>x!="grands"),ti=enMatch===true&&!o.titre_sr&&o._t!==undefined&&o.titre!==o._t?(c.includes("matchs")?"Résumé du match (masqué)":"Titre masqué"):o.titre;
   return `<button class="mini c-${esc(c[0]||"")}${LUS.has(o.id)?" lu":""}" data-o="${esc(o.id)}" type="button"><span><h4>${esc(ti)}</h4><span class="s">${c.slice(0,2).map(x=>esc(CL[x]||"")).join(" · ")}<span>·</span>${esc(o.source)}${o.langue=="en"?'<span class="en">EN</span>':""}${favs.has(o.id)?"<span>★</span>":""}</span></span><span class="tm">${isGrand(o)?mins(o)+" min":thumb(o)}</span></button>`}
-function gfCard(g){const p=g.papier,s=nsOn()&&!RV.has(g.id)&&(g.genre=="recap"||g.genre=="portrait"||szSens(g))?null:keyStat(g),M=media(g,"ph",GENRES[g.genre]||"Grand format"),ph=M.p;
+function gfCard(g){const p=g.papier,s=szProt(g.date)&&!RV.has(g.id)&&(g.genre=="recap"||g.genre=="portrait"||szSens(g))?null:keyStat(g),M=media(g,"ph",GENRES[g.genre]||"Grand format"),ph=M.p;
   return `<button class="gf${LUS.has(g.id)?" lu":""}" data-o="${esc(g.id)}" data-ph type="button">${M.h}<span class="band"><span class="k">${esc(GENRES[g.genre]||"Grand format")} · ${mins(g)} min</span>${s?`<span class="big">${esc(s.n)}</span><small>${esc(s.t)}</small>`:""}</span><span class="body"><h3>${esc(g.titre)}</h3><p>${esc(g.resume)}</p><span class="m">${esc(dayLabel(dkey(g.date)))} · ${(p.sources||[]).length} sources · rédigé par Claude</span>${ph&&ph.credit?`<span class="cr">${esc(ph.credit)}</span>`:""}</span></button>`}
 
 /* résultats de la nuit */
@@ -1227,7 +1239,14 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-rv]");if(b
 (function(){const b=$("nsp");let on=true;try{on=localStorage.getItem("nba:nospoil")!="0"}catch(e){}
   const ap=()=>{document.body.classList.toggle("nospoil",on);b.textContent=on?"🛡 Safe Zone activée":"Safe Zone désactivée";b.setAttribute("aria-pressed",!on);const f=$("szPill");f.innerHTML=on?"<span>🛡 Scores masqués</span><b>Afficher</b>":"<span>Scores visibles</span><b>Masquer</b>";f.setAttribute("aria-pressed",on)};ap();$("szPill").addEventListener("click",()=>b.click());
   b.addEventListener("click",()=>{on=!on;RV.clear();ap();try{localStorage.setItem("nba:nospoil",on?"1":"0")}catch(e){}rerender();szSuite()})})();
-function szSuite(){try{if(view=="stats")stats();if(window.radarRefresh)radarRefresh();if(!$("rd").hidden&&openId)openRd(openId);if(!$("fmd").hidden&&fmKey)openFm(fmKey)}catch(e){}}
+function szCfg(){const box=$("szCfg");if(!box)return;box.hidden=!nsOn();if(box.hidden)return;
+  const sel=$("szP"),perso=SZP>2;if(document.activeElement!==$("szN")){sel.value=perso?"n":String(SZP);$("szN").value=perso?SZP:3}$("szNl").hidden=!perso;
+  if(!CAL){$("szML").innerHTML="<p>Calendrier en cours de chargement.</p>";return}
+  const ref=dkey((J.scores||{}).date||""),N=Object.keys(CAL.jours).filter(d=>d<=ref&&szDans(d)&&CAL.jours[d].some(x=>x.sExt!=null)).sort().reverse();
+  $("szML").innerHTML=N.length?N.slice(0,3).map(d=>`<p><b>${esc(nightLabel(d))}</b><br>${CAL.jours[d].map(x=>esc(shortT(x.ext)+" – "+shortT(x.dom))).join(" · ")}</p>`).join("")+(N.length>3?`<p>Et ${N.length-3} soirées plus anciennes.</p>`:""):"<p>Aucun match joué dans la période.</p>"}
+function szRegler(n){SZP=n;try{localStorage.setItem("nba:szp",String(n))}catch(e){}RV.clear();PHC={k:"",m:new Map()};rerender();renderGames();szSuite();szCfg()}
+document.addEventListener("change",e=>{if(e.target.id=="szP")szRegler(e.target.value=="n"?3:+e.target.value);else if(e.target.id=="szN"){const n=Math.round(+e.target.value);szRegler(Math.max(3,Math.min(12,n||3)))}});
+function szSuite(){try{szCfg();if(view=="stats")stats();if(window.radarRefresh)radarRefresh();if(!$("rd").hidden&&openId)openRd(openId);if(!$("fmd").hidden&&fmKey)openFm(fmKey)}catch(e){}}
 function renderGames(){
   const s=J.scores||{};games=Array.isArray(s.matchs)?s.matchs.filter(x=>x&&x.dom&&x.ext):[];
   const num=v=>v!==""&&v!=null&&Number.isFinite(+v)?+v:null;
@@ -1261,7 +1280,7 @@ function home(){
   const L=[...items].sort(byDate),u=L.find(o=>o.une)||L[0];
   if(!u){$("home").innerHTML='<p class="empty"><b>Les infos arrivent bientôt</b>Repasse dans quelques minutes.</p>';return}
     const G=L.filter(o=>isGrand(o)&&o!==u).slice(0,8);
-  const s=isGrand(u)&&!(nsOn()&&(u.genre=="recap"||u.genre=="portrait"||szSens(u)))?keyStat(u):null,M=media(u,"ph",""),ph=M.p;
+  const s=isGrand(u)&&!(szProt(u.date)&&(u.genre=="recap"||u.genre=="portrait"||szSens(u)))?keyStat(u):null,M=media(u,"ph",""),ph=M.p;
   const une=`<button class="une${LUS.has(u.id)?" lu":""}" data-o="${esc(u.id)}" data-ph type="button">${M.h}${ph&&ph.credit?`<span class="cr">${esc(ph.credit)}</span>`:""}<span class="k">${esc(isGrand(u)?(GENRES[u.genre]||"Grand format"):(CL[catsOf(u).filter(c=>c!="grands")[0]]||"NBA"))}</span>${s?`<span class="stat"><b>${esc(s.n)}</b><span>${esc(s.t)}</span></span>`:""}<h2>${esc(u.titre)}</h2><p>${esc(u.resume)}</p><span class="m"><span>${esc(u.source)}${isGrand(u)?" · "+mins(u)+" min":""}</span><b>${isGrand(u)?"Lire l'article":u.fiche?"Lire la fiche":"Lire"}</b></span></button>`;
   /* à la une et grands formats réunis en une seule rangée ; seule la une reste en orange */
   let h=`<section class="gfs full" aria-labelledby="gH"><div class="sec-h"><h2 id="gH">À la <span>une</span></h2>${G.length?`<button class="all" type="button" data-cat="grands">Grands formats →</button>`:""}</div><div class="hs">${une}${G.map(gfCard).join("")}</div></section>`;
@@ -1608,7 +1627,7 @@ $("team").innerHTML+=TEAMS.map(t=>`<option>${esc(t)}</option>`).join("");
 /* lecteur */
 let openId=null;
 function openRd(id){const o=items.find(x=>x.id==id);if(!o)return;openId=id;
-  if(nsOn()&&!RV.has(id)&&szSens(o)){$("rdT").textContent=o.titre;$("rdK").textContent=(o.equipes||[]).slice(0,3).join(", ");$("rdM").textContent="";$("rdC").innerHTML=szBox(id,"","Ce texte et ses résultats sont");$("rdFav").textContent=favs.has(id)?"★ Gardé":"☆ Garder";
+  if(szProt(o.date)&&!RV.has(id)&&szSens(o)){$("rdT").textContent=o.titre;$("rdK").textContent=(o.equipes||[]).slice(0,3).join(", ");$("rdM").textContent="";$("rdC").innerHTML=szBox(id,"","Ce texte et ses résultats sont");$("rdFav").textContent=favs.has(id)?"★ Gardé":"☆ Garder";
     const was=!$("rd").hidden;$("rd").hidden=false;document.body.style.overflow="hidden";if(!was)try{history.pushState({rd:1},"")}catch(e){}dlSet();return}
   marqueLu(o.id);
   const par=t=>String(t||"").split(/\n+/).filter(Boolean).map(x=>`<p class="t">${esc(x)}</p>`).join("");
@@ -1728,11 +1747,11 @@ function renderCal(){if(!CAL)return;
   const all=Object.keys(CAL.jours).filter(d=>CAL.jours[d].length).sort();if(!all.length)return;
   if(!all.includes(calDay)){const s0=J.scores&&J.scores.date;calDay=all.includes(s0)?s0:(all.find(d=>CAL.jours[d].some(x=>x.sExt==null))||all[all.length-1])}
   const block=d=>{const L=CAL.jours[d];if(!L.length)return"";
-    const veil=nsOn()&&!RV.has("cal|"+d)&&L.some(x=>x.sExt!=null);
-    return `${veil?szBox("cal|"+d,"","Les scores de cette soirée sont"):""}<h3 class="cday">${esc(nightLabel(d))}<small>${esc(new Date(d+"T12:00").toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long"}))} aux États-Unis · ${L.length} match${L.length>1?"s":""}</small></h3>${(e=>e?`<p class="etat ${e[0]}">${e[1]}</p>`:"")(etatSoiree(d))}`+L.map(x=>{const fin=x.sExt!=null&&x.sDom!=null,k=fin&&!veil?feuilleKey(d,x):"";
+    const veil=szProt(d)&&!RV.has("cal|"+d)&&L.some(x=>x.sExt!=null);
+    return `${veil?szBox("cal|"+d,"","Les scores de cette soirée sont"):""}<h3 class="cday">${esc(nightLabel(d))}<small>${esc(new Date(d+"T12:00").toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long"}))} aux États-Unis · ${L.length} match${L.length>1?"s":""}</small></h3>${(e=>e?`<p class="etat ${e[0]}">${e[1]}</p>`:"")(etatSoiree(d))}`+L.map(x=>{const fin=x.sExt!=null&&x.sDom!=null,vu=!veil||RV.has(d+"|"+x.dom),k=fin&&vu?feuilleKey(d,x):"";
       const dv=(J.diffuseurs||{})[d+"|"+x.dom]||((J.soir||{}).date==d?(((J.soir.matchs||[]).find(m=>m.dom==x.dom)||{}).diffuseur||""):"");
-      const inner=`<span class="h">${fin?"FIN":esc(x.heure||"")}</span><span class="tm2">${ecu(x.ext,16)} ${esc(shortT(x.ext))} <span style="color:var(--mut)">@</span> ${ecu(x.dom,16)} ${esc(shortT(x.dom))}<small>${esc([x.note,x.prolongation?"Prolongation":"",fin&&!veil&&x.top?x.top:"",!fin&&x.dateParis&&x.dateParis!=d?"le "+new Date(x.dateParis+"T12:00").toLocaleDateString("fr-FR",{weekday:"short",day:"numeric"})+" (Paris)":"",!fin?(dv||"NBA League Pass"):""].filter(Boolean).join(" · "))}</small></span><span class="r">${fin?veil?"••":`${x.sExt}-${x.sDom}${k?"<small>Feuille →</small>":""}`:""}</span>`;
-      return k?`<button class="cgame" type="button" data-fm="${esc(k)}">${inner}</button>`:`<div class="cgame">${inner}</div>`}).join("")};
+      const inner=`<span class="h">${fin?"FIN":esc(x.heure||"")}</span><span class="tm2">${ecu(x.ext,16)} ${esc(shortT(x.ext))} <span style="color:var(--mut)">@</span> ${ecu(x.dom,16)} ${esc(shortT(x.dom))}<small>${esc([x.note,x.prolongation?"Prolongation":"",fin&&vu&&x.top?x.top:"",!fin&&x.dateParis&&x.dateParis!=d?"le "+new Date(x.dateParis+"T12:00").toLocaleDateString("fr-FR",{weekday:"short",day:"numeric"})+" (Paris)":"",!fin?(dv||"NBA League Pass"):""].filter(Boolean).join(" · "))}</small></span><span class="r">${fin?!vu?`••<small>Voir</small>`:`${x.sExt}-${x.sDom}${k?"<small>Feuille →</small>":""}`:""}</span>`;
+      return fin&&!vu?`<button class="cgame" type="button" data-sz="${esc(d+"|"+x.dom)}" aria-label="Révéler le score : ${esc(shortT(x.ext))} – ${esc(shortT(x.dom))}">${inner}</button>`:k?`<button class="cgame" type="button" data-fm="${esc(k)}">${inner}</button>`:`<div class="cgame">${inner}</div>`}).join("")};
   const i=all.indexOf(calDay),s1=Math.max(0,Math.min(i-3,all.length-7)),st=all.slice(s1,s1+7);
   const wd=d=>new Date(d+"T12:00").toLocaleDateString("fr-FR",{weekday:"short"}).replace(".","");
   $("pK").innerHTML=`<div class="cnav"><button type="button" class="cnb" data-cd="${esc(all[i-1]||"")}" ${i>0?"":"disabled"} aria-label="Soirée précédente">‹</button><div class="cstrip">${st.map(d=>`<button type="button" class="cchip" data-cd="${esc(d)}" aria-pressed="${d==calDay}"><small>${esc(wd(d))}</small><b>${+d.slice(8)}</b><small>${esc(["janv","févr","mars","avr","mai","juin","juil","août","sept","oct","nov","déc"][+d.slice(5,7)-1])}</small></button>`).join("")}</div><button type="button" class="cnb" data-cd="${esc(all[i+1]||"")}" ${i<all.length-1?"":"disabled"} aria-label="Soirée suivante">›</button></div><label class="cjump">Aller à une date (américaine) <input type="date" id="cdate" value="${esc(calDay)}" min="${esc(all[0])}" max="${esc(all[all.length-1])}"></label>`+block(calDay)+`<p class="clleg">Heures de Paris. Source : ${esc(CAL.source||"Basketball-Reference")}. Chaîne indiquée quand beIN SPORTS ou Prime Video diffuse le match ; sinon, il n'est visible en France que sur le NBA League Pass (programme TV connu à ce jour).</p>`}
@@ -1803,7 +1822,7 @@ function apply(j,keep){J=j||{};mergeStats();
   const MAJ=(()=>{try{const m=CAL&&CAL.maj&&String(CAL.maj).match(/^(\d{4})-(\d\d)-(\d\d)T(\d\d):(\d\d)/);if(!m)return{};const t=new Date(+m[1],m[2]-1,+m[3]).toLocaleDateString("fr-FR",{day:"numeric",month:"long"}),age=(Date.parse(now.toLocaleString("sv-SE",{timeZone:"Europe/Paris"}).replace(" ","T"))-Date.parse(m[0]))/36e5;return{txt:"Mis à jour le "+t+" à "+m[4]+"h"+m[5],old:age>24}}catch(e){return{}}})();
   $("ed").innerHTML=`<b>${esc(now.toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long"}).replace(/^./,c=>c.toUpperCase()))}</b>${esc(MAJ.txt||(J.quand?"Mis à jour "+J.quand:""))}${MAJ.old?` <span class="stale">· données en retard</span>`:""}`;
   $("vN").textContent=vids.length||"";
-  renderGames();revoir();home();if(window.radarRefresh)radarRefresh();
+  renderGames();revoir();home();szCfg();if(window.radarRefresh)radarRefresh();
   if(view=="list")list();if(view=="videos")vlist();if(view=="stats")stats();if(view=="search")search();if(view=="team")teamPage();if(view=="player")playerPage();
 }
 /* photos : la plus récente d'abord, et l'année dans le crédit (jamais une vieille photo présentée comme actuelle) */
