@@ -13,6 +13,7 @@ Pour ménager la jauge d'utilisation : deux cycles par jour. Veille 9h47 et 21h4
 - Tous : soyez économes en recherches (pas de recherche en double d'un fait déjà prouvé dans verif/preuves.json).
 
 ## Pour tous
+- Marque : le site s'appelle Pick & Scroll. Ne plus écrire « NBA Mercato » (source d'un grand format : « Rédaction Pick & Scroll »).
 - Rendez-vous : joueurs échangeables depuis le 15 décembre ; autres dates jusqu'au 15 janvier ; affiches de Noël le 25 ; date limite des échanges le 11 février.
 - Grands formats : mercredi 23 = portrait ou dossier (pas une analyse : celle des Celtics est faite le 22) ; jeudi 24 = dossier ou analyse sur les affiches de Noël (25) ; vendredi 25 = au choix, genre différent du 24. Déjà publiés, ne pas y revenir : analyse des Celtics (22), recap de la semaine (21), portrait de Cooper Flagg (20), dossier date limite (19), analyse du Heat (18).
 - Déjà traités, pas de nouvelle brève sans fait nouveau : finale de la Cup, expansion Las Vegas/Seattle, Castle à 3 points, amendes Udoka/Rollins/Jokic/Morant, Wiseman-Drummond, marché des pivots, Butler, Peterson, arthroscopie de Leonard, Heat (analyse du 18), Bitadze (saison terminée), Herb Jones, Jalen Smith, Missi, expansion Seattle, Nuggets Dunn-Jones, Haliburton (IRM), Curry-Green à Toronto, Nuggets-Clippers (Gordon), Heat-Bulls, Hornets-Sixers, Futures League/Nike.

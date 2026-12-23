@@ -30,13 +30,14 @@ def page(url, titre, desc, corps, jsonld=None, typ="website"):
 <link rel="canonical" href="{esc(full)}">
 <meta property="og:type" content="{typ}"><meta property="og:site_name" content="Pick & Scroll"><meta property="og:locale" content="fr_FR">
 <meta property="og:title" content="{esc(titre)}"><meta property="og:description" content="{esc(desc[:300])}"><meta property="og:url" content="{esc(full)}">
-<meta name="twitter:card" content="summary"><link rel="icon" href="{BASE}icon-192.png">
+<meta property="og:image" content="{BASE}og.png"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="{BASE}icon-192.png">
 {ld}<style>{CSS}</style></head><body><main><header><a class="l" href="{BASE}">Pick & Scroll</a></header>
 {corps}
 <p><a class="app" href="{BASE}#/{url.rstrip('/')}">Ouvrir dans l'appli Pick & Scroll</a></p>
 <p class="m">Pick & Scroll · actualité NBA, mercato, rumeurs et statistiques en français. Synthèses rédigées par une IA à partir de sources citées.</p>
 </main></body></html>'''
 
+fr = lambda v: str(v).replace(".", ",")
 def ul(L): return "<ul>" + "".join(f"<li>{x}</li>" for x in L) + "</ul>" if L else ""
 def paras(t): return "".join(f"<p>{esc(p)}</p>" for p in str(t or "").split("\n") if p.strip())
 def lien_art(a): return f'<a href="{BASE}article/{esc(a["id"])}/">{esc(a["titre"])}</a> <span class="m">· {esc(a["date"])}</span>'
@@ -72,25 +73,22 @@ for a in A:
     files[f'article/{a["id"]}/index.html'] = page(f'article/{a["id"]}/', a["titre"], desc, c, ld, "article")
 
 # --- joueurs (moyennes de saison seulement : aucun score de match)
-S = {}
-for m in FE["matchs"].values():
-    for e in m["equipes"]:
-        for x in e["joueurs"]:
-            if not x.get("mp") or x["mp"] in ("", "0:00"): continue
-            s = S.setdefault(x["joueur"], {"g": 0, "pts": 0, "trb": 0, "ast": 0})
-            s["g"] += 1
-            for k in ("pts", "trb", "ast"): s[k] += x.get(k) or 0
+# moyennes : la source unique (scripts/agregats.py), la même que les fiches et les leaders de l'appli
+def cle(n):
+    n = unicodedata.normalize("NFD", n)
+    return "".join(c for c in n if not unicodedata.combining(c)).lower().replace("’", "'").strip()
+S = {m["nom"]: m for m in J("stats/moyennes.json")["joueurs"].values()}
 noms = set(EFF["joueurs"]) | {x for a in A for x in a.get("joueurs", [])}
 for n in sorted(noms):
     t = (EFF["joueurs"].get(n) or {}).get("equipe"); s = S.get(n)
     arts = [a for a in A if n in a.get("joueurs", [])][:12]
     c = f"<h1>{esc(n)}</h1>"
     c += f'<p class="m">{esc(t)}</p>' if t else ""
-    if s and s["g"]:
-        c += f'<h2>Moyennes de la saison</h2><p>{s["pts"]/s["g"]:.1f} points, {s["trb"]/s["g"]:.1f} rebonds et {s["ast"]/s["g"]:.1f} passes décisives en {s["g"]} matchs joués.</p>'
+    if s:
+        c += f'<h2>Moyennes de la saison régulière</h2><p>{fr(s["v"]["pts"])} points, {fr(s["v"]["trb"])} rebonds et {fr(s["v"]["ast"])} passes décisives en {s["g"]} matchs joués.</p>'
     if arts: c += "<h2>L'actualité</h2>" + ul([lien_art(a) for a in arts])
     if t: c += f'<p>Équipe : <a href="{BASE}equipe/{slug(t)}/">{esc(t)}</a></p>'
-    desc = f"{n}" + (f" ({t})" if t else "") + (f" : {s['pts']/s['g']:.1f} pts, {s['trb']/s['g']:.1f} reb, {s['ast']/s['g']:.1f} pds en {s['g']} matchs." if s and s["g"] else ".") + " Actualité et statistiques."
+    desc = f"{n}" + (f" ({t})" if t else "") + (f" : {fr(s['v']['pts'])} pts, {fr(s['v']['trb'])} reb, {fr(s['v']['ast'])} pds en {s['g']} matchs." if s else ".") + " Actualité et statistiques."
     ld = {"@context": "https://schema.org", "@type": "Person", "name": n, "jobTitle": "Basketteur", "url": BASE + f"joueur/{slug(n)}/"}
     if t: ld["memberOf"] = {"@type": "SportsTeam", "name": t, "sport": "Basketball"}
     files[f"joueur/{slug(n)}/index.html"] = page(f"joueur/{slug(n)}/", n, desc, c, ld, "profile")
@@ -99,7 +97,7 @@ for n in sorted(noms):
 rec = {r["equipe"]: r for conf in ("est", "ouest") for r in CL[conf]}
 for t in sorted(rec):
     r = rec[t]
-    joueurs = sorted([n for n, e in EFF["joueurs"].items() if e.get("equipe") == t and S.get(n, {}).get("g", 0) >= 5], key=lambda n: -S[n]["pts"] / S[n]["g"])
+    joueurs = sorted([n for n, e in EFF["joueurs"].items() if e.get("equipe") == t and S.get(n, {}).get("g", 0) >= 5], key=lambda n: -S[n]["v"]["pts"])
     arts = [a for a in A if t in a.get("equipes", [])][:15]
     c = f'<h1>{esc(t)}</h1><p>Bilan de la saison : {r["v"]} victoires, {r["d"]} défaites.</p>'
     if joueurs: c += "<h2>Joueurs de la rotation</h2>" + ul([f'<a href="{BASE}joueur/{slug(n)}/">{esc(n)}</a>' for n in joueurs[:15]])

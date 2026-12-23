@@ -224,6 +224,8 @@ def main(racine=None):
         except Exception:
             pass  # sans le lecteur HTML : les drapeaux déjà connus suffisent
         ecrire(p("stats/moyennes.json"), moyennes(J, maj), compact=True)
+        nuits = sorted({m["date"] for m in feu["matchs"].values()})[-3:]
+        ecrire(p("stats/feuilles-recentes.json"), {"maj": feu.get("maj"), "matchs": {k: m for k, m in feu["matchs"].items() if m["date"] in nuits}}, compact=True)
         L = leaders(J, equipes, francais, maj)
         if len(L["cats"]) == len(CATS):
             ecrire(p("stats/leaders.json"), L)

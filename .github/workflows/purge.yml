@@ -28,7 +28,7 @@ jobs:
       - name: Enregistrer
         run: |
           if [ -z "$(git status --porcelain data.json)" ]; then exit 0; fi
-          git config user.name "Purge NBA Mercato"
+          git config user.name "Purge Pick & Scroll"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Purge : articles de plus de 12 jours" data.json
           git push origin main || { git fetch origin main && git reset --hard origin/main && python3 scripts/purge.py && git commit -m "Purge : articles de plus de 12 jours" data.json && git push origin main; }

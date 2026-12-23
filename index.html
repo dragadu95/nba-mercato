@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Pick &amp; Scroll · l'actu NBA</title><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#111214"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Pick &amp; Scroll"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png">
+<title>Pick &amp; Scroll · l'actu NBA</title><meta name="description" content="Pick &amp; Scroll — La NBA ne dort jamais. Toi, si. Résultats, mercato, rumeurs et stats en français, avec un mode sans spoiler. My Catch Up : ta nuit NBA, à ton rythme."><link rel="canonical" href="https://pickandscroll.fr/"><meta property="og:type" content="website"><meta property="og:site_name" content="Pick &amp; Scroll"><meta property="og:locale" content="fr_FR"><meta property="og:title" content="Pick &amp; Scroll — La NBA ne dort jamais. Toi, si."><meta property="og:description" content="My Catch Up — Ta nuit NBA, à ton rythme. L'actu NBA en français, sans spoiler si tu veux."><meta property="og:url" content="https://pickandscroll.fr/"><meta property="og:image" content="https://pickandscroll.fr/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Pick & Scroll","url":"https://pickandscroll.fr/","inLanguage":"fr"}</script><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#111214"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Pick &amp; Scroll"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png">
 <link rel="preload" href="polices/manrope.woff" as="font" type="font/woff" crossorigin><link rel="preload" href="polices/barlow-800.woff" as="font" type="font/woff" crossorigin>
 <style>/* polices hébergées sur le site (licence SIL OFL) : aucune requête vers Google */
 @font-face{font-family:"Manrope";font-style:normal;font-weight:400 800;font-display:swap;src:url(polices/manrope.woff) format("woff")}
@@ -788,7 +788,7 @@ a{color:inherit}
 .rc .rv{font:800 26px/1 var(--cond);color:var(--otxt);display:flex;align-items:center;gap:10px}.rc .rv button{font-size:12px}
 /* bloc unique « La nuit » : cartes classées + scores masqués par défaut */
 .szcfg{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;font-size:12.5px;color:var(--mut);padding:0 16px 10px}.szcfg select,.szcfg input{font:inherit;color:var(--ink);background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:7px 8px;min-height:36px}.szcfg input{width:64px}.szcfg details{flex:1 1 100%}.szcfg summary{cursor:pointer;min-height:32px;display:flex;align-items:center}.szcfg details p{margin:4px 0 8px}
-.szbox{display:flex;line-height:1.35;gap:12px;align-items:center;justify-content:space-between;background:var(--card2);border-radius:14px;padding:12px 14px;margin:10px 0;font-size:14px}.szbox button{flex:none}.szbox button,.szrow{border:0;border-radius:10px;background:var(--o);color:#fff;font-weight:700;padding:10px 14px;min-height:40px}.szrow{display:block;width:100%;background:transparent;color:var(--o);padding:6px}body:not(.nospoil) .szrow{display:none}
+.szbox{display:flex;line-height:1.35;gap:12px;align-items:center;justify-content:space-between;background:var(--card2);border-radius:14px;padding:12px 14px;margin:10px 0;font-size:14px}.szbox button{flex:none}.szbox button,.szrow{border:0;border-radius:10px;background:var(--o);color:#111;font-weight:700;padding:10px 14px;min-height:40px}.szrow{display:block;width:100%;background:transparent;color:var(--o);padding:6px}body:not(.nospoil) .szrow{display:none}
 .vko{display:flex;flex-direction:column;gap:6px;align-items:center;justify-content:center;text-align:center;aspect-ratio:16/9;width:100%;border-radius:14px;background:#16171a;color:#fff;padding:16px;font-size:14px}.vko a{color:#ff7a3d;font-weight:700}
 .rc .rv{display:none}.rc.on .rv,body:not(.nospoil) .rc .rv{display:flex}
 .rc.on .sbtn,body:not(.nospoil) .rc .sbtn{display:none}
@@ -824,7 +824,9 @@ body:has(#vHome:not([hidden])) .note{color:var(--mut)}
 .mf-r{display:flex;align-items:center;flex-wrap:wrap;gap:2px 8px}.mf-r em{font-style:normal;font-size:12px;color:var(--mut)}
 .mf-t{display:flex;align-items:center;gap:5px;min-height:40px;padding:0;border:0;background:none;font:800 18px/1 var(--cond);text-transform:uppercase}.mf-t b{font-size:21px;color:var(--otxt)}
 .mf-f{min-height:32px;padding:0;border:0;background:none;color:var(--otxt);font-weight:800;font-size:12px;white-space:nowrap}
+.shb{min-height:40px;border-radius:99px;border:1px solid var(--line);background:transparent;color:inherit;font:700 13px var(--sans,inherit);padding:0 16px}
 .szpill{position:fixed;right:12px;bottom:calc(var(--tabh) + env(safe-area-inset-bottom) + 10px);z-index:24;display:flex;align-items:center;gap:8px;min-height:44px;padding:0 6px 0 14px;border-radius:99px;border:1px solid #3a3b40;background:#17181c;color:#f1f0ec;font-weight:700;font-size:13px;box-shadow:0 6px 18px rgba(0,0,0,.4)}
+.szpill i{font-style:normal}.szpill.mini i{display:none}.szpill.mini{padding-left:10px}
 .szpill b{padding:6px 12px;border-radius:99px;background:var(--o);color:#111;font-size:13px}
 .szpill[aria-pressed=false] b{background:#2c2e34;color:#f1f0ec}
 body{padding-bottom:calc(var(--tabh) + env(safe-area-inset-bottom) + 60px)}
@@ -889,7 +891,7 @@ body{padding-bottom:calc(var(--tabh) + env(safe-area-inset-bottom) + 60px)}
 
 <div id="vSearch" class="view" hidden></div>
 
-<div class="wrap"><p class="note">Infos, fiches et grands formats rédigés par Claude, une IA, à partir de plusieurs sources citées sous chaque texte. Les articles d'origine appartiennent à leurs médias ; vidéos des diffuseurs officiels, lues depuis YouTube ; photos sous licence libre, créditées.<br><button type="button" id="mlO">Mentions légales</button> · <button type="button" id="crO">Crédits photos</button></p></div>
+<div class="wrap"><p class="note"><b>Pick &amp; Scroll — La NBA ne dort jamais. Toi, si.</b></p><p class="note">Infos, fiches et grands formats rédigés par Claude, une IA, à partir de plusieurs sources citées sous chaque texte. Les articles d'origine appartiennent à leurs médias ; vidéos des diffuseurs officiels, lues depuis YouTube ; photos sous licence libre, créditées.<br><button type="button" id="mlO">Mentions légales</button> · <button type="button" id="crO">Crédits photos</button></p></div>
 
 <button type="button" class="szpill" id="szPill" aria-pressed="true"></button>
 <nav class="tabs" aria-label="Navigation principale"><div class="wrap">
@@ -903,12 +905,12 @@ body{padding-bottom:calc(var(--tabh) + env(safe-area-inset-bottom) + 60px)}
 
 <div class="sv" id="sv" hidden role="dialog" aria-modal="true" aria-label="Stories de la nuit"></div>
 <div class="rd" id="rd" hidden role="dialog" aria-modal="true" aria-labelledby="rdT">
-  <div class="rdbar"><button id="rdX" type="button">← Retour</button><span class="sp"></span><button id="rdFav" type="button">☆ Garder</button></div>
+  <div class="rdbar"><button id="rdX" type="button">← Retour</button><span class="sp"></span><button type="button" data-share="article">↗ Partager</button><button id="rdFav" type="button">☆ Garder</button></div>
   <div class="rdprog" aria-hidden="true"><i id="rdP"></i></div>
   <article class="rdbody"><p class="rdk" id="rdK"></p><h2 id="rdT" tabindex="-1"></h2><p class="rdmeta" id="rdM"></p><div id="rdC"></div></article>
 </div>
 <div class="rd" id="fmd" hidden role="dialog" aria-modal="true" aria-labelledby="fmT">
-  <div class="rdbar"><button id="fmX" type="button">← Retour</button><h2 id="fmT" class="fmtt" tabindex="-1">Feuille de match</h2></div>
+  <div class="rdbar"><button id="fmX" type="button">← Retour</button><h2 id="fmT" class="fmtt" tabindex="-1">Feuille de match</h2><button type="button" data-share="match">↗ Partager</button></div>
   <div id="fmC"></div>
 </div>
 <div class="rd" id="crd" hidden role="dialog" aria-modal="true" aria-labelledby="crT">
@@ -1110,7 +1112,8 @@ try{const t=localStorage.getItem("nba:cltab");stTab=t=="l"||t=="k"?t:"c"}catch(e
 /* photos (charte, section 2) */
 const hsh=s=>{let h=0;for(const c of String(s))h=(h*31+c.charCodeAt(0))|0;return Math.abs(h)};
 const photoOf=o=>{const p=o&&o.photo;if(p&&okUrl(p.url))return p;if(o&&isGrand(o)&&bank.length)return bank[hsh(o.id)%bank.length];return null};
-const phImg=p=>`<img class="bg" src="${esc(p.url)}" alt="" aria-hidden="true" loading="lazy"><img src="${esc(p.url)}" alt="${esc(p.alt||"")}" loading="lazy" onerror="var b=this.closest('[data-ph]');if(b)b.querySelectorAll('.ph,.cr,.credit').forEach(function(x){x.remove()})">`;
+const phW=u=>window.innerWidth<700?String(u).replace(/\/1280px-/,"/960px-"):u;
+const phImg=p=>`<img class="bg" src="${esc(phW(p.url))}" alt="" aria-hidden="true" loading="lazy" onerror="this.remove()"><img src="${esc(phW(p.url))}" data-full="${esc(p.url)}" alt="${esc(p.alt||"")}" loading="lazy" decoding="async" onerror="if(this.dataset.full&&this.src!=this.dataset.full){this.src=this.dataset.full;this.dataset.full='';return}var b=this.closest('[data-ph]');if(b)b.querySelectorAll('.ph,.cr,.credit').forEach(function(x){x.remove()})">`;
 /* couleurs d'équipes (données factuelles, aucun logo) : [principale, secondaire] */
 const COL={"Atlanta Hawks":["#c8102e","#fdb927"],"Boston Celtics":["#007a33","#ba9653"],"Brooklyn Nets":["#111111","#777d84"],"Charlotte Hornets":["#1d1160","#00788c"],"Chicago Bulls":["#ce1141","#111111"],"Cleveland Cavaliers":["#860038","#fdbb30"],"Dallas Mavericks":["#00538c","#b8c4ca"],"Denver Nuggets":["#0e2240","#fec524"],"Detroit Pistons":["#c8102e","#1d42ba"],"Golden State Warriors":["#1d428a","#ffc72c"],"Houston Rockets":["#ce1141","#c4ced4"],"Indiana Pacers":["#002d62","#fdbb30"],"LA Clippers":["#c8102e","#1d428a"],"Los Angeles Lakers":["#552583","#fdb927"],"Memphis Grizzlies":["#5d76a9","#12173f"],"Miami Heat":["#98002e","#f9a01b"],"Milwaukee Bucks":["#00471b","#eee1c6"],"Minnesota Timberwolves":["#0c2340","#78be20"],"New Orleans Pelicans":["#0c2340","#c8102e"],"New York Knicks":["#006bb6","#f58426"],"Oklahoma City Thunder":["#007ac1","#ef3b24"],"Orlando Magic":["#0077c0","#c4ced4"],"Philadelphia 76ers":["#006bb6","#ed174c"],"Phoenix Suns":["#1d1160","#e56020"],"Portland Trail Blazers":["#e03a3e","#111111"],"Sacramento Kings":["#5a2d81","#63727a"],"San Antonio Spurs":["#111111","#c4ced4"],"Toronto Raptors":["#ce1141","#111111"],"Utah Jazz":["#002b5c","#f9a01b"],"Washington Wizards":["#002b5c","#e31837"]};
 /* écusson maison d'une équipe (SVG dessiné pour le site : bouclier, bande aux couleurs du club, sigle) */
@@ -1214,7 +1217,7 @@ async function fpRender(n){const box=$("fpr");if(!box)return;await ensureMoy();i
   box.innerHTML=`<h3 class="tsec">Fiche joueur</h3><div class="fp">${rows}</div><p class="fpn">Saison 2026-27 · ${c.g} matchs · ${Math.round(c.mn)} min par match · matchs jusqu'au ${esc(longDate(MOY.maj))}. Comparé à ${pool.length} joueurs de rotation.</p><details class="fpm"><summary>Comment c'est calculé</summary><p>Moyennes par match de la saison régulière (la finale de la NBA Cup ne compte pas), les mêmes que dans les Leaders (source : Basketball-Reference). Chaque barre indique la part des ${pool.length} joueurs comparés qui font moins bien que lui. Sont comparés les joueurs ayant disputé au moins ${FPMIN.g} matchs à ${FPMIN.mn} minutes de moyenne ou plus. Le poste n'est pas disponible dans nos données : la comparaison se fait donc sur l'ensemble de la ligue, un pivot est naturellement devant aux rebonds et aux contres. L'adresse à 3 points est le pourcentage de tirs à trois points réussis (au moins 25 tentés sur la saison pour être comparé) et l'adresse à 2 points celui des tirs à deux points (au moins 40 tentés). Les lancers francs ne sont pas comptés. Aucune note globale n'est calculée.</p></details>`;box.hidden=false}
 function playerPage(){const n=curPlayer;if(!n)return;const t=teamOfPlayer(n),P=photosOf(n),A=items.filter(o=>(o.joueurs||[]).includes(n)).sort(byDate);
   $("jC").innerHTML=`<button type="button" class="jback" data-jback>← Retour</button><div class="jhead">${avatar(n,t,84)}<div><h2>${esc(n)}</h2>${t?`<p><button type="button" class="ecu-t" data-team="${esc(t)}">${ecu(t,20)}${esc(t)}</button></p>`:""}</div></div>`
-    +'<div id="fpr" class="fprw"><p class="fpn">Calcul de la fiche…</p></div>'+(P.length?`<h3 class="tsec">Photos · ${P.length}</h3><div class="jgal">${P.map(p=>`<figure>${jImg(p,500,n)}<figcaption>${credit(p,true)}</figcaption></figure>`).join("")}</div>`:`<p class="empty">Pas encore de photo libre pour ce joueur.</p>`)
+    +'<p><button type="button" class="shb" data-share="joueur">↗ Partager la fiche</button></p>'+'<div id="fpr" class="fprw"><p class="fpn">Calcul de la fiche…</p></div>'+(P.length?`<h3 class="tsec">Photos · ${P.length}</h3><div class="jgal">${P.map(p=>`<figure>${jImg(p,500,n)}<figcaption>${credit(p,true)}</figcaption></figure>`).join("")}</div>`:`<p class="empty">Pas encore de photo libre pour ce joueur.</p>`)
     +`<h3 class="tsec">Les infos · ${A.length}</h3><div class="list">${A.length?grouped(A):'<p class="empty">Pas encore d\'info sur ce joueur.</p>'}</div>`;fpRender(n)}
 function mini(o,enMatch){const c=catsOf(o).filter(x=>x!="grands"),ti=enMatch===true&&!o.titre_sr&&o._t!==undefined&&o.titre!==o._t?(c.includes("matchs")?"Résumé du match (masqué)":"Titre masqué"):o.titre;
   return `<button class="mini c-${esc(c[0]||"")}${LUS.has(o.id)?" lu":""}" data-o="${esc(o.id)}" type="button"><span><h4>${esc(ti)}</h4><span class="s">${c.slice(0,2).map(x=>esc(CL[x]||"")).join(" · ")}<span>·</span>${esc(o.source)}${o.langue=="en"?'<span class="en">EN</span>':""}${favs.has(o.id)?"<span>★</span>":""}</span></span><span class="tm">${isGrand(o)?mins(o)+" min":thumb(o)}</span></button>`}
@@ -1240,7 +1243,7 @@ async function revoir(){
 }
 document.addEventListener("click",e=>{const b=e.target.closest("[data-rv]");if(b){const c=b.closest(".rc");c.classList.add("on");RV.add(c.dataset.rk)}});
 (function(){const b=$("nsp");let on=true;try{on=localStorage.getItem("nba:nospoil")!="0"}catch(e){}
-  const ap=()=>{document.body.classList.toggle("nospoil",on);b.textContent=on?"🛡 Safe Zone activée":"Safe Zone désactivée";b.setAttribute("aria-pressed",!on);const f=$("szPill");f.innerHTML=on?"<span>🛡 Scores masqués</span><b>Afficher</b>":"<span>Scores visibles</span><b>Masquer</b>";f.setAttribute("aria-pressed",on)};ap();$("szPill").addEventListener("click",()=>b.click());
+  const ap=()=>{document.body.classList.toggle("nospoil",on);b.textContent=on?"🛡 Safe Zone activée":"Safe Zone désactivée";b.setAttribute("aria-pressed",!on);const f=$("szPill");f.innerHTML=on?"<span>🛡 <i>Scores masqués</i></span><b>Afficher</b>":"<span>Scores visibles</span><b>Masquer</b>";f.setAttribute("aria-pressed",on)};ap();$("szPill").addEventListener("click",()=>b.click());addEventListener("scroll",()=>$("szPill").classList.toggle("mini",scrollY>240),{passive:true});
   b.addEventListener("click",()=>{on=!on;RV.clear();ap();try{localStorage.setItem("nba:nospoil",on?"1":"0")}catch(e){}rerender();szSuite()})})();
 function szCfg(){const box=$("szCfg");if(!box)return;box.hidden=!nsOn();if(box.hidden)return;
   const sel=$("szP"),perso=SZP>2;if(document.activeElement!==$("szN")){sel.value=perso?"n":String(SZP);$("szN").value=perso?SZP:3}$("szNl").hidden=!perso;
@@ -1690,6 +1693,8 @@ function etatSoiree(d){const L=(CAL&&CAL.jours[d]||[]).filter(x=>!/postpon|ppd/i
   const q=QUAL&&QUAL.soirees&&QUAL.soirees[d];if(L.some(x=>x.prov)||(q&&q.statut!="confirmee")||(!q&&L.some(x=>!x.feuille)))return["att","Scores provisoires, feuilles à compléter"];
   return["ok","Résultats confirmés"]}
 const feuilleKey=(d,m)=>{if(!d||!m)return"";const k=d+"|"+m.dom;if(FEU[k])return k;const L=CAL&&CAL.jours&&CAL.jours[d];return L&&L.some(x=>x&&x.dom==m.dom&&(x.feuille||x.quarts))?k:""};
+let RECp=null;
+function ensureRec(){if(FEUok)return Promise.resolve();return RECp||(RECp=fetch("stats/feuilles-recentes.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(f=>{if(f&&f.matchs&&!FEUok)FEU=Object.assign({},f.matchs,FEU)}).catch(()=>{}).finally(()=>{RECp=null}))}
 /* feuilles de match de toute la saison : fichier lourd, chargé seulement à l'ouverture d'une feuille */
 let FEUok=false,FEUp=null;
 function ensureFeu(force){if(FEUok&&!force)return Promise.resolve();if(FEUp)return FEUp;
@@ -1816,7 +1821,7 @@ $("fmC").addEventListener("click",e=>{const b=e.target.closest("[data-fmt],[data
 $("fmX").addEventListener("click",()=>{$("fmd").hidden=true;document.body.style.overflow="";dlSet()});
 
 /* données */
-function apply(j,keep){J=j||{};mergeStats();
+function apply(j,keep){J=j||{};mergeStats();(J.articles||[]).forEach(a=>{if(a&&!a._sz&&/NBA Mercato/.test(a.source||""))a.source=a.source.replace(/NBA Mercato/g,"Pick & Scroll")});
   items=(Array.isArray(J.articles)?J.articles:[]).filter(a=>a&&typeof a=="object"&&a.id).map(szWrap);
   vids=(Array.isArray(J.videos)?J.videos:[]).filter(x=>x&&/^[A-Za-z0-9_-]{11}$/.test(String(x.youtubeId||""))).slice(0,15);
   bank=(Array.isArray(J.photos)?J.photos:[]).filter(p=>p&&okUrl(p.url));
@@ -1842,6 +1847,19 @@ const slugD=t=>String(t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toL
 const TITRE0=document.title;
 const STU={c:"classement",l:"leaders",k:"calendrier"},VUT={list:"Le fil",videos:"Vidéos",radar:"Radar des rumeurs",stats:"Stats",mon:"Mon NBA",team:"Équipe"};
 let fmKey="";
+/* Partage : la page statique (avec aperçu) quand elle ne peut rien dévoiler, sinon le lien direct dans l'appli (aperçu neutre) */
+const SITE="https://pickandscroll.fr/";
+function lienPartage(k){
+  if(k=="article"){const o=items.find(x=>x.id==openId);if(!o)return null;const s=szSens(o);
+    return{url:s?SITE+"#/article/"+o.id:SITE+"article/"+o.id+"/",title:s?"Pick & Scroll · une info NBA (sans spoiler)":o._t}}
+  if(k=="match"&&fmKey){const [d,h]=fmKey.split("|");return{url:SITE+"#/match/"+d+"/"+slugD(h),title:"Pick & Scroll · feuille de match ("+shortT(h)+")"}}
+  if(k=="joueur"&&curPlayer)return{url:SITE+"joueur/"+slugD(curPlayer)+"/",title:curPlayer+" · Pick & Scroll"};
+  return null}
+async function partager(b){const l=lienPartage(b.dataset.share)||(b.dataset.url?{url:SITE+b.dataset.url,title:b.dataset.titre}:null);if(!l)return;
+  const dit=t=>{const a=b.textContent;b.textContent=t;setTimeout(()=>{b.textContent=a},2000)};
+  try{if(navigator.share){await navigator.share({title:l.title,url:l.url});window.cuPing&&cuPing("partage-"+(b.dataset.share||"dossier"));return}}catch(e){if(e&&e.name=="AbortError")return}
+  try{await navigator.clipboard.writeText(l.url);dit("Lien copié ✓");window.cuPing&&cuPing("partage-"+(b.dataset.share||"dossier"))}catch(e){prompt("Copie ce lien :",l.url)}}
+document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-share]");if(b)partager(b)});
 function dlHash(){if(!$("rd").hidden&&openId)return"#/article/"+openId;
   if(!$("fmd").hidden&&fmKey){const [d,h]=fmKey.split("|");return"#/match/"+d+"/"+slugD(h)}
   if(view=="player"&&curPlayer)return"#/joueur/"+slugD(curPlayer);
@@ -2017,7 +2035,7 @@ function fiche(id){const r=DATA.find(x=>x.id==id);if(!r)return;ensureOv();const 
   const bloc=p=>{const L=LV[p.degre];return`<div class="rr-box rr-d${L.n}"><p class="rr-ty">${esc(TY[p.type])}</p><div class="rr-rt">${teamLine(p)}</div><div class="rr-rg">${gauge(p.degre,56)}<span class="rr-dl">${L.l}<i>${L.n}/4 · ${esc(L.d)}</i></span></div><p class="rr-t">${esc(p.texte)}</p>
     ${p.histo.length?`<h3>Évolution du degré</h3><ul class="rr-tl">${p.histo.map(s=>`<li class="rr-d${LV[s.degre].n}"><span class="rr-st">${esc(fmtD(s.d))} · <b>${esc(s.degre)}</b></span><span>${esc(s.note)}</span></li>`).join("")}</ul>`:""}
     <h3>Sources</h3><ul class="rr-srcs">${p.src.map(x=>`<li><button type="button" data-rr-art="${esc(x.aid)}"><b>${esc(x.insider)}</b> (${esc(x.media.replace(/^non précisé \((relayé par [^)]*)\)$/,"$1"))}) · ${esc(fmtD(x.date))}<span>${esc(x.titre)}</span></button></li>`).join("")}</ul></div>`};
-  q("rrC").innerHTML=`<p class="rr-rdk">${r.joueurs.length?"Dossier joueur":"Dossier franchise"} · ${n} piste${n>1?"s":""}</p><h2 id="rrT" tabindex="-1">${esc(names(r))}</h2><p class="rr-rdmeta">Dernière information ${esc(rel(r.maj))}</p>${r.pistes.map(bloc).join("")}
+  q("rrC").innerHTML=`<p class="rr-rdk">${r.joueurs.length?"Dossier joueur":"Dossier franchise"} · ${n} piste${n>1?"s":""}</p><h2 id="rrT" tabindex="-1">${esc(names(r))}</h2><p class="rr-rdmeta">Dernière information ${esc(rel(r.maj))}</p><p><button type="button" class="shb" data-share="dossier" data-url="${r.joueurs.length?"joueur/"+slugD(r.joueurs[0])+"/":"radar/"}" data-titre="${esc(names(r))} · Radar Pick & Scroll">↗ Partager ce dossier</button></p>${r.pistes.map(bloc).join("")}
   <p class="rr-foot">Rumeurs attribuées, pas des faits tant que l'équipe n'a rien annoncé. Degrés et résumés établis par Claude, une IA, à partir des sources citées.</p>`;
   q("rrOv").hidden=false;q("rrOv").scrollTop=0;document.body.style.overflow="hidden";q("rrT").focus({preventScroll:true});try{history.pushState({rr:1},"")}catch(e){}}
 function hide(){const o=q("rrOv");if(o&&!o.hidden){o.hidden=true;document.body.style.overflow=""}}
@@ -2054,7 +2072,7 @@ const modeTxt=k=>k==15&&VDISPO===false?"L’essentiel, les matchs et leurs chiff
 let screen="setup",prog=[],AR=[],timer=null,note="";const shown=RV;
 /* Suivi sans traceur : des compteurs dans ce navigateur. Aucun envoi tant que GC est vide (compte GoatCounter, sans cookie). */
 const GC="";
-if(GC&&/pickandscroll\.fr$/.test(location.hostname)){window.goatcounter={no_onload:true};const s=document.createElement("script");s.async=true;s.dataset.goatcounter=GC;s.src="https://gc.zgo.at/count.js";document.head.append(s)}
+if(GC&&/pickandscroll\.fr$/.test(location.hostname)&&!navigator.doNotTrack&&!navigator.globalPrivacyControl){window.goatcounter={no_onload:true};const s=document.createElement("script");s.async=true;s.dataset.goatcounter=GC;s.src="https://gc.zgo.at/count.js";document.head.append(s)}
 window.cuPing=n=>{S.stats[n]=(S.stats[n]||0)+1;save();try{if(GC&&window.goatcounter.count)window.goatcounter.count({path:"cu/"+n,event:true})}catch(e){}};
 const today=()=>new Date().toLocaleDateString("sv-SE",{timeZone:"Europe/Paris"});
 function visit(){const t=today();if(S.last==t)return;const k=S.last?nDays(t,S.last):0;if(k==1)cuPing("retour-j1");if(S.first&&nDays(t,S.first)==7)cuPing("retour-j7");S.first=S.first||t;S.last=t;save()}
@@ -2265,7 +2283,7 @@ function maj(){const N=nouveautes(),reste=R().ids.filter(id=>!R().done[id]).leng
   <div class="cu-ft"><button type="button" class="cu-gh" data-cu="garder">Reprendre tel quel</button><button type="button" class="cu-cta" data-cu="actualiser">Actualiser</button></div>`}
 async function open(how){
   if(!items.length||!night())return;
-  await loadINT();AR=await loadARC()||[];await ensureFeu();note="";visit();cuPing("ouvert");
+  await loadINT();AR=await loadARC()||[];await ensureRec();note="";visit();cuPing("ouvert");
   VDISPO=candidats(15).video.length>0;
   const first=box.hidden;box.hidden=false;document.body.style.overflow="hidden";
   if(first)try{history.pushState({cu:1},"")}catch(e){}
@@ -2284,7 +2302,7 @@ function hideCu(){stop();if(screen=="play"&&R()){const i=prog[R().idx];if(i)cuPi
 const close=()=>{if(history.state&&history.state.cu)history.back();else hideCu()};
 function move(st){const r=R(),it=prog[r.idx],id=it.id;if(st=="ok"||r.done[id]!="ok")r.done[id]=st;stop();note="";
   if(st=="ok"){S.seen[id]=S.seen[id]||night();for(const k in S.seen)if(nDays(night(),S.seen[k])>10)delete S.seen[k]}else cuPing("passe-"+it.type);
-  let n=prog.findIndex((x,k)=>k>r.idx&&!r.done[x.id]);if(n<0)n=prog.findIndex(x=>!r.done[x.id]);if(n<0){screen="end";cuPing("complet")}else r.idx=n}
+  let n=prog.findIndex((x,k)=>k>r.idx&&!r.done[x.id]);if(n<0)n=prog.findIndex(x=>!r.done[x.id]);if(n<0){screen="end";const vus=prog.filter(x=>r.done[x.id]=="ok").length;cuPing("termine");if(vus==prog.length)cuPing("complet");else if(vus>=.75*prog.length)cuPing("essentiel")}else r.idx=n}
 addEventListener("popstate",e=>{if(!box.hidden&&!(e.state&&(e.state.cu||e.state.rd)))hideCu()});
 document.addEventListener("keydown",e=>{if(e.key=="Escape"&&!box.hidden&&$("rd").hidden&&$("fmd").hidden)close()});
 box.addEventListener("change",e=>{if(e.target.id=="cuTeam"&&e.target.value){monToggle("teams",e.target.value);render()}});
@@ -2325,7 +2343,7 @@ window.catchUpBanner=()=>{
   <span class="q">Tu as combien de temps ?<button type="button" class="mcu-perso" data-cu="open" aria-label="Personnaliser : favoris et spoilers">⚙ Réglages</button></span>
   <span class="m">${[2,5,15,30].map(k=>`<button type="button" data-cu="pick" data-min="${k}"${S.min==k?' class="on" aria-pressed="true"':' aria-pressed="false"'}><b>${k}<u>min</u></b><small>${short[k]}</small></button>`).join("")}</span>`+
   (unfinished()&&R().min==S.min?`<button type="button" class="mcu-go" data-cu="resume"><i>▶</i>Reprendre mon programme</button>`:`<button type="button" class="mcu-go" data-cu="quick"><i>▶</i>Lancer mes ${S.min} min</button>`)+`</div>`};
-aubRefresh();
+visit();aubRefresh();
 })();
 }
 </script>
