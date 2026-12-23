@@ -1182,7 +1182,7 @@ const byLast=n=>{const k=Object.keys(PT).find(x=>x.split(" ").filter(w=>!/^(jr|s
 const credit=(p,link)=>p&&p.credit?(link&&okUrl(p.lien)?`<a href="${esc(p.lien)}" target="_blank" rel="noopener">${esc(p.credit)}</a>`:esc(p.credit)):"";
 
 /* stat clé d'un grand format (1re ligne de l'encadré) */
-const keyStat=g=>{for(const l of ((g.papier&&g.papier.encadre||{}).lignes||[]).slice(0,3)){const m=/^([+\-−]?\d[\d,.]*)\s*(?::\s*)?(.*)$/.exec(l||"");if(m&&m[1].length<=6&&!/^(er\s)?(janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre)\b/i.test(m[2])){const u=/^(M\$|Md\$|%|pts?|points?)\s*:?\s*(.*)$/i.exec(m[2]);return u?{n:m[1]+(u[1]=="%"?"":" ")+u[1],t:u[2].replace(/^./,c=>c.toUpperCase())}:{n:m[1],t:m[2]}}}return null};
+const keyStat=g=>{for(const l of ((g.papier&&g.papier.encadre||{}).lignes||[]).slice(0,3)){const m=/^([+\-−]?\d[\d,.]*(?:[-–]\d+)?)\s*(?::\s*)?(.*)$/.exec(l||"");if(m&&m[1].length<=6&&!/^(er\s)?(janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre)\b/i.test(m[2])){const u=/^(M\$|Md\$|%|pts?|points?)\s*:?\s*(.*)$/i.exec(m[2]);return u?{n:m[1]+(u[1]=="%"?"":" ")+u[1],t:u[2].replace(/^./,c=>c.toUpperCase())}:{n:m[1],t:m[2]}}}return null};
 
 /* vignettes et fiches joueurs : uniquement les photos de la photothèque, créditées */
 const sized=(u,w)=>vign(u,w);
