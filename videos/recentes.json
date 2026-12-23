@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23T12:44Z",
+ "maj": "2026-12-23T17:44Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,17 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "Pw1yrVusu_E",
+   "titre": "REPLAY - NBA Extra (23/12) : COOPER FLAGG et les MAVS enchaînent, le THUNDER à l'arrêt !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-23T14:32:18+00:00",
+   "equipes": [
+    "Dallas Mavericks",
+    "Oklahoma City Thunder"
+   ],
+   "url": "https://www.youtube.com/watch?v=Pw1yrVusu_E"
+  },
   {
    "youtubeId": "xvk9gVwQ9aM",
    "titre": "Résumé : THUNDER @ PISTONS, OKC va enfin enchaîner ?",
@@ -161,17 +172,6 @@
    "publie": "2026-12-21T09:27:48+00:00",
    "equipes": [],
    "url": "https://www.youtube.com/watch?v=HEwKg1PGiEc"
-  },
-  {
-   "youtubeId": "WeM_eLMnl8E",
-   "titre": "Résumé : KINGS @ HEAT, GIANNIS et ADEBAYO font parler leur PUISSANCE !",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-21T07:50:32+00:00",
-   "equipes": [
-    "Miami Heat",
-    "Sacramento Kings"
-   ],
-   "url": "https://www.youtube.com/watch?v=WeM_eLMnl8E"
   },
   {
    "youtubeId": "FhOnQ-G-q_c",
