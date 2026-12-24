@@ -18,3 +18,4 @@ jobs:
         env:
           TERMES_PRIVES: ${{ secrets.TERMES_PRIVES }}
       - run: python3 scripts/controle_donnees.py
+      - run: node scripts/test_safezone.js

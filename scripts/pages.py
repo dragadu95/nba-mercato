@@ -45,8 +45,8 @@ def code_a(i):
     for c in str(i).encode(): h = ((h ^ c) * 16777619) & 0xffffffff
     return f"{h:08x}"
 # mêmes règles que la Safe Zone de l'appli (SZS, SZR, SPN, SPW, SZM dans index.html), en un peu plus prudent
-SZ = re.compile(r"\b\d{2,3}\s?[-–]\s?\d{2,3}\b|victoires?|défaites?|succès|revers\b|l'emport|s'impos|\bbattus?\b|\bbattent\b|\ba battu\b", re.I)
-SZ_MATCH = re.compile(r"\b(bat|battent|battus?|gagne|gagnent|s'impose|s'imposent|l'emporte|l'emportent|domine|dominent|plie|plient|écrase|écrasent|élimine|éliminent|remporte|remportent|victoire|défaite|perd|perdent|chute|tombe|renverse|punit|craque)\b|renvers|enchaîn|domin|écras|\bchut|\bperd|\bgagn|puni|élan|arrach|craqu|\b\d{1,2}-\d{1,2}\b|\b\d+ (points|rebonds|passes)\b", re.I)
+SZ = re.compile(r"\b\d{2,3}\s?[-–]\s?\d{2,3}\b|victoires?|défaites?|succès|revers\b|l'emport|s'impos|\bbattus?\b|\bbattent\b|\ba battu\b|triomph|\bvien(t|nent) à bout|invaincu|terrass|surclass|humili", re.I)
+SZ_MATCH = re.compile(r"buzzer|assomm|corrige|\bcoulent?\b|crucifi|s.effondr|game.?winner|\broulent? sur|\b(bat|battent|battus?|gagne|gagnent|s'impose|s'imposent|l'emporte|l'emportent|domine|dominent|plie|plient|écrase|écrasent|élimine|éliminent|remporte|remportent|victoire|défaite|perd|perdent|chute|tombe|renverse|punit|craque)\b|renvers|enchaîn|domin|écras|\bchut|\bperd|\bgagn|puni|élan|arrach|craqu|\b\d{1,2}-\d{1,2}\b|\b\d+ (points|rebonds|passes)\b", re.I)
 def sensible(a):
     t = f'{a["titre"]} {a.get("resume") or ""}'.replace("’", "'")
     return ("matchs" in a.get("categories", []) or a.get("genre") == "recap" or bool(SZ.search(t)) or bool(SZ_MATCH.search(t) and "matchs" in a.get("categories", []))
