@@ -315,3 +315,15 @@ Agents (tous SUCCEEDED, aucune relance) :
 Site : version 1798063170-cfc6, « le 23 décembre à 22h42 » (à jour), 224 articles, 13 ajoutés le 23 dont 1 grand format (dossier Bucks sans Horst), 2 vidéos (Pistons-Thunder et Mavericks-Warriors du 22), diffuseurs jusqu'au 30 décembre (aucun match le 24, 5 entrées le 25), 0 doublon, aucun champ interdit, aucun lien d'accueil, 4 rumeurs du jour. data.json du dépôt identique à l'artifact (sha256 59eaf7f4…). videos/recentes.json : maj 21h59 UTC, aucune erreur. 5 brèves du jour sans champ analyse (fiches courtes voulues).
 Problèmes : détails sans page ouverte encore corrigés par le vérificateur (5e jour, mais 3 corrections seulement, en baisse) ; consigne maintenue. Le pull --ff-only a échoué pour le juriste, le vérificateur et moi (main réécrit à distance) : remise à niveau sur origin/main faite sans perte.
 Décisions : rien publié, aucune recherche web, aucune relance. Consignes réécrites (affiches de Noël le 24, portrait ou actu de Noël le 25). Pas de nouvelle proposition.
+
+## 2026-12-24 23h50
+À décider par l'éditeur : rappel P8 (acceptée, à appliquer par l'éditeur : scripts/phototheque.py, refuser les auteurs inconnus et retirer la photo d'Yves Missi). Aucun blocage nouveau (restent Porzingis, Rozier, Lillard), aucune tâche en échec.
+Agents (tous SUCCEEDED, aucune relance) :
+- Veille : 20h50 (soir, 2 min 10), file.json maj 22h10, 30 pistes (15 actu, 8 analyses, 6 dossiers, 1 portrait), aucune piste « Diffuseurs » ; matin déduit des commits.
+- Rédacteur : soir 22h27 (14 min), données de 22h35 ; matin déduit des commits.
+- Vérificateur : 22h57 (2 min), 9 textes, 0 correction, 0 retrait ; 2 pages refusées (nba.com, ESPN figée).
+- Juriste : 23h21 (2 min), 10 textes, 0 reprise, 1 citation remplacée par une paraphrase, 0 blocage ; vidéos laissées.
+- Designer : prochain passage le 1er janvier.
+Site : version 1798150985-d604, « le 24 décembre à 22h35 » (à jour), 221 articles, 18 ajoutés le 24 dont 1 grand format (analyse des affiches de Noël), 2 vidéos (Nuggets-Lakers et Rockets-Sixers du 23), diffuseurs jusqu'à avril (70 entrées, 5 le 25, couverture des 7 prochaines soirées), 0 doublon, aucun champ interdit, aucun lien d'accueil, 9 brèves du jour sans champ analyse (fiches courtes). data.json du dépôt identique à l'artifact (sha256 b6f96274…). videos/recentes.json : maj 22h23 UTC, aucune erreur.
+Problèmes : aucun nouveau ; détails sans page ouverte signalés par le juriste au vérificateur (17 pts en 8 minutes, 9 pts de Tatum, bilans) : repris dans les consignes.
+Décisions : rien publié, aucune recherche web, aucune relance. Consignes réécrites (portrait ou actu de Noël le 25, dossier ou analyse le 26, recap le 28). Pas de nouvelle proposition.
