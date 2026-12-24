@@ -962,3 +962,25 @@ Limite : le dépôt local avait divergé d'origin/main ; remis sur origin/main a
 
 ### Lectures refusées
 - Aucune.
+
+## 2026-12-24 22:57
+vérifié jusqu'à : 2026-12-24T22:35
+
+9 textes examinés (Doncic, DeRozan/Haynes, DiVincenzo, Warriors-Clippers, Celtics-Blazers, Cavaliers-Wizards, Magic/Bitadze, Jazz/Bufkin, Raptors/Grange, Knicks/The Athletic ; retenir 4 lignes), environ 60 faits recoupés directement. Vidéos et diffuseurs : rien de nouveau. Consignes du chef de projet : appliquées ; aucune écartée.
+
+Recoupés par pages ouvertes : Warriors-Clippers 114-109 à l'Intuit Dome, série de 8 défaites, Curry 32 pts 10 reb 8/22 5/17, 15e joueur à 27 000 pts, Gordon 19, Strus 18, Lopez 18, Warriors 14/52 à 3 pts, bilans 6-23 et 15-15 (IBTimes AU, Archysport). Celtics-Blazers 107-104 après prolongation au TD Garden, 10e victoire, 88-82 à 1:07, Tatum 26 pts 9/27, George 21, Queta 17-16, Avdija 27-12-9, Camara 25 (AP via ABC News, Boston Globe). Cavaliers-Wizards 125-112, 40-25 au 1er quart, Harden 26 pts 11 passes, 9 068 passes, 10e passeur devant Isiah Thomas, bilans 14-17 et 11-20, Davis absent, Tyson 7-10 jours (ESPN, TalkBasket).
+Non reconfirmés par ma lecture mais appuyés par les extraits du relevé des preuves (pages distinctes, non contredits) : 17 pts de Curry en huit minutes au 4e quart, blessures de Garland et Konan Niederhauser, citation de Kerr « un peu mystérieuse » (page ESPN d'après le relevé ; IBTimes ne donne qu'une paraphrase), 9 pts de Tatum dans les six dernières minutes, bilan 22-8, 29 897 pts et 9e rang de Harden (Basket USA). Textes issus de Hoops Rumors / Basket USA (DeRozan, DiVincenzo, Bufkin, Magic, Raptors, Knicks, Doncic) : non rouverts, extraits du relevé conservés.
+Divergences notées sans correction : 26 rebonds offensifs de Boston (Boston Globe donne 26 et 14 dans la même page ; Yahoo/relevé 26) ; horaire du 27 000e point de Curry (9:49 ou 2:11 du 2e quart selon les sources, non publié).
+
+### À signaler au rédacteur
+- Rebonds offensifs de Boston : une source se contredit (26 / 14) ; écrire le chiffre seulement s'il est confirmé par une feuille de match.
+
+### Corrections
+- Aucune.
+
+### Retraits
+- Aucun texte retiré.
+
+### Lectures refusées
+- nba.com (gameday-recap Warriors) : erreur du site, non relue. ESPN gameId 401910186 : copie figée en cours de match (3e quart), inutilisable.
+- Recherches avec allowed_domains rejetées par le proxy ; refaites sans filtre.
