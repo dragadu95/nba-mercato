@@ -1979,6 +1979,24 @@ function dlOpen(){const m=/^#\/([a-z-]+)(?:\/(.+))?$/.exec(location.hash);if(!m)
   if(k!="joueur")return false;
   const names=new Set([...Object.keys(PT||{}),...items.flatMap(o=>o.joueurs||[])]);const n=[...names].find(x=>slugD(x)==v);if(!n)return false;prevView="home";curPlayer=n;go("player");return true}
 let dlFait=false;
+/* Clavier : dans une fenêtre ouverte (article, stories, My Catch Up…), Tab reste dedans, et à la fermeture on revient où l'on était. */
+(function(){const F='a[href],button:not([disabled]),input:not([disabled]),select:not([disabled]),textarea,iframe,summary,[tabindex]:not([tabindex="-1"])';
+  const ouvertes=()=>[...document.querySelectorAll("[role=dialog]")].filter(d=>!d.closest("[hidden]")&&d.getClientRects().length);
+  const dessus=()=>{const L=ouvertes();if(L.length<2)return L[0];const h=document.elementFromPoint(innerWidth/2,innerHeight/2);return L.find(d=>d.contains(h))||L[L.length-1]};
+  const cibles=d=>[...d.querySelectorAll(F)].filter(e=>e.getClientRects().length&&getComputedStyle(e).visibility!="hidden");
+  let dehors=null;const retour=new Map();
+  /* certains boutons sont redessinés à la fermeture : on garde de quoi les retrouver */
+  const repere=el=>{const A=[...el.attributes].filter(a=>a.name.startsWith("data-"));el.sel=el.id?"#"+el.id:A.length?el.tagName.toLowerCase()+A.map(a=>"["+a.name+'="'+CSS.escape(a.value)+'"]').join(""):"";return el};
+  document.addEventListener("focusin",e=>{if(!e.target.closest("[role=dialog]"))dehors=repere(e.target)});
+  document.addEventListener("keydown",e=>{if(e.key!="Tab")return;const d=dessus();if(!d)return;const L=cibles(d);if(!L.length)return;
+    const i=L.indexOf(document.activeElement);
+    if(i<0||(e.shiftKey?i==0:i==L.length-1)){e.preventDefault();L[e.shiftKey?L.length-1:0].focus()}},true);
+  let prevu=false;const suivre=()=>{prevu=false;const L=ouvertes();
+    for(const [d,o] of retour)if(!L.includes(d)){retour.delete(d);const a=document.activeElement;const c=o&&(o.isConnected?o:(o.sel&&document.querySelector(o.sel))||(o.classList.contains("mcu-go")&&document.querySelector(".mcu-go")));if((!a||a==document.body||d.contains(a))&&c&&c.getClientRects().length)c.focus({preventScroll:true})}
+    for(const d of L)if(!retour.has(d)){const a=document.activeElement;retour.set(d,a&&a!=document.body&&!d.contains(a)?a:dehors);
+      if(!d.contains(a)){const c=cibles(d)[0];if(c)c.focus({preventScroll:true})}}};
+  new MutationObserver(()=>{if(!prevu){prevu=true;setTimeout(suivre,60)}}).observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:["hidden"]});
+})();
 const pret=()=>document.body.classList.remove("boot");
 setTimeout(pret,12000);
 /* Chargement en deux temps : l'accueil (titres, résumés) d'abord, puis le texte des articles en arrière-plan.
