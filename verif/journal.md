@@ -929,3 +929,36 @@ Limite : le dépôt local avait été réécrit en amont (mise à jour sans avan
 
 ### Lectures refusées
 - Aucune.
+
+## 2026-12-24 10h57
+
+vérifié jusqu'à : 2026-12-24T10:37
+
+8 textes vérifiés (analyse de Noël, Lakers-Nuggets, Sixers-Rockets, Hornets-Magic/Salaün, Suns-Pacers, Nets-Spurs, Davis/Magic, programme beIN), environ 230 faits, plus retenir (4 lignes). Vidéos : rien de nouveau (videos/recentes.json). Diffuseurs : programme de Noël confirmé (Basketpack, NBA.com, Échos du Net). Sources ouvertes : ESPN (3 pages), Denver Gazette, ABC7 (ESPN), Lakers Daily, Dallas Sports Journal, The Big 1050, TalkBasket (4), Basket USA (2), SI, Express Gazette, Yahoo (SB Nation), Squawka (2), NBA.com, Basketpack, Échos du Net, Bleacher Report. Aucun site Sports Reference, aucun fichier stats/. Consignes du chef de projet : appliquées ; aucune écartée.
+Limite : le dépôt local avait divergé d'origin/main ; remis sur origin/main avant tout travail. Pages Hoops Rumors (Windhorst, Fischer, Mannix sur Davis) et NBC Washington (Curry 13e Noël, Brown) non rouvertes : extraits du relevé des preuves conservés. Divergence signalée : Yahoo (SB Nation) dit « neuf premiers tirs » manqués de Wembanyama, TalkBasket « huit » ; « huit » conservé.
+
+### À signaler au rédacteur
+- Score du premier quart Nets-Spurs (24-9) non confirmé : la même page donne 24-9 et 21-9 ; ne pas écrire de score que la source contredit elle-même.
+- Une série (13-0 ou 10-0) donnée différemment par Basket USA et TalkBasket : pas de chiffre quand deux sources divergent.
+- « Mène 2-1 » pour un bilan de tournée : les sources donnent seulement 2-1.
+
+### Corrections
+- nuggets-lakers (et analyse de Noël) : « choc genou contre genou » → contact avec Rui Hachimura (ABC7/ESPN : son genou droit a heurté la jambe droite de Doncic).
+- hornets-magic : « 13-0 : le retour du Magic » → « Le retour du Magic, jusqu'à 102-98 » (Basket USA dit 10-0, TalkBasket 13-0).
+- nets-spurs : « Menés 24-9 après un quart-temps » → « Menés jusqu'à 15 points » (Express Gazette) ; « après avoir encaissé 24 points dans le premier quart » → « après un premier quart à 9 points marqués seulement ».
+- suns-pacers : « mène 2-1 sur sa tournée » → « affiche 2-1 » (ESPN, TalkBasket).
+
+### Retraits
+- Aucun texte retiré.
+
+### Confirmés
+- Lakers-Nuggets 132-110 : quarts 41-37, 30-21, 36-24, 25-28, Murray 39 pts à 12/16 et 7/7, Jokic 10 passes, Doncic 24 pts 8 passes 24 min (page ESPN finale) ; 23-7 et 16-12 ; Doncic (ABC7/ESPN, Lakers Daily, Dallas Sports Journal).
+- Sixers-Rockets 124-97 à Philadelphie, tous chiffres (The Big 1050, ESPN pour les 3 défaites en 5 matchs de Houston).
+- Hornets-Magic 129-114 (Basket USA, TalkBasket, SI) : 26 pts de Miller en seconde période, 11-18 et 15-14, 114-103 à 3 min 40.
+- Suns-Pacers 111-82 (ESPN, TalkBasket), Nets-Spurs 94-90 (TalkBasket, The Big 1050, Express Gazette), Fox et Keldon Johnson absents (Squawka).
+- Davis/Magic (Bleacher Report : Scotto, « Deals and Dunks », 23 décembre).
+- Programme de Noël : horaires 18h, 20h30, 23h, 2h, 4h30 (NBA.com en heure de l'Est, Basketpack), beIN SPORTS 1 (Échos du Net), Prime Video absent (Basketpack), ABC/ESPN aux États-Unis (NBA.com).
+- Analyse de Noël : bilans et blessures au 22 décembre (Squawka) ; LeBron 21e Noël, 525 points, 11 victoires, Spoelstra 9-0, Heat 12-2, Giannis, Jokic 56 points, Knicks 59e (NBA.com) ; Boston et la Cup (Basketpack).
+
+### Lectures refusées
+- Aucune.
