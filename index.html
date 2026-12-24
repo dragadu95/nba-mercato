@@ -1655,7 +1655,7 @@ document.addEventListener("click",e=>{
   const rv=e.target.closest("[data-rpv]");if(rv){const t=document.querySelector(`#vlist [data-vp="${rv.dataset.rpv}"]`);if(t){t.scrollIntoView({block:"center",behavior:"smooth"});playInline(t)}return}
   const v=e.target.closest("[data-v]");if(v){play(+v.dataset.v);return}
   const o=e.target.closest("[data-o]");if(o){openRd(o.dataset.o)}});
-addEventListener("popstate",e=>{if(view=="player"&&!(e.state&&(e.state.pl||e.state.rd)))go(prevView)});
+addEventListener("popstate",e=>{if(view=="player"&&!/^#\/joueur\//.test(location.hash)&&!(e.state&&(e.state.pl||e.state.rd)))go(prevView)});
 $("q").addEventListener("input",()=>{if(view!="home"&&$("q").value){qGo=true;go("home");qGo=false}search()});
 $("logoHome").addEventListener("click",()=>{$("q").value="";$("team").value="";$("q").dispatchEvent(new Event("input"));go("home")});
 $("q").addEventListener("keydown",e=>{const f=document.querySelector("#sTeam .sg");if(e.key=="ArrowDown"&&f){e.preventDefault();f.focus()}else if(e.key=="Enter"&&f){e.preventDefault();f.click()}});
