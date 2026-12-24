@@ -1,24 +1,24 @@
 {
- "genere": "2026-12-24T03:43",
+ "genere": "2026-12-24T10:43",
  "jeux": {
   "articles": {
-   "maj": "2026-12-23T22:42",
+   "maj": "2026-12-24T10:37",
    "statut": "a_jour"
   },
   "calendrier": {
-   "maj": "2026-12-24T03:43",
+   "maj": "2026-12-24T10:43",
    "statut": "a_jour"
   },
   "feuilles": {
-   "maj": "2026-12-24T03:43",
+   "maj": "2026-12-24T10:43",
    "statut": "a_jour"
   },
   "classement": {
-   "maj": "2026-12-22",
+   "maj": "2026-12-23",
    "statut": "a_jour"
   },
   "videos": {
-   "maj": "2026-12-24T01:32Z",
+   "maj": "2026-12-24T09:27Z",
    "statut": "a_jour"
   },
   "audio": {
@@ -95,11 +95,14 @@
    "manque": []
   },
   "2026-12-23": {
-   "statut": "indisponible",
+   "statut": "provisoire",
    "matchs": 15,
-   "scores": 3,
+   "scores": 15,
    "feuilles": 0,
    "manque": [
+    "Detroit Pistons @ Atlanta Hawks",
+    "Charlotte Hornets @ Orlando Magic",
+    "Cleveland Cavaliers @ Washington Wizards",
     "Portland Trail Blazers @ Boston Celtics",
     "San Antonio Spurs @ Brooklyn Nets",
     "Chicago Bulls @ Miami Heat",
@@ -111,14 +114,11 @@
     "Indiana Pacers @ Phoenix Suns",
     "Denver Nuggets @ Los Angeles Lakers",
     "Dallas Mavericks @ Sacramento Kings",
-    "Golden State Warriors @ LA Clippers",
-    "Detroit Pistons @ Atlanta Hawks",
-    "Charlotte Hornets @ Orlando Magic",
-    "Cleveland Cavaliers @ Washington Wizards"
+    "Golden State Warriors @ LA Clippers"
    ]
   }
  },
  "anomalies": [
-  "soirée du 2026-12-23 indisponible : Portland Trail Blazers @ Boston Celtics, San Antonio Spurs @ Brooklyn Nets, Chicago Bulls @ Miami Heat, Utah Jazz @ New York Knicks, Houston Rockets @ Philadelphia 76ers, Toronto Raptors @ Memphis Grizzlies, Minnesota Timberwolves @ Milwaukee Bucks, Oklahoma City Thunder @ New Orleans Pelicans, Indiana Pacers @ Phoenix Suns, Denver Nuggets @ Los Angeles Lakers, Dallas Mavericks @ Sacramento Kings, Golden State Warriors @ LA Clippers, Detroit Pistons @ Atlanta Hawks, Charlotte Hornets @ Orlando Magic, Cleveland Cavaliers @ Washington Wizards"
+  "soirée du 2026-12-23 provisoire : Detroit Pistons @ Atlanta Hawks, Charlotte Hornets @ Orlando Magic, Cleveland Cavaliers @ Washington Wizards, Portland Trail Blazers @ Boston Celtics, San Antonio Spurs @ Brooklyn Nets, Chicago Bulls @ Miami Heat, Utah Jazz @ New York Knicks, Houston Rockets @ Philadelphia 76ers, Toronto Raptors @ Memphis Grizzlies, Minnesota Timberwolves @ Milwaukee Bucks, Oklahoma City Thunder @ New Orleans Pelicans, Indiana Pacers @ Phoenix Suns, Denver Nuggets @ Los Angeles Lakers, Dallas Mavericks @ Sacramento Kings, Golden State Warriors @ LA Clippers"
  ]
 }
