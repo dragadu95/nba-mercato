@@ -1,16 +1,16 @@
 {
- "genere": "2026-12-24T11:02",
+ "genere": "2026-12-24T11:24",
  "jeux": {
   "articles": {
    "maj": "2026-12-24T10:37",
    "statut": "a_jour"
   },
   "calendrier": {
-   "maj": "2026-12-24T11:02",
+   "maj": "2026-12-24T11:23",
    "statut": "a_jour"
   },
   "feuilles": {
-   "maj": "2026-12-24T11:02",
+   "maj": "2026-12-24T11:23",
    "statut": "a_jour"
   },
   "classement": {
@@ -18,7 +18,7 @@
    "statut": "a_jour"
   },
   "videos": {
-   "maj": "2026-12-24T09:43Z",
+   "maj": "2026-12-24T10:02Z",
    "statut": "a_jour"
   },
   "audio": {
@@ -95,30 +95,12 @@
    "manque": []
   },
   "2026-12-23": {
-   "statut": "provisoire",
+   "statut": "confirmee",
    "matchs": 15,
    "scores": 15,
-   "feuilles": 0,
-   "manque": [
-    "Detroit Pistons @ Atlanta Hawks",
-    "Charlotte Hornets @ Orlando Magic",
-    "Cleveland Cavaliers @ Washington Wizards",
-    "Portland Trail Blazers @ Boston Celtics",
-    "San Antonio Spurs @ Brooklyn Nets",
-    "Chicago Bulls @ Miami Heat",
-    "Utah Jazz @ New York Knicks",
-    "Houston Rockets @ Philadelphia 76ers",
-    "Toronto Raptors @ Memphis Grizzlies",
-    "Minnesota Timberwolves @ Milwaukee Bucks",
-    "Oklahoma City Thunder @ New Orleans Pelicans",
-    "Indiana Pacers @ Phoenix Suns",
-    "Denver Nuggets @ Los Angeles Lakers",
-    "Dallas Mavericks @ Sacramento Kings",
-    "Golden State Warriors @ LA Clippers"
-   ]
+   "feuilles": 15,
+   "manque": []
   }
  },
- "anomalies": [
-  "soirée du 2026-12-23 provisoire : Detroit Pistons @ Atlanta Hawks, Charlotte Hornets @ Orlando Magic, Cleveland Cavaliers @ Washington Wizards, Portland Trail Blazers @ Boston Celtics, San Antonio Spurs @ Brooklyn Nets, Chicago Bulls @ Miami Heat, Utah Jazz @ New York Knicks, Houston Rockets @ Philadelphia 76ers, Toronto Raptors @ Memphis Grizzlies, Minnesota Timberwolves @ Milwaukee Bucks, Oklahoma City Thunder @ New Orleans Pelicans, Indiana Pacers @ Phoenix Suns, Denver Nuggets @ Los Angeles Lakers, Dallas Mavericks @ Sacramento Kings, Golden State Warriors @ LA Clippers"
- ]
+ "anomalies": []
 }

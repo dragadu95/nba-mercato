@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-24T11:02",
+ "maj": "2026-12-24T11:23",
  "source": "Basketball-Reference (Sports Reference)",
  "note": "Heures de début en heure de Paris. Diffuseurs en France : voir le programme du site.",
  "jours": {
@@ -6707,9 +6707,9 @@
     "sDom": 129,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "sourceScore": "BALLDONTLIE",
-    "feuille": false
+    "box": "/boxscores/202612230ATL.html",
+    "feuille": true,
+    "top": "Joe 17 pts, Dort 27 pts"
    },
    {
     "date": "2026-12-23",
@@ -6722,9 +6722,9 @@
     "sDom": 114,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "sourceScore": "BALLDONTLIE",
-    "feuille": false
+    "box": "/boxscores/202612230ORL.html",
+    "feuille": true,
+    "top": "Miller 35 pts, Bane 28 pts"
    },
    {
     "date": "2026-12-23",
@@ -6737,9 +6737,9 @@
     "sDom": 112,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "sourceScore": "BALLDONTLIE",
-    "feuille": false
+    "box": "/boxscores/202612230WAS.html",
+    "feuille": true,
+    "top": "Harden 26 pts, George 26 pts"
    },
    {
     "date": "2026-12-23",
@@ -6752,9 +6752,9 @@
     "sDom": 107,
     "prolongation": "OT",
     "note": "",
-    "box": "",
-    "sourceScore": "BALLDONTLIE",
-    "feuille": false
+    "box": "/boxscores/202612230BOS.html",
+    "feuille": true,
+    "top": "Avdija 27 pts, Tatum 26 pts"
    },
    {
     "date": "2026-12-23",
@@ -6767,9 +6767,9 @@
     "sDom": 90,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "sourceScore": "BALLDONTLIE",
-    "feuille": false
+    "box": "/boxscores/202612230BRK.html",
+    "feuille": true,
+    "top": "Wembanyama 25 pts, Randle 19 pts"
    },
    {
     "date": "2026-12-23",
@@ -6782,9 +6782,9 @@
     "sDom": 110,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "sourceScore": "BALLDONTLIE",
-    "feuille": false
+    "box": "/boxscores/202612230MIA.html",
+    "feuille": true,
+    "top": "Hield 25 pts, Antetokounmpo 28 pts"
    },
    {
     "date": "2026-12-23",
@@ -6797,9 +6797,9 @@
     "sDom": 114,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "sourceScore": "BALLDONTLIE",
-    "feuille": false
+    "box": "/boxscores/202612230NYK.html",
+    "feuille": true,
+    "top": "Markkanen 30 pts, Brunson 29 pts"
    },
    {
     "date": "2026-12-23",
@@ -6812,9 +6812,9 @@
     "sDom": 97,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "sourceScore": "BALLDONTLIE",
-    "feuille": false
+    "box": "/boxscores/202612230PHI.html",
+    "feuille": true,
+    "top": "Şengün 27 pts, Brown 20 pts"
    },
    {
     "date": "2026-12-23",
@@ -6827,9 +6827,9 @@
     "sDom": 141,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "sourceScore": "BALLDONTLIE",
-    "feuille": false
+    "box": "/boxscores/202612230MEM.html",
+    "feuille": true,
+    "top": "Bittle 20 pts, Coward 24 pts"
    },
    {
     "date": "2026-12-23",
@@ -6842,9 +6842,9 @@
     "sDom": 96,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "sourceScore": "BALLDONTLIE",
-    "feuille": false
+    "box": "/boxscores/202612230MIL.html",
+    "feuille": true,
+    "top": "Gobert 23 pts, Kuzma 23 pts"
    },
    {
     "date": "2026-12-23",
@@ -6857,9 +6857,9 @@
     "sDom": 98,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "sourceScore": "BALLDONTLIE",
-    "feuille": false
+    "box": "/boxscores/202612230NOP.html",
+    "feuille": true,
+    "top": "Mara 25 pts, Fears 24 pts"
    },
    {
     "date": "2026-12-23",
@@ -6872,9 +6872,9 @@
     "sDom": 82,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "sourceScore": "BALLDONTLIE",
-    "feuille": false
+    "box": "/boxscores/202612230PHO.html",
+    "feuille": true,
+    "top": "Toppin 25 pts, Booker 26 pts"
    },
    {
     "date": "2026-12-23",
@@ -6887,9 +6887,9 @@
     "sDom": 110,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "sourceScore": "BALLDONTLIE",
-    "feuille": false
+    "box": "/boxscores/202612230LAL.html",
+    "feuille": true,
+    "top": "Murray 39 pts, Dončić 24 pts"
    },
    {
     "date": "2026-12-23",
@@ -6902,9 +6902,9 @@
     "sDom": 111,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "sourceScore": "BALLDONTLIE",
-    "feuille": false
+    "box": "/boxscores/202612230SAC.html",
+    "feuille": true,
+    "top": "Flagg 39 pts, Acuff 28 pts"
    },
    {
     "date": "2026-12-23",
@@ -6917,9 +6917,9 @@
     "sDom": 114,
     "prolongation": "",
     "note": "",
-    "box": "",
-    "sourceScore": "BALLDONTLIE",
-    "feuille": false
+    "box": "/boxscores/202612230LAC.html",
+    "feuille": true,
+    "top": "Curry 32 pts, Gordon 19 pts"
    }
   ],
   "2026-12-25": [

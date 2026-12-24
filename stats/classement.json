@@ -2,155 +2,155 @@
  "est": [
   {
    "equipe": "Boston Celtics",
-   "v": 21,
+   "v": 22,
    "d": 8
   },
   {
    "equipe": "Miami Heat",
    "v": 20,
-   "d": 9
+   "d": 10
   },
   {
    "equipe": "Philadelphia 76ers",
    "v": 19,
-   "d": 10
+   "d": 11
   },
   {
    "equipe": "Atlanta Hawks",
-   "v": 17,
+   "v": 18,
    "d": 11
   },
   {
    "equipe": "Detroit Pistons",
    "v": 17,
-   "d": 12
+   "d": 13
   },
   {
    "equipe": "Orlando Magic",
    "v": 15,
-   "d": 13
+   "d": 14
   },
   {
    "equipe": "New York Knicks",
    "v": 15,
-   "d": 14
+   "d": 15
   },
   {
    "equipe": "Cleveland Cavaliers",
+   "v": 14,
+   "d": 17
+  },
+  {
+   "equipe": "Chicago Bulls",
+   "v": 13,
+   "d": 17
+  },
+  {
+   "equipe": "Indiana Pacers",
    "v": 13,
    "d": 17
   },
   {
    "equipe": "Toronto Raptors",
    "v": 12,
-   "d": 17
+   "d": 18
   },
   {
-   "equipe": "Chicago Bulls",
-   "v": 12,
-   "d": 17
-  },
-  {
-   "equipe": "Indiana Pacers",
-   "v": 12,
-   "d": 17
+   "equipe": "Charlotte Hornets",
+   "v": 11,
+   "d": 18
   },
   {
    "equipe": "Brooklyn Nets",
    "v": 11,
-   "d": 18
+   "d": 19
   },
   {
    "equipe": "Washington Wizards",
    "v": 11,
-   "d": 19
-  },
-  {
-   "equipe": "Charlotte Hornets",
-   "v": 10,
-   "d": 18
+   "d": 20
   },
   {
    "equipe": "Milwaukee Bucks",
    "v": 5,
-   "d": 26
+   "d": 27
   }
  ],
  "ouest": [
   {
    "equipe": "San Antonio Spurs",
-   "v": 25,
+   "v": 26,
    "d": 6
   },
   {
    "equipe": "Los Angeles Lakers",
    "v": 23,
-   "d": 6
+   "d": 7
   },
   {
    "equipe": "Houston Rockets",
-   "v": 21,
+   "v": 22,
    "d": 8
   },
   {
    "equipe": "Minnesota Timberwolves",
-   "v": 20,
+   "v": 21,
    "d": 10
   },
   {
    "equipe": "Memphis Grizzlies",
-   "v": 20,
+   "v": 21,
    "d": 11
   },
   {
    "equipe": "Dallas Mavericks",
-   "v": 17,
+   "v": 18,
    "d": 11
+  },
+  {
+   "equipe": "Denver Nuggets",
+   "v": 16,
+   "d": 12
   },
   {
    "equipe": "Portland Trail Blazers",
    "v": 17,
-   "d": 12
-  },
-  {
-   "equipe": "Denver Nuggets",
-   "v": 15,
-   "d": 12
+   "d": 13
   },
   {
    "equipe": "Oklahoma City Thunder",
-   "v": 15,
+   "v": 16,
    "d": 14
   },
   {
    "equipe": "Golden State Warriors",
    "v": 15,
-   "d": 14
+   "d": 15
   },
   {
    "equipe": "Phoenix Suns",
    "v": 15,
-   "d": 14
+   "d": 15
   },
   {
-   "equipe": "New Orleans Pelicans",
+   "equipe": "Utah Jazz",
    "v": 8,
    "d": 23
   },
   {
-   "equipe": "Utah Jazz",
-   "v": 7,
-   "d": 23
+   "equipe": "New Orleans Pelicans",
+   "v": 8,
+   "d": 24
   },
   {
    "equipe": "LA Clippers",
-   "v": 5,
+   "v": 6,
    "d": 23
   },
   {
    "equipe": "Sacramento Kings",
    "v": 4,
-   "d": 24
+   "d": 25
   }
  ],
  "maj": "2026-12-23",
