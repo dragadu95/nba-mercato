@@ -1,205 +1,45 @@
 {
- "maj": "2026-12-24T10:20",
+ "maj": "2026-12-24T22:10",
  "pistes": [
   {
-   "id": "2026-12-24-noel-programme-cinq-affiches-abc-espn",
+   "id": "2026-12-24-lakers-doncic-cuisse-pas-d-irm-noel",
    "type": "actu",
-   "titre": "Noël : les cinq affiches du 25 décembre, toutes sur ABC/ESPN aux États-Unis",
-   "resume": "Cinq matchs sont programmés le 25 décembre, de midi à 22h30 heure de l'Est, de Spurs-Knicks à Nuggets-Warriors. Les deux aperçus lus concordent sur l'ordre et les horaires.",
+   "titre": "Lakers : Doncic touché à la cuisse, incertain pour Noël, pas d'IRM prévue",
+   "resume": "Luka Doncic est sorti au troisième quart contre Denver sur une contusion à la cuisse droite. Il sera réévalué jeudi et reste incertain contre les Sixers le 25.",
    "importance": 4,
    "categories": [
+    "blessures",
     "matchs"
    ],
    "equipes": [
-    "San Antonio Spurs",
-    "New York Knicks",
-    "Miami Heat",
-    "Boston Celtics",
-    "Philadelphia 76ers",
     "Los Angeles Lakers",
-    "Oklahoma City Thunder",
-    "Minnesota Timberwolves",
-    "Denver Nuggets",
-    "Golden State Warriors"
-   ],
-   "joueurs": [],
-   "faits": [
-    "Spurs à New York : 12h00 ET (NBC New York, Squawka)",
-    "Heat à Boston : 14h30 ET (NBC New York, Squawka)",
-    "76ers aux Lakers : 17h00 ET (NBC New York, Squawka)",
-    "Thunder à Minnesota : 20h00 ET (NBC New York, Squawka)",
-    "Nuggets à Golden State : 22h30 ET, soit tard dans la nuit en France (NBC New York, Squawka)",
-    "Diffuseur américain : ABC/ESPN (NBC New York, Squawka) ; diffuseur français non précisé par ces pages"
-   ],
-   "sources": [
-    {
-     "nom": "NBC New York",
-     "url": "https://www.nbcnewyork.com/nba/nba-christmas-schedule-2026-games-times-teams-watch/6585441/",
-     "langue": "en"
-    },
-    {
-     "nom": "Squawka",
-     "url": "https://www.squawka.com/ca/news/nba/nba-christmas-games-2026/",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-24",
-   "angle": "",
-   "vuLe": "2026-12-24T10:20"
-  },
-  {
-   "id": "2026-12-24-noel-spurs-knicks-nuggets-warriors-enjeux",
-   "type": "actu",
-   "titre": "Noël : revanche Spurs-Knicks et duel Jokic-Curry, les absences à surveiller",
-   "resume": "Squawka présente Spurs-Knicks comme une revanche de la finale et Nuggets-Warriors comme un duel Jokic-Curry. Les états de santé datent du 22 décembre et peuvent changer avant le rapport officiel.",
-   "importance": 4,
-   "categories": [
-    "matchs",
-    "blessures"
-   ],
-   "equipes": [
-    "San Antonio Spurs",
-    "New York Knicks",
-    "Denver Nuggets",
-    "Golden State Warriors"
+    "Philadelphia 76ers"
    ],
    "joueurs": [
-    "Victor Wembanyama",
-    "Jalen Brunson",
-    "Nikola Jokic",
-    "Stephen Curry"
+    "Luka Doncic"
    ],
    "faits": [
-    "Spurs-Knicks est décrit comme une revanche de la finale NBA, Knicks champions en titre (Squawka)",
-    "Spurs 25-6, meilleur bilan, selon la page Squawka du 22 décembre (Squawka)",
-    "Brunson a manqué un match pour un poignet gauche, statut incertain au 22 décembre (Squawka)",
-    "Wembanyama avait été reposé le 21 décembre (Squawka)",
-    "Curry disputerait son 13e match de Noël, Jokic son 7e (Squawka)",
-    "Jokic avait marqué 56 points à Noël l'an dernier (NBC New York)",
-    "Statuts à confirmer avec le rapport officiel de la ligue (Squawka)"
+    "Sorti au 3e quart contre Denver après un choc avec Hachimura, après avoir tiré ses 2 lancers (Hoops Rumors, d'après ESPN)",
+    "Pas d'IRM attendue ; réévaluation jeudi matin (Hoops Rumors, d'après ESPN)",
+    "Incertain pour le match de Noël contre les Sixers (Hoops Rumors)",
+    "36,0 points de moyenne, meilleur marqueur de la ligue ; les Lakers sont 4-1 sans lui (Hoops Rumors)",
+    "Basket USA relève aussi sa sortie sur blessure dans la défaite 132-110 face aux Nuggets (Basket USA)"
    ],
    "sources": [
     {
-     "nom": "Squawka",
-     "url": "https://www.squawka.com/ca/news/nba/nba-christmas-games-2026/",
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/luka-doncic-not-expected-to-require-mri-after-injuring-quad.html",
      "langue": "en"
     },
     {
-     "nom": "NBC New York",
-     "url": "https://www.nbcnewyork.com/nba/nba-christmas-schedule-2026-games-times-teams-watch/6585441/",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-24",
-   "angle": "",
-   "vuLe": "2026-12-24T10:20"
-  },
-  {
-   "id": "2026-12-23-analyse-noel-spurs-knicks-wembanyama-brunson",
-   "type": "analyse",
-   "titre": "Noël : Spurs-Knicks, Wembanyama face à Brunson au Garden",
-   "resume": "Ouverture de la journée de Noël à midi ET au Madison Square Garden.",
-   "angle": "Comment Wembanyama et les Spurs abordent-ils un Garden qui attend une réponse de Brunson et des Knicks en difficulté ?",
-   "importance": 4,
-   "categories": [
-    "matchs",
-    "francais"
-   ],
-   "equipes": [
-    "San Antonio Spurs",
-    "New York Knicks"
-   ],
-   "joueurs": [
-    "Victor Wembanyama",
-    "Jalen Brunson"
-   ],
-   "faits": [
-    "Spurs-Knicks à 12h ET au Madison Square Garden, premier des cinq matchs de Noël (FOX Sports, NBC New York)",
-    "Diffusion aux États-Unis sur ABC/ESPN pour les cinq matchs (FOX Sports, NBC New York)",
-    "Brunson, désigné athlète de l'année par TIME (NBC New York)"
-   ],
-   "sources": [
-    {
-     "nom": "NBC New York",
-     "url": "https://www.nbcnewyork.com/nba/nba-christmas-schedule-2026-games-times-teams-watch/6585441/",
-     "langue": "en"
-    },
-    {
-     "nom": "FOX Sports",
-     "url": "https://www.foxsports.com/stories/nba/2026-nba-christmas-games-schedule-matchups-start-times",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-23",
-   "vuLe": "2026-12-23T10:20"
-  },
-  {
-   "id": "2026-12-22-dossier-affiches-noel-2026",
-   "type": "dossier",
-   "titre": "Noël 2026 : cinq affiches, de la revanche Spurs-Knicks à Nuggets-Warriors",
-   "resume": "Programme du 25 décembre, tous les matchs sur ABC/ESPN aux États-Unis ; diffuseur français non publié dans les pages lues.",
-   "angle": "Quelle affiche de Noël pèse le plus pour les trajectoires de saison : revanche des Finals ou retour de LeBron à Los Angeles ?",
-   "importance": 4,
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "San Antonio Spurs",
-    "New York Knicks",
-    "Miami Heat",
-    "Boston Celtics",
-    "Philadelphia 76ers",
-    "Los Angeles Lakers",
-    "Oklahoma City Thunder",
-    "Minnesota Timberwolves",
-    "Denver Nuggets",
-    "Golden State Warriors"
-   ],
-   "joueurs": [
-    "Victor Wembanyama",
-    "Jalen Brunson",
-    "Giannis Antetokounmpo",
-    "LeBron James",
-    "Luka Doncic",
-    "Nikola Jokic",
-    "Stephen Curry"
-   ],
-   "faits": [
-    "Spurs-Knicks 12h ET (18h Paris) au Madison Square Garden, revanche de la finale 2026 (NBA.com, BeBasket)",
-    "Heat-Celtics 14h30 ET (20h30 Paris), premier Noël de Giannis avec Miami ; Erik Spoelstra 9-0 à Noël (NBA.com)",
-    "76ers-Lakers 17h ET (23h Paris), retour de LeBron James à Los Angeles, qui serait son 21e Noël (NBA.com)",
-    "Thunder-Timberwolves 20h ET (2h Paris) puis Nuggets-Warriors 22h30 ET (4h30 Paris) (NBA.com, BeBasket)",
-    "Diffuseur américain : ABC/ESPN pour les cinq ; aucun diffuseur français mentionné (NBA.com, BeBasket)",
-    "Selon NBC New York, Jalen Brunson a été désigné athlète de l'année par TIME (NBC New York)"
-   ],
-   "sources": [
-    {
-     "nom": "NBA.com",
-     "url": "https://www.nba.com/news/nba-on-christmas-day-schedule-2026-27",
-     "langue": "en"
-    },
-    {
-     "nom": "BeBasket",
-     "url": "https://www.bebasket.fr/pourquoi-le-christmas-day-occupe-une-place-a-part-en-nba",
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/976099/les-nuggets-new-look-infligent-aux-lakers-leur-plus-grosse-defaite-de-la-saison/",
      "langue": "fr"
-    },
-    {
-     "nom": "NBC New York",
-     "url": "https://www.nbcnewyork.com/nba/nba-christmas-schedule-2026-games-times-teams-watch/6585441/",
-     "langue": "en"
-    },
-    {
-     "nom": "FOX Sports",
-     "url": "https://www.foxsports.com/stories/nba/2026-nba-christmas-games-schedule-matchups-start-times",
-     "langue": "en"
     }
    ],
    "payant": false,
-   "date": "2026-12-22",
-   "vuLe": "2026-12-23T10:20"
+   "date": "2026-12-24",
+   "vuLe": "2026-12-24T22:10"
   },
   {
    "id": "2026-12-23-dossier-davis-warriors-options-2027",
@@ -297,122 +137,222 @@
    "vuLe": "2026-12-18T22:05"
   },
   {
-   "id": "2026-12-24-noel-lebron-21e-match-sixers-lakers",
+   "id": "2026-12-24-nuggets-derozan-avenir-incertain-haynes",
    "type": "actu",
-   "titre": "Noël : LeBron James retrouve Los Angeles pour son 21e match de Noël, Embiid incertain",
-   "resume": "Sixers-Lakers (17h ET) marque le retour de LeBron James à Los Angeles avec Philadelphie. Squawka voit Embiid peu susceptible de jouer.",
+   "titre": "Nuggets : l'avenir de DeRozan à Denver serait incertain",
+   "resume": "Selon Chris Haynes, le rôle de DeRozan s'est effondré chez les Nuggets après la défaite à Los Angeles. Un rachat de contrat n'est pas exclu, sans que l'on sache si les deux parties le veulent.",
    "importance": 3,
    "categories": [
-    "matchs",
-    "blessures"
+    "mercato"
    ],
    "equipes": [
-    "Philadelphia 76ers",
-    "Los Angeles Lakers"
+    "Denver Nuggets"
    ],
    "joueurs": [
-    "LeBron James",
-    "Joel Embiid"
+    "DeMar DeRozan"
    ],
    "faits": [
-    "Match de Noël n°21 pour LeBron James (Squawka)",
-    "Embiid forfait pour une cheville, réévaluation vers le 27 décembre (Squawka)",
-    "Lakers 23-6 et cinq victoires de suite au 22 décembre (Squawka)",
-    "Coup d'envoi à 17h00 ET sur ABC/ESPN (NBC New York)"
+    "Selon Chris Haynes (NBA on Prime / NBA TV), via des sources, l'avenir de DeRozan à Denver est incertain (Hoops Rumors)",
+    "Il a joué 6 minutes en première mi-temps contre les Lakers puis est sorti au deuxième quart (Hoops Rumors)",
+    "Contrat d'un an au minimum signé en septembre après son départ de Sacramento (Hoops Rumors)",
+    "9,8 points de moyenne en 20,7 minutes sur 26 matchs, 41 % au tir dont 14,8 % à 3 points (Hoops Rumors)",
+    "Échangeable depuis le 15 décembre ; un rachat serait envisageable, sans certitude sur la volonté des deux parties (Hoops Rumors)"
    ],
    "sources": [
     {
-     "nom": "Squawka",
-     "url": "https://www.squawka.com/ca/news/nba/nba-christmas-games-2026/",
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/haynes-derozans-future-with-nuggets-in-question.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-24",
+   "vuLe": "2026-12-24T22:10"
+  },
+  {
+   "id": "2026-12-24-divincenzo-retour-noel-thunder",
+   "type": "actu",
+   "titre": "Donte DiVincenzo fera son retour le jour de Noël",
+   "resume": "Après une rupture du tendon d'Achille droit en avril, DiVincenzo est autorisé à reprendre vendredi contre le Thunder, selon ESPN.",
+   "importance": 3,
+   "categories": [
+    "blessures",
+    "matchs"
+   ],
+   "equipes": [
+    "Minnesota Timberwolves",
+    "Oklahoma City Thunder"
+   ],
+   "joueurs": [
+    "Donte DiVincenzo"
+   ],
+   "faits": [
+    "Feu vert pour un retour vendredi contre OKC, d'après Shams Charania et Dave McMenamin (ESPN, via Hoops Rumors)",
+    "Tendon d'Achille droit rompu le 25 avril 2026, soit environ 8 mois d'écart (Hoops Rumors)",
+    "Ce sera son premier match de la saison (Basket USA)",
+    "Salaire d'environ 12,5 M$, contrat qui court jusqu'en 2027 (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/donte-divincenzo-to-make-season-debut-on-friday.html",
      "langue": "en"
     },
     {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/980001/comme-en-2021-donte-divincenzo-fera-sa-rentree-a-noel/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-24",
+   "vuLe": "2026-12-24T22:10"
+  },
+  {
+   "id": "2026-12-24-clippers-warriors-114-109-curry-32",
+   "type": "actu",
+   "titre": "Les Clippers battent Golden State 114-109, Curry à 32 points",
+   "resume": "Los Angeles met fin à huit défaites de suite malgré 17 points de Curry au dernier quart. Golden State est toujours sans Butler et Moody.",
+   "importance": 3,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Los Angeles Clippers",
+    "Golden State Warriors"
+   ],
+   "joueurs": [
+    "Stephen Curry"
+   ],
+   "faits": [
+    "Clippers 114-109 contre Golden State (Basket USA)",
+    "Curry : 32 points dont 17 au dernier quart (Basket USA)",
+    "Fin d'une série de 8 défaites pour les Clippers (Basket USA)",
+    "Jimmy Butler et Moses Moody toujours absents ; Curry joue malgré une blessure au coude (Basket USA)"
+   ],
+   "sources": [
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/976094/les-clippers-survivent-au-coup-de-chaud-de-stephen-curry/",
+     "langue": "fr"
+    },
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/976197/les-warriors-ne-veulent-pas-tirer-la-sonnette-dalarme/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-24",
+   "vuLe": "2026-12-24T22:10"
+  },
+  {
+   "id": "2026-12-24-celtics-blazers-107-104-prolongation-dixieme",
+   "type": "actu",
+   "titre": "Boston s'impose 107-104 en prolongation et enchaîne une dixième victoire",
+   "resume": "Les Celtics gagnent malgré une soirée à 35 % au tir, avant de recevoir le Heat pour Noël.",
+   "importance": 3,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Boston Celtics",
+    "Portland Trail Blazers"
+   ],
+   "joueurs": [],
+   "faits": [
+    "Celtics 107-104 après prolongation contre Portland (Basket USA)",
+    "Dixième victoire consécutive (Basket USA)",
+    "35 % de réussite au tir sur la soirée (Basket USA)"
+   ],
+   "sources": [
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/976096/maladroits-mais-increvables-les-celtics-signent-la-passe-de-dix/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-24",
+   "vuLe": "2026-12-24T22:10"
+  },
+  {
+   "id": "2026-12-24-noel-heat-celtics-giannis-revanche-bulls",
+   "type": "actu",
+   "titre": "Noël : Giannis veut effacer la gifle des Bulls face à Boston",
+   "resume": "Le Heat arrive à Boston après une lourde défaite à domicile contre Chicago, qui a stoppé sa série de 13 victoires au Kaseya Center.",
+   "importance": 3,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Miami Heat",
+    "Boston Celtics"
+   ],
+   "joueurs": [
+    "Giannis Antetokounmpo"
+   ],
+   "faits": [
+    "Match Heat-Celtics à 14 h 30 ET le 25, sur ABC/ESPN (NBC New York)",
+    "Miami a perdu de 33 points contre Chicago, fin d'une série de 13 victoires à domicile (Basket USA)",
+    "Giannis dit vouloir s'appuyer sur cette frustration pour Noël (Basket USA)",
+    "Boston arrive avec dix victoires de suite (Basket USA)"
+   ],
+   "sources": [
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/976256/giannis-antetokounmpo-ne-veut-pas-oublier-la-gifle-des-bulls/",
+     "langue": "fr"
+    },
+    {
      "nom": "NBC New York",
-     "url": "https://www.nbcnewyork.com/nba/nba-christmas-schedule-2026-games-times-teams-watch/6585441/",
+     "url": "https://www.nbcnewyork.com/nba/nba-christmas-schedule-2026-games-times-teams-watch/",
      "langue": "en"
     }
    ],
    "payant": false,
    "date": "2026-12-24",
-   "angle": "",
-   "vuLe": "2026-12-24T10:20"
+   "vuLe": "2026-12-24T22:10"
   },
   {
-   "id": "2026-12-24-hornets-magic-129-114-miller-35-reid",
-   "type": "actu",
-   "titre": "Charlotte s'impose 129-114 à Orlando : Miller 35 points, Reid à 6 tirs à trois points",
-   "resume": "Les Hornets gagnent à Orlando malgré trois titulaires absents, avec 53 % au tir. C'est leur sixième victoire en sept matchs selon l'AP.",
+   "id": "2026-12-24-analyse-lakers-defaite-nuggets-doncic-redick",
+   "type": "analyse",
+   "titre": "Lakers : une première grosse claque et un Doncic incertain avant Noël",
+   "resume": "Battus 132-110 par des Nuggets remaniés (Murray 39 points), les Lakers abordent les Sixers avec leur meneur en doute.",
+   "angle": "Que valent les Lakers sans Doncic, 4-1 sur cet échantillon, face à des Sixers en crise ?",
    "importance": 3,
    "categories": [
     "matchs"
    ],
    "equipes": [
-    "Charlotte Hornets",
-    "Orlando Magic"
+    "Los Angeles Lakers",
+    "Denver Nuggets"
    ],
    "joueurs": [
-    "Brandon Miller",
-    "Naz Reid",
-    "Desmond Bane"
+    "Luka Doncic",
+    "Jamal Murray"
    ],
    "faits": [
-    "Score final Hornets 129, Magic 114, à Orlando (ESPN/AP)",
-    "Brandon Miller 35 points dont 26 en seconde période (ESPN/AP)",
-    "Desmond Bane 28 points pour Orlando (ESPN/AP)",
-    "Naz Reid 23 points, 9 rebonds et 6 tirs à trois points (ESPN/AP)",
-    "Charlotte à 53 % au tir et 50 % à trois points (ESPN/AP)",
-    "Charlotte sans trois titulaires blessés (ESPN/AP)"
+    "Nuggets 132-110, plus lourde défaite de la saison des Lakers (Basket USA)",
+    "Murray : 39 points en 30 minutes (Basket USA)",
+    "Lakers 4-1 sans Doncic cette saison (Hoops Rumors)",
+    "Les Sixers sont 1-6 sur leurs 7 derniers matchs, net rating de -17,1 (Hoops Rumors)"
    ],
    "sources": [
     {
-     "nom": "ESPN (AP)",
-     "url": "https://www.espn.com/nba/recap?gameId=401910173",
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/976222/les-lakers-ont-craque-dans-les-grandes-largeurs/",
+     "langue": "fr"
+    },
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/sixers-notes-lebron-slump-maxey-brown-more.html",
      "langue": "en"
     }
    ],
    "payant": false,
    "date": "2026-12-24",
-   "angle": "",
-   "vuLe": "2026-12-24T10:20"
-  },
-  {
-   "id": "2026-12-24-pacers-suns-111-82-toppin-nesmith-booker-26",
-   "type": "actu",
-   "titre": "Indiana écrase Phoenix 111-82 à Phoenix, la série de cinq victoires des Suns s'arrête",
-   "resume": "Les Pacers dominent les Suns malgré un début de match à 35-20 pour Phoenix. Toppin et Nesmith mènent la réaction.",
-   "importance": 3,
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Indiana Pacers",
-    "Phoenix Suns"
-   ],
-   "joueurs": [
-    "Obi Toppin",
-    "Aaron Nesmith",
-    "Pascal Siakam",
-    "Devin Booker"
-   ],
-   "faits": [
-    "Score final Pacers 111, Suns 82, à Phoenix (ESPN/AP)",
-    "Obi Toppin 25 points, 5 tirs à trois points sur 9 (ESPN/AP)",
-    "Aaron Nesmith 24 points, 7 tirs sur 8 (ESPN/AP)",
-    "Pascal Siakam 20 points et 8 rebonds (ESPN/AP)",
-    "Devin Booker 26 points dont 20 au premier quart-temps (ESPN/AP)",
-    "Les Suns perdent après cinq victoires de suite (ESPN/AP)"
-   ],
-   "sources": [
-    {
-     "nom": "ESPN (AP)",
-     "url": "https://www.espn.com/nba/recap?gameId=401910183",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-24",
-   "angle": "",
-   "vuLe": "2026-12-24T10:20"
+   "vuLe": "2026-12-24T22:10"
   },
   {
    "id": "2026-12-23-analyse-cavaliers-defense-27e-allen-marche",
@@ -1010,6 +950,125 @@
    "date": "2026-12-24",
    "angle": "",
    "vuLe": "2026-12-24T10:20"
+  },
+  {
+   "id": "2026-12-24-harden-dixieme-passeur-histoire",
+   "type": "actu",
+   "titre": "James Harden devient le 10e passeur de l'histoire de la NBA",
+   "resume": "Il rejoint LeBron James comme seul autre joueur du top 10 à la fois aux points et aux passes.",
+   "importance": 2,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Los Angeles Clippers"
+   ],
+   "joueurs": [
+    "James Harden"
+   ],
+   "faits": [
+    "10e meilleur passeur de l'histoire (Basket USA)",
+    "Deuxième joueur du top 10 aux points et aux passes avec LeBron James (Basket USA)"
+   ],
+   "sources": [
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/976134/james-harden-rejoint-lebron-james-parmi-lelite/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-24",
+   "vuLe": "2026-12-24T22:10"
+  },
+  {
+   "id": "2026-12-24-magic-bitadze-exception-joueur-blesse-3-8m",
+   "type": "actu",
+   "titre": "Magic : une exception de 3,8 M$ demandée pour remplacer Bitadze",
+   "resume": "Orlando sollicite la ligue pour une Disabled Player Exception. Même acceptée, elle exigera de libérer une place dans l'effectif.",
+   "importance": 2,
+   "categories": [
+    "mercato",
+    "blessures"
+   ],
+   "equipes": [
+    "Orlando Magic"
+   ],
+   "joueurs": [
+    "Goga Bitadze"
+   ],
+   "faits": [
+    "Demande d'une Disabled Player Exception de 3,8 M$ (Basket USA)",
+    "Même en cas d'accord de la NBA, Orlando devra libérer une place (Basket USA)"
+   ],
+   "sources": [
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/976082/le-magic-demande-une-enveloppe-de-38-millions-de-dollars-pour-remplacer-goga-bitadze/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-24",
+   "vuLe": "2026-12-24T22:10"
+  },
+  {
+   "id": "2026-12-24-kings-keegan-murray-cheville-capsulite",
+   "type": "actu",
+   "titre": "Kings : Keegan Murray souffre d'une capsulite à la cheville",
+   "resume": "L'IRM ne montre pas de lésion structurelle mais une inflammation de la capsule de la cheville gauche. Nouvelle évaluation dans une semaine.",
+   "importance": 2,
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "Sacramento Kings"
+   ],
+   "joueurs": [
+    "Keegan Murray"
+   ],
+   "faits": [
+    "IRM sans lésion structurelle, capsulite à la cheville gauche (Michael Scotto, HoopsHype, via Hoops Rumors)",
+    "Réévaluation dans une semaine (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/pacific-notes-k-murray-lakers-suns-lendeborg.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-23",
+   "vuLe": "2026-12-24T22:10"
+  },
+  {
+   "id": "2026-12-24-bucks-recherche-president-basket-makris",
+   "type": "actu",
+   "titre": "Bucks : un cabinet de recrutement pour trouver le nouveau patron du basket",
+   "resume": "Après le licenciement de Jon Horst, Milwaukee ferait appel à un cabinet extérieur. Chris Makris (Grizzlies) est cité.",
+   "importance": 2,
+   "categories": [
+    "coulisses"
+   ],
+   "equipes": [
+    "Milwaukee Bucks"
+   ],
+   "joueurs": [],
+   "faits": [
+    "Selon Jake Fischer (The Stein Line), les Bucks recourent à un cabinet de recrutement pour un nouveau président des opérations basket (Hoops Rumors)",
+    "Chris Makris, des Grizzlies, est cité comme candidat (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/eastern-notes-j-smith-bucks-raptors-ejiofor.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-23",
+   "vuLe": "2026-12-24T22:10"
   },
   {
    "id": "2026-12-22-autres-resultats-magic-kings-nets",
