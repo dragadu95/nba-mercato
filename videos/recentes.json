@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-24T09:43Z",
+ "maj": "2026-12-24T10:02Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,14 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "6lkMzyh3emY",
+   "titre": "🔥 Jamal Murray en feu à Los Angeles pour offrir la victoire à Denver !",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-24T09:56:10+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=6lkMzyh3emY"
+  },
   {
    "youtubeId": "4AELi6ZXT_A",
    "titre": "🤌 On a eu droit à la crème de la crème niveau dunk lors du match 76ers 🆚 Rockets",
@@ -273,14 +281,6 @@
    "publie": "2026-12-19T08:44:49+00:00",
    "equipes": [],
    "url": "https://www.youtube.com/watch?v=XokfiuHB8c8"
-  },
-  {
-   "youtubeId": "rJuc2TVLtqo",
-   "titre": "🤔 Est-ce que cette violation non sifflée aurait pu changer l'issue du match ?",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-19T08:07:26+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=rJuc2TVLtqo"
   }
  ]
 }
