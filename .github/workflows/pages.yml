@@ -25,12 +25,14 @@ jobs:
         with:
           python-version: "3.11"
       - name: Générer les pages, le plan du site et robots.txt
-        run: python3 -I scripts/pages.py
+        run: |
+          python3 -I scripts/pages.py
+          python3 -I scripts/accueil_leger.py
       - name: Enregistrer
         run: |
           git config user.name "nba-mercato-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add a article joueur equipe fil radar stats/index.html sitemap.xml robots.txt
+          git add a article joueur equipe fil radar stats/index.html sitemap.xml robots.txt data-accueil.json
           if git diff --cached --quiet; then echo "rien de nouveau"; exit 0; fi
           git commit -m "Pages du jour"
           # un autre robot peut écrire sur main au même moment : on reprend et on réessaie
