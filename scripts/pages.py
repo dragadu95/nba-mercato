@@ -22,12 +22,20 @@ CSS = ("body{margin:0;font:17px/1.55 system-ui,-apple-system,Segoe UI,sans-serif
        "ul{padding-left:20px}header a.l{color:#ececf1;text-decoration:none;font-weight:700}"
        "@media(prefers-color-scheme:light){body{background:#fff;color:#16171a}header a.l{color:#16171a}.m{color:#5b5d66}}")
 
+def court(t, n=158):
+    """Description pour Google : coupée entre deux mots, à la longueur qu'il affiche."""
+    t = " ".join(str(t).split())
+    return t if len(t) <= n else t[:n].rsplit(" ", 1)[0].rstrip(" ,;:.") + "…"
+MOIS = "janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split()
+def jour(d):
+    d = dt.date.fromisoformat(d[:10]); return f'{"1er" if d.day == 1 else d.day} {MOIS[d.month - 1]}'
+
 def page(url, titre, desc, corps, jsonld=None, typ="website", apercu=None, canon=None, image=None, appli=None, onglet=None):
     full = BASE + (canon or url)
     ld = f'<script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False).replace("<", chr(92) + "u003c")}</script>' if jsonld else ""
     return f'''<!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{esc(onglet[0] if onglet else titre)} · Pick & Scroll</title><meta name="description" content="{esc((onglet[1] if onglet else desc)[:300])}">
+<title>{esc(onglet[0] if onglet else titre)} · Pick & Scroll</title><meta name="description" content="{esc(court(onglet[1] if onglet else desc))}">
 <link rel="canonical" href="{esc(full)}">
 <meta property="og:type" content="{typ}"><meta property="og:site_name" content="Pick & Scroll"><meta property="og:locale" content="fr_FR">
 <meta property="og:title" content="{esc((apercu or (titre, desc))[0])}"><meta property="og:description" content="{esc((apercu or (titre, desc))[1][:300])}"><meta property="og:url" content="{esc(full)}">
@@ -113,19 +121,19 @@ for a in A:
     if liens: c += "<h2>Sur le même sujet</h2>" + ul(liens)
     desc = (a.get("resume") or p.get("chapo") or "")
     ld = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": a["titre"][:110], "datePublished": a["date"], "inLanguage": "fr",
-          "mainEntityOfPage": BASE + f'article/{a["id"]}/', "publisher": {"@type": "Organization", "name": "Pick & Scroll", "url": BASE}, "description": desc[:300]}
+          "mainEntityOfPage": BASE + f'article/{a["id"]}/', "image": [BASE + "og.png"], "publisher": {"@type": "Organization", "name": "Pick & Scroll", "url": BASE}, "description": desc[:300]}
     # résultat dans l'article : aperçu neutre, texte masqué à l'ouverture, adresse de référence sans score.
     # Le titre d'onglet et la description redeviennent complets après 7 jours (référencement).
     ap = onglet = image = None
     if sensible(a):
         eq = " et ".join(a.get("equipes", [])[:2])
-        ap = ((f"{eq} : " if eq else "") + "une actu NBA à lire, sans spoiler", "Ouvre l'article quand tu veux connaître le résultat.")
+        ap = ((f"{eq} : " if eq else "") + f"une actu NBA du {jour(a['date'])}, sans spoiler", (f"{eq}, {jour(a['date'])}. " if eq else f"Le {jour(a['date'])}. ") + "Ouvre l'article quand tu veux connaître le résultat.")
         if (dt.date.today() - dt.date.fromisoformat(a["date"][:10])).days <= 7: onglet = ap
         ld["mainEntityOfPage"] = BASE + url_art(a)
     else:
         for n in a.get("joueurs", [])[:1]:
             ph = portrait(n)
-            if ph: image = ph["url"]; c += figure(n, ph)
+            if ph: image = ph["url"]; ld["image"] = [image]; c += figure(n, ph)
     c = voile(a, c, " et ".join(a.get("equipes", [])[:2]) or None)
     for u in (f'article/{a["id"]}/', f'a/{code_a(a["id"])}/'):
         files[u + "index.html"] = page(u, a["titre"], desc, c, ld, "article", ap, url_art(a), image, f"article/{code_a(a['id'])}", onglet)
