@@ -31,5 +31,74 @@
    "y": 43,
    "zoom": 3.5
   }
- }
+ },
+ "cadrages": {
+  "https://commons.wikimedia.org/wiki/File:Giannis_Antetokounmpo_Free_Throw_2026_Denver.jpg": {
+   "x": 0.575,
+   "y": 0.51,
+   "z": 2.0,
+   "r": 1.095
+  },
+  "https://commons.wikimedia.org/wiki/File:Tyler_Herro.jpg": {
+   "x": 0.316,
+   "y": 0.109,
+   "z": 1.35,
+   "r": 1.2
+  },
+  "https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup.jpg": {
+   "x": 0.522,
+   "y": 0.233,
+   "z": 1.9,
+   "r": 1.333
+  },
+  "https://commons.wikimedia.org/wiki/File:Duke_at_UNC,_Mar_2025,_Flagg.jpg": {
+   "x": 0.462,
+   "y": 0.169,
+   "z": 1.1,
+   "r": 1.606
+  },
+  "https://commons.wikimedia.org/wiki/File:Brook_Lopez_20260826_(13).JPG": {
+   "x": 0.424,
+   "y": 0.476,
+   "z": 1.0,
+   "r": 1.5
+  },
+  "https://commons.wikimedia.org/wiki/File:Giannis_Antetokounmpo_vs_Golden_State_Warriors_2025.jpg": {
+   "x": 0.566,
+   "y": 0.352,
+   "z": 2.4,
+   "r": 1.333
+  },
+  "https://commons.wikimedia.org/wiki/File:Maxime_Raynaud_01252026_(cropped).jpg": {
+   "x": 0.483,
+   "y": 0.379,
+   "z": 1.15,
+   "r": 1.334
+  },
+  "https://commons.wikimedia.org/wiki/File:Stephon_Castle_in_2026_Western_Conference_Finals.jpg": {
+   "x": 0.472,
+   "y": 0.264,
+   "z": 2.0,
+   "r": 1.047
+  },
+  "https://commons.wikimedia.org/wiki/File:Trae_Young_(51915582794).jpg": {
+   "x": 0.521,
+   "y": 0.321,
+   "z": 2.2,
+   "r": 0.666
+  },
+  "https://commons.wikimedia.org/wiki/File:Jayson_Tatum,_Olympic_Games_2024.jpg": {
+   "x": 0.47,
+   "y": 0.155,
+   "z": 1.9,
+   "r": 1.21
+  },
+  "https://commons.wikimedia.org/wiki/File:Alex_Sarr_2024.jpg": {
+   "x": 0.763,
+   "y": 0.197,
+   "z": 1.15,
+   "r": 1.53
+  }
+ },
+ "note_cadrages": "Cadrage de la une et des grands formats. Clé : page de la photo (« lien »). x, y : centre du visage en fraction de l'image ; z : grossissement (1 = toute la largeur) ; r : hauteur / largeur de l'image. Sans entrée, la photo reste entière."
 }
