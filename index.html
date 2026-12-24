@@ -65,6 +65,10 @@ a{color:inherit}
 .mast .wrap{display:flex;align-items:center;gap:12px;min-height:56px}
 .logo{font:800 26px/1 var(--cond);text-transform:uppercase;letter-spacing:.01em}
 .logo span{color:var(--o)}
+.logo small{display:block;font:700 9px/1.2 system-ui,sans-serif;text-transform:none;letter-spacing:0;color:var(--mut);margin-top:2px}
+.etq{font-size:11px;font-weight:800;text-transform:uppercase;border-radius:4px;padding:0 5px;border:1px solid currentColor}.etq.rum{color:var(--otxt)}.etq.off{color:#3ecf8e}
+.dos{display:block;width:100%;min-height:44px;background:none;border:1px dashed var(--line);border-radius:12px;color:var(--mut);font-weight:700;font-size:13px}
+.dos-l{display:grid;gap:8px;padding-left:14px}
 .ed{margin-left:auto;text-align:right;font-size:12px;line-height:1.3;color:#b8bbc1}
 .ed b{display:block;color:#f1f0ec;font-size:13px}
 
@@ -854,7 +858,7 @@ body{padding-bottom:calc(var(--tabh) + env(safe-area-inset-bottom) + 60px)}
 </style>
 </head>
 <body class="boot">
-<header class="mast"><div class="wrap"><h1 class="logo"><button type="button" id="logoHome" aria-label="Pick &amp; Scroll : revenir à l'accueil">Pick <span>&amp; Scroll</span></button></h1><div class="hsr-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input class="in" id="q" type="search" placeholder="Chercher…" aria-label="Rechercher"><button type="button" id="hsrX" aria-label="Effacer la recherche" hidden>✕</button></div></div></header>
+<header class="mast"><div class="wrap"><h1 class="logo"><button type="button" id="logoHome" aria-label="Pick &amp; Scroll : revenir à l'accueil">Pick <span>&amp; Scroll</span><small>La NBA ne dort jamais. Toi, si.</small></button></h1><div class="hsr-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input class="in" id="q" type="search" placeholder="Chercher…" aria-label="Rechercher"><button type="button" id="hsrX" aria-label="Effacer la recherche" hidden>✕</button></div></div></header>
 
 <main id="contenu">
 <div id="vHome" class="view">
@@ -1271,8 +1275,10 @@ function playerPage(){const n=curPlayer;if(!n)return;const t=teamOfPlayer(n),P=p
     +(P.length?`<h3 class="tsec">Photos · ${P.length}</h3><div class="jgal">${P.slice(0,2).map(fig).join("")}</div>${P.length>2?`<details class="jplus"><summary>Voir les ${P.length-2} autres photos</summary><div class="jgal">${P.slice(2).map(fig).join("")}</div></details>`:""}`:"");
   jmRender(n);fpRender(n)}
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-follow]");if(!b)return;const n=b.dataset.follow,i=MON.players.indexOf(n);i<0?MON.players.push(n):MON.players.splice(i,1);monSave();monCard();b.setAttribute("aria-pressed",i<0);b.textContent=i<0?"★ Suivi":"☆ Suivre"});
+/* officiel et rumeur sont signalés ; une actu ordinaire ne porte pas d'étiquette */
+function etiq(o){const r=[].concat(o.rumeur||[]).filter(x=>x&&x.type!="sanction");if(!r.length||!catsOf(o).includes("mercato"))return"";return r.every(x=>x.degre=="officiel")?'<span class="etq off">Officiel</span>':'<span class="etq rum">Rumeur</span>'}
 function mini(o,enMatch){const c=catsOf(o).filter(x=>x!="grands"),ti=enMatch===true&&!o.titre_sr&&o._t!==undefined&&o.titre!==o._t?(c.includes("matchs")?"Résumé du match (masqué)":"Titre masqué"):o.titre;
-  return `<button class="mini c-${esc(c[0]||"")}${LUS.has(o.id)?" lu":""}" data-o="${esc(o.id)}" type="button"><span><h3>${esc(ti)}</h3><span class="s">${c.slice(0,2).map(x=>esc(CL[x]||"")).join(" · ")}<span>·</span>${esc(o.source)}${o.langue=="en"?'<span class="en">EN</span>':""}${favs.has(o.id)?"<span>★</span>":""}</span></span><span class="tm">${isGrand(o)?mins(o)+" min":thumb(o)}</span></button>`}
+  return `<button class="mini c-${esc(c[0]||"")}${LUS.has(o.id)?" lu":""}" data-o="${esc(o.id)}" type="button"><span><h3>${esc(ti)}</h3><span class="s">${etiq(o)}${c.slice(0,2).map(x=>esc(CL[x]||"")).join(" · ")}<span>·</span>${esc(o.source)}${o.langue=="en"?'<span class="en">EN</span>':""}${favs.has(o.id)?"<span>★</span>":""}</span></span><span class="tm">${isGrand(o)?mins(o)+" min":thumb(o)}</span></button>`}
 function gfCard(g){const p=g.papier,s=szProt(g.date)&&!RV.has(g.id)&&(g.genre=="recap"||g.genre=="portrait"||szSens(g))?null:keyStat(g),M=media(g,"ph",GENRES[g.genre]||"Grand format"),ph=M.p;
   return `<button class="gf${LUS.has(g.id)?" lu":""}" data-o="${esc(g.id)}" data-ph type="button">${M.h}<span class="band"><span class="k">${esc(GENRES[g.genre]||"Grand format")} · ${mins(g)} min</span>${s?`<span class="big">${esc(s.n)}</span><small>${esc(s.t)}</small>`:""}</span><span class="body"><h3>${esc(g.titre)}</h3><p>${esc(g.resume)}</p><span class="m">${esc(dayLabel(dkey(g.date)))} · ${(p.sources||[]).length} sources · rédigé par Claude</span>${ph&&ph.credit?`<span class="cr">${esc(ph.credit)}</span>`:""}</span></button>`}
 
@@ -1406,8 +1412,14 @@ function parMatch(L,fav){if(!L.length||!CAL)return grouped(L,fav);
   return Object.keys(days).sort().reverse().map(d=>{const D=days[d];return `<p class="day">${esc(dayLabel(d))}</p>`+D.gf.map(gfCard).join("")+D.m.map(v=>`<section class="mf">${matchHead(v.g)}${v.A.map(o=>mini(o,true)).join("")}</section>`).join("")+(D.r.length&&D.m.length?'<p class="mf-a">Autres infos</p>':"")+D.r.map(mini).join("")}).join("")}
 let LIM=30,LIMC="";
 document.addEventListener("click",e=>{if(e.target.closest("#plus")){LIM+=30;list()}});
+/* plusieurs articles sur un même dossier : le plus récent reste, les précédents se déplient */
+const DOS=new Set(),dosDe=o=>{const r=[].concat(o.rumeur||[])[0];return r&&r.dossier&&!isGrand(o)&&!catsOf(o).includes("matchs")?r.dossier:""};
+function parDossier(L){const M=new Map(),out=[];L.forEach(o=>{const d=dosDe(o);if(d&&M.has(d))M.get(d).push(o);else{if(d)M.set(d,[]);out.push(o)}});return{out,M}}
+function deplie(html,M,L){L.forEach(o=>{const d=dosDe(o),A=d&&M.get(d);if(!A||!A.length)return;const debut=html.indexOf('data-o="'+esc(o.id)+'"');if(debut<0)return;const fin=html.indexOf("</button>",debut)+9;
+  html=html.slice(0,fin)+`<button type="button" class="dos" data-dos="${esc(d)}" aria-expanded="${DOS.has(d)}">${DOS.has(d)?"Replier":A.length+(A.length>1?" articles précédents":" article précédent")+" sur ce dossier"}</button>`+(DOS.has(d)?`<div class="dos-l">${A.map(x=>mini(x)).join("")}</div>`:"")+html.slice(fin)});return html}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-dos]");if(!b)return;const d=b.dataset.dos;DOS.has(d)?DOS.delete(d):DOS.add(d);const y=scrollY;list();scrollTo(0,y);const n=document.querySelector('[data-dos="'+CSS.escape(d)+'"]');if(n)n.focus({preventScroll:true})});
 function list(){chips();if(LIMC!==cat){LIMC=cat;LIM=30}const fav=cat=="fav";const L=items.filter(o=>fav?favs.has(o.id):cat=="tout"||catsOf(o).includes(cat)).sort(byDate);
-  $("lT").textContent=fav?"Gardés":cat=="tout"?"Le fil":CL[cat];$("lP").textContent=L.length+" infos"+(fav?" gardées dans ce navigateur":"");$("list").innerHTML=parMatch(L.slice(0,LIM),fav)+(L.length>LIM?`<button type="button" class="more" id="plus">Voir plus (${L.length-LIM} restantes)</button>`:"");if(view=="list")dlSet()}
+  $("lT").textContent=fav?"Gardés":cat=="tout"?"Le fil":CL[cat];$("lP").textContent=L.length+" infos"+(fav?" gardées dans ce navigateur":"");$("list").innerHTML=(fav?parMatch(L.slice(0,LIM),fav):(({out,M})=>deplie(parMatch(out.slice(0,LIM),fav),M,out.slice(0,LIM)))(parDossier(L)))+((n=>n>LIM?`<button type="button" class="more" id="plus">Voir plus (${n-LIM} restantes)</button>`:"")(fav?L.length:parDossier(L).out.length));if(view=="list")dlSet()}
 function search(){const q=$("q").value.trim().toLowerCase(),tm=$("team").value;$("sTeam").innerHTML=tm?`<button class="teamgo ecu-t" type="button" data-team="${esc(tm)}">${ecu(tm,22)}Page de l'équipe : ${esc(shortT(tm))} →</button>`:"";if(!q&&!tm){$("slist").innerHTML='<p class="empty">Tape un nom de joueur ou choisis une équipe.</p>';return}
   if(q.length>=1)$("sTeam").innerHTML+=sgHtml($("q").value);
   const L=items.filter(o=>(!tm||(o.equipes||[]).includes(tm))&&(!q||[o._t,o._r,o.source,...(o.equipes||[]),...(o.joueurs||[])].join(" ").toLowerCase().includes(q))).sort(byDate);

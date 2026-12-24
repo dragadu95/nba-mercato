@@ -15,6 +15,8 @@ for a in d.get("articles", []):
         a["fiche"] = {}
     if isinstance(p, dict):
         a["papier"] = {"encadre": p["encadre"]} if "encadre" in p else {}
+        if isinstance(p.get("sources"), list):
+            a["papier"]["sources"] = [{}] * len(p["sources"])  # l'accueil n'affiche que leur nombre
 d["leger"] = 1
 (R / "data-accueil.json").write_text(json.dumps(d, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 print("data-accueil.json :", len(d.get("articles", [])), "articles")
