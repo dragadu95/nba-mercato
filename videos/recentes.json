@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-24T10:38Z",
+ "maj": "2026-12-24T12:50Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,22 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "MqaKPaoUa7k",
+   "titre": "🤧 Victor Wembanyama : “Dur de récupérer des petits rhumes”",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-24T11:37:09+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=MqaKPaoUa7k"
+  },
+  {
+   "youtubeId": "4wBpjol3ZUY",
+   "titre": "😬 On peut entendre le cri de douleur de Luka Dončić dans toute la salle",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-24T11:11:27+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=4wBpjol3ZUY"
+  },
   {
    "youtubeId": "f5eX0E9n4vg",
    "titre": "😅 Même avec les replays, difficile de savoir qui a cherché l’autre en premier ?",
@@ -235,14 +251,6 @@
    "url": "https://www.youtube.com/watch?v=KCEAuK7DhSI"
   },
   {
-   "youtubeId": "h6J9UeW-20k",
-   "titre": "🫣⛔ L'énorme CONTRE de Giannis sur Maxime Raynaud !!!",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-21T09:36:35+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=h6J9UeW-20k"
-  },
-  {
    "youtubeId": "FhOnQ-G-q_c",
    "titre": "😂🎄 MICHAEL OLISE NE CHANGERA JAMAIS : PAS UN SOURIRE !",
    "chaine": "Prime Video Sport France",
@@ -273,14 +281,6 @@
    "publie": "2026-12-19T10:07:44+00:00",
    "equipes": [],
    "url": "https://www.youtube.com/watch?v=iQPo1bKrddQ"
-  },
-  {
-   "youtubeId": "AKJfLyDqSZU",
-   "titre": "Son rire 😂",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-19T09:32:32+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=AKJfLyDqSZU"
   }
  ]
 }
