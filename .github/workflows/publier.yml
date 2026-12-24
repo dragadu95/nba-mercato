@@ -1,0 +1,41 @@
+# Publie seulement la liste d'autorisation de scripts/publier.py.
+# Ne fait rien tant que Settings → Pages → Source n'est pas « GitHub Actions ».
+name: Publier le site
+on:
+  push:
+    branches: [main]
+  # les commits des robots (GITHUB_TOKEN) ne déclenchent pas « push » : on suit leurs passages
+  workflow_run:
+    workflows: ["Stats (calendrier, feuilles de match, classement, leaders)", "Vidéos (flux YouTube des diffuseurs)", "Photothèque (Wikimedia Commons)", "Pages pour Google (articles, joueurs, équipes)", "Purge des articles de plus de 12 jours", "Brief audio (voix libre Piper)"]
+    types: [completed]
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: publier
+  cancel-in-progress: true
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    environment: github-pages
+    steps:
+      - id: source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: echo "mode=$(gh api repos/$GITHUB_REPOSITORY/pages --jq .build_type)" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        if: steps.source.outputs.mode == 'workflow'
+        with: { ref: main }
+      - if: steps.source.outputs.mode == 'workflow'
+        run: python3 -I scripts/garde_secrets.py
+      - if: steps.source.outputs.mode == 'workflow'
+        run: python3 -I scripts/publier.py
+      - if: steps.source.outputs.mode == 'workflow'
+        uses: actions/upload-pages-artifact@v3
+        with: { path: _site }
+      - if: steps.source.outputs.mode == 'workflow'
+        uses: actions/deploy-pages@v4
