@@ -27,6 +27,7 @@
 .aub{margin:10px 0 0;display:grid;gap:8px}.aubp{position:relative;height:6px;border-radius:3px;background:rgba(128,128,128,.3)}.aubf{height:100%;border-radius:3px;background:var(--o)}.aubm{position:absolute;top:-4px;width:2px;height:14px;background:#fff;opacity:.8}.aubl{display:flex;justify-content:space-between;gap:8px}.aubl button{background:none;border:0;color:inherit;font:inherit;font-size:12px;opacity:.75;padding:4px 0;cursor:pointer}.aubt{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:var(--card,#1a1b1f);border:1px solid var(--line);border-radius:16px;padding:12px 14px;color:var(--ink);min-height:56px}
 .aubt i{font-style:normal;width:36px;height:36px;border-radius:50%;background:var(--o);color:#111;display:grid;place-items:center;font-size:14px;flex:none}.aubt span{display:grid;gap:2px}.aubt b{font-size:15px}.aubt small{color:var(--mut);font-size:12px}.aubc{display:block;margin:6px 4px 0;font-size:11px;color:var(--mut)}
 .mcu .mcu-abs{display:block;margin:10px 0 2px;padding:9px 12px;border-left:3px solid #ff6a13;background:rgba(255,106,19,.14);border-radius:0 10px 10px 0;text-align:left}.mcu .mcu-abs b{display:block;font-size:17px;color:#fff}.mcu .mcu-abs small{display:block;font-size:13px;color:#cfd0d4}
+.szl{display:flex;gap:8px;width:100%}.szl button{flex:1;min-height:52px;border:1px solid var(--line);border-radius:12px;background:none;color:inherit;font:inherit;font-weight:800;cursor:pointer}.szl small{display:block;font-weight:500;font-size:12px;opacity:.75}.szl button[aria-pressed="true"]{border-color:var(--o);box-shadow:inset 0 0 0 2px var(--o)}body.immersion .rc .fl,body.immersion .rpt .fl{display:none}
 </style>
 <style>
 /* NBA MERCATO · « La nuit en un coup d'œil » (proposition 2 du designer, retenue par l'éditeur le 5 décembre 2026)
@@ -864,7 +865,7 @@ body{padding-bottom:calc(var(--tabh) + env(safe-area-inset-bottom) + 60px)}
   <span class="m"><button type="button" disabled><b>2<u>min</u></b><small>Express</small></button><button type="button" disabled class="on"><b>5<u>min</u></b><small>Essentiel</small></button><button type="button" disabled><b>15<u>min</u></b><small>Highlights</small></button><button type="button" disabled><b>30<u>min</u></b><small>Immersion</small></button></span><button type="button" class="mcu-go" disabled><i>▶</i>Lancer mes 5 min</button></div></div></section>
   <section class="night" aria-labelledby="nH"><div class="wrap">
     <div class="sec-h"><h2 id="nH">La nuit</h2><span class="dlive" id="direct" hidden><i aria-hidden="true"></i>En direct</span><button type="button" class="nsp" id="nsp" aria-pressed="true">Voir les scores</button><button type="button" class="szg" id="szG" aria-expanded="false" aria-controls="szCfg" aria-label="Réglages de la Safe Zone" hidden>⚙</button></div>
-    <div class="szcfg" id="szCfg" hidden><label>Protéger <select id="szP"><option value="1">la dernière nuit</option><option value="2">les 48 dernières heures</option><option value="n">un nombre de nuits…</option><option value="0">tout</option></select></label><label id="szNl" hidden><input id="szN" type="number" min="3" max="12" inputmode="numeric" aria-label="Nombre de nuits protégées, de 3 à 12"> nuits</label><details id="szM"><summary>Matchs concernés</summary><div id="szML"></div></details></div>
+    <div class="szcfg" id="szCfg" hidden><div class="szl" role="group" aria-label="Niveau de protection"><button type="button" data-szl="1">Sans score<small>Résultats masqués</small></button><button type="button" data-szl="2">Immersion totale<small>Ni scores, ni scénario</small></button></div><label>Protéger <select id="szP"><option value="1">la dernière nuit</option><option value="2">les 48 dernières heures</option><option value="n">un nombre de nuits…</option><option value="0">tout</option></select></label><label id="szNl" hidden><input id="szN" type="number" min="3" max="12" inputmode="numeric" aria-label="Nombre de nuits protégées, de 3 à 12"> nuits</label><details id="szM"><summary>Matchs concernés</summary><div id="szML"></div></details></div>
     <div class="hs" id="nrow"><div class="dg" id="dG"></div><div class="dg" id="games"></div></div>
     <p class="clleg" id="dM" style="padding:0 16px" hidden></p>
     <div class="hs" id="rvRow" hidden></div>
@@ -1066,10 +1067,11 @@ const nsOn=()=>document.body.classList.contains("nospoil"),spT=t=>SPN.test(t||""
   vth=v=>szProt(v.publie||v.date)?'style="background:#16171a"':`style="background-image:url(https://i.ytimg.com/vi/${esc(v.youtubeId)}/hqdefault.jpg)"`;
 /* Safe Zone : un article qui annonce un résultat est masqué partout (ses champs titre et resume changent de valeur).
    Les infos sans rapport avec un résultat (blessures, mercato, coulisses) restent lisibles. RV : ce qui a été révélé, un par un. */
-const RV=new Set();let SZRAW=0;
+const RV=new Set();let SZRAW=0,SZL=1;try{SZL=localStorage.getItem("nba:szl")=="2"?2:1}catch(e){}
+const imm=()=>SZL==2&&nsOn(),voile=x=>x&&imm()&&!RV.has(x.k)?Object.assign({},x,{niveau:0,accroche:"",tags:[]}):x,neutre=L=>imm()?[...L].sort((a,b)=>String(a.dom).localeCompare(String(b.dom))):L;
 const SZS=/\b\d{2,3}\s?[-–]\s?\d{2,3}\b/,SZR=/(victoires?|défaites?|succès|revers\b|l'emport|s'impos|\bbattus?\b|\bbattent\b|\ba battu\b|triomph|\bvien(t|nent) à bout|invaincu|terrass|surclass|humili)/i,
   SZM=/(renvers|enchaîn|domin|écras|\bchut|\bperd|\bgagn|puni|élan|arrach|craqu|buzzer|assomm|corrige|\bcoulent?\b|crucifi|s.effondr|game.?winner|\broulent? sur|\b\d{1,2}-\d{1,2}\b|\b\d+ (points|rebonds|passes)\b)/i;
-function szText(o,t){t=String(t||"");const res=(Array.isArray(o.categories)&&o.categories.includes("matchs"))||o.genre=="recap";return SZS.test(t)||SZR.test(t)||(res&&(spT(t)||SZM.test(t)))}
+function szText(o,t,strict){t=String(t||"");const res=strict||(Array.isArray(o.categories)&&o.categories.includes("matchs"))||o.genre=="recap";return SZS.test(t)||SZR.test(t)||(res&&(spT(t)||SZM.test(t)))}
 /* Période protégée : « 1 » la dernière nuit, « 2 » les 48 dernières heures, « 3 » à « 12 » au choix, « 0 » tout.
    Au-delà, les anciens dossiers restent lisibles. Sans nuit de référence connue, on protège tout. */
 let SZP=2;try{const v=localStorage.getItem("nba:szp");if(v!=null&&/^\d{1,2}$/.test(v))SZP=Math.min(12,+v)}catch(e){}
@@ -1077,9 +1079,9 @@ function szLimite(){const n=dkey((J.scores||{}).date||"");if(!SZP||n.length!=10)
 const szDans=d=>{const l=szLimite();return!l||!d||dkey(d)>=l};
 const szProt=d=>nsOn()&&szDans(d);
 const szRaw=f=>{SZRAW++;try{return f()}finally{SZRAW--}};
-const szSens=o=>szRaw(()=>szText(o,o.titre)||szText(o,o.resume));
+const szSens=o=>szRaw(()=>szText(o,o.titre,imm())||szText(o,o.resume,imm()));
 function szWrap(o){if(o._sz)return o;const t=o.titre,r=o.resume,c=Array.isArray(o.categories)?o.categories:[],res=c.includes("matchs")||o.genre=="recap";
-  const lt=szText(o,t),lr=szText(o,r),mt=res?lt||lr:lt,mr=res?lt||lr:lr;
+  const calc=S2=>{const lt=szText(o,t,S2),lr=szText(o,r,S2),R2=res||S2;return[R2?lt||lr:lt,R2?lt||lr:lr]},N1=calc(false),N2=calc(true),mk=i=>(SZL==2?N2:N1)[i];
   const label=()=>{const e=(o.equipes||[]).slice(0,2).map(shortT).join(" – ");
     if(o.genre=="recap")return"La semaine NBA : le récap, à ouvrir quand tu veux (titre masqué)";
     if(c.includes("matchs"))return(e||"Match")+" : le compte rendu de la nuit (titre masqué)";
@@ -1087,8 +1089,8 @@ function szWrap(o){if(o._sz)return o;const t=o.titre,r=o.resume,c=Array.isArray(
     return(e||"NBA")+" : une info qui cite un résultat (titre masqué)"};
   const hid=()=>!SZRAW&&szProt(o.date)&&!RV.has(o.id);
   Object.defineProperties(o,{_sz:{value:1},_t:{value:t},_r:{value:r},
-    titre:{get:()=>mt&&hid()?o.titre_sr||label():t,enumerable:true,configurable:true},
-    resume:{get:()=>mr&&hid()?o.resume_sr||"Résumé masqué par la Safe Zone.":r,enumerable:true,configurable:true}});
+    titre:{get:()=>mk(0)&&hid()?o.titre_sr||label():t,enumerable:true,configurable:true},
+    resume:{get:()=>mk(1)&&hid()?o.resume_sr||"Résumé masqué par la Safe Zone.":r,enumerable:true,configurable:true}});
   return o}
 const szBox=(key,html,quoi)=>!nsOn()||RV.has(key)?html:`<div class="szbox"><span>🛡 ${quoi||"Résultats"} masqué${/statistiques/.test(quoi||"")?"es":"s"} par la Safe Zone</span><button type="button" data-sz="${esc(key)}">Afficher</button><button type="button" class="szoff" data-szoff>Désactiver la Safe Zone partout</button></div>`;
 document.addEventListener("click",e=>{if(e.target.closest&&e.target.closest("[data-szoff]")){e.stopPropagation();$("nsp").click();return}},true);
@@ -1254,7 +1256,7 @@ const trow=(t,sc,w,fin)=>`<div class="row ${fin?(w?"win":"lose"):""}">${COL[t]?e
 function videoFor(m){return vids.findIndex(v=>{const s=String(v.match||"");return s.includes(m.dom)&&s.includes(m.ext)})}
 /* ---- À revoir ce matin : matchs de la nuit classés par intérêt, sans le score (stats/interet.json) ---- */
 let INT=null;
-const NIV={5:"Incontournable",4:"Excellent match",3:"Bon match",2:"Résumé suffisant",1:"Peut attendre"};
+const NIV={0:"Match",5:"Incontournable",4:"Excellent match",3:"Bon match",2:"Résumé suffisant",1:"Peut attendre"};
 async function revoir(){
   const R=$("rvRow");
   try{if(!INT){const r=await fetch("stats/interet.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw 0;INT=await r.json();try{if($("sv").hidden)$("stw").innerHTML=rail()}catch(e){}}}catch(e){R.hidden=true;document.body.classList.add("norev");return}
@@ -1262,7 +1264,7 @@ async function revoir(){
   /* notes de la nuit affichée seulement ; sinon on garde les pastilles de résultats d'avant */
   const L=((INT&&INT.nuits)||{})[J.scores&&J.scores.date]||[];
   if(!L.length){R.hidden=true;document.body.classList.add("norev");return}
-  R.innerHTML=L.map(x=>{const n=x.niveau,f="🔥".repeat(n),g="🔥".repeat(5-n),fk=feuilleKey(x.k.split("|")[0],{dom:x.dom,ext:x.ext});
+  R.innerHTML=neutre(L).map(x=>{x=voile(x);const n=x.niveau,f="🔥".repeat(n),g="🔥".repeat(5-n),fk=feuilleKey(x.k.split("|")[0],{dom:x.dom,ext:x.ext});
     return `<article class="rc${n>=4?" top":""}${RV.has(x.k)?" on":""}" data-rk="${esc(x.k)}"><p class="rh"><span>${esc(NIV[n])}</span><span class="fl" role="img" aria-label="${n} sur 5"><b>${f}</b><i>${g}</i></span></p><p class="vs">${ecu(x.ext,26)}${esc(shortT(x.ext))}<em>contre</em>${ecu(x.dom,26)}${esc(shortT(x.dom))}</p>${x.accroche?`<p class="ac">${esc(x.accroche)}</p>`:""}<div class="ft"><p class="tg">${x.tags.map(t=>`<span class="t${esc(t[1])}">${esc(t[0])}</span>`).join("")}</p><button class="bt sbtn" type="button" data-rv="${esc(x.k)}">Voir le score</button></div><p class="rv">${esc(x.sExt)} – ${esc(x.sDom)}${fk?`<button class="bt" type="button" data-fm="${esc(fk)}">Feuille →</button>`:""}</p></article>`}).join("")+`<article class="rc cls"><button type="button" data-go="stats">Classement<br>&amp; leaders →</button></article>`;
   R.hidden=false;document.body.classList.remove("norev");
 }
@@ -1272,8 +1274,9 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-rv]");if(b
   let y0=scrollY;addEventListener("scroll",()=>{const y=scrollY,d=y-y0;if(Math.abs(d)<6&&y>300)return;y0=y;$("szPill").classList.toggle("off",y<=300||d>0||["mon","radar","search"].includes(view))},{passive:true});
   b.addEventListener("click",()=>{on=!on;RV.clear();ap();try{localStorage.setItem("nba:nospoil",on?"1":"0")}catch(e){}rerender();szSuite()})})();
 let SZO=false;
+document.addEventListener("click",e=>{const b=e.target.closest("[data-szl]");if(!b)return;SZL=+b.dataset.szl;try{localStorage.setItem("nba:szl",SZL)}catch(x){}RV.clear();rerender();revoir();szSuite()});
 document.addEventListener("click",e=>{if(e.target.closest("#szG")){SZO=!SZO;szCfg()}});
-function szCfg(){const box=$("szCfg");if(!box)return;const g=$("szG");g.hidden=!nsOn();g.setAttribute("aria-expanded",SZO);box.hidden=!nsOn()||!SZO;if(!nsOn())return;
+function szCfg(){document.body.classList.toggle("immersion",imm());document.querySelectorAll("[data-szl]").forEach(b=>b.setAttribute("aria-pressed",+b.dataset.szl==SZL));if(nsOn())$("nsp").textContent=imm()?"🛡 Immersion totale":"🛡 Safe Zone activée";const box=$("szCfg");if(!box)return;const g=$("szG");g.hidden=!nsOn();g.setAttribute("aria-expanded",SZO);box.hidden=!nsOn()||!SZO;if(!nsOn())return;
   const sel=$("szP"),perso=SZP>2;if(document.activeElement!==$("szN")){sel.value=perso?"n":String(SZP);$("szN").value=perso?SZP:3}$("szNl").hidden=!perso;
   if(!CAL){$("szML").innerHTML="<p>Calendrier en cours de chargement.</p>";return}
   const ref=dkey((J.scores||{}).date||""),N=Object.keys(CAL.jours).filter(d=>d<=ref&&szDans(d)&&CAL.jours[d].some(x=>x.sExt!=null)).sort().reverse();
@@ -1346,7 +1349,7 @@ async function replayPage(){const box=$("rpl");if(!box)return;const I=await load
   ds.forEach(d=>N[d].forEach(x=>{x.rc=recapOf(d,x,AR)||null}));
   const nv=ds.reduce((a,d)=>a+N[d].filter(x=>x.rc).length,0),nt=ds.reduce((a,d)=>a+N[d].length,0);
   const days=ds.map(d=>{const L=[...N[d]].filter(keep).sort((a,b)=>b.niveau-a.niveau||b.note-a.note);if(!L.length)return"";
-    return `<h3 class="rpd">${esc(dayLabel(d))}</h3>`+L.map(x=>{const n=x.niveau,vi=videoFor({dom:x.dom,ext:x.ext}),fk=feuilleKey(d,{dom:x.dom,ext:x.ext});
+    return `<h3 class="rpd">${esc(dayLabel(d))}</h3>`+L.map(x=>{x=voile(x);const n=x.niveau,vi=videoFor({dom:x.dom,ext:x.ext}),fk=feuilleKey(d,{dom:x.dom,ext:x.ext});
       return `<article class="rpr${n>=4?" top":""}"><div class="rpt"><span class="rpn">${esc(NIV[n])}</span><span class="fl" role="img" aria-label="${n} sur 5"><b>${"🔥".repeat(n)}</b><i>${"🔥".repeat(5-n)}</i></span></div><p class="vs">${ecu(x.ext,26)}${esc(shortT(x.ext))}<em>contre</em>${ecu(x.dom,26)}${esc(shortT(x.dom))}</p>${x.accroche?`<p class="ac">${esc(x.accroche)}</p>`:""}<div class="rpf"><span class="tg">${x.tags.map(t=>`<span class="t${esc(t[1])}">${esc(t[0])}</span>`).join("")}</span>${vi>=0?`<button type="button" class="bt" data-rpv="${vi}">Résumé vidéo</button>`:x.rc&&x.rc.lecture===true?`<button type="button" class="bt" data-rpe="${esc(x.rc.youtubeId)}" data-t="${esc(x.rc.titre||"")}">Résumé vidéo</button>`:x.rc?`<a class="bt" href="https://www.youtube.com/watch?v=${esc(x.rc.youtubeId)}" target="_blank" rel="noopener noreferrer">Résumé vidéo ↗</a>`:`<span class="rpx">Pas de vidéo</span>`}${sp?`<button type="button" class="bt" data-rps>Voir le score</button><span class="rps" hidden>${esc(x.sExt)} – ${esc(x.sDom)}</span>`:`<span class="rps">${esc(x.sExt)} – ${esc(x.sDom)}</span>`}${fk?`<button type="button" class="bt" data-fm="${esc(fk)}">Feuille →</button>`:""}</div></article>`}).join("")}).join("");
   box.innerHTML=`<div class="vh"><h2>À revoir</h2><p>Les matchs des 3 derniers jours, du plus au moins intéressant, sans le score tant que tu ne le demandes pas.</p></div><div class="mchips">${chip("vid","Avec vidéo · "+nv)}${chip("all","Tous · "+nt)}${chip("top","À ne pas rater")}${mine?chip("mon","Mes équipes"):""}</div>${days||'<p class="empty">Aucun match pour ce filtre.</p>'}<p class="fpn">L'intérêt est estimé à partir du score par quart-temps, de la prolongation et des grosses performances ; tant que la feuille de match manque, à partir du seul score final. C'est un guide, pas une garantie.</p>`;box.hidden=false}
 function vlist(){replayPage();{const m=QUAL&&QUAL.jeux&&QUAL.jeux.videos,e=$("vMaj");if(e){e.hidden=!(m&&m.maj);if(!e.hidden)e.textContent="Liste des vidéos relevée le "+fraiche(m.maj)+(m.statut=="en_retard"?" (en retard)":"")}}$("vlist").innerHTML=vids.map((v,i)=>`<div class="vc"><button class="vplay" type="button" data-vp="${i}" aria-label="Lire la vidéo : ${esc(v.titre)}" ${vth(v)}></button><p>${vt(v)}</p><small>${vm(v)} · ${esc(v.chaine||"YouTube")} · <a href="https://www.youtube.com/watch?v=${esc(v.youtubeId)}" target="_blank" rel="noopener">ouvrir sur YouTube</a></small></div>`).join("")||'<p class="empty"><b>Pas de vidéo pour l\'instant</b>Les résumés arrivent après les matchs.</p>'}
@@ -1456,7 +1459,7 @@ function briefStory(L,G){const sl=[],sc=J.scores||{},last=dkey(sc.date||"");
   let best=null;for(const m of G){const t=String(m.top||""),re=/([^,]+?) (\d+) pts/g;let q;while(q=re.exec(t)){const v=+q[2];if(!best||v>best.v)best={v,n:q[1].trim(),m}}}
   if(best)sl.push({c:colOf([best.m.ext,best.m.dom]),k:"Brief",sp:true,tm:[best.m.ext,best.m.dom],h:`<p class="k">Performance de la nuit</p><h2>${esc(best.n)}</h2><p class="rs">${best.v} points · ${esc(shortT(best.m.ext))} – ${esc(shortT(best.m.dom))}</p><p class="ai">Source : feuilles de match, ${esc(sc.source||"")}.</p>`});
   const N=(INT&&INT.nuits&&INT.nuits[last])||[],top=[...N].sort((a,b)=>b.niveau-a.niveau||b.note-a.note)[0];
-  if(top)sl.push({c:colOf([top.ext,top.dom]),k:"Brief",sp:false,h:`<p class="k">Le match à revoir</p><h2>${esc(shortT(top.ext))} contre ${esc(shortT(top.dom))}</h2><p class="rs">${esc(NIV[top.niveau]||"")} · ${"🔥".repeat(top.niveau)}<br>${esc(top.accroche||"")}</p><div class="act"><button type="button" class="g" data-stteam="${esc(top.dom)}">Page ${esc(shortT(top.dom))}</button></div><p class="ai">Le score n'est pas affiché ici. Indice calculé à partir ${top.final?"du score final":"des scores par quart-temps"}.</p>`});
+  if(top)sl.push({c:colOf([top.ext,top.dom]),k:"Brief",sp:false,h:`<p class="k">Le match à revoir</p><h2>${esc(shortT(top.ext))} contre ${esc(shortT(top.dom))}</h2><p class="rs">${imm()?"Ouvre-le quand tu veux":esc(NIV[top.niveau]||"")+" · "+"🔥".repeat(top.niveau)+"<br>"+esc(top.accroche||"")}</p><div class="act"><button type="button" class="g" data-stteam="${esc(top.dom)}">Page ${esc(shortT(top.dom))}</button></div><p class="ai">Le score n'est pas affiché ici. Indice calculé à partir ${top.final?"du score final":"des scores par quart-temps"}.</p>`});
   const hors=L.filter(o=>!isGrand(o)&&o.fiche&&(catsOf(o).includes("mercato")||catsOf(o).includes("blessures")))[0];
   if(hors){const x=newsSlide(hors,"Hors terrain");x.sp=SPN.test(hors.titre+" "+hors.resume);sl.push(x)}
   const su=surprise(last);
@@ -2292,18 +2295,18 @@ const tint=i=>i.x?col(i.x.dom)[0]:i.o&&(i.o.equipes||[])[0]?col(i.o.equipes[0])[
 const R=()=>S.run,sum=L=>L.reduce((a,i)=>a+i.sec,0),left=()=>sum(prog.filter(i=>!R().done[i.id]));
 const name=x=>shortT(x.ext)+" – "+shortT(x.dom);
 function line(i){
-  if(i.why&&i.type=="match")return[ecu(i.x.dom,30),name(i.x),i.why];
+  if(i.why&&i.type=="match")return[ecu(i.x.dom,30),name(i.x),imm()?i.why.replace(/^(Parmi les plus intenses|Bien noté)/,"Match"):i.why];
   if(i.why&&i.type=="video")return["▶","Résumé vidéo : "+name(i.x),i.why+" · YouTube"];
   if(i.why&&i.type=="news")return[ecu((i.o.equipes||[])[0],28)||"📰",titre(i.o),i.why];
   if(i.type=="brief")return["🎧","Brief audio du jour","Actus sans score"];
   if(i.type=="perfs")return["📊","Performances de la nuit",nsOn()?"Masquées, à révéler":i.L.length+" matchs"];
   if(i.type=="flash")return["⚡","La nuit en bref",i.total+" matchs, l’essentiel en un écran"];
   if(i.type=="stats")return["📈","Les chiffres : "+name(i.x),nsOn()&&!shown.has(i.x.k)?"Masqués, à révéler":"Comparatif des deux équipes"];
-  if(i.type=="match")return[ecu(i.x.dom,30),name(i.x),(NIV[i.x.niveau]||"")+" · "+"🔥".repeat(i.x.niveau)];
+  if(i.type=="match")return[ecu(i.x.dom,30),name(i.x),imm()?"Match de la nuit":(NIV[i.x.niveau]||"")+" · "+"🔥".repeat(i.x.niveau)];
   if(i.type=="video")return["▶","Résumé vidéo : "+name(i.x),i.rc.verifie?"YouTube":"YouTube · lecture non garantie"];
   return[ecu((i.o.equipes||[])[0],28)||"📰",titre(i.o),rub(i.o)]}
 const row=(i,k)=>{const [ic,t,s]=line(i),st=R().done[i.id];return`<button type="button" class="cu-row${st?" done":""}" style="--a:${tint(i)}" data-cu="jump" data-k="${k}"><span class="cu-ic">${ic}</span><span><b>${esc(t)}</b><span class="cu-s">${esc(s)}${i.fav?" · ★ Favori":""}${st?st=="ok"?" · ✓ vu":" · passé":""}</span></span><time>${dur(i.sec)}</time></button>`};
-const top=r=>`<div class="cu-top"><button type="button" class="cu-t" data-cu="close">✕ Accueil</button>${r||""}<button type="button" class="cu-t${nsOn()?" on":""}" data-cu="spoil" aria-pressed="${nsOn()}">${nsOn()?"🙈 Sans spoiler":"👁 Scores visibles"}</button></div>`;
+const top=r=>`<div class="cu-top"><button type="button" class="cu-t" data-cu="close">✕ Accueil</button>${r||""}<button type="button" class="cu-t${nsOn()?" on":""}" data-cu="spoil" aria-pressed="${nsOn()}">${imm()?"🙈 Immersion":nsOn()?"🙈 Sans spoiler":"👁 Scores visibles"}</button></div>`;
 
 function setup(){
   return top()+`<div class="cu-sc"><h2 style="font-size:52px;font-style:italic">My Catch <span style="color:#ff5a1f">Up</span></h2><p><b>Ta nuit NBA, à ton rythme.</b></p><p class="cu-s">${esc(nightLabel(night()))}</p>
@@ -2313,24 +2316,24 @@ function setup(){
   ${S.boost?`<p>${MON.teams.map(t=>`<button type="button" class="cu-t" data-cu="unteam" data-v="${esc(t)}" aria-label="Retirer ${esc(t)}">${esc(shortT(t))} ✕</button>`).join(" ")} ${MON.players.map(p=>`<span class="cu-t" style="display:inline-block">${esc(p)}</span>`).join(" ")}</p>
   <p><select class="cu-t" id="cuTeam" aria-label="Ajouter une équipe favorite" style="background:#1a1c1f"><option value="">+ Ajouter une équipe</option>${TEAMS.filter(t=>!MON.teams.includes(t)).map(t=>`<option>${esc(t)}</option>`).join("")}</select> <button type="button" class="cu-t" data-cu="mon">Mes joueurs →</button></p><p class="cu-s">Les mêmes favoris que dans « Mon NBA ».</p>`:""}
   </div><div class="cu-ft"><button type="button" class="cu-cta" data-cu="go">Préparer mon programme</button></div>`}
-function plan(){let last="",h="";prog.forEach((i,k)=>{if(i.grp!=last){last=i.grp;h+=`<h3>${esc(last)}<span>${dur(sum(prog.filter(x=>x.grp==last)))}</span></h3>`}h+=row(i,k)});
+function plan(){let last="",h="";prog.forEach((i,k)=>{if(i.grp!=last){last=i.grp;h+=`<h3>${esc(imm()&&last==GM?"Les matchs":last)}<span>${dur(sum(prog.filter(x=>x.grp==last)))}</span></h3>`}h+=row(i,k)});
   const t=sum(prog),vu=prog.filter(i=>R().done[i.id]=="ok").length,pa=prog.filter(i=>R().done[i.id]=="skip").length;
   return top()+`<div class="cu-sc"><div class="cu-hero">${prog.some(i=>i.why)?"Ton rattrapage · "+esc(MODES[S.min][0]):"Ton programme "+MODES[S.min][0]}<b>${Math.floor(t/60)}:${String(t%60).padStart(2,"0")}</b>sur ${S.min} min choisies · ${prog.length} contenus<div class="cu-mix" aria-hidden="true">${[...new Set(prog.map(x=>x.grp))].map((g,n)=>`<i style="flex:${sum(prog.filter(x=>x.grp==g))};opacity:${n%2?.55:1}"></i>`).join("")}</div></div>
   ${t<S.min*60*(S.min==2?.6:.85)?`<p class="cu-warn" style="margin-top:10px">${prog.some(i=>i.why)?"Ce que tu as manqué d’utile tient en":"L’actu de la nuit tient en"} ${Math.max(1,Math.round(t/60))} min : on ne remplit pas avec du secondaire.</p>`:""}${vu+pa?`<p class="cu-s">✓ Vus : ${vu} · ↷ Passés : ${pa} · À voir : ${prog.length-vu-pa} (${dur(left())})</p>`:""}${h}</div><div class="cu-ft"><button type="button" class="cu-gh" data-cu="setup">Modifier</button><button type="button" class="cu-cta" data-cu="start">C’est parti ▶</button></div>`}
-function card(x){const v=!nsOn()||shown.has(x.k),t=(n,p)=>`<div class="cu-team">${ecu(n,38)}<span>${esc(shortT(n))}</span><em style="${v?"":"color:#55595f"}">${v?esc(p):"••"}</em></div>`;
+function card(x){x=voile(x);const v=!nsOn()||shown.has(x.k),t=(n,p)=>`<div class="cu-team">${ecu(n,38)}<span>${esc(shortT(n))}</span><em style="${v?"":"color:#55595f"}">${v?esc(p):"••"}</em></div>`;
   return`<div class="cu-card">${t(x.ext,x.sExt)}${t(x.dom,x.sDom)}<p style="margin:8px 0 2px">${"🔥".repeat(x.niveau)} <b>${esc(v?x.accroche||"":NIV[x.niveau]||"")}</b></p><p class="cu-s">${x.tags.map(g=>esc(g[0])).join(" · ")}</p>${v?"":`<button type="button" class="cu-rev" data-cu="reveal" data-v="${esc(x.k)}">Révéler ce score</button>`}</div>`}
 const par=(h,t)=>{const L=String(t||"").split(/\n+/).filter(Boolean),ok=L.filter(x=>!hide(x));return ok.length?`<p class="cu-k">${h}</p>${ok.map(x=>`<p>${esc(x)}</p>`).join("")}`:""};
 function body(i){
   if(i.type=="brief"){const on=AUE&&!AUE.paused,c=AUE?AUE.currentTime:0,d=AUM?AUM.duree:i.sec;
     return`<p class="cu-k" style="text-align:center">Brief audio · sans score</p><h2 style="text-align:center;font-size:44px">Le brief du jour</h2><div class="cu-card" style="text-align:center;padding:22px 16px"><div class="cu-wave${on?" live":""}" aria-hidden="true">${[18,30,46,26,58,40,66,34,52,70,44,60,28,48,62,36,54,24,40,20].map((h,n)=>`<i style="--h:${h}px;--d:${-(n%7)/9}s"></i>`).join("")}</div><button type="button" class="cu-cta" data-cu="audio" style="width:100%">${on?"❚❚ Pause":"▶ Écouter"}</button><p class="cu-s" id="cuClock" style="margin-top:12px">${mmss(c)} / ${mmss(d)}</p></div><p class="cu-s" style="text-align:center">Voix de synthèse : SIWIS (CC BY 4.0), générée avec Piper.</p>`}
-  if(i.type=="match"){const x=i.x,v=!nsOn()||shown.has(x.k),fk=feuilleKey(i.nuit||night(),x);
+  if(i.type=="match"){const x=voile(i.x),v=!nsOn()||shown.has(x.k),fk=feuilleKey(i.nuit||night(),x);
     return`${duel(x,(NIV[x.niveau]||"Match")+(i.fav?" · ★ Favori":""))}${v&&x.accroche?`<p class="cu-lead">${esc(x.accroche)}</p>`:""}<div class="cu-chips"><span>${"🔥".repeat(x.niveau)}</span>${x.tags.map(g=>`<span>${esc(g[0])}</span>`).join("")}</div>${v?card(x):`<button type="button" class="cu-rev" data-cu="reveal" data-v="${esc(x.k)}">Révéler ce score</button>`}${v&&i.top?`<ul><li>${esc(i.top)}</li></ul>`:""}${fk?`<p><button type="button" class="cu-gh" data-fm="${esc(fk)}" style="width:100%">Feuille de match${nsOn()?" (affiche le score)":""} →</button></p>`:""}${(R().bad||{})[i.id]?`<p class="cu-warn">Le résumé vidéo est bloqué ici. <a style="color:#ff7a3d" href="https://www.youtube.com/watch?v=${esc(R().bad[i.id])}" target="_blank" rel="noopener noreferrer">Essayer sur YouTube ↗</a></p>`:""}<p class="cu-s">Intérêt estimé par Pick &amp; Scroll.</p>`}
-  if(i.type=="flash")return`<p class="cu-k">La nuit en bref</p><h2>${i.total?i.total+" match"+(i.total>1?"s":"")+" cette nuit":"Pas de match cette nuit"}</h2>${i.M.length?`<p class="cu-k">Les plus intéressants</p>${i.M.map(y=>`<div class="cu-perf" style="--a:${col(y.x.dom)[0]}">${ecu(y.x.ext,30)}${ecu(y.x.dom,30)}<div style="flex:1"><b>${esc(name(y.x))}</b><p class="cu-s" style="margin:2px 0 0">${esc(NIV[y.x.niveau]||"")} ${"🔥".repeat(y.x.niveau)}</p></div></div>`).join("")}`:""}${i.N.length?`<p class="cu-k">À savoir</p>${i.N.map(n=>`<button type="button" class="cu-row" data-cu="read" data-v="${esc(n.id)}" style="--a:${tint(n)}"><span class="cu-ic">${ecu((n.o.equipes||[])[0],28)||"📰"}</span><span><b>${esc(titre(n.o))}</b><span class="cu-s">${esc(rub(n.o))}</span></span></button>`).join("")}`:""}`;
+  if(i.type=="flash")return`<p class="cu-k">La nuit en bref</p><h2>${i.total?i.total+" match"+(i.total>1?"s":"")+" cette nuit":"Pas de match cette nuit"}</h2>${i.M.length?`<p class="cu-k">${imm()?"Au programme":"Les plus intéressants"}</p>${i.M.map(y=>`<div class="cu-perf" style="--a:${col(y.x.dom)[0]}">${ecu(y.x.ext,30)}${ecu(y.x.dom,30)}<div style="flex:1"><b>${esc(name(y.x))}</b><p class="cu-s" style="margin:2px 0 0">${imm()?"":esc(NIV[y.x.niveau]||"")+" "+"🔥".repeat(y.x.niveau)}</p></div></div>`).join("")}`:""}${i.N.length?`<p class="cu-k">À savoir</p>${i.N.map(n=>`<button type="button" class="cu-row" data-cu="read" data-v="${esc(n.id)}" style="--a:${tint(n)}"><span class="cu-ic">${ecu((n.o.equipes||[])[0],28)||"📰"}</span><span><b>${esc(titre(n.o))}</b><span class="cu-s">${esc(rub(n.o))}</span></span></button>`).join("")}`:""}`;
   if(i.type=="stats"){const x=i.x,v=!nsOn()||shown.has(x.k),E=i.f.equipes,tot=(e,k)=>(e.joueurs||[]).reduce((a,j)=>a+(+j[k]||0),0),pc=(e,a,b)=>tot(e,b)?Math.round(100*tot(e,a)/tot(e,b)):0;
     const L=[["Adresse aux tirs",e=>pc(e,"fg","fga"),"%"],["Adresse à 3 points",e=>pc(e,"fg3","fg3a"),"%"],["Rebonds",e=>tot(e,"trb"),""],["Passes décisives",e=>tot(e,"ast"),""],["Balles perdues",e=>tot(e,"tov"),""]];
     return`${duel(x,"Les chiffres du match")}${v?`<div class="cu-card">${L.map(([n,f,u])=>`<div class="cu-st"><b>${f(E[0])}${u}</b><span>${n}</span><b>${f(E[1])}${u}</b></div>`).join("")}</div><p class="cu-s">${esc(shortT(E[0].equipe))} à gauche, ${esc(shortT(E[1].equipe))} à droite. Source : Basketball-Reference.</p>`:`<button type="button" class="cu-rev" data-cu="reveal" data-v="${esc(x.k)}">Révéler les chiffres de ce match</button>`}`}
   if(i.type=="video"){const id=i.rc.youtubeId,play=shown.has("v"+id),warn=nsOn()?'<div class="cu-warn">⚠ Le titre affiché par YouTube peut révéler le résultat.</div>':"";
-    const x=i.x,btn=(t,sub)=>`<i>▶</i><span><b>${t}</b><small>${sub}</small></span>`;
+    const x=voile(i.x),btn=(t,sub)=>`<i>▶</i><span><b>${t}</b><small>${sub}</small></span>`;
     return`${i.rc.lecture===true&&play?`<iframe class="cu-vid" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="Résumé ${esc(name(x))}" src="https://www.youtube-nocookie.com/embed/${esc(id)}?autoplay=1&rel=0&playsinline=1&enablejsapi=1&origin=${encodeURIComponent(location.origin)}"></iframe>`:duel(x,"Résumé vidéo · env. "+Math.max(1,Math.round(i.sec/60))+" min")}${i.rc.lecture!==true?`<a class="cu-play" style="text-decoration:none;color:#111" href="https://www.youtube.com/watch?v=${esc(id)}" target="_blank" rel="noopener noreferrer">${btn("Regarder le résumé","Ouvre YouTube ↗")}</a>`:play?"":`<button type="button" class="cu-play" data-cu="video" data-v="${esc(id)}">${btn("Lancer le résumé","Sans quitter Pick &amp; Scroll")}</button>`}
     <p class="cu-lead">${esc(!nsOn()||shown.has(x.k)?x.accroche||"":NIV[x.niveau]||"")}</p><div class="cu-chips"><span>${"🔥".repeat(x.niveau)}</span>${x.tags.map(g=>`<span>${esc(g[0])}</span>`).join("")}</div>${i.rc.verifie?"":`<p class="cu-s">Disponibilité non confirmée : si le diffuseur la bloque, elle est remplacée automatiquement.</p>`}${warn}`}
   if(i.type=="perfs")return`<p class="cu-k">Performances individuelles</p><h2>Qui a brillé ?</h2>${i.L.map(y=>{const v=!nsOn()||shown.has(y.x.k);return`<div class="cu-perf" style="--a:${col(y.x.dom)[0]}">${ecu(y.x.dom,40)}<div style="flex:1"><p class="cu-s" style="margin:0 0 3px">${esc(name(y.x))}</p>${v?`<b>${esc(y.top)}</b>`:`<button type="button" class="cu-rev" style="margin:0;padding:8px" data-cu="reveal" data-v="${esc(y.x.k)}">Révéler</button>`}</div></div>`}).join("")}`;
