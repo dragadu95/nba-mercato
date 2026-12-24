@@ -8,6 +8,7 @@ on:
     paths: [index.html]
 permissions:
   contents: read
+  issues: write
 jobs:
   garde:
     runs-on: ubuntu-latest
@@ -17,5 +18,18 @@ jobs:
       - run: python3 -I scripts/garde_secrets.py
         env:
           TERMES_PRIVES: ${{ secrets.TERMES_PRIVES }}
-      - run: python3 scripts/controle_donnees.py
+      - run: python3 -I scripts/controle_bloquant.py
+      - id: donnees
+        run: python3 scripts/controle_donnees.py | tee /tmp/controle.txt; exit ${PIPESTATUS[0]}
+        shell: bash
       - run: node scripts/test_safezone.js
+      # alerte : une seule fiche ouverte à la fois, avec les erreurs de données (jamais le contrôle des secrets)
+      - if: failure() && steps.donnees.outcome == 'failure' && github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          T="Alerte données : contrôle en échec"
+          if [ -z "$(gh issue list --state open --search "in:title $T" --json number --jq '.[0].number')" ]; then
+            { echo "Le contrôle automatique a trouvé :"; echo; grep '^ERREUR' /tmp/controle.txt | head -30; } > /tmp/alerte.md
+            gh issue create --title "$T" --body-file /tmp/alerte.md
+          fi

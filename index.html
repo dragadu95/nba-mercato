@@ -1912,6 +1912,12 @@ $("fmC").addEventListener("click",e=>{const b=e.target.closest("[data-fmt],[data
 $("fmX").addEventListener("click",()=>{$("fmd").hidden=true;document.body.style.overflow="";dlSet()});
 
 /* données */
+function retards(){const e=$("ed");if(!e)return;const age=v=>{const t=Date.parse(String(v||"").length==16?v+":00+01:00":v);return t?(Date.now()-t)/36e5:0},L=[];
+  const art=(J.articles||[]).reduce((m,a)=>a&&String(a.ajouteLe||"")>m?String(a.ajouteLe):m,"");if(age(art)>30)L.push("articles");
+  const vid=QUAL&&QUAL.jeux&&QUAL.jeux.videos;if(vid&&age(vid.maj)>30)L.push("vidéos");
+  e.querySelectorAll(".ret").forEach(x=>x.remove());
+  const vieux=e.querySelector(".stale");if(vieux){L.unshift("scores");vieux.remove()}
+  if(L.length)e.insertAdjacentHTML("beforeend",` <span class="stale ret">· en retard : ${L.join(", ")}</span>`)}
 function apply(j,keep){J=j||{};mergeStats();(J.articles||[]).forEach(a=>{if(a&&!a._sz&&/NBA Mercato/.test(a.source||""))a.source=a.source.replace(/NBA Mercato/g,"Pick & Scroll")});
   items=(Array.isArray(J.articles)?J.articles:[]).filter(a=>a&&typeof a=="object"&&a.id).map(szWrap);
   vids=(Array.isArray(J.videos)?J.videos:[]).filter(x=>x&&/^[A-Za-z0-9_-]{11}$/.test(String(x.youtubeId||""))).slice(0,15);
@@ -1921,6 +1927,7 @@ function apply(j,keep){J=j||{};mergeStats();(J.articles||[]).forEach(a=>{if(a&&!
   const MAJ=(()=>{try{const m=CAL&&CAL.maj&&String(CAL.maj).match(/^(\d{4})-(\d\d)-(\d\d)T(\d\d):(\d\d)/);if(!m)return{};const t=new Date(+m[1],m[2]-1,+m[3]).toLocaleDateString("fr-FR",{day:"numeric",month:"long"}),age=(Date.parse(now.toLocaleString("sv-SE",{timeZone:"Europe/Paris"}).replace(" ","T"))-Date.parse(m[0]))/36e5;return{txt:"Mis à jour le "+t+" à "+m[4]+"h"+m[5],old:age>24}}catch(e){return{}}})();
   $("ed").innerHTML=`<b>${esc(now.toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long"}).replace(/^./,c=>c.toUpperCase()))}</b>${esc(MAJ.txt||(J.quand?"Mis à jour "+J.quand:""))}${MAJ.old?` <span class="stale">· données en retard</span>`:""}`;
   $("vN").textContent=vids.length||"";
+  retards();
   renderGames();revoir();home();szCfg();if(window.radarRefresh)radarRefresh();
   if(view=="list")list();if(view=="videos")vlist();if(view=="stats")stats();if(view=="search")search();if(view=="team")teamPage();if(view=="player")playerPage();
 }

@@ -37,6 +37,9 @@ jobs:
         run: python3 -I scripts/garde_secrets.py
       - if: steps.source.outputs.mode == 'workflow'
         run: python3 -I scripts/publier.py
+      # données inutilisables : on ne publie pas, la dernière version en ligne reste en place
+      - if: steps.source.outputs.mode == 'workflow'
+        run: python3 -I scripts/controle_bloquant.py
       - if: steps.source.outputs.mode == 'workflow'
         uses: actions/upload-pages-artifact@v3
         with: { path: _site }
