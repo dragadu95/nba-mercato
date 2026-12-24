@@ -1321,8 +1321,11 @@ function home(){
   const une=`<button class="une${LUS.has(u.id)?" lu":""}" data-o="${esc(u.id)}" data-ph type="button">${M.h}${ph&&ph.credit?`<span class="cr">${esc(ph.credit)}</span>`:""}<span class="k">${esc(isGrand(u)?(GENRES[u.genre]||"Grand format"):(CL[catsOf(u).filter(c=>c!="grands")[0]]||"NBA"))}</span>${s?`<span class="stat"><b>${esc(s.n)}</b><span>${esc(s.t)}</span></span>`:""}<h2>${esc(u.titre)}</h2><p>${esc(u.resume)}</p><span class="m"><span>${esc(u.source)}${isGrand(u)?" · "+mins(u)+" min":""}</span><b>${isGrand(u)?"Lire l'article":u.fiche?"Lire la fiche":"Lire"}</b></span></button>`;
   /* à la une et grands formats réunis en une seule rangée ; seule la une reste en orange */
   let h=`<section class="gfs full" aria-labelledby="gH"><div class="sec-h"><h2 id="gH">À la <span>une</span></h2>${G.length?`<button class="all" type="button" data-cat="grands">Grands formats →</button>`:""}</div><div class="hs">${une}${G.map(gfCard).join("")}</div></section>`;
+  const vus=new Set();
   h+=`<div class="shelves">${SHELVES.map(c=>{const S=L.filter(o=>o!==u&&!isGrand(o)&&catsOf(o).includes(c));if(!S.length)return"";
-    return `<section class="shelf" aria-labelledby="sh-${c}"><div class="sec-h"><h2 id="sh-${c}">${esc(CL[c])}</h2><em>${S.length}</em><button class="all" type="button" data-cat="${c}">Tout voir →</button></div>${S.slice(0,3).map(mini).join("")}</section>`}).join("")}</div>`;
+    /* un article déjà montré dans une rubrique plus haut n'est pas répété ; « Tout voir » garde la liste complète */
+    const T=S.filter(o=>!vus.has(o.id)).slice(0,3);if(!T.length)return"";T.forEach(o=>vus.add(o.id));
+    return `<section class="shelf" aria-labelledby="sh-${c}"><div class="sec-h"><h2 id="sh-${c}">${esc(CL[c])}</h2><em>${S.length}</em><button class="all" type="button" data-cat="${c}">Tout voir →</button></div>${T.map(mini).join("")}</section>`}).join("")}</div>`;
   $("home").innerHTML=h;$("stw").innerHTML=rail();monCard();
 }
 
