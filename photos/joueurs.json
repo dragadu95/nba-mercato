@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23",
+ "maj": "2026-12-24",
  "source": "Wikimedia Commons (photos d'action) et photo principale des fiches Wikidata (portraits), licences CC0, domaine public, CC BY et CC BY-SA uniquement",
  "joueurs": {
   "AJ Dybantsa": {
@@ -1854,6 +1854,12 @@
    "pv": 3,
    "ne": "1997-09-02"
   },
+  "Brandon Miller": {
+   "aucune": true,
+   "verifie": "2026-12-24",
+   "portrait": null,
+   "pv": 3
+  },
   "Brayden Burries": {
    "joueur": "Brayden Burries",
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Brayden_Burries.jpg/1280px-Brayden_Burries.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -2485,7 +2491,8 @@
   },
   "Carter Bryant": {
    "aucune": true,
-   "verifie": "2026-12-17",
+   "verifie": "2026-12-24",
+   "ne": "2005-11-26",
    "portrait": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Carter_Bryant_warm_up%2C_Game_4_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "lien": "https://commons.wikimedia.org/wiki/File:Carter_Bryant_warm_up,_Game_4_(cropped).png",
@@ -2499,8 +2506,7 @@
     "credit": "Photo : News 4 (WAOI) San Antonio, CC BY 4.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
-   "pv": 3,
-   "ne": "2005-11-26"
+   "pv": 3
   },
   "Cedric Coward": {
    "aucune": true,
@@ -9550,7 +9556,8 @@
   },
   "Khaman Maluach": {
    "aucune": true,
-   "verifie": "2026-12-17",
+   "verifie": "2026-12-24",
+   "ne": "2006-09-14",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Duke_at_UNC%2C_Mar_2025%2C_Maluach.jpg/500px-Duke_at_UNC%2C_Mar_2025%2C_Maluach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Duke_at_UNC,_Mar_2025,_Maluach.jpg",
@@ -9564,8 +9571,7 @@
     "credit": "Photo : Hameltion, CC0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
-   "pv": 3,
-   "ne": "2006-09-14"
+   "pv": 3
   },
   "Kingston Flemings": {
    "aucune": true,
@@ -11729,7 +11735,8 @@
   },
   "Naji Marshall": {
    "aucune": true,
-   "verifie": "2026-12-17",
+   "verifie": "2026-12-24",
+   "ne": "1998-01-24",
    "portrait": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Naji_Marshall.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "lien": "https://commons.wikimedia.org/wiki/File:Naji_Marshall.png",
@@ -11743,8 +11750,7 @@
     "credit": "Photo : FOX Sports, CC BY 3.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
-   "pv": 3,
-   "ne": "1998-01-24"
+   "pv": 3
   },
   "Nate Ament": {
    "joueur": "Nate Ament",
@@ -16255,7 +16261,8 @@
   },
   "Zeke Nnaji": {
    "aucune": true,
-   "verifie": "2026-12-17",
+   "verifie": "2026-12-24",
+   "ne": "2001-01-09",
    "portrait": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Zeke_Nnaji.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "lien": "https://commons.wikimedia.org/wiki/File:Zeke_Nnaji.jpg",
@@ -16269,8 +16276,7 @@
     "credit": "Photo : Ron Sellers from Alameda, USA, CC BY 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
-   "pv": 3,
-   "ne": "2001-01-09"
+   "pv": 3
   },
   "Zion Williamson": {
    "joueur": "Zion Williamson",
