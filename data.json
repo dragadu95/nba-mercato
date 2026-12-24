@@ -1,10 +1,10 @@
 {
- "quand": "le 24 décembre à 10h37",
+ "quand": "le 24 décembre à 22h35",
  "retenir": [
-  "Luka Doncic est sorti sur une contusion au quadriceps lors de la lourde défaite des Lakers contre Denver (132-110) : sa présence à Noël est incertaine.",
-  "La série de Tidjane Salaün s'arrête à 11 tirs à 3 points réussis d'affilée, un record de franchise, dans la victoire de Charlotte à Orlando.",
-  "Les Spurs (26-6) ont renversé Brooklyn avant leur revanche de Noël au Garden ; Houston a écrasé des Sixers privés d'Embiid et de LeBron James.",
-  "Les cinq matchs de Noël sont sur beIN SPORTS 1, de Spurs-Knicks à 18h jusqu'à Nuggets-Warriors à 4h30."
+  "Pas d'imagerie prévue pour Luka Doncic, touché au quadriceps : les Lakers n'ont pas encore dit s'il jouera à Noël contre les Sixers.",
+  "Boston a gagné en prolongation contre Portland malgré 35 % au tir et arrive face au Heat avec dix victoires de suite.",
+  "Stephen Curry a franchi les 27 000 points, mais les Clippers ont battu Golden State ; James Harden est devenu le 10e passeur de l'histoire.",
+  "Donte DiVincenzo rejouera vendredi contre le Thunder, huit mois après sa rupture du tendon d'Achille."
  ],
  "scores": {
   "date": "2026-12-05",
@@ -95,6 +95,385 @@
   }
  ],
  "articles": [
+  {
+   "id": "2026-12-24-lakers-doncic-pas-d-imagerie-reevaluation-noel-sixers",
+   "titre": "Luka Doncic : pas d'imagerie prévue, mais sa présence à Noël reste en suspens",
+   "resume": "Sorti mercredi sur une contusion au quadriceps droit, Luka Doncic ne devrait pas passer d'examen d'imagerie, selon ESPN. Les Lakers n'avaient pas encore tranché pour le match de vendredi contre les Sixers.",
+   "fiche": {
+    "quoi": "Luka Doncic ne devrait pas avoir besoin d'un examen d'imagerie après sa contusion au quadriceps droit, selon une source citée par ESPN. Le meneur slovène devait recevoir des soins et glacer sa cuisse dans la nuit, avant d'être réévalué jeudi matin par le staff des Lakers.\nLe choc est survenu au milieu du troisième quart-temps de la défaite contre Denver (132-110) : sa jambe a heurté le genou droit de Rui Hachimura. Doncic a tout de même tiré et réussi les deux lancers francs obtenus sur l'action, puis les Lakers ont annoncé qu'il ne reviendrait pas.\nAu moment de ces informations, Los Angeles n'avait pas confirmé s'il jouerait vendredi.",
+    "chiffres": [
+     "36,0 points de moyenne, meilleur marqueur de la ligue",
+     "7,8 passes et 6,5 rebonds par match",
+     "4-1 : le bilan des Lakers dans les matchs qu'il a manqués",
+     "2 lancers francs réussis avant de quitter le match"
+    ],
+    "contexte": "Doncic porte l'attaque des Lakers avec 36,0 points, 7,8 passes et 6,5 rebonds de moyenne, selon Hoops Rumors. Los Angeles a pourtant su s'en passer cette saison, avec quatre victoires en cinq matchs sans lui. JJ Redick n'avait rien d'autre à communiquer que le diagnostic de contusion, selon ESPN. Le rendez-vous de Noël face aux Sixers de LeBron James est l'un des cinq matchs de la journée diffusés sur beIN SPORTS 1.",
+    "analyse": "L'absence d'imagerie dit une chose simple : le staff ne soupçonne pas de lésion musculaire. Une contusion se juge à la douleur et à la mobilité dans les heures qui suivent, ce qui laisse la décision ouverte jusqu'au rapport officiel des blessures.\nLe bilan de 4-1 sans lui rassure à court terme, mais il ne pèse pas lourd face à un joueur qui produit 36 points par soir. Pour un match de gala, la tentation de jouer sera forte ; la prudence plaiderait l'inverse.",
+    "suite": "Le rapport officiel des blessures des Lakers dira si Doncic est apte vendredi contre Philadelphie, match prévu à 23h10, heure de Paris, sur beIN SPORTS 1.",
+    "sources": [
+     {
+      "nom": "ESPN (via ABC7)",
+      "url": "https://abc7.com/post/lakers-luka-doncic-injures-quad-nuggets/20192461/"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/luka-doncic-not-expected-to-require-mri-after-injuring-quad.html"
+     },
+     {
+      "nom": "The Big Lead (Yahoo Sports)",
+      "url": "https://sports.yahoo.com/nba/articles/luka-doncic-injury-lakers-star-120234289.html"
+     },
+     {
+      "nom": "Echos du Net",
+      "url": "https://www.echosdunet.net/tv/actualites/spurs-knicks-nba-noel-25-decembre-2026-bein-sports-5-matchs-3-euros-match"
+     }
+    ]
+   },
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "Los Angeles Lakers",
+    "Philadelphia 76ers"
+   ],
+   "joueurs": [
+    "Luka Doncic"
+   ],
+   "source": "ESPN",
+   "langue": "en",
+   "url": "https://abc7.com/post/lakers-luka-doncic-injures-quad-nuggets/20192461/",
+   "date": "2026-12-24",
+   "ajouteLe": "2026-12-24T22:35"
+  },
+  {
+   "id": "2026-12-24-nuggets-derozan-avenir-incertain-haynes",
+   "titre": "DeMar DeRozan : son avenir à Denver serait remis en question, selon Chris Haynes",
+   "resume": "Selon des sources de Chris Haynes, DeMar DeRozan se serait retiré lui-même du jeu mercredi à Los Angeles. Son temps de jeu fond depuis l'arrivée de trois renforts et son avenir chez les Nuggets serait incertain.",
+   "fiche": {
+    "quoi": "Selon des sources citées par Chris Haynes (NBA on Prime, NBA TV), DeMar DeRozan se serait retiré lui-même du jeu au deuxième quart-temps de la victoire des Nuggets à Los Angeles, mercredi, après six minutes en première mi-temps. Il a été le seul des 15 joueurs disponibles de Denver à ne pas entrer en seconde période. Haynes estime que son avenir dans le Colorado est en question.",
+    "contexte": "DeRozan a signé en septembre un contrat d'un an au salaire minimum, après avoir été libéré par Sacramento en juillet. Il tourne à 9,8 points en 20,7 minutes sur 26 matchs, à 41,0 % au tir et 14,8 % à 3 points, les pires pourcentages de sa carrière. L'arrivée de Rui Hachimura, Derrick Jones Jr. et Kris Dunn a réduit son rôle : 13, 17 puis 6 minutes lors des trois derniers matchs. Échangeable depuis le 15 décembre, il pourrait aussi faire l'objet d'un rachat, mais Hoops Rumors ignore si l'une des deux parties le souhaite.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/haynes-derozans-future-with-nuggets-in-question.html"
+     }
+    ]
+   },
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Denver Nuggets"
+   ],
+   "joueurs": [
+    "DeMar DeRozan"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/haynes-derozans-future-with-nuggets-in-question.html",
+   "date": "2026-12-24",
+   "rumeur": {
+    "degre": "pourrait",
+    "insider": "Chris Haynes",
+    "media": "NBA on Prime / NBA TV",
+    "equipes": [
+     "Denver Nuggets"
+    ],
+    "joueurs": [
+     "DeMar DeRozan"
+    ],
+    "dossier": "nuggets-demar-derozan",
+    "type": "transfert",
+    "resume": "Selon Chris Haynes, l'avenir de DeMar DeRozan à Denver serait remis en question après sa sortie volontaire contre les Lakers."
+   },
+   "ajouteLe": "2026-12-24T22:35"
+  },
+  {
+   "id": "2026-12-24-divincenzo-retour-noel-thunder-huit-mois",
+   "titre": "Donte DiVincenzo rejouera à Noël, huit mois jour pour jour après sa rupture du tendon d'Achille",
+   "resume": "Selon ESPN, DiVincenzo a reçu le feu vert pour disputer vendredi son premier match de la saison, face au Thunder. Minnesota récupère un shooteur de 37,9 % à 3 points la saison dernière.",
+   "fiche": {
+    "quoi": "Donte DiVincenzo a été autorisé à faire sa rentrée vendredi contre Oklahoma City, selon Shams Charania et Dave McMenamin d'ESPN. Ce sera son premier match de la saison, au Target Center.\nL'arrière des Wolves s'était rompu le tendon d'Achille droit le 25 avril, lors du quatrième match du premier tour contre Denver, après 79 secondes de jeu. Son retour tombera huit mois jour pour jour après la blessure.\nIl se dit capable de tenir 20 à 25 minutes ; Hoops Rumors s'attend à un temps de jeu limité et juge peu probable un retour immédiat dans le cinq de départ.",
+    "chiffres": [
+     "8 mois entre la blessure (25 avril) et le retour (25 décembre)",
+     "82 titularisations en 2025-26, record personnel de 12,2 points",
+     "37,9 % à 3 points sur 7,9 tentatives par match la saison dernière",
+     "Environ 12,5 M$ de salaire cette saison"
+    ],
+    "contexte": "Minnesota joue sans Anthony Edwards, opéré du genou droit et absent depuis le 26 octobre, selon Hoops Rumors. DiVincenzo avait débuté les 82 matchs de la saison dernière, avec des records personnels de 12,2 points, 3,8 passes et 30,4 minutes. Payé environ 12,5 M$ cette saison, il sera agent libre non protégé en 2027 faute de prolongation, et Hoops Rumors estime que des Wolves à l'étroit financièrement pourraient hésiter à s'engager. Selon Basket USA, ce sera le premier match de Noël à domicile de l'histoire de la franchise.",
+    "analyse": "Sur le papier, le retour d'un arrière qui prenait près de huit tirs à 3 points par match tombe à pic pour une équipe privée de son leader. Mais un joueur qui revient d'une rupture du tendon d'Achille retrouve rarement tout de suite ses jambes : il faut s'attendre à des minutes comptées et à une adresse irrégulière les premières semaines.\nL'enjeu dépasse la soirée de Noël. DiVincenzo entame une demi-saison qui servira de vitrine avant 2027, et Minnesota devra décider d'ici là s'il fait partie de ses plans ou s'il devient une monnaie d'échange avant le 11 février.",
+    "suite": "Premier test vendredi contre le Thunder, match diffusé à 2h10 dans la nuit de vendredi à samedi, heure de Paris, sur beIN SPORTS 1. Son temps de jeu des matchs suivants dira où en est sa reprise.",
+    "sources": [
+     {
+      "nom": "Basket USA",
+      "url": "https://www.basketusa.com/news/980001/comme-en-2021-donte-divincenzo-fera-sa-rentree-a-noel/"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/donte-divincenzo-to-make-season-debut-on-friday.html"
+     },
+     {
+      "nom": "Echos du Net",
+      "url": "https://www.echosdunet.net/tv/actualites/spurs-knicks-nba-noel-25-decembre-2026-bein-sports-5-matchs-3-euros-match"
+     }
+    ]
+   },
+   "categories": [
+    "blessures",
+    "matchs"
+   ],
+   "equipes": [
+    "Minnesota Timberwolves",
+    "Oklahoma City Thunder"
+   ],
+   "joueurs": [
+    "Donte DiVincenzo"
+   ],
+   "source": "Basket USA",
+   "langue": "fr",
+   "url": "https://www.basketusa.com/news/980001/comme-en-2021-donte-divincenzo-fera-sa-rentree-a-noel/",
+   "date": "2026-12-24",
+   "ajouteLe": "2026-12-24T22:35"
+  },
+  {
+   "id": "2026-12-24-warriors-clippers-109-114-curry-27000-points",
+   "titre": "Curry passe les 27 000 points et en met 17 dans le dernier quart, mais les Clippers tiennent bon",
+   "resume": "Les Clippers ont battu Golden State 114-109 à Los Angeles et stoppé une série de huit défaites. Stephen Curry, gêné au coude, a fini à 32 points et rejoint le cercle des 27 000 points.",
+   "fiche": {
+    "quoi": "Les Clippers ont battu les Warriors 114-109 mercredi à Los Angeles et mis fin à une série de huit défaites. Ils menaient 30-22 après le premier quart-temps, 58-46 à la pause et 89-72 avant le dernier acte, où Golden State a marqué 37 points.\nStephen Curry, ménagé la veille contre Dallas à cause de son coude droit, a terminé avec 32 points et 10 rebonds, à 8 sur 22 au tir et 5 sur 17 à 3 points. Il a inscrit 17 points en huit minutes dans le dernier quart-temps et est devenu le 15e joueur de l'histoire à franchir les 27 000 points.\nAaron Gordon, pour son deuxième match avec les Clippers, a compilé 19 points et 5 passes ; Max Strus (18 points, 12 rebonds) et Brook Lopez (18 points, 5 sur 7 à 3 points) ont complété le travail.",
+    "chiffres": [
+     "114-109 pour les Clippers, fin d'une série de 8 défaites",
+     "Curry : 32 points, 10 rebonds, 8 sur 22 au tir",
+     "17 points de Curry dans le dernier quart-temps",
+     "27 000 points en carrière : 15e joueur de l'histoire",
+     "Warriors : 14 sur 52 à 3 points"
+    ],
+    "contexte": "Les Clippers remontent à 6-23, tandis que Golden State retombe à 15-15, selon TalkBasket. Les Warriors ont perdu cinq de leurs six derniers matchs et occupent la dixième place de l'Ouest, selon Basket USA. Ils restent privés de Jimmy Butler et Moses Moody, dont Steve Kerr attend le retour le mois prochain. Selon ESPN, Golden State est à 11-6 avec Curry et 4-9 sans lui. Côté Clippers, Darius Garland est sorti sur une blessure à la cheville dès le premier quart-temps, et Yanic Konan Niederhauser après un choc à la tête dans le troisième, selon Basket USA.",
+    "analyse": "La remontée finale ne doit pas masquer l'essentiel : Golden State a tiré à 14 sur 52 de loin et a compté jusqu'à 23 points de retard avant de réagir. Quand Curry n'est pas à son niveau d'adresse, l'attaque n'a pas de plan de secours, surtout sans Butler.\nLe coude de Curry devient un sujet. Steve Kerr a jugé cette blessure « un peu mystérieuse », selon ESPN, et Curry a retiré son manchon en cours de match. Pour les Clippers, gagner sans Garland ni Konan Niederhauser une partie du match est un signal, même mince, après une série aussi noire.",
+    "suite": "Les Warriors enchaînent avec Warriors-Nuggets le jour de Noël, à 4h40 dans la nuit de vendredi à samedi, heure de Paris, sur beIN SPORTS 1. L'état du coude de Curry sera à suivre d'ici là.",
+    "sources": [
+     {
+      "nom": "Basket USA",
+      "url": "https://www.basketusa.com/news/976094/les-clippers-survivent-au-coup-de-chaud-de-stephen-curry/"
+     },
+     {
+      "nom": "TalkBasket",
+      "url": "https://www.talkbasket.net/236048-clippers-stun-warriors-as-aaron-gordon-helps-end-losing-streak"
+     },
+     {
+      "nom": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50872572/stephen-curry-plays-elbow-injury-warriors-lose"
+     },
+     {
+      "nom": "Basket USA",
+      "url": "https://www.basketusa.com/news/976197/les-warriors-ne-veulent-pas-tirer-la-sonnette-dalarme/"
+     },
+     {
+      "nom": "Echos du Net",
+      "url": "https://www.echosdunet.net/tv/actualites/spurs-knicks-nba-noel-25-decembre-2026-bein-sports-5-matchs-3-euros-match"
+     }
+    ]
+   },
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "LA Clippers",
+    "Golden State Warriors"
+   ],
+   "joueurs": [
+    "Stephen Curry",
+    "Aaron Gordon",
+    "Max Strus",
+    "Brook Lopez"
+   ],
+   "source": "Basket USA",
+   "langue": "fr",
+   "url": "https://www.basketusa.com/news/976094/les-clippers-survivent-au-coup-de-chaud-de-stephen-curry/",
+   "date": "2026-12-24",
+   "ajouteLe": "2026-12-24T22:35"
+  },
+  {
+   "id": "2026-12-24-blazers-celtics-104-107-prolongation-dixieme-victoire",
+   "titre": "Boston gagne à 35 % au tir : les Celtics renversent Portland en prolongation et signent une dixième victoire de suite",
+   "resume": "Menés de six points à une minute de la fin, les Celtics ont arraché la prolongation puis la victoire 107-104 contre Portland. Neemias Queta (17 points, 16 rebonds) a pesé sous les panneaux.",
+   "fiche": {
+    "quoi": "Les Celtics ont battu Portland 107-104 après prolongation, mercredi au TD Garden, pour leur dixième victoire de suite. Menés 51-40 à la pause après une série de 20-2 des Blazers, ils étaient encore derrière 88-82 à une minute du terme du temps réglementaire.\nJayson Tatum a inscrit 9 de ses 26 points dans les six dernières minutes, dont un tir à 3 points en fade-away dans la dernière minute, malgré un 9 sur 27 au tir et 7 balles perdues. Paul George a ajouté 21 points et Neemias Queta 17 points et 16 rebonds, avec un 3 sur 3 à 3 points.\nCôté Portland, Deni Avdija a frôlé le triple-double (27 points, 12 rebonds, 9 passes) et Toumani Camara a marqué 25 points.",
+    "chiffres": [
+     "107-104 après prolongation",
+     "10 victoires de suite, bilan de 22-8",
+     "Boston : 37 sur 107 au tir et 13 sur 50 à 3 points",
+     "26 rebonds offensifs pour Boston",
+     "Queta : 17 points, 16 rebonds, 3 sur 3 à 3 points"
+    ],
+    "contexte": "Boston compte deux matchs d'avance pour la première place de l'Est, selon MassLive. Tatum sortait de quatre matchs de suite à 35 points. Queta revenait d'une blessure au genou qui lui avait coûté un match. Selon 98.5 The Sports Hub, c'est la 25e victoire des Celtics sous Joe Mazzulla avec moins de 30 % de réussite à 3 points.",
+    "analyse": "Ce match résume la saison de Boston : quand le tir extérieur ne rentre pas, l'équipe compense par le volume. Les 26 rebonds offensifs ont offert des possessions supplémentaires et, selon Basket USA, 14 tirs de plus que Portland. « Il faut savoir gagner de différentes façons », a résumé Joe Mazzulla, cité par 98.5 The Sports Hub.\nLe revers de la médaille est réel : les pertes de balle de la première mi-temps ont offert à Portland de quoi mener de onze points à la pause. Contre une équipe plus adroite, un tel départ coûterait plus cher.",
+    "suite": "Les Celtics affrontent le Miami Heat le jour de Noël, à 20h40, heure de Paris, sur beIN SPORTS 1, avec une série de dix victoires à défendre.",
+    "sources": [
+     {
+      "nom": "Basket USA",
+      "url": "https://www.basketusa.com/news/976096/maladroits-mais-increvables-les-celtics-signent-la-passe-de-dix/"
+     },
+     {
+      "nom": "98.5 The Sports Hub",
+      "url": "https://985thesportshub.com/2026/12/24/team-effort-leads-to-celtics-overtime-win-over-trail-blazers"
+     },
+     {
+      "nom": "MassLive (Yahoo Sports)",
+      "url": "https://sports.yahoo.com/nba/articles/4-takeaways-celtics-beat-blazers-032103181.html"
+     },
+     {
+      "nom": "Basket USA (feuille de match)",
+      "url": "https://www.basketusa.com/resultats/boxscore_231226_bos-por/"
+     },
+     {
+      "nom": "Echos du Net",
+      "url": "https://www.echosdunet.net/tv/actualites/spurs-knicks-nba-noel-25-decembre-2026-bein-sports-5-matchs-3-euros-match"
+     }
+    ]
+   },
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Boston Celtics",
+    "Portland Trail Blazers"
+   ],
+   "joueurs": [
+    "Jayson Tatum",
+    "Neemias Queta",
+    "Paul George",
+    "Deni Avdija",
+    "Toumani Camara"
+   ],
+   "source": "Basket USA",
+   "langue": "fr",
+   "url": "https://www.basketusa.com/news/976096/maladroits-mais-increvables-les-celtics-signent-la-passe-de-dix/",
+   "date": "2026-12-24",
+   "ajouteLe": "2026-12-24T22:35"
+  },
+  {
+   "id": "2026-12-24-cavaliers-wizards-125-112-harden-dixieme-passeur",
+   "titre": "James Harden entre dans le top 10 des passeurs de l'histoire, Cleveland s'impose 125-112 à Washington",
+   "resume": "Avec 11 passes à Washington, James Harden a dépassé Isiah Thomas et devient le 10e passeur de l'histoire. Il rejoint LeBron James comme seul joueur du top 10 aux points et aux passes.",
+   "fiche": {
+    "quoi": "Cleveland a battu Washington 125-112 mercredi à la Capital One Arena, après avoir pris le large dès le premier quart-temps (40-25). James Harden a mené les siens avec 26 points et 11 passes, devant Donovan Mitchell (21 points, 6 passes) et Jarrett Allen (19 points, 11 rebonds).\nCes 11 passes portent Harden à 9 068 en carrière : il dépasse Isiah Thomas et devient le 10e passeur de l'histoire. Avec 29 897 points, il est aussi le 9e marqueur de tous les temps, et seul LeBron James figurait jusque-là dans les deux top 10.\nChez les Wizards, privés d'Anthony Davis (douleurs dans le dos), KyShawn George a marqué 26 points, Trae Young 19 et AJ Dybantsa 18.",
+    "chiffres": [
+     "125-112 pour Cleveland, 40-25 après le premier quart-temps",
+     "Harden : 26 points, 11 passes",
+     "9 068 passes en carrière, 10e de l'histoire",
+     "29 897 points, 9e marqueur de l'histoire"
+    ],
+    "contexte": "Selon la page d'ESPN, Cleveland remonte à 14-17 et Washington tombe à 11-20. Anthony Davis, dont le nom circule avant la date limite des échanges du 11 février, a manqué le match pour des douleurs au milieu du dos ; Jaylon Tyson est annoncé absent au moins 7 à 10 jours, selon ESPN. Harden, MVP 2018, joue sa saison à Cleveland.",
+    "analyse": "Le cap symbolique dit quelque chose du profil de Harden : rares sont les joueurs capables de finir dans l'élite à la fois comme marqueur et comme créateur. « C'est l'élite », a-t-il résumé, cité par Basket USA. Le match l'a montré : à 8 sur 15 au tir, il a dosé entre ses propres tirs et la distribution.\nPour Cleveland, toujours sous les 50 % de victoires, ce succès net compte, mais il est venu contre une équipe de Washington privée de son intérieur vedette. Le vrai test de la défense des Cavaliers viendra contre des adversaires complets.",
+    "suite": "Harden peut encore grimper au classement des passeurs au fil de la saison. À Washington, l'état du dos de Davis sera suivi de près, autant pour l'équipe que pour le marché des échanges.",
+    "sources": [
+     {
+      "nom": "Basket USA",
+      "url": "https://www.basketusa.com/news/976134/james-harden-rejoint-lebron-james-parmi-lelite/"
+     },
+     {
+      "nom": "ESPN",
+      "url": "https://www.espn.com/nba/recap/_/gameId/401910174"
+     },
+     {
+      "nom": "Basket USA (feuille de match)",
+      "url": "https://www.basketusa.com/resultats/boxscore_231226_was-cle/"
+     }
+    ]
+   },
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Cleveland Cavaliers",
+    "Washington Wizards"
+   ],
+   "joueurs": [
+    "James Harden",
+    "Donovan Mitchell",
+    "Jarrett Allen",
+    "KyShawn George"
+   ],
+   "source": "Basket USA",
+   "langue": "fr",
+   "url": "https://www.basketusa.com/news/976134/james-harden-rejoint-lebron-james-parmi-lelite/",
+   "date": "2026-12-24",
+   "ajouteLe": "2026-12-24T22:35"
+  },
+  {
+   "id": "2026-12-24-magic-exception-joueur-blesse-bitadze-3-8-millions",
+   "titre": "Magic : Orlando demande une exception de 3,8 M$ pour compenser la perte de Goga Bitadze",
+   "resume": "Privé de Goga Bitadze pour le reste de la saison, le Magic a déposé auprès de la NBA une demande d'exception pour joueur blessé. Il lui faudrait encore libérer une place dans un effectif complet.",
+   "fiche": {
+    "quoi": "Orlando a déposé auprès de la NBA une demande de Disabled Player Exception, une enveloppe pouvant atteindre 3,8 millions de dollars, soit la moitié du salaire de Goga Bitadze, selon Basket USA. Le pivot géorgien est forfait pour la saison après une rupture du tendon pectoral gauche.",
+    "contexte": "Bitadze tournait à 7,3 points, 9 rebonds et 1,8 contre de moyenne. Selon Basket USA, le club aurait jusqu'au 10 mars pour utiliser l'exception, mais ses 15 places sont prises : il devrait d'abord en libérer une. Des agents libres comme Bismack Biyombo, Mason Plumlee ou Maxi Kleber sont cités, et l'entraîneur Sean Sweeney envisage de donner plus de temps de jeu à Colin Castleton.",
+    "sources": [
+     {
+      "nom": "Basket USA",
+      "url": "https://www.basketusa.com/news/976082/le-magic-demande-une-enveloppe-de-38-millions-de-dollars-pour-remplacer-goga-bitadze/"
+     }
+    ]
+   },
+   "categories": [
+    "mercato",
+    "blessures"
+   ],
+   "equipes": [
+    "Orlando Magic"
+   ],
+   "joueurs": [
+    "Goga Bitadze"
+   ],
+   "source": "Basket USA",
+   "langue": "fr",
+   "url": "https://www.basketusa.com/news/976082/le-magic-demande-une-enveloppe-de-38-millions-de-dollars-pour-remplacer-goga-bitadze/",
+   "date": "2026-12-24",
+   "ajouteLe": "2026-12-24T22:35"
+  },
+  {
+   "id": "2026-12-24-jazz-kobe-bufkin-libere-scotto",
+   "titre": "Le Jazz s'apprêterait à libérer Kobe Bufkin, selon Michael Scotto",
+   "resume": "Selon Michael Scotto (HoopsHype), Utah aurait l'intention de libérer Kobe Bufkin, sous contrat two-way. L'ancien 15e choix de la draft 2023 devrait susciter l'intérêt d'autres équipes.",
+   "fiche": {
+    "quoi": "Selon des sources de Michael Scotto (HoopsHype), le Jazz aurait l'intention de placer Kobe Bufkin en waivers. Sous contrat two-way, l'arrière deviendrait agent libre s'il n'est pas réclamé, et Scotto s'attend à ce qu'il intéresse d'autres équipes.",
+    "contexte": "Bufkin n'a fait qu'une courte apparition en NBA depuis sa signature à Utah en octobre, mais il tourne à 19,9 points, 4,7 passes et 3,2 rebonds en G League à Salt Lake City. Choisi en 15e position de la draft 2023, il n'a disputé que 43 matchs lors de ses trois premières saisons. Son départ libérerait une place two-way à Utah, selon Hoops Rumors.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/jazz-to-waive-kobe-bufkin.html"
+     }
+    ]
+   },
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Utah Jazz"
+   ],
+   "joueurs": [
+    "Kobe Bufkin"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/jazz-to-waive-kobe-bufkin.html",
+   "date": "2026-12-24",
+   "rumeur": {
+    "degre": "pourrait",
+    "insider": "Michael Scotto",
+    "media": "HoopsHype",
+    "equipes": [
+     "Utah Jazz"
+    ],
+    "joueurs": [
+     "Kobe Bufkin"
+    ],
+    "dossier": "jazz-kobe-bufkin",
+    "type": "agent_libre",
+    "resume": "Le Jazz aurait l'intention de libérer Kobe Bufkin, qui deviendrait agent libre s'il n'est pas réclamé."
+   },
+   "ajouteLe": "2026-12-24T22:35"
+  },
   {
    "id": "2026-12-24-analyse-noel-2026-heat-celtics-vrai-sommet",
    "titre": "Noël 2026 : et si le vrai sommet de la journée était Heat-Celtics ?",
@@ -581,6 +960,178 @@
    "url": "https://www.echosdunet.net/tv/actualites/spurs-knicks-nba-noel-25-decembre-2026-bein-sports-5-matchs-3-euros-match",
    "ajouteLe": "2026-12-24T10:37",
    "date": "2026-12-24"
+  },
+  {
+   "id": "2026-12-23-raptors-cibles-herro-lopez-strus-allen-grange",
+   "titre": "Raptors : Tyler Herro, Brook Lopez, Max Strus et Grayson Allen pourraient intéresser Toronto, selon Michael Grange",
+   "resume": "Selon Michael Grange (Sportsnet), quatre joueurs pourraient plaire aux Raptors avant la date limite des échanges, dont Tyler Herro, qui aurait des partisans dans le front office.",
+   "fiche": {
+    "quoi": "Invité du podcast NBA Daily de The Athletic, Michael Grange (Sportsnet) a cité quatre joueurs qui pourraient séduire les Raptors : Brook Lopez et Max Strus (LA Clippers), Grayson Allen (Charlotte Hornets) et Tyler Herro (Milwaukee Bucks). Selon lui, certaines personnes du front office de Toronto regardent Herro avec intérêt.",
+    "contexte": "La date limite des échanges est fixée au 11 février. Grange livre ici une lecture de journaliste sur les profils qui conviendraient à Toronto : il ne fait pas état de négociations en cours entre les équipes concernées.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/eastern-notes-j-smith-bucks-raptors-ejiofor.html"
+     }
+    ]
+   },
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Toronto Raptors",
+    "Milwaukee Bucks",
+    "LA Clippers",
+    "Charlotte Hornets"
+   ],
+   "joueurs": [
+    "Tyler Herro",
+    "Brook Lopez",
+    "Max Strus",
+    "Grayson Allen"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/eastern-notes-j-smith-bucks-raptors-ejiofor.html",
+   "date": "2026-12-23",
+   "rumeur": [
+    {
+     "degre": "pourrait",
+     "insider": "Michael Grange",
+     "media": "Sportsnet",
+     "equipes": [
+      "Milwaukee Bucks",
+      "Toronto Raptors"
+     ],
+     "joueurs": [
+      "Tyler Herro"
+     ],
+     "dossier": "raptors-tyler-herro",
+     "type": "transfert",
+     "resume": "Tyler Herro pourrait plaire à Toronto, où une partie du front office le suivrait, selon Michael Grange."
+    },
+    {
+     "degre": "pourrait",
+     "insider": "Michael Grange",
+     "media": "Sportsnet",
+     "equipes": [
+      "LA Clippers",
+      "Toronto Raptors"
+     ],
+     "joueurs": [
+      "Brook Lopez"
+     ],
+     "dossier": "clippers-brook-lopez",
+     "type": "transfert",
+     "resume": "Brook Lopez figurerait parmi les joueurs des Clippers susceptibles de plaire aux Raptors, selon Michael Grange."
+    },
+    {
+     "degre": "pourrait",
+     "insider": "Michael Grange",
+     "media": "Sportsnet",
+     "equipes": [
+      "LA Clippers",
+      "Toronto Raptors"
+     ],
+     "joueurs": [
+      "Max Strus"
+     ],
+     "dossier": "raptors-strus",
+     "type": "transfert",
+     "resume": "Max Strus pourrait intéresser Toronto, selon Michael Grange."
+    },
+    {
+     "degre": "pourrait",
+     "insider": "Michael Grange",
+     "media": "Sportsnet",
+     "equipes": [
+      "Charlotte Hornets",
+      "Toronto Raptors"
+     ],
+     "joueurs": [
+      "Grayson Allen"
+     ],
+     "dossier": "raptors-grayson-allen",
+     "type": "transfert",
+     "resume": "Grayson Allen, des Hornets, pourrait plaire aux Raptors, selon Michael Grange."
+    }
+   ],
+   "ajouteLe": "2026-12-24T22:35"
+  },
+  {
+   "id": "2026-12-23-knicks-bridges-hart-anunoby-ouverts-edwards",
+   "titre": "Knicks : Mikal Bridges, Josh Hart ou OG Anunoby pourraient être échangés, selon The Athletic",
+   "resume": "Selon James L. Edwards III (The Athletic), les Knicks seraient prêts à discuter de Bridges, Hart ou Anunoby. Un dirigeant rival juge Bridges le plus disponible des titulaires.",
+   "fiche": {
+    "quoi": "Selon James L. Edwards III de The Athletic, plusieurs sources de la ligue confirment que les Knicks seraient ouverts à un échange de Mikal Bridges, Josh Hart ou OG Anunoby. New York aurait aussi tenté d'obtenir Trey Murphy III avant son transfert à Brooklyn, ce qui aurait impliqué l'un des trois. Un dirigeant rival a confié à Stefan Bondy (New York Post) que Bridges semble le plus disponible des titulaires.",
+    "contexte": "Les Knicks, champions en titre, ne sont qu'à 15-14, selon Hoops Rumors. Chris Haynes avait rapporté la semaine précédente que tout l'effectif était négociable sauf Jalen Brunson et Karl-Anthony Towns. Josh Hart a lui-même prévenu que des échanges suivraient si l'équipe ne gagnait pas. L'article de The Athletic est réservé aux abonnés.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/knicks-rumors-core-trade-market-anunoby-bridges.html"
+     }
+    ]
+   },
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "New York Knicks"
+   ],
+   "joueurs": [
+    "Mikal Bridges",
+    "Josh Hart",
+    "OG Anunoby"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/knicks-rumors-core-trade-market-anunoby-bridges.html",
+   "date": "2026-12-23",
+   "rumeur": [
+    {
+     "degre": "pourrait",
+     "insider": "James L. Edwards III",
+     "media": "The Athletic",
+     "equipes": [
+      "New York Knicks"
+     ],
+     "joueurs": [
+      "Mikal Bridges"
+     ],
+     "dossier": "knicks-bridges",
+     "type": "transfert",
+     "resume": "Les Knicks seraient ouverts à un échange de Mikal Bridges, jugé le plus disponible des titulaires par un dirigeant rival."
+    },
+    {
+     "degre": "pourrait",
+     "insider": "James L. Edwards III",
+     "media": "The Athletic",
+     "equipes": [
+      "New York Knicks"
+     ],
+     "joueurs": [
+      "Josh Hart"
+     ],
+     "dossier": "knicks-josh-hart",
+     "type": "transfert",
+     "resume": "Josh Hart ferait partie des titulaires que New York serait prêt à échanger, selon The Athletic."
+    },
+    {
+     "degre": "pourrait",
+     "insider": "James L. Edwards III",
+     "media": "The Athletic",
+     "equipes": [
+      "New York Knicks"
+     ],
+     "joueurs": [
+      "OG Anunoby"
+     ],
+     "dossier": "knicks-og-anunoby",
+     "type": "transfert",
+     "resume": "OG Anunoby pourrait être échangé, les Knicks étant ouverts à des discussions à son sujet selon The Athletic."
+    }
+   ],
+   "ajouteLe": "2026-12-24T22:35"
   },
   {
    "id": "2026-12-23-salaun-11-tirs-a-3-consecutifs-record-nba-orlando",
