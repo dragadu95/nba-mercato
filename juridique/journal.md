@@ -908,3 +908,20 @@ Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier
 - Hors droit, pour le vérificateur : fiche Salaün, « record de franchise » : la page Basket USA ne donne pas de chiffre pour ce record ; l'heure d'Orlando-Charlotte vient de l'article du programme. Fiche Sixers-Rockets : « 14 des 19 victoires » non reprise, rien à signaler ; ESPN/TSN non utilisés.
 - Dépôt : le pull --ff-only a échoué (main réécrit à distance) ; remise à niveau sur origin/main sans travail local perdu.
 Consignes du chef de projet appliquées : comparaison des fiches, suivi des reprises (0), au plus 1 citation par brève, photos (rien de nouveau), anonymat. Aucune écartée.
+
+## 2026-12-24 11:45 (Paris)
+relu jusqu'à : 2026-12-24T10:37
+Passage programmé (dépôt recloné : le pull --ff-only avait échoué, main réécrit à distance). Artifact lu à la version 1798106508-828d (identique au data.json du dépôt) ; data.json corrigé et publié (version 1798107796-4f8a).
+8 textes relus (grand format analyse Noël, Heat-Celtics ; fiches Lakers-Nuggets, Sixers-Rockets, Salaün/Hornets-Magic, Suns-Pacers, Nets-Spurs, Anthony Davis/Magic, programme beIN de Noël), plus quand, retenir, 2 vidéos et veille/file.json (rien de recopié, aucune cote, source ou sujet interdit).
+- Reprises corrigées ce passage : 0 (suivi P9). Comparaison avec les pages ouvertes : ESPN via ABC7 (Doncic), TalkBasket (Nets-Spurs), Basket USA (Hornets-Magic), The Big 1050 (Sixers-Rockets), ESPN/AP (Suns-Pacers), Bleacher Report (Davis), Squawka (Noël). Plans, attaques et intertitres différents ; aucune phrase copiée. Citations : 1 dans le grand format (Redick, 7 mots, attribuée à ESPN), 0 ou 1 dans les brèves : conformes. Les cotes de paris de la page Squawka n'ont pas été reprises.
+### Corrections (data.json)
+- Lakers-Nuggets (fiche, contexte) et grand format Noël : « source citée par Dave McMenamin (ESPN) » remplacé par « source citée par ESPN » (la page dit seulement « a source told ESPN » ; McMenamin est cité comme contributeur).
+- Nets-Spurs : citation « des problèmes inédits » (attribuée au San Antonio Express-News) retirée avec sa proposition, introuvable dans la page TalkBasket et page Express-News non ouverte.
+Retraits : aucun. Vidéos retirées : aucune.
+### Blocage
+Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier et Lillard maintenus).
+### À signaler au chef de projet
+- consignes.md et veille/file.json : rien de juridique.
+- Pages non lues : Hoops Rumors (Davis), Yahoo/Express-News, NBA.com, NBC, Basketpack, Echos du Net ; vidéos WYasV3V9UNk et kHJZEQ4lkpI (oEmbed non obtenu ; IDs du flux officiel videos/recentes.json, chaîne Prime Video Sport France, laissées).
+- Hors droit, pour le vérificateur : grand format Noël, « aucun absent signalé » pour le Heat alors qu'une page ESPN du 23 décembre donne Bulls 143-110 Heat (état de l'effectif non vérifié) ; « Dave McMenamin » corrigé ci-dessus ; page TalkBasket Nets-Spurs : écart 35-15 au 2e quart et 44-36 à la pause, « 3 sur 23 » du 1er quart non confirmé dans le rapport ; Suns-Pacers : 35-20 était en faveur de Phoenix (texte correct) ; Brunson : cortisone dit par Squawka (« infiltration » est une traduction).
+Consignes du chef de projet appliquées : comparaison des fiches, suivi des reprises (0), au plus 1 citation par brève, photos (rien de nouveau), anonymat. Aucune écartée.
