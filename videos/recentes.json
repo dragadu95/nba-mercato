@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-24T10:23Z",
+ "maj": "2026-12-24T10:38Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,14 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "f5eX0E9n4vg",
+   "titre": "😅 Même avec les replays, difficile de savoir qui a cherché l’autre en premier ?",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-24T10:37:11+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=f5eX0E9n4vg"
+  },
   {
    "youtubeId": "6lkMzyh3emY",
    "titre": "🔥 Jamal Murray en feu à Los Angeles pour offrir la victoire à Denver !",
@@ -273,14 +281,6 @@
    "publie": "2026-12-19T09:32:32+00:00",
    "equipes": [],
    "url": "https://www.youtube.com/watch?v=AKJfLyDqSZU"
-  },
-  {
-   "youtubeId": "XokfiuHB8c8",
-   "titre": "Ou comment empêcher l’adversaire de prendre le moindre rebond 😂",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-19T08:44:49+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=XokfiuHB8c8"
   }
  ]
 }
