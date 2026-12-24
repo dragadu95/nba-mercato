@@ -42,6 +42,7 @@ for a in sorted(A,key=lambda a:(a.get("date") or "",a["id"])):
         if x.get("degre") not in LVR:E.append(f"degré de rumeur inconnu : {a['id']} ({x.get('degre')!r})")
         if not x.get("type"):(E if str(a.get("date",""))>="2026-12-25" else W).append(f"rumeur sans type de mouvement : {a['id']} {k}")
         elif x["type"] not in ("transfert","prolongation","signature","agent_libre","rachat","interet","sanction"):E.append(f"type de mouvement inconnu : {a['id']} ({x['type']!r})")
+        if x.get("date_fait") and not (re.fullmatch(r"\d{4}-\d\d-\d\d",str(x["date_fait"])) and str(x["date_fait"])<=str(a.get("date",""))[:10]):E.append(f"date du fait invalide ou postérieure à l'article : {a['id']} {k}")
         if x.get("statut") not in (None,"active","ancienne","abandonnee"):E.append(f"statut de rumeur inconnu : {a['id']} {k}")
         if not x.get("insider") or not x.get("media"):E.append(f"rumeur sans insider ou média : {a['id']} {k}")
         if not x.get("joueurs"):W.append(f"rumeur sans joueur (équipe seule) : {a['id']} {k}")
