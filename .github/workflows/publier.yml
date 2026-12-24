@@ -26,7 +26,10 @@ jobs:
       - id: source
         env:
           GH_TOKEN: ${{ github.token }}
-        run: echo "mode=$(gh api repos/$GITHUB_REPOSITORY/pages --jq .build_type)" >> "$GITHUB_OUTPUT"
+        run: |
+          mode=$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq .build_type)
+          echo "Source Pages : $mode"
+          echo "mode=$mode" >> "$GITHUB_OUTPUT"
       - uses: actions/checkout@v4
         if: steps.source.outputs.mode == 'workflow'
         with: { ref: main }
