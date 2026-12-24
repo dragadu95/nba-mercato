@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-24T10:43",
+ "maj": "2026-12-24T11:02",
  "source": "Basketball-Reference (Sports Reference)",
  "note": "Heures de début en heure de Paris. Diffuseurs en France : voir le programme du site.",
  "jours": {
@@ -6753,8 +6753,8 @@
     "prolongation": "OT",
     "note": "",
     "box": "",
-    "feuille": false,
-    "sourceScore": "BALLDONTLIE"
+    "sourceScore": "BALLDONTLIE",
+    "feuille": false
    },
    {
     "date": "2026-12-23",
@@ -6768,8 +6768,8 @@
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false,
-    "sourceScore": "BALLDONTLIE"
+    "sourceScore": "BALLDONTLIE",
+    "feuille": false
    },
    {
     "date": "2026-12-23",
@@ -6783,8 +6783,8 @@
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false,
-    "sourceScore": "BALLDONTLIE"
+    "sourceScore": "BALLDONTLIE",
+    "feuille": false
    },
    {
     "date": "2026-12-23",
@@ -6798,8 +6798,8 @@
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false,
-    "sourceScore": "BALLDONTLIE"
+    "sourceScore": "BALLDONTLIE",
+    "feuille": false
    },
    {
     "date": "2026-12-23",
@@ -6813,8 +6813,8 @@
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false,
-    "sourceScore": "BALLDONTLIE"
+    "sourceScore": "BALLDONTLIE",
+    "feuille": false
    },
    {
     "date": "2026-12-23",
@@ -6828,8 +6828,8 @@
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false,
-    "sourceScore": "BALLDONTLIE"
+    "sourceScore": "BALLDONTLIE",
+    "feuille": false
    },
    {
     "date": "2026-12-23",
@@ -6843,8 +6843,8 @@
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false,
-    "sourceScore": "BALLDONTLIE"
+    "sourceScore": "BALLDONTLIE",
+    "feuille": false
    },
    {
     "date": "2026-12-23",
@@ -6858,8 +6858,8 @@
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false,
-    "sourceScore": "BALLDONTLIE"
+    "sourceScore": "BALLDONTLIE",
+    "feuille": false
    },
    {
     "date": "2026-12-23",
@@ -6873,8 +6873,8 @@
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false,
-    "sourceScore": "BALLDONTLIE"
+    "sourceScore": "BALLDONTLIE",
+    "feuille": false
    },
    {
     "date": "2026-12-23",
@@ -6888,8 +6888,8 @@
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false,
-    "sourceScore": "BALLDONTLIE"
+    "sourceScore": "BALLDONTLIE",
+    "feuille": false
    },
    {
     "date": "2026-12-23",
@@ -6903,8 +6903,8 @@
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false,
-    "sourceScore": "BALLDONTLIE"
+    "sourceScore": "BALLDONTLIE",
+    "feuille": false
    },
    {
     "date": "2026-12-23",
@@ -6918,8 +6918,8 @@
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false,
-    "sourceScore": "BALLDONTLIE"
+    "sourceScore": "BALLDONTLIE",
+    "feuille": false
    }
   ],
   "2026-12-25": [
