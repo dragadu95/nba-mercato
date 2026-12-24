@@ -1,6 +1,101 @@
 {
- "maj": "2026-12-23T22:10",
+ "maj": "2026-12-24T10:20",
  "pistes": [
+  {
+   "id": "2026-12-24-noel-programme-cinq-affiches-abc-espn",
+   "type": "actu",
+   "titre": "Noël : les cinq affiches du 25 décembre, toutes sur ABC/ESPN aux États-Unis",
+   "resume": "Cinq matchs sont programmés le 25 décembre, de midi à 22h30 heure de l'Est, de Spurs-Knicks à Nuggets-Warriors. Les deux aperçus lus concordent sur l'ordre et les horaires.",
+   "importance": 4,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "San Antonio Spurs",
+    "New York Knicks",
+    "Miami Heat",
+    "Boston Celtics",
+    "Philadelphia 76ers",
+    "Los Angeles Lakers",
+    "Oklahoma City Thunder",
+    "Minnesota Timberwolves",
+    "Denver Nuggets",
+    "Golden State Warriors"
+   ],
+   "joueurs": [],
+   "faits": [
+    "Spurs à New York : 12h00 ET (NBC New York, Squawka)",
+    "Heat à Boston : 14h30 ET (NBC New York, Squawka)",
+    "76ers aux Lakers : 17h00 ET (NBC New York, Squawka)",
+    "Thunder à Minnesota : 20h00 ET (NBC New York, Squawka)",
+    "Nuggets à Golden State : 22h30 ET, soit tard dans la nuit en France (NBC New York, Squawka)",
+    "Diffuseur américain : ABC/ESPN (NBC New York, Squawka) ; diffuseur français non précisé par ces pages"
+   ],
+   "sources": [
+    {
+     "nom": "NBC New York",
+     "url": "https://www.nbcnewyork.com/nba/nba-christmas-schedule-2026-games-times-teams-watch/6585441/",
+     "langue": "en"
+    },
+    {
+     "nom": "Squawka",
+     "url": "https://www.squawka.com/ca/news/nba/nba-christmas-games-2026/",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-24",
+   "angle": "",
+   "vuLe": "2026-12-24T10:20"
+  },
+  {
+   "id": "2026-12-24-noel-spurs-knicks-nuggets-warriors-enjeux",
+   "type": "actu",
+   "titre": "Noël : revanche Spurs-Knicks et duel Jokic-Curry, les absences à surveiller",
+   "resume": "Squawka présente Spurs-Knicks comme une revanche de la finale et Nuggets-Warriors comme un duel Jokic-Curry. Les états de santé datent du 22 décembre et peuvent changer avant le rapport officiel.",
+   "importance": 4,
+   "categories": [
+    "matchs",
+    "blessures"
+   ],
+   "equipes": [
+    "San Antonio Spurs",
+    "New York Knicks",
+    "Denver Nuggets",
+    "Golden State Warriors"
+   ],
+   "joueurs": [
+    "Victor Wembanyama",
+    "Jalen Brunson",
+    "Nikola Jokic",
+    "Stephen Curry"
+   ],
+   "faits": [
+    "Spurs-Knicks est décrit comme une revanche de la finale NBA, Knicks champions en titre (Squawka)",
+    "Spurs 25-6, meilleur bilan, selon la page Squawka du 22 décembre (Squawka)",
+    "Brunson a manqué un match pour un poignet gauche, statut incertain au 22 décembre (Squawka)",
+    "Wembanyama avait été reposé le 21 décembre (Squawka)",
+    "Curry disputerait son 13e match de Noël, Jokic son 7e (Squawka)",
+    "Jokic avait marqué 56 points à Noël l'an dernier (NBC New York)",
+    "Statuts à confirmer avec le rapport officiel de la ligue (Squawka)"
+   ],
+   "sources": [
+    {
+     "nom": "Squawka",
+     "url": "https://www.squawka.com/ca/news/nba/nba-christmas-games-2026/",
+     "langue": "en"
+    },
+    {
+     "nom": "NBC New York",
+     "url": "https://www.nbcnewyork.com/nba/nba-christmas-schedule-2026-games-times-teams-watch/6585441/",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-24",
+   "angle": "",
+   "vuLe": "2026-12-24T10:20"
+  },
   {
    "id": "2026-12-23-analyse-noel-spurs-knicks-wembanyama-brunson",
    "type": "analyse",
@@ -202,10 +297,10 @@
    "vuLe": "2026-12-18T22:05"
   },
   {
-   "id": "2026-12-23-sixers-rockets-affiche-prime-video-embiid-out",
+   "id": "2026-12-24-noel-lebron-21e-match-sixers-lakers",
    "type": "actu",
-   "titre": "Sixers-Rockets : duel de troisièmes de conférence, Embiid forfait, match sur Prime Video",
-   "resume": "Philadelphie (19-10) reçoit Houston (21-8) mercredi soir américain, sans Joel Embiid, avec Marcus Smart et Tari Eason incertains côté Rockets.",
+   "titre": "Noël : LeBron James retrouve Los Angeles pour son 21e match de Noël, Embiid incertain",
+   "resume": "Sixers-Lakers (17h ET) marque le retour de LeBron James à Los Angeles avec Philadelphie. Squawka voit Embiid peu susceptible de jouer.",
    "importance": 3,
    "categories": [
     "matchs",
@@ -213,65 +308,111 @@
    ],
    "equipes": [
     "Philadelphia 76ers",
-    "Houston Rockets"
-   ],
-   "joueurs": [
-    "Joel Embiid"
-   ],
-   "faits": [
-    "Coup d'envoi mercredi 23 décembre à 19h30 ET, soit 1h30 le 24 à Paris ; diffusion Prime Video (page des Sixers sur NBA.com)",
-    "Bilans annoncés par la page de la franchise : Sixers 19-10, Rockets 21-8",
-    "Embiid (cheville gauche) et Ariel Hukporti (tendon d'Achille droit) sont out côté Sixers (page des Sixers)",
-    "Côté Rockets : Jabari Smith Jr. out, Tari Eason et Marcus Smart questionnable (page des Sixers)",
-    "Houston avait gagné 131-93 à l'aller le 28 novembre (page des Sixers)"
-   ],
-   "sources": [
-    {
-     "nom": "NBA.com / Sixers",
-     "url": "https://nba.com/sixers/news/sixers-vs-rockets-holiday-game-preview-injury-report-and-how-to-watch-12-23-2026",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-23",
-   "vuLe": "2026-12-23T22:10"
-  },
-  {
-   "id": "2026-12-23-nuggets-lakers-debuts-hachimura-dunn-jones",
-   "type": "actu",
-   "titre": "Nuggets à Los Angeles : Hachimura, Dunn et Jones face aux Lakers sur Prime Video",
-   "resume": "Denver (15-12) retrouve les Lakers (23-6) avec ses trois recrues arrivées des Clippers, après une large victoire contre leur ancienne équipe.",
-   "importance": 3,
-   "categories": [
-    "matchs",
-    "mercato"
-   ],
-   "equipes": [
-    "Denver Nuggets",
     "Los Angeles Lakers"
    ],
    "joueurs": [
-    "Rui Hachimura",
-    "Kris Dunn",
-    "Derrick Jones Jr."
+    "LeBron James",
+    "Joel Embiid"
    ],
    "faits": [
-    "Match mercredi 23 décembre, 20h heure des Rocheuses (4h le 24 à Paris), diffusé sur Prime Video (page des Nuggets sur NBA.com)",
-    "Denver (15-12) a perdu 114-109 contre les Lakers samedi, sans Luka Doncic (page des Nuggets)",
-    "Victoire des Nuggets contre les Clippers de 38 points, 88 points encaissés, leur plus faible total de la saison (page des Nuggets)",
-    "Hachimura a marqué 23 points et Kris Dunn pris 6 interceptions pour leur premier match avec Denver (page des Nuggets)",
-    "Trevon Brazile out ; Adou Thiero questionnable côté Lakers (page des Nuggets)"
+    "Match de Noël n°21 pour LeBron James (Squawka)",
+    "Embiid forfait pour une cheville, réévaluation vers le 27 décembre (Squawka)",
+    "Lakers 23-6 et cinq victoires de suite au 22 décembre (Squawka)",
+    "Coup d'envoi à 17h00 ET sur ABC/ESPN (NBC New York)"
    ],
    "sources": [
     {
-     "nom": "NBA.com / Nuggets",
-     "url": "https://nba.com/nuggets/news/nuggets-play-lakers-on-the-road",
+     "nom": "Squawka",
+     "url": "https://www.squawka.com/ca/news/nba/nba-christmas-games-2026/",
+     "langue": "en"
+    },
+    {
+     "nom": "NBC New York",
+     "url": "https://www.nbcnewyork.com/nba/nba-christmas-schedule-2026-games-times-teams-watch/6585441/",
      "langue": "en"
     }
    ],
    "payant": false,
-   "date": "2026-12-23",
-   "vuLe": "2026-12-23T22:10"
+   "date": "2026-12-24",
+   "angle": "",
+   "vuLe": "2026-12-24T10:20"
+  },
+  {
+   "id": "2026-12-24-hornets-magic-129-114-miller-35-reid",
+   "type": "actu",
+   "titre": "Charlotte s'impose 129-114 à Orlando : Miller 35 points, Reid à 6 tirs à trois points",
+   "resume": "Les Hornets gagnent à Orlando malgré trois titulaires absents, avec 53 % au tir. C'est leur sixième victoire en sept matchs selon l'AP.",
+   "importance": 3,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Charlotte Hornets",
+    "Orlando Magic"
+   ],
+   "joueurs": [
+    "Brandon Miller",
+    "Naz Reid",
+    "Desmond Bane"
+   ],
+   "faits": [
+    "Score final Hornets 129, Magic 114, à Orlando (ESPN/AP)",
+    "Brandon Miller 35 points dont 26 en seconde période (ESPN/AP)",
+    "Desmond Bane 28 points pour Orlando (ESPN/AP)",
+    "Naz Reid 23 points, 9 rebonds et 6 tirs à trois points (ESPN/AP)",
+    "Charlotte à 53 % au tir et 50 % à trois points (ESPN/AP)",
+    "Charlotte sans trois titulaires blessés (ESPN/AP)"
+   ],
+   "sources": [
+    {
+     "nom": "ESPN (AP)",
+     "url": "https://www.espn.com/nba/recap?gameId=401910173",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-24",
+   "angle": "",
+   "vuLe": "2026-12-24T10:20"
+  },
+  {
+   "id": "2026-12-24-pacers-suns-111-82-toppin-nesmith-booker-26",
+   "type": "actu",
+   "titre": "Indiana écrase Phoenix 111-82 à Phoenix, la série de cinq victoires des Suns s'arrête",
+   "resume": "Les Pacers dominent les Suns malgré un début de match à 35-20 pour Phoenix. Toppin et Nesmith mènent la réaction.",
+   "importance": 3,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Indiana Pacers",
+    "Phoenix Suns"
+   ],
+   "joueurs": [
+    "Obi Toppin",
+    "Aaron Nesmith",
+    "Pascal Siakam",
+    "Devin Booker"
+   ],
+   "faits": [
+    "Score final Pacers 111, Suns 82, à Phoenix (ESPN/AP)",
+    "Obi Toppin 25 points, 5 tirs à trois points sur 9 (ESPN/AP)",
+    "Aaron Nesmith 24 points, 7 tirs sur 8 (ESPN/AP)",
+    "Pascal Siakam 20 points et 8 rebonds (ESPN/AP)",
+    "Devin Booker 26 points dont 20 au premier quart-temps (ESPN/AP)",
+    "Les Suns perdent après cinq victoires de suite (ESPN/AP)"
+   ],
+   "sources": [
+    {
+     "nom": "ESPN (AP)",
+     "url": "https://www.espn.com/nba/recap?gameId=401910183",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-24",
+   "angle": "",
+   "vuLe": "2026-12-24T10:20"
   },
   {
    "id": "2026-12-23-analyse-cavaliers-defense-27e-allen-marche",
@@ -415,40 +556,6 @@
    "payant": false,
    "date": "2026-12-22",
    "vuLe": "2026-12-22T21:58"
-  },
-  {
-   "id": "2026-12-23-salaun-hornets-11-tirs-a-3-points-consecutifs",
-   "type": "actu",
-   "titre": "Tidjane Salaün sur une série de 11 tirs à 3 points réussis d'affilée",
-   "resume": "L'ailier français des Hornets a battu le record de franchise de paniers à 3 points consécutifs lundi contre les Sixers et vise désormais la marque NBA de saison, fixée à 13.",
-   "importance": 3,
-   "categories": [
-    "francais",
-    "matchs"
-   ],
-   "equipes": [
-    "Charlotte Hornets"
-   ],
-   "joueurs": [
-    "Tidjane Salaün"
-   ],
-   "faits": [
-    "Salaün a réussi 2 tirs à 3 points lundi dans la victoire 107-96 de Charlotte contre Philadelphie, portant sa série à 11 (Basket USA)",
-    "Le record de franchise est battu ; la marque NBA de 13 tirs à 3 points consécutifs sur une saison appartient à Brent Price, Terry Mills et Shake Milton (Basket USA)",
-    "Sur 24 matchs : 5,6 points, 3,0 rebonds, 46,9 % à 3 points en 13,2 minutes par match (Basket USA)",
-    "Sur les 5 derniers matchs à domicile : 14 réussites sur 16 à 3 points (Basket USA)",
-    "Il lui faudrait réussir ses deux premiers tirs à 3 points au prochain match, à Orlando mercredi, pour égaler le record (Basket USA)"
-   ],
-   "sources": [
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/975551/tidjane-salaun-a-deux-paniers-a-3-points-dun-record-nba/",
-     "langue": "fr"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-22",
-   "vuLe": "2026-12-23T22:10"
   },
   {
    "id": "2026-12-21-lakers-doncic-42-spectrum-droits",
@@ -869,6 +976,42 @@
    "angle": "Indiana sans Haliburton : vendeur ou patient avant le 11 février ?"
   },
   {
+   "id": "2026-12-24-cavaliers-wizards-125-112",
+   "type": "actu",
+   "titre": "Cleveland s'impose 125-112 à Washington, Davis absent côté Wizards",
+   "resume": "Les Cavaliers prennent le match en main dès le premier quart-temps (40-25) à Washington. Les chiffres individuels ne figurent pas sur la page lue.",
+   "importance": 2,
+   "categories": [
+    "matchs",
+    "blessures"
+   ],
+   "equipes": [
+    "Cleveland Cavaliers",
+    "Washington Wizards"
+   ],
+   "joueurs": [
+    "Anthony Davis",
+    "Jaylon Tyson"
+   ],
+   "faits": [
+    "Score final Cavaliers 125, Wizards 112, à Washington (ESPN)",
+    "Premier quart-temps 40-25 pour Cleveland (ESPN)",
+    "Anthony Davis absent pour un mal de dos selon les titres de la page (ESPN)",
+    "Jaylon Tyson indisponible 7 à 10 jours selon la page (ESPN)"
+   ],
+   "sources": [
+    {
+     "nom": "ESPN",
+     "url": "https://www.espn.com/nba/recap/_/gameId/401910174",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-24",
+   "angle": "",
+   "vuLe": "2026-12-24T10:20"
+  },
+  {
    "id": "2026-12-22-autres-resultats-magic-kings-nets",
    "type": "actu",
    "titre": "Autres résultats : Orlando 136-103 à Sacramento, Nets vainqueurs de Portland, Suns à Minnesota",
@@ -975,40 +1118,6 @@
    "payant": false,
    "date": "2026-12-19",
    "vuLe": "2026-12-19T10:00"
-  },
-  {
-   "id": "2026-12-21-knicks-mcbride-hernie-sportive",
-   "type": "actu",
-   "titre": "Knicks : Miles McBride touché, quatre matchs manqués",
-   "resume": "Le New York Post indique que l'arrière souffre d'une hernie sportive et vient de rater quatre rencontres de suite, alors que New York cherche des renforts.",
-   "importance": 2,
-   "categories": [
-    "blessures",
-    "mercato"
-   ],
-   "equipes": [
-    "New York Knicks"
-   ],
-   "joueurs": [
-    "Miles McBride"
-   ],
-   "faits": [
-    "Hernie sportive, quatre matchs manqués d'affilée (Jared Schwartz, New York Post, via Hoops Rumors)",
-    "McBride sera agent libre sans restriction en fin de saison (Hoops Rumors)",
-    "Knicks : 7 défaites sur leurs 10 derniers matchs (Hoops Rumors)",
-    "Chris Haynes rapporte que New York cherche un pivot, un meneur et un ailier scoreur (NBA on Prime, via Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://hoopsrumors.com/2026/12/new-york-notes-brown-knicks-trade-targets-mcbride-nets-trade-targets-murphy.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-19",
-   "videos": [],
-   "vuLe": "2026-12-21T22:00"
   }
  ]
 }
