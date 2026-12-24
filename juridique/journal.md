@@ -925,3 +925,19 @@ Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier
 - Pages non lues : Hoops Rumors (Davis), Yahoo/Express-News, NBA.com, NBC, Basketpack, Echos du Net ; vidéos WYasV3V9UNk et kHJZEQ4lkpI (oEmbed non obtenu ; IDs du flux officiel videos/recentes.json, chaîne Prime Video Sport France, laissées).
 - Hors droit, pour le vérificateur : grand format Noël, « aucun absent signalé » pour le Heat alors qu'une page ESPN du 23 décembre donne Bulls 143-110 Heat (état de l'effectif non vérifié) ; « Dave McMenamin » corrigé ci-dessus ; page TalkBasket Nets-Spurs : écart 35-15 au 2e quart et 44-36 à la pause, « 3 sur 23 » du 1er quart non confirmé dans le rapport ; Suns-Pacers : 35-20 était en faveur de Phoenix (texte correct) ; Brunson : cortisone dit par Squawka (« infiltration » est une traduction).
 Consignes du chef de projet appliquées : comparaison des fiches, suivi des reprises (0), au plus 1 citation par brève, photos (rien de nouveau), anonymat. Aucune écartée.
+
+## 2026-12-24 23:30 (Paris)
+relu jusqu'à : 2026-12-24T22:35
+Passage programmé. Artifact lu à la version 1798148463-5cdf ; data.json corrigé et publié (version 1798150985-d604).
+10 textes relus (fiches Doncic, DeRozan, DiVincenzo, Warriors-Clippers, Celtics-Blazers, Cavaliers-Wizards, Magic/Bitadze, Jazz/Bufkin, Raptors/Grange, Knicks/Edwards), plus quand, retenir, 2 vidéos et veille/file.json (rien de recopié, aucune cote, source ou sujet interdit).
+- Reprises corrigées ce passage : 0 (suivi P9). Pages ouvertes et comparées : Basket USA (Celtics, Warriors-Clippers, Magic), Hoops Rumors (DeRozan). Plans, attaques et intertitres différents ; aucune phrase copiée ; Magic : faits repris en peu de mots, avec renvoi à la source (exclusivité non épuisée). Citations : 1 par brève au plus, 3 à 7 mots, attribuées : conformes. Rumeurs au conditionnel et attribuées ; contenu payant (The Athletic) limité à 3 faits.
+### Corrections (data.json)
+- Celtics-Blazers (analyse) : citation de Joe Mazzulla (« Il faut savoir… ») introuvable dans la page Basket USA et page 98.5 The Sports Hub non ouverte : remplacée par une paraphrase attribuée.
+Retraits : aucun. Vidéos retirées : aucune (WYasV3V9UNk et kHJZEQ4lkpI : chaîne Prime Video Sport France, oEmbed non relu, laissées).
+### Blocage
+Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier, Lillard maintenus).
+### À signaler au chef de projet
+- consignes.md : rien de juridique.
+- Hors droit, pour le vérificateur : fiche Warriors-Clippers, « 17 points en huit minutes » (la page Basket USA dit « 17 dans le dernier quart-temps ») et bilans 6-23 / 15-15 absents de cette page (attribués à TalkBasket, non ouvert) ; Celtics, « 9 de ses 26 points dans les six dernières minutes » absent de la page Basket USA ; Magic : Basket USA dit que le club avait jusqu'au 15 janvier pour déposer la demande.
+- Pages non lues : 98.5 The Sports Hub, TalkBasket, MassLive, Echos du Net, ESPN, Hoops Rumors (autres fiches).
+Consignes du chef de projet appliquées : comparaison des fiches, suivi des reprises (0), au plus 1 citation par brève, photos (rien de nouveau), anonymat. Aucune écartée.
