@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-25T22:37",
+ "maj": "2026-12-25T23:05",
  "source": "Basketball-Reference (Sports Reference)",
  "note": "Heures de début en heure de Paris. Diffuseurs en France : voir le programme du site.",
  "jours": {
@@ -6945,12 +6945,13 @@
     "dateParis": "2026-12-25",
     "ext": "Miami Heat",
     "dom": "Boston Celtics",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 85,
+    "sDom": 131,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": false,
+    "sourceScore": "BALLDONTLIE"
    },
    {
     "date": "2026-12-25",
