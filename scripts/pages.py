@@ -15,7 +15,9 @@ def slug(t):
     t = unicodedata.normalize("NFD", str(t)); t = "".join(c for c in t if not unicodedata.combining(c)).lower()
     return re.sub(r"[^a-z0-9]+", "-", t).strip("-")
 ok_url = lambda u: isinstance(u, str) and re.match(r"^https?://", u) and len(u.split("/")) > 3 and len(u.split("/", 3)[3]) > 12
-A = sorted(D["articles"], key=lambda a: (a["date"], a.get("ajouteLe") or ""), reverse=True)
+try: QZ = J("quarantaine.json")["articles"]
+except Exception: QZ = {}
+A = sorted([a for a in D["articles"] if a.get("id") not in QZ], key=lambda a: (a["date"], a.get("ajouteLe") or ""), reverse=True)
 CSS = ("body{margin:0;font:17px/1.55 system-ui,-apple-system,Segoe UI,sans-serif;background:#0e0f12;color:#ececf1}"
        "main{max-width:720px;margin:0 auto;padding:20px 18px 60px}a{color:#ff8a3d}h1{font-size:28px;line-height:1.2}h2{font-size:20px;margin-top:28px}"
        ".m{color:#9a9aa6;font-size:14px}.app{display:inline-block;margin:14px 0;padding:10px 16px;border-radius:12px;background:#ff6a13;color:#fff;text-decoration:none;font-weight:600}"

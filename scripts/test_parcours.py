@@ -3,7 +3,7 @@
 
 Safe Zone : chaque page est ouverte dans les trois réglages (désactivée, sans score, immersion totale) ;
 les articles fictifs portent des marqueurs qui ne doivent pas apparaître quand ils sont protégés.
-Usage : python3 scripts/test_parcours.py [safezone|pages|catchup|pannes] (tout par défaut). Demande Playwright."""
+Usage : python3 scripts/test_parcours.py [safezone|pages|donnees|catchup|pannes] (tout par défaut). Demande Playwright."""
 import asyncio, datetime as dt, json, mimetypes, pathlib, re, shutil, subprocess, sys, tempfile
 from zoneinfo import ZoneInfo
 from playwright.async_api import async_playwright
@@ -105,7 +105,7 @@ def donnees(articles=None, **plus):
 def fichiers(data=None, stats=None):
     data = donnees() if data is None else data
     F = {"data.json": data, "data-accueil.json": dict(data, leger=1), "videos/archive.json": ARCHIVE,
-         "videos/recentes.json": {"videos": ARCHIVE["videos"]}}
+         "videos/recentes.json": {"videos": ARCHIVE["videos"]}, "quarantaine.json": {"articles": {}}}
     for n, o in (calendrier() if stats is None else stats).items():
         F[f"stats/{n}.json"] = o
     return F
@@ -333,7 +333,50 @@ async def pages(nav):
     return echecs
 
 
-GROUPES = {"safezone": safezone, "pages": pages}
+async def donnees_douteuses(nav):
+    """Le contrôle écarte le faux score ; le site écarte en plus la date future, le doublon et l'article sans titre."""
+    echecs = []
+    faux = art("faux", ["matchs"], "DOUTEFAUX Denver l'emporte 150-149", "Résumé.", equipes=EQ)
+    ancien = art("rappel", ["matchs"], "DOUTEOK Revanche attendue", "Denver avait gagné 187-163.", equipes=EQ)
+    futur = art("futur", ["coulisses"], "DOUTEFUTUR", "x", date="2099-01-01")
+    vide = art("vide", ["coulisses"], "", "DOUTEVIDE")
+    double = art("mer", ["coulisses"], "DOUTEDOUBLE", "x")
+    A = ARTICLES + [faux, ancien, futur, vide, double]
+    with tempfile.TemporaryDirectory() as tmp:
+        T_ = pathlib.Path(tmp)
+        (T_ / "scripts").mkdir()
+        (T_ / "stats").mkdir()
+        shutil.copy(R / "scripts/quarantaine.py", T_ / "scripts")
+        (T_ / "data.json").write_text(json.dumps(donnees(A)), encoding="utf-8")
+        (T_ / "stats/calendrier.json").write_text(json.dumps(calendrier()["calendrier"]), encoding="utf-8")
+        subprocess.run([sys.executable, "-I", str(T_ / "scripts/quarantaine.py")], capture_output=True)
+        Q = json.loads((T_ / "quarantaine.json").read_text())["articles"] if (T_ / "quarantaine.json").is_file() else {}
+    if "faux" not in Q:
+        echecs.append("quarantaine : le faux score n'est pas écarté")
+    for i in ("rappel", "m1", "mer", "g1"):
+        if i in Q:
+            echecs.append(f"quarantaine : article sain écarté ({i} : {Q[i]})")
+    F = fichiers(donnees(A))
+    F["quarantaine.json"] = {"articles": Q}
+    async with Site(nav, F, stockage={"nba:nospoil": "0"}) as s:
+        await s.va("#/fil", 2000)
+        t = await s.texte()
+        for mot in ("DOUTEFAUX", "DOUTEFUTUR", "DOUTEVIDE", "DOUTEDOUBLE"):
+            if mot in t:
+                echecs.append(f"le fil affiche un article à écarter : {mot}")
+        for mot in ("DOUTEOK", "NEUTREMERCATO"):
+            if mot not in t:
+                echecs.append(f"le fil a perdu un article sain : {mot}")
+        echecs += ["erreur JavaScript : " + e for e in s.erreurs]
+    # sans le fichier de quarantaine, le site fonctionne quand même
+    async with Site(nav, faute=lambda q: "503" if q == "quarantaine.json" else None, stockage={"nba:nospoil": "0"}) as s:
+        await s.va("#/fil", 2500)
+        if "NEUTREMERCATO" not in await s.texte():
+            echecs.append("quarantaine indisponible : le fil est vide")
+    return echecs
+
+
+GROUPES = {"safezone": safezone, "pages": pages, "donnees": donnees_douteuses}
 
 
 async def main():
