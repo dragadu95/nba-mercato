@@ -838,6 +838,14 @@ async def coherence(nav):
             await aller(route, 1500)
         await aller("#/radar", 2000)
         vu(not s.erreurs, f"erreurs : {s.erreurs}")
+    code = (pathlib.Path(__file__).resolve().parent.parent / "index.html").read_text(encoding="utf-8")
+    for mot in (">Voir ce score<", ">Révéler ce score<", ">Feuille →<", ">Sa fiche →<", ">Fiche →<", "Voir le résultat<"):
+        vu(mot not in code, f"libellé non harmonisé : {mot}")
+    # ouverture directe de Mon NBA : les matchs apparaissent dès que le calendrier arrive
+    mon = json.dumps({"teams": ["Los Angeles Lakers"], "players": [], "cats": []})
+    async with Site(nav, stockage={"nba:mon": mon}) as s:
+        await s.va("#/mon-nba", 3000)
+        vu("Dernier match" in await s.pg.inner_text("#vMon"), "Mon NBA ouvert directement : matchs absents")
     return E
 
 
