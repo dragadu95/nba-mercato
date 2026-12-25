@@ -19,10 +19,14 @@ try: QZ = J("quarantaine.json")["articles"]
 except Exception: QZ = {}
 A = sorted([a for a in D["articles"] if a.get("id") not in QZ], key=lambda a: (a["date"], a.get("ajouteLe") or ""), reverse=True)
 CSS = ("body{margin:0;font:17px/1.55 system-ui,-apple-system,Segoe UI,sans-serif;background:#0e0f12;color:#ececf1}"
-       "main{max-width:720px;margin:0 auto;padding:20px 18px 60px}a{color:#ff8a3d}h1{font-size:28px;line-height:1.2}h2{font-size:20px;margin-top:28px}"
-       ".m{color:#9a9aa6;font-size:14px}.app{display:inline-block;margin:14px 0;padding:10px 16px;border-radius:12px;background:#ff6a13;color:#fff;text-decoration:none;font-weight:600}"
-       "ul{padding-left:20px}header a.l{color:#ececf1;text-decoration:none;font-weight:700}"
-       "@media(prefers-color-scheme:light){body{background:#fff;color:#16171a}header a.l{color:#16171a}.m{color:#5b5d66}}")
+       "main{max-width:720px;margin:0 auto;padding:14px 18px 60px}a{color:#ff8a3d}h1,.t{font-size:26px;line-height:1.22;margin:6px 0 10px}.t{font-weight:700}h2{font-size:20px;margin-top:28px}"
+       ".m{color:#a6a6b2;font-size:14px}.app{display:block;margin:18px 0 8px;padding:12px 16px;border-radius:12px;background:#ff6a13;color:#fff;text-decoration:none;font-weight:600;text-align:center}"
+       ".app.g{background:none;color:inherit;border:1px solid #3a3b44}ul{padding-left:20px}"
+       "header{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:6px}header a.l{color:#ececf1;text-decoration:none;font-weight:800;font-size:20px}header a.l span{color:#ff6a13}"
+       "header a.o{color:inherit;text-decoration:none;font-size:13px;border:1px solid #3a3b44;border-radius:20px;padding:8px 12px}"
+       ".k{color:#ff8a3d;font-size:13px;font-weight:700;text-transform:uppercase;margin:14px 0 0}"
+       ".nx{border-top:1px solid #2a2b33;margin-top:22px;padding-top:6px}.nx a{display:block;padding:10px 0;text-decoration:none;color:inherit}"
+       "@media(prefers-color-scheme:light){body{background:#fff;color:#16171a}header a.l{color:#16171a}.m{color:#5b5d66}.k{color:#b34700}.app.g,header a.o{border-color:#d5d6dc}.nx{border-color:#e4e5ea}}")
 
 def court(t, n=158):
     """Description pour Google : coupée entre deux mots, à la longueur qu'il affiche."""
@@ -42,7 +46,7 @@ def page(url, titre, desc, corps, jsonld=None, typ="website", apercu=None, canon
 <meta property="og:type" content="{typ}"><meta property="og:site_name" content="Pick & Scroll"><meta property="og:locale" content="fr_FR">
 <meta property="og:title" content="{esc((apercu or (titre, desc))[0])}"><meta property="og:description" content="{esc((apercu or (titre, desc))[1][:300])}"><meta property="og:url" content="{esc(full)}">
 <meta property="og:image" content="{esc(image or BASE + "og.png")}"><meta name="twitter:card" content="{"summary" if image else "summary_large_image"}"><link rel="icon" href="{BASE}icon-192.png">
-{ld}<style>{CSS}</style>{GARDE_TETE}</head><body><main><header><a class="l" href="{BASE}">Pick & Scroll</a></header>
+{ld}<style>{CSS}</style>{GARDE_TETE}</head><body><main><header><a class="l" href="{BASE}">PICK <span>&amp; SCROLL</span></a><a class="o" href="{BASE}#/{(appli or url).rstrip('/')}">Ouvrir l'appli</a></header>
 {corps}
 <p><a class="app" href="{BASE}#/{(appli or url).rstrip('/')}">Ouvrir dans l'appli Pick & Scroll</a></p>
 <p class="m">Pick & Scroll · actualité NBA, mercato, rumeurs et statistiques en français. Synthèses rédigées par une IA à partir de sources citées.</p>
@@ -68,9 +72,30 @@ def corps_sensible(a):
     t = [f.get(k) for k in ("quoi", "contexte", "analyse", "suite")] + list(f.get("chiffres") or []) + [p.get("chapo"), e.get("titre")] + list(e.get("lignes") or [])
     t += [x.get(k) for x in p.get("sections") or [] if x for k in ("intertitre", "texte")]
     return bool(SZ.search(" ".join(x for x in t if isinstance(x, str)).replace("’", "'")))
+# avant-match : titre et résumé visibles tout de suite s'ils ne ressemblent en rien à un résultat ;
+# la suite reste masquée dès qu'elle cite un score ou un vainqueur
+AVANT = re.compile(r"\brevient\b|rejouera|\bjouera|affront|\breçoit|recevr|ce soir|cette nuit|incertain|forfait|en direct sur|à suivre|\bsera\b|\bseront\b", re.I)
+APRES = re.compile(r"\bsorti|\bquitt|\bhier\b|nuit dernière|\ba (signé|marqué|mis|réussi|fini)\b|ont marqué|prolongation|dernier quart|record|série", re.I)
+def textes(o):
+    if isinstance(o, str): yield o
+    elif isinstance(o, dict):
+        for k, v in o.items():
+            if k not in ("sources", "url"): yield from textes(v)
+    elif isinstance(o, list):
+        for v in o: yield from textes(v)
+def resultat_dans(t):
+    t = t.replace("’", "'")
+    return bool(SZ.search(t) or SZ_MATCH.search(t) or RESULTAT.search(t))
+def avant_match(a):
+    if "matchs" not in a.get("categories", []) or a.get("genre") == "recap": return False
+    tete = f'{a["titre"]} {a.get("resume") or ""}'
+    ident = re.sub(r"^\d{4}-\d\d-\d\d-?", "", a["id"])
+    return bool(AVANT.search(tete)) and not (APRES.search(tete) or resultat_dans(tete) or RESULTAT.search(ident))
+def suite_sensible(a):
+    return resultat_dans(" ".join([*textes(a.get("fiche") or {}), *textes(a.get("papier") or {})]))
 def url_art(a): return f'a/{code_a(a["id"])}/' if sensible(a) else f'article/{a["id"]}/'
 # Safe Zone sur les pages ouvertes en direct : mêmes réglages que l'appli (activée par défaut, 48 h)
-CSS += "html.sz [data-sp]:not(.ok){display:none}.szb{display:block;margin:6px 0;padding:8px 12px;border:1px solid #ff6a13;border-radius:10px;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}li .szb{font-size:15px}"
+CSS += "html.sz [data-sp]:not(.ok){display:none}.szb{display:block;margin:6px 0;padding:8px 12px;border:1px solid #ff6a13;border-radius:10px;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}li .szb{font-size:15px}html:not(.sz) .neutre,body:has(#art.ok) .neutre{display:none}.neutre~.szb{width:100%;text-align:center;background:#ff6a13;color:#fff;font-weight:600;padding:14px}"
 GARDE_TETE = '<script>try{if(localStorage.getItem("nba:nospoil")!="0")document.documentElement.className="sz"}catch(e){document.documentElement.className="sz"}</script>'
 GARDE_FIN = """<script>(function(){if(document.documentElement.className!="sz")return;var p=2;try{var v=localStorage.getItem("nba:szp");if(v!=null&&!isNaN(+v))p=+v}catch(e){}
 var t=document.title;if(document.querySelector("[data-sp] h1"))setTimeout(function(){if(document.querySelector("[data-sp]:not(.ok) h1"))document.title="Actu NBA · résultat masqué · Pick & Scroll"},0);[].forEach.call(document.querySelectorAll("[data-sp]"),function(el){var age=Math.floor((Date.now()-Date.parse(el.getAttribute("data-sp")))/864e5);
@@ -135,20 +160,36 @@ for a in A:
     # résultat dans l'article : aperçu neutre, texte masqué à l'ouverture, adresse de référence sans score.
     # Le titre d'onglet et la description redeviennent complets après 7 jours (référencement).
     ap = onglet = image = None
-    if sensible(a):
+    masque, avant = sensible(a), avant_match(a)
+    if avant: masque = False
+    if masque:
         eq = " et ".join(a.get("equipes", [])[:2])
         ap = ((f"{eq} : " if eq else "") + f"une actu NBA du {jour(a['date'])}, sans spoiler", (f"{eq}, {jour(a['date'])}. " if eq else f"Le {jour(a['date'])}. ") + "Ouvre l'article quand tu veux connaître le résultat.")
         if (dt.date.today() - dt.date.fromisoformat(a["date"][:10])).days <= 7:
             onglet = ap
             ld["headline"], ld["description"] = ap   # les données structurées aussi restent neutres
         ld["mainEntityOfPage"] = BASE + url_art(a)
+        # le portrait suit l'ordre alphabétique : le choix du joueur ne dit rien du match
+        haut = next((figure(n, ph) for n in sorted(a.get("joueurs", [])) for ph in [portrait(n)] if ph), "")
+        neutre = (f'<div class="neutre"><p class="k">{esc(", ".join(a.get("categories", [])))}</p><p class="t">{esc((eq + " : " if eq else "") + "une actu NBA du " + jour(a["date"]))}</p>'
+                  f'<p class="m">Synthèse rédigée par une IA, sources citées</p></div>')
+        c = (haut + neutre + f'<div id="art" data-sp="{esc(a["date"][:10])}" data-quoi="Le résultat est caché">{c}</div>'
+             + f'<nav class="nx"><p class="k">À lire ensuite</p><a href="{BASE}fil/">Le fil de l\'actu ›</a><a href="{BASE}radar/">Le radar des rumeurs ›</a></nav>')
     else:
         for n in a.get("joueurs", [])[:1]:
             ph = portrait(n)
-            if ph: image = ph["url"]; ld["image"] = [image]; c += figure(n, ph)
-    if not sensible(a) and corps_sensible(a):
-        c = c[:tete] + f'<div data-sp="{esc(a["date"][:10])}" data-quoi="Texte qui cite un résultat">{c[tete:]}</div>'
-    c = voile(a, c, " et ".join(a.get("equipes", [])[:2]) or None)
+            if ph: image = ph["url"]; ld["image"] = [image]; c = figure(n, ph) + c; tete += len(figure(n, ph))
+        if avant:
+            # le résumé reste en tête, le reste est voilé s'il cite un résultat
+            r = paras(a.get("resume"))
+            suite = c[tete:]
+            if r and suite.startswith(r): suite = suite[len(r):]
+            if suite_sensible(a): suite = f'<div data-sp="{esc(a["date"][:10])}" data-quoi="La suite cite des résultats">{suite}</div>'
+            c = c[:tete] + r + suite
+        elif corps_sensible(a):
+            c = c[:tete] + f'<div data-sp="{esc(a["date"][:10])}" data-quoi="Texte qui cite un résultat">{c[tete:]}</div>'
+        if avant:
+            c += "".join(f'<a class="app g" href="{BASE}joueur/{slug(n)}/">Voir la fiche de {esc(n)}</a>' for n in a.get("joueurs", [])[:1])
     for u in (f'article/{a["id"]}/', f'a/{code_a(a["id"])}/'):
         files[u + "index.html"] = page(u, a["titre"], desc, c, ld, "article", ap, url_art(a), image, f"article/{code_a(a['id'])}", onglet)
 
