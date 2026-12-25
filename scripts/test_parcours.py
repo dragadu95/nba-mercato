@@ -724,7 +724,65 @@ async def watch(nav):
     return E
 
 
-GROUPES = {"safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "monnba": mon_nba, "evenements": evenements, "watch": watch}
+# ---------- Les parcours entre rubriques ----------
+async def liens(nav):
+    E = []
+
+    def vu(cond, msg):
+        if not cond:
+            E.append(msg)
+
+    devant = """(sel)=>{const e=document.elementFromPoint(innerWidth/2,innerHeight/2);return !!e&&!!e.closest(sel)}"""
+    async with Site(nav, stockage={"nba:nospoil": "0"}) as s:
+        pg = s.pg
+        await s.va("", 2500)
+        await pg.locator("#stw button", has_text="Lancer").click()
+        await pg.wait_for_timeout(1200)
+        lire = pg.locator('button.cu-gh[data-cu="read"]:visible')
+        for _ in range(30):
+            if await lire.count():
+                break
+            n = pg.locator('[data-cu="next"]:visible, [data-cu="go"]:visible')
+            if not await n.count():
+                break
+            await n.first.click()
+            await pg.wait_for_timeout(300)
+        await lire.first.click()
+        await pg.wait_for_timeout(600)
+        vu(await pg.locator("#rdC .jchip[data-team]").count() > 0, "fiche d'article : pas de lien vers l'équipe")
+        await pg.locator("#rdC .jchip[data-player]").first.click()
+        await pg.wait_for_timeout(800)
+        vu(await pg.evaluate(devant, "#vPlayer"), "My Catch Up : la fiche joueur reste cachée")
+        await s.va("#/match/%s/los-angeles-lakers" % J(1), 2500)
+        nom = pg.locator("#fmC button.plien[data-player]")
+        vu(await nom.count() > 0, "feuille de match : noms sans lien")
+        if await nom.count():
+            await nom.first.click()
+            await pg.wait_for_timeout(800)
+            vu(await pg.evaluate(devant, "#vPlayer"), "feuille de match : fiche joueur cachée")
+        await s.va("#/equipe/denver-nuggets", 2500)
+        await pg.click("[data-tsuivre]")
+        vu("Denver Nuggets" in (await pg.evaluate("localStorage.getItem('nba:mon')") or ""), "équipe non suivie")
+        vu(not s.erreurs, f"erreurs : {s.erreurs}")
+    d = donnees()
+    d["articles"] = d["articles"] + [art("r1", ["mercato"], "Le Heat se renseignerait sur Nikola Jokic", "Rumeur fictive.", ["Nikola Jokic"], ["Miami Heat"], {},
+                                         rumeur={"type": "transfert", "degre": "interet", "joueurs": ["Nikola Jokic"], "equipes": ["Miami Heat"], "insider": "Insider Test", "dossier": "jokic-heat"})]
+    async with Site(nav, fichiers(d), stockage={"nba:nospoil": "0"}) as s:
+        pg = s.pg
+        await s.va("#/radar", 2500)
+        await pg.locator("#vRadar [data-rr-open]").first.click()
+        await pg.wait_for_timeout(600)
+        c = pg.locator("#rrC .jchip[data-player]")
+        vu(await c.count() > 0, "Radar : pas de lien vers le joueur")
+        if await c.count():
+            await c.first.click()
+            await pg.wait_for_timeout(800)
+            vu(await pg.evaluate(devant, "#vPlayer"), "Radar : fiche joueur cachée")
+        vu(not s.erreurs, f"erreurs (radar) : {s.erreurs}")
+    return E
+
+
+GROUPES = {"safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "monnba": mon_nba, "evenements": evenements, "watch": watch, "liens": liens}
 
 
 async def main():
