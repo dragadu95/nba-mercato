@@ -676,7 +676,56 @@ async def evenements(nav):
     return E
 
 
-GROUPES = {"safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "monnba": mon_nba, "evenements": evenements}
+# ---------- NBA Watch ----------
+async def watch(nav):
+    E = []
+
+    def vu(cond, msg):
+        if not cond:
+            E.append(msg)
+
+    st = calendrier()
+
+    def ligne(nom, mn, pts, trb=4, ast=3):
+        return {"joueur": nom, "pts": pts, "trb": trb, "ast": ast, "mp": f"{mn}:00", "fga": 10, "fta": 2, "stl": 0, "blk": 0, "fg3": 1, "fg3a": 3}
+
+    M = {}
+    for n in range(16, 0, -1):
+        rec = n <= 5
+        M[f"{J(n)}|Utah Jazz"] = {"date": J(n), "ext": "Miami Heat", "dom": "Utah Jazz", "sExt": 90, "sDom": 100, "note": "", "equipes": [
+            {"equipe": "Utah Jazz", "total": {}, "joueurs": [ligne("Test Montant", 32 if rec else 20, 17 if rec else 7),
+                                                            ligne("Test Unsoir", 20, 45 if n == 1 else 6),
+                                                            ligne("Test Star", 36, 28 if not rec else 36),
+                                                            ligne("Test Peu", 9 if rec else 5, 9 if rec else 2)]}]}
+    st["feuilles"] = st["feuilles-recentes"] = {"source": "fictif", "matchs": M}
+    async with Site(nav, fichiers(donnees(), st), stockage={"nba:nospoil": "0"}) as s:
+        await s.va("#/stats/watch", 3000)
+        t = await s.pg.inner_text("#pW")
+        vu("Test Montant" in t, f"joueur en hausse absent : {t[:300]}")
+        for n in ("Test Unsoir", "Test Star", "Test Peu"):
+            vu(n not in t, f"{n} ne devrait pas apparaître")
+        vu("5 derniers matchs contre les 11" in t, "période de comparaison non affichée")
+        vu("plus de temps" in t.lower(), "temps de jeu non expliqué")
+        await s.pg.click('#pW [data-follow="Test Montant"]')
+        vu("Test Montant" in await s.pg.evaluate("localStorage.getItem('nba:mon')||''"), "suivi non enregistré")
+        vu(await s.pg.evaluate("document.documentElement.scrollWidth<=innerWidth"), "débordement horizontal")
+        await s.va("#/", 1500)
+        await s.pg.locator("#wat").scroll_into_view_if_needed()
+        await s.pg.wait_for_timeout(1200)
+        vu("Test Montant" in await s.pg.inner_text("#wat"), "aperçu d'accueil absent")
+        vu(not s.erreurs, f"erreurs : {s.erreurs}")
+    async with Site(nav, fichiers(donnees(), st), stockage={"nba:nospoil": "1"}) as s:
+        await s.va("#/", 2000)
+        vu(await s.pg.locator("#wat").is_hidden(), "Safe Zone : aperçu visible sur l'accueil")
+        await s.va("#/stats/watch", 2500)
+        vu("Test Montant" not in await s.pg.inner_text("#pW"), "Safe Zone : Watch visible sans demande")
+        await s.pg.click('#pW [data-sz="watch"]')
+        await s.pg.wait_for_timeout(1500)
+        vu("Test Montant" in await s.pg.inner_text("#pW"), "Safe Zone : révélation sans effet")
+    return E
+
+
+GROUPES = {"safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "monnba": mon_nba, "evenements": evenements, "watch": watch}
 
 
 async def main():
