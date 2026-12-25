@@ -19,7 +19,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install playwright==$PW && python3 -m playwright install --with-deps chromium
+      - run: pip install playwright==$PW beautifulsoup4 && python3 -m playwright install --with-deps chromium
         env:
           PW: "1.63.0"
       - run: node scripts/test_safezone.js

@@ -301,9 +301,11 @@ def main():
             if not x["box"]:
                 continue
             cle = f'{d}|{x["dom"]}'
-            if cle in deja and ("quarts" in deja[cle] or d < recent):
+            # un résultat corrigé par la source fait toujours relire la feuille
+            meme = cle in deja and (deja[cle].get("sExt"), deja[cle].get("sDom")) == (x["sExt"], x["sDom"])
+            if meme and ("quarts" in deja[cle] or d < recent):
                 continue
-            a_lire.append((cle not in deja, d, x, cle))
+            a_lire.append((not meme, d, x, cle))
     a_lire.sort(key=lambda t: (t[0], t[1]), reverse=True)
     for _, d, x, cle in a_lire:
         if faits >= MAX_FEUILLES:

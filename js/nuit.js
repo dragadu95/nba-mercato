@@ -7,11 +7,11 @@ function videoFor(m,d){d=String(d||m.date||(J.scores||{}).date||"").slice(0,10);
   const d1=new Date(Date.parse(d)+864e5).toISOString().slice(0,10),rejoue=((CAL&&CAL.jours&&CAL.jours[d1])||[]).some(x=>[x.ext,x.dom].includes(m.dom)&&[x.ext,x.dom].includes(m.ext));
   return rejoue?-1:vids.findIndex(v=>paire(v)&&jour(v)==d1)}
 /* ---- À revoir ce matin : matchs de la nuit classés par intérêt, sans le score (stats/interet.json) ---- */
-let INT=null;
+let INT=null,INTKO=false;
 const NIV={0:"Match",5:"Incontournable",4:"Excellent match",3:"Bon match",2:"Résumé suffisant",1:"Peut attendre"};
 async function revoir(){
   const R=$("rvRow");
-  try{if(!INT){const r=await fetch("stats/interet.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw 0;INT=await r.json();try{if($("sv").hidden)$("stw").innerHTML=rail()}catch(e){}}}catch(e){R.hidden=true;document.body.classList.add("norev");return}
+  try{if(!INT){const r=await fetch("stats/interet.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw 0;INT=await r.json();try{if($("sv").hidden)$("stw").innerHTML=rail()}catch(e){}}INTKO=false}catch(e){INTKO=true;R.hidden=true;document.body.classList.add("norev");return}
   intProv();
   /* notes de la nuit affichée seulement ; sinon on garde les pastilles de résultats d'avant */
   const L=((INT&&INT.nuits)||{})[J.scores&&J.scores.date]||[];
@@ -50,7 +50,7 @@ function renderGames(){
   const num=v=>v!==""&&v!=null&&Number.isFinite(+v)?+v:null;
   $("nH").innerHTML=games.length?`La nuit`:`Les <span>résultats</span>`;
   let h=games.map(m=>{const a=num(m.sExt),b=num(m.sDom),fin=a!=null&&b!=null,vi=videoFor(m,s.date);
-    const fk=feuilleKey(s.date,m);const rk=s.date+"|"+m.dom,open=RV.has(rk);return `<article class="game${fk?" cl":""}${open?" rev":""}" data-k="${esc(rk)}"${fk?` data-fm="${esc(fk)}" role="button" tabindex="0" aria-label="Box score : ${esc(shortT(m.ext))} – ${esc(shortT(m.dom))}"`:""}>${vi>=0?`<span class="vb" aria-hidden="true">▶</span>`:""}<p class="st"><span>${esc(m.note||"Saison régulière")}</span><span>${fin?"Terminé":""}</span></p>${trow(m.ext,a,fin&&a>b,fin)}${trow(m.dom,b,fin&&b>a,fin)}${m.top?`<p class="tp">${(()=>{const n=byLast(String(m.top).split(/[\s,]/)[0]);return n&&portraitOf(n)?avatar(n,"",28):""})()}<span>${esc(m.top)}</span></p>`:""}${vi>=0?`<button class="pl" type="button" data-v="${vi}"><i>▶</i>Voir le résumé</button><p class="fr">${esc(vids[vi].chaine||"")}</p>`:""}${feuilleKey(s.date,m)?`<button class="fm" type="button" data-fm="${esc(feuilleKey(s.date,m))}">Feuille de match →</button>`:""}${fin&&!open&&nsOn()?`<button type="button" class="szrow" data-sz="${esc(rk)}">Voir le score</button>`:""}</article>`}).join("");
+    const fk=feuilleKey(s.date,m);const rk=s.date+"|"+m.dom,open=RV.has(rk);return `<article class="game${fk?" cl":""}${open?" rev":""}" data-k="${esc(rk)}"${fk?` data-fm="${esc(fk)}" role="button" tabindex="0" aria-label="Box score : ${esc(shortT(m.ext))} – ${esc(shortT(m.dom))}"`:""}>${vi>=0?`<span class="vb" aria-hidden="true">▶</span>`:""}<p class="st"><span>${esc(m.note||"Saison régulière")}</span><span>${fin?"Terminé":esc(m.att||"")}</span></p>${trow(m.ext,a,fin&&a>b,fin)}${trow(m.dom,b,fin&&b>a,fin)}${m.top?`<p class="tp">${(()=>{const n=byLast(String(m.top).split(/[\s,]/)[0]);return n&&portraitOf(n)?avatar(n,"",28):""})()}<span>${esc(m.top)}</span></p>`:""}${vi>=0?`<button class="pl" type="button" data-v="${vi}"><i>▶</i>Voir le résumé</button><p class="fr">${esc(vids[vi].chaine||"")}</p>`:""}${feuilleKey(s.date,m)?`<button class="fm" type="button" data-fm="${esc(feuilleKey(s.date,m))}">Feuille de match →</button>`:""}${fin&&!open&&nsOn()?`<button type="button" class="szrow" data-sz="${esc(rk)}">Voir le score</button>`:""}</article>`}).join("");
   const so=J.soir||{},S=Array.isArray(so.matchs)?so.matchs.filter(x=>x&&x.dom&&x.ext):[];
   const pending=(!so.date||(s.date&&so.date<s.date))?[]:S.filter(x=>!games.some(g=>g.dom==x.dom&&g.ext==x.ext&&s.date&&so.date&&s.date>=so.date));
   h+=pending.map(m=>`<article class="game soon" data-k="${esc(so.date+"|"+m.dom)}"><p class="st"><span>${esc(m.note||"Saison régulière")}</span><span>À venir</span></p><p class="hr">${esc(m.heure?"Cette nuit · "+heureFr(m.heure):"Cette nuit")}</p>${trow(m.ext,null,false,false)}${trow(m.dom,null,false,false)}<p class="fr">${esc(m.diffuseur?m.diffuseur+" · ":"")}heure de Paris · ${esc(shortT(m.dom))} à domicile</p></article>`).join("");

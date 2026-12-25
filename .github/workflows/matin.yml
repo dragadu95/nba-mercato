@@ -1,0 +1,32 @@
+# Morning Ready : vérifie la nuit à 3 moments de la journée. Relance la lecture des stats s'il manque des résultats,
+# et ouvre une alerte si le retard persiste. Aucun secret, aucune écriture dans le dépôt.
+name: Morning Ready (contrôle de la nuit)
+on:
+  schedule:
+    - cron: "27 8,10,14 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: write
+  issues: write
+jobs:
+  matin:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - id: nuit
+        run: python3 scripts/matin.py
+      - if: steps.nuit.outputs.etat == 'actu' || steps.nuit.outputs.etat == 'retard'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run stats.yml --ref main
+      - if: steps.nuit.outputs.etat == 'retard'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUIT: ${{ steps.nuit.outputs.date }}
+        run: |
+          T="Alerte Morning Ready : nuit du $NUIT en retard"
+          if [ -z "$(gh issue list --state all --search "in:title \"$T\"" --json number --jq '.[0].number')" ]; then
+            gh issue create --title "$T" --body "Résultats manquants, provisoires ou contradictoires plus de 6 h après la fin attendue, ou calendrier non mis à jour. Détail : stats/qualite.json."
+          fi

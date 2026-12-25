@@ -21,6 +21,8 @@ import unicodedata
 from collections import Counter
 from zoneinfo import ZoneInfo
 
+import matin
+
 PARIS, ET = ZoneInfo("Europe/Paris"), ZoneInfo("America/New_York")
 SOURCE = "Basketball-Reference (Sports Reference)"
 CATS = [("pts", "Points", "Points par match", "pts/m", "pts"), ("reb", "Rebonds", "Rebonds par match", "reb/m", "trb"),
@@ -158,6 +160,13 @@ def qualite(racine, maintenant):
     jours, feuilles = cal.get("jours", {}), feu.get("matchs", {})
     anomalies = []
     nuits = soirees(jours, feuilles, maintenant)
+    for d in list(nuits)[-10:]:  # Morning Ready : couverture détaillée et état de chaque nuit récente
+        m = matin.nuit(d, jours, racine, maintenant)
+        nuits[d].update({k: v for k, v in m.items() if k != "date"})
+        anomalies += [f"soirée du {d} : scores contradictoires ({x})" for x in m["conflits"]]
+        anomalies += [f"soirée du {d} : match en double ({x})" for x in m["doublons"]]
+        if m["recommandations"] < m["scores"]:
+            anomalies.append(f"soirée du {d} : recommandations en retard")
     for d, n in nuits.items():
         if n["statut"] != "confirmee":
             anomalies.append(f'soirée du {d} {n["statut"]} : {", ".join(n["manque"])}')
@@ -202,7 +211,8 @@ def qualite(racine, maintenant):
             statut = "indisponible"
             anomalies.append(f"{nom} : date de mise à jour illisible")
         jeux[nom] = {"maj": v or None, "statut": statut}
-    return {"genere": maintenant.astimezone(PARIS).strftime("%Y-%m-%dT%H:%M"), "jeux": jeux,
+    courante = matin.nuit(matin.cible(jours, maintenant), jours, racine, maintenant) if jours else None
+    return {"genere": maintenant.astimezone(PARIS).strftime("%Y-%m-%dT%H:%M"), "jeux": jeux, "matin": courante,
             "soirees": dict(list(nuits.items())[-10:]), "anomalies": anomalies}
 
 

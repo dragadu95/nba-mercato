@@ -5,7 +5,7 @@ function teamPage(){const hide=nsOn()&&!RV.has("team|"+curTeam);if(!curTeam){try
   const c=J.classement||{};let conf="",rank=0,row=null;
   [["Est",c.est],["Ouest",c.ouest]].forEach(([n,L])=>{(Array.isArray(L)?L:[]).forEach((x,i)=>{if(x&&x.equipe==t){conf=n;rank=i+1;row=x}})});
   const v=row?+row.v||0:null,d=row?+row.d||0:null;
-  const s=J.scores||{},g=(s.matchs||[]).find(m=>m&&(m.dom==t||m.ext==t));
+  const s=J.scores||{},g=(s.matchs||[]).find(m=>m&&(m.dom==t||m.ext==t)&&m.sExt!=null&&m.sDom!=null);
   const so=J.soir||{},n=(so.matchs||[]).find(m=>m&&(m.dom==t||m.ext==t));
   const L=(J.leaders&&Array.isArray(J.leaders.cats)?J.leaders.cats:[]).flatMap(cat=>(cat.top||[]).map((p,i)=>({p,i,cat}))).filter(x=>x.p.equipe==t);
   const A=seuls(items.filter(o=>(o.equipes||[]).includes(t)).sort(byDate));

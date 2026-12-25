@@ -86,12 +86,15 @@ def note_provisoire(m):
     return dict(x,accroche=acc,final=True)
 CAL=json.load(open(R/"stats"/"calendrier.json",encoding="utf-8"))["jours"]
 def joue(m):return m.get("sExt") is not None and m.get("sDom") is not None
+# une feuille qui contredit le score du calendrier (résultat corrigé) n'est pas utilisée
+SC={(d,x["dom"]):(x.get("sExt"),x.get("sDom")) for d,L in CAL.items() for x in L if joue(x)}
+F={k:m for k,m in F.items() if SC.get((m.get("date"),m.get("dom")),(m.get("sExt"),m.get("sDom")))==(m.get("sExt"),m.get("sDom"))}
 dates=sorted({m["date"] for m in F.values() if m.get("date")}|{d for d,L in CAL.items() if any(joue(x) for x in L)})[-NUITS:]
 out={"nuits":{}}
 for d in dates:
     L=[x for x in (note(m) for m in F.values() if m.get("date")==d) if x]
     faits={x["k"] for x in L}
-    L+=[x for x in (note_provisoire(m) for m in CAL.get(d,[]) if joue(m) and d+"|"+m["dom"] not in faits) if x]
+    L+=[x for x in (note_provisoire(dict(m,date=d)) for m in CAL.get(d,[]) if joue(m) and d+"|"+m["dom"] not in faits) if x]
     L.sort(key=lambda x:-x["note"]);out["nuits"][d]=L
 (R/"stats"/"interet.json").write_text(json.dumps(out,ensure_ascii=False,separators=(",",":")),encoding="utf-8")
 print("interet.json :",{d:len(v) for d,v in out["nuits"].items()})

@@ -5,11 +5,34 @@ let CAL=null,FEU={},SCL=null,SLD=null,QUAL=null;
 function fraiche(v){const t=String(v||"");if(t.length<10)return"";if(t.length==10)return longDate(t);
   if(/Z$|[+-]\d\d:\d\d$/.test(t)){const d=new Date(t);if(isNaN(d))return"";return d.toLocaleDateString("fr-FR",{timeZone:"Europe/Paris",day:"numeric",month:"long"})+" à "+d.toLocaleTimeString("fr-FR",{timeZone:"Europe/Paris",hour:"2-digit",minute:"2-digit"}).replace(":","h")}
   return longDate(t.slice(0,10))+" à "+t.slice(11,16).replace(":","h")}
-/* état d'une soirée : on ne la dit « confirmée » que si chaque match a son score et une feuille complète */
-function etatSoiree(d){const L=(CAL&&CAL.jours[d]||[]).filter(x=>!/postpon|ppd/i.test(x.note||""));if(!L.length)return null;
-  const n=L.filter(x=>x.sExt!=null&&x.sDom!=null).length;if(!n)return (d<String((J.scores||{}).date||""))?["ko","Résultats indisponibles"]:null;
-  if(n<L.length)return["att","Soirée incomplète : "+n+" score"+(n>1?"s":"")+" sur "+L.length];
-  const q=QUAL&&QUAL.soirees&&QUAL.soirees[d];if(L.some(x=>x.prov)||(q&&q.statut!="confirmee")||(!q&&L.some(x=>!x.feuille)))return["att","Scores provisoires, feuilles à compléter"];
+/* ---- Morning Ready : l'état d'une nuit, le même pour toutes les rubriques (mêmes règles que scripts/matin.py) ---- */
+const ECARTE=/postpon|ppd|report|cancel|annul/i,aScore=x=>x.sExt!=null&&x.sDom!=null;
+const finAttendue=(d,x)=>{const t=debutMatch(x);return isNaN(t)?Date.parse(d+"T00:00:00Z")+32*36e5:t+126e5};
+function couverture(d){const L=CAL&&CAL.jours[d]||[],A=L.filter(x=>aScore(x)||!ECARTE.test(x.note||"")),q=QUAL&&QUAL.soirees&&QUAL.soirees[d]||null,S=A.filter(aScore),a=k=>q&&q[k]||[];
+  const conflits=S.filter(x=>a("conflits").includes(x.dom)),prov=S.filter(x=>!conflits.includes(x)&&(x.prov||a("provisoires").includes(x.dom)||x.sourceScore&&!a("complets").includes(x.dom)));
+  return{L,A,S,q,prov,conflits,feuilles:S.filter(x=>x.feuille&&!x.prov).length}}
+function etatDe(d,c){const n=maintenantParis(),m=c.A.filter(x=>!aScore(x));
+  if(!c.A.length)return"sans";if(m.some(x=>finAttendue(d,x)>n))return"encours";
+  const D=m.concat(c.prov,c.conflits);if(D.length)return D.some(x=>n-finAttendue(d,x)>216e5)?"retard":"actu";
+  return"prete"}
+/* la nuit dont on parle : la dernière commencée, sinon celle d'hier (date américaine = veille à Paris) */
+function matinee(){if(!CAL)return CALKO?{etat:"retard",d:"",total:0,dispo:0,prov:0,feuilles:0,maj:""}:null;
+  const n=maintenantParis(),hier=new Date(n-864e5).toISOString().slice(0,10),D=Object.keys(CAL.jours).filter(d=>CAL.jours[d].length).sort();
+  if(!D.length)return null;
+  const d=D.filter(d=>d>hier&&CAL.jours[d].some(x=>debutMatch(x)<=n)).pop()||hier,c=couverture(d);let etat=etatDe(d,c);
+  /* jamais « Prête » sans le contrôle qualité de cette nuit, ni tant que les recommandations ne couvrent pas tous les résultats */
+  const reco=INT&&INT.nuits&&INT.nuits[d]||[];
+  if(etat=="prete"&&(!c.q||c.q.matchs!=c.A.length||!INT&&INTKO||INT&&c.S.some(x=>!reco.some(r=>r.dom==x.dom&&r.sExt==x.sExt&&r.sDom==x.sDom))))etat="actu";
+  if(DIRECT.some(m=>m.date==d&&!m.fini&&c.A.some(x=>x.dom==m.dom&&!aScore(x))))etat="encours";
+  const age=(n-Date.parse(String(CAL.maj||"").slice(0,16)+":00Z"))/36e5;
+  if(CALKO||age>30||!D.some(k=>k>=d)&&age>12)etat="retard";
+  return{etat,d,total:c.A.length,dispo:c.S.length,prov:c.prov.length+c.conflits.length,feuilles:c.S.length-c.feuilles,reportes:c.L.length-c.A.length,maj:CAL.maj||""}}
+/* état d'une soirée (calendrier, rattrapage) : « ok » seulement si tout est confirmé et chaque feuille présente */
+function etatSoiree(d){const c=couverture(d),T=c.A.length,n=c.S.length;if(!T)return null;
+  if(!n)return (d<String((J.scores||{}).date||""))?["ko","Résultats indisponibles"]:null;
+  if(n<T)return["att","Soirée incomplète : "+n+" score"+(n>1?"s":"")+" sur "+T];
+  if(c.prov.length||c.conflits.length||(c.q&&c.q.statut=="indisponible"))return["att","Scores provisoires, à confirmer"];
+  if(c.feuilles<T||(c.q&&c.q.statut!="confirmee"))return["att","Résultats confirmés · feuilles de match à compléter"];
   return["ok","Résultats confirmés"]}
 const feuilleKey=(d,m)=>{if(!d||!m)return"";const k=d+"|"+m.dom;if(FEU[k])return k;const L=CAL&&CAL.jours&&CAL.jours[d];return L&&L.some(x=>x&&x.dom==m.dom&&(x.feuille||x.quarts))?k:""};
 let RECp=null;
@@ -20,10 +43,16 @@ function ensureFeu(force){if(FEUok&&!force)return Promise.resolve();if(FEUp)retu
   FEUp=fetch("stats/feuilles.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(f=>{if(f&&f.matchs&&typeof f.matchs=="object"){FEU=f.matchs;FEUok=true}}).catch(()=>{}).finally(()=>{FEUp=null});return FEUp}
 async function loadStats(){
   const get=async f=>{try{const r=await fetch("stats/"+f+"?t="+Date.now(),{cache:"no-store"});return r.ok?await r.json():null}catch(e){return null}};
+  const avant=CAL&&CAL.maj;
   const [c,cl,ld,ef,q]=await Promise.all([get("calendrier.json"),get("classement.json"),get("leaders.json"),get("effectifs.json"),get("qualite.json")]);
   if(q&&q.jeux)QUAL=q;
   if(ef&&ef.joueurs&&typeof ef.joueurs=="object"){const m={};Object.keys(ef.joueurs).forEach(n=>{m[nrm(n)]=ef.joueurs[n].equipe});EFF=m}
-  CAL=c&&c.jours&&typeof c.jours=="object"?c:null;SCL=cl&&Array.isArray(cl.est)?cl:null;CALKO=!CAL;SLD=ld&&Array.isArray(ld.cats)?ld:null;
+  /* une lecture ratée garde les dernières données valides */
+  const neuf=c&&c.jours&&typeof c.jours=="object"?c:null;
+  if(neuf){for(const d in neuf.jours){const vu=new Set();neuf.jours[d]=(neuf.jours[d]||[]).filter(x=>x&&!vu.has(x.ext+"|"+x.dom)&&vu.add(x.ext+"|"+x.dom))}CAL=neuf}
+  CALKO=!neuf;if(cl&&Array.isArray(cl.est))SCL=cl;if(ld&&Array.isArray(ld.cats))SLD=ld;
+  /* le calendrier a changé : les recommandations, les feuilles et les vidéos sont relues elles aussi */
+  if(avant&&neuf&&neuf.maj!=avant){const i=await get("interet.json");if(i&&i.nuits)INT=i;ARC=null;if(FEUok)await ensureFeu(true);else FEU={}}
   /* ancien format du calendrier (sans repère de feuille) : on charge les feuilles tout de suite */
   if(CAL&&!Object.values(CAL.jours).some(L=>(L||[]).some(x=>x&&"feuille" in x)))await ensureFeu(true);
   if(items.length)apply(J,true)}
@@ -33,7 +62,7 @@ function promouvoir(){
   if(!CAL||!DIRECT.length)return false;let change=false;const vu=String((J.scores||{}).date||"");
   for(const d of [...new Set(DIRECT.map(m=>m.date))].sort()){const L=CAL.jours[d];if(!L||!L.length||d<=vu)continue;
     const R=L.map(x=>x.sExt!=null&&x.sDom!=null?null:DIRECT.find(m=>m.date==d&&m.fini&&m.dom==x.dom&&m.ext==x.ext));
-    if(!L.every((x,i)=>(x.sExt!=null&&x.sDom!=null)||R[i])||!R.some(Boolean))continue;
+    if(!R.some(Boolean))continue;
     L.forEach((x,i)=>{const m=R[i];if(!m)return;x.sExt=+m.sExt;x.sDom=+m.sDom;x.prov=true;x.q=m.q;if(m.periode>4)x.prolongation=true});change=true}
   return change}
 /* notes d'intérêt sur le seul score final : mêmes seuils que scripts/interet.py (note_provisoire) */
@@ -52,7 +81,11 @@ function noteProv(d,x){const a=+x.sExt,b=+x.sDom,m=Math.abs(a-b),t=a+b,ot=!!x.pr
   const accroche=ot&&rem>=12?"Prolongation et grosse remontée : à voir en entier":rem>=12?"Grosse remontée : ça vaut le détour":ot?"Décidé en prolongation":rem>=8&&m<18?"Le match a bien basculé en cours de route":m<=3&&ch>=2?"Le match a basculé plusieurs fois, final serré":m<=3?"Score final très serré":m<=6?"Score final serré":m>=18?"Large écart au score final":off?"Beaucoup de points des deux côtés":dfn?"Peu de points au score final":m>=10?"Écart net au score final":"Match sans relief particulier au score";
   return{accroche,k:d+"|"+x.dom,ext:x.ext,dom:x.dom,sExt:a,sDom:b,note:s,niveau:n,tags:tags.slice(0,2),final:true}}
 const nuitProv=()=>{const d=(J.scores||{}).date,L=CAL&&CAL.jours[d];return L&&L.some(x=>x.prov)?d:""};
-function intProv(){const d=nuitProv();if(!d||!INT)return;const N=INT.nuits||(INT.nuits={});if(!N[d])N[d]=CAL.jours[d].map(x=>noteProv(d,x)).sort((a,b)=>b.niveau-a.niveau||b.note-a.note)}
+/* recommandations toujours alignées sur les résultats : matchs arrivés ensuite ajoutés, scores corrigés recalculés, sans doublon */
+function intProv(){if(!INT||!CAL)return;const N=INT.nuits||(INT.nuits={}),cible=String((J.scores||{}).date||"");
+  for(const d of new Set([...Object.keys(N),cible])){const S=(CAL.jours[d]||[]).filter(aScore);if(!S.length)continue;const vu=N[d]||[];let neuf=vu.length!=S.length;
+    const L=S.map(x=>{const e=vu.find(r=>r.dom==x.dom&&r.ext==x.ext);if(e&&e.sExt==x.sExt&&e.sDom==x.sDom)return e;neuf=true;return noteProv(d,x)});
+    if(neuf)N[d]=L.sort((a,b)=>b.niveau-a.niveau||b.note-a.note)}}
 function mergeStats(){
   if(SCL&&(!J.classement||String(SCL.maj||"")>=String(J.classement.maj||"")))J.classement=SCL;
   if(SLD&&(!J.leaders||String(SLD.maj||"")>=String(J.leaders.maj||"")))J.leaders=SLD;
@@ -60,12 +93,16 @@ function mergeStats(){
   promouvoir();
   /* scores manquants dans les stats (ex. matchs de NBA Cup pas encore mis à jour par la source) : on prend ceux de la rédaction, vérifiés */
   {const o=J.scores||{},L=CAL.jours[o.date];if(L&&Array.isArray(o.matchs))L.forEach(x=>{if(x.sExt!=null&&x.sDom!=null)return;const m=o.matchs.find(m=>m&&m.dom==x.dom&&m.ext==x.ext);if(m&&Number.isFinite(+m.sExt)&&Number.isFinite(+m.sDom)&&m.sExt!==""&&m.sDom!==""){x.sExt=+m.sExt;x.sDom=+m.sDom}})}
-  const days=Object.keys(CAL.jours).sort(),done=days.filter(d=>CAL.jours[d].length&&CAL.jours[d].every(x=>x.sExt!=null&&x.sDom!=null));
+  /* une nuit est affichée dès son premier résultat ; la Safe Zone, elle, compte à partir de la dernière nuit complète */
+  const auj=new Date(maintenantParis()).toISOString().slice(0,10),days=Object.keys(CAL.jours).sort(),done=days.filter(d=>d<=auj&&CAL.jours[d].some(aScore));
+  J.szRef=done.filter(d=>CAL.jours[d].every(x=>aScore(x)||ECARTE.test(x.note||""))).pop()||done[0]||"";
   const last=done[done.length-1],old=J.scores||{};
   if(last&&String(last)>=String(old.date||"")){
     J.scores={date:last,source:CAL.source,matchs:CAL.jours[last].map(x=>{const o=(old.date==last&&(old.matchs||[]).find(m=>m.dom==x.dom))||{};
       let top=o.top||x.top||"";if(!top){const fe=FEU[last+"|"+x.dom];if(fe){top=fe.equipes.map(e=>{const b=[...e.joueurs].filter(j=>j.pts!=null).sort((a,b)=>b.pts-a.pts)[0];return b?b.joueur.split(" ").filter(w=>!/^(jr|sr|ii|iii|iv)\.?$/i.test(w)).pop()+" "+b.pts+" pts":""}).filter(Boolean).join(", ")}}
-      return{ext:x.ext,dom:x.dom,sExt:x.sExt,sDom:x.sDom,note:o.note||[x.note,x.prolongation?"Prolongation":"",x.prov?"Provisoire":""].filter(Boolean).join(" · "),top}})}}
+      const att=aScore(x)?"":ECARTE.test(x.note||"")?"Reporté":etatMatch(x)=="attente"?"Score attendu":etatMatch(x)=="encours"?"En cours":"À venir";
+      return{ext:x.ext,dom:x.dom,sExt:x.sExt,sDom:x.sDom,att,note:o.note||[x.note,x.prolongation?"Prolongation":"",x.prov?"Provisoire":""].filter(Boolean).join(" · "),top}})}}
+  intProv();
   const next=days.find(d=>CAL.jours[d].some(x=>x.sExt==null)&&(!J.scores||d>String(J.scores.date||"")));
   if(next){const os=J.soir||{};J.soir={date:next,source:CAL.source,matchs:CAL.jours[next].filter(x=>x.sExt==null).map(x=>{const o=(os.date==next&&(os.matchs||[]).find(m=>m.dom==x.dom))||{};const dv=(J.diffuseurs||{})[next+"|"+x.dom]||o.diffuseur||"";return{ext:x.ext,dom:x.dom,heure:x.heure,note:o.note||x.note||"",diffuseur:dv}})}}
 }

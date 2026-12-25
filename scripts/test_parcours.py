@@ -923,7 +923,224 @@ async def modules(nav):
     return E
 
 
-GROUPES = {"modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "liens": liens}
+# ---------- Morning Ready : état de la nuit, cohérence, reprise, Safe Zone ----------
+sys.path.insert(0, str(R / "scripts"))
+import matin as MR  # noqa: E402
+PARIS = ZoneInfo("Europe/Paris")
+
+
+def heure(h, m=0):
+    return dt.datetime.combine(AUJ, dt.time(h, m), PARIS)
+
+
+def nuit_test(total=4, dispo=None, **k):
+    """Données fictives d'une nuit de « total » matchs dont « dispo » ont un score, avec son contrôle qualité."""
+    dispo = total if dispo is None else dispo
+    st = calendrier(matchs_par_nuit=total, nuits=4)
+    cal = st["calendrier"]
+    for d, L in cal["jours"].items():
+        for x in L:
+            if x["sExt"] is not None:
+                x["feuille"] = True
+    for x in cal["jours"][NUIT][dispo:]:
+        cle = f'{NUIT}|{x["dom"]}'
+        x.update(sExt=None, sDom=None, feuille=False)
+        st["interet"]["nuits"][NUIT] = [m for m in st["interet"]["nuits"][NUIT] if m["k"] != cle]
+        st["feuilles"]["matchs"].pop(cle, None)
+    for x in cal["jours"][NUIT][:dispo]:
+        x.update(k)
+    return qualite_test(st)
+
+
+def qualite_test(st):
+    st["qualite"] = {"jeux": {}, "soirees": {d: dict(MR.couverture(d, L, st["feuilles"]["matchs"]), statut="confirmee")
+                                             for d, L in st["calendrier"]["jours"].items() if L}}
+    return st
+
+
+async def releve_bloc(s):
+    await s.pg.wait_for_selector(".mcu small.mr", timeout=6000)
+    return await s.pg.evaluate("[matinee().etat, document.querySelector('.mcu').innerText]")
+
+
+async def morning(nav):
+    echecs = []
+
+    def vu(cond, msg):
+        if not cond:
+            echecs.append(msg)
+
+    def site(st, quand=None, **k):
+        class S(Site):
+            async def __aenter__(self):
+                await super().__aenter__()
+                await self.ctx.clock.set_fixed_time(quand or heure(10))
+                return self
+        return S(nav, fichiers(stats=st), **k)
+
+    def python(st, quand):
+        jours = st["calendrier"]["jours"]
+        d = MR.cible(jours, quand)
+        c = MR.couverture(d, jours.get(d, []), st["feuilles"]["matchs"])
+        return MR.etat(d, jours.get(d, []), c, quand)
+
+    sans = calendrier(nuits=4, sans_match=(1,))
+    qualite_test(sans)
+    reporte = nuit_test(4, 3)
+    reporte["calendrier"]["jours"][NUIT][3]["note"] = "Postponed"
+    qualite_test(reporte)
+    double = nuit_test(4, 4)
+    double["calendrier"]["jours"][NUIT].append(dict(double["calendrier"]["jours"][NUIT][0]))
+    contra = nuit_test(4, 4)
+    cle = next(k for k in contra["feuilles"]["matchs"] if k.startswith(NUIT))
+    contra["feuilles"]["matchs"][cle] = dict(contra["feuilles"]["matchs"][cle], sExt=101)
+    qualite_test(contra)
+    cas = [  # nom, données, instant, état attendu, texte attendu
+        ("nuit complète", nuit_test(12), heure(10), "prete", "12/12 résultats disponibles"),
+        ("nuit partielle récente", nuit_test(12, 9), heure(10), "actu", "Ta nuit se complète · 9/12"),
+        ("nuit partielle persistante", nuit_test(12, 9), heure(13), "retard", "Dernières données fiables disponibles"),
+        ("matchs en cours", nuit_test(12, 3), heure(3), "encours", "3/12"),
+        ("scores provisoires", nuit_test(4, sourceScore="BALLDONTLIE"), heure(10), "actu", "provisoire"),
+        ("feuilles manquantes", nuit_test(4, feuille=False), heure(10), "prete", "4 feuilles à venir"),
+        ("match reporté", reporte, heure(10), "prete", "3/3 résultats disponibles"),
+        ("nuit sans match", sans, heure(10), "sans", "Pas de match cette nuit"),
+        ("doublon au calendrier", double, heure(10), "prete", "4/4"),
+        ("sources contradictoires", contra, heure(10), "actu", "provisoire"),
+    ]
+    for nom, st, quand, attendu, texte in cas:
+        async with site(st, quand) as s:
+            await s.va("", 2200)
+            e, t = await releve_bloc(s)
+            vu(e == attendu, f"{nom} : état {e}, attendu {attendu}")
+            vu(python(st, quand) == attendu, f"{nom} : le script donne {python(st, quand)}, attendu {attendu}")
+            vu(texte.lower() in t.lower(), f"{nom} : « {texte} » absent de {t!r}")
+            vu(not re.search(r"187|163", t), f"{nom} : un score apparaît dans le bloc")
+            vu(await s.pg.locator(".mcu .m>button").count() == 4 and await s.pg.locator(".mcu-go").count() == 1, f"{nom} : durées ou bouton absents")
+            vu(not s.erreurs, f"{nom} : {s.erreurs[:2]}")
+
+    # arrivée progressive puis correction, sans recharger la page
+    st = nuit_test(12, 3)
+    async with site(st, stockage={"nba:catchup": etat(min=30), "nba:mon": json.dumps({"teams": [T[0]], "players": [], "cats": []})}) as s:
+        await lance(s)
+        await clic(s, "start")
+        for _ in range(60):
+            if not await clic(s, "next"):
+                break
+        fin = await s.texte()
+        vu("Tu es à jour" not in fin and "n’est pas complète" in fin, "nuit partielle : la fin du programme annonce « à jour »")
+        avant = await lit(s)
+        await clic(s, "close")
+        s.F.update(fichiers(stats=nuit_test(12)))
+        s.F["stats/calendrier.json"]["maj"] = J(0) + "T09:00:00"
+        await s.pg.evaluate("load()")
+        await s.pg.wait_for_timeout(2500)
+        e, t = await releve_bloc(s)
+        vu(e == "prete" and "12/12" in t, f"arrivée progressive : {e} {t!r}")
+        n = await s.pg.evaluate("[games.length, INT.nuits[J.scores.date].length, new Set(INT.nuits[J.scores.date].map(x=>x.k)).size]")
+        vu(n == [12, 12, 12], f"accueil et recommandations non alignés après arrivée : {n}")
+        b = s.pg.locator('.mcu-go[data-cu="complement"]')
+        vu(await b.count() == 1, "complément non proposé")
+        if await b.count():
+            await b.click()
+            await s.pg.wait_for_timeout(900)
+            apres = await lit(s)
+            a, r = avant["run"], apres["run"]
+            vu(all(r["done"].get(i) == v for i, v in a["done"].items()), f"complément : progression perdue {[i for i,v in a['done'].items() if r['done'].get(i)!=v]}")
+            vu(not doublons(r), f"complément : doublons {doublons(r)}")
+            neufs = [i for i in r["ids"] if i not in r["done"]]
+            vu(neufs and not set(neufs) & set(avant["seen"]), f"complément : contenus déjà vus reproposés ({neufs})")
+            await clic(s, "close")
+        # correction d'un résultat
+        c = nuit_test(12)
+        x = c["calendrier"]["jours"][NUIT][0]
+        x.update(sExt=100, sDom=99)
+        c["calendrier"]["maj"] = J(0) + "T09:30:00"
+        s.F.update(fichiers(stats=c))
+        await s.pg.evaluate("load()")
+        await s.pg.wait_for_timeout(2500)
+        v = await s.pg.evaluate("d=>{const m=games.find(g=>g.dom==d),r=INT.nuits[J.scores.date].filter(x=>x.dom==d);return[m.sExt,m.sDom,r.length,r[0].sExt,r[0].sDom]}", x["dom"])
+        vu(v == [100, 99, 1, 100, 99], f"correction non répercutée : {v}")
+        # calendrier devenu indisponible : on garde les dernières données valides et on le dit
+        s.faute = lambda q: "503" if q == "stats/calendrier.json" else None
+        await s.pg.evaluate("load()")
+        await s.pg.wait_for_timeout(2500)
+        e, t = await releve_bloc(s)
+        vu(e == "retard" and await s.pg.evaluate("games.length") == 12, f"source perdue : {e}, dernières données non conservées")
+        vu(not s.erreurs, f"actualisation : {s.erreurs[:2]}")
+
+    # recommandations indisponibles : jamais « Prête »
+    async with site(nuit_test(4), faute=lambda q: "503" if q == "stats/interet.json" else None) as s:
+        await s.va("", 2500)
+        e, t = await releve_bloc(s)
+        vu(e == "actu", f"recommandations indisponibles : {e}")
+
+    # relais : un seul score final arrivé avant les stats, la nuit partielle s'affiche en provisoire
+    st = nuit_test(4, 0)
+    async with site(st) as s:
+        await s.va("", 2200)
+        m = st["calendrier"]["jours"][NUIT][0]
+        await s.pg.evaluate("m=>{DIRECT=[m];promouvoir();apply(J,true)}", {"date": NUIT, "dom": m["dom"], "ext": m["ext"], "sExt": 90, "sDom": 80, "fini": True, "periode": 4})
+        await s.pg.wait_for_timeout(500)
+        v = await s.pg.evaluate("[J.scores.date,matinee().dispo,matinee().prov,matinee().etat,INT.nuits[J.scores.date].length]")
+        vu(v == [NUIT, 1, 1, "actu", 1], f"relais partiel : {v}")
+
+    # résultat corrigé : la feuille périmée est relue, et n'alimente plus les recommandations entre-temps
+    with tempfile.TemporaryDirectory() as tmp:
+        T_ = pathlib.Path(tmp)
+        for d in ("scripts", "stats"):
+            (T_ / d).mkdir()
+        for f in ("stats.py", "interet.py"):
+            shutil.copy(R / "scripts" / f, T_ / "scripts")
+        c = calendrier(nuits=2)
+        x = c["calendrier"]["jours"][NUIT][0]
+        x.update(sExt=120, sDom=110)
+        cle = f'{NUIT}|{x["dom"]}'
+        (T_ / "stats/calendrier.json").write_text(json.dumps(c["calendrier"]), encoding="utf-8")
+        (T_ / "stats/feuilles.json").write_text(json.dumps(c["feuilles"]), encoding="utf-8")
+        r = subprocess.run([sys.executable, str(T_ / "scripts/interet.py")], capture_output=True, text=True)
+        assert r.returncode == 0, r.stderr[-600:]
+        n = json.loads((T_ / "stats/interet.json").read_text())["nuits"][NUIT]
+        e = [m for m in n if m["k"] == cle]
+        vu(len(e) == 1 and (e[0]["sExt"], e[0]["sDom"]) == (120, 110), f"recommandation sur une feuille périmée : {e}")
+        for J_ in c["calendrier"]["jours"].values():
+            for m in J_:
+                m["box"] = ""
+        L = c["calendrier"]["jours"][NUIT]
+        L[0]["box"] = "/boxscores/x.html"
+        code = ("import json,sys,os;sys.path.insert(0,'scripts');import stats as S;lus=[];"
+                "S.calendrier=lambda a,b:json.load(open('stats/calendrier.json'))['jours'];"
+                "S.feuille=lambda l:lus.append(l);S.classement=lambda:None;S.main();print('LUS',len(lus))")
+        (T_ / "stats/calendrier.json").write_text(json.dumps(c["calendrier"]), encoding="utf-8")
+        r = subprocess.run([sys.executable, "-c", code], cwd=T_, capture_output=True, text=True)
+        vu("LUS 1" in r.stdout, f"feuille d'un résultat corrigé non relue : {r.stdout[-200:]} {r.stderr[-200:]}")
+
+    # la Safe Zone « dernière nuit » reste calée sur la dernière nuit complète
+    async with site(nuit_test(4, 1)) as s:
+        await s.va("", 2200)
+        v = await s.pg.evaluate("d=>[J.scores.date,szProt(d),szProt(J.scores.date)]", J(2))
+        vu(v == [NUIT, True, True], f"nuit partielle : la nuit précédente n'est plus protégée ({v})")
+
+    # ordinateur
+    async with site(nuit_test(12, 9), largeur=1280, hauteur=800) as s:
+        await s.va("", 2200)
+        await releve_bloc(s)
+        vu(await s.pg.evaluate("document.documentElement.scrollWidth<=innerWidth"), "ordinateur : la page déborde")
+    for largeur in (320, 390):
+        async with site(nuit_test(12, 9), largeur=largeur) as s:
+            await s.va("", 2200)
+            await releve_bloc(s)
+            vu(await s.pg.evaluate("[...document.querySelectorAll('.mcu,.mcu .k,.mcu .n')].every(e=>e.scrollWidth<=e.clientWidth+1||e.classList.contains('mcu'))&&document.documentElement.scrollWidth<=innerWidth"), f"mobile {largeur} : débordement")
+
+    # changements d'heure (États-Unis et Europe ne basculent pas le même jour)
+    from stats import heure_paris
+    for jour, attendu in ((dt.date(2026, 10, 24), "01h00"), (dt.date(2026, 10, 25), "00h00"), (dt.date(2026, 11, 1), "01h00"),
+                          (dt.date(2027, 3, 14), "00h00"), (dt.date(2027, 3, 28), "01h00")):
+        h = heure_paris(jour, "7:00p")[0]
+        vu(h == attendu, f"heure de Paris le {jour} : {h}, attendu {attendu}")
+    return echecs
+
+
+GROUPES = {"morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "liens": liens}
 
 
 async def main():

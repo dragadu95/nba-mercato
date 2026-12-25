@@ -14,7 +14,7 @@ function szText(o,t,strict){t=String(t||"");const res=strict||(Array.isArray(o.c
 /* Période protégée : « 1 » la dernière nuit, « 2 » les 48 dernières heures, « 3 » à « 12 » au choix, « 0 » tout.
    Au-delà, les anciens dossiers restent lisibles. Sans nuit de référence connue, on protège tout. */
 let SZP=2;try{const v=localStorage.getItem("nba:szp");if(v!=null&&/^\d{1,2}$/.test(v))SZP=Math.min(12,+v)}catch(e){}
-function szLimite(){const n=dkey((J.scores||{}).date||"");if(!SZP||n.length!=10)return"";return new Date(Date.parse(n)-(SZP-1)*864e5).toISOString().slice(0,10)}
+function szLimite(){const n=dkey(J.szRef||(J.scores||{}).date||"");if(!SZP||n.length!=10)return"";return new Date(Date.parse(n)-(SZP-1)*864e5).toISOString().slice(0,10)}
 const szDans=d=>{const l=szLimite();return!l||!d||dkey(d)>=l};
 const szProt=d=>nsOn()&&szDans(d);
 const szRaw=f=>{SZRAW++;try{return f()}finally{SZRAW--}};

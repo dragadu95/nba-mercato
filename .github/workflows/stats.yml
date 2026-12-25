@@ -10,6 +10,7 @@ on:
       - scripts/interet.py
       - scripts/effectifs.py
       - scripts/agregats.py
+      - scripts/matin.py
       - .github/workflows/stats.yml
   schedule:
     # heures en UTC (Paris = UTC+1 en hiver). GitHub retarde ou saute parfois un passage programmé :

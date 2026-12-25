@@ -6,7 +6,7 @@ on:
     branches: [main]
   # les commits des robots (GITHUB_TOKEN) ne déclenchent pas « push » : on suit leurs passages
   workflow_run:
-    workflows: ["Stats (calendrier, feuilles de match, classement, leaders)", "Vidéos (flux YouTube des diffuseurs)", "Photothèque (Wikimedia Commons)", "Pages pour Google (articles, joueurs, équipes)", "Purge des articles de plus de 12 jours", "Brief audio (voix libre Piper)"]
+    workflows: ["Stats (calendrier, feuilles de match, classement, leaders)", "Vidéos (flux YouTube des diffuseurs français)", "Photothèque (Wikimedia Commons)", "Pages pour Google (articles, joueurs, équipes)", "Purge des articles de plus de 12 jours", "Brief audio (voix libre Piper)"]
     types: [completed]
   schedule:
     - cron: "*/30 * * * *"
