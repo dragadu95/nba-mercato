@@ -1923,7 +1923,7 @@ function renderFm(){const m=FM;if(!m)return;
   const T=[ext,dom],S=[m.sExt,m.sDom],w=m.sExt>m.sDom?0:1,c0=tcol(m.ext),c1=tcol(m.dom);
   const ot=m.prolongation?" · "+(/^\d/.test(m.prolongation)?m.prolongation.replace(/OT$/," prolongations"):"prolongation"):"";
   /* période protégée : la feuille montre tout le match, elle ne s'ouvre qu'après un choix explicite */
-  if(szProt(m.date)&&!RV.has(fmKey)){$("fmT").textContent=shortT(m.ext)+" – "+shortT(m.dom);$("fmC").innerHTML=szBox(fmKey,"","Résultat");return}
+  if(szProt(m.date)&&!RV.has(fmKey)){$("fmT").textContent=shortT(m.ext)+" – "+shortT(m.dom);$("fmC").innerHTML=szBox(fmKey,"","Les statistiques du match");return}
   $("fmT").textContent=shortT(m.ext)+" – "+shortT(m.dom)+", "+S[0]+" à "+S[1];
   const side=(e,i)=>{const c=COL[e.equipe]||["#3a3b40","#8d9096"],r=recOf(e.equipe);
     return `<div class="fh-t ${i==w?"w":"l"}">${COL[e.equipe]?ecu(e.equipe,60):`<span class="fh-b" style="--t1:${c[0]};--t2:${c[1]}" aria-hidden="true">${esc(AB[e.equipe]||e.code||"")}</span>`}<button type="button" class="fh-n" data-team="${esc(e.equipe)}">${esc(e.equipe)}</button><small>${r?esc(r)+" · ":""}${i?"domicile":"extérieur"}</small></div>`};
