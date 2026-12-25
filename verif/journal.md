@@ -1008,3 +1008,31 @@ Pages ouvertes : RotoWire (aperçu de Noël du 23 déc.), Bleacher Report et Clu
 
 ### Lectures refusées
 - Aucune.
+
+## 2026-12-25 22:57
+vérifié jusqu'à : 2026-12-25T22:40
+
+5 textes examinés (Spurs-Knicks, Doncic forfait, Knicks Hart/Anunoby, Towns 220 M$, Kyshawn George), environ 80 faits. Retenir : 4 lignes conformes. Vidéo Spurs-Knicks (lRtmCq9meJU) : issue de videos/recentes.json, laissée. Diffuseurs : rien de nouveau. Consignes du chef de projet : appliquées ; aucune écartée.
+
+Pages ouvertes : ESPN AU (recap AP Spurs-Knicks), theScore (AP), Yahoo Sports (live et recap), ESPN et NBC Sports Philadelphia (Doncic), Hoops Rumors (Towns ; Knicks Notes ; Southeast Notes), Yahoo/NBC Sports (Towns). Recherche : Dybantsa-George 23 pts, Wizards-Raptors 109-102.
+
+### À signaler au rédacteur
+- Ne pas écrire de lignes de stats (tirs, contres, interceptions, 3 points, rythme offensif) absentes des pages ouvertes ; ne pas attribuer à un média un fait qu'il ne donne pas (dernière année à option : SNY, pas le NY Post).
+- Une URL de source doit sortir d'une recherche : l'URL Yahoo « ...202412299.html » n'existait pas.
+
+### Corrections
+- Spurs-Knicks : retiré « 2 contres et 2 interceptions », « 10 dans les 63 dernières secondes », Brunson « 10 sur 23 », Knicks « 6 sur 29 à 3 points », Hart 17 pts 10 reb, Castle 1/8 et Harper 2/11, 96,8 pts/100 possessions, « dixième défaite en 13 matchs », « plus jeune joueur… deux matchs à 30 points à Noël » (absents des pages) ; Clarkson : « fasciite plantaire » retiré, « absent depuis le 29 novembre, devait faire son retour » (Hoops Rumors) ; Bridges « 0 sur 9 » situé en milieu de 3e quart-temps (Yahoo live) ; lien Yahoo inexistant remplacé par le recap Yahoo lu.
+- Knicks Hart/Anunoby : « 10 de ses 13 derniers matchs » -> « 3 victoires sur ses 12 derniers matchs » (Hoops Rumors).
+- Towns : retiré « information de l'agente », « 27 M$ sous le second tablier », option de Hart, Dolan, « record personnel » de 55,6 %, « meilleure saison au rebond » ; dernière année à option attribuée à SNY via NBC Sports ; source « New York Post » remplacée par NBC Sports via Yahoo (page lue) ; message de la direction attribué à Charania (Hoops Rumors).
+- Kyshawn George : « canadien » retiré (invérifié) ; « meilleur total de l'équipe » -> « comme AJ Dybantsa » (23 chacun, victoire 109-102) ; « pourra signer » -> « sera éligible à » (Hoops Rumors).
+
+### Retraits
+- Aucun texte retiré.
+
+### Confirmés
+- Spurs-Knicks 93-91 au Garden, 41 pts 13 reb, 19/22 lancers, 35 min, 18 pts au 4e quart, 85-80 à 1:03, avance de 16, 79-79, cheville au 3e quart, 27-6 et 15-16, 4e défaite de suite, Atlanta et Brooklyn dimanche, Brunson 32, Towns 15 pts 11 reb (AP via ESPN AU, theScore, Yahoo).
+- Doncic : contusion au quadriceps droit (132-110 contre Denver), 3 matchs manqués au mollet, Embiid cheville gauche, LeBron probable, Bona, 23-7 et 19-11 (ESPN, NBC Sports Philadelphia).
+- Towns 4 ans 220 M$ 2027-28 à 2030-31, option de 61 M$, Charania ; Edwards et Katz (The Athletic), Brunson et Towns hors discussions (Hoops Rumors). George : 40 pts 13/20, 42 pts 16/44 (Hoops Rumors).
+
+### Lectures refusées
+- Eurohoops (Wembanyama) : permission non obtenue, non relue ; le fait qui en dépendait a été retiré.
