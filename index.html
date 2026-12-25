@@ -147,6 +147,12 @@ a{color:inherit}
 
 /* étagères */
 .shelf{display:grid;gap:8px}
+.soir{padding:14px 0 4px}.soir .sec-h{justify-content:space-between}.soir .sec-h h2{white-space:nowrap}.soir .sec-h small{text-align:right}.soir .sec-h small{font-size:12px;color:var(--mut)}
+.sm{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin:0 0 8px;display:grid;gap:6px}.sm.fav{border-color:var(--o)}
+.sm-k{display:flex;justify-content:space-between;gap:8px;font-size:12px;font-weight:700;color:var(--mut)}.sm-k b{color:var(--otxt)}
+.sm-m{display:flex;align-items:center;gap:10px;font-weight:700}.sm-m time{font:800 28px/1 var(--cond)}.sm-m button{all:unset;cursor:pointer;min-height:32px;display:inline-flex;align-items:center}.sm-m button:focus-visible{outline:2px solid var(--o)}
+.sm p{margin:0;font-size:13px;line-height:1.45}.sm .sm-s{color:var(--mut)}.sm .sm-s a{color:var(--otxt)}
+.soir-plus{width:100%;min-height:44px;border-radius:14px;border:1px solid var(--line);background:none;color:inherit;font:700 14px inherit;cursor:pointer}.soir .fpn{margin:8px 0 0}
 .shelf .sec-h{margin-bottom:2px}
 .shelf .sec-h h2{font-size:21px}
 .mini{display:grid;grid-template-columns:4px 1fr auto;gap:12px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 12px 12px 0;text-align:left;width:100%}
@@ -876,6 +882,7 @@ body{padding-bottom:calc(var(--tabh) + env(safe-area-inset-bottom) + 60px)}
   <span class="n" style="min-height:30px">Les infos de la nuit arrivent…</span>
   <span class="q">Tu as combien de temps ?<span class="mcu-perso">⚙ Réglages</span></span>
   <span class="m"><button type="button" disabled><b>2<u>min</u></b><small>Express</small></button><button type="button" disabled class="on"><b>5<u>min</u></b><small>Essentiel</small></button><button type="button" disabled><b>15<u>min</u></b><small>Highlights</small></button><button type="button" disabled><b>30<u>min</u></b><small>Immersion</small></button></span><button type="button" class="mcu-go" disabled><i>▶</i>Lancer mes 5 min</button></div></div></section>
+  <section class="soir" id="soir" aria-labelledby="soirH" hidden></section>
   <section class="night" aria-labelledby="nH"><div class="wrap">
     <div class="sec-h"><h2 id="nH">La nuit</h2><span class="dlive" id="direct" hidden><i aria-hidden="true"></i>En direct</span><button type="button" class="nsp" id="nsp" aria-pressed="true">Voir les scores</button><button type="button" class="szg" id="szG" aria-expanded="false" aria-controls="szCfg" aria-label="Réglages de la Safe Zone" hidden>⚙</button></div>
     <div class="szcfg" id="szCfg" hidden><div class="szl" role="group" aria-label="Niveau de protection"><button type="button" data-szl="1">Sans score<small>Résultats masqués</small></button><button type="button" data-szl="2">Immersion totale<small>Ni scores, ni scénario</small></button></div><label>Protéger <select id="szP"><option value="1">la dernière nuit</option><option value="2">les 48 dernières heures</option><option value="n">un nombre de nuits…</option><option value="0">tout</option></select></label><label id="szNl" hidden><input id="szN" type="number" min="3" max="12" inputmode="numeric" aria-label="Nombre de nuits protégées, de 3 à 12"> nuits</label><details id="szM"><summary>Matchs concernés</summary><div id="szML"></div></details></div>
@@ -1135,7 +1142,7 @@ function vWatch(f){const m=/youtube-nocookie\.com\/embed\/([\w-]{11})/.exec(f.ge
   ytApi().then(()=>{if(!f.isConnected)return;new window.YT.Player(f,{events:{onError:e=>vFail(id,e.data,e.target.getIframe?e.target.getIframe():f),
     onReady:e=>{const d=e.target.getDuration&&e.target.getDuration();if(d>30){VDUR[id]=Math.round(d);try{localStorage.setItem("nba:vdur",JSON.stringify(VDUR))}catch(x){}}}}})}).catch(()=>{})}
 new MutationObserver(L=>L.forEach(m=>m.addedNodes.forEach(n=>{if(n.nodeType!=1)return;(n.tagName=="IFRAME"?[n]:[...n.querySelectorAll("iframe")]).forEach(vWatch)}))).observe(document.body,{childList:true,subtree:true});
-function rerender(){try{if(view=="mon")monPage();if(view=="home")home();else if(view=="list")list();else if(view=="videos")vlist();else if(view=="search")search();else if(view=="team")teamPage();else if(view=="player")playerPage()}catch(e){}}
+function rerender(){try{soir();if(view=="mon")monPage();if(view=="home")home();else if(view=="list")list();else if(view=="videos")vlist();else if(view=="search")search();else if(view=="team")teamPage();else if(view=="player")playerPage()}catch(e){}}
 const dkey=d=>String(d||"").slice(0,10);
 function dayLabel(s){if(!s)return"Date inconnue";const [y,m,d]=s.split("-").map(Number);const t=new Date(y,m-1,d),n=new Date();n.setHours(0,0,0,0);const k=Math.round((n-t)/864e5);if(k==0)return"Aujourd'hui";if(k==1)return"Hier";return t.toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long"})}
 const nightLabel=d=>{const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(String(d||""));if(!m)return"";const a=new Date(+m[1],+m[2]-1,+m[3]),b=new Date(+m[1],+m[2]-1,+m[3]+1);return a.getMonth()==b.getMonth()?`Nuit du ${a.getDate()} au ${b.getDate()} ${MOIS[b.getMonth()]}`:`Nuit du ${a.getDate()} ${MOIS[a.getMonth()]} au ${b.getDate()} ${MOIS[b.getMonth()]}`};
@@ -1344,7 +1351,45 @@ function szCfg(){document.body.classList.toggle("immersion",imm());document.quer
 function szRegler(n){SZP=n;try{localStorage.setItem("nba:szp",String(n))}catch(e){}RV.clear();PHC={k:"",m:new Map()};rerender();renderGames();szSuite();szCfg()}
 document.addEventListener("change",e=>{if(e.target.id=="szP")szRegler(e.target.value=="n"?3:+e.target.value);else if(e.target.id=="szN"){const n=Math.round(+e.target.value);szRegler(Math.max(3,Math.min(12,n||3)))}});
 function szSuite(){try{szCfg();if(view=="stats")stats();if(window.radarRefresh)radarRefresh();if(!$("rd").hidden&&openId)openRd(openId);if(!$("fmd").hidden&&fmKey)openFm(fmKey)}catch(e){}}
+/* ---- Programme du soir : prochains matchs, heure de Paris, raisons tirées des faits (aucun pronostic) ---- */
+const FRA=["Victor Wembanyama","Zaccharie Risacher","Alexandre Sarr","Alex Sarr","Bilal Coulibaly","Joan Beringer","Maxime Raynaud","Noah Penda","Rudy Gobert","Nolan Traoré","Nolan Traore","Tidjane Salaün","Guerschon Yabusele","Moussa Diabaté","Ousmane Dieng","Mouhamed Gueye","Pacôme Dadiet","Yanic Konan Niederhäuser","Noa Essengue","Nicolas Batum"];
+let SOIRTOUT=false;
+/* la prochaine soirée : la première date du calendrier avec un match pas encore joué et commencé depuis moins de 2 h 30 */
+function soiree(){if(!CAL)return null;const now=Date.parse(new Date().toLocaleString("sv-SE",{timeZone:"Europe/Paris"}).replace(" ","T")+"Z");
+  for(const d of Object.keys(CAL.jours).sort()){const L=[];for(const x of CAL.jours[d]){if(x.sExt!=null)continue;const h=String(x.heure||"").replace("h",":"),t=Date.parse(x.dateParis+"T"+h.padStart(5,"0")+":00Z");
+      if(t>now-9e6&&t<now+2*864e5)L.push(Object.assign({t,h:h.replace(":","h"),commence:t<=now},x))}
+    if(L.length)return{d,L:L.sort((a,b)=>a.t-b.t)}}
+  return null}
+/* bilans et séries : en Safe Zone, seulement les soirées hors protection (jamais un résultat masqué) et aucune série */
+function bilans(){const B={},cup={};Object.values(CAL.jours).forEach(L=>L.forEach(x=>{if(x.note=="NBA Cup"&&String(x.dateParis).slice(5,7)=="12")cup[x.dateParis]=(cup[x.dateParis]||0)+1}));
+  for(const d of Object.keys(CAL.jours).sort()){if(szProt(d))continue;for(const x of CAL.jours[d]){if(x.sExt==null||x.sDom==null||x.note=="NBA Cup"&&cup[x.dateParis]==1)continue;
+      for(const[t,g]of[[x.ext,+x.sExt>+x.sDom],[x.dom,+x.sDom>+x.sExt]]){const b=B[t]=B[t]||{v:0,d:0,s:0};g?(b.v++,b.s++):(b.d++,b.s=0)}}}
+  return B}
+function top4(B){const C=J.classement||{},T=new Set();for(const c of["est","ouest"]){const L=(C[c]||[]).map(e=>e.equipe);
+    /* en Safe Zone, le rang est recalculé sur les bilans d'avant les soirées masquées */
+    const R=nsOn()?L.filter(t=>B[t]).sort((a,b)=>B[b].v/(B[b].v+B[b].d)-B[a].v/(B[a].v+B[a].d)):L;R.slice(0,4).forEach(t=>T.add(t+"|"+c))}
+  return t=>["est","ouest"].some(c=>T.has(t+"|"+c))}
+function absences(d,x){return(Array.isArray(J.absences)?J.absences:[]).filter(a=>a&&a.joueur&&dkey(a.date_match)==d&&(a.equipe==x.ext||a.equipe==x.dom)&&/^https:\/\//.test(a.url||""))}
+function francais(x,abs){const hors=new Set(abs.map(q=>nrm(q.joueur)));return FRA.filter(n=>{const k=nrm(n),t=EFF[k];return!hors.has(k)&&(t==x.ext||t==x.dom)})}
+function soirMatch(d,x,B,haut){const abs=absences(d,x),fr=francais(x,abs),R=[],a=B[x.ext],b=B[x.dom],tv=(J.diffuseurs||{})[d+"|"+x.dom]||"";
+  const eqFav=[x.ext,x.dom].find(t=>MON.teams.includes(t)),jFav=MON.players.find(n=>[x.ext,x.dom].includes(teamOfPlayer(n))&&!abs.some(q=>nrm(q.joueur)==nrm(n)));
+  if(a&&b&&a.v+a.d>=8&&b.v+b.d>=8&&haut(x.ext)&&haut(x.dom))R.push("Deux équipes du top 4 de leur conférence");
+  if(!nsOn()&&a&&b&&a.s>=3&&b.s>=3)R.push("Deux équipes en forme : "+a.s+" et "+b.s+" victoires de suite");
+  else if(!nsOn())for(const[t,q]of[[x.ext,a],[x.dom,b]])if(q&&q.s>=5){R.push(shortT(t)+" : "+q.s+" victoires de suite");break}
+  if(fr.length)R.push((fr.length>1?"Français dans les effectifs : ":"Français dans l'effectif : ")+fr.join(", "));
+  const bil=a&&b?shortT(x.ext)+" "+a.v+"-"+a.d+" · "+shortT(x.dom)+" "+b.v+"-"+b.d:"";
+  return{fav:eqFav||jFav?1:0,poids:R.length,t:x.t,h:`<article class="sm${eqFav||jFav?" fav":""}"><div class="sm-k"><span>${eqFav?"<b>★ TON ÉQUIPE</b>":jFav?"<b>★ TON JOUEUR</b>":x.commence?"COMMENCÉ":""}</span><span>${tv?esc(tv):"Diffuseur non confirmé"}</span></div>
+    <div class="sm-m"><time>${esc(x.h)}</time><span><button type="button" data-team="${esc(x.ext)}">${esc(shortT(x.ext))}</button> – <button type="button" data-team="${esc(x.dom)}">${esc(shortT(x.dom))}</button></span></div>
+    ${R.length?`<p>${esc(R.join(". "))}.</p>`:""}${bil?`<p class="sm-s">${nsOn()?"Bilans avant les soirées masquées : ":"Bilans : "}${esc(bil)}</p>`:""}
+    <p class="sm-s">${abs.length?"Absents annoncés : "+abs.map(q=>`${esc(q.joueur)} (<a href="${esc(q.url)}" target="_blank" rel="noopener">${esc(q.source||"source")}</a>)`).join(", "):"Absences : information indisponible"}</p></article>`}}
+function soir(){const el=$("soir");if(!el)return;
+  if(!CAL){el.hidden=!CALKO;if(CALKO)el.innerHTML='<div class="wrap"><div class="sec-h"><h2 id="soirH">Au programme</h2></div><p class="fpn" role="status">Programme momentanément indisponible.</p></div>';return}
+  const S=soiree();if(!S){el.hidden=true;el.innerHTML="";return}
+  const B=bilans(),haut=top4(B),M=S.L.map(x=>soirMatch(S.d,x,B,haut)).sort((a,b)=>b.fav-a.fav||b.poids-a.poids||a.t-b.t),V=(SOIRTOUT?M.slice():M.slice(0,3)).sort((a,b)=>b.fav-a.fav||a.t-b.t);
+  el.hidden=false;el.innerHTML=`<div class="wrap"><div class="sec-h"><h2 id="soirH">Au <span>programme</span></h2><small>${esc(nightLabel(S.d))} · heure de Paris</small></div>${V.map(m=>m.h).join("")}${M.length>3?`<button type="button" class="soir-plus" aria-expanded="${SOIRTOUT}">${SOIRTOUT?"Réduire":"Voir les "+M.length+" matchs"}</button>`:""}</div>`}
+document.addEventListener("click",e=>{if(e.target.closest&&e.target.closest(".soir-plus")){SOIRTOUT=!SOIRTOUT;if(SOIRTOUT&&window.umami)try{window.umami.track("programme_tout")}catch(x){}soir()}});
 function renderGames(){
+  try{soir()}catch(e){console.error(e)}
   const s=J.scores||{};games=Array.isArray(s.matchs)?s.matchs.filter(x=>x&&x.dom&&x.ext):[];
   const num=v=>v!==""&&v!=null&&Number.isFinite(+v)?+v:null;
   $("nH").innerHTML=games.length?`La nuit`:`Les <span>résultats</span>`;
@@ -1560,7 +1605,7 @@ function surprise(last){if(!CAL||!last)return null;const W={},P={};
   let b=null;(CAL.jours[last]||[]).forEach(x=>{if(x.sExt==null||x.sDom==null)return;const w=x.sExt>x.sDom?x.ext:x.dom,l=w==x.ext?x.dom:x.ext;if((P[w]||0)<10||(P[l]||0)<10)return;const g=(W[l]||0)/P[l]-(W[w]||0)/P[w];if(g>=.25&&(!b||g>b.g))b={w,l,g,ww:W[w]||0,wl:P[w]-(W[w]||0),lw:W[l]||0,ll:P[l]-(W[l]||0)}});return b}
 /* Mon NBA : tout est stocké sur l'appareil (clé nba:mon), aucun compte */
 const MONK="nba:mon";let MON={teams:[],players:[],cats:[],last:"",prev:""},MREV=new Set();
-function monSave(){try{localStorage.setItem(MONK,JSON.stringify(MON))}catch(e){}}
+function monSave(){try{localStorage.setItem(MONK,JSON.stringify(MON))}catch(e){}try{soir()}catch(e){}}
 (function(){Object.assign(MON,lsObj(MONK));for(const k of ["teams","players","cats"])if(!Array.isArray(MON[k]))MON[k]=[];
   const lm=Date.parse(MON.last||"");if(!MON.last||!(Date.now()-lm<30*60*1000)){MON.prev=MON.last||"";MON.last=new Date().toISOString();monSave()}})();
 const monOn=()=>MON.teams.length||MON.players.length||MON.cats.length,
