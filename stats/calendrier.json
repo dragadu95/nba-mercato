@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-25T11:37",
+ "maj": "2026-12-25T12:46",
  "source": "Basketball-Reference (Sports Reference)",
  "note": "Heures de début en heure de Paris. Diffuseurs en France : voir le programme du site.",
  "jours": {
@@ -8966,8 +8966,8 @@
     "heureET": "10:00p",
     "heure": "04h00",
     "dateParis": "2027-01-13",
-    "ext": "Orlando Magic",
-    "dom": "Portland Trail Blazers",
+    "ext": "Sacramento Kings",
+    "dom": "Golden State Warriors",
     "sExt": null,
     "sDom": null,
     "prolongation": "",
@@ -8980,8 +8980,8 @@
     "heureET": "11:00p",
     "heure": "05h00",
     "dateParis": "2027-01-13",
-    "ext": "Sacramento Kings",
-    "dom": "Golden State Warriors",
+    "ext": "Orlando Magic",
+    "dom": "Portland Trail Blazers",
     "sExt": null,
     "sDom": null,
     "prolongation": "",
