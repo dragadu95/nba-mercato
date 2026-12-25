@@ -302,7 +302,12 @@ async def pages(nav):
         T_ = pathlib.Path(tmp)
         (T_ / "scripts").mkdir()
         shutil.copy(R / "scripts/pages.py", T_ / "scripts")
-        for q, o in fichiers().items():
+        sup = [art("avantmatch", ["matchs"], "AVANTOK Denver reçoit Los Angeles ce soir", "Deux joueurs sont incertains.", equipes=EQ),
+               art("avantpiege", ["matchs"], "Denver reçoit Los Angeles ce soir", "Denver avait gagné 187-163.", equipes=EQ),
+               art("avantbilan", ["matchs"], "Denver reçoit Los Angeles ce soir", "Sur une série de victoires.", equipes=EQ),
+               art("avantcorps", ["matchs"], "SUITEOK Denver reçoit Los Angeles ce soir", "Deux joueurs sont incertains.", equipes=EQ,
+                   fiche={"contexte": "SUITECACHEE Denver avait gagné 187-163."})]
+        for q, o in fichiers(donnees(ARTICLES + sup)).items():
             (T_ / q).parent.mkdir(parents=True, exist_ok=True)
             (T_ / q).write_text(json.dumps(o), encoding="utf-8")
         (T_ / "photos").mkdir()
@@ -310,7 +315,17 @@ async def pages(nav):
         g = subprocess.run([sys.executable, str(T_ / "scripts/pages.py")], capture_output=True, text=True)
         if g.returncode:
             return ["pages | génération impossible : " + g.stderr[-300:]]
-        liste = ["fil/", "radar/", "stats/", "equipe/denver-nuggets/", "joueur/nikola-jokic/"] + [f"article/{a['id']}/" for a in ARTICLES]
+        import re as _re
+        lire = lambda q: (T_ / q / "index.html").read_text()
+        if 'id="art"' in lire("article/avantmatch"):
+            echecs.append("avant-match sans résultat : masqué à tort")
+        for i in ("avantpiege", "avantbilan"):
+            if 'id="art"' not in lire(f"article/{i}"):
+                echecs.append(f"{i} : un résultat est lisible sans Safe Zone")
+        page = lire("article/avantcorps")
+        if 'id="art"' in page or "La suite cite des résultats" not in page or page.index("SUITEOK") > page.index("La suite cite"):
+            echecs.append("avant-match avec résultats dans le texte : titre caché ou suite lisible")
+        liste = ["article/avantcorps/", "article/avantmatch/", "article/avantpiege/", "article/avantbilan/", "fil/", "radar/", "stats/", "equipe/denver-nuggets/", "joueur/nikola-jokic/"] + [f"article/{a['id']}/" for a in ARTICLES]
         for niveau in (1, 2):
             ctx = await nav.new_context(service_workers="block")
             await ctx.add_init_script(f"localStorage.setItem('nba:szl','{niveau}')")
