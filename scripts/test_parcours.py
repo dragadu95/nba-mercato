@@ -431,7 +431,7 @@ async def catchup(nav):
         vu(not s.erreurs, f"reprise : {s.erreurs[:2]}")
         garde = await lit(s)
     # un article du programme disparaît entre deux visites
-    F = fichiers(donnees([x for x in ARTICLES if x["id"] not in garde["run"]["ids"][2:4]]))
+    F = fichiers(donnees([x for x in ARTICLES if x["id"] not in [i for i in garde["run"]["ids"] if i in ("b1", "b2", "c1", "mer", "g1")][:2]]))
     async with Site(nav, F, stockage={"nba:catchup": json.dumps(garde)}) as s:
         await lance(s)
         for _ in range(3):
@@ -440,6 +440,7 @@ async def catchup(nav):
         r = (await lit(s))["run"]
         vu(all(i in r["ids"] or i not in garde["run"]["done"] for i in r["ids"]), "états perdus après un retrait")
         vu(not s.erreurs, f"article retiré pendant un programme : {s.erreurs[:2]}")
+        vu("retiré" in await s.texte(), "un article retiré du programme n'est pas signalé")
     # nuits manquées : les soirées sans match ne comptent pas, dix au maximum
     repere = {"nba:catchup": etat(vue=J(7), used=True), "nba:visite": etat(premier=J(30), dernier=J(7))}
     async with Site(nav, fichiers(stats=calendrier(sans_match=(3, 4))), stockage=repere) as s:
