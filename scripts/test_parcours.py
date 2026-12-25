@@ -584,7 +584,53 @@ async def programme(nav):
     return E
 
 
-GROUPES = {"safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme}
+# ---------- Mon NBA ----------
+async def mon_nba(nav):
+    E = []
+
+    def vu(cond, msg):
+        if not cond:
+            E.append(msg)
+
+    st = calendrier()
+    for m in st["feuilles"]["matchs"].values():
+        for eq in m["equipes"]:
+            eq["joueurs"] = [j for j in eq["joueurs"] if j["joueur"] != "Nikola Jokic"]
+    for n in range(14, 2, -1):
+        st["feuilles"]["matchs"][f"{J(n)}|Denver Nuggets"] = {
+            "date": J(n), "ext": "Boston Celtics", "dom": "Denver Nuggets", "sExt": 90, "sDom": 100, "note": "",
+            "equipes": [{"equipe": "Denver Nuggets", "joueurs": [{"joueur": "Nikola Jokic", "pts": 40 if n < 8 else 20, "trb": 9, "ast": 8, "mp": "36:00"}], "total": {}},
+                        {"equipe": "Boston Celtics", "joueurs": [], "total": {}}]}
+    st["feuilles-recentes"] = st["feuilles"]
+    data = donnees(absences=[{"joueur": "LeBron James", "equipe": "Los Angeles Lakers", "date_match": J(0), "source": "Source Test", "url": "https://example.org/a"}])
+    mon = {"teams": ["Denver Nuggets"], "players": ["Nikola Jokic", "LeBron James"], "cats": [], "prev": "2020-01-01T00:00:00Z", "last": "2020-01-01T00:00:00Z"}
+    for ns in ("1", "0"):
+        async with Site(nav, fichiers(data, st), stockage={"nba:nospoil": ns, "nba:mon": json.dumps(mon)}) as s:
+            await s.va("#/mon-nba", 2500)
+            t = await s.pg.inner_text("#vMon")
+            vu("DEPUIS TA DERNIÈRE VISITE" in t.upper(), f"synthèse absente (nospoil={ns})")
+            vu("Forfait annoncé" in t, "forfait sourcé absent")
+            vu("aucune information vérifiée" in t or "Santé" in t, "disponibilité inconnue non signalée")
+            if ns == "1":
+                vu("Tendance" not in t, "Safe Zone : tendance visible avant révélation")
+                await s.pg.click('[data-mrev="j|Nikola Jokic"]')
+                await s.pg.wait_for_timeout(600)
+                vu("Tendance" in await s.pg.inner_text("#vMon"), "tendance absente après révélation")
+                vu(await s.pg.locator('[data-mrev="f|Denver Nuggets"]').count() == 1, "Safe Zone : forme non protégée")
+            else:
+                vu("Tendance : 40,0 pts" in t, "tendance fausse ou absente")
+                vu(await s.pg.locator(".mforme i").count() == 5, "forme sur 5 matchs absente")
+            vu(not s.erreurs, f"erreurs : {s.erreurs}")
+            vu(await s.pg.evaluate("document.documentElement.scrollWidth<=innerWidth"), "débordement horizontal")
+    # rien de nouveau : la synthèse ne s'affiche pas
+    demain = "2099-01-01T00:00:00Z"
+    async with Site(nav, stockage={"nba:mon": json.dumps(dict(mon, prev=demain, last=demain))}) as s:
+        await s.va("#/mon-nba", 2000)
+        vu("DEPUIS TA DERNIÈRE VISITE" not in (await s.pg.inner_text("#vMon")).upper(), "synthèse vide affichée")
+    return E
+
+
+GROUPES = {"safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "monnba": mon_nba}
 
 
 async def main():
