@@ -525,7 +525,66 @@ async def pannes(nav):
     return echecs
 
 
-GROUPES = {"safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes}
+# ---------- Programme du soir ----------
+def cal_soir():
+    st = calendrier()
+    jours = st["calendrier"]["jours"]
+    d, lendemain = J(0), J(-1)
+    for c in (J(0), J(-1), J(-2)):
+        for x in jours.get(c, []):
+            x.update(dateParis=(dt.date.fromisoformat(c) + dt.timedelta(days=1)).isoformat(), heure="23h50")
+    jours[d] = [{"ext": e, "dom": h, "dateParis": lendemain, "heure": f"0{k}h30", "sExt": None, "sDom": None}
+                for k, (e, h) in enumerate([("Atlanta Hawks", "Boston Celtics"), ("Chicago Bulls", "Dallas Mavericks"),
+                                            ("Miami Heat", "Orlando Magic"), ("San Antonio Spurs", "Denver Nuggets")], 1)]
+    st["effectifs"]["joueurs"]["Victor Wembanyama"] = {"equipe": "San Antonio Spurs"}
+    return st
+
+
+async def programme(nav):
+    E = []
+
+    def vu(cond, msg):
+        if not cond:
+            E.append(msg)
+
+    st = cal_soir()
+    data = donnees(diffuseurs={f"{J(0)}|Boston Celtics": "Chaine Fictive"}, absences=[
+        {"joueur": "Absent Test", "equipe": "Dallas Mavericks", "date_match": J(0), "source": "Source Test", "url": "https://example.org/a"},
+        {"joueur": "Vieil Absent", "equipe": "Dallas Mavericks", "date_match": J(5), "source": "x", "url": "https://example.org/b"},
+        {"joueur": "Sans Lien", "equipe": "Dallas Mavericks", "date_match": J(0), "source": "x", "url": "javascript:alert(1)"}])
+    mon = json.dumps({"teams": ["Miami Heat"], "players": [], "cats": []})
+    for ns in ("1", "0"):
+        async with Site(nav, fichiers(data, st), stockage={"nba:nospoil": ns, "nba:mon": mon}) as s:
+            await s.va()
+            bloc = s.pg.locator("#soir")
+            vu(await bloc.is_visible(), f"programme invisible (nospoil={ns})")
+            t = await bloc.inner_text()
+            vu("TON ÉQUIPE" in t and t.find("Heat") < t.find("Magic") + 1 and "Heat" in t.split("COMMENCÉ")[0][:200], "le favori n'est pas en tête")
+            vu("Voir les 4 matchs" in t or "VOIR LES 4 MATCHS" in t.upper(), "bouton des autres matchs absent")
+            await s.pg.click(".soir-plus")
+            t = await bloc.inner_text()
+            vu("Chaine Fictive" in t and "Diffuseur non confirmé" in t, "diffuseurs mal affichés")
+            vu("Absent Test" in t and "Vieil Absent" not in t and "Sans Lien" not in t, "absences mal filtrées")
+            vu("information indisponible" in t, "absence inconnue non signalée")
+            vu("Victor Wembanyama" in t, "joueur français non signalé")
+            vu("h30" in t and "heure de Paris" in t, "horaire absent")
+            if ns == "1":
+                vu("soirées masquées" in t and "victoires de suite" not in t, "Safe Zone : bilan ou série non protégé")
+                vu(not RESULTAT.search(t), f"Safe Zone : résultat visible {RESULTAT.findall(t)}")
+            else:
+                vu("victoires de suite" in t, "série non affichée sans Safe Zone")
+            vu(not s.erreurs, f"erreurs : {s.erreurs}")
+            vu(await s.pg.evaluate("document.documentElement.scrollWidth<=innerWidth"), "débordement horizontal")
+    async with Site(nav, fichiers(donnees(), calendrier(nuits=3, sans_match=(0, -1, -2)))) as s:
+        await s.va()
+        vu(not await s.pg.locator("#soir").is_visible(), "section affichée sans match à venir")
+    async with Site(nav, fichiers(donnees(), st), faute=lambda q: "503" if q == "stats/calendrier.json" else None) as s:
+        await s.va("", 4000)
+        vu("indisponible" in (await s.pg.locator("#soir").inner_text()), "calendrier en panne : pas d'état indisponible")
+    return E
+
+
+GROUPES = {"safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme}
 
 
 async def main():
