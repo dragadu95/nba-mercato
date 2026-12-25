@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-25T21:17",
+ "maj": "2026-12-25T22:37",
  "source": "Basketball-Reference (Sports Reference)",
  "note": "Heures de début en heure de Paris. Diffuseurs en France : voir le programme du site.",
  "jours": {
@@ -6935,8 +6935,8 @@
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false,
-    "sourceScore": "BALLDONTLIE"
+    "sourceScore": "BALLDONTLIE",
+    "feuille": false
    },
    {
     "date": "2026-12-25",

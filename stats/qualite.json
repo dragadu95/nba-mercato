@@ -1,24 +1,24 @@
 {
- "genere": "2026-12-25T21:17",
+ "genere": "2026-12-25T22:37",
  "jeux": {
   "articles": {
-   "maj": "2026-12-25T10:40",
+   "maj": "2026-12-25T22:40",
    "statut": "a_jour"
   },
   "calendrier": {
-   "maj": "2026-12-25T21:17",
+   "maj": "2026-12-25T22:37",
    "statut": "a_jour"
   },
   "feuilles": {
-   "maj": "2026-12-25T21:17",
+   "maj": "2026-12-25T22:37",
    "statut": "a_jour"
   },
   "classement": {
-   "maj": "2026-12-23",
+   "maj": "2026-12-25",
    "statut": "a_jour"
   },
   "videos": {
-   "maj": "2026-12-25T17:51Z",
+   "maj": "2026-12-25T21:27Z",
    "statut": "a_jour"
   },
   "audio": {
@@ -43,7 +43,7 @@
   "conflits": [],
   "complets": [],
   "recommandations": 1,
-  "videos": 0,
+  "videos": 1,
   "doublons": [],
   "date": "2026-12-25",
   "etat": "encours"
@@ -314,7 +314,7 @@
    "conflits": [],
    "complets": [],
    "recommandations": 1,
-   "videos": 0,
+   "videos": 1,
    "doublons": [],
    "etat": "encours"
   }
