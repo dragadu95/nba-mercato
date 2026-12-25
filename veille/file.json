@@ -1,55 +1,12 @@
 {
- "maj": "2026-12-25T10:05",
+ "maj": "2026-12-25T22:20",
  "pistes": [
   {
-   "id": "2026-12-25-knicks-spurs-noel-avant-match",
+   "id": "2026-12-25-spurs-knicks-93-91-wembanyama-41",
    "type": "actu",
-   "titre": "Knicks-Spurs à Noël : Brunson attendu malgré le poignet, Fox absent côté Spurs",
-   "resume": "Revanche des Finales 2026 ce vendredi à 18h (Paris) : les deux équipes arrivent avec plusieurs absents, mais Wembanyama et Brunson devraient jouer.",
-   "importance": 4,
-   "categories": [
-    "matchs",
-    "blessures"
-   ],
-   "equipes": [
-    "San Antonio Spurs",
-    "New York Knicks"
-   ],
-   "joueurs": [
-    "Victor Wembanyama",
-    "Jalen Brunson"
-   ],
-   "faits": [
-    "Match Knicks-Spurs prévu le vendredi 25 décembre à 18h, heure de Paris (Basket USA).",
-    "Bilans donnés par Basket USA (page du 24 décembre) : Spurs 26-6, Knicks 15-15 et trois défaites de suite ; Bebasket et RotoWire donnent un bilan Spurs légèrement différent, donc chiffre à recouper avant de publier.",
-    "Côté Knicks, Shamet, McBride, Clarkson et Diawara sont absents ; Brunson devrait jouer après une infiltration au poignet gauche (Basket USA).",
-    "Côté Spurs, Fox, Keldon Johnson et Quaintance sont absents ; Maliq Brown est incertain (Basket USA).",
-    "Wembanyama tourne à 31,6 points et 12,7 rebonds de moyenne, Towns à 21,4 points et 13,5 rebonds (Basket USA).",
-    "Les Spurs avaient mené de 29 points au match 4 des Finales au Madison Square Garden, mais ont perdu la série 4-1 (Bebasket)."
-   ],
-   "sources": [
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/979989/new-york-knicks-san-antonio-spurs-paris-joueurs-etat-des-blessures-et-pronostic-nba/",
-     "langue": "fr"
-    },
-    {
-     "nom": "Bebasket",
-     "url": "https://www.bebasket.fr/christmas-day-l-heure-de-la-revanche-pour-wembanyama-face-aux-knicks",
-     "langue": "fr"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-25",
-   "vuLe": "2026-12-25T10:05"
-  },
-  {
-   "id": "2026-12-25-portrait-wembanyama-revanche-knicks",
-   "type": "portrait",
-   "titre": "Wembanyama, le Noël de la revanche",
-   "resume": "Après la finale perdue 4-1 face aux Knicks, Wembanyama retrouve New York pour Noël, en pleine gestion de sa charge de travail.",
-   "angle": "Portrait du Français pour Noël : que reste-t-il de la finale perdue 4-1 et comment les Spurs gèrent-ils leur star ?",
-   "importance": 4,
+   "titre": "Noël : Wembanyama (41 points) mène les Spurs à une courte victoire sur les Knicks, 93-91",
+   "resume": "Dans la revanche des Finales au Madison Square Garden, San Antonio s'impose de justesse malgré un tir à 3 points très faible ; Wembanyama a eu une alerte à la cheville sans quitter le match.",
+   "importance": 5,
    "categories": [
     "matchs",
     "francais"
@@ -59,34 +16,35 @@
     "New York Knicks"
    ],
    "joueurs": [
-    "Victor Wembanyama"
+    "Victor Wembanyama",
+    "Jalen Brunson",
+    "Karl-Anthony Towns",
+    "Josh Hart",
+    "Devin Vassell"
    ],
    "faits": [
-    "Wembanyama tourne autour de 32 points de moyenne et a dépassé 30 points à 15 reprises, avec 14 victoires pour une défaite dans ces matchs (Bebasket).",
-    "Il a marqué 46 points, pris 15 rebonds et donné 8 passes lors du succès 111-106 en prolongation face aux Clippers le 13 décembre, après 24 points de retard (Basket USA).",
-    "Il a manqué trois matchs en un mois, dont un pour repos le 21 décembre ; Bebasket relie cette gestion à la barre des 65 matchs pour les trophées.",
-    "À Noël 2024 contre les Knicks, il avait fini à 42 points et 18 rebonds dans une défaite 117-114 (Bebasket)."
+    "Score final : Spurs 93, Knicks 91 au Madison Square Garden, le 25 décembre (Basket USA ; NBA.com).",
+    "Wembanyama termine avec 41 points et 13 rebonds, dont 19 lancers francs réussis sur 22 (Basket USA).",
+    "Brunson score 32 points côté Knicks ; Hart 17 points et Towns 15 points et 11 rebonds (Basket USA ; NBA.com).",
+    "Devin Vassell ajoute 15 points pour San Antonio (Basket USA ; NBA.com).",
+    "Wembanyama s'est tordu la cheville dans le match, est sorti quelques minutes puis est revenu (Basket USA ; NBA.com).",
+    "De'Aaron Fox était absent côté Spurs (NBA.com) ; les Spurs ont réussi 11 tirs à 3 points sur 40 (NBA.com)."
    ],
    "sources": [
     {
-     "nom": "Bebasket",
-     "url": "https://www.bebasket.fr/christmas-day-l-heure-de-la-revanche-pour-wembanyama-face-aux-knicks",
-     "langue": "fr"
-    },
-    {
-     "nom": "Bebasket (repos)",
-     "url": "https://www.bebasket.fr/victor-wembanyama-va-rater-un-troisieme-match-en-un-mois",
-     "langue": "fr"
-    },
-    {
      "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/971754/avec-46-points-15-rebonds-et-8-passes-victor-wembanyama-sort-les-spurs-de-lenfer/",
+     "url": "https://www.basketusa.com/news/982048/victor-wembanyama-41-points-13-rebonds-a-cette-fois-le-dernier-mot-au-madison-square-garden/",
      "langue": "fr"
+    },
+    {
+     "nom": "NBA.com",
+     "url": "https://www.nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights",
+     "langue": "en"
     }
    ],
    "payant": false,
    "date": "2026-12-25",
-   "vuLe": "2026-12-25T10:05"
+   "vuLe": "2026-12-25T22:20"
   },
   {
    "id": "2026-12-25-dossier-mercato-acheteurs-vendeurs-11-fevrier",
@@ -134,6 +92,38 @@
    "payant": false,
    "date": "2026-12-25",
    "vuLe": "2026-12-25T10:05"
+  },
+  {
+   "id": "2026-12-24-knicks-towns-prolongation-quatre-ans",
+   "type": "actu",
+   "titre": "Knicks : Karl-Anthony Towns prolongerait pour quatre ans, selon Shams Charania",
+   "resume": "Les Knicks et Towns se seraient entendus sur une prolongation de quatre ans d'environ 220 M$, dont la dernière saison serait à option joueur.",
+   "importance": 4,
+   "categories": [
+    "mercato",
+    "coulisses"
+   ],
+   "equipes": [
+    "New York Knicks"
+   ],
+   "joueurs": [
+    "Karl-Anthony Towns"
+   ],
+   "faits": [
+    "Accord de principe sur quatre ans, environ 220 millions de dollars (Shams Charania, ESPN, relayé par Hoops Rumors).",
+    "La dernière année serait une option du joueur (Ian Begley, SNY, relayé par Hoops Rumors).",
+    "Annonce faite le 24 décembre, avant le match de Noël contre les Spurs (Hoops Rumors)."
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/karl-anthony-towns-knicks-agree-to-four-year-extension.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-24",
+   "vuLe": "2026-12-25T22:20"
   },
   {
    "id": "2026-12-23-dossier-davis-warriors-options-2027",
@@ -231,52 +221,44 @@
    "vuLe": "2026-12-18T22:05"
   },
   {
-   "id": "2026-12-25-noel-cinq-matchs-absents",
-   "type": "actu",
-   "titre": "Noël NBA : cinq affiches, de gros absents au Thunder, aux Sixers et aux Wolves",
-   "resume": "Les cinq matchs du 25 décembre se jouent avec plusieurs absences de poids, notamment Embiid, Ajay Mitchell et Edwards.",
+   "id": "2026-12-25-analyse-spurs-defense-fin-de-match-knicks",
+   "type": "analyse",
+   "titre": "Spurs-Knicks : une victoire arrachée sans l'adresse extérieure",
+   "resume": "San Antonio gagne 93-91 avec 11 sur 40 à 3 points : le match s'est joué aux lancers francs et en défense.",
+   "angle": "Comment les Spurs ont gagné un match fermé sans leur tir extérieur : lancers de Wembanyama, défense de fin de match, rôle de Vassell sans Fox.",
    "importance": 3,
    "categories": [
-    "matchs",
-    "blessures"
+    "matchs"
    ],
    "equipes": [
-    "Oklahoma City Thunder",
-    "Philadelphia 76ers",
-    "Minnesota Timberwolves",
-    "Golden State Warriors",
-    "Denver Nuggets",
-    "Los Angeles Lakers",
-    "Miami Heat",
-    "Boston Celtics"
+    "San Antonio Spurs",
+    "New York Knicks"
    ],
    "joueurs": [
-    "Joel Embiid",
-    "Ajay Mitchell",
-    "Jimmy Butler"
+    "Victor Wembanyama",
+    "Devin Vassell"
    ],
    "faits": [
-    "Programme : Spurs-Knicks, Heat-Celtics, Lakers-Sixers, Thunder-Timberwolves, Nuggets-Warriors (RotoWire, 23 décembre).",
-    "Embiid est out (cheville) côté Sixers (RotoWire).",
-    "Au Thunder, Jalen Williams, Holmgren et Cason Wallace sont absents longtemps ; Ajay Mitchell est perdu pour la saison (RotoWire ; Hoops Rumors parle d'une rupture du LCA et du MCL).",
-    "Anthony Edwards n'a disputé que 4 matchs cette saison, Jimmy Butler n'a pas encore rejoué avec les Warriors (RotoWire).",
-    "Moyennes citées : Doncic 36,5 points, Tatum 27,7, Jokic 23,6 points et 10,1 rebonds (RotoWire)."
+    "Les Spurs tirent 11 sur 40 à 3 points (NBA.com).",
+    "Wembanyama : 10 sur 24 aux tirs mais 19 sur 22 aux lancers francs (Basket USA).",
+    "Towns sort sur 6 fautes (NBA.com).",
+    "Fox absent côté San Antonio (NBA.com)."
    ],
    "sources": [
     {
-     "nom": "RotoWire",
-     "url": "https://www.rotowire.com/basketball/article/nba-christmas-day-fantasy-basketball-preview-2026-153070",
-     "langue": "en"
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/982048/victor-wembanyama-41-points-13-rebonds-a-cette-fois-le-dernier-mot-au-madison-square-garden/",
+     "langue": "fr"
     },
     {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-davis-cavs-allen-a-mitchell-h-jones-nets.html",
+     "nom": "NBA.com",
+     "url": "https://www.nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights",
      "langue": "en"
     }
    ],
    "payant": false,
    "date": "2026-12-25",
-   "vuLe": "2026-12-25T10:05"
+   "vuLe": "2026-12-25T22:20"
   },
   {
    "id": "2026-12-24-noel-heat-celtics-giannis-revanche-bulls",
@@ -498,43 +480,6 @@
    "payant": false,
    "date": "2026-12-22",
    "vuLe": "2026-12-22T21:58"
-  },
-  {
-   "id": "2026-12-25-fischer-davis-wolves-cavs-allen-nets",
-   "type": "actu",
-   "titre": "Davis : Minnesota et Cleveland auraient écarté l'idée, selon Jake Fischer",
-   "resume": "Fischer rapporte que Wolves et Cavs ont étudié Davis puis laissé tomber ; Allen aurait un marché moins porteur.",
-   "importance": 3,
-   "categories": [
-    "mercato"
-   ],
-   "equipes": [
-    "Washington Wizards",
-    "Minnesota Timberwolves",
-    "Cleveland Cavaliers",
-    "Brooklyn Nets"
-   ],
-   "joueurs": [
-    "Anthony Davis",
-    "Jarrett Allen"
-   ],
-   "faits": [
-    "Fischer (The Stein Line) dit que peu de dirigeants veulent offrir une longue extension à Davis (Hoops Rumors).",
-    "Minnesota l'a étudié en interne mais jugé le montage peu logique, selon Fischer (Hoops Rumors).",
-    "Cleveland l'a aussi écarté ; les rivaux pensent que Mitchell et Mobley ne bougeront pas (Hoops Rumors, citant Fischer).",
-    "Le marché de Jarrett Allen serait moins solide qu'avant ; Pelicans, Raptors et Hawks pourraient revenir (Hoops Rumors, citant Fischer).",
-    "Les Nets chercheraient de gros renforts d'ici le 11 février (Hoops Rumors, citant Fischer)."
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-davis-cavs-allen-a-mitchell-h-jones-nets.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-22",
-   "vuLe": "2026-12-25T10:05"
   },
   {
    "id": "2026-12-21-lakers-doncic-42-spectrum-droits",
