@@ -9,6 +9,16 @@ const aSuivre=x=>["avenir","encours"].includes(etatMatch(x));
 const cleMatch=(d,dom)=>d+"|"+dom;
 /* favoris : même repère dans le programme, le fil, le calendrier et le Radar */
 const repereSuivi=(eqs,jous=[])=>jous.some(n=>MON.players.includes(n))?'<b class="suivi">★ Ton joueur</b>':eqs.some(t=>MON.teams.includes(t))?'<b class="suivi">★ Ton équipe</b>':"";
+/* la nuit dernière (date US = hier à Paris) : « vide » aucun match au calendrier, « encours » ça joue, « attente » résultats pas encore là, "" rien à signaler */
+function etatNuit(){const vu=String((J.scores||{}).date||"");if(!CAL||!vu)return"";
+  const h=new Date(maintenantParis()-864e5).toISOString().slice(0,10),D=Object.keys(CAL.jours);
+  if(vu>=h||!D.some(d=>d>=h))return"";
+  const E=D.filter(d=>d>vu&&d<=h).flatMap(d=>CAL.jours[d]||[]).map(etatMatch).filter(e=>e!="reporte");
+  return !E.length?"vide":E.includes("encours")?"encours":E.every(e=>e=="avenir")?"":"attente"}
+/* prochain coup d'envoi, en heure de Paris */
+function prochainMatch(){const x=Object.values((CAL||{}).jours||{}).flat().filter(x=>x.heure&&x.dateParis&&etatMatch(x)=="avenir").sort((a,b)=>debutMatch(a)-debutMatch(b))[0];if(!x)return"";
+  const jour=n=>new Date(maintenantParis()+n*864e5).toISOString().slice(0,10),q=x.dateParis==jour(0)?"aujourd'hui":x.dateParis==jour(1)?"demain":"le "+longDate(x.dateParis);
+  return"Prochain match "+q+" à "+heureFr(x.heure)}
 const longDate=d=>new Date(d+"T12:00").toLocaleDateString("fr-FR",{day:"numeric",month:"long"});
 const isGrand=o=>o.format=="grand"&&o.papier&&typeof o.papier=="object";
 const catsOf=o=>{const c=Array.isArray(o.categories)?o.categories.map(String):[String(o.categorie||"")];return isGrand(o)?["grands",...c]:c};

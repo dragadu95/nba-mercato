@@ -1,6 +1,6 @@
 /* Pick & Scroll · Favoris (gardés sur l'appareil), partagés par toutes les rubriques */
 const MONK="nba:mon";let MON={teams:[],players:[],cats:[],last:"",prev:""};
-function monSave(){try{localStorage.setItem(MONK,JSON.stringify(MON))}catch(e){}try{soir()}catch(e){}try{watchApercu()}catch(e){}}
+function monSave(){try{localStorage.setItem(MONK,JSON.stringify(MON))}catch(e){}try{soir()}catch(e){}try{watchApercu()}catch(e){}try{if(INT)revoir()}catch(e){}}
 (function(){Object.assign(MON,lsObj(MONK));for(const k of ["teams","players","cats"])if(!Array.isArray(MON[k]))MON[k]=[];
   const lm=Date.parse(MON.last||"");if(!MON.last||!(Date.now()-lm<30*60*1000)){MON.prev=MON.last||"";MON.last=new Date().toISOString();monSave()}})();
 const monOn=()=>MON.teams.length||MON.players.length||MON.cats.length,

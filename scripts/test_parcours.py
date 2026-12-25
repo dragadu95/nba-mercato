@@ -629,6 +629,42 @@ async def mon_nba(nav):
     return E
 
 
+# ---------- Nuit sans match, résultats en retard, favoris en tête ----------
+async def sans_match(nav):
+    E = []
+
+    def vu(cond, msg):
+        if not cond:
+            E.append(msg)
+
+    for cas, attendu in (("vide", "Pas de match la nuit dernière"), ("attente", "Résultats en cours de mise à jour"), ("", "")):
+        st = calendrier(sans_match=(1,)) if cas == "vide" else calendrier()
+        if cas == "attente":
+            for x in st["calendrier"]["jours"][J(1)]:
+                x.update(sExt=None, sDom=None)
+        async with Site(nav, fichiers(donnees(), st)) as s:
+            await s.va("#/", 2500)
+            visible = await s.pg.is_visible("#nmatch")
+            if attendu:
+                t = await s.pg.inner_text("#nmatch") if visible else ""
+                vu(attendu in t, f"{cas} : bandeau absent ou faux ({t!r})")
+                vu("Dernière nuit" in await s.pg.inner_text("#stw"), f"{cas} : My Catch Up sans mention de la dernière nuit")
+            else:
+                vu(not visible, "bandeau affiché alors que la nuit dernière est à jour")
+            vu(not s.erreurs, f"erreurs : {s.erreurs}")
+            vu(await s.pg.evaluate("document.documentElement.scrollWidth<=innerWidth"), "débordement horizontal")
+    st = calendrier()
+    dernier = st["interet"]["nuits"][J(1)][-1]
+    mon = {"teams": [dernier["dom"]], "players": [], "cats": []}
+    async with Site(nav, fichiers(donnees(), st), stockage={"nba:mon": json.dumps(mon)}) as s:
+        await s.va("#/", 2500)
+        premiere = s.pg.locator("#rvRow .rc").first
+        vu(await premiere.get_attribute("data-rk") == dernier["k"], "le match de l'équipe suivie n'est pas en premier")
+        vu("TON ÉQUIPE" in (await premiere.inner_text()).upper(), "repère « Ton équipe » absent")
+        vu("187" not in await premiere.inner_text(), "Safe Zone : score visible")
+    return E
+
+
 # ---------- Un même événement = une seule carte ----------
 async def evenements(nav):
     E = []
@@ -872,7 +908,7 @@ async def modules(nav):
     return E
 
 
-GROUPES = {"modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "monnba": mon_nba, "evenements": evenements, "watch": watch, "liens": liens}
+GROUPES = {"modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "liens": liens}
 
 
 async def main():

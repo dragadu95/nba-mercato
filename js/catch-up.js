@@ -375,7 +375,7 @@ window.catchUpBanner=()=>{suivi();
   const L=((J.scores||{}).matchs)||[],teams=L.slice(0,3).flatMap(m=>[m.ext,m.dom]),n=night();
   const short={2:"Express",5:"Essentiel",15:"Highlights",30:"Immersion"};
   return`<div class="mcu"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="96"/><circle cx="100" cy="100" r="62"/><circle cx="100" cy="100" r="26"/><path d="M4 100H196"/></svg>
-  <span class="k"><span>My Catch <i>Up</i></span>${n?`<small>${esc(nightLabel(n))}</small>`:""}</span>
+  <span class="k"><span>My Catch <i>Up</i></span>${n?`<small>${esc(etatNuit()?nightLabel(n).replace("Nuit du","Dernière nuit :"):nightLabel(n))}</small>`:""}</span>
   <span class="h">Ta nuit NBA,<em>à ton rythme.</em></span>
   ${L.length?`<span class="n"><span>${teams.map(t=>ecu(t,30)).join("")}</span>${L.length} match${L.length>1?"s":""}${AUM?" · brief audio "+mmss(AUM.duree):""}</span>`:""}
   ${absent()?`<span class="mcu-abs"><b>${resumeAbs().txt}</b>${resumeAbs().k?`<small>${resumeAbs().k} infos sur tes joueurs et équipes</small>`:""}</span>`:""}

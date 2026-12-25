@@ -16,8 +16,9 @@ async function revoir(){
   /* notes de la nuit affichée seulement ; sinon on garde les pastilles de résultats d'avant */
   const L=((INT&&INT.nuits)||{})[J.scores&&J.scores.date]||[];
   if(!L.length){R.hidden=true;document.body.classList.add("norev");return}
-  R.innerHTML=neutre(L).map(x=>{x=voile(x);const n=x.niveau,f="🔥".repeat(n),g="🔥".repeat(5-n),fk=feuilleKey(x.k.split("|")[0],{dom:x.dom,ext:x.ext});
-    return `<article class="rc${n>=4?" top":""}${RV.has(x.k)?" on":""}" data-rk="${esc(x.k)}"><p class="rh"><span>${esc(NIV[n])}</span><span class="fl" role="img" aria-label="${n} sur 5"><b>${f}</b><i>${g}</i></span></p><p class="vs">${ecu(x.ext,26)}${esc(shortT(x.ext))}<em>contre</em>${ecu(x.dom,26)}${esc(shortT(x.dom))}</p>${x.accroche?`<p class="ac">${esc(x.accroche)}</p>`:""}<div class="ft"><p class="tg">${x.tags.map(t=>`<span class="t${esc(t[1])}">${esc(t[0])}</span>`).join("")}</p><button class="bt sbtn" type="button" data-rv="${esc(x.k)}">Voir le score</button></div><p class="rv">${esc(x.sExt)} – ${esc(x.sDom)}${fk?`<button class="bt" type="button" data-fm="${esc(fk)}">Feuille de match →</button>`:""}</p></article>`}).join("")+`<article class="rc cls"><button type="button" data-go="stats">Classement<br>&amp; leaders →</button></article>`;
+  const suivi=x=>repereSuivi([x.ext,x.dom],MON.players.filter(n=>[x.ext,x.dom].includes(teamOfPlayer(n)))),rang=x=>{const s=suivi(x);return s.includes("joueur")?2:s?1:0};
+  R.innerHTML=[...neutre(L)].sort((a,b)=>rang(b)-rang(a)).map(x=>{x=voile(x);const n=x.niveau,f="🔥".repeat(n),g="🔥".repeat(5-n),fk=feuilleKey(x.k.split("|")[0],{dom:x.dom,ext:x.ext});
+    return `<article class="rc${n>=4?" top":""}${RV.has(x.k)?" on":""}" data-rk="${esc(x.k)}"><p class="rh"><span>${suivi(x)||esc(NIV[n])}</span><span class="fl" role="img" aria-label="${n} sur 5"><b>${f}</b><i>${g}</i></span></p><p class="vs">${ecu(x.ext,26)}${esc(shortT(x.ext))}<em>contre</em>${ecu(x.dom,26)}${esc(shortT(x.dom))}</p>${x.accroche?`<p class="ac">${esc(x.accroche)}</p>`:""}<div class="ft"><p class="tg">${x.tags.map(t=>`<span class="t${esc(t[1])}">${esc(t[0])}</span>`).join("")}</p><button class="bt sbtn" type="button" data-rv="${esc(x.k)}">Voir le score</button></div><p class="rv">${esc(x.sExt)} – ${esc(x.sDom)}${fk?`<button class="bt" type="button" data-fm="${esc(fk)}">Feuille de match →</button>`:""}</p></article>`}).join("")+`<article class="rc cls"><button type="button" data-go="stats">Classement<br>&amp; leaders →</button></article>`;
   R.hidden=false;document.body.classList.remove("norev");
 }
 document.addEventListener("click",e=>{const b=e.target.closest("[data-rv]");if(b){const c=b.closest(".rc");c.classList.add("on");RV.add(c.dataset.rk)}});
@@ -36,7 +37,13 @@ function szCfg(){document.body.classList.toggle("immersion",imm());document.quer
 function szRegler(n){SZP=n;try{localStorage.setItem("nba:szp",String(n))}catch(e){}RV.clear();PHC={k:"",m:new Map()};rerender();renderGames();szSuite();szCfg()}
 document.addEventListener("change",e=>{if(e.target.id=="szP")szRegler(e.target.value=="n"?3:+e.target.value);else if(e.target.id=="szN"){const n=Math.round(+e.target.value);szRegler(Math.max(3,Math.min(12,n||3)))}});
 function szSuite(){try{szCfg();if(view=="stats")stats();if(window.radarRefresh)radarRefresh();if(!$("rd").hidden&&openId)openRd(openId);if(!$("fmd").hidden&&fmKey)openFm(fmKey)}catch(e){}}
+/* bandeau au-dessus de « La nuit » quand les résultats affichés ne sont pas ceux de la nuit dernière */
+function bandeauNuit(){const b=$("nmatch"),e=etatNuit();b.hidden=!e;if(!e){b.innerHTML="";return}
+  const n=nightLabel(String((J.scores||{}).date||"")).replace("Nuit du","du"),suite=e=="vide"?prochainMatch():"";
+  const t={vide:"Pas de match la nuit dernière",encours:"Matchs en cours cette nuit",attente:"Résultats en cours de mise à jour"}[e];
+  b.innerHTML=`<b>${t}</b><span>${suite?esc(suite)+". ":""}${n?"Dernière nuit affichée : "+esc(n)+".":""}</span>`}
 function renderGames(){
+  sur(bandeauNuit);
   try{soir()}catch(e){console.error(e)}
   try{watchApercu()}catch(e){console.error(e)}
   const s=J.scores||{};games=Array.isArray(s.matchs)?s.matchs.filter(x=>x&&x.dom&&x.ext):[];
