@@ -984,3 +984,27 @@ Divergences notées sans correction : 26 rebonds offensifs de Boston (Boston Glo
 ### Lectures refusées
 - nba.com (gameday-recap Warriors) : erreur du site, non relue. ESPN gameId 401910186 : copie figée en cours de match (3e quart), inutilisable.
 - Recherches avec allowed_domains rejetées par le proxy ; refaites sans filtre.
+
+## 2026-12-25 10:57
+vérifié jusqu'à : 2026-12-25T10:40
+
+5 textes examinés (portrait Wembanyama, LeBron-Sixers, Thunder/Wolves/Nuggets/Warriors absents, Davis, Jarrett Allen), environ 90 faits recoupés. Retenir : 4 lignes conformes. Vidéos et diffuseurs : rien de nouveau. Consignes du chef de projet : appliquées ; aucune écartée.
+
+Pages ouvertes : RotoWire (aperçu de Noël du 23 déc.), Bleacher Report et ClutchPoints (Davis, Allen, 22-23 déc.), theScore/AP et NBA.com (finale de la Cup 94-84, 216 pts, 5 balles perdues), ABC7/ESPN (Knicks-Cavaliers 107-100, Brunson, match 5), CBS/AP et NBA.com (match 2, Finales), NBA.com (match 5), Heavy (Wembanyama 23 déc. : Knicks 15-14 ; LeBron), 6abc/theScore (Embiid cheville gauche, réévaluation 1 semaine), CBS/AP (Spurs-Nets 94-90, 25 pts 16 reb, huit premiers tirs manqués, 26-6), TSN/AP (Spurs-Clippers 111-106 a.p., 46-15-8, Fox 3 semaines), Lineups (Edwards), Échos du Net et NBA.com (horaires de Noël).
+
+### Corrections
+- portrait Wembanyama : « Le tout sans De'Aaron Fox, touché aux ischio-jambiers le 13 décembre » -> « lors de la finale de la Cup le 11 décembre » (TSN/AP : blessure au 3e quart de la finale de la Cup).
+- portrait Wembanyama : Brunson « sur un tir à mi-distance » -> « sur un tir en suspension » (NBA.com : 12-foot jumper).
+- portrait Wembanyama : « ne pas vouloir finir deuxième de l'Ouest » -> « deuxième tête de série » (Heavy : « the second seed », sans mention de l'Ouest).
+- Thunder/Wolves (noel-thunder-...) : retour d'Edwards « deuxième moitié de janvier » -> « mi-janvier à fin janvier » (Lineups : mid-to-late January).
+
+### Non reconfirmé (laissé, non contredit)
+- Doncic : des bandeaux (Heavy, NBA.com) le disent possiblement forfait pour Lakers-Sixers (contusion au quadriceps) ; non lu dans un corps d'article. La fiche LeBron dit seulement qu'il « porte l'attaque des Lakers ».
+- Horaires de Noël : Échos du Net (18h10, 20h40, 23h10, 2h10, 4h40) vs NBA.com (12h, 14h30, 17h, 20h, 22h30 ET) : écart de 10 min dû à l'arrondi de NBA.com ; Échos conservé.
+- Knicks 15-14 : Heavy (confirmé), RotoWire ambigu.
+
+### Retraits
+- Aucun texte retiré.
+
+### Lectures refusées
+- Aucune.
