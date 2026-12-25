@@ -1,0 +1,57 @@
+/* Pick & Scroll · Feuille de match */
+/* feuille de match, façon appli de scores : en-tête, Détails, Box score, Statistiques */
+let FM=null,fmTab="d",fmSide=0,fmLd="pts";
+const ini=n=>{const p=String(n||"").split(" ");return p.length>1?p[0][0]+". "+p.slice(1).join(" "):String(n||"")};
+const lum=h=>{const m=/^#?([0-9a-f]{6})$/i.exec(h||"");if(!m)return 0;const v=parseInt(m[1],16);return(.299*(v>>16)+.587*(v>>8&255)+.114*(v&255))/255};
+const tcol=t=>{const c=COL[t]||["#5d6066","#8d9096"];return lum(c[0])<.13?c[1]:c[0]};
+const recOf=t=>{const c=J.classement||{};const r=[...(c.est||[]),...(c.ouest||[])].find(x=>x&&x.equipe==t);return r?(+r.v||0)+"-"+(+r.d||0):""};
+const absTxt=a=>a=="Did Not Play"?"N'a pas joué":a=="Did Not Dress"?"Absent":a=="Not With Team"?"Pas avec l'équipe":a;
+const fmtN=x=>String(x).replace(".",",");
+async function openFm(k){fmKey=k;setTimeout(dlSet);if(!FEU[k]){FM=null;$("fmT").textContent="Feuille de match";$("fmC").innerHTML='<p class="empty"><b>Chargement de la feuille de match…</b></p>';$("fmd").hidden=false;document.body.style.overflow="hidden";await ensureFeu(true)}
+  if(!FEU[k]&&CAL){const [d0,h0]=k.split("|"),x=((CAL.jours||{})[d0]||[]).find(y=>y&&y.dom==h0);if(x&&x.quarts&&x.sExt!=null)FEU[k]={date:d0,ext:x.ext,dom:x.dom,sExt:x.sExt,sDom:x.sDom,note:x.note||"",prolongation:x.prolongation||"",quarts:x.quarts,source:x.sourceScore||"",partiel:true,equipes:[{equipe:x.ext,joueurs:[],total:{}},{equipe:x.dom,joueurs:[],total:{}}]}}
+  const m=FEU[k];if(!m){$("fmC").innerHTML='<p class="empty"><b>Feuille pas encore disponible</b>Elle arrive après la mise à jour des stats.</p>';$("fmd").hidden=false;document.body.style.overflow="hidden";return}FM=m;fmTab="d";fmSide=0;fmLd="pts";renderFm();
+  $("fmd").hidden=false;$("fmd").scrollTop=0;document.body.style.overflow="hidden";$("fmT").focus()}
+function renderFm(){const m=FM;if(!m)return;
+  const E=m.equipes||[],ext=E.find(e=>e.equipe==m.ext)||E[0],dom=E.find(e=>e.equipe==m.dom)||E[1];if(!ext||!dom)return;
+  const T=[ext,dom],S=[m.sExt,m.sDom],w=m.sExt>m.sDom?0:1,c0=tcol(m.ext),c1=tcol(m.dom);
+  const ot=m.prolongation?" · "+(/^\d/.test(m.prolongation)?m.prolongation.replace(/OT$/," prolongations"):"prolongation"):"";
+  /* période protégée : la feuille montre tout le match, elle ne s'ouvre qu'après un choix explicite */
+  if(szProt(m.date)&&!RV.has(fmKey)){$("fmT").textContent=shortT(m.ext)+" – "+shortT(m.dom);$("fmC").innerHTML=szBox(fmKey,"","Les statistiques du match");return}
+  $("fmT").textContent=shortT(m.ext)+" – "+shortT(m.dom)+", "+S[0]+" à "+S[1];
+  const side=(e,i)=>{const c=COL[e.equipe]||["#3a3b40","#8d9096"],r=recOf(e.equipe);
+    return `<div class="fh-t ${i==w?"w":"l"}">${COL[e.equipe]?ecu(e.equipe,60):`<span class="fh-b" style="--t1:${c[0]};--t2:${c[1]}" aria-hidden="true">${esc(AB[e.equipe]||e.code||"")}</span>`}<button type="button" class="fh-n" data-team="${esc(e.equipe)}">${esc(e.equipe)}</button><small>${r?esc(r)+" · ":""}${i?"domicile":"extérieur"}</small></div>`};
+  let h=`<header class="fh" style="--c0:${c0};--c1:${c1}"><p class="fh-k">NBA${m.note?" · "+esc(m.note):""}</p><div class="fh-g">${side(ext,0)}<div class="fh-s"><p class="fh-d">${esc(nightLabel(m.date))}</p><p class="fh-sc" aria-hidden="true"><span class="${w==0?"w":""}">${esc(S[0])}</span><i>-</i><span class="${w==1?"w":""}">${esc(S[1])}</span></p><p class="fh-st">Fin du match${esc(ot)}</p></div>${side(dom,1)}</div></header>`;
+  {const vi=videoFor(m);if(vi>=0)h+=`<div class="fm-vid"><button class="pl" type="button" data-v="${vi}"><i>▶</i>Voir le résumé vidéo</button><small>${esc(vids[vi].chaine||"")}</small></div>`}
+  h+=`<div class="fm-tabs" role="tablist" aria-label="Feuille de match">${[["d","Détails"],["b","Box score"],["s","Stats"]].map(([k,l])=>`<button type="button" role="tab" data-fmt="${k}" aria-selected="${fmTab==k}">${l}</button>`).join("")}</div><div class="fmb">`;
+  if(fmTab=="d"){
+    const Q=m.quarts&&Array.isArray(m.quarts.periodes)&&m.quarts.equipes?m.quarts:null,R=Q?T.map(e=>Q.equipes[e.equipe]||[]):null;
+    if(Q&&R[0].length&&R[1].length)h+=`<section class="fm-card"><h3>Score</h3><div class="fmwrap" style="margin:0;padding:0"><table class="qt"><thead><tr><th></th>${Q.periodes.map(p=>`<th>${esc(p)}</th>`).join("")}<th class="tt">Score</th></tr></thead><tbody>${T.map((e,i)=>`<tr class="${i==w?"w":""}"><th>${esc(shortT(e.equipe))}</th>${Q.periodes.map((p,j)=>{const a=R[i][j],b=R[1-i][j];return `<td class="${a!=null&&b!=null&&a>b?"hi":""}">${a??""}</td>`}).join("")}<td class="tt">${esc(S[i])}</td></tr>`).join("")}</tbody></table></div></section>`;
+    const top=(e,k)=>(e.joueurs||[]).filter(j=>!j.absent&&j[k]!=null).sort((a,b)=>b[k]-a[k]||(b.pts||0)-(a.pts||0))[0];
+    h+=`<section class="fm-card"><h3>Leaders du match</h3><div class="seg" role="tablist" aria-label="Catégorie">${[["pts","Points"],["trb","Rebonds"],["ast","Passes"]].map(([k,l])=>`<button type="button" role="tab" data-fml="${k}" aria-selected="${fmLd==k}">${l}</button>`).join("")}</div><div class="ldm">${T.map(e=>{const p=top(e,fmLd);return p?`<div class="ldp">${avatar(p.joueur,e.equipe,64)}<b><button type="button" class="plien" data-player="${esc(p.joueur)}">${esc(ini(p.joueur))}</button></b><small>${esc(shortT(e.equipe))}</small><span class="v">${esc(p[fmLd])}</span><small>${esc(p.pts??0)} pts · ${esc(p.trb??0)} reb · ${esc(p.ast??0)} pd · ${esc(p.mp||"")} min</small></div>`:`<div class="ldp"></div>`}).join("")}</div></section>`;
+    const vi=videoFor(m);if(vi>=0){const v=vids[vi];h+=`<section class="fm-card"><h3>Le résumé</h3><div class="fmv vc"><button class="vplay" type="button" data-vp="${vi}" aria-label="Lire la vidéo : ${vt(v)}" ${vth(v)}></button><small>${esc(v.chaine||"")} · <a href="https://www.youtube.com/watch?v=${esc(v.youtubeId)}" target="_blank" rel="noopener">ouvrir sur YouTube</a></small></div></section>`}
+  }else if(fmTab=="b"){
+    const e=T[fmSide],J2=e.joueurs||[],tit=J2.filter(j=>j.titulaire&&!j.absent),ban=J2.filter(j=>!j.titulaire&&!j.absent),abs=J2.filter(j=>j.absent);
+    const cols=[["mp","Min"],["pts","Pts"],["trb","Reb"],["ast","Pd"],["stl","Int"],["blk","Ct"],["fg","Tirs"],["fg3","3 pts"],["ft","LF"],["tov","BP"],["pf","F"],["plus_minus","+/-"]];
+    const sh=k=>k=="fg"||k=="fg3"||k=="ft";
+    const val=(j,k)=>sh(k)?(j[k]==null||j[k+"a"]==null?"":j[k]+"/"+j[k+"a"]):(j[k]??"");
+    const sum=(L,k)=>L.reduce((s,j)=>s+(+j[k]||0),0);
+    const block=(t,tt,L)=>L.length?`<section class="fm-card bs"><h3>${t}</h3><div class="fmwrap"><table class="bst"><thead><tr><th scope="col">Joueur</th>${cols.map(c=>`<th scope="col">${c[1]}</th>`).join("")}</tr></thead><tbody>${L.map(j=>`<tr><td><button type="button" class="pn plien" data-player="${esc(j.joueur)}">${avatar(j.joueur,e.equipe,34)}<span>${esc(ini(j.joueur))}</span></button></td>${cols.map(([k])=>`<td class="${k=="pts"?"pts":""}">${esc(val(j,k))}</td>`).join("")}</tr>`).join("")}<tr class="tot"><td>${tt}</td>${cols.map(([k])=>`<td>${k=="mp"||k=="plus_minus"?"":sh(k)?sum(L,k)+"/"+sum(L,k+"a"):sum(L,k)}</td>`).join("")}</tr></tbody></table></div></section>`:"";
+    h+=`<div class="seg seg2" role="tablist" aria-label="Équipe">${T.map((x,i)=>`<button type="button" role="tab" data-fms="${i}" aria-selected="${fmSide==i}" style="--t1:${tcol(x.equipe)}">${esc(shortT(x.equipe))}</button>`).join("")}</div>`;
+    h+=block("Titulaires","Total titulaires",tit)+block("Banc","Total banc",ban);
+    if(!tit.length&&!ban.length)h+=`<p class="empty"><b>Box score pas encore disponible</b>Il arrive avec la prochaine mise à jour des stats.</p>`;
+    if(abs.length)h+=`<section class="fm-card"><h3>Absents</h3><ul class="abs">${abs.map(j=>`<li>${avatar(j.joueur,e.equipe,28)}<span>${esc(j.joueur)}</span><small>${esc(absTxt(j.absent))}</small></li>`).join("")}</ul></section>`;
+    h+=`<p class="fmsrc">Min = minutes, Pd = passes décisives, Int = interceptions, Ct = contres, LF = lancers francs, BP = balles perdues, F = fautes. Fais glisser le tableau pour voir toutes les colonnes.</p>`;
+  }else{
+    const pc=(a,b)=>a!=null&&b?Math.round(a/b*1000)/10:null;
+    const L=[["Tirs",t=>pc(t.fg,t.fga),"%",t=>t.fg+"/"+t.fga],["3 points",t=>pc(t.fg3,t.fg3a),"%",t=>t.fg3+"/"+t.fg3a],["Lancers francs",t=>pc(t.ft,t.fta),"%",t=>t.ft+"/"+t.fta],["Rebonds",t=>t.trb],["Passes décisives",t=>t.ast],["Interceptions",t=>t.stl],["Contres",t=>t.blk],["Balles perdues",t=>t.tov,"",null,1]];
+    if(m.partiel)h+=`<p class="empty"><b>Statistiques pas encore disponibles</b>Elles arrivent avec la prochaine mise à jour des stats.</p>`;else h+=`<section class="fm-card"><h3>Statistiques d'équipe</h3><div class="cmp-h"><span><i style="background:${c0}"></i>${esc(shortT(m.ext))}</span><span>${esc(shortT(m.dom))}<i style="background:${c1}"></i></span></div>${L.map(([l,f,u,d,low])=>{const A=ext.total||{},B=dom.total||{},a=f(A),b=f(B);if(a==null||b==null||isNaN(a)||isNaN(b))return"";const s=(+a)+(+b)||1,best=a==b?-1:(low?a<b:a>b)?0:1;
+      return `<div class="cmp"><div class="cmp-v"><b class="${best==0?"w":""}">${fmtN(a)}${u||""}${d?`<small>${esc(d(A))}</small>`:""}</b><span>${l}</span><b class="${best==1?"w":""}">${fmtN(b)}${u||""}${d?`<small>${esc(d(B))}</small>`:""}</b></div><div class="cmp-b" aria-hidden="true"><i style="flex:${a/s};background:${c0}"></i><i style="flex:${b/s};background:${c1}"></i></div></div>`}).join("")}</section>`;
+  }
+  h+=`<p class="fmsrc">Source : <a href="${esc(okUrl(m.lien)||"https://www.basketball-reference.com/")}" target="_blank" rel="noopener">${esc(m.source||(CAL&&CAL.source)||"Basketball-Reference")}</a>. Données factuelles reprises telles quelles, sans traitement par une IA. Bilan : victoires-défaites à ce jour.</p></div>`;
+  $("fmC").innerHTML=h}
+$("fmC").addEventListener("click",e=>{const b=e.target.closest("[data-fmt],[data-fml],[data-fms]");if(!b)return;
+  if(b.dataset.fmt){fmTab=b.dataset.fmt;renderFm();const t=$("fmC").querySelector(".fm-tabs");if(t&&$("fmd").scrollTop>t.offsetTop)$("fmd").scrollTop=t.offsetTop}
+  else if(b.dataset.fml){fmLd=b.dataset.fml;renderFm()}
+  else{fmSide=+b.dataset.fms;renderFm()}
+  const n=$("fmC").querySelector(`[data-fmt="${fmTab}"]`);if(b.dataset.fmt&&n)n.focus()});
+$("fmX").addEventListener("click",()=>{$("fmd").hidden=true;document.body.style.overflow="";dlSet()});

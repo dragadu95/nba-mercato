@@ -1,0 +1,24 @@
+/* À revoir ce matin + mode sans spoiler */
+.nsp{margin:0 0 0 auto;min-height:32px;white-space:nowrap;border-radius:99px;border:1px solid #3a3b40;background:transparent;color:#c9cbcf;font:700 11px var(--sans,inherit);padding:0 10px}
+.nsp[aria-pressed=true]{background:var(--o);border-color:var(--o);color:#111}
+.nospoil #nrow .game:not(.rev) .row .sc{font-size:0}.nospoil #nrow .game:not(.rev) .row .sc::after{content:"–";font-size:24px;color:#8d9096}
+.nospoil #nrow .game:not(.rev) .row.win,.nospoil #nrow .game:not(.rev) .row.lose{color:inherit;opacity:1}
+.rev{padding:6px 0 10px}.rvs{font-size:13px;color:var(--mut);margin:-4px 0 8px}
+.rc{flex:none;width:min(78vw,290px);scroll-snap-align:start;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:16px;padding:10px 12px;display:grid;gap:7px;align-content:start}
+.rc.top{border-color:var(--o);box-shadow:0 0 0 1px var(--o) inset}
+.rc .rh{display:flex;justify-content:space-between;align-items:center;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--mut)}.rc.top .rh{color:var(--otxt)}
+.rc .fl{letter-spacing:1px;font-size:14px}.rc .fl i{font-style:normal;opacity:.22}
+.rc .vs{display:flex;align-items:center;gap:6px;font:800 19px/1 var(--cond);text-transform:uppercase}.rc .vs em{font:600 12px var(--sans,inherit);color:var(--mut);font-style:normal}
+.rc .ac{font-weight:800;font-size:15px;line-height:1.25;margin:0}.rc .ft{display:flex;align-items:center;justify-content:space-between;gap:8px}.rc .tg{display:flex;gap:5px;min-width:0;overflow:hidden;margin:0}.rc .tg span{white-space:nowrap}.rc .bt{flex:none}.rc .tg span{font-size:11px;font-weight:700;border:1px solid var(--line);border-radius:99px;padding:2px 8px}.rc .tg span.th{background:var(--o);border-color:var(--o);color:#111}.rc .tg span.tc{border-style:dashed;color:var(--mut)}
+.rc .bt{justify-self:start;min-height:36px;border-radius:99px;border:1px solid var(--line);background:transparent;color:inherit;font-weight:700;font-size:12px;padding:0 12px}
+.rc .rv{font:800 26px/1 var(--cond);color:var(--otxt);display:flex;align-items:center;gap:10px}.rc .rv button{font-size:12px}
+/* bloc unique « La nuit » : cartes classées + scores masqués par défaut */
+.szcfg{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;font-size:12.5px;color:var(--mut);padding:0 16px 10px}.szcfg select,.szcfg input{font:inherit;color:var(--ink);background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:7px 8px;min-height:36px}.szcfg input{width:64px}.szcfg details{flex:1 1 100%}.szcfg summary{cursor:pointer;min-height:32px;display:flex;align-items:center}.szcfg details p{margin:4px 0 8px}
+.szbox{display:flex;line-height:1.35;gap:12px;align-items:center;justify-content:space-between;background:var(--card2);border-radius:14px;padding:12px 14px;margin:10px 0;font-size:14px}.szbox button{flex:none}.szbox button,.szrow{border:0;border-radius:10px;background:var(--o);color:#111;font-weight:700;padding:10px 14px;min-height:40px}.szrow{display:block;width:100%;background:transparent;color:var(--o);padding:6px}body:not(.nospoil) .szrow{display:none}
+.vko{display:flex;flex-direction:column;gap:6px;align-items:center;justify-content:center;text-align:center;aspect-ratio:16/9;width:100%;border-radius:14px;background:#16171a;color:#fff;padding:16px;font-size:14px}.vko a{color:#ff7a3d;font-weight:700}
+.rc .rv{display:none}.rc.on .rv,body:not(.nospoil) .rc .rv{display:flex}
+.rc.on .sbtn,body:not(.nospoil) .rc .sbtn{display:none}
+.rc.cls{width:auto;min-width:130px;place-content:center;text-align:center;background:transparent;border-style:dashed}
+.rc.cls button{font:800 20px/1.05 var(--cond);text-transform:uppercase;color:var(--otxt);background:none;border:0;min-height:44px}
+body:not(.norev) #nrow .game:not(.live){display:none}
+body:not(.norev) #nrow:not(:has(.game.live,.game.soon)){display:none}

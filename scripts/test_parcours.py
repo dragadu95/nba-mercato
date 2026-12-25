@@ -838,7 +838,7 @@ async def coherence(nav):
             await aller(route, 1500)
         await aller("#/radar", 2000)
         vu(not s.erreurs, f"erreurs : {s.erreurs}")
-    code = (pathlib.Path(__file__).resolve().parent.parent / "index.html").read_text(encoding="utf-8")
+    code = "".join(p.read_text(encoding="utf-8") for p in sorted((pathlib.Path(__file__).resolve().parent.parent / "js").glob("*.js")))
     for mot in (">Voir ce score<", ">Révéler ce score<", ">Feuille →<", ">Sa fiche →<", ">Fiche →<", "Voir le résultat<"):
         vu(mot not in code, f"libellé non harmonisé : {mot}")
     # ouverture directe de Mon NBA : les matchs apparaissent dès que le calendrier arrive
@@ -849,7 +849,30 @@ async def coherence(nav):
     return E
 
 
-GROUPES = {"coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "monnba": mon_nba, "evenements": evenements, "watch": watch, "liens": liens}
+# ---------- Une rubrique en panne n'arrête pas les autres ----------
+RUBRIQUES = ["programme", "a-revoir", "fil", "stats", "watch", "equipe", "stories", "mon-nba", "audio", "match", "direct", "radar", "catch-up", "recherche"]
+
+
+async def modules(nav):
+    E = []
+
+    def vu(cond, msg):
+        if not cond:
+            E.append(msg)
+
+    racine = pathlib.Path(__file__).resolve().parent.parent
+    r = subprocess.run([sys.executable, str(racine / "scripts" / "versions.py"), "--verifier"], capture_output=True, text=True)
+    vu(r.returncode == 0, "versions des fichiers : " + (r.stderr or r.stdout).strip())
+    for nom in RUBRIQUES:
+        async with Site(nav) as s:
+            await s.ctx.route(re.compile(r"/js/%s\.js" % nom), lambda q: q.fulfill(body="throw new Error('panne simulée')", content_type="text/javascript"))
+            await s.va("", 2200)
+            etat = await s.pg.evaluate("[document.querySelectorAll('#hRest [data-o]').length, document.querySelectorAll('#games article').length, document.body.classList.contains('boot')]")
+            vu(etat[0] > 0 and etat[1] > 0 and not etat[2], f"panne de « {nom} » : l'accueil ne s'affiche plus ({etat})")
+    return E
+
+
+GROUPES = {"modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "monnba": mon_nba, "evenements": evenements, "watch": watch, "liens": liens}
 
 
 async def main():

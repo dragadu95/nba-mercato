@@ -1,5 +1,5 @@
 // Tests de la Safe Zone : formulations qui révèlent un résultat (à masquer) et infos neutres (à laisser lisibles).
-const fs=require("fs"),src=fs.readFileSync(__dirname+"/../index.html","utf8");
+const fs=require("fs"),src=fs.readFileSync(__dirname+"/../js/safe-zone.js","utf8");
 const a=src.indexOf("const SZS="),b=src.indexOf("/* Période protégée",a),c=src.indexOf("const SPN="),d=src.indexOf("const nsOn=",c);
 const {szText}=new Function(src.slice(c,d)+"const spT=t=>SPN.test(t)||SPW.test(t);"+src.slice(a,b)+";return{szText}")();
 const match={categories:["matchs"]},info={categories:["mercato"]};
