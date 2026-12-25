@@ -958,3 +958,20 @@ Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier
 - Pages non lues : AP/ESPN/RTBF/CBS (portrait), 6abc, Lineups, ClutchPoints (Timberwolves-Cavs), Échos du Net.
 - Hors droit, pour le vérificateur : portrait, « 83-73 » et « dix points de suite » (match 5) absents de la page NBA.com ouverte (attribués à d'autres pages non ouvertes) ; match 2 non traité par NBA.com ; fiche LeBron, « Doncic porte l'attaque » sans mention d'une blessure dans RotoWire du 23 (statut du 25 à vérifier) ; fiche Davis : « The Stein Line » non nommé dans la page B/R.
 Consignes du chef de projet appliquées : comparaison des fiches, suivi des reprises (0), au plus 1 citation par brève, photos (rien de nouveau), anonymat. Aucune écartée.
+
+## 2026-12-25 23:25 (Paris)
+relu jusqu'à : 2026-12-25T22:40
+Passage programmé. Artifact lu à la version 1798236285-50b9 ; data.json corrigé et publié (version 1798237423-e633). Dépôt recloné (pull --ff-only impossible, main réécrit à distance).
+5 textes relus (fiches Knicks-Spurs Noël, Doncic/Embiid forfaits, Knicks Hart/Anunoby, Towns prolongation, Kyshawn George), plus quand, retenir, absences, 1 vidéo et veille/file.json (aucune phrase recopiée, aucune cote, source ou sujet interdit).
+- Reprises corrigées ce passage : 0 (suivi P9). Pages ouvertes et comparées : Hoops Rumors (Knicks Notes, Towns, Southeast Notes), theScore (AP), Yahoo/Sporting News et Yahoo live, NBC Sports Philadelphia. Plans, attaques et intertitres différents ; aucune phrase copiée. Citations : 0. Rumeurs au conditionnel et attribuées.
+### Corrections (data.json)
+- Towns prolongation : « selon Charania… message fort » était une lecture de Hoops Rumors, non de Charania : réattribué à Hoops Rumors, au conditionnel.
+- Kyshawn George : chiffre « 23 points comme AJ Dybantsa, victoire 109-102 contre Toronto » retiré (absent de la page citée).
+Retraits : aucun. Vidéos retirées : aucune (lRtmCq9meJU : chaîne NBA Extra - beIN SPORTS France, issue du flux officiel videos/recentes.json ; oEmbed non relu, laissée).
+### Blocage
+Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier, Lillard maintenus).
+### À signaler au chef de projet
+- consignes.md et veille/file.json : rien de juridique.
+- Hors droit, pour le vérificateur : fiche Spurs-Knicks, « 19 sur 22 aux lancers » et 35 minutes présents chez AP/Yahoo mais pas sur la page Yahoo citée pour certains détails (cheville, 1/13, Bridges 0/9 sont sur le live Yahoo) ; fiche Doncic : défaite 132-110 contre Denver et 3 matchs manqués au mollet absents de la page NBC ouverte (ESPN non ouverte) ; Towns : SNY/NBC Sports non ouverts ; fiche Hart : Yahoo (article Wembanyama) cité comme source sans lien avec le sujet.
+- Pages non lues : ESPN (Doncic), NBC Sports/Yahoo (Towns), Eurohoops.
+Consignes du chef de projet appliquées : comparaison des fiches, suivi des reprises (0), au plus 1 citation par brève, photos (rien de nouveau), anonymat. Aucune écartée.
