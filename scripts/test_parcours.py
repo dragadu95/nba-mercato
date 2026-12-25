@@ -376,7 +376,155 @@ async def donnees_douteuses(nav):
     return echecs
 
 
-GROUPES = {"safezone": safezone, "pages": pages, "donnees": donnees_douteuses}
+def etat(**plus):
+    return json.dumps(plus)
+
+
+async def lit(s, cle="nba:catchup"):
+    return await s.pg.evaluate("k=>JSON.parse(localStorage.getItem(k)||'null')", cle)
+
+
+async def lance(s):
+    await s.va("", 1800)
+    await s.pg.locator(".mcu-go").first.click()
+    await s.pg.wait_for_timeout(900)
+
+
+async def clic(s, action):
+    c = s.pg.locator(f'#cu [data-cu="{action}"]').first
+    if not (await c.count() and await c.is_visible()):
+        return False
+    await c.click()
+    await s.pg.wait_for_timeout(300)
+    return True
+
+
+def doublons(run):
+    return [i for i in set(run["ids"]) if run["ids"].count(i) > 1]
+
+
+async def catchup(nav):
+    echecs = []
+
+    def vu(cond, msg):
+        if not cond:
+            echecs.append(msg)
+
+    # première visite : rien de « raté » ; passer n'est pas consulter ; reprise après fermeture et rechargement
+    async with Site(nav) as s:
+        await s.va("", 1800)
+        vu("Tu as raté" not in await s.texte(), "première visite : un faux rattrapage est annoncé")
+        await lance(s)
+        await clic(s, "next")
+        await clic(s, "skip")
+        a = (await lit(s))["run"]
+        etats = [a["done"].get(i) for i in a["ids"][:3]]
+        vu(etats == ["ok", "skip", None], f"états consulté / passé / non consulté : {etats}")
+        vu(not doublons(a), f"doublons dans le programme : {doublons(a)}")
+        vu(a["ids"][1] not in (await lit(s))["seen"], "un contenu passé est enregistré comme consulté")
+        await s.va("", 2800)
+        vu("reprendre" in (await s.pg.locator(".mcu-go").first.inner_text()).lower(), "après rechargement : pas de bouton Reprendre")
+        await s.pg.locator(".mcu-go").first.click()
+        await s.pg.wait_for_timeout(900)
+        b = (await lit(s))["run"]
+        vu(b["ids"] == a["ids"] and b["done"] == a["done"], "la reprise ne rend pas le même programme et les mêmes états")
+        vu(not s.erreurs, f"reprise : {s.erreurs[:2]}")
+        garde = await lit(s)
+    # un article du programme disparaît entre deux visites
+    F = fichiers(donnees([x for x in ARTICLES if x["id"] not in garde["run"]["ids"][2:4]]))
+    async with Site(nav, F, stockage={"nba:catchup": json.dumps(garde)}) as s:
+        await lance(s)
+        for _ in range(3):
+            if not await clic(s, "garder"):
+                break
+        r = (await lit(s))["run"]
+        vu(all(i in r["ids"] or i not in garde["run"]["done"] for i in r["ids"]), "états perdus après un retrait")
+        vu(not s.erreurs, f"article retiré pendant un programme : {s.erreurs[:2]}")
+    # nuits manquées : les soirées sans match ne comptent pas, dix au maximum
+    repere = {"nba:catchup": etat(vue=J(7), used=True), "nba:visite": etat(premier=J(30), dernier=J(7))}
+    async with Site(nav, fichiers(stats=calendrier(sans_match=(3, 4))), stockage=repere) as s:
+        await s.va("", 2000)
+        t = await s.texte()
+        vu("Tu as raté 4 nuits" in t, "nuits manquées avec deux soirées sans match : on attend 4")
+    async with Site(nav, fichiers(stats=calendrier(nuits=20)), stockage={"nba:catchup": etat(vue=J(18), used=True), "nba:visite": etat(premier=J(30))}) as s:
+        await s.va("", 2000)
+        vu("Tu as raté 10 nuits" in await s.texte(), "retour après 18 jours : on attend les dix dernières nuits")
+    # une soirée incomplète n'est jamais comptée comme entièrement rattrapée
+    st = calendrier()
+    m = st["calendrier"]["calendrier"] if "calendrier" in st["calendrier"] else st["calendrier"]
+    m["jours"][J(3)][0].update(sExt=None, sDom=None)
+    async with Site(nav, fichiers(stats=st), stockage=repere) as s:
+        await lance(s)
+        await clic(s, "start")
+        for _ in range(60):
+            if not await clic(s, "next"):
+                break
+        v = (await lit(s))["vue"]
+        vu(J(8) < v < J(3), f"soirée incomplète du {J(3)} comptée comme rattrapée (repère : {v})")
+        vu(not s.erreurs, f"rattrapage : {s.erreurs[:2]}")
+    # quinze matchs dans la nuit ; aucune rencontre la dernière nuit
+    for nom, cal in (("15 matchs", calendrier(matchs_par_nuit=15, nuits=3)), ("nuit sans match", calendrier(sans_match=(1,)))):
+        async with Site(nav, fichiers(stats=cal), stockage={"nba:catchup": etat(min=30)}) as s:
+            await lance(s)
+            r = (await lit(s) or {}).get("run") or {}
+            vu(r.get("ids") and not doublons(r), f"{nom} : programme vide ou en double")
+            vu(sum(r.get("secs", {}).values()) <= 30 * 60 * 1.1, f"{nom} : programme plus long qu'annoncé")
+            vu(not s.erreurs, f"{nom} : {s.erreurs[:2]}")
+    return echecs
+
+
+async def ouvre_et_parcourt(s, nom, echecs, attendu="NEUTREMERCATO"):
+    for h in ("", "#/fil", "#/mon-nba", "#/videos", "#/stats", "#/radar"):
+        await s.va(h, 1500)
+    await s.va("#/fil", 1500)
+    if attendu not in await s.texte():
+        echecs.append(f"{nom} : le fil est vide")
+    await lance(s)
+    if not await s.pg.locator("#cu").is_visible():
+        echecs.append(f"{nom} : My Catch Up ne s'ouvre pas")
+    if s.erreurs:
+        echecs.append(f"{nom} : {sorted(set(s.erreurs))[:2]}")
+
+
+async def pannes(nav):
+    echecs = []
+    # stockage du navigateur abîmé : chaque clé contient n'importe quoi
+    cles = ["catchup", "mon", "fav", "gardes", "lus", "vbad", "vdur", "visite", "stseen", "szp", "szl", "nospoil", "cltab", "team"]
+    for nom, val in (("stockage illisible", "{pas du json"), ("stockage de mauvais type", "null"), ("stockage inattendu", '"x"')):
+        async with Site(nav, stockage={"nba:" + k: val for k in cles}) as s:
+            await ouvre_et_parcourt(s, nom, echecs)
+    async with Site(nav) as s:
+        await s.ctx.add_init_script("Object.defineProperty(window,'localStorage',{get(){throw new DOMException('refusé','SecurityError')}})")
+        await ouvre_et_parcourt(s, "stockage indisponible", echecs)
+    # une source secondaire en panne ne vide pas la page
+    for q in ("stats/calendrier.json", "stats/interet.json", "stats/feuilles.json", "videos/archive.json", "data-accueil.json"):
+        for k in ("503", "illisible"):
+            async with Site(nav, faute=lambda x, q=q, k=k: k if x == q else None) as s:
+                await s.va("", 2000)
+                await s.va("#/fil", 2000)
+                if "NEUTREMERCATO" not in await s.texte():
+                    echecs.append(f"{q} {k} : le fil est vide")
+                await s.va("#/stats", 1500)
+                await s.va("#/videos", 1500)
+                if s.erreurs:
+                    echecs.append(f"{q} {k} : {s.erreurs[:2]}")
+    # les actus indisponibles : message clair, et le bouton Réessayer fonctionne vraiment
+    panne = {"oui": True}
+    async with Site(nav, faute=lambda q: "503" if panne["oui"] and q.startswith("data") else None) as s:
+        await s.va("", 2500)
+        if "momentanément indisponibles" not in await s.texte():
+            echecs.append("actus en panne : pas de message d'erreur")
+        panne["oui"] = False
+        await s.pg.locator("#encore").click()
+        await s.pg.wait_for_timeout(2500)
+        await s.pg.goto(BASE + "#/fil")
+        await s.pg.wait_for_timeout(1500)
+        if "NEUTREMERCATO" not in await s.texte():
+            echecs.append("Réessayer ne recharge pas les actus")
+    return echecs
+
+
+GROUPES = {"safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes}
 
 
 async def main():

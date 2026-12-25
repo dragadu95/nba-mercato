@@ -1121,7 +1121,9 @@ document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest
   if(!$("rd").hidden&&openId)openRd(openId);else{rerender();if(view=="stats")stats();if(view=="home"){renderGames()}}},true);
 /* Vidéos : le lecteur YouTube signale lui-même une vidéo bloquée (droits, pays, intégration). On la retient 3 jours. */
 const VBK="nba:vbad";let VBAD={},VDUR={};
-try{VBAD=JSON.parse(localStorage.getItem(VBK)||"{}");for(const k in VBAD)if(Date.now()-VBAD[k]>2592e5)delete VBAD[k];VDUR=JSON.parse(localStorage.getItem("nba:vdur")||"{}")}catch(e){}
+/* un stockage abîmé ou d'un autre format ne doit rien bloquer : on repart de vide pour la seule valeur en cause */
+const lsObj=k=>{try{const v=JSON.parse(localStorage.getItem(k));return v&&typeof v=="object"&&!Array.isArray(v)?v:{}}catch(e){return{}}};
+try{VBAD=lsObj(VBK);for(const k in VBAD)if(Date.now()-VBAD[k]>2592e5)delete VBAD[k];VDUR=lsObj("nba:vdur")}catch(e){}
 let YTP=null;
 const ytApi=()=>YTP||(YTP=new Promise((ok,ko)=>{if(window.YT&&window.YT.Player)return ok();window.onYouTubeIframeAPIReady=ok;const s=document.createElement("script");s.src="https://www.youtube.com/iframe_api";s.onerror=()=>{YTP=null;s.remove();ko()};document.head.append(s)}));
 function vFail(id,code,f){
@@ -1559,7 +1561,7 @@ function surprise(last){if(!CAL||!last)return null;const W={},P={};
 /* Mon NBA : tout est stocké sur l'appareil (clé nba:mon), aucun compte */
 const MONK="nba:mon";let MON={teams:[],players:[],cats:[],last:"",prev:""},MREV=new Set();
 function monSave(){try{localStorage.setItem(MONK,JSON.stringify(MON))}catch(e){}}
-(function(){try{Object.assign(MON,JSON.parse(localStorage.getItem(MONK)||"{}"))}catch(e){}
+(function(){Object.assign(MON,lsObj(MONK));for(const k of ["teams","players","cats"])if(!Array.isArray(MON[k]))MON[k]=[];
   const lm=Date.parse(MON.last||"");if(!MON.last||!(Date.now()-lm<30*60*1000)){MON.prev=MON.last||"";MON.last=new Date().toISOString();monSave()}})();
 const monOn=()=>MON.teams.length||MON.players.length||MON.cats.length,
   parisOf=iso=>iso?new Date(iso).toLocaleString("sv-SE",{timeZone:"Europe/Paris"}).replace(" ","T"):"",
@@ -1968,7 +1970,7 @@ function retards(){const e=$("ed");if(!e)return;const age=v=>{const t=Date.parse
   e.querySelectorAll(".ret").forEach(x=>x.remove());
   const vieux=e.querySelector(".stale");if(vieux){L.unshift("scores");vieux.remove()}
   if(L.length)e.insertAdjacentHTML("beforeend",` <span class="stale ret">· en retard : ${L.join(", ")}</span>`)}
-const BRUT=new Map();let GARDES={},ARCH=[];try{GARDES=JSON.parse(localStorage.getItem("nba:gardes")||"{}")||{}}catch(e){}
+const BRUT=new Map();let GARDES={},ARCH=[];GARDES=lsObj("nba:gardes");
 function gardes(){for(const id of favs){const b=BRUT.get(id);if(b)GARDES[id]=JSON.parse(b)}
   for(const id in GARDES)if(!favs.has(id))delete GARDES[id];
   try{localStorage.setItem("nba:gardes",JSON.stringify(GARDES))}catch(e){}
@@ -2297,7 +2299,9 @@ if(typeof items!="undefined"&&items.length)window.radarRefresh();
 const KEY="nba:catchup",box=$("cu"),VID=180; /* résumé : 3 min tant que la durée réelle n'est pas connue, pour que le programme ne repose pas sur une vidéo */
 const MODES={2:["Express","L’incontournable"],5:["L’essentiel","Brief, actus, performances"],15:["Highlights","L’essentiel, les matchs et les résumés disponibles"],30:["Immersion","Dossiers, mercato, stats"]};
 let S={min:5,boost:true,used:false,run:null,seen:{},stats:{},last:""};
-try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)||"{}"))}catch(e){}
+Object.assign(S,lsObj(KEY));
+if(!S.seen||typeof S.seen!="object")S.seen={};if(!S.stats||typeof S.stats!="object")S.stats={};if(![2,5,15,30].includes(S.min))S.min=5;
+if(S.run&&!(Array.isArray(S.run.ids)&&S.run.done&&typeof S.run.done=="object"))S.run=null;
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 let VDISPO=null; /* des résumés vidéo existent-ils pour cette nuit ? (inconnu tant que le programme n'est pas ouvert) */
 const modeTxt=k=>k==15&&VDISPO===false?"L’essentiel, les matchs et leurs chiffres":MODES[k][1];
@@ -2477,9 +2481,10 @@ function suivi(){const n=CAL?night():"";if(!n||!INT)return;let p="";try{p=(JSON.
   if((!S.vue||faux||!S.used&&manquees().length<2)&&S.vue!=n){S.vue=n;save()}}
 /* fin d'un programme : on n'avance que jusqu'à la dernière nuit dont rien n'a été passé */
 function rattrape(r){const n=night();if(!n)return;
-  if(!r.ratt){if(prog.filter(x=>r.done[x.id]=="ok").length>=.75*prog.length&&(!S.vue||S.vue<n))S.vue=n;return}
+  if(!r.ratt){const e=etatSoiree(n);if((!e||e[0]=="ok")&&prog.filter(x=>r.done[x.id]=="ok").length>=.75*prog.length&&(!S.vue||S.vue<n))S.vue=n;return}
   const passe=new Set(prog.filter(x=>r.done[x.id]!="ok"&&x.type!="brief").map(x=>x.nuit||(x.o?dkey(x.o.date):n)));
-  for(const d of [...r.ratt].sort()){if([...passe].some(p=>p<=d))break;S.vue=d}}
+  /* une soirée dont il manque des scores ou des feuilles n'est jamais comptée comme rattrapée */
+  for(const d of [...r.ratt].sort()){const e=etatSoiree(d);if([...passe].some(p=>p<=d)||e&&e[0]!="ok")break;S.vue=d}}
 const resumeAbs=()=>{const N=manquees(),k=items.filter(o=>!isGrand(o)&&!S.seen[o.id]&&!LUS.has(o.id)&&utile(o)&&((o.equipes||[]).some(t=>MON.teams.includes(t))||(o.joueurs||[]).some(p=>MON.players.includes(p)))&&dkey(o.date)>=N[0]).length;
   return{n:N.length,k,txt:"Tu as raté "+N.length+" nuits NBA"}};
 function build(){return absent()&&S.ratt!==false?rattrapage(S.min):range(compose(S.min,candidats(S.min),[]))}
