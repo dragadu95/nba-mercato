@@ -139,3 +139,15 @@ body{padding-bottom:calc(var(--tabh) + env(safe-area-inset-bottom) + 60px)}
 .nmatch[hidden]{display:none}
 .nmatch b{font-size:14px}
 .nmatch span{font-size:12px;color:var(--mut)}
+/* « À la une » sur l'accueil : cartes plus petites (le fil et les fiches gardent leur taille) */
+.gfs .une,.gfs .gf{width:min(70vw,290px)}
+.gfs .une{padding:14px 14px 12px;gap:6px}
+.gfs .une .ph{margin:-14px -14px 4px;max-height:170px}
+.gfs .une h2{font-size:24px;line-height:1.05}
+.gfs .une p,.gfs .gf p{font-size:13px;line-height:1.45;-webkit-line-clamp:2}
+.gfs .une .stat b{font-size:40px}
+.gfs .une .stat span,.gfs .gf .band small{font-size:12.5px}
+.gfs .gf .band{padding:10px 14px}
+.gfs .gf .big{font-size:36px}
+.gfs .gf .body{padding:10px 14px 12px;gap:6px}
+.gfs .gf h3{font-size:21px;line-height:1.08}
