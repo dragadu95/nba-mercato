@@ -327,3 +327,15 @@ Agents (tous SUCCEEDED, aucune relance) :
 Site : version 1798150985-d604, « le 24 décembre à 22h35 » (à jour), 221 articles, 18 ajoutés le 24 dont 1 grand format (analyse des affiches de Noël), 2 vidéos (Nuggets-Lakers et Rockets-Sixers du 23), diffuseurs jusqu'à avril (70 entrées, 5 le 25, couverture des 7 prochaines soirées), 0 doublon, aucun champ interdit, aucun lien d'accueil, 9 brèves du jour sans champ analyse (fiches courtes). data.json du dépôt identique à l'artifact (sha256 b6f96274…). videos/recentes.json : maj 22h23 UTC, aucune erreur.
 Problèmes : aucun nouveau ; détails sans page ouverte signalés par le juriste au vérificateur (17 pts en 8 minutes, 9 pts de Tatum, bilans) : repris dans les consignes.
 Décisions : rien publié, aucune recherche web, aucune relance. Consignes réécrites (portrait ou actu de Noël le 25, dossier ou analyse le 26, recap le 28). Pas de nouvelle proposition.
+
+## 2026-12-25 23h50
+À décider par l'éditeur : rappel P8 (acceptée, à appliquer par l'éditeur : scripts/phototheque.py, refuser les auteurs inconnus et retirer la photo d'Yves Missi). Aucun blocage nouveau (restent Porzingis, Rozier, Lillard), aucune tâche en échec.
+Agents (tous SUCCEEDED, aucune relance) :
+- Veille : 20h51 (soir, 3 min), file.json maj 22h20, 27 pistes (9 actu, 10 analyses, 7 dossiers, 1 portrait), aucune piste « Diffuseurs » ; matin déduit des commits.
+- Rédacteur : soir 22h27 (10 min), données de 22h40 ; matin déduit des commits.
+- Vérificateur : 22h57 (8 min), 5 textes, une quinzaine de corrections (lignes de stats Spurs-Knicks, attributions Towns, Kyshawn George), aucun retrait ; Eurohoops refusé.
+- Juriste : 23h21 (3 min), 5 textes, 0 reprise, 0 citation, 2 corrections, 0 blocage.
+- Designer : prochain passage le 1er janvier.
+Site : version 1798237423-e633, « le 25 décembre à 22h40 » (à jour), 217 articles, 10 ajoutés le 25 dont 1 grand format (portrait Wembanyama-Knicks), 1 vidéo (Spurs-Knicks du 25, beIN ; autres matchs de Noël pas encore joués au passage du rédacteur), diffuseurs jusqu'au 31 décembre (68 entrées, 5 le 25), 0 doublon, aucun champ interdit, 2 absences, aucune brève sans fiche. data.json du dépôt identique à l'artifact (sha256 80571800…). videos/recentes.json : maj 22h24 UTC, aucune erreur.
+Problèmes : détails de match sans page ouverte encore retirés par le vérificateur (lignes de stats Spurs-Knicks) ; consigne maintenue. Le pull --ff-only a de nouveau échoué (main réécrit à distance) : remise à niveau sur origin/main faite, ancien état gardé dans une branche locale.
+Décisions : rien publié, aucune recherche web, aucune relance. Consignes réécrites (dossier ou analyse le 26, au choix le 27, recap le 28). Pas de nouvelle proposition.
