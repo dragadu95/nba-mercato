@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-24",
+ "maj": "2026-12-25",
  "source": "Wikimedia Commons (photos d'action) et photo principale des fiches Wikidata (portraits), licences CC0, domaine public, CC BY et CC BY-SA uniquement",
  "joueurs": {
   "AJ Dybantsa": {
@@ -1416,7 +1416,8 @@
   },
   "Ayo Dosunmu": {
    "aucune": true,
-   "verifie": "2026-12-18",
+   "verifie": "2026-12-25",
+   "ne": "2000-01-17",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Ayo_Dosunmu_with_the_Chicago_Bulls_in_January_1%2C_2022.jpg/500px-Ayo_Dosunmu_with_the_Chicago_Bulls_in_January_1%2C_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Ayo_Dosunmu_with_the_Chicago_Bulls_in_January_1,_2022.jpg",
@@ -1430,8 +1431,7 @@
     "credit": "Photo : All-Pro Reels, CC BY-SA 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
-   "pv": 3,
-   "ne": "2000-01-17"
+   "pv": 3
   },
   "Baba Miller": {
    "aucune": true,
@@ -1522,7 +1522,7 @@
   },
   "Ben Sheppard": {
    "aucune": true,
-   "verifie": "2026-12-18",
+   "verifie": "2026-12-25",
    "portrait": null,
    "pv": 3
   },
@@ -1794,7 +1794,7 @@
   },
   "Brandin Podziemski": {
    "aucune": true,
-   "verifie": "2026-12-18",
+   "verifie": "2026-12-25",
    "portrait": null,
    "pv": 3
   },
@@ -6484,7 +6484,8 @@
   },
   "Jabari Smith Jr.": {
    "aucune": true,
-   "verifie": "2026-12-18",
+   "verifie": "2026-12-25",
+   "ne": "2003-05-13",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Jabari_Smith_Jr.jpg/500px-Jabari_Smith_Jr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Jabari_Smith_Jr.jpg",
@@ -6498,8 +6499,7 @@
     "credit": "Photo : Gamecock Central, CC BY 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
-   "pv": 3,
-   "ne": "2003-05-13"
+   "pv": 3
   },
   "Jack Kayil": {
    "aucune": true,
@@ -15950,7 +15950,7 @@
   },
   "Yang Hansen": {
    "aucune": true,
-   "verifie": "2026-12-18",
+   "verifie": "2026-12-25",
    "portrait": null,
    "pv": 3
   },
