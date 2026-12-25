@@ -630,7 +630,51 @@ async def mon_nba(nav):
     return E
 
 
-GROUPES = {"safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "monnba": mon_nba}
+# ---------- Un même événement = une seule carte ----------
+async def evenements(nav):
+    E = []
+
+    def vu(cond, msg):
+        if not cond:
+            E.append(msg)
+
+    def a(i, titre, joueur, cats=("blessures",), jours=0, src="Source A", **plus):
+        return art(i, list(cats), titre, "Résumé " + i, [joueur], ["Utah Jazz"], {}, date=J(jours), ajouteLe=J(jours) + "T06:00", source=src, **plus)
+
+    A = [a("e1", "Darryn Peterson absent dix jours, précise le club", "Darryn Peterson", jours=0, src="Source B"),
+         a("e2", "Darryn Peterson absent une à deux semaines", "Darryn Peterson", jours=1),
+         a("f1", "Fait Alpha premier article", "Joueur Alpha", jours=1, fait={"id": "alpha", "apport": "nouveau"}),
+         a("f2", "Tout autre titre sans rapport", "Joueur Alpha", src="Source C", fait={"id": "alpha", "apport": "contradiction"}),
+         a("s1", "Norman Powell touché au genou droit", "Norman Powell"),
+         a("s2", "Les Heat envisagent un échange pour Norman Powell", "Norman Powell", cats=("mercato",)),
+         a("x1", "Keyonte George sorti cheville tordue", "Keyonte George", fait={"id": "k1", "apport": "nouveau"}),
+         a("x2", "Keyonte George sorti cheville tordue hier", "Keyonte George", fait={"id": "k2", "apport": "nouveau"})]
+    d = donnees()
+    d["articles"] = A
+    d.pop("retenir", None)
+    async with Site(nav, fichiers(d), stockage={"nba:nospoil": "0"}) as s:
+        await s.va("#/fil", 2500)
+        n = lambda i: s.pg.locator(f'#list [data-o="{i}"]').count()
+        vu(await n("e1") == 1 and await n("e2") == 0, "même blessure : deux cartes au lieu d'une")
+        vu(await n("f2") == 1 and await n("f1") == 0, "même « fait » : non réuni")
+        vu(await n("s1") == 1 and await n("s2") == 1, "même joueur, sujets différents : réunis à tort")
+        vu(await n("x1") + await n("x2") == 2, "deux « faits » différents réunis")
+        t = await s.pg.inner_text('#list [data-o="e1"]')
+        vu("2 articles · 2 sources" in t, f"ligne d'événement absente : {t}")
+        await s.pg.click('#list [data-o="f2"]')
+        await s.pg.wait_for_timeout(600)
+        r = await s.pg.inner_text("#rdC")
+        vu("Cet événement" in r or "CET ÉVÉNEMENT" in r, "chronologie absente")
+        vu("Contradiction" in r and "Au départ" in r and "Source C" in r, f"évolution ou attribution absente : {r[:400]}")
+        await s.pg.click('#rdC .evb [data-o="f1"]')
+        await s.pg.wait_for_timeout(600)
+        vu("Fait Alpha premier" in await s.pg.inner_text("#rdT"), "article précédent non ouvert")
+        vu(not s.erreurs, f"erreurs : {s.erreurs}")
+        vu(await s.pg.evaluate("document.documentElement.scrollWidth<=innerWidth"), "débordement horizontal")
+    return E
+
+
+GROUPES = {"safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "monnba": mon_nba, "evenements": evenements}
 
 
 async def main():
