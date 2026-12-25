@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-25T19:41",
+ "maj": "2026-12-25T21:17",
  "source": "Basketball-Reference (Sports Reference)",
  "note": "Heures de début en heure de Paris. Diffuseurs en France : voir le programme du site.",
  "jours": {
@@ -6930,12 +6930,13 @@
     "dateParis": "2026-12-25",
     "ext": "San Antonio Spurs",
     "dom": "New York Knicks",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 93,
+    "sDom": 91,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": false,
+    "sourceScore": "BALLDONTLIE"
    },
    {
     "date": "2026-12-25",

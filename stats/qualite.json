@@ -1,16 +1,16 @@
 {
- "genere": "2026-12-25T19:41",
+ "genere": "2026-12-25T21:17",
  "jeux": {
   "articles": {
    "maj": "2026-12-25T10:40",
    "statut": "a_jour"
   },
   "calendrier": {
-   "maj": "2026-12-25T19:41",
+   "maj": "2026-12-25T21:17",
    "statut": "a_jour"
   },
   "feuilles": {
-   "maj": "2026-12-25T19:41",
+   "maj": "2026-12-25T21:17",
    "statut": "a_jour"
   },
   "classement": {
@@ -30,77 +30,296 @@
    "statut": "a_jour"
   }
  },
+ "matin": {
+  "programmes": 5,
+  "matchs": 5,
+  "scores": 1,
+  "annules": 0,
+  "reportes": 0,
+  "confirmes": 0,
+  "provisoires": [
+   "New York Knicks"
+  ],
+  "conflits": [],
+  "complets": [],
+  "recommandations": 1,
+  "videos": 0,
+  "doublons": [],
+  "date": "2026-12-25",
+  "etat": "encours"
+ },
  "soirees": {
-  "2026-12-14": {
-   "statut": "confirmee",
-   "matchs": 11,
-   "scores": 11,
-   "feuilles": 11,
-   "manque": []
-  },
   "2026-12-15": {
    "statut": "confirmee",
    "matchs": 2,
    "scores": 2,
    "feuilles": 2,
-   "manque": []
+   "manque": [],
+   "programmes": 2,
+   "annules": 0,
+   "reportes": 0,
+   "confirmes": 2,
+   "provisoires": [],
+   "conflits": [],
+   "complets": [
+    "Cleveland Cavaliers",
+    "Portland Trail Blazers"
+   ],
+   "recommandations": 2,
+   "videos": 0,
+   "doublons": [],
+   "etat": "prete"
   },
   "2026-12-16": {
    "statut": "confirmee",
    "matchs": 13,
    "scores": 13,
    "feuilles": 13,
-   "manque": []
+   "manque": [],
+   "programmes": 13,
+   "annules": 0,
+   "reportes": 0,
+   "confirmes": 13,
+   "provisoires": [],
+   "conflits": [],
+   "complets": [
+    "Boston Celtics",
+    "Charlotte Hornets",
+    "Detroit Pistons",
+    "Indiana Pacers",
+    "Orlando Magic",
+    "Brooklyn Nets",
+    "Toronto Raptors",
+    "Chicago Bulls",
+    "Memphis Grizzlies",
+    "New Orleans Pelicans",
+    "Oklahoma City Thunder",
+    "Houston Rockets",
+    "Minnesota Timberwolves"
+   ],
+   "recommandations": 13,
+   "videos": 0,
+   "doublons": [],
+   "etat": "prete"
   },
   "2026-12-17": {
    "statut": "confirmee",
    "matchs": 3,
    "scores": 3,
    "feuilles": 3,
-   "manque": []
+   "manque": [],
+   "programmes": 3,
+   "annules": 0,
+   "reportes": 0,
+   "confirmes": 3,
+   "provisoires": [],
+   "conflits": [],
+   "complets": [
+    "Indiana Pacers",
+    "Philadelphia 76ers",
+    "Denver Nuggets"
+   ],
+   "recommandations": 3,
+   "videos": 0,
+   "doublons": [],
+   "etat": "prete"
   },
   "2026-12-18": {
    "statut": "confirmee",
    "matchs": 12,
    "scores": 12,
    "feuilles": 12,
-   "manque": []
+   "manque": [],
+   "programmes": 12,
+   "annules": 0,
+   "reportes": 0,
+   "confirmes": 12,
+   "provisoires": [],
+   "conflits": [],
+   "complets": [
+    "Charlotte Hornets",
+    "Toronto Raptors",
+    "Washington Wizards",
+    "Boston Celtics",
+    "Brooklyn Nets",
+    "Detroit Pistons",
+    "Memphis Grizzlies",
+    "Miami Heat",
+    "Milwaukee Bucks",
+    "Minnesota Timberwolves",
+    "New Orleans Pelicans",
+    "San Antonio Spurs"
+   ],
+   "recommandations": 12,
+   "videos": 0,
+   "doublons": [],
+   "etat": "prete"
   },
   "2026-12-19": {
    "statut": "confirmee",
    "matchs": 4,
    "scores": 4,
    "feuilles": 4,
-   "manque": []
+   "manque": [],
+   "programmes": 4,
+   "annules": 0,
+   "reportes": 0,
+   "confirmes": 4,
+   "provisoires": [],
+   "conflits": [],
+   "complets": [
+    "Charlotte Hornets",
+    "Atlanta Hawks",
+    "Dallas Mavericks",
+    "Denver Nuggets"
+   ],
+   "recommandations": 4,
+   "videos": 0,
+   "doublons": [],
+   "etat": "prete"
   },
   "2026-12-20": {
    "statut": "confirmee",
    "matchs": 10,
    "scores": 10,
    "feuilles": 10,
-   "manque": []
+   "manque": [],
+   "programmes": 10,
+   "annules": 0,
+   "reportes": 0,
+   "confirmes": 10,
+   "provisoires": [],
+   "conflits": [],
+   "complets": [
+    "Brooklyn Nets",
+    "Toronto Raptors",
+    "Memphis Grizzlies",
+    "Cleveland Cavaliers",
+    "Miami Heat",
+    "Atlanta Hawks",
+    "New Orleans Pelicans",
+    "Boston Celtics",
+    "Milwaukee Bucks",
+    "LA Clippers"
+   ],
+   "recommandations": 10,
+   "videos": 2,
+   "doublons": [],
+   "etat": "prete"
   },
   "2026-12-21": {
    "statut": "confirmee",
    "matchs": 10,
    "scores": 10,
    "feuilles": 10,
-   "manque": []
+   "manque": [],
+   "programmes": 10,
+   "annules": 0,
+   "reportes": 0,
+   "confirmes": 10,
+   "provisoires": [],
+   "conflits": [],
+   "complets": [
+    "Charlotte Hornets",
+    "Cleveland Cavaliers",
+    "Orlando Magic",
+    "Brooklyn Nets",
+    "Miami Heat",
+    "Minnesota Timberwolves",
+    "New Orleans Pelicans",
+    "San Antonio Spurs",
+    "Los Angeles Lakers",
+    "LA Clippers"
+   ],
+   "recommandations": 10,
+   "videos": 1,
+   "doublons": [],
+   "etat": "prete"
   },
   "2026-12-22": {
    "statut": "confirmee",
    "matchs": 3,
    "scores": 3,
    "feuilles": 3,
-   "manque": []
+   "manque": [],
+   "programmes": 3,
+   "annules": 0,
+   "reportes": 0,
+   "confirmes": 3,
+   "provisoires": [],
+   "conflits": [],
+   "complets": [
+    "Washington Wizards",
+    "Oklahoma City Thunder",
+    "Golden State Warriors"
+   ],
+   "recommandations": 3,
+   "videos": 2,
+   "doublons": [],
+   "etat": "prete"
   },
   "2026-12-23": {
    "statut": "confirmee",
    "matchs": 15,
    "scores": 15,
    "feuilles": 15,
-   "manque": []
+   "manque": [],
+   "programmes": 15,
+   "annules": 0,
+   "reportes": 0,
+   "confirmes": 15,
+   "provisoires": [],
+   "conflits": [],
+   "complets": [
+    "Atlanta Hawks",
+    "Orlando Magic",
+    "Washington Wizards",
+    "Boston Celtics",
+    "Brooklyn Nets",
+    "Miami Heat",
+    "New York Knicks",
+    "Philadelphia 76ers",
+    "Memphis Grizzlies",
+    "Milwaukee Bucks",
+    "New Orleans Pelicans",
+    "Phoenix Suns",
+    "Los Angeles Lakers",
+    "Sacramento Kings",
+    "LA Clippers"
+   ],
+   "recommandations": 15,
+   "videos": 2,
+   "doublons": [],
+   "etat": "prete"
+  },
+  "2026-12-25": {
+   "statut": "indisponible",
+   "matchs": 5,
+   "scores": 1,
+   "feuilles": 0,
+   "manque": [
+    "Miami Heat @ Boston Celtics",
+    "Philadelphia 76ers @ Los Angeles Lakers",
+    "Oklahoma City Thunder @ Minnesota Timberwolves",
+    "Denver Nuggets @ Golden State Warriors",
+    "San Antonio Spurs @ New York Knicks"
+   ],
+   "programmes": 5,
+   "annules": 0,
+   "reportes": 0,
+   "confirmes": 0,
+   "provisoires": [
+    "New York Knicks"
+   ],
+   "conflits": [],
+   "complets": [],
+   "recommandations": 1,
+   "videos": 0,
+   "doublons": [],
+   "etat": "encours"
   }
  },
- "anomalies": []
+ "anomalies": [
+  "soirée du 2026-12-25 indisponible : Miami Heat @ Boston Celtics, Philadelphia 76ers @ Los Angeles Lakers, Oklahoma City Thunder @ Minnesota Timberwolves, Denver Nuggets @ Golden State Warriors, San Antonio Spurs @ New York Knicks"
+ ]
 }
