@@ -1,0 +1,26 @@
+# Tests de non-régression des parcours, sur des données fictives : Safe Zone, pages partagées,
+# quarantaine, My Catch Up et pannes. Aucun secret, aucune écriture dans le dépôt.
+name: Tests des parcours
+on:
+  push:
+    branches: [main, "p0-*"]
+    paths: [index.html, 404.html, sw.js, scripts/**, .github/workflows/parcours.yml]
+  pull_request:
+    paths: [index.html, scripts/**]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  parcours:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install playwright==$PW && python3 -m playwright install --with-deps chromium
+        env:
+          PW: "1.63.0"
+      - run: node scripts/test_safezone.js
+      - run: python3 scripts/test_parcours.py

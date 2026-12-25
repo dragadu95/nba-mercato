@@ -15,7 +15,9 @@ def slug(t):
     t = unicodedata.normalize("NFD", str(t)); t = "".join(c for c in t if not unicodedata.combining(c)).lower()
     return re.sub(r"[^a-z0-9]+", "-", t).strip("-")
 ok_url = lambda u: isinstance(u, str) and re.match(r"^https?://", u) and len(u.split("/")) > 3 and len(u.split("/", 3)[3]) > 12
-A = sorted(D["articles"], key=lambda a: (a["date"], a.get("ajouteLe") or ""), reverse=True)
+try: QZ = J("quarantaine.json")["articles"]
+except Exception: QZ = {}
+A = sorted([a for a in D["articles"] if a.get("id") not in QZ], key=lambda a: (a["date"], a.get("ajouteLe") or ""), reverse=True)
 CSS = ("body{margin:0;font:17px/1.55 system-ui,-apple-system,Segoe UI,sans-serif;background:#0e0f12;color:#ececf1}"
        "main{max-width:720px;margin:0 auto;padding:20px 18px 60px}a{color:#ff8a3d}h1{font-size:28px;line-height:1.2}h2{font-size:20px;margin-top:28px}"
        ".m{color:#9a9aa6;font-size:14px}.app{display:inline-block;margin:14px 0;padding:10px 16px;border-radius:12px;background:#ff6a13;color:#fff;text-decoration:none;font-weight:600}"
@@ -59,6 +61,13 @@ def sensible(a):
     t = f'{a["titre"]} {a.get("resume") or ""}'.replace("’", "'")
     return ("matchs" in a.get("categories", []) or a.get("genre") == "recap" or bool(SZ.search(t)) or bool(SZ_MATCH.search(t) and "matchs" in a.get("categories", []))
             or bool(RESULTAT.search(re.sub(r"^\d{4}-\d\d-\d\d-?", "", a["id"]) + " " + t)))
+def corps_sensible(a):
+    # titre anodin, mais un score ou un vainqueur dans le texte : seul le texte est voilé
+    f, p = a.get("fiche") or {}, a.get("papier") or {}
+    e = p.get("encadre") or {}
+    t = [f.get(k) for k in ("quoi", "contexte", "analyse", "suite")] + list(f.get("chiffres") or []) + [p.get("chapo"), e.get("titre")] + list(e.get("lignes") or [])
+    t += [x.get(k) for x in p.get("sections") or [] if x for k in ("intertitre", "texte")]
+    return bool(SZ.search(" ".join(x for x in t if isinstance(x, str)).replace("’", "'")))
 def url_art(a): return f'a/{code_a(a["id"])}/' if sensible(a) else f'article/{a["id"]}/'
 # Safe Zone sur les pages ouvertes en direct : mêmes réglages que l'appli (activée par défaut, 48 h)
 CSS += "html.sz [data-sp]:not(.ok){display:none}.szb{display:block;margin:6px 0;padding:8px 12px;border:1px solid #ff6a13;border-radius:10px;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}li .szb{font-size:15px}"
@@ -99,6 +108,7 @@ files = {}
 for a in A:
     f, p = a.get("fiche") or {}, a.get("papier") or {}
     c = f'<p class="m">{esc(a["date"])} · {esc(", ".join(a.get("categories", [])))}</p><h1>{esc(a["titre"])}</h1>'
+    tete = len(c)
     if p:
         c += f"<p><b>{esc(p.get('chapo',''))}</b></p>"
         for s in p.get("sections", []): c += f"<h2>{esc(s.get('intertitre',''))}</h2>{paras(s.get('texte'))}"
@@ -128,12 +138,16 @@ for a in A:
     if sensible(a):
         eq = " et ".join(a.get("equipes", [])[:2])
         ap = ((f"{eq} : " if eq else "") + f"une actu NBA du {jour(a['date'])}, sans spoiler", (f"{eq}, {jour(a['date'])}. " if eq else f"Le {jour(a['date'])}. ") + "Ouvre l'article quand tu veux connaître le résultat.")
-        if (dt.date.today() - dt.date.fromisoformat(a["date"][:10])).days <= 7: onglet = ap
+        if (dt.date.today() - dt.date.fromisoformat(a["date"][:10])).days <= 7:
+            onglet = ap
+            ld["headline"], ld["description"] = ap   # les données structurées aussi restent neutres
         ld["mainEntityOfPage"] = BASE + url_art(a)
     else:
         for n in a.get("joueurs", [])[:1]:
             ph = portrait(n)
             if ph: image = ph["url"]; ld["image"] = [image]; c += figure(n, ph)
+    if not sensible(a) and corps_sensible(a):
+        c = c[:tete] + f'<div data-sp="{esc(a["date"][:10])}" data-quoi="Texte qui cite un résultat">{c[tete:]}</div>'
     c = voile(a, c, " et ".join(a.get("equipes", [])[:2]) or None)
     for u in (f'article/{a["id"]}/', f'a/{code_a(a["id"])}/'):
         files[u + "index.html"] = page(u, a["titre"], desc, c, ld, "article", ap, url_art(a), image, f"article/{code_a(a['id'])}", onglet)
@@ -167,11 +181,12 @@ for t in sorted(rec):
     r = rec[t]
     joueurs = sorted([n for n, e in EFF["joueurs"].items() if e.get("equipe") == t and S.get(n, {}).get("g", 0) >= 5], key=lambda n: -S[n]["v"]["pts"])
     arts = [a for a in A if t in a.get("equipes", [])][:15]
-    c = f'<h1>{esc(t)}</h1><p>Bilan de la saison : {r["v"]} victoires, {r["d"]} défaites.</p>'
+    # le bilan bouge avec le dernier résultat : voilé comme lui, et absent de la description
+    c = f'<h1>{esc(t)}</h1><p data-sp="{esc(str(CL.get("maj") or dt.date.today().isoformat())[:10])}" data-quoi="Bilan masqué">Bilan de la saison : {r["v"]} victoires, {r["d"]} défaites.</p>'
     if joueurs: c += "<h2>Joueurs de la rotation</h2>" + ul([f'<a href="{BASE}joueur/{slug(n)}/">{esc(n)}</a>' for n in joueurs[:15]])
     if arts: c += "<h2>L'actualité</h2>" + liste(arts)
     ld = {"@context": "https://schema.org", "@type": "SportsTeam", "name": t, "sport": "Basketball", "url": BASE + f"equipe/{slug(t)}/"}
-    files[f"equipe/{slug(t)}/index.html"] = page(f"equipe/{slug(t)}/", t, f"{t} : {r['v']} victoires, {r['d']} défaites. Actualité, mercato, rumeurs et effectif.", c, ld)
+    files[f"equipe/{slug(t)}/index.html"] = page(f"equipe/{slug(t)}/", t, f"{t} : actualité, mercato, rumeurs et effectif.", c, ld)
 
 # --- rubriques de l'appli : une adresse lisible par Google et pour les partages (aucun score)
 files["fil/index.html"] = page("fil/", "Le fil de l'actu NBA", "Toute l'actualité NBA en français : matchs, mercato, blessures, Français.",
