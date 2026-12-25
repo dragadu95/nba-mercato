@@ -1497,7 +1497,7 @@ function vlist(){replayPage();{const m=QUAL&&QUAL.jeux&&QUAL.jeux.videos,e=$("vM
 function playInline(b){const v=vids[+b.dataset.vp];if(!v)return;const f=document.createElement("iframe");f.referrerPolicy="strict-origin-when-cross-origin";const og=location.origin&&location.origin!="null"?"&origin="+encodeURIComponent(location.origin):"";f.src="https://www.youtube-nocookie.com/embed/"+v.youtubeId+"?autoplay=1&rel=0&playsinline=1&enablejsapi=1"+og;f.title=vtx(v)||"Vidéo";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;b.replaceWith(f)}
 
 /* le fil */
-function chips(){const n={};CATS.forEach(([k])=>n[k]=0);items.forEach(o=>{n.tout++;catsOf(o).forEach(c=>{if(n[c]!=null)n[c]++});if(favs.has(o.id))n.fav++});n.fav+=ARCH.filter(o=>favs.has(o.id)).length;
+function chips(){const n={};CATS.forEach(([k])=>n[k]=0);const T=[...items].sort(byDate);n.tout=seuls(T).length;CATS.forEach(([k])=>{if(k!="tout"&&k!="fav")n[k]=seuls(T.filter(o=>catsOf(o).includes(k))).length});items.forEach(o=>{if(favs.has(o.id))n.fav++});n.fav+=ARCH.filter(o=>favs.has(o.id)).length;
   $("cats").innerHTML=CATS.map(([k,l])=>`<button class="chip" type="button" data-c="${k}" aria-pressed="${cat==k}">${l} <span style="opacity:.6;font-size:12px">${n[k]}</span></button>`).join("")}
 function grouped(L,fav){if(!L.length)return fav?'<p class="empty"><b>Rien de gardé pour l\'instant</b>Appuie sur ☆ dans un article pour le garder.</p>':'<p class="empty"><b>Aucune info ici</b>Essaie une autre rubrique.</p>';let out="",last=null;L.forEach(o=>{const d=dkey(o.date);if(d!==last){out+=`<p class="day">${esc(dayLabel(d))}</p>`;last=d}out+=isGrand(o)?gfCard(o):mini(o)});return out}
 /* Le fil : les infos d'un même match sont réunies sous son affiche */

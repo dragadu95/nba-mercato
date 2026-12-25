@@ -659,6 +659,8 @@ async def evenements(nav):
         vu(await n("f2") == 1 and await n("f1") == 0, "même « fait » : non réuni")
         vu(await n("s1") == 1 and await n("s2") == 1, "même joueur, sujets différents : réunis à tort")
         vu(await n("x1") + await n("x2") == 2, "deux « faits » différents réunis")
+        chip, total = await s.pg.inner_text('[data-c="tout"]'), await s.pg.inner_text("#lP")
+        vu(chip.split()[-1] == total.split()[0], f"compteurs incohérents : {chip!r} / {total!r}")
         t = await s.pg.inner_text('#list [data-o="e1"]')
         vu("2 articles · 2 sources" in t, f"ligne d'événement absente : {t}")
         await s.pg.click('#list [data-o="f2"]')
