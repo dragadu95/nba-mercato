@@ -4,9 +4,9 @@ name: Tests des parcours
 on:
   push:
     branches: [main, "p0-*", "p1-*"]
-    paths: [index.html, 404.html, sw.js, scripts/**, .github/workflows/parcours.yml]
+    paths: [index.html, css/**, js/**, 404.html, sw.js, scripts/**, .github/workflows/parcours.yml]
   pull_request:
-    paths: [index.html, scripts/**]
+    paths: [index.html, css/**, js/**, scripts/**]
   workflow_dispatch:
 permissions:
   contents: read

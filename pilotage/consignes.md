@@ -41,7 +41,7 @@ Pour ménager la jauge d'utilisation : deux cycles par jour. Veille 9h47 et 21h4
 - Chiffres sans page ouverte (5 jours de suite jusqu'au 23) : le 23 au soir, le vérificateur a encore retiré 2 détails absents des pages (séquence de tirs de LeBron, pourcentages de Rockets-Sixers) et corrigé « record de la ligue » en « le plus grand nombre de la ligue ». Le 24 au soir : 0 correction du vérificateur (1 citation de Mazzulla remplacée par le juriste) : consigne efficace, maintiens. Écris seulement le mot de la page (record, premier, plus grand nombre) ; un pourcentage ou une séquence de jeu seulement s'il figure dans une page ouverte ; attribue chaque rumeur à l'insider de la page lue ; score d'un match du soir : page finale (AP).
 - Info d'une seule source, exclusive ou payante : fiche courte {quoi, contexte, sources} de 150 mots au plus (0 reprise relevée par le juriste le 17 et le 18, à maintenir).
 - Rumeurs : relance `python3 scripts/controle_donnees.py` avant publication (0 erreur le 18) et reprends les dossiers existants tels quels.
-- index.html : NE LE MODIFIE ET NE LE RECOPIE JAMAIS. Avant tout commit, `python3 scripts/garde_accueil.py`. `python3 scripts/purge.py` avant de publier (dépôt ET artifact). Polices dans `polices/` seulement.
+- index.html, css/, js/ (le code du site) : NE LES MODIFIE ET NE LES RECOPIE JAMAIS. Avant tout commit, `python3 scripts/garde_accueil.py`. `python3 scripts/purge.py` avant de publier (dépôt ET artifact). Polices dans `polices/` seulement.
 
 ## Vérificateur
 - (permanente, 25 décembre) Vérifie aussi « absences » (forfait confirmé sur la page citée, sinon retire l'entrée) et « fait » (un même id seulement pour un même fait ; apport juste). Ne supprime pas ces champs.

@@ -1,0 +1,42 @@
+# Le code du site
+
+Chaque fichier a une seule responsabilité. Ils sont chargés par `index.html` dans cet ordre et partagent le même espace de noms.
+
+Après toute modification : `python3 scripts/versions.py`, puis `python3 -I scripts/test_parcours.py`.
+
+Règles : une rubrique n'est appelée par le socle qu'à travers `sur(...)` ; rien ne se lance avant `demarrage.js` ; ce qui sert à plusieurs rubriques va dans le socle.
+
+| Fichier | Contenu |
+|---|---|
+| `socle.js` | Constantes et petits outils partagés par tout le site |
+| `safe-zone.js` | Safe Zone : ce qui est masqué, et jusqu'à quand |
+| `communs.js` | Règles communes : heure, état d'un match, score révélé, favoris, articles lus |
+| `favoris.js` | Favoris (gardés sur l'appareil), partagés par toutes les rubriques |
+| `photos.js` | Photos, couleurs des équipes, écussons |
+| `joueurs.js` | Joueurs : noms, recherche, statistiques d'une fiche |
+| `cartes.js` | Cartes d'article et regroupement par événement |
+| `nuit.js` | Résultats de la nuit et liste « À revoir ce matin » |
+| `programme.js` | Programme du soir |
+| `accueil.js` | Accueil et vidéos |
+| `a-revoir.js` | À revoir |
+| `fil.js` | Le fil |
+| `stats.js` | Stats : classement, leaders, progression |
+| `watch.js` | NBA Watch |
+| `equipe.js` | Page équipe |
+| `stories.js` | Stories |
+| `mon-nba.js` | Mon NBA |
+| `audio.js` | Brief audio et écoute des stories |
+| `navigation.js` | Onglet Équipe et navigation |
+| `lecteur.js` | Lecteur d'article |
+| `donnees-stats.js` | Calendrier, classement, feuilles : chargement et fraîcheur |
+| `match.js` | Feuille de match |
+| `donnees.js` | Chargement des articles et contrôles |
+| `liens.js` | Liens partageables, partage et clavier |
+| `chargement.js` | Chargement en deux temps |
+| `direct.js` | Scores en direct |
+| `radar.js` | Radar des rumeurs |
+| `catch-up.js` | My Catch Up (et mesure d'audience sans cookie) |
+| `recherche.js` | Recherche de l'accueil |
+| `demarrage.js` | Démarrage : chargé en dernier, une fois toutes les rubriques en place |
+
+Styles : `css/base.css`, `css/accueil.css`, `css/stats-equipes.css`, `css/lecteur-match.css`, `css/stories-equipes.css`, `css/radar.css`, `css/mon-nba.css`, `css/a-revoir.css`, `css/finitions.css`.
