@@ -152,7 +152,7 @@ a{color:inherit}
 .sm-k{display:flex;justify-content:space-between;gap:8px;font-size:12px;font-weight:700;color:var(--mut)}.sm-k b{color:var(--otxt)}
 .sm-m{display:flex;align-items:center;gap:10px;font-weight:700}.sm-m time{font:800 28px/1 var(--cond)}.sm-m button{all:unset;cursor:pointer;min-height:32px;display:inline-flex;align-items:center}.sm-m button:focus-visible{outline:2px solid var(--o)}
 .sm p{margin:0;font-size:13px;line-height:1.45}.sm .sm-s{color:var(--mut)}.sm .sm-s a{color:var(--otxt)}
-.soir-plus{width:100%;min-height:44px;border-radius:14px;border:1px solid var(--line);background:none;color:inherit;font:700 14px inherit;cursor:pointer}.soir .fpn{margin:8px 0 0}
+.soir .hs .sm{flex:none;width:min(84vw,340px);scroll-snap-align:start;margin:0;align-content:start}.soir .fpn{margin:8px 0 0}
 .shelf .sec-h{margin-bottom:2px}
 .shelf .sec-h h2{font-size:21px}
 .mini{display:grid;grid-template-columns:4px 1fr auto;gap:12px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 12px 12px 0;text-align:left;width:100%}
@@ -796,7 +796,7 @@ a{color:inherit}
 .evl{display:block;margin-top:4px;font-size:12px;font-weight:700;color:var(--otxt)}
 .evb ol{list-style:none;margin:0 0 14px;padding:0 0 0 14px;border-left:2px solid var(--line)}.evb li button,.evb li.ici{display:block;width:100%;min-height:44px;padding:8px 0;border:0;background:none;color:inherit;font:inherit;text-align:left}.evb li button{cursor:pointer}.evb b{display:block;font-size:12px;color:var(--otxt)}.evb span{display:block;font-size:14px;font-weight:600}.evb li.ici span{color:var(--mut)}.evb small{font-size:12px;color:var(--mut)}
 .wintro{font-weight:700;margin:4px 0 10px}.wc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin:12px 0}.wc header{display:flex;align-items:center;gap:12px}.wc header>div{flex:1;min-width:0}.wc h4{font:800 19px/1.15 var(--cond);margin:0}.wc p{margin:8px 0;font-size:14px;line-height:1.45}.wc header p{margin:2px 0;font-size:13px;color:var(--mut)}.wc .wv{text-align:right;max-width:110px}.wv b{display:block;font:800 24px/1 var(--cond);color:var(--otxt)}.wv small{display:block;font-size:11px;line-height:1.25}.wc .wq,.wc .wcr{font-size:12px;color:var(--mut)}.wcr a{color:inherit}.wb{display:flex;gap:8px;flex-wrap:wrap}.wb .mchip{min-height:44px}
-.wap{display:grid;gap:8px}.wap button{display:flex;align-items:center;gap:10px;width:100%;min-height:56px;padding:8px 12px;background:var(--card);border:1px solid var(--line);border-radius:14px;color:inherit;font:inherit;text-align:left;cursor:pointer}.wap button>span:not(.av){flex:1;min-width:0}.wap .av{flex:none}.wap b,.wap small{display:block}.wap small{font-size:12px;color:var(--mut)}.wap em{font:800 20px var(--cond);font-style:normal;color:var(--otxt);text-align:right}.wap em small{font-size:11px;font-weight:600;line-height:1.2;max-width:96px;margin-left:auto}
+.wap button{display:flex;flex:none;width:min(78vw,320px);scroll-snap-align:start;align-items:center;gap:10px;min-height:56px;padding:8px 12px;background:var(--card);border:1px solid var(--line);border-radius:14px;color:inherit;font:inherit;text-align:left;cursor:pointer}.wap button>span:not(.av){flex:1;min-width:0}.wap .av{flex:none}.wap b,.wap small{display:block}.wap small{font-size:12px;color:var(--mut)}.wap em{font:800 20px var(--cond);font-style:normal;color:var(--otxt);text-align:right}.wap em small{font-size:11px;font-weight:600;line-height:1.2;max-width:96px;margin-left:auto}
 .sttabs{gap:6px}.sttabs button{min-width:0;padding-left:4px;padding-right:4px;font-size:12.5px;letter-spacing:0}
 .mon h3.msec{font:800 15px/1 var(--cond);text-transform:uppercase;letter-spacing:.04em;margin:18px 0 8px}
 .mchips{display:flex;flex-wrap:wrap;gap:6px}
@@ -892,7 +892,6 @@ body{padding-bottom:calc(var(--tabh) + env(safe-area-inset-bottom) + 60px)}
   <span class="q">Tu as combien de temps ?<span class="mcu-perso">⚙ Réglages</span></span>
   <span class="m"><button type="button" disabled><b>2<u>min</u></b><small>Express</small></button><button type="button" disabled class="on"><b>5<u>min</u></b><small>Essentiel</small></button><button type="button" disabled><b>15<u>min</u></b><small>Highlights</small></button><button type="button" disabled><b>30<u>min</u></b><small>Immersion</small></button></span><button type="button" class="mcu-go" disabled><i>▶</i>Lancer mes 5 min</button></div></div></section>
   <section class="soir" id="soir" aria-labelledby="soirH" hidden></section>
-  <section class="wat" id="wat" aria-labelledby="watH" hidden></section>
   <section class="night" aria-labelledby="nH"><div class="wrap">
     <div class="sec-h"><h2 id="nH">La nuit</h2><span class="dlive" id="direct" hidden><i aria-hidden="true"></i>En direct</span><button type="button" class="nsp" id="nsp" aria-pressed="true">Voir les scores</button><button type="button" class="szg" id="szG" aria-expanded="false" aria-controls="szCfg" aria-label="Réglages de la Safe Zone" hidden>⚙</button></div>
     <div class="szcfg" id="szCfg" hidden><div class="szl" role="group" aria-label="Niveau de protection"><button type="button" data-szl="1">Sans score<small>Résultats masqués</small></button><button type="button" data-szl="2">Immersion totale<small>Ni scores, ni scénario</small></button></div><label>Protéger <select id="szP"><option value="1">la dernière nuit</option><option value="2">les 48 dernières heures</option><option value="n">un nombre de nuits…</option><option value="0">tout</option></select></label><label id="szNl" hidden><input id="szN" type="number" min="3" max="12" inputmode="numeric" aria-label="Nombre de nuits protégées, de 3 à 12"> nuits</label><details id="szM"><summary>Matchs concernés</summary><div id="szML"></div></details></div>
@@ -1387,7 +1386,6 @@ document.addEventListener("change",e=>{if(e.target.id=="szP")szRegler(e.target.v
 function szSuite(){try{szCfg();if(view=="stats")stats();if(window.radarRefresh)radarRefresh();if(!$("rd").hidden&&openId)openRd(openId);if(!$("fmd").hidden&&fmKey)openFm(fmKey)}catch(e){}}
 /* ---- Programme du soir : prochains matchs, heure de Paris, raisons tirées des faits (aucun pronostic) ---- */
 const FRA=["Victor Wembanyama","Zaccharie Risacher","Alexandre Sarr","Alex Sarr","Bilal Coulibaly","Joan Beringer","Maxime Raynaud","Noah Penda","Rudy Gobert","Nolan Traoré","Nolan Traore","Tidjane Salaün","Guerschon Yabusele","Moussa Diabaté","Ousmane Dieng","Mouhamed Gueye","Pacôme Dadiet","Yanic Konan Niederhäuser","Noa Essengue","Nicolas Batum"];
-let SOIRTOUT=false;
 /* la prochaine soirée : la première date du calendrier avec un match pas encore joué et commencé depuis moins de 2 h 30 */
 function soiree(){if(!CAL)return null;const now=Date.parse(new Date().toLocaleString("sv-SE",{timeZone:"Europe/Paris"}).replace(" ","T")+"Z");
   for(const d of Object.keys(CAL.jours).sort()){const L=[];for(const x of CAL.jours[d]){if(x.sExt!=null)continue;const h=String(x.heure||"").replace("h",":"),t=Date.parse(x.dateParis+"T"+h.padStart(5,"0")+":00Z");
@@ -1419,9 +1417,8 @@ function soirMatch(d,x,B,haut){const abs=absences(d,x),fr=francais(x,abs),R=[],a
 function soir(){const el=$("soir");if(!el)return;
   if(!CAL){el.hidden=!CALKO;if(CALKO)el.innerHTML='<div class="wrap"><div class="sec-h"><h2 id="soirH">Au programme</h2></div><p class="fpn" role="status">Programme momentanément indisponible.</p></div>';return}
   const S=soiree();if(!S){el.hidden=true;el.innerHTML="";return}
-  const B=bilans(),haut=top4(B),M=S.L.map(x=>soirMatch(S.d,x,B,haut)).sort((a,b)=>b.fav-a.fav||b.poids-a.poids||a.t-b.t),V=(SOIRTOUT?M.slice():M.slice(0,3)).sort((a,b)=>b.fav-a.fav||a.t-b.t);
-  el.hidden=false;el.innerHTML=`<div class="wrap"><div class="sec-h"><h2 id="soirH">Au <span>programme</span></h2><small>${esc(nightLabel(S.d))} · heure de Paris</small></div>${V.map(m=>m.h).join("")}${M.length>3?`<button type="button" class="soir-plus" aria-expanded="${SOIRTOUT}">${SOIRTOUT?"Réduire":"Voir les "+M.length+" matchs"}</button>`:""}</div>`}
-document.addEventListener("click",e=>{if(e.target.closest&&e.target.closest(".soir-plus")){SOIRTOUT=!SOIRTOUT;if(SOIRTOUT&&window.umami)try{window.umami.track("programme_tout")}catch(x){}soir()}});
+  const B=bilans(),haut=top4(B),M=S.L.map(x=>soirMatch(S.d,x,B,haut)).sort((a,b)=>b.fav-a.fav||b.poids-a.poids||a.t-b.t),V=M.slice().sort((a,b)=>b.fav-a.fav||a.t-b.t);
+  el.hidden=false;el.innerHTML=`<div class="wrap"><div class="sec-h"><h2 id="soirH">Au <span>programme</span></h2><small>${esc(nightLabel(S.d))} · heure de Paris</small></div><div class="hs" tabindex="0" aria-label="Les ${V.length} matchs, à faire défiler">${V.map(m=>m.h).join("")}</div></div>`}
 function renderGames(){
   try{soir()}catch(e){console.error(e)}
   try{watchApercu()}catch(e){console.error(e)}
@@ -1460,13 +1457,13 @@ function home(){
   const s=isGrand(u)&&!(szProt(u.date)&&(u.genre=="recap"||u.genre=="portrait"||szSens(u)||szCorps(u)))?keyStat(u):null,M=media(u,"ph",""),ph=M.p;
   const une=`<button class="une${LUS.has(u.id)?" lu":""}" data-o="${esc(u.id)}" data-ph type="button">${M.h}${ph&&ph.credit?`<span class="cr">${esc(ph.credit)}</span>`:""}<span class="k">${esc(isGrand(u)?(GENRES[u.genre]||"Grand format"):(CL[catsOf(u).filter(c=>c!="grands")[0]]||"NBA"))}</span>${s?`<span class="stat"><b>${esc(s.n)}</b><span>${esc(s.t)}</span></span>`:""}<h2>${esc(u.titre)}</h2><p>${esc(u.resume)}</p><span class="m"><span>${esc(u.source)}${isGrand(u)?" · "+mins(u)+" min":""}</span><b>${isGrand(u)?"Lire l'article":u.fiche?"Lire la fiche":"Lire"}</b></span></button>`;
   /* à la une et grands formats réunis en une seule rangée ; seule la une reste en orange */
-  let h=`<section class="gfs full" aria-labelledby="gH"><div class="sec-h"><h2 id="gH">À la <span>une</span></h2>${G.length?`<button class="all" type="button" data-cat="grands">Grands formats →</button>`:""}</div><div class="hs">${une}${G.map(gfCard).join("")}</div></section>`;
+  let h=`<section class="gfs full" aria-labelledby="gH"><div class="sec-h"><h2 id="gH">À la <span>une</span></h2>${G.length?`<button class="all" type="button" data-cat="grands">Grands formats →</button>`:""}</div><div class="hs">${une}${G.map(gfCard).join("")}</div></section><section class="wat full" id="wat" aria-labelledby="watH" hidden></section>`;
   const vus=new Set();
   h+=`<div class="shelves">${SHELVES.map(c=>{const S=seuls(L.filter(o=>o!==u&&!(EV.get(u.id)||[]).includes(o)&&!isGrand(o)&&catsOf(o).includes(c)));if(!S.length)return"";
     /* un article déjà montré dans une rubrique plus haut n'est pas répété ; « Tout voir » garde la liste complète */
     const T=S.filter(o=>!vus.has(o.id)).slice(0,3);if(!T.length)return"";T.forEach(o=>vus.add(o.id));
     return `<section class="shelf" aria-labelledby="sh-${c}"><div class="sec-h"><h2 id="sh-${c}">${esc(CL[c])}</h2><em>${S.length}</em><button class="all" type="button" data-cat="${c}">Tout voir →</button></div>${T.map(mini).join("")}</section>`}).join("")}</div>`;
-  $("home").innerHTML=h;$("stw").innerHTML=rail();monCard();
+  $("home").innerHTML=h;$("stw").innerHTML=rail();monCard();try{watchApercu()}catch(e){console.error(e)}
 }
 
 /* vidéos */
@@ -1607,11 +1604,10 @@ function watchRender(){const box=$("pW");if(!box)return;
   box.innerHTML=`<p class="wintro">Découvre-les avant tout le monde.</p>`+(C.length?`<div class="mchips">${C.map(([k,l])=>`<button type="button" class="mchip${WK==k?" on":""}" data-wk="${k}" aria-pressed="${WK==k}">${l}</button>`).join("")}</div>${L.filter(x=>x.cat==WK).slice(0,5).map(watchCarte).join("")}`:'<p class="empty"><b>Aucun signal assez solide pour l\'instant</b>Il faut plusieurs matchs pour comparer.</p>')+
     `<p class="fpn">Calculé automatiquement à partir des feuilles de match : au moins 8 matchs, un match dans les 10 derniers jours, jamais sur un seul match. Les joueurs à 20 points ou plus de moyenne n'y figurent pas. Aucune note ni prévision.</p>`}
 /* aperçu sur l'accueil : les feuilles ne sont chargées qu'à l'approche de la section, jamais en Safe Zone */
-let watVu=false;
 function watchApercu(){const box=$("wat");if(!box)return;if(nsOn()){box.hidden=true;return}
-  const L=FEUok?watchCalc().slice(0,3):null;if(L&&!L.length){box.hidden=true;return}box.hidden=false;
-  box.innerHTML=`<div class="wrap"><div class="sec-h"><h2 id="watH">NBA <span>Watch</span></h2><button class="all" type="button" data-watch>Tout voir →</button></div><div class="wap">${L?L.map(x=>`<button type="button" data-player="${esc(x.n)}">${avatar(x.n,x.e,40)}<span><b>${esc(x.n)}</b><small>${esc(WCAT.find(c=>c[0]==x.cat)[1])}</small></span><em>${esc(x.val)}<small>${esc(x.lib)}</small></em></button>`).join(""):'<p class="fpn">Les joueurs qui montent…</p>'}</div></div>`;
-  if(!L&&!watVu&&"IntersectionObserver" in window){watVu=true;const o=new IntersectionObserver(e=>{if(e.some(x=>x.isIntersecting)){o.disconnect();ensureFeu().then(()=>{if(FEUok)watchApercu();else box.hidden=true})}},{rootMargin:"300px"});o.observe(box)}}
+  const L=FEUok?watchCalc().slice(0,8):null;if(L&&!L.length){box.hidden=true;return}box.hidden=false;
+  box.innerHTML=`<div class="sec-h"><h2 id="watH">NBA <span>Watch</span></h2><button class="all" type="button" data-watch>Tout voir →</button></div><div class="wap hs">${L?L.map(x=>`<button type="button" data-player="${esc(x.n)}">${avatar(x.n,x.e,40)}<span><b>${esc(x.n)}</b><small>${esc(WCAT.find(c=>c[0]==x.cat)[1])}</small></span><em>${esc(x.val)}<small>${esc(x.lib)}</small></em></button>`).join(""):'<p class="fpn">Les joueurs qui montent…</p>'}</div>`;
+  if(!L&&!box.dataset.obs&&"IntersectionObserver" in window){box.dataset.obs=1;const o=new IntersectionObserver(e=>{if(e.some(x=>x.isIntersecting)){o.disconnect();ensureFeu().then(()=>{if(FEUok)watchApercu();else box.hidden=true})}},{rootMargin:"300px"});o.observe(box)}}
 document.addEventListener("click",e=>{const k=e.target.closest&&e.target.closest("[data-wk]");if(k){WK=k.dataset.wk;watchRender();return}
   if(e.target.closest&&e.target.closest("[data-watch]")){if(window.umami)try{window.umami.track("watch_ouvrir")}catch(x){}$("tbW").hidden=false;stTab="w";try{localStorage.setItem("nba:cltab","w")}catch(x){}go("stats");setTab("w")}});
 function renderLd(){progRender();const l=J.leaders;if(!l||!Array.isArray(l.cats))return;
