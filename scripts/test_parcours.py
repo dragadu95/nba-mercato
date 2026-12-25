@@ -1,0 +1,355 @@
+#!/usr/bin/env python3
+"""Tests de non-régression des parcours, sur des données entièrement fictives (aucune vraie statistique lue).
+
+Safe Zone : chaque page est ouverte dans les trois réglages (désactivée, sans score, immersion totale) ;
+les articles fictifs portent des marqueurs qui ne doivent pas apparaître quand ils sont protégés.
+Usage : python3 scripts/test_parcours.py [safezone|pages|catchup|pannes] (tout par défaut). Demande Playwright."""
+import asyncio, datetime as dt, json, mimetypes, pathlib, re, shutil, subprocess, sys, tempfile
+from zoneinfo import ZoneInfo
+from playwright.async_api import async_playwright
+
+R = pathlib.Path(__file__).resolve().parent.parent
+BASE = "https://pickandscroll.fr/"
+AUJ = dt.datetime.now(ZoneInfo("Europe/Paris")).date()
+J = lambda n: (AUJ - dt.timedelta(days=n)).isoformat()   # n jours avant aujourd'hui
+NUIT = J(1)
+T = ["Denver Nuggets", "Los Angeles Lakers", "Boston Celtics", "Miami Heat", "New York Knicks", "Chicago Bulls",
+     "Dallas Mavericks", "Phoenix Suns", "Utah Jazz", "Orlando Magic", "Detroit Pistons", "Toronto Raptors",
+     "Atlanta Hawks", "Brooklyn Nets", "Charlotte Hornets", "Cleveland Cavaliers", "Golden State Warriors",
+     "Houston Rockets", "Indiana Pacers", "LA Clippers", "Memphis Grizzlies", "Milwaukee Bucks",
+     "Minnesota Timberwolves", "New Orleans Pelicans", "Oklahoma City Thunder", "Philadelphia 76ers",
+     "Portland Trail Blazers", "Sacramento Kings", "San Antonio Spurs", "Washington Wizards"]
+
+
+def calendrier(matchs_par_nuit=4, nuits=12, sans_match=()):
+    jours, inte, feu = {}, {}, {}
+    for n in range(nuits, -3, -1):
+        d, lendemain = J(n), J(n - 1)
+        L = []
+        if n in sans_match:
+            jours[d] = []
+            continue
+        for k in range(matchs_par_nuit):
+            e, h = T[(2 * k) % 30], T[(2 * k + 1) % 30]
+            x = {"ext": e, "dom": h, "dateParis": lendemain, "heure": "02h00", "sExt": None, "sDom": None}
+            if n >= 1:
+                x.update(sExt=187, sDom=163)
+                cle = f"{d}|{h}"
+                inte.setdefault(d, []).append({"k": cle, "ext": e, "dom": h, "sExt": 187, "sDom": 163,
+                                               "niveau": 5 - k % 5, "note": 90 - k, "accroche": "QZACCROCHE remontée folle",
+                                               "tags": [["QZTAG prolongation", ""]]})
+                noms = {"Denver Nuggets": "Nikola Jokic", "Los Angeles Lakers": "LeBron James"}
+                feu[cle] = {"date": d, "ext": e, "dom": h, "sExt": 187, "sDom": 163, "prolongation": "1OT", "note": "",
+                            "equipes": [{"equipe": t, "joueurs": [{"joueur": noms.get(t, "Joueur Test " + t.split()[-1]),
+                                                                   "pts": 61, "trb": 13, "ast": 17, "mp": "40:00"}],
+                                         "total": {}} for t in (e, h)]}
+            L.append(x)
+        jours[d] = L
+    bilan = {c: [{"equipe": t, "v": 87 - i, "d": 3 + i} for i, t in enumerate(T[o::2])] for o, c in enumerate(("est", "ouest"))}
+    moy = {t: {"nom": n, "g": 20, "v": {"pts": 20.5, "trb": 5.5, "ast": 4.5}} for t, n in enumerate(("Nikola Jokic", "LeBron James"))}
+    return {"classement": dict(bilan, source="fictif", maj=NUIT),
+            "leaders": {"source": "fictif", "maj": NUIT, "cats": [{"nom": "Points", "libelle": "Points", "unite": "pts",
+                        "top": [{"joueur": "Nikola Jokic", "equipe": "Denver Nuggets", "val": 61.7}]}]},
+            "moyennes": {"joueurs": moy}, "effectifs": {"joueurs": {"Nikola Jokic": {"equipe": "Denver Nuggets"}}},
+            "calendrier": {"source": "fictif", "maj": J(0) + "T06:00:00", "jours": jours},
+            "interet": {"nuits": inte}, "feuilles": {"source": "fictif", "matchs": feu},
+            "feuilles-recentes": {"source": "fictif", "matchs": feu}}
+
+
+def art(i, cats, titre, resume, joueurs=(), equipes=(), fiche=None, **plus):
+    a = {"id": i, "date": J(0), "ajouteLe": J(0) + "T06:00", "categories": cats, "titre": titre, "resume": resume,
+         "joueurs": list(joueurs), "equipes": list(equipes), "source": "Source fictive", "url": "https://example.org/a/" + i}
+    if fiche is not None:
+        a["fiche"] = dict({"quoi": resume, "chiffres": [], "sources": [{"nom": "Source fictive", "url": "https://example.org/a/" + i}]}, **fiche)
+    a.update(plus)
+    return a
+
+
+EQ = ["Denver Nuggets", "Los Angeles Lakers"]
+# Chaque « SPOIL… » est un indice de résultat ou de scénario : il ne doit pas être visible quand il est protégé.
+ARTICLES = [
+    art("m1", ["matchs"], "SPOILT1 Denver bat les Lakers 187-163", "SPOILR1 Victoire après une remontée de 25 points.",
+        ["Nikola Jokic"], EQ, {"contexte": "SPOILF1 187-163."}),
+    art("m2", ["matchs"], "SPOILT2 Jokic héroïque en prolongation", "SPOILR2 Le Serbe finit avec 61 points.",
+        ["Nikola Jokic"], EQ, {}),
+    art("m3", ["matchs"], "SPOILT3 Les Celtics renversent Miami au buzzer", "SPOILR3 Un game winner qui change tout.",
+        [], ["Boston Celtics", "Miami Heat"], {}),
+    art("b1", ["blessures"], "Jamal Murray touché à la cheville", "Le meneur passera des examens.",
+        ["Jamal Murray"], ["Denver Nuggets"], {"contexte": "SPOILF4 Il est sorti lors de la victoire 187-163 de Denver."}),
+    art("b2", ["blessures"], "SPOILT5 Jokic, 61 points puis une gêne au genou", "SPOILR5 Il s'est blessé en prolongation.",
+        ["Nikola Jokic"], ["Denver Nuggets"], {}),
+    art("c1", ["coulisses"], "SPOILT6 LeBron James salue la remontée des siens", "SPOILR6 Les Lakers étaient menés de 20 points.",
+        ["LeBron James"], ["Los Angeles Lakers"], {}),
+    art("mer", ["mercato"], "Le Magic suivrait un ailier NEUTREMERCATO", "Rien d'officiel pour l'instant.",
+        ["Joueur Libre"], ["Orlando Magic"], {},
+        rumeur={"dossier": "joueur-libre", "degre": "intéressé", "type": "interet", "insider": "Insider fictif",
+                "media": "Média fictif", "joueurs": ["Joueur Libre"], "equipes": ["Orlando Magic"], "resume": "NEUTREPISTE"}),
+    art("g1", ["coulisses"], "La semaine des Nuggets", "Retour sur sept jours.", ["Nikola Jokic"], ["Denver Nuggets"],
+        format="grand", genre="analyse",
+        papier={"chapo": "Un chapô neutre.", "sources": [{"nom": "S", "url": "https://example.org/s"}],
+                "sections": [{"intertitre": "Le match", "texte": "SPOILF7 Denver s'est imposé 187-163 après prolongation."}],
+                "encadre": {"titre": "Chiffres", "lignes": ["SPOILF8 61 points pour Jokic dans la victoire"]}}),
+]
+VIDEOS = [{"youtubeId": "AAAAAAAAAAA", "titre": "SPOILV1 Nuggets bat Lakers 187-163", "match": "Denver Nuggets - Los Angeles Lakers, 187-163",
+           "date": NUIT, "publie": NUIT + "T07:00:00Z", "chaine": "Chaîne fictive"}]
+ARCHIVE = {"maj": J(0), "videos": [{"youtubeId": "BBBBBBBBBBB", "titre": "Résumé SPOILV2 Lakers @ Nuggets, game winner 187-163",
+           "publie": J(0) + "T07:00:00Z", "equipes": EQ, "chaine": "NBA"}]}
+
+
+def donnees(articles=None, **plus):
+    d = {"quand": "aujourd'hui", "articles": ARTICLES if articles is None else articles, "videos": VIDEOS}
+    d.update(plus)
+    return d
+
+
+def fichiers(data=None, stats=None):
+    data = donnees() if data is None else data
+    F = {"data.json": data, "data-accueil.json": dict(data, leger=1), "videos/archive.json": ARCHIVE,
+         "videos/recentes.json": {"videos": ARCHIVE["videos"]}}
+    for n, o in (calendrier() if stats is None else stats).items():
+        F[f"stats/{n}.json"] = o
+    return F
+
+
+class Site:
+    """Un navigateur neuf qui ne voit que les fichiers du dépôt et les données fictives."""
+
+    def __init__(self, nav, F=None, stockage=None, faute=None, largeur=390, hauteur=844):
+        self.nav, self.F, self.stockage, self.faute = nav, fichiers() if F is None else F, stockage or {}, faute or (lambda q: None)
+        self.taille, self.erreurs = {"width": largeur, "height": hauteur}, []
+
+    async def __aenter__(self):
+        self.ctx = await self.nav.new_context(viewport=self.taille, service_workers="block", locale="fr-FR", timezone_id="Europe/Paris")
+        await self.ctx.add_init_script("""(S=>{try{if(sessionStorage.getItem('_init'))return;sessionStorage.setItem('_init','1');
+            for(const k in S)localStorage.setItem(k,S[k])}catch(e){}})(%s)""" % json.dumps(self.stockage))
+        await self.ctx.route("**/*", lambda r: r.abort())
+        await self.ctx.route(BASE + "**", self.sert)
+        self.pg = await self.ctx.new_page()
+        self.pg.on("pageerror", lambda e: self.erreurs.append(str(e)[:200]))
+        return self
+
+    async def __aexit__(self, *x):
+        await self.ctx.close()
+
+    async def sert(self, route):
+        q = route.request.url.split("#")[0].split("?")[0][len(BASE):] or "index.html"
+        k = self.faute(q)
+        if k == "503":
+            return await route.fulfill(status=503, body="x")
+        if k == "illisible":
+            return await route.fulfill(body='{"pas fini', content_type="application/json")
+        if k == "muet":
+            return
+        if q in self.F:
+            return await route.fulfill(body=json.dumps(self.F[q]), content_type="application/json")
+        f = R / q
+        if f.is_dir():
+            f = f / "index.html"
+        if f.is_file() and not q.startswith(("stats/", "data", "videos/")):
+            return await route.fulfill(path=str(f), content_type=mimetypes.guess_type(f.name)[0] or "text/plain")
+        await route.fulfill(status=404, path=str(R / "404.html"), content_type="text/html")
+
+    async def va(self, h="", attente=1500):
+        await self.pg.goto("about:blank")
+        await self.pg.goto(BASE + h)
+        await self.pg.wait_for_timeout(attente)
+
+    async def texte(self):
+        """Tout ce qu'un lecteur voit ou entend : texte visible, libellés d'accessibilité, titre d'onglet."""
+        return await self.pg.evaluate("""()=>{const v=e=>e.getClientRects().length&&getComputedStyle(e).visibility!='hidden';
+          const a=[...document.querySelectorAll('[aria-label],[title],[alt]')].filter(v).map(e=>[e.getAttribute('aria-label'),e.getAttribute('title'),e.getAttribute('alt')].filter(Boolean).join(' '));
+          return [document.title,document.body.innerText,...a].join('\\n')}""")
+
+
+# ---------- Safe Zone ----------
+# indices que « Sans score » doit cacher (résultat) et que « Immersion totale » doit cacher en plus (scénario)
+RESULTAT = re.compile(r"\b8\d[- ](\d\b|victoires)|\b61,7\b|SPOIL[TRF][123]\b|SPOILF[478]|SPOILV\d|\b187\b|\b163\b")
+SCENARIO = re.compile(RESULTAT.pattern + r"|SPOIL[TRF]\d|QZACCROCHE|QZTAG|🔥|\b61 (pts|points)\b|prolongation|remontée|buzzer|game winner|à ne pas rater", re.I)
+PAGES = ["", "#/fil", "#/fil/grands", "#/fil/matchs", "#/videos", "#/mon-nba", "#/radar", "#/stats",
+         "#/joueur/nikola-jokic", "#/joueur/lebron-james", "#/equipe/denver-nuggets"] + ["#/article/" + a["id"] for a in ARTICLES]
+MON = json.dumps({"teams": ["Denver Nuggets", "Boston Celtics"], "players": ["Nikola Jokic", "LeBron James"], "cats": ["matchs"],
+                  "last": "2020-01-01T00:00:00Z", "prev": "2020-01-01T00:00:00Z"})
+
+
+async def parcours_safezone(nav, niveau):
+    """Renvoie {page: indices visibles} pour un niveau : 0 désactivée, 1 sans score, 2 immersion totale."""
+    st = {"nba:nospoil": "0" if niveau == 0 else "1", "nba:szl": str(max(niveau, 1)), "nba:mon": MON}
+    motif = SCENARIO if niveau == 2 else RESULTAT
+    vu = {}
+
+    async def releve(nom, s):
+        m = sorted({x.group(0) for x in motif.finditer(await s.texte())})
+        if m:
+            vu[nom] = sorted(set(vu.get(nom, []) + m))
+
+    async with Site(nav, stockage=st) as s:
+        for h in PAGES:
+            await s.va(h, 1200)
+            await releve(h or "accueil", s)
+        # recherche
+        await s.va("", 1200)
+        for mot in ("Jokic", "Lakers", "Denver"):
+            await s.pg.fill("#q", mot)
+            await s.pg.wait_for_timeout(500)
+            await releve("recherche " + mot, s)
+        # statistiques : chaque onglet
+        await s.va("#/stats", 1200)
+        for k in range(await s.pg.locator("#view-stats [role=tab], .tabs [role=tab]").count()):
+            o = s.pg.locator("#view-stats [role=tab], .tabs [role=tab]").nth(k)
+            if await o.is_visible():
+                await o.click()
+                await s.pg.wait_for_timeout(400)
+                await releve(f"stats onglet {k}", s)
+        # stories de l'accueil
+        await s.va("", 1500)
+        n = await s.pg.locator("#stw [data-st]").count()
+        for k in range(min(n, 6)):
+            await s.va("", 900)
+            o = s.pg.locator("#stw [data-st]").nth(k)
+            if not await o.is_visible():
+                continue
+            await o.click()
+            for p in range(8):
+                await s.pg.wait_for_timeout(350)
+                if not await s.pg.locator("#sv").is_visible():
+                    break
+                await releve(f"story {k}.{p}", s)
+                await s.pg.keyboard.press("ArrowRight")
+        # My Catch Up : format 30 minutes, tous les écrans
+        await s.va("", 1500)
+        b = s.pg.locator('[data-cu="quick"][data-v="30"], .mcu-f button:has-text("30")').first
+        if await b.count():
+            await b.click()
+        go = s.pg.locator(".mcu-go").first
+        if await go.count():
+            await go.click()
+            for p in range(45):
+                await s.pg.wait_for_timeout(250)
+                if not await s.pg.locator("#cu").is_visible():
+                    break
+                await releve(f"catch-up écran {p}", s)
+                for sel in ('#cu [data-cu="go"]', '#cu [data-cu="next"]', '#cu [data-cu="skip"]', '#cu [data-cu="start"]'):
+                    c = s.pg.locator(sel).first
+                    if await c.count() and await c.is_visible() and await c.is_enabled():
+                        await c.click()
+                        break
+                else:
+                    break
+        else:
+            vu["catch-up"] = ["TEST : bouton de lancement introuvable"]
+        if s.erreurs:
+            vu["erreurs JavaScript"] = sorted(set(s.erreurs))[:5]
+    return vu
+
+
+async def lecteur_et_feuille(nav):
+    """Le lecteur externe prévient avant de s'ouvrir ; la feuille de match ne montre rien avant qu'on le demande."""
+    echecs = []
+    for niveau, nom in ((1, "sans score"), (2, "immersion totale")):
+        async with Site(nav, stockage={"nba:nospoil": "1", "nba:szl": str(niveau), "nba:mon": MON}) as s:
+            messages = []
+
+            async def refuse(d):
+                messages.append(d.message)
+                await d.dismiss()
+            s.pg.on("dialog", lambda d: asyncio.ensure_future(refuse(d)))
+            await s.va("#/videos", 1800)
+            b = s.pg.locator("[data-vp]:visible, [data-rpv]:visible").first
+            if not await b.count():
+                echecs.append(f"{nom} | vidéos | TEST : aucun bouton vidéo")
+                continue
+            await b.click()
+            await s.pg.wait_for_timeout(600)
+            if not messages or "révéler" not in messages[0]:
+                echecs.append(f"{nom} | vidéos | pas d'avertissement avant le lecteur externe")
+            if await s.pg.locator('iframe[src*="youtube"]').count():
+                echecs.append(f"{nom} | vidéos | lecteur ouvert malgré le refus")
+            f = s.pg.locator("[data-fm]:visible").first
+            if not await f.count():
+                echecs.append(f"{nom} | feuille de match | TEST : bouton introuvable")
+                continue
+            await f.click()
+            await s.pg.wait_for_timeout(1200)
+            m = sorted({x.group(0) for x in (SCENARIO if niveau == 2 else RESULTAT).finditer(await s.texte())})
+            if m:
+                echecs.append(f"{nom} | feuille de match | {', '.join(m)}")
+            v = s.pg.locator("#fmC [data-sz]")
+            if not await v.count():
+                echecs.append(f"{nom} | feuille de match | pas de bouton « Afficher »")
+                continue
+            await v.click()
+            await s.pg.wait_for_timeout(600)
+            if "187" not in await s.texte():
+                echecs.append(f"{nom} | feuille de match | « Afficher » ne révèle pas le score")
+    return echecs
+
+
+async def safezone(nav):
+    echecs = await lecteur_et_feuille(nav)
+    temoin = await parcours_safezone(nav, 0)
+    if "#/fil" not in temoin or not any(k.startswith("catch-up") for k in temoin):
+        echecs.append("témoin : sans Safe Zone, les marqueurs devraient être visibles (le test ne verrait rien)")
+    for niveau, nom in ((1, "sans score"), (2, "immersion totale")):
+        for page, indices in (await parcours_safezone(nav, niveau)).items():
+            echecs.append(f"{nom} | {page} | {', '.join(indices)}")
+    return echecs
+
+
+async def pages(nav):
+    """Pages vues depuis Google ou un partage : générées à partir des données fictives, dans une copie jetable."""
+    echecs = []
+    with tempfile.TemporaryDirectory() as tmp:
+        T_ = pathlib.Path(tmp)
+        (T_ / "scripts").mkdir()
+        shutil.copy(R / "scripts/pages.py", T_ / "scripts")
+        for q, o in fichiers().items():
+            (T_ / q).parent.mkdir(parents=True, exist_ok=True)
+            (T_ / q).write_text(json.dumps(o), encoding="utf-8")
+        (T_ / "photos").mkdir()
+        (T_ / "photos/joueurs.json").write_text('{"joueurs":{}}')
+        g = subprocess.run([sys.executable, str(T_ / "scripts/pages.py")], capture_output=True, text=True)
+        if g.returncode:
+            return ["pages | génération impossible : " + g.stderr[-300:]]
+        liste = ["fil/", "radar/", "stats/", "equipe/denver-nuggets/", "joueur/nikola-jokic/"] + [f"article/{a['id']}/" for a in ARTICLES]
+        for niveau in (1, 2):
+            ctx = await nav.new_context(service_workers="block")
+            await ctx.add_init_script(f"localStorage.setItem('nba:szl','{niveau}')")
+            await ctx.route("**/*", lambda r: r.abort())
+
+            async def sert(route):
+                f = T_ / route.request.url.split("#")[0][len(BASE):] / "index.html"
+                await (route.fulfill(path=str(f), content_type="text/html") if f.is_file() else route.fulfill(status=404, body=""))
+            await ctx.route(BASE + "**", sert)
+            pg = await ctx.new_page()
+            for h in liste:
+                await pg.goto(BASE + h)
+                await pg.wait_for_timeout(150)
+                # ce que montrent la page, l'onglet, l'aperçu de partage et le résultat Google
+                t = await pg.evaluate("""[document.title,document.body.innerText,...[...document.querySelectorAll('meta[name=description],meta[property^="og:"],script[type="application/ld+json"]')].map(e=>e.content||e.textContent.replace(/"(mainEntityOfPage|url)": *"[^"]*"/g,''))].join('\\n')""")
+                m = sorted({x.group(0) for x in RESULTAT.finditer(t)})
+                if m:
+                    echecs.append(f"niveau {niveau} | page {h} | {', '.join(m)}")
+            await ctx.close()
+    return echecs
+
+
+GROUPES = {"safezone": safezone, "pages": pages}
+
+
+async def main():
+    voulus = sys.argv[1:] or list(GROUPES)
+    total = 0
+    async with async_playwright() as p:
+        nav = await p.chromium.launch()
+        for g in voulus:
+            E = await GROUPES[g](nav)
+            total += len(E)
+            print(f"== {g} : " + ("ok" if not E else f"{len(E)} échec(s)"))
+            for e in E:
+                print("  -", e)
+        await nav.close()
+    sys.exit(1 if total else 0)
+
+
+if __name__ == "__main__":
+    asyncio.run(main())
