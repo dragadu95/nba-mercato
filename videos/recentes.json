@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-25T01:25Z",
+ "maj": "2026-12-25T09:28Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,14 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "YJLn9n2cGU8",
+   "titre": "On a tous déjà reçu des cadeaux un peu nuls à Noël… 🎁",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-25T09:10:36+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=YJLn9n2cGU8"
+  },
   {
    "youtubeId": "dw7A3HU3qqM",
    "titre": "🎅😂 WEMBANYAMA EN PÈRE NOËL, C'EST QUELQUE CHOSE !",
@@ -275,14 +283,6 @@
    "publie": "2026-12-20T08:41:50+00:00",
    "equipes": [],
    "url": "https://www.youtube.com/watch?v=T3QrrdT2ULo"
-  },
-  {
-   "youtubeId": "1NG59qsVphI",
-   "titre": "🇫🇷🏀 FRENCHIES NIGHT : les Français à l’honneur en NBA ⎜ Le 19 décembre 2026",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-19T12:38:44+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=1NG59qsVphI"
   }
  ]
 }
