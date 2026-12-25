@@ -26,8 +26,8 @@ function szWrap(o){if(o._sz)return o;const t=o.titre,r=o.resume,c=Array.isArray(
   const calc=S2=>{const lt=szText(o,t,S2),lr=szText(o,r,S2),R2=res||S2;return[R2?lt||lr:lt,R2?lt||lr:lr]},N1=calc(false),N2=calc(true),mk=i=>(SZL==2?N2:N1)[i];
   const label=()=>{const e=(o.equipes||[]).slice(0,2).map(shortT).join(" – ");
     if(o.genre=="recap")return"La semaine NBA : le récap, à ouvrir quand tu veux (titre masqué)";
-    if(c.includes("matchs"))return(e||"Match")+" : le compte rendu de la nuit (titre masqué)";
     if(isGrand(o))return(GENRES[o.genre]||"Grand format")+(e?" · "+e:"")+" : des résultats sont cités (titre masqué)";
+    if(c.includes("matchs"))return(e||"Match")+" : un article sur ce match (titre masqué)";
     return(e||"NBA")+" : une info qui cite un résultat (titre masqué)"};
   const hid=()=>!SZRAW&&szProt(o.date)&&!RV.has(o.id);
   Object.defineProperties(o,{_sz:{value:1},_t:{value:t},_r:{value:r},
