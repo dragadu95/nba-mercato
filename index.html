@@ -1384,15 +1384,16 @@ async function loadINT(){if(INT)return INT;try{const r=await fetch("stats/intere
 async function replayPage(){const box=$("rpl");if(!box)return;const I=await loadINT(),AR=await loadARC();if(view!="videos")return;
   const RPJ=3,N0=(I&&I.nuits)||{},td=new Date();td.setHours(0,0,0,0);const ds=Object.keys(N0).filter(d=>{const [y,m,j]=d.split("-").map(Number);return Math.round((td-new Date(y,m-1,j))/864e5)<=RPJ}).sort().reverse(),N={};ds.forEach(d=>N[d]=N0[d]);if(!ds.length){box.hidden=true;return}
   const mine=monOn()&&MON.teams.length?new Set(MON.teams):null;
+  if(imm()&&RPF=="top")RPF="all";
   const keep=x=>RPF=="vid"?!!x.rc:RPF=="top"?x.niveau>=4:RPF=="mon"?!!mine&&(mine.has(x.ext)||mine.has(x.dom)):true;
   const chip=(k,l)=>`<button type="button" class="mchip${RPF==k?" on":""}" data-rpf="${k}" aria-pressed="${RPF==k}">${l}</button>`;
   const sp=nsOn();
   ds.forEach(d=>N[d].forEach(x=>{x.rc=recapOf(d,x,AR)||null}));
   const nv=ds.reduce((a,d)=>a+N[d].filter(x=>x.rc).length,0),nt=ds.reduce((a,d)=>a+N[d].length,0);
-  const days=ds.map(d=>{const L=[...N[d]].filter(keep).sort((a,b)=>b.niveau-a.niveau||b.note-a.note);if(!L.length)return"";
+  const days=ds.map(d=>{const L=imm()?neutre(N[d].filter(keep)):[...N[d]].filter(keep).sort((a,b)=>b.niveau-a.niveau||b.note-a.note);if(!L.length)return"";
     return `<h3 class="rpd">${esc(dayLabel(d))}</h3>`+L.map(x=>{x=voile(x);const n=x.niveau,vi=videoFor({dom:x.dom,ext:x.ext}),fk=feuilleKey(d,{dom:x.dom,ext:x.ext});
-      return `<article class="rpr${n>=4?" top":""}"><div class="rpt"><span class="rpn">${esc(NIV[n])}</span><span class="fl" role="img" aria-label="${n} sur 5"><b>${"🔥".repeat(n)}</b><i>${"🔥".repeat(5-n)}</i></span></div><p class="vs">${ecu(x.ext,26)}${esc(shortT(x.ext))}<em>contre</em>${ecu(x.dom,26)}${esc(shortT(x.dom))}</p>${x.accroche?`<p class="ac">${esc(x.accroche)}</p>`:""}<div class="rpf"><span class="tg">${x.tags.map(t=>`<span class="t${esc(t[1])}">${esc(t[0])}</span>`).join("")}</span>${vi>=0?`<button type="button" class="bt" data-rpv="${vi}">Résumé vidéo</button>`:x.rc&&x.rc.lecture===true?`<button type="button" class="bt" data-rpe="${esc(x.rc.youtubeId)}" data-t="${esc(x.rc.titre||"")}">Résumé vidéo</button>`:x.rc?`<a class="bt" href="https://www.youtube.com/watch?v=${esc(x.rc.youtubeId)}" target="_blank" rel="noopener noreferrer">Résumé vidéo ↗</a>`:`<span class="rpx">Pas de vidéo</span>`}${sp?`<button type="button" class="bt" data-rps>Voir le score</button><span class="rps" hidden>${esc(x.sExt)} – ${esc(x.sDom)}</span>`:`<span class="rps">${esc(x.sExt)} – ${esc(x.sDom)}</span>`}${fk?`<button type="button" class="bt" data-fm="${esc(fk)}">Feuille →</button>`:""}</div></article>`}).join("")}).join("");
-  box.innerHTML=`<div class="vh"><h2>À revoir</h2><p>Les matchs des 3 derniers jours, du plus au moins intéressant, sans le score tant que tu ne le demandes pas.</p></div><div class="mchips">${chip("vid","Avec vidéo · "+nv)}${chip("all","Tous · "+nt)}${chip("top","À ne pas rater")}${mine?chip("mon","Mes équipes"):""}</div>${days||'<p class="empty">Aucun match pour ce filtre.</p>'}<p class="fpn">L'intérêt est estimé à partir du score par quart-temps, de la prolongation et des grosses performances ; tant que la feuille de match manque, à partir du seul score final. C'est un guide, pas une garantie.</p>`;box.hidden=false;
+      return `<article class="rpr${n>=4?" top":""}"><div class="rpt"><span class="rpn">${esc(NIV[n])}</span>${n?`<span class="fl" role="img" aria-label="${n} sur 5"><b>${"🔥".repeat(n)}</b><i>${"🔥".repeat(5-n)}</i></span>`:""}</div><p class="vs">${ecu(x.ext,26)}${esc(shortT(x.ext))}<em>contre</em>${ecu(x.dom,26)}${esc(shortT(x.dom))}</p>${x.accroche?`<p class="ac">${esc(x.accroche)}</p>`:""}<div class="rpf"><span class="tg">${x.tags.map(t=>`<span class="t${esc(t[1])}">${esc(t[0])}</span>`).join("")}</span>${vi>=0?`<button type="button" class="bt" data-rpv="${vi}">Résumé vidéo</button>`:x.rc&&x.rc.lecture===true?`<button type="button" class="bt" data-rpe="${esc(x.rc.youtubeId)}" data-t="${esc(x.rc.titre||"")}">Résumé vidéo</button>`:x.rc?`<a class="bt" href="https://www.youtube.com/watch?v=${esc(x.rc.youtubeId)}" target="_blank" rel="noopener noreferrer">Résumé vidéo ↗</a>`:`<span class="rpx">Pas de vidéo</span>`}${sp?`<button type="button" class="bt" data-rps>Voir le score</button><span class="rps" hidden>${esc(x.sExt)} – ${esc(x.sDom)}</span>`:`<span class="rps">${esc(x.sExt)} – ${esc(x.sDom)}</span>`}${fk?`<button type="button" class="bt" data-fm="${esc(fk)}">Feuille →</button>`:""}</div></article>`}).join("")}).join("");
+  box.innerHTML=`<div class="vh"><h2>À revoir</h2><p>${imm()?"Les matchs des 3 derniers jours, sans score ni indice sur leur déroulement.":"Les matchs des 3 derniers jours, du plus au moins intéressant, sans le score tant que tu ne le demandes pas."}</p></div><div class="mchips">${chip("vid","Avec vidéo · "+nv)}${chip("all","Tous · "+nt)}${imm()?"":chip("top","À ne pas rater")}${mine?chip("mon","Mes équipes"):""}</div>${days||'<p class="empty">Aucun match pour ce filtre.</p>'}${imm()?"":`<p class="fpn">L'intérêt est estimé à partir du score par quart-temps, de la prolongation et des grosses performances ; tant que la feuille de match manque, à partir du seul score final. C'est un guide, pas une garantie.</p>`}`;box.hidden=false;
   /* une vidéo déjà proposée dans une carte n'est pas répétée plus bas */
   let reste=0;document.querySelectorAll("#vlist .vc").forEach(c=>{const b=c.querySelector("[data-vp]"),deja=!!(b&&box.querySelector('[data-rpv="'+b.dataset.vp+'"]'));c.hidden=deja;if(!deja)reste++});
   const vide=!reste&&!!document.querySelector("#vlist .vc");$("vhN").hidden=$("vlist").hidden=vide;if(vide)$("vMaj").hidden=true}
@@ -1525,8 +1526,8 @@ function briefStory(L,G){const sl=[],sc=J.scores||{},last=dkey(sc.date||"");
   if(une){const x=newsSlide(une,"À la une");x.sp=spT(une.titre+" "+une.resume);sl.push(x)}
   let best=null;for(const m of G){const t=String(m.top||""),re=/([^,]+?) (\d+) pts/g;let q;while(q=re.exec(t)){const v=+q[2];if(!best||v>best.v)best={v,n:q[1].trim(),m}}}
   if(best)sl.push({c:colOf([best.m.ext,best.m.dom]),k:"Brief",sp:true,tm:[best.m.ext,best.m.dom],h:`<p class="k">Performance de la nuit</p><h2>${esc(best.n)}</h2><p class="rs">${best.v} points · ${esc(shortT(best.m.ext))} – ${esc(shortT(best.m.dom))}</p><p class="ai">Source : feuilles de match, ${esc(sc.source||"")}.</p>`});
-  const N=(INT&&INT.nuits&&INT.nuits[last])||[],top=[...N].sort((a,b)=>b.niveau-a.niveau||b.note-a.note)[0];
-  if(top)sl.push({c:colOf([top.ext,top.dom]),k:"Brief",sp:false,h:`<p class="k">Le match à revoir</p><h2>${esc(shortT(top.ext))} contre ${esc(shortT(top.dom))}</h2><p class="rs">${imm()?"Ouvre-le quand tu veux":esc(NIV[top.niveau]||"")+" · "+"🔥".repeat(top.niveau)+"<br>"+esc(top.accroche||"")}</p><div class="act"><button type="button" class="g" data-stteam="${esc(top.dom)}">Page ${esc(shortT(top.dom))}</button></div><p class="ai">Le score n'est pas affiché ici. Indice calculé à partir ${top.final?"du score final":"des scores par quart-temps"}.</p>`});
+  const N=(INT&&INT.nuits&&INT.nuits[last])||[],top=imm()?[...N].sort((a,b)=>String(a.dom).localeCompare(String(b.dom)))[0]:[...N].sort((a,b)=>b.niveau-a.niveau||b.note-a.note)[0];
+  if(top)sl.push({c:colOf([top.ext,top.dom]),k:"Brief",sp:false,h:`<p class="k">${imm()?"Un match de la nuit":"Le match à revoir"}</p><h2>${esc(shortT(top.ext))} contre ${esc(shortT(top.dom))}</h2><p class="rs">${imm()?"Ouvre-le quand tu veux":esc(NIV[top.niveau]||"")+" · "+"🔥".repeat(top.niveau)+"<br>"+esc(top.accroche||"")}</p><div class="act"><button type="button" class="g" data-stteam="${esc(top.dom)}">Page ${esc(shortT(top.dom))}</button></div><p class="ai">Le score n'est pas affiché ici. Indice calculé à partir ${top.final?"du score final":"des scores par quart-temps"}.</p>`});
   const hors=L.filter(o=>!isGrand(o)&&o.fiche&&(catsOf(o).includes("mercato")||catsOf(o).includes("blessures")))[0];
   if(hors){const x=newsSlide(hors,"Hors terrain");x.sp=SPN.test(hors.titre+" "+hors.resume);sl.push(x)}
   const su=surprise(last);
@@ -1550,7 +1551,8 @@ const monOn=()=>MON.teams.length||MON.players.length||MON.cats.length,
   fdate=x=>new Date(x.dateParis+"T12:00:00").toLocaleDateString("fr-FR",{weekday:"short",day:"numeric",month:"short"})+" · "+String(x.heure||"").replace(":","h");
 function monGames(){const out={next:[],last:[],since:0},sk=new Set();if(!CAL)return out;const days=Object.keys(CAL.jours).sort(),pd=MON.prev?parisOf(MON.prev).slice(0,10):"";
   MON.teams.forEach(t=>{let nx=null,lt=null;for(const d of days)for(const x of CAL.jours[d]){if(x.ext!=t&&x.dom!=t)continue;if(x.sExt==null){if(!nx)nx=x}else{lt=x;const kk=x.dateParis+x.ext+x.dom;if(pd&&x.dateParis>pd&&!sk.has(kk)){sk.add(kk);out.since++}}}
-    if(nx)out.next.push([t,nx]);if(lt)out.last.push([t,lt])});return out}
+    if(nx)out.next.push([t,nx]);if(lt)out.last.push([t,lt])});
+  if(pd)MON.players.map(teamOfPlayer).forEach(t=>{if(!t)return;for(const d of days)for(const x of CAL.jours[d])if((x.ext==t||x.dom==t)&&x.sExt!=null&&x.dateParis>pd){const kk=x.dateParis+x.ext+x.dom;if(!sk.has(kk)){sk.add(kk);out.since++}}});return out}
 function monGameRow(t,x,played){const opp=x.ext==t?x.dom:x.ext,k=x.dateParis+x.ext+x.dom;
   if(!played)return`<div class="mg"><b>${esc(shortT(t))}</b><span>${x.ext==t?"à "+esc(shortT(x.dom)):"contre "+esc(shortT(x.ext))} · ${esc(fdate(x))}</span></div>`;
   if(nsOn()&&!MREV.has(k))return`<div class="mg"><b>${esc(shortT(t))}</b><span>contre ${esc(shortT(opp))} · résultat masqué <button type="button" class="mchip" data-mrev="${esc(k)}">Voir</button></span></div>`;
@@ -2295,7 +2297,8 @@ function matches(){const d=night(),L=((INT&&INT.nuits)||{})[d]||[],G=((J.scores|
     const a=r&&AR.find(e=>e.youtubeId==r.youtubeId),rc=r&&r.lecture!==false&&!VBAD[r.youtubeId]?Object.assign({},a,r):null;
     const top=(G.find(m=>m.dom==x.dom&&m.ext==x.ext)||{}).top||"",pts=Math.max(0,...[...top.matchAll(/(\d+) pts/g)].map(q=>+q[1]));
     const fav=!!S.boost&&([x.ext,x.dom].some(t=>MON.teams.includes(t))||MON.players.some(p=>top.includes(p.split(" ").pop())));
-    return{x,rc,top,pts,fav,score:x.niveau*14+x.note+(fav?45:0)+(pts>=45?20:pts>=38?10:0)}}).sort((a,b)=>b.score-a.score)}
+    const ft=[x.ext,x.dom].find(t=>MON.teams.includes(t)),fj=MON.players.find(p=>top.includes(p.split(" ").pop())),raison=!fav?"":ft?"Ton équipe : "+shortT(ft):fj?"Tu suis "+fj:"";
+    return{x,rc,top,pts,fav,raison,score:imm()?(fav?45:0):x.niveau*14+x.note+(fav?45:0)+(pts>=45?20:pts>=38?10:0)}}).sort((a,b)=>b.score-a.score||String(a.x.dom).localeCompare(String(b.x.dom)))}
 
 /* score d'une actu : importance, fraîcheur, source, public français, favoris, déjà vu */
 const MAJEUR=/transfert|échangé|échange officiel|coupé|licencié|limogé|suspend|saison terminée|forfait pour la saison|rupture|opéré|opération|retraite|record|expansion|prolong|signe |vote/i,
@@ -2304,11 +2307,11 @@ const EXCEPT=/\b(4[5-9]|[5-9]\d) points\b|triple-double|quadruple-double/i;
 let POP={};
 /* pourquoi cette actu est dans le programme ; rien à dire : pas de mention */
 function raisonDe(o,fav){const p=fav&&(o.joueurs||[]).find(j=>MON.players.includes(j)),t=fav&&(o.equipes||[]).find(e=>MON.teams.includes(e));
-  return p?"Tu suis "+p:t?"Ton équipe : "+shortT(t):o.rumeur&&o.rumeur.degre=="officiel"?"Annonce officielle":!o.rumeur&&MAJEUR.test(o._t+" "+o._r)?"Fait marquant":o.une?"À la une":catsOf(o).includes("francais")?"Un Français concerné":""}
+  return p?"Tu suis "+p:t?"Ton équipe : "+shortT(t):o.rumeur&&o.rumeur.degre=="officiel"?"Annonce officielle":!o.rumeur&&MAJEUR.test(o._t+" "+o._r)?"Fait marquant":!imm()&&!nsOn()&&EXCEPT.test(o._t+" "+o._r)?"Performance exceptionnelle":o.une?"À la une":catsOf(o).includes("francais")?"Un Français concerné":""}
 function newsScore(o,d,fav){const c=catsOf(o),t=o._t+" "+o._r,age=Math.max(0,nDays(d,dkey(o.date))),r=o.rumeur&&o.rumeur.degre;
   let s=c.includes("blessures")?22:c.includes("mercato")?18:c.includes("francais")?18:c.includes("draft")?14:12;
   if(MAJEUR.test(t))s+=24;if(SEMAINES.test(t))s+=10;
-  if(EXCEPT.test(t))s+=20;
+  if(!imm()&&EXCEPT.test(t))s+=20;
   if(o.une)s+=25;
   s+=Math.min(18,Math.max(0,...(o.joueurs||[]).map(p=>POP[p]||0))*3); /* joueurs dont tout le monde parle */
   if(c.includes("francais"))s+=12;
@@ -2319,8 +2322,12 @@ function newsScore(o,d,fav){const c=catsOf(o),t=o._t+" "+o._r,age=Math.max(0,nDa
   const vu=S.seen[o.id];if(vu)s-=vu<d?70:15;
   return s}
 const mots=t=>new Set(String(t||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").match(/[a-z]{4,}/g)||[]);
-function doublon(a,b){const p=(a.o.joueurs||[])[0];if(p&&p==(b.o.joueurs||[])[0])return true;
-  const A=mots(a.o._t),B=mots(b.o._t),n=[...A].filter(w=>B.has(w)).length;return n/Math.max(1,A.size+B.size-n)>=.34}
+/* même événement : titres très proches ; ou même joueur, même rubrique, à un jour près, et textes proches (ou même piste de rumeur) */
+const jac=(x,y)=>{const A=mots(x),B=mots(y),n=[...A].filter(w=>B.has(w)).length;return n/Math.max(1,A.size+B.size-n)};
+const pisteR=o=>[].concat(o.rumeur||[]).map(r=>(r.joueurs||[]).join()+">"+(r.equipes||[]).join()).join(";");
+function doublon(a,b){const x=a.o,y=b.o;if(jac(x._t,y._t)>=.34)return true;const p=(x.joueurs||[])[0];
+  if(!p||p!=(y.joueurs||[])[0]||rub(x)!=rub(y)||Math.abs(nDays(dkey(x.date),dkey(y.date)))>1)return false;
+  return!!(x.rumeur&&y.rumeur&&pisteR(x)==pisteR(y))||jac(x._t+" "+x._r,y._t+" "+y._r)>=.18}
 
 /* tout ce qui peut entrer dans un programme de m minutes, avec sa durée de lecture dans ce format */
 function candidats(m){
@@ -2334,7 +2341,7 @@ function candidats(m){
     return{id:o.id,type:"news",o,fav:f,raison:raisonDe(o,f),cat:c.includes("blessures")?"Blessures":c.includes("mercato")?"Mercato":c.includes("francais")?"Français":"Actus",score:newsScore(o,d,f),sec:lect(o)}}).sort((a,b)=>b.score-a.score||byDate(a.o,b.o));
   const match=M.map(y=>Object.assign({},y,{id:"m-"+y.x.k,type:"match",grp:"Les matchs",sec:m==30?50:25}));
   const video=M.filter(y=>y.rc).map(y=>Object.assign({},y,{id:"v-"+y.x.k,type:"video",grp:"Résumés vidéo",sec:VDUR[y.rc.youtubeId]||y.rc.duree||VID}));
-  const tops=M.filter(y=>y.top).sort((a,b)=>b.fav-a.fav||b.pts-a.pts),perfs=tops.length?{id:"perfs",type:"perfs",grp:"Performances",L:tops.slice(0,m==5?3:m==15?5:tops.length),sec:m==5?25:m==15?40:70}:null;
+  const tops=M.filter(y=>y.top).sort((a,b)=>b.fav-a.fav||(imm()?0:b.pts-a.pts)),perfs=tops.length?{id:"perfs",type:"perfs",grp:"Performances",L:tops.slice(0,m==5?3:m==15?5:tops.length),sec:m==5?25:m==15?40:70}:null;
   const stats=M.map(y=>({y,f:FEU[feuilleKey(d,y.x)]})).filter(z=>z.f&&z.f.equipes&&z.f.equipes.length==2).slice(0,3).map(z=>Object.assign({},z.y,{id:"s-"+z.y.x.k,type:"stats",f:z.f,grp:"Les chiffres des matchs",sec:60}));
   const grands=items.filter(o=>isGrand(o)&&d&&Math.abs(nDays(d,dkey(o.date)))<=5&&(o.genre!="recap")).sort(byDate)
     .map(o=>({id:o.id,type:"grand",o,fav:fav(o),grp:"Grands formats",sec:mins(o)*60})).sort((a,b)=>b.fav-a.fav||(!!S.seen[a.id])-(!!S.seen[b.id]));
@@ -2355,8 +2362,8 @@ function compose(m,C,out){
       for(const c of C.news){if(deja0.includes(c.id)||pris(out,c)||total+c.sec>budget*1.03||deja.some(x=>doublon(x,c)))continue;const s=c.score-13*deja.filter(x=>x.cat==c.cat).length;if(s>bs){bs=s;best=c}}
       if(!best||bs<SEUIL[m])break;add(Object.assign(best,{grp:best.score>=80?"À la une":best.fav?"Tes favoris":"L’actu"}));n++}};
   /* un match déjà pris en vidéo n'est pas répété en carte */
-  const cartes=(max,niv)=>{let n=0;for(const y of C.match){if(n>=max)break;if(!(y.x.niveau>=niv||y.fav)||pris(out,{id:"v-"+y.x.k}))continue;if(add(y))n++}};
-  const videos=(max,niv)=>{let n=out.filter(i=>i.type=="video").length;for(const v of C.video){if(n>=max)break;if((v.x.niveau>=niv||v.fav)&&!pris(out,{id:"m-"+v.x.k})&&add(v))n++}};
+  const cartes=(max,niv)=>{let n=0;for(const y of C.match){if(n>=max)break;if(!(imm()||y.x.niveau>=niv||y.fav)||pris(out,{id:"v-"+y.x.k}))continue;if(add(y))n++}};
+  const videos=(max,niv)=>{let n=out.filter(i=>i.type=="video").length;for(const v of C.video){if(n>=max)break;if((imm()||v.x.niveau>=niv||v.fav)&&!pris(out,{id:"m-"+v.x.k})&&add(v))n++}};
   const brief=()=>{const b=C.brief;if(b&&!pris(out,b)&&total+b.sec<=budget*1.1){out.push(b);total+=b.sec}};
   if(m==2){add(C.flash);brief();actus(2)}
   if(m==5){add(C.brief);cartes(3,4);add(C.perfs);actus(7)}
@@ -2374,7 +2381,7 @@ function completer(m,C,out,budget,add){
 const RANG=["La nuit en bref","Brief audio","À la une","Les matchs","Résumés vidéo","Performances","Les chiffres des matchs","Tes favoris","L’actu","Grands formats"];
 const range=L=>L.sort((a,b)=>RANG.indexOf(a.grp)-RANG.indexOf(b.grp));
 /* ---- Rattrapage depuis la dernière visite (prototype) ---- */
-const manquees=()=>{const d=night(),v=S.vue;if(!v||!d||!INT)return[];return Object.keys(INT.nuits||{}).filter(k=>k>v&&k<=d).sort().slice(-5)};
+const manquees=()=>{const d=night(),v=S.vue;if(!v||!d||!INT)return[];return Object.keys(INT.nuits||{}).filter(k=>k>v&&k<=d).sort().slice(-10)};
 const absent=()=>manquees().length>=2;
 const jSem=d=>new Date(d+"T12:00").toLocaleDateString("fr-FR",{weekday:"long"});
 const GF="Tes joueurs et équipes",GM="Les matchs à ne pas rater",GC="Ce qui a changé";
@@ -2383,9 +2390,9 @@ const favP=p=>MON.players.includes(p),favT=t=>MON.teams.includes(t);
 const utile=o=>!isGrand(o)&&(!catsOf(o).includes("matchs")||(o.joueurs||[]).some(favP));
 /* tout ce qui s'est passé pendant les nuits N ; tout=true garde aussi le déjà vu (reprise d'un programme) */
 function bassin(m,N,tout){
-  const M=[],V=[];N.forEach((d,i)=>(INT.nuits[d]||[]).forEach(x=>{const f=[x.ext,x.dom].find(favT),j=MON.players.find(p=>[x.ext,x.dom].includes(teamOfPlayer(p)));
-    const why=(f?"Ton équipe : "+shortT(f):j?"L’équipe de "+j:x.niveau>=5?"Parmi les plus intenses":"Bien noté")+" · "+jSem(d);
-    const base={x,nuit:d,top:"",fav:!!(f||j),why,score:x.niveau*14+x.note+(f||j?45:0)-(N.length-1-i)*3};
+  const M=[],V=[];N.forEach((d,i)=>(INT.nuits[d]||[]).forEach(x=>{if(!tout&&(S.seen["m-"+x.k]||S.seen["v-"+x.k]))return;const f=[x.ext,x.dom].find(favT),j=MON.players.find(p=>[x.ext,x.dom].includes(teamOfPlayer(p)));
+    const why=(f?"Ton équipe : "+shortT(f):j?"L’équipe de "+j:imm()?"Match de ton absence":x.niveau>=5?"Parmi les plus intenses":"Bien noté")+" · "+jSem(d);
+    const base={x,nuit:d,top:"",fav:!!(f||j),why,score:(imm()?0:x.niveau*14+x.note)+(f||j?45:0)-(N.length-1-i)*3};
     M.push(Object.assign({},base,{id:"m-"+x.k,type:"match",sec:m==30?50:25,grp:base.fav?GF:GM}));
     const r=recapOf(d,x,AR);if(r&&r.lecture!==false&&!VBAD[r.youtubeId])V.push(Object.assign({},base,{id:"v-"+x.k,type:"video",rc:r,sec:VDUR[r.youtubeId]||r.duree||VID,grp:base.fav?GF:GM}))}));
   const depuis=new Date(Date.parse(N[0])-864e5).toISOString().slice(0,10);
@@ -2400,22 +2407,27 @@ function bassin(m,N,tout){
 function rattrapage(m){
   const {M,V,A,B}=bassin(m,manquees()),budget=m*60,out=[];let total=0;
   const add=it=>{if(total+it.sec>budget*1.03||pris(out,it))return false;out.push(it);total+=it.sec;return true};
-  const meme=(a,b)=>{const X=mots(a.o._t),Y=mots(b.o._t),n=[...X].filter(w=>Y.has(w)).length;return n/Math.max(1,X.size+Y.size-n)>=.3||a.cat==b.cat&&(a.o.joueurs||[])[0]&&(a.o.joueurs||[])[0]==(b.o.joueurs||[])[0]};
-  const actu=x=>!out.some(y=>y.type=="news"&&meme(x,y))&&add(x);
+  const actu=x=>!out.some(y=>y.type=="news"&&doublon(x,y))&&add(x);
   const cle=x=>x.x.k,match=y=>!out.some(z=>z.x&&cle(z)==cle(y))&&add(y);
   const max={2:[2,1,1,0],5:[3,3,3,0],15:[6,5,8,2],30:[8,8,14,4]}[m];
   if(m>2&&B)add(B);
   A.filter(x=>x.fav).slice(0,max[0]).forEach(actu);
-  let nv=0;for(const v of V){if(nv>=max[3])break;if((v.fav||v.x.niveau>=4)&&match(v))nv++}
+  let nv=0;for(const v of V){if(nv>=max[3])break;if((v.fav||imm()||v.x.niveau>=4)&&match(v))nv++}
   M.filter(y=>y.fav).slice(0,max[0]).forEach(match);
-  M.filter(y=>!y.fav&&y.x.niveau>=(m<15?4:3)).slice(0,max[1]).forEach(match);
+  M.filter(y=>!y.fav&&(imm()||y.x.niveau>=(m<15?4:3))).slice(0,max[1]).forEach(match);
   let n=0;for(const x of A){if(n>=max[2])break;if(!x.fav&&actu(x))n++}
   /* temps restant : d'autres faits réels de l'absence, jamais deux fois le même */
   for(const x of A){if(total>=budget*.95)break;actu(x)}
-  for(const y of M){if(total>=budget*.95)break;if(y.x.niveau>=3)match(y)}
+  for(const y of M){if(total>=budget*.95)break;if(imm()||y.x.niveau>=3)match(y)}
   const R2=["Brief audio",GF,GM,GC];return out.sort((a,b)=>R2.indexOf(a.grp)-R2.indexOf(b.grp))}
 /* point de départ : la dernière nuit rattrapée (au premier passage, la dernière visite connue) */
-function suivi(){const n=night();if(n&&INT&&(!S.vue||manquees().length<2)&&S.vue!=n){S.vue=n;save()}}
+/* une simple visite ne vaut rattrapage que pour qui n'a jamais lancé de programme */
+function suivi(){const n=night();if(n&&INT&&(!S.vue||!S.used&&manquees().length<2)&&S.vue!=n){S.vue=n;save()}}
+/* fin d'un programme : on n'avance que jusqu'à la dernière nuit dont rien n'a été passé */
+function rattrape(r){const n=night();if(!n)return;
+  if(!r.ratt){if(prog.filter(x=>r.done[x.id]=="ok").length>=.75*prog.length&&(!S.vue||S.vue<n))S.vue=n;return}
+  const passe=new Set(prog.filter(x=>r.done[x.id]!="ok"&&x.type!="brief").map(x=>x.nuit||(x.o?dkey(x.o.date):n)));
+  for(const d of [...r.ratt].sort()){if([...passe].some(p=>p<=d))break;S.vue=d}}
 const resumeAbs=()=>{const N=manquees(),k=items.filter(o=>!isGrand(o)&&!S.seen[o.id]&&!LUS.has(o.id)&&utile(o)&&((o.equipes||[]).some(t=>MON.teams.includes(t))||(o.joueurs||[]).some(p=>MON.players.includes(p)))&&dkey(o.date)>=N[0]).length;
   return{n:N.length,k,txt:"Tu as raté "+N.length+" nuits NBA"}};
 function build(){return absent()&&S.ratt!==false?rattrapage(S.min):range(compose(S.min,candidats(S.min),[]))}
@@ -2442,7 +2454,7 @@ function line(i){
   if(i.type=="perfs")return["📊","Performances de la nuit",nsOn()?"Masquées, à révéler":i.L.length+" matchs"];
   if(i.type=="flash")return["⚡","La nuit en bref",i.total+" matchs, l’essentiel en un écran"];
   if(i.type=="stats")return["📈","Les chiffres : "+name(i.x),nsOn()&&!shown.has(i.x.k)?"Masqués, à révéler":"Comparatif des deux équipes"];
-  if(i.type=="match")return[ecu(i.x.dom,30),name(i.x),imm()?"Match de la nuit":(NIV[i.x.niveau]||"")+" · "+"🔥".repeat(i.x.niveau)];
+  if(i.type=="match")return[ecu(i.x.dom,30),name(i.x),(imm()?"Match de la nuit":(NIV[i.x.niveau]||"")+" · "+"🔥".repeat(i.x.niveau))+(i.raison?" · "+i.raison:"")];
   if(i.type=="video")return["▶","Résumé vidéo : "+name(i.x),i.rc.verifie?"YouTube":"YouTube · lecture non garantie"];
   return[ecu((i.o.equipes||[])[0],28)||"📰",titre(i.o),rub(i.o)+(i.raison?" · "+i.raison:"")]}
 const row=(i,k)=>{const [ic,t,s]=line(i),st=R().done[i.id];return`<button type="button" class="cu-row${st?" done":""}" style="--a:${tint(i)}" data-cu="jump" data-k="${k}"><span class="cu-ic">${ic}</span><span><b>${esc(t)}</b><span class="cu-s">${esc(s)}${i.fav&&!i.raison?" · ★ Favori":""}${st?st=="ok"?" · ✓ vu":" · passé":""}</span></span><time>${dur(i.sec)}</time></button>`};
@@ -2505,13 +2517,13 @@ const stop=()=>{if(AUE&&!AUE.paused)AUE.pause()};
 const unfinished=()=>{const r=R();return!!(r&&r.night&&night()&&nDays(night(),r.night)<=1&&r.ids.some(id=>!r.done[id]))};
 /* ---- Reprise après une actualisation ---- */
 const tous=C=>[C.brief,C.perfs,...C.news,...C.match,...C.video,...C.grands].filter(Boolean);
-const majeur=x=>x.type=="news"?MAJEUR.test(x.o._t+" "+x.o._r)||EXCEPT.test(x.o._t+" "+x.o._r):x.type=="match"||x.type=="video"?x.pts>=45||x.x.niveau>=5:false;
+const majeur=x=>imm()&&x.type!="news"?false:x.type=="news"?MAJEUR.test(x.o._t+" "+x.o._r)||EXCEPT.test(x.o._t+" "+x.o._r):x.type=="match"||x.type=="video"?x.pts>=45||x.x.niveau>=5:false;
 const jamaisVu=x=>!R().done[x.id]&&!(x.type!="brief"&&S.seen[x.id]);
 /* ce qui est apparu depuis la préparation du programme et qui mérite d'y entrer */
 function nouveautes(){const r=R(),C=candidats(r.min),connus=new Set(r.connus||[]),nuit=r.night!=night();
   if(r.ratt||!r.connus&&!nuit)return[];
   const L=C.news.filter(n=>!connus.has(n.id)&&jamaisVu(n)&&(n.score>=SEUIL[r.min]||majeur(n)));
-  const M=C.match.filter(y=>!connus.has(y.id)&&jamaisVu(y)&&(y.x.niveau>=3||y.fav));
+  const M=C.match.filter(y=>!connus.has(y.id)&&jamaisVu(y)&&(imm()||y.x.niveau>=3||y.fav));
   const G=C.grands.filter(g=>!connus.has(g.id)&&jamaisVu(g)&&r.min>=15);
   const B=C.brief&&r.brief!=AUM.date?[C.brief]:[];
   return B.concat([...M,...L].sort((a,b)=>majeur(b)-majeur(a)||b.score-a.score),G)}
@@ -2562,7 +2574,7 @@ function hideCu(){stop();if(screen=="play"&&R()){const i=prog[R().idx];if(i)cuPi
 const close=()=>{if(history.state&&history.state.cu)history.back();else hideCu()};
 function move(st){const r=R(),it=prog[r.idx],id=it.id;if(st=="ok"||r.done[id]!="ok")r.done[id]=st;stop();note="";
   if(st=="ok"){S.seen[id]=S.seen[id]||night();for(const k in S.seen)if(nDays(night(),S.seen[k])>10)delete S.seen[k]}else cuPing("passe-"+it.type);
-  let n=prog.findIndex((x,k)=>k>r.idx&&!r.done[x.id]);if(n<0)n=prog.findIndex(x=>!r.done[x.id]);if(n<0){screen="end";if(r.ratt){S.vue=night();save()}const vus=prog.filter(x=>r.done[x.id]=="ok").length;cuPing("termine");if(vus==prog.length)cuPing("complet");else if(vus>=.75*prog.length)cuPing("essentiel")}else r.idx=n}
+  let n=prog.findIndex((x,k)=>k>r.idx&&!r.done[x.id]);if(n<0)n=prog.findIndex(x=>!r.done[x.id]);if(n<0){screen="end";rattrape(r);save();const vus=prog.filter(x=>r.done[x.id]=="ok").length;cuPing("termine");if(vus==prog.length)cuPing("complet");else if(vus>=.75*prog.length)cuPing("essentiel")}else r.idx=n}
 addEventListener("popstate",e=>{if(!box.hidden&&!(e.state&&(e.state.cu||e.state.rd)))hideCu()});
 document.addEventListener("keydown",e=>{if(e.key=="Escape"&&!box.hidden&&$("rd").hidden&&$("fmd").hidden)close()});
 box.addEventListener("change",e=>{if(e.target.id=="cuTeam"&&e.target.value){monToggle("teams",e.target.value);render()}});

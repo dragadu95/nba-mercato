@@ -4,7 +4,7 @@ Tant qu'une feuille manque (le matin), la note vient du seul score final du cale
 import json,pathlib
 R=pathlib.Path(__file__).resolve().parent.parent
 F=json.load(open(R/"stats"/"feuilles.json",encoding="utf-8"))["matchs"]
-NUITS=7
+NUITS=10
 def note(m):
     """Un profil honnête, sans dévoiler le gagnant : très serré, offensif, à sens unique, etc."""
     a,b=m["sExt"],m["sDom"]
