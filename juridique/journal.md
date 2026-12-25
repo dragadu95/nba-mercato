@@ -941,3 +941,20 @@ Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier
 - Hors droit, pour le vérificateur : fiche Warriors-Clippers, « 17 points en huit minutes » (la page Basket USA dit « 17 dans le dernier quart-temps ») et bilans 6-23 / 15-15 absents de cette page (attribués à TalkBasket, non ouvert) ; Celtics, « 9 de ses 26 points dans les six dernières minutes » absent de la page Basket USA ; Magic : Basket USA dit que le club avait jusqu'au 15 janvier pour déposer la demande.
 - Pages non lues : 98.5 The Sports Hub, TalkBasket, MassLive, Echos du Net, ESPN, Hoops Rumors (autres fiches).
 Consignes du chef de projet appliquées : comparaison des fiches, suivi des reprises (0), au plus 1 citation par brève, photos (rien de nouveau), anonymat. Aucune écartée.
+
+## 2026-12-25 11:50 (Paris)
+relu jusqu'à : 2026-12-25T10:40
+Passage programmé. Artifact lu à la version 1798192870-fe41 ; data.json corrigé et publié (version 1798194196-ad3c). Dépôt recloné (pull --ff-only impossible, main réécrit à distance ; ancien clone conservé à côté).
+5 textes relus (grand format portrait Wembanyama à Noël ; fiches LeBron-Sixers, Thunder-Wolves/Nuggets-Warriors, Davis/Fischer, Jarrett Allen/Fischer), plus quand, retenir, 2 vidéos et veille/file.json (aucune phrase recopiée, aucune cote, source ou sujet interdit).
+- Reprises corrigées ce passage : 0 (suivi P9). Pages ouvertes et comparées : RotoWire (Noël), Bleacher Report (Davis), ClutchPoints (Allen), NBA.com (Knicks champions), Heavy (LeBron). Plans, attaques et intertitres différents ; aucune phrase copiée. Citations : 2 dans le grand format (Wembanyama via AFP/RTBF, 8 mots ; Mitch Johnson via ESPN, 9 mots), 0 dans les fiches : conformes. Fiches rumeur courtes, au conditionnel, attribuées à Fischer.
+### Corrections (data.json)
+- LeBron-Sixers : « ont refusé de le reconduire en juillet, rappelle Heavy » remplacé par « ont laissé partir en juillet, selon Heavy » (la page dit seulement « said no to ») ; phrase « Jaylen Brown est revenu de blessure » retirée (absente de RotoWire pour ce match, sans source).
+- Davis/Fischer : « Minnesota jugerait le montage impossible financièrement » aligné sur la page (les deux équipes : trop cher en joueurs à céder) ; phrase sur la priorité de Minnesota pour Gobert retirée (absente des sources citées).
+Retraits : aucun. Vidéos retirées : aucune (WYasV3V9UNk retrouvée par recherche YouTube, titre « Lakers vs Nuggets, le résumé complet », ID du flux officiel ; chaîne non relue, laissée ; kHJZEQ4lkpI non relue, laissée).
+### Blocage
+Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier, Lillard maintenus).
+### À signaler au chef de projet
+- consignes.md et veille/file.json : rien de juridique. Marque « Pick & Scroll » : charte et prompts parlent encore de « NBA Mercato » (hors droit).
+- Pages non lues : AP/ESPN/RTBF/CBS (portrait), 6abc, Lineups, ClutchPoints (Timberwolves-Cavs), Échos du Net.
+- Hors droit, pour le vérificateur : portrait, « 83-73 » et « dix points de suite » (match 5) absents de la page NBA.com ouverte (attribués à d'autres pages non ouvertes) ; match 2 non traité par NBA.com ; fiche LeBron, « Doncic porte l'attaque » sans mention d'une blessure dans RotoWire du 23 (statut du 25 à vérifier) ; fiche Davis : « The Stein Line » non nommé dans la page B/R.
+Consignes du chef de projet appliquées : comparaison des fiches, suivi des reprises (0), au plus 1 citation par brève, photos (rien de nouveau), anonymat. Aucune écartée.
