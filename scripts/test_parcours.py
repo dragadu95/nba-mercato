@@ -560,9 +560,7 @@ async def programme(nav):
             vu(await bloc.is_visible(), f"programme invisible (nospoil={ns})")
             t = await bloc.inner_text()
             vu("TON ÉQUIPE" in t and t.find("Heat") < t.find("Magic") + 1 and "Heat" in t.split("COMMENCÉ")[0][:200], "le favori n'est pas en tête")
-            vu("Voir les 4 matchs" in t or "VOIR LES 4 MATCHS" in t.upper(), "bouton des autres matchs absent")
-            await s.pg.click(".soir-plus")
-            t = await bloc.inner_text()
+            vu(await s.pg.evaluate("""(()=>{const c=[...document.querySelectorAll('#soir .sm')],h=document.querySelector('#soir .hs');return c.length==4&&new Set(c.map(x=>x.offsetTop)).size==1&&h.scrollWidth>h.clientWidth})()"""), "programme : pas sur une seule ligne à faire défiler")
             vu("Chaine Fictive" in t and "Diffuseur non confirmé" in t, "diffuseurs mal affichés")
             vu("Absent Test" in t and "Vieil Absent" not in t and "Sans Lien" not in t, "absences mal filtrées")
             vu("information indisponible" in t, "absence inconnue non signalée")
@@ -713,6 +711,7 @@ async def watch(nav):
         await s.pg.locator("#wat").scroll_into_view_if_needed()
         await s.pg.wait_for_timeout(1200)
         vu("Test Montant" in await s.pg.inner_text("#wat"), "aperçu d'accueil absent")
+        vu(await s.pg.evaluate("""(()=>{const g=document.querySelector('#home .gfs'),w=document.querySelector('#wat'),b=[...w.querySelectorAll('.wap button')];return g.nextElementSibling==w&&new Set(b.map(x=>x.offsetTop)).size==1})()"""), "Watch : pas sous À la une, ou pas sur une ligne")
         vu(not s.erreurs, f"erreurs : {s.erreurs}")
     async with Site(nav, fichiers(donnees(), st), stockage={"nba:nospoil": "1"}) as s:
         await s.va("#/", 2000)
