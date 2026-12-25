@@ -1,10 +1,10 @@
 {
- "quand": "le 25 décembre à 10h40",
+ "quand": "le 25 décembre à 22h40",
  "retenir": [
-  "Noël NBA : cinq matchs en direct sur beIN SPORTS 1, de Knicks-Spurs à 18h10 jusqu'à Nuggets-Warriors à 4h40.",
-  "Victor Wembanyama retrouve au Madison Square Garden les Knicks qui l'ont battu en Finales en juin.",
-  "LeBron James revient à Los Angeles avec les Sixers, sans Joel Embiid, touché à la cheville.",
-  "Mercato : selon Jake Fischer, Minnesota et Cleveland auraient renoncé à Anthony Davis."
+  "Victor Wembanyama a puni les Knicks au Garden : 41 points, 13 rebonds et une action à quatre points décisive dans la victoire 93-91 des Spurs.",
+  "Karl-Anthony Towns se serait entendu avec New York sur une prolongation de quatre ans et 220 M$, selon Shams Charania.",
+  "Luka Doncic est forfait pour Lakers-Sixers, tout comme Joel Embiid ; LeBron James est annoncé probable pour son retour à Los Angeles.",
+  "La soirée de Noël continue sur beIN SPORTS 1, jusqu'à Warriors-Nuggets en fin de nuit."
  ],
  "scores": {
   "date": "2026-12-05",
@@ -30,18 +30,11 @@
  },
  "videos": [
   {
-   "titre": "Lakers-Nuggets : le résumé",
-   "youtubeId": "WYasV3V9UNk",
-   "chaine": "Prime Video Sport France",
-   "match": "Denver Nuggets - Los Angeles Lakers, 132-110",
-   "date": "2026-12-23"
-  },
-  {
-   "titre": "Sixers-Rockets : le résumé",
-   "youtubeId": "kHJZEQ4lkpI",
-   "chaine": "Prime Video Sport France",
-   "match": "Houston Rockets - Philadelphia 76ers, 124-97",
-   "date": "2026-12-23"
+   "titre": "Spurs-Knicks : le résumé",
+   "youtubeId": "lRtmCq9meJU",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "match": "San Antonio Spurs - New York Knicks, 93-91",
+   "date": "2026-12-25"
   }
  ],
  "photos": [
@@ -96,6 +89,173 @@
  ],
  "articles": [
   {
+   "id": "2026-12-25-knicks-spurs-91-93-wembanyama-41-noel",
+   "titre": "Noël au Garden : Wembanyama, 41 points et une action à quatre points, fait plier les Knicks",
+   "resume": "San Antonio s'impose 93-91 à New York dans la revanche des Finales. Victor Wembanyama termine à 41 points et 13 rebonds, dont 19 lancers francs sur 22, malgré une cheville tordue au troisième quart-temps. Les Knicks perdent un quatrième match de suite.",
+   "fiche": {
+    "quoi": "Les San Antonio Spurs ont battu les New York Knicks 93-91 le 25 décembre au Madison Square Garden, dans la revanche des dernières Finales (AP). Victor Wembanyama termine avec 41 points, 13 rebonds, 2 contres et 2 interceptions en 35 minutes, avec 19 lancers francs réussis sur 22 (AP, Yahoo Sports).\nMenés de 16 points, les Knicks étaient revenus à 79-79. Avec un point d'avance à un peu plus d'une minute de la fin, Wembanyama a réussi une action à quatre points en provoquant la sixième faute de Karl-Anthony Towns : 85-80 à 1:03 du terme (AP). Selon Yahoo Sports, il a marqué 18 points dans le dernier quart-temps, dont 10 dans les 63 dernières secondes.\nAu troisième quart-temps, le Français s'est tordu la cheville sur une intervention de Towns sanctionnée d'une faute flagrante. Il est passé par le vestiaire, cheville re-strappée, avant de revenir en jeu avant la fin du quart-temps (Yahoo Sports).",
+    "chiffres": [
+     "93-91 : score final, au Madison Square Garden",
+     "41 points et 13 rebonds pour Wembanyama, à 19 sur 22 aux lancers francs",
+     "32 points pour Jalen Brunson, à 10 sur 23 au tir",
+     "6 sur 29 à 3 points pour les Knicks",
+     "27-6 : le meilleur bilan de la NBA pour San Antonio",
+     "15-16 : New York passe sous l'équilibre"
+    ],
+    "contexte": "San Antonio, désormais à 27 victoires pour 6 défaites, possède le meilleur bilan de la ligue (Yahoo Sports). New York (15-16) perd pour la quatrième fois de suite et passe sous l'équilibre après 30 matchs pour la première fois depuis la saison 2021-22 (AP) ; c'est sa dixième défaite en 13 matchs (Yahoo Sports). Jalen Brunson a marqué 32 points, Josh Hart a ajouté 17 points et 10 rebonds, et Towns a signé 15 points et 11 rebonds, son 29e double-double de suite depuis le début de saison, avant de sortir pour six fautes (AP, Yahoo Sports). Jordan Clarkson, absent depuis des semaines pour une fasciite plantaire, a fait son retour (Yahoo Sports). Selon Eurohoops, Wembanyama devient le plus jeune joueur de l'histoire avec deux matchs à 30 points ou plus un jour de Noël.",
+    "analyse": "Ce match s'est joué à la ligne des lancers et en défense, pas derrière l'arc. New York a fini à 6 sur 29 à 3 points (Yahoo Sports), et Mikal Bridges est resté muet (0 sur 9 au tir). Dans une rencontre aussi fermée, les 22 lancers obtenus par Wembanyama ont fait la différence : il a chargé Towns jusqu'à sa sixième faute, au moment précis où les Knicks venaient d'effacer un retard de 16 points.\nLa jeune ligne arrière des Spurs a pourtant souffert : Stephon Castle était à 1 sur 8 et Dylan Harper à 2 sur 11 au tir à 5:29 de la fin, selon Yahoo Sports. Gagner malgré cela, au Garden et avec un leader passé par le vestiaire, montre la marge de cette équipe. Pour New York, l'attaque a sombré, avec 96,8 points pour 100 possessions, sa pire marque de la saison selon Cleaning the Glass cité par Yahoo Sports, et la série noire pèse à l'approche du marché des échanges.",
+    "suite": "Les deux équipes rejouent dimanche à domicile : San Antonio reçoit Atlanta, New York accueille Brooklyn (AP). L'état de la cheville de Wembanyama sera à suivre d'ici là.",
+    "sources": [
+     {
+      "nom": "AP (via ESPN)",
+      "url": "https://www.espn.com.au/nba/recap/_/gameId/401909097"
+     },
+     {
+      "nom": "theScore (AP)",
+      "url": "https://www.thescore.com/nba/news/3692740/wemby-leads-spurs-past-knicks-in-christmas-day-nba-finals-rematch"
+     },
+     {
+      "nom": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/live/victor-wembanyama-shines-with-41-points-as-spurs-hold-off-knicks-for-christmas-day-win-202412299.html"
+     },
+     {
+      "nom": "Eurohoops",
+      "url": "https://eurohoops.net/en/nba-news/2055444/wemby-drops-41-the-spurs-beat-the-knicks-in-a-christmas-day-classic"
+     }
+    ]
+   },
+   "categories": [
+    "matchs",
+    "francais"
+   ],
+   "equipes": [
+    "San Antonio Spurs",
+    "New York Knicks"
+   ],
+   "joueurs": [
+    "Victor Wembanyama",
+    "Jalen Brunson",
+    "Karl-Anthony Towns",
+    "Josh Hart"
+   ],
+   "source": "AP",
+   "langue": "en",
+   "url": "https://www.espn.com.au/nba/recap/_/gameId/401909097",
+   "date": "2026-12-25",
+   "une": true,
+   "ajouteLe": "2026-12-25T22:40"
+  },
+  {
+   "id": "2026-12-25-lakers-doncic-forfait-noel-sixers-embiid-absent",
+   "titre": "Luka Doncic forfait pour Lakers-Sixers à Noël, Joel Embiid absent lui aussi",
+   "resume": "Les Lakers ont déclaré Luka Doncic forfait pour le match de Noël contre Philadelphie, à cause de sa contusion au quadriceps droit. Joel Embiid manque aussi la rencontre ; LeBron James est annoncé probable pour son retour à Los Angeles.",
+   "fiche": {
+    "quoi": "Les Los Angeles Lakers ont écarté Luka Doncic du match de Noël contre les Philadelphia 76ers, prévu à 17h00 heure de New York à la Crypto.com Arena (ESPN, NBC Sports Philadelphia). Le Slovène souffre d'une contusion au quadriceps droit, subie mercredi lors de la défaite 132-110 contre Denver.\nCôté Sixers, Joel Embiid reste absent avec une entorse à la cheville gauche accompagnée d'une contusion osseuse. LeBron James, ménagé lors de la défaite à Houston, est annoncé probable (NBC Sports Philadelphia).",
+    "chiffres": [
+     "132-110 : la défaite contre Denver où Doncic s'est blessé",
+     "3 matchs déjà manqués ce mois-ci par Doncic (mollet droit)",
+     "23-7 : bilan des Lakers (ESPN)",
+     "19-11 : bilan des Sixers (NBC Sports Philadelphia)"
+    ],
+    "contexte": "Doncic avait déjà manqué trois matchs en décembre à cause d'une contusion au mollet droit (ESPN). Aucun délai de retour n'est donné dans les pages consultées. Côté Philadelphie, Adem Bona, titulaire au poste de pivot lors des deux derniers matchs, est probable malgré une gêne aux ischio-jambiers droits, et les anciens Sixers Quentin Grimes et Matisse Thybulle devaient être disponibles avec les Lakers (NBC Sports Philadelphia).",
+    "sources": [
+     {
+      "nom": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50876022/lakers-luka-doncic-miss-christmas-day-clash-sixers"
+     },
+     {
+      "nom": "NBC Sports Philadelphia",
+      "url": "https://www.nbcphiladelphia.com/nba/philadelphia-76ers/sixers-injury-report-lebron-james-joel-embiid-sixers-vs-lakers-christmas/4517327/"
+     }
+    ]
+   },
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "Los Angeles Lakers",
+    "Philadelphia 76ers"
+   ],
+   "joueurs": [
+    "Luka Doncic",
+    "Joel Embiid",
+    "LeBron James"
+   ],
+   "source": "ESPN",
+   "langue": "en",
+   "url": "https://www.espn.com/nba/story/_/id/50876022/lakers-luka-doncic-miss-christmas-day-clash-sixers",
+   "date": "2026-12-25",
+   "fait": {
+    "id": "doncic-quadriceps-decembre",
+    "apport": "nouveau"
+   },
+   "ajouteLe": "2026-12-25T22:40"
+  },
+  {
+   "id": "2026-12-25-knicks-hart-anunoby-interet-brunson-towns-hors-discussions",
+   "titre": "Knicks : Josh Hart et OG Anunoby susciteraient de l'intérêt, Brunson et Towns hors des discussions",
+   "resume": "Selon The Athletic, les Knicks auraient reçu des appels pour des échanges sur tout l'effectif, sans que Jalen Brunson ni Karl-Anthony Towns ne soient proposés. Shams Charania (ESPN) rapporte que Josh Hart et OG Anunoby attireraient l'intérêt d'autres équipes.",
+   "fiche": {
+    "quoi": "D'après James L. Edwards III et Fred Katz, de The Athletic, cités par Hoops Rumors, les New York Knicks auraient reçu des appels concernant l'ensemble de leur effectif, mais ni Jalen Brunson ni Karl-Anthony Towns n'auraient été mis sur la table. Shams Charania, d'ESPN, rapporte de son côté que Towns, Josh Hart et OG Anunoby susciteraient de l'intérêt.",
+    "contexte": "Ces informations tombent alors que New York a perdu 10 de ses 13 derniers matchs (Yahoo Sports) et vient de s'entendre avec Towns sur une prolongation. Hart est éligible à une prolongation, rappelle Hoops Rumors. Aucune équipe intéressée n'est nommée dans les pages consultées.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors (Knicks Notes)",
+      "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-towns-trade-talk-brown-clarkson.html"
+     },
+     {
+      "nom": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/live/victor-wembanyama-shines-with-41-points-as-spurs-hold-off-knicks-for-christmas-day-win-202412299.html"
+     }
+    ]
+   },
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "New York Knicks"
+   ],
+   "joueurs": [
+    "Josh Hart",
+    "OG Anunoby"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-towns-trade-talk-brown-clarkson.html",
+   "date": "2026-12-25",
+   "rumeur": [
+    {
+     "degre": "intéressé",
+     "insider": "Shams Charania",
+     "media": "ESPN",
+     "equipes": [
+      "New York Knicks"
+     ],
+     "joueurs": [
+      "Josh Hart"
+     ],
+     "dossier": "knicks-josh-hart",
+     "type": "transfert",
+     "resume": "Josh Hart attirerait l'intérêt d'autres équipes, selon Shams Charania d'ESPN."
+    },
+    {
+     "degre": "intéressé",
+     "insider": "Shams Charania",
+     "media": "ESPN",
+     "equipes": [
+      "New York Knicks"
+     ],
+     "joueurs": [
+      "OG Anunoby"
+     ],
+     "dossier": "knicks-og-anunoby",
+     "type": "transfert",
+     "resume": "OG Anunoby attirerait l'intérêt d'autres équipes, selon Shams Charania d'ESPN."
+    }
+   ],
+   "ajouteLe": "2026-12-25T22:40"
+  },
+  {
    "id": "2026-12-25-portrait-wembanyama-noel-knicks-trois-finales-perdues",
    "titre": "Victor Wembanyama, trois finales perdues et un Noël au Madison Square Garden",
    "resume": "Battu par les Knicks en finale de la NBA Cup 2025 puis en Finales NBA, puis par Boston en finale de la Cup le 11 décembre, Victor Wembanyama retrouve New York ce vendredi à 18h10. Portrait d'un joueur qui domine la saison mais bute encore sur la dernière marche.",
@@ -117,7 +277,6 @@
    "langue": "fr",
    "url": "https://www.nba.com/news/how-the-knicks-won-the-2026-nba-championship",
    "date": "2026-12-25",
-   "une": true,
    "ajouteLe": "2026-12-25T10:40",
    "papier": {
     "chapo": "Il est l'homme le plus redouté de la saison, en tête du classement MVP de NBA.com, leader d'une équipe à 26 victoires pour 6 défaites. Et pourtant, chaque fois qu'un trophée s'est trouvé au bout du chemin, Victor Wembanyama est reparti les mains vides : deux fois contre les Knicks, une fois contre Boston. Ce vendredi, le Français retrouve New York pour le premier match de Noël. Une question le suit jusqu'au Garden : que lui manque-t-il encore pour gagner les matchs qui comptent ?",
@@ -323,6 +482,102 @@
    }
   },
   {
+   "id": "2026-12-24-knicks-karl-anthony-towns-prolongation-220-millions",
+   "titre": "Karl-Anthony Towns se serait entendu avec les Knicks pour quatre ans et 220 millions",
+   "resume": "Selon Shams Charania d'ESPN, Towns et New York se seraient mis d'accord sur une prolongation de quatre ans et 220 M$, de 2027-28 à 2030-31. Le pivot renoncerait à son option de 61 M$ pour la saison prochaine. Aucune annonce officielle du club dans les pages consultées.",
+   "fiche": {
+    "quoi": "Selon Shams Charania d'ESPN, qui tient l'information de l'agente du joueur, Karl-Anthony Towns se serait entendu avec les New York Knicks sur une prolongation de quatre ans pour 220 millions de dollars, de 2027-28 à 2030-31 (Hoops Rumors). Il renoncerait dans ce cadre à son option joueur de 61 millions pour la saison prochaine. D'après le New York Post, la dernière année du nouveau contrat serait elle aussi à option joueur.",
+    "chiffres": [
+     "4 ans et 220 M$ : la prolongation rapportée",
+     "61 M$ : l'option à laquelle Towns renoncerait",
+     "21,4 points et 13,5 rebonds de moyenne cette saison (New York Post)",
+     "27 M$ sous le second tablier la saison prochaine, si l'option de Josh Hart est levée (New York Post)"
+    ],
+    "contexte": "Towns signe sa meilleure saison au rebond, avec 13,5 prises de moyenne, et un record personnel de 55,6 % au tir (New York Post). Selon le même journal, le montage permettrait aux Knicks de rester sous le second tablier, comme le souhaite leur propriétaire James Dolan. Pour Hoops Rumors, cette prolongation montre que la direction veut garder son noyau, alors que les Knicks enchaînent les défaites.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/karl-anthony-towns-knicks-agree-to-four-year-extension.html"
+     },
+     {
+      "nom": "New York Post (via Yahoo Sports)",
+      "url": "https://sports.yahoo.com/nba/articles/karl-anthony-towns-220-million-135836554.html"
+     },
+     {
+      "nom": "Hoops Rumors (Knicks Notes)",
+      "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-towns-trade-talk-brown-clarkson.html"
+     }
+    ]
+   },
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "New York Knicks"
+   ],
+   "joueurs": [
+    "Karl-Anthony Towns"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/karl-anthony-towns-knicks-agree-to-four-year-extension.html",
+   "date": "2026-12-24",
+   "rumeur": {
+    "degre": "attendu",
+    "insider": "Shams Charania",
+    "media": "ESPN",
+    "equipes": [
+     "New York Knicks"
+    ],
+    "joueurs": [
+     "Karl-Anthony Towns"
+    ],
+    "dossier": "knicks-towns",
+    "type": "prolongation",
+    "resume": "Towns et les Knicks se seraient entendus sur une prolongation de quatre ans et 220 M$, de 2027-28 à 2030-31.",
+    "date_fait": "2026-12-24"
+   },
+   "ajouteLe": "2026-12-25T22:40"
+  },
+  {
+   "id": "2026-12-24-wizards-kyshawn-george-40-points-quatriemes-quarts",
+   "titre": "Kyshawn George, 40 points dans les trois derniers quatrièmes quarts-temps des Wizards",
+   "resume": "L'ailier canadien de Washington porte son équipe en fin de match : 40 points à 13 sur 20 sur les trois derniers quatrièmes quarts-temps, quand le reste de l'équipe en cumule 42.",
+   "fiche": {
+    "quoi": "Selon Greg Finberg, de WizardsCentral, relayé par Hoops Rumors, Kyshawn George a marqué 40 points à 13 sur 20 au tir lors des trois derniers quatrièmes quarts-temps des Washington Wizards. Sur la même période, le reste de l'équipe cumule 42 points à 16 sur 44. L'ailier, dans sa troisième saison, explique profiter de défenseurs qui l'aident moins dans les coins.",
+    "chiffres": [
+     "40 points à 13 sur 20 dans les trois derniers quatrièmes quarts-temps",
+     "42 points à 16 sur 44 pour le reste de l'équipe",
+     "23 points, meilleur total de l'équipe, lors de la victoire 109-102 contre Toronto"
+    ],
+    "contexte": "Washington a perdu deux de ses trois derniers matchs. George pourra signer une prolongation de son contrat de rookie l'été prochain (Hoops Rumors).",
+    "sources": [
+     {
+      "nom": "Hoops Rumors (Southeast Notes)",
+      "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-ad-magic-lavine-dort-wiggins-k-george.html"
+     },
+     {
+      "nom": "Hoops Rumors (fiche Kyshawn George)",
+      "url": "https://www.hoopsrumors.com/players/kyshawn-george"
+     }
+    ]
+   },
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Washington Wizards"
+   ],
+   "joueurs": [
+    "Kyshawn George"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-ad-magic-lavine-dort-wiggins-k-george.html",
+   "date": "2026-12-24",
+   "ajouteLe": "2026-12-25T22:40"
+  },
+  {
    "id": "2026-12-24-lakers-doncic-pas-d-imagerie-reevaluation-noel-sixers",
    "titre": "Luka Doncic : pas d'imagerie prévue, mais sa présence à Noël reste en suspens",
    "resume": "Sorti mercredi sur une contusion au quadriceps droit, Luka Doncic ne devrait pas passer d'examen d'imagerie, selon ESPN. Les Lakers n'avaient pas encore tranché pour le match de vendredi contre les Sixers.",
@@ -370,7 +625,11 @@
    "langue": "en",
    "url": "https://abc7.com/post/lakers-luka-doncic-injures-quad-nuggets/20192461/",
    "date": "2026-12-24",
-   "ajouteLe": "2026-12-24T22:35"
+   "ajouteLe": "2026-12-24T22:35",
+   "fait": {
+    "id": "doncic-quadriceps-decembre",
+    "apport": "nouveau"
+   }
   },
   {
    "id": "2026-12-24-nuggets-derozan-avenir-incertain-haynes",
@@ -872,7 +1131,11 @@
    "langue": "en",
    "url": "https://www.espn.com/nba/game/_/gameId/401910184",
    "ajouteLe": "2026-12-24T10:37",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "fait": {
+    "id": "doncic-quadriceps-decembre",
+    "apport": "nouveau"
+   }
   },
   {
    "id": "2026-12-24-sixers-rockets-97-124-sengun-durant-sans-embiid-lebron",
@@ -12234,5 +12497,21 @@
   "2027-04-08|Oklahoma City Thunder": "Prime Video",
   "2027-04-09|New York Knicks": "Prime Video",
   "2027-04-09|San Antonio Spurs": "Prime Video"
- }
+ },
+ "absences": [
+  {
+   "joueur": "Luka Doncic",
+   "equipe": "Los Angeles Lakers",
+   "date_match": "2026-12-25",
+   "source": "ESPN",
+   "url": "https://www.espn.com/nba/story/_/id/50876022/lakers-luka-doncic-miss-christmas-day-clash-sixers"
+  },
+  {
+   "joueur": "Joel Embiid",
+   "equipe": "Philadelphia 76ers",
+   "date_match": "2026-12-25",
+   "source": "NBC Sports Philadelphia",
+   "url": "https://www.nbcphiladelphia.com/nba/philadelphia-76ers/sixers-injury-report-lebron-james-joel-embiid-sixers-vs-lakers-christmas/4517327/"
+  }
+ ]
 }
