@@ -58,7 +58,7 @@ function vFail(id,code,f){
   if(f.closest("#cu")&&window.cuVideoFail)return cuVideoFail(id);
   const d=document.createElement("div");d.className="vko";d.setAttribute("role","status");d.innerHTML=`<b>Vidéo indisponible ici</b><span>Le diffuseur en bloque la lecture dans cette page.</span><a href="https://www.youtube.com/watch?v=${esc(id)}" target="_blank" rel="noopener noreferrer">Essayer sur YouTube ↗</a>`;f.replaceWith(d)}
 function vWatch(f){const m=/youtube-nocookie\.com\/embed\/([\w-]{11})/.exec(f.getAttribute("src")||"");if(!m||f._vw)return;f._vw=1;const id=m[1];
-  ytApi().then(()=>{if(!f.isConnected)return;new window.YT.Player(f,{events:{onError:e=>vFail(id,e.data,e.target.getIframe?e.target.getIframe():f),
+  ytApi().then(()=>{if(!f.isConnected)return;new window.YT.Player(f,{events:{onStateChange:e=>{if(e.data==0)PG.note("v:"+id,"f",3,null);else if(e.data==1)PG.note("v:"+id,"p",1,null)},onError:e=>vFail(id,e.data,e.target.getIframe?e.target.getIframe():f),
     onReady:e=>{const d=e.target.getDuration&&e.target.getDuration();if(d>30){VDUR[id]=Math.round(d);try{localStorage.setItem("nba:vdur",JSON.stringify(VDUR))}catch(x){}}}}})}).catch(()=>{})}
 new MutationObserver(L=>L.forEach(m=>m.addedNodes.forEach(n=>{if(n.nodeType!=1)return;(n.tagName=="IFRAME"?[n]:[...n.querySelectorAll("iframe")]).forEach(vWatch)}))).observe(document.body,{childList:true,subtree:true});
 function rerender(){sur(()=>soir());sur(()=>watchApercu());sur(()=>{if(view=="mon")monPage();if(view=="home")home();else if(view=="list")list();else if(view=="videos"){vlist();replayPage()}else if(view=="search")search();else if(view=="team")teamPage();else if(view=="player")playerPage()})}

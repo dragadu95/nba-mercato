@@ -156,3 +156,10 @@ body{padding-bottom:calc(var(--tabh) + env(safe-area-inset-bottom) + 60px)}
 .mcu .k small.mr::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
 .mcu .k small.mr-prete{color:#4ade80}.mcu .k small.mr-actu,.mcu .k small.mr-encours{color:#ffb020}.mcu .k small.mr-retard{color:#ff6b6b}.mcu .k small.mr-sans{color:#cfd0d4}
 .mcu .n>span.mr-t{display:block;flex:1;min-width:0;line-height:1.3}.mcu .mr-t b{display:block;color:#fff}.mcu .mr-t small{display:block;font-size:11px;font-weight:600;color:#cfd0d4}
+
+/* My Progress : repères discrets */
+.pg{display:inline-block;font-size:11px;font-weight:700;border:1px solid currentColor;border-radius:6px;padding:0 5px;margin-right:6px;opacity:.75;line-height:1.5}
+.pg.maj{color:var(--o);opacity:1}
+.pg-l{display:block;width:100%;font-size:12px;opacity:.65}
+.pg-raz{margin:22px 0 4px;text-align:center}.pg-raz p{font-size:13px;opacity:.65;margin:0 0 4px}
+.mcu-neuf{display:block;font-size:13px;font-weight:700;margin:10px 0 -4px;position:relative}

@@ -622,7 +622,7 @@ async def mon_nba(nav):
         async with Site(nav, fichiers(data, st), stockage={"nba:nospoil": ns, "nba:mon": json.dumps(mon)}) as s:
             await s.va("#/mon-nba", 2500)
             t = await s.pg.inner_text("#vMon")
-            vu("DEPUIS TA DERNIÈRE VISITE" in t.upper(), f"synthèse absente (nospoil={ns})")
+            vu("DEPUIS TON DERNIER PASSAGE" in t.upper(), f"synthèse absente (nospoil={ns})")
             vu("Forfait annoncé" in t, "forfait sourcé absent")
             vu("aucune information vérifiée" in t or "Santé" in t, "disponibilité inconnue non signalée")
             if ns == "1":
@@ -1149,7 +1149,200 @@ async def morning(nav):
     return echecs
 
 
-GROUPES = {"morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "liens": liens}
+# ---------- My Progress : mémoire de consultation commune ----------
+async def progres(nav):
+    echecs = []
+
+    def vu(cond, msg):
+        if not cond:
+            echecs.append(msg)
+
+    ouvert = {"nba:nospoil": "0"}
+    etat_de = lambda s, i: s.pg.evaluate("i=>PG.etat(i)", i)
+    ids_programme = lambda s, m: s.pg.evaluate("m=>{const S=JSON.parse(localStorage.getItem('nba:catchup')||'{}');return (S.run||{ids:[]}).ids}", m)
+
+    async def lire_article(s, i, secondes, bas=True):
+        await s.pg.evaluate("i=>openRd(i)", i)
+        await s.pg.wait_for_timeout(int(secondes * 1000))
+        if bas:
+            await s.pg.evaluate("document.getElementById('rd').scrollTop=1e6")
+            await s.pg.wait_for_timeout(1500)
+        await s.pg.evaluate("document.getElementById('rdX').click()")
+        await s.pg.wait_for_timeout(300)
+
+    async with Site(nav, stockage=ouvert) as s:
+        await s.va("", 2000)
+        vu(await etat_de(s, "a:b1") == "neuf", "un contenu seulement affiché à l'accueil est compté comme consulté")
+        await lire_article(s, "b1", 1.5, bas=False)
+        vu(await etat_de(s, "a:b1") == "partiel", "article ouvert un instant : il devrait être « commencé »")
+        vu(await s.pg.evaluate("!LUS.has('b1')"), "article ouvert un instant : grisé comme lu")
+        await lire_article(s, "b1", 7, bas=False)
+        vu(await etat_de(s, "a:b1") == "partiel", "article jamais fait défiler jusqu'en bas : compté comme terminé")
+        await lire_article(s, "b1", 7)
+        vu(await etat_de(s, "a:b1") == "fini", "article lu jusqu'au bout : pas « terminé »")
+        vu(await s.pg.locator('#home .mini.lu[data-o="b1"]').count() >= 1, "article terminé : la carte de l'accueil ne suit pas")
+
+        # la même information n'est pas reproposée dans My Catch Up
+        await lance(s)
+        ids = await ids_programme(s, 5)
+        vu(ids and "b1" not in ids, f"article lu dans Le fil reproposé par My Catch Up : {ids}")
+        await clic(s, "close")
+
+        # persistance après fermeture et réouverture
+        await s.va("", 2000)
+        vu(await etat_de(s, "a:b1") == "fini", "l'historique est perdu au rechargement")
+
+        # score, feuille et vidéo restent distincts
+        cle = await s.pg.evaluate("INT.nuits[J.scores.date][0].k")
+        await s.pg.evaluate("k=>PG.note('sc:'+k,'f',3)", cle)
+        v = await s.pg.evaluate("k=>[PG.etat('sc:'+k),PG.etat('fm:'+k),PG.etat('vm:'+k)]", cle)
+        vu(v == ["fini", "neuf", "neuf"], f"score, feuille et vidéo confondus : {v}")
+        await s.pg.evaluate("k=>openFm(k)", cle)
+        await s.pg.wait_for_timeout(3500)
+        vu(await etat_de(s, "fm:" + cle) == "partiel", "feuille ouverte brièvement : pas « commencée »")
+        await s.pg.wait_for_timeout(9000)
+        vu(await etat_de(s, "fm:" + cle) == "fini", "feuille consultée : pas « terminée »")
+        await s.pg.evaluate("document.getElementById('fmX').click()")
+
+        # correction d'un score et texte enrichi : « actualisé », pas « neuf » ni « lu »
+        await s.pg.evaluate("k=>{const[d,h]=k.split('|');CAL.jours[d].find(x=>x.dom==h).sExt=99}", cle)
+        vu(await etat_de(s, "sc:" + cle) == "maj", "score corrigé : pas signalé comme actualisé")
+        data = donnees([dict(a, resume="Les examens confirment une entorse.") if a["id"] == "b1" else a for a in ARTICLES])
+        s.F.update(fichiers(data))
+        await s.pg.evaluate("load()")
+        await s.pg.wait_for_timeout(2500)
+        vu(await etat_de(s, "a:b1") == "maj", "information confirmée : pas signalée comme actualisée")
+        vu(await s.pg.locator('#home .mini[data-o="b1"] .pg.maj').count() >= 1, "repère « Actualisé » absent de la carte")
+        vu(await s.pg.evaluate("!PG.connuArticle(items.find(o=>o.id=='b1'),1)"), "information actualisée : jamais reproposée")
+        vu(not s.erreurs, f"consultation : {s.erreurs[:2]}")
+
+    # une story regardée jusqu'au bout fait connaître le résumé, pas l'article entier
+    async with Site(nav, stockage=ouvert) as s:
+        await s.va("", 2000)
+        i = await s.pg.evaluate("ST.findIndex(x=>x.id=='blessures')")
+        vu(i >= 0, "story Blessures absente")
+        await s.pg.evaluate("i=>stOpen(i)", i)
+        sid = await s.pg.evaluate("ST[stI].sl[0].id")
+        await s.pg.wait_for_timeout(4500)
+        v = await s.pg.evaluate("i=>[PG.etat('a:'+i),PG.connu('a:'+i,1),PG.connu('a:'+i,3)]", sid)
+        vu(v == ["partiel", True, False], f"story vue : {v}")
+        await s.pg.evaluate("stClose()")
+
+    # dossier du Radar : consulté, puis actualisé par une nouvelle information
+    async with Site(nav, stockage=ouvert) as s:
+        await s.va("#/radar", 2000)
+        await s.pg.locator("#rrCards [data-rr-open]").first.click()
+        await s.pg.wait_for_timeout(7000)
+        v = await s.pg.evaluate("[PG.etat('a:mer'),window.radarCle]")
+        vu(v[0] == "partiel", f"radar : l'article source devrait être connu ({v})")
+        await s.pg.evaluate("document.getElementById('rrX').click()")
+        await s.va("#/radar", 2000)
+        vu("Consulté" in await s.pg.inner_text("#rrCards"), "radar : dossier consulté non repéré")
+        suite = art("mer2", ["mercato"], "Le Magic relance son ailier", "Nouvel élément.", ["Joueur Libre"], ["Orlando Magic"], {},
+                    rumeur={"dossier": "joueur-libre", "degre": "attendu", "type": "interet", "insider": "Autre insider",
+                            "media": "Média fictif", "joueurs": ["Joueur Libre"], "equipes": ["Orlando Magic"], "resume": "SUITE"})
+        s.F.update(fichiers(donnees(ARTICLES + [suite])))
+        await s.va("#/radar", 2000)
+        vu("Actualisé" in await s.pg.inner_text("#rrCards"), "radar : dossier actualisé non signalé")
+
+    # reprise d'un programme interrompu, même après consultation ailleurs ; « Passer » = ignoré
+    async with Site(nav, stockage=ouvert) as s:
+        await s.va("", 2000)
+        await lance(s)
+        await clic(s, "start")
+        await clic(s, "next")
+        await clic(s, "skip")
+        avant = (await lit(s))["run"]
+        await clic(s, "close")
+        passe = [k for k, v in avant["done"].items() if v == "skip"]
+        h = await s.pg.evaluate("JSON.parse(localStorage.getItem('nba:progres')).c")
+        vu(any(x["e"] == "i" for x in h.values()) or passe == ["brief"] or passe == ["perfs"], f"contenu passé non retenu : {passe} {list(h)}")
+        await s.va("", 2000)
+        b = s.pg.locator('.mcu-go[data-cu="resume"]')
+        vu(await b.count() == 1, "programme interrompu : reprise non proposée")
+        if await b.count():
+            await b.click()
+            await s.pg.wait_for_timeout(900)
+            apres = (await lit(s))["run"]
+            vu(apres["ids"] == avant["ids"] and apres["done"] == avant["done"], "reprise : programme ou progression modifiés")
+
+    # retour après un programme terminé : rattrapage des seules nouveautés, nombre et durée exacts
+    async with Site(nav, stockage=ouvert) as s:
+        await s.va("", 2000)
+        await lance(s)
+        await clic(s, "start")
+        for _ in range(60):
+            if not await clic(s, "next"):
+                break
+        fait = (await lit(s))["run"]
+        await clic(s, "close")
+        vu(await s.pg.locator(".mcu-neuf").count() == 0, "rattrapage proposé alors que rien n'est nouveau")
+        neuf = [art("n1", ["mercato"], "Transfert officiel NEUF1", "Signature annoncée.", equipes=["Orlando Magic"], fiche={}),
+                art("n2", ["blessures"], "Saison terminée NEUF2", "Opération confirmée.", ["Joueur Deux"], ["Utah Jazz"], fiche={})]
+        s.F.update(fichiers(donnees(ARTICLES + neuf)))
+        await s.pg.evaluate("load()")
+        await s.pg.wait_for_timeout(2500)
+        ligne = await s.pg.locator(".mcu-neuf").all_inner_texts()
+        bouton = await s.pg.locator(".mcu-go").inner_text()
+        vu(ligne and "depuis ton dernier passage" in ligne[0] and re.search(r"Rattraper en \d+ min", bouton, re.I), f"rattrapage absent : {ligne} {bouton!r}")
+        if ligne:
+            annonce = int(ligne[0].split()[0])
+            await s.pg.locator(".mcu-go").click()
+            await s.pg.wait_for_timeout(900)
+            r = (await lit(s))["run"]
+            reste = [i for i in r["ids"] if i not in r["done"]]
+            vu(len(reste) == annonce, f"annoncé {annonce}, composé {reste}")
+            vu(set(reste) >= {"n1", "n2"} and not set(reste) & set(fait["ids"]), f"rattrapage : {reste}")
+
+    # « depuis ton dernier passage » ne repart pas au rafraîchissement, seulement après 30 minutes sans activité
+    async with Site(nav) as s:
+        await s.va("", 1500)
+        a = await s.pg.evaluate("PG.ref()")
+        await s.va("#/fil", 1500)
+        vu(await s.pg.evaluate("PG.ref()") == a, "un rafraîchissement déplace le repère")
+        await s.pg.goto(BASE + "robots.txt")
+        await s.pg.evaluate("()=>{const d=JSON.parse(localStorage.getItem('nba:progres'));d.actif=Date.now()-36e5;localStorage.setItem('nba:progres',JSON.stringify(d))}")
+        await s.va("", 1500)
+        v = await s.pg.evaluate("Date.now()-PG.ref()")
+        vu(3.5e6 < v < 4e6, f"nouveau passage non détecté : {v}")
+
+    # reprise des anciens historiques, puis réinitialisation sans toucher aux favoris
+    mon = json.dumps({"teams": [EQ[0]], "players": [], "cats": [], "last": "2020-01-01T00:00:00Z", "prev": "2020-01-01T00:00:00Z"})
+    ancien = {"nba:lus": json.dumps(["b1"]), "nba:catchup": etat(seen={"c1": NUIT, f"m-{NUIT}|{T[1]}": NUIT}), "nba:mon": mon, "nba:fav": '["mer"]', "nba:nospoil": "0"}
+    async with Site(nav, stockage=ancien) as s:
+        await s.va("#/mon-nba", 2000)
+        v = await s.pg.evaluate("[PG.etat('a:b1'),PG.etat('a:c1'),PG.etat('mc:'+%s)]" % json.dumps(f"{NUIT}|{T[1]}"))
+        vu(v == ["fini", "fini", "fini"], f"migration incomplète : {v}")
+        vu(await s.pg.evaluate("!!localStorage.getItem('nba:lus')&&!!JSON.parse(localStorage.getItem('nba:catchup')).seen.c1"), "anciennes données effacées à la migration")
+        s.pg.on("dialog", lambda d: asyncio.ensure_future(d.accept()))
+        await s.pg.click("[data-pgraz]")
+        await s.pg.wait_for_timeout(600)
+        v = await s.pg.evaluate("[PG.etat('a:b1'),MON.teams.length,localStorage.getItem('nba:fav'),JSON.parse(localStorage.getItem('nba:catchup')).seen.c1||null,localStorage.getItem('nba:nospoil')]")
+        vu(v == ["neuf", 1, '["mer"]', None, "0"], f"réinitialisation : {v}")
+
+    # stockage corrompu ou refusé : le site marche quand même
+    for nom, casse in (("illisible", "{pas fini"), ("mauvais type", '{"v":1,"c":[1,2]}'), ("entrées abîmées", '{"v":1,"c":{"a:b1":null,"a:c1":{"e":"?"}}}')):
+        async with Site(nav, stockage={"nba:progres": casse}) as s:
+            await s.va("", 2000)
+            vu(await s.pg.locator(".mcu-go").count() == 1 and await etat_de(s, "a:b1") == "neuf" and not s.erreurs, f"stockage {nom} : {s.erreurs[:2]}")
+    async with Site(nav) as s:
+        await s.ctx.add_init_script("Storage.prototype.setItem=()=>{throw new Error('plein')};Storage.prototype.getItem=()=>{throw new Error('refusé')}")
+        await s.va("", 2000)
+        await lire_article(s, "mer", 7)  # Safe Zone active par défaut : un article sans résultat
+        vu(await etat_de(s, "a:mer") == "fini" and await s.pg.locator(".mcu-go").count() == 1 and not s.erreurs, f"stockage refusé : {s.erreurs[:2]}")
+
+    # Safe Zone : repères et synthèse ne dévoilent rien, même avec un historique « actualisé »
+    vieux = {"v": 1, "actif": 1, "ref": 1, "c": {"a:" + a["id"]: {"e": "f", "n": 3, "s": "autre", "t": 9e12} for a in ARTICLES}}
+    for niveau, motif in ((1, RESULTAT), (2, SCENARIO)):
+        async with Site(nav, stockage={"nba:progres": json.dumps(vieux), "nba:mon": MON, "nba:nospoil": "1", "nba:szl": str(niveau)}) as s:
+            for h in ("", "#/fil", "#/mon-nba", "#/videos", "#/radar"):
+                await s.va(h, 1800)
+                m = sorted({x.group(0) for x in motif.finditer(await s.texte())})
+                vu(not m, f"Safe Zone {niveau} {h or 'accueil'} : {m}")
+    return echecs
+
+
+GROUPES = {"progres": progres, "morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "liens": liens}
 
 
 async def main():

@@ -4,7 +4,6 @@ let openId=null;
 function openRd(id){const o=article(id);if(!o)return;openId=id;
   if(szProt(o.date)&&!RV.has(id)&&(szSens(o)||szCorps(o))){$("rdT").textContent=o.titre;$("rdK").textContent=(o.equipes||[]).slice(0,3).join(", ");$("rdM").textContent="";$("rdC").innerHTML=szBox(id,"","Ce texte et ses résultats sont");$("rdFav").textContent=favs.has(id)?"★ Gardé":"☆ Garder";
     const was=!$("rd").hidden;$("rd").hidden=false;document.body.style.overflow="hidden";if(!was)try{history.pushState({rd:1},"")}catch(e){}dlSet();return}
-  marqueLu(o.id);
   const par=t=>String(t||"").split(/\n+/).filter(Boolean).map(x=>`<p class="t">${esc(x)}</p>`).join("");
   const eq=(o.equipes||[]).slice(0,3).join(", ");let h="",srcs=[];
   const M=media(o,"ph",""),ph=M.p;

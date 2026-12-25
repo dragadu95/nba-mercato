@@ -3,9 +3,11 @@
 let ST=[],stI=0,slI=0,stT=null,stPaused=false,stT0=0,stLeft=0,stLast=null;const DUR=7000;
 const RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
 let SEENS=new Set();try{SEENS=new Set(JSON.parse(localStorage.getItem("nba:stseen")||"[]"))}catch(e){}
+/* une story n'est « vue » qu'au dernier écran ; un contenu nouveau la rallume */
+const cleStory=s=>dkey((J.scores||{}).date||"")+s.id+"#"+s.sl.map(x=>x.id||x.rk||"").join();
 function artFor(m){return items.filter(o=>!isGrand(o)&&(o.equipes||[]).includes(m.dom)&&(o.equipes||[]).includes(m.ext)).sort(byDate)[0]}
 function newsSlide(o,k){const c=colOf(o.equipes),j=(o.joueurs||[]).find(n=>portraitOf(n)),p=j&&portraitOf(j);
-  return{c,k,sz:szSens(o),h:`${p?`<div class="who"><img src="${esc(vign(p.url,250))}" loading="lazy" alt="${esc(p.alt||j)}" onerror="this.remove()"><div><b>${esc(j)}</b><p class="cr"><a href="${esc(okUrl(p.lien))}" target="_blank" rel="noopener">${esc(p.credit)}</a></p></div></div>`:""}<p class="k">${esc(k)} · ${esc(dayLabel(dkey(o.date)))}</p><h2>${esc(o.titre)}</h2><p class="rs">${esc(o.resume)}</p><div class="act"><button type="button" data-stread="${esc(o.id)}">${isGrand(o)?"Lire · "+mins(o)+" min":"Lire la fiche"}</button></div><p class="ai">Rédigé par Claude (IA) à partir de ${esc(o.source)} et d'autres sources citées dans la fiche.</p>`}}
+  return{c,k,id:o.id,sz:szSens(o),h:`${p?`<div class="who"><img src="${esc(vign(p.url,250))}" loading="lazy" alt="${esc(p.alt||j)}" onerror="this.remove()"><div><b>${esc(j)}</b><p class="cr"><a href="${esc(okUrl(p.lien))}" target="_blank" rel="noopener">${esc(p.credit)}</a></p></div></div>`:""}<p class="k">${esc(k)} · ${esc(dayLabel(dkey(o.date)))}</p><h2>${esc(o.titre)}</h2><p class="rs">${esc(o.resume)}</p><div class="act"><button type="button" data-stread="${esc(o.id)}">${isGrand(o)?"Lire · "+mins(o)+" min":"Lire la fiche"}</button></div><p class="ai">Rédigé par Claude (IA) à partir de ${esc(o.source)} et d'autres sources citées dans la fiche.</p>`}}
 /* Brief du matin : 5 écrans au plus, tous tirés de données du site ; un écran sans donnée sûre n'est pas affiché */
 function briefStory(L,G){const sl=[],sc=J.scores||{},last=dkey(sc.date||"");
   const une=L.filter(o=>o.une).sort(byDate)[0]||L.filter(isGrand).sort(byDate)[0];

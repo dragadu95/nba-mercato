@@ -1,6 +1,6 @@
 /* Pick & Scroll · Mon NBA */
 /* Mon NBA : tout est stocké sur l'appareil (clé nba:mon), aucun compte */
-function monGames(){const out={next:[],last:[],since:0,manques:[]},sk=new Set();if(!CAL)return out;const days=Object.keys(CAL.jours).sort(),pd=MON.prev?parisOf(MON.prev).slice(0,10):"";
+function monGames(){const out={next:[],last:[],since:0,manques:[]},sk=new Set();if(!CAL)return out;const days=Object.keys(CAL.jours).sort(),pd=PG.refParis().slice(0,10);
   MON.teams.forEach(t=>{let nx=null,lt=null;for(const d of days)for(const x of CAL.jours[d]){if(x.ext!=t&&x.dom!=t)continue;x.d=d;if(x.sExt==null){if(!nx&&aSuivre(x))nx=x}else{lt=x;const kk=x.dateParis+x.ext+x.dom;if(pd&&x.dateParis>pd&&!sk.has(kk)){sk.add(kk);out.since++;out.manques.push(x)}}}
     if(nx)out.next.push([t,nx]);if(lt)out.last.push([t,lt])});
   if(pd)MON.players.map(teamOfPlayer).forEach(t=>{if(!t)return;for(const d of days)for(const x of CAL.jours[d])if((x.ext==t||x.dom==t)&&x.sExt!=null&&x.dateParis>pd){x.d=d;const kk=x.dateParis+x.ext+x.dom;if(!sk.has(kk)){sk.add(kk);out.since++;out.manques.push(x)}}});return out}
@@ -21,14 +21,19 @@ const ilya=j=>new Date(Date.now()-j*864e5).toLocaleDateString("sv-SE",{timeZone:
 const virg=v=>(Math.round(v*10)/10).toFixed(1).replace(".",",");
 const typeNouv=o=>{const c=catsOf(o);if(c.includes("blessures"))return"Blessure";if(o.rumeur&&c.includes("mercato"))return etiq(o).includes("off")?"Officiel":"Rumeur";if(isGrand(o))return"À lire";return c.includes("matchs")?"Match":"Actu"};
 const ligne=(k,o)=>`<button type="button" class="mdv-l" data-o="${esc(o.id)}"><b>${k}</b><span>${esc(o.titre)}</span></button>`;
-function monDepuis(G,N){const L=N.slice(0,5).map(o=>ligne(typeNouv(o),o));
-  const M=G.manques.slice().sort((a,b)=>String(b.dateParis).localeCompare(String(a.dateParis)));
+/* résumés des équipes suivies arrivés depuis le dernier passage et pas encore vus */
+function monVideosNeuves(){const r=PG.ref();return r?vids.map((v,i)=>[v,i]).filter(([v])=>MON.teams.some(t=>String(v.match||"").includes(t))&&Date.parse(v.publie||v.date)>r&&!vueVideo(v.youtubeId)):[]}
+const compte=(n,mot)=>n?n+" "+mot+(n>1?"s":""):"";
+function monDepuis(G,N){const L=N.slice(0,5).map(o=>ligne(PG.etat("a:"+o.id)=="maj"?"Actualisé":typeNouv(o),o));
+  const V=monVideosNeuves(),M=G.manques.filter(x=>!PG.connu("sc:"+cleMatch(x.d,x.dom),1)).sort((a,b)=>String(b.dateParis).localeCompare(String(a.dateParis)));
+  for(const [v,i] of V.slice(0,2))L.push(`<div class="mdv-l"><b>Vidéo</b><span>${vt(v)}</span><button type="button" class="mchip" data-vp="${i}">▶ Voir</button></div>`);
   for(const x of M.slice(0,3)){const k=cleMatch(x.d,x.dom),vu=!nsOn()||RV.has(k);L.push(`<div class="mdv-l"><b>Match</b><span>${esc(shortT(x.ext))}${vu?" "+esc(x.sExt)+" – "+esc(x.sDom)+" ":" – "}${esc(shortT(x.dom))} · ${esc(longDate(x.dateParis))}</span>${vu?"":`<button type="button" class="mchip" data-mrev="${esc(k)}">Voir</button>`}</div>`)}
   /* les performances révèlent le match : seulement sans Safe Zone */
-  if(!nsOn()&&FEUok){const pv=parisOf(MON.prev).slice(0,10);for(const n of MON.players){const g=jMatchs(n)[0];if(g&&g.d>=pv&&+g.j.pts>=30)L.push(`<button type="button" class="mdv-l" data-player="${esc(n)}"><b>Perf</b><span>${esc(n)} : ${esc(g.j.pts)} points</span></button>`)}}
+  if(!nsOn()&&FEUok){const pv=PG.refParis().slice(0,10);for(const n of MON.players){const g=jMatchs(n)[0];if(g&&g.d>=pv&&+g.j.pts>=30)L.push(`<button type="button" class="mdv-l" data-player="${esc(n)}"><b>Perf</b><span>${esc(n)} : ${esc(g.j.pts)} points</span></button>`)}}
   const reste=Math.max(0,N.length-5)+Math.max(0,M.length-3);
   if(!L.length&&!CALKO)return"";
-  return`<h3 class="msec">Depuis ta dernière visite · ${esc(ago(MON.prev))}</h3><div class="mdv">${L.join("")}${CALKO?'<p class="fpn">Résultats momentanément indisponibles.</p>':""}${reste?`<p class="fpn">Et ${reste} autre${reste>1?"s":""} nouveauté${reste>1?"s":""} plus bas et dans Le fil.</p>`:""}</div>`}
+  const bilan=[compte(N.length,"actu"),compte(M.length,"résultat"),compte(V.length,"vidéo")].filter(Boolean).join(" · ");
+  return`<h3 class="msec">Depuis ton dernier passage · ${esc(ago(new Date(PG.ref()).toISOString()))}</h3><div class="mdv">${bilan?`<p class="fpn">${esc(bilan)} à découvrir</p>`:""}${L.join("")}${CALKO?'<p class="fpn">Résultats momentanément indisponibles.</p>':""}${reste?`<p class="fpn">Et ${reste} autre${reste>1?"s":""} nouveauté${reste>1?"s":""} plus bas et dans Le fil.</p>`:""}</div>`}
 function monForme(t){if(!CAL)return"";const sz=nsOn()&&!RV.has("team|"+t),R=[];
   for(const d of Object.keys(CAL.jours).sort()){if(sz&&szProt(d))continue;for(const x of CAL.jours[d])if((x.ext==t||x.dom==t)&&x.sExt!=null&&x.sDom!=null)R.push((x.ext==t)==(+x.sExt>+x.sDom))}
   const L=R.slice(-5);if(!L.length)return"";
@@ -52,7 +57,7 @@ function monPage(){const el=$("vMon");if(!el)return;const G=monGames(),N=monNew(
   let h=`<div class="wrap mon"><div class="monh" style="--tc:${c1}"><div><h2>Mon <span>NBA</span></h2><p>${on?"Ton NBA, rien que pour toi.":"Ton NBA, à ta façon."}</p></div><button type="button" class="mchip" data-medit>${on?"Modifier":"Commencer"}</button></div>`;
   if(!on)h+=`<div class="mon-in"><b>Choisis tes équipes et tes joueurs</b><p>Tu retrouves ici leurs stories, leurs prochains matchs, leurs infos et ce qui s'est passé pendant ton absence. Rien n'est envoyé : tout reste sur ton appareil.</p></div>`;
   if(MS.length)h+=`<div class="strail mst" role="list" aria-label="Stories de mes favoris">${MS.map((s,i)=>`<div role="listitem"><button type="button" class="sb" data-mst="${i}" aria-label="Story ${esc(s.t)}, ${s.sl.length} écrans"><span class="ring"><span class="in${s.ic.d?" duo":""}" style="${s.ic.s}">${s.ic.img?`<img src="${esc(vign(s.ic.img.url,250))}" loading="lazy" alt="" onerror="this.remove()">`:""}${esc(s.ic.ab||"")}</span></span>${esc(s.t)}</button></div>`).join("")}</div>`;
-  if(on&&MON.prev)h+=monDepuis(G,N);
+  if(on&&PG.ref())h+=monDepuis(G,N);
   if(MON.teams.length)h+=`<h3 class="msec">Mes équipes</h3>`+MON.teams.map(t=>{const nx=G.next.find(x=>x[0]==t),lt=G.last.find(x=>x[0]==t);let r="";
     if(lt){const x=lt[1],ext=x.ext==t,adv=ext?x.dom:x.ext,k=cleMatch(x.d,x.dom),pour=ext?x.sExt:x.sDom,contre=ext?x.sDom:x.sExt,cache=nsOn()&&!RV.has(k);
       r+=`<div class="mtl"><small>Dernier match</small><span>${ext?"chez les ":"contre les "}${esc(shortT(adv))}</span>${cache?`<button type="button" class="mchip" data-sz="${esc(k)}">Voir le score</button>`:`<b class="${pour>contre?"v":"d"}">${pour>contre?"Victoire":"Défaite"} ${pour} – ${contre}</b>`}</div>`}
@@ -78,12 +83,14 @@ function monPage(){const el=$("vMon");if(!el)return;const G=monGames(),N=monNew(
   <div class="mchips">${MON.players.map(n=>`<button type="button" class="mchip on" data-mpr="${esc(n)}" aria-label="Retirer ${esc(n)}">${esc(n)} ✕</button>`).join("")}</div>
   <h3 class="msec">Ce qui m'intéresse</h3><div class="mchips">${cats.map(([c,t])=>`<button type="button" class="mchip${MON.cats.includes(c)?" on":""}" data-mc="${c}" aria-pressed="${MON.cats.includes(c)}">${t}</button>`).join("")}</div>
   ${on?'<button type="button" class="mrst" data-mreset>Tout effacer</button>':""}</details></div>`;
+  h=h.replace(/<\/div>$/,'<div class="pg-raz"><p>Le site se souvient, sur cet appareil seulement, de ce que tu as consulté.</p><button type="button" class="mrst" data-pgraz>Effacer mon historique de consultation</button></div></div>');
   el.innerHTML=h}
 function monToggle(k,v){const a=MON[k],i=a.indexOf(v);i<0?a.push(v):a.splice(i,1);monSave();monKeep();monCard()}
 function monKeep(){const y=scrollY,o=$("monEd")&&$("monEd").open;monPage();if(o&&$("monEd"))$("monEd").open=true;scrollTo(0,y)}
 document.addEventListener("click",e=>{const g=t=>e.target.closest(t);let b;
   if(b=g("[data-mtc]"))return monToggle("teams",b.dataset.mtc);
   if(b=g("[data-mc]"))return monToggle("cats",b.dataset.mc);if(b=g("[data-mpr]"))return monToggle("players",b.dataset.mpr);
+  if(g("[data-pgraz]")){if(confirm("Effacer ton historique de consultation ? Tes favoris, tes articles gardés et tes réglages restent.")){PG.effacer();rerender();monKeep();monCard()}return}
   if(g("[data-mreset]")){MON.teams=[];MON.players=[];MON.cats=[];monSave();monKeep();return monCard()}
   if(b=g("[data-mst]")){ST=monStories();return stOpen(+b.dataset.mst)}
   if(g("[data-medit]")){const d=$("monEd");if(d){d.open=monOn()?!d.open:true;if(d.open)d.scrollIntoView({behavior:"smooth",block:"start"})}return}
