@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-25T17:51Z",
+ "maj": "2026-12-25T21:27Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,27 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "lRtmCq9meJU",
+   "titre": "Résumé : SPURS @ KNICKS, WEMBY de retour au GARDEN pour NOËL",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-25T20:30:02+00:00",
+   "equipes": [
+    "New York Knicks",
+    "San Antonio Spurs"
+   ],
+   "url": "https://www.youtube.com/watch?v=lRtmCq9meJU"
+  },
+  {
+   "youtubeId": "SO6fcnwoaoQ",
+   "titre": "🎄 Wemby a gâché le Noël des Knicks ! 🇫🇷",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-25T20:29:32+00:00",
+   "equipes": [
+    "New York Knicks"
+   ],
+   "url": "https://www.youtube.com/watch?v=SO6fcnwoaoQ"
+  },
   {
    "youtubeId": "YJLn9n2cGU8",
    "titre": "On a tous déjà reçu des cadeaux un peu nuls à Noël… 🎁",
@@ -261,28 +282,12 @@
    "url": "https://www.youtube.com/watch?v=31mdYCVdH2o"
   },
   {
-   "youtubeId": "xYbWd7N0NY4",
-   "titre": "💪 Killian Hayes, comment faire pour bien démarrer son aventure au Barça ?",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-21T17:00:01+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=xYbWd7N0NY4"
-  },
-  {
    "youtubeId": "FhOnQ-G-q_c",
    "titre": "😂🎄 MICHAEL OLISE NE CHANGERA JAMAIS : PAS UN SOURIRE !",
    "chaine": "Prime Video Sport France",
    "publie": "2026-12-20T10:30:41+00:00",
    "equipes": [],
    "url": "https://www.youtube.com/watch?v=FhOnQ-G-q_c"
-  },
-  {
-   "youtubeId": "T3QrrdT2ULo",
-   "titre": "😂🎤 BEST OF des punchlines de Kylian Mbappé",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-20T08:41:50+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=T3QrrdT2ULo"
   }
  ]
 }
