@@ -2433,7 +2433,11 @@ function rattrapage(m){
   const R2=["Brief audio",GF,GM,GC];return out.sort((a,b)=>R2.indexOf(a.grp)-R2.indexOf(b.grp))}
 /* point de départ : la dernière nuit rattrapée (au premier passage, la dernière visite connue) */
 /* une simple visite ne vaut rattrapage que pour qui n'a jamais lancé de programme */
-function suivi(){const n=night();if(n&&INT&&(!S.vue||!S.used&&manquees().length<2)&&S.vue!=n){S.vue=n;save()}}
+/* rien avant le calendrier : sans lui, la « dernière nuit » connue est périmée.
+   Un repère antérieur à la première visite est forcément faux : on le remet à la nuit en cours */
+function suivi(){const n=CAL?night():"";if(!n||!INT)return;let p="";try{p=(JSON.parse(localStorage.getItem("nba:visite"))||{}).premier||""}catch(e){}
+  const faux=!!(S.vue&&p)&&S.vue<new Date(Date.parse(p)-3*864e5).toISOString().slice(0,10);
+  if((!S.vue||faux||!S.used&&manquees().length<2)&&S.vue!=n){S.vue=n;save()}}
 /* fin d'un programme : on n'avance que jusqu'à la dernière nuit dont rien n'a été passé */
 function rattrape(r){const n=night();if(!n)return;
   if(!r.ratt){if(prog.filter(x=>r.done[x.id]=="ok").length>=.75*prog.length&&(!S.vue||S.vue<n))S.vue=n;return}
