@@ -149,7 +149,7 @@ a{color:inherit}
 .shelf{display:grid;gap:8px}
 .soir{padding:14px 0 4px}.soir .sec-h{justify-content:space-between}.soir .sec-h h2{white-space:nowrap}.soir .sec-h small{text-align:right}.soir .sec-h small{font-size:12px;color:var(--mut)}
 .sm{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin:0 0 8px;display:grid;gap:6px}.sm.fav{border-color:var(--o)}
-.sm-k{display:flex;justify-content:space-between;gap:8px;font-size:12px;font-weight:700;color:var(--mut)}.sm-k b{color:var(--otxt)}
+.sm-k{display:flex;justify-content:space-between;gap:8px;font-size:12px;font-weight:700;color:var(--mut)}.sm-k b,b.suivi{color:var(--otxt)}b.suivi{font-size:11px;text-transform:uppercase;white-space:nowrap}.tm2 b.suivi{display:block}
 .sm-m{display:flex;align-items:center;gap:10px;font-weight:700}.sm-m time{font:800 28px/1 var(--cond)}.sm-m button{all:unset;cursor:pointer;min-height:32px;display:inline-flex;align-items:center}.sm-m button:focus-visible{outline:2px solid var(--o)}
 .sm p{margin:0;font-size:13px;line-height:1.45}.sm .sm-s{color:var(--mut)}.sm .sm-s a{color:var(--otxt)}
 .soir .hs .sm{flex:none;width:min(84vw,340px);scroll-snap-align:start;margin:0;align-content:start}.soir .fpn{margin:8px 0 0}
@@ -1136,7 +1136,7 @@ document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest
 document.addEventListener("click",e=>{if(e.target.closest&&e.target.closest("[data-szoff]")){e.stopPropagation();$("nsp").click();return}},true);
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-sz]");if(!b)return;e.stopPropagation();RV.add(b.dataset.sz);
   if(!$("fmd").hidden&&FM){renderFm();return}
-  if(!$("rd").hidden&&openId)openRd(openId);else{rerender();if(view=="stats")stats();if(view=="home"){renderGames()}}},true);
+  if(!$("rd").hidden&&openId)openRd(openId);else{rerender();if(view=="stats")stats();renderGames()}},true);
 /* Vidéos : le lecteur YouTube signale lui-même une vidéo bloquée (droits, pays, intégration). On la retient 3 jours. */
 const VBK="nba:vbad";let VBAD={},VDUR={};
 /* un stockage abîmé ou d'un autre format ne doit rien bloquer : on repart de vide pour la seule valeur en cause */
@@ -1157,6 +1157,16 @@ function rerender(){try{soir();watchApercu();if(view=="mon")monPage();if(view=="
 const dkey=d=>String(d||"").slice(0,10);
 function dayLabel(s){if(!s)return"Date inconnue";const [y,m,d]=s.split("-").map(Number);const t=new Date(y,m-1,d),n=new Date();n.setHours(0,0,0,0);const k=Math.round((n-t)/864e5);if(k==0)return"Aujourd'hui";if(k==1)return"Hier";return t.toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long"})}
 const nightLabel=d=>{const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(String(d||""));if(!m)return"";const a=new Date(+m[1],+m[2]-1,+m[3]),b=new Date(+m[1],+m[2]-1,+m[3]+1);return a.getMonth()==b.getMonth()?`Nuit du ${a.getDate()} au ${b.getDate()} ${MOIS[b.getMonth()]}`:`Nuit du ${a.getDate()} ${MOIS[a.getMonth()]} au ${b.getDate()} ${MOIS[b.getMonth()]}`};
+/* ---- Règles communes à toutes les rubriques : heure, état d'un match, score révélé, favoris ---- */
+const heureFr=h=>String(h||"").replace(":","h");
+const debutMatch=x=>Date.parse(x.dateParis+"T"+String(x.heure||"").replace("h",":").padStart(5,"0")+":00Z"),maintenantParis=()=>Date.parse(new Date().toLocaleString("sv-SE",{timeZone:"Europe/Paris"}).replace(" ","T")+"Z");
+/* « avenir », « encours » (3 h 30 après le coup d'envoi), « attente » (score pas encore publié), « reporte » ou « termine » */
+const etatMatch=x=>{if(x.sExt!=null&&x.sDom!=null)return"termine";if(/postpon|ppd|report/i.test(x.note||""))return"reporte";const t=debutMatch(x),n=maintenantParis();if(isNaN(t))return x.dateParis>=new Date(n).toISOString().slice(0,10)?"avenir":"attente";return t>n?"avenir":n-t<126e5?"encours":"attente"};
+const aSuivre=x=>["avenir","encours"].includes(etatMatch(x));
+/* un score révélé dans une rubrique le reste partout */
+const cleMatch=(d,dom)=>d+"|"+dom;
+/* favoris : même repère dans le programme, le fil, le calendrier et le Radar */
+const repereSuivi=(eqs,jous=[])=>jous.some(n=>MON.players.includes(n))?'<b class="suivi">★ Ton joueur</b>':eqs.some(t=>MON.teams.includes(t))?'<b class="suivi">★ Ton équipe</b>':"";
 const longDate=d=>new Date(d+"T12:00").toLocaleDateString("fr-FR",{day:"numeric",month:"long"});
 const isGrand=o=>o.format=="grand"&&o.papier&&typeof o.papier=="object";
 const catsOf=o=>{const c=Array.isArray(o.categories)?o.categories.map(String):[String(o.categorie||"")];return isGrand(o)?["grands",...c]:c};
@@ -1302,7 +1312,7 @@ async function jmRender(n){if(!$("jm"))return;const cle="player|"+n;
   const x=L[0],ou=g=>(g.ext?"chez les ":"contre les ")+esc(shortT(g.adv)),res=g=>`${g.pour>g.contre?"Victoire":"Défaite"} ${g.pour} – ${g.contre}`;
   box.innerHTML=`<h3 class="tsec">Dernier match</h3><div class="jlast"><p><b>${ou(x)}</b><span>${esc(longDate(x.d))} · ${res(x)}</span></p><div class="jnb">${jNb(x.j.pts,"points")}${jNb(x.j.trb,"rebonds")}${jNb(x.j.ast,"passes")}${jNb(x.j.mp,"minutes")}</div></div>`
    +(L.length>1?`<h3 class="tsec">Forme · ${L.length} derniers matchs joués</h3><table class="jform"><thead><tr><th>Match</th><th>Pts</th><th>Reb</th><th>Pd</th></tr></thead><tbody>${L.map(g=>`<tr><td><i class="${g.pour>g.contre?"v":"d"}">${g.pour>g.contre?"V":"D"}</i>${ou(g)}<small>${esc(longDate(g.d))}</small></td><td>${g.j.pts}</td><td>${g.j.trb}</td><td>${g.j.ast}</td></tr>`).join("")}</tbody></table>`:"")}
-function prochain(t){if(!CAL||!t)return"";for(const d of Object.keys(CAL.jours).sort())for(const x of CAL.jours[d])if((x.ext==t||x.dom==t)&&x.sExt==null&&d>=new Date().toLocaleDateString("sv-SE",{timeZone:"Europe/Paris"}))return`<div class="mtl pm"><small>Prochain match</small><span>${x.ext==t?"chez les "+esc(shortT(x.dom)):"contre les "+esc(shortT(x.ext))}</span><em>${esc(fdate(x))}</em></div>`;return""}
+function prochain(t){if(!CAL||!t)return"";for(const d of Object.keys(CAL.jours).sort())for(const x of CAL.jours[d])if((x.ext==t||x.dom==t)&&aSuivre(x))return`<div class="mtl pm"><small>${etatMatch(x)=="encours"?"En cours":"Prochain match"}</small><span>${x.ext==t?"chez les "+esc(shortT(x.dom)):"contre les "+esc(shortT(x.ext))}</span><em>${esc(fdate(x))}</em></div>`;return""}
 function playerPage(){const n=curPlayer;if(!n)return;const t=teamOfPlayer(n),P=photosOf(n),A=seuls(items.filter(o=>(o.joueurs||[]).includes(n)).sort(byDate)),suivi=MON.players.includes(n);
   const nom=n.split(" ").filter(w=>!/^(jr|sr|ii|iii|iv)\.?$/i.test(w)).pop(),perso=o=>(o.joueurs||[])[0]==n||String(o._t||o.titre).includes(nom),
     R=A.filter(o=>!isGrand(o)&&catsOf(o).some(c=>c=="mercato"||c=="blessures")),N=A.filter(o=>!R.includes(o)&&perso(o)),C=A.filter(o=>!R.includes(o)&&!perso(o)),
@@ -1346,7 +1356,7 @@ function evBloc(o){const g=EV.get(o.id);if(!g)return"";const C=[...g].reverse(),
   return`<section class="evb" aria-label="Le même événement"><h3>Cet événement</h3><p class="rdmeta">Première publication le ${esc(jourC(C[0]))} · dernière évolution le ${esc(jourC(g[0]))} · ${n} source${n>1?"s":""}</p><ol>${C.map((x,i)=>{const k=i?APPORT[x.fait&&x.fait.apport]||(x.id==o.id?"Cet article":"Autre article"):"Au départ",t=`<b>${esc(jourC(x))} · ${esc(k)}</b><span>${esc(x.titre)}</span><small>${esc(x.source||"")}</small>`;
     return x.id==o.id?`<li class="ici">${t}</li>`:`<li><button type="button" data-o="${esc(x.id)}">${t}</button></li>`}).join("")}</ol></section>`}
 function mini(o,enMatch){const c=catsOf(o).filter(x=>x!="grands"),ti=enMatch===true&&!o.titre_sr&&o._t!==undefined&&o.titre!==o._t?(c.includes("matchs")?"Résumé du match (masqué)":"Titre masqué"):o.titre;
-  return `<button class="mini c-${esc(c[0]||"")}${LUS.has(o.id)?" lu":""}" data-o="${esc(o.id)}" type="button"><span><h3>${esc(ti)}</h3><span class="s">${etiq(o)}${c.slice(0,2).map(x=>esc(CL[x]||"")).join(" · ")}<span>·</span>${esc(o.source)}${o.langue=="en"?'<span class="en">EN</span>':""}${favs.has(o.id)?"<span>★</span>":""}</span>${evLigne(o)}</span><span class="tm">${isGrand(o)?mins(o)+" min":thumb(o)}</span></button>`}
+  return `<button class="mini c-${esc(c[0]||"")}${LUS.has(o.id)?" lu":""}" data-o="${esc(o.id)}" type="button"><span><h3>${esc(ti)}</h3><span class="s">${repereSuivi(o.equipes||[],o.joueurs||[])}${etiq(o)}${c.slice(0,2).map(x=>esc(CL[x]||"")).join(" · ")}<span>·</span>${esc(o.source)}${o.langue=="en"?'<span class="en">EN</span>':""}${favs.has(o.id)?"<span>★</span>":""}</span>${evLigne(o)}</span><span class="tm">${isGrand(o)?mins(o)+" min":thumb(o)}</span></button>`}
 function gfCard(g){const p=g.papier,s=szProt(g.date)&&!RV.has(g.id)&&(g.genre=="recap"||g.genre=="portrait"||szSens(g)||szCorps(g))?null:keyStat(g),M=media(g,"ph",GENRES[g.genre]||"Grand format"),ph=M.p;
   return `<button class="gf${LUS.has(g.id)?" lu":""}" data-o="${esc(g.id)}" data-ph type="button">${M.h}<span class="band"><span class="k">${esc(GENRES[g.genre]||"Grand format")} · ${mins(g)} min</span>${s?`<span class="big">${esc(s.n)}</span><small>${esc(s.t)}</small>`:""}</span><span class="body"><h3>${esc(g.titre)}</h3><p>${esc(g.resume)}</p><span class="m">${esc(dayLabel(dkey(g.date)))} · ${(p.sources||[]).length} sources · rédigé par Claude</span>${ph&&ph.credit?`<span class="cr">${esc(ph.credit)}</span>`:""}</span></button>`}
 
@@ -1392,7 +1402,7 @@ const FRA=["Victor Wembanyama","Zaccharie Risacher","Alexandre Sarr","Alex Sarr"
 /* la prochaine soirée : la première date du calendrier avec un match pas encore joué et commencé depuis moins de 2 h 30 */
 function soiree(){if(!CAL)return null;const now=Date.parse(new Date().toLocaleString("sv-SE",{timeZone:"Europe/Paris"}).replace(" ","T")+"Z");
   for(const d of Object.keys(CAL.jours).sort()){const L=[];for(const x of CAL.jours[d]){if(x.sExt!=null)continue;const h=String(x.heure||"").replace("h",":"),t=Date.parse(x.dateParis+"T"+h.padStart(5,"0")+":00Z");
-      if(t>now-9e6&&t<now+2*864e5)L.push(Object.assign({t,h:h.replace(":","h"),commence:t<=now},x))}
+      if(t>now-9e6&&t<now+2*864e5)L.push(Object.assign({t,h:h.replace(":","h"),commence:t<=now&&now-t<126e5},x))}
     if(L.length)return{d,L:L.sort((a,b)=>a.t-b.t)}}
   return null}
 /* bilans et séries : en Safe Zone, seulement les soirées hors protection (jamais un résultat masqué) et aucune série */
@@ -1406,17 +1416,17 @@ function top4(B){const C=J.classement||{},T=new Set();for(const c of["est","oues
   return t=>["est","ouest"].some(c=>T.has(t+"|"+c))}
 function absences(d,x){return(Array.isArray(J.absences)?J.absences:[]).filter(a=>a&&a.joueur&&dkey(a.date_match)==d&&(a.equipe==x.ext||a.equipe==x.dom)&&/^https:\/\//.test(a.url||""))}
 function francais(x,abs){const hors=new Set(abs.map(q=>nrm(q.joueur)));return FRA.filter(n=>{const k=nrm(n),t=EFF[k];return!hors.has(k)&&(t==x.ext||t==x.dom)})}
-function soirMatch(d,x,B,haut){const abs=absences(d,x),fr=francais(x,abs),R=[],a=B[x.ext],b=B[x.dom],tv=(J.diffuseurs||{})[d+"|"+x.dom]||"";
+function soirMatch(d,x,B,haut){const abs=absences(d,x),fr=francais(x,abs),sante=[...new Set(items.filter(o=>catsOf(o).includes("blessures")).flatMap(o=>o.joueurs||[]))].filter(n=>[x.ext,x.dom].includes(teamOfPlayer(n))&&!abs.some(q=>nrm(q.joueur)==nrm(n))&&santeDe(n)).slice(0,3),R=[],a=B[x.ext],b=B[x.dom],tv=(J.diffuseurs||{})[d+"|"+x.dom]||"";
   const eqFav=[x.ext,x.dom].find(t=>MON.teams.includes(t)),jFav=MON.players.find(n=>[x.ext,x.dom].includes(teamOfPlayer(n))&&!abs.some(q=>nrm(q.joueur)==nrm(n)));
   if(a&&b&&a.v+a.d>=8&&b.v+b.d>=8&&haut(x.ext)&&haut(x.dom))R.push("Deux équipes du top 4 de leur conférence");
   if(!nsOn()&&a&&b&&a.s>=3&&b.s>=3)R.push("Deux équipes en forme : "+a.s+" et "+b.s+" victoires de suite");
   else if(!nsOn())for(const[t,q]of[[x.ext,a],[x.dom,b]])if(q&&q.s>=5){R.push(shortT(t)+" : "+q.s+" victoires de suite");break}
   if(fr.length)R.push((fr.length>1?"Français dans les effectifs : ":"Français dans l'effectif : ")+fr.join(", "));
   const bil=a&&b?shortT(x.ext)+" "+a.v+"-"+a.d+" · "+shortT(x.dom)+" "+b.v+"-"+b.d:"";
-  return{fav:eqFav||jFav?1:0,poids:R.length,t:x.t,h:`<article class="sm${eqFav||jFav?" fav":""}"><div class="sm-k"><span>${eqFav?"<b>★ TON ÉQUIPE</b>":jFav?"<b>★ TON JOUEUR</b>":x.commence?"COMMENCÉ":""}</span><span>${tv?esc(tv):"Diffuseur non confirmé"}</span></div>
+  return{fav:eqFav||jFav?1:0,poids:R.length,t:x.t,h:`<article class="sm${eqFav||jFav?" fav":""}"><div class="sm-k"><span>${eqFav?"<b>★ TON ÉQUIPE</b>":jFav?"<b>★ TON JOUEUR</b>":x.commence?"EN COURS":""}</span><span>${tv?esc(tv):"Diffuseur non confirmé"}</span></div>
     <div class="sm-m"><time>${esc(x.h)}</time><span><button type="button" data-team="${esc(x.ext)}">${esc(shortT(x.ext))}</button> – <button type="button" data-team="${esc(x.dom)}">${esc(shortT(x.dom))}</button></span></div>
     ${R.length?`<p>${esc(R.join(". "))}.</p>`:""}${bil?`<p class="sm-s">${nsOn()?"Bilans avant les soirées masquées : ":"Bilans : "}${esc(bil)}</p>`:""}
-    <p class="sm-s">${abs.length?"Absents annoncés : "+abs.map(q=>`${esc(q.joueur)} (<a href="${esc(q.url)}" target="_blank" rel="noopener">${esc(q.source||"source")}</a>)`).join(", "):"Absences : information indisponible"}</p></article>`}}
+    ${abs.length?`<p class="sm-s">Absents annoncés : ${abs.map(q=>`${esc(q.joueur)} (<a href="${esc(q.url)}" target="_blank" rel="noopener">${esc(q.source||"source")}</a>)`).join(", ")}</p>`:""}${sante.length?`<p class="sm-s">Infos santé récentes : ${sante.map(n=>`<button type="button" class="plien" data-player="${esc(n)}">${esc(n)}</button>`).join(", ")}</p>`:""}</article>`}}
 function soir(){const el=$("soir");if(!el)return;
   if(!CAL){el.hidden=!CALKO;if(CALKO)el.innerHTML='<div class="wrap"><div class="sec-h"><h2 id="soirH">Au programme</h2></div><p class="fpn" role="status">Programme momentanément indisponible.</p></div>';return}
   const S=soiree();if(!S){el.hidden=true;el.innerHTML="";return}
@@ -1432,7 +1442,7 @@ function renderGames(){
     const fk=feuilleKey(s.date,m);const rk=s.date+"|"+m.dom,open=RV.has(rk);return `<article class="game${fk?" cl":""}${open?" rev":""}" data-k="${esc(rk)}"${fk?` data-fm="${esc(fk)}" role="button" tabindex="0" aria-label="Box score : ${esc(shortT(m.ext))} – ${esc(shortT(m.dom))}"`:""}>${vi>=0?`<span class="vb" aria-hidden="true">▶</span>`:""}<p class="st"><span>${esc(m.note||"Saison régulière")}</span><span>${fin?"Terminé":""}</span></p>${trow(m.ext,a,fin&&a>b,fin)}${trow(m.dom,b,fin&&b>a,fin)}${m.top?`<p class="tp">${(()=>{const n=byLast(String(m.top).split(/[\s,]/)[0]);return n&&portraitOf(n)?avatar(n,"",28):""})()}<span>${esc(m.top)}</span></p>`:""}${vi>=0?`<button class="pl" type="button" data-v="${vi}"><i>▶</i>Voir le résumé</button><p class="fr">${esc(vids[vi].chaine||"")}</p>`:""}${feuilleKey(s.date,m)?`<button class="fm" type="button" data-fm="${esc(feuilleKey(s.date,m))}">Feuille de match →</button>`:""}${fin&&!open&&nsOn()?`<button type="button" class="szrow" data-sz="${esc(rk)}">Voir ce score</button>`:""}</article>`}).join("");
   const so=J.soir||{},S=Array.isArray(so.matchs)?so.matchs.filter(x=>x&&x.dom&&x.ext):[];
   const pending=(!so.date||(s.date&&so.date<s.date))?[]:S.filter(x=>!games.some(g=>g.dom==x.dom&&g.ext==x.ext&&s.date&&so.date&&s.date>=so.date));
-  h+=pending.map(m=>`<article class="game soon" data-k="${esc(so.date+"|"+m.dom)}"><p class="st"><span>${esc(m.note||"Saison régulière")}</span><span>À venir</span></p><p class="hr">${esc(m.heure?"Cette nuit · "+m.heure:"Cette nuit")}</p>${trow(m.ext,null,false,false)}${trow(m.dom,null,false,false)}<p class="fr">${esc(m.diffuseur?m.diffuseur+" · ":"")}heure de Paris · ${esc(shortT(m.dom))} à domicile</p></article>`).join("");
+  h+=pending.map(m=>`<article class="game soon" data-k="${esc(so.date+"|"+m.dom)}"><p class="st"><span>${esc(m.note||"Saison régulière")}</span><span>À venir</span></p><p class="hr">${esc(m.heure?"Cette nuit · "+heureFr(m.heure):"Cette nuit")}</p>${trow(m.ext,null,false,false)}${trow(m.dom,null,false,false)}<p class="fr">${esc(m.diffuseur?m.diffuseur+" · ":"")}heure de Paris · ${esc(shortT(m.dom))} à domicile</p></article>`).join("");
   $("nH").innerHTML=games.length?`La nuit`:pending.length?`Cette nuit <span>en NBA</span>`:`Les <span>résultats</span>`;
   if(J.classement)h+=`<article class="game stats"><p class="st" style="justify-content:center">${esc(s.date?nightLabel(s.date):"")}</p><p class="b">Classement<br>&amp; leaders</p><button type="button" data-go="stats">Voir les stats</button></article>`;
   $("games").innerHTML=(CALKO&&!games.length?`<p class="nogame" role="status">Scores momentanément indisponibles.</p>`:"")+h||`<p class="nogame">Pas de match cette nuit.</p>`;
@@ -1644,11 +1654,11 @@ function teamPage(){const hide=nsOn()&&!RV.has("team|"+curTeam);if(!curTeam){try
   {const sl=SAL[t];if(sl&&okUrl(sl.url)&&sl.credit)h+=`<figure class="tsalle" data-ph><div class="ph">${phImg(sl)}</div><figcaption class="credit"><b>${esc(sl.salle||"La salle")}</b> · ${credit(sl,true)}</figcaption></figure>`}
   if(hide)h+=szBox("team|"+t,"","Bilan, classement et résultats sont");else h+=`<div class="tstats"><div><b>${row?rank+(rank==1?"er":"e"):"–"}</b><span>${conf?"à l'"+conf:"Classement"}</span></div><div><b>${row?v+"-"+d:"–"}</b><span>Bilan</span></div><div><b>${row&&v+d?(v/(v+d)*100).toFixed(0)+" %":"–"}</b><span>Victoires</span></div></div>`;
   if(g&&!hide)h+=`<h3 class="tsec">${esc(nightLabel(s.date))}</h3>${res(g)}`;
-  h+=teamVids(t)+teamNextTV(t);if(n&&!(g&&s.date>=so.date))h+=`<h3 class="tsec">Prochain match</h3><p class="tgame">Cette nuit${n.heure?` à ${esc(n.heure)}`:""} · ${n.dom==t?"contre":"à"} ${esc(n.dom==t?n.ext:n.dom)}${n.note?` · ${esc(n.note)}`:""}${n.diffuseur?` · ${esc(n.diffuseur)}`:""}</p>`;
+  h+=teamVids(t)+teamNextTV(t);if(!CAL&&n&&!(g&&s.date>=so.date))h+=`<h3 class="tsec">Prochain match</h3><p class="tgame">Cette nuit${n.heure?` à ${esc(heureFr(n.heure))}`:""} · ${n.dom==t?"contre":"à"} ${esc(n.dom==t?n.ext:n.dom)}${n.note?` · ${esc(n.note)}`:""}${n.diffuseur?` · ${esc(n.diffuseur)}`:""}</p>`;
   if(L.length&&!hide)h+=`<h3 class="tsec">Dans les leaders</h3><div class="tlead">${L.map(x=>`<p style="display:flex;gap:10px;align-items:center">${avatar(x.p.joueur,t,36)}<span><b>${esc(x.p.joueur)}</b> : ${x.i+1}${x.i==0?"er":"e"} de la ligue en ${esc((x.cat.libelle||x.cat.nom).toLowerCase())} (${fmt(x.p.val)} ${esc(x.cat.unite||"")})</span></p>`).join("")}</div>`;
   if(CAL){const R=[];Object.keys(CAL.jours).sort().forEach(d=>(CAL.jours[d]||[]).forEach(x=>{if(x&&(x.dom==t||x.ext==t))R.push([d,x])}));
-    const P=R.filter(([d,x])=>x.sExt!=null&&x.sDom!=null).reverse(),N=R.filter(([d,x])=>x.sExt==null).slice(0,5);
-    if(N.length)h+=`<h3 class="tsec">Prochains matchs</h3><div class="list">${N.map(([d,x])=>`<div class="cgame"><span class="h">${esc(x.heure||"")}</span><span class="tm2">${x.dom==t?"contre":"à"} ${ecu(x.dom==t?x.ext:x.dom,16)} ${esc(x.dom==t?x.ext:x.dom)}<small>${esc(nightLabel(d))}${x.note?" · "+esc(x.note):""}</small></span><span class="r"></span></div>`).join("")}</div>`;
+    const P=R.filter(([d,x])=>x.sExt!=null&&x.sDom!=null).reverse(),N=R.filter(([d,x])=>x.sExt==null&&aSuivre(x)).slice(0,5);
+    if(N.length)h+=`<h3 class="tsec">Prochains matchs</h3><div class="list">${N.map(([d,x])=>`<div class="cgame"><span class="h">${esc(heureFr(x.heure))}</span><span class="tm2">${x.dom==t?"contre":"à"} ${ecu(x.dom==t?x.ext:x.dom,16)} ${esc(x.dom==t?x.ext:x.dom)}<small>${esc(nightLabel(d))}${x.note?" · "+esc(x.note):""}</small></span><span class="r"></span></div>`).join("")}</div>`;
     if(P.length&&!hide)h+=`<h3 class="tsec">Résultats de la saison · ${P.filter(([d,x])=>(x.dom==t?x.sDom>x.sExt:x.sExt>x.sDom)).length}-${P.filter(([d,x])=>(x.dom==t?x.sDom<x.sExt:x.sExt<x.sDom)).length}</h3><div class="list">${P.slice(0,teamAll?P.length:5).map(([d,x])=>{const me=x.dom==t?x.sDom:x.sExt,op=x.dom==t?x.sExt:x.sDom,k=feuilleKey(d,x),w=me>op;
       const inner=`<span class="h ${w?"wv":"lv"}">${w?"V":"D"}</span><span class="tm2">${x.dom==t?"contre":"à"} ${ecu(x.dom==t?x.ext:x.dom,16)} ${esc(shortT(x.dom==t?x.ext:x.dom))}<small>${esc(longDate(d))}${x.note?" · "+esc(x.note):""}${x.top?" · "+esc(x.top):""}</small></span><span class="r">${esc(me)}-${esc(op)}${k?"<small>Feuille →</small>":""}</span>`;
       return k?`<button class="cgame" type="button" data-fm="${esc(k)}">${inner}</button>`:`<div class="cgame">${inner}</div>`}).join("")}</div>${P.length>5?`<button type="button" class="tmore" data-tall aria-expanded="${teamAll}">${teamAll?"Voir seulement les 5 derniers":`Voir tous les matchs (${P.length})`}</button>`:""}`}
@@ -1682,7 +1692,7 @@ function surprise(last){if(!CAL||!last)return null;const W={},P={};
   Object.keys(CAL.jours).filter(d=>d<last).forEach(d=>CAL.jours[d].forEach(x=>{if(x.sExt==null||x.sDom==null)return;const w=x.sExt>x.sDom?x.ext:x.dom;W[w]=(W[w]||0)+1;P[x.ext]=(P[x.ext]||0)+1;P[x.dom]=(P[x.dom]||0)+1}));
   let b=null;(CAL.jours[last]||[]).forEach(x=>{if(x.sExt==null||x.sDom==null)return;const w=x.sExt>x.sDom?x.ext:x.dom,l=w==x.ext?x.dom:x.ext;if((P[w]||0)<10||(P[l]||0)<10)return;const g=(W[l]||0)/P[l]-(W[w]||0)/P[w];if(g>=.25&&(!b||g>b.g))b={w,l,g,ww:W[w]||0,wl:P[w]-(W[w]||0),lw:W[l]||0,ll:P[l]-(W[l]||0)}});return b}
 /* Mon NBA : tout est stocké sur l'appareil (clé nba:mon), aucun compte */
-const MONK="nba:mon";let MON={teams:[],players:[],cats:[],last:"",prev:""},MREV=new Set();
+const MONK="nba:mon";let MON={teams:[],players:[],cats:[],last:"",prev:""};
 function monSave(){try{localStorage.setItem(MONK,JSON.stringify(MON))}catch(e){}try{soir()}catch(e){}try{watchApercu()}catch(e){}}
 (function(){Object.assign(MON,lsObj(MONK));for(const k of ["teams","players","cats"])if(!Array.isArray(MON[k]))MON[k]=[];
   const lm=Date.parse(MON.last||"");if(!MON.last||!(Date.now()-lm<30*60*1000)){MON.prev=MON.last||"";MON.last=new Date().toISOString();monSave()}})();
@@ -1695,19 +1705,19 @@ const monOn=()=>MON.teams.length||MON.players.length||MON.cats.length,
   monNew=()=>{const pv=parisOf(MON.prev);return pv?seuls(monItems().filter(o=>String(o.ajouteLe||o.date)>pv).sort(byDate)).sort((a,b)=>monRank(b)-monRank(a)||byDate(a,b)):[]},
   fdate=x=>new Date(x.dateParis+"T12:00:00").toLocaleDateString("fr-FR",{weekday:"short",day:"numeric",month:"short"})+" · "+String(x.heure||"").replace(":","h");
 function monGames(){const out={next:[],last:[],since:0,manques:[]},sk=new Set();if(!CAL)return out;const days=Object.keys(CAL.jours).sort(),pd=MON.prev?parisOf(MON.prev).slice(0,10):"";
-  MON.teams.forEach(t=>{let nx=null,lt=null;for(const d of days)for(const x of CAL.jours[d]){if(x.ext!=t&&x.dom!=t)continue;if(x.sExt==null){if(!nx)nx=x}else{lt=x;const kk=x.dateParis+x.ext+x.dom;if(pd&&x.dateParis>pd&&!sk.has(kk)){sk.add(kk);out.since++;out.manques.push(x)}}}
+  MON.teams.forEach(t=>{let nx=null,lt=null;for(const d of days)for(const x of CAL.jours[d]){if(x.ext!=t&&x.dom!=t)continue;x.d=d;if(x.sExt==null){if(!nx&&aSuivre(x))nx=x}else{lt=x;const kk=x.dateParis+x.ext+x.dom;if(pd&&x.dateParis>pd&&!sk.has(kk)){sk.add(kk);out.since++;out.manques.push(x)}}}
     if(nx)out.next.push([t,nx]);if(lt)out.last.push([t,lt])});
-  if(pd)MON.players.map(teamOfPlayer).forEach(t=>{if(!t)return;for(const d of days)for(const x of CAL.jours[d])if((x.ext==t||x.dom==t)&&x.sExt!=null&&x.dateParis>pd){const kk=x.dateParis+x.ext+x.dom;if(!sk.has(kk)){sk.add(kk);out.since++;out.manques.push(x)}}});return out}
-function monGameRow(t,x,played){const opp=x.ext==t?x.dom:x.ext,k=x.dateParis+x.ext+x.dom;
+  if(pd)MON.players.map(teamOfPlayer).forEach(t=>{if(!t)return;for(const d of days)for(const x of CAL.jours[d])if((x.ext==t||x.dom==t)&&x.sExt!=null&&x.dateParis>pd){x.d=d;const kk=x.dateParis+x.ext+x.dom;if(!sk.has(kk)){sk.add(kk);out.since++;out.manques.push(x)}}});return out}
+function monGameRow(t,x,played){const opp=x.ext==t?x.dom:x.ext,k=cleMatch(x.d,x.dom);
   if(!played)return`<div class="mg"><b>${esc(shortT(t))}</b><span>${x.ext==t?"à "+esc(shortT(x.dom)):"contre "+esc(shortT(x.ext))} · ${esc(fdate(x))}</span></div>`;
-  if(nsOn()&&!MREV.has(k))return`<div class="mg"><b>${esc(shortT(t))}</b><span>contre ${esc(shortT(opp))} · résultat masqué <button type="button" class="mchip" data-mrev="${esc(k)}">Voir</button></span></div>`;
+  if(nsOn()&&!RV.has(k))return`<div class="mg"><b>${esc(shortT(t))}</b><span>contre ${esc(shortT(opp))} · résultat masqué <button type="button" class="mchip" data-sz="${esc(k)}">Voir le score</button></span></div>`;
   return`<div class="mg"><b>${esc(shortT(t))}</b><span>${esc(shortT(x.ext))} ${x.sExt} – ${x.sDom} ${esc(shortT(x.dom))}</span></div>`}
 function monCard(){const b=$("monN");if(!b)return;const N=monOn()?monNew().length:0;b.textContent=N>99?"99+":N||""}
 function monStories(){return szRaw(monStories0)}
 function monStories0(){const S=[],G=monGames(),sp=o=>SPN.test((o.titre||"")+" "+(o.resume||""));
   MON.teams.forEach(t=>{const sl=[],nx=G.next.find(x=>x[0]==t),lt=G.last.find(x=>x[0]==t);
-    if(nx){const x=nx[1];sl.push({c:colOf([t]),k:shortT(t),sp:false,h:`<p class="k">${esc(shortT(t))} · Prochain match</p><h2>${x.ext==t?"À "+esc(shortT(x.dom)):"Contre "+esc(shortT(x.ext))}</h2><p class="rs">${esc(fdate(x))}</p>`})}
-    if(lt){const x=lt[1],we=x.sExt>x.sDom;sl.push({c:colOf([t]),k:shortT(t),sp:true,tm:[x.ext,x.dom],h:`<p class="k">${esc(shortT(t))} · Dernier match</p><div class="score"><div class="${we?"":"l"}"><span>${esc(shortT(x.ext))}</span><b>${esc(x.sExt)}</b></div><div class="${we?"l":""}"><span>${esc(shortT(x.dom))}</span><b>${esc(x.sDom)}</b></div></div>`})}
+    if(nx){const x=nx[1];sl.push({c:colOf([t]),k:shortT(t),sp:false,h:`<p class="k">${esc(shortT(t))} · ${etatMatch(x)=="encours"?"En cours":"Prochain match"}</p><h2>${x.ext==t?"À "+esc(shortT(x.dom)):"Contre "+esc(shortT(x.ext))}</h2><p class="rs">${esc(fdate(x))}</p>`})}
+    if(lt){const x=lt[1],we=x.sExt>x.sDom;sl.push({c:colOf([t]),k:shortT(t),sp:true,rk:cleMatch(x.d,x.dom),tm:[x.ext,x.dom],h:`<p class="k">${esc(shortT(t))} · Dernier match</p><div class="score"><div class="${we?"":"l"}"><span>${esc(shortT(x.ext))}</span><b>${esc(x.sExt)}</b></div><div class="${we?"l":""}"><span>${esc(shortT(x.dom))}</span><b>${esc(x.sDom)}</b></div></div>`})}
     seuls(items.filter(o=>(o.equipes||[]).includes(t)).sort(byDate)).slice(0,3).forEach(o=>{const x=newsSlide(o,shortT(t));x.sp=x.sz||sp(o);sl.push(x)});
     if(sl.length)S.push({id:"t:"+t,t:shortT(t),ic:colOf([t]),sl})});
   MON.players.forEach(n=>{const sl=[],ln=n.split(" ").filter(w=>!/^(jr|sr|ii|iii|iv)\.?$/i.test(w)).pop();
@@ -1722,21 +1732,23 @@ const typeNouv=o=>{const c=catsOf(o);if(c.includes("blessures"))return"Blessure"
 const ligne=(k,o)=>`<button type="button" class="mdv-l" data-o="${esc(o.id)}"><b>${k}</b><span>${esc(o.titre)}</span></button>`;
 function monDepuis(G,N){const L=N.slice(0,5).map(o=>ligne(typeNouv(o),o));
   const M=G.manques.slice().sort((a,b)=>String(b.dateParis).localeCompare(String(a.dateParis)));
-  for(const x of M.slice(0,3)){const k=x.dateParis+x.ext+x.dom,vu=!nsOn()||MREV.has(k);L.push(`<div class="mdv-l"><b>Match</b><span>${esc(shortT(x.ext))}${vu?" "+esc(x.sExt)+" – "+esc(x.sDom)+" ":" – "}${esc(shortT(x.dom))} · ${esc(longDate(x.dateParis))}</span>${vu?"":`<button type="button" class="mchip" data-mrev="${esc(k)}">Voir</button>`}</div>`)}
+  for(const x of M.slice(0,3)){const k=cleMatch(x.d,x.dom),vu=!nsOn()||RV.has(k);L.push(`<div class="mdv-l"><b>Match</b><span>${esc(shortT(x.ext))}${vu?" "+esc(x.sExt)+" – "+esc(x.sDom)+" ":" – "}${esc(shortT(x.dom))} · ${esc(longDate(x.dateParis))}</span>${vu?"":`<button type="button" class="mchip" data-mrev="${esc(k)}">Voir</button>`}</div>`)}
   /* les performances révèlent le match : seulement sans Safe Zone */
   if(!nsOn()&&FEUok){const pv=parisOf(MON.prev).slice(0,10);for(const n of MON.players){const g=jMatchs(n)[0];if(g&&g.d>=pv&&+g.j.pts>=30)L.push(`<button type="button" class="mdv-l" data-player="${esc(n)}"><b>Perf</b><span>${esc(n)} : ${esc(g.j.pts)} points</span></button>`)}}
   const reste=Math.max(0,N.length-5)+Math.max(0,M.length-3);
   if(!L.length&&!CALKO)return"";
   return`<h3 class="msec">Depuis ta dernière visite · ${esc(ago(MON.prev))}</h3><div class="mdv">${L.join("")}${CALKO?'<p class="fpn">Résultats momentanément indisponibles.</p>':""}${reste?`<p class="fpn">Et ${reste} autre${reste>1?"s":""} nouveauté${reste>1?"s":""} plus bas et dans Le fil.</p>`:""}</div>`}
-function monForme(t){if(!CAL)return"";const sz=nsOn()&&!MREV.has("f|"+t),R=[];
+function monForme(t){if(!CAL)return"";const sz=nsOn()&&!RV.has("team|"+t),R=[];
   for(const d of Object.keys(CAL.jours).sort()){if(sz&&szProt(d))continue;for(const x of CAL.jours[d])if((x.ext==t||x.dom==t)&&x.sExt!=null&&x.sDom!=null)R.push((x.ext==t)==(+x.sExt>+x.sDom))}
   const L=R.slice(-5);if(!L.length)return"";
-  return`<div class="mtl"><small>Forme</small><span class="mforme" role="img" aria-label="${L.map(v=>v?"victoire":"défaite").join(", ")}">${L.map(v=>`<i class="${v?"v":"d"}">${v?"V":"D"}</i>`).join("")}</span>${sz?`<button type="button" class="mchip" data-mrev="${esc("f|"+t)}" aria-label="Inclure les soirées masquées dans la forme">+ récents</button>`:""}</div>`}
+  return`<div class="mtl"><small>Forme</small><span class="mforme" role="img" aria-label="${L.map(v=>v?"victoire":"défaite").join(", ")}">${L.map(v=>`<i class="${v?"v":"d"}">${v?"V":"D"}</i>`).join("")}</span>${sz?`<button type="button" class="mchip" data-sz="${esc("team|"+t)}" aria-label="Inclure les soirées masquées dans la forme">+ récents</button>`:""}</div>`}
 function monNouvelles(t){const L=items.filter(o=>!isGrand(o)&&(o.equipes||[]).includes(t)&&dkey(o.date)>=ilya(7)).sort(byDate),b=L.find(o=>catsOf(o).includes("blessures")),r=L.find(o=>o!==b&&o.rumeur&&catsOf(o).includes("mercato"));
   return(b?ligne("Blessure",b):"")+(r?ligne(typeNouv(r),r):"")}
+/* actu santé récente dont le joueur est le sujet : même règle dans Mon NBA et le Programme du soir */
+function santeDe(n){const nom=n.split(" ").filter(w=>!/^(jr|sr|ii|iii|iv)\.?$/i.test(w)).pop();return items.filter(o=>catsOf(o).includes("blessures")&&(o.joueurs||[]).includes(n)&&((o.joueurs||[])[0]==n||String(o._t||o.titre).includes(nom))&&dkey(o.date)>=ilya(7)).sort(byDate)[0]}
 function monStatut(n){const a=(Array.isArray(J.absences)?J.absences:[]).filter(q=>q&&nrm(q.joueur)==nrm(n)&&dkey(q.date_match)>=ilya(1)&&/^https:\/\//.test(q.url||"")).sort((x,y)=>String(x.date_match).localeCompare(String(y.date_match)))[0];
   if(a)return`<p class="mst-d off">Forfait annoncé · <a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.source||"source")}</a></p>`;
-  const nom=n.split(" ").filter(w=>!/^(jr|sr|ii|iii|iv)\.?$/i.test(w)).pop(),o=items.filter(o=>catsOf(o).includes("blessures")&&(o.joueurs||[]).includes(n)&&((o.joueurs||[])[0]==n||String(o._t||o.titre).includes(nom))&&dkey(o.date)>=ilya(7)).sort(byDate)[0];
+  const o=santeDe(n);
   return o?ligne("Santé",o):'<p class="mst-d">Disponibilité : aucune information vérifiée</p>'}
 /* tendance : 5 derniers matchs contre la saison, à partir de 10 matchs joués */
 function monTendance(n){const L=jMatchs(n);if(L.length<10)return"";const min=g=>+String(g.j.mp).split(":")[0]+(+String(g.j.mp).split(":")[1]||0)/60,moy=(A,f)=>A.reduce((s,g)=>s+f(g),0)/A.length,R=L.slice(0,5),
@@ -1753,12 +1765,12 @@ function monPage(){const el=$("vMon");if(!el)return;const G=monGames(),N=monNew(
   if(MS.length)h+=`<div class="strail mst" role="list" aria-label="Stories de mes favoris">${MS.map((s,i)=>`<div role="listitem"><button type="button" class="sb" data-mst="${i}" aria-label="Story ${esc(s.t)}, ${s.sl.length} écrans"><span class="ring"><span class="in${s.ic.d?" duo":""}" style="${s.ic.s}">${s.ic.img?`<img src="${esc(vign(s.ic.img.url,250))}" loading="lazy" alt="" onerror="this.remove()">`:""}${esc(s.ic.ab||"")}</span></span>${esc(s.t)}</button></div>`).join("")}</div>`;
   if(on&&MON.prev)h+=monDepuis(G,N);
   if(MON.teams.length)h+=`<h3 class="msec">Mes équipes</h3>`+MON.teams.map(t=>{const nx=G.next.find(x=>x[0]==t),lt=G.last.find(x=>x[0]==t);let r="";
-    if(lt){const x=lt[1],ext=x.ext==t,adv=ext?x.dom:x.ext,k=x.dateParis+x.ext+x.dom,pour=ext?x.sExt:x.sDom,contre=ext?x.sDom:x.sExt,cache=nsOn()&&!MREV.has(k);
-      r+=`<div class="mtl"><small>Dernier match</small><span>${ext?"chez les ":"contre les "}${esc(shortT(adv))}</span>${cache?`<button type="button" class="mchip" data-mrev="${esc(k)}">Voir le résultat</button>`:`<b class="${pour>contre?"v":"d"}">${pour>contre?"Victoire":"Défaite"} ${pour} – ${contre}</b>`}</div>`}
-    if(nx){const x=nx[1],ext=x.ext==t;r+=`<div class="mtl"><small>Prochain match</small><span>${ext?"chez les ":"contre les "}${esc(shortT(ext?x.dom:x.ext))}</span><em>${esc(fdate(x))}</em></div>`}
+    if(lt){const x=lt[1],ext=x.ext==t,adv=ext?x.dom:x.ext,k=cleMatch(x.d,x.dom),pour=ext?x.sExt:x.sDom,contre=ext?x.sDom:x.sExt,cache=nsOn()&&!RV.has(k);
+      r+=`<div class="mtl"><small>Dernier match</small><span>${ext?"chez les ":"contre les "}${esc(shortT(adv))}</span>${cache?`<button type="button" class="mchip" data-sz="${esc(k)}">Voir le score</button>`:`<b class="${pour>contre?"v":"d"}">${pour>contre?"Victoire":"Défaite"} ${pour} – ${contre}</b>`}</div>`}
+    if(nx){const x=nx[1],ext=x.ext==t;r+=`<div class="mtl"><small>${etatMatch(x)=="encours"?"En cours":"Prochain match"}</small><span>${ext?"chez les ":"contre les "}${esc(shortT(ext?x.dom:x.ext))}</span><em>${esc(fdate(x))}</em></div>`}
     return`<div class="mteam" style="--tc:var(--o)"><button type="button" class="mth" data-team="${esc(t)}">${ecu(t,30)}<b>${esc(shortT(t))}</b><i>Page équipe →</i></button>${monForme(t)}${r}${monNouvelles(t)}</div>`}).join("");
-  if(MON.players.length)h+=`<h3 class="msec">Mes joueurs</h3>`+MON.players.map(n=>{const k="j|"+n,cache=nsOn()&&!MREV.has(k),t=teamOfPlayer(n);let r;
-    if(cache)r=`<button type="button" class="mchip" data-mrev="${esc(k)}">Voir son dernier match</button>`;
+  if(MON.players.length)h+=`<h3 class="msec">Mes joueurs</h3>`+MON.players.map(n=>{const k="player|"+n,cache=nsOn()&&!RV.has(k),t=teamOfPlayer(n);let r;
+    if(cache)r=`<button type="button" class="mchip" data-sz="${esc(k)}">Voir son dernier match</button>`;
     else if(!FEUok){r='<small>Chargement…</small>';if(!monFeu){monFeu=true;ensureFeu().then(()=>{if(FEUok&&view=="mon")monKeep()})}}
     else{const g=jMatchs(n)[0];r=g?`<span class="mjn">${jNb(g.j.pts,"pts")}${jNb(g.j.trb,"reb")}${jNb(g.j.ast,"pd")}</span><small>${g.ext?"chez les ":"contre les "}${esc(shortT(g.adv))} · ${esc(longDate(g.d))}</small>${monTendance(n)}${monVideo(g)}`:'<small>Aucun match trouvé cette saison.</small>'}
     return`<div class="mjou"><button type="button" class="mth" data-player="${esc(n)}">${avatar(n,t,44)}<b>${esc(n)}</b><i>Fiche →</i></button>${monStatut(n)}${r}${prochain(t)}</div>`}).join("");
@@ -1784,7 +1796,6 @@ function monKeep(){const y=scrollY,o=$("monEd")&&$("monEd").open;monPage();if(o&
 document.addEventListener("click",e=>{const g=t=>e.target.closest(t);let b;
   if(b=g("[data-mtc]"))return monToggle("teams",b.dataset.mtc);
   if(b=g("[data-mc]"))return monToggle("cats",b.dataset.mc);if(b=g("[data-mpr]"))return monToggle("players",b.dataset.mpr);
-  if(b=g("[data-mrev]")){MREV.add(b.dataset.mrev);return monPage()}
   if(g("[data-mreset]")){MON.teams=[];MON.players=[];MON.cats=[];monSave();monKeep();return monCard()}
   if(b=g("[data-mst]")){ST=monStories();return stOpen(+b.dataset.mst)}
   if(g("[data-medit]")){const d=$("monEd");if(d){d.open=monOn()?!d.open:true;if(d.open)d.scrollIntoView({behavior:"smooth",block:"start"})}return}
@@ -1798,8 +1809,7 @@ function monAdd(){const i=$("monIn"),v=(i.value||"").trim(),er=$("monErr"),R=sgF
 function buildStories(){return szRaw(buildStories0)}
 function buildStories0(){const L=[...items].sort(byDate),S=[];const sc=J.scores||{};
   const G=(sc.matchs||[]).filter(m=>m&&m.dom&&m.ext&&m.sExt!=null&&m.sDom!=null);
-  if(G.length)S.push({id:"nuit",t:"La nuit",ic:colOf([G[0].ext,G[0].dom]),sl:G.map(m=>{const c=colOf([m.ext,m.dom]),a=artFor(m),we=+m.sExt>+m.sDom;
-    return gameSlide(m,sc);return{c,k:"La nuit",h:`<p class="k">${esc(m.note||"Saison régulière")} · ${esc(nightLabel(sc.date))}</p><div class="score"><div class="${we?"":"l"}"><span>${esc(shortT(m.ext))}</span><b>${esc(m.sExt)}</b></div><div class="${we?"l":""}"><span>${esc(shortT(m.dom))}</span><b>${esc(m.sDom)}</b></div></div>${m.top?`<p class="rs">Meilleur marqueur : <b>${esc(m.top)}</b></p>`:""}${a?`<div class="act"><button type="button" data-stread="${esc(a.id)}">Lire la fiche du match</button><button type="button" class="g" data-stteam="${esc(m.dom)}">Page ${esc(shortT(m.dom))}</button></div>`:""}<p class="ai">Scores : ${esc(sc.source||"")}.</p>`}})});
+  if(G.length)S.push({id:"nuit",t:"La nuit",ic:colOf([G[0].ext,G[0].dom]),sl:G.map(m=>gameSlide(m,sc))});
   const B=(J.retenir||[]).filter(x=>typeof x=="string"&&x);
   if(B.length)S.push({id:"essentiel",t:"L'essentiel",ic:{s:"--t1:#ff5a1f",d:0,ab:"4"},sl:B.map((x,i)=>({c:{s:"--t1:#16171a",d:0,ab:""},k:"L'essentiel",h:`<p class="num">${i+1}</p><p class="k">L'essentiel de la nuit · ${i+1} sur ${B.length}</p><h2 style="font-size:clamp(30px,8.6vw,40px);text-transform:none">${esc(x)}</h2><p class="ai">Rédigé par Claude (IA) à partir des fiches du jour.</p>`}))});
   for(const [c,t] of [["mercato","Mercato"],["blessures","Blessures"],["francais","Français"],["draft","Rookies"]]){const A=seuls(L.filter(o=>!isGrand(o)&&catsOf(o).includes(c)&&o.fiche)).slice(0,5);if(!A.length)continue;
@@ -1844,7 +1854,7 @@ function auStop(){try{speechSynthesis.cancel()}catch(e){}}
 function auSay(txt){auStop();if(!txt)return stNext();const v=auVoice(),P=(txt.match(/[^.!?:;]+[.!?:;]?/g)||[txt]).map(x=>x.trim()).filter(x=>x.length>1);let fin=false;const nx=()=>{if(fin)return;fin=true;if(AU&&!$("sv").hidden&&!stPaused)setTimeout(stNext,450)};
   P.forEach((t,i)=>{const u=new SpeechSynthesisUtterance(t);u.lang=v?v.lang:"fr-FR";if(v)u.voice=v;u.rate=.96;u.pitch=1;if(i==P.length-1)u.onend=nx;u.onerror=e=>{if(e&&(e.error=="canceled"||e.error=="interrupted"))return;AU=false;auBtn();nx()};speechSynthesis.speak(u)})}
 function auBtn(){const b=$("stAu");if(b){b.setAttribute("aria-pressed",AU);b.textContent=AU?"🔊":"🔈";b.setAttribute("aria-label",AU?"Arrêter la lecture à voix haute":"Écouter à voix haute")}}
-function stShow(){const s=ST[stI],sl=s&&s.sl[slI];if(!sl)return stClose();const v=$("sv"),hideS=nsOn()&&sl.sp&&!REVS.has(stI+":"+slI),bodyS=hideS?`<p class="k">${esc(s.t)}</p>${sl.tm?`<h2>${esc(shortT(sl.tm[0]))} – ${esc(shortT(sl.tm[1]))}</h2><p class="rs">Résultat masqué. Tu peux l'afficher ou passer au suivant.</p>`:`<h2>Résultat masqué</h2><p class="rs">Cet écran révèle un score. Tu peux l'afficher ou passer au suivant.</p>`}<div class="act"><button type="button" data-strev>Afficher</button></div>`:sl.h;
+function stShow(){const s=ST[stI],sl=s&&s.sl[slI];if(!sl)return stClose();const v=$("sv"),hideS=nsOn()&&sl.sp&&!REVS.has(stI+":"+slI)&&!(sl.rk&&RV.has(sl.rk)),bodyS=hideS?`<p class="k">${esc(s.t)}</p>${sl.tm?`<h2>${esc(shortT(sl.tm[0]))} – ${esc(shortT(sl.tm[1]))}</h2><p class="rs">Résultat masqué. Tu peux l'afficher ou passer au suivant.</p>`:`<h2>Résultat masqué</h2><p class="rs">Cet écran révèle un score. Tu peux l'afficher ou passer au suivant.</p>`}<div class="act"><button type="button" data-strev>Afficher</button></div>`:sl.h;
   try{SEENS.add(dkey((J.scores||{}).date||"")+s.id);localStorage.setItem("nba:stseen",JSON.stringify([...SEENS]))}catch(e){}
   v.innerHTML=`<div class="fr${sl.c.d?" duo":""}" style="${sl.c.s}"><span class="wm" aria-hidden="true">${esc(sl.c.ab||"")}</span><div class="bars" aria-hidden="true">${s.sl.map((x,i)=>`<i class="${i<slI?"done":""}"><b${i==slI?' id="stbar"':""}></b></i>`).join("")}</div><div class="top"><p>${esc(s.t)}<small>${slI+1}/${s.sl.length}</small></p>${auOK()?`<button type="button" class="pz" id="stAu" aria-pressed="${AU}" aria-label="${AU?"Arrêter la lecture à voix haute":"Écouter à voix haute"}">${AU?"🔊":"🔈"}</button>`:""}<button type="button" class="pz" id="stPz" aria-label="${stPaused?"Reprendre":"Pause"}">${stPaused?"▶":"❚❚"}</button><button type="button" class="x" id="stX" aria-label="Fermer les stories">✕</button></div><button type="button" class="tapl" id="stP" aria-label="Écran précédent"></button><button type="button" class="tapr" id="stN" aria-label="Écran suivant"></button><div class="ct" aria-live="polite">${bodyS}</div></div><button type="button" class="nav pv" id="stP2" aria-label="Précédent">‹</button><button type="button" class="nav nx" id="stN2" aria-label="Suivant">›</button>`;
   if(AU&&auOK()){clearTimeout(stT);const b=$("stbar");if(b){b.style.transition="none";b.style.width="100%"}auSay(auText(s,sl,hideS))}else stTimer(DUR)}
@@ -1861,7 +1871,7 @@ document.addEventListener("click",e=>{const ab=e.target.closest&&e.target.closes
   const o=e.target.closest("[data-st]");if(o){e.stopPropagation();stOpen(+o.dataset.st);return}
   if(v.hidden||!v.contains(e.target))return;
   if(e.target.closest("a"))return;
-  const rv=e.target.closest("[data-strev]");if(rv){e.stopPropagation();REVS.add(stI+":"+slI);stShow();return}const r=e.target.closest("[data-stread]");if(r){const id=r.dataset.stread;e.stopPropagation();stClose(1);openRd(id);return}
+  const rv=e.target.closest("[data-strev]");if(rv){e.stopPropagation();REVS.add(stI+":"+slI);const k=ST[stI].sl[slI].rk;if(k){RV.add(k);rerender();renderGames()}stShow();return}const r=e.target.closest("[data-stread]");if(r){const id=r.dataset.stread;e.stopPropagation();stClose(1);openRd(id);return}
   const tm=e.target.closest("[data-stteam]");if(tm){const t=tm.dataset.stteam;e.stopPropagation();stClose(1);go("team",t);return}
   if(e.target.closest("[data-aub]")){}const id=(e.target.closest("button")||{}).id;if(id=="stX")stClose();else if(id=="stN"||id=="stN2")stNext();else if(id=="stP"||id=="stP2")stPrev();else if(id=="stPz"){if(AU){AU=false;auStop();auBtn();stTimer(DUR)}else stPause()}else if(id=="stAu"){e.stopPropagation();AU=!AU;if(AU){stPaused=false;stShow()}else{auStop();auBtn();stTimer(DUR)}}},true);
 document.addEventListener("keydown",e=>{if((e.key=="Enter"||e.key==" ")&&e.target.matches&&e.target.matches(".game.cl")){e.preventDefault();openFm(e.target.dataset.fm);return}if($("sv").hidden)return;if(e.key=="Escape")stClose();else if(e.key=="ArrowRight")stNext();else if(e.key=="ArrowLeft")stPrev();else if(e.key==" "&&!e.target.closest("button")){e.preventDefault();stPause()}});
@@ -1877,7 +1887,7 @@ function teamNextTV(t){if(CAL)return"";const today=new Date().toISOString().slic
   const K=Object.keys(D).filter(k=>k.split("|")[1]==t&&k.split("|")[0]>=today).sort().slice(0,3);if(!K.length)return"";
   return `<h3 class="tsec">Prochains matchs à la télé</h3><div class="tnext">${K.map(k=>{const d=k.split("|")[0];return `<p><b>${esc(new Date(d+"T12:00").toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long"}))}</b> · à domicile · ${esc(D[k])}</p>`}).join("")}</div>`}
 function gameSlide(m,sc){const c=colOf([m.ext,m.dom]),a=artFor(m),we=+m.sExt>+m.sDom,vi=videoFor(m,(sc||{}).date);
-  return{c,k:"La nuit",h:`<p class="k">${esc(m.note||"Saison régulière")} · ${esc(nightLabel(sc.date))}</p><div class="score"><div class="${we?"":"l"}"><span>${esc(shortT(m.ext))}</span><b>${esc(m.sExt)}</b></div><div class="${we?"l":""}"><span>${esc(shortT(m.dom))}</span><b>${esc(m.sDom)}</b></div></div>${m.top?`<p class="rs">Meilleur marqueur : <b>${esc(m.top)}</b></p>`:""}<div class="act">${vi>=0?`<button type="button" data-stvid="${vi}">▶ Le résumé</button>`:""}${a?`<button type="button" class="${vi>=0?"g":""}" data-stread="${esc(a.id)}">Lire la fiche</button>`:""}<button type="button" class="g" data-stteam="${esc(m.dom)}">${esc(shortT(m.dom))}</button></div><p class="ai">Scores : ${esc(sc.source||"")}.${vi>=0?` Vidéo : ${esc(vids[vi].chaine||"")}, lue depuis YouTube.`:""}</p>`}}
+  return{c,k:"La nuit",rk:cleMatch(sc.date,m.dom),h:`<p class="k">${esc(m.note||"Saison régulière")} · ${esc(nightLabel(sc.date))}</p><div class="score"><div class="${we?"":"l"}"><span>${esc(shortT(m.ext))}</span><b>${esc(m.sExt)}</b></div><div class="${we?"l":""}"><span>${esc(shortT(m.dom))}</span><b>${esc(m.sDom)}</b></div></div>${m.top?`<p class="rs">Meilleur marqueur : <b>${esc(m.top)}</b></p>`:""}<div class="act">${vi>=0?`<button type="button" data-stvid="${vi}">▶ Le résumé</button>`:""}${a?`<button type="button" class="${vi>=0?"g":""}" data-stread="${esc(a.id)}">Lire la fiche</button>`:""}<button type="button" class="g" data-stteam="${esc(m.dom)}">${esc(shortT(m.dom))}</button></div><p class="ai">Scores : ${esc(sc.source||"")}.${vi>=0?` Vidéo : ${esc(vids[vi].chaine||"")}, lue depuis YouTube.`:""}</p>`}}
 function teamStory(t){const sc=J.scores||{},g=(sc.matchs||[]).find(m=>m&&(m.dom==t||m.ext==t)&&m.sExt!=null&&m.sDom!=null);
   const A=items.filter(o=>(o.equipes||[]).includes(t)&&(o.fiche||isGrand(o))).sort(byDate).slice(0,8);
   const c=COL[t]||["#333","#666"],sl=[];if(g)sl.push(gameSlide(g,sc));A.forEach(o=>sl.push(newsSlide(o,shortT(t))));
@@ -2055,7 +2065,7 @@ function renderCal(){if(!CAL)return;
     const veil=szProt(d)&&!RV.has("cal|"+d)&&L.some(x=>x.sExt!=null);
     return `${veil?szBox("cal|"+d,"","Les scores de cette soirée sont"):""}<h3 class="cday">${esc(nightLabel(d))}<small>${esc(new Date(d+"T12:00").toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long"}))} aux États-Unis · ${L.length} match${L.length>1?"s":""}</small></h3>${(e=>e?`<p class="etat ${e[0]}">${e[1]}</p>`:"")(etatSoiree(d))}`+L.map(x=>{const fin=x.sExt!=null&&x.sDom!=null,vu=!veil||RV.has(d+"|"+x.dom),k=fin&&vu?feuilleKey(d,x):"";
       const dv=(J.diffuseurs||{})[d+"|"+x.dom]||((J.soir||{}).date==d?(((J.soir.matchs||[]).find(m=>m.dom==x.dom)||{}).diffuseur||""):"");
-      const inner=`<span class="h">${fin?"FIN":esc(x.heure||"")}</span><span class="tm2">${ecu(x.ext,16)} ${esc(shortT(x.ext))} <span style="color:var(--mut)">@</span> ${ecu(x.dom,16)} ${esc(shortT(x.dom))}<small>${esc([x.note,x.prolongation?"Prolongation":"",fin&&vu&&x.top?x.top:"",!fin&&x.dateParis&&x.dateParis!=d?"le "+new Date(x.dateParis+"T12:00").toLocaleDateString("fr-FR",{weekday:"short",day:"numeric"})+" (Paris)":"",!fin?(dv||"NBA League Pass"):""].filter(Boolean).join(" · "))}</small></span><span class="r">${fin?!vu?`••<small>Voir</small>`:`${x.sExt}-${x.sDom}${k?"<small>Feuille →</small>":""}`:""}</span>`;
+      const inner=`<span class="h">${fin?"FIN":esc(heureFr(x.heure))}</span><span class="tm2">${ecu(x.ext,16)} ${esc(shortT(x.ext))} <span style="color:var(--mut)">@</span> ${ecu(x.dom,16)} ${esc(shortT(x.dom))}${repereSuivi([x.ext,x.dom])}<small>${esc([x.note,x.prolongation?"Prolongation":"",fin&&vu&&x.top?x.top:"",!fin&&x.dateParis&&x.dateParis!=d?"le "+new Date(x.dateParis+"T12:00").toLocaleDateString("fr-FR",{weekday:"short",day:"numeric"})+" (Paris)":"",!fin?(dv||"NBA League Pass"):""].filter(Boolean).join(" · "))}</small></span><span class="r">${fin?!vu?`••<small>Voir</small>`:`${x.sExt}-${x.sDom}${k?"<small>Feuille →</small>":""}`:""}</span>`;
       return fin&&!vu?`<button class="cgame" type="button" data-sz="${esc(d+"|"+x.dom)}" aria-label="Révéler le score : ${esc(shortT(x.ext))} – ${esc(shortT(x.dom))}">${inner}</button>`:k?`<button class="cgame" type="button" data-fm="${esc(k)}">${inner}</button>`:`<div class="cgame">${inner}</div>`}).join("")};
   const i=all.indexOf(calDay),s1=Math.max(0,Math.min(i-3,all.length-7)),st=all.slice(s1,s1+7);
   const wd=d=>new Date(d+"T12:00").toLocaleDateString("fr-FR",{weekday:"short"}).replace(".","");
@@ -2368,7 +2378,7 @@ function histo(r){if(r.histo.length<2)return"";return `<span class="rr-rh"><span
 const age=r=>Math.max(0,-jours(...String(r.maj).slice(0,10).split("-").map(Number)));
 const fraicheur=r=>{const n=age(r);return n>7?"Sans nouvelle depuis "+n+" jours":"Dernière info "+(n==0?"aujourd’hui":n==1?"hier":"il y a "+n+" jours")};
 function card(r){const L=LV[r.degre],n=r.pistes.length,plus=n>1?r.pistes.slice(0,4):[];
-  return `<article class="rr-rc rr-d${L.n}"><button class="rr-rcb" type="button" data-rr-open="${esc(r.id)}" aria-label="Ouvrir le dossier : ${esc(names(r))}, ${n} piste${n>1?"s":""}, ${L.l}, ${L.n} sur 4"><span class="rr-ty">${esc(TY[r.type])}${n>1?` · ${n} pistes`:""}${r.vieux?` · piste ${r.vieux}`:""}</span><span class="rr-rn">${esc(names(r))}</span>${n>1?"":`<span class="rr-rt">${teamLine(r.pistes[0])}</span>`}<span class="rr-rx">${esc(r.texte)}</span><span class="rr-fr${age(r)>7?" vx":""}">${fraicheur(r)}</span><span class="rr-rg">${gauge(r.degre)}<span class="rr-dl">${L.l}<i>${n>1?"niveau du dossier · ":""}${L.n}/4</i></span></span>${plus.length?`<ul class="rr-pis">${plus.map(piste).join("")}${n>4?`<li class="rr-pi">+ ${n-4} autre${n>5?"s":""}</li>`:""}</ul>`:""}${histo(r)}<span class="rr-rm"><span><b>${esc(r.insider)}</b> · ${esc(r.media)}</span><span>${esc(rel(r.maj))}</span></span></button></article>`}
+  return `<article class="rr-rc rr-d${L.n}"><button class="rr-rcb" type="button" data-rr-open="${esc(r.id)}" aria-label="Ouvrir le dossier : ${esc(names(r))}, ${n} piste${n>1?"s":""}, ${L.l}, ${L.n} sur 4"><span class="rr-ty">${esc(TY[r.type])}${n>1?` · ${n} pistes`:""}${r.vieux?` · piste ${r.vieux}`:""}</span><span class="rr-rn">${esc(names(r))}</span>${repereSuivi([r.origine,...r.visees],r.joueurs)}${n>1?"":`<span class="rr-rt">${teamLine(r.pistes[0])}</span>`}<span class="rr-rx">${esc(r.texte)}</span><span class="rr-fr${age(r)>7?" vx":""}">${fraicheur(r)}</span><span class="rr-rg">${gauge(r.degre)}<span class="rr-dl">${L.l}<i>${n>1?"niveau du dossier · ":""}${L.n}/4</i></span></span>${plus.length?`<ul class="rr-pis">${plus.map(piste).join("")}${n>4?`<li class="rr-pi">+ ${n-4} autre${n>5?"s":""}</li>`:""}</ul>`:""}${histo(r)}<span class="rr-rm"><span><b>${esc(r.insider)}</b> · ${esc(r.media)}</span><span>${esc(rel(r.maj))}</span></span></button></article>`}
 const match=r=>(fd=="all"||r.degre==fd)&&(ft=="all"||r.origine==ft||r.pistes.some(p=>p.club==ft||p.visees.includes(ft)));
 function teamsList(){const m={};DATA.forEach(r=>[...new Set([r.origine,...r.visees])].forEach(t=>{if(t)m[t]=(m[t]||0)+1}));return Object.keys(m).sort((a,b)=>m[b]-m[a]||a.localeCompare(b)).map(t=>[t,m[t]])}
 /* --- écran --- */
@@ -2813,7 +2823,7 @@ document.addEventListener("click",e=>{
   else if(a=="go"){nouveau();screen="plan"}
   else if(a=="setup")screen="setup";else if(a=="start"){if(Object.keys(R().done).length)screen="play";else lancer()}else if(a=="plan"){stop();screen="plan"}
   else if(a=="jump"){stop();R().idx=+b.dataset.k;screen="play"}
-  else if(a=="reveal")shown.add(v);else if(a=="video")shown.add("v"+v);
+  else if(a=="reveal"){shown.add(v);rerender();renderGames()}else if(a=="video")shown.add("v"+v);
   else if(a=="next")move("ok");else if(a=="skip")move("skip");else if(a=="prev"){stop();R().idx--}
   save();render()});
 /* une main : glisser vers la gauche = suivant, vers la droite = précédent */

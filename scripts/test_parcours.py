@@ -548,7 +548,8 @@ async def programme(nav):
             E.append(msg)
 
     st = cal_soir()
-    data = donnees(diffuseurs={f"{J(0)}|Boston Celtics": "Chaine Fictive"}, absences=[
+    sante = art("sante1", ["blessures"], "Victor Wembanyama ménagé", "Point santé fictif.", ["Victor Wembanyama"], ["San Antonio Spurs"])
+    data = donnees(ARTICLES + [sante], diffuseurs={f"{J(0)}|Boston Celtics": "Chaine Fictive"}, absences=[
         {"joueur": "Absent Test", "equipe": "Dallas Mavericks", "date_match": J(0), "source": "Source Test", "url": "https://example.org/a"},
         {"joueur": "Vieil Absent", "equipe": "Dallas Mavericks", "date_match": J(5), "source": "x", "url": "https://example.org/b"},
         {"joueur": "Sans Lien", "equipe": "Dallas Mavericks", "date_match": J(0), "source": "x", "url": "javascript:alert(1)"}])
@@ -559,11 +560,11 @@ async def programme(nav):
             bloc = s.pg.locator("#soir")
             vu(await bloc.is_visible(), f"programme invisible (nospoil={ns})")
             t = await bloc.inner_text()
-            vu("TON ÉQUIPE" in t and t.find("Heat") < t.find("Magic") + 1 and "Heat" in t.split("COMMENCÉ")[0][:200], "le favori n'est pas en tête")
+            vu("TON ÉQUIPE" in t and t.find("Heat") < t.find("Magic") + 1 and "Heat" in t.split("EN COURS")[0][:200], "le favori n'est pas en tête")
             vu(await s.pg.evaluate("""(()=>{const c=[...document.querySelectorAll('#soir .sm')],h=document.querySelector('#soir .hs');return c.length==4&&new Set(c.map(x=>x.offsetTop)).size==1&&h.scrollWidth>h.clientWidth})()"""), "programme : pas sur une seule ligne à faire défiler")
             vu("Chaine Fictive" in t and "Diffuseur non confirmé" in t, "diffuseurs mal affichés")
             vu("Absent Test" in t and "Vieil Absent" not in t and "Sans Lien" not in t, "absences mal filtrées")
-            vu("information indisponible" in t, "absence inconnue non signalée")
+            vu("information indisponible" not in t and "Infos santé récentes" in t, "infos santé non reliées au programme")
             vu("Victor Wembanyama" in t, "joueur français non signalé")
             vu("h30" in t and "heure de Paris" in t, "horaire absent")
             if ns == "1":
@@ -611,10 +612,10 @@ async def mon_nba(nav):
             vu("aucune information vérifiée" in t or "Santé" in t, "disponibilité inconnue non signalée")
             if ns == "1":
                 vu("Tendance" not in t, "Safe Zone : tendance visible avant révélation")
-                await s.pg.click('[data-mrev="j|Nikola Jokic"]')
+                await s.pg.click('[data-sz="player|Nikola Jokic"]')
                 await s.pg.wait_for_timeout(600)
                 vu("Tendance" in await s.pg.inner_text("#vMon"), "tendance absente après révélation")
-                vu(await s.pg.locator('[data-mrev="f|Denver Nuggets"]').count() == 1, "Safe Zone : forme non protégée")
+                vu(await s.pg.locator('[data-sz="team|Denver Nuggets"]').count() == 1, "Safe Zone : forme non protégée")
             else:
                 vu("Tendance : 40,0 pts" in t, "tendance fausse ou absente")
                 vu(await s.pg.locator(".mforme i").count() == 5, "forme sur 5 matchs absente")
@@ -782,7 +783,65 @@ async def liens(nav):
     return E
 
 
-GROUPES = {"safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "monnba": mon_nba, "evenements": evenements, "watch": watch, "liens": liens}
+# ---------- Une seule application : mêmes règles partout ----------
+async def coherence(nav):
+    E = []
+
+    def vu(cond, msg):
+        if not cond:
+            E.append(msg)
+
+    async with Site(nav) as s:
+        pg = s.pg
+        await s.va("", 2500)
+        cle = await pg.locator("#games article[data-k]").first.get_attribute("data-k")
+        vu(await pg.locator(f'#games [data-sz="{cle}"]').count() == 1, "accueil : score non protégé au départ")
+        dom = cle.split("|")[1]
+
+        async def aller(h, attente=1500):
+            await pg.evaluate("h=>{location.hash=h}", h)
+            await pg.wait_for_timeout(attente)
+
+        await pg.evaluate("t=>localStorage.setItem('nba:mon',JSON.stringify({teams:[t],players:[],cats:[]}))", dom)
+        await pg.reload()
+        await pg.wait_for_timeout(2500)
+        await aller("#/mon-nba")
+        mt = pg.locator("#vMon .mteam").first
+        vu(await mt.locator(f'[data-sz="{cle}"]').count() == 1, "Mon NBA : le dernier match n'est pas masqué avec la même règle")
+        await pg.locator(f'#vMon [data-sz="{cle}"]:visible').first.click()
+        await pg.wait_for_timeout(800)
+        vu(await pg.locator("#vMon .mteam .mtl b.v, #vMon .mteam .mtl b.d").count() > 0, "Mon NBA : résultat absent après révélation")
+        await aller("#/")
+        vu(await pg.locator(f'#games [data-sz="{cle}"]').count() == 0, "score révélé dans Mon NBA mais caché à l'accueil")
+        await aller("#/match/%s/%s" % (cle.split("|")[0], dom.lower().replace(" ", "-")), 2000)
+        vu("Fin du match" in await pg.inner_text("#fmC") and await pg.locator("#fmC .szbox").count() == 0, "feuille de match : redemande un score déjà révélé")
+        await pg.go_back()
+        await pg.wait_for_timeout(800)
+        await aller("#/videos", 2000)
+        vu(await pg.locator(f'#rpl [data-sz="{cle}"]').count() == 0, "À revoir : redemande un score déjà révélé")
+        autres = pg.locator("#rpl button[data-sz]", has_text="Voir le score")
+        if await autres.count():
+            autre = await autres.first.get_attribute("data-sz")
+            await autres.first.click()
+            await pg.wait_for_timeout(1200)
+            vu(await pg.locator(f'#rpl button[data-sz="{autre}"]').count() == 0, "À revoir : le score reste masqué après le clic")
+            await aller("#/")
+            vu(await pg.locator(f'#games [data-sz="{autre}"]').count() == 0, "score révélé dans À revoir mais caché à l'accueil")
+        await aller("#/equipe/" + dom.lower().replace(" ", "-"), 1500)
+        t = await pg.inner_text("#vTeam")
+        vu("PROCHAIN" in t.upper() and not re.search(r"\b\d\d:\d\d\b", t), "page équipe : heure dans un autre format")
+        await aller("#/", 800)
+        t = await pg.inner_text("body")
+        for mot in ("Voir ce score", "Révéler ce score", "Voir le résultat", "information indisponible"):
+            vu(mot not in t, f"libellé non harmonisé : {mot}")
+        for route, zone in (("#/fil", "#vList"), ("#/matchs", "#contenu")):
+            await aller(route, 1500)
+        await aller("#/radar", 2000)
+        vu(not s.erreurs, f"erreurs : {s.erreurs}")
+    return E
+
+
+GROUPES = {"coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "monnba": mon_nba, "evenements": evenements, "watch": watch, "liens": liens}
 
 
 async def main():
