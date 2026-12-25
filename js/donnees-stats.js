@@ -92,7 +92,7 @@ function mergeStats(){
   if(!CAL)return;
   promouvoir();
   /* scores manquants dans les stats (ex. matchs de NBA Cup pas encore mis à jour par la source) : on prend ceux de la rédaction, vérifiés */
-  {const o=J.scores||{},L=CAL.jours[o.date];if(L&&Array.isArray(o.matchs))L.forEach(x=>{if(x.sExt!=null&&x.sDom!=null)return;const m=o.matchs.find(m=>m&&m.dom==x.dom&&m.ext==x.ext);if(m&&Number.isFinite(+m.sExt)&&Number.isFinite(+m.sDom)&&m.sExt!==""&&m.sDom!==""){x.sExt=+m.sExt;x.sDom=+m.sDom}})}
+  {const o=J.scores||{},L=CAL.jours[o.date];if(L&&Array.isArray(o.matchs))L.forEach(x=>{if(x.sExt!=null&&x.sDom!=null)return;const m=o.matchs.find(m=>m&&m.dom==x.dom&&m.ext==x.ext);if(m&&m.sExt!=null&&m.sDom!=null&&m.sExt!==""&&m.sDom!==""&&Number.isFinite(+m.sExt)&&Number.isFinite(+m.sDom)){x.sExt=+m.sExt;x.sDom=+m.sDom}})}
   /* une nuit est affichée dès son premier résultat ; la Safe Zone, elle, compte à partir de la dernière nuit complète */
   const auj=new Date(maintenantParis()).toISOString().slice(0,10),days=Object.keys(CAL.jours).sort(),done=days.filter(d=>d<=auj&&CAL.jours[d].some(aScore));
   J.szRef=done.filter(d=>CAL.jours[d].every(x=>aScore(x)||ECARTE.test(x.note||""))).pop()||done[0]||"";

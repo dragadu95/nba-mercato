@@ -1084,6 +1084,15 @@ async def morning(nav):
         v = await s.pg.evaluate("[J.scores.date,matinee().dispo,matinee().prov,matinee().etat,INT.nuits[J.scores.date].length]")
         vu(v == [NUIT, 1, 1, "actu", 1], f"relais partiel : {v}")
 
+    # nuit partielle : les rechargements ne transforment jamais un match non joué en 0-0
+    async with site(nuit_test(12, 3)) as s:
+        await s.va("", 2200)
+        for _ in range(2):
+            await s.pg.evaluate("load()")
+            await s.pg.wait_for_timeout(2000)
+        v = await s.pg.evaluate("[matinee().dispo,CAL.jours[J.scores.date].filter(x=>x.sExt==null&&x.sDom==null).length,games.filter(g=>g.sExt===0).length]")
+        vu(v == [3, 9, 0], f"rechargement d'une nuit partielle : matchs non joués altérés {v}")
+
     # résultat corrigé : la feuille périmée est relue, et n'alimente plus les recommandations entre-temps
     with tempfile.TemporaryDirectory() as tmp:
         T_ = pathlib.Path(tmp)
