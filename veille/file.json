@@ -1,45 +1,139 @@
 {
- "maj": "2026-12-24T22:10",
+ "maj": "2026-12-25T10:05",
  "pistes": [
   {
-   "id": "2026-12-24-lakers-doncic-cuisse-pas-d-irm-noel",
+   "id": "2026-12-25-knicks-spurs-noel-avant-match",
    "type": "actu",
-   "titre": "Lakers : Doncic touché à la cuisse, incertain pour Noël, pas d'IRM prévue",
-   "resume": "Luka Doncic est sorti au troisième quart contre Denver sur une contusion à la cuisse droite. Il sera réévalué jeudi et reste incertain contre les Sixers le 25.",
+   "titre": "Knicks-Spurs à Noël : Brunson attendu malgré le poignet, Fox absent côté Spurs",
+   "resume": "Revanche des Finales 2026 ce vendredi à 18h (Paris) : les deux équipes arrivent avec plusieurs absents, mais Wembanyama et Brunson devraient jouer.",
    "importance": 4,
    "categories": [
-    "blessures",
-    "matchs"
+    "matchs",
+    "blessures"
    ],
    "equipes": [
-    "Los Angeles Lakers",
-    "Philadelphia 76ers"
+    "San Antonio Spurs",
+    "New York Knicks"
    ],
    "joueurs": [
-    "Luka Doncic"
+    "Victor Wembanyama",
+    "Jalen Brunson"
    ],
    "faits": [
-    "Sorti au 3e quart contre Denver après un choc avec Hachimura, après avoir tiré ses 2 lancers (Hoops Rumors, d'après ESPN)",
-    "Pas d'IRM attendue ; réévaluation jeudi matin (Hoops Rumors, d'après ESPN)",
-    "Incertain pour le match de Noël contre les Sixers (Hoops Rumors)",
-    "36,0 points de moyenne, meilleur marqueur de la ligue ; les Lakers sont 4-1 sans lui (Hoops Rumors)",
-    "Basket USA relève aussi sa sortie sur blessure dans la défaite 132-110 face aux Nuggets (Basket USA)"
+    "Match Knicks-Spurs prévu le vendredi 25 décembre à 18h, heure de Paris (Basket USA).",
+    "Bilans donnés par Basket USA (page du 24 décembre) : Spurs 26-6, Knicks 15-15 et trois défaites de suite ; Bebasket et RotoWire donnent un bilan Spurs légèrement différent, donc chiffre à recouper avant de publier.",
+    "Côté Knicks, Shamet, McBride, Clarkson et Diawara sont absents ; Brunson devrait jouer après une infiltration au poignet gauche (Basket USA).",
+    "Côté Spurs, Fox, Keldon Johnson et Quaintance sont absents ; Maliq Brown est incertain (Basket USA).",
+    "Wembanyama tourne à 31,6 points et 12,7 rebonds de moyenne, Towns à 21,4 points et 13,5 rebonds (Basket USA).",
+    "Les Spurs avaient mené de 29 points au match 4 des Finales au Madison Square Garden, mais ont perdu la série 4-1 (Bebasket)."
    ],
    "sources": [
     {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/luka-doncic-not-expected-to-require-mri-after-injuring-quad.html",
-     "langue": "en"
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/979989/new-york-knicks-san-antonio-spurs-paris-joueurs-etat-des-blessures-et-pronostic-nba/",
+     "langue": "fr"
     },
     {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/976099/les-nuggets-new-look-infligent-aux-lakers-leur-plus-grosse-defaite-de-la-saison/",
+     "nom": "Bebasket",
+     "url": "https://www.bebasket.fr/christmas-day-l-heure-de-la-revanche-pour-wembanyama-face-aux-knicks",
      "langue": "fr"
     }
    ],
    "payant": false,
-   "date": "2026-12-24",
-   "vuLe": "2026-12-24T22:10"
+   "date": "2026-12-25",
+   "vuLe": "2026-12-25T10:05"
+  },
+  {
+   "id": "2026-12-25-portrait-wembanyama-revanche-knicks",
+   "type": "portrait",
+   "titre": "Wembanyama, le Noël de la revanche",
+   "resume": "Après la finale perdue 4-1 face aux Knicks, Wembanyama retrouve New York pour Noël, en pleine gestion de sa charge de travail.",
+   "angle": "Portrait du Français pour Noël : que reste-t-il de la finale perdue 4-1 et comment les Spurs gèrent-ils leur star ?",
+   "importance": 4,
+   "categories": [
+    "matchs",
+    "francais"
+   ],
+   "equipes": [
+    "San Antonio Spurs",
+    "New York Knicks"
+   ],
+   "joueurs": [
+    "Victor Wembanyama"
+   ],
+   "faits": [
+    "Wembanyama tourne autour de 32 points de moyenne et a dépassé 30 points à 15 reprises, avec 14 victoires pour une défaite dans ces matchs (Bebasket).",
+    "Il a marqué 46 points, pris 15 rebonds et donné 8 passes lors du succès 111-106 en prolongation face aux Clippers le 13 décembre, après 24 points de retard (Basket USA).",
+    "Il a manqué trois matchs en un mois, dont un pour repos le 21 décembre ; Bebasket relie cette gestion à la barre des 65 matchs pour les trophées.",
+    "À Noël 2024 contre les Knicks, il avait fini à 42 points et 18 rebonds dans une défaite 117-114 (Bebasket)."
+   ],
+   "sources": [
+    {
+     "nom": "Bebasket",
+     "url": "https://www.bebasket.fr/christmas-day-l-heure-de-la-revanche-pour-wembanyama-face-aux-knicks",
+     "langue": "fr"
+    },
+    {
+     "nom": "Bebasket (repos)",
+     "url": "https://www.bebasket.fr/victor-wembanyama-va-rater-un-troisieme-match-en-un-mois",
+     "langue": "fr"
+    },
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/971754/avec-46-points-15-rebonds-et-8-passes-victor-wembanyama-sort-les-spurs-de-lenfer/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-25",
+   "vuLe": "2026-12-25T10:05"
+  },
+  {
+   "id": "2026-12-25-dossier-mercato-acheteurs-vendeurs-11-fevrier",
+   "type": "dossier",
+   "titre": "Mercato avant le 11 février : qui achète, qui vend, avec quelles marges",
+   "resume": "Le panorama des équipes à surveiller : Nets, Warriors, Clippers, Bucks et Kings sont les plus actifs attendus.",
+   "angle": "Dossier mercato du 26 : joueurs échangeables depuis le 15 décembre, équipes acheteuses et marges salariales avant la date limite du 11 février.",
+   "importance": 4,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Brooklyn Nets",
+    "Golden State Warriors",
+    "Los Angeles Clippers",
+    "Milwaukee Bucks",
+    "Sacramento Kings",
+    "Atlanta Hawks"
+   ],
+   "joueurs": [
+    "Anthony Davis",
+    "Zach LaVine",
+    "Domantas Sabonis"
+   ],
+   "faits": [
+    "ESPN (Bobby Marks) classe Nets, Warriors, Clippers, Bucks et Kings parmi les équipes les plus susceptibles de bouger (ESPN via ABC7, mis à jour le 18 décembre).",
+    "Les Nets ont reçu Trey Murphy III et Jordan Poole des Pelicans et disposent de 11 premiers tours dont 8 échangeables (ESPN via ABC7).",
+    "Les Clippers ont perdu 5 premiers tours pour contournement du plafond (ESPN via ABC7).",
+    "LaVine (49 M$) est en dernière année de contrat à Sacramento ; Sabonis touche 45,5 M$ (ESPN via ABC7).",
+    "Anthony Davis (plus de 58 M$) reste le dossier central ; Windhorst ne l'attend pas bougé avant le 11 février (Hoops Rumors, citant ESPN).",
+    "Les Hawks sont décrits comme attirants pour le clan Davis mais prudents sur le coût d'une extension (Hoops Rumors, citant Fischer)."
+   ],
+   "sources": [
+    {
+     "nom": "ESPN via ABC7",
+     "url": "https://abc7ny.com/post/nba-trade-season-preview-key-decisions-deals-watch-30-teams/20164891/",
+     "langue": "en"
+    },
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-ad-jokic-warriors-d-jones-embiid-rollins.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-25",
+   "vuLe": "2026-12-25T10:05"
   },
   {
    "id": "2026-12-23-dossier-davis-warriors-options-2027",
@@ -137,144 +231,52 @@
    "vuLe": "2026-12-18T22:05"
   },
   {
-   "id": "2026-12-24-nuggets-derozan-avenir-incertain-haynes",
+   "id": "2026-12-25-noel-cinq-matchs-absents",
    "type": "actu",
-   "titre": "Nuggets : l'avenir de DeRozan à Denver serait incertain",
-   "resume": "Selon Chris Haynes, le rôle de DeRozan s'est effondré chez les Nuggets après la défaite à Los Angeles. Un rachat de contrat n'est pas exclu, sans que l'on sache si les deux parties le veulent.",
+   "titre": "Noël NBA : cinq affiches, de gros absents au Thunder, aux Sixers et aux Wolves",
+   "resume": "Les cinq matchs du 25 décembre se jouent avec plusieurs absences de poids, notamment Embiid, Ajay Mitchell et Edwards.",
    "importance": 3,
    "categories": [
-    "mercato"
+    "matchs",
+    "blessures"
    ],
    "equipes": [
-    "Denver Nuggets"
-   ],
-   "joueurs": [
-    "DeMar DeRozan"
-   ],
-   "faits": [
-    "Selon Chris Haynes (NBA on Prime / NBA TV), via des sources, l'avenir de DeRozan à Denver est incertain (Hoops Rumors)",
-    "Il a joué 6 minutes en première mi-temps contre les Lakers puis est sorti au deuxième quart (Hoops Rumors)",
-    "Contrat d'un an au minimum signé en septembre après son départ de Sacramento (Hoops Rumors)",
-    "9,8 points de moyenne en 20,7 minutes sur 26 matchs, 41 % au tir dont 14,8 % à 3 points (Hoops Rumors)",
-    "Échangeable depuis le 15 décembre ; un rachat serait envisageable, sans certitude sur la volonté des deux parties (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/haynes-derozans-future-with-nuggets-in-question.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-24",
-   "vuLe": "2026-12-24T22:10"
-  },
-  {
-   "id": "2026-12-24-divincenzo-retour-noel-thunder",
-   "type": "actu",
-   "titre": "Donte DiVincenzo fera son retour le jour de Noël",
-   "resume": "Après une rupture du tendon d'Achille droit en avril, DiVincenzo est autorisé à reprendre vendredi contre le Thunder, selon ESPN.",
-   "importance": 3,
-   "categories": [
-    "blessures",
-    "matchs"
-   ],
-   "equipes": [
+    "Oklahoma City Thunder",
+    "Philadelphia 76ers",
     "Minnesota Timberwolves",
-    "Oklahoma City Thunder"
+    "Golden State Warriors",
+    "Denver Nuggets",
+    "Los Angeles Lakers",
+    "Miami Heat",
+    "Boston Celtics"
    ],
    "joueurs": [
-    "Donte DiVincenzo"
+    "Joel Embiid",
+    "Ajay Mitchell",
+    "Jimmy Butler"
    ],
    "faits": [
-    "Feu vert pour un retour vendredi contre OKC, d'après Shams Charania et Dave McMenamin (ESPN, via Hoops Rumors)",
-    "Tendon d'Achille droit rompu le 25 avril 2026, soit environ 8 mois d'écart (Hoops Rumors)",
-    "Ce sera son premier match de la saison (Basket USA)",
-    "Salaire d'environ 12,5 M$, contrat qui court jusqu'en 2027 (Hoops Rumors)"
+    "Programme : Spurs-Knicks, Heat-Celtics, Lakers-Sixers, Thunder-Timberwolves, Nuggets-Warriors (RotoWire, 23 décembre).",
+    "Embiid est out (cheville) côté Sixers (RotoWire).",
+    "Au Thunder, Jalen Williams, Holmgren et Cason Wallace sont absents longtemps ; Ajay Mitchell est perdu pour la saison (RotoWire ; Hoops Rumors parle d'une rupture du LCA et du MCL).",
+    "Anthony Edwards n'a disputé que 4 matchs cette saison, Jimmy Butler n'a pas encore rejoué avec les Warriors (RotoWire).",
+    "Moyennes citées : Doncic 36,5 points, Tatum 27,7, Jokic 23,6 points et 10,1 rebonds (RotoWire)."
    ],
    "sources": [
     {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/donte-divincenzo-to-make-season-debut-on-friday.html",
+     "nom": "RotoWire",
+     "url": "https://www.rotowire.com/basketball/article/nba-christmas-day-fantasy-basketball-preview-2026-153070",
      "langue": "en"
     },
     {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/980001/comme-en-2021-donte-divincenzo-fera-sa-rentree-a-noel/",
-     "langue": "fr"
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-davis-cavs-allen-a-mitchell-h-jones-nets.html",
+     "langue": "en"
     }
    ],
    "payant": false,
-   "date": "2026-12-24",
-   "vuLe": "2026-12-24T22:10"
-  },
-  {
-   "id": "2026-12-24-clippers-warriors-114-109-curry-32",
-   "type": "actu",
-   "titre": "Les Clippers battent Golden State 114-109, Curry à 32 points",
-   "resume": "Los Angeles met fin à huit défaites de suite malgré 17 points de Curry au dernier quart. Golden State est toujours sans Butler et Moody.",
-   "importance": 3,
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Los Angeles Clippers",
-    "Golden State Warriors"
-   ],
-   "joueurs": [
-    "Stephen Curry"
-   ],
-   "faits": [
-    "Clippers 114-109 contre Golden State (Basket USA)",
-    "Curry : 32 points dont 17 au dernier quart (Basket USA)",
-    "Fin d'une série de 8 défaites pour les Clippers (Basket USA)",
-    "Jimmy Butler et Moses Moody toujours absents ; Curry joue malgré une blessure au coude (Basket USA)"
-   ],
-   "sources": [
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/976094/les-clippers-survivent-au-coup-de-chaud-de-stephen-curry/",
-     "langue": "fr"
-    },
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/976197/les-warriors-ne-veulent-pas-tirer-la-sonnette-dalarme/",
-     "langue": "fr"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-24",
-   "vuLe": "2026-12-24T22:10"
-  },
-  {
-   "id": "2026-12-24-celtics-blazers-107-104-prolongation-dixieme",
-   "type": "actu",
-   "titre": "Boston s'impose 107-104 en prolongation et enchaîne une dixième victoire",
-   "resume": "Les Celtics gagnent malgré une soirée à 35 % au tir, avant de recevoir le Heat pour Noël.",
-   "importance": 3,
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Boston Celtics",
-    "Portland Trail Blazers"
-   ],
-   "joueurs": [],
-   "faits": [
-    "Celtics 107-104 après prolongation contre Portland (Basket USA)",
-    "Dixième victoire consécutive (Basket USA)",
-    "35 % de réussite au tir sur la soirée (Basket USA)"
-   ],
-   "sources": [
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/976096/maladroits-mais-increvables-les-celtics-signent-la-passe-de-dix/",
-     "langue": "fr"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-24",
-   "vuLe": "2026-12-24T22:10"
+   "date": "2026-12-25",
+   "vuLe": "2026-12-25T10:05"
   },
   {
    "id": "2026-12-24-noel-heat-celtics-giannis-revanche-bulls",
@@ -498,6 +500,43 @@
    "vuLe": "2026-12-22T21:58"
   },
   {
+   "id": "2026-12-25-fischer-davis-wolves-cavs-allen-nets",
+   "type": "actu",
+   "titre": "Davis : Minnesota et Cleveland auraient écarté l'idée, selon Jake Fischer",
+   "resume": "Fischer rapporte que Wolves et Cavs ont étudié Davis puis laissé tomber ; Allen aurait un marché moins porteur.",
+   "importance": 3,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Washington Wizards",
+    "Minnesota Timberwolves",
+    "Cleveland Cavaliers",
+    "Brooklyn Nets"
+   ],
+   "joueurs": [
+    "Anthony Davis",
+    "Jarrett Allen"
+   ],
+   "faits": [
+    "Fischer (The Stein Line) dit que peu de dirigeants veulent offrir une longue extension à Davis (Hoops Rumors).",
+    "Minnesota l'a étudié en interne mais jugé le montage peu logique, selon Fischer (Hoops Rumors).",
+    "Cleveland l'a aussi écarté ; les rivaux pensent que Mitchell et Mobley ne bougeront pas (Hoops Rumors, citant Fischer).",
+    "Le marché de Jarrett Allen serait moins solide qu'avant ; Pelicans, Raptors et Hawks pourraient revenir (Hoops Rumors, citant Fischer).",
+    "Les Nets chercheraient de gros renforts d'ici le 11 février (Hoops Rumors, citant Fischer)."
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-davis-cavs-allen-a-mitchell-h-jones-nets.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-22",
+   "vuLe": "2026-12-25T10:05"
+  },
+  {
    "id": "2026-12-21-lakers-doncic-42-spectrum-droits",
    "type": "actu",
    "titre": "Lakers : Doncic à 42 points deux soirs de suite, Spectrum SportsNet quittera la diffusion",
@@ -533,55 +572,33 @@
    "vuLe": "2026-12-21T10:00"
   },
   {
-   "id": "2026-12-20-davis-marche-embiid-pas-a-vendre",
-   "type": "actu",
-   "titre": "Anthony Davis : marché actif mais pas de départ avant février, Embiid se dit non concerné",
-   "resume": "Windhorst (ESPN) ne voit aucun transfert de Davis avant le 11 février, tandis que Jake Fischer évoque un afflux de demandes préliminaires. Joel Embiid a écarté lui-même toute idée de départ de Philadelphie.",
+   "id": "2026-12-25-analyse-trades-aprons-loterie",
+   "type": "analyse",
+   "titre": "Pourquoi les échanges arrivent plus tôt cette saison",
+   "resume": "Aprons fiscaux et nouvelle loterie poussent les équipes à bouger avant la mi-saison.",
+   "angle": "Les règles du plafond et de la loterie changent le calendrier des échanges : quels clubs en profitent le plus ?",
    "importance": 3,
    "categories": [
-    "mercato"
+    "mercato",
+    "coulisses"
    ],
-   "equipes": [
-    "Washington Wizards",
-    "Philadelphia 76ers",
-    "Golden State Warriors",
-    "Atlanta Hawks",
-    "Toronto Raptors",
-    "Boston Celtics"
-   ],
-   "joueurs": [
-    "Anthony Davis",
-    "Joel Embiid"
-   ],
+   "equipes": [],
+   "joueurs": [],
    "faits": [
-    "Brian Windhorst (ESPN) : pas de transfert de Davis avant le 11 février, les deux camps ne bougeant pas en décembre (Hoops Rumors, 19 déc.)",
-    "Jake Fischer (The Stein Line) : demandes préliminaires nombreuses, Warriors, Hawks, Raptors et Celtics cités ; les Celtics préféreraient attendre l'été si Davis refuse son option (Hoops Rumors)",
-    "Chris Mannix (SI.com) : Washington réclamerait deux premiers tours, alors que les Sixers n'en ont qu'un éligible, en 2033 (Hoops Rumors, 17 déc.)",
-    "Embiid, 30 points en 31 minutes dans la victoire 111-108 contre Dallas, a rejeté les rumeurs d'échange (Hoops Rumors, 18 déc., d'après Kyle Neubeck et Keith Pompey)",
-    "Contrat d'Embiid : près de 58 M$ cette saison, 62,6 M$ garantis en 2027-28 (Hoops Rumors)",
-    "Sixers 19-9, Celtics 19-8 (Hoops Rumors, 18 déc.)",
-    "Celtics intéressés par Anthony Davis mais préféreraient attendre l'intersaison, avec un possible Paul George dans l'échange (Hoops Rumors, citant Jay King de The Athletic)"
+    "Selon Windhorst et MacMahon (ESPN), les aprons fiscaux et le nouveau format de la loterie de la draft encouragent les échanges (Hoops Rumors).",
+    "Quatre échanges avaient eu lieu en début de saison, dont trois en décembre (Hoops Rumors, citant ESPN).",
+    "Un dirigeant de l'Est évoque « trois gros deals avant Noël » (Hoops Rumors)."
    ],
    "sources": [
     {
      "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-ad-jokic-warriors-d-jones-embiid-rollins.html",
-     "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://hoopsrumors.com/2026/12/sixers-embiid-im-not-getting-traded.html",
-     "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-davis-embiid-kings-nets-pacers-pistons-celtics.html",
+     "url": "https://www.hoopsrumors.com/2026/12/and-ones-early-trades-warren-butler-scariolo-perry.html",
      "langue": "en"
     }
    ],
    "payant": false,
-   "date": "2026-12-20",
-   "vuLe": "2026-12-21T10:00"
+   "date": "2026-12-21",
+   "vuLe": "2026-12-25T10:05"
   },
   {
    "id": "2026-12-20-portrait-wembanyama-semaine-spurs",
@@ -916,101 +933,35 @@
    "angle": "Indiana sans Haliburton : vendeur ou patient avant le 11 février ?"
   },
   {
-   "id": "2026-12-24-cavaliers-wizards-125-112",
+   "id": "2026-12-25-wizards-kyshawn-george-quatrieme-quart",
    "type": "actu",
-   "titre": "Cleveland s'impose 125-112 à Washington, Davis absent côté Wizards",
-   "resume": "Les Cavaliers prennent le match en main dès le premier quart-temps (40-25) à Washington. Les chiffres individuels ne figurent pas sur la page lue.",
-   "importance": 2,
-   "categories": [
-    "matchs",
-    "blessures"
-   ],
-   "equipes": [
-    "Cleveland Cavaliers",
-    "Washington Wizards"
-   ],
-   "joueurs": [
-    "Anthony Davis",
-    "Jaylon Tyson"
-   ],
-   "faits": [
-    "Score final Cavaliers 125, Wizards 112, à Washington (ESPN)",
-    "Premier quart-temps 40-25 pour Cleveland (ESPN)",
-    "Anthony Davis absent pour un mal de dos selon les titres de la page (ESPN)",
-    "Jaylon Tyson indisponible 7 à 10 jours selon la page (ESPN)"
-   ],
-   "sources": [
-    {
-     "nom": "ESPN",
-     "url": "https://www.espn.com/nba/recap/_/gameId/401910174",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-24",
-   "angle": "",
-   "vuLe": "2026-12-24T10:20"
-  },
-  {
-   "id": "2026-12-24-harden-dixieme-passeur-histoire",
-   "type": "actu",
-   "titre": "James Harden devient le 10e passeur de l'histoire de la NBA",
-   "resume": "Il rejoint LeBron James comme seul autre joueur du top 10 à la fois aux points et aux passes.",
+   "titre": "Wizards : Kyshawn George, 40 points dans les trois derniers quatrièmes quarts-temps",
+   "resume": "Le jeune ailier de Washington porte son équipe en fin de match.",
    "importance": 2,
    "categories": [
     "matchs"
    ],
    "equipes": [
-    "Los Angeles Clippers"
+    "Washington Wizards"
    ],
    "joueurs": [
-    "James Harden"
+    "Kyshawn George"
    ],
    "faits": [
-    "10e meilleur passeur de l'histoire (Basket USA)",
-    "Deuxième joueur du top 10 aux points et aux passes avec LeBron James (Basket USA)"
+    "George a inscrit 40 points à 13 sur 20 sur les trois derniers quatrièmes quarts-temps, contre 42 points à 16 sur 44 pour le reste de l'équipe (Greg Finberg, WizardsCentral, via Hoops Rumors).",
+    "Les Wizards ont perdu deux de leurs trois derniers matchs (Hoops Rumors).",
+    "George sera éligible à une prolongation l'été prochain (Hoops Rumors)."
    ],
    "sources": [
     {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/976134/james-harden-rejoint-lebron-james-parmi-lelite/",
-     "langue": "fr"
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-ad-magic-lavine-dort-wiggins-k-george.html",
+     "langue": "en"
     }
    ],
    "payant": false,
    "date": "2026-12-24",
-   "vuLe": "2026-12-24T22:10"
-  },
-  {
-   "id": "2026-12-24-magic-bitadze-exception-joueur-blesse-3-8m",
-   "type": "actu",
-   "titre": "Magic : une exception de 3,8 M$ demandée pour remplacer Bitadze",
-   "resume": "Orlando sollicite la ligue pour une Disabled Player Exception. Même acceptée, elle exigera de libérer une place dans l'effectif.",
-   "importance": 2,
-   "categories": [
-    "mercato",
-    "blessures"
-   ],
-   "equipes": [
-    "Orlando Magic"
-   ],
-   "joueurs": [
-    "Goga Bitadze"
-   ],
-   "faits": [
-    "Demande d'une Disabled Player Exception de 3,8 M$ (Basket USA)",
-    "Même en cas d'accord de la NBA, Orlando devra libérer une place (Basket USA)"
-   ],
-   "sources": [
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/976082/le-magic-demande-une-enveloppe-de-38-millions-de-dollars-pour-remplacer-goga-bitadze/",
-     "langue": "fr"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-24",
-   "vuLe": "2026-12-24T22:10"
+   "vuLe": "2026-12-25T10:05"
   },
   {
    "id": "2026-12-24-kings-keegan-murray-cheville-capsulite",
@@ -1114,33 +1065,34 @@
    "vuLe": "2026-12-22T21:58"
   },
   {
-   "id": "2026-12-21-domon-top5-marqueurs-ncaa",
+   "id": "2026-12-25-anciens-nba-europe-butler-perry",
    "type": "actu",
-   "titre": "Le Français Roman Domon dans le top 5 des marqueurs NCAA",
-   "resume": "Domon, à Murray State, tourne autour de 30 points de moyenne sur cinq matchs.",
+   "titre": "Europe : Jared Butler à l'Hapoel Tel-Aviv, Reggie Perry à Besiktas",
+   "resume": "Plusieurs anciens joueurs NBA changent de club en Europe.",
    "importance": 2,
    "categories": [
-    "francais",
-    "draft"
+    "coulisses"
    ],
    "equipes": [],
    "joueurs": [
-    "Roman Domon"
+    "Jared Butler",
+    "Reggie Perry"
    ],
    "faits": [
-    "Intègre le top 5 des meilleurs marqueurs NCAA (Basket USA)",
-    "Près de 30 points de moyenne sur cinq matchs, dont 31 points à 9/12 contre Indiana State (Basket USA)"
+    "Jared Butler a rompu avec le Crvena Zvezda lundi puis signé à l'Hapoel Tel-Aviv (Eurohoops via Hoops Rumors).",
+    "Reggie Perry quitte le KK Bosna pour Besiktas, selon le communiqué du club turc (Hoops Rumors).",
+    "Sergio Scariolo devient entraîneur de l'Hapoel Tel-Aviv (Eurohoops via Hoops Rumors)."
    ],
    "sources": [
     {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/974889/le-francais-roman-domon-integre-le-top-5-des-meilleurs-marqueurs-ncaa/",
-     "langue": "fr"
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/and-ones-early-trades-warren-butler-scariolo-perry.html",
+     "langue": "en"
     }
    ],
    "payant": false,
-   "date": "2026-12-20",
-   "vuLe": "2026-12-21T10:00"
+   "date": "2026-12-21",
+   "vuLe": "2026-12-25T10:05"
   },
   {
    "id": "2026-12-19-analyse-hornets-quatre-victoires-sans-white-knueppel",
