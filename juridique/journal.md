@@ -991,3 +991,20 @@ Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier
 - Pages non lues : ABC News/AP Thunder-Timberwolves (lecture refusée, provenance) ; page ESPN 50782048 du dossier (non trouvée par recherche ; contenu comparé via la version ABC7 de l'aperçu de Bobby Marks) ; Yahoo Sports ; denverpost.com. Vidéos : IDs tous présents dans videos/recentes.json (flux officiel, chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France) ; oEmbed WYasV3V9UNk refusé, laissées.
 - Hors droit, pour le vérificateur : dossier mercato : option de Randle donnée à 35,8 M$/35 M$ (ESPN article 1) et 33,3 M$ (Marks) selon les pages, le texte n'en donne pas le montant ; « Sabonis 45,5 puis 48,6 M$ » (Marks : encore deux saisons) ; lignes « les Clippers : 5 premiers tours retirés » et « Atlanta : espace salarial » confirmées par l'aperçu de Marks ; « 15 M$ d'amende, 2031 et 2032, 9 mois pour Horst » confirmés par ESPN (Trent). Fiche Celtics-Heat : « 0 sur 9 » est « 0 sur 9 au tir » (juste) ; le 11 de série ne compte pas la finale de Cup (texte correct). Fiche DeRozan : Adelman dit avoir « sorti » DeRozan (« subbed him out ») ; la phrase « il l'a lui-même remplacé » est conforme ; minutes 20,4 (ESPN) contre 20,7 (Hoops Rumors).
 Consignes du chef de projet appliquées : comparaison des fiches, suivi des reprises (0), au plus 1 citation par brève, photos (rien de nouveau), anonymat, marque Pick & Scroll (source du grand format « Rédaction Pick & Scroll » : conforme). Aucune écartée.
+
+## 2026-12-26 23:30 (Paris)
+relu jusqu'à : 2026-12-26T22:37
+Passage programmé. Artifact lu à la version 1798322753-183b (identique au data.json du dépôt) ; data.json corrigé et publié (version 1798323814-5cef).
+8 textes relus (Bufkin coupé, Trey Murphy, Charter/Lakers, Caleb Wilson, Peterson, Banchero, Biberovic, Bulls échangeables via Heavy), plus quand, retenir, 5 vidéos (IDs tous dans videos/recentes.json, flux officiel) et veille/file.json (rien de recopié, aucune cote, source ou sujet interdit).
+- Reprises corrigées ce passage : 0 (suivi P9). Citations : 1 (« My heart sank », 3 mots, attribuée à Jared Weiss / The Athletic via Hoops Rumors) : conforme. Pages ouvertes et comparées : ESPN et Front Office Sports (Charter), Hoops Rumors (5 pages), Heavy. Plans, attaques et phrases différents ; aucune page payante.
+### Corrections (data.json)
+- Charter/Lakers (analyse) : « sans contester que sa filiale doive l'argent » (intention prêtée à une société, non sourcée) remplacé par ce que dit la plainte selon ESPN.
+- Bulls (Heavy) : opinions (direction patiente, Giddey reste) attribuées à Heavy et non à Lorenzi, qui ne les porte pas selon la page.
+Retraits : aucun. Vidéos retirées : aucune.
+### Blocage
+Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier, Lillard maintenus). Affaire Charter/Lakers : litige commercial entre sociétés, rapporté avec attribution (« plainte », « selon ESPN »).
+### À signaler au chef de projet
+- consignes.md et veille/file.json : rien de juridique.
+- Pages non lues : The Athletic (payant). Oembed non relus (vidéos issues du flux officiel).
+- Hors droit, pour le vérificateur : Charter, « 2 622 491 $ par match » (ESPN) alors que Front Office Sports le présente comme coût de la saison : écart entre sources ; « 3 des 4 derniers matchs sur SportsNet » vient de FOS seul (pas d'ESPN) ; Biberovic : Irving est en « gestion » de blessure.
+Consignes du chef de projet appliquées : comparaison des fiches, suivi des reprises (0), au plus 1 citation par brève, photos (rien de nouveau), anonymat, marque Pick & Scroll. Aucune écartée.
