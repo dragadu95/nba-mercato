@@ -31,4 +31,4 @@ try{favs=new Set(JSON.parse(localStorage.getItem("nba:fav")||"[]"))}catch(e){}
 /* articles déjà lus : gardés sur l'appareil seulement, grisés dans les listes */
 let LUS=new Set();try{LUS=new Set(JSON.parse(localStorage.getItem("nba:lus")||"[]"))}catch(e){}
 const marqueLu=id=>{LUS.delete(id);LUS.add(id);try{localStorage.setItem("nba:lus",JSON.stringify([...LUS].slice(-1500)))}catch(e){}document.querySelectorAll("[data-o]").forEach(x=>{if(x.dataset.o==id)x.classList.add("lu")})};
-try{const t=localStorage.getItem("nba:cltab");stTab=t=="l"||t=="k"||t=="w"?t:"c"}catch(e){}
+try{const t=localStorage.getItem("nba:cltab");stTab=t=="l"||t=="k"?t:"c"}catch(e){}

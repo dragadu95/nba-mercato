@@ -3,7 +3,7 @@
 const fmt=v=>{const n=+v;return Number.isFinite(n)?n.toFixed(1).replace(".",","):esc(v)};
 function stats(){
   const c=J.classement,l=J.leaders,hasL=!!(l&&Array.isArray(l.cats)&&l.cats.length);
-  $("tbL").hidden=!hasL;$("tbK").hidden=!CAL;$("tbW").hidden=false;
+  $("tbL").hidden=!hasL;$("tbK").hidden=!CAL;
   const parts=[];if(c&&c.maj)parts.push("Classement après les matchs du "+longDate(c.maj));if(hasL&&l.maj)parts.push("leaders jusqu'au "+longDate(l.maj));if(CAL&&CAL.maj)parts.push("scores mis à jour le "+fraiche(CAL.maj));$("stM").textContent=parts.join(" · ");
   const tab=(n,L)=>{if(!Array.isArray(L)||!L.length)return"";const R=L.filter(x=>x&&x.equipe);
     return `<table class="cltab"><caption>Conférence ${n}</caption><thead><tr><th>#</th><th>Équipe</th><th>V</th><th>D</th><th>%</th></tr></thead><tbody>${R.map((x,i)=>{const v=+x.v||0,d=+x.d||0;return `<tr class="${i==5?"po6":i==9?"pi10":""}"><td>${i+1}</td><td><button type="button" class="ecu-t" data-team="${esc(x.equipe)}">${ecu(x.equipe,20)}${esc(x.equipe)}</button></td><td>${v}</td><td>${d}</td><td>${v+d?(v/(v+d)).toFixed(3).replace(/^0/,""):"–"}</td></tr>`}).join("")}</tbody></table>`};
@@ -12,9 +12,9 @@ function stats(){
   setTab(stTab,true);
 }
 function setTab(t,quiet){if(!quiet)stVoulu="";else if(stVoulu)t=stVoulu;if(t=="k"&&!CAL)t="c";if(t=="l"&&$("tbL").hidden)t="c";stTab=t;
-  [["c","tbC","pC"],["l","tbL","pL"],["k","tbK","pK"],["w","tbW","pW"]].forEach(([k,b,p])=>{$(b).setAttribute("aria-selected",t==k);$(b).tabIndex=t==k?0:-1;$(p).hidden=t!=k});
+  [["c","tbC","pC"],["l","tbL","pL"],["k","tbK","pK"]].forEach(([k,b,p])=>{$(b).setAttribute("aria-selected",t==k);$(b).tabIndex=t==k?0:-1;$(p).hidden=t!=k});
   if(!quiet)try{localStorage.setItem("nba:cltab",t)}catch(e){}
-  if(t=="l")renderLd();if(t=="k")renderCal();if(t=="w")watchRender();if(view=="stats")dlSet()}
+  if(t=="l")renderLd();if(t=="k")renderCal();if(view=="stats")dlSet()}
 /* joueurs en progression : moyenne des 10 derniers matchs joués comparée à celle de la saison, feuilles de match seulement */
 let PGK="pts",PGO=false;
 function progCalc(k){const M=Object.values(FEU||{}),cup={};M.forEach(m=>{if(m.note=="NBA Cup"&&m.date.slice(5,7)=="12")cup[m.date]=(cup[m.date]||0)+1});

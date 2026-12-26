@@ -12,7 +12,7 @@ const DPC=[["dunker","Dunker",'<circle cx="17" cy="4.5" r="2.5"/><path d="M11 9l
 ["radar","Sous les radars",'<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',"Loin des projecteurs"],
 ["surprise","Aléatoire",'<path d="M3 7h4c5 0 6 10 11 10h3M3 17h4c2 0 3-1.5 4-3M14 9c1-1.2 2.200-2 4-2h3M18 4l3 3-3 3M18 14l3 3-3 3"/>',"La découverte du jour"]];
 const DPN=Object.fromEntries(DPC.map(c=>[c[0],c[1]])),DPI=Object.fromEntries(DPC.map(c=>[c[0],dpSvg(c[2])])),DPS=Object.fromEntries(DPC.map(c=>[c[0],c[3]]));
-let DPsel="",DPonglet="portrait",DPsous="prod",DPS26={c:[],j:{}},DPW={};
+let DVsec="pick",DPsel="",DPonglet="portrait",DPsous="prod",DPS26={c:[],j:{}},DPW={},DPL={};
 let DPD=null,DPetat="",DPvue="jour",DPfiche="",DPanim=false,DPT=0,DPF={q:"",cat:"",eq:"",poste:"",pays:"",tri:"recent"};
 const dpJour=(t=Date.now())=>new Date(t).toLocaleDateString("sv-SE",{timeZone:"Europe/Paris"});
 /* millisecondes avant le prochain minuit de Paris (juste aussi aux changements d'heure) */
@@ -26,7 +26,7 @@ function dpMesure(n,d){if(navigator.doNotTrack||navigator.globalPrivacyControl)r
 /* fiches rencontrées : une par joueur, même si plusieurs jours */
 function dpCollection(){const vus=new Map();for(const [d,x] of Object.entries(dpEtat().jours).sort()){if(!x.revele)continue;const c=vus.get(x.id);c?c.cats.add(x.cat):vus.set(x.id,{...x,date:d,cats:new Set([x.cat])})}return[...vus.values()]}
 async function dpPlus(){const lis=async f=>{try{const r=await fetch("daily/"+f+"?t="+Date.now(),{cache:"no-store"});return r.ok?await r.json():null}catch(e){return null}};
-  const [a,b]=await Promise.all([lis("saisons.json"),lis("portraits.json")]);if(a&&a.joueurs)DPS26={c:a.champs,j:a.joueurs};if(b&&b.joueurs)DPW=b.joueurs;if(view=="daily")dailyPage()}
+  const [a,b,c]=await Promise.all([lis("saisons.json"),lis("portraits.json"),lis("palmares.json")]);if(c&&c.joueurs)DPL=c.joueurs;if(a&&a.joueurs)DPS26={c:a.champs,j:a.joueurs};if(b&&b.joueurs)DPW=b.joueurs;if(view=="daily")dailyPage()}
 /* saisons d'un joueur (moyennes BALLDONTLIE) : la référence est la dernière d'au moins 10 matchs */
 const dpSaisons=f=>(DPS26.j[f.id]||[]).map(l=>Object.fromEntries(DPS26.c.map((k,i)=>[k,l[i]])));
 const dpRef=S=>[...S].reverse().find(x=>x.gp>=10)||S[S.length-1];
@@ -63,6 +63,9 @@ const dpDate=d=>{const x=new Date(d+"T12:00");return isNaN(x)?"":x.toLocaleDateS
 const dpM=cm=>(cm/100).toFixed(2).replace(".",",")+" m";
 function dpVisuel(nom,equipe,num){const p=sur(()=>portraitOf(nom)),c=colOf(equipe?[equipe]:[]).s;
   return`<span class="dp-vis" style="${esc(c)}"><i aria-hidden="true">${num!=null?esc(num):esc(initials(nom))}</i>${p?`<img src="${esc(vign(p.url,500))}" data-full="${esc(p.url)}" alt="Portrait de ${esc(nom)}" loading="lazy" onerror="if(this.dataset.full){this.src=this.dataset.full;this.dataset.full=''}else this.parentNode.classList.add('sans'),this.remove()"><small>${esc([p.auteur,p.licence].filter(Boolean).join(" · ").slice(0,60))}</small>`:""}</span>`}
+/* Wikipédia (encadré des distinctions) quand la page a été lue, sinon les prix connus de Wikidata */
+function dpPalmares(f){const w=DPL[f.id],L=w?w.liste.map(x=>(x.n>1?x.n+" × ":"")+x.titre+(x.annees?" · "+x.annees:"")):(f.palmares||[]).map(x=>x.titre+(x.annee?" · "+x.annee:""));
+  return L.length?`<ul class="dp-palm">${L.map(t=>`<li>🏆 ${esc(t)}</li>`).join("")}</ul>${w?`<p class="fpn"><a href="https://en.wikipedia.org/wiki/${encodeURIComponent(w.titre)}" target="_blank" rel="noopener">Wikipédia</a>, CC BY-SA 4.0</p>`:""}`:""}
 function dpFaits(f){const P=(f.postes||[]).join(", ");let t=`${f.nom}, ${dpAge(f.naissance)} ans, évolue au poste de ${P.toLowerCase()} chez les ${f.equipe}.`;
   if(f.draft&&f.draft.annee)t+=` Draft ${f.draft.annee}${f.draft.rang?`, ${f.draft.rang}${f.draft.rang==1?"er":"e"} choix`:""}.`;
   if(f.pays)t+=` Nationalité sportive : ${f.pays}.`;return t}
@@ -82,9 +85,9 @@ function dpFicheHTML(f,cat){const suivi=MON.players.includes(f.nom),c=colOf([f.e
   const t3=ref&&({contreur:[dpN(ref.blk),"CTR"],defenseur:[dpN(ref.stl),"INT"],shooter:[dpP(ref.fg3_pct),"3PTS %"]}[cat]||[dpN(ref.ast),"PD"]);
   let corps;
   if(DPonglet=="carriere")corps=bloc("Équipe actuelle",`<p>${esc(f.equipe)}${ici&&ici.de?" · depuis "+esc(ici.de):""}</p>`)
-    +bloc(ancien.length>1?"Anciennes équipes":"Ancienne équipe",ancien.length?`<ul class="dp-par">${ancien.map(x=>`<li><span>${esc(x.club)}</span>${x.de?`<b>${esc(x.de)}${x.a&&x.a!=x.de?"–"+esc(x.a):""}</b>`:""}</li>`).join("")}</ul>`:"")
+    +bloc(ancien.length>1?"Anciennes équipes":"Ancienne équipe",ancien.length?`<ul class="dp-par">${ancien.map(x=>`<li><span>${esc(x.club.replace(/ men's basketball$/i," (université)"))}</span>${x.de?`<b>${esc(x.de)}${x.a&&x.a!=x.de?"–"+esc(x.a):""}</b>`:""}</li>`).join("")}</ul>`:"")
     +bloc("Draft",f.draft&&f.draft.annee?`<p>${esc(f.draft.annee)}${f.draft.rang?" · choix "+esc(f.draft.rang):""}</p>`:"")
-    +bloc("Palmarès",(f.palmares||[]).length?`<ul class="dp-palm">${f.palmares.map(x=>`<li>🏆 ${esc(x.titre)}${x.annee?" · "+esc(x.annee):""}</li>`).join("")}</ul>`:"");
+    +bloc("Palmarès",dpPalmares(f));
   else if(DPonglet=="evolution")corps=dpEvolution(f,cat);
   else if(DPonglet=="jeu"){const L=[...new Set([cat,...Object.keys(f.categories)])].filter(k=>DPN[k]&&k!="surprise");
     const forts=dpForts(ref);
@@ -118,9 +121,13 @@ function dpCollHTML(){const T=dpCollection(),n=T.length,tot=DPD?DPD.joueurs.leng
   <div class="dp-col" id="dpCol">${dpGrille()}</div>
   <div class="dp-save"><button type="button" class="mchip" data-dpexport>Exporter ma collection</button><label class="mchip">Importer<input type="file" accept="application/json,.json" data-dpimport hidden></label></div>
   <p class="fpn" id="dpMsg" role="status">Ta collection reste sur cet appareil. Pense à l'exporter avant de vider ton navigateur.</p>`}
-function dailyPage(){const el=$("vDaily");if(!el||view!="daily")return;clearInterval(DPT);
+function dailyPage(){const el=$("dvPick");if(!el||view!="daily")return;clearInterval(DPT);
   if(!DPD&&DPetat!="ko"){dpCharger()}
-  const tete=DPvue=="coll"?`<button type="button" class="mchip" data-dpvue="jour">← Découvrir</button><div class="vh"><h2>My Collection</h2></div>`:`<div class="vh"><h2>Découvrir</h2></div>`;
+  /* NBA Watch partage la rubrique : deux volets, les fiches et la collection restent côté Daily Pick */
+  const volets=`<div class="sttabs" aria-label="Volets de Découvrir">${[["pick","Daily Pick"],["watch","NBA Watch"]].map(([k,l])=>`<button type="button" data-dvsec="${k}" aria-pressed="${DVsec==k}">${l}</button>`).join("")}</div>`;
+  $("pW").hidden=DVsec!="watch";
+  if(DVsec=="watch"){el.innerHTML=`<div class="wrap dp"><div class="vh"><h2>Découvrir</h2></div>${volets}</div>`;watchRender();return}
+  const tete=DPvue=="coll"?`<button type="button" class="mchip" data-dpvue="jour">← Découvrir</button><div class="vh"><h2>My Collection</h2></div>`:`<div class="vh"><h2>Découvrir</h2></div>${volets}`;
   let h;
   if(!DPD&&DPetat!="ko")h=`<p class="empty">Chargement…</p>`;
   else if(!DPD&&DPvue!="coll")h=`<p class="empty">Les fiches sont momentanément indisponibles. <button type="button" class="mchip" data-dpretry>Réessayer</button></p><button type="button" class="dp-ligne" data-dpvue="coll"><b>My Collection</b><span aria-hidden="true">›</span></button>`;
@@ -129,7 +136,8 @@ function dailyPage(){const el=$("vDaily");if(!el||view!="daily")return;clearInte
   el.innerHTML=`<div class="wrap dp">${DPvue=="fiche"?"":tete}${h}</div>`;DPanim=false;
   if($("dpCd")){const jour=dpJour(),top=()=>{if(dpJour()!=jour){dailyPage();return}const s=Math.floor(dpReste()/1000);if($("dpCd"))$("dpCd").textContent=`${Math.floor(s/3600)} h ${String(Math.floor(s/60)%60).padStart(2,"0")} min ${String(s%60).padStart(2,"0")} s`};top();DPT=setInterval(()=>{view=="daily"?top():clearInterval(DPT)},1000)}}
 let DPavant="jour";
-document.addEventListener("click",e=>{const t=e.target.closest&&e.target.closest("[data-dpsel],[data-dponglet],[data-dpsous],[data-dpcat],[data-dpfiche],[data-dpvue],[data-dpsuivre],[data-dpexport],[data-dpretry]");if(!t)return;const d=t.dataset;
+document.addEventListener("click",e=>{const t=e.target.closest&&e.target.closest("[data-dpsel],[data-dvsec],[data-dponglet],[data-dpsous],[data-dpcat],[data-dpfiche],[data-dpvue],[data-dpsuivre],[data-dpexport],[data-dpretry]");if(!t)return;const d=t.dataset;
+  if(d.dvsec){DVsec=d.dvsec;DPvue="jour";dailyPage();return}
   if(d.dpsel){DPsel=d.dpsel;dailyPage();return}
   if(d.dpsous){DPsous=d.dpsous;dailyPage();return}
   if(d.dponglet){DPonglet=d.dponglet;dailyPage();return}

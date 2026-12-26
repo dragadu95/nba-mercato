@@ -69,9 +69,8 @@ window.__leger=fetch("data-accueil.json?t="+Date.now(),{cache:"no-store"});windo
 
 <div id="vStats" class="view" hidden><div class="wrap">
   <div class="vh"><h2>Classement & leaders</h2><p id="stM"></p></div>
-  <div class="sttabs" role="tablist" aria-label="Classement ou leaders"><button type="button" role="tab" id="tbC" aria-controls="pC" aria-selected="true">Classement</button><button type="button" role="tab" id="tbL" aria-controls="pL" aria-selected="false" tabindex="-1">Leaders</button><button type="button" role="tab" id="tbK" aria-controls="pK" aria-selected="false" tabindex="-1">Calendrier</button><button type="button" role="tab" id="tbW" aria-controls="pW" aria-selected="false" tabindex="-1">Watch</button><button type="button" data-go="team">Équipe</button></div>
+  <div class="sttabs" role="tablist" aria-label="Classement ou leaders"><button type="button" role="tab" id="tbC" aria-controls="pC" aria-selected="true">Classement</button><button type="button" role="tab" id="tbL" aria-controls="pL" aria-selected="false" tabindex="-1">Leaders</button><button type="button" role="tab" id="tbK" aria-controls="pK" aria-selected="false" tabindex="-1">Calendrier</button><button type="button" data-go="team">Équipe</button></div>
   <div id="pC" role="tabpanel" aria-labelledby="tbC"></div>
-  <div id="pW" role="tabpanel" aria-labelledby="tbW" hidden></div>
   <div id="pK" role="tabpanel" aria-labelledby="tbK" hidden></div>
   <div id="pL" role="tabpanel" aria-labelledby="tbL" hidden><div class="chips" id="ldK" role="tablist" aria-label="Catégories"></div><div id="ldB" aria-live="polite"></div><p class="clleg" id="ldM"></p><div id="prog"></div></div>
 </div></div>
@@ -80,7 +79,7 @@ window.__leger=fetch("data-accueil.json?t="+Date.now(),{cache:"no-store"});windo
 
 <div id="vRadar" class="view" hidden></div>
 <div id="vMon" class="view" hidden></div>
-<div id="vDaily" class="view" hidden></div>
+<div id="vDaily" class="view" hidden><div id="dvPick"></div><div class="wrap dp" id="pW" hidden></div></div>
 <div id="vPlayer" class="view" hidden><div class="wrap" id="jC"></div></div>
 
 <div id="vSearch" class="view" hidden></div>
@@ -132,7 +131,7 @@ window.__leger=fetch("data-accueil.json?t="+Date.now(),{cache:"no-store"});windo
 <div class="cu" id="cu" hidden role="dialog" aria-modal="true" aria-label="My Catch Up"></div>
 <script src="js/socle.js?v=1f37e450"></script>
 <script src="js/safe-zone.js?v=63bd015e"></script>
-<script src="js/communs.js?v=5aabf717"></script>
+<script src="js/communs.js?v=1bcd95e8"></script>
 <script src="js/favoris.js?v=e3d1c8d4"></script>
 <script src="js/reco.js?v=891fb4a1"></script>
 <script src="js/progres.js?v=5b4e0a49"></script>
@@ -143,15 +142,15 @@ window.__leger=fetch("data-accueil.json?t="+Date.now(),{cache:"no-store"});windo
 <script src="js/programme.js?v=7d675b73"></script>
 <script src="js/accueil.js?v=962ab9d6"></script>
 <script src="js/a-revoir.js?v=6bff1c67"></script>
-<script src="js/daily.js?v=1035fc66"></script>
+<script src="js/daily.js?v=6359a035"></script>
 <script src="js/fil.js?v=ea286981"></script>
-<script src="js/stats.js?v=733ceb7f"></script>
-<script src="js/watch.js?v=df9fdaac"></script>
+<script src="js/stats.js?v=657219a6"></script>
+<script src="js/watch.js?v=53ba0e38"></script>
 <script src="js/equipe.js?v=3a3b41c1"></script>
 <script src="js/stories.js?v=d834f943"></script>
 <script src="js/mon-nba.js?v=6360dcb9"></script>
 <script src="js/audio.js?v=1a25873d"></script>
-<script src="js/navigation.js?v=0a2141c6"></script>
+<script src="js/navigation.js?v=a50e2f99"></script>
 <script src="js/lecteur.js?v=5601fd65"></script>
 <script src="js/donnees-stats.js?v=3ead1d5d"></script>
 <script src="js/match.js?v=fad7dd7d"></script>

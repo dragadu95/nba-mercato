@@ -2,7 +2,7 @@ name: Portraits Wikipédia (ponctuel)
 on:
   push:
     branches: [decouvrir]
-    paths: [scripts/portraits_wiki.py, .github/workflows/portraits.yml]
+    paths: [scripts/portraits_wiki.py, scripts/palmares_wiki.py, .github/workflows/portraits.yml]
 permissions:
   contents: write
 jobs:
@@ -15,10 +15,12 @@ jobs:
       - uses: actions/checkout@v4
         with: { ref: donnees, path: donnees }
       - run: python3 -I code/scripts/portraits_wiki.py code/daily/joueurs.json donnees/portraits.json
+      - run: python3 -I code/scripts/palmares_wiki.py code/daily/joueurs.json donnees/palmares.json
       - working-directory: donnees
         run: |
           git config user.name "Stats Pick & Scroll"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add portraits.json
+          git add portraits.json palmares.json
+          git diff --cached --quiet && exit 0
           git commit -m "Données : portraits Wikipédia"
           git pull --rebase origin donnees && git push origin donnees
