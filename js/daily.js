@@ -26,7 +26,9 @@ function dpMesure(n,d){if(navigator.doNotTrack||navigator.globalPrivacyControl)r
 /* fiches rencontrées : une par joueur, même si plusieurs jours */
 function dpCollection(){const vus=new Map();for(const [d,x] of Object.entries(dpEtat().jours).sort()){if(!x.revele)continue;const c=vus.get(x.id);c?c.cats.add(x.cat):vus.set(x.id,{...x,date:d,cats:new Set([x.cat])})}return[...vus.values()]}
 async function dpPlus(){const lis=async f=>{try{const r=await fetch("daily/"+f+"?t="+Date.now(),{cache:"no-store"});return r.ok?await r.json():null}catch(e){return null}};
-  const [a,b,c]=await Promise.all([lis("saisons.json"),lis("portraits.json"),lis("palmares.json")]);if(c&&c.joueurs)DPL=c.joueurs;if(a&&a.joueurs)DPS26={c:a.champs,j:a.joueurs};if(b&&b.joueurs)DPW=b.joueurs;if(view=="daily")dailyPage()}
+  const [a,b,c,n]=await Promise.all([lis("saisons.json"),lis("portraits.json"),lis("palmares.json"),fetch("stats/daily-courante.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).catch(()=>null)]);
+  /* la saison en cours vient des feuilles de match, mises à jour chaque jour : elle remplace la ligne téléchargée une fois */
+  if(a&&a.joueurs&&n&&n.joueurs)for(const [id,l] of Object.entries(n.joueurs))a.joueurs[id]=[...(a.joueurs[id]||[]).filter(x=>x[0]!=l[0]),l];if(c&&c.joueurs)DPL=c.joueurs;if(a&&a.joueurs)DPS26={c:a.champs,j:a.joueurs};if(b&&b.joueurs)DPW=b.joueurs;if(view=="daily")dailyPage()}
 /* saisons d'un joueur (moyennes BALLDONTLIE) : la référence est la dernière d'au moins 10 matchs */
 const dpSaisons=f=>(DPS26.j[f.id]||[]).map(l=>Object.fromEntries(DPS26.c.map((k,i)=>[k,l[i]])));
 const dpRef=S=>[...S].reverse().find(x=>x.gp>=10)||S[S.length-1];

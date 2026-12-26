@@ -6,6 +6,7 @@ on:
     paths:
       - data.json   # nouveaux articles : tout se met à jour en même temps
       - scripts/saison.py
+      - scripts/daily_courante.py
       - scripts/interet.py
       - scripts/effectifs.py
       - scripts/agregats.py
@@ -52,6 +53,8 @@ jobs:
       - name: Moyennes, leaders et rapport de qualité (source unique, aucun appel externe)
         if: always()
         run: python3 scripts/agregats.py
+      - name: Découvrir : saison en cours des joueurs (depuis les feuilles, aucun appel externe)
+        run: python3 scripts/daily_courante.py
       - name: Enregistrer
         run: |
           if [ -z "$(git status --porcelain stats)" ]; then echo "Rien de nouveau"; exit 0; fi
