@@ -2,8 +2,8 @@
 """Met de côté les feuilles de match NBA d'API-NBA (API-Sports), offre gratuite.
 
 L'offre gratuite ne remonte qu'à la veille : on enregistre chaque jour les matchs terminés,
-un fichier par match dans collecte/api-nba/. Ces fichiers ne sont pas publiés sur le site
-(absents de la liste de scripts/publier.py) et rien ne les affiche pour l'instant.
+un fichier par match dans collecte/api-nba/, sur la branche « donnees » (le workflow lance ce
+programme depuis cette branche). Le site ne la publie pas et rien ne les affiche pour l'instant.
 Au plus 30 appels par passage (quota : 100 par jour, 10 par minute)."""
 import datetime as dt
 import json

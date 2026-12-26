@@ -19,18 +19,23 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-        with: { ref: main }
-      - env:
+        with: { ref: main, path: code }
+      # les feuilles sont rangées sur la branche « donnees », que le site ne publie pas
+      - uses: actions/checkout@v4
+        with: { ref: donnees, path: donnees }
+      - working-directory: donnees
+        env:
           API_SPORTS_KEY: ${{ secrets.API_SPORTS_KEY }}
-        run: python3 -I scripts/collecte_feuilles.py
-      - run: |
+        run: python3 -I ../code/scripts/collecte_feuilles.py
+      - working-directory: donnees
+        run: |
           if [ -z "$(git status --porcelain collecte)" ]; then echo "Rien de nouveau"; exit 0; fi
           git config user.name "Stats Pick & Scroll"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add collecte
           git commit -m "Collecte : feuilles de match API-NBA"
           for i in 1 2 3; do
-            git pull --rebase origin main && git push origin main && exit 0
+            git pull --rebase origin donnees && git push origin donnees && exit 0
             sleep 5
           done
           exit 1
