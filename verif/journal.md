@@ -1063,3 +1063,29 @@ Pages ouvertes : ESPN/ABC7 (Windhorst-MacMahon 11 déc. ; Bobby Marks aperçu 18
 
 ### Lectures refusées
 - Aucune.
+
+## 2026-12-26 22:57
+vérifié jusqu'à : 2026-12-26T22:37
+
+9 textes examinés (Wembanyama-Towns, Bufkin, Murphy, Lakers-Charter, Caleb Wilson, Peterson, Banchero, Biberovic, Bulls-Lorenzi), environ 110 faits. Retenir : ligne 1 réécrite, 3 conformes. Absences : 12 entrées confirmées (OUT) sur les pages citées. Vidéos et diffuseurs : rien de nouveau. Consignes du chef de projet : appliquées ; aucune écartée.
+
+### À signaler au rédacteur
+- Ne pas citer BeBasket, Parlons Basket, Basket USA ni Hoops Rumors (Bulls notes) sans page ouverte ; ne pas ajouter de contexte (champion 2025, réseau de presse, BRI) absent de la page.
+
+### Corrections
+- Bufkin : retiré « devrait susciter l'intérêt d'équipes rivales » (absent de Hoops Rumors).
+- Caleb Wilson : « la semaine précédente » -> « plus tôt dans la semaine » ; « (Chicago Sports Network) » retiré.
+- Banchero : attribution à Jason Beede retirée (absente de la page).
+- Biberovic : « champion d'EuroLeague en 2025 » retiré.
+- Lakers-Charter : phrase « seul SportsNet est partie au contrat » et paragraphe Basket USA/BRI (page non lue) retirés, source Basket USA retirée.
+- Bulls-Lorenzi : source remplacée par Heavy (page lue) ; retirés 10e de l'Est, Patrick Williams 54 M$, Okoro/Claxton, « beaucoup d'intérêt » ; prolongation de Smith reformulée (si offres insuffisantes) ; Giddey reformulé.
+- Retenir ligne 1 : réécrite sur 41 points, 13 rebonds, 93-91 (AP/Express Gazette, Yahoo/SB Nation).
+
+### Retraits
+- 2026-12-26-wembanyama-cheville-towns-flagrante-barkley : flagrante 1, citation de Barkley, Shaq, 15 pts/11 rebonds de Towns, 1 min 03, cheville gauche, propos de Wembanyama, 1re place de l'Ouest, Fox/K. Johnson : aucune page lisible (BeBasket/Parlons Basket introuvables par recherche) ; le fond du titre repose sur ces faits.
+
+### Confirmés
+- Spurs 93-91 Knicks, 41 pts, 13 reb, 18 au 4e quart, Spurs 27-6, Towns exclu pour avoir envahi l'espace de réception, cheville roulée en fin de 3e quart-temps (Express Gazette/AP, Yahoo). Charter : 23 déc., district central de Californie, 2 622 491 $/3 496 654 $, 2031-32, 5 jours (ESPN/ABC7, FOS). Bufkin, Murphy (15,5/4,2/2,2), Wilson, Peterson, Biberovic (Hoops Rumors). Absences : Banchero, F. Wagner, Leonard, Barnes, Knueppel, White, Diabate, J. Johnson, McCollum, Cunningham, Duren, J. Smith (OUT).
+
+### Lectures refusées
+- Hoops Rumors « Bulls Notes » (validation non obtenue) ; pages françaises BeBasket et Parlons Basket non trouvées par recherche.
