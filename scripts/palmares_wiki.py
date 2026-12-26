@@ -66,7 +66,7 @@ def palmares(wikitexte):
 
 def champ(w, nom):
     """valeur d'un champ de l'encadré, jusqu'au champ suivant (les liens contiennent des « | »)"""
-    m = re.search(r"\|[ \t]*" + nom + r"[ \t]*=[ \t]*(.*?)(?=\s*\n\s*\|\s*[A-Za-z_0-9]+\s*=|\s*\n\}\})", w, re.S)
+    m = re.search(r"\|[ \t]*" + nom + r"[ \t]*=[ \t]*(.*?)(?=\s*\n\s*\|\s*[A-Za-z_0-9]+\s*=|\|[ \t]*[A-Za-z_0-9]+[ \t]*=|\s*\n\}\})", w, re.S)
     return m.group(1) if m else ""
 
 def periode(s):
@@ -83,10 +83,11 @@ def parcours(w):
         de, a = periode(m.group(2))
         out.append({"club": m.group(1).strip(" *") + " (université)", "de": de, "a": a})
     for i in range(1, 40):
-        club = " ".join(texte(champ(w, f"team{i}")).split())
-        if not club:
+        brut = champ(w, f"team{i}")
+        if not brut:
             break
-        if club.startswith("→"):
+        club = " ".join(texte(brut).split())
+        if not club or club.startswith("→"):  # club écrit avec un modèle (souvent une ligue mineure) ou prêt
             continue
         de, a = periode(texte(champ(w, f"years{i}")))
         out.append({"club": club, "de": de, "a": a, "pro": True})
@@ -124,9 +125,8 @@ def test():
 | years1 = {{nbay|2016|start}}–2018
 | team1 = [[Phoenix Suns]]
 | years2 = 2017
-| team2 = →[[Northern Arizona Suns]]
-| years3 = 2024–present
-| team3 = [[Los Angeles Clippers]]
+| team2 = →{{nbagl|Northern Arizona Suns}}
+| years3 = 2024–present | team3 = [[Los Angeles Clippers]]
 | highlights =
 }}
 """
