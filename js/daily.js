@@ -82,7 +82,8 @@ function dpHero(f){const L=sur(()=>photosOf(f.nom))||[],P=(PT[f.nom]||{}).portra
 function dpFicheHTML(f,cat){const suivi=MON.players.includes(f.nom),c=colOf([f.equipe]).s;
   const bloc=(t,h)=>h?`<section class="dp-bloc"><h3>${t}</h3>${h}</section>`:"";
   const tuile=(v,k)=>v||v===0?`<div><b>${esc(v)}</b><small>${k}</small></div>`:"";
-  const ancien=(f.parcours||[]).filter(x=>x.club!=f.equipe&&!(f.equipe=="LA Clippers"&&x.club=="Los Angeles Clippers")),ici=(f.parcours||[]).filter(x=>!ancien.includes(x)).pop();
+  const W=DPL[f.id]&&DPL[f.id].parcours,P=[...(W&&W.some(x=>x.pro)?W:f.parcours||[])].sort((a,b)=>(a.de||9999)-(b.de||9999)),chez=x=>x&&(x.club==f.equipe||f.equipe=="LA Clippers"&&x.club=="Los Angeles Clippers");
+  const ici=chez(P[P.length-1])?P[P.length-1]:W?null:P.filter(chez).pop(),ancien=P.filter(x=>x!==ici);
   const ref=dpRef(dpSaisons(f));
   const t3=ref&&({contreur:[dpN(ref.blk),"CTR"],defenseur:[dpN(ref.stl),"INT"],shooter:[dpP(ref.fg3_pct),"3PTS %"]}[cat]||[dpN(ref.ast),"PD"]);
   let corps;
