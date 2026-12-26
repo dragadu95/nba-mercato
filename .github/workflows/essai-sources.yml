@@ -3,7 +3,7 @@ on:
   push:
     branches: [sources-libres]
 permissions:
-  contents: read
+  contents: write
 jobs:
   essai:
     runs-on: ubuntu-latest
@@ -19,6 +19,13 @@ jobs:
         run: |
           rm -f stats/calendrier.json stats/feuilles.json stats/classement.json stats/moyennes.json stats/leaders.json stats/feuilles-recentes.json
           python3 scripts/saison.py ../donnees
-          python3 scripts/agregats.py | grep -E "classement différent|fichier|Error" | head; python3 -c "import json;[print('BILAN', f, len(json.load(open('stats/'+f+'.json')).get(k,[]))) for f,k in (('leaders','cats'),('moyennes','joueurs'))]"
-          python3 scripts/controle_donnees.py | tail -30 || true
-          python3 scripts/controle_bloquant.py || true
+          python3 scripts/interet.py | tail -3
+          python3 scripts/effectifs.py | tail -3
+          python3 scripts/agregats.py | grep -E "classement différent|absent|Error" | head || true
+          python3 scripts/controle_donnees.py | grep -E "AVERTISSEMENT|erreur|ERREUR" | cut -c1-200
+          python3 scripts/controle_bloquant.py
+          git config user.name "Stats Pick & Scroll"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A stats
+          git commit -qm "Essai : statistiques des nouvelles sources (branche)"
+          git pull --rebase origin sources-libres && git push origin sources-libres
