@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-26T10:37Z",
+ "maj": "2026-12-26T11:59Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,14 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "iNPojxPsiAM",
+   "titre": "🥹 LE PREMIER DUEL PÈRE-FILS DE L’HISTOIRE DE LA NBA !",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-26T10:59:05+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=iNPojxPsiAM"
+  },
   {
    "youtubeId": "zsSSmoH8bR0",
    "titre": "Sa RETRAITE, WEMBY, un futur de COACH ?... Nicolas Batum nous donne de ses nouvelles !",
@@ -279,14 +287,6 @@
    "publie": "2026-12-22T09:46:55+00:00",
    "equipes": [],
    "url": "https://www.youtube.com/watch?v=v6h7ZU03Ohs"
-  },
-  {
-   "youtubeId": "FhOnQ-G-q_c",
-   "titre": "😂🎄 MICHAEL OLISE NE CHANGERA JAMAIS : PAS UN SOURIRE !",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-20T10:30:41+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=FhOnQ-G-q_c"
   }
  ]
 }
