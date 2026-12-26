@@ -21,6 +21,8 @@ const joues=d=>(CAL&&CAL.jours[d]||[]).filter(x=>aScore(x)||!ECARTE.test(x.note|
 const aJour=d=>joues(d).every(x=>aScore(x)&&!x.prov&&x.feuille);
 const nuitTenue=d=>{const L=joues(d);return L.length>0&&!aJour(d)&&maintenantParis()-Math.max(...L.map(x=>finAttendue(d,x)))<=432e5};
 const complete=d=>{const L=joues(d);return L.length>0&&L.every(aScore)};
+/* nuit encore en coulisses : tenue, et la précédente est complète (même règle que l'accueil) */
+const enCoulisses=d=>{if(!nuitTenue(d))return false;const p=Object.keys(CAL.jours).filter(k=>k<d&&joues(k).length).sort().pop();return !!p&&complete(p)};
 /* la nuit dont on parle : la dernière commencée, sinon celle d'hier (date américaine = veille à Paris) */
 function matinee(){if(!CAL)return CALKO?{etat:"retard",d:"",total:0,dispo:0,prov:0,feuilles:0,maj:""}:null;
   const n=maintenantParis(),hier=new Date(n-864e5).toISOString().slice(0,10),D=Object.keys(CAL.jours).filter(d=>CAL.jours[d].length).sort();
