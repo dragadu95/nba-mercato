@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-26T01:16Z",
+ "maj": "2026-12-26T09:28Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,55 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "zsSSmoH8bR0",
+   "titre": "Sa RETRAITE, WEMBY, un futur de COACH ?... Nicolas Batum nous donne de ses nouvelles !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-26T08:56:05+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=zsSSmoH8bR0"
+  },
+  {
+   "youtubeId": "j-BLtOE9cXw",
+   "titre": "Résumé : NUGGETS @ WARRIORS, JOKIC contre CURRY, énorme CHOC en vue !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-26T08:48:26+00:00",
+   "equipes": [
+    "Denver Nuggets",
+    "Golden State Warriors"
+   ],
+   "url": "https://www.youtube.com/watch?v=j-BLtOE9cXw"
+  },
+  {
+   "youtubeId": "oMWFBirFiuM",
+   "titre": "🔥 LeBron James VS Bronny ! Un père et son fils s'affrontent pour la première fois en NBA !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-26T08:19:41+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=oMWFBirFiuM"
+  },
+  {
+   "youtubeId": "0kXz3lZFG1A",
+   "titre": "Résumé : THUNDER @ TIMBERWOLVES, SGA en feu, DIVINCENZO de retour !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-26T08:17:38+00:00",
+   "equipes": [
+    "Minnesota Timberwolves",
+    "Oklahoma City Thunder"
+   ],
+   "url": "https://www.youtube.com/watch?v=0kXz3lZFG1A"
+  },
+  {
+   "youtubeId": "ySfQ6ZiOWDI",
+   "titre": "Résumé : SIXERS @ LAKERS, retour gagnant pour LEBRON JAMES à Los Angeles ?",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-26T07:53:04+00:00",
+   "equipes": [
+    "Los Angeles Lakers",
+    "Philadelphia 76ers"
+   ],
+   "url": "https://www.youtube.com/watch?v=ySfQ6ZiOWDI"
+  },
   {
    "youtubeId": "IE-tANA4B-c",
    "titre": "Résumé : HEAT @ CELTICS, le PREMIER contre le SECOND de l'EST pour NOËL",
@@ -208,38 +257,6 @@
    "url": "https://www.youtube.com/watch?v=lFLLXparkso"
   },
   {
-   "youtubeId": "tLTdlz6DhGA",
-   "titre": "🤔 Faut-il vraiment s'inquiéter pour les Sixers ?",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-22T18:21:33+00:00",
-   "equipes": [
-    "Philadelphia 76ers"
-   ],
-   "url": "https://www.youtube.com/watch?v=tLTdlz6DhGA"
-  },
-  {
-   "youtubeId": "e9Y2T-CvQbQ",
-   "titre": "La PREVIEW d'un NBA CHRISTMAS DAY de FOLIE (Spurs, Knicks, Lakers, Celtics, Warriors...)",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-22T18:17:50+00:00",
-   "equipes": [
-    "Boston Celtics",
-    "Golden State Warriors",
-    "Los Angeles Lakers",
-    "New York Knicks",
-    "San Antonio Spurs"
-   ],
-   "url": "https://www.youtube.com/watch?v=e9Y2T-CvQbQ"
-  },
-  {
-   "youtubeId": "CwH8rDvTHSw",
-   "titre": "REPLAY - NBA Extra (22/12) : BOOKER en PATRON, DONCIC fait le BOULOT !",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-22T15:15:33+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=CwH8rDvTHSw"
-  },
-  {
    "youtubeId": "K3pX3DIN5X8",
    "titre": "❤️ Mikel Merino a une famille en or",
    "chaine": "Prime Video Sport France",
@@ -262,27 +279,6 @@
    "publie": "2026-12-22T09:46:55+00:00",
    "equipes": [],
    "url": "https://www.youtube.com/watch?v=v6h7ZU03Ohs"
-  },
-  {
-   "youtubeId": "kSQUjxPDe4E",
-   "titre": "🚨 Obi Toppin au buzzer du milieu de terrain contre les Lakers !",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-22T09:21:26+00:00",
-   "equipes": [
-    "Los Angeles Lakers"
-   ],
-   "url": "https://www.youtube.com/watch?v=kSQUjxPDe4E"
-  },
-  {
-   "youtubeId": "bP0JkTgu-vo",
-   "titre": "Résumé : KNICKS @ CAVALIERS, 107 TIRS À 3 POINTS tentés et un record de la saison !",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-22T07:16:05+00:00",
-   "equipes": [
-    "Cleveland Cavaliers",
-    "New York Knicks"
-   ],
-   "url": "https://www.youtube.com/watch?v=bP0JkTgu-vo"
   },
   {
    "youtubeId": "FhOnQ-G-q_c",
