@@ -1,16 +1,16 @@
 {
- "genere": "2026-12-26T02:09",
+ "genere": "2026-12-26T03:24",
  "jeux": {
   "articles": {
    "maj": "2026-12-25T22:40",
    "statut": "a_jour"
   },
   "calendrier": {
-   "maj": "2026-12-26T02:09",
+   "maj": "2026-12-26T03:23",
    "statut": "a_jour"
   },
   "feuilles": {
-   "maj": "2026-12-26T02:09",
+   "maj": "2026-12-26T03:23",
    "statut": "a_jour"
   },
   "classement": {
@@ -18,7 +18,7 @@
    "statut": "a_jour"
   },
   "videos": {
-   "maj": "2026-12-25T22:24Z",
+   "maj": "2026-12-26T01:16Z",
    "statut": "a_jour"
   },
   "audio": {
@@ -45,7 +45,7 @@
   "conflits": [],
   "complets": [],
   "recommandations": 3,
-  "videos": 1,
+  "videos": 2,
   "doublons": [],
   "date": "2026-12-25",
   "etat": "encours"
@@ -205,7 +205,7 @@
     "LA Clippers"
    ],
    "recommandations": 10,
-   "videos": 2,
+   "videos": 0,
    "doublons": [],
    "etat": "prete"
   },
@@ -318,7 +318,7 @@
    "conflits": [],
    "complets": [],
    "recommandations": 3,
-   "videos": 1,
+   "videos": 2,
    "doublons": [],
    "etat": "encours"
   }
