@@ -1,50 +1,78 @@
 {
- "maj": "2026-12-25T22:20",
+ "maj": "2026-12-26T09:55",
  "pistes": [
   {
-   "id": "2026-12-25-spurs-knicks-93-91-wembanyama-41",
+   "id": "2026-12-25-celtics-heat-131-85-noel",
    "type": "actu",
-   "titre": "Noël : Wembanyama (41 points) mène les Spurs à une courte victoire sur les Knicks, 93-91",
-   "resume": "Dans la revanche des Finales au Madison Square Garden, San Antonio s'impose de justesse malgré un tir à 3 points très faible ; Wembanyama a eu une alerte à la cheville sans quitter le match.",
-   "importance": 5,
+   "titre": "Noël : les Celtics écrasent le Heat 131-85 à domicile",
+   "resume": "Boston corrige Miami de 46 points le 25 décembre, avec 30 points de Jayson Tatum en seulement 30 minutes.",
+   "importance": 4,
    "categories": [
-    "matchs",
-    "francais"
+    "matchs"
    ],
    "equipes": [
-    "San Antonio Spurs",
-    "New York Knicks"
+    "Boston Celtics",
+    "Miami Heat"
    ],
    "joueurs": [
-    "Victor Wembanyama",
-    "Jalen Brunson",
-    "Karl-Anthony Towns",
-    "Josh Hart",
-    "Devin Vassell"
+    "Jayson Tatum",
+    "Giannis Antetokounmpo"
    ],
    "faits": [
-    "Score final : Spurs 93, Knicks 91 au Madison Square Garden, le 25 décembre (Basket USA ; NBA.com).",
-    "Wembanyama termine avec 41 points et 13 rebonds, dont 19 lancers francs réussis sur 22 (Basket USA).",
-    "Brunson score 32 points côté Knicks ; Hart 17 points et Towns 15 points et 11 rebonds (Basket USA ; NBA.com).",
-    "Devin Vassell ajoute 15 points pour San Antonio (Basket USA ; NBA.com).",
-    "Wembanyama s'est tordu la cheville dans le match, est sorti quelques minutes puis est revenu (Basket USA ; NBA.com).",
-    "De'Aaron Fox était absent côté Spurs (NBA.com) ; les Spurs ont réussi 11 tirs à 3 points sur 40 (NBA.com)."
+    "Score final : Boston 131, Miami 85, match du 25 décembre au domicile des Celtics (Basket USA)",
+    "Jayson Tatum : 30 points à 12/22 aux tirs, 9 passes, 4 interceptions, 2 contres en 30 minutes (Basket USA)",
+    "Derrick White 20 points, Payton Pritchard 19, Neemias Queta 15 points et 9 rebonds (Basket USA)",
+    "Giannis Antetokounmpo : 21 points à 7/15 pour le Heat, qui tire 28/82 dont 13/44 à 3 points (Basket USA)",
+    "Le titre de la page parle d'une 11e victoire de suite pour Boston, le texte d'une 12e en comptant la finale de la Cup : chiffre à ne pas reprendre sans recoupement (Basket USA)",
+    "C'est la fin de la série de neuf victoires de Noël d'Erik Spoelstra (Basket USA)"
    ],
    "sources": [
     {
      "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/982048/victor-wembanyama-41-points-13-rebonds-a-cette-fois-le-dernier-mot-au-madison-square-garden/",
+     "url": "https://www.basketusa.com/news/982070/les-celtics-humilient-le-heat-pour-une-11e-victoire-de-suite/",
      "langue": "fr"
-    },
-    {
-     "nom": "NBA.com",
-     "url": "https://www.nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights",
-     "langue": "en"
     }
    ],
    "payant": false,
-   "date": "2026-12-25",
-   "vuLe": "2026-12-25T22:20"
+   "date": "2026-12-26",
+   "vuLe": "2026-12-26T09:55"
+  },
+  {
+   "id": "2026-12-25-lakers-sixers-126-104-lebron-bronny",
+   "type": "actu",
+   "titre": "Noël : LeBron James gagne son retour à Los Angeles avec les Sixers, 126-104",
+   "resume": "Premier retour de LeBron James à Los Angeles sous le maillot de Philadelphie, et premier face-à-face en match avec son fils Bronny.",
+   "importance": 4,
+   "categories": [
+    "matchs",
+    "coulisses"
+   ],
+   "equipes": [
+    "Philadelphia 76ers",
+    "Los Angeles Lakers"
+   ],
+   "joueurs": [
+    "LeBron James",
+    "Tyrese Maxey",
+    "Austin Reaves"
+   ],
+   "faits": [
+    "Score final : Philadelphie 126, Lakers 104, le 25 décembre à la Crypto.com Arena (Basket USA)",
+    "LeBron James : 24 points à 8/14, 12 rebonds, 6 passes en 32 minutes ; Tyrese Maxey 29 points ; VJ Edgecombe 21 (Basket USA)",
+    "Austin Reaves 25 points pour les Lakers, privés de Luka Doncic ; Walker Kessler 15 rebonds (Basket USA)",
+    "LeBron et Bronny James se sont croisés sur le terrain en fin de match ; Bronny a marqué 7 points en 5 minutes (Basket USA)",
+    "Une vidéo hommage a été diffusée avant le match (Basket USA)"
+   ],
+   "sources": [
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/982094/un-retour-triomphal-a-los-angeles-pour-lebron-james/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-26",
+   "vuLe": "2026-12-26T09:55"
   },
   {
    "id": "2026-12-25-dossier-mercato-acheteurs-vendeurs-11-fevrier",
@@ -75,7 +103,9 @@
     "Les Clippers ont perdu 5 premiers tours pour contournement du plafond (ESPN via ABC7).",
     "LaVine (49 M$) est en dernière année de contrat à Sacramento ; Sabonis touche 45,5 M$ (ESPN via ABC7).",
     "Anthony Davis (plus de 58 M$) reste le dossier central ; Windhorst ne l'attend pas bougé avant le 11 février (Hoops Rumors, citant ESPN).",
-    "Les Hawks sont décrits comme attirants pour le clan Davis mais prudents sur le coût d'une extension (Hoops Rumors, citant Fischer)."
+    "Les Hawks sont décrits comme attirants pour le clan Davis mais prudents sur le coût d'une extension (Hoops Rumors, citant Fischer).",
+    "Anthony Davis (Wizards) : 58,5 M$ cette saison, option joueur de 62,8 M$ en 2027/28 ; des dirigeants voient un futur contrat autour de 40-45 M$ par an (Hoops Rumors, d'après ESPN)",
+    "Brian Windhorst (ESPN) ne voit pas de transaction pour Davis avant le 11 février ; Jake Fischer parle de demandes préliminaires de Warriors, Raptors, Hawks, Celtics, Sixers (Hoops Rumors)"
    ],
    "sources": [
     {
@@ -87,43 +117,26 @@
      "nom": "Hoops Rumors",
      "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-ad-jokic-warriors-d-jones-embiid-rollins.html",
      "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-25",
-   "vuLe": "2026-12-25T10:05"
-  },
-  {
-   "id": "2026-12-24-knicks-towns-prolongation-quatre-ans",
-   "type": "actu",
-   "titre": "Knicks : Karl-Anthony Towns prolongerait pour quatre ans, selon Shams Charania",
-   "resume": "Les Knicks et Towns se seraient entendus sur une prolongation de quatre ans d'environ 220 M$, dont la dernière saison serait à option joueur.",
-   "importance": 4,
-   "categories": [
-    "mercato",
-    "coulisses"
-   ],
-   "equipes": [
-    "New York Knicks"
-   ],
-   "joueurs": [
-    "Karl-Anthony Towns"
-   ],
-   "faits": [
-    "Accord de principe sur quatre ans, environ 220 millions de dollars (Shams Charania, ESPN, relayé par Hoops Rumors).",
-    "La dernière année serait une option du joueur (Ian Begley, SNY, relayé par Hoops Rumors).",
-    "Annonce faite le 24 décembre, avant le match de Noël contre les Spurs (Hoops Rumors)."
-   ],
-   "sources": [
+    },
     {
      "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/karl-anthony-towns-knicks-agree-to-four-year-extension.html",
+     "url": "https://www.hoopsrumors.com/2026/12/windhorst-macmahons-latest-davis-herro-randle-sabonis-powell.html",
+     "langue": "en"
+    },
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/knicks-rumors-core-trade-market-anunoby-bridges.html",
+     "langue": "en"
+    },
+    {
+     "nom": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
      "langue": "en"
     }
    ],
    "payant": false,
-   "date": "2026-12-24",
-   "vuLe": "2026-12-25T22:20"
+   "date": "2026-12-25",
+   "vuLe": "2026-12-26T09:55"
   },
   {
    "id": "2026-12-23-dossier-davis-warriors-options-2027",
@@ -219,6 +232,122 @@
    "payant": false,
    "date": "2026-12-17",
    "vuLe": "2026-12-18T22:05"
+  },
+  {
+   "id": "2026-12-25-thunder-wolves-114-107-noel",
+   "type": "actu",
+   "titre": "Noël : Gilgeous-Alexander et McCain font plier Minnesota, 114-107",
+   "resume": "Oklahoma City s'impose à Minneapolis malgré une infirmerie chargée, avec 38 points de Shai Gilgeous-Alexander et 31 de Jared McCain.",
+   "importance": 3,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Oklahoma City Thunder",
+    "Minnesota Timberwolves"
+   ],
+   "joueurs": [
+    "Shai Gilgeous-Alexander",
+    "Jared McCain",
+    "Donte DiVincenzo"
+   ],
+   "faits": [
+    "Score final : Oklahoma City 114, Minnesota 107, le 25 décembre au Target Center (Basket USA)",
+    "Shai Gilgeous-Alexander : 38 points à 15/23, 7 passes, 3 contres ; Jared McCain : 31 points dont 5/9 à 3 points (Basket USA)",
+    "Le Thunder rattrape un retard de 12 points et lance le 4e quart sur un 12-0 (Basket USA)",
+    "Minnesota jouait sans Anthony Edwards ni Jonathan Kuminga ; Jaden McDaniels 22 points, LaMelo Ball 21 (Basket USA)",
+    "Retour de Donte DiVincenzo, huit mois après sa rupture du tendon d'Achille : 13 points en environ 23 minutes (Basket USA)",
+    "Bilan indiqué par la page : Oklahoma City 17-14 ; quatrième défaite à domicile de suite pour Minnesota (Basket USA)"
+   ],
+   "sources": [
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/982117/shai-gilgeous-alexander-et-jared-mccain-gachent-le-noel-des-wolves/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-26",
+   "vuLe": "2026-12-26T09:55"
+  },
+  {
+   "id": "2026-12-25-nuggets-warriors-116-108-jokic",
+   "type": "actu",
+   "titre": "Noël : Jokic triple-double, Denver bat Golden State 116-108",
+   "resume": "Les Nuggets enchaînent une troisième victoire de suite chez les Warriors, qui passent sous les 50 % de victoires pour la première fois depuis le 5e match.",
+   "importance": 3,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Denver Nuggets",
+    "Golden State Warriors"
+   ],
+   "joueurs": [
+    "Nikola Jokic",
+    "Jamal Murray",
+    "Stephen Curry"
+   ],
+   "faits": [
+    "Score final : Denver 116, Golden State 108, dernier match de la soirée de Noël (Basket USA)",
+    "Nikola Jokic : 22 points, 14 rebonds, 14 passes ; Jamal Murray 27 points ; Julian Strawther 19 (Basket USA)",
+    "Stephen Curry : 23 points dont 10 dans le dernier quart-temps ; Gui Santos 17 (Basket USA)",
+    "Golden State perd 20 ballons, soit 26 points pour Denver, et tire à 29 % à 3 points (Basket USA)",
+    "Bilan donné par la page : Warriors 15-16, six défaites en sept matchs (Basket USA)"
+   ],
+   "sources": [
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/982115/denver-retrouve-des-couleurs-golden-state-passe-dans-le-rouge/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-26",
+   "vuLe": "2026-12-26T09:55"
+  },
+  {
+   "id": "2026-12-26-analyse-warriors-sous-500-balles-perdues",
+   "type": "analyse",
+   "titre": "Warriors sous les 50 % : 20 ballons perdus et un marché des pivots à surveiller",
+   "resume": "Golden State est à 15-16 après Denver ; au-delà des pertes de balle, tout l'été se joue sur un grand pivot.",
+   "angle": "Les Warriors ont-ils un problème de ballons perdus ou un problème d'effectif que seul un pivot réglera ? Un fan veut comprendre où va leur saison avant le 11 février.",
+   "importance": 3,
+   "categories": [
+    "matchs",
+    "mercato"
+   ],
+   "equipes": [
+    "Golden State Warriors",
+    "Denver Nuggets"
+   ],
+   "joueurs": [
+    "Stephen Curry",
+    "Jimmy Butler",
+    "Draymond Green"
+   ],
+   "faits": [
+    "Golden State perd 20 ballons contre Denver, qui en tire 26 points ; 29 % à 3 points (Basket USA)",
+    "Bilan donné par la page du match : 15-16, premier bilan négatif depuis le 5e match, six défaites en sept (Basket USA)",
+    "Selon Jake Fischer (The Stein Line, via Hoops Rumors), les Warriors rêvent d'un grand pivot l'été prochain (Davis, Jokic ou Towns) (Hoops Rumors)",
+    "Fischer ajoute qu'ils pourraient garder Kristaps Porzingis jusqu'à l'intersaison pour le salary matching (Hoops Rumors)",
+    "Shams Charania (ESPN) juge très improbable un départ de Jokic en 2027 (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/982115/denver-retrouve-des-couleurs-golden-state-passe-dans-le-rouge/",
+     "langue": "fr"
+    },
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-ad-jokic-warriors-d-jones-embiid-rollins.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-26",
+   "vuLe": "2026-12-26T09:55"
   },
   {
    "id": "2026-12-25-analyse-spurs-defense-fin-de-match-knicks",
@@ -480,41 +609,6 @@
    "payant": false,
    "date": "2026-12-22",
    "vuLe": "2026-12-22T21:58"
-  },
-  {
-   "id": "2026-12-21-lakers-doncic-42-spectrum-droits",
-   "type": "actu",
-   "titre": "Lakers : Doncic à 42 points deux soirs de suite, Spectrum SportsNet quittera la diffusion",
-   "resume": "Luka Doncic tourne à 36,4 points ; côté diffusion, Spectrum SportsNet arrêtera de diffuser les Lakers après la saison.",
-   "importance": 3,
-   "categories": [
-    "matchs",
-    "coulisses"
-   ],
-   "equipes": [
-    "Los Angeles Lakers"
-   ],
-   "joueurs": [
-    "Luka Doncic",
-    "Austin Reaves",
-    "Adou Thiero"
-   ],
-   "faits": [
-    "Deux matchs de suite à 42 points, 36,4 points de moyenne (Hoops Rumors, citant Dave McMenamin d'ESPN)",
-    "Austin Reaves : 35 points dans chacun de ces matchs (Hoops Rumors, citant Dan Woike de The Athletic)",
-    "Adou Thiero : 11 points, record en carrière, en 19 minutes (Hoops Rumors)",
-    "Spectrum SportsNet cessera la diffusion des Lakers après la saison (Hoops Rumors, citant Ramona Shelburne d'ESPN)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-21",
-   "vuLe": "2026-12-21T10:00"
   },
   {
    "id": "2026-12-25-analyse-trades-aprons-loterie",
@@ -800,37 +894,28 @@
    "vuLe": "2026-12-23T10:20"
   },
   {
-   "id": "2026-12-15-analyse-magic-black-suggs-sans-stars",
-   "type": "analyse",
-   "titre": "Magic : Black et Suggs portent l'équipe sans Wagner ni Banchero",
-   "resume": "Orlando a écrasé Philadelphie avec ses deux arrières en tête d'affiche, alors que la question du contrat d'Anthony Black se pose.",
-   "angle": "Anthony Black est-il en train de se faire une place durable, et à quel prix pour une franchise déjà taxée ?",
-   "importance": 3,
+   "id": "2026-12-25-trent-jr-blazers-signature-bucks",
+   "type": "actu",
+   "titre": "Gary Trent Jr. signe à Portland après son départ des Bucks",
+   "resume": "Libéré par Milwaukee, Gary Trent Jr. rebondit chez les Blazers selon ESPN, dans le sillage de la sanction de la ligue contre les Bucks.",
+   "importance": 2,
    "categories": [
-    "matchs",
     "mercato"
    ],
    "equipes": [
-    "Orlando Magic"
+    "Portland Trail Blazers",
+    "Milwaukee Bucks"
    ],
    "joueurs": [
-    "Anthony Black",
-    "Jalen Suggs",
-    "Franz Wagner",
-    "Paolo Banchero"
+    "Gary Trent Jr."
    ],
    "faits": [
-    "Black : 26 points, 8 passes face aux Sixers, meilleur match de sa saison (Basket USA)",
-    "Suggs : 26 points, 10 rebonds, 7 passes (Basket USA)",
-    "Wagner et Banchero absents lors de la victoire 133-101 (Basket USA)",
-    "Orlando paierait environ 43 M$ de taxe cette saison, et Black, futur agent libre protégé, pourrait forcer une décision (Tim MacMahon, ESPN)"
+    "Gary Trent Jr. rejoint les Blazers après sa libération par les Bucks, selon Shams Charania (ESPN)",
+    "Selon ESPN, la ligue avait ramené son contrat de 4 ans et 64 M$ à 1 an et 15,2 M$ le 19 décembre, pour contournement du plafond salarial (ESPN)",
+    "Les Bucks voient aussi deux premiers tours de draft (2031, 2032) retirés et une amende de 15 M$ (ESPN)",
+    "Brian Windhorst (ESPN) pense que Milwaukee va échanger ses joueurs à contrats courts contre des choix (ESPN)"
    ],
    "sources": [
-    {
-     "nom": "Basket USA",
-     "url": "https://basketusa.com/news/972074/euphorique-le-magic-gifle-une-nouvelle-fois-les-sixers",
-     "langue": "fr"
-    },
     {
      "nom": "ESPN",
      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
@@ -838,75 +923,8 @@
     }
    ],
    "payant": false,
-   "date": "2026-12-15",
-   "vuLe": "2026-12-15T10:05"
-  },
-  {
-   "id": "2026-12-22-pacers-marche-walker-sheppard",
-   "type": "dossier",
-   "titre": "Pacers : Siakam et Nembhard intouchables, Walker et Sheppard disponibles",
-   "resume": "Selon Marc Stein, Indiana garde ses deux cadres et propose des jeunes à 13,5 M$.",
-   "importance": 3,
-   "categories": [
-    "mercato"
-   ],
-   "equipes": [
-    "Indiana Pacers"
-   ],
-   "joueurs": [
-    "Pascal Siakam",
-    "Andrew Nembhard",
-    "Jarace Walker",
-    "Ben Sheppard"
-   ],
-   "faits": [
-    "Siakam et Nembhard non échangeables en 2026/27 (Marc Stein)",
-    "Walker et Sheppard disponibles, 13,5 M$ à eux deux (Stein, via Hoops Rumors)",
-    "Seconds tours offerts (Shams Charania, ESPN)",
-    "Bilan de 10-15 au moment du papier du 15 décembre (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/steins-latest-pacers-knicks-murphy-bucks-konchar.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-15",
-   "vuLe": "2026-12-22T10:05",
-   "angle": "Indiana sans Haliburton : vendeur ou patient avant le 11 février ?"
-  },
-  {
-   "id": "2026-12-25-wizards-kyshawn-george-quatrieme-quart",
-   "type": "actu",
-   "titre": "Wizards : Kyshawn George, 40 points dans les trois derniers quatrièmes quarts-temps",
-   "resume": "Le jeune ailier de Washington porte son équipe en fin de match.",
-   "importance": 2,
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Washington Wizards"
-   ],
-   "joueurs": [
-    "Kyshawn George"
-   ],
-   "faits": [
-    "George a inscrit 40 points à 13 sur 20 sur les trois derniers quatrièmes quarts-temps, contre 42 points à 16 sur 44 pour le reste de l'équipe (Greg Finberg, WizardsCentral, via Hoops Rumors).",
-    "Les Wizards ont perdu deux de leurs trois derniers matchs (Hoops Rumors).",
-    "George sera éligible à une prolongation l'été prochain (Hoops Rumors)."
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-ad-magic-lavine-dort-wiggins-k-george.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-24",
-   "vuLe": "2026-12-25T10:05"
+   "date": "2026-12-26",
+   "vuLe": "2026-12-26T09:55"
   },
   {
    "id": "2026-12-24-kings-keegan-murray-cheville-capsulite",
@@ -1008,36 +1026,6 @@
    "payant": false,
    "date": "2026-12-22",
    "vuLe": "2026-12-22T21:58"
-  },
-  {
-   "id": "2026-12-25-anciens-nba-europe-butler-perry",
-   "type": "actu",
-   "titre": "Europe : Jared Butler à l'Hapoel Tel-Aviv, Reggie Perry à Besiktas",
-   "resume": "Plusieurs anciens joueurs NBA changent de club en Europe.",
-   "importance": 2,
-   "categories": [
-    "coulisses"
-   ],
-   "equipes": [],
-   "joueurs": [
-    "Jared Butler",
-    "Reggie Perry"
-   ],
-   "faits": [
-    "Jared Butler a rompu avec le Crvena Zvezda lundi puis signé à l'Hapoel Tel-Aviv (Eurohoops via Hoops Rumors).",
-    "Reggie Perry quitte le KK Bosna pour Besiktas, selon le communiqué du club turc (Hoops Rumors).",
-    "Sergio Scariolo devient entraîneur de l'Hapoel Tel-Aviv (Eurohoops via Hoops Rumors)."
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/and-ones-early-trades-warren-butler-scariolo-perry.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-21",
-   "vuLe": "2026-12-25T10:05"
   },
   {
    "id": "2026-12-19-analyse-hornets-quatre-victoires-sans-white-knueppel",
