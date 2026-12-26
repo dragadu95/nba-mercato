@@ -111,9 +111,8 @@ def details(ids):
       OPTIONAL { ?p wdt:P1532 ?sp } OPTIONAL { ?p wdt:P27 ?nat } BIND(COALESCE(?sp, ?nat) AS ?pays)
       OPTIONAL { ?p p:P2048/psn:P2048/wikibase:quantityAmount ?taille }
       OPTIONAL { ?p p:P2067/psn:P2067/wikibase:quantityAmount ?poids }
-      OPTIONAL { ?p wdt:P413 ?poste }
-      SERVICE wikibase:label { bd:serviceParam wikibase:language "fr,en". ?pays rdfs:label ?paysLabel. }
-      OPTIONAL { ?poste rdfs:label ?posteLabel FILTER(LANG(?posteLabel)="en") } }""" % v)
+      OPTIONAL { ?p wdt:P413 ?poste . ?poste rdfs:label ?posteLabel FILTER(LANG(?posteLabel)="en") }
+      SERVICE wikibase:label { bd:serviceParam wikibase:language "fr,en". ?pays rdfs:label ?paysLabel. } }""" % v)
     clubs = sparql("""SELECT ?p ?clubLabel ?de ?a WHERE { %s ?p p:P54 ?s . ?s ps:P54 ?club .
       OPTIONAL { ?s pq:P580 ?de } OPTIONAL { ?s pq:P582 ?a } %s }""" % (v, LAB % "en"))
     prix = sparql("""SELECT ?p ?prixLabel ?q WHERE { %s ?p p:P166 ?s . ?s ps:P166 ?prix .
