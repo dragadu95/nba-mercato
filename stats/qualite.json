@@ -1,16 +1,16 @@
 {
- "genere": "2026-12-26T03:24",
+ "genere": "2026-12-26T10:39",
  "jeux": {
   "articles": {
-   "maj": "2026-12-25T22:40",
+   "maj": "2026-12-26T10:35",
    "statut": "a_jour"
   },
   "calendrier": {
-   "maj": "2026-12-26T03:23",
+   "maj": "2026-12-26T10:39",
    "statut": "a_jour"
   },
   "feuilles": {
-   "maj": "2026-12-26T03:23",
+   "maj": "2026-12-26T10:39",
    "statut": "a_jour"
   },
   "classement": {
@@ -18,7 +18,7 @@
    "statut": "a_jour"
   },
   "videos": {
-   "maj": "2026-12-26T01:16Z",
+   "maj": "2026-12-26T09:28Z",
    "statut": "a_jour"
   },
   "audio": {
@@ -33,22 +33,24 @@
  "matin": {
   "programmes": 5,
   "matchs": 5,
-  "scores": 3,
+  "scores": 5,
   "annules": 0,
   "reportes": 0,
   "confirmes": 0,
   "provisoires": [
    "New York Knicks",
    "Boston Celtics",
-   "Los Angeles Lakers"
+   "Los Angeles Lakers",
+   "Minnesota Timberwolves",
+   "Golden State Warriors"
   ],
   "conflits": [],
   "complets": [],
-  "recommandations": 3,
-  "videos": 2,
+  "recommandations": 5,
+  "videos": 5,
   "doublons": [],
   "date": "2026-12-25",
-  "etat": "encours"
+  "etat": "retard"
  },
  "soirees": {
   "2026-12-15": {
@@ -295,16 +297,16 @@
    "etat": "prete"
   },
   "2026-12-25": {
-   "statut": "indisponible",
+   "statut": "provisoire",
    "matchs": 5,
-   "scores": 3,
+   "scores": 5,
    "feuilles": 0,
    "manque": [
-    "Oklahoma City Thunder @ Minnesota Timberwolves",
-    "Denver Nuggets @ Golden State Warriors",
     "San Antonio Spurs @ New York Knicks",
     "Miami Heat @ Boston Celtics",
-    "Philadelphia 76ers @ Los Angeles Lakers"
+    "Philadelphia 76ers @ Los Angeles Lakers",
+    "Oklahoma City Thunder @ Minnesota Timberwolves",
+    "Denver Nuggets @ Golden State Warriors"
    ],
    "programmes": 5,
    "annules": 0,
@@ -313,17 +315,19 @@
    "provisoires": [
     "New York Knicks",
     "Boston Celtics",
-    "Los Angeles Lakers"
+    "Los Angeles Lakers",
+    "Minnesota Timberwolves",
+    "Golden State Warriors"
    ],
    "conflits": [],
    "complets": [],
-   "recommandations": 3,
-   "videos": 2,
+   "recommandations": 5,
+   "videos": 5,
    "doublons": [],
-   "etat": "encours"
+   "etat": "retard"
   }
  },
  "anomalies": [
-  "soirée du 2026-12-25 indisponible : Oklahoma City Thunder @ Minnesota Timberwolves, Denver Nuggets @ Golden State Warriors, San Antonio Spurs @ New York Knicks, Miami Heat @ Boston Celtics, Philadelphia 76ers @ Los Angeles Lakers"
+  "soirée du 2026-12-25 provisoire : San Antonio Spurs @ New York Knicks, Miami Heat @ Boston Celtics, Philadelphia 76ers @ Los Angeles Lakers, Oklahoma City Thunder @ Minnesota Timberwolves, Denver Nuggets @ Golden State Warriors"
  ]
 }
