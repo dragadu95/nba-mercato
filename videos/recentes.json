@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-26T16:53Z",
+ "maj": "2026-12-26T21:27Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,22 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "U3hNJ-gAzGk",
+   "titre": "🗣️ « J’ai ouvert un Instagram, j’ai vu ma tête avec marqué “57e position de la Draft”. » 🏀",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-26T17:05:43+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=U3hNJ-gAzGk"
+  },
+  {
+   "youtubeId": "Cz3zBcZ6R4g",
+   "titre": "La PERFORMANCE HISTORIQUE de Bam Adebayo avec 83 POINTS en NBA !",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-26T17:00:40+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=Cz3zBcZ6R4g"
+  },
   {
    "youtubeId": "iNPojxPsiAM",
    "titre": "🥹 LE PREMIER DUEL PÈRE-FILS DE L’HISTOIRE DE LA NBA !",
@@ -271,22 +287,6 @@
    "publie": "2026-12-22T13:21:30+00:00",
    "equipes": [],
    "url": "https://www.youtube.com/watch?v=K3pX3DIN5X8"
-  },
-  {
-   "youtubeId": "aylLNeWRLRA",
-   "titre": "😳💥 RYAN DUNN A ENVOYÉ JONATHAN KUMINGA SUR UN POSTER MONUMENTAL !",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-22T11:12:21+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=aylLNeWRLRA"
-  },
-  {
-   "youtubeId": "v6h7ZU03Ohs",
-   "titre": "🇫🇷🤯 TIDJANE SALAÜN EN FEU À 3 POINTS !",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-22T09:46:55+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=v6h7ZU03Ohs"
   }
  ]
 }
