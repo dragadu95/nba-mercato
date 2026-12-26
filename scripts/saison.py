@@ -23,6 +23,10 @@ ET, PARIS = ZoneInfo("America/New_York"), ZoneInfo("Europe/Paris")
 SAISON = 2026
 DOSSIER = "stats"
 BDL, APINBA = "BALLDONTLIE", "API-NBA (API-Sports)"
+DEPUIS = "2026-12-25"  # première soirée pour laquelle nous avons les feuilles de match
+FRANCAIS = {"Victor Wembanyama", "Zaccharie Risacher", "Alexandre Sarr", "Bilal Coulibaly", "Joan Beringer", "Maxime Raynaud",
+            "Noah Penda", "Rudy Gobert", "Nolan Traoré", "Tidjane Salaün", "Guerschon Yabusele", "Moussa Diabaté",
+            "Ousmane Dieng", "Mouhamed Gueye", "Pacôme Dadiet", "Yanic Konan Niederhäuser", "Noa Essengue", "Nicolas Batum"}
 NOMS = {"Los Angeles Clippers": "LA Clippers", "LA Lakers": "Los Angeles Lakers"}
 
 
@@ -83,7 +87,6 @@ def match(g):
     except Exception:
         pass
     if fini:
-        x["sourceScore"] = BDL
         per = [k for k in ("q1", "q2", "q3", "q4", "ot1", "ot2", "ot3")
                if g.get("home_" + k) is not None and g.get("visitor_" + k) is not None]
         if len(per) >= 4:
@@ -233,6 +236,7 @@ def main():
         # la feuille n'est gardée que si les points des joueurs redonnent le score
         if not eq or any(e["total"]["pts"] != (x["sDom"] if e["equipe"] == x["dom"] else x["sExt"]) for e in eq):
             rejets += 1
+            print("BILAN feuille écartée", k, "score", x and (x["sExt"], x["sDom"]), "feuille", eq and [(e["equipe"], e["total"]["pts"]) for e in eq])
             continue
         feuilles[k] = {"date": jour, "ext": x["ext"], "dom": x["dom"], "sExt": x["sExt"], "sDom": x["sDom"],
                        "prolongation": x["prolongation"], "note": x["note"], "equipes": eq, "quarts": x.get("quarts", {}),
@@ -242,10 +246,20 @@ def main():
     for x in sorted(matchs, key=lambda x: (x["date"], x["dateParis"], x["heure"])):
         jours.setdefault(x["date"], []).append(x)
     maintenant = dt.datetime.now(PARIS).strftime("%Y-%m-%dT%H:%M")
+    # à la bascule, rien de l'ancienne source ne doit rester, même si les leaders ne sont pas encore calculables
+    for f in ("moyennes.json", "leaders.json", "feuilles-recentes.json"):
+        chemin = os.path.join(DOSSIER, f)
+        try:
+            with open(chemin, encoding="utf-8") as fh:
+                ancien = "Basketball-Reference" in fh.read()
+        except OSError:
+            continue
+        if ancien:
+            os.remove(chemin)
     ecrire("calendrier.json", {"maj": maintenant, "source": BDL,
                                "note": "Heures de début en heure de Paris. Diffuseurs en France : voir le programme du site.",
                                "jours": jours})
-    ecrire("feuilles.json", {"maj": maintenant, "source": APINBA, "matchs": feuilles}, compact=True)
+    ecrire("feuilles.json", {"maj": maintenant, "source": APINBA, "depuis": DEPUIS, "matchs": feuilles}, compact=True)
     c = classement(matchs, conference)
     dernier = max(x["date"] for x in matchs if x["sExt"] is not None)
     ecrire("classement.json", dict(c, maj=dernier, source=BDL))
