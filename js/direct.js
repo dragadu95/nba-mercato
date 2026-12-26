@@ -7,7 +7,7 @@
   const quart=m=>m.fini?"Terminé":/half/i.test(m.statut)?"Mi-temps":(m.periode>4?"Prolongation":m.periode+(m.periode==1?"er":"e")+" quart-temps")+(m.temps&&!/final/i.test(m.temps)?" · "+m.temps.replace(/^Q\d\s*/i,""):"");
   const dejaPublie=m=>{const c=CAL&&(CAL.jours[m.date]||[]).find(x=>x.dom==m.dom&&x.ext==m.ext);return !!(c&&c.sExt!=null&&c.sDom!=null)};
   function afficher(d){
-    const L=(d&&Array.isArray(d.matchs)?d.matchs:[]).filter(m=>m&&m.dom&&m.ext&&(!m.fini||!dejaPublie(m))).sort((a,b)=>a.fini-b.fini);
+    const L=(d&&Array.isArray(d.matchs)?d.matchs:[]).filter(m=>m&&m.dom&&m.ext&&(!m.fini||!dejaPublie(m)&&!nuitTenue(m.date))).sort((a,b)=>a.fini-b.fini);
     DIRECT=Array.isArray(d&&d.matchs)?d.matchs.filter(m=>m&&m.date&&m.dom&&m.ext&&Number.isFinite(+m.sExt)&&Number.isFinite(+m.sDom)):[];
     const nv=(Array.isArray(d&&d.videos)?d.videos:[]).filter(v=>v&&/^[A-Za-z0-9_-]{11}$/.test(String(v.youtubeId||""))&&Array.isArray(v.equipes));
     const neuf=nv.map(v=>v.youtubeId).join()!=DIRV.map(v=>v.youtubeId).join();DIRV=nv;if(neuf&&view=="videos")vlist();

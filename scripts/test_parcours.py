@@ -998,10 +998,10 @@ async def morning(nav):
     cas = [  # nom, données, instant, état attendu, texte attendu
         ("nuit complète", nuit_test(12), heure(10), "prete", "12/12 résultats disponibles"),
         ("nuit partielle récente : la précédente reste", nuit_test(12, 9), heure(10), "prete", "12/12 résultats disponibles"),
-        ("nuit partielle persistante", nuit_test(12, 9), heure(13), "retard", "Dernières données fiables disponibles"),
+        ("nuit partielle persistante", nuit_test(12, 9), heure(22), "retard", "Dernières données fiables disponibles"),
         ("matchs en cours : la précédente reste", nuit_test(12, 3), heure(3), "prete", "12/12 résultats disponibles"),
-        ("scores provisoires", nuit_test(4, sourceScore="BALLDONTLIE"), heure(10), "actu", "provisoire"),
-        ("feuilles manquantes", nuit_test(4, feuille=False), heure(10), "prete", "4 feuilles à venir"),
+        ("scores provisoires : la précédente reste", nuit_test(4, sourceScore="BALLDONTLIE", prov=True), heure(10), "prete", "4/4 résultats disponibles"),
+        ("feuilles manquantes", nuit_test(4, feuille=False), heure(22), "prete", "4 feuilles à venir"),
         ("match reporté", reporte, heure(10), "prete", "3/3 résultats disponibles"),
         ("nuit sans match", sans, heure(10), "sans", "Pas de match cette nuit"),
         ("doublon au calendrier", double, heure(10), "prete", "4/4"),
@@ -1021,7 +1021,7 @@ async def morning(nav):
 
     # arrivée progressive puis correction, sans recharger la page
     st = nuit_test(12, 3)
-    async with site(st, heure(13), stockage={"nba:catchup": etat(min=30), "nba:mon": json.dumps({"teams": [T[0]], "players": [], "cats": []})}) as s:
+    async with site(st, heure(22), stockage={"nba:catchup": etat(min=30), "nba:mon": json.dumps({"teams": [T[0]], "players": [], "cats": []})}) as s:
         await lance(s)
         await clic(s, "start")
         for _ in range(60):
@@ -1077,7 +1077,7 @@ async def morning(nav):
 
     # relais : un seul score final arrivé avant les stats, la nuit partielle s'affiche en provisoire
     st = nuit_test(4, 0)
-    async with site(st, heure(13)) as s:
+    async with site(st, heure(22)) as s:
         await s.va("", 2200)
         m = st["calendrier"]["jours"][NUIT][0]
         await s.pg.evaluate("m=>{DIRECT=[m];promouvoir();apply(J,true)}", {"date": NUIT, "dom": m["dom"], "ext": m["ext"], "sExt": 90, "sDom": 80, "fini": True, "periode": 4})
@@ -1086,7 +1086,7 @@ async def morning(nav):
         vu(v == [NUIT, 1, 1, "retard", 1], f"relais partiel : {v}")
 
     # nuit partielle : les rechargements ne transforment jamais un match non joué en 0-0
-    async with site(nuit_test(12, 3), heure(13)) as s:
+    async with site(nuit_test(12, 3), heure(22)) as s:
         await s.va("", 2200)
         for _ in range(2):
             await s.pg.evaluate("load()")
@@ -1125,7 +1125,7 @@ async def morning(nav):
         vu("LUS 1" in r.stdout, f"feuille d'un résultat corrigé non relue : {r.stdout[-200:]} {r.stderr[-200:]}")
 
     # la Safe Zone « dernière nuit » reste calée sur la dernière nuit complète
-    async with site(nuit_test(4, 1), heure(13)) as s:
+    async with site(nuit_test(4, 1), heure(22)) as s:
         await s.va("", 2200)
         v = await s.pg.evaluate("d=>[J.scores.date,szProt(d),szProt(J.scores.date)]", J(2))
         vu(v == [NUIT, True, True], f"nuit partielle : la nuit précédente n'est plus protégée ({v})")
