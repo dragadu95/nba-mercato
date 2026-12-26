@@ -1,7 +1,18 @@
 /* Pick & Scroll · Daily Pick : un joueur à découvrir par jour. Tirage et collection restent sur l'appareil (nba:daily). */
 const DPK="nba:daily";
-const DPC=[["dunker","Dunker","💥","jeu"],["shooter","Shooter","🎯","jeu"],["dribbleur","Dribbleur","🌀","jeu"],["passeur","Passeur","🪄","jeu"],["contreur","Contreur","✋","jeu"],["defenseur","Défenseur","🛡️","jeu"],["espoir","Espoir","🌱","talent"],["surprise","Surprends-moi","🎲","hasard"]];
-const DPN=Object.fromEntries(DPC.map(c=>[c[0],c[1]])),DPI=Object.fromEntries(DPC.map(c=>[c[0],c[2]]));
+/* icônes au trait, dessinées pour le site */
+const dpSvg=d=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+const DPC=[["dunker","Dunker",'<circle cx="17" cy="4.5" r="2.5"/><path d="M11 9l4-2.5M11 9l-1 5 4 3v5M10 14l-4 5M11 9L7 7"/><circle cx="8" cy="3.5" r="1.5"/>',"Au-dessus du cercle"],
+["shooter","Shooter",'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3v18M5.6 5.6c4 3.5 4 9.300 0 12.800M18.400 5.600c-4 3.500-4 9.300 0 12.800"/>',"La menace de loin"],
+["dribbleur","Dribbleur",'<circle cx="13" cy="4" r="2"/><path d="M12 8l-2 6 4 3 1 5M10 14l-3 7M12 8l5 4M12 8L8 10"/><circle cx="19" cy="17" r="2.5"/>',"Le ballon au bout des doigts"],
+["passeur","Passeur",'<circle cx="15" cy="12" r="7"/><path d="M8 12h14M15 5v14M2 8h4M1 12h4M2 16h4"/>',"La passe d'abord"],
+["contreur","Contreur",'<path d="M8 13V5a1.5 1.5 0 0 1 3 0v6-8a1.5 1.5 0 0 1 3 0v8-7a1.5 1.5 0 0 1 3 0v9-5a1.5 1.5 0 0 1 3 0v8c0 4-3 6-7 6s-5-2-8-7c-1-2 1-3 3-1z"/>',"Le gardien de la raquette"],
+["defenseur","Défenseur",'<path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z"/>',"Le verrou"],
+["espoir","Espoir",'<path d="M12 21v-8M12 13C12 8 8 6 4 6c0 5 4 7 8 7zM12 11c0-5 4-7 8-7 0 5-4 7-8 7z"/>',"À suivre de près"],
+["radar","Sous les radars",'<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',"Loin des projecteurs"],
+["surprise","Aléatoire",'<path d="M3 7h4c5 0 6 10 11 10h3M3 17h4c2 0 3-1.5 4-3M14 9c1-1.2 2.200-2 4-2h3M18 4l3 3-3 3M18 14l3 3-3 3"/>',"La découverte du jour"]];
+const DPN=Object.fromEntries(DPC.map(c=>[c[0],c[1]])),DPI=Object.fromEntries(DPC.map(c=>[c[0],dpSvg(c[2])])),DPS=Object.fromEntries(DPC.map(c=>[c[0],c[3]]));
+let DPsel="",DPonglet="portrait";
 let DPD=null,DPetat="",DPvue="jour",DPfiche="",DPanim=false,DPT=0,DPF={q:"",cat:"",eq:"",poste:"",pays:"",tri:"recent"};
 const dpJour=(t=Date.now())=>new Date(t).toLocaleDateString("sv-SE",{timeZone:"Europe/Paris"});
 /* millisecondes avant le prochain minuit de Paris (juste aussi aux changements d'heure) */
@@ -37,26 +48,43 @@ function dpFaits(f){const P=(f.postes||[]).join(", ");let t=`${f.nom}, ${dpAge(f
   if(f.pays)t+=` Nationalité sportive : ${f.pays}.`;return t}
 function dpPourquoi(f,cat){const mode=f.categories[cat],pris={dunker:/dunks/,shooter:/3 points/,defenseur:/Défens|Defensive/}[cat];
   if(cat=="surprise")return`<p>Tiré au hasard parmi les ${DPD.joueurs.length} joueurs du catalogue, stars et inconnus à égalité.</p>`;
+  if(cat=="radar")return`<p>Sélection Pick &amp; Scroll : la rédaction (une IA) trouve qu'on parle peu de lui. C'est un avis éditorial, pas une mesure de sa progression.</p>`;
   if(mode=="age")return`<p>Il a ${dpAge(f.naissance)} ans${f.draft&&f.draft.annee?` et a été drafté en ${f.draft.annee}${f.draft.rang?` en ${f.draft.rang}${f.draft.rang==1?"re":"e"} position`:""}`:""}. Ce sont des faits : aucune progression n'est mesurée ni prédite ici.</p>`;
   if(mode=="palmares")return`<p>Choisi sur son palmarès : ${esc((f.palmares||[]).filter(p=>pris&&pris.test(p.titre)).map(p=>p.titre+(p.annee?" "+p.annee:"")).join(", "))}.</p>`;
   return`<p>Sélection Pick &amp; Scroll : la rédaction (une IA) le range parmi les profils « ${esc(DPN[cat])} ». C'est un choix éditorial, pas un classement calculé.</p>`}
-function dpFicheHTML(f,cat){const l=(k,v)=>v?`<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`:"";const suivi=MON.players.includes(f.nom);
+function dpHero(f){const L=sur(()=>photosOf(f.nom))||[],P=(PT[f.nom]||{}).portrait,p=L.find(x=>x!==P)||sur(()=>portraitOf(f.nom));
+  return p?`<img src="${esc(vign(p.url,960))}" data-full="${esc(p.url)}" alt="${esc(f.nom)}" onerror="if(this.dataset.full){this.src=this.dataset.full;this.dataset.full=''}else this.remove()"><small class="dp-cred">${esc(p.credit)}</small>`:""}
+function dpFicheHTML(f,cat){const suivi=MON.players.includes(f.nom),c=colOf([f.equipe]).s;
   const bloc=(t,h)=>h?`<section class="dp-bloc"><h3>${t}</h3>${h}</section>`:"";
-  return`<article class="dp-fiche dp-c-${esc(cat)}"><header>${dpVisuel(f.nom,f.equipe,f.numero)}<p class="dp-k">${DPI[cat]} ${esc(DPN[cat])}</p><h2 tabindex="-1">${esc(f.nom)}</h2><p>${esc(f.equipe)}${f.numero!=null?" · n° "+esc(f.numero):""}</p></header>
-  <dl class="dp-id">${l("Âge",dpAge(f.naissance)+" ans")}${l("Né le",dpDate(f.naissance))}${l("Pays",f.pays)}${l("Poste",(f.postes||[]).join(", "))}${l("Taille",f.taille_cm?dpM(f.taille_cm):"")}${l("Poids",f.poids_kg?f.poids_kg+" kg":"")}${l("Draft",f.draft&&f.draft.annee?f.draft.annee+(f.draft.rang?" · choix "+f.draft.rang:""):"")}</dl>
-  ${bloc("En bref",`<p>${esc(dpFaits(f))}</p>`)}${bloc("Pourquoi ce joueur ?",dpPourquoi(f,cat))}
-  ${bloc("Parcours",(f.parcours||[]).length?`<ol class="dp-par">${f.parcours.map(c=>`<li><b>${esc(c.de||"?")}${c.a&&c.a!=c.de?"–"+esc(c.a):!c.a&&c.club==f.equipe?"– …":""}</b><span>${esc(c.club)}</span></li>`).join("")}</ol>`:"")}
-  ${bloc("Palmarès",(f.palmares||[]).length?`<ul class="dp-palm">${f.palmares.map(p=>`<li>${esc(p.titre)}${p.annee?` <b>${esc(p.annee)}</b>`:""}</li>`).join("")}</ul>`:"")}
+  const tuile=(v,k)=>v||v===0?`<div><b>${esc(v)}</b><small>${k}</small></div>`:"";
+  const ancien=(f.parcours||[]).filter(x=>x.club!=f.equipe&&!(f.equipe=="LA Clippers"&&x.club=="Los Angeles Clippers")),ici=(f.parcours||[]).filter(x=>!ancien.includes(x)).pop();
+  let corps;
+  if(DPonglet=="carriere")corps=bloc("Équipe actuelle",`<p>${esc(f.equipe)}${ici&&ici.de?" · depuis "+esc(ici.de):""}</p>`)
+    +bloc(ancien.length>1?"Anciennes équipes":"Ancienne équipe",ancien.length?`<ul class="dp-par">${ancien.map(x=>`<li><span>${esc(x.club)}</span>${x.de?`<b>${esc(x.de)}${x.a&&x.a!=x.de?"–"+esc(x.a):""}</b>`:""}</li>`).join("")}</ul>`:"")
+    +bloc("Draft",f.draft&&f.draft.annee?`<p>${esc(f.draft.annee)}${f.draft.rang?" · choix "+esc(f.draft.rang):""}</p>`:"")
+    +bloc("Palmarès",(f.palmares||[]).length?`<ul class="dp-palm">${f.palmares.map(x=>`<li>🏆 ${esc(x.titre)}${x.annee?" · "+esc(x.annee):""}</li>`).join("")}</ul>`:"");
+  else if(DPonglet=="jeu"){const L=[...new Set([cat,...Object.keys(f.categories)])].filter(k=>DPN[k]&&k!="surprise");
+    corps=bloc("Pourquoi ce joueur ?",dpPourquoi(f,cat))+bloc("Profils",L.length?`<ul class="dp-profils">${L.map(k=>`<li class="dp-c-${k}">${DPI[k]}<span><b>${DPN[k]}</b><small>${DPS[k]}</small></span></li>`).join("")}</ul>`:"")}
+  else corps=bloc("En bref",`<p>${esc(dpFaits(f))}</p>`)+bloc("Identité",`<p>${f.naissance?"Né le "+esc(dpDate(f.naissance)):""}${f.pays?" · "+esc(f.pays):""}</p>`);
+  const onglet=(k,l)=>`<button type="button" data-dponglet="${k}" aria-pressed="${DPonglet==k}">${l}</button>`;
+  return`<article class="dp-fiche dp-c-${esc(cat)}"><div class="dp-hero" style="${esc(c)}">${dpHero(f)}<div class="dp-titre"><p>Daily Pick</p><h2 tabindex="-1">${esc(f.nom)}</h2><p>${DPS[cat]}</p></div></div>
+  <p class="dp-sous">${esc([(f.postes||[])[0],f.equipe,f.numero!=null?"n° "+f.numero:""].filter(Boolean).join(" · "))}</p>
+  <div class="dp-tuiles">${tuile(f.naissance?dpAge(f.naissance):"","ANS")}${tuile(f.taille_cm?dpM(f.taille_cm):"","TAILLE")}${tuile(f.poids_kg,"KG")}${tuile(f.draft&&f.draft.rang?f.draft.rang:"","CHOIX DRAFT")}</div>
+  <div class="dp-onglets">${onglet("portrait","Portrait")}${onglet("carriere","Carrière")}${onglet("jeu","Jeu")}</div>${corps}
   <div class="jact"><button type="button" class="jsuivre" data-dpsuivre="${esc(f.id)}" aria-pressed="${suivi}">${suivi?"★ Suivi":"☆ Ajouter à Mon NBA"}</button></div>
-  <p class="fpn">Source : <a href="https://www.wikidata.org/wiki/${esc(f.id)}" target="_blank" rel="noopener">Wikidata</a> (CC0), fiche mise à jour le ${esc(dpDate(DPD.maj))}. Un champ absent n'est pas renseigné à la source. Photo, quand il y en a une : Wikimedia Commons, voir « Crédits photos ».</p></article>`}
+  <button type="button" class="dp-ligne" data-dpvue="coll"><b>My Collection</b><span aria-hidden="true">›</span></button>
+  <p class="fpn">Sources : <a href="https://en.wikipedia.org/wiki/Template:${encodeURIComponent((f.equipe=="LA Clippers"?"Los Angeles Clippers":f.equipe)+" roster")}" target="_blank" rel="noopener">effectif Wikipedia</a> (CC BY-SA 4.0) et <a href="https://www.wikidata.org/wiki/${esc(f.id)}" target="_blank" rel="noopener">Wikidata</a> (CC0), au ${esc(dpDate(DPD.maj))}. Un champ absent n'est pas renseigné. Photo : Wikimedia Commons.</p></article>`}
+const DPHERO=`<svg viewBox="0 0 360 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><radialGradient id="dpl"><stop offset="0" stop-color="#ffb066"/><stop offset="1" stop-color="#ff5a1f" stop-opacity="0"/></radialGradient></defs><rect width="360" height="180" fill="#140d0a"/><circle cx="292" cy="40" r="110" fill="url(#dpl)" opacity=".8"/><g fill="#ffd9ae"><circle cx="262" cy="22" r="3"/><circle cx="284" cy="16" r="3"/><circle cx="306" cy="22" r="3"/><circle cx="328" cy="14" r="3"/></g><g fill="none" stroke="#ff7a2f" stroke-opacity=".35" stroke-width="2"><circle cx="255" cy="118" r="54"/><path d="M201 118h108M255 64v108M217 80c26 22 26 54 0 76M293 80c-26 22-26 54 0 76"/></g></svg>`;
 function dpJourHTML(){const e=dpEtat(),x=e.jours[dpJour()];
-  if(x){const f=dpJoueur(x.id);return`<div class="dp-rev${DPanim?" go":""}"><button type="button" class="dp-card dp-c-${esc(x.cat)}" data-dpfiche="${esc(x.id)}">${dpVisuel(x.nom,x.equipe,f&&f.numero)}<span class="dp-k">${DPI[x.cat]} ${esc(DPN[x.cat])}</span><b>${esc(x.nom)}</b><small>${esc([x.poste,x.equipe].filter(Boolean).join(" · "))}</small><span class="dp-voir">Voir la fiche</span></button></div><p class="dp-next" role="timer">Prochaine découverte dans <b id="dpCd"></b></p>`}
-  const g=(t,cle)=>{const L=DPC.filter(c=>c[3]==cle&&dpListe(c[0]).length);return L.length?`<h3 class="msec">${t}</h3><div class="dp-grid">${L.map(c=>`<button type="button" class="dp-cat dp-c-${c[0]}" data-dpcat="${c[0]}"><i aria-hidden="true">${c[2]}</i>${c[1]}</button>`).join("")}</div>`:""};
-  return`<p class="dp-lead">Choisis ton univers : un joueur t'attend. Une découverte par jour.</p>${g("Styles de jeu","jeu")}${g("Talents à découvrir","talent")}${g("Ou laisse faire le hasard","hasard")}`}
+  const coll=`<button type="button" class="dp-ligne" data-dpvue="coll"><span><b>My Collection</b><small>Tes joueurs découverts · ${dpCollection().length}</small></span><span aria-hidden="true">›</span></button>`;
+  const hero=`<div class="dp-banniere">${DPHERO}<div><b>Daily Pick</b><span>Un jour. Un joueur.<br>Une histoire.</span></div></div>`;
+  if(x){const f=dpJoueur(x.id);return hero+`<div class="dp-rev${DPanim?" go":""}"><button type="button" class="dp-card dp-c-${esc(x.cat)}" data-dpfiche="${esc(x.id)}">${dpVisuel(x.nom,x.equipe,f&&f.numero)}<span class="dp-k">${DPN[x.cat]}</span><b>${esc(x.nom)}</b><small>${esc([x.poste,x.equipe].filter(Boolean).join(" · "))}</small><span class="dp-voir">Voir la fiche</span></button></div><p class="dp-next" role="timer">Prochaine découverte dans <b id="dpCd"></b></p>`+coll}
+  return hero+`<h3 class="msec">Choisis ton profil</h3><div class="dp-grid">${DPC.filter(c=>dpListe(c[0]).length).map(c=>`<button type="button" class="dp-cat" data-dpsel="${c[0]}" aria-pressed="${DPsel==c[0]}">${DPI[c[0]]}<span>${c[1]}</span></button>`).join("")}</div>
+  <button type="button" class="dp-go" data-dpcat="${esc(DPsel)}"${DPsel?"":" disabled"}>Révéler mon joueur</button>`+coll}
 function dpGrille(){let L=dpCollection();const q=nrm(DPF.q);
   L=L.filter(x=>(!q||nrm(x.nom).includes(q))&&(!DPF.cat||x.cats.has(DPF.cat))&&(!DPF.eq||x.equipe==DPF.eq)&&(!DPF.poste||x.poste==DPF.poste)&&(!DPF.pays||x.pays==DPF.pays));
   L.sort((a,b)=>DPF.tri=="ancien"?a.date.localeCompare(b.date):b.date.localeCompare(a.date));
-  return L.length?L.map(x=>`<button type="button" class="dp-mini dp-c-${esc(x.cat)}" data-dpfiche="${esc(x.id)}">${dpVisuel(x.nom,x.equipe,(dpJoueur(x.id)||{}).numero)}<b>${esc(x.nom)}</b><small>${[...x.cats].map(c=>DPI[c]).join(" ")} ${esc(dpDate(x.date))}</small></button>`).join(""):`<p class="empty">${dpCollection().length?"Aucune carte avec ces filtres.":"Ta première carte arrive avec ta première découverte."}</p>`}
+  return L.length?L.map(x=>`<button type="button" class="dp-mini dp-c-${esc(x.cat)}" data-dpfiche="${esc(x.id)}">${dpVisuel(x.nom,x.equipe,(dpJoueur(x.id)||{}).numero)}<b>${esc(x.nom)}</b><small>${[...x.cats].map(c=>DPN[c]).join(", ")} · ${esc(dpDate(x.date))}</small></button>`).join(""):`<p class="empty">${dpCollection().length?"Aucune carte avec ces filtres.":"Ta première carte arrive avec ta première découverte."}</p>`}
 function dpCollHTML(){const T=dpCollection(),n=T.length,tot=DPD?DPD.joueurs.length:0;
   const sel=(k,t,V)=>`<select class="in" data-dpf="${k}" aria-label="${t}"><option value="">${t}</option>${V.map(([v,l])=>`<option value="${esc(v)}"${DPF[k]==v?" selected":""}>${esc(l)}</option>`).join("")}</select>`;
   const uniq=k=>[...new Set(T.map(x=>x[k]).filter(Boolean))].sort().map(v=>[v,v]);
@@ -68,19 +96,20 @@ function dpCollHTML(){const T=dpCollection(),n=T.length,tot=DPD?DPD.joueurs.leng
   <p class="fpn" id="dpMsg" role="status">Ta collection reste sur cet appareil. Pense à l'exporter avant de vider ton navigateur.</p>`}
 function dailyPage(){const el=$("vDaily");if(!el||view!="daily")return;clearInterval(DPT);
   if(!DPD&&DPetat!="ko"){dpCharger()}
-  const n=dpCollection().length;
-  const tete=`<div class="vh"><h2>Daily Pick</h2></div><div class="sttabs"><button type="button" data-dpvue="jour" aria-pressed="${DPvue=="jour"}">Aujourd'hui</button><button type="button" data-dpvue="coll" aria-pressed="${DPvue!="jour"}">Ma collection · ${n}</button></div>`;
+  const tete=DPvue=="coll"?`<button type="button" class="mchip" data-dpvue="jour">← Découvrir</button><div class="vh"><h2>My Collection</h2></div>`:`<div class="vh"><h2>Découvrir</h2></div>`;
   let h;
   if(!DPD&&DPetat!="ko")h=`<p class="empty">Chargement…</p>`;
-  else if(!DPD&&DPvue!="coll")h=`<p class="empty">Les fiches sont momentanément indisponibles. <button type="button" class="mchip" data-dpretry>Réessayer</button></p>`;
+  else if(!DPD&&DPvue!="coll")h=`<p class="empty">Les fiches sont momentanément indisponibles. <button type="button" class="mchip" data-dpretry>Réessayer</button></p><button type="button" class="dp-ligne" data-dpvue="coll"><b>My Collection</b><span aria-hidden="true">›</span></button>`;
   else if(DPvue=="fiche"){const f=dpJoueur(DPfiche),x=dpCollection().find(c=>c.id==DPfiche);h=`<button type="button" class="mchip" data-dpvue="retour">← Retour</button>`+(f&&x?dpFicheHTML(f,x.cat):`<p class="empty">${esc(x?x.nom:"Ce joueur")} n'est plus dans le catalogue actuel. Sa carte reste dans ta collection.</p>`)}
   else h=DPvue=="coll"?dpCollHTML():dpJourHTML();
   el.innerHTML=`<div class="wrap dp">${DPvue=="fiche"?"":tete}${h}</div>`;DPanim=false;
   if($("dpCd")){const jour=dpJour(),top=()=>{if(dpJour()!=jour){dailyPage();return}const s=Math.floor(dpReste()/1000);if($("dpCd"))$("dpCd").textContent=`${Math.floor(s/3600)} h ${String(Math.floor(s/60)%60).padStart(2,"0")} min ${String(s%60).padStart(2,"0")} s`};top();DPT=setInterval(()=>{view=="daily"?top():clearInterval(DPT)},1000)}}
 let DPavant="jour";
-document.addEventListener("click",e=>{const t=e.target.closest&&e.target.closest("[data-dpcat],[data-dpfiche],[data-dpvue],[data-dpsuivre],[data-dpexport],[data-dpretry]");if(!t)return;const d=t.dataset;
+document.addEventListener("click",e=>{const t=e.target.closest&&e.target.closest("[data-dpsel],[data-dponglet],[data-dpcat],[data-dpfiche],[data-dpvue],[data-dpsuivre],[data-dpexport],[data-dpretry]");if(!t)return;const d=t.dataset;
+  if(d.dpsel){DPsel=d.dpsel;dailyPage();return}
+  if(d.dponglet){DPonglet=d.dponglet;dailyPage();return}
   if(d.dpcat){if(dpTirer(d.dpcat)){DPanim=true;dailyPage()}return}
-  if(d.dpfiche){DPavant=DPvue;DPfiche=d.dpfiche;DPvue="fiche";dpMesure("daily_fiche");dailyPage();scrollTo(0,0);const h=$("vDaily").querySelector("h2");h&&h.focus({preventScroll:true});return}
+  if(d.dpfiche){DPavant=DPvue;DPfiche=d.dpfiche;DPvue="fiche";DPonglet="portrait";dpMesure("daily_fiche");dailyPage();scrollTo(0,0);const h=$("vDaily").querySelector("h2");h&&h.focus({preventScroll:true});return}
   if(d.dpvue){DPvue=d.dpvue=="retour"?DPavant:d.dpvue;dailyPage();return}
   if(d.dpsuivre){const f=dpJoueur(d.dpsuivre);if(!f)return;const i=MON.players.indexOf(f.nom);if(i<0){MON.players.push(f.nom);dpMesure("daily_suivre")}else MON.players.splice(i,1);monSave();monCard();t.setAttribute("aria-pressed",i<0);t.textContent=i<0?"★ Suivi":"☆ Ajouter à Mon NBA";return}
   if("dpretry" in d){DPetat="";dailyPage();return}

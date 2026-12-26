@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Daily Pick : construit daily/joueurs.json à partir de Wikidata (données structurées CC0) seulement.
+"""Daily Pick : construit daily/joueurs.json à partir des effectifs de Wikipedia (CC BY-SA) et de Wikidata (CC0).
 
 Aucune statistique, aucune lecture de stats/. Les photos ne sont pas copiées ici : la page reprend celles
 de la photothèque, déjà vérifiées (licence, auteur, âge). En cas d'échec ou de résultat douteux, le fichier
@@ -84,25 +84,98 @@ def jour(v):
     return (v or "")[:10]
 
 
-def equipe_nba(nom):
-    n = "LA Clippers" if nom == "Los Angeles Clippers" else nom
-    return n if n in TEAMS else None
-
-
 LAB = 'SERVICE wikibase:label { bd:serviceParam wikibase:language "%s". }'
 
 
+WP = "https://en.wikipedia.org/w/api.php"
+POSTE_WP = {"PG": "Meneur", "SG": "Arrière", "SF": "Ailier", "PF": "Ailier fort", "C": "Pivot", "G": "Arrière", "F": "Ailier"}
+
+
+def wp(params):
+    url = WP + "?" + urllib.parse.urlencode(dict(params, format="json", formatversion="2"))
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    for essai in range(4):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return json.load(r)
+        except Exception as e:
+            if essai == 3:
+                raise
+            print("nouvel essai :", e, file=sys.stderr)
+            time.sleep(5 * (essai + 1))
+
+
+def joueurs_du_modele(texte):
+    """Les lignes « joueur » d'un modèle d'effectif Wikipedia : tout modèle portant first= et last=."""
+    texte = re.sub(r"<!--.*?-->|<ref[^>]*?/>|<ref.*?</ref>", "", texte, flags=re.S)
+    out = []
+    for bloc in re.findall(r"\{\{\s*[^{}|]*player[^{}|]*\|((?:[^{}]|\{\{[^{}]*\}\})*)\}\}", texte, re.I):
+        champs = dict((k.strip().lower(), v.strip()) for k, v in re.findall(r"\|\s*(\w+)\s*=\s*((?:\[\[[^\]]*\]\]|\{\{[^{}]*\}\}|[^|])*)", "|" + bloc))
+        if champs.get("first") and champs.get("last"):
+            out.append(champs)
+    return out
+
+
+def ligne_effectif(c, equipe):
+    nom = f"{c['first']} {c['last']}".strip()
+    titre = c.get("link") or (f"{nom} ({c['dab']})" if c.get("dab") else nom)
+    f = {"nom": nom, "titre": titre, "equipe": equipe}
+    num = c.get("num") or c.get("number") or ""
+    if num.isdigit():
+        f["numero"] = num
+    postes = [POSTE_WP[x] for x in re.split(r"[/\-, ]+", (c.get("pos") or "").upper()) if x in POSTE_WP]
+    if postes:
+        f["postes"] = list(dict.fromkeys(postes))
+    try:
+        cm = round((int(c["ft"]) * 12 + float(c.get("in") or 0)) * 2.54)
+        if 160 <= cm <= 240:
+            f["taille_cm"] = cm
+    except (KeyError, ValueError):
+        pass
+    try:
+        kg = round(float(c["lbs"]) * 0.4536)
+        if 60 <= kg <= 180:
+            f["poids_kg"] = kg
+    except (KeyError, ValueError):
+        pass
+    if m := re.search(r"(\d{4})\D+(\d{1,2})\D+(\d{1,2})", c.get("dob", "")):
+        f["naissance"] = f"{int(m[1]):04d}-{int(m[2]):02d}-{int(m[3]):02d}"
+    return f
+
+
 def effectif():
-    """Joueurs ayant, sur Wikidata, un passage en cours (sans date de fin) dans une franchise NBA."""
-    return sparql("""SELECT ?p ?pLabel ?equipeLabel ?de ?num ?n WHERE {
-      ?equipe wdt:P118 wd:Q155223 .
-      ?p p:P54 ?s . ?s ps:P54 ?equipe .
-      ?p wdt:P106 wd:Q3665646 ; wdt:P569 ?n .
-      FILTER NOT EXISTS { ?s pq:P582 ?fin }  FILTER NOT EXISTS { ?p wdt:P570 ?mort }
-      FILTER(?n > "1984-01-01T00:00:00Z"^^xsd:dateTime)
-      OPTIONAL { ?s pq:P580 ?de }  OPTIONAL { ?s pq:P1618 ?num }
-      SERVICE wikibase:label { bd:serviceParam wikibase:language "en". ?p rdfs:label ?pLabel. ?equipe rdfs:label ?equipeLabel. }
-    }""")
+    """Effectifs actuels : les 30 modèles « roster » de Wikipedia (CC BY-SA), puis l'identifiant Wikidata de chacun."""
+    lignes, vides = [], []
+    for equipe in TEAMS:
+        page = "Los Angeles Clippers" if equipe == "LA Clippers" else equipe
+        r = wp({"action": "query", "prop": "revisions", "rvprop": "content", "rvslots": "main", "redirects": "1",
+                "titles": f"Template:{page} roster"})
+        try:
+            texte = r["query"]["pages"][0]["revisions"][0]["slots"]["main"]["content"]
+        except (KeyError, IndexError):
+            texte = ""
+        L = [ligne_effectif(c, equipe) for c in joueurs_du_modele(texte)]
+        if len(L) < 10:
+            vides.append(equipe)
+            print(f"effectif illisible pour {equipe} ({len(L)} lignes). Début du modèle :\n{texte[:1500]}", file=sys.stderr)
+        lignes.extend(L)
+        time.sleep(1)
+    if len(vides) > 2:
+        sys.exit(f"effectifs illisibles : {vides}. L'ancien fichier est conservé.")
+    ids = {}
+    for i in range(0, len(lignes), 50):
+        lot = [x["titre"] for x in lignes[i:i + 50]]
+        q = wp({"action": "query", "prop": "pageprops", "redirects": "1", "titles": "|".join(lot)})["query"]
+        suite = {x["from"]: x["to"] for x in q.get("normalized", [])}
+        redir = {x["from"]: x["to"] for x in q.get("redirects", [])}
+        props = {x["title"]: x.get("pageprops", {}) for x in q.get("pages", [])}
+        for t in lot:
+            pp = props.get(redir.get(suite.get(t, t), suite.get(t, t)), {})
+            if pp.get("wikibase_item") and "disambiguation" not in pp:
+                ids[t] = pp["wikibase_item"]
+        time.sleep(1)
+    print(f"lignes d'effectif : {len(lignes)}, avec fiche Wikidata : {sum(x['titre'] in ids for x in lignes)}")
+    return [dict(x, id=ids[x["titre"]]) for x in lignes if x["titre"] in ids]
 
 
 def details(ids):
@@ -125,16 +198,10 @@ def details(ids):
 def assemble(lignes, base, clubs, prix, draft, selection, aujourdhui):
     fiches = {}
     for x in lignes:
-        e, i = equipe_nba(x.get("equipeLabel")), qid(x["p"])
-        nom = x.get("pLabel", "")
-        if not e or re.fullmatch(r"Q\d+", nom):
-            continue
-        de = jour(x.get("de"))
-        f = fiches.get(i)
-        if f is None or de > f["_de"]:  # plusieurs passages ouverts : le plus récent
-            num = x.get("num")
-            fiches[i] = {"id": i, "nom": nom, "naissance": jour(x["n"]), "equipe": e, "_de": de,
-                         "numero": int(num) if num and num.isdigit() else None}
+        f = {k: v for k, v in x.items() if k != "titre"}
+        f["numero"] = int(f["numero"]) if f.get("numero") else None
+        fiches[f["id"]] = f
+    x_wp = {x["id"]: x.get("postes") for x in lignes}
     for x in base:
         f = fiches.get(qid(x["p"]))
         if not f:
@@ -149,7 +216,7 @@ def assemble(lignes, base, clubs, prix, draft, selection, aujourdhui):
             if bas <= v <= haut:
                 f.setdefault(dst, v)
         p = POSTES.get((x.get("posteLabel") or "").lower())
-        if p and p not in f.setdefault("postes", []):
+        if p and not x_wp.get(f["id"]) and p not in f.setdefault("postes", []):
             f["postes"].append(p)
     for x in clubs:
         f = fiches.get(qid(x["p"]))
@@ -181,8 +248,7 @@ def assemble(lignes, base, clubs, prix, draft, selection, aujourdhui):
     vus = set()
     out = []
     for f in sorted(fiches.values(), key=lambda f: f["nom"]):
-        f.pop("_de")
-        if not f.get("postes"):  # fiche trop pauvre : écartée
+        if not f.get("postes") or not f.get("naissance"):  # fiche trop pauvre : écartée
             continue
         n = dt.date.fromisoformat(f["naissance"])
         age = aujourdhui.year - n.year - ((aujourdhui.month, aujourdhui.day) < (n.month, n.day))
@@ -213,8 +279,7 @@ def assemble(lignes, base, clubs, prix, draft, selection, aujourdhui):
 def main():
     selection = json.loads(SEL.read_text(encoding="utf-8"))
     lignes = effectif()
-    ids = sorted({qid(x["p"]) for x in lignes if equipe_nba(x.get("equipeLabel"))})
-    print("joueurs trouvés sur Wikidata :", len(ids))
+    ids = sorted({x["id"] for x in lignes})
     tout = [[], [], [], []]
     for i in range(0, len(ids), LOT):
         for acc, part in zip(tout, details(ids[i:i + LOT])):
@@ -237,7 +302,7 @@ def main():
         sys.exit(f"résultat douteux ({len(joueurs)} fiches) : l'ancien fichier est conservé")
     OUT.parent.mkdir(exist_ok=True)
     tmp = OUT.with_suffix(".tmp")
-    tmp.write_text(json.dumps({"maj": aujourdhui.isoformat(), "source": "Wikidata (CC0)", "joueurs": joueurs},
+    tmp.write_text(json.dumps({"maj": aujourdhui.isoformat(), "source": "Wikipedia (CC BY-SA 4.0) et Wikidata (CC0)", "joueurs": joueurs},
                               ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     tmp.replace(OUT)
 
