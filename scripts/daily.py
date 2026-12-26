@@ -229,7 +229,7 @@ def assemble(lignes, base, clubs, prix, draft, selection, aujourdhui):
     for x in prix:
         f = fiches.get(qid(x["p"]))
         nom = x.get("prixLabel", "")
-        if not f or AUTRE_SPORT.search(nom):
+        if not f or AUTRE_SPORT.search(nom) or not re.search(r"\bNBA\b", nom):  # sans « NBA », c'est souvent un trophée universitaire
             continue
         for motif, fr in PRIX:
             if re.search(motif, nom, re.I):

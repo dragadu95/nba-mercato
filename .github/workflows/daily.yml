@@ -2,7 +2,7 @@ name: Daily Pick (Wikidata)
 
 on:
   push:
-    branches: [main, daily-pick]
+    branches: [main, daily-pick, decouvrir]
     paths: [scripts/daily.py, daily/selection.json, .github/workflows/daily.yml]
   schedule:
     - cron: "41 3 * * 1"

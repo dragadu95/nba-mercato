@@ -12,7 +12,11 @@ RANGS = ["pts", "reb", "ast", "blk", "stl"]
 def cle(n):
     n = unicodedata.normalize("NFD", n).encode("ascii", "ignore").decode().lower()
     n = re.sub(r"[^a-z ]", "", n.replace("-", " "))
-    return " ".join(w for w in n.split() if w not in ("jr", "sr", "ii", "iii", "iv"))
+    k = "".join(w for w in n.split() if w not in ("jr", "sr", "ii", "iii", "iv"))
+    return ALIAS.get(k, k)
+
+ALIAS = {"alexandresarr": "alexsarr", "nicolasclaxton": "nicclaxton", "carltoncarrington": "bubcarrington", "ronaldholland": "ronholland",
+         "nahshonhyland": "boneshyland", "sviatoslavmykhailiuk": "svimykhailiuk", "davidjones": "davidjonesgarcia"}
 
 S = {}
 for f in glob.glob(f"{sys.argv[1]}/balldontlie/saisons/*.json"):

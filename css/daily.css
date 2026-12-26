@@ -36,4 +36,8 @@
 .dp-mini{display:grid;gap:4px;align-content:start;text-align:left;padding:8px;border:1px solid var(--line);border-bottom:4px solid var(--dp);border-radius:16px;background:var(--card);color:var(--ink);cursor:pointer}.dp-mini small{color:var(--mut);font-size:11px}
 .dp-save{display:flex;gap:10px;margin-top:16px}.dp-save .mchip{min-height:44px;display:inline-flex;align-items:center;cursor:pointer}
 @media (min-width:640px){.dp-grid,.dp-col{grid-template-columns:repeat(4,1fr)}}
-.tabs .tab{white-space:nowrap}@media (max-width:380px){.tabs .tab{font-size:9.4px;letter-spacing:-.02em}}
+.tabs .tab{white-space:nowrap}@media (max-width:420px){.tabs .tab{font-size:9.4px;letter-spacing:-.02em}}
+.dp-h{font:800 21px/1.2 var(--cond);margin:12px 2px 8px}
+.dp-vols{display:flex;gap:8px;margin-bottom:8px}.dp-vols button{flex:1;min-height:40px;border:1px solid var(--line);border-radius:99px;background:var(--card);color:var(--ink);font:700 13px var(--sans,inherit);cursor:pointer}.dp-vols button[aria-pressed="true"]{background:var(--o);border-color:var(--o);color:#14151a}
+.dp-table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;font-size:13px;font-variant-numeric:tabular-nums}.dp-table th,.dp-table td{padding:7px 4px;text-align:center;border-top:1px solid var(--line)}.dp-table thead th{font-size:11px;color:var(--mut)}
+.dp-courbe svg{width:100%;height:auto;display:block}.dp-courbe text{fill:var(--mut);font-size:11px;text-anchor:middle}.dp-courbe text.v{fill:var(--ink);font-weight:800;font-size:12px}
