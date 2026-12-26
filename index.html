@@ -17,6 +17,7 @@ window.__leger=fetch("data-accueil.json?t="+Date.now(),{cache:"no-store"});windo
 <link rel="stylesheet" href="css/radar.css?v=724b2041">
 <link rel="stylesheet" href="css/mon-nba.css?v=0ea2b1af">
 <link rel="stylesheet" href="css/a-revoir.css?v=69a82dc7">
+<link rel="stylesheet" href="css/daily.css?v=808698a3">
 <link rel="stylesheet" href="css/finitions.css?v=8862d917">
 </head>
 <body class="boot">
@@ -79,6 +80,7 @@ window.__leger=fetch("data-accueil.json?t="+Date.now(),{cache:"no-store"});windo
 
 <div id="vRadar" class="view" hidden></div>
 <div id="vMon" class="view" hidden></div>
+<div id="vDaily" class="view" hidden></div>
 <div id="vPlayer" class="view" hidden><div class="wrap" id="jC"></div></div>
 
 <div id="vSearch" class="view" hidden></div>
@@ -91,6 +93,7 @@ window.__leger=fetch("data-accueil.json?t="+Date.now(),{cache:"no-store"});windo
   <button class="tab" type="button" data-go="home" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7v9h-6v-6H9v6H3z"/></svg>Accueil</button>
   <button class="tab" type="button" data-go="list"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>Le fil</button>
   <button class="tab" type="button" data-go="mon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>Mon NBA<em id="monN"></em></button>
+  <button class="tab" type="button" data-go="daily"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg>Découvrir</button>
   <button class="tab" type="button" data-go="videos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3z" fill="currentColor"/></svg>À revoir<em id="vN"></em></button>
   <button class="tab" type="button" data-go="radar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12 18.4 5.6"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg>Radar</button>
   <button class="tab" type="button" data-go="stats"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 20V11M12 20V5M19 20v-7"/></svg>Stats</button>
@@ -116,10 +119,11 @@ window.__leger=fetch("data-accueil.json?t="+Date.now(),{cache:"no-store"});windo
     <h2 id="mlT" tabindex="-1">Mentions légales</h2>
     <h3>Éditeur</h3><p class="t">Pick &amp; Scroll est un site d'information non commercial, édité à titre non professionnel par un particulier, qui a choisi de rester anonyme comme le permet la loi pour la confiance dans l'économie numérique (art. 1-1, II) ; ses coordonnées sont connues de l'hébergeur.</p>
     <h3>Hébergement</h3><p class="t">Version publique : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis (github.com).<br>Version appli : Anthropic PBC, San Francisco, États-Unis (anthropic.com), dans Claude.</p>
+    <h3>Daily Pick</h3><p class="t">Les effectifs viennent des pages de Wikipedia en anglais (licence CC BY-SA 4.0), les autres informations de Wikidata (CC0).</p>
     <h3>Contenus et intelligence artificielle</h3><p class="t">Les textes (brèves, fiches, grands formats) sont rédigés par Claude, une intelligence artificielle, à partir de plusieurs sources de presse citées et liées sous chaque texte. Ils reprennent des faits, jamais la forme des articles d'origine, qui restent la propriété de leurs médias. Les citations sont courtes et attribuées.</p>
     <p class="t">Les vidéos sont des intégrations YouTube des chaînes officielles des diffuseurs de la NBA en France (Prime Video Sport France, NBA Extra - beIN SPORTS France) ; elles restent hébergées par YouTube. Les photos sont soit des photos génériques de basket publiées sur Unsplash sous la licence Unsplash, soit des photos de Wikimedia Commons sous licence libre ; chacune est créditée avec un lien vers sa page d'origine. Aucun logo n'est repris : les écussons des équipes sont des dessins originaux du site (forme, couleurs et sigle), sans lien avec les logos officiels. Les scores, le classement et les statistiques sont des données factuelles, vérifiées à chaque mise à jour.</p>
     <p class="t">NBA et les noms des franchises sont des marques de leurs propriétaires. Ce site n'est ni affilié à la NBA ou aux équipes, ni approuvé par elles.</p>
-    <h3>Données personnelles</h3><p class="t">Le site ne dépose ni cookie ni traceur publicitaire. L'audience est mesurée avec Umami, sans cookie : pages vues, provenance, type d'appareil, pays et quelques actions (partage, My Catch Up, ouverture d'un article, d'une story, d'une vidéo ou d'une rubrique). Aucune mesure si ton navigateur demande à ne pas être suivi. Les infos « gardées », la liste des articles déjà lus et tes préférences d'affichage sont enregistrées uniquement dans ton navigateur. My Catch Up garde aussi dans ton navigateur ta progression et quelques compteurs d'usage, comptés aussi de façon anonyme dans la mesure d'audience. La lecture d'une vidéo charge le lecteur YouTube (mode sans cookie publicitaire, youtube-nocookie.com). Pour les scores en direct, ton navigateur interroge un relais hébergé par Cloudflare, qui reçoit ton adresse IP.</p>
+    <h3>Données personnelles</h3><p class="t">Le site ne dépose ni cookie ni traceur publicitaire. L'audience est mesurée avec Umami, sans cookie : pages vues, provenance, type d'appareil, pays et quelques actions (partage, My Catch Up, ouverture d'un article, d'une story, d'une vidéo ou d'une rubrique). Aucune mesure si ton navigateur demande à ne pas être suivi. Les infos « gardées », la liste des articles déjà lus et tes préférences d'affichage sont enregistrées uniquement dans ton navigateur. Daily Pick garde dans ton navigateur les joueurs découverts ; quelques actions (découverte, catégorie, ouverture d'une fiche, ajout à Mon NBA, délai depuis ta dernière découverte) sont comptées de façon anonyme. My Catch Up garde aussi dans ton navigateur ta progression et quelques compteurs d'usage, comptés aussi de façon anonyme dans la mesure d'audience. La lecture d'une vidéo charge le lecteur YouTube (mode sans cookie publicitaire, youtube-nocookie.com). Pour les scores en direct, ton navigateur interroge un relais hébergé par Cloudflare, qui reçoit ton adresse IP.</p>
     <h3>Retrait, rectification, droit de réponse</h3><p class="t">Pour demander le retrait ou la correction d'un contenu (ayant droit, personne citée), ouvre une demande sur <a href="https://github.com/dragadu95/nba-mercato/issues" target="_blank" rel="noopener">github.com/dragadu95/nba-mercato/issues</a>. Le contenu visé est retiré en attendant l'examen de la demande.</p>
   </article>
 </div>
@@ -139,6 +143,7 @@ window.__leger=fetch("data-accueil.json?t="+Date.now(),{cache:"no-store"});windo
 <script src="js/programme.js?v=46d39d1d"></script>
 <script src="js/accueil.js?v=962ab9d6"></script>
 <script src="js/a-revoir.js?v=6bff1c67"></script>
+<script src="js/daily.js?v=d4689f0f"></script>
 <script src="js/fil.js?v=ea286981"></script>
 <script src="js/stats.js?v=733ceb7f"></script>
 <script src="js/watch.js?v=df9fdaac"></script>
@@ -146,11 +151,11 @@ window.__leger=fetch("data-accueil.json?t="+Date.now(),{cache:"no-store"});windo
 <script src="js/stories.js?v=d834f943"></script>
 <script src="js/mon-nba.js?v=6360dcb9"></script>
 <script src="js/audio.js?v=1a25873d"></script>
-<script src="js/navigation.js?v=5f3ba17f"></script>
+<script src="js/navigation.js?v=0a2141c6"></script>
 <script src="js/lecteur.js?v=5601fd65"></script>
 <script src="js/donnees-stats.js?v=0f3f3354"></script>
 <script src="js/match.js?v=e9ef2818"></script>
-<script src="js/donnees.js?v=a7616ea7"></script>
+<script src="js/donnees.js?v=7682822e"></script>
 <script src="js/liens.js?v=af1bd33f"></script>
 <script src="js/chargement.js?v=e7722b3e"></script>
 <script src="js/direct.js?v=1cefb2f0"></script>
