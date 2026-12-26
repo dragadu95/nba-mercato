@@ -37,7 +37,8 @@ def saison(m):
 
 def texte(s):
     s = re.sub(r"<!--.*?-->|<ref[^>]*/>|<ref.*?</ref>", "", s, flags=re.S)
-    s = re.sub(r"\{\{\s*(?:nba ?y|nbafy)\s*\|\s*(\d{4})\s*(?:\|\s*(\w+))?[^}]*\}\}", saison, s, flags=re.I)
+    s = re.sub(r"\{\{\s*nba ?y\s*\|\s*(\d{4})\s*(?:\|\s*(\w+))?[^}]*\}\}", saison, s, flags=re.I)
+    s = re.sub(r"\{\{\s*nbafy\s*\|\s*(\d{4})[^}]*\}\}", r"\1", s, flags=re.I)
     s = re.sub(r"\{\{\s*(?:nasg|nbaasg|asg|nba all-star game)[^|}]*\|\s*(\d{4})[^}]*\}\}", r"\1", s, flags=re.I)
     s = re.sub(r"\{\{\s*(?:nowrap|nobr)\s*\|((?:[^{}]|\{\{[^{}]*\}\})*)\}\}", r"\1", s, flags=re.I)
     s = re.sub(r"\[\[(?:[^\]|]*\|)?([^\]]*)\]\]", r"\1", s)
