@@ -36,7 +36,7 @@ function szCfg(){document.body.classList.toggle("immersion",imm());document.quer
   $("szML").innerHTML=N.length?N.slice(0,3).map(d=>`<p><b>${esc(nightLabel(d))}</b><br>${CAL.jours[d].map(x=>esc(shortT(x.ext)+" – "+shortT(x.dom))).join(" · ")}</p>`).join("")+(N.length>3?`<p>Et ${N.length-3} soirées plus anciennes.</p>`:""):"<p>Aucun match joué dans la période.</p>"}
 function szRegler(n){SZP=n;try{localStorage.setItem("nba:szp",String(n))}catch(e){}RV.clear();PHC={k:"",m:new Map()};rerender();renderGames();szSuite();szCfg()}
 document.addEventListener("change",e=>{if(e.target.id=="szP")szRegler(e.target.value=="n"?3:+e.target.value);else if(e.target.id=="szN"){const n=Math.round(+e.target.value);szRegler(Math.max(3,Math.min(12,n||3)))}});
-function szSuite(){try{szCfg();if(view=="stats")stats();if(window.radarRefresh)radarRefresh();if(!$("rd").hidden&&openId)openRd(openId);if(!$("fmd").hidden&&fmKey)openFm(fmKey)}catch(e){}}
+function szSuite(){try{szCfg();if(view=="stats")stats();if(view=="daily")dailyPage();if(window.radarRefresh)radarRefresh();if(!$("rd").hidden&&openId)openRd(openId);if(!$("fmd").hidden&&fmKey)openFm(fmKey)}catch(e){}}
 /* bandeau au-dessus de « La nuit » quand les résultats affichés ne sont pas ceux de la nuit dernière */
 function bandeauNuit(){const b=$("nmatch"),e=etatNuit();b.hidden=!e;if(!e){b.innerHTML="";return}
   const n=nightLabel(String((J.scores||{}).date||"")).replace("Nuit du","du"),suite=e=="vide"?prochainMatch():"";

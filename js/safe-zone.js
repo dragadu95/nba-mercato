@@ -44,7 +44,7 @@ document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest
 document.addEventListener("click",e=>{if(e.target.closest&&e.target.closest("[data-szoff]")){e.stopPropagation();$("nsp").click();return}},true);
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-sz]");if(!b)return;e.stopPropagation();RV.add(b.dataset.sz);
   if(!$("fmd").hidden&&sur(()=>FM)){renderFm();return}
-  if(!$("rd").hidden&&openId)openRd(openId);else{rerender();sur(()=>{if(view=="stats")stats()});sur(()=>renderGames())}},true);
+  if(!$("rd").hidden&&openId)openRd(openId);else{rerender();sur(()=>{if(view=="stats")stats()});sur(()=>{if(view=="daily")dailyPage()});sur(()=>renderGames())}},true);
 /* Vidéos : le lecteur YouTube signale lui-même une vidéo bloquée (droits, pays, intégration). On la retient 3 jours. */
 const VBK="nba:vbad";let VBAD={},VDUR={};
 /* un stockage abîmé ou d'un autre format ne doit rien bloquer : on repart de vide pour la seule valeur en cause */

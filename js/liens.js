@@ -4,7 +4,7 @@ const slugD=t=>String(t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toL
 const TITRE0=document.title;
 /* identifiant neutre d'un article (mêmes lettres que scripts/pages.py) : les adresses ne contiennent jamais le titre, donc jamais le score */
 function codeA(id){let h=2166136261;for(const c of new TextEncoder().encode(String(id))){h^=c;h=Math.imul(h,16777619)}return(h>>>0).toString(16).padStart(8,"0")}
-const STU={c:"classement",l:"leaders",k:"calendrier",w:"watch"},VUT={list:"Le fil",videos:"À revoir",radar:"Radar des rumeurs",stats:"Stats",mon:"Mon NBA",team:"Équipe"};
+const STU={c:"classement",l:"leaders",k:"calendrier"},VUT={list:"Le fil",videos:"À revoir",radar:"Radar des rumeurs",stats:"Stats",mon:"Mon NBA",team:"Équipe"};
 let fmKey="";
 /* Partage : la page statique (avec aperçu) quand elle ne peut rien dévoiler, sinon le lien direct dans l'appli (aperçu neutre) */
 const SITE="https://pickandscroll.fr/";
@@ -42,6 +42,7 @@ function dlOpen(){const m=/^#\/([a-z-]+)(?:\/(.+))?$/.exec(location.hash);if(!m)
   if(k=="radar"&&v){go("radar");return !window.radarDossier||window.radarDossier(v)}
   if(k=="videos"||k=="radar"){go(k);return true}
   if(k=="mon-nba"){go("mon");return true}
+  if(k=="stats"&&v=="watch"){DVsec="watch";DPvue="jour";go("daily");dailyPage();return true}  /* anciens liens vers NBA Watch */
   if(k=="stats"){const t=Object.keys(STU).find(x=>STU[x]==v);go("stats");if(t){stVoulu=t;setTab(t,true)}return true}
   if(k=="equipe"){const t=TEAMS.find(x=>slugD(x)==v);if(v&&!t)return false;go("team",t);return true}
   if(k!="joueur")return false;
