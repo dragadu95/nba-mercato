@@ -1,16 +1,16 @@
 {
- "genere": "2026-12-26T18:51",
+ "genere": "2026-12-26T19:17",
  "jeux": {
   "articles": {
    "maj": "2026-12-26T10:35",
    "statut": "a_jour"
   },
   "calendrier": {
-   "maj": "2026-12-26T18:51",
+   "maj": "2026-12-26T19:17",
    "statut": "a_jour"
   },
   "feuilles": {
-   "maj": "2026-12-26T18:51",
+   "maj": "2026-12-26T19:17",
    "statut": "a_jour"
   },
   "classement": {
@@ -31,26 +31,20 @@
   }
  },
  "matin": {
-  "programmes": 5,
-  "matchs": 5,
-  "scores": 5,
+  "programmes": 8,
+  "matchs": 8,
+  "scores": 0,
   "annules": 0,
   "reportes": 0,
-  "confirmes": 5,
+  "confirmes": 0,
   "provisoires": [],
   "conflits": [],
-  "complets": [
-   "New York Knicks",
-   "Boston Celtics",
-   "Los Angeles Lakers",
-   "Minnesota Timberwolves",
-   "Golden State Warriors"
-  ],
-  "recommandations": 5,
-  "videos": 5,
+  "complets": [],
+  "recommandations": 0,
+  "videos": 0,
   "doublons": [],
-  "date": "2026-12-25",
-  "etat": "prete"
+  "date": "2026-12-26",
+  "etat": "encours"
  },
  "soirees": {
   "2026-12-15": {
