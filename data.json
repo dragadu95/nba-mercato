@@ -1,10 +1,10 @@
 {
- "quand": "le 26 décembre à 10h35",
+ "quand": "le 26 décembre à 22h37",
  "retenir": [
-  "Boston a écrasé Miami 131-85 à Noël et compte 11 victoires de suite en saison régulière.",
-  "LeBron James a gagné son retour à Los Angeles avec Philadelphie (126-104), face à des Lakers privés de Luka Doncic.",
-  "Nikola Jokic a signé son 205e triple-double à San Francisco, Shai Gilgeous-Alexander et Jared McCain ont fait tomber Minnesota.",
-  "Mercato : Gary Trent Jr. libéré par Milwaukee viserait Portland, et Denver étudierait une séparation avec DeMar DeRozan."
+  "Wembanyama s'est tordu la cheville gauche sur le pied de Towns à Noël, mais il est revenu finir à 41 points ; Charles Barkley a dénoncé le geste.",
+  "Charter et Spectrum SportsNet ont assigné les Lakers en justice pour se dégager d'un contrat TV d'environ 200 M$ par an.",
+  "Le Jazz a officiellement coupé Kobe Bufkin, et Darryn Peterson manquera encore au moins une semaine.",
+  "Mercato : Jalen Smith, Tre Jones et Norman Powell seraient les Bulls les plus échangeables, selon The Athletic."
  ],
  "scores": {
   "date": "2026-12-05",
@@ -117,6 +117,343 @@
  ],
  "articles": [
   {
+   "id": "2026-12-26-wembanyama-cheville-towns-flagrante-barkley",
+   "titre": "Cheville tordue sur le pied de Towns : Wembanyama s'inquiète, Barkley dénonce le geste",
+   "resume": "Au troisième quart-temps de Spurs-Knicks, Victor Wembanyama s'est tordu la cheville gauche en retombant sur le pied de Karl-Anthony Towns, sanctionné d'une faute flagrante 1. Le Français est revenu pour finir à 41 points, et Charles Barkley a dénoncé l'action sur ESPN.",
+   "fiche": {
+    "quoi": "La scène s'est jouée au troisième quart-temps du match de Noël au Madison Square Garden. Sur un tir à mi-distance, Victor Wembanyama est retombé sur le pied de Karl-Anthony Towns et s'est tordu la cheville gauche, rapporte Parlons Basket. Il est resté quelques instants au sol, a converti ses deux lancers francs, puis a rejoint le vestiaire en boitant.\nAprès visionnage des images, les arbitres ont infligé à Towns une faute flagrante de niveau 1, pour ne pas avoir laissé au tireur son espace de réception. Wembanyama est revenu rapidement sur le parquet, selon BeBasket, et a marqué 18 de ses 41 points dans le dernier quart-temps de la victoire 93-91 des Spurs.\nÀ 1 min 03 de la fin, c'est encore lui qui a provoqué la sixième faute de Towns sur un tir à trois points réussi, avant de convertir le lancer supplémentaire. Sur le plateau d'Inside the NBA, sur ESPN, Charles Barkley a lancé : « That's a dirty play. » Il reproche à Towns d'avoir répété le geste trois fois sans chercher à contrer ; Shaquille O'Neal s'est montré plus mesuré.",
+    "chiffres": [
+     "41 points et 13 rebonds pour Wembanyama, dont 18 au 4e quart-temps",
+     "Spurs 93, Knicks 91 au Madison Square Garden",
+     "Faute flagrante de niveau 1 pour Towns",
+     "Towns : 15 points, 11 rebonds, sorti pour six fautes à 1 min 03 de la fin",
+     "Spurs : 27 victoires, 6 défaites (Parlons Basket)"
+    ],
+    "contexte": "Wembanyama a lui-même mis des mots sur l'épisode juste après le match : selon BeBasket, il a jugé ces torsions de cheville parmi les pires de sa carrière et estimé que les défenses se montrent de plus en plus agressives avec lui. Parlons Basket rappelle qu'il s'était déjà tordu la cheville contre les Pelicans plus tôt dans la saison, sans quitter la rencontre.\nCe match avait une saveur particulière : le Français a reconnu auprès de Michael C. Wright (ESPN) que la finale perdue contre les Knicks en juin lui avait laissé de profondes cicatrices. San Antonio a pris la première place de l'Ouest à l'issue de sa tournée new-yorkaise, d'après BeBasket, alors que New York a concédé une quatrième défaite de suite. Les Spurs restent privés de De'Aaron Fox et de Keldon Johnson, tous deux touchés aux ischio-jambiers droits et absents pour les prochains matchs, selon Jared Weiss (The Athletic).",
+    "analyse": "L'enjeu dépasse la polémique de plateau. Un intérieur qui tire à mi-distance retombe dans la zone où se placent les défenseurs : la règle sur l'espace d'atterrissage existe précisément pour ce cas, et la flagrante sifflée montre que les arbitres l'appliquent.\nPour San Antonio, la vraie question est physique. Sans Fox ni Keldon Johnson, Wembanyama porte encore plus l'attaque, et la manière dont il a fini le match, avec 18 points dans le dernier quart, montre qu'il accepte ce rôle. Mais chaque contact de ce type rappelle que la saison des Spurs repose sur deux chevilles.",
+    "suite": "Les pages consultées ne signalent aucune absence prévue pour Wembanyama après ce match. Les Spurs devront composer encore quelques matchs sans Fox ni Keldon Johnson.",
+    "sources": [
+     {
+      "nom": "BeBasket (Barkley)",
+      "url": "https://www.bebasket.fr/victor-wembanyama-charles-barkley-denonce-le-sale-geste-de-karl-anthony-towns"
+     },
+     {
+      "nom": "Parlons Basket",
+      "url": "https://www.parlons-basket.com/2026/12/26/nba-tu-peux-blesser-quelquun-comme-ca-karl-anthony-towns-accuse-davoir-volontairement-blesse-wembanyama/"
+     },
+     {
+      "nom": "BeBasket (après-match)",
+      "url": "https://www.bebasket.fr/victor-wembanyama-esquive-les-pieds-tendus-et-mene-les-spurs-vers-une-victoire-de-noel-tout-en-sauvant-sa-cheville"
+     },
+     {
+      "nom": "Hoops Rumors (Southwest Notes)",
+      "url": "https://www.hoopsrumors.com/2026/12/southwest-notes-flagg-wembanyama-fox-johnson-vanvleet.html"
+     }
+    ]
+   },
+   "categories": [
+    "matchs",
+    "francais"
+   ],
+   "equipes": [
+    "San Antonio Spurs",
+    "New York Knicks"
+   ],
+   "joueurs": [
+    "Victor Wembanyama",
+    "Karl-Anthony Towns",
+    "De'Aaron Fox",
+    "Keldon Johnson"
+   ],
+   "source": "BeBasket",
+   "langue": "fr",
+   "url": "https://www.bebasket.fr/victor-wembanyama-charles-barkley-denonce-le-sale-geste-de-karl-anthony-towns",
+   "date": "2026-12-26",
+   "une": true,
+   "ajouteLe": "2026-12-26T22:37"
+  },
+  {
+   "id": "2026-12-26-jazz-kobe-bufkin-coupe-officielle",
+   "titre": "C'est officiel : le Jazz coupe Kobe Bufkin",
+   "resume": "Annoncée le 24 décembre par Michael Scotto, la séparation est confirmée : Utah a placé Kobe Bufkin sur waivers. S'il n'est réclamé par aucune équipe, l'ancien 15e choix de draft deviendra agent libre.",
+   "fiche": {
+    "quoi": "Le Utah Jazz a annoncé par communiqué, le 26 décembre, avoir placé Kobe Bufkin sur waivers, rapporte Hoops Rumors. Michael Scotto (HoopsHype) avait révélé cette intention deux jours plus tôt, en ajoutant que le meneur devrait susciter l'intérêt d'équipes rivales.\nBufkin était sous contrat two-way. S'il n'est pas réclamé, il deviendra agent libre sans restriction.",
+    "chiffres": [
+     "15e choix de la draft 2023",
+     "43 matchs NBA en trois saisons",
+     "G League : 19,9 points et 4,7 passes en 14 matchs avec les Salt Lake City Stars"
+    ],
+    "contexte": "Signé par Utah en octobre, Bufkin n'a fait qu'une brève apparition en NBA cette saison. Son départ libère un emplacement two-way, à côté de Harrison Ingram et Jonas Aidoo. Le Jazz devra aussi décider dans les deux semaines s'il garantit les contrats de Mo Bamba et Cam Thomas pour le reste de la saison.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/jazz-to-waive-kobe-bufkin.html"
+     }
+    ]
+   },
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Utah Jazz"
+   ],
+   "joueurs": [
+    "Kobe Bufkin"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/jazz-to-waive-kobe-bufkin.html",
+   "date": "2026-12-26",
+   "rumeur": {
+    "degre": "officiel",
+    "insider": "Michael Scotto",
+    "media": "HoopsHype",
+    "equipes": [
+     "Utah Jazz"
+    ],
+    "joueurs": [
+     "Kobe Bufkin"
+    ],
+    "dossier": "jazz-kobe-bufkin",
+    "type": "agent_libre",
+    "date_fait": "2026-12-26",
+    "resume": "Le Jazz a officiellement placé Kobe Bufkin sur waivers ; sans réclamation, il deviendra agent libre."
+   },
+   "fait": {
+    "id": "jazz-bufkin-coupe",
+    "apport": "confirmation"
+   },
+   "ajouteLe": "2026-12-26T22:37"
+  },
+  {
+   "id": "2026-12-26-trey-murphy-iii-echange-nets-pelicans-retrouvailles",
+   "titre": "Trey Murphy III raconte le choc de son échange, avant de retrouver les Pelicans",
+   "resume": "Confié à Jared Weiss (The Athletic), Trey Murphy III dit avoir eu le cœur serré à l'annonce de son départ de La Nouvelle-Orléans. L'ailier des Nets affronte son ancienne équipe samedi à Brooklyn.",
+   "fiche": {
+    "quoi": "Trey Murphy III avait entendu les rumeurs depuis longtemps, mais l'annonce de son échange l'a quand même secoué. « My heart sank », a-t-il confié à Jared Weiss (The Athletic), selon Hoops Rumors, en expliquant que sa vie avait basculé le temps d'un coup de fil.\nIl y a un peu plus de deux semaines, les Pelicans l'ont envoyé à Brooklyn avec Jordan Poole, contre Michael Porter Jr., Terance Mann, deux premiers tours et deux seconds tours de draft.",
+    "chiffres": [
+     "Contrat de 4 ans et 112 M$, dont il joue la 2e saison",
+     "15,5 points, 4,2 rebonds et 2,2 passes en 5 matchs avec les Nets"
+    ],
+    "contexte": "Choisi au premier tour de la draft 2021 par La Nouvelle-Orléans, Murphy retrouve les Pelicans samedi à Brooklyn. Il pourra de nouveau être échangé avant la date limite de février si les Nets le souhaitent, note Hoops Rumors.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors (d'après The Athletic)",
+      "url": "https://www.hoopsrumors.com/2026/12/trey-murphys-heart-sank-when-pelicans-dealt-him.html"
+     }
+    ]
+   },
+   "categories": [
+    "mercato",
+    "matchs"
+   ],
+   "equipes": [
+    "Brooklyn Nets",
+    "New Orleans Pelicans"
+   ],
+   "joueurs": [
+    "Trey Murphy III",
+    "Jordan Poole"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/trey-murphys-heart-sank-when-pelicans-dealt-him.html",
+   "date": "2026-12-26",
+   "ajouteLe": "2026-12-26T22:37"
+  },
+  {
+   "id": "2026-12-26-lakers-assignes-charter-spectrum-sportsnet-droits-tv",
+   "titre": "Droits TV : Charter assigne les Lakers en justice pour se dégager du contrat de 200 M$ par an",
+   "resume": "Charter, Spectrum SportsNet et des sociétés affiliées ont saisi un tribunal fédéral de Californie le 23 décembre. Ils demandent qu'on déclare Charter non tenu par le contrat local des Lakers, alors que la chaîne a prévenu qu'elle ne verserait pas ses redevances à partir du 31 décembre.",
+   "fiche": {
+    "quoi": "Charter Communications, sa chaîne Spectrum SportsNet et des sociétés affiliées ont déposé plainte contre les Los Angeles Lakers le mercredi 23 décembre, devant la cour fédérale du district central de Californie, rapporte Baxter Holmes (ESPN, repris par ABC7). C'est une action préventive, lancée huit jours après la menace de poursuites des Lakers.\nLa plainte demande au juge de déclarer que Charter n'a aucune obligation ni responsabilité au titre du contrat de diffusion, et que les Lakers ne peuvent pas contraindre SportsNet à continuer de l'exécuter. Elle ne demande pas de dire que SportsNet ne doit pas l'argent, précise ESPN, et Charter ne réclame aucune compensation financière aux Lakers, selon Front Office Sports.\nLe 14 décembre, SportsNet avait écrit aux Lakers qu'il ne prévoyait pas de verser ses redevances à partir de l'échéance du 31 décembre, tout en proposant de diffuser les matchs jusqu'à la fin de la saison régulière. Dans sa réponse du 15 décembre, le président de l'équipe, Lon Rosen, a qualifié cette proposition de vol, selon ESPN.",
+    "chiffres": [
+     "Environ 200 M$ par an : le contrat TV local des Lakers",
+     "2 622 491 $ par match de saison régulière cette saison (ESPN)",
+     "3 496 654 $ par match de playoffs",
+     "Contrat jusqu'en 2031-32, prolongeable jusqu'en 2036-37",
+     "Résiliation possible si un paiement reste impayé 5 jours"
+    ],
+    "contexte": "L'accord a été signé en 2011 avec Time Warner Cable, racheté par Charter en 2015. Le tarif par match de saison régulière est passé de 1,5 M$ en 2012-13 à plus de 2,6 M$ aujourd'hui. Pour Charter, seul SportsNet est partie au contrat, a fait savoir un porte-parole cité par ESPN et Front Office Sports. Les Lakers ont répondu que la diffusion ininterrompue des matchs restait leur priorité. Selon Front Office Sports, la chaîne continue pour l'instant de diffuser les rencontres, et le site de l'équipe l'affiche toujours comme diffuseur.",
+    "analyse": "Le calendrier rend le dossier pressant : l'échéance du 31 décembre, puis le délai de cinq jours, ouvrent aux Lakers la possibilité de résilier le contrat dès janvier. En saisissant la justice la première, Charter cherche surtout à protéger la maison mère, sans contester que sa filiale doive l'argent.\nL'affaire dépasse Los Angeles. Basket USA, s'appuyant sur The Athletic, explique que la baisse des droits locaux des Lakers pèserait aussi sur les revenus partagés de la ligue (le BRI) : comme les Knicks sont comptés au même niveau, 50 M$ de moins pour Los Angeles creuseraient un manque de 100 M$. Un conflit de télévision locale peut donc avoir des effets à l'échelle de toute la ligue.",
+    "suite": "Le premier paiement non versé tombe le 31 décembre. D'ici là, trois des quatre derniers matchs de l'année des Lakers sont prévus sur SportsNet, selon Front Office Sports.",
+    "sources": [
+     {
+      "nom": "ESPN via ABC7",
+      "url": "https://abc7.com/post/lawsuit-asks-judge-rule-charter-has-no-obligation-liability-lakers-tv-deal/20192530/"
+     },
+     {
+      "nom": "Front Office Sports",
+      "url": "https://frontofficesports.com/article/lakers-sued-by-charter-over-200m-annual-tv-deal/"
+     },
+     {
+      "nom": "Basket USA",
+      "url": "https://basketusa.com/news/982259/le-conflit-entre-les-lakers-et-leur-diffuseur-pourrait-couter-double-a-la-nba"
+     }
+    ]
+   },
+   "categories": [
+    "coulisses"
+   ],
+   "equipes": [
+    "Los Angeles Lakers"
+   ],
+   "joueurs": [],
+   "source": "ESPN",
+   "langue": "en",
+   "url": "https://abc7.com/post/lawsuit-asks-judge-rule-charter-has-no-obligation-liability-lakers-tv-deal/20192530/",
+   "date": "2026-12-26",
+   "fait": {
+    "id": "lakers-spectrum-droits-tv",
+    "apport": "nouveau"
+   },
+   "ajouteLe": "2026-12-26T22:37"
+  },
+  {
+   "id": "2026-12-26-bulls-caleb-wilson-retour-pistons-main",
+   "titre": "Bulls : Caleb Wilson attendu de retour contre Detroit après plus de six semaines d'absence",
+   "resume": "Le rookie, quatrième choix de la dernière draft, est annoncé probable pour le match de samedi contre les Pistons, selon Joel Lorenzi (The Athletic). Il s'était fracturé la main droite le 11 novembre.",
+   "fiche": {
+    "quoi": "Caleb Wilson devrait rejouer samedi contre les Detroit Pistons, rapporte Hoops Rumors d'après Joel Lorenzi (The Athletic) : il est désormais annoncé probable. Le rookie des Bulls est absent depuis sa fracture de la main droite, le 11 novembre. L'entraîneur Tiago Splitter avait laissé entendre la semaine précédente que son retour approchait.",
+    "chiffres": [
+     "4e choix de la draft 2026",
+     "18,9 points, 6,2 rebonds et 1,8 interception en 10 matchs",
+     "Chicago : 1-9 sur ses 10 premiers matchs, 12-8 sur les 20 manqués par Wilson"
+    ],
+    "contexte": "Paradoxe, les Bulls se sont redressés en son absence. Josh Giddey assure que Wilson n'aura aucun mal à se réintégrer, selon K.C. Johnson (Chicago Sports Network). Noa Essengue (hanche) est lui aussi probable, alors que Jalen Smith (mollet) et Patrick Williams (ischio-jambiers) restent absents.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/caleb-wilson-expected-to-return-for-bulls-saturday.html"
+     },
+     {
+      "nom": "Hoops Rumors (Bulls Notes)",
+      "url": "https://www.hoopsrumors.com/2026/12/bulls-notes-deadline-approach-trade-tiers-wilson-more.html"
+     }
+    ]
+   },
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "Chicago Bulls",
+    "Detroit Pistons"
+   ],
+   "joueurs": [
+    "Caleb Wilson",
+    "Josh Giddey",
+    "Noa Essengue"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/caleb-wilson-expected-to-return-for-bulls-saturday.html",
+   "date": "2026-12-26",
+   "ajouteLe": "2026-12-26T22:37"
+  },
+  {
+   "id": "2026-12-26-jazz-darryn-peterson-absent-une-semaine-de-plus",
+   "titre": "Jazz : Darryn Peterson absent au moins une semaine de plus",
+   "resume": "Touché à l'adducteur droit le 14 décembre, le deuxième choix de la draft 2026 manquera encore au moins une semaine, a annoncé Utah. Josh Green, lui, a repris l'entraînement.",
+   "fiche": {
+    "quoi": "Le Utah Jazz a annoncé que Darryn Peterson manquerait au moins une semaine de plus à cause d'une élongation de l'adducteur droit, rapporte Hoops Rumors. Il pourrait être réévalué avant le déplacement à Oklahoma City, samedi prochain, au bout d'une semaine à quatre matchs.\nAutre nouvelle : Josh Green, absent des neuf derniers matchs pour une entorse de la cheville droite, a repris l'entraînement.",
+    "chiffres": [
+     "27 matchs joués avant sa blessure du 14 décembre",
+     "15,6 points, 4,0 rebonds et 3,9 passes en 30,6 minutes",
+     "2e choix de la draft 2026, 19 ans"
+    ],
+    "contexte": "Utah, qui vient aussi de couper Kobe Bufkin, devra donc encore patienter pour retrouver son rookie.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors (Injury Notes)",
+      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-peterson-green-banchero-mathurin-matkovic-clark.html"
+     }
+    ]
+   },
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "Utah Jazz"
+   ],
+   "joueurs": [
+    "Darryn Peterson",
+    "Josh Green"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/injury-notes-peterson-green-banchero-mathurin-matkovic-clark.html",
+   "date": "2026-12-26",
+   "fait": {
+    "id": "peterson-adducteur",
+    "apport": "nouveau"
+   },
+   "ajouteLe": "2026-12-26T22:37"
+  },
+  {
+   "id": "2026-12-26-magic-paolo-banchero-shootaround-retour-proche",
+   "titre": "Magic : Paolo Banchero a participé au shootaround, son retour se rapproche",
+   "resume": "Absent depuis le 23 octobre pour une entorse haute de la cheville droite, Paolo Banchero a pris part à une partie du shootaround d'Orlando samedi matin, selon Jason Beede (Orlando Sentinel).",
+   "fiche": {
+    "quoi": "Paolo Banchero a participé à une partie du shootaround du Magic samedi matin, rapporte Jason Beede (Orlando Sentinel), cité par Hoops Rumors. L'ailier n'a plus joué depuis le 23 octobre en raison d'une entorse haute de la cheville droite et se rapproche d'un retour.\nL'entraîneur Sean Sweeney a toutefois précisé que Banchero continuait d'augmenter progressivement sa charge de travail.",
+    "contexte": "Orlando est privé de Banchero depuis plus de deux mois. Aucune date de retour n'a été annoncée dans les pages consultées.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors (Injury Notes)",
+      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-peterson-green-banchero-mathurin-matkovic-clark.html"
+     }
+    ]
+   },
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "Orlando Magic"
+   ],
+   "joueurs": [
+    "Paolo Banchero"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/injury-notes-peterson-green-banchero-mathurin-matkovic-clark.html",
+   "date": "2026-12-26",
+   "ajouteLe": "2026-12-26T22:37"
+  },
+  {
+   "id": "2026-12-26-mavericks-tarik-biberovic-debut-nba-suns",
+   "titre": "Mavericks : Tarik Biberovic pourrait enfin faire ses débuts NBA contre Phoenix",
+   "resume": "Absent des 29 premiers matchs pour une bursite au talon droit, l'ailier passé par Fenerbahçe est annoncé probable pour la réception des Suns, selon Grant Afseth (Dallas Sports Journal).",
+   "fiche": {
+    "quoi": "Tarik Biberovic pourrait disputer samedi son premier match de saison régulière en NBA, contre les Phoenix Suns, rapporte Grant Afseth (DallasSportsJournal.com), cité par Hoops Rumors. Son statut est passé d'incertain à probable après 29 matchs manqués pour une bursite au talon droit. Son temps de jeu reste incertain.",
+    "chiffres": [
+     "Contrat de 2 ans et 6 M$, 2e année en option d'équipe (3 M$)",
+     "EuroLeague 2025-26 : 11,3 points en 24,3 minutes, 41,9 % à 3 points",
+     "Dallas : 18-11, trois victoires de suite"
+    ],
+    "contexte": "Âgé de 25 ans, Biberovic a passé huit saisons à Fenerbahçe, champion d'EuroLeague en 2025. Dallas reste privé de Kyrie Irving (genou gauche, gestion) et de P.J. Washington (doigt).",
+    "sources": [
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/mavs-tarik-biberovic-could-make-nba-debut-saturday.html"
+     }
+    ]
+   },
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "Dallas Mavericks",
+    "Phoenix Suns"
+   ],
+   "joueurs": [
+    "Tarik Biberovic"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/mavs-tarik-biberovic-could-make-nba-debut-saturday.html",
+   "date": "2026-12-26",
+   "ajouteLe": "2026-12-26T22:37"
+  },
+  {
    "id": "2026-12-26-dossier-mercato-vendeurs-acheteurs-picks-aprons-11-fevrier",
    "titre": "Mercato : avant le 11 février, ce sont les choix de draft et les aprons qui désignent vendeurs et acheteurs",
    "resume": "Milwaukee, Brooklyn et les Clippers ont des raisons comptables de vendre, Golden State, Cleveland et Denver doivent acheter avec des moyens bridés. Dossier sur un marché où la feuille de paie compte plus que l'ambition, à six semaines de la date limite.",
@@ -147,7 +484,6 @@
    "langue": "fr",
    "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
    "date": "2026-12-26",
-   "une": true,
    "ajouteLe": "2026-12-26T10:35",
    "papier": {
     "chapo": "Le jour de Noël, Milwaukee a coupé Gary Trent Jr., qui aurait l'intention de signer à Portland selon Shams Charania d'ESPN. Le geste n'a rien d'un choix sportif : il découle de la sanction de la ligue pour contournement du plafond salarial. Il résume la saison des échanges qui s'ouvre jusqu'au 11 février : cette année, ce n'est pas le classement qui fait les vendeurs et les acheteurs, ce sont les choix de draft que l'on contrôle et la distance qui sépare chaque masse salariale des fameux aprons, ces seuils au-delà desquels les échanges deviennent très encadrés.",
@@ -1383,7 +1719,11 @@
     "type": "agent_libre",
     "resume": "Le Jazz aurait l'intention de libérer Kobe Bufkin, qui deviendrait agent libre s'il n'est pas réclamé."
    },
-   "ajouteLe": "2026-12-24T22:35"
+   "ajouteLe": "2026-12-24T22:35",
+   "fait": {
+    "id": "jazz-bufkin-coupe",
+    "apport": "nouveau"
+   }
   },
   {
    "id": "2026-12-24-analyse-noel-2026-heat-celtics-vrai-sommet",
@@ -1874,6 +2214,86 @@
    "url": "https://www.echosdunet.net/tv/actualites/spurs-knicks-nba-noel-25-decembre-2026-bein-sports-5-matchs-3-euros-match",
    "ajouteLe": "2026-12-24T10:37",
    "date": "2026-12-24"
+  },
+  {
+   "id": "2026-12-23-bulls-lorenzi-tiers-smith-jones-powell-echangeables",
+   "titre": "Bulls : Jalen Smith, Tre Jones et Norman Powell seraient les plus susceptibles d'être échangés, selon Joel Lorenzi",
+   "resume": "Dans son classement des joueurs de Chicago, Joel Lorenzi (The Athletic) place Jalen Smith, Tre Jones et Norman Powell dans la catégorie des plus échangeables. Caleb Wilson serait le seul intouchable.",
+   "fiche": {
+    "quoi": "Malgré son redressement, Chicago serait prêt à écouter des offres sur presque tout son effectif, estime Joel Lorenzi (The Athletic), cité par Hoops Rumors. Il décrit une direction plus patiente qu'agressive, qui chercherait à tirer le maximum de valeur de ses vétérans.\nDans son classement, Jalen Smith, Tre Jones et Norman Powell figurent dans la catégorie des joueurs les plus susceptibles d'être échangés ; Smith et Jones susciteraient beaucoup d'intérêt à l'extérieur. Une prolongation de Smith pourrait aussi être envisagée s'il reste après le 11 février.",
+    "chiffres": [
+     "Chicago : 12-17 et 10e de l'Est à la date de l'article (23 décembre)",
+     "Caleb Wilson : seul joueur jugé intouchable",
+     "Patrick Williams : 54 M$ jusqu'en 2028-29, sans marché selon Lorenzi"
+    ],
+    "contexte": "Matas Buzelis, Noa Essengue et Dailyn Swain seraient très peu susceptibles de partir, tout comme Isaac Okoro et Nic Claxton. Josh Giddey pourrait être échangé, mais cela ne se ferait probablement pas, selon le journaliste.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors (d'après The Athletic)",
+      "url": "https://www.hoopsrumors.com/2026/12/bulls-notes-deadline-approach-trade-tiers-wilson-more.html"
+     }
+    ]
+   },
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Chicago Bulls"
+   ],
+   "joueurs": [
+    "Jalen Smith",
+    "Tre Jones",
+    "Norman Powell"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/bulls-notes-deadline-approach-trade-tiers-wilson-more.html",
+   "date": "2026-12-23",
+   "rumeur": [
+    {
+     "degre": "pourrait",
+     "insider": "Joel Lorenzi",
+     "media": "The Athletic",
+     "equipes": [
+      "Chicago Bulls"
+     ],
+     "joueurs": [
+      "Jalen Smith"
+     ],
+     "dossier": "bulls-jalen-smith",
+     "type": "transfert",
+     "resume": "Jalen Smith figurerait parmi les Bulls les plus susceptibles d'être échangés et susciterait beaucoup d'intérêt, selon Joel Lorenzi."
+    },
+    {
+     "degre": "pourrait",
+     "insider": "Joel Lorenzi",
+     "media": "The Athletic",
+     "equipes": [
+      "Chicago Bulls"
+     ],
+     "joueurs": [
+      "Tre Jones"
+     ],
+     "dossier": "bulls-tre-jones",
+     "type": "transfert",
+     "resume": "Tre Jones figurerait parmi les Bulls les plus susceptibles d'être échangés et susciterait beaucoup d'intérêt, selon Joel Lorenzi."
+    },
+    {
+     "degre": "pourrait",
+     "insider": "Joel Lorenzi",
+     "media": "The Athletic",
+     "equipes": [
+      "Chicago Bulls"
+     ],
+     "joueurs": [
+      "Norman Powell"
+     ],
+     "dossier": "bulls-norman-powell",
+     "type": "transfert",
+     "resume": "Norman Powell figurerait parmi les Bulls les plus susceptibles d'être échangés, selon Joel Lorenzi."
+    }
+   ],
+   "ajouteLe": "2026-12-26T22:37"
   },
   {
    "id": "2026-12-23-raptors-cibles-herro-lopez-strus-allen-grange",
@@ -9377,7 +9797,11 @@
    "langue": "en",
    "url": "https://www.hoopsrumors.com/2026/12/darryn-peterson-groin-expected-to-miss-1-2-weeks.html",
    "date": "2026-12-16",
-   "ajouteLe": "2026-12-16T22:45"
+   "ajouteLe": "2026-12-16T22:45",
+   "fait": {
+    "id": "peterson-adducteur",
+    "apport": "nouveau"
+   }
   },
   {
    "id": "2026-12-16-knicks-wiseman-drummond-hierarchie-pivots",
@@ -10610,7 +11034,11 @@
    "langue": "en",
    "url": "https://www.sltrib.com/sports/jazz/2026/12/15/utah-jazz-rookie-darryn-peterson/",
    "date": "2026-12-15",
-   "ajouteLe": "2026-12-15T22:41"
+   "ajouteLe": "2026-12-15T22:41",
+   "fait": {
+    "id": "peterson-adducteur",
+    "apport": "nouveau"
+   }
   },
   {
    "id": "2026-12-15-lakers-spectrum-sportsnet-droits-tv-contrat",
@@ -10657,7 +11085,11 @@
    "langue": "en",
    "url": "https://www.espn.com/nba/story/_/id/50790760/lakers-intend-hold-charter-communications-contract",
    "date": "2026-12-15",
-   "ajouteLe": "2026-12-15T22:41"
+   "ajouteLe": "2026-12-15T22:41",
+   "fait": {
+    "id": "lakers-spectrum-droits-tv",
+    "apport": "nouveau"
+   }
   },
   {
    "id": "2026-12-15-all-star-2027-phoenix-vote-ouvert-trois-equipes",
