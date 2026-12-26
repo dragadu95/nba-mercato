@@ -3,7 +3,7 @@
 
 Safe Zone : chaque page est ouverte dans les trois réglages (désactivée, sans score, immersion totale) ;
 les articles fictifs portent des marqueurs qui ne doivent pas apparaître quand ils sont protégés.
-Usage : python3 scripts/test_parcours.py [safezone|pages|donnees|catchup|pannes] (tout par défaut). Demande Playwright."""
+Usage : python3 scripts/test_parcours.py [daily|safezone|pages|donnees|catchup|pannes] (tout par défaut). Demande Playwright."""
 import asyncio, datetime as dt, json, mimetypes, pathlib, re, shutil, subprocess, sys, tempfile
 from zoneinfo import ZoneInfo
 from playwright.async_api import async_playwright
@@ -145,7 +145,7 @@ class Site:
         f = R / q
         if f.is_dir():
             f = f / "index.html"
-        if f.is_file() and not q.startswith(("stats/", "data", "videos/")):
+        if f.is_file() and not q.startswith(("stats/", "data", "videos/", "daily/")):
             return await route.fulfill(path=str(f), content_type=mimetypes.guess_type(f.name)[0] or "text/plain")
         await route.fulfill(status=404, path=str(R / "404.html"), content_type="text/html")
 
@@ -1459,7 +1459,92 @@ async def reco(nav):
     return echecs
 
 
-GROUPES = {"reco": reco, "progres": progres, "morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "liens": liens}
+def daily_fictif():
+    """Catalogue Daily Pick entièrement fictif."""
+    J_ = []
+    for i in range(1, 7):
+        J_.append({"id": f"Q{i}", "nom": f"Joueur Fictif{i}", "naissance": "2006-05-01" if i < 4 else "1996-05-01",
+                   "equipe": T[i], "numero": i, "pays": "France" if i % 2 else "Canada", "postes": ["Meneur" if i % 2 else "Pivot"],
+                   "parcours": [{"club": "Club fictif", "de": 2023, "a": 2025}], "palmares": [],
+                   "categories": {"espoir": "age"} if i < 4 else ({"passeur": "choix"} if i == 4 else {})})
+    J_[0]["taille_cm"] = 198
+    J_[1]["nom"] = "<img src=x onerror=window.__pirate=1>"
+    return {"maj": J(1), "source": "fictif", "joueurs": J_}
+
+
+async def daily(nav):
+    echecs = []
+    vu = lambda ok, m: ok or echecs.append(m)
+    F = dict(fichiers(), **{"daily/joueurs.json": daily_fictif()})
+    stock = lambda s: s.pg.evaluate("()=>JSON.parse(localStorage.getItem('nba:daily')||'{}').jours||{}")
+    async with Site(nav, F=F, largeur=360) as s:
+        await s.va("", 2000)
+        await s.pg.click('.tab[data-go="daily"]')
+        await s.pg.wait_for_timeout(800)
+        vu(await s.pg.locator(".dp-cat").count() == 3, "catégories vides non masquées (attendu : passeur, espoir, surprise)")
+        await s.pg.click('[data-dpcat="espoir"]')
+        await s.pg.wait_for_timeout(1500)
+        e = await stock(s)
+        vu(len(e) == 1 and list(e.values())[0]["id"] in ("Q1", "Q2", "Q3"), f"tirage espoir incorrect : {e}")
+        await s.va("", 1500)
+        await s.pg.click('.tab[data-go="daily"]')
+        await s.pg.wait_for_timeout(600)
+        vu(await s.pg.locator(".dp-cat").count() == 0 and await s.pg.locator(".dp-card").count() == 1, "le rafraîchissement permet un nouveau tirage")
+        vu(await stock(s) == e, "la carte du jour change au rechargement")
+        await s.pg.click(".dp-card")
+        await s.pg.wait_for_timeout(300)
+        t = await s.pg.inner_text("#vDaily")
+        vu("pourquoi ce joueur" in t.lower() and "Wikidata" in t and not re.search("undefined|NaN|null", t), f"fiche incomplète : {t[:200]}")
+        await s.pg.click("[data-dpsuivre]")
+        vu(len(await s.pg.evaluate("()=>JSON.parse(localStorage.getItem('nba:mon')).players")) == 1, "ajout à Mon NBA")
+        await s.pg.click('[data-dpvue="retour"]')
+        await s.pg.click('[data-dpvue="coll"]')
+        vu(await s.pg.locator(".dp-mini").count() == 1, "collection : une carte attendue")
+        await s.pg.fill("[data-dpq]", "zzz")
+        vu(await s.pg.locator(".dp-mini").count() == 0, "recherche par nom")
+        await s.pg.fill("[data-dpq]", "")
+        vu(await s.pg.evaluate("()=>document.documentElement.scrollWidth<=innerWidth"), "débordement horizontal à 360 px")
+        vu(not await s.pg.evaluate("()=>window.__pirate"), "injection par le nom d'un joueur")
+        vu(not s.erreurs, f"erreurs : {s.erreurs[:2]}")
+    # jours passés : pas de doublon, puis catalogue épuisé ; minuit de Paris et changements d'heure
+    anciens = {"v": 1, "jours": {J(n): {"id": f"Q{n}", "nom": f"Joueur Fictif{n}", "cat": "surprise", "revele": True} for n in range(1, 6)}}
+    async with Site(nav, F=F, stockage={"nba:daily": json.dumps(anciens)}) as s:
+        await s.va("", 2000)
+        await s.pg.click('.tab[data-go="daily"]')
+        await s.pg.wait_for_timeout(600)
+        await s.pg.click('[data-dpcat="surprise"]')
+        e = await stock(s)
+        vu(len(e) == 6 and e[J(0)]["id"] == "Q6", f"doublon alors qu'il restait un joueur : {e.get(J(0))}")
+        for quand, h in (("2026-03-29T00:00:00+01:00", 23), ("2026-10-25T00:00:00+02:00", 25), ("2026-12-26T23:00:00+01:00", 1)):
+            r = await s.pg.evaluate("q=>dpReste(Date.parse(q))/36e5", quand)
+            vu(abs(r - h) < 0.01, f"compte à rebours {quand} : {r} h au lieu de {h}")
+        vu(await s.pg.evaluate("()=>dpJour(Date.parse('2026-12-26T23:30:00Z'))") == "2026-12-27", "le jour ne suit pas l'heure de Paris")
+        # export / import : ajout sans rien effacer, fichier illisible refusé
+        await s.pg.click('[data-dpvue="coll"]')
+        ajout = {"v": 1, "jours": {J(20): {"id": "Q99", "nom": "Ancien", "cat": "surprise", "revele": True},
+                                   J(1): {"id": "Q98", "nom": "Écraseur", "cat": "surprise", "revele": True}}}
+        await s.pg.set_input_files("[data-dpimport]", files=[{"name": "c.json", "mimeType": "application/json", "buffer": json.dumps(ajout).encode()}])
+        await s.pg.wait_for_timeout(500)
+        e = await stock(s)
+        vu(len(e) == 7 and e[J(1)]["id"] == "Q1", "import : ajout ou protection incorrects")
+        await s.pg.set_input_files("[data-dpimport]", files=[{"name": "c.json", "mimeType": "application/json", "buffer": b"pas du json"}])
+        await s.pg.wait_for_timeout(500)
+        vu(len(await stock(s)) == 7 and "non reconnu" in await s.pg.inner_text("#dpMsg"), "import illisible mal géré")
+        vu(not s.erreurs, f"erreurs : {s.erreurs[:2]}")
+    # fichier absent ou illisible : message clair, collection toujours lisible
+    for faute in ("503", "illisible"):
+        async with Site(nav, F=F, stockage={"nba:daily": json.dumps(anciens)}, faute=lambda q, k=faute: k if q == "daily/joueurs.json" else None) as s:
+            await s.va("", 2000)
+            await s.pg.click('.tab[data-go="daily"]')
+            await s.pg.wait_for_timeout(800)
+            vu("indisponibles" in await s.pg.inner_text("#vDaily"), f"{faute} : pas de message")
+            await s.pg.click('[data-dpvue="coll"]')
+            vu(await s.pg.locator(".dp-mini").count() == 5, f"{faute} : collection illisible")
+            vu(not s.erreurs, f"{faute} : {s.erreurs[:2]}")
+    return echecs
+
+
+GROUPES = {"daily": daily, "reco": reco, "progres": progres, "morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "liens": liens}
 
 
 async def main():
