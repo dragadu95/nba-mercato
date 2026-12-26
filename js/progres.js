@@ -42,7 +42,9 @@ const PG=(function(){
   function note(id,e,n=0,s){const c=s===undefined?emp(id):s,avant=etat(id,c),x=D.c[id]||{e:"p",n:0};
     if(avant=="maj"){x.e="p";x.n=0}
     const rang={p:1,i:2,f:3},ne=rang[e]>rang[x.e]?e:x.e,nn=Math.max(x.n||0,n),change=!D.c[id]||x.e!=ne||x.n!=nn||x.s!=c||avant=="maj";
-    D.c[id]={e:ne,n:nn,t:Date.now(),...(x.lu?{lu:1}:{})};if(c!=null)D.c[id].s=c;
+    D.c[id]={e:ne,n:nn,t:Date.now(),...(x.lu?{lu:1}:{}),...(x.k?{k:x.k}:{})};
+    /* les thèmes d'un article sont gardés avec lui : ils servent aux recommandations, même après son retrait */
+    if(id.slice(0,2)=="a:"){const o=items.find(z=>"a:"+z.id==id);if(o&&window.RECO_THEMES)D.c[id].k=RECO_THEMES(o)}if(c!=null)D.c[id].s=c;
     if(change){ecrire();peindre(id)}}
   /* « connu » : inutile de le reproposer. Terminé ou ignoré, ou bien déjà découvert à la profondeur demandée, et inchangé depuis. */
   function connu(id,n=1,s){const e=etat(id,s);if(e=="neuf"||e=="maj")return false;const x=D.c[id];return x.e=="i"||(x.n||0)>=n}
@@ -92,6 +94,7 @@ const PG=(function(){
   addEventListener("pagehide",()=>{D.actif=Date.now();ecrire()});
   addEventListener("storage",e=>{if(e.key==CLE){const n=lire();if(n)D=n}});
   return{etat,note,connu,connuArticle,etiquette,emp,effacer,
+    historique:()=>D.c,
     ref:()=>D.ref,
     /* date du dernier passage, à l'heure de Paris, comparable aux dates des données */
     refParis:()=>D.ref?parisOf(new Date(D.ref).toISOString()):""}})();

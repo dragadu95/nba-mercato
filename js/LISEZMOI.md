@@ -12,6 +12,7 @@ Règles : une rubrique n'est appelée par le socle qu'à travers `sur(...)` ; ri
 | `safe-zone.js` | Safe Zone : ce qui est masqué, et jusqu'à quand |
 | `communs.js` | Règles communes : heure, état d'un match, score révélé, favoris, articles lus |
 | `favoris.js` | Favoris (gardés sur l'appareil), partagés par toutes les rubriques |
+| `reco.js` | Recommandations de My Catch Up : barème, habitudes, raisons |
 | `progres.js` | My Progress : ce que le lecteur a déjà consulté, commun à toutes les rubriques |
 | `photos.js` | Photos, couleurs des équipes, écussons |
 | `joueurs.js` | Joueurs : noms, recherche, statistiques d'une fiche |

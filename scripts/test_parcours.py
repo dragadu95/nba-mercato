@@ -656,7 +656,7 @@ async def sans_match(nav):
         st = calendrier(sans_match=(1,)) if cas == "vide" else calendrier()
         if cas == "attente":
             for x in st["calendrier"]["jours"][J(1)]:
-                x.update(sExt=None, sDom=None)
+                x.update(sExt=None, sDom=None, dateParis=J(1), heure="00h00")  # commencés, quelle que soit l'heure du test
         async with Site(nav, fichiers(donnees(), st)) as s:
             await s.va("#/", 2500)
             visible = await s.pg.is_visible("#nmatch")
@@ -1276,7 +1276,8 @@ async def progres(nav):
                 break
         fait = (await lit(s))["run"]
         await clic(s, "close")
-        vu(await s.pg.locator(".mcu-neuf").count() == 0, "rattrapage proposé alors que rien n'est nouveau")
+        vu(await s.pg.locator(".mcu-neuf:not(.mcu-ok)").count() == 0, "rattrapage proposé alors que rien n'est nouveau")
+        vu(await s.pg.locator(".mcu-ok").count() == 1, "programme terminé sans nouveauté : « Tu es à jour » absent")
         neuf = [art("n1", ["mercato"], "Transfert officiel NEUF1", "Signature annoncée.", equipes=["Orlando Magic"], fiche={}),
                 art("n2", ["blessures"], "Saison terminée NEUF2", "Opération confirmée.", ["Joueur Deux"], ["Utah Jazz"], fiche={})]
         s.F.update(fichiers(donnees(ARTICLES + neuf)))
@@ -1284,7 +1285,7 @@ async def progres(nav):
         await s.pg.wait_for_timeout(2500)
         ligne = await s.pg.locator(".mcu-neuf").all_inner_texts()
         bouton = await s.pg.locator(".mcu-go").inner_text()
-        vu(ligne and "depuis ton dernier passage" in ligne[0] and re.search(r"Rattraper en \d+ min", bouton, re.I), f"rattrapage absent : {ligne} {bouton!r}")
+        vu(ligne and "depuis ton dernier passage" in ligne[0] and re.search(r"Rattraper les nouveautés · \d+ min", bouton, re.I), f"rattrapage absent : {ligne} {bouton!r}")
         if ligne:
             annonce = int(ligne[0].split()[0])
             await s.pg.locator(".mcu-go").click()
@@ -1342,7 +1343,123 @@ async def progres(nav):
     return echecs
 
 
-GROUPES = {"progres": progres, "morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "liens": liens}
+async def reco(nav):
+    """My Catch Up 2.0 : barème, habitudes, priorités, durées."""
+    echecs = []
+
+    def vu(cond, msg):
+        if not cond:
+            echecs.append(msg)
+
+    def info(i, cat, titre, eq, joueur="Joueur " , **k):
+        return art(i, [cat], titre, "Précision sur " + titre.lower() + ".", [joueur + i], [eq], {}, **k)
+
+    A = [info("off", "mercato", "Signature bouclée chez Brooklyn pour le pivot", "Brooklyn Nets",
+              rumeur={"dossier": "x", "degre": "officiel", "type": "signature", "insider": "Insider", "media": "Média",
+                      "joueurs": ["Joueur off"], "equipes": ["Brooklyn Nets"], "resume": "Signature."})]
+    for i, (cat, titre) in enumerate([
+            ("mercato", "Phoenix sonde le marché des arrières"), ("mercato", "Toronto écoute les offres intérieures"),
+            ("mercato", "Chicago regarde un ailier polyvalent"), ("mercato", "Indiana prépare son budget hivernal"),
+            ("blessures", "Douleur au dos signalée à Memphis"), ("blessures", "Entorse légère pour un Rocket"),
+            ("blessures", "Repos décidé chez les Hawks"), ("coulisses", "Ambiance détendue dans le vestiaire de Cleveland"),
+            ("coulisses", "Nouveau maillot présenté par Milwaukee"), ("francais", "Un Tricolore gagne sa place à Charlotte")]):
+        A.append(info(f"n{i}", cat, titre, T[(i + 6) % 30]))
+    st = nuit_test(8)
+    F = fichiers(donnees(A), st)
+    hist = lambda cat, jours, n=4: {f"a:vieux{cat}{i}": {"e": "f", "n": 3, "k": [cat],
+                                    "t": int(dt.datetime.now().timestamp() * 1000) - 864 * 10 ** 5 * (i % jours)} for i in range(n)}
+
+    async def programme(minutes, mon=None, h=None, niveau=0):
+        stock = {"nba:nospoil": "1" if niveau else "0", "nba:szl": str(max(niveau, 1)), "nba:catchup": etat(min=minutes)}
+        if mon:
+            stock["nba:mon"] = json.dumps({"teams": mon, "players": [], "cats": []})
+        if h:
+            stock["nba:progres"] = json.dumps({"v": 1, "c": h, "actif": 0, "ref": 0})
+        async with Site(nav, F, stockage=stock) as s:
+            await s.va("", 2000)
+            await s.pg.locator(".mcu-perso").click()
+            await s.pg.wait_for_timeout(1200)
+            reglages = await s.pg.inner_text("#cu")
+            await clic(s, "go")
+            r = (await lit(s))["run"]
+            texte = await s.pg.inner_text("#cu")
+            hab = await s.pg.evaluate("RECO.habitudes()")
+            if minutes == 2:
+                await clic(s, "start")
+                texte = await s.pg.inner_text("#cu")
+                vu("Signature bouclée" in texte, "express : l'annonce officielle de la nuit manque")
+                vu("Ambiance détendue" not in texte and "Phoenix sonde" not in texte, "express : information secondaire affichée")
+            vu(not s.erreurs, f"{minutes} min : {s.erreurs[:2]}")
+            return r, texte, reglages, hab
+
+    # nouvel utilisateur : programme généraliste, quatre durées, sans doublon ni dépassement
+    tailles = []
+    for m in (2, 5, 15, 30):
+        r, texte, _, hab = await programme(m)
+        ids, total = r["ids"], sum(r["secs"].values())
+        tailles.append(len(ids))
+        vu(hab == {}, f"nouvel utilisateur : habitudes inventées {hab}")
+        vu(not re.search(r"Ton équipe|Tu suis", texte), f"{m} min : raison personnelle sans préférence")
+        vu(total <= m * 60 * 1.1, f"{m} min : {total} s, durée dépassée")
+        vu(not doublons(r), f"{m} min : doublons {doublons(r)}")
+        vu(not {i[2:] for i in ids if i.startswith("m-")} & {i[2:] for i in ids if i.startswith("v-")}, f"{m} min : match répété en carte et en vidéo")
+        if m > 2:
+            vu("off" in ids, f"{m} min : l'annonce officielle de la nuit manque {ids}")
+        if m == 2:
+            vu("flash" in ids, f"express : « La nuit en bref » absente {ids}")
+            secondaires = [i for i in ids if i in ("n7", "n8", "n1", "n3")]
+            vu(not secondaires, f"express : informations secondaires {secondaires}")
+        else:
+            vu(any(i.startswith(("m-" + NUIT, "v-" + NUIT)) and i.endswith(st["calendrier"]["jours"][NUIT][k]["dom"]) for k in (0, 5) for i in ids),
+               f"{m} min : aucun grand match de la nuit")
+    vu(tailles == sorted(tailles), f"un format plus long propose moins de contenus : {tailles}")
+
+    # trois équipes favorites sur des matchs moyens : le grand match et l'annonce officielle restent
+    favs = [T[2], T[4], T[6]]
+    r, texte, _, _ = await programme(5, favs)
+    grands = [st["calendrier"]["jours"][NUIT][k]["dom"] for k in (0, 5)]
+    vu(any(i.startswith("m-") and i.split("|")[1] in grands for i in r["ids"]), f"bulle : grand match évincé par les favoris {r['ids']}")
+    vu("off" in r["ids"], f"bulle : annonce officielle évincée {r['ids']}")
+    vu("Ton équipe" in texte, "favori : raison absente")
+    vu("Annonce officielle" in texte, "raison « Annonce officielle » absente")
+
+    # une seule interaction n'est pas une préférence ; plusieurs, sur plusieurs jours, si
+    r, _, _, hab = await programme(5, h=hist("blessures", 1, 1))
+    vu(hab == {}, f"une interaction isolée devient une préférence : {hab}")
+    _, _, _, hab = await programme(5, h=hist("blessures", 1, 5))
+    vu(hab == {}, f"une seule séance devient une préférence durable : {hab}")
+    bless, texte_b, reglages, hab = await programme(5, h=hist("blessures", 3, 6))
+    vu(hab.get("blessures", 0) > 0, f"habitude non reconnue : {hab}")
+    vu("les blessures" in reglages, "habitude non expliquée dans les réglages")
+    vu("Tu suis souvent les blessures" in texte_b, "raison liée à l'habitude absente")
+    merc, _, _, _ = await programme(5, h=hist("mercato", 3, 6))
+    nb = lambda r, L: len([i for i in r["ids"] if i in L])
+    blessures, mercato = ("n4", "n5", "n6"), ("n0", "n1", "n2", "n3")
+    vu(bless["ids"] != merc["ids"] and nb(bless, blessures) > nb(merc, blessures), f"deux profils, même programme : {bless['ids']} / {merc['ids']}")
+    vu("off" in bless["ids"], "habitude : l'annonce officielle est évincée")
+
+    # Safe Zone : les raisons ne disent rien du résultat
+    for niveau in (1, 2):
+        r, texte, _, _ = await programme(15, [T[0]], niveau=niveau)
+        vu(not re.search(r"Performance|187|163", texte), f"Safe Zone {niveau} : résultat suggéré dans le programme")
+        if niveau == 2:
+            vu("à ne pas manquer" not in texte, f"Immersion : l'intérêt du match est révélé {[l for l in texte.splitlines() if 'manquer' in l]}")
+
+    # vidéo indisponible : elle sort, le programme reste cohérent
+    async with Site(nav, stockage={"nba:nospoil": "0", "nba:catchup": etat(min=15)}) as s:
+        await lance(s)
+        ids = (await lit(s))["run"]["ids"]
+        v = [i for i in ids if i.startswith("v-")]
+        if v:
+            await s.pg.evaluate("i=>{cuVideoFail(i)}", await s.pg.evaluate("k=>{const x=INT.nuits[J.scores.date].find(y=>y.k==k);return (vids[videoFor(x,J.scores.date)]||recapOf(J.scores.date,x,[])||{}).youtubeId||''}", v[0][2:]))
+            await s.pg.wait_for_timeout(500)
+            apres = (await lit(s))["run"]
+            vu(not doublons(apres), f"vidéo indisponible : doublons {doublons(apres)}")
+        vu(not s.erreurs, f"vidéo indisponible : {s.erreurs[:2]}")
+    return echecs
+
+
+GROUPES = {"reco": reco, "progres": progres, "morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "liens": liens}
 
 
 async def main():
