@@ -53,7 +53,7 @@ jobs:
       - name: Moyennes, leaders et rapport de qualité (source unique, aucun appel externe)
         if: always()
         run: python3 scripts/agregats.py
-      - name: Découvrir : saison en cours des joueurs (depuis les feuilles, aucun appel externe)
+      - name: "Découvrir : saison en cours des joueurs (depuis les feuilles, aucun appel externe)"
         run: python3 scripts/daily_courante.py
       - name: Enregistrer
         run: |
