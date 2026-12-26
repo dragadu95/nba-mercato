@@ -1,0 +1,15 @@
+name: Essai de l'offre gratuite API-NBA
+on:
+  push:
+    branches: [test-api-gratuite]
+permissions:
+  contents: read
+jobs:
+  essai:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          API_SPORTS_KEY: ${{ secrets.API_SPORTS_KEY }}
+        run: python3 scripts/test_apisports.py
