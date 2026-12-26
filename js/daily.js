@@ -42,7 +42,7 @@ function dpCourbe(S,k){const L=S.slice(-5).filter(x=>x[k]!=null);if(L.length<2)r
 function dpEvolution(f,cat){const S=dpSaisons(f);if(!S.length)return`<p class="empty">Pas encore de statistiques NBA pour ce joueur.</p>`;
   const [,C]=DPVOL[DPsous],val=(x,k,m)=>m==="p"?dpP(x[k]):m===0?x[k]:dpN(x[k]),der=S[S.length-1];
   return`<h3 class="dp-h">Statistiques par saison</h3><div class="dp-vols">${Object.entries(DPVOL).map(([k,v])=>`<button type="button" data-dpsous="${k}" aria-pressed="${DPsous==k}">${v[0]}</button>`).join("")}</div>
-  <table class="dp-table"><thead><tr><th scope="col">Saison</th>${C.map(c=>`<th scope="col">${c[0]}</th>`).join("")}</tr></thead><tbody>${S.slice(-6).map(x=>`<tr><th scope="row">${dpAn(x.an)}</th>${C.map(c=>`<td>${val(x,c[1],c[2])}</td>`).join("")}</tr>`).join("")}</tbody></table>
+  <table class="dp-table"><thead><tr><th scope="col">Saison</th>${C.map(c=>`<th scope="col">${c[0]}</th>`).join("")}</tr></thead><tbody>${S.slice(-6).reverse().map(x=>`<tr><th scope="row">${dpAn(x.an)}</th>${C.map(c=>`<td>${val(x,c[1],c[2])}</td>`).join("")}</tr>`).join("")}</tbody></table>
   ${der.gp<10?`<p class="fpn">${dpAn(der.an)} : ${der.gp} match${der.gp>1?"s":""} seulement.</p>`:""}${dpCourbe(S,DPsous=="prod"?dpMetrique(cat):DPsous=="adr"?"fg_pct":"min")}`}
 /* classements de la ligue sur la saison de référence, seulement quand ils veulent dire quelque chose (top 50) */
 const dpForts=x=>x?[["r_pts","au scoring","pts","pts"],["r_reb","au rebond","reb","reb"],["r_ast","à la passe","ast","pd"],["r_blk","au contre","blk","ctr"],["r_stl","aux interceptions","stl","int"]].filter(([r])=>x[r]&&x[r]<=50&&x.gp>=10).sort((a,b)=>x[a[0]]-x[b[0]]):[];
@@ -66,7 +66,7 @@ const dpM=cm=>(cm/100).toFixed(2).replace(".",",")+" m";
 function dpVisuel(nom,equipe,num){const p=sur(()=>portraitOf(nom)),c=colOf(equipe?[equipe]:[]).s;
   return`<span class="dp-vis" style="${esc(c)}"><i aria-hidden="true">${num!=null?esc(num):esc(initials(nom))}</i>${p?`<img src="${esc(vign(p.url,500))}" data-full="${esc(p.url)}" alt="Portrait de ${esc(nom)}" loading="lazy" onerror="if(this.dataset.full){this.src=this.dataset.full;this.dataset.full=''}else this.parentNode.classList.add('sans'),this.remove()"><small>${esc([p.auteur,p.licence].filter(Boolean).join(" · ").slice(0,60))}</small>`:""}</span>`}
 /* Wikipédia (encadré des distinctions) quand la page a été lue, sinon les prix connus de Wikidata */
-function dpPalmares(f){const w=DPL[f.id],L=w?w.liste.map(x=>(x.n>1?x.n+" × ":"")+x.titre+(x.annees?" · "+x.annees:"")):(f.palmares||[]).map(x=>x.titre+(x.annee?" · "+x.annee:""));
+function dpPalmares(f){const w=DPL[f.id],L=w?w.liste.map(x=>(x.n>1?x.n+" × ":"")+x.titre+(x.annees?" · "+x.annees.split(", ").reverse().join(", "):"")):(f.palmares||[]).map(x=>x.titre+(x.annee?" · "+x.annee:""));
   return L.length?`<ul class="dp-palm">${L.map(t=>`<li>🏆 ${esc(t)}</li>`).join("")}</ul>${w?`<p class="fpn"><a href="https://en.wikipedia.org/wiki/${encodeURIComponent(w.titre)}" target="_blank" rel="noopener">Wikipédia</a>, CC BY-SA 4.0</p>`:""}`:""}
 function dpFaits(f){const P=(f.postes||[]).join(", ");let t=`${f.nom}, ${dpAge(f.naissance)} ans, évolue au poste de ${P.toLowerCase()} chez les ${f.equipe}.`;
   if(f.draft&&f.draft.annee)t+=` Draft ${f.draft.annee}${f.draft.rang?`, ${f.draft.rang}${f.draft.rang==1?"er":"e"} choix`:""}.`;
@@ -82,8 +82,8 @@ function dpHero(f){const L=sur(()=>photosOf(f.nom))||[],P=(PT[f.nom]||{}).portra
 function dpFicheHTML(f,cat){const suivi=MON.players.includes(f.nom),c=colOf([f.equipe]).s;
   const bloc=(t,h)=>h?`<section class="dp-bloc"><h3>${t}</h3>${h}</section>`:"";
   const tuile=(v,k)=>v||v===0?`<div><b>${esc(v)}</b><small>${k}</small></div>`:"";
-  const W=DPL[f.id]&&DPL[f.id].parcours,P=[...(W&&W.some(x=>x.pro)?W:f.parcours||[])].sort((a,b)=>(a.de||9999)-(b.de||9999)),chez=x=>x&&(x.club==f.equipe||f.equipe=="LA Clippers"&&x.club=="Los Angeles Clippers");
-  const ici=chez(P[P.length-1])?P[P.length-1]:W?null:P.filter(chez).pop(),ancien=P.filter(x=>x!==ici);
+  const W=DPL[f.id]&&DPL[f.id].parcours,P=[...(W&&W.some(x=>x.pro)?W:f.parcours||[])].sort((a,b)=>(b.de||0)-(a.de||0)),chez=x=>x&&(x.club==f.equipe||f.equipe=="LA Clippers"&&x.club=="Los Angeles Clippers");
+  const ici=chez(P[0])?P[0]:W?null:P.find(chez),ancien=P.filter(x=>x!==ici);
   const ref=dpRef(dpSaisons(f));
   const t3=ref&&({contreur:[dpN(ref.blk),"CTR"],defenseur:[dpN(ref.stl),"INT"],shooter:[dpP(ref.fg3_pct),"3PTS %"]}[cat]||[dpN(ref.ast),"PD"]);
   let corps;
