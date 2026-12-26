@@ -254,24 +254,42 @@ def main():
         sys.exit("saison incomplète (%d équipes, %d matchs) : rien n'est écrit" % (len(conference), len(matchs)))
     cup = marquer_finale_cup(matchs)
     par_cle = {"%s|%s" % (x["date"], x["dom"]): x for x in matchs}
-    canon, feuilles, rejets = noms_canoniques(), {}, 0
-    for f in glob.glob(os.path.join(sys.argv[1], "*.json")):
-        with open(f, encoding="utf-8") as fh:
-            d = json.load(fh)
-        t = d["match"]["teams"]
-        jour = dt.datetime.fromisoformat(d["match"]["date"]["start"].replace("Z", "+00:00")).astimezone(ET).date().isoformat()
-        k = "%s|%s" % (jour, nom(t["home"]["name"]))
-        x = par_cle.get(k)
-        eq = x and x["sExt"] is not None and equipes_feuille(d["joueurs"], [x["ext"], x["dom"]], canon)
+    canon, feuilles, ecartes = noms_canoniques(), {}, set()
+
+    def ajouter(x, eq, source, lien):
+        k = "%s|%s" % (x["date"], x["dom"])
         # la feuille n'est gardée que si les points des joueurs redonnent le score
         if not eq or any(e["total"]["pts"] != (x["sDom"] if e["equipe"] == x["dom"] else x["sExt"]) for e in eq):
-            rejets += 1
-            print("BILAN feuille écartée", k, "score", x and (x["sExt"], x["sDom"]), "feuille", eq and [(e["equipe"], e["total"]["pts"]) for e in eq])
-            continue
-        feuilles[k] = {"date": jour, "ext": x["ext"], "dom": x["dom"], "sExt": x["sExt"], "sDom": x["sDom"],
+            ecartes.add(k)
+            return
+        feuilles[k] = {"date": x["date"], "ext": x["ext"], "dom": x["dom"], "sExt": x["sExt"], "sDom": x["sDom"],
                        "prolongation": x["prolongation"], "note": x["note"], "equipes": eq, "quarts": x.get("quarts", {}),
-                       "lien": "https://www.api-sports.io/sports/nba", "source": APINBA}
+                       "lien": lien, "source": source}
         x["feuille"], x["top"] = True, top(eq)
+
+    try:
+        with open(os.path.join(sys.argv[1], "balldontlie", "stats.json"), encoding="utf-8") as fh:
+            rattrapage = json.load(fh)["lignes"]
+    except OSError:
+        rattrapage = []
+    par_match = {}
+    for l in rattrapage:
+        par_match.setdefault(l["game"]["id"], []).append(l)
+    for g in bruts:
+        x = par_cle.get("%s|%s" % (str(g["date"])[:10], nom(g["home_team"]["full_name"])))
+        if x and x["sExt"] is not None and g["id"] in par_match:
+            ajouter(x, equipes_rattrapage(par_match[g["id"]], [x["ext"], x["dom"]], canon), BDL, "https://www.balldontlie.io/")
+    for f in glob.glob(os.path.join(sys.argv[1], "collecte", "api-nba", "*.json")):
+        with open(f, encoding="utf-8") as fh:
+            d = json.load(fh)
+        jour = dt.datetime.fromisoformat(d["match"]["date"]["start"].replace("Z", "+00:00")).astimezone(ET).date().isoformat()
+        x = par_cle.get("%s|%s" % (jour, nom(d["match"]["teams"]["home"]["name"])))
+        # la feuille API-NBA passe devant celle du rattrapage : elle indique les titulaires
+        if x and x["sExt"] is not None:
+            ajouter(x, equipes_feuille(d["joueurs"], [x["ext"], x["dom"]], canon), APINBA, "https://www.api-sports.io/sports/nba")
+    ecartes -= set(feuilles)
+    for k in sorted(ecartes):
+        print("BILAN feuille écartée", k)
     jours = {}
     for x in sorted(matchs, key=lambda x: (x["date"], x["dateParis"], x["heure"])):
         jours.setdefault(x["date"], []).append(x)
@@ -289,15 +307,19 @@ def main():
     ecrire("calendrier.json", {"maj": maintenant, "source": BDL,
                                "note": "Heures de début en heure de Paris. Diffuseurs en France : voir le programme du site.",
                                "jours": jours})
-    ecrire("feuilles.json", {"maj": maintenant, "source": APINBA, "depuis": DEPUIS, "matchs": feuilles}, compact=True)
+    finis_k = [("%s|%s" % (x["date"], x["dom"]), x["date"]) for x in matchs if x["sExt"] is not None]
+    # « depuis » : seulement s'il manque les feuilles d'avant le début de la collecte quotidienne
+    partiel = sum(1 for k, d in finis_k if d < DEPUIS and k not in feuilles) > 10
+    sources = " et ".join(sorted({f["source"] for f in feuilles.values()}, reverse=True)) or APINBA
+    ecrire("feuilles.json", dict({"maj": maintenant, "source": sources, "matchs": feuilles},
+                                 **({"depuis": DEPUIS} if partiel else {})), compact=True)
     c = classement(matchs, conference)
     dernier = max(x["date"] for x in matchs if x["sExt"] is not None)
     ecrire("classement.json", dict(c, maj=dernier, source=BDL))
     finis = sum(1 for x in matchs if x["sExt"] is not None)
-    attendus = sum(1 for x in matchs if x["sExt"] is not None and x["date"] >= "2026-12-25")
-    print("BILAN matchs %d ; terminés %d ; finale de Cup repérée %s ; avec quarts %d ; avec heure %d" % (
-        len(matchs), finis, cup, sum(1 for x in matchs if x.get("quarts")), sum(1 for x in matchs if x["heure"])))
-    print("BILAN feuilles %d sur %d matchs terminés depuis le 25/12 ; écartées %d" % (len(feuilles), attendus, rejets))
+    print("BILAN matchs %d ; terminés %d ; finale de Cup repérée %s ; avec quarts %d" % (
+        len(matchs), finis, cup, sum(1 for x in matchs if x.get("quarts"))))
+    print("BILAN feuilles %d sur %d matchs terminés ; partiel %s ; sources %s" % (len(feuilles), finis, partiel, sources))
     print("BILAN joueurs %d, dont nom reconnu %d" % (
         len({j["joueur"] for f in feuilles.values() for e in f["equipes"] for j in e["joueurs"]}),
         len({j["joueur"] for f in feuilles.values() for e in f["equipes"] for j in e["joueurs"] if canon.get(cle(j["joueur"])) == j["joueur"]})))

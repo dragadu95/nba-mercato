@@ -44,7 +44,7 @@ jobs:
       - name: Calendrier, classement (BALLDONTLIE) et feuilles de match (API-NBA)
         env:
           BALLDONTLIE_KEY: ${{ secrets.BALLDONTLIE_KEY }}
-        run: python3 scripts/saison.py .donnees/collecte/api-nba
+        run: python3 scripts/saison.py .donnees
       - name: Notes « À revoir ce matin » (calcul local, sans appel externe)
         run: python3 scripts/interet.py
       - name: Équipe actuelle de chaque joueur (dernière feuille de match)

@@ -18,7 +18,7 @@ jobs:
           BALLDONTLIE_KEY: ${{ secrets.BALLDONTLIE_KEY }}
         run: |
           rm -f stats/calendrier.json stats/feuilles.json stats/classement.json stats/moyennes.json stats/leaders.json stats/feuilles-recentes.json
-          python3 scripts/saison.py ../donnees/collecte/api-nba
+          python3 scripts/saison.py ../donnees
           python3 scripts/agregats.py | grep -E "classement différent|fichier|Error" | head; python3 -c "import json;[print('BILAN', f, len(json.load(open('stats/'+f+'.json')).get(k,[]))) for f,k in (('leaders','cats'),('moyennes','joueurs'))]"
           python3 scripts/controle_donnees.py | tail -30 || true
           python3 scripts/controle_bloquant.py || true
