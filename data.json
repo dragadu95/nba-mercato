@@ -1,10 +1,10 @@
 {
- "quand": "le 25 décembre à 22h40",
+ "quand": "le 26 décembre à 10h35",
  "retenir": [
-  "Victor Wembanyama a puni les Knicks au Garden : 41 points, 13 rebonds et une action à quatre points décisive dans la victoire 93-91 des Spurs.",
-  "Karl-Anthony Towns se serait entendu avec New York sur une prolongation de quatre ans et 220 M$, selon Shams Charania.",
-  "Luka Doncic est forfait pour Lakers-Sixers, tout comme Joel Embiid ; LeBron James est annoncé probable pour son retour à Los Angeles.",
-  "La soirée de Noël continue sur beIN SPORTS 1, jusqu'à Warriors-Nuggets en fin de nuit."
+  "Boston a écrasé Miami 131-85 à Noël et compte 11 victoires de suite en saison régulière.",
+  "LeBron James a gagné son retour à Los Angeles avec Philadelphie (126-104), face à des Lakers privés de Luka Doncic.",
+  "Nikola Jokic a signé son 205e triple-double à San Francisco, Shai Gilgeous-Alexander et Jared McCain ont fait tomber Minnesota.",
+  "Mercato : Gary Trent Jr. libéré par Milwaukee viserait Portland, et Denver étudierait une séparation avec DeMar DeRozan."
  ],
  "scores": {
   "date": "2026-12-05",
@@ -34,6 +34,34 @@
    "youtubeId": "lRtmCq9meJU",
    "chaine": "NBA Extra - beIN SPORTS France",
    "match": "San Antonio Spurs - New York Knicks, 93-91",
+   "date": "2026-12-25"
+  },
+  {
+   "titre": "Heat-Celtics : le résumé",
+   "youtubeId": "IE-tANA4B-c",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "match": "Miami Heat - Boston Celtics, 85-131",
+   "date": "2026-12-25"
+  },
+  {
+   "titre": "Thunder-Timberwolves : le résumé",
+   "youtubeId": "0kXz3lZFG1A",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "match": "Oklahoma City Thunder - Minnesota Timberwolves, 114-107",
+   "date": "2026-12-25"
+  },
+  {
+   "titre": "Sixers-Lakers : le résumé",
+   "youtubeId": "ySfQ6ZiOWDI",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "match": "Philadelphia 76ers - Los Angeles Lakers, 126-104",
+   "date": "2026-12-25"
+  },
+  {
+   "titre": "Nuggets-Warriors : le résumé",
+   "youtubeId": "j-BLtOE9cXw",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "match": "Denver Nuggets - Golden State Warriors, 116-108",
    "date": "2026-12-25"
   }
  ],
@@ -89,6 +117,410 @@
  ],
  "articles": [
   {
+   "id": "2026-12-26-dossier-mercato-vendeurs-acheteurs-picks-aprons-11-fevrier",
+   "titre": "Mercato : avant le 11 février, ce sont les choix de draft et les aprons qui désignent vendeurs et acheteurs",
+   "resume": "Milwaukee, Brooklyn et les Clippers ont des raisons comptables de vendre, Golden State, Cleveland et Denver doivent acheter avec des moyens bridés. Dossier sur un marché où la feuille de paie compte plus que l'ambition, à six semaines de la date limite.",
+   "format": "grand",
+   "genre": "dossier",
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Milwaukee Bucks",
+    "Brooklyn Nets",
+    "LA Clippers",
+    "Sacramento Kings",
+    "Golden State Warriors",
+    "Washington Wizards",
+    "Atlanta Hawks",
+    "Cleveland Cavaliers",
+    "Denver Nuggets"
+   ],
+   "joueurs": [
+    "Anthony Davis",
+    "Tyler Herro",
+    "Domantas Sabonis",
+    "Zach LaVine",
+    "Gary Trent Jr."
+   ],
+   "source": "Rédaction Pick & Scroll",
+   "langue": "fr",
+   "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+   "date": "2026-12-26",
+   "une": true,
+   "ajouteLe": "2026-12-26T10:35",
+   "papier": {
+    "chapo": "Le jour de Noël, Milwaukee a coupé Gary Trent Jr., qui aurait l'intention de signer à Portland selon Shams Charania d'ESPN. Le geste n'a rien d'un choix sportif : il découle de la sanction de la ligue pour contournement du plafond salarial. Il résume la saison des échanges qui s'ouvre jusqu'au 11 février : cette année, ce n'est pas le classement qui fait les vendeurs et les acheteurs, ce sont les choix de draft que l'on contrôle et la distance qui sépare chaque masse salariale des fameux aprons, ces seuils au-delà desquels les échanges deviennent très encadrés.",
+    "sections": [
+     {
+      "intertitre": "Cinq équipes en tête de liste, pour des raisons de comptable",
+      "texte": "Depuis le 15 décembre, la grande majorité des joueurs peuvent être échangés, et Bobby Marks, d'ESPN, a rangé les 30 équipes par niveau d'activité attendue. Son premier groupe, celui des équipes prêtes à conclure, réunit Brooklyn, Golden State, les Clippers, Milwaukee et Sacramento.\nLe point commun n'est pas le bilan. Un directeur général de l'Ouest, cité anonymement par Brian Windhorst et Tim MacMahon d'ESPN, désigne Milwaukee, Brooklyn et les Clippers comme les vendeurs les plus probables, parce qu'ils ne contrôlent pas leur propre choix de draft cette saison. Perdre des matchs ne leur rapporte donc rien à la loterie : autant transformer les contrats en actifs pour plus tard.\nDans son aperçu réservé aux abonnés du 25 décembre, Hoops Rumors place lui aussi Clippers, Bucks et Kings parmi les vendeurs probables."
+     },
+     {
+      "intertitre": "Milwaukee, vendeur par obligation",
+      "texte": "Les Bucks cumulent les contraintes. Selon ESPN, la ligue les a sanctionnés pour contournement du plafond salarial dans le dossier Trent : deux premiers tours (2031 et 2032) retirés, une amende de 15 millions de dollars, et une suspension de neuf mois pour Jon Horst, l'ancien directeur général depuis limogé. Le contrat de quatre ans et 64 millions signé par Trent reste dans leurs comptes, alors que le joueur, réduit selon Hoops Rumors à une année à 15,2 millions, est parti.\nSur le marché, Bobby Marks compte pour Milwaukee quatre premiers tours et quatre seconds échangeables, et trois vétérans qui devraient attirer du monde : Tyler Herro (33 millions, contrat qui expire), Kyle Kuzma (20,5 millions) et Caris LeVert (14,8 millions, en fin de contrat). Les Bucks disposent aussi d'une exception d'échange de 25,5 millions. Windhorst note que Herro pourrait aussi rester à Milwaukee avec un contrat long, mais que les Bucks ne lui en ont pas encore proposé."
+     },
+     {
+      "intertitre": "Brooklyn et Sacramento, deux vendeurs aux profils opposés",
+      "texte": "Les Nets abordent la période avec le plus gros stock de la ligue : 11 premiers tours, dont huit échangeables, et 17 seconds tours, d'après Bobby Marks, qui cite comme pièce la plus précieuse un premier tour 2032 venu de Denver. Le salaire de Trey Murphy III peut être additionné à d'autres dans un échange. Julius Randle, lui, dispose d'une option joueur pour 2027-28, rappelle Windhorst, et MacMahon fait état de rumeurs d'un départ vers Sacramento.\nLes Kings, à l'inverse, ont tous leurs premiers tours mais une masse salariale lourde de contrats que le marché regarde de près : Zach LaVine (49 millions) et De'Andre Hunter (24,9 millions) en dernière année, Malik Monk (20,2 millions), Domantas Sabonis (45,5 millions puis 48,6 millions). Pour Marks, Sacramento ne veut pas reprendre plus de 2 millions de salaire dans un échange, sous peine de payer la taxe de luxe. Un directeur général cité par ESPN doute toutefois du nombre d'équipes prêtes à se positionner sur Sabonis."
+     },
+     {
+      "intertitre": "Golden State, Cleveland, Denver : acheter sans marge",
+      "texte": "De l'autre côté, les équipes qui veulent se renforcer ont les mains liées. Golden State est plafonné au second apron, explique Bobby Marks : le salaire maximum qu'il peut récupérer dans un échange est de 20 millions, celui de Kristaps Porzingis. Les Warriors disposent de trois premiers tours échangeables au plus, et la question centrale reste l'avenir de Porzingis.\nCleveland est encore plus contraint : aucun premier tour échangeable, un seul second en 2033, et une masse salariale à 45 000 dollars du premier apron, selon Marks. Windhorst rappelle que le nom de Jarrett Allen circule. Denver, enfin, n'a plus de premier tour à proposer ; l'échange d'Aaron Gordon avec les Clippers a fait passer sa taxe projetée de 75 à 29 millions. Et le cas DeMar DeRozan s'ajoute : selon Shams Charania d'ESPN, un échange ou une libération seraient étudiés."
+     },
+     {
+      "intertitre": "Anthony Davis, le dossier qui fixera les prix",
+      "texte": "Reste le joueur que tout le monde attend. Selon Shams Charania, cité par BasketNews le 16 décembre, Washington devrait échanger Anthony Davis ; le site cite Golden State, Atlanta et Toronto comme prétendants principaux et juge qu'un accord pourrait se dessiner en janvier. D'après Jake Fischer (The Stein Line), relayé par NBC Sports, les Wizards réclameraient au moins deux premiers tours.\nLe problème, c'est le prix réel. Selon Windhorst, l'agent de Davis, Rich Paul, fait savoir que son client renoncera à son option joueur d'environ 63 millions, et des dirigeants interrogés par MacMahon situent sa valeur sur un futur contrat entre 40 et 45 millions par an. Notre lecture : tant que Davis reste disponible, les acheteurs comme Atlanta, l'une des rares équipes à disposer d'espace salarial l'été prochain selon Marks, ont intérêt à attendre. La date limite du 11 février dira qui, des vendeurs pressés ou des acheteurs patients, avait raison."
+     }
+    ],
+    "encadre": {
+     "titre": "Le marché en chiffres",
+     "lignes": [
+      "11 premiers tours pour Brooklyn, dont 8 échangeables",
+      "5 premiers tours retirés aux Clippers pour contournement du plafond",
+      "2 premiers tours (2031, 2032) et 15 M$ d'amende pour Milwaukee",
+      "20 M$ : le salaire maximum que Golden State peut récupérer",
+      "45 000 $ : l'écart entre Cleveland et le premier apron",
+      "40 à 45 M$ par an : la valeur estimée de Davis sur un futur contrat",
+      "11 février : la date limite des échanges"
+     ]
+    },
+    "sources": [
+     {
+      "nom": "ESPN (Bobby Marks, aperçu des 30 équipes)",
+      "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities"
+     },
+     {
+      "nom": "ESPN via ABC7 (Windhorst et MacMahon)",
+      "url": "https://abc7.com/post/nba-trade-intel-what-hearing-ad-zion-herro-more-top-targets/20146584/"
+     },
+     {
+      "nom": "ESPN (Gary Trent Jr.)",
+      "url": "https://www.espn.com/nba/story/_/id/50879867/sources-trent-sign-blazers-release-bucks"
+     },
+     {
+      "nom": "Hoops Rumors (Gary Trent Jr.)",
+      "url": "https://www.hoopsrumors.com/2026/12/gary-trent-jr-to-sign-with-blazers-after-being-cut-by-bucks.html"
+     },
+     {
+      "nom": "Hoops Rumors (vendeurs, abonnés)",
+      "url": "https://www.hoopsrumors.com/2026/12/trade-market-preview-deadline-sellers.html"
+     },
+     {
+      "nom": "NBC Sports via Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/nba-trade-rumors-2026-27-211829073.html"
+     },
+     {
+      "nom": "BasketNews",
+      "url": "https://basketnews.com/news-261388-wizards-expected-to-move-anthony-davis-three-leading-trade-suitors-named.html"
+     },
+     {
+      "nom": "ESPN (DeMar DeRozan)",
+      "url": "https://www.espn.co.uk/nba/story/_/id/50875643/demar-derozan-nuggets-exploring-split-amid-reduced-role"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-25-celtics-heat-131-85-noel-tatum-onzieme-victoire",
+   "titre": "Noël à Boston : les Celtics écrasent le Heat de 46 points et enchaînent une 11e victoire",
+   "resume": "Dans le choc des deux premiers de l'Est, Boston a battu Miami 131-85 au TD Garden. Jayson Tatum a signé 30 points et 9 passes, et le Heat a été étouffé par un 22-2 au retour des vestiaires.",
+   "fiche": {
+    "quoi": "Boston a dominé Miami 131-85 vendredi au TD Garden, pour la première confrontation de la saison entre les deux premiers de la Conférence Est. Jayson Tatum a terminé avec 30 points et 9 passes, Derrick White a ajouté 20 points et Payton Pritchard 19.\nLes Celtics menaient déjà 60-41 à la pause, après un premier quart-temps à 7 sur 13 à 3 points. Le troisième quart a tranché : un 22-2 d'entrée, pendant lequel le Heat est resté à 0 sur 9 au tir avec sept balles perdues, avant de marquer son premier panier à 4 minutes 30 de la fin du quart. Une série de deux tirs à 3 points de Hugo Gonzalez et Pritchard a porté l'écart à 82-42.\nGiannis Antetokounmpo a mené Miami avec 21 points et 7 rebonds, Bam Adebayo en a marqué 10.",
+    "chiffres": [
+     "131-85 pour Boston, 46 points d'écart",
+     "Tatum : 30 points, 9 passes",
+     "22-2 pour Boston au début du 3e quart-temps",
+     "Miami : 0 sur 9 au tir et 7 balles perdues dans cette séquence",
+     "11 victoires de suite en saison régulière pour Boston"
+    ],
+    "contexte": "Boston restait sur une victoire après prolongation contre Portland et porte sa série à 11 succès consécutifs en saison régulière, 12 en comptant la finale de la NBA Cup remportée contre les Spurs, qui ne compte pas au classement (ESPN). Miami, qui a récupéré Antetokounmpo cet été dans un échange avec Milwaukee, sortait d'une défaite de 33 points à domicile contre Chicago. Pour Erik Spoelstra, c'est la première défaite un jour de Noël, selon AP.",
+    "analyse": "Le score dit tout de l'écart du soir entre les deux équipes : Boston a gagné le match sur un quart-temps de pression défensive, sans avoir besoin d'un exploit individuel. Le 22-2 du troisième quart, avec sept balles perdues forcées et aucun panier adverse, en est l'illustration.\nPour Miami, deux défaites lourdes de suite, contre Chicago puis Boston, posent la question de l'équilibre autour d'Antetokounmpo. Ne marquer son premier panier du troisième quart qu'à 4 minutes 30 de sa fin traduit un problème qui dépasse l'adresse d'un soir.",
+    "suite": "Le Heat reçoit Charlotte dimanche soir, Boston accueille Cleveland lundi soir (AP).",
+    "sources": [
+     {
+      "nom": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50880221/celtics-run-win-streak-11-blowout-win-heat"
+     },
+     {
+      "nom": "theScore (AP)",
+      "url": "https://www.thescore.com/nba/news/3692798/celtics-clobber-heat-on-christmas-day-for-11-th-straight-win"
+     }
+    ]
+   },
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Boston Celtics",
+    "Miami Heat"
+   ],
+   "joueurs": [
+    "Jayson Tatum",
+    "Derrick White",
+    "Giannis Antetokounmpo"
+   ],
+   "source": "ESPN",
+   "langue": "en",
+   "url": "https://www.espn.com/nba/story/_/id/50880221/celtics-run-win-streak-11-blowout-win-heat",
+   "date": "2026-12-26",
+   "ajouteLe": "2026-12-26T10:35"
+  },
+  {
+   "id": "2026-12-25-sixers-lakers-126-104-lebron-retour-los-angeles",
+   "titre": "LeBron James gagne son retour à Los Angeles : les Sixers battent les Lakers 126-104",
+   "resume": "Pour son premier match à Los Angeles sous le maillot de Philadelphie, LeBron James a compilé 24 points et 12 rebonds. Les Lakers, sans Luka Doncic, perdent deux matchs de suite pour la première fois de la saison.",
+   "fiche": {
+    "quoi": "Philadelphie s'est imposé 126-104 vendredi à la Crypto.com Arena. LeBron James, qui a quitté les Lakers il y a cinq mois après huit saisons, a terminé avec 24 points et 12 rebonds, dont 14 points à la mi-temps ; son premier panier a été un tir à 3 points au deuxième quart-temps. Tyrese Maxey a marqué 29 points, VJ Edgecombe 21 et Quentin Grimes 18, dont 14 dans le premier quart.\nLes Lakers avaient pourtant mené 39-26 après le premier quart-temps, avant de perdre le deuxième quart 37-22. Austin Reaves a fini meilleur marqueur angelino avec 25 points.\nAvant le match, les Lakers ont diffusé une longue vidéo hommage, et James a été accueilli par des acclamations mêlées de quelques sifflets. En fin de rencontre, il est revenu sur le terrain pour quelques possessions face à son fils Bronny, les deux se défendant brièvement l'un sur l'autre.",
+    "chiffres": [
+     "126-104 pour Philadelphie",
+     "LeBron James : 24 points, 12 rebonds",
+     "Maxey 29 points, Reaves 25, Edgecombe 21",
+     "21e match de Noël pour James, un record (AP)",
+     "Bilans selon ESPN : Sixers 19-11, Lakers 23-7"
+    ],
+    "contexte": "Les Lakers jouaient sans Luka Doncic, touché au quadriceps contre Denver mercredi puis malade le jour de Noël ; il a manqué six des 31 premiers matchs de son équipe, selon AP. Philadelphie était privé de Joel Embiid, absent pour un troisième match de suite (jambe gauche). Les Sixers ne comptaient que leur deuxième victoire en huit matchs et ouvraient une série de cinq rencontres à l'extérieur.",
+    "analyse": "Sans Doncic, Los Angeles n'a tenu qu'un quart-temps : la suite a montré une attaque trop dépendante de Reaves et une défense débordée par les arrières adverses, Maxey et Edgecombe en tête. Après deux défaites de plus de vingt points, contre Denver puis Philadelphie, JJ Redick envisagerait de modifier sa rotation, selon Basket USA.\nCôté Sixers, James a surtout pesé par sa polyvalence, au rebond comme à la création, dans un match où Philadelphie avait besoin de se relancer sans Embiid. La victoire est nette, mais le calendrier à venir, cinq matchs loin de chez eux, dira si elle marque un vrai redressement.",
+    "suite": "Philadelphie poursuit sa série de cinq matchs à l'extérieur. James aura 42 ans la semaine prochaine (AP).",
+    "sources": [
+     {
+      "nom": "CBS Los Angeles (AP)",
+      "url": "https://www.cbsnews.com/losangeles/news/lebron-james-leads-philadelphia-76ers-win-los-angeles-lakers-christmas-day/"
+     },
+     {
+      "nom": "ESPN",
+      "url": "https://www.espn.com/nba/recap/_/gameId/401909099"
+     },
+     {
+      "nom": "Basket USA",
+      "url": "https://basketusa.com/news/982131/apres-deux-fessees-du-changement-a-venir-aux-lakers"
+     }
+    ]
+   },
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Philadelphia 76ers",
+    "Los Angeles Lakers"
+   ],
+   "joueurs": [
+    "LeBron James",
+    "Tyrese Maxey",
+    "Austin Reaves"
+   ],
+   "source": "CBS Los Angeles (AP)",
+   "langue": "en",
+   "url": "https://www.cbsnews.com/losangeles/news/lebron-james-leads-philadelphia-76ers-win-los-angeles-lakers-christmas-day/",
+   "date": "2026-12-26",
+   "ajouteLe": "2026-12-26T10:35"
+  },
+  {
+   "id": "2026-12-25-thunder-timberwolves-114-107-gilgeous-alexander-mccain-divincenzo",
+   "titre": "Gilgeous-Alexander et McCain gâchent le premier Noël des Wolves à domicile, DiVincenzo est revenu",
+   "resume": "Oklahoma City a battu Minnesota 114-107 à Minneapolis avec 38 points de Shai Gilgeous-Alexander et 31 de Jared McCain. Donte DiVincenzo a rejoué huit mois après sa rupture du tendon d'Achille.",
+   "fiche": {
+    "quoi": "Le Thunder s'est imposé 114-107 vendredi soir à Minneapolis, où les Timberwolves recevaient pour la première fois de leur histoire un match de Noël. Shai Gilgeous-Alexander a marqué 38 points avec 7 passes, Jared McCain a établi son record de la saison avec 31 points, et Aday Mara a ajouté 13 points et 10 rebonds en sortie de banc.\nAprès la pause, le duo d'arrières a pesé à 11 sur 16 au tir, et Oklahoma City a porté son avance à 99-87 à 7 minutes 18 de la fin. Jaden McDaniels (22 points) et LaMelo Ball (21 points à 7 sur 19) ont mené Minnesota.\nDonte DiVincenzo a fait son retour, huit mois après s'être rompu le tendon d'Achille en match de playoffs : 13 points en 24 minutes.",
+    "chiffres": [
+     "114-107 pour Oklahoma City",
+     "Gilgeous-Alexander : 38 points, 7 passes",
+     "McCain : 31 points, record de la saison",
+     "DiVincenzo : 13 points en 24 minutes pour son retour"
+    ],
+    "contexte": "Minnesota jouait sans Anthony Edwards ; Jonathan Kuminga était sur le banc pour ménager son pied, et Joan Beringer, Bones Hyland et Terrence Shannon étaient absents. Le Thunder, lui, a perdu Jalen Williams (cheville fracturée) en début de saison, joue sans Chet Holmgren depuis deux mois (genou), a perdu Ajay Mitchell pour la saison la semaine dernière (genou) et attend encore Cason Wallace, opéré de l'épaule (AP).",
+    "analyse": "Avec une infirmerie aussi pleine, Oklahoma City a gagné sur la qualité de ses deux créateurs : quand Gilgeous-Alexander attire la défense, McCain trouve des tirs ouverts, et l'inverse. Le 11 sur 16 de la deuxième période raconte une attaque simplifiée, mais efficace.\nMinnesota, sans son meilleur joueur, a manqué de solutions dans les dernières minutes, selon AP. Le retour de DiVincenzo apporte une rotation de plus sur les lignes arrière, en attendant Edwards.",
+    "suite": "Le Thunder se déplace à Houston dimanche, les Timberwolves à Golden State le même jour (AP).",
+    "sources": [
+     {
+      "nom": "ABC News (AP)",
+      "url": "https://abcnews.com/Sports/wireStory/thunder-beat-timberwolves-114-107-hot-shooting-backcourt-139183474"
+     },
+     {
+      "nom": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/shai-gilgeous-alexander-jared-mccain-034943398.html"
+     }
+    ]
+   },
+   "categories": [
+    "matchs",
+    "blessures"
+   ],
+   "equipes": [
+    "Oklahoma City Thunder",
+    "Minnesota Timberwolves"
+   ],
+   "joueurs": [
+    "Shai Gilgeous-Alexander",
+    "Jared McCain",
+    "Donte DiVincenzo"
+   ],
+   "source": "ABC News (AP)",
+   "langue": "en",
+   "url": "https://abcnews.com/Sports/wireStory/thunder-beat-timberwolves-114-107-hot-shooting-backcourt-139183474",
+   "date": "2026-12-26",
+   "ajouteLe": "2026-12-26T10:35",
+   "fait": {
+    "id": "divincenzo-retour-achille",
+    "apport": "confirmation"
+   }
+  },
+  {
+   "id": "2026-12-25-nuggets-warriors-116-108-jokic-205e-triple-double",
+   "titre": "Jokic signe son 205e triple-double et Denver s'impose à San Francisco, 116-108",
+   "resume": "Nikola Jokic a compilé 22 points, 14 rebonds et 14 passes pour conclure la soirée de Noël par une victoire des Nuggets chez les Warriors. Jamal Murray a marqué 27 points, Stephen Curry 23.",
+   "fiche": {
+    "quoi": "Denver a battu Golden State 116-108 à San Francisco, dans le dernier match de la soirée de Noël. Nikola Jokic a réussi son 205e triple-double en carrière en saison régulière : 22 points, 14 rebonds et 14 passes, après une première mi-temps à 6 sur 8 au tir. Jamal Murray a marqué 27 points et Julian Strawther 19 en sortie de banc, avec les cinq titulaires de Denver à au moins 10 points.\nChez les Warriors, Stephen Curry, annoncé incertain à cause d'une inflammation au coude droit, a joué et marqué 23 points. Gui Santos (17 points, 6 rebonds), Brandin Podziemski (16 points) et Yaxel Lendeborg (15 points, 8 passes, 7 rebonds) ont suivi. Un tir à 3 points de Curry a ramené l'écart à 103-92 à 6 minutes 52 de la fin, sans suite.",
+    "chiffres": [
+     "116-108 pour Denver",
+     "Jokic : 22 points, 14 rebonds, 14 passes",
+     "205e triple-double en saison régulière pour Jokic",
+     "Murray 27 points, Curry 23"
+    ],
+    "contexte": "Golden State avait largement battu Denver 142-117 le 10 décembre à Chase Center. Les Warriors disputaient leur 14e match de Noël consécutif, une série que seuls les Lakers (28) dépassent, selon AP.",
+    "analyse": "Jokic a de nouveau dicté le rythme, à la fois comme meneur et comme finisseur, et Denver a su en profiter avec un banc productif, Strawther en tête. La revanche du 10 décembre est nette.\nPour Golden State, l'incertitude autour du coude de Curry s'ajoute à une fin de match sans stops défensifs, relevée par AP. La question du renfort intérieur, souvent évoquée avant la date limite des échanges du 11 février, reste entière.",
+    "suite": "Denver reçoit Indiana dimanche soir, Golden State accueille Minnesota le même soir (AP).",
+    "sources": [
+     {
+      "nom": "ABC News (AP)",
+      "url": "https://abcnews.com/Sports/wireStory/jokic-triple-double-leads-nuggets-past-curry-warriors-139183858"
+     },
+     {
+      "nom": "TSN (AP)",
+      "url": "https://www.tsn.ca/nba/article/jokic-posts-205th-career-triple-double-as-nuggets-beat-warriors-in-christmas-nightcap/"
+     }
+    ]
+   },
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Denver Nuggets",
+    "Golden State Warriors"
+   ],
+   "joueurs": [
+    "Nikola Jokic",
+    "Jamal Murray",
+    "Stephen Curry"
+   ],
+   "source": "ABC News (AP)",
+   "langue": "en",
+   "url": "https://abcnews.com/Sports/wireStory/jokic-triple-double-leads-nuggets-past-curry-warriors-139183858",
+   "date": "2026-12-26",
+   "ajouteLe": "2026-12-26T10:35"
+  },
+  {
+   "id": "2026-12-26-nuggets-derozan-echange-ou-liberation-etudies-charania",
+   "titre": "DeMar DeRozan et Denver étudieraient une séparation, par échange ou libération",
+   "resume": "Selon Shams Charania d'ESPN, les Nuggets et DeMar DeRozan étudieraient une séparation, par un échange ou une libération. L'ailier n'a pas fait le déplacement à San Francisco pour Noël.",
+   "fiche": {
+    "quoi": "D'après Shams Charania, cité par ESPN, Denver et DeMar DeRozan travailleraient à une séparation, un échange ou une libération étant envisagés, et le joueur ne devrait pas retrouver l'équipe dans l'immédiat. DeRozan n'a pas voyagé avec les Nuggets pour le match de Noël à Golden State.\nTout part du match de mercredi contre les Lakers : après six minutes de jeu en première mi-temps, il a quitté la rencontre au deuxième quart-temps puis la salle. Les versions divergent : ESPN écrit qu'il s'est lui-même retiré du jeu, Hoops Rumors, d'après le Denver Post, que David Adelman l'avait remplacé. Interrogé, l'entraîneur a renvoyé la question vers la direction : « notre direction s'en occupera », a-t-il dit, selon Bennett Durando du Denver Post cité par Hoops Rumors.",
+    "chiffres": [
+     "9,8 points en 20,4 minutes de moyenne (ESPN)",
+     "26 matchs joués cette saison (ESPN)",
+     "41 % de réussite au tir (ESPN)"
+    ],
+    "contexte": "DeRozan, 37 ans, avait signé en septembre un contrat d'un an au minimum à Denver (Hoops Rumors). Ses minutes étaient tombées à 13 puis 17 lors de matchs récents, après l'échange avec les Clippers qui a amené Rui Hachimura, Derrick Jones Jr. et Kris Dunn (Hoops Rumors).",
+    "sources": [
+     {
+      "nom": "ESPN",
+      "url": "https://www.espn.co.uk/nba/story/_/id/50875643/demar-derozan-nuggets-exploring-split-amid-reduced-role"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/david-adelman-addresses-demar-derozans-absence-says-front-office-will-handle-it.html"
+     }
+    ]
+   },
+   "categories": [
+    "mercato",
+    "coulisses"
+   ],
+   "equipes": [
+    "Denver Nuggets"
+   ],
+   "joueurs": [
+    "DeMar DeRozan"
+   ],
+   "source": "ESPN",
+   "langue": "en",
+   "url": "https://www.espn.co.uk/nba/story/_/id/50875643/demar-derozan-nuggets-exploring-split-amid-reduced-role",
+   "date": "2026-12-26",
+   "ajouteLe": "2026-12-26T10:35",
+   "fait": {
+    "id": "derozan-nuggets-separation",
+    "apport": "nouveau"
+   },
+   "rumeur": {
+    "degre": "intéressé",
+    "insider": "Shams Charania",
+    "media": "ESPN",
+    "equipes": [
+     "Denver Nuggets"
+    ],
+    "joueurs": [
+     "DeMar DeRozan"
+    ],
+    "dossier": "nuggets-demar-derozan",
+    "type": "transfert",
+    "resume": "Denver et DeMar DeRozan étudieraient une séparation, par un échange ou une libération, selon Shams Charania."
+   }
+  },
+  {
+   "id": "2026-12-25-trent-jr-libere-bucks-blazers-charania",
+   "titre": "Gary Trent Jr. libéré par Milwaukee, il aurait l'intention de signer à Portland",
+   "resume": "Selon Shams Charania d'ESPN, Gary Trent Jr. compterait signer un contrat au minimum avec les Trail Blazers, où il a commencé sa carrière, après sa libération par les Bucks le jour de Noël.",
+   "fiche": {
+    "quoi": "Les Bucks ont libéré Gary Trent Jr. vendredi et l'arrière aurait l'intention de signer un contrat au minimum vétéran avec Portland, selon Shams Charania d'ESPN. Il toucherait au total environ 17,3 millions de dollars cette saison, entre Milwaukee et Portland. Hoops Rumors précise qu'il pourrait rejoindre les Blazers immédiatement.",
+    "chiffres": [
+     "Contrat initial à Milwaukee : 4 ans, 64 M$ (ESPN)",
+     "Environ 17,3 M$ au total cette saison (ESPN)",
+     "39 % à 3 points cette saison (ESPN)"
+    ],
+    "contexte": "La ligue avait sanctionné Milwaukee pour contournement du plafond salarial dans ce dossier, et les Bucks ne pouvaient ni échanger ni re-signer le joueur (ESPN). Choisi au deuxième tour en 2018 par Portland, Trent y a passé ses deux premières saisons et demie ; les Blazers, avec Damian Lillard absent pour une durée indéterminée, cherchent du tir extérieur et sont derniers de la ligue à 3 points (30,8 %), selon Hoops Rumors.",
+    "sources": [
+     {
+      "nom": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50879867/sources-trent-sign-blazers-release-bucks"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/gary-trent-jr-to-sign-with-blazers-after-being-cut-by-bucks.html"
+     }
+    ]
+   },
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Portland Trail Blazers",
+    "Milwaukee Bucks"
+   ],
+   "joueurs": [
+    "Gary Trent Jr."
+   ],
+   "source": "ESPN",
+   "langue": "en",
+   "url": "https://www.espn.com/nba/story/_/id/50879867/sources-trent-sign-blazers-release-bucks",
+   "date": "2026-12-25",
+   "ajouteLe": "2026-12-26T10:35",
+   "rumeur": {
+    "degre": "pourrait",
+    "insider": "Shams Charania",
+    "media": "ESPN",
+    "equipes": [
+     "Milwaukee Bucks",
+     "Portland Trail Blazers"
+    ],
+    "joueurs": [
+     "Gary Trent Jr."
+    ],
+    "dossier": "bucks-gary-trent-jr",
+    "type": "signature",
+    "date_fait": "2026-12-25",
+    "resume": "Libéré par Milwaukee, Gary Trent Jr. aurait l'intention de signer un contrat au minimum avec Portland, selon Shams Charania."
+   }
+  },
+  {
    "id": "2026-12-25-knicks-spurs-91-93-wembanyama-41-noel",
    "titre": "Noël au Garden : Wembanyama, 41 points et une action à quatre points, fait plier les Knicks",
    "resume": "San Antonio s'impose 93-91 à New York dans la revanche des Finales. Victor Wembanyama termine à 41 points et 13 rebonds, dont 19 lancers francs sur 22, malgré une cheville tordue au troisième quart-temps. Les Knicks perdent un quatrième match de suite.",
@@ -141,7 +573,6 @@
    "langue": "en",
    "url": "https://www.espn.com.au/nba/recap/_/gameId/401909097",
    "date": "2026-12-25",
-   "une": true,
    "ajouteLe": "2026-12-25T22:40"
   },
   {
@@ -670,7 +1101,11 @@
     "type": "transfert",
     "resume": "Selon Chris Haynes, l'avenir de DeMar DeRozan à Denver serait remis en question après sa sortie volontaire contre les Lakers."
    },
-   "ajouteLe": "2026-12-24T22:35"
+   "ajouteLe": "2026-12-24T22:35",
+   "fait": {
+    "id": "derozan-nuggets-separation",
+    "apport": "nouveau"
+   }
   },
   {
    "id": "2026-12-24-divincenzo-retour-noel-thunder-huit-mois",
@@ -717,7 +1152,11 @@
    "langue": "fr",
    "url": "https://www.basketusa.com/news/980001/comme-en-2021-donte-divincenzo-fera-sa-rentree-a-noel/",
    "date": "2026-12-24",
-   "ajouteLe": "2026-12-24T22:35"
+   "ajouteLe": "2026-12-24T22:35",
+   "fait": {
+    "id": "divincenzo-retour-achille",
+    "apport": "nouveau"
+   }
   },
   {
    "id": "2026-12-24-warriors-clippers-109-114-curry-27000-points",
@@ -3740,7 +4179,37 @@
    "langue": "en",
    "url": "https://www.hoopsrumors.com/2026/12/steins-latest-bulls-matkovic-cavaliers-embiid-nuggets.html",
    "date": "2026-12-21",
-   "ajouteLe": "2026-12-21T22:34"
+   "ajouteLe": "2026-12-21T22:34",
+   "rumeur": [
+    {
+     "degre": "pourrait",
+     "insider": "Marc Stein",
+     "media": "The Stein Line",
+     "equipes": [
+      "Chicago Bulls"
+     ],
+     "joueurs": [
+      "Jalen Smith"
+     ],
+     "dossier": "bulls-jalen-smith",
+     "type": "transfert",
+     "resume": "Jalen Smith susciterait beaucoup d'intérêt mais pourrait rester à Chicago après le 11 février, selon Marc Stein."
+    },
+    {
+     "degre": "pourrait",
+     "insider": "Marc Stein",
+     "media": "The Stein Line",
+     "equipes": [
+      "Chicago Bulls"
+     ],
+     "joueurs": [
+      "Norman Powell"
+     ],
+     "dossier": "bulls-norman-powell",
+     "type": "transfert",
+     "resume": "Norman Powell susciterait beaucoup d'intérêt mais pourrait rester à Chicago après le 11 février, selon Marc Stein."
+    }
+   ]
   },
   {
    "id": "2026-12-21-echanges-aprons-loterie-espn-windhorst-macmahon",
@@ -11620,810 +12089,6 @@
    "url": "https://www.espn.com/nba/story/_/id/50777507/porter-jr-leads-pelicans-28-points-winning-debut",
    "date": "2026-12-14",
    "ajouteLe": "2026-12-14T10:39"
-  },
-  {
-   "id": "2026-12-13-pacers-pistons-122-108-nesmith-zubac-dix-techniques",
-   "titre": "Nesmith et Zubac font plier Detroit, deux Pistons expulsés dans un match à dix fautes techniques",
-   "resume": "Indiana a battu Detroit 122-108 dimanche à Indianapolis, avec 32 points d'Aaron Nesmith et 28 points et 16 rebonds d'Ivica Zubac. Ausar Thompson et Duncan Robinson ont été expulsés.",
-   "fiche": {
-    "quoi": "Sans Tyrese Haliburton, forfait juste avant le match (mollet droit), les Pacers ont dominé les Pistons 122-108 à la Gainbridge Fieldhouse.\nAaron Nesmith a terminé meilleur marqueur du match avec 32 points et six paniers à 3 points. Ivica Zubac a ajouté 28 points et 16 rebonds, Pascal Siakam 19 points, Andrew Nembhard 11 points et 10 passes.\nLa rencontre a vu dix fautes techniques. Ausar Thompson et Duncan Robinson ont été expulsés après en avoir reçu deux chacun.",
-    "chiffres": [
-     "Pacers 122-108 Pistons",
-     "Nesmith : 32 points, 6 paniers à 3 points",
-     "Zubac : 28 points, 16 rebonds",
-     "Daniss Jenkins : 23 points pour Detroit",
-     "10 fautes techniques, 2 expulsions"
-    ],
-    "contexte": "Detroit jouait sans Cade Cunningham ni Jalen Duren, une situation où l'équipe avait gagné six de ses huit matchs avant ce soir-là, selon l'AP. Daniss Jenkins (23 points) et John Collins (19) ont porté l'attaque des Pistons, qui tombent à 15-9. Indiana remonte à 10-15 et a gagné quatre de ses cinq derniers matchs. Braden Smith a remplacé Haliburton dans le cinq. Les Pacers ont aussi reçu une faute technique d'équipe après deux retards de jeu.",
-    "analyse": "Indiana a fait la différence au deuxième quart-temps, remporté 41-29 : privé de son meneur vedette et de son pivot titulaire, Detroit n'a pas trouvé de réponse à l'adresse de Nesmith de loin ni au travail de Zubac près du cercle.\nLes deux expulsions ont encore réduit une rotation déjà amputée. Pour Indiana, sans Haliburton, ce succès confirme une équipe capable de produire de l'attaque par plusieurs joueurs à la fois.",
-    "suite": "Detroit reçoit Brooklyn ce lundi ; Indiana accueille Golden State mercredi.",
-    "sources": [
-     {
-      "nom": "ESPN (récit AP)",
-      "url": "https://www.espn.com/nba/recap?gameId=401910100"
-     }
-    ]
-   },
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Indiana Pacers",
-    "Detroit Pistons"
-   ],
-   "joueurs": [
-    "Aaron Nesmith",
-    "Ivica Zubac",
-    "Daniss Jenkins",
-    "Ausar Thompson",
-    "Duncan Robinson"
-   ],
-   "source": "ESPN",
-   "langue": "en",
-   "url": "https://www.espn.com/nba/recap?gameId=401910100",
-   "date": "2026-12-13",
-   "ajouteLe": "2026-12-14T22:32"
-  },
-  {
-   "id": "2026-12-14-spurs-fox-ischio-jambier-plusieurs-semaines",
-   "titre": "Spurs : De'Aaron Fox absent au moins trois semaines",
-   "resume": "Blessé à l'ischio-jambier droit en finale de la NBA Cup, De'Aaron Fox manquera plusieurs semaines. Les Spurs ont annoncé au moins trois semaines d'absence, selon AP.",
-   "fiche": {
-    "quoi": "Les San Antonio Spurs vont devoir se passer de leur meneur : au moins trois semaines sont annoncées pour De'Aaron Fox, rapporte AP, tandis que Shams Charania (ESPN) évoque plusieurs semaines d'indisponibilité.\nLe diagnostic, établi après une IRM selon KSAT, est une élongation de l'ischio-jambier droit. Le joueur s'était blessé lors de la finale de la NBA Cup contre Boston et n'avait pas pu la terminer.",
-    "chiffres": [
-     "Au moins trois semaines d'absence annoncées par les Spurs",
-     "26,5 % à trois points cette saison, le plus bas de sa carrière"
-    ],
-    "contexte": "San Antonio doit aussi composer avec les absences de Keldon Johnson (ischio-jambier, plusieurs semaines) et de Dylan Harper (cheville droite). Fox traverse une saison difficile au tir, à 26,5 % à trois points selon Hoops Rumors. Sans lui, les Spurs ont battu les LA Clippers 111-106 après prolongation dimanche.",
-    "sources": [
-     {
-      "nom": "KSAT",
-      "url": "https://ksat.com/sports/2026/12/13/spurs-guard-deaaron-fox-out-several-weeks-with-hamstring-strain-after-exiting-nba-cup-final"
-     },
-     {
-      "nom": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/deaaron-fox-to-miss-multiple-weeks-with-hamstring-strain.html"
-     },
-     {
-      "nom": "AP via KSAT",
-      "url": "https://www.ksat.com/sports/2026/12/14/wembanyama-has-46-points-15-rebounds-as-spurs-rally-to-topple-clippers-111-106-in-overtime/"
-     }
-    ]
-   },
-   "categories": [
-    "blessures"
-   ],
-   "equipes": [
-    "San Antonio Spurs"
-   ],
-   "joueurs": [
-    "De'Aaron Fox",
-    "Keldon Johnson",
-    "Dylan Harper"
-   ],
-   "source": "KSAT",
-   "langue": "en",
-   "url": "https://ksat.com/sports/2026/12/13/spurs-guard-deaaron-fox-out-several-weeks-with-hamstring-strain-after-exiting-nba-cup-final",
-   "date": "2026-12-13",
-   "ajouteLe": "2026-12-14T10:39"
-  },
-  {
-   "id": "2026-12-14-pacers-haliburton-mollet-65-matchs",
-   "titre": "Touché au mollet, Haliburton ne pourra plus prétendre aux récompenses de fin de saison",
-   "resume": "Forfait dimanche contre Detroit pour une douleur au mollet droit, Tyrese Haliburton a manqué son 18e match de la saison. Il ne pourra donc plus atteindre les 65 matchs exigés pour les récompenses comme l'All-NBA.",
-   "fiche": {
-    "quoi": "La saison de Tyrese Haliburton ne pourra pas être récompensée individuellement : en restant sur le banc dimanche face à Detroit, le meneur des Indiana Pacers a manqué une 18e rencontre, une de trop pour atteindre les 65 matchs exigés, selon Tony East.\nLa cause du jour est une gêne au mollet droit apparue à l'entraînement de samedi. Son entraîneur Rick Carlisle, cité par Hoops Rumors, a expliqué que l'IRM était rassurante, tout en signalant que quelque chose restait à surveiller : le repos a été décidé par précaution.",
-    "chiffres": [
-     "18e match manqué cette saison",
-     "20,9 points et 8 passes de moyenne",
-     "4-3 avec lui, 5-12 sans lui avant dimanche"
-    ],
-    "contexte": "L'enjeu est aussi financier : une place dans une équipe All-NBA lui aurait ouvert l'accès à une super-prolongation l'été prochain, note Hoops Rumors. Les 17 matchs manqués auparavant l'avaient été pour une élongation à l'ischio-jambier gauche, après une saison précédente entièrement blanche à la suite de la rupture d'un tendon d'Achille en Finales 2025. Les Pacers ont tout de même battu Detroit dimanche, selon Basket USA.",
-    "sources": [
-     {
-      "nom": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/tyrese-haliburton-calf-out-sunday-wont-meet-65-game-criteria.html"
-     },
-     {
-      "nom": "Basket USA",
-      "url": "https://www.basketusa.com/news/971781/stats-highlights-debuts-gagnants-pour-michael-porter-jr/"
-     }
-    ]
-   },
-   "categories": [
-    "blessures"
-   ],
-   "equipes": [
-    "Indiana Pacers"
-   ],
-   "joueurs": [
-    "Tyrese Haliburton"
-   ],
-   "source": "Hoops Rumors",
-   "langue": "en",
-   "url": "https://www.hoopsrumors.com/2026/12/tyrese-haliburton-calf-out-sunday-wont-meet-65-game-criteria.html",
-   "date": "2026-12-13",
-   "ajouteLe": "2026-12-14T10:39"
-  },
-  {
-   "id": "2026-12-14-nuggets-second-apron-cameron-johnson-naz-reid",
-   "titre": "Denver pourrait se séparer de Cameron Johnson pour passer sous le second seuil, Naz Reid évoqué",
-   "resume": "Selon Bennett Durando du Denver Post, Cameron Johnson serait le joueur le plus susceptible d'être échangé si les Nuggets cherchent à repasser sous le second seuil de la taxe. Michael Scotto de HoopsHype cite Denver parmi les équipes qui pourraient viser Naz Reid.",
-   "fiche": {
-    "quoi": "Deux dossiers distincts concernent les Denver Nuggets, d'après Hoops Rumors.\nLe premier est financier. La franchise paie la masse salariale la plus lourde de la ligue et se trouve 3,2 millions de dollars au-delà du second seuil de la taxe (second apron). Bennett Durando, du Denver Post, juge probable un échange destiné à repasser sous cette limite, ce qui pourrait libérer le premier tour de draft 2034. Son candidat au départ : Cameron Johnson, dont le contrat arrive à terme. C'est une analyse de journaliste, pas une négociation annoncée.\nLe second concerne Naz Reid, intérieur des Charlotte Hornets : Michael Scotto, de HoopsHype, le verrait bien changer de maillot, et Denver pourrait figurer parmi les intéressés.",
-    "chiffres": [
-     "3,2 millions de dollars au-dessus du second seuil",
-     "13-10 pour Denver avant dimanche, 9e de l'Ouest",
-     "Choix de premier tour 2034 à débloquer"
-    ],
-    "contexte": "Avant ses matchs de dimanche, Denver comptait 13 victoires pour 10 défaites et n'occupait que la neuvième place de la Conférence Ouest, un début de saison jugé décevant par Hoops Rumors.",
-    "analyse": "La logique financière est claire : un contrat expirant comme celui de Johnson est la monnaie la plus simple pour réduire la masse salariale sans toucher au noyau autour de Nikola Jokic. Mais vendre sans recevoir de renfort affaiblirait une équipe déjà irrégulière.\nL'hypothèse Naz Reid montre l'autre option, plus ambitieuse : utiliser ce même contrat pour récupérer un intérieur capable de soulager Jokic. Les deux pistes ne sont, à ce stade, que des lectures de journalistes, au conditionnel.",
-    "suite": "La date limite des échanges est fixée au 11 février : Denver a jusque-là pour décider s'il réduit sa masse salariale.",
-    "sources": [
-     {
-      "nom": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/nuggets-notes-jokic-reid-trade-deadline-adelman.html"
-     }
-    ]
-   },
-   "categories": [
-    "mercato"
-   ],
-   "equipes": [
-    "Denver Nuggets",
-    "Charlotte Hornets"
-   ],
-   "joueurs": [
-    "Cameron Johnson",
-    "Naz Reid",
-    "Nikola Jokic"
-   ],
-   "source": "Hoops Rumors",
-   "langue": "en",
-   "url": "https://www.hoopsrumors.com/2026/12/nuggets-notes-jokic-reid-trade-deadline-adelman.html",
-   "date": "2026-12-13",
-   "ajouteLe": "2026-12-14T10:39",
-   "rumeur": [
-    {
-     "degre": "pourrait",
-     "insider": "Bennett Durando",
-     "media": "Denver Post",
-     "equipes": [
-      "Denver Nuggets"
-     ],
-     "joueurs": [
-      "Cameron Johnson"
-     ],
-     "dossier": "nuggets-cameron-johnson",
-     "type": "transfert"
-    },
-    {
-     "degre": "pourrait",
-     "insider": "Michael Scotto",
-     "media": "HoopsHype",
-     "equipes": [
-      "Charlotte Hornets",
-      "Denver Nuggets"
-     ],
-     "joueurs": [
-      "Naz Reid"
-     ],
-     "dossier": "nuggets-naz-reid",
-     "type": "transfert"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-13-hawks-blazers-121-114-flemings-17-passes-record",
-   "titre": "Kingston Flemings, 17 passes à 19 ans : Atlanta renverse Portland",
-   "resume": "Mené de 16 points, Atlanta a gagné 121-114 à Portland samedi. Le rookie Kingston Flemings a distribué 17 passes, du jamais-vu pour un adolescent en NBA, selon les Hawks.",
-   "fiche": {
-    "quoi": "Les Hawks ont mal commencé la soirée : 39-24 pour Portland à la fin du premier quart-temps, et la perte de Jalen Johnson, sorti sur une blessure à la cheville gauche (AP). Ils ont ensuite renversé la soirée jusqu'à mener 100-84 avant le dernier quart-temps, pour s'imposer 121-114 après avoir compté jusqu'à 16 points de retard.\nKingston Flemings a tenu la baguette : 16 points, 17 passes décisives, 4 rebonds et une interception en 39 minutes, deux records personnels (Hoops Rumors, d'après l'Atlanta Journal-Constitution), pour seulement deux balles perdues (ClutchPoints via Yahoo Sports).\nSelon le compte officiel des Hawks, à 19 ans et 343 jours, aucun adolescent n'avait jamais distribué autant de passes dans un match NBA. Il égale aussi le record de la franchise pour un rookie, celui de Trae Young (ClutchPoints).",
-    "chiffres": [
-     "121-114 pour Atlanta à Portland",
-     "17 passes et 16 points pour Flemings, en 39 minutes",
-     "19 ans et 343 jours",
-     "24 points pour Nickeil Alexander-Walker, 22 pour Onyeka Okongwu",
-     "19 points à 7 sur 8 et 8 rebonds pour Jock Landale",
-     "25 points pour Deni Avdija"
-    ],
-    "contexte": "Atlanta sortait d'une élimination en demi-finale de la NBA Cup contre Boston. Nickeil Alexander-Walker a fini meilleur marqueur d'Atlanta avec 24 points, Onyeka Okongwu en a ajouté 22 et Jock Landale a presque tout réussi (7 sur 8, 19 points). Côté Blazers, Deni Avdija a frôlé le triple-double (25 points), mais Portland a perdu un troisième match de suite, le quatrième en cinq rencontres (AP).",
-    "analyse": "La soirée dit beaucoup du rôle que prend Flemings : privé de son meilleur joueur dès le premier quart-temps, Atlanta a remis le ballon à son meneur rookie, et l'attaque a tourné autour de ses décisions plutôt que de ses tirs. Dix-sept passes pour deux pertes de balle, c'est un rapport de vétéran.\nLe retour est d'autant plus notable que Portland avait pris le match en main d'entrée. Si Jalen Johnson doit manquer du temps, ce profil de créateur sera la première piste d'Atlanta pour compenser.",
-    "suite": "Les Hawks jouent lundi à Phoenix ; les Blazers reçoivent Denver mardi (AP). L'état de la cheville de Jalen Johnson dira quelle charge attend Flemings.",
-    "sources": [
-     {
-      "nom": "AP, via ClickOnDetroit",
-      "url": "https://www.clickondetroit.com/news/2026/12/13/hawks-overcome-a-16-point-deficit-to-beat-the-trail-blazers-121-114/"
-     },
-     {
-      "nom": "Yahoo Sports (ClutchPoints)",
-      "url": "https://sports.yahoo.com/nba/articles/hawks-kingston-flemings-makes-nba-170925796.html"
-     },
-     {
-      "nom": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-johnson-williams-lavine-murray-lopez.html"
-     }
-    ]
-   },
-   "categories": [
-    "matchs",
-    "draft"
-   ],
-   "equipes": [
-    "Atlanta Hawks",
-    "Portland Trail Blazers"
-   ],
-   "joueurs": [
-    "Kingston Flemings",
-    "Nickeil Alexander-Walker",
-    "Onyeka Okongwu",
-    "Jock Landale",
-    "Deni Avdija"
-   ],
-   "source": "AP",
-   "langue": "en",
-   "url": "https://www.clickondetroit.com/news/2026/12/13/hawks-overcome-a-16-point-deficit-to-beat-the-trail-blazers-121-114/",
-   "date": "2026-12-13",
-   "ajouteLe": "2026-12-13T22:35"
-  },
-  {
-   "id": "2026-12-13-hawks-jalen-johnson-cheville-gauche-portland",
-   "titre": "Hawks : Jalen Johnson sorti dès le premier quart-temps, cheville gauche touchée",
-   "resume": "L'ailier d'Atlanta s'est blessé à la cheville gauche samedi à Portland et n'est pas revenu. Aucune durée d'absence n'a été communiquée.",
-   "fiche": {
-    "quoi": "Jalen Johnson s'est fait mal à la cheville gauche après une pénétration au premier quart-temps, samedi à Portland (NBA.com, Hoops Rumors). Il a quitté le terrain après 9 minutes, avec 3 points à 1 sur 4 et 2 passes, et les Hawks ont annoncé qu'il ne reviendrait pas.\nAucun calendrier n'a été donné : on ne sait pas encore s'il manquera des matchs (Hoops Rumors).",
-    "chiffres": [
-     "9 minutes jouées",
-     "20,5 points, 9,3 rebonds et 6,4 passes de moyenne avant ce match",
-     "20 matchs disputés cette saison",
-     "3 matchs déjà manqués plus tôt pour une entorse de la même cheville"
-    ],
-    "contexte": "Johnson, All-Star et membre de la troisième équipe All-NBA la saison passée, tournait à 20,5 points, 9,3 rebonds et 6,4 passes en 34,3 minutes sur 20 matchs (NBA.com). Il avait semblé se tordre la même cheville mardi lors de la demi-finale de Cup perdue contre Boston, et avait déjà manqué trois matchs de suite pour une entorse à cette cheville cet automne (Hoops Rumors). Atlanta a tout de même gagné 121-114 à Portland.",
-    "sources": [
-     {
-      "nom": "NBA.com",
-      "url": "https://www.nba.com/news/hawks-jalen-johnson-exits-injury"
-     },
-     {
-      "nom": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-johnson-williams-lavine-murray-lopez.html"
-     },
-     {
-      "nom": "AP, via ClickOnDetroit",
-      "url": "https://www.clickondetroit.com/news/2026/12/13/hawks-overcome-a-16-point-deficit-to-beat-the-trail-blazers-121-114/"
-     }
-    ]
-   },
-   "categories": [
-    "blessures"
-   ],
-   "equipes": [
-    "Atlanta Hawks"
-   ],
-   "joueurs": [
-    "Jalen Johnson"
-   ],
-   "source": "NBA.com",
-   "langue": "en",
-   "url": "https://www.nba.com/news/hawks-jalen-johnson-exits-injury",
-   "date": "2026-12-13",
-   "ajouteLe": "2026-12-13T22:35"
-  },
-  {
-   "id": "2026-12-13-nets-marks-dumars-coulisses-echange-murphy",
-   "titre": "Nets : Sean Marks raconte comment l'échange Murphy s'est noué après le match",
-   "resume": "Le dirigeant de Brooklyn a expliqué que l'accord avec La Nouvelle-Orléans s'est conclu après une discussion avec Joe Dumars à l'issue du Nets-Pelicans. Julius Randle a reconnu que le vestiaire avait été surpris.",
-   "fiche": {
-    "quoi": "Samedi, Sean Marks a décrit les dernières heures de l'échange : il avait parlé jeudi avec Joe Dumars, dirigeant des Pelicans, et les deux hommes ont bouclé l'accord après le match qui opposait leurs équipes, selon Jared Schwartz du New York Post (via Hoops Rumors).\nJulius Randle, qui venait de jouer ce match, a admis que l'annonce avait pris le groupe de court.",
-    "chiffres": [
-     "26 ans : l'âge de Trey Murphy III",
-     "2028-29 : la fin de son contrat",
-     "2 premiers tours et 2 seconds tours cédés par Brooklyn"
-    ],
-    "contexte": "Brooklyn a récupéré Trey Murphy III et Jordan Poole contre Michael Porter Jr., 28 ans et en fin de contrat, Terance Mann, deux premiers tours sous conditions et deux seconds tours (Hoops Rumors). Selon Shams Charania d'ESPN, Murphy préférait être échangé par les Pelicans.",
-    "sources": [
-     {
-      "nom": "Hoops Rumors (d'après le New York Post)",
-      "url": "https://www.hoopsrumors.com/2026/12/nets-notes-trade-murphy-brown-randle-young-players.html"
-     }
-    ]
-   },
-   "categories": [
-    "coulisses",
-    "mercato"
-   ],
-   "equipes": [
-    "Brooklyn Nets",
-    "New Orleans Pelicans"
-   ],
-   "joueurs": [
-    "Trey Murphy III",
-    "Julius Randle",
-    "Michael Porter Jr.",
-    "Jordan Poole"
-   ],
-   "source": "Hoops Rumors",
-   "langue": "en",
-   "url": "https://www.hoopsrumors.com/2026/12/nets-notes-trade-murphy-brown-randle-young-players.html",
-   "date": "2026-12-13",
-   "ajouteLe": "2026-12-13T22:35"
-  },
-  {
-   "id": "2026-12-13-infirmerie-dimanche-lavine-keegan-murray-karim-lopez",
-   "titre": "Infirmerie : LaVine attendu de retour, Karim Lopez absent pour un moment",
-   "resume": "Zach LaVine devrait rejouer dimanche avec Sacramento après six matchs manqués, selon James Ham. À Memphis, le rookie Karim Lopez sera absent un bon moment après une lésion aux ischio-jambiers.",
-   "fiche": {
-    "quoi": "Zach LaVine, absent six matchs pour des douleurs au genou droit, devrait faire son retour dimanche contre La Nouvelle-Orléans, selon James Ham (The Kings Beat) ; il ne figure pas sur le rapport de blessures des Kings. Keegan Murray est en revanche incertain, toujours gêné par sa cheville gauche (Hoops Rumors).\nÀ Oklahoma City, Jaylin Williams, qui a manqué 15 des 17 derniers matchs pour des spasmes au bas du dos, n'est pas sur le rapport avant la réception de Toronto, selon Justin Martinez (The Oklahoman).\nÀ Memphis, l'entraîneur Tuomas Iisalo a annoncé que Karim Lopez serait absent un moment après une élongation importante aux ischio-jambiers, subie lors d'une mission en G League (Chris Herrington, The Daily Memphian).",
-    "chiffres": [
-     "6 matchs manqués par LaVine",
-     "15 matchs manqués sur 17 par Jaylin Williams",
-     "21 minutes en 7 apparitions NBA pour Karim Lopez",
-     "21e choix de la Draft 2026 : Karim Lopez"
-    ],
-    "contexte": "Keegan Murray avait été opéré de cette cheville (arthroscopie) en mai. Le Thunder a perdu 10 de ses 14 derniers matchs (Hoops Rumors).",
-    "sources": [
-     {
-      "nom": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-johnson-williams-lavine-murray-lopez.html"
-     }
-    ]
-   },
-   "categories": [
-    "blessures"
-   ],
-   "equipes": [
-    "Sacramento Kings",
-    "Oklahoma City Thunder",
-    "Memphis Grizzlies"
-   ],
-   "joueurs": [
-    "Zach LaVine",
-    "Keegan Murray",
-    "Jaylin Williams",
-    "Karim Lopez"
-   ],
-   "source": "Hoops Rumors",
-   "langue": "en",
-   "url": "https://www.hoopsrumors.com/2026/12/injury-notes-johnson-williams-lavine-murray-lopez.html",
-   "date": "2026-12-13",
-   "ajouteLe": "2026-12-13T22:35"
-  },
-  {
-   "id": "2026-12-13-portrait-alex-sarr-role-player-wizards",
-   "titre": "Alex Sarr, l'art de marquer moins pour peser autrement",
-   "resume": "À Washington, Alex Sarr marque six points de moins que la saison passée, quand il menait les Wizards au scoring, mais il vise plus juste et reste un protecteur du cercle. Portrait d'un pivot passé au second plan, à quelques mois d'une négociation décisive.",
-   "format": "grand",
-   "genre": "portrait",
-   "papier": {
-    "chapo": "Deuxième choix de la draft 2024, Alex Sarr menait l'attaque de Washington la saison dernière. Le voilà désormais servi après les quatre autres titulaires des Wizards. Recul ou mue ? Ses chiffres racontent un joueur plus juste et plus discipliné. Ils racontent aussi un choix risqué : celui d'un pivot de 21 ans qui accepte de briller moins à l'approche de sa première grande négociation de contrat.",
-    "sections": [
-     {
-      "intertitre": "Samedi soir, une ligne propre dans une défaite cruelle",
-      "texte": "Contre Charlotte samedi, Sarr a débuté au poste de pivot et rendu une copie sans fausse note : 13 points à 6 sur 10, 4 rebonds, 4 passes décisives et 3 contres en un peu moins de 27 minutes, selon les feuilles de match de RealGM et d'ESPN. Le genre de ligne qui ne fait pas les gros titres, mais qui ne gaspille rien.\nElle n'a pas suffi. Washington a compté 23 points d'avance avant de céder 96-90 dans sa salle : les Hornets sont revenus à 87-87 grâce à une série de 20-3, puis Coby White a donné l'avantage définitif à son équipe à 24 secondes de la fin (AP). Les Wizards tombent à 9-16, et à 2-3 depuis l'arrivée d'Adam Caporn sur le banc.\nDeux jours plus tôt, contre Indiana, Sarr avait vécu la soirée inverse : 6 points à 3 sur 10, dont 0 sur 5 de loin, mais 5 rebonds et 4 contres dans une victoire 106-105 (FantasyData). Ce soir-là, Washington a réussi 20 contres, un total jamais vu en NBA depuis 2020 selon l'AP et BeBasket. Ces deux matchs résument sa saison : son influence ne se lit plus d'abord dans la colonne des points."
-     },
-     {
-      "intertitre": "Du premier rôle au rôle de complément",
-      "texte": "La saison passée dessinait un tout autre joueur. En 2025-26, sur 48 matchs, Sarr tournait à 16,3 points, 7,4 rebonds et 2 contres par match, à 48,2 % au tir (Basket USA). Un an plus tôt, pour sa saison de rookie, il plafonnait à 13 points et 39,4 % de réussite.\nCette saison, au soir du 6 décembre, ESPN lui comptait 10,1 points, 6,3 rebonds et 1,1 contre en 26,1 minutes sur 22 matchs. Le volume a fondu, l'efficacité a pris le chemin inverse : 51,2 % au tir et 35,2 % à 3 points, contre 48,2 % et 33,3 % la saison passée (ESPN, Basket USA).\nL'explication tient à la nouvelle hiérarchie. Avec Anthony Davis à l'intérieur, Sarr a changé d'adresse en attaque : Basket USA le situe désormais plus souvent derrière la ligne à 3 points, notamment dans les angles, ce qui libère la raquette pour son coéquipier. Son tir de loin devient son principal outil de spacing, c'est-à-dire sa capacité à étirer la défense adverse. Le joueur voyait d'ailleurs dans cette adresse extérieure, début novembre, un moyen d'aérer le jeu des Wizards, selon des propos rapportés par le même média."
-     },
-     {
-      "intertitre": "Caporn met des mots sur le nouveau statut",
-      "texte": "Le changement d'entraîneur a officialisé ce statut. Adam Caporn, qui a succédé à Brian Keefe par intérim, a resserré la rotation à neuf joueurs, un nombre qu'il juge idéal en NBA (WizardsCentral, relayé par Hoops Rumors). Il a qualifié son jeune pivot sans détour : « Alex a appris à devenir un role player d'élite », a-t-il déclaré, selon Basket USA. Aux yeux du technicien, ce retrait relève d'un choix que le joueur assume pour le bien du groupe (Hoops Rumors).\nL'étiquette peut sonner comme une rétrogradation pour un numéro 2 de draft. Elle décrit pourtant ce qu'apporte Sarr aujourd'hui : un intérieur qui protège le cercle et choisit mieux ses tirs, comme le montre la hausse de ses pourcentages. Ses soirées discrètes au scoring, comme les 2 points en 19 minutes de la victoire 115-112 à New York le 6 décembre (ESPN), font désormais partie du rôle."
-     },
-     {
-      "intertitre": "Un rôle effacé à l'approche d'une négociation décisive",
-      "texte": "Le calendrier rend ce virage délicat. À l'automne, les Wizards ont levé l'option de quatrième année de son contrat de rookie : 15 611 798 dollars en 2027-28 (Hoops Rumors). Ce contrat de quatre ans, évalué à 51 036 398 dollars au total, lui verse 12 370 680 dollars cette saison (Spotrac). Sarr deviendra éligible à une prolongation en juillet 2027 ; sans accord, il serait agent libre restreint en 2028 (Hoops Rumors).\nC'est le paradoxe de sa saison. Un pivot de 21 ans qui défend, tire à plus de 35 % de loin et accepte de s'effacer a de la valeur pour n'importe quel effectif. Mais un joueur qui aborde une négociation avec 10 points de moyenne pèse moins, sur le papier, qu'un joueur à 16. Son dossier reposera donc sur la projection autant que sur la production, et Sarr devra convaincre par ce qui se voit le moins sur une feuille de match.\nProchain rendez-vous lundi à Boston, face au champion de la NBA Cup (AP). Sept mois avant l'ouverture de la fenêtre de prolongation, chaque soirée dira si ce rôle de complément est une étape ou une case."
-     }
-    ],
-    "encadre": {
-     "titre": "Alex Sarr en chiffres",
-     "lignes": [
-      "51,2 % au tir cette saison, contre 48,2 % en 2025-26",
-      "10,1 points, 6,3 rebonds, 1,1 contre en 22 matchs (au 6 décembre)",
-      "16,3 points et 2 contres par match en 2025-26",
-      "13 points à 6/10 et 3 contres samedi contre Charlotte",
-      "15 611 798 $ : son option 2027-28, levée par Washington",
-      "Juillet 2027 : éligible à une prolongation",
-      "9-16 : le bilan des Wizards"
-     ]
-    },
-    "sources": [
-     {
-      "nom": "Basket USA",
-      "url": "https://www.basketusa.com/news/970864/les-wizards-voient-alex-sarr-comme-un-role-player-delite/"
-     },
-     {
-      "nom": "Hoops Rumors (Southeast Notes)",
-      "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-caporn-ayton-sarr-banchero-giannis-thompson.html"
-     },
-     {
-      "nom": "ESPN (statistiques de match)",
-      "url": "https://www.espn.com/nba/player/gamelog/_/id/5160992/alex-sarr"
-     },
-     {
-      "nom": "RealGM (feuille de match)",
-      "url": "https://basketball.realgm.com/nba/boxscore/2026-12-12/Charlotte-at-Washington/530853"
-     },
-     {
-      "nom": "ESPN (feuille de match)",
-      "url": "https://www.espn.com/nba/boxscore/_/gameId/401910091"
-     },
-     {
-      "nom": "NBC Washington (AP)",
-      "url": "https://www.nbcwashington.com/news/sports/miller-helps-the-hornets-rally-from-a-23-point-deficit-to-beat-the-wizards-96-90/4195692/"
-     },
-     {
-      "nom": "BeBasket",
-      "url": "https://www.bebasket.fr/les-wizards-signent-une-performance-defensive-inedite-en-nba-depuis-pres-de-sept-ans"
-     },
-     {
-      "nom": "TSN (AP)",
-      "url": "https://www.tsn.ca/nba/article/youngs-key-shot-wizards-20-blocks-lead-to-win-over-pacers-to-snap-indys-streak-at-three/"
-     },
-     {
-      "nom": "FantasyData (feuille de match)",
-      "url": "https://fantasydata.com/nba/boxscore/25110-indiana-pacers-vs-washington-wizards-dec-10-2026"
-     },
-     {
-      "nom": "Hoops Rumors (options)",
-      "url": "https://www.hoopsrumors.com/2026/11/wizards-exercise-rookie-scale-team-options-on-five-players.html"
-     },
-     {
-      "nom": "Hoops Rumors (options 2027-28)",
-      "url": "https://www.hoopsrumors.com/2026/11/recap-of-2027-28-rookie-scale-option-decisions.html"
-     },
-     {
-      "nom": "Spotrac",
-      "url": "https://www.spotrac.com/nba/player/_/id/91734/alex-sarr"
-     }
-    ]
-   },
-   "categories": [
-    "francais"
-   ],
-   "equipes": [
-    "Washington Wizards",
-    "Charlotte Hornets"
-   ],
-   "joueurs": [
-    "Alex Sarr",
-    "Anthony Davis",
-    "Bilal Coulibaly"
-   ],
-   "source": "Rédaction NBA Mercato",
-   "langue": "fr",
-   "url": "https://www.basketusa.com/news/970864/les-wizards-voient-alex-sarr-comme-un-role-player-delite/",
-   "date": "2026-12-13",
-   "ajouteLe": "2026-12-13T10:32"
-  },
-  {
-   "id": "2026-12-13-heat-knicks-104-98-giannis-trois-points",
-   "titre": "Giannis Antetokounmpo achève les Knicks, sixième défaite en sept matchs pour le champion",
-   "resume": "Miami a battu New York 104-98 samedi, porté par 23 points, 15 rebonds et 7 passes de Giannis Antetokounmpo et un banc à 40 points. Les Knicks, qui alignaient enfin leur cinq titré, n'ont gagné qu'un de leurs sept derniers matchs.",
-   "fiche": {
-    "quoi": "Le Heat a battu les Knicks 104-98 samedi à Miami. New York était revenu à 95-93 sur un tir à 3 points de Tyler Kolek à 2:26 de la fin, mais Giannis Antetokounmpo a répondu de loin sur la possession suivante, à 2:01 du terme (AP).\nLe Grec a terminé avec 23 points, 15 rebonds et 7 passes. Miami avait creusé l'écart jusqu'à 17 points grâce à une série de 18-5 au troisième quart-temps.\nEn face, Jalen Brunson a marqué 24 points, OG Anunoby 21, Mikal Bridges 16 et Karl-Anthony Towns 15 points et 15 rebonds.",
-    "chiffres": [
-     "104-98 pour Miami",
-     "23 points, 15 rebonds, 7 passes pour Antetokounmpo",
-     "40-20 : les points du banc, en faveur de Miami",
-     "1 victoire en 7 matchs pour les Knicks",
-     "16 victoires sur les 20 derniers matchs du Heat"
-    ],
-    "contexte": "Miami a trouvé des relais partout : Ryan Conwell a marqué 17 points, Klay Thompson et Davion Mitchell 15 chacun, Bobby Portis Jr. 12 et Bam Adebayo 11 points avec 14 rebonds (AP). Son banc a dominé celui des Knicks 40 à 20. New York alignait pour la première fois depuis le 19 novembre son cinq du titre, Brunson, Anunoby, Bridges, Josh Hart et Towns, qui n'est resté que 1:51 ensemble sur le terrain. Le Heat poursuit une série de 16 victoires en 20 matchs.",
-    "analyse": "Le score serré masque une soirée tenue par Miami, qui a construit son avance sur sa profondeur plutôt que sur sa seule vedette. Quand cinq joueurs dépassent les 10 points en plus d'Antetokounmpo, fermer la raquette ne suffit plus à l'adversaire.\nPour New York, le retour du cinq titré n'a rien réglé dans l'immédiat. Brunson, Anunoby et Towns ont produit, mais l'écart entre les bancs (20 points contre 40) souligne le manque de relais derrière les titulaires, au moment où les défaites s'accumulent.",
-    "suite": "Les Knicks se rendent à Houston lundi, et le Heat à Chicago le même soir (AP).",
-    "sources": [
-     {
-      "nom": "ABC News (AP)",
-      "url": "https://abcnews.com/Sports/wireStory/antetokounmpo-scores-23-heat-hold-off-knicks-104-138881575"
-     },
-     {
-      "nom": "GMA News",
-      "url": "https://www.gmanetwork.com/news/sports/basketball/1012487/nba-scores-today-cavaliers-vs-warriors-76ers-vs-magic-and-other-games/story"
-     }
-    ]
-   },
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Miami Heat",
-    "New York Knicks"
-   ],
-   "joueurs": [
-    "Giannis Antetokounmpo",
-    "Jalen Brunson",
-    "Karl-Anthony Towns",
-    "OG Anunoby"
-   ],
-   "source": "ABC News (AP)",
-   "langue": "en",
-   "url": "https://abcnews.com/Sports/wireStory/antetokounmpo-scores-23-heat-hold-off-knicks-104-138881575",
-   "date": "2026-12-13",
-   "ajouteLe": "2026-12-13T10:32"
-  },
-  {
-   "id": "2026-12-13-magic-sixers-118-100-franz-wagner-cheville",
-   "titre": "Orlando corrige Philadelphie, mais perd Franz Wagner sur une entorse de la cheville",
-   "resume": "Le Magic s'est imposé 118-100 chez les Sixers sans jamais être mené. Franz Wagner, 18 points, est sorti au troisième quart-temps avec une entorse de la cheville gauche ; il sera examiné au retour de l'équipe à Orlando.",
-   "fiche": {
-    "quoi": "Orlando a battu Philadelphie 118-100 samedi, sans jamais être mené, après avoir compté jusqu'à 19 points d'avance en première mi-temps (AP).\nFranz Wagner, auteur de 18 points, s'est tordu la cheville gauche sur une pénétration au troisième quart-temps et n'est pas revenu. Le Magic le fera examiner au retour de l'équipe à Orlando ; la gravité de l'entorse n'est pas connue (Hoops Rumors).\nJalen Suggs a terminé avec 22 points. Côté Sixers, Tyrese Maxey a inscrit 29 points, dont 15 lancers francs sur 18, mais 0 sur 5 à 3 points ; LeBron James a ajouté 16 points et Joel Embiid 14 points et 11 rebonds.",
-    "chiffres": [
-     "118-100 pour Orlando",
-     "19 points : la plus grosse avance du Magic en première mi-temps",
-     "25,0 points, 7,8 passes, 7,0 rebonds : les moyennes de Wagner avant le match",
-     "29 points pour Maxey, dont 15/18 aux lancers",
-     "3e défaite de suite pour Philadelphie"
-    ],
-    "contexte": "Wagner portait le début de saison d'Orlando : 25,0 points, 7,8 passes et 7,0 rebonds en 36,4 minutes, sans avoir manqué un match, avec en prime le titre de joueur de la semaine à l'Est (Hoops Rumors). Une entorse haute de la même cheville, en décembre 2025, l'avait limité à 34 matchs la saison passée. Le Magic, parti à 2-7, est désormais à 12-11 avec 10 victoires en 14 matchs, alors que Paolo Banchero, blessé à la cheville droite depuis le 23 octobre, n'a disputé que deux matchs cette saison. Philadelphie concède sa troisième défaite d'affilée, sa pire série de la saison, toujours sans Jaylen Brown (ischio-jambiers gauches), absent pour un septième match de suite ; Dominick Barlow est sorti avec une blessure apparente au genou droit (AP).",
-    "analyse": "Le résultat compte moins que l'image de Wagner quittant le parquet. Avec Banchero quasiment absent depuis octobre, l'Allemand est le créateur principal d'Orlando, et la relance du Magic s'est faite avec lui aux commandes.\nLe précédent de décembre 2025 invite à la prudence, mais tant que l'examen n'a pas parlé, aucune durée d'absence ne peut être avancée. En attendant, Orlando devra répartir la création entre Suggs et Desmond Bane, auteur de 20 points samedi (GMA News).",
-    "suite": "Les deux équipes se retrouvent dès lundi à Orlando pour clore leur double confrontation (AP). L'examen de Wagner, prévu au retour de l'équipe en Floride, fixera la suite.",
-    "sources": [
-     {
-      "nom": "ABC News (AP)",
-      "url": "https://abcnews.com/Sports/wireStory/wagner-scores-18-sprained-left-ankle-magic-send-138880696"
-     },
-     {
-      "nom": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/franz-wagner-suffers-left-ankle-sprain-saturday.html"
-     },
-     {
-      "nom": "GMA News",
-      "url": "https://www.gmanetwork.com/news/sports/basketball/1012487/nba-scores-today-cavaliers-vs-warriors-76ers-vs-magic-and-other-games/story"
-     }
-    ]
-   },
-   "categories": [
-    "matchs",
-    "blessures"
-   ],
-   "equipes": [
-    "Orlando Magic",
-    "Philadelphia 76ers"
-   ],
-   "joueurs": [
-    "Jalen Suggs",
-    "Tyrese Maxey",
-    "Joel Embiid",
-    "LeBron James",
-    "Jaylen Brown"
-   ],
-   "source": "ABC News (AP)",
-   "langue": "en",
-   "url": "https://abcnews.com/Sports/wireStory/wagner-scores-18-sprained-left-ankle-magic-send-138880696",
-   "date": "2026-12-13",
-   "ajouteLe": "2026-12-13T10:32"
-  },
-  {
-   "id": "2026-12-13-warriors-cavaliers-116-106-lendeborg-watson-banc",
-   "titre": "Lendeborg et Curry enfoncent Cleveland, qui avait sorti Peyton Watson du cinq",
-   "resume": "Golden State a gagné 116-106 chez des Cavaliers qui avaient remplacé Peyton Watson par le rookie Meleek Thomas dans leur cinq. Cleveland a perdu sept de ses huit derniers matchs.",
-   "fiche": {
-    "quoi": "Les Warriors ont battu les Cavaliers 116-106 samedi à Cleveland. Le rookie Yaxel Lendeborg a marqué 27 points, Stephen Curry et Brandin Podziemski 24 chacun (AP). À 83-81 pour Golden State après trois quarts-temps, Curry a conclu une série de 10-0 par un tir à 3 points à 3:45 de la fin, et Lendeborg a scellé le score d'un dunk dans la dernière minute.\nAvant la rencontre, Kenny Atkinson avait modifié son cinq : le rookie Meleek Thomas a pris la place de Peyton Watson, titulaire lors des 20 premiers matchs (Chris Fedor, Cleveland.com, cité par Hoops Rumors). Les 38 points de Donovan Mitchell et les 25 d'Evan Mobley n'ont pas suffi.",
-    "chiffres": [
-     "116-106 pour Golden State",
-     "27 points pour Lendeborg",
-     "38 points pour Mitchell",
-     "7 défaites en 8 matchs pour Cleveland",
-     "10-3 : le bilan des Warriors quand Curry joue"
-    ],
-    "contexte": "Cleveland, 52 victoires et finaliste de conférence la saison passée, était à 10-14 avant ce match et sortait d'une défaite de 50 points à Miami jeudi, la troisième plus lourde de son histoire (Hoops Rumors, AP). Watson avait signé cet été un contrat de quatre ans et 88 millions de dollars via un sign-and-trade. Selon Fedor, le temps de jeu de Jaylon Tyson pourrait aussi être fortement réduit. Curry disputait son troisième match depuis son retour d'une élongation abdominale qui lui avait coûté neuf matchs ; Draymond Green manquait un deuxième match de suite (cou et épaule).",
-    "analyse": "Sortir du cinq un joueur engagé pour 88 millions sur quatre ans n'est pas un geste anodin : après la déroute de Miami, Atkinson avait prévenu que tout était envisageable. Le signal n'a pas inversé la tendance.\nLa menace d'un remaniement plus large reste posée. Vendredi sur ESPN, Shams Charania estimait que des changements majeurs pourraient survenir si la glissade se prolongeait jusqu'en janvier, et jugeait un mouvement d'effectif plus probable qu'un changement d'entraîneur. Chaque défaite rapproche Cleveland de ce scénario.",
-    "suite": "Les Warriors poursuivent lundi à Memphis leur tournée de cinq matchs à l'extérieur ; Cleveland reçoit San Antonio mardi (AP).",
-    "sources": [
-     {
-      "nom": "ABC News (AP)",
-      "url": "https://abcnews.com/Sports/wireStory/yaxel-lendeborg-scores-27-stephen-curry-24-warriors-138881208"
-     },
-     {
-      "nom": "Hoops Rumors",
-      "url": "https://hoopsrumors.com/2026/12/cavaliers-start-meleek-thomas-over-peyton-watson-saturday.html"
-     },
-     {
-      "nom": "GMA News",
-      "url": "https://www.gmanetwork.com/news/sports/basketball/1012487/nba-scores-today-cavaliers-vs-warriors-76ers-vs-magic-and-other-games/story"
-     }
-    ]
-   },
-   "categories": [
-    "matchs",
-    "coulisses"
-   ],
-   "equipes": [
-    "Cleveland Cavaliers",
-    "Golden State Warriors"
-   ],
-   "joueurs": [
-    "Yaxel Lendeborg",
-    "Stephen Curry",
-    "Peyton Watson",
-    "Meleek Thomas",
-    "Donovan Mitchell"
-   ],
-   "source": "ABC News (AP)",
-   "langue": "en",
-   "url": "https://abcnews.com/Sports/wireStory/yaxel-lendeborg-scores-27-stephen-curry-24-warriors-138881208",
-   "date": "2026-12-13",
-   "ajouteLe": "2026-12-13T10:32"
-  },
-  {
-   "id": "2026-12-13-wolves-suns-131-119-hyland-pullin",
-   "titre": "Bones Hyland et Zyon Pullin font exploser Phoenix",
-   "resume": "Minnesota a gagné 131-119 à Phoenix sans jamais être mené, avec 28 points de Bones Hyland et un record en carrière de 25 points pour Zyon Pullin. Les Suns ont perdu sept de leurs huit derniers matchs.",
-   "fiche": {
-    "quoi": "Les Timberwolves ont écrasé le premier quart-temps à Phoenix (43-20) et mené 71-48 à la pause avant de s'imposer 131-119 samedi (AP). Bones Hyland a terminé avec 28 points, dont 7 tirs à 3 points sur 14, et Zyon Pullin a battu son record en carrière avec 25 points à 8 sur 9. Jonathan Kuminga (25) et Ayo Dosunmu (23), auteur d'un tir de 78 pieds (environ 24 mètres) au buzzer de la mi-temps, complètent le tableau.\nCôté Suns, Dillon Brooks a marqué 28 points et Devin Booker 22.",
-    "chiffres": [
-     "131-119 pour Minnesota",
-     "43-20 après le premier quart-temps",
-     "28 points pour Hyland, dont 7/14 à 3 points",
-     "25 points à 8/9 pour Pullin, record en carrière",
-     "7 défaites en 8 matchs pour Phoenix"
-    ],
-    "contexte": "Minnesota a gagné cinq de ses six derniers matchs, malgré une défaite 109-106 contre Sacramento jeudi (AP). Phoenix, qui a récupéré Dejounte Murray la semaine passée en envoyant Jalen Green à La Nouvelle-Orléans, est à 0-2 avec lui ; Murray a marqué 8 points à 2 sur 8. Le pivot Khaman Maluach est sorti au troisième quart-temps, apparemment touché à la jambe gauche, sans diagnostic communiqué.",
-    "suite": "Les Wolves jouent à Utah lundi ; les Suns reçoivent Atlanta le même soir (AP).",
-    "sources": [
-     {
-      "nom": "ABC News (AP)",
-      "url": "https://abcnews.com/Sports/wireStory/bones-hyland-scores-28-points-leading-timberwolves-past-138881674"
-     },
-     {
-      "nom": "GMA News",
-      "url": "https://www.gmanetwork.com/news/sports/basketball/1012487/nba-scores-today-cavaliers-vs-warriors-76ers-vs-magic-and-other-games/story"
-     }
-    ]
-   },
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Minnesota Timberwolves",
-    "Phoenix Suns"
-   ],
-   "joueurs": [
-    "Bones Hyland",
-    "Zyon Pullin",
-    "Jonathan Kuminga",
-    "Ayo Dosunmu",
-    "Dillon Brooks"
-   ],
-   "source": "ABC News (AP)",
-   "langue": "en",
-   "url": "https://abcnews.com/Sports/wireStory/bones-hyland-scores-28-points-leading-timberwolves-past-138881674",
-   "date": "2026-12-13",
-   "ajouteLe": "2026-12-13T10:32"
-  },
-  {
-   "id": "2026-12-13-grizzlies-bucks-136-103-spencer-coward-jenkins",
-   "titre": "Memphis corrige Milwaukee pour le retour de Taylor Jenkins",
-   "resume": "Cam Spencer et Cedric Coward ont marqué 25 points chacun dans la victoire 136-103 des Grizzlies contre les Bucks, entraînés par l'ancien coach de Memphis Taylor Jenkins. Milwaukee a perdu 21 de ses 26 matchs.",
-   "fiche": {
-    "quoi": "Les Grizzlies ont battu les Bucks 136-103 samedi à Memphis, après avoir mené 67-43 à la pause, leur plus large avance à la mi-temps de la saison (AP). Cam Spencer a marqué 25 points à 10 sur 16, dont 5 sur 7 à 3 points, avec 8 passes ; Cedric Coward a ajouté 25 points, 11 rebonds et 7 passes, et Zach Edey 19 points. Memphis a tiré à 56 %, avec 19 tirs à 3 points réussis sur 38.",
-    "chiffres": [
-     "136-103 pour Memphis",
-     "67-43 à la mi-temps",
-     "19/38 à 3 points pour les Grizzlies",
-     "22 points pour Jaime Jaquez Jr., meilleur marqueur des Bucks"
-    ],
-    "contexte": "Taylor Jenkins retrouvait Memphis pour la première fois depuis son renvoi en mars 2025 ; ses 250 victoires sur le banc des Grizzlies restent un record de la franchise (AP). Ses Bucks ont perdu 21 de leurs 26 matchs cette saison ; Jaime Jaquez Jr. (22 points) et Tyler Herro (17) ont été leurs meilleurs marqueurs.",
-    "suite": "Les Bucks vont à Dallas lundi ; les Grizzlies reçoivent Golden State le même soir, troisième match d'une série de six à domicile (AP).",
-    "sources": [
-     {
-      "nom": "ABC News (AP)",
-      "url": "https://abcnews.com/Sports/wireStory/spencer-coward-score-25-grizzlies-beat-bucks-136-138879748"
-     },
-     {
-      "nom": "GMA News",
-      "url": "https://www.gmanetwork.com/news/sports/basketball/1012487/nba-scores-today-cavaliers-vs-warriors-76ers-vs-magic-and-other-games/story"
-     }
-    ]
-   },
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Memphis Grizzlies",
-    "Milwaukee Bucks"
-   ],
-   "joueurs": [
-    "Cam Spencer",
-    "Cedric Coward",
-    "Zach Edey",
-    "Jaime Jaquez Jr.",
-    "Tyler Herro"
-   ],
-   "source": "ABC News (AP)",
-   "langue": "en",
-   "url": "https://abcnews.com/Sports/wireStory/spencer-coward-score-25-grizzlies-beat-bucks-136-138879748",
-   "date": "2026-12-13",
-   "ajouteLe": "2026-12-13T10:32"
-  },
-  {
-   "id": "2026-12-13-nuggets-jazz-137-123-murray-adelman-expulse",
-   "titre": "Jamal Murray relance Denver à Utah, malgré l'expulsion de David Adelman",
-   "resume": "Les Nuggets ont gagné 137-123 chez le Jazz grâce à 31 points de Jamal Murray, alors que leur entraîneur David Adelman a été expulsé. Denver remonte à 13-10.",
-   "fiche": {
-    "quoi": "Denver s'est imposé 137-123 samedi à Salt Lake City, sans jamais être mené (AP). Jamal Murray a marqué 31 points à 11 sur 18, dont 5 sur 8 à 3 points, son neuvième match à 30 points de la saison (site des Nuggets). Nikola Jokic et Christian Braun ont ajouté 19 points chacun, Julian Strawther 17 en sortie de banc.\nLa tension est montée après un panier de DeMar DeRozan pour le 47-39 : DeRozan a écopé d'une faute technique, puis les Nuggets ont perdu leurs nerfs lors du temps mort qui a suivi : David Adelman a reçu deux fautes techniques et a été expulsé (AP).",
-    "chiffres": [
-     "137-123 pour Denver",
-     "31 points à 11/18 pour Murray",
-     "35 points pour Brice Sensabaugh, dont 27 en première mi-temps"
-    ],
-    "contexte": "Denver restait sur quatre défaites en cinq matchs et repasse à 13-10 (site des Nuggets). Côté Jazz (7-19), Brice Sensabaugh a marqué 35 points et Jusuf Nurkic 15 points et 11 rebonds (AP).",
-    "suite": "Les Nuggets jouent à Portland mardi ; le Jazz reçoit Minnesota lundi (AP).",
-    "sources": [
-     {
-      "nom": "Denver Nuggets (NBA.com)",
-      "url": "https://www.nba.com/nuggets/news/nuggets-bounce-back-with-win-over-jazz"
-     },
-     {
-      "nom": "Yahoo Sports (AP)",
-      "url": "https://sports.yahoo.com/nba/articles/murray-scores-31-points-nuggets-052043237.html"
-     },
-     {
-      "nom": "GMA News",
-      "url": "https://www.gmanetwork.com/news/sports/basketball/1012487/nba-scores-today-cavaliers-vs-warriors-76ers-vs-magic-and-other-games/story"
-     }
-    ]
-   },
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Denver Nuggets",
-    "Utah Jazz"
-   ],
-   "joueurs": [
-    "Jamal Murray",
-    "Nikola Jokic",
-    "Julian Strawther",
-    "DeMar DeRozan"
-   ],
-   "source": "Denver Nuggets",
-   "langue": "en",
-   "url": "https://www.nba.com/nuggets/news/nuggets-bounce-back-with-win-over-jazz",
-   "date": "2026-12-13",
-   "ajouteLe": "2026-12-13T10:32"
-  },
-  {
-   "id": "2026-12-13-spurs-tobias-harris-debut-clippers",
-   "titre": "Spurs : Tobias Harris attendu pour ses débuts dimanche contre les Clippers",
-   "resume": "Absent depuis le camp d'entraînement à cause du mollet gauche, Tobias Harris devrait jouer dimanche contre les Clippers son premier match avec San Antonio, selon Shams Charania d'ESPN. Les Spurs sont privés de De'Aaron Fox et de Keldon Johnson.",
-   "fiche": {
-    "quoi": "Selon Shams Charania d'ESPN, Tobias Harris devrait disputer dimanche, à domicile contre les Clippers, son premier match de la saison et son premier sous le maillot des Spurs (ESPN, CBS Sports). L'ailier, signé en juillet pour deux ans et 31 millions de dollars, souffrait d'une élongation au mollet gauche depuis le camp d'entraînement et a manqué les 25 premiers matchs.",
-    "contexte": "Son retour tombe à point pour une équipe éprouvée par la finale de la NBA Cup : De'Aaron Fox s'y est blessé à l'ischio-jambier droit et n'est pas revenu, Keldon Johnson devrait manquer plusieurs semaines (ischio-jambier droit) et Dylan Harper a joué la finale avec une entorse de la cheville droite (CBS Sports, ESPN).",
-    "suite": "Le match contre les Clippers est programmé dans la nuit de dimanche à lundi, à 1h00 heure de Paris, sur beIN SPORTS (BleuBlancDunk).",
-    "sources": [
-     {
-      "nom": "ESPN",
-      "url": "https://www.espn.com/nba/story/_/id/50765129/tobias-harris-set-make-season-debut-depleted-spurs"
-     },
-     {
-      "nom": "CBS Sports (RotoWire)",
-      "url": "https://www.cbssports.com/fantasy/basketball/news/spurs-tobias-harris-expected-to-make-season-debut-on-sunday/"
-     },
-     {
-      "nom": "BleuBlancDunk",
-      "url": "https://bleublancdunk.com/diffusions"
-     }
-    ]
-   },
-   "categories": [
-    "blessures"
-   ],
-   "equipes": [
-    "San Antonio Spurs",
-    "LA Clippers"
-   ],
-   "joueurs": [
-    "Tobias Harris",
-    "De'Aaron Fox",
-    "Keldon Johnson",
-    "Dylan Harper"
-   ],
-   "source": "ESPN",
-   "langue": "en",
-   "url": "https://www.espn.com/nba/story/_/id/50765129/tobias-harris-set-make-season-debut-depleted-spurs",
-   "date": "2026-12-13",
-   "ajouteLe": "2026-12-13T10:32"
   }
  ],
  "diffuseurs": {
@@ -12498,18 +12163,88 @@
  },
  "absences": [
   {
-   "joueur": "Luka Doncic",
-   "equipe": "Los Angeles Lakers",
-   "date_match": "2026-12-25",
-   "source": "ESPN",
-   "url": "https://www.espn.com/nba/story/_/id/50876022/lakers-luka-doncic-miss-christmas-day-clash-sixers"
+   "joueur": "Kon Knueppel",
+   "equipe": "Charlotte Hornets",
+   "date_match": "2026-12-26",
+   "source": "Athlon Sports",
+   "url": "https://athlonsports.com/nba/atlanta-hawks/charlotte-hornets-vs-atlanta-hawks-injury-report-december-26-2026"
   },
   {
-   "joueur": "Joel Embiid",
-   "equipe": "Philadelphia 76ers",
-   "date_match": "2026-12-25",
-   "source": "NBC Sports Philadelphia",
-   "url": "https://www.nbcphiladelphia.com/nba/philadelphia-76ers/sixers-injury-report-lebron-james-joel-embiid-sixers-vs-lakers-christmas/4517327/"
+   "joueur": "Coby White",
+   "equipe": "Charlotte Hornets",
+   "date_match": "2026-12-26",
+   "source": "Athlon Sports",
+   "url": "https://athlonsports.com/nba/atlanta-hawks/charlotte-hornets-vs-atlanta-hawks-injury-report-december-26-2026"
+  },
+  {
+   "joueur": "Moussa Diabate",
+   "equipe": "Charlotte Hornets",
+   "date_match": "2026-12-26",
+   "source": "Athlon Sports",
+   "url": "https://athlonsports.com/nba/atlanta-hawks/charlotte-hornets-vs-atlanta-hawks-injury-report-december-26-2026"
+  },
+  {
+   "joueur": "Jalen Johnson",
+   "equipe": "Atlanta Hawks",
+   "date_match": "2026-12-26",
+   "source": "Athlon Sports",
+   "url": "https://athlonsports.com/nba/atlanta-hawks/charlotte-hornets-vs-atlanta-hawks-injury-report-december-26-2026"
+  },
+  {
+   "joueur": "CJ McCollum",
+   "equipe": "Atlanta Hawks",
+   "date_match": "2026-12-26",
+   "source": "Athlon Sports",
+   "url": "https://athlonsports.com/nba/atlanta-hawks/charlotte-hornets-vs-atlanta-hawks-injury-report-december-26-2026"
+  },
+  {
+   "joueur": "Cade Cunningham",
+   "equipe": "Detroit Pistons",
+   "date_match": "2026-12-26",
+   "source": "Athlon Sports",
+   "url": "https://athlonsports.com/nba/chicago-bulls/detroit-pistons-vs-chicago-bulls-injury-report-december-26-2026"
+  },
+  {
+   "joueur": "Jalen Duren",
+   "equipe": "Detroit Pistons",
+   "date_match": "2026-12-26",
+   "source": "Athlon Sports",
+   "url": "https://athlonsports.com/nba/chicago-bulls/detroit-pistons-vs-chicago-bulls-injury-report-december-26-2026"
+  },
+  {
+   "joueur": "Jalen Smith",
+   "equipe": "Chicago Bulls",
+   "date_match": "2026-12-26",
+   "source": "Athlon Sports",
+   "url": "https://athlonsports.com/nba/chicago-bulls/detroit-pistons-vs-chicago-bulls-injury-report-december-26-2026"
+  },
+  {
+   "joueur": "Paolo Banchero",
+   "equipe": "Orlando Magic",
+   "date_match": "2026-12-26",
+   "source": "96.9 The Game",
+   "url": "https://969thegame.iheart.com/content/2026-12-26-raptors-vs-magic-injury-report-dec-26/"
+  },
+  {
+   "joueur": "Franz Wagner",
+   "equipe": "Orlando Magic",
+   "date_match": "2026-12-26",
+   "source": "96.9 The Game",
+   "url": "https://969thegame.iheart.com/content/2026-12-26-raptors-vs-magic-injury-report-dec-26/"
+  },
+  {
+   "joueur": "Kawhi Leonard",
+   "equipe": "Toronto Raptors",
+   "date_match": "2026-12-26",
+   "source": "96.9 The Game",
+   "url": "https://969thegame.iheart.com/content/2026-12-26-raptors-vs-magic-injury-report-dec-26/"
+  },
+  {
+   "joueur": "Scottie Barnes",
+   "equipe": "Toronto Raptors",
+   "date_match": "2026-12-26",
+   "source": "96.9 The Game",
+   "url": "https://969thegame.iheart.com/content/2026-12-26-raptors-vs-magic-injury-report-dec-26/"
   }
  ]
 }

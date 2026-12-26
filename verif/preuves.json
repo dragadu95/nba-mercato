@@ -1,370 +1,934 @@
 {
- "maj": "2026-12-25T22:40",
+ "maj": "2026-12-26T10:35",
  "articles": {
-  "2026-12-25-knicks-spurs-91-93-wembanyama-41-noel": [
+  "2026-12-26-dossier-mercato-vendeurs-acheteurs-picks-aprons-11-fevrier": [
    {
-    "fait": "93-91, Madison Square Garden",
-    "url": "https://www.espn.com.au/nba/recap/_/gameId/401909097",
-    "extrait": "New York Knicks 15-16, 7-8 Home"
+    "fait": "Trent libéré, intention de signer à Portland",
+    "url": "https://www.espn.com/nba/story/_/id/50879867/sources-trent-sign-blazers-release-bucks",
+    "extrait": "now intends to sign a veteran minimum deal"
    },
    {
-    "fait": "Spurs vainqueurs 93-91",
-    "url": "https://www.thescore.com/nba/news/3692740/wemby-leads-spurs-past-knicks-in-christmas-day-nba-finals-rematch",
-    "extrait": "Wemby leads Spurs past Knicks"
+    "fait": "libéré le jour de Noël (vendredi)",
+    "url": "https://www.espn.com/nba/story/_/id/50879867/sources-trent-sign-blazers-release-bucks",
+    "extrait": "Bucks released him on Friday"
    },
    {
-    "fait": "revanche des Finales",
-    "url": "https://www.thescore.com/nba/news/3692740/wemby-leads-spurs-past-knicks-in-christmas-day-nba-finals-rematch",
-    "extrait": "Christmas Day NBA Finals rematch"
+    "fait": "joueurs échangeables depuis le 15 décembre",
+    "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+    "extrait": "vast majority of players become eligible to be traded"
    },
    {
-    "fait": "41 points, 13 rebonds",
-    "url": "https://www.espn.com.au/nba/recap/_/gameId/401909097",
-    "extrait": "41 points and 13 rebounds"
+    "fait": "date limite du 11 février",
+    "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+    "extrait": "the two-month race to the Feb. 11 deadline"
    },
    {
-    "fait": "19 lancers sur 22",
-    "url": "https://www.espn.com.au/nba/recap/_/gameId/401909097",
-    "extrait": "19 for 22"
+    "fait": "groupe 1 : Nets, Warriors, Clippers, Bucks, Kings",
+    "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+    "extrait": "The dealmakers"
    },
    {
-    "fait": "2 contres, 2 interceptions, 35 minutes",
-    "url": "https://sports.yahoo.com/nba/live/victor-wembanyama-shines-with-41-points-as-spurs-hold-off-knicks-for-christmas-day-win-202412299.html",
-    "extrait": "2 blocks, 2 steals, 35 min"
+    "fait": "vendeurs probables : Milwaukee, Brooklyn, Clippers",
+    "url": "https://abc7.com/post/nba-trade-intel-what-hearing-ad-zion-herro-more-top-targets/20146584/",
+    "extrait": "Milwaukee, Brooklyn and the Clippers are the most likely sellers"
    },
    {
-    "fait": "menés de 16, retour à 79-79",
-    "url": "https://www.thescore.com/nba/news/3692740/wemby-leads-spurs-past-knicks-in-christmas-day-nba-finals-rematch",
-    "extrait": "rallied to tie it at 79-all"
+    "fait": "ne contrôlent pas leur choix de draft",
+    "url": "https://abc7.com/post/nba-trade-intel-what-hearing-ad-zion-herro-more-top-targets/20146584/",
+    "extrait": "they don't control their draft picks this year"
    },
    {
-    "fait": "un point d'avance, un peu plus d'une minute",
-    "url": "https://www.espn.com.au/nba/recap/_/gameId/401909097",
-    "extrait": "one-point lead with just over a minute"
+    "fait": "Hoops Rumors : Clippers, Bucks, Kings vendeurs probables",
+    "url": "https://www.hoopsrumors.com/2026/12/trade-market-preview-deadline-sellers.html",
+    "extrait": "likely to be sellers at the trade deadline"
    },
    {
-    "fait": "sixième faute de Towns",
-    "url": "https://www.thescore.com/nba/news/3692740/wemby-leads-spurs-past-knicks-in-christmas-day-nba-finals-rematch",
-    "extrait": "drawing Karl-Anthony Towns' sixth foul"
+    "fait": "Hoops Rumors, 25 décembre, réservé aux abonnés",
+    "url": "https://www.hoopsrumors.com/2026/12/trade-market-preview-deadline-sellers.html",
+    "extrait": "Subscribe to keep reading"
    },
    {
-    "fait": "85-80 à 1:03",
-    "url": "https://www.thescore.com/nba/news/3692740/wemby-leads-spurs-past-knicks-in-christmas-day-nba-finals-rematch",
-    "extrait": "for an 85-80 lead with 1:03"
+    "fait": "sanction pour contournement du plafond",
+    "url": "https://www.espn.com/nba/story/_/id/50879867/sources-trent-sign-blazers-release-bucks",
+    "extrait": "found the Bucks guilty of salary cap circumvention"
    },
    {
-    "fait": "18 points au 4e quart, 10 dans les 63 dernières secondes",
-    "url": "https://sports.yahoo.com/nba/live/victor-wembanyama-shines-with-41-points-as-spurs-hold-off-knicks-for-christmas-day-win-202412299.html",
-    "extrait": "10 in the final 63 seconds"
+    "fait": "deux premiers tours 2031 et 2032 retirés",
+    "url": "https://www.espn.com/nba/story/_/id/50879867/sources-trent-sign-blazers-release-bucks",
+    "extrait": "two first-round picks (2031, 2032)"
    },
    {
-    "fait": "cheville tordue, faute flagrante de Towns, 3e quart",
-    "url": "https://sports.yahoo.com/nba/live/victor-wembanyama-shines-with-41-points-as-spurs-hold-off-knicks-for-christmas-day-win-202412299.html",
-    "extrait": "rolls his ankle on flagrant foul by Towns"
+    "fait": "amende de 15 M$",
+    "url": "https://www.espn.com/nba/story/_/id/50879867/sources-trent-sign-blazers-release-bucks",
+    "extrait": "fining the team $15 million"
    },
    {
-    "fait": "cheville re-strappée, retour avant la fin du 3e quart",
-    "url": "https://sports.yahoo.com/nba/live/victor-wembanyama-shines-with-41-points-as-spurs-hold-off-knicks-for-christmas-day-win-202412299.html",
-    "extrait": "ankle re-taped and new shoes"
+    "fait": "Horst suspendu neuf mois, limogé",
+    "url": "https://www.espn.com/nba/story/_/id/50879867/sources-trent-sign-blazers-release-bucks",
+    "extrait": "now-fired general manager Jon Horst for nine months"
    },
    {
-    "fait": "Brunson 32 points, 10 sur 23",
-    "url": "https://sports.yahoo.com/nba/live/victor-wembanyama-shines-with-41-points-as-spurs-hold-off-knicks-for-christmas-day-win-202412299.html",
-    "extrait": "32 pts on 10-for-23 FG"
+    "fait": "contrat de 4 ans et 64 M$ reste dans les comptes",
+    "url": "https://www.espn.com/nba/story/_/id/50879867/sources-trent-sign-blazers-release-bucks",
+    "extrait": "four-year, $64 million deal remains on their books"
    },
    {
-    "fait": "Knicks 6 sur 29 à 3 points",
-    "url": "https://sports.yahoo.com/nba/live/victor-wembanyama-shines-with-41-points-as-spurs-hold-off-knicks-for-christmas-day-win-202412299.html",
-    "extrait": "6-for-29"
+    "fait": "réduit à un an et 15,2 M$",
+    "url": "https://www.hoopsrumors.com/2026/12/gary-trent-jr-to-sign-with-blazers-after-being-cut-by-bucks.html",
+    "extrait": "amended to a one-year, $15.2MM deal"
    },
    {
-    "fait": "27-6, meilleur bilan",
-    "url": "https://sports.yahoo.com/nba/live/victor-wembanyama-shines-with-41-points-as-spurs-hold-off-knicks-for-christmas-day-win-202412299.html",
-    "extrait": "27-6, NBA-best record"
+    "fait": "Bucks : quatre premiers tours et quatre seconds",
+    "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+    "extrait": "four first-round picks and four seconds available to trade"
    },
    {
-    "fait": "15-16, sous .500 après 30 matchs, première depuis 2021-22",
-    "url": "https://www.espn.com.au/nba/recap/_/gameId/401909097",
-    "extrait": "first time below .500 after 30 games"
+    "fait": "Herro 33 M$ expirant",
+    "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+    "extrait": "expiring $33 million salary"
    },
    {
-    "fait": "quatrième défaite de suite",
-    "url": "https://www.espn.com.au/nba/recap/_/gameId/401909097",
-    "extrait": "lost their fourth straight game"
+    "fait": "Kuzma 20,5 M$",
+    "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+    "extrait": "$20.5 million salary"
    },
    {
-    "fait": "10e défaite en 13 matchs",
-    "url": "https://sports.yahoo.com/nba/live/victor-wembanyama-shines-with-41-points-as-spurs-hold-off-knicks-for-christmas-day-win-202412299.html",
-    "extrait": "losing for the 10th time in 13 games"
+    "fait": "LeVert 14,8 M$ en fin de contrat",
+    "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+    "extrait": "$14.8 million expiring salary"
    },
    {
-    "fait": "Hart 17 points 10 rebonds",
-    "url": "https://sports.yahoo.com/nba/live/victor-wembanyama-shines-with-41-points-as-spurs-hold-off-knicks-for-christmas-day-win-202412299.html",
-    "extrait": "Hart: 17 pts, 10 reb, 3 ast"
+    "fait": "exception d'échange de 25,5 M$",
+    "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+    "extrait": "$25.5 million trade exception"
    },
    {
-    "fait": "Towns 15 points 11 rebonds",
-    "url": "https://www.espn.com.au/nba/recap/_/gameId/401909097",
-    "extrait": "sixth foul"
+    "fait": "Herro pourrait rester, pas encore d'offre",
+    "url": "https://abc7.com/post/nba-trade-intel-what-hearing-ad-zion-herro-more-top-targets/20146584/",
+    "extrait": "But Milwaukee has yet to offer one."
    },
    {
-    "fait": "29e double-double de suite",
-    "url": "https://sports.yahoo.com/nba/live/victor-wembanyama-shines-with-41-points-as-spurs-hold-off-knicks-for-christmas-day-win-202412299.html",
-    "extrait": "29th consecutive double-double to open the season"
+    "fait": "Nets : 11 premiers tours dont 8 échangeables",
+    "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+    "extrait": "a league-high 11 first-rounders (eight that can be traded)"
    },
    {
-    "fait": "Clarkson de retour, fasciite plantaire",
-    "url": "https://sports.yahoo.com/nba/live/victor-wembanyama-shines-with-41-points-as-spurs-hold-off-knicks-for-christmas-day-win-202412299.html",
-    "extrait": "back for the first time in weeks"
+    "fait": "17 seconds tours ; premier tour 2032 de Denver",
+    "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+    "extrait": "a 2032 first from Denver"
    },
    {
-    "fait": "plus jeune avec deux matchs à 30+ à Noël",
-    "url": "https://eurohoops.net/en/nba-news/2055444/wemby-drops-41-the-spurs-beat-the-knicks-in-a-christmas-day-classic",
-    "extrait": "youngest player with two 30+ point games on Christmas"
+    "fait": "salaire de Murphy additionnable",
+    "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+    "extrait": "Murphy's $27 million salary can be aggregated"
    },
    {
-    "fait": "Bridges 0 sur 9",
-    "url": "https://sports.yahoo.com/nba/live/victor-wembanyama-shines-with-41-points-as-spurs-hold-off-knicks-for-christmas-day-win-202412299.html",
-    "extrait": "Bridges: 0-for-9 FG, scoreless"
+    "fait": "Randle option joueur 2027-28 (Windhorst)",
+    "url": "https://abc7.com/post/nba-trade-intel-what-hearing-ad-zion-herro-more-top-targets/20146584/",
+    "extrait": "$35 million player option for 2027-28"
    },
    {
-    "fait": "Castle 1 sur 8, Harper 2 sur 11 à 5:29",
-    "url": "https://sports.yahoo.com/nba/live/victor-wembanyama-shines-with-41-points-as-spurs-hold-off-knicks-for-christmas-day-win-202412299.html",
-    "extrait": "4 pts on 1-of-8"
+    "fait": "rumeur Randle vers Sacramento (MacMahon)",
+    "url": "https://abc7.com/post/nba-trade-intel-what-hearing-ad-zion-herro-more-top-targets/20146584/",
+    "extrait": "to the Sacramento Kings"
    },
    {
-    "fait": "96,8 pts pour 100 possessions, Cleaning the Glass",
-    "url": "https://sports.yahoo.com/nba/live/victor-wembanyama-shines-with-41-points-as-spurs-hold-off-knicks-for-christmas-day-win-202412299.html",
-    "extrait": "96.8 per 100 possessions"
+    "fait": "Kings : tous leurs premiers tours",
+    "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+    "extrait": "Sacramento has its own first-round pick in every season."
    },
    {
-    "fait": "dimanche : Spurs reçoivent Atlanta, Knicks reçoivent Brooklyn",
-    "url": "https://www.espn.com.au/nba/recap/_/gameId/401909097",
-    "extrait": "Spurs host Atlanta on Sunday"
+    "fait": "LaVine 49 M$, Hunter 24,9 M$",
+    "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+    "extrait": "LaVine ($49 million), Hunter ($24.9 million)"
+   },
+   {
+    "fait": "Monk 20,2 M$",
+    "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+    "extrait": "Monk ($20.2 million)"
+   },
+   {
+    "fait": "Sabonis 45,5 puis 48,6 M$",
+    "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+    "extrait": "($45.5 million, $48.6 million)"
+   },
+   {
+    "fait": "pas plus de 2 M$ repris (taxe)",
+    "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+    "extrait": "not expect them to take back more than $2 million"
+   },
+   {
+    "fait": "doute sur les équipes intéressées par Sabonis",
+    "url": "https://abc7.com/post/nba-trade-intel-what-hearing-ad-zion-herro-more-top-targets/20146584/",
+    "extrait": "I just don't know how many teams are lining up"
+   },
+   {
+    "fait": "Warriors plafonnés au second apron",
+    "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+    "extrait": "hard capped at the second apron"
+   },
+   {
+    "fait": "salaire maximum récupérable 20 M$",
+    "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+    "extrait": "maximum acquired salary in a trade is $20 million"
+   },
+   {
+    "fait": "trois premiers tours au plus",
+    "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+    "extrait": "up to three first-round picks available to trade"
+   },
+   {
+    "fait": "avenir de Porzingis",
+    "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+    "extrait": "Clarity on Kristaps Porzingis' future."
+   },
+   {
+    "fait": "Cleveland : aucun premier tour, un second 2033",
+    "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+    "extrait": "no firsts and only one second in 2033"
+   },
+   {
+    "fait": "45 000 $ du premier apron",
+    "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+    "extrait": "$45,000 below the first apron hard cap"
+   },
+   {
+    "fait": "le nom d'Allen circule",
+    "url": "https://abc7.com/post/nba-trade-intel-what-hearing-ad-zion-herro-more-top-targets/20146584/",
+    "extrait": "Allen's name gets floated."
+   },
+   {
+    "fait": "Denver sans premier tour échangeable",
+    "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+    "extrait": "out of tradeable first-round picks"
+   },
+   {
+    "fait": "taxe projetée de 75 à 29 M$",
+    "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+    "extrait": "from $75 million to $29 million"
+   },
+   {
+    "fait": "DeRozan : échange ou libération étudiés",
+    "url": "https://www.espn.co.uk/nba/story/_/id/50875643/demar-derozan-nuggets-exploring-split-amid-reduced-role",
+    "extrait": "while either a trade or release is explored"
+   },
+   {
+    "fait": "rumeur Davis : Washington devrait l'échanger (Charania)",
+    "url": "https://basketnews.com/news-261388-wizards-expected-to-move-anthony-davis-three-leading-trade-suitors-named.html",
+    "extrait": "expected to trade Anthony Davis"
+   },
+   {
+    "fait": "prétendants : Warriors, Hawks, Raptors",
+    "url": "https://basketnews.com/news-261388-wizards-expected-to-move-anthony-davis-three-leading-trade-suitors-named.html",
+    "extrait": "have emerged as the leading suitors"
+   },
+   {
+    "fait": "accord possible en janvier",
+    "url": "https://basketnews.com/news-261388-wizards-expected-to-move-anthony-davis-three-leading-trade-suitors-named.html",
+    "extrait": "A deal could materialize over the course of January."
+   },
+   {
+    "fait": "au moins deux premiers tours (Fischer)",
+    "url": "https://sports.yahoo.com/nba/articles/nba-trade-rumors-2026-27-211829073.html",
+    "extrait": "is looking for at least two first-round draft picks"
+   },
+   {
+    "fait": "option d'environ 63 M$ (Paul, via Windhorst)",
+    "url": "https://abc7.com/post/nba-trade-intel-what-hearing-ad-zion-herro-more-top-targets/20146584/",
+    "extrait": "bypass his $63 million player option"
+   },
+   {
+    "fait": "40 à 45 M$ par an",
+    "url": "https://abc7.com/post/nba-trade-intel-what-hearing-ad-zion-herro-more-top-targets/20146584/",
+    "extrait": "in the $40 million to $45 million range annually"
+   },
+   {
+    "fait": "Atlanta, espace salarial l'été prochain",
+    "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+    "extrait": "one of seven teams with projected cap space"
+   },
+   {
+    "fait": "5 premiers tours retirés aux Clippers",
+    "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+    "extrait": "forfeited five first-rounders as punishment"
    }
   ],
-  "2026-12-24-knicks-karl-anthony-towns-prolongation-220-millions": [
+  "2026-12-25-celtics-heat-131-85-noel-tatum-onzieme-victoire": [
    {
-    "fait": "rumeur (knicks-towns) : degré attendu",
-    "url": "https://www.hoopsrumors.com/2026/12/karl-anthony-towns-knicks-agree-to-four-year-extension.html",
-    "extrait": "has agreed to a four-year, $220MM extension"
+    "fait": "131-85",
+    "url": "https://www.espn.com/nba/story/_/id/50880221/celtics-run-win-streak-11-blowout-win-heat",
+    "extrait": "dismantling the Heat 131-85 on Friday"
    },
    {
-    "fait": "Shams Charania, ESPN, via l'agente",
-    "url": "https://www.hoopsrumors.com/2026/12/karl-anthony-towns-knicks-agree-to-four-year-extension.html",
-    "extrait": "tells ESPN's Shams Charania"
+    "fait": "à Boston, TD Garden",
+    "url": "https://www.thescore.com/nba/news/3692798/celtics-clobber-heat-on-christmas-day-for-11-th-straight-win",
+    "extrait": "TD Garden in Boston, Massachusetts"
    },
    {
-    "fait": "4 ans, 220 M$",
-    "url": "https://www.hoopsrumors.com/2026/12/karl-anthony-towns-knicks-agree-to-four-year-extension.html",
-    "extrait": "four-year, $220MM extension"
+    "fait": "deux premiers de l'Est",
+    "url": "https://www.thescore.com/nba/news/3692798/celtics-clobber-heat-on-christmas-day-for-11-th-straight-win",
+    "extrait": "in a matchup of the East's top two teams"
    },
    {
-    "fait": "2027-28 à 2030-31",
-    "url": "https://www.hoopsrumors.com/2026/12/karl-anthony-towns-knicks-agree-to-four-year-extension.html",
-    "extrait": "begins 2027/28 and runs through 2030/31"
+    "fait": "première confrontation de la saison",
+    "url": "https://www.espn.com/nba/story/_/id/50880221/celtics-run-win-streak-11-blowout-win-heat",
+    "extrait": "It was the first meeting this season between the teams"
    },
    {
-    "fait": "renonce à l'option de 61 M$",
-    "url": "https://www.hoopsrumors.com/2026/12/karl-anthony-towns-knicks-agree-to-four-year-extension.html",
-    "extrait": "decline his $61MM player option"
+    "fait": "Tatum 30 points, 9 passes",
+    "url": "https://www.espn.com/nba/story/_/id/50880221/celtics-run-win-streak-11-blowout-win-heat",
+    "extrait": "Jayson Tatum scored 30 points with nine assists"
    },
    {
-    "fait": "dernière année à option joueur",
-    "url": "https://sports.yahoo.com/nba/articles/karl-anthony-towns-220-million-135836554.html",
-    "extrait": "player option for the final year"
+    "fait": "White 20 points",
+    "url": "https://www.espn.com/nba/story/_/id/50880221/celtics-run-win-streak-11-blowout-win-heat",
+    "extrait": "Derrick White added 20 points"
    },
    {
-    "fait": "21,4 points, 13,5 rebonds, 55,6 %",
-    "url": "https://sports.yahoo.com/nba/articles/karl-anthony-towns-220-million-135836554.html",
-    "extrait": "21.4 points, 13.5 rebounds, 55.6 percent"
+    "fait": "Pritchard 19",
+    "url": "https://www.espn.com/nba/story/_/id/50880221/celtics-run-win-streak-11-blowout-win-heat",
+    "extrait": "Payton Pritchard had 19 against the Heat"
    },
    {
-    "fait": "27 M$ sous le second tablier, option Hart",
-    "url": "https://sports.yahoo.com/nba/articles/karl-anthony-towns-220-million-135836554.html",
-    "extrait": "$27 million below the second apron"
+    "fait": "60-41 à la pause",
+    "url": "https://www.thescore.com/nba/news/3692798/celtics-clobber-heat-on-christmas-day-for-11-th-straight-win",
+    "extrait": "Boston opened a 60-41 halftime lead"
    },
    {
-    "fait": "consigne de James Dolan",
-    "url": "https://sports.yahoo.com/nba/articles/karl-anthony-towns-220-million-135836554.html",
-    "extrait": "Dolan's edict to stay under"
+    "fait": "7 sur 13 à 3 points au 1er quart",
+    "url": "https://www.thescore.com/nba/news/3692798/celtics-clobber-heat-on-christmas-day-for-11-th-straight-win",
+    "extrait": "Boston hit 7-of-13 from beyond the arc"
    },
    {
-    "fait": "signal : garder le noyau",
-    "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-towns-trade-talk-brown-clarkson.html",
-    "extrait": "meaningful message"
+    "fait": "22-2 au début du 3e quart",
+    "url": "https://www.espn.com/nba/story/_/id/50880221/celtics-run-win-streak-11-blowout-win-heat",
+    "extrait": "The Heat were outscored 22-2 to start the third"
    },
    {
-    "fait": "date_fait 2026-12-24",
-    "url": "https://www.hoopsrumors.com/2026/12/karl-anthony-towns-knicks-agree-to-four-year-extension.html",
-    "extrait": "posted 5:45 pm Dec 24, 2026"
+    "fait": "0 sur 9, sept balles perdues",
+    "url": "https://www.espn.com/nba/story/_/id/50880221/celtics-run-win-streak-11-blowout-win-heat",
+    "extrait": "going 0-for-9 from the floor with seven turnovers"
+   },
+   {
+    "fait": "premier panier à 4 min 30 de la fin du 3e quart",
+    "url": "https://www.espn.com/nba/story/_/id/50880221/celtics-run-win-streak-11-blowout-win-heat",
+    "extrait": "their first basket came with 4½ minutes left"
+   },
+   {
+    "fait": "Gonzalez et Pritchard, 82-42",
+    "url": "https://www.thescore.com/nba/news/3692798/celtics-clobber-heat-on-christmas-day-for-11-th-straight-win",
+    "extrait": "made it 82-42 with just under six minutes left"
+   },
+   {
+    "fait": "Antetokounmpo 21 points",
+    "url": "https://www.espn.com/nba/story/_/id/50880221/celtics-run-win-streak-11-blowout-win-heat",
+    "extrait": "Giannis Antetokounmpo led Miami with 21 points"
+   },
+   {
+    "fait": "7 rebonds",
+    "url": "https://www.thescore.com/nba/news/3692798/celtics-clobber-heat-on-christmas-day-for-11-th-straight-win",
+    "extrait": "and seven rebounds"
+   },
+   {
+    "fait": "Adebayo 10 points",
+    "url": "https://www.espn.com/nba/story/_/id/50880221/celtics-run-win-streak-11-blowout-win-heat",
+    "extrait": "Bam Adebayo chipped in with 10 points"
+   },
+   {
+    "fait": "victoire après prolongation contre Portland",
+    "url": "https://www.espn.com/nba/story/_/id/50880221/celtics-run-win-streak-11-blowout-win-heat",
+    "extrait": "an OT win over Portland"
+   },
+   {
+    "fait": "11 victoires de suite en saison régulière",
+    "url": "https://www.espn.com/nba/story/_/id/50880221/celtics-run-win-streak-11-blowout-win-heat",
+    "extrait": "extended their regular-season winning streak to 11 games"
+   },
+   {
+    "fait": "12 avec la finale de la Cup",
+    "url": "https://www.espn.com/nba/story/_/id/50880221/celtics-run-win-streak-11-blowout-win-heat",
+    "extrait": "The Celtics have won 12 straight if their victory"
+   },
+   {
+    "fait": "Antetokounmpo arrivé dans un échange l'été",
+    "url": "https://www.espn.com/nba/story/_/id/50880221/celtics-run-win-streak-11-blowout-win-heat",
+    "extrait": "the Heat landed him in an offseason trade"
+   },
+   {
+    "fait": "défaite de 33 points contre Chicago",
+    "url": "https://www.espn.com/nba/story/_/id/50880221/celtics-run-win-streak-11-blowout-win-heat",
+    "extrait": "33-point loss at home against the Chicago Bulls"
+   },
+   {
+    "fait": "Spoelstra, première défaite de Noël",
+    "url": "https://www.espn.com/nba/story/_/id/50880221/celtics-run-win-streak-11-blowout-win-heat",
+    "extrait": "Erik Spoelstra lost for the first time"
+   },
+   {
+    "fait": "Heat reçoit Charlotte dimanche",
+    "url": "https://www.thescore.com/nba/news/3692798/celtics-clobber-heat-on-christmas-day-for-11-th-straight-win",
+    "extrait": "Heat: Host the Hornets on Sunday night."
+   },
+   {
+    "fait": "Boston reçoit Cleveland lundi",
+    "url": "https://www.thescore.com/nba/news/3692798/celtics-clobber-heat-on-christmas-day-for-11-th-straight-win",
+    "extrait": "Celtics: Face the Cavaliers at home Monday night."
    }
   ],
-  "2026-12-25-lakers-doncic-forfait-noel-sixers-embiid-absent": [
+  "2026-12-25-sixers-lakers-126-104-lebron-retour-los-angeles": [
    {
-    "fait": "Doncic forfait",
-    "url": "https://www.espn.com/nba/story/_/id/50876022/lakers-luka-doncic-miss-christmas-day-clash-sixers",
-    "extrait": "ruled out"
+    "fait": "126-104",
+    "url": "https://www.cbsnews.com/losangeles/news/lebron-james-leads-philadelphia-76ers-win-los-angeles-lakers-christmas-day/",
+    "extrait": "126-104 on Friday"
    },
    {
-    "fait": "contusion au quadriceps droit",
-    "url": "https://www.nbcphiladelphia.com/nba/philadelphia-76ers/sixers-injury-report-lebron-james-joel-embiid-sixers-vs-lakers-christmas/4517327/",
-    "extrait": "right quadriceps contusion"
+    "fait": "Crypto.com Arena",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401909099",
+    "extrait": "crypto.com Arena"
    },
    {
-    "fait": "défaite 132-110 contre Denver mercredi",
-    "url": "https://www.espn.com/nba/story/_/id/50876022/lakers-luka-doncic-miss-christmas-day-clash-sixers",
-    "extrait": "Wednesday's 132-110 loss to Denver"
+    "fait": "parti il y a cinq mois après huit saisons",
+    "url": "https://www.cbsnews.com/losangeles/news/lebron-james-leads-philadelphia-76ers-win-los-angeles-lakers-christmas-day/",
+    "extrait": "five months after he ended his eight-year tenure"
    },
    {
-    "fait": "17h00 heure de New York, Crypto.com Arena",
-    "url": "https://www.nbcphiladelphia.com/nba/philadelphia-76ers/sixers-injury-report-lebron-james-joel-embiid-sixers-vs-lakers-christmas/4517327/",
-    "extrait": "tip off at 5 p.m. ET"
+    "fait": "James 24 points, 12 rebonds",
+    "url": "https://www.cbsnews.com/losangeles/news/lebron-james-leads-philadelphia-76ers-win-los-angeles-lakers-christmas-day/",
+    "extrait": "24 points and 12 rebounds in his return"
    },
    {
-    "fait": "Embiid entorse cheville gauche, contusion osseuse",
-    "url": "https://www.nbcphiladelphia.com/nba/philadelphia-76ers/sixers-injury-report-lebron-james-joel-embiid-sixers-vs-lakers-christmas/4517327/",
-    "extrait": "left ankle sprain/bone bruise"
+    "fait": "14 points à la mi-temps",
+    "url": "https://www.cbsnews.com/losangeles/news/lebron-james-leads-philadelphia-76ers-win-los-angeles-lakers-christmas-day/",
+    "extrait": "he had 14 points at halftime"
    },
    {
-    "fait": "LeBron probable",
-    "url": "https://www.nbcphiladelphia.com/nba/philadelphia-76ers/sixers-injury-report-lebron-james-joel-embiid-sixers-vs-lakers-christmas/4517327/",
-    "extrait": "officially probable"
+    "fait": "premier panier, un 3 points au 2e quart",
+    "url": "https://www.cbsnews.com/losangeles/news/lebron-james-leads-philadelphia-76ers-win-los-angeles-lakers-christmas-day/",
+    "extrait": "first field goal was a 3-pointer in the second quarter"
    },
    {
-    "fait": "LeBron ménagé contre Houston",
-    "url": "https://www.nbcphiladelphia.com/nba/philadelphia-76ers/sixers-injury-report-lebron-james-joel-embiid-sixers-vs-lakers-christmas/4517327/",
-    "extrait": "lower back/sciatica management"
+    "fait": "Maxey 29",
+    "url": "https://www.cbsnews.com/losangeles/news/lebron-james-leads-philadelphia-76ers-win-los-angeles-lakers-christmas-day/",
+    "extrait": "Tyrese Maxey scored 29 points"
    },
    {
-    "fait": "3 matchs manqués, mollet droit",
-    "url": "https://www.espn.com/nba/story/_/id/50876022/lakers-luka-doncic-miss-christmas-day-clash-sixers",
-    "extrait": "right calf contusion"
+    "fait": "Edgecombe 21",
+    "url": "https://www.cbsnews.com/losangeles/news/lebron-james-leads-philadelphia-76ers-win-los-angeles-lakers-christmas-day/",
+    "extrait": "VJ Edgecombe had 21"
    },
    {
-    "fait": "23-7",
-    "url": "https://www.espn.com/nba/story/_/id/50876022/lakers-luka-doncic-miss-christmas-day-clash-sixers",
-    "extrait": "Lakers 23-7"
+    "fait": "Grimes 18 dont 14 au 1er quart",
+    "url": "https://www.cbsnews.com/losangeles/news/lebron-james-leads-philadelphia-76ers-win-los-angeles-lakers-christmas-day/",
+    "extrait": "scored 14 of his 18 points in the first quarter"
    },
    {
-    "fait": "19-11",
-    "url": "https://www.nbcphiladelphia.com/nba/philadelphia-76ers/sixers-injury-report-lebron-james-joel-embiid-sixers-vs-lakers-christmas/4517327/",
-    "extrait": "the 19-11 Sixers"
+    "fait": "Lakers 39-26 après le 1er quart, 22-37 au 2e",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401909099",
+    "extrait": "26 | 37 | 32 | 31 | 126"
    },
    {
-    "fait": "Bona probable, ischio-jambiers, titulaire 2 derniers matchs",
-    "url": "https://www.nbcphiladelphia.com/nba/philadelphia-76ers/sixers-injury-report-lebron-james-joel-embiid-sixers-vs-lakers-christmas/4517327/",
-    "extrait": "right hamstring tightness/soreness"
+    "fait": "Reaves 25",
+    "url": "https://www.cbsnews.com/losangeles/news/lebron-james-leads-philadelphia-76ers-win-los-angeles-lakers-christmas-day/",
+    "extrait": "Reaves scored 25 points for Los Angeles"
    },
    {
-    "fait": "Grimes et Thybulle disponibles",
-    "url": "https://www.nbcphiladelphia.com/nba/philadelphia-76ers/sixers-injury-report-lebron-james-joel-embiid-sixers-vs-lakers-christmas/4517327/",
-    "extrait": "Quentin Grimes and Matisse Thybulle"
+    "fait": "vidéo hommage",
+    "url": "https://www.cbsnews.com/losangeles/news/lebron-james-leads-philadelphia-76ers-win-los-angeles-lakers-christmas-day/",
+    "extrait": "aired a lengthy pregame tribute video"
+   },
+   {
+    "fait": "acclamations et quelques sifflets",
+    "url": "https://www.cbsnews.com/losangeles/news/lebron-james-leads-philadelphia-76ers-win-los-angeles-lakers-christmas-day/",
+    "extrait": "loud cheers mixed with a few boos"
+   },
+   {
+    "fait": "face à Bronny en fin de match",
+    "url": "https://www.cbsnews.com/losangeles/news/lebron-james-leads-philadelphia-76ers-win-los-angeles-lakers-christmas-day/",
+    "extrait": "briefly guarding each other to the crowd's delight"
+   },
+   {
+    "fait": "21e match de Noël, record",
+    "url": "https://www.cbsnews.com/losangeles/news/lebron-james-leads-philadelphia-76ers-win-los-angeles-lakers-christmas-day/",
+    "extrait": "record 21st Christmas game"
+   },
+   {
+    "fait": "Sixers 19-11",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401909099",
+    "extrait": "19-11, 8-5 Away"
+   },
+   {
+    "fait": "Lakers 23-7",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401909099",
+    "extrait": "23-7, 10-4 Home"
+   },
+   {
+    "fait": "Doncic : quadriceps, malade",
+    "url": "https://www.cbsnews.com/losangeles/news/lebron-james-leads-philadelphia-76ers-win-los-angeles-lakers-christmas-day/",
+    "extrait": "bruised quadriceps Wednesday night"
+   },
+   {
+    "fait": "Doncic : six des 31 premiers matchs manqués",
+    "url": "https://www.cbsnews.com/losangeles/news/lebron-james-leads-philadelphia-76ers-win-los-angeles-lakers-christmas-day/",
+    "extrait": "He has missed six of the Lakers' first 31 games."
+   },
+   {
+    "fait": "Embiid, 3e match manqué, jambe gauche",
+    "url": "https://www.cbsnews.com/losangeles/news/lebron-james-leads-philadelphia-76ers-win-los-angeles-lakers-christmas-day/",
+    "extrait": "missed his third straight game with an injured left leg"
+   },
+   {
+    "fait": "deuxième victoire en huit matchs",
+    "url": "https://www.cbsnews.com/losangeles/news/lebron-james-leads-philadelphia-76ers-win-los-angeles-lakers-christmas-day/",
+    "extrait": "cruised to just their second win in eight games"
+   },
+   {
+    "fait": "Lakers : deux défaites de suite, une première",
+    "url": "https://www.cbsnews.com/losangeles/news/lebron-james-leads-philadelphia-76ers-win-los-angeles-lakers-christmas-day/",
+    "extrait": "lost back-to-back games for the first time all season"
+   },
+   {
+    "fait": "série de cinq matchs à l'extérieur",
+    "url": "https://www.cbsnews.com/losangeles/news/lebron-james-leads-philadelphia-76ers-win-los-angeles-lakers-christmas-day/",
+    "extrait": "opened a five-game road trip"
+   },
+   {
+    "fait": "Redick envisagerait de modifier sa rotation",
+    "url": "https://basketusa.com/news/982131/apres-deux-fessees-du-changement-a-venir-aux-lakers",
+    "extrait": "envisage de modifier sa rotation"
+   },
+   {
+    "fait": "James aura 42 ans",
+    "url": "https://www.cbsnews.com/losangeles/news/lebron-james-leads-philadelphia-76ers-win-los-angeles-lakers-christmas-day/",
+    "extrait": "turns 42 next week"
    }
   ],
-  "2026-12-25-knicks-hart-anunoby-interet-brunson-towns-hors-discussions": [
+  "2026-12-25-thunder-timberwolves-114-107-gilgeous-alexander-mccain-divincenzo": [
    {
-    "fait": "rumeur (knicks-josh-hart) : degré intéressé",
-    "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-towns-trade-talk-brown-clarkson.html",
-    "extrait": "have been drawing interest"
+    "fait": "114-107 à Minneapolis",
+    "url": "https://abcnews.com/Sports/wireStory/thunder-beat-timberwolves-114-107-hot-shooting-backcourt-139183474",
+    "extrait": "hold off the Minnesota Timberwolves 114-107 on Friday night."
    },
    {
-    "fait": "rumeur (knicks-og-anunoby) : degré intéressé",
-    "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-towns-trade-talk-brown-clarkson.html",
-    "extrait": "have been drawing interest"
+    "fait": "premier Noël à domicile de l'histoire des Wolves",
+    "url": "https://abcnews.com/Sports/wireStory/thunder-beat-timberwolves-114-107-hot-shooting-backcourt-139183474",
+    "extrait": "for the first time in franchise history"
    },
    {
-    "fait": "Edwards et Katz, appels sur tout l'effectif",
-    "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-towns-trade-talk-brown-clarkson.html",
-    "extrait": "have fielded trade calls"
+    "fait": "SGA 38 points, 7 passes",
+    "url": "https://abcnews.com/Sports/wireStory/thunder-beat-timberwolves-114-107-hot-shooting-backcourt-139183474",
+    "extrait": "Shai Gilgeous-Alexander had 38 points and seven assists"
    },
    {
-    "fait": "Brunson et Towns pas sur la table",
-    "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-towns-trade-talk-brown-clarkson.html",
-    "extrait": "has been on the table"
+    "fait": "McCain 31, record de la saison",
+    "url": "https://abcnews.com/Sports/wireStory/thunder-beat-timberwolves-114-107-hot-shooting-backcourt-139183474",
+    "extrait": "Jared McCain scored a season-high 31 points"
    },
    {
-    "fait": "10 défaites en 13 matchs",
-    "url": "https://sports.yahoo.com/nba/live/victor-wembanyama-shines-with-41-points-as-spurs-hold-off-knicks-for-christmas-day-win-202412299.html",
-    "extrait": "losing for the 10th time in 13 games"
+    "fait": "Mara 13 points, 10 rebonds",
+    "url": "https://abcnews.com/Sports/wireStory/thunder-beat-timberwolves-114-107-hot-shooting-backcourt-139183474",
+    "extrait": "Aday Mara added 13 points and 10 rebounds"
    },
    {
-    "fait": "Hart éligible à une prolongation",
-    "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-towns-trade-talk-brown-clarkson.html",
-    "extrait": "Josh Hart (extension-eligible)"
+    "fait": "11 sur 16 après la pause",
+    "url": "https://abcnews.com/Sports/wireStory/thunder-beat-timberwolves-114-107-hot-shooting-backcourt-139183474",
+    "extrait": "got 11-for-16 shooting after halftime from Gilgeous-Alexander"
+   },
+   {
+    "fait": "99-87 à 7:18",
+    "url": "https://abcnews.com/Sports/wireStory/thunder-beat-timberwolves-114-107-hot-shooting-backcourt-139183474",
+    "extrait": "pushed the lead to 99-87 with 7:18 left."
+   },
+   {
+    "fait": "McDaniels 22",
+    "url": "https://abcnews.com/Sports/wireStory/thunder-beat-timberwolves-114-107-hot-shooting-backcourt-139183474",
+    "extrait": "Jaden McDaniels scored 22 points"
+   },
+   {
+    "fait": "Ball 21 à 7 sur 19",
+    "url": "https://abcnews.com/Sports/wireStory/thunder-beat-timberwolves-114-107-hot-shooting-backcourt-139183474",
+    "extrait": "LaMelo Ball had 21 points on 7-for-19 shooting"
+   },
+   {
+    "fait": "DiVincenzo 13 points en 24 minutes",
+    "url": "https://abcnews.com/Sports/wireStory/thunder-beat-timberwolves-114-107-hot-shooting-backcourt-139183474",
+    "extrait": "finished with 13 points in 24 minutes"
+   },
+   {
+    "fait": "huit mois après le tendon d'Achille en playoffs",
+    "url": "https://abcnews.com/Sports/wireStory/thunder-beat-timberwolves-114-107-hot-shooting-backcourt-139183474",
+    "extrait": "tearing his Achilles tendon during a playoff game"
+   },
+   {
+    "fait": "Edwards absent",
+    "url": "https://abcnews.com/Sports/wireStory/thunder-beat-timberwolves-114-107-hot-shooting-backcourt-139183474",
+    "extrait": "with star guard Anthony Edwards sidelined."
+   },
+   {
+    "fait": "Kuminga sur le banc (pied)",
+    "url": "https://abcnews.com/Sports/wireStory/thunder-beat-timberwolves-114-107-hot-shooting-backcourt-139183474",
+    "extrait": "Jonathan Kuminga joined them on the bench"
+   },
+   {
+    "fait": "Beringer, Hyland, Shannon absents",
+    "url": "https://abcnews.com/Sports/wireStory/thunder-beat-timberwolves-114-107-hot-shooting-backcourt-139183474",
+    "extrait": "Backups Joan Beringer, Bones Hyland and Terrence Shannon remained out"
+   },
+   {
+    "fait": "Jalen Williams cheville fracturée",
+    "url": "https://abcnews.com/Sports/wireStory/thunder-beat-timberwolves-114-107-hot-shooting-backcourt-139183474",
+    "extrait": "having lost All-Star Jalen Williams to a broken ankle"
+   },
+   {
+    "fait": "Holmgren deux mois",
+    "url": "https://abcnews.com/Sports/wireStory/thunder-beat-timberwolves-114-107-hot-shooting-backcourt-139183474",
+    "extrait": "Chet Holmgren for the last two months"
+   },
+   {
+    "fait": "Mitchell saison terminée",
+    "url": "https://abcnews.com/Sports/wireStory/thunder-beat-timberwolves-114-107-hot-shooting-backcourt-139183474",
+    "extrait": "suffered a season-ending knee injury last week"
+   },
+   {
+    "fait": "Wallace, épaule",
+    "url": "https://abcnews.com/Sports/wireStory/thunder-beat-timberwolves-114-107-hot-shooting-backcourt-139183474",
+    "extrait": "Cason Wallace is months away from returning"
+   },
+   {
+    "fait": "Wolves en panne en fin de match",
+    "url": "https://abcnews.com/Sports/wireStory/thunder-beat-timberwolves-114-107-hot-shooting-backcourt-139183474",
+    "extrait": "the Wolves went cold down the stretch."
+   },
+   {
+    "fait": "Thunder à Houston dimanche",
+    "url": "https://abcnews.com/Sports/wireStory/thunder-beat-timberwolves-114-107-hot-shooting-backcourt-139183474",
+    "extrait": "Thunder: at Houston on Sunday."
+   },
+   {
+    "fait": "Wolves à Golden State dimanche",
+    "url": "https://abcnews.com/Sports/wireStory/thunder-beat-timberwolves-114-107-hot-shooting-backcourt-139183474",
+    "extrait": "Timberwolves: at Golden State on Sunday."
+   },
+   {
+    "fait": "score confirmé",
+    "url": "https://sports.yahoo.com/nba/articles/shai-gilgeous-alexander-jared-mccain-034943398.html",
+    "extrait": "FINAL: Thunder 114, Timberwolves 107"
    }
   ],
-  "2026-12-24-wizards-kyshawn-george-40-points-quatriemes-quarts": [
+  "2026-12-25-nuggets-warriors-116-108-jokic-205e-triple-double": [
    {
-    "fait": "40 points à 13 sur 20",
-    "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-ad-magic-lavine-dort-wiggins-k-george.html",
-    "extrait": "scored 40 points on 13-of-20 shooting"
+    "fait": "116-108",
+    "url": "https://abcnews.com/Sports/wireStory/jokic-triple-double-leads-nuggets-past-curry-warriors-139183858",
+    "extrait": "beat the Golden State Warriors 116-108"
    },
    {
-    "fait": "reste de l'équipe 42 points à 16 sur 44",
-    "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-ad-magic-lavine-dort-wiggins-k-george.html",
-    "extrait": "42 points on 16-of-44"
+    "fait": "San Francisco",
+    "url": "https://abcnews.com/Sports/wireStory/jokic-triple-double-leads-nuggets-past-curry-warriors-139183858",
+    "extrait": "SAN FRANCISCO --"
    },
    {
-    "fait": "Greg Finberg, WizardsCentral",
-    "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-ad-magic-lavine-dort-wiggins-k-george.html",
-    "extrait": "Greg Finberg of WizardsCentral.com"
+    "fait": "dernier match de Noël",
+    "url": "https://www.tsn.ca/nba/article/jokic-posts-205th-career-triple-double-as-nuggets-beat-warriors-in-christmas-nightcap/",
+    "extrait": "Denver beat Golden State in the Christmas Day nightcap"
    },
    {
-    "fait": "défenseurs moins d'aide dans les coins",
-    "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-ad-magic-lavine-dort-wiggins-k-george.html",
-    "extrait": "haven't been helping off me as much"
+    "fait": "Jokic 22-14-14",
+    "url": "https://abcnews.com/Sports/wireStory/jokic-triple-double-leads-nuggets-past-curry-warriors-139183858",
+    "extrait": "with 22 points, 14 rebounds and 14 assists"
    },
    {
-    "fait": "troisième saison",
-    "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-ad-magic-lavine-dort-wiggins-k-george.html",
-    "extrait": "third-year wing"
+    "fait": "205e triple-double en saison régulière",
+    "url": "https://www.tsn.ca/nba/article/jokic-posts-205th-career-triple-double-as-nuggets-beat-warriors-in-christmas-nightcap/",
+    "extrait": "notched his 205th career regular-season triple-double"
    },
    {
-    "fait": "23 points, victoire 109-102 contre Toronto",
-    "url": "https://www.hoopsrumors.com/players/kyshawn-george",
-    "extrait": "team-high 23 points in a 109-102 win"
+    "fait": "6 sur 8 à la mi-temps",
+    "url": "https://abcnews.com/Sports/wireStory/jokic-triple-double-leads-nuggets-past-curry-warriors-139183858",
+    "extrait": "was 6 for 8 at halftime with 14 points"
    },
    {
-    "fait": "2 défaites en 3 matchs",
-    "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-ad-magic-lavine-dort-wiggins-k-george.html",
-    "extrait": "lost two of their past three"
+    "fait": "Murray 27",
+    "url": "https://abcnews.com/Sports/wireStory/jokic-triple-double-leads-nuggets-past-curry-warriors-139183858",
+    "extrait": "Jamal Murray added 27 points"
    },
    {
-    "fait": "prolongation de rookie l'été prochain",
-    "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-ad-magic-lavine-dort-wiggins-k-george.html",
-    "extrait": "eligible for a rookie scale extension next offseason"
+    "fait": "Strawther 19 du banc",
+    "url": "https://abcnews.com/Sports/wireStory/jokic-triple-double-leads-nuggets-past-curry-warriors-139183858",
+    "extrait": "Julian Strawther scored 19 points off the bench"
+   },
+   {
+    "fait": "cinq titulaires à 10 points ou plus",
+    "url": "https://abcnews.com/Sports/wireStory/jokic-triple-double-leads-nuggets-past-curry-warriors-139183858",
+    "extrait": "joining all five Denver starters in double figures"
+   },
+   {
+    "fait": "Curry incertain, coude",
+    "url": "https://www.tsn.ca/nba/article/jokic-posts-205th-career-triple-double-as-nuggets-beat-warriors-in-christmas-nightcap/",
+    "extrait": "The 38-year-old Curry had been listed as questionable"
+   },
+   {
+    "fait": "Curry 23",
+    "url": "https://abcnews.com/Sports/wireStory/jokic-triple-double-leads-nuggets-past-curry-warriors-139183858",
+    "extrait": "Stephen Curry scored 23 points"
+   },
+   {
+    "fait": "Santos 17 points 6 rebonds",
+    "url": "https://abcnews.com/Sports/wireStory/jokic-triple-double-leads-nuggets-past-curry-warriors-139183858",
+    "extrait": "on the way to 17 points and six rebounds"
+   },
+   {
+    "fait": "Podziemski 16",
+    "url": "https://abcnews.com/Sports/wireStory/jokic-triple-double-leads-nuggets-past-curry-warriors-139183858",
+    "extrait": "Brandin Podziemski added 16 points"
+   },
+   {
+    "fait": "Lendeborg 15-8-7",
+    "url": "https://abcnews.com/Sports/wireStory/jokic-triple-double-leads-nuggets-past-curry-warriors-139183858",
+    "extrait": "Yaxel Lendeborg contributed 15 points, eight assists and seven rebounds"
+   },
+   {
+    "fait": "103-92 à 6:52",
+    "url": "https://abcnews.com/Sports/wireStory/jokic-triple-double-leads-nuggets-past-curry-warriors-139183858",
+    "extrait": "his 3-pointer with 6:52 remaining trimmed Denver's lead to 103-92"
+   },
+   {
+    "fait": "142-117 le 10 décembre",
+    "url": "https://abcnews.com/Sports/wireStory/jokic-triple-double-leads-nuggets-past-curry-warriors-139183858",
+    "extrait": "142-117 thumping of Denver at Chase Center"
+   },
+   {
+    "fait": "14e Noël consécutif",
+    "url": "https://abcnews.com/Sports/wireStory/jokic-triple-double-leads-nuggets-past-curry-warriors-139183858",
+    "extrait": "The Warriors played their 14th consecutive Christmas game"
+   },
+   {
+    "fait": "Lakers 28",
+    "url": "https://abcnews.com/Sports/wireStory/jokic-triple-double-leads-nuggets-past-curry-warriors-139183858",
+    "extrait": "behind the Lakers' 28"
+   },
+   {
+    "fait": "pas de stops en fin de match",
+    "url": "https://abcnews.com/Sports/wireStory/jokic-triple-double-leads-nuggets-past-curry-warriors-139183858",
+    "extrait": "Golden State struggled to make defensive stops down the stretch"
+   },
+   {
+    "fait": "Denver reçoit Indiana dimanche",
+    "url": "https://abcnews.com/Sports/wireStory/jokic-triple-double-leads-nuggets-past-curry-warriors-139183858",
+    "extrait": "Nuggets: Host Indiana on Sunday night."
+   },
+   {
+    "fait": "Warriors reçoivent Minnesota dimanche",
+    "url": "https://abcnews.com/Sports/wireStory/jokic-triple-double-leads-nuggets-past-curry-warriors-139183858",
+    "extrait": "Warriors: Host Minnesota on Sunday night."
+   }
+  ],
+  "2026-12-25-trent-jr-libere-bucks-blazers-charania": [
+   {
+    "fait": "rumeur (bucks-gary-trent-jr) : degré pourrait",
+    "url": "https://www.espn.com/nba/story/_/id/50879867/sources-trent-sign-blazers-release-bucks",
+    "extrait": "now intends to sign a veteran minimum deal"
+   },
+   {
+    "fait": "libéré vendredi",
+    "url": "https://www.espn.com/nba/story/_/id/50879867/sources-trent-sign-blazers-release-bucks",
+    "extrait": "Bucks released him on Friday"
+   },
+   {
+    "fait": "environ 17,3 M$ cette saison",
+    "url": "https://www.espn.com/nba/story/_/id/50879867/sources-trent-sign-blazers-release-bucks",
+    "extrait": "Trent will earn approximately $17.3 million for the season"
+   },
+   {
+    "fait": "peut rejoindre Portland immédiatement",
+    "url": "https://www.hoopsrumors.com/2026/12/gary-trent-jr-to-sign-with-blazers-after-being-cut-by-bucks.html",
+    "extrait": "will be eligible to sign with Portland immediately"
+   },
+   {
+    "fait": "4 ans, 64 M$",
+    "url": "https://www.espn.com/nba/story/_/id/50879867/sources-trent-sign-blazers-release-bucks",
+    "extrait": "his entire four-year, $64 million deal remains on their books"
+   },
+   {
+    "fait": "39 % à 3 points",
+    "url": "https://www.espn.com/nba/story/_/id/50879867/sources-trent-sign-blazers-release-bucks",
+    "extrait": "He has shot 39% on 3-pointers this season"
+   },
+   {
+    "fait": "ne pouvaient ni échanger ni re-signer",
+    "url": "https://www.espn.com/nba/story/_/id/50879867/sources-trent-sign-blazers-release-bucks",
+    "extrait": "they were not allowed to trade, re-sign or reacquire"
+   },
+   {
+    "fait": "deuxième tour 2018, deux saisons et demie à Portland",
+    "url": "https://www.espn.com/nba/story/_/id/50879867/sources-trent-sign-blazers-release-bucks",
+    "extrait": "where he spent his first 2½ NBA seasons"
+   },
+   {
+    "fait": "Lillard absent pour une durée indéterminée",
+    "url": "https://www.espn.com/nba/story/_/id/50879867/sources-trent-sign-blazers-release-bucks",
+    "extrait": "Damian Lillard remains out indefinitely"
+   },
+   {
+    "fait": "Blazers derniers à 3 points, 30,8 %",
+    "url": "https://www.hoopsrumors.com/2026/12/gary-trent-jr-to-sign-with-blazers-after-being-cut-by-bucks.html",
+    "extrait": "dead last in three-point percentage (30.8%)"
+   }
+  ],
+  "2026-12-26-nuggets-derozan-echange-ou-liberation-etudies-charania": [
+   {
+    "fait": "rumeur (nuggets-demar-derozan) : degré intéressé",
+    "url": "https://www.espn.co.uk/nba/story/_/id/50875643/demar-derozan-nuggets-exploring-split-amid-reduced-role",
+    "extrait": "while either a trade or release is explored"
+   },
+   {
+    "fait": "Charania",
+    "url": "https://www.espn.co.uk/nba/story/_/id/50875643/demar-derozan-nuggets-exploring-split-amid-reduced-role",
+    "extrait": "league sources told ESPN's Shams Charania."
+   },
+   {
+    "fait": "pas de retour dans l'immédiat",
+    "url": "https://www.espn.co.uk/nba/story/_/id/50875643/demar-derozan-nuggets-exploring-split-amid-reduced-role",
+    "extrait": "isn't expected to rejoin the Nuggets in the near future"
+   },
+   {
+    "fait": "absent du déplacement de Noël",
+    "url": "https://www.hoopsrumors.com/2026/12/david-adelman-addresses-demar-derozans-absence-says-front-office-will-handle-it.html",
+    "extrait": "didn't travel with the team to San Francisco"
+   },
+   {
+    "fait": "six minutes en première mi-temps, sorti au 2e quart",
+    "url": "https://www.hoopsrumors.com/2026/12/david-adelman-addresses-demar-derozans-absence-says-front-office-will-handle-it.html",
+    "extrait": "removed from Wednesday's contest in the second quarter"
+   },
+   {
+    "fait": "s'est retiré lui-même (ESPN)",
+    "url": "https://www.espn.co.uk/nba/story/_/id/50875643/demar-derozan-nuggets-exploring-split-amid-reduced-role",
+    "extrait": "took himself out of the game"
+   },
+   {
+    "fait": "a quitté la salle",
+    "url": "https://www.espn.co.uk/nba/story/_/id/50875643/demar-derozan-nuggets-exploring-split-amid-reduced-role",
+    "extrait": "left the arena early"
+   },
+   {
+    "fait": "Adelman l'avait remplacé (Hoops Rumors)",
+    "url": "https://www.hoopsrumors.com/2026/12/david-adelman-addresses-demar-derozans-absence-says-front-office-will-handle-it.html",
+    "extrait": "subbed him out"
+   },
+   {
+    "fait": "citation Adelman",
+    "url": "https://www.hoopsrumors.com/2026/12/david-adelman-addresses-demar-derozans-absence-says-front-office-will-handle-it.html",
+    "extrait": "Obviously, our front office will handle it."
+   },
+   {
+    "fait": "Durando, Denver Post",
+    "url": "https://www.hoopsrumors.com/2026/12/david-adelman-addresses-demar-derozans-absence-says-front-office-will-handle-it.html",
+    "extrait": "writes Bennett Durando of The Denver Post"
+   },
+   {
+    "fait": "9,8 points en 20,4 minutes",
+    "url": "https://www.espn.co.uk/nba/story/_/id/50875643/demar-derozan-nuggets-exploring-split-amid-reduced-role",
+    "extrait": "averaging 9.8 points in 20.4 minutes per game"
+   },
+   {
+    "fait": "26 matchs",
+    "url": "https://www.espn.co.uk/nba/story/_/id/50875643/demar-derozan-nuggets-exploring-split-amid-reduced-role",
+    "extrait": "in all 26 of his Nuggets games"
+   },
+   {
+    "fait": "41 % au tir",
+    "url": "https://www.espn.co.uk/nba/story/_/id/50875643/demar-derozan-nuggets-exploring-split-amid-reduced-role",
+    "extrait": "shot just 41% from the field"
+   },
+   {
+    "fait": "37 ans, un an au minimum en septembre",
+    "url": "https://www.hoopsrumors.com/2026/12/david-adelman-addresses-demar-derozans-absence-says-front-office-will-handle-it.html",
+    "extrait": "one-year, minimum-salary deal with Denver in September"
+   },
+   {
+    "fait": "minutes à 13 puis 17",
+    "url": "https://www.hoopsrumors.com/2026/12/david-adelman-addresses-demar-derozans-absence-says-front-office-will-handle-it.html",
+    "extrait": "dropped to 13 and 17"
+   },
+   {
+    "fait": "échange avec les Clippers : Hachimura, Jones Jr., Dunn",
+    "url": "https://www.hoopsrumors.com/2026/12/david-adelman-addresses-demar-derozans-absence-says-front-office-will-handle-it.html",
+    "extrait": "last week's trade with the Clippers that brought in"
+   }
+  ],
+  "2026-12-21-cavaliers-bulls-immobiles-stein-allen-powell": [
+   {
+    "fait": "rumeur (bulls-jalen-smith) : degré pourrait",
+    "url": "https://sports.yahoo.com/nba/articles/nba-trade-rumors-2026-27-211829073.html",
+    "extrait": "may be in Chicago past Feb. 11"
+   },
+   {
+    "fait": "rumeur (bulls-norman-powell) : degré pourrait",
+    "url": "https://sports.yahoo.com/nba/articles/nba-trade-rumors-2026-27-211829073.html",
+    "extrait": "may be in Chicago past Feb. 11"
+   },
+   {
+    "fait": "intérêt pour Smith et Powell (Stein)",
+    "url": "https://sports.yahoo.com/nba/articles/nba-trade-rumors-2026-27-211829073.html",
+    "extrait": "generate a lot of interest"
    }
   ],
   "videos": [
    {
-    "fait": "lRtmCq9meJU : NBA Extra - beIN SPORTS France",
-    "url": "https://www.youtube.com/watch?v=lRtmCq9meJU",
-    "extrait": "Résumé : SPURS @ KNICKS"
+    "fait": "Heat-Celtics, résumé beIN",
+    "url": "https://www.youtube.com/watch?v=IE-tANA4B-c",
+    "extrait": "Résumé : HEAT @ CELTICS"
    },
    {
-    "fait": "score 93-91",
-    "url": "https://www.espn.com.au/nba/recap/_/gameId/401909097",
-    "extrait": "New York Knicks 15-16, 7-8 Home"
+    "fait": "score 85-131",
+    "url": "https://www.espn.com/nba/story/_/id/50880221/celtics-run-win-streak-11-blowout-win-heat",
+    "extrait": "dismantling the Heat 131-85 on Friday"
+   },
+   {
+    "fait": "Thunder-Timberwolves, résumé beIN",
+    "url": "https://www.youtube.com/watch?v=0kXz3lZFG1A",
+    "extrait": "Résumé : THUNDER @ TIMBERWOLVES"
+   },
+   {
+    "fait": "score 114-107",
+    "url": "https://abcnews.com/Sports/wireStory/thunder-beat-timberwolves-114-107-hot-shooting-backcourt-139183474",
+    "extrait": "hold off the Minnesota Timberwolves 114-107"
+   },
+   {
+    "fait": "Sixers-Lakers, résumé beIN",
+    "url": "https://www.youtube.com/watch?v=ySfQ6ZiOWDI",
+    "extrait": "Résumé : SIXERS @ LAKERS"
+   },
+   {
+    "fait": "score 126-104",
+    "url": "https://www.cbsnews.com/losangeles/news/lebron-james-leads-philadelphia-76ers-win-los-angeles-lakers-christmas-day/",
+    "extrait": "126-104 on Friday"
+   },
+   {
+    "fait": "Nuggets-Warriors, résumé beIN",
+    "url": "https://www.youtube.com/watch?v=j-BLtOE9cXw",
+    "extrait": "Résumé : NUGGETS @ WARRIORS"
+   },
+   {
+    "fait": "score 116-108",
+    "url": "https://abcnews.com/Sports/wireStory/jokic-triple-double-leads-nuggets-past-curry-warriors-139183858",
+    "extrait": "beat the Golden State Warriors 116-108"
    }
   ],
   "absences": [
    {
-    "fait": "Doncic forfait 25/12",
-    "url": "https://www.espn.com/nba/story/_/id/50876022/lakers-luka-doncic-miss-christmas-day-clash-sixers",
-    "extrait": "ruled out"
+    "fait": "Knueppel, White, Diabate, Jalen Johnson, McCollum forfaits",
+    "url": "https://athlonsports.com/nba/atlanta-hawks/charlotte-hornets-vs-atlanta-hawks-injury-report-december-26-2026",
+    "extrait": "Kon Knueppel (left hamstring strain)"
    },
    {
-    "fait": "Embiid forfait 25/12",
-    "url": "https://www.nbcphiladelphia.com/nba/philadelphia-76ers/sixers-injury-report-lebron-james-joel-embiid-sixers-vs-lakers-christmas/4517327/",
-    "extrait": "will remain out"
-   }
-  ],
-  "meta": [
+    "fait": "Cunningham, Duren, Jalen Smith forfaits",
+    "url": "https://athlonsports.com/nba/chicago-bulls/detroit-pistons-vs-chicago-bulls-injury-report-december-26-2026",
+    "extrait": "Jalen Smith (left calf strain) is out"
+   },
    {
-    "fait": "Warriors-Nuggets 04:30 beIN SPORTS 1",
-    "url": "https://www.lateambasket.com/programme-tv",
-    "extrait": "04:30 Golden State Warriors–Denver Nuggets beIN SPORTS 1"
+    "fait": "Banchero, Wagner, Leonard, Barnes forfaits",
+    "url": "https://969thegame.iheart.com/content/2026-12-26-raptors-vs-magic-injury-report-dec-26/",
+    "extrait": "Kawhi Leonard: Out (Knee),"
    }
   ]
  }
