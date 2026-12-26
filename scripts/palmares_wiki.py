@@ -147,6 +147,9 @@ def main():
         d = lire("https://en.wikipedia.org/w/api.php", {"action": "query", "prop": "revisions", "rvprop": "content", "rvslots": "main", "titles": "|".join(L[i:i + 20])})
         for pg in d["query"]["pages"].values():
             if pg.get("title") in titres and pg.get("revisions"):
+                if pg["title"] in ("Derrick Jones Jr.", "Lauri Markkanen"):
+                    w = pg["revisions"][0]["slots"]["main"]["*"]
+                    print("DEBUG", pg["title"], repr(w[max(w.find("years1") - 5, 0):w.find("years1") + 700]), flush=True)
                 out[titres[pg["title"]]] = {"titre": pg["title"], "liste": palmares(pg["revisions"][0]["slots"]["main"]["*"]),
                                           "parcours": parcours(pg["revisions"][0]["slots"]["main"]["*"])}
     avec = sum(1 for x in out.values() if x["liste"])
