@@ -5,6 +5,69 @@ const SITES = ["https://dragadu95.github.io", "https://pickandscroll.fr", "https
 const DUREE = 30; // secondes
 const NOMS = { "Los Angeles Clippers": "LA Clippers", "LA Lakers": "Los Angeles Lakers" };
 let memoire = { quand: 0, corps: null };
+let memMatchs = { quand: 0, liste: null }; // réponse brute de la source, partagée entre le score et les feuilles
+const memFeuilles = new Map(); // id du match -> { quand, corps }
+
+async function source(env, chemin, params) {
+  const r = await fetch("https://api.balldontlie.io/v1/" + chemin + "?" + new URLSearchParams(params), {
+    headers: { Authorization: env.BALLDONTLIE_KEY },
+  });
+  if (!r.ok) throw new Error("source " + r.status);
+  return r.json();
+}
+
+async function matchsBruts(env) {
+  if (memMatchs.liste && Date.now() - memMatchs.quand < DUREE * 1000) return memMatchs.liste;
+  const liste = (await source(env, "games", [["dates[]", jourET(-1)], ["dates[]", jourET(0)], ["per_page", "100"]])).data;
+  memMatchs = { quand: Date.now(), liste };
+  return liste;
+}
+
+const CHAMPS = { pts: "pts", trb: "reb", ast: "ast", stl: "stl", blk: "blk", tov: "turnover", pf: "pf", fg: "fgm", fga: "fga",
+  fg3: "fg3m", fg3a: "fg3a", ft: "ftm", fta: "fta", plus_minus: "plus_minus" };
+
+/* un joueur n'est listé que s'il a du temps de jeu ; une valeur absente de la source reste absente */
+function feuille(g, lignes) {
+  const nom = (t) => NOMS[t && t.full_name] || (t && t.full_name) || "";
+  /* la source met 0 dans les quarts-temps pas encore joués : on ne les transmet pas */
+  const periodes = (c) => [1, 2, 3, 4].map((i) => (i <= g.period ? g[c + "_q" + i] : null)).concat([1, 2, 3].map((i) => g[c + "_ot" + i]).filter((n, i) => n != null && i + 5 <= g.period));
+  const equipe = (t) => ({
+    equipe: nom(t),
+    joueurs: lignes.filter((s) => s.team && s.team.id === t.id && s.player && !/^0*(:00)?$/.test(String(s.min || ""))).map((s) => {
+      const j = { joueur: (s.player.first_name + " " + s.player.last_name).trim(), mp: String(s.min) };
+      for (const [k, v] of Object.entries(CHAMPS)) if (s[v] != null) j[k] = +s[v];
+      return j;
+    }),
+  });
+  return { ...convertir(g), quarts: { ext: periodes("visitor"), dom: periodes("home") }, equipes: [equipe(g.visitor_team), equipe(g.home_team)] };
+}
+
+/* feuille en direct : seulement pour un match de la liste courante, une seule lecture de la source par tranche de 30 s */
+async function direct(env, date, dom) {
+  const nom = (t) => NOMS[t && t.full_name] || (t && t.full_name) || "";
+  const g = (await matchsBruts(env)).find((x) => String(x.date).slice(0, 10) === date && nom(x.home_team) === dom);
+  if (!g || !convertir(g)) return null;
+  const c = memFeuilles.get(g.id);
+  if (c && Date.now() - c.quand < (convertir(g).fini && c.fini ? 300 : DUREE) * 1000) return c.corps;
+  const place = { quand: Date.now(), corps: c ? c.corps : null, fini: c ? c.fini : false };
+  memFeuilles.set(g.id, place);
+  try {
+    let lignes = [], curseur = null;
+    for (let i = 0; i < 3; i++) {
+      const r = await source(env, "stats", [["game_ids[]", g.id], ["per_page", "100"]].concat(curseur ? [["cursor", curseur]] : []));
+      lignes = lignes.concat(r.data);
+      curseur = r.meta && r.meta.next_cursor;
+      if (!curseur) break;
+    }
+    place.corps = JSON.stringify({ maj: new Date().toISOString(), ...feuille(g, lignes) });
+    place.fini = convertir(g).fini;
+  } catch (e) {
+    console.log(String(e));
+    if (!place.corps) throw e;
+  }
+  if (memFeuilles.size > 40) memFeuilles.delete(memFeuilles.keys().next().value);
+  return place.corps;
+}
 
 // Résumés vidéo : flux publics des deux seules chaînes autorisées par la charte (mêmes que scripts/videos.py), sans clé.
 const CHAINES = { "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q", "NBA Extra - beIN SPORTS France": "UCcMGbm0EYWh1SZZ8MsM75tw" };
@@ -89,13 +152,22 @@ function reponse(corps, statut = 200, origine = "") {
 export default {
   async fetch(requete, env) {
     if (requete.method !== "GET") return reponse('{"erreur":"GET seulement"}', 405, requete.headers.get("origin") || "");
+    const url = new URL(requete.url), origine = requete.headers.get("origin") || "";
+    if (url.pathname === "/match") {
+      const date = url.searchParams.get("d") || "", dom = url.searchParams.get("dom") || "";
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || !EQUIPES[dom]) return reponse('{"erreur":"demande invalide"}', 400, origine);
+      try {
+        const corps = await direct(env, date, dom);
+        return corps ? reponse(corps, 200, origine) : reponse('{"erreur":"match hors direct"}', 404, origine);
+      } catch (e) {
+        console.log(String(e));
+        return reponse('{"erreur":"source indisponible"}', 502, origine);
+      }
+    }
     if (memoire.corps && Date.now() - memoire.quand < DUREE * 1000) return reponse(memoire.corps, 200, requete.headers.get("origin") || "");
     memoire.quand = Date.now(); // réservé tout de suite : pas deux appels simultanés à la source
     try {
-      const q = new URLSearchParams([["dates[]", jourET(-1)], ["dates[]", jourET(0)], ["per_page", "100"]]);
-      const r = await fetch("https://api.balldontlie.io/v1/games?" + q, { headers: { Authorization: env.BALLDONTLIE_KEY } });
-      if (!r.ok) throw new Error("source " + r.status);
-      const matchs = (await r.json()).data.map(convertir).filter(Boolean);
+      const matchs = (await matchsBruts(env)).map(convertir).filter(Boolean);
       memoire.corps = JSON.stringify({ maj: new Date().toISOString(), matchs, videos: await videos() });
     } catch (e) {
       console.log(String(e));

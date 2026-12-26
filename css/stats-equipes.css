@@ -23,7 +23,7 @@
 /* La nuit : bandeau de pastilles (écusson + score), un appui ouvre le box score et la vidéo */
 #nrow{align-items:flex-start;gap:8px}
 #nrow .game{width:auto;padding:7px 12px;gap:6px;border-radius:14px;display:flex;align-items:center;position:relative;align-self:flex-start}
-#nrow .game .st,#nrow .game .tp,#nrow .game .fr,#nrow .game .pl,#nrow .game .fm,#nrow .game .nm,#nrow .game.stats{display:none}
+#nrow .game:not(.live) .st,#nrow .game .tp,#nrow .game .fr,#nrow .game .pl,#nrow .game .fm,#nrow .game .nm,#nrow .game.stats{display:none}
 #nrow .row{gap:6px;font-size:22px}#nrow .row .sc{font-size:24px}
 #nrow .game.soon .hr{display:block;font-size:16px;order:3;margin-left:2px}
 #nrow .game.soon{opacity:.85}

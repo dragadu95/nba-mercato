@@ -43,6 +43,7 @@ document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest
   if(confirm("Safe Zone : le lecteur YouTube ne peut pas être masqué. Son titre, sa miniature ou ses commentaires peuvent révéler le résultat. Ouvrir la vidéo ?"))SZOK.add(k);else{e.preventDefault();e.stopImmediatePropagation()}},true);
 document.addEventListener("click",e=>{if(e.target.closest&&e.target.closest("[data-szoff]")){e.stopPropagation();$("nsp").click();return}},true);
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-sz]");if(!b)return;e.stopPropagation();RV.add(b.dataset.sz);
+  if(!$("fmd").hidden&&sur(()=>LV)){lvRender();lvTour();return}
   if(!$("fmd").hidden&&sur(()=>FM)){renderFm();return}
   if(!$("rd").hidden&&openId)openRd(openId);else{rerender();sur(()=>{if(view=="stats")stats()});sur(()=>{if(view=="daily")dailyPage()});sur(()=>renderGames())}},true);
 /* Vidéos : le lecteur YouTube signale lui-même une vidéo bloquée (droits, pays, intégration). On la retient 3 jours. */

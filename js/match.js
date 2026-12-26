@@ -7,7 +7,7 @@ const tcol=t=>{const c=COL[t]||["#5d6066","#8d9096"];return lum(c[0])<.13?c[1]:c
 const recOf=t=>{const c=J.classement||{};const r=[...(c.est||[]),...(c.ouest||[])].find(x=>x&&x.equipe==t);return r?(+r.v||0)+"-"+(+r.d||0):""};
 const absTxt=a=>a=="Did Not Play"?"N'a pas joué":a=="Did Not Dress"?"Absent":a=="Not With Team"?"Pas avec l'équipe":a;
 const fmtN=x=>String(x).replace(".",",");
-async function openFm(k){fmKey=k;setTimeout(dlSet);if(!FEU[k]){FM=null;$("fmT").textContent="Feuille de match";$("fmC").innerHTML='<p class="empty"><b>Chargement de la feuille de match…</b></p>';$("fmd").hidden=false;document.body.style.overflow="hidden";await ensureFeu(true)}
+async function openFm(k){if(window.liveOuvre&&liveOuvre(k))return;fmKey=k;setTimeout(dlSet);if(!FEU[k]){FM=null;$("fmT").textContent="Feuille de match";$("fmC").innerHTML='<p class="empty"><b>Chargement de la feuille de match…</b></p>';$("fmd").hidden=false;document.body.style.overflow="hidden";await ensureFeu(true)}
   if(!FEU[k]&&CAL){const [d0,h0]=k.split("|"),x=((CAL.jours||{})[d0]||[]).find(y=>y&&y.dom==h0);if(x&&x.quarts&&x.sExt!=null)FEU[k]={date:d0,ext:x.ext,dom:x.dom,sExt:x.sExt,sDom:x.sDom,note:x.note||"",prolongation:x.prolongation||"",quarts:x.quarts,source:x.sourceScore||"",partiel:true,equipes:[{equipe:x.ext,joueurs:[],total:{}},{equipe:x.dom,joueurs:[],total:{}}]}}
   const m=FEU[k];if(!m){$("fmC").innerHTML='<p class="empty"><b>Feuille pas encore disponible</b>Elle arrive après la mise à jour des stats.</p>';$("fmd").hidden=false;document.body.style.overflow="hidden";return}FM=m;fmTab="d";fmSide=0;fmLd="pts";renderFm();
   $("fmd").hidden=false;$("fmd").scrollTop=0;document.body.style.overflow="hidden";$("fmT").focus()}

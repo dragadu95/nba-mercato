@@ -834,6 +834,71 @@ async def liens(nav):
     return E
 
 
+# ---------- Feuille de match en direct (relais simulé) ----------
+def match_direct(pts, fini=False, temps="Q3 8:00"):
+    j = lambda nom, p, reb=2: {"joueur": nom, "mp": "20:00", "pts": p, "trb": reb, "ast": 1, "stl": 0, "blk": 0, "tov": 1, "pf": 1,
+                               "fg": 4, "fga": 9, "fg3": 1, "fg3a": 3, "ft": 2, "fta": 2, "plus_minus": 3}
+    base = {"date": "2026-12-26", "ext": "Indiana Pacers", "dom": "Utah Jazz", "sExt": pts, "sDom": 49, "fini": fini,
+            "periode": 4 if fini else 3, "temps": "Final" if fini else temps, "statut": "Final" if fini else "3rd Qtr"}
+    feuille = dict(base, maj="2026-12-26T23:20:00Z", quarts={"ext": [27, 34, pts - 61, None], "dom": [17, 32, 0, None]},
+                   equipes=[{"equipe": base["ext"], "joueurs": [j("Pascal Siakam", pts - 10, 11), j("Obi Toppin", 10)]},
+                            {"equipe": base["dom"], "joueurs": [j("Lauri Markkanen", 49)]}])
+    return base, feuille
+
+
+async def en_direct(nav):
+    E = []
+
+    def vu(cond, msg):
+        if not cond:
+            E.append(msg)
+
+    etat = {"m": match_direct(64), "appels": 0, "panne": False}
+    async with Site(nav) as s:
+        pg = s.pg
+
+        async def relais(route):
+            etat["appels"] += 1
+            if etat["panne"]:
+                return await route.abort()
+            base, feuille = etat["m"]
+            corps = feuille if "/match" in route.request.url else {"maj": feuille["maj"], "matchs": [base]}
+            await route.fulfill(body=json.dumps(corps), content_type="application/json", headers={"access-control-allow-origin": "*"})
+
+        await s.ctx.route("https://nba-mercato-direct.dragadu95.workers.dev/**", relais)
+        await s.va("", 3000)
+        carte = pg.locator('#dG article[data-fm="2026-12-26|Utah Jazz"]')
+        vu(await carte.count() == 1, "accueil : la carte en direct n'ouvre pas la feuille")
+        couleur = await carte.evaluate("e=>getComputedStyle(e.querySelector('.row')).color")
+        vu(couleur != "rgb(17, 18, 20)", "accueil : score écrit en noir sur la carte sombre")
+        await carte.click()
+        await pg.wait_for_timeout(800)
+        vu(await pg.locator("#fmC .szbox").count() == 1 and "64" not in await pg.inner_text("#fmd"), "Safe Zone : le direct s'affiche sans accord")
+        await pg.locator("#fmC [data-sz]").click()
+        await pg.wait_for_timeout(1500)
+        t = await pg.inner_text("#fmC")
+        vu("données provisoires" in t and "3e quart-temps · 8:00" in t and "Actualisé à 00:20:00" in t, "direct : statut, heure ou mention provisoire absents")
+        await pg.locator('#fmC [data-lvt="b"]').click()
+        vu(await pg.locator("#fmC .lv-tag").inner_text() == "DD", "box score : double-double non signalé")
+        etat["m"] = match_direct(66)
+        await pg.wait_for_timeout(31000)
+        vu(await pg.locator("#fmC td.lv-up").count() >= 1 and "66" in await pg.inner_text("#fmC .fh-sc"), "direct : pas d'actualisation ou changement non signalé")
+        etat["panne"] = True
+        await pg.wait_for_timeout(31000)
+        t = await pg.inner_text("#fmC")
+        vu("Actualisation impossible" in t and "Siakam" in t, "panne : les dernières données doivent rester, avec un message")
+        etat["panne"] = False
+        etat["m"] = match_direct(120, fini=True)
+        await pg.wait_for_timeout(31000)
+        vu("Fin du match" in await pg.inner_text("#fmC"), "fin de match non affichée")
+        n = etat["appels"]
+        await pg.locator("#fmX").click()
+        await pg.wait_for_timeout(32000)
+        vu(etat["appels"] - n <= 1, "l'actualisation de la feuille continue après la fin et la fermeture")
+        E.extend(s.erreurs)
+    return E
+
+
 # ---------- Une seule application : mêmes règles partout ----------
 async def coherence(nav):
     E = []
@@ -901,7 +966,7 @@ async def coherence(nav):
 
 
 # ---------- Une rubrique en panne n'arrête pas les autres ----------
-RUBRIQUES = ["programme", "a-revoir", "fil", "stats", "watch", "equipe", "stories", "mon-nba", "audio", "match", "direct", "radar", "catch-up", "recherche"]
+RUBRIQUES = ["programme", "a-revoir", "fil", "stats", "watch", "equipe", "stories", "mon-nba", "audio", "match", "live", "direct", "radar", "catch-up", "recherche"]
 
 
 async def modules(nav):
@@ -1551,7 +1616,7 @@ async def daily(nav):
     return echecs
 
 
-GROUPES = {"daily": daily, "reco": reco, "progres": progres, "morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "liens": liens}
+GROUPES = {"daily": daily, "reco": reco, "progres": progres, "morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "liens": liens, "direct": en_direct}
 
 
 async def main():
