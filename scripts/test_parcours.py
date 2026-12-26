@@ -997,9 +997,9 @@ async def morning(nav):
     qualite_test(contra)
     cas = [  # nom, données, instant, état attendu, texte attendu
         ("nuit complète", nuit_test(12), heure(10), "prete", "12/12 résultats disponibles"),
-        ("nuit partielle récente", nuit_test(12, 9), heure(10), "actu", "Ta nuit se complète · 9/12"),
+        ("nuit partielle récente : la précédente reste", nuit_test(12, 9), heure(10), "prete", "12/12 résultats disponibles"),
         ("nuit partielle persistante", nuit_test(12, 9), heure(13), "retard", "Dernières données fiables disponibles"),
-        ("matchs en cours", nuit_test(12, 3), heure(3), "encours", "3/12"),
+        ("matchs en cours : la précédente reste", nuit_test(12, 3), heure(3), "prete", "12/12 résultats disponibles"),
         ("scores provisoires", nuit_test(4, sourceScore="BALLDONTLIE"), heure(10), "actu", "provisoire"),
         ("feuilles manquantes", nuit_test(4, feuille=False), heure(10), "prete", "4 feuilles à venir"),
         ("match reporté", reporte, heure(10), "prete", "3/3 résultats disponibles"),
@@ -1012,7 +1012,8 @@ async def morning(nav):
             await s.va("", 2200)
             e, t = await releve_bloc(s)
             vu(e == attendu, f"{nom} : état {e}, attendu {attendu}")
-            vu(python(st, quand) == attendu, f"{nom} : le script donne {python(st, quand)}, attendu {attendu}")
+            # le script juge la nuit commencée, le bloc peut afficher la précédente
+            vu("la précédente reste" in nom or python(st, quand) == attendu, f"{nom} : le script donne {python(st, quand)}, attendu {attendu}")
             vu(texte.lower() in t.lower(), f"{nom} : « {texte} » absent de {t!r}")
             vu(not re.search(r"187|163", t), f"{nom} : un score apparaît dans le bloc")
             vu(await s.pg.locator(".mcu .m>button").count() == 4 and await s.pg.locator(".mcu-go").count() == 1, f"{nom} : durées ou bouton absents")
@@ -1020,7 +1021,7 @@ async def morning(nav):
 
     # arrivée progressive puis correction, sans recharger la page
     st = nuit_test(12, 3)
-    async with site(st, stockage={"nba:catchup": etat(min=30), "nba:mon": json.dumps({"teams": [T[0]], "players": [], "cats": []})}) as s:
+    async with site(st, heure(13), stockage={"nba:catchup": etat(min=30), "nba:mon": json.dumps({"teams": [T[0]], "players": [], "cats": []})}) as s:
         await lance(s)
         await clic(s, "start")
         for _ in range(60):
@@ -1076,16 +1077,16 @@ async def morning(nav):
 
     # relais : un seul score final arrivé avant les stats, la nuit partielle s'affiche en provisoire
     st = nuit_test(4, 0)
-    async with site(st) as s:
+    async with site(st, heure(13)) as s:
         await s.va("", 2200)
         m = st["calendrier"]["jours"][NUIT][0]
         await s.pg.evaluate("m=>{DIRECT=[m];promouvoir();apply(J,true)}", {"date": NUIT, "dom": m["dom"], "ext": m["ext"], "sExt": 90, "sDom": 80, "fini": True, "periode": 4})
         await s.pg.wait_for_timeout(500)
         v = await s.pg.evaluate("[J.scores.date,matinee().dispo,matinee().prov,matinee().etat,INT.nuits[J.scores.date].length]")
-        vu(v == [NUIT, 1, 1, "actu", 1], f"relais partiel : {v}")
+        vu(v == [NUIT, 1, 1, "retard", 1], f"relais partiel : {v}")
 
     # nuit partielle : les rechargements ne transforment jamais un match non joué en 0-0
-    async with site(nuit_test(12, 3)) as s:
+    async with site(nuit_test(12, 3), heure(13)) as s:
         await s.va("", 2200)
         for _ in range(2):
             await s.pg.evaluate("load()")
@@ -1124,7 +1125,7 @@ async def morning(nav):
         vu("LUS 1" in r.stdout, f"feuille d'un résultat corrigé non relue : {r.stdout[-200:]} {r.stderr[-200:]}")
 
     # la Safe Zone « dernière nuit » reste calée sur la dernière nuit complète
-    async with site(nuit_test(4, 1)) as s:
+    async with site(nuit_test(4, 1), heure(13)) as s:
         await s.va("", 2200)
         v = await s.pg.evaluate("d=>[J.scores.date,szProt(d),szProt(J.scores.date)]", J(2))
         vu(v == [NUIT, True, True], f"nuit partielle : la nuit précédente n'est plus protégée ({v})")

@@ -15,11 +15,18 @@ function etatDe(d,c){const n=maintenantParis(),m=c.A.filter(x=>!aScore(x));
   if(!c.A.length)return"sans";if(m.some(x=>finAttendue(d,x)>n))return"encours";
   const D=m.concat(c.prov,c.conflits);if(D.length)return D.some(x=>n-finAttendue(d,x)>216e5)?"retard":"actu";
   return"prete"}
+/* une soirée commencée reste en coulisses tant qu'il lui manque des scores : on garde la précédente, complète.
+   Au-delà de 6 h après la fin attendue du dernier match (seuil de « retard »), elle s'affiche quand même. */
+const nuitTenue=d=>{const L=(CAL&&CAL.jours[d]||[]).filter(x=>aScore(x)||!ECARTE.test(x.note||""));
+  return L.some(x=>!aScore(x))&&maintenantParis()-Math.max(...L.map(x=>finAttendue(d,x)))<=216e5};
+const complete=d=>{const L=(CAL.jours[d]||[]).filter(x=>aScore(x)||!ECARTE.test(x.note||""));return L.length>0&&L.every(aScore)};
 /* la nuit dont on parle : la dernière commencée, sinon celle d'hier (date américaine = veille à Paris) */
 function matinee(){if(!CAL)return CALKO?{etat:"retard",d:"",total:0,dispo:0,prov:0,feuilles:0,maj:""}:null;
   const n=maintenantParis(),hier=new Date(n-864e5).toISOString().slice(0,10),D=Object.keys(CAL.jours).filter(d=>CAL.jours[d].length).sort();
   if(!D.length)return null;
-  const d=D.filter(d=>d>hier&&CAL.jours[d].some(x=>debutMatch(x)<=n)).pop()||hier,c=couverture(d);let etat=etatDe(d,c);
+  let d=D.filter(d=>d>hier&&CAL.jours[d].some(x=>debutMatch(x)<=n)).pop()||hier;
+  if(nuitTenue(d)){const p=D.filter(k=>k<d).pop();if(p&&complete(p))d=p}
+  const c=couverture(d);let etat=etatDe(d,c);
   /* jamais « Prête » sans le contrôle qualité de cette nuit, ni tant que les recommandations ne couvrent pas tous les résultats */
   const reco=INT&&INT.nuits&&INT.nuits[d]||[];
   if(etat=="prete"&&(!c.q||c.q.matchs!=c.A.length||!INT&&INTKO||INT&&c.S.some(x=>!reco.some(r=>r.dom==x.dom&&r.sExt==x.sExt&&r.sDom==x.sDom))))etat="actu";
@@ -96,7 +103,10 @@ function mergeStats(){
   /* une nuit est affichée dès son premier résultat ; la Safe Zone, elle, compte à partir de la dernière nuit complète */
   const auj=new Date(maintenantParis()).toISOString().slice(0,10),days=Object.keys(CAL.jours).sort(),done=days.filter(d=>d<=auj&&CAL.jours[d].some(aScore));
   J.szRef=done.filter(d=>CAL.jours[d].every(x=>aScore(x)||ECARTE.test(x.note||""))).pop()||done[0]||"";
-  const last=done[done.length-1],old=J.scores||{};
+  let last=done[done.length-1];const old=J.scores||{};
+  /* le premier résultat d'une nouvelle nuit ne remplace pas la précédente tant que la nouvelle n'est pas à jour */
+  const tenue=!!last&&nuitTenue(last)&&complete(done[done.length-2]||"");
+  if(tenue){if(old.date==last)old.date="";last=done[done.length-2]}
   if(last&&String(last)>=String(old.date||"")){
     J.scores={date:last,source:CAL.source,matchs:CAL.jours[last].map(x=>{const o=(old.date==last&&(old.matchs||[]).find(m=>m.dom==x.dom))||{};
       let top=o.top||x.top||"";if(!top){const fe=FEU[last+"|"+x.dom];if(fe){top=fe.equipes.map(e=>{const b=[...e.joueurs].filter(j=>j.pts!=null).sort((a,b)=>b.pts-a.pts)[0];return b?b.joueur.split(" ").filter(w=>!/^(jr|sr|ii|iii|iv)\.?$/i.test(w)).pop()+" "+b.pts+" pts":""}).filter(Boolean).join(", ")}}
