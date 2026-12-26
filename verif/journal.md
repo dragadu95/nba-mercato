@@ -1036,3 +1036,30 @@ Pages ouvertes : ESPN AU (recap AP Spurs-Knicks), theScore (AP), Yahoo Sports (l
 
 ### Lectures refusées
 - Eurohoops (Wembanyama) : permission non obtenue, non relue ; le fait qui en dépendait a été retiré.
+
+## 2026-12-26 10:57
+vérifié jusqu'à : 2026-12-26T10:35
+
+7 textes examinés (dossier Mercato vendeurs/acheteurs, Trent libéré, DeRozan, Celtics-Heat, Sixers-Lakers, Thunder-Wolves, Nuggets-Warriors), environ 150 faits. Retenir : 4 lignes conformes. Vidéos : les 5 IDs viennent de videos/recentes.json, laissées. Diffuseurs : rien de nouveau. Consignes du chef de projet : appliquées ; aucune écartée.
+
+Pages ouvertes : ESPN/ABC7 (Windhorst-MacMahon 11 déc. ; Bobby Marks aperçu 18 déc.), ESPN (Marks joueurs échangeables ; Trent Charania ; FAQ Bucks ; DeRozan), Hoops Rumors (Trent ; Adelman-DeRozan ; DeRozan), ABC News/theScore/TSN (AP : 5 matchs de Noël).
+
+### À signaler au rédacteur
+- Ne pas citer de page non ouverte (Hoops Rumors abonnés, BasketNews, NBC/Yahoo Fischer, Basket USA Redick) ; ne pas donner de scores de quart-temps ou de bilans absents de la page AP ; attribuer chaque version (qui a sorti DeRozan) à la bonne page (Hoops Rumors : Adelman l'a remplacé).
+
+### Corrections
+- Dossier Mercato : retiré la phrase Hoops Rumors « vendeurs » (page non lue), « salaire de Trey Murphy III additionnable » (absent), paragraphe Davis BasketNews/Charania/Fischer « deux premiers tours » (pages non lues, sources retirées) ; Sabonis : « doute du nombre d'équipes » -> « adéquation difficile » (ESPN, GM de l'Ouest) ; Atlanta « l'une des rares équipes » -> « l'une des sept équipes » avec espace salarial (Marks).
+- Trent : Blazers derniers à 3 points (30,8 %) « depuis la blessure de Lillard » (Hoops Rumors).
+- DeRozan : « d'après le Denver Post, Adelman l'avait remplacé » -> « Adelman a précisé l'avoir lui-même remplacé » (Hoops Rumors).
+- Celtics-Heat : « première confrontation de la saison » retiré (absent).
+- Sixers-Lakers : retirés scores de quarts 39-26/37-22, bilans 19-11/23-7 (absents, probablement d'avant-match), Redick « rotation » (Basket USA non lu, source retirée).
+- Thunder-Wolves : « selon AP » retiré sur la phrase d'analyse (absente).
+
+### Retraits
+- Aucun texte retiré.
+
+### Confirmés
+- Jokic 205e triple-double, Nuggets-Warriors 116-108 et tous chiffres (ABC/AP, TSN) ; Celtics-Heat 131-85, 22-2, 82-42, Tatum 30/9, White 20, Pritchard 19, Giannis 21, Spoelstra 1re défaite à Noël (AP) ; Thunder 114-107, SGA 38, McCain 31, DiVincenzo (AP) ; Sixers 126-104, LeBron 24/12, Maxey 29 (AP/theScore) ; Trent 17,3 M$, 64 M$, 2031-2032, 15 M$ (ESPN) ; Marks : Brooklyn 11/8/17, GS 20 M$, Cleveland 45 000 $, Denver 75->29 M$, Clippers 5 premiers tours.
+
+### Lectures refusées
+- Aucune.
