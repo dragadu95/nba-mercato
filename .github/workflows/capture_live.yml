@@ -1,0 +1,20 @@
+name: Capture d'une soirée en direct (ponctuel)
+on:
+  push:
+    branches: [live-capture]
+    paths: [scripts/capture_live.py, .github/workflows/capture_live.yml]
+permissions:
+  contents: write
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    steps:
+      - uses: actions/checkout@v4
+      - name: Capturer
+        env:
+          BALLDONTLIE_KEY: ${{ secrets.BALLDONTLIE_KEY }}
+        run: |
+          git config user.name "Capture"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python3 -I scripts/capture_live.py
