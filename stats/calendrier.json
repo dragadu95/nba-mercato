@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-25T23:24",
+ "maj": "2026-12-26T02:09",
  "source": "Basketball-Reference (Sports Reference)",
  "note": "Heures de début en heure de Paris. Diffuseurs en France : voir le programme du site.",
  "jours": {
@@ -6960,12 +6960,13 @@
     "dateParis": "2026-12-25",
     "ext": "Philadelphia 76ers",
     "dom": "Los Angeles Lakers",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 126,
+    "sDom": 104,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": false,
+    "sourceScore": "BALLDONTLIE"
    },
    {
     "date": "2026-12-25",
