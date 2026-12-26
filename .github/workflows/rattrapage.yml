@@ -1,0 +1,27 @@
+name: Rattrapage de la saison (ponctuel)
+on:
+  push:
+    branches: [sources-libres]
+    paths: [scripts/rattrapage_bdl.py, .github/workflows/rattrapage.yml]
+permissions:
+  contents: write
+jobs:
+  rattrapage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with: { path: code }
+      - uses: actions/checkout@v4
+        with: { ref: donnees, path: donnees }
+      - working-directory: donnees
+        env:
+          BALLDONTLIE_KEY: ${{ secrets.BALLDONTLIE_KEY }}
+        run: python3 -I ../code/scripts/rattrapage_bdl.py
+      - working-directory: donnees
+        run: |
+          git config user.name "Stats Pick & Scroll"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add balldontlie
+          git commit -m "Données : saison 2026-27 match par match (BALLDONTLIE)"
+          git pull --rebase origin donnees && git push origin donnees
