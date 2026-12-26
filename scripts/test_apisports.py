@@ -26,6 +26,11 @@ if not CLE:
 s = appel("/status")
 if isinstance(s, dict):
     print("offre :", (s.get("subscription") or {}).get("plan"), "; appels du jour :", s.get("requests"))
+for vieux in ("2026-12-23", "2026-11-01"):
+    g = appel("/games", date=vieux)
+    g = [x for x in g if x.get("league") == "standard"]
+    if g:
+        appel("/players/statistics", game=g[0]["id"])
 finis = []
 hier = dt.datetime.now(dt.timezone.utc).date()
 for j in (1, 0):
