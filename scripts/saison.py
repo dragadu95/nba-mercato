@@ -2,10 +2,10 @@
 """Calendrier, feuilles de match et classement SANS Basketball-Reference.
 
  - calendrier, scores, quarts-temps et classement : BALLDONTLIE (offre gratuite, secret BALLDONTLIE_KEY) ;
- - feuilles de match : fichiers API-NBA mis de côté par scripts/collecte_feuilles.py (branche « donnees »),
-   disponibles depuis le 25 décembre 2026 seulement.
+ - feuilles de match (branche « donnees ») : le rattrapage BALLDONTLIE (scripts/rattrapage_bdl.py, du 20 octobre
+   au 25 décembre 2026), puis les fichiers API-NBA mis de côté chaque jour par scripts/collecte_feuilles.py.
 Rien n'est repris des anciens fichiers. Écrit stats/calendrier.json, feuilles.json et classement.json.
-Usage : python3 scripts/saison.py <dossier des feuilles API-NBA>
+Usage : python3 scripts/saison.py <dossier de la branche « donnees »>
 """
 import datetime as dt
 import glob
@@ -184,6 +184,36 @@ def equipes_feuille(lignes, noms_match, canon):
         total = {k: sum((x.get(k) or 0) for x in joue)
                  for k in ("pts", "trb", "ast", "stl", "blk", "tov", "fg", "fga", "fg3", "fg3a", "ft", "fta")}
         res.append({"code": "", "equipe": eq, "joueurs": js, "total": total})
+    return res
+
+
+def equipes_rattrapage(lignes, noms_match, canon):
+    """Feuille d'après BALLDONTLIE. La source n'indique pas les titulaires : aucun n'est désigné."""
+    par = {e: [] for e in noms_match}
+    for l in lignes:
+        eq = nom(l["team"]["full_name"])
+        j = " ".join(x for x in (l["player"].get("first_name"), l["player"].get("last_name")) if x).strip()
+        if eq not in par or not j:
+            continue
+        j = canon.get(cle(j), j)
+        mp = minutes(l.get("min"))
+        if not mp:
+            par[eq].append({"joueur": j, "titulaire": False, "absent": "Did Not Play"})
+            continue
+        pm = num(l.get("plus_minus"))
+        ligne = {"joueur": j, "titulaire": False, "mp": mp, "plus_minus": "" if pm is None else "%+d" % pm if pm else "0"}
+        for k, s in (("pts", "pts"), ("trb", "reb"), ("ast", "ast"), ("stl", "stl"), ("blk", "blk"), ("tov", "turnover"),
+                     ("pf", "pf"), ("fg", "fgm"), ("fga", "fga"), ("fg3", "fg3m"), ("fg3a", "fg3a"), ("ft", "ftm"), ("fta", "fta")):
+            ligne[k] = num(l.get(s))
+        par[eq].append(ligne)
+    res = []
+    for eq, js in par.items():
+        joue = sorted((x for x in js if "absent" not in x), key=lambda x: -int(x["mp"].split(":")[0]))
+        if len(joue) < 5:
+            return None
+        total = {k: sum((x.get(k) or 0) for x in joue)
+                 for k in ("pts", "trb", "ast", "stl", "blk", "tov", "fg", "fga", "fg3", "fg3a", "ft", "fta")}
+        res.append({"code": "", "equipe": eq, "joueurs": joue + [x for x in js if "absent" in x], "total": total})
     return res
 
 
