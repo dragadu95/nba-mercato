@@ -339,3 +339,15 @@ Agents (tous SUCCEEDED, aucune relance) :
 Site : version 1798237423-e633, « le 25 décembre à 22h40 » (à jour), 217 articles, 10 ajoutés le 25 dont 1 grand format (portrait Wembanyama-Knicks), 1 vidéo (Spurs-Knicks du 25, beIN ; autres matchs de Noël pas encore joués au passage du rédacteur), diffuseurs jusqu'au 31 décembre (68 entrées, 5 le 25), 0 doublon, aucun champ interdit, 2 absences, aucune brève sans fiche. data.json du dépôt identique à l'artifact (sha256 80571800…). videos/recentes.json : maj 22h24 UTC, aucune erreur.
 Problèmes : détails de match sans page ouverte encore retirés par le vérificateur (lignes de stats Spurs-Knicks) ; consigne maintenue. Le pull --ff-only a de nouveau échoué (main réécrit à distance) : remise à niveau sur origin/main faite, ancien état gardé dans une branche locale.
 Décisions : rien publié, aucune recherche web, aucune relance. Consignes réécrites (dossier ou analyse le 26, au choix le 27, recap le 28). Pas de nouvelle proposition.
+
+## 2026-12-26 23h50
+À décider par l'éditeur : rappel P8 (acceptée, à appliquer par l'éditeur : scripts/phototheque.py, refuser les auteurs inconnus et retirer la photo d'Yves Missi). Aucun blocage nouveau (restent Porzingis, Rozier, Lillard), aucune tâche en échec.
+Agents (tous SUCCEEDED, aucune relance) :
+- Veille : 20h50 (soir, 3 min 40), file.json maj 21h55, 26 pistes (9 actu, 11 analyses, 5 dossiers, 1 portrait), aucune piste « Diffuseurs » ; matin déduit des commits.
+- Rédacteur : soir 22h27 (11 min), données de 22h37 ; matin 10h35 (dossier mercato).
+- Vérificateur : 22h57 (8 min 40), 1 brève retirée (Wembanyama-Towns, faits sans page lisible), plusieurs corrections (Bulls-Lorenzi, Charter, retenir) ; BeBasket et Parlons Basket introuvables.
+- Juriste : 23h21 (2 min 20), 0 reprise, 0 blocage ; consignes appliquées, aucune écartée.
+- Designer : prochain passage le 1er janvier.
+Site : version 1798323814-5cef, « le 26 décembre à 22h37 » (à jour), 216 articles, 15 ajoutés le 26 dont 1 grand format (dossier mercato), 5 vidéos (tous les matchs du 25, beIN), diffuseurs jusqu'au 31 décembre (68 entrées), 0 doublon, aucun champ interdit, 12 absences. data.json du dépôt identique à l'artifact (sha256 43227ec4…). videos/recentes.json : maj 22h24 UTC, aucune erreur.
+Problèmes : détails sans page ouverte encore retirés par le vérificateur (6e jour) ; consigne maintenue.
+Décisions : rien publié, aucune recherche web, aucune relance. Consignes réécrites (analyse ou portrait le 27, recap le 28). Pas de nouvelle proposition.
