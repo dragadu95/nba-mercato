@@ -1,0 +1,29 @@
+name: Moyennes par saison (ponctuel)
+on:
+  push:
+    branches: [collecte-saisons]
+    paths: [scripts/saisons_bdl.py, .github/workflows/saisons.yml]
+permissions:
+  contents: write
+jobs:
+  saisons:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with: { path: code }
+      - uses: actions/checkout@v4
+        with: { ref: donnees, path: donnees }
+      - working-directory: donnees
+        env:
+          BALLDONTLIE_KEY: ${{ secrets.BALLDONTLIE_KEY }}
+        run: python3 -I ../code/scripts/saisons_bdl.py
+      - if: always()
+        working-directory: donnees
+        run: |
+          git config user.name "Stats Pick & Scroll"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add balldontlie
+          git diff --cached --quiet && exit 0
+          git commit -m "Données : moyennes par saison (BALLDONTLIE)"
+          git pull --rebase origin donnees && git push origin donnees
