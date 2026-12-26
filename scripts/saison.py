@@ -1,0 +1,263 @@
+#!/usr/bin/env python3
+"""Calendrier, feuilles de match et classement SANS Basketball-Reference.
+
+ - calendrier, scores, quarts-temps et classement : BALLDONTLIE (offre gratuite, secret BALLDONTLIE_KEY) ;
+ - feuilles de match : fichiers API-NBA mis de côté par scripts/collecte_feuilles.py (branche « donnees »),
+   disponibles depuis le 25 décembre 2026 seulement.
+Rien n'est repris des anciens fichiers. Écrit stats/calendrier.json, feuilles.json et classement.json.
+Usage : python3 scripts/saison.py <dossier des feuilles API-NBA>
+"""
+import datetime as dt
+import glob
+import json
+import os
+import sys
+import time
+import unicodedata
+import urllib.parse
+import urllib.request
+from collections import Counter
+from zoneinfo import ZoneInfo
+
+ET, PARIS = ZoneInfo("America/New_York"), ZoneInfo("Europe/Paris")
+SAISON = 2026
+DOSSIER = "stats"
+BDL, APINBA = "BALLDONTLIE", "API-NBA (API-Sports)"
+NOMS = {"Los Angeles Clippers": "LA Clippers", "LA Lakers": "Los Angeles Lakers"}
+
+
+def nom(t):
+    t = (t or "").strip()
+    return NOMS.get(t, t)
+
+
+def cle(n):
+    n = unicodedata.normalize("NFD", n or "")
+    return "".join(c for c in n if c.isalnum()).lower()
+
+
+def num(v):
+    try:
+        return int(str(v).strip())
+    except Exception:
+        return None
+
+
+def lire_balldontlie(cle_api):
+    tous, curseur = [], None
+    for page in range(40):
+        p = {"seasons[]": SAISON, "per_page": 100}
+        if curseur:
+            p["cursor"] = curseur
+        req = urllib.request.Request("https://api.balldontlie.io/v1/games?" + urllib.parse.urlencode(p),
+                                     headers={"Authorization": cle_api, "User-Agent": "PickAndScroll/1.0"})
+        for essai in range(3):
+            try:
+                with urllib.request.urlopen(req, timeout=40) as r:
+                    d = json.load(r)
+                break
+            except Exception as e:
+                if essai == 2:
+                    sys.exit("BALLDONTLIE indisponible (%s) : rien n'est écrit" % type(e).__name__)
+                time.sleep(61)
+        tous += d["data"]
+        curseur = (d.get("meta") or {}).get("next_cursor")
+        if not curseur:
+            return tous
+        time.sleep(13)  # offre gratuite : 5 requêtes par minute
+    sys.exit("BALLDONTLIE : liste incomplète, rien n'est écrit")
+
+
+def match(g):
+    """Un match BALLDONTLIE au format du calendrier du site."""
+    fini = str(g.get("status", "")).lower() == "final"
+    x = {"date": str(g["date"])[:10], "heureET": "", "heure": "", "dateParis": "",
+         "ext": nom(g["visitor_team"]["full_name"]), "dom": nom(g["home_team"]["full_name"]),
+         "sExt": g.get("visitor_team_score") if fini else None, "sDom": g.get("home_team_score") if fini else None,
+         "prolongation": "", "note": "", "box": "", "feuille": False}
+    try:
+        h = dt.datetime.fromisoformat(str(g.get("datetime") or g.get("status")).replace("Z", "+00:00"))
+        e, p = h.astimezone(ET), h.astimezone(PARIS)
+        x["heureET"] = "%d:%02d%s" % (e.hour % 12 or 12, e.minute, "p" if e.hour >= 12 else "a")
+        x["heure"], x["dateParis"] = p.strftime("%Hh%M"), p.date().isoformat()
+    except Exception:
+        pass
+    if fini:
+        x["sourceScore"] = BDL
+        per = [k for k in ("q1", "q2", "q3", "q4", "ot1", "ot2", "ot3")
+               if g.get("home_" + k) is not None and g.get("visitor_" + k) is not None]
+        if len(per) >= 4:
+            noms = ["Q1", "Q2", "Q3", "Q4", "Prol.", "Prol. 2", "Prol. 3"][:len(per)]
+            x["quarts"] = {"periodes": noms, "equipes": {x["ext"]: [g["visitor_" + k] for k in per],
+                                                         x["dom"]: [g["home_" + k] for k in per]}}
+            if len(per) > 4:
+                x["prolongation"] = "OT" if len(per) == 5 else "%dOT" % (len(per) - 4)
+    return x
+
+
+def marquer_finale_cup(matchs):
+    """La finale de la NBA Cup est le seul match en plus des 82 : les deux équipes qui en ont 83 et se
+    rencontrent seules un soir de décembre."""
+    n = Counter()
+    for x in matchs:
+        n[x["ext"]] += 1
+        n[x["dom"]] += 1
+    soirs = Counter(x["date"] for x in matchs)
+    seules = [x for x in matchs if x["date"][5:7] == "12" and soirs[x["date"]] == 1 and n[x["ext"]] >= 83 and n[x["dom"]] >= 83]
+    if len(seules) == 1:
+        seules[0]["note"] = "NBA Cup"
+    return len(seules) == 1
+
+
+def classement(matchs, conference):
+    finis = [x for x in matchs if x["sExt"] is not None and x["note"] != "NBA Cup"]
+    bilan = {e: [0, 0] for e in conference}
+    conf = {e: [0, 0] for e in conference}
+    diff = Counter()
+    for x in finis:
+        g, p = (x["ext"], x["dom"]) if x["sExt"] > x["sDom"] else (x["dom"], x["ext"])
+        bilan[g][0] += 1
+        bilan[p][1] += 1
+        if conference[g] == conference[p]:
+            conf[g][0] += 1
+            conf[p][1] += 1
+        diff[g] += abs(x["sExt"] - x["sDom"])
+        diff[p] -= abs(x["sExt"] - x["sDom"])
+    pct = lambda vd: vd[0] / (sum(vd) or 1)
+    res = {}
+    for c, k in (("East", "est"), ("West", "ouest")):
+        equipes = [e for e in conference if conference[e] == c]
+
+        def rang(e):
+            # à égalité : confrontations entre ex æquo, puis bilan de conférence, puis différence de points
+            ex = {a for a in equipes if pct(bilan[a]) == pct(bilan[e])}
+            h = [0, 0]
+            for x in finis:
+                if x["ext"] in ex and x["dom"] in ex and e in (x["ext"], x["dom"]):
+                    gagnant = x["ext"] if x["sExt"] > x["sDom"] else x["dom"]
+                    h[0 if gagnant == e else 1] += 1
+            return (-pct(bilan[e]), -pct(h) if sum(h) else -0.5, -pct(conf[e]), -diff[e], e)
+
+        res[k] = [{"equipe": e, "v": bilan[e][0], "d": bilan[e][1]} for e in sorted(equipes, key=rang)]
+    return res
+
+
+def minutes(v):
+    v = str(v or "").strip()
+    if not v or v in ("0", "0:00", "00:00", "-"):
+        return ""
+    return v if ":" in v else v + ":00"
+
+
+def equipes_feuille(lignes, noms_match, canon):
+    par = {e: [] for e in noms_match}
+    for l in lignes:
+        eq = nom((l.get("team") or {}).get("name"))
+        p = l.get("player") or {}
+        j = " ".join(x for x in (p.get("firstname"), p.get("lastname")) if x).strip()
+        if eq not in par or not j:
+            continue
+        j = canon.get(cle(j), j)  # même orthographe (accents) que le reste du site
+        mp = minutes(l.get("min"))
+        if not mp:
+            par[eq].append({"joueur": j, "titulaire": False, "absent": "Did Not Play"})
+            continue
+        ligne = {"joueur": j, "titulaire": bool(l.get("pos")), "mp": mp,
+                 "plus_minus": str(l.get("plusMinus") or "").strip()}
+        for k, s in (("pts", "points"), ("trb", "totReb"), ("ast", "assists"), ("stl", "steals"), ("blk", "blocks"),
+                     ("tov", "turnovers"), ("pf", "pFouls"), ("fg", "fgm"), ("fga", "fga"), ("fg3", "tpm"),
+                     ("fg3a", "tpa"), ("ft", "ftm"), ("fta", "fta")):
+            ligne[k] = num(l.get(s))
+        par[eq].append(ligne)
+    res = []
+    for eq, js in par.items():
+        joue = [x for x in js if "absent" not in x]
+        if len(joue) < 5:
+            return None
+        if sum(x["titulaire"] for x in joue) != 5:  # postes non renseignés : ordre de la feuille
+            for i, x in enumerate(joue):
+                x["titulaire"] = i < 5
+        js.sort(key=lambda x: (not x["titulaire"], "absent" in x))
+        total = {k: sum((x.get(k) or 0) for x in joue)
+                 for k in ("pts", "trb", "ast", "stl", "blk", "tov", "fg", "fga", "fg3", "fg3a", "ft", "fta")}
+        res.append({"code": "", "equipe": eq, "joueurs": js, "total": total})
+    return res
+
+
+def top(eq):
+    out = []
+    for e in eq:
+        b = sorted((j for j in e["joueurs"] if j.get("pts") is not None), key=lambda j: -j["pts"])
+        if b:
+            n = [w for w in b[0]["joueur"].split() if w.lower().rstrip(".") not in ("jr", "sr", "ii", "iii", "iv")]
+            out.append("%s %d pts" % (n[-1], b[0]["pts"]))
+    return ", ".join(out)
+
+
+def noms_canoniques():
+    try:
+        with open("photos/joueurs.json", encoding="utf-8") as f:
+            return {cle(n): n for n in json.load(f)["joueurs"]}
+    except Exception:
+        return {}
+
+
+def ecrire(nomf, obj, compact=False):
+    os.makedirs(DOSSIER, exist_ok=True)
+    with open(os.path.join(DOSSIER, nomf), "w", encoding="utf-8") as f:
+        json.dump(obj, f, ensure_ascii=False, **({"separators": (",", ":")} if compact else {"indent": 1}))
+
+
+def main():
+    cle_bdl = os.environ.get("BALLDONTLIE_KEY")
+    if not cle_bdl:
+        sys.exit("secret BALLDONTLIE_KEY absent : rien n'est écrit")
+    bruts = [g for g in lire_balldontlie(cle_bdl) if not g.get("postseason")]
+    conference = {nom(t["full_name"]): t["conference"] for g in bruts for t in (g["home_team"], g["visitor_team"])}
+    conference = {e: c for e, c in conference.items() if c in ("East", "West")}
+    matchs = [match(g) for g in bruts]
+    matchs = [x for x in matchs if x["ext"] in conference and x["dom"] in conference]
+    if len(conference) != 30 or len(matchs) < 1200:
+        sys.exit("saison incomplète (%d équipes, %d matchs) : rien n'est écrit" % (len(conference), len(matchs)))
+    cup = marquer_finale_cup(matchs)
+    par_cle = {"%s|%s" % (x["date"], x["dom"]): x for x in matchs}
+    canon, feuilles, rejets = noms_canoniques(), {}, 0
+    for f in glob.glob(os.path.join(sys.argv[1], "*.json")):
+        with open(f, encoding="utf-8") as fh:
+            d = json.load(fh)
+        t = d["match"]["teams"]
+        jour = dt.datetime.fromisoformat(d["match"]["date"]["start"].replace("Z", "+00:00")).astimezone(ET).date().isoformat()
+        k = "%s|%s" % (jour, nom(t["home"]["name"]))
+        x = par_cle.get(k)
+        eq = x and x["sExt"] is not None and equipes_feuille(d["joueurs"], [x["ext"], x["dom"]], canon)
+        # la feuille n'est gardée que si les points des joueurs redonnent le score
+        if not eq or any(e["total"]["pts"] != (x["sDom"] if e["equipe"] == x["dom"] else x["sExt"]) for e in eq):
+            rejets += 1
+            continue
+        feuilles[k] = {"date": jour, "ext": x["ext"], "dom": x["dom"], "sExt": x["sExt"], "sDom": x["sDom"],
+                       "prolongation": x["prolongation"], "note": x["note"], "equipes": eq, "quarts": x.get("quarts", {}),
+                       "lien": "https://www.api-sports.io/sports/nba", "source": APINBA}
+        x["feuille"], x["top"] = True, top(eq)
+    jours = {}
+    for x in sorted(matchs, key=lambda x: (x["date"], x["dateParis"], x["heure"])):
+        jours.setdefault(x["date"], []).append(x)
+    maintenant = dt.datetime.now(PARIS).strftime("%Y-%m-%dT%H:%M")
+    ecrire("calendrier.json", {"maj": maintenant, "source": BDL,
+                               "note": "Heures de début en heure de Paris. Diffuseurs en France : voir le programme du site.",
+                               "jours": jours})
+    ecrire("feuilles.json", {"maj": maintenant, "source": APINBA, "matchs": feuilles}, compact=True)
+    c = classement(matchs, conference)
+    dernier = max(x["date"] for x in matchs if x["sExt"] is not None)
+    ecrire("classement.json", dict(c, maj=dernier, source=BDL))
+    finis = sum(1 for x in matchs if x["sExt"] is not None)
+    attendus = sum(1 for x in matchs if x["sExt"] is not None and x["date"] >= "2026-12-25")
+    print("BILAN matchs %d ; terminés %d ; finale de Cup repérée %s ; avec quarts %d ; avec heure %d" % (
+        len(matchs), finis, cup, sum(1 for x in matchs if x.get("quarts")), sum(1 for x in matchs if x["heure"])))
+    print("BILAN feuilles %d sur %d matchs terminés depuis le 25/12 ; écartées %d" % (len(feuilles), attendus, rejets))
+    print("BILAN joueurs %d, dont nom reconnu %d" % (
+        len({j["joueur"] for f in feuilles.values() for e in f["equipes"] for j in e["joueurs"]}),
+        len({j["joueur"] for f in feuilles.values() for e in f["equipes"] for j in e["joueurs"] if canon.get(cle(j["joueur"])) == j["joueur"]})))
+
+
+if __name__ == "__main__":
+    main()
