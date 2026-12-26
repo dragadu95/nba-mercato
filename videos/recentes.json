@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-25T22:24Z",
+ "maj": "2026-12-26T01:16Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,17 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "IE-tANA4B-c",
+   "titre": "Résumé : HEAT @ CELTICS, le PREMIER contre le SECOND de l'EST pour NOËL",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-25T22:33:17+00:00",
+   "equipes": [
+    "Boston Celtics",
+    "Miami Heat"
+   ],
+   "url": "https://www.youtube.com/watch?v=IE-tANA4B-c"
+  },
   {
    "youtubeId": "lRtmCq9meJU",
    "titre": "Résumé : SPURS @ KNICKS, WEMBY de retour au GARDEN pour NOËL",
@@ -272,14 +283,6 @@
     "New York Knicks"
    ],
    "url": "https://www.youtube.com/watch?v=bP0JkTgu-vo"
-  },
-  {
-   "youtubeId": "31mdYCVdH2o",
-   "titre": "Killian HAYES et le BARÇA face à l'ASVEL, le CHOC DES URGENCES - EuroLeague Extra #3",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-21T17:00:34+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=31mdYCVdH2o"
   },
   {
    "youtubeId": "FhOnQ-G-q_c",
