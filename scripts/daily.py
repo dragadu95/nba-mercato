@@ -276,6 +276,55 @@ def assemble(lignes, base, clubs, prix, draft, selection, aujourdhui):
     return out, absents
 
 
+def cle_nom(n):
+    """Nom comparable d'une source à l'autre : sans accents, ponctuation ni suffixe (Jr., III…)."""
+    return simple(re.sub(r"\b(jr|sr|ii|iii|iv|v)\b\.?", "", n or "", flags=re.I))
+
+
+def balldontlie(cle):
+    """Liste des joueurs de BALLDONTLIE (offre gratuite, 5 requêtes par minute, clé du projet)."""
+    out, curseur = [], None
+    for _ in range(100):
+        q = {"per_page": 100, **({"cursor": curseur} if curseur else {})}
+        req = urllib.request.Request("https://api.balldontlie.io/v1/players?" + urllib.parse.urlencode(q),
+                                     headers={"Authorization": cle, "User-Agent": UA})
+        for essai in range(4):
+            try:
+                with urllib.request.urlopen(req, timeout=60) as r:
+                    j = json.load(r)
+                break
+            except Exception as e:
+                if essai == 3:
+                    raise
+                print("BALLDONTLIE, nouvel essai :", e, file=sys.stderr)
+                time.sleep(65)
+        out.extend(j.get("data") or [])
+        curseur = (j.get("meta") or {}).get("next_cursor")
+        if not curseur:
+            return out
+        time.sleep(13)
+    raise RuntimeError("liste BALLDONTLIE incomplète")
+
+
+def croiser(joueurs, liste):
+    """Marque « confirme » quand les deux sources placent le joueur dans la même équipe. Rien n'est corrigé ni retiré."""
+    autres = {}
+    for x in liste:
+        t = (x.get("team") or {}).get("full_name")
+        autres.setdefault(cle_nom(f"{x.get('first_name')} {x.get('last_name')}"), set()).add("LA Clippers" if t == "Los Angeles Clippers" else t)
+    bilan = {"confirmés": 0, "équipe différente": [], "absents": []}
+    for f in joueurs:
+        equipes = autres.get(cle_nom(f["nom"]))
+        if not equipes:
+            bilan["absents"].append(f["nom"])
+        elif f["equipe"] in equipes:
+            f["confirme"] = True
+            bilan["confirmés"] += 1
+        else:
+            bilan["équipe différente"].append(f"{f['nom']} : {f['equipe']} / {', '.join(sorted(str(e) for e in equipes))}")
+    return bilan
+
+
 def main():
     selection = json.loads(SEL.read_text(encoding="utf-8"))
     lignes = effectif()
@@ -287,13 +336,22 @@ def main():
         time.sleep(2)
     aujourdhui = dt.date.today()
     joueurs, absents = assemble(lignes, *tout, selection, aujourdhui)
+    croisement = "croisement BALLDONTLIE non fait (pas de clé)"
+    cle = os.environ.get("BALLDONTLIE_KEY")
+    if cle:
+        try:  # la seconde source est un contrôle : sa panne n'empêche pas la mise à jour
+            b = croiser(joueurs, balldontlie(cle))
+            croisement = (f"confirmés par BALLDONTLIE : {b['confirmés']} ; équipe différente : {len(b['équipe différente'])} "
+                          f"{b['équipe différente'][:40]} ; absents : {len(b['absents'])} {b['absents'][:40]}")
+        except Exception as e:
+            croisement = f"croisement BALLDONTLIE en échec : {e}"
     cats = {}
     for f in joueurs:
         for c in f["categories"]:
             cats[c] = cats.get(c, 0) + 1
     remplis = {k: sum(1 for f in joueurs if f.get(k)) for k in ("pays", "taille_cm", "poids_kg", "numero", "draft", "parcours", "palmares")}
     resume = [f"fiches retenues : {len(joueurs)}", f"catégories : {cats}", f"champs remplis : {remplis}",
-              f"choix éditoriaux introuvables : {absents}"]
+              f"choix éditoriaux introuvables : {absents}", croisement]
     print("\n".join(resume))
     if os.environ.get("GITHUB_STEP_SUMMARY"):
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as h:
