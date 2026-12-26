@@ -1,142 +1,50 @@
 {
- "maj": "2026-12-26T09:55",
+ "maj": "2026-12-26T21:55",
  "pistes": [
   {
-   "id": "2026-12-25-celtics-heat-131-85-noel",
+   "id": "2026-12-26-wembanyama-cheville-faute-flagrante-towns-barkley",
    "type": "actu",
-   "titre": "Noël : les Celtics écrasent le Heat 131-85 à domicile",
-   "resume": "Boston corrige Miami de 46 points le 25 décembre, avec 30 points de Jayson Tatum en seulement 30 minutes.",
-   "importance": 4,
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Boston Celtics",
-    "Miami Heat"
-   ],
-   "joueurs": [
-    "Jayson Tatum",
-    "Giannis Antetokounmpo"
-   ],
-   "faits": [
-    "Score final : Boston 131, Miami 85, match du 25 décembre au domicile des Celtics (Basket USA)",
-    "Jayson Tatum : 30 points à 12/22 aux tirs, 9 passes, 4 interceptions, 2 contres en 30 minutes (Basket USA)",
-    "Derrick White 20 points, Payton Pritchard 19, Neemias Queta 15 points et 9 rebonds (Basket USA)",
-    "Giannis Antetokounmpo : 21 points à 7/15 pour le Heat, qui tire 28/82 dont 13/44 à 3 points (Basket USA)",
-    "Le titre de la page parle d'une 11e victoire de suite pour Boston, le texte d'une 12e en comptant la finale de la Cup : chiffre à ne pas reprendre sans recoupement (Basket USA)",
-    "C'est la fin de la série de neuf victoires de Noël d'Erik Spoelstra (Basket USA)"
-   ],
-   "sources": [
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/982070/les-celtics-humilient-le-heat-pour-une-11e-victoire-de-suite/",
-     "langue": "fr"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-26",
-   "vuLe": "2026-12-26T09:55"
-  },
-  {
-   "id": "2026-12-25-lakers-sixers-126-104-lebron-bronny",
-   "type": "actu",
-   "titre": "Noël : LeBron James gagne son retour à Los Angeles avec les Sixers, 126-104",
-   "resume": "Premier retour de LeBron James à Los Angeles sous le maillot de Philadelphie, et premier face-à-face en match avec son fils Bronny.",
+   "titre": "Wembanyama : cheville gauche tordue sur le pied de Towns, Barkley critique le geste",
+   "resume": "Au troisième quart-temps de Spurs-Knicks, Victor Wembanyama retombe sur le pied de Karl-Anthony Towns et se tord la cheville ; les arbitres sifflent une faute flagrante de niveau 1. Charles Barkley juge l'action dangereuse à l'antenne, Shaquille O'Neal est plus mesuré.",
    "importance": 4,
    "categories": [
     "matchs",
-    "coulisses"
+    "blessures",
+    "francais"
    ],
    "equipes": [
-    "Philadelphia 76ers",
-    "Los Angeles Lakers"
+    "San Antonio Spurs",
+    "New York Knicks"
    ],
    "joueurs": [
-    "LeBron James",
-    "Tyrese Maxey",
-    "Austin Reaves"
+    "Victor Wembanyama",
+    "Karl-Anthony Towns",
+    "Charles Barkley"
    ],
    "faits": [
-    "Score final : Philadelphie 126, Lakers 104, le 25 décembre à la Crypto.com Arena (Basket USA)",
-    "LeBron James : 24 points à 8/14, 12 rebonds, 6 passes en 32 minutes ; Tyrese Maxey 29 points ; VJ Edgecombe 21 (Basket USA)",
-    "Austin Reaves 25 points pour les Lakers, privés de Luka Doncic ; Walker Kessler 15 rebonds (Basket USA)",
-    "LeBron et Bronny James se sont croisés sur le terrain en fin de match ; Bronny a marqué 7 points en 5 minutes (Basket USA)",
-    "Une vidéo hommage a été diffusée avant le match (Basket USA)"
+    "Wembanyama se tord la cheville gauche au troisième quart-temps en retombant sur le pied de Towns sur un tir à mi-distance (Parlons Basket)",
+    "Il reste au sol, tire ses deux lancers, puis file au vestiaire en boitant avant de revenir (Parlons Basket)",
+    "Towns est sanctionné d'une faute flagrante de niveau 1 (Parlons Basket)",
+    "Barkley critique le geste et dit que Towns l'a déjà fait plusieurs fois ; Shaquille O'Neal est plus nuancé, selon BeBasket (émission Inside the NBA, ESPN)",
+    "Wembanyama termine avec 41 points et 13 rebonds dans la victoire 93-91 des Spurs, dont 18 points au dernier quart-temps (BeBasket)",
+    "Towns finit à 15 points et 11 rebonds ; les Knicks subissent une quatrième défaite de suite (BeBasket)",
+    "Les Spurs affichent 27 victoires pour 6 défaites (Parlons Basket)"
    ],
    "sources": [
     {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/982094/un-retour-triomphal-a-los-angeles-pour-lebron-james/",
+     "nom": "Parlons Basket",
+     "url": "https://www.parlons-basket.com/2026/12/26/nba-tu-peux-blesser-quelquun-comme-ca-karl-anthony-towns-accuse-davoir-volontairement-blesse-wembanyama/",
+     "langue": "fr"
+    },
+    {
+     "nom": "BeBasket",
+     "url": "https://www.bebasket.fr/victor-wembanyama-charles-barkley-denonce-le-sale-geste-de-karl-anthony-towns",
      "langue": "fr"
     }
    ],
    "payant": false,
    "date": "2026-12-26",
-   "vuLe": "2026-12-26T09:55"
-  },
-  {
-   "id": "2026-12-25-dossier-mercato-acheteurs-vendeurs-11-fevrier",
-   "type": "dossier",
-   "titre": "Mercato avant le 11 février : qui achète, qui vend, avec quelles marges",
-   "resume": "Le panorama des équipes à surveiller : Nets, Warriors, Clippers, Bucks et Kings sont les plus actifs attendus.",
-   "angle": "Dossier mercato du 26 : joueurs échangeables depuis le 15 décembre, équipes acheteuses et marges salariales avant la date limite du 11 février.",
-   "importance": 4,
-   "categories": [
-    "mercato"
-   ],
-   "equipes": [
-    "Brooklyn Nets",
-    "Golden State Warriors",
-    "Los Angeles Clippers",
-    "Milwaukee Bucks",
-    "Sacramento Kings",
-    "Atlanta Hawks"
-   ],
-   "joueurs": [
-    "Anthony Davis",
-    "Zach LaVine",
-    "Domantas Sabonis"
-   ],
-   "faits": [
-    "ESPN (Bobby Marks) classe Nets, Warriors, Clippers, Bucks et Kings parmi les équipes les plus susceptibles de bouger (ESPN via ABC7, mis à jour le 18 décembre).",
-    "Les Nets ont reçu Trey Murphy III et Jordan Poole des Pelicans et disposent de 11 premiers tours dont 8 échangeables (ESPN via ABC7).",
-    "Les Clippers ont perdu 5 premiers tours pour contournement du plafond (ESPN via ABC7).",
-    "LaVine (49 M$) est en dernière année de contrat à Sacramento ; Sabonis touche 45,5 M$ (ESPN via ABC7).",
-    "Anthony Davis (plus de 58 M$) reste le dossier central ; Windhorst ne l'attend pas bougé avant le 11 février (Hoops Rumors, citant ESPN).",
-    "Les Hawks sont décrits comme attirants pour le clan Davis mais prudents sur le coût d'une extension (Hoops Rumors, citant Fischer).",
-    "Anthony Davis (Wizards) : 58,5 M$ cette saison, option joueur de 62,8 M$ en 2027/28 ; des dirigeants voient un futur contrat autour de 40-45 M$ par an (Hoops Rumors, d'après ESPN)",
-    "Brian Windhorst (ESPN) ne voit pas de transaction pour Davis avant le 11 février ; Jake Fischer parle de demandes préliminaires de Warriors, Raptors, Hawks, Celtics, Sixers (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "ESPN via ABC7",
-     "url": "https://abc7ny.com/post/nba-trade-season-preview-key-decisions-deals-watch-30-teams/20164891/",
-     "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-ad-jokic-warriors-d-jones-embiid-rollins.html",
-     "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/windhorst-macmahons-latest-davis-herro-randle-sabonis-powell.html",
-     "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/knicks-rumors-core-trade-market-anunoby-bridges.html",
-     "langue": "en"
-    },
-    {
-     "nom": "ESPN",
-     "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-25",
-   "vuLe": "2026-12-26T09:55"
+   "vuLe": "2026-12-26T21:55"
   },
   {
    "id": "2026-12-23-dossier-davis-warriors-options-2027",
@@ -234,79 +142,6 @@
    "vuLe": "2026-12-18T22:05"
   },
   {
-   "id": "2026-12-25-thunder-wolves-114-107-noel",
-   "type": "actu",
-   "titre": "Noël : Gilgeous-Alexander et McCain font plier Minnesota, 114-107",
-   "resume": "Oklahoma City s'impose à Minneapolis malgré une infirmerie chargée, avec 38 points de Shai Gilgeous-Alexander et 31 de Jared McCain.",
-   "importance": 3,
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Oklahoma City Thunder",
-    "Minnesota Timberwolves"
-   ],
-   "joueurs": [
-    "Shai Gilgeous-Alexander",
-    "Jared McCain",
-    "Donte DiVincenzo"
-   ],
-   "faits": [
-    "Score final : Oklahoma City 114, Minnesota 107, le 25 décembre au Target Center (Basket USA)",
-    "Shai Gilgeous-Alexander : 38 points à 15/23, 7 passes, 3 contres ; Jared McCain : 31 points dont 5/9 à 3 points (Basket USA)",
-    "Le Thunder rattrape un retard de 12 points et lance le 4e quart sur un 12-0 (Basket USA)",
-    "Minnesota jouait sans Anthony Edwards ni Jonathan Kuminga ; Jaden McDaniels 22 points, LaMelo Ball 21 (Basket USA)",
-    "Retour de Donte DiVincenzo, huit mois après sa rupture du tendon d'Achille : 13 points en environ 23 minutes (Basket USA)",
-    "Bilan indiqué par la page : Oklahoma City 17-14 ; quatrième défaite à domicile de suite pour Minnesota (Basket USA)"
-   ],
-   "sources": [
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/982117/shai-gilgeous-alexander-et-jared-mccain-gachent-le-noel-des-wolves/",
-     "langue": "fr"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-26",
-   "vuLe": "2026-12-26T09:55"
-  },
-  {
-   "id": "2026-12-25-nuggets-warriors-116-108-jokic",
-   "type": "actu",
-   "titre": "Noël : Jokic triple-double, Denver bat Golden State 116-108",
-   "resume": "Les Nuggets enchaînent une troisième victoire de suite chez les Warriors, qui passent sous les 50 % de victoires pour la première fois depuis le 5e match.",
-   "importance": 3,
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Denver Nuggets",
-    "Golden State Warriors"
-   ],
-   "joueurs": [
-    "Nikola Jokic",
-    "Jamal Murray",
-    "Stephen Curry"
-   ],
-   "faits": [
-    "Score final : Denver 116, Golden State 108, dernier match de la soirée de Noël (Basket USA)",
-    "Nikola Jokic : 22 points, 14 rebonds, 14 passes ; Jamal Murray 27 points ; Julian Strawther 19 (Basket USA)",
-    "Stephen Curry : 23 points dont 10 dans le dernier quart-temps ; Gui Santos 17 (Basket USA)",
-    "Golden State perd 20 ballons, soit 26 points pour Denver, et tire à 29 % à 3 points (Basket USA)",
-    "Bilan donné par la page : Warriors 15-16, six défaites en sept matchs (Basket USA)"
-   ],
-   "sources": [
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/982115/denver-retrouve-des-couleurs-golden-state-passe-dans-le-rouge/",
-     "langue": "fr"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-26",
-   "vuLe": "2026-12-26T09:55"
-  },
-  {
    "id": "2026-12-26-analyse-warriors-sous-500-balles-perdues",
    "type": "analyse",
    "titre": "Warriors sous les 50 % : 20 ballons perdus et un marché des pivots à surveiller",
@@ -348,6 +183,178 @@
    "payant": false,
    "date": "2026-12-26",
    "vuLe": "2026-12-26T09:55"
+  },
+  {
+   "id": "2026-12-26-wembanyama-refuse-mot-revanche-knicks",
+   "type": "actu",
+   "titre": "Wembanyama refuse de parler de revanche après sa victoire à New York",
+   "resume": "Après ses 41 points au Madison Square Garden, Wembanyama balaie l'idée d'une revanche sur les Knicks, champions en juin, et évoque de futures retrouvailles entre compétiteurs.",
+   "importance": 3,
+   "categories": [
+    "matchs",
+    "francais"
+   ],
+   "equipes": [
+    "San Antonio Spurs",
+    "New York Knicks"
+   ],
+   "joueurs": [
+    "Victor Wembanyama"
+   ],
+   "faits": [
+    "Victoire des Spurs 93-91 à New York le 25 décembre (Parlons Basket)",
+    "Wembanyama : 41 points, 13 rebonds et 2 contres en 35 minutes (Parlons Basket)",
+    "Il récuse le mot revanche et dit qu'il faudra rejouer contre les Knicks (Parlons Basket)",
+    "Parlons Basket lui prête près de 32 points et 13 rebonds de moyenne cette saison (Parlons Basket)",
+    "Dylan Harper, lui, dit n'avoir pas digéré la défaite en finale, d'après Basket USA qui cite le New York Post (Basket USA)"
+   ],
+   "sources": [
+    {
+     "nom": "Parlons Basket",
+     "url": "https://www.parlons-basket.com/2026/12/26/nba-victor-wembanyama-cash-apres-la-victoire-sur-les-knicks-ce-nest-pas-ce-que-jappelle-prendre-ma-revanche/",
+     "langue": "fr"
+    },
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/982020/pour-dylan-harper-lheure-de-la-revanche-a-sonne/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-26",
+   "vuLe": "2026-12-26T21:55"
+  },
+  {
+   "id": "2026-12-26-trey-murphy-nets-reaction-echange",
+   "type": "actu",
+   "titre": "Trey Murphy III revient sur son échange aux Nets, avant de retrouver les Pelicans",
+   "resume": "Envoyé à Brooklyn il y a un peu plus de deux semaines, Trey Murphy III dit avoir très mal vécu l'annonce de son transfert. Il affronte son ancienne équipe samedi.",
+   "importance": 3,
+   "categories": [
+    "mercato",
+    "matchs"
+   ],
+   "equipes": [
+    "Brooklyn Nets",
+    "New Orleans Pelicans"
+   ],
+   "joueurs": [
+    "Trey Murphy III",
+    "Jordan Poole",
+    "Michael Porter Jr.",
+    "Terance Mann"
+   ],
+   "faits": [
+    "Murphy s'est confié à Jared Weiss (The Athletic) sur le choc de l'annonce de son transfert (Hoops Rumors citant The Athletic)",
+    "L'échange l'a envoyé à Brooklyn avec Jordan Poole ; les Nets ont cédé Michael Porter Jr., Terance Mann, deux premiers tours et deux seconds tours (Hoops Rumors)",
+    "Murphy est dans la 2e année d'un contrat de quatre ans et 112 M$ (Hoops Rumors)",
+    "Il tourne à 15,5 points, 4,2 rebonds et 2,2 passes en cinq matchs sous le maillot des Nets (Hoops Rumors)",
+    "Pelicans-Nets a lieu samedi 26 décembre à Brooklyn (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/trey-murphys-heart-sank-when-pelicans-dealt-him.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-26",
+   "vuLe": "2026-12-26T21:55"
+  },
+  {
+   "id": "2026-12-26-rapport-blessures-officiel-soiree",
+   "type": "actu",
+   "titre": "Rapport officiel de la ligue : les absences notables de la soirée du 26 décembre",
+   "resume": "Le rapport de 14h ET de la NBA liste plusieurs absences de poids pour les huit matchs du jour, dont Haliburton, Banchero et Cade Cunningham.",
+   "importance": 3,
+   "categories": [
+    "blessures",
+    "matchs"
+   ],
+   "equipes": [
+    "Indiana Pacers",
+    "Orlando Magic",
+    "Detroit Pistons",
+    "Dallas Mavericks",
+    "Washington Wizards",
+    "Charlotte Hornets",
+    "Los Angeles Clippers"
+   ],
+   "joueurs": [
+    "Tyrese Haliburton",
+    "Paolo Banchero",
+    "Cade Cunningham",
+    "Kyrie Irving",
+    "Anthony Davis",
+    "Kon Knueppel",
+    "Kawhi Leonard"
+   ],
+   "faits": [
+    "Pacers à Utah : Tyrese Haliburton absent (ischio-jambier gauche) (rapport officiel NBA)",
+    "Raptors à Orlando : Paolo Banchero absent (cheville droite), Franz Wagner aussi (cheville gauche) ; Kawhi Leonard absent côté Toronto (rapport officiel NBA)",
+    "Pistons à Chicago : Cade Cunningham absent (tendon du genou droit) (rapport officiel NBA)",
+    "Suns à Dallas : Kyrie Irving absent (genou gauche, gestion) (rapport officiel NBA)",
+    "Wizards contre Portland : Anthony Davis absent (dos) et Kyshawn George aussi (aine droite) (rapport officiel NBA)",
+    "Hornets à Atlanta : Kon Knueppel absent (ischio-jambier gauche) ; Coby White et CJ McCollum absents côté Hawks (rapport officiel NBA)",
+    "Grizzlies à Los Angeles : Bradley Beal et Darius Garland absents côté Clippers (rapport officiel NBA)"
+   ],
+   "sources": [
+    {
+     "nom": "Rapport officiel des blessures NBA (14h ET)",
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_02_00PM.pdf",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-26",
+   "vuLe": "2026-12-26T21:55"
+  },
+  {
+   "id": "2026-12-26-analyse-knicks-adresse-defaite-spurs",
+   "type": "analyse",
+   "titre": "Knicks : une adresse qui s'écroule au pire moment",
+   "resume": "Entre un trio Brunson-Anunoby-Bridges à 1 sur 15 à trois points face aux Spurs et un bilan de 3-9 sur douze matchs, New York cherche des réponses au moment où l'extension de Towns verrouille son pivot.",
+   "angle": "Les Knicks ont-ils un problème d'adresse passager ou un problème de structure, avec un marché d'échanges où seuls Hart et Anunoby susciteraient de l'intérêt ?",
+   "importance": 3,
+   "categories": [
+    "matchs",
+    "mercato"
+   ],
+   "equipes": [
+    "New York Knicks",
+    "San Antonio Spurs"
+   ],
+   "joueurs": [
+    "Karl-Anthony Towns",
+    "Jalen Brunson",
+    "OG Anunoby",
+    "Mikal Bridges",
+    "Josh Hart"
+   ],
+   "faits": [
+    "Anunoby et Bridges ont shooté à 4 sur 21 à deux points contre les Spurs (Hoops Rumors citant Stefan Bondy, New York Post)",
+    "Mike Brown note que Brunson, Anunoby et Bridges ont fini à 1 sur 15 à trois points (Hoops Rumors)",
+    "Les Knicks sont 3-9 sur leurs 12 derniers matchs avant Noël (Hoops Rumors)",
+    "Towns a signé quatre ans et 220 M$ ; son extension le rend non échangeable cette saison (Hoops Rumors, d'après ESPN)",
+    "Hart et Anunoby susciteraient de l'intérêt, d'après Shams Charania (ESPN via Hoops Rumors)",
+    "The Athletic rapporte que ni Towns ni Brunson ne sont sur la table (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://hoopsrumors.com/2026/12/atlantic-notes-celtics-win-streak-brown-anunoby-bridges-saraf.html",
+     "langue": "en"
+    },
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-towns-trade-talk-brown-clarkson.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-26",
+   "vuLe": "2026-12-26T21:55"
   },
   {
    "id": "2026-12-25-analyse-spurs-defense-fin-de-match-knicks",
@@ -894,37 +901,37 @@
    "vuLe": "2026-12-23T10:20"
   },
   {
-   "id": "2026-12-25-trent-jr-blazers-signature-bucks",
+   "id": "2026-12-26-jazz-bufkin-waivers-officiel",
    "type": "actu",
-   "titre": "Gary Trent Jr. signe à Portland après son départ des Bucks",
-   "resume": "Libéré par Milwaukee, Gary Trent Jr. rebondit chez les Blazers selon ESPN, dans le sillage de la sanction de la ligue contre les Bucks.",
+   "titre": "Le Jazz place officiellement Kobe Bufkin sur la liste des coupes",
+   "resume": "Annoncé deux jours plus tôt par Michael Scotto, le départ de Kobe Bufkin est confirmé par le Jazz : il est placé sur waivers et libérera un emplacement two-way.",
    "importance": 2,
    "categories": [
     "mercato"
    ],
    "equipes": [
-    "Portland Trail Blazers",
-    "Milwaukee Bucks"
+    "Utah Jazz"
    ],
    "joueurs": [
-    "Gary Trent Jr."
+    "Kobe Bufkin"
    ],
    "faits": [
-    "Gary Trent Jr. rejoint les Blazers après sa libération par les Bucks, selon Shams Charania (ESPN)",
-    "Selon ESPN, la ligue avait ramené son contrat de 4 ans et 64 M$ à 1 an et 15,2 M$ le 19 décembre, pour contournement du plafond salarial (ESPN)",
-    "Les Bucks voient aussi deux premiers tours de draft (2031, 2032) retirés et une amende de 15 M$ (ESPN)",
-    "Brian Windhorst (ESPN) pense que Milwaukee va échanger ses joueurs à contrats courts contre des choix (ESPN)"
+    "Le Jazz a placé Bufkin sur waivers le 26 décembre, selon son communiqué cité par Hoops Rumors (Hoops Rumors)",
+    "Le 24 décembre, l'intention du Jazz avait été rapportée par Michael Scotto (HoopsHype, via Hoops Rumors)",
+    "Bufkin, 15e choix de la draft 2023, compte 43 matchs NBA en trois saisons (Hoops Rumors)",
+    "En G League, il tournait à environ 19,9 points et 4,7 passes en 14 matchs avec les Salt Lake City Stars (Hoops Rumors)",
+    "Sans réclamation, il deviendra agent libre ; Utah doit trancher sous deux semaines pour les contrats de Mo Bamba et Cam Thomas (Hoops Rumors)"
    ],
    "sources": [
     {
-     "nom": "ESPN",
-     "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
+     "nom": "Hoops Rumors",
+     "url": "https://hoopsrumors.com/2026/12/jazz-to-waive-kobe-bufkin.html",
      "langue": "en"
     }
    ],
    "payant": false,
    "date": "2026-12-26",
-   "vuLe": "2026-12-26T09:55"
+   "vuLe": "2026-12-26T21:55"
   },
   {
    "id": "2026-12-24-kings-keegan-murray-cheville-capsulite",

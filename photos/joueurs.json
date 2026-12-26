@@ -2360,7 +2360,7 @@
   },
   "Caleb Wilson": {
    "aucune": true,
-   "verifie": "2026-12-19",
+   "verifie": "2026-12-26",
    "portrait": null,
    "pv": 3
   },
@@ -14760,6 +14760,25 @@
    "pv": 3,
    "ne": "1992-03-25"
   },
+  "Tarik Biberovic": {
+   "aucune": true,
+   "verifie": "2026-12-26",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Tarik_Biberovic_13_Fenerbah%C3%A7e_Basketbol_Euroleague_20260409_%284%29_%28cropped%29.jpg/500px-Tarik_Biberovic_13_Fenerbah%C3%A7e_Basketbol_Euroleague_20260409_%284%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Tarik_Biberovic_13_Fenerbah%C3%A7e_Basketbol_Euroleague_20260409_(4)_(cropped).jpg",
+    "auteur": "Zafer",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "titre": "File:Tarik Biberovic 13 Fenerbahçe Basketbol Euroleague 20260409 (4) (cropped).jpg",
+    "wikidata": "Q64090032",
+    "v": 2,
+    "alt": "Portrait de Tarik Biberovic",
+    "credit": "Photo : Zafer, CC BY 4.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3,
+   "ne": "2001-01-28"
+  },
   "Tarris Reed Jr.": {
    "aucune": true,
    "verifie": "2026-12-20",
@@ -15188,7 +15207,7 @@
    "aucune": true
   },
   "Tre Jones": {
-   "verifie": "2026-12-19",
+   "verifie": "2026-12-26",
    "av": 3,
    "portrait": null,
    "pv": 3,

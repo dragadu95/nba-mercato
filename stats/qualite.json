@@ -1,24 +1,24 @@
 {
- "genere": "2026-12-26T19:17",
+ "genere": "2026-12-26T22:40",
  "jeux": {
   "articles": {
-   "maj": "2026-12-26T10:35",
+   "maj": "2026-12-26T22:37",
    "statut": "a_jour"
   },
   "calendrier": {
-   "maj": "2026-12-26T19:17",
+   "maj": "2026-12-26T22:40",
    "statut": "a_jour"
   },
   "feuilles": {
-   "maj": "2026-12-26T19:17",
+   "maj": "2026-12-26T22:40",
    "statut": "a_jour"
   },
   "classement": {
-   "maj": "2026-12-25",
+   "maj": "2026-12-26",
    "statut": "a_jour"
   },
   "videos": {
-   "maj": "2026-12-26T16:53Z",
+   "maj": "2026-12-26T21:27Z",
    "statut": "a_jour"
   },
   "audio": {
@@ -33,41 +33,20 @@
  "matin": {
   "programmes": 8,
   "matchs": 8,
-  "scores": 0,
+  "scores": 1,
   "annules": 0,
   "reportes": 0,
-  "confirmes": 0,
+  "confirmes": 1,
   "provisoires": [],
   "conflits": [],
   "complets": [],
-  "recommandations": 0,
+  "recommandations": 1,
   "videos": 0,
   "doublons": [],
   "date": "2026-12-26",
   "etat": "encours"
  },
  "soirees": {
-  "2026-12-15": {
-   "statut": "confirmee",
-   "matchs": 2,
-   "scores": 2,
-   "feuilles": 2,
-   "manque": [],
-   "programmes": 2,
-   "annules": 0,
-   "reportes": 0,
-   "confirmes": 2,
-   "provisoires": [],
-   "conflits": [],
-   "complets": [
-    "Cleveland Cavaliers",
-    "Portland Trail Blazers"
-   ],
-   "recommandations": 2,
-   "videos": 0,
-   "doublons": [],
-   "etat": "prete"
-  },
   "2026-12-16": {
    "statut": "confirmee",
    "matchs": 13,
@@ -313,7 +292,38 @@
    "videos": 5,
    "doublons": [],
    "etat": "prete"
+  },
+  "2026-12-26": {
+   "statut": "indisponible",
+   "matchs": 8,
+   "scores": 1,
+   "feuilles": 0,
+   "manque": [
+    "Charlotte Hornets @ Atlanta Hawks",
+    "Indiana Pacers @ Utah Jazz",
+    "New Orleans Pelicans @ Brooklyn Nets",
+    "Toronto Raptors @ Orlando Magic",
+    "Detroit Pistons @ Chicago Bulls",
+    "Phoenix Suns @ Dallas Mavericks",
+    "Memphis Grizzlies @ LA Clippers",
+    "Portland Trail Blazers @ Washington Wizards"
+   ],
+   "programmes": 8,
+   "annules": 0,
+   "reportes": 0,
+   "confirmes": 1,
+   "provisoires": [],
+   "conflits": [],
+   "complets": [],
+   "recommandations": 1,
+   "videos": 0,
+   "doublons": [],
+   "etat": "encours"
   }
  },
- "anomalies": []
+ "anomalies": [
+  "soirée du 2026-12-26 indisponible : Charlotte Hornets @ Atlanta Hawks, Indiana Pacers @ Utah Jazz, New Orleans Pelicans @ Brooklyn Nets, Toronto Raptors @ Orlando Magic, Detroit Pistons @ Chicago Bulls, Phoenix Suns @ Dallas Mavericks, Memphis Grizzlies @ LA Clippers, Portland Trail Blazers @ Washington Wizards",
+  "classement différent des feuilles : Washington Wizards 12-20 / [11, 20]",
+  "classement différent des feuilles : Portland Trail Blazers 17-14 / [17, 13]"
+ ]
 }

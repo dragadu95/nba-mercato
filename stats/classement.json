@@ -61,14 +61,14 @@
    "d": 18
   },
   {
+   "equipe": "Washington Wizards",
+   "v": 12,
+   "d": 20
+  },
+  {
    "equipe": "Brooklyn Nets",
    "v": 11,
    "d": 19
-  },
-  {
-   "equipe": "Washington Wizards",
-   "v": 11,
-   "d": 20
   },
   {
    "equipe": "Milwaukee Bucks",
@@ -115,7 +115,7 @@
   {
    "equipe": "Portland Trail Blazers",
    "v": 17,
-   "d": 13
+   "d": 14
   },
   {
    "equipe": "Oklahoma City Thunder",
@@ -153,6 +153,6 @@
    "d": 25
   }
  ],
- "maj": "2026-12-25",
+ "maj": "2026-12-26",
  "source": "BALLDONTLIE"
 }

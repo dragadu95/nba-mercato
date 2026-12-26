@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-26T19:17",
+ "maj": "2026-12-26T22:40",
  "source": "BALLDONTLIE",
  "note": "Heures de début en heure de Paris. Diffuseurs en France : voir le programme du site.",
  "jours": {
@@ -17140,12 +17140,34 @@
     "dateParis": "2026-12-26",
     "ext": "Portland Trail Blazers",
     "dom": "Washington Wizards",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 113,
+    "sDom": 123,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": false,
+    "quarts": {
+     "periodes": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ],
+     "equipes": {
+      "Portland Trail Blazers": [
+       22,
+       34,
+       28,
+       29
+      ],
+      "Washington Wizards": [
+       36,
+       28,
+       31,
+       28
+      ]
+     }
+    }
    },
    {
     "date": "2026-12-26",
