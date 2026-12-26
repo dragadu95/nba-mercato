@@ -1,5 +1,5 @@
 /* Pick & Scroll · Calendrier, classement, feuilles : chargement et fraîcheur */
-/* stats automatiques (stats/*.json, programme sans IA, source Basketball-Reference) */
+/* stats automatiques (stats/*.json, programme sans IA, sources BALLDONTLIE et API-NBA) */
 let CAL=null,FEU={},SCL=null,SLD=null,QUAL=null;
 /* date de fraîcheur propre à un jeu de données (« 2026-12-23T15:56 » → « 23 décembre à 15h56 » ; « …Z » est converti à l'heure de Paris) */
 function fraiche(v){const t=String(v||"");if(t.length<10)return"";if(t.length==10)return longDate(t);

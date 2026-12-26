@@ -136,7 +136,7 @@ def feuille_complete(f):
     return all(sum(j.get("pts") or 0 for j in e["joueurs"]) == score.get(e["equipe"]) for e in f["equipes"])
 
 
-def soirees(jours, feuilles, maintenant):
+def soirees(jours, feuilles, maintenant, depuis=""):
     """État de chaque soirée commencée : confirmée, provisoire (score sans feuille complète) ou indisponible."""
     limite = (maintenant.astimezone(ET) - dt.timedelta(hours=6)).date().isoformat()
     out = {}
@@ -145,11 +145,11 @@ def soirees(jours, feuilles, maintenant):
         if d > limite or not L or (d == limite and all(m.get("sExt") is None for m in L)):
             continue
         sans_score = [m for m in L if m.get("sExt") is None or m.get("sDom") is None]
-        sans_feuille = [m for m in L if m not in sans_score
+        sans_feuille = [m for m in L if m not in sans_score and d >= depuis  # avant « depuis », aucune feuille n'est attendue
                         and not ((f := feuilles.get(f'{d}|{m["dom"]}')) and feuille_complete(f))]
         statut = "indisponible" if sans_score else "provisoire" if sans_feuille else "confirmee"
         out[d] = {"statut": statut, "matchs": len(L), "scores": len(L) - len(sans_score),
-                  "feuilles": len(L) - len(sans_score) - len(sans_feuille),
+                  "feuilles": 0 if d < depuis else len(L) - len(sans_score) - len(sans_feuille),
                   "manque": [f'{m["ext"]} @ {m["dom"]}' for m in sans_score + sans_feuille]}
     return out
 
@@ -159,7 +159,7 @@ def qualite(racine, maintenant):
     cal, feu = r("stats/calendrier.json", {}), r("stats/feuilles.json", {})
     jours, feuilles = cal.get("jours", {}), feu.get("matchs", {})
     anomalies = []
-    nuits = soirees(jours, feuilles, maintenant)
+    nuits = soirees(jours, feuilles, maintenant, feu.get("depuis", ""))
     for d in list(nuits)[-10:]:  # Morning Ready : couverture détaillée et état de chaque nuit récente
         m = matin.nuit(d, jours, racine, maintenant)
         nuits[d].update({k: v for k, v in m.items() if k != "date"})
@@ -179,7 +179,8 @@ def qualite(racine, maintenant):
         bilan.setdefault(g, [0, 0])[0] += 1
         bilan.setdefault(p, [0, 0])[1] += 1
     for x in cl.get("est", []) + cl.get("ouest", []):
-        if bilan and [x["v"], x["d"]] != bilan.get(x["equipe"], [0, 0]):
+        # feuilles partielles (« depuis ») : le classement ne peut pas être recalculé à partir d'elles
+        if bilan and not feu.get("depuis") and [x["v"], x["d"]] != bilan.get(x["equipe"], [0, 0]):
             anomalies.append(f'classement différent des feuilles : {x["equipe"]} {x["v"]}-{x["d"]} / {bilan.get(x["equipe"])}')
     # fraîcheur de chaque jeu de données et délai au-delà duquel il est jugé en retard (heures)
     jeux = {}
@@ -229,14 +230,19 @@ def main(racine=None):
         anciens = lire(p("stats/leaders.json"), {})
         francais = {x["joueur"] for c in anciens.get("cats", []) for x in c["top"] if x.get("fr")}
         try:
-            from stats import FRANCAIS
+            from saison import FRANCAIS
             francais |= FRANCAIS
         except Exception:
             pass  # sans le lecteur HTML : les drapeaux déjà connus suffisent
-        ecrire(p("stats/moyennes.json"), moyennes(J, maj), compact=True)
+        M, L = moyennes(J, maj), leaders(J, equipes, francais, maj)
+        source, depuis = feu.get("source") or SOURCE, feu.get("depuis")
+        M["source"] = L["source"] = source
+        if depuis:
+            M["depuis"] = L["depuis"] = depuis
+            L["note"] = "moyenne par match depuis le %d décembre" % int(depuis[8:10])
+        ecrire(p("stats/moyennes.json"), M, compact=True)
         nuits = sorted({m["date"] for m in feu["matchs"].values()})[-3:]
         ecrire(p("stats/feuilles-recentes.json"), {"maj": feu.get("maj"), "matchs": {k: m for k, m in feu["matchs"].items() if m["date"] in nuits}}, compact=True)
-        L = leaders(J, equipes, francais, maj)
         if len(L["cats"]) == len(CATS):
             ecrire(p("stats/leaders.json"), L)
     else:
