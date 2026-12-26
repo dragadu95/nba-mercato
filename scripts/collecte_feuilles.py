@@ -41,6 +41,21 @@ def appel(chemin, **params):
     return data.get("response") or []
 
 
+def complete(fichier):
+    """Les points des joueurs redonnent-ils le score ? Sinon la feuille est redemandée."""
+    try:
+        with open(fichier, encoding="utf-8") as f:
+            d = json.load(f)
+        for cote in ("home", "visitors"):
+            eq = d["match"]["teams"][cote]["id"]
+            pts = sum(int(l.get("points") or 0) for l in d["joueurs"] if (l.get("team") or {}).get("id") == eq)
+            if pts != int(d["match"]["scores"][cote]["points"]):
+                return False
+        return True
+    except Exception:
+        return False
+
+
 def main():
     if not os.environ.get("API_SPORTS_KEY"):
         sys.exit("secret API_SPORTS_KEY absent")
@@ -57,7 +72,7 @@ def main():
             if m.get("league") != "standard" or (m.get("status") or {}).get("long") != "Finished":
                 continue
             fichier = os.path.join(DOSSIER, "%d.json" % int(m["id"]))
-            if os.path.exists(fichier):
+            if os.path.exists(fichier) and complete(fichier):
                 deja += 1
                 continue
             lignes = appel("/players/statistics", game=m["id"])

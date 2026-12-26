@@ -230,9 +230,11 @@ def top(eq):
 def noms_canoniques():
     try:
         with open("photos/joueurs.json", encoding="utf-8") as f:
-            return {cle(n): n for n in json.load(f)["joueurs"]}
+            noms = {cle(n): n for n in json.load(f)["joueurs"]}
     except Exception:
-        return {}
+        noms = {}
+    noms.update({cle(n): n for n in FRANCAIS})  # les sources écrivent les noms sans accents
+    return noms
 
 
 def ecrire(nomf, obj, compact=False):

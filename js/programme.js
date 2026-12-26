@@ -17,7 +17,7 @@ function top4(B){const C=J.classement||{},T=new Set();for(const c of["est","oues
     const R=nsOn()?L.filter(t=>B[t]).sort((a,b)=>B[b].v/(B[b].v+B[b].d)-B[a].v/(B[a].v+B[a].d)):L;R.slice(0,4).forEach(t=>T.add(t+"|"+c))}
   return t=>["est","ouest"].some(c=>T.has(t+"|"+c))}
 function absences(d,x){return(Array.isArray(J.absences)?J.absences:[]).filter(a=>a&&a.joueur&&dkey(a.date_match)==d&&(a.equipe==x.ext||a.equipe==x.dom)&&/^https:\/\//.test(a.url||""))}
-function francais(x,abs){const hors=new Set(abs.map(q=>nrm(q.joueur)));return FRA.filter(n=>{const k=nrm(n),t=EFF[k];return!hors.has(k)&&(t==x.ext||t==x.dom)})}
+function francais(x,abs){const hors=new Set(abs.map(q=>nrm(q.joueur)));const vu=new Set();return FRA.filter(n=>{const k=nrm(n),t=EFF[k];if(vu.has(k)||hors.has(k)||t!=x.ext&&t!=x.dom)return false;vu.add(k);return true})}
 function soirMatch(d,x,B,haut){const abs=absences(d,x),fr=francais(x,abs),sante=[...new Set(items.filter(o=>catsOf(o).includes("blessures")).flatMap(o=>o.joueurs||[]))].filter(n=>[x.ext,x.dom].includes(teamOfPlayer(n))&&!abs.some(q=>nrm(q.joueur)==nrm(n))&&santeDe(n)).slice(0,3),R=[],a=B[x.ext],b=B[x.dom],tv=(J.diffuseurs||{})[d+"|"+x.dom]||"";
   const eqFav=[x.ext,x.dom].find(t=>MON.teams.includes(t)),jFav=MON.players.find(n=>[x.ext,x.dom].includes(teamOfPlayer(n))&&!abs.some(q=>nrm(q.joueur)==nrm(n)));
   if(a&&b&&a.v+a.d>=8&&b.v+b.d>=8&&haut(x.ext)&&haut(x.dom))R.push("Deux équipes du top 4 de leur conférence");
