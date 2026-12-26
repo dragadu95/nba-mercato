@@ -1,0 +1,36 @@
+name: Collecte des feuilles de match (API-NBA, hors site)
+on:
+  push:
+    branches: [main]
+    paths: [scripts/collecte_feuilles.py, .github/workflows/collecte.yml]
+  schedule:
+    - cron: "41 6 * * *"
+    - cron: "11 9 * * *"
+    - cron: "41 14 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: collecte
+  cancel-in-progress: false
+jobs:
+  collecte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - env:
+          API_SPORTS_KEY: ${{ secrets.API_SPORTS_KEY }}
+        run: python3 -I scripts/collecte_feuilles.py
+      - run: |
+          if [ -z "$(git status --porcelain collecte)" ]; then echo "Rien de nouveau"; exit 0; fi
+          git config user.name "Stats Pick & Scroll"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add collecte
+          git commit -m "Collecte : feuilles de match API-NBA"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin main && exit 0
+            sleep 5
+          done
+          exit 1
