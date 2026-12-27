@@ -1,7 +1,7 @@
 /* À revoir ce matin + mode sans spoiler */
 .nsp{margin:0 0 0 auto;min-height:32px;white-space:nowrap;border-radius:99px;border:1px solid #3a3b40;background:transparent;color:#c9cbcf;font:700 11px var(--sans,inherit);padding:0 10px}
 .nsp[aria-pressed=true]{background:var(--o);border-color:var(--o);color:#111}
-.nospoil #nrow .game:not(.rev) .row .sc{font-size:0}.nospoil #nrow .game:not(.rev) .row .sc::after{content:"–";font-size:24px;color:#8d9096}
+.nospoil #nrow .game:not(.rev) .row .sc{font-size:0;visibility:hidden}.nospoil #nrow .game:not(.rev) .row .sc::after{visibility:visible;content:"–";font-size:24px;color:#8d9096}
 .nospoil #nrow .game:not(.rev) .row.win,.nospoil #nrow .game:not(.rev) .row.lose{color:inherit;opacity:1}
 .rev{padding:6px 0 10px}.rvs{font-size:13px;color:var(--mut);margin:-4px 0 8px}
 .rc{flex:none;width:min(78vw,290px);scroll-snap-align:start;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:16px;padding:10px 12px;display:grid;gap:7px;align-content:start}
