@@ -33,7 +33,7 @@ function watchRender(){const box=$("pW");if(!box)return;
   if(!FEUok){box.innerHTML='<p class="fpn" role="status">Chargement des feuilles de match…</p>';ensureFeu().then(()=>{if(FEUok)watchRender();else box.innerHTML='<p class="fpn" role="status">NBA Watch momentanément indisponible.</p>'});return}
   const L=watchCalc(),C=[["nuit","Cette nuit"],...WCAT.filter(([k])=>L.some(x=>x.cat==k))];if(!C.some(c=>c[0]==WK))WK="nuit";
   box.innerHTML=`<p class="wintro">Découvre-les avant tout le monde.</p>`+(C.length?`<div class="mchips">${C.map(([k,l])=>`<button type="button" class="mchip${WK==k?" on":""}" data-wk="${k}" aria-pressed="${WK==k}">${l}</button>`).join("")}</div>${WK=="nuit"?anWatch():L.filter(x=>x.cat==WK).slice(0,5).map(watchCarte).join("")}`:'<p class="empty"><b>Aucun signal assez solide pour l\'instant</b>Il faut plusieurs matchs pour comparer.</p>')+
-    `<p class="fpn">Calculé automatiquement à partir des feuilles de match : au moins 8 matchs, un match dans les 10 derniers jours, jamais sur un seul match. Les joueurs à 20 points ou plus de moyenne n'y figurent pas. Aucune note ni prévision.</p>`}
+    (WK=="nuit"?"":`<p class="fpn">Calculé automatiquement à partir des feuilles de match : au moins 8 matchs, un match dans les 10 derniers jours, jamais sur un seul match. Les joueurs à 20 points ou plus de moyenne n'y figurent pas. Aucune note ni prévision.</p>`)}
 /* aperçu sur l'accueil : les feuilles ne sont chargées qu'à l'approche de la section, jamais en Safe Zone */
 function watchApercu(){const box=$("wat");if(!box)return;if(nsOn()){box.hidden=true;return}
   const L=FEUok?watchCalc().slice(0,8):null;if(L&&!L.length){box.hidden=true;return}box.hidden=false;
