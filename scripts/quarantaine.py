@@ -56,6 +56,15 @@ def main():
                 Q[a["id"]] = "points d'un joueur différents de la feuille de match"
     except Exception as e:
         print(f"ALERTE quarantaine : chiffres des joueurs non contrôlés ({type(e).__name__})")
+    try:                 # records, séries et moyennes : seule une contradiction majeure du texte principal écarte
+        import verif_articles
+        V = verif_articles.tout(A, F, jours)
+        for i, L in V.items():
+            x = next((x for x in L if x["majeur"]), None)
+            if x and i not in Q:
+                Q[i] = f"{x['type']} contredit(e) par la source : écrit {x['lu']}, source {x['source']}"
+    except Exception as e:
+        print(f"ALERTE quarantaine : records et séries non contrôlés ({type(e).__name__})")
     # garde-fou : une règle qui écarterait une grande partie du site est suspecte, on alerte sans rien cacher
     if len(Q) > max(5, len(A) // 5):
         print(f"ALERTE quarantaine : {len(Q)} articles sur {len(A)}, rien n'est écarté, à vérifier")

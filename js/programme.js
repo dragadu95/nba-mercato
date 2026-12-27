@@ -1,6 +1,6 @@
 /* Pick & Scroll · Programme du soir */
 /* ---- Programme du soir : prochains matchs, heure de Paris, raisons tirées des faits (aucun pronostic) ---- */
-const FRA=["Victor Wembanyama","Zaccharie Risacher","Alexandre Sarr","Alex Sarr","Bilal Coulibaly","Joan Beringer","Maxime Raynaud","Noah Penda","Rudy Gobert","Nolan Traoré","Nolan Traore","Tidjane Salaün","Guerschon Yabusele","Moussa Diabaté","Ousmane Dieng","Mouhamed Gueye","Pacôme Dadiet","Yanic Konan Niederhäuser","Noa Essengue","Nicolas Batum"];
+const FRA=["Victor Wembanyama","Zaccharie Risacher","Alexandre Sarr","Bilal Coulibaly","Joan Beringer","Maxime Raynaud","Noah Penda","Rudy Gobert","Nolan Traoré","Tidjane Salaün","Guerschon Yabusele","Moussa Diabaté","Ousmane Dieng","Mouhamed Gueye","Pacôme Dadiet","Yanic Konan Niederhäuser","Noa Essengue","Nicolas Batum"];
 /* la prochaine soirée : la première date du calendrier avec un match pas encore joué et commencé depuis moins de 2 h 30 */
 function soiree(){if(!CAL)return null;const now=Date.parse(new Date().toLocaleString("sv-SE",{timeZone:"Europe/Paris"}).replace(" ","T")+"Z");
   for(const d of Object.keys(CAL.jours).sort()){const L=[];for(const x of CAL.jours[d]){if(x.sExt!=null)continue;const h=String(x.heure||"").replace("h",":"),t=Date.parse(x.dateParis+"T"+h.padStart(5,"0")+":00Z");
@@ -17,8 +17,8 @@ function top4(B){const C=J.classement||{},T=new Set();for(const c of["est","oues
     const R=nsOn()?L.filter(t=>B[t]).sort((a,b)=>B[b].v/(B[b].v+B[b].d)-B[a].v/(B[a].v+B[a].d)):L;R.slice(0,4).forEach(t=>T.add(t+"|"+c))}
   return t=>["est","ouest"].some(c=>T.has(t+"|"+c))}
 function absences(d,x){return(Array.isArray(J.absences)?J.absences:[]).filter(a=>a&&a.joueur&&dkey(a.date_match)==d&&(a.equipe==x.ext||a.equipe==x.dom)&&/^https:\/\//.test(a.url||""))}
-function francais(x,abs){const hors=new Set(abs.map(q=>nrm(q.joueur)));const vu=new Set();return FRA.filter(n=>{const k=nrm(n),t=EFF[k];if(vu.has(k)||hors.has(k)||t!=x.ext&&t!=x.dom)return false;vu.add(k);return true})}
-function soirMatch(d,x,B,haut){const abs=absences(d,x),fr=francais(x,abs),sante=[...new Set(items.filter(o=>catsOf(o).includes("blessures")).flatMap(o=>o.joueurs||[]))].filter(n=>[x.ext,x.dom].includes(teamOfPlayer(n))&&!abs.some(q=>nrm(q.joueur)==nrm(n))&&santeDe(n)).slice(0,3),R=[],a=B[x.ext],b=B[x.dom],tv=(J.diffuseurs||{})[d+"|"+x.dom]||"";
+function francais(x,abs){const hors=new Set(abs.map(q=>nomCle(canon(q.joueur))));return[...new Set(FRA.map(canon))].filter(n=>{const t=EFF[nrm(n)];return!hors.has(nomCle(n))&&(t==x.ext||t==x.dom)})}
+function soirMatch(d,x,B,haut){const abs=absences(d,x),fr=francais(x,abs),sante=[...new Set(items.filter(o=>catsOf(o).includes("blessures")).flatMap(o=>o.joueurs||[]).map(canon))].filter(n=>[x.ext,x.dom].includes(teamOfPlayer(n))&&!abs.some(q=>nrm(q.joueur)==nrm(n))&&santeDe(n)).slice(0,3),R=[],a=B[x.ext],b=B[x.dom],tv=(J.diffuseurs||{})[d+"|"+x.dom]||"";
   const eqFav=[x.ext,x.dom].find(t=>MON.teams.includes(t)),jFav=MON.players.find(n=>[x.ext,x.dom].includes(teamOfPlayer(n))&&!abs.some(q=>nrm(q.joueur)==nrm(n)));
   if(a&&b&&a.v+a.d>=8&&b.v+b.d>=8&&haut(x.ext)&&haut(x.dom))R.push("Deux équipes du top 4 de leur conférence");
   if(!nsOn()&&a&&b&&a.s>=3&&b.s>=3)R.push("Deux équipes en forme : "+a.s+" et "+b.s+" victoires de suite");

@@ -1,7 +1,7 @@
 name: Garde accueil
 on:
   push:
-    paths: [index.html, css/**, js/**, scripts/garde_accueil.py, scripts/controle_donnees.py, scripts/chiffres.py, scripts/attribution.py, scripts/sujets.py, scripts/controle_integrite.py, scripts/quarantaine.py, data.json, stats/**]
+    paths: [index.html, css/**, js/**, scripts/garde_accueil.py, scripts/controle_donnees.py, scripts/chiffres.py, scripts/attribution.py, scripts/sujets.py, scripts/identites.py, scripts/verif_articles.py, scripts/controle_integrite.py, scripts/quarantaine.py, data.json, stats/**]
   schedule:
     - cron: '40 6,18 * * *'
   pull_request:
@@ -27,6 +27,8 @@ jobs:
       - run: python3 -I scripts/test_chiffres.py
       - run: python3 -I scripts/test_attribution.py
       - run: python3 -I scripts/test_sujets.py
+      - run: python3 scripts/test_identites.py
+      - run: python3 scripts/test_verif.py
       - run: python3 -I scripts/controle_integrite.py
       # alerte : une seule fiche ouverte à la fois, avec les erreurs de données (jamais le contrôle des secrets)
       - if: failure() && steps.donnees.outcome == 'failure' && github.event_name != 'pull_request'

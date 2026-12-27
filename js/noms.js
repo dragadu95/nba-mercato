@@ -1,7 +1,8 @@
 /* Pick & Scroll · Référentiel des joueurs : une personne = un seul nom dans toute l'application.
    Écriture de référence : celle des feuilles de match (effectifs), sinon le catalogue Découvrir, sinon la photothèque. */
-const NOM_ALIAS={"alex sarr":"Alexandre Sarr","yang hansen":"Hansen Yang","cam johnson":"Cameron Johnson","lu dort":"Luguentz Dort","nic claxton":"Nicolas Claxton"};
-const nomCle=n=>String(n||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[.'’,]/g,"").replace(/[^a-z0-9]+/g," ").trim().replace(/ (jr|sr|ii|iii|iv)$/,"");
+const NOM_ALIAS={"alex sarr":"Alexandre Sarr","yang hansen":"Hansen Yang","cam johnson":"Cameron Johnson","lu dort":"Luguentz Dort","nic claxton":"Nicolas Claxton",
+  "ace bailey":"Airious Bailey","ron holland":"Ronald Holland II","sviatoslav mykhailiuk":"Svi Mykhailiuk","bub carrington":"Carlton Carrington","bones hyland":"Nah'Shon Hyland"};
+const nomCle=n=>String(n||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[.'’,]/g,"").replace(/[^a-z0-9]+/g," ").trim().replace(/\b([a-z]) (?=[a-z]\b)/g,"$1").replace(/ (jr|sr|ii|iii|iv)$/,"");
 const NOM_SRC={eff:new Map(),cat:new Map(),pt:new Map()};
 function canon(n){let k=nomCle(n);const a=NOM_ALIAS[k];if(a)k=nomCle(a);return NOM_SRC.eff.get(k)||NOM_SRC.cat.get(k)||NOM_SRC.pt.get(k)||a||n}
 const nomsNoter=(src,L)=>{for(const n of L){const k=nomCle(n);if(k&&!NOM_SRC[src].has(k))NOM_SRC[src].set(k,n)}};

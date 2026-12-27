@@ -376,6 +376,8 @@ async def donnees_douteuses(nav):
         (T_ / "scripts").mkdir()
         (T_ / "stats").mkdir()
         shutil.copy(R / "scripts/quarantaine.py", T_ / "scripts")
+        shutil.copy(R / "scripts/verif_articles.py", T_ / "scripts")
+        shutil.copy(R / "scripts/identites.py", T_ / "scripts")
         shutil.copy(R / "scripts/chiffres.py", T_ / "scripts")
         shutil.copy(R / "scripts/attribution.py", T_ / "scripts")
         (T_ / "data.json").write_text(json.dumps(donnees(A)), encoding="utf-8")
@@ -1684,6 +1686,14 @@ async def p0(nav):
                 trop = await pg.evaluate("document.documentElement.scrollWidth-document.documentElement.clientWidth")
                 vu(trop <= 1, f"{largeur}px : la page {h or 'accueil'} déborde de {trop}px")
             vu(not s.erreurs, f"{largeur}px : erreurs {s.erreurs[:3]}")
+    # une personne = un seul nom, même si la source l'écrit de deux façons (« Au programme »)
+    st = cal_soir()
+    for n in ("Alexandre Sarr", "Alex Sarr"):
+        st["effectifs"]["joueurs"][n] = {"equipe": "Boston Celtics", "date": J(1), "matchs": 1}
+    async with Site(nav, fichiers(donnees(), st), stockage={"nba:nospoil": "0"}) as s:
+        await s.va("", 2500)
+        t = await s.pg.inner_text("#soir")
+        vu(t.count("Sarr") == 1 and "Alexandre Sarr" in t, f"joueur en double au programme ({t.count('Sarr')})")
     return E
 
 
