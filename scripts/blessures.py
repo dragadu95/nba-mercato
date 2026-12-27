@@ -26,17 +26,21 @@ def etat(statut):
 
 
 def retour(texte, jour):
-    """« Jan 17 » -> date ISO, l'année étant la prochaine occurrence. Illisible ou absent : rien."""
+    """Date annoncée par la source : « 2027-01-07 » ou « Jan 17 » (prochaine occurrence). Illisible ou absente : rien.
+    Le 1er juillet est la date par défaut d'une saison terminée, pas une annonce de retour : rien non plus."""
     p = str(texte or "").split()
-    if len(p) != 2 or p[0][:3] not in MOIS or not p[1].isdigit():
-        return ""
     try:
-        d = dt.date(jour.year, MOIS[p[0][:3]], int(p[1]))
-        if (jour - d).days > 60:
-            d = d.replace(year=jour.year + 1)
-        return d.isoformat()
+        if len(p) == 1:
+            d = dt.date.fromisoformat(p[0][:10])
+        elif len(p) == 2 and p[0][:3] in MOIS and p[1].isdigit():
+            d = dt.date(jour.year, MOIS[p[0][:3]], int(p[1]))
+            if (jour - d).days > 60:
+                d = d.replace(year=jour.year + 1)
+        else:
+            return ""
     except ValueError:
         return ""
+    return "" if (d.month, d.day) == (7, 1) else d.isoformat()
 
 
 def construire(lignes, equipes, ancien, maintenant, ref=None):
