@@ -91,8 +91,10 @@ function ficheHTML(f,cat,onglet_,actu){const suivi=MON.players.includes(f.nom),c
   const S=dpVisibles(f),ref=dpRef(S);
   const t3=ref&&({contreur:[dpN(ref.blk),"CTR"],defenseur:[dpN(ref.stl),"INT"],shooter:[dpP(ref.fg3_pct),"3PTS %"]}[vue]||[dpN(ref.ast),"PD"]);
   let corps;
+  const manque=q=>`<p class="fpn">Pas encore disponible pour ce joueur : ${q.toLowerCase()}.</p>`;
   if(onglet_=="actu")corps=actu;
-  else if(onglet_=="carriere")corps=bloc("Équipe actuelle",`<p>${esc(f.equipe)}${ici&&ici.de?" · depuis "+esc(ici.de):""}</p>`)
+  else if(!f.id&&onglet_!="carriere")corps=manque({portrait:"Informations biographiques",evolution:"Statistiques par saison",jeu:"Profil de jeu et statistiques détaillées"}[onglet_]||"Informations");
+  else if(onglet_=="carriere")corps=!f.id?(f.equipe?bloc("Équipe actuelle",`<p>${esc(f.equipe)}</p>`):"")+manque("Parcours, draft et palmarès"):bloc("Équipe actuelle",`<p>${esc(f.equipe)}${ici&&ici.de?" · depuis "+esc(ici.de):""}</p>`)
     +bloc(ancien.length>1?"Anciennes équipes":"Ancienne équipe",ancien.length?`<ul class="dp-par">${ancien.map(x=>`<li><span>${esc(x.club.replace(/ men's basketball$/i," (université)"))}</span>${x.de?`<b>${esc(x.de)}${x.a&&x.a!=x.de?"–"+esc(x.a):""}</b>`:""}</li>`).join("")}</ul>`:"")
     +bloc("Draft",f.draft&&f.draft.annee?`<p>${esc(f.draft.annee)}${f.draft.rang?" · choix "+esc(f.draft.rang):""}</p>`:"")
     +bloc("Palmarès",dpPalmares(f));
@@ -108,7 +110,7 @@ function ficheHTML(f,cat,onglet_,actu){const suivi=MON.players.includes(f.nom),c
   ${ref?'<p class="fpn">Moyennes par match ; MJ : matchs joués.</p>':""}
   <div class="dp-onglets">${onglet("actu","Actu")}${onglet("portrait","Portrait")}${onglet("carriere","Carrière")}${onglet("evolution","Évolution")}${onglet("jeu","Jeu")}</div>${corps}
   <div class="jact"><button type="button" class="jsuivre" data-follow="${esc(f.nom)}" aria-pressed="${suivi}">${suivi?"★ Suivi":"☆ Ajouter à Mon NBA"}</button><button type="button" class="shb" data-share="joueur">↗ Partager</button></div>
-  <p class="fpn">Sources : <a href="https://en.wikipedia.org/wiki/Template:${encodeURIComponent((f.equipe=="LA Clippers"?"Los Angeles Clippers":f.equipe)+" roster")}" target="_blank" rel="noopener">effectif Wikipedia</a> (CC BY-SA 4.0) et <a href="https://www.wikidata.org/wiki/${esc(f.id)}" target="_blank" rel="noopener">Wikidata</a> (CC0), au ${esc(dpDate(DPD.maj))}. Statistiques : BALLDONTLIE. Un champ absent n'est pas renseigné. Photo : Wikimedia Commons.</p></article>`}
+  <p class="fpn">Sources : <a href="https://en.wikipedia.org/wiki/Template:${encodeURIComponent((f.equipe=="LA Clippers"?"Los Angeles Clippers":f.equipe)+" roster")}" target="_blank" rel="noopener">effectif Wikipedia</a> (CC BY-SA 4.0) et <a href="https://www.wikidata.org/wiki/${esc(f.id)}" target="_blank" rel="noopener">Wikidata</a> (CC0), au ${esc(dpDate((DPD||{maj:""}).maj))}. Statistiques : BALLDONTLIE. Un champ absent n'est pas renseigné. Photo : Wikimedia Commons.</p></article>`}
 const DPHERO=`<svg viewBox="0 0 360 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><radialGradient id="dpl"><stop offset="0" stop-color="#ffb066"/><stop offset="1" stop-color="#ff5a1f" stop-opacity="0"/></radialGradient></defs><rect width="360" height="180" fill="#140d0a"/><circle cx="292" cy="40" r="110" fill="url(#dpl)" opacity=".8"/><g fill="#ffd9ae"><circle cx="262" cy="22" r="3"/><circle cx="284" cy="16" r="3"/><circle cx="306" cy="22" r="3"/><circle cx="328" cy="14" r="3"/></g><g fill="none" stroke="#ff7a2f" stroke-opacity=".35" stroke-width="2"><circle cx="255" cy="118" r="54"/><path d="M201 118h108M255 64v108M217 80c26 22 26 54 0 76M293 80c-26 22-26 54 0 76"/></g></svg>`;
 function dpJourHTML(){const e=dpEtat(),x=e.jours[dpJour()];
   const coll=`<button type="button" class="dp-ligne" data-dpvue="coll"><span><b>My Collection</b><small>Tes joueurs découverts · ${dpCollection().length}</small></span><span aria-hidden="true">›</span></button>`;

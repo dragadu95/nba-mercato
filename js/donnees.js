@@ -14,7 +14,7 @@ function gardes(){for(const id of favs){const b=BRUT.get(id);if(b)GARDES[id]=JSO
 const article=id=>items.find(x=>x.id==id)||ARCH.find(x=>x.id==id);
 let CALKO=false;
 /* Quarantaine : articles écartés par le contrôle automatique (quarantaine.json), ou inutilisables tels quels */
-let QZ=new Set();const lireQZ=()=>Promise.race([fetch("quarantaine.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(q=>{if(q&&q.articles)QZ=new Set(Object.keys(q.articles))}).catch(()=>{}),new Promise(f=>setTimeout(f,1500))]);
+let QZ=new Set(),ATQ={};const lireQZ=()=>Promise.race([fetch("quarantaine.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(q=>{if(q&&q.articles)QZ=new Set(Object.keys(q.articles));ATQ=q&&q.attributions||{}}).catch(()=>{}),new Promise(f=>setTimeout(f,1500))]);
 function sains(L){const vus=new Set(),demain=new Date(Date.now()+864e5).toLocaleDateString("en-CA",{timeZone:"Europe/Paris"});
   return (Array.isArray(L)?L:[]).filter(a=>a&&typeof a=="object"&&a.id&&a.titre&&/^\d{4}-\d\d-\d\d/.test(a.date)&&String(a.date).slice(0,10)<=demain&&!QZ.has(a.id)&&!vus.has(a.id)&&vus.add(a.id))}
 function apply(j,keep){J=j||{};

@@ -33,7 +33,7 @@ def calendrier(matchs_par_nuit=4, nuits=12, sans_match=()):
             e, h = T[(2 * k) % 30], T[(2 * k + 1) % 30]
             x = {"ext": e, "dom": h, "dateParis": lendemain, "heure": "02h00", "sExt": None, "sDom": None}
             if n >= 1:
-                x.update(sExt=187, sDom=163)
+                x.update(sExt=187, sDom=163, feuille=True)  # feuille disponible, comme dans le vrai calendrier
                 cle = f"{d}|{h}"
                 inte.setdefault(d, []).append({"k": cle, "ext": e, "dom": h, "sExt": 187, "sDom": 163,
                                                "niveau": 5 - k % 5, "note": 90 - k, "accroche": "QZACCROCHE remontée folle",
@@ -314,6 +314,8 @@ async def pages(nav):
         T_ = pathlib.Path(tmp)
         (T_ / "scripts").mkdir()
         shutil.copy(R / "scripts/pages.py", T_ / "scripts")
+        shutil.copy(R / "scripts/sujets.py", T_ / "scripts")
+        shutil.copy(R / "scripts/attribution.py", T_ / "scripts")
         sup = [art("avantmatch", ["matchs"], "AVANTOK Denver reçoit Los Angeles ce soir", "Deux joueurs sont incertains.", equipes=EQ),
                art("avantpiege", ["matchs"], "Denver reçoit Los Angeles ce soir", "Denver avait gagné 187-163.", equipes=EQ),
                art("avantbilan", ["matchs"], "Denver reçoit Los Angeles ce soir", "Sur une série de victoires.", equipes=EQ),
@@ -375,6 +377,7 @@ async def donnees_douteuses(nav):
         (T_ / "stats").mkdir()
         shutil.copy(R / "scripts/quarantaine.py", T_ / "scripts")
         shutil.copy(R / "scripts/chiffres.py", T_ / "scripts")
+        shutil.copy(R / "scripts/attribution.py", T_ / "scripts")
         (T_ / "data.json").write_text(json.dumps(donnees(A)), encoding="utf-8")
         (T_ / "stats/calendrier.json").write_text(json.dumps(calendrier()["calendrier"]), encoding="utf-8")
         subprocess.run([sys.executable, "-I", str(T_ / "scripts/quarantaine.py")], capture_output=True)
@@ -848,12 +851,13 @@ async def liens(nav):
 
 
 # ---------- Feuille de match en direct (relais simulé) ----------
-def match_direct(pts, fini=False, temps="Q3 8:00"):
+def match_direct(pts, fini=False, temps="Q3 8:00", periode=3, age=0):
+    maj = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(seconds=age)).strftime("%Y-%m-%dT%H:%M:%SZ")
     j = lambda nom, p, reb=2: {"joueur": nom, "mp": "20:00", "pts": p, "trb": reb, "ast": 1, "stl": 0, "blk": 0, "tov": 1, "pf": 1,
                                "fg": 4, "fga": 9, "fg3": 1, "fg3a": 3, "ft": 2, "fta": 2, "plus_minus": 3}
     base = {"date": "2026-12-26", "ext": "Indiana Pacers", "dom": "Utah Jazz", "sExt": pts, "sDom": 49, "fini": fini,
-            "periode": 4 if fini else 3, "temps": "Final" if fini else temps, "statut": "Final" if fini else "3rd Qtr"}
-    feuille = dict(base, maj="2026-12-26T23:20:00Z", quarts={"ext": [27, 34, pts - 61, None], "dom": [17, 32, 0, None]},
+            "periode": 4 if fini else periode, "temps": "Final" if fini else temps, "statut": "Final" if fini else "3rd Qtr"}
+    feuille = dict(base, maj=maj, quarts={"ext": [27, 34, pts - 61, None], "dom": [17, 32, 0, None]},
                    equipes=[{"equipe": base["ext"], "joueurs": [j("Pascal Siakam", pts - 10, 11), j("Obi Toppin", 10)]},
                             {"equipe": base["dom"], "joueurs": [j("Lauri Markkanen", 49)]}])
     return base, feuille
@@ -890,7 +894,7 @@ async def en_direct(nav):
         await pg.locator("#fmC [data-sz]").click()
         await pg.wait_for_timeout(1500)
         t = await pg.inner_text("#fmC")
-        vu("données provisoires" in t and "3e quart-temps · 8:00" in t and "Actualisé à 00:20:00" in t, "direct : statut, heure ou mention provisoire absents")
+        vu("données provisoires" in t and "3e quart-temps · 8:00" in t and "Actualisé à " in t, "direct : statut, heure ou mention provisoire absents")
         await pg.locator('#fmC [data-lvt="b"]').click()
         vu(await pg.locator("#fmC .lv-tag").inner_text() == "DD", "box score : double-double non signalé")
         etat["m"] = match_direct(66)
@@ -901,6 +905,16 @@ async def en_direct(nav):
         t = await pg.inner_text("#fmC")
         vu("Actualisation impossible" in t and "Siakam" in t, "panne : les dernières données doivent rester, avec un message")
         etat["panne"] = False
+        # mi-temps, prolongation, puis source muette (le relais renvoie les derniers scores connus)
+        for cas, attendu in ((match_direct(66, temps="Halftime"), "Mi-temps"), (match_direct(100, temps="OT 2:10", periode=5), "Prolongation · 2:10"),
+                             (match_direct(100, age=600), "La source ne répond plus")):
+            etat["m"] = cas
+            await pg.wait_for_timeout(31000)
+            t = await pg.inner_text("#fmC")
+            vu(attendu in t, f"direct : « {attendu} » absent")
+        vu("En direct" not in await pg.inner_text("#fmC .fh-k"), "données anciennes présentées comme du direct")
+        td = await pg.locator("#direct").text_content()
+        vu("En direct" not in td and "Scores en retard" in td, f"accueil : données anciennes présentées comme du direct : {td[:160]!r}")
         etat["m"] = match_direct(120, fini=True)
         await pg.wait_for_timeout(31000)
         vu("Fin du match" in await pg.inner_text("#fmC"), "fin de match non affichée")
@@ -1630,7 +1644,50 @@ async def daily(nav):
     return echecs
 
 
-GROUPES = {"daily": daily, "reco": reco, "progres": progres, "morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "liens": liens, "direct": en_direct}
+# ---------- P0 : attribution, photos, fiche unique, mobile et ordinateur ----------
+async def p0(nav):
+    E = []
+
+    def vu(cond, msg):
+        if not cond:
+            E.append(msg)
+
+    photo = lambda n: {"joueur": n, "url": "https://upload.wikimedia.org/x/%s.jpg" % n.split()[-1], "lien": "https://commons.wikimedia.org/wiki/File:%s.jpg" % n.replace(" ", "_"),
+                       "auteur": "A", "licence": "CC0", "credit": "Photo : PHOTO-%s" % n.split()[-1].upper(), "titre": "File:%s.jpg" % n, "date": "2026-01-01"}
+    paire = dict(photo("Josh Green"), lien="https://commons.wikimedia.org/wiki/File:Duo.jpg", credit="Photo : PHOTO-DUO", titre="File:Duo.jpg")
+    d = donnees()
+    d["articles"] = d["articles"] + [
+        art("pet", ["blessures"], "Darryn Peterson absent une semaine de plus", "Peterson reste à l'infirmerie.", ["Darryn Peterson", "Josh Green"], ["Utah Jazz"]),
+        art("att", ["mercato"], "Anthony Davis à Boston ? Jay King n'y croit pas", "Jay King doute.", ["Anthony Davis"], ["Washington Wizards", "Boston Celtics"],
+            rumeur={"type": "transfert", "degre": "pourrait", "joueurs": ["Anthony Davis"], "equipes": ["Washington Wizards", "Boston Celtics"], "insider": "Chris Mannix", "media": "Sports Illustrated", "dossier": "davis-celtics"})]
+    F = fichiers(d)
+    F["photos/joueurs.json"] = {"joueurs": {"Josh Green": dict(photo("Josh Green"), autres=[paire]), "Desmond Bane": paire, "Darryn Peterson": {"aucune": True}}, "salles": {}}
+    F["quarantaine.json"] = {"articles": {}, "attributions": {"att": {"Chris Mannix": "autre journaliste"}}}
+    F["daily/joueurs.json"] = {"maj": "2026-12-26", "joueurs": []}
+    for largeur, hauteur in ((390, 844), (1280, 800)):
+        async with Site(nav, F, stockage={"nba:nospoil": "0"}, largeur=largeur, hauteur=hauteur) as s:
+            pg = s.pg
+            await s.va("", 2500)
+            vu(await pg.evaluate("()=>{const o=items.find(x=>x.id=='pet');return !media(o,'m').p&&!thumb(o)}"), "photo : un autre joueur illustre l'article sur Peterson")
+            vu(await pg.evaluate("()=>photosOf('Josh Green').every(x=>!x.credit.includes('DUO'))&&!photosOf('Desmond Bane').length"), "photo à deux joueurs encore utilisée")
+            await s.va("#/radar", 2000)
+            await pg.locator('#vRadar [data-rr-open="anthony-davis"]').first.click()
+            await pg.wait_for_timeout(600)
+            t = await pg.inner_text("#rrC")
+            vu("Mannix" not in t and "source non précisée" in t.lower(), "radar : attribution non justifiée affichée")
+            for sz in ("0", "1"):
+                await pg.evaluate("v=>localStorage.setItem('nba:nospoil',v)", sz)
+                await s.va("#/joueur/darryn-peterson", 1800)
+                vu(await pg.locator("#vPlayer [data-dponglet]").count() == 5, f"joueur hors catalogue : onglets absents (Safe Zone {sz})")
+            for h in ("", "#/fil", "#/radar", "#/stats", "#/videos", "#/mon-nba", "#/equipe/denver-nuggets", "#/joueur/darryn-peterson"):
+                await s.va(h, 900)
+                trop = await pg.evaluate("document.documentElement.scrollWidth-document.documentElement.clientWidth")
+                vu(trop <= 1, f"{largeur}px : la page {h or 'accueil'} déborde de {trop}px")
+            vu(not s.erreurs, f"{largeur}px : erreurs {s.erreurs[:3]}")
+    return E
+
+
+GROUPES = {"daily": daily, "reco": reco, "progres": progres, "morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "liens": liens, "direct": en_direct, "p0": p0}
 
 
 async def main():

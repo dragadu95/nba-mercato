@@ -54,8 +54,9 @@ async function jmRender(n){if(!$("jm"))return;const cle="player|"+n;
   box.innerHTML=`<h3 class="tsec">Dernier match</h3><div class="jlast"><p><b>${ou(x)}</b><span>${esc(longDate(x.d))} · ${res(x)}</span></p><div class="jnb">${jNb(x.j.pts,"points")}${jNb(x.j.trb,"rebonds")}${jNb(x.j.ast,"passes")}${jNb(x.j.mp,"minutes")}</div></div>`
    +(L.length>1?`<h3 class="tsec">Forme · ${L.length} derniers matchs joués</h3><table class="jform"><thead><tr><th>Match</th><th>Pts</th><th>Reb</th><th>Pd</th></tr></thead><tbody>${L.map(g=>`<tr><td><i class="${g.pour>g.contre?"v":"d"}">${g.pour>g.contre?"V":"D"}</i>${ou(g)}<small>${esc(longDate(g.d))}</small></td><td>${g.j.pts}</td><td>${g.j.trb}</td><td>${g.j.ast}</td></tr>`).join("")}</tbody></table>`:"")}
 function prochain(t){if(!CAL||!t)return"";for(const d of Object.keys(CAL.jours).sort())for(const x of CAL.jours[d])if((x.ext==t||x.dom==t)&&aSuivre(x))return`<div class="mtl pm"><small>${etatMatch(x)=="encours"?"En cours":"Prochain match"}</small><span>${x.ext==t?"chez les "+esc(shortT(x.dom)):"contre les "+esc(shortT(x.ext))}</span><em>${esc(fdate(x))}</em></div>`;return""}
-/* la fiche unique : même visuel partout ; un joueur hors du catalogue Découvrir garde l'en-tête simple, sans les onglets biographiques */
-function playerPage(){const n=curPlayer;if(!n)return;if(!DPD)dpCharger();if(FJ.n!==n)FJ={onglet:"actu",cat:"",n};const t=teamOfPlayer(n),P=photosOf(n),A=seuls(items.filter(o=>(o.joueurs||[]).includes(n)).sort(byDate)),suivi=MON.players.includes(n);
+/* la fiche unique : même composant et mêmes onglets pour tous ; hors du catalogue biographique, les onglets disent ce qui manque */
+function playerPage(){const n=curPlayer;if(!n)return;if(FJ.n!==n){FJ={onglet:"actu",cat:"",n};if(DPetat=="ko")DPetat=""} /* une panne passagère : nouvel essai au joueur suivant */
+  if(!DPD&&DPetat!="ko")dpCharger();const t=teamOfPlayer(n),P=photosOf(n),A=seuls(items.filter(o=>(o.joueurs||[]).includes(n)).sort(byDate)),suivi=MON.players.includes(n);
   const nom=n.split(" ").filter(w=>!/^(jr|sr|ii|iii|iv)\.?$/i.test(w)).pop(),perso=o=>(o.joueurs||[])[0]==n||String(o._t||o.titre).includes(nom),
     R=A.filter(o=>!isGrand(o)&&catsOf(o).some(c=>c=="mercato"||c=="blessures")),N=A.filter(o=>!R.includes(o)&&perso(o)),C=A.filter(o=>!R.includes(o)&&!perso(o)),
     rad=R.some(o=>[].concat(o.rumeur||[]).some(r=>(r.joueurs||[]).includes(n)&&r.type!="sanction")),
@@ -67,10 +68,10 @@ function playerPage(){const n=curPlayer;if(!n)return;if(!DPD)dpCharger();if(FJ.n
     +(C.length?bloc("Aussi cité dans",C,""):"")
     +(cache?"":'<div id="fpr" class="fprw"><p class="fpn">Calcul de la fiche…</p></div>')
     +(P.length?`<h3 class="tsec">Photos · ${P.length}</h3><div class="jgal">${P.slice(0,2).map(fig).join("")}</div>${P.length>2?`<details class="jplus"><summary>Voir les ${P.length-2} autres photos</summary><div class="jgal">${P.slice(2).map(fig).join("")}</div></details>`:""}`:"");
-  const retour=`<button type="button" class="jback" data-jback>← Retour</button>`,f=DPD&&DPD.joueurs.find(x=>x.nom==n);
-  $("jC").innerHTML=f?`<div class="dp">${retour}${ficheHTML(f,FJ.cat,FJ.onglet,actu)}</div>`
-    :retour+`<div class="jhead">${avatar(n,t,84)}<div><h2 tabindex="-1">${esc(n)}</h2>${t?`<p><button type="button" class="ecu-t" data-team="${esc(t)}">${ecu(t,20)}${esc(t)}</button></p>`:""}</div></div>`
-    +`<div class="jact"><button type="button" class="jsuivre" data-follow="${esc(n)}" aria-pressed="${suivi}">${suivi?"★ Suivi":"☆ Suivre"}</button><button type="button" class="shb" data-share="joueur">↗ Partager</button></div>`+actu;
+  const retour=`<button type="button" class="jback" data-jback>← Retour</button>`;
+  if(!DPD&&DPetat!="ko"){$("jC").innerHTML=retour+`<h2 tabindex="-1">${esc(n)}</h2><p class="fpn">Chargement de la fiche…</p>`;return}
+  const f=DPD&&DPD.joueurs.find(x=>x.nom==n)||{id:"",nom:n,equipe:t||"",postes:[],categories:{}};
+  $("jC").innerHTML=`<div class="dp">${retour}${ficheHTML(f,FJ.cat,FJ.onglet,actu)}</div>`;
   jmRender(n);fpRender(n)}
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-tsuivre]");if(!b)return;const t=b.dataset.tsuivre,i=MON.teams.indexOf(t);if(i<0&&window.umami)try{window.umami.track("suivre_equipe")}catch(x){}i<0?MON.teams.push(t):MON.teams.splice(i,1);monSave();monCard();b.setAttribute("aria-pressed",i<0);b.textContent=i<0?"★ Équipe suivie":"☆ Suivre cette équipe"});
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-follow]");if(!b)return;const n=b.dataset.follow,i=MON.players.indexOf(n);if(i<0&&window.umami)try{window.umami.track("suivre_joueur")}catch(x){}i<0?MON.players.push(n):MON.players.splice(i,1);monSave();monCard();b.setAttribute("aria-pressed",i<0);b.textContent=i<0?"★ Suivi":b.closest(".dp-fiche")?"☆ Ajouter à Mon NBA":"☆ Suivre"});
