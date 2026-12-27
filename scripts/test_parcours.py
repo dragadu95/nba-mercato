@@ -898,6 +898,8 @@ async def en_direct(nav):
         vu(await carte.count() == 1, "accueil : la carte en direct n'ouvre pas la feuille")
         couleur = await carte.evaluate("e=>getComputedStyle(e.querySelector('.row')).color")
         vu(couleur != "rgb(17, 18, 20)", "accueil : score écrit en noir sur la carte sombre")
+        lu = await carte.aria_snapshot()
+        vu("64" not in lu and "49" not in lu and "64" not in await carte.inner_text(), f"Safe Zone : score masqué lisible par VoiceOver : {lu[:200]!r}")
         await carte.click()
         await pg.wait_for_timeout(800)
         vu(await pg.locator("#fmC .szbox").count() == 1 and "64" not in await pg.inner_text("#fmd"), "Safe Zone : le direct s'affiche sans accord")

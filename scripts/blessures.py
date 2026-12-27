@@ -9,7 +9,6 @@ import datetime as dt
 import json
 import os
 import sys
-import time
 from zoneinfo import ZoneInfo
 
 import identites
@@ -97,7 +96,6 @@ def main():
             curseur = (d.get("meta") or {}).get("next_cursor")
             if not curseur:
                 break
-            time.sleep(1.5)
         else:
             sys.exit("liste incomplète : rien n'est écrit")
     except SystemExit:
