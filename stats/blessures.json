@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27T21:44",
+ "maj": "2026-12-27T22:03",
  "source": "BALLDONTLIE",
  "joueurs": {
   "Henri Veesaar": {
@@ -1796,13 +1796,18 @@
   },
   "Jordan McLaughlin": {
    "equipe": "San Antonio Spurs",
-   "etat": "incertain",
-   "statut": "Doubtful",
+   "etat": "absent",
+   "statut": "Out",
    "retour": "",
    "historique": [
     {
      "vu": "2026-12-27",
      "statut": "Doubtful",
+     "retour": ""
+    },
+    {
+     "vu": "2026-12-27",
+     "statut": "Out",
      "retour": ""
     }
    ],
@@ -1985,6 +1990,20 @@
     {
      "vu": "2026-12-27",
      "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-27"
+  },
+  "Stephon Castle": {
+   "equipe": "San Antonio Spurs",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-27",
+     "statut": "Questionable",
      "retour": ""
     }
    ],
