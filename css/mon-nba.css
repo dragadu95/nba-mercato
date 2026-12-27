@@ -72,3 +72,9 @@ button.plien{border:0;background:none;padding:0;margin:0;color:inherit;font:inhe
 .mon h3.msec>small{flex:none}
 .mon .mjf .mtl{flex:1;min-width:0}.mjf>.mnplus{flex:none}
 .mon .mjou[hidden]{display:none}
+/* retouches : cartes plus basses, forme en vert et rouge */
+.mon .mforme i.v{background:#1f7a4d;border-color:#1f7a4d;color:#fff}.mon .mforme i.d{background:#8a2f2f;border-color:#8a2f2f;color:#fff}
+.mon .mnm{padding:6px 14px}.mon .mnm b{font-size:18px}
+.mjl{display:block;margin-top:2px;color:var(--mut)}.mjl b{font:800 19px/1 var(--cond);color:var(--ink);margin-left:6px}.mjl b:first-child{margin-left:0}
+.mon .mjm{padding:4px 0}.mon .mjou .mst-d.mtd{font-size:12px;margin:2px 0}.mjph .av{height:100px}.mon .mjf .mtl{padding:4px 0;flex-wrap:nowrap;white-space:nowrap;overflow:hidden}.mon .mjf .mtl small{display:none}.mon .mjf .mtl em{overflow:hidden;text-overflow:ellipsis}.mon .mjou .mchip{min-height:32px}
+.mnv>small{font:800 11px/1.2 var(--cond);text-transform:uppercase;color:var(--mut);text-align:center;padding:0 4px}

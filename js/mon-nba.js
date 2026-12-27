@@ -33,7 +33,8 @@ const ICO={cadenas:'<svg viewBox="0 0 24 24" width="13" height="13" aria-hidden=
   roue:'<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M10.3 2.5h3.4l.5 2.6 1.7.7 2.2-1.5 2.4 2.4-1.5 2.2.7 1.7 2.6.5v3.4l-2.6.5-.7 1.7 1.5 2.2-2.4 2.4-2.2-1.5-1.7.7-.5 2.6h-3.4l-.5-2.6-1.7-.7-2.2 1.5-2.4-2.4 1.5-2.2-.7-1.7-2.6-.5v-3.4l2.6-.5.7-1.7-1.5-2.2 2.4-2.4 2.2 1.5 1.7-.7Z"/><circle cx="12" cy="12" r="3.2"/></svg>'};
 const duo=(a,b)=>`<span class="mnv duo">${ecu(a,30)}<i>–</i>${ecu(b,30)}</span>`;
 /* vignette d'un article : photo créditée, sinon écussons ; jamais de photo sur un article masqué */
-const monVis=o=>thumb(o)||((T=>T.length>1?duo(T[0],T[1]):`<span class="mnv">${T.length?ecu(T[0],38):""}</span>`)((o.equipes||[]).filter(t=>COL[t])));
+const monVis=o=>{const v=thumb(o);if(v)return v;const T=(o.equipes||[]).filter(t=>COL[t]);if(T.length>1)return duo(T[0],T[1]);
+  return`<span class="mnv">${T.length?ecu(T[0],38):`<small>${esc(CL[catsOf(o).find(c=>c!="grands")]||"NBA")}</small>`}</span>`};
 const monCache=o=>o._t!==undefined&&o.titre!==o._t?`<span class="mnsz">${ICO.cadenas} Titre masqué · Safe Zone</span>`:"";
 const monGarde=o=>`<button type="button" class="mna-s" data-mfav="${esc(o.id)}" aria-pressed="${favs.has(o.id)}" aria-label="${favs.has(o.id)?"Retirer des articles gardés":"Garder cet article"}">${ICO.garde}</button>`;
 const monArt=o=>`<div class="mna"><button type="button" class="mna-o" data-o="${esc(o.id)}">${monVis(o)}<span class="mna-t"><b>${esc(o.titre)}</b><small>${PG.etiquette("a:"+o.id)}${etiq(o)}${esc(isGrand(o)?"Pick & Scroll · Grand format":o.source||"")} · ${mins(o)} min</small>${monCache(o)}</span></button>${monGarde(o)}</div>`;
@@ -75,7 +76,7 @@ function monStatut(n){const a=(Array.isArray(J.absences)?J.absences:[]).filter(q
 /* tendance : 5 derniers matchs contre la saison, à partir de 10 matchs joués */
 function monTendance(n){const L=jMatchs(n).filter(g=>!enCoulisses(g.d));if(L.length<10)return"";const min=g=>+String(g.j.mp).split(":")[0]+(+String(g.j.mp).split(":")[1]||0)/60,moy=(A,f)=>A.reduce((s,g)=>s+f(g),0)/A.length,R=L.slice(0,5),
   p=moy(R,g=>+g.j.pts||0),dp=p-moy(L,g=>+g.j.pts||0),dm=moy(R,min)-moy(L,min),sg=v=>(Math.round(v*10)>0?"+":"")+virg(v);
-  return`<p class="mst-d">Tendance : <b>${virg(p)} pts</b> sur 5 matchs (${sg(dp)} par rapport à la saison) · ${sg(dm)} min</p>`}
+  return`<p class="mst-d mtd">Tendance : <b>${virg(p)} pts</b> sur 5 matchs · ${sg(dp)} vs saison · ${sg(dm)} min</p>`}
 function monVideo(g){const i=videoFor({dom:g.ext?g.adv:g.eq,ext:g.ext?g.eq:g.adv},g.d);return i>=0?`<button type="button" class="mchip" data-vp="${i}">▶ Résumé de ce match</button>`:""}
 let monFeu=false;
 function monResume(G,N){let h="";if(PG.ref())h+=monDepuis(G,N);else monVus=new Set();
@@ -83,14 +84,14 @@ function monResume(G,N){let h="";if(PG.ref())h+=monDepuis(G,N);else monVus=new S
   h+=monBloc("Mes actualités",L,"Rien de neuf autour de tes favoris.",tout("actus"));
   const vus=new Set(),P=[];for(const t of monEquipes())for(const d of Object.keys((CAL||{}).jours||{}).sort()){const x=CAL.jours[d].find(x=>(x.ext==t||x.dom==t)&&aSuivre(x));if(x){const k=d+x.dom;if(!vus.has(k)){vus.add(k);P.push({t,x,d})}break}}
   P.sort((a,b)=>String(a.x.dateParis+a.x.heure).localeCompare(String(b.x.dateParis+b.x.heure)));
-  if(P.length)h+=`<h3 class="msec">Prochains matchs</h3><div class="mnp">${P.slice(0,4).map(({t,x})=>`<button type="button" class="mnm" data-team="${esc(t)}">${ecu(x.ext,36)}<span><b>${etatMatch(x)=="encours"?"En cours":esc(String(x.heure||"").replace(":","h"))}</b><small>${esc(shortT(x.ext))} – ${esc(shortT(x.dom))}</small><small>${esc(fdate(x).split(" · ")[0])}</small></span>${ecu(x.dom,36)}</button>`).join("")}</div>`;
+  if(P.length)h+=`<h3 class="msec">Prochains matchs</h3><div class="mnp">${P.slice(0,2).map(({t,x})=>`<button type="button" class="mnm" data-team="${esc(t)}">${ecu(x.ext,26)}<span><b>${etatMatch(x)=="encours"?"En cours":esc(String(x.heure||"").replace(":","h"))}</b><small>${esc(shortT(x.ext))} – ${esc(shortT(x.dom))} · ${esc(fdate(x).split(" · ")[0])}</small></span>${ecu(x.dom,26)}</button>`).join("")}</div>`;
   return h}
 function monJoueurs(){if(!MON.players.length)return`<p class="empty">Tu ne suis pas encore de joueur.</p><button type="button" class="mchip on" data-madd>+ Suivre un joueur</button>`;
   let h=`<h3 class="msec">Mes joueurs</h3>`+(MON.players.length>3?`<input class="in" id="monQ" type="search" autocomplete="off" placeholder="Rechercher mes joueurs" aria-label="Rechercher mes joueurs" value="${esc(monQ)}">`:"");
   h+=MON.players.map(n=>{const k="player|"+n,cache=nsOn()&&!RV.has(k),t=teamOfPlayer(n),p=portraitOf(n);let r,tend="";
     if(cache)r=`<div class="mjm"><span>${ICO.cadenas} Dernier match masqué</span><button type="button" class="mnplus" data-sz="${esc(k)}">Voir son dernier match ›</button></div>`;
     else if(!FEUok){r='<small>Chargement…</small>';if(!monFeu){monFeu=true;ensureFeu().then(()=>{if(FEUok&&view=="mon")monKeep()})}}
-    else{const g=jMatchs(n).find(g=>!enCoulisses(g.d));if(g){r=`<div class="mjm"><span><b class="mbadge">Dernier match</b>${g.ext?"chez les ":"contre les "}${esc(shortT(g.adv))} · ${esc(longDate(g.d))}</span><span class="mjn">${jNb(g.j.pts,"pts")}${jNb(g.j.trb,"reb")}${jNb(g.j.ast,"pd")}</span></div>`;tend=monTendance(n)+monVideo(g)}else r='<small>Aucun match trouvé cette saison.</small>'}
+    else{const g=jMatchs(n).find(g=>!enCoulisses(g.d));if(g){r=`<div class="mjm"><span><b class="mbadge">Dernier match</b>${g.ext?"chez les ":"contre les "}${esc(shortT(g.adv))} · ${esc(new Date(g.d+"T12:00").toLocaleDateString("fr-FR",{day:"numeric",month:"short"}))}</span><span class="mjl"><b>${g.j.pts==null?"–":esc(g.j.pts)}</b> pts <b>${g.j.trb==null?"–":esc(g.j.trb)}</b> reb <b>${g.j.ast==null?"–":esc(g.j.ast)}</b> pd</span></div>`;tend=monTendance(n)+monVideo(g)}else r='<small>Aucun match trouvé cette saison.</small>'}
     return`<article class="mjou" data-mnom="${esc(nrm(n))}"><button type="button" class="mjph" data-player="${esc(n)}" aria-label="Fiche de ${esc(n)}">${avatar(n,t,88)}${p&&p.credit?`<small>${esc(p.auteur||p.credit)}</small>`:""}</button><div><button type="button" class="mth" data-player="${esc(n)}"><b>${esc(n)}</b><i aria-hidden="true">›</i></button>${t?`<p class="mjt">${ecu(t,18)}${esc(t)}</p>`:""}${monStatut(n)}${r}${tend}</div><div class="mjf">${prochain(t)}<button type="button" class="mnplus" data-player="${esc(n)}">Fiche joueur ›</button></div></article>`}).join("");
   const A=seuls(items.filter(o=>!isGrand(o)&&monSujet(o)).sort(byDate)).slice(0,3);
   return h+monBloc("Actu de mes joueurs",A,"Pas d'actu récente dont ils soient le sujet.",tout("actus","joueurs"))}
