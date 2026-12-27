@@ -67,35 +67,14 @@ for k,L2 in DS.items():
 for key,ks in Q.items():
     if len(ks)>1:E.append(f"même histoire sous deux dossiers : {sorted(ks)} ({', '.join(key[0])})")
 # --- Chiffres des comptes rendus : points / rebonds / passes d'un joueur cités dans l'article = feuille de match (calcul local, aucun appel externe) ---
-import unicodedata
-nr=lambda t:re.sub(r"[^a-z ]","",unicodedata.normalize("NFD",t).encode("ascii","ignore").decode().lower().replace("jr.","").replace("iii","")).strip()
-GB={}
-for f in F.values():
-    for e in f["equipes"]:
-        for j in e["joueurs"]:GB.setdefault((frozenset((f["ext"],f["dom"])),f["date"]),{})[nr(j["joueur"])]=j
-KEYS={"points":"pts","rebonds":"trb","passes":"ast","interceptions":"stl","contres":"blk"}
-SKIP=re.compile(r"(à 3 points|sur \d|moyenne|tourne|quart|mi-temps|saison|carrière|série|avance|retard|dernier|précédent|record|en \d+ (min|match))",re.I)
-nverif=0
+sys.path.insert(0,"scripts");import chiffres as CH
+BX=CH.feuilles_par_match(F);nverif=0
+NOMS={"pts":"points","trb":"rebonds","ast":"passes","stl":"interceptions","blk":"contres"}
 for a in A:
-    d=(a.get("date") or "")[:10];eq=a.get("equipes") or []
-    if d<(today-dt.timedelta(days=4)).isoformat() or len(eq)!=2:continue
-    box=None
-    for k in (0,-1,-2):
-        box=GB.get((frozenset(eq),(dt.date.fromisoformat(d)+dt.timedelta(days=k)).isoformat()))
-        if box:break
-    if not box:continue
-    fi=a.get("fiche") or {}
-    txt="\n".join([a.get("titre",""),a.get("resume","")]+[fi.get(k,"") for k in ("quoi","contexte","analyse") if isinstance(fi.get(k),str)]+[c for c in (fi.get("chiffres") or []) if isinstance(c,str)])
-    for m in re.finditer(r"([A-ZÉ][\w'’\.\-]+(?: [A-ZÉ][\w'’\.\-]+)*)(?:,| avec| à| a| :| \()? ?(\d{1,2}) (points|rebonds|passes|interceptions|contres)",txt):
-        ctx=txt[max(0,m.start()-30):m.end()+25]
-        if SKIP.search(ctx) or re.search(r"\d",m.group(1)):continue
-        nm=nr(m.group(1));cand=box.get(nm)
-        if cand is None and nm:
-            cs=[j for n,j in box.items() if n.endswith(nm.split()[-1])];cand=cs[0] if len(cs)==1 else None
-        k=KEYS[m.group(3)]
-        if cand is None or cand.get(k) is None:continue
-        nverif+=1
-        if cand[k]!=int(m.group(2)):W.append(f"chiffre différent de la feuille : {a['id']} « {m.group(0)} » (feuille : {cand['joueur']} {cand[k]})")
+    if str(a.get("date") or "")[:10]<(today-dt.timedelta(days=4)).isoformat():continue
+    n,principaux,contexte=CH.ecarts(a,BX);nverif+=n
+    for x in principaux+contexte:
+        W.append(f"chiffre différent de la feuille : {a['id']} « {x[0]} » ({NOMS[x[2]]} : {x[1]} {x[4]})")
 try:
     V=L("videos/recentes.json")
     if V.get("erreurs"):W.append(f"vidéos : {V['erreurs']} erreur(s) de flux")

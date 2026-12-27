@@ -46,6 +46,16 @@ def main():
         jours = {}   # calendrier illisible : les contrôles de score attendent, les autres s'appliquent
     demain = (dt.datetime.now(ZoneInfo("Europe/Paris")).date() + dt.timedelta(days=1)).isoformat()
     Q = {a["id"]: r for a in A if a.get("id") and (r := juge(a, jours, demain))}
+    try:                 # feuilles illisibles : ce contrôle attend, les autres s'appliquent
+        sys.path.insert(0, str(R / "scripts"))
+        import chiffres          # ici : son absence ne doit pas désactiver les autres contrôles
+        F = json.loads((R / "stats/feuilles.json").read_text(encoding="utf-8"))["matchs"]
+        B = chiffres.feuilles_par_match(F)
+        for a in A:
+            if a.get("id") and a["id"] not in Q and chiffres.points_faux(a, B, F):
+                Q[a["id"]] = "points d'un joueur différents de la feuille de match"
+    except Exception as e:
+        print(f"ALERTE quarantaine : chiffres des joueurs non contrôlés ({type(e).__name__})")
     # garde-fou : une règle qui écarterait une grande partie du site est suspecte, on alerte sans rien cacher
     if len(Q) > max(5, len(A) // 5):
         print(f"ALERTE quarantaine : {len(Q)} articles sur {len(A)}, rien n'est écarté, à vérifier")

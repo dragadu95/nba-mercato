@@ -27,7 +27,15 @@ const phAn=x=>{if(!x)return 0;const m=/20[12]\d/.exec(String(x.date||""))||/(?:^
 const phFac=x=>/villanova|ucla|duke|kentucky|kansas|gonzaga|arkansas|alabama|michigan|arizona|baylor|auburn|tennessee|uconn|connecticut|north carolina|wildcats|bruins|ncaa|college|university|nike hoop|mcdonald/i.test(x&&x.titre||"")||/neon tommy/i.test(x&&x.auteur||"");
 const phRang=x=>phFac(x)?0:phAn(x)||1;
 /* les plus récentes d'abord ; à défaut, les autres */
-function phPool(o){for(const j of o&&o.joueurs||[]){const L=photosOf(j);if(!L.length)continue;
+/* les joueurs que le titre affiché nomme, dans l'ordre du titre : ce sont les sujets de l'image.
+   Titre sans nom de joueur : l'ordre de l'article (le principal en premier). */
+function sujets(o){const J=(o&&o.joueurs)||[],n=t=>" "+String(t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim()+" ",T=n(o&&o.titre);
+  const pos=j=>{const c=n(j).replace(/ (jr|sr|ii|iii|iv) $/," "),i=T.indexOf(c);if(i>=0)return i;
+    const d=c.trim().split(" ").pop(),k=T.indexOf(" "+d+" ");return J.some(x=>x!==j&&n(x).replace(/ (jr|sr|ii|iii|iv) $/," ").endsWith(" "+d+" "))?-1:k};
+  /* « Sans Brunson… », « Butler toujours absent » : un absent n'illustre pas l'article à la place des autres */
+  const absent=i=>/ (sans|ni|prive de|privee de|prives de)$/.test(T.slice(0,i))||/^ (?:[a-z]+ ){0,3}?(toujours absente? |absente? |forfait )/.test(T.slice(i));
+  const L=J.map(j=>[pos(j),j]).filter(x=>x[0]>=0&&!absent(x[0])).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);return !L.length?J:L.includes(J[0])?[J[0],...L.filter(x=>x!==J[0])]:L}   /* le choix de la rédaction prime s’il est nommé */
+function phPool(o){for(const j of sujets(o)){const L=photosOf(j);if(!L.length)continue;
     const max=Math.max(...L.map(phRang)),R=L.filter(x=>phRang(x)>=Math.max(max-1,Math.min(max,1))),q=portraitOf(j),A=R.filter(x=>!q||x.lien!=q.lien);
     return(A.length?A:R).sort((a,b)=>phRang(b)-phRang(a))}
   return[]}
@@ -43,7 +51,7 @@ const szImg=o=>!!o&&szProt(o.date)&&!RV.has(o.id)&&(o.genre=="recap"||szSens(o))
 function media(o,cls,label){if(szImg(o))return{h:teamVis((o.equipes||[]).slice(0,2),cls,label,o.id),p:null};const p=o&&o.photo;if(p&&okUrl(p.url))return{h:`<span class="${cls}">${phImg(p)}</span>`,p};
   const pt=libreOf(o);if(pt)return{h:`<span class="${cls}">${phImg(pt)}</span>`,p:pt};
   const sl=(isGrand(o)||o.une)&&(o.equipes||[]).map(t=>SAL[t]).find(x=>x&&okUrl(x.url)&&x.credit);if(sl)return{h:`<span class="${cls}">${phImg(sl)}</span>`,p:sl};
-  const T=(o&&o.equipes||[]).filter(t=>COL[t]);if(T.length)return{h:teamVis(T.length>1&&!/match/.test((o.categories||[]).join(" "))?T.slice(0,1):T,cls,label,o.id,(o.joueurs||[])[0]),p:null};
+  const T=(o&&o.equipes||[]).filter(t=>COL[t]);if(T.length)return{h:teamVis(T.length>1&&!/match/.test((o.categories||[]).join(" "))?T.slice(0,1):T,cls,label,o.id,sujets(o)[0]),p:null};
   if(o&&isGrand(o)&&bank.length){const b=bank[hsh(o.id)%bank.length];return{h:`<span class="${cls}">${phImg(b)}</span>`,p:b}}
   return{h:"",p:null}}
 /* portraits (photothèque, licence libre vérifiée) */
@@ -70,7 +78,7 @@ const jImg=(p,w,alt)=>`<img src="${esc(sized(p.url,w))}" data-full="${esc(p.url)
 function photosOf(n){const f=PT[n];if(!f)return[];const L=[f.portrait,f.aucune?null:f,...(Array.isArray(f.autres)?f.autres:[])],seen=new Set();
   return L.filter(x=>{if(!x||!okUrl(x.url)||!x.credit)return false;const k=String(x.titre||x.lien).replace(/_/g," ").replace(/\s*\((cropped[^)]*|\d)\)/gi,"").toLowerCase();return!seen.has(k)&&seen.add(k)})}
 /* petite vignette : le portrait (visage bien visible) s'il est au moins aussi récent que la photo en match */
-function thumb(o){if(szImg(o))return"";let p=libreOf(o);const q=p&&portraitOf(p.joueur||(o.joueurs||[])[0]);if(q&&q.credit&&phRang(q)>=phRang(p))p=q;const n=p&&(p.joueur||(o.joueurs||[])[0]);if(!p)return"";
+function thumb(o){if(szImg(o))return"";let p=libreOf(o);const q=p&&portraitOf(p.joueur||sujets(o)[0]);if(q&&q.credit&&phRang(q)>=phRang(p))p=q;const n=p&&(p.joueur||sujets(o)[0]);if(!p)return"";
   return `<span class="vg" title="${esc(p.credit)}">${jImg(p,250,n)}<small>${esc([p.auteur,p.licence].filter(Boolean).join(" · ").slice(0,60))}</small></span>`}
 const hasPlayer=n=>photosOf(n).length>0||items.some(o=>(o.joueurs||[]).includes(n));
 let EFF={};
