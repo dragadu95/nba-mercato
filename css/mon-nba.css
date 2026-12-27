@@ -1,9 +1,6 @@
 /* Mon NBA : favoris gardés sur l'appareil, sans compte */
 .mon{margin:18px auto 6px}.mon .sec-h h2 span{color:var(--o)}
 .monbar{display:flex;justify-content:space-between;align-items:center;width:100%;min-height:44px;margin:10px 0 0;padding:0 14px;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;font-size:14px}.monbar b{font:800 16px/1 var(--cond);text-transform:uppercase}.monbar span:last-child{color:var(--otxt);font-weight:800}
-.monh{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:6px 0 14px;padding:18px 16px;border-radius:18px;background:linear-gradient(135deg,color-mix(in srgb,var(--tc) 55%,#0c0d0f),#0c0d0f);color:#f1f0ec}
-.monh h2{font:800 34px/1 var(--cond);text-transform:uppercase;margin:0}.monh h2 span{color:var(--o)}.monh p{margin:4px 0 0;font-size:14px;color:#d6d4ce}
-.monh .mchip{background:#f1f0ec;color:#111;border-color:#f1f0ec}
 .mon-in{background:var(--card);border:1px dashed var(--line);border-radius:14px;padding:14px;margin:0 0 12px}.mon-in b{font:800 18px/1.1 var(--cond);text-transform:uppercase}.mon-in p{margin:6px 0 0;font-size:14px;color:var(--mut)}
 .mst{display:flex;gap:12px;overflow-x:auto;padding:4px 0 10px;margin:0}
 .mst4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:6px 0}.mst4 .msec2{grid-column:1/-1;margin:0;font:800 15px/1 var(--cond);text-transform:uppercase;letter-spacing:.04em}
@@ -18,8 +15,6 @@
 .mon-cta b{font:800 20px/1 var(--cond);text-transform:uppercase}.mon-cta span{font-size:14px}.mon-cta em{font-style:normal;font-size:12px;color:var(--mut)}
 .mg{display:flex;justify-content:space-between;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:9px 12px;margin:0 0 6px;font-size:14px}
 .mg b{font:800 17px/1 var(--cond);text-transform:uppercase}.mg span{color:var(--mut);text-align:right}
-.mdv{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:2px 14px}.mdv .fpn{margin:8px 0}
-.mdv-l{display:flex;align-items:center;gap:8px;width:100%;min-height:44px;padding:8px 0;border:0;border-bottom:1px solid var(--line);background:none;color:inherit;font:600 13px/1.4 inherit;text-align:left}.mdv-l:last-child{border-bottom:0}button.mdv-l{cursor:pointer}.mdv-l b{flex:none;color:var(--otxt);font-weight:800}.mdv-l span{flex:1}
 .mteam .mdv-l,.mjou .mdv-l{border-bottom:0;border-top:1px solid var(--line)}.mst-d{margin:6px 0;font-size:13px;color:var(--mut)}.mst-d.off{color:var(--otxt);font-weight:700}.mst-d a{color:inherit}
 .mforme{display:inline-flex;gap:4px}.mforme i{font:800 12px/22px var(--cond);font-style:normal;width:22px;text-align:center;border-radius:6px;border:1px solid var(--line)}.mforme i.v{background:var(--o);border-color:var(--o);color:#111}
 .evl{display:block;margin-top:4px;font-size:12px;font-weight:700;color:var(--otxt)}
@@ -35,3 +30,45 @@ button.plien{border:0;background:none;padding:0;margin:0;color:inherit;font:inhe
 .mchip.on{background:var(--o);border-color:var(--o);color:#111}
 .mpl{display:flex;gap:8px;margin:0 0 8px}.mpl .in{flex:1}.merr{color:var(--otxt);font-size:13px;margin:0 0 8px}
 .mrst{margin-top:16px;background:none;border:0;color:var(--mut);text-decoration:underline;font-size:13px;min-height:36px}
+
+/* Mon NBA en quatre onglets */
+.mon{max-width:680px}
+.monh{display:flex;align-items:center;gap:8px;margin:2px 0 10px}.monh>div{flex:1;min-width:0}
+.monh h2{font:800 40px/1 var(--cond);font-style:italic;text-transform:uppercase;margin:0}.monh h2 span{color:var(--o)}.monh p{margin:2px 0 0;font-size:13px;color:var(--mut)}
+.mnico{width:44px;height:44px;display:grid;place-items:center;background:none;border:0;color:inherit;cursor:pointer}
+.mnadd{min-height:40px;padding:0 14px;border-radius:10px;border:1.5px solid var(--o);background:none;color:var(--otxt);font-weight:800;cursor:pointer}
+.mntabs{position:sticky;top:56px;z-index:12;display:grid;grid-template-columns:repeat(4,1fr);gap:2px;margin:2px 0 4px;padding:3px;background:var(--card);border:1px solid var(--line);border-radius:12px}
+.mntabs button{min-height:40px;border:0;border-radius:9px;background:none;color:inherit;font-weight:700;font-size:13.5px;cursor:pointer}.mntabs button[aria-selected=true]{background:var(--o);color:#111}
+.mon h3.msec{display:flex;align-items:baseline;justify-content:space-between;gap:8px;font:800 italic 21px/1.05 var(--cond);text-transform:none;letter-spacing:0;margin:16px 0 8px}.mon h3.msec small{font:600 12px "Manrope",sans-serif;font-style:normal;color:var(--mut);text-align:right}
+.med h3.msec{font-size:17px}
+.mnplus{background:none;border:0;padding:0;min-height:32px;color:var(--otxt);font:700 13px "Manrope",sans-serif;cursor:pointer;white-space:nowrap}.mnplus.fin{display:block;margin-left:auto;min-height:40px}
+.mnl,.mdv{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:0 10px}.mdv .fpn{margin:8px 0}
+.mdv-l{display:flex;align-items:center;gap:10px;width:100%;min-height:64px;padding:8px 0;border:0;border-bottom:1px solid var(--line);background:none;color:inherit;font:700 14px/1.3 "Manrope",sans-serif;text-align:left}.mdv-l:last-child{border-bottom:0}button.mdv-l{cursor:pointer}
+.mdv-l>span:not(.mnv):not(.vg){flex:1;min-width:0}.mdv-l>i{font-style:normal;color:var(--mut);font-size:20px}.mdv-l small{display:block;margin-top:2px;font-size:12px;font-weight:600;color:var(--mut)}
+.mbadge{display:block;width:max-content;margin-bottom:3px;padding:1px 6px;border-radius:4px;background:var(--card2);color:var(--mut);font:800 10px/1.5 "Manrope",sans-serif;text-transform:uppercase;letter-spacing:.04em}.mbadge.bl{background:#8a2f2f;color:#fff}.mbadge.ma{background:#1f7a4d;color:#fff}
+.mnv,.mon .vg{flex:none;width:92px;height:62px;border-radius:10px;overflow:hidden;background:var(--card2);display:flex;align-items:center;justify-content:center;gap:4px;position:relative}.mnv i{font-style:normal;color:var(--mut)}.mnv.play{color:var(--o);font-size:22px}
+.mon .vg img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}.mon .vg small{position:absolute;left:0;right:0;bottom:0;margin:0;padding:1px 3px;background:#000a;color:#eee;font:500 8px/1.3 "Manrope",sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mna{display:flex;align-items:flex-end;border-bottom:1px solid var(--line)}.mna:last-child{border-bottom:0}
+.mna-o{flex:1;min-width:0;display:flex;gap:10px;align-items:center;padding:9px 0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.mna-t{flex:1;min-width:0}.mna-t>b{display:block;font-size:14.5px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.mna-t small{display:block;margin-top:4px;font-size:12px;color:var(--mut)}
+.mnsz{display:block;margin-top:2px;font-size:12px;font-weight:600;color:var(--mut)}
+.mna-s{flex:none;width:36px;height:44px;border:0;background:none;color:var(--mut);cursor:pointer}.mna-s[aria-pressed=true]{color:var(--o)}.mna-s[aria-pressed=true] path{fill:currentColor}
+.mna.mnu .mna-o{flex-direction:column;align-items:stretch;gap:6px;position:relative}.mnh-ph{display:block;position:relative;width:100%;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:var(--card2)}.mnh-ph img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}.mna.mnu .mna-t>b{font-size:17px}
+.mncr{font-size:10px;color:var(--mut);margin-top:-4px}
+.mnp{display:grid;gap:8px}.mnm{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;padding:10px 22px;background:var(--card);border:1px solid var(--line);border-radius:14px;color:inherit;font:inherit;cursor:pointer}.mnm span{display:grid;text-align:center}.mnm b{font:800 22px/1.1 var(--cond)}.mnm small{color:var(--mut);font-size:12px}
+.mnf{display:flex;gap:8px;margin:0 0 8px}.mnf button{flex:1;min-height:40px;padding:0 8px;border-radius:10px;border:1px solid var(--line);background:none;color:inherit;font-weight:700;font-size:13px;cursor:pointer;white-space:nowrap}.mnf.petit{overflow-x:auto}.mnf.petit button{border-radius:99px;min-height:36px;font-size:12px}.mnf button[aria-pressed=true]{background:var(--o);border-color:var(--o);color:#111}
+.mnmore{display:block;margin:10px auto 0;min-height:44px}.mnvids{display:grid;gap:12px}
+#monQ{width:100%;margin:0 0 10px;min-height:44px}
+.mon .mteam{border-left-width:1px;padding:10px 12px 2px}.mon .mteam .mth b small{display:block;font:600 12px "Manrope",sans-serif;color:var(--mut)}.mon .mteam .mth i,.mon .mjou .mth i{color:var(--mut);font-size:22px}
+.mon .mteam .mtl.nx{grid-template-columns:auto 1fr auto}
+.mon .mjou{display:grid;grid-template-columns:88px minmax(0,1fr);gap:4px 12px;padding:10px 12px 4px}
+.mjph{display:block;align-self:start;padding:0;border:0;background:none;color:inherit;cursor:pointer}.mjph .av{display:flex;align-items:center;justify-content:center;width:88px;height:112px;border-radius:12px}.mjph small{display:block;margin-top:2px;font-size:8px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mon .mjou .mth{min-height:32px}.mjt{display:flex;align-items:center;gap:6px;margin:0;font-size:12.5px;color:var(--mut)}.mon .mjou .mst-d{margin:3px 0}
+.mjm{padding:6px 0;border-top:1px solid var(--line);font-size:12.5px}.mjm>span{display:block}.mjm .mbadge{display:inline-block;margin:0 6px 0 0}.mon .mjm .mjn{display:grid;border:0;margin:4px 0 0;padding:0}.mon .mjm .mjn b{font-size:22px}
+.mjf{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:8px;border-top:1px solid var(--line);font-size:12.5px}.mon .mjf .mtl{display:flex;flex-wrap:wrap;gap:6px;border:0;padding:6px 0;margin:0}.mon .mjf .mtl small{grid-column:auto}.mjf>.mnplus{margin-left:auto}
+.mon .mst{gap:10px;margin:0 0 4px}
+@media(max-width:380px){.mnv,.mon .vg{width:76px;height:54px}.mnv.duo svg{width:24px;height:auto}}
+.mon .mteam .mdv-l{min-height:44px;font-weight:600;font-size:13px;align-items:center}.mon .mteam .mdv-l b{flex:none;min-width:62px;font-size:11px;font-weight:800;text-transform:uppercase;color:var(--otxt)}
+.mon h3.msec>small{flex:none}
+.mon .mjf .mtl{flex:1;min-width:0}.mjf>.mnplus{flex:none}
+.mon .mjou[hidden]{display:none}
