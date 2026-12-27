@@ -1,0 +1,107 @@
+/* Mon NBA : favoris gardés sur l'appareil, sans compte */
+.mon{margin:18px auto 6px}.mon .sec-h h2 span{color:var(--o)}
+.monbar{display:flex;justify-content:space-between;align-items:center;width:100%;min-height:44px;margin:10px 0 0;padding:0 14px;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;font-size:14px}.monbar b{font:800 16px/1 var(--cond);text-transform:uppercase}.monbar span:last-child{color:var(--otxt);font-weight:800}
+.mon-in{background:var(--card);border:1px dashed var(--line);border-radius:14px;padding:14px;margin:0 0 12px}.mon-in b{font:800 18px/1.1 var(--cond);text-transform:uppercase}.mon-in p{margin:6px 0 0;font-size:14px;color:var(--mut)}
+.mst{display:flex;gap:12px;overflow-x:auto;padding:4px 0 10px;margin:0}
+.mst4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:6px 0}.mst4 .msec2{grid-column:1/-1;margin:0;font:800 15px/1 var(--cond);text-transform:uppercase;letter-spacing:.04em}
+.mst4 div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 6px;text-align:center}.mst4 b{display:block;font:800 26px/1 var(--cond);color:var(--otxt)}.mst4 span{font-size:12px;color:var(--mut)}
+.mgs{display:flex;gap:8px;overflow-x:auto}.mgc{flex:none;width:150px;display:grid;gap:3px;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--tc);border-radius:12px;padding:10px 12px}.mgc b{font:800 19px/1 var(--cond);text-transform:uppercase}.mgc span{font-size:14px}.mgc em{font-style:normal;font-size:12px;color:var(--mut)}
+.med{margin-top:18px;border:1px solid var(--line);border-radius:14px;padding:4px 14px 14px;background:var(--card)}.med summary{min-height:44px;display:flex;align-items:center;font:800 16px/1 var(--cond);text-transform:uppercase;cursor:pointer}
+.sgl{display:grid;gap:6px;margin:8px 0}.sgh{font:800 12px/1 var(--cond);text-transform:uppercase;letter-spacing:.06em;color:var(--mut);margin:12px 0 0}
+.sg{display:flex;align-items:center;gap:10px;min-height:52px;width:100%;text-align:left;padding:8px 12px;background:var(--card);border:1px solid var(--line);border-radius:12px;color:var(--ink)}
+.sg:hover,.sg:focus-visible{border-color:var(--o)}.sgt{display:grid;flex:1}.sgt b{font-size:15px}.sgt small{color:var(--mut);font-size:12px}.sg mark{background:none;color:var(--otxt);font-weight:800}.sg>span:last-child{color:var(--mut);font-size:20px}
+.mon-s{font-size:13px;color:var(--mut);margin:-2px 0 10px}
+.mon-cta{display:grid;gap:4px;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1px dashed var(--line);border-radius:16px;padding:14px 16px}
+.mon-cta b{font:800 20px/1 var(--cond);text-transform:uppercase}.mon-cta span{font-size:14px}.mon-cta em{font-style:normal;font-size:12px;color:var(--mut)}
+.mg{display:flex;justify-content:space-between;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:9px 12px;margin:0 0 6px;font-size:14px}
+.mg b{font:800 17px/1 var(--cond);text-transform:uppercase}.mg span{color:var(--mut);text-align:right}
+.mteam .mdv-l,.mjou .mdv-l{border-bottom:0;border-top:1px solid var(--line)}.mst-d{margin:6px 0;font-size:13px;color:var(--mut)}.mst-d.off{color:var(--otxt);font-weight:700}.mst-d a{color:inherit}
+.mforme{display:inline-flex;gap:4px}.mforme i{font:800 12px/22px var(--cond);font-style:normal;width:22px;text-align:center;border-radius:6px;border:1px solid var(--line)}.mforme i.v{background:var(--o);border-color:var(--o);color:#111}
+.evl{display:block;margin-top:4px;font-size:12px;font-weight:700;color:var(--otxt)}
+.evb ol{list-style:none;margin:0 0 14px;padding:0 0 0 14px;border-left:2px solid var(--line)}.evb li button,.evb li.ici{display:block;width:100%;min-height:44px;padding:8px 0;border:0;background:none;color:inherit;font:inherit;text-align:left}.evb li button{cursor:pointer}.evb b{display:block;font-size:12px;color:var(--otxt)}.evb span{display:block;font-size:14px;font-weight:600}.evb li.ici span{color:var(--mut)}.evb small{font-size:12px;color:var(--mut)}
+.wintro{font-weight:700;margin:4px 0 10px}.wc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin:12px 0}.wc header{display:flex;align-items:center;gap:12px}.wc header>div{flex:1;min-width:0}.wc h4{font:800 19px/1.15 var(--cond);margin:0}.wc p{margin:8px 0;font-size:14px;line-height:1.45}.wc header p{margin:2px 0;font-size:13px;color:var(--mut)}.wc .wv{text-align:right;max-width:110px}.wv b{display:block;font:800 24px/1 var(--cond);color:var(--otxt)}.wv small{display:block;font-size:11px;line-height:1.25}.wc .wq,.wc .wcr{font-size:12px;color:var(--mut)}.wcr a{color:inherit}.wb{display:flex;gap:8px;flex-wrap:wrap}.wb .mchip{min-height:44px}
+.wap button{display:flex;flex:none;width:min(78vw,320px);scroll-snap-align:start;align-items:center;gap:10px;min-height:56px;padding:8px 12px;background:var(--card);border:1px solid var(--line);border-radius:14px;color:inherit;font:inherit;text-align:left;cursor:pointer}.wap button>span:not(.av){flex:1;min-width:0}.wap .av{flex:none}.wap b,.wap small{display:block}.wap small{font-size:12px;color:var(--mut)}.wap em{font:800 20px var(--cond);font-style:normal;color:var(--otxt);text-align:right}.wap em small{font-size:11px;font-weight:600;line-height:1.2;max-width:96px;margin-left:auto}
+.sttabs{gap:6px}.sttabs button{min-width:0;padding-left:4px;padding-right:4px;font-size:12.5px;letter-spacing:0}
+button.plien{border:0;background:none;padding:0;margin:0;color:inherit;font:inherit;text-align:left;cursor:pointer;min-height:32px;text-decoration:underline;text-decoration-color:var(--o);text-underline-offset:3px}button.pn{display:flex;align-items:center;gap:8px}.tsuivre{margin:8px 0}.tsuivre button{min-height:44px}
+.mon h3.msec{font:800 15px/1 var(--cond);text-transform:uppercase;letter-spacing:.04em;margin:18px 0 8px}
+.mchips{display:flex;flex-wrap:wrap;gap:6px}
+.mchip[data-mt]::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--tc);margin-right:7px;vertical-align:-1px;box-shadow:0 0 0 1px #8884}
+.mchip{min-height:36px;border-radius:99px;border:1px solid var(--line);background:transparent;color:var(--ink);font-weight:700;font-size:13px;padding:0 12px}
+.mchip.on{background:var(--o);border-color:var(--o);color:#111}
+.mpl{display:flex;gap:8px;margin:0 0 8px}.mpl .in{flex:1}.merr{color:var(--otxt);font-size:13px;margin:0 0 8px}
+.mrst{margin-top:16px;background:none;border:0;color:var(--mut);text-decoration:underline;font-size:13px;min-height:36px}
+
+/* Mon NBA en quatre onglets */
+.mon{max-width:680px}
+.monh{display:flex;align-items:center;gap:8px;margin:2px 0 10px}.monh>div{flex:1;min-width:0}
+.monh h2{font:800 40px/1 var(--cond);font-style:italic;text-transform:uppercase;margin:0}.monh h2 span{color:var(--o)}.monh p{margin:2px 0 0;font-size:13px;color:var(--mut)}
+.mnico{width:44px;height:44px;display:grid;place-items:center;background:none;border:0;color:inherit;cursor:pointer}
+.mnadd{min-height:40px;padding:0 14px;border-radius:10px;border:1.5px solid var(--o);background:none;color:var(--otxt);font-weight:800;cursor:pointer}
+.mntabs{position:sticky;top:56px;z-index:12;display:grid;grid-template-columns:repeat(4,1fr);gap:2px;margin:2px 0 4px;padding:3px;background:var(--card);border:1px solid var(--line);border-radius:12px}
+.mntabs button{min-height:40px;border:0;border-radius:9px;background:none;color:inherit;font-weight:700;font-size:13.5px;cursor:pointer}.mntabs button[aria-selected=true]{background:var(--o);color:#111}
+.mon h3.msec{display:flex;align-items:baseline;justify-content:space-between;gap:8px;font:800 italic 21px/1.05 var(--cond);text-transform:none;letter-spacing:0;margin:16px 0 8px}.mon h3.msec small{font:600 12px "Manrope",sans-serif;font-style:normal;color:var(--mut);text-align:right}
+.med h3.msec{font-size:17px}
+.mnplus{background:none;border:0;padding:0;min-height:32px;color:var(--otxt);font:700 13px "Manrope",sans-serif;cursor:pointer;white-space:nowrap}.mnplus.fin{display:block;margin-left:auto;min-height:40px}
+.mnl,.mdv{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:0 10px}.mdv .fpn{margin:8px 0}
+.mdv-l{display:flex;align-items:center;gap:10px;width:100%;min-height:64px;padding:8px 0;border:0;border-bottom:1px solid var(--line);background:none;color:inherit;font:700 14px/1.3 "Manrope",sans-serif;text-align:left}.mdv-l:last-child{border-bottom:0}button.mdv-l{cursor:pointer}
+.mdv-l>span:not(.mnv):not(.vg){flex:1;min-width:0}.mdv-l>i{font-style:normal;color:var(--mut);font-size:20px}.mdv-l small{display:block;margin-top:2px;font-size:12px;font-weight:600;color:var(--mut)}
+.mbadge{display:block;width:max-content;margin-bottom:3px;padding:1px 6px;border-radius:4px;background:var(--card2);color:var(--mut);font:800 10px/1.5 "Manrope",sans-serif;text-transform:uppercase;letter-spacing:.04em}.mbadge.bl{background:#8a2f2f;color:#fff}.mbadge.ma{background:#1f7a4d;color:#fff}
+.mnv,.mon .vg{flex:none;width:92px;height:62px;border-radius:10px;overflow:hidden;background:var(--card2);display:flex;align-items:center;justify-content:center;gap:4px;position:relative}.mnv i{font-style:normal;color:var(--mut)}.mnv.play{color:var(--o);font-size:22px}
+.mon .vg img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}.mon .vg small{position:absolute;left:0;right:0;bottom:0;margin:0;padding:1px 3px;background:#000a;color:#eee;font:500 8px/1.3 "Manrope",sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mna{display:flex;align-items:flex-end;border-bottom:1px solid var(--line)}.mna:last-child{border-bottom:0}
+.mna-o{flex:1;min-width:0;display:flex;gap:10px;align-items:center;padding:9px 0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.mna-t{flex:1;min-width:0}.mna-t>b{display:block;font-size:14.5px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.mna-t small{display:block;margin-top:4px;font-size:12px;color:var(--mut)}
+.mnsz{display:block;margin-top:2px;font-size:12px;font-weight:600;color:var(--mut)}
+.mna-s{flex:none;width:36px;height:44px;border:0;background:none;color:var(--mut);cursor:pointer}.mna-s[aria-pressed=true]{color:var(--o)}.mna-s[aria-pressed=true] path{fill:currentColor}
+.mna.mnu .mna-o{flex-direction:column;align-items:stretch;gap:6px;position:relative}.mnh-ph{display:block;position:relative;width:100%;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:var(--card2)}.mnh-ph img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}.mna.mnu .mna-t>b{font-size:17px}
+.mncr{font-size:10px;color:var(--mut);margin-top:-4px}
+.mnp{display:grid;gap:8px}.mnm{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;padding:10px 22px;background:var(--card);border:1px solid var(--line);border-radius:14px;color:inherit;font:inherit;cursor:pointer}.mnm span{display:grid;text-align:center}.mnm b{font:800 22px/1.1 var(--cond)}.mnm small{color:var(--mut);font-size:12px}
+.mnf{display:flex;gap:8px;margin:0 0 8px}.mnf button{flex:1;min-height:40px;padding:0 8px;border-radius:10px;border:1px solid var(--line);background:none;color:inherit;font-weight:700;font-size:13px;cursor:pointer;white-space:nowrap}.mnf.petit{overflow-x:auto}.mnf.petit button{border-radius:99px;min-height:36px;font-size:12px}.mnf button[aria-pressed=true]{background:var(--o);border-color:var(--o);color:#111}
+.mnmore{display:block;margin:10px auto 0;min-height:44px}.mnvids{display:grid;gap:12px}
+#monQ{width:100%;margin:0 0 10px;min-height:44px}
+.mon .mteam{border-left-width:1px;padding:10px 12px 2px}.mon .mteam .mth b small{display:block;font:600 12px "Manrope",sans-serif;color:var(--mut)}.mon .mteam .mth i,.mon .mjou .mth i{color:var(--mut);font-size:22px}
+.mon .mteam .mtl.nx{grid-template-columns:auto 1fr auto}
+.mon .mjou{display:grid;grid-template-columns:88px minmax(0,1fr);gap:4px 12px;padding:10px 12px 4px}
+.mjph{display:block;align-self:start;padding:0;border:0;background:none;color:inherit;cursor:pointer}.mjph .av{display:flex;align-items:center;justify-content:center;width:88px;height:112px;border-radius:12px}.mjph small{display:block;margin-top:2px;font-size:8px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mon .mjou .mth{min-height:32px}.mjt{display:flex;align-items:center;gap:6px;margin:0;font-size:12.5px;color:var(--mut)}.mon .mjou .mst-d{margin:3px 0}
+.mjm{padding:6px 0;border-top:1px solid var(--line);font-size:12.5px}.mjm>span{display:block}.mjm .mbadge{display:inline-block;margin:0 6px 0 0}.mon .mjm .mjn{display:grid;border:0;margin:4px 0 0;padding:0}.mon .mjm .mjn b{font-size:22px}
+.mjf{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:8px;border-top:1px solid var(--line);font-size:12.5px}.mon .mjf .mtl{display:flex;flex-wrap:wrap;gap:6px;border:0;padding:6px 0;margin:0}.mon .mjf .mtl small{grid-column:auto}.mjf>.mnplus{margin-left:auto}
+.mon .mst{gap:10px;margin:0 0 4px}
+@media(max-width:380px){.mnv,.mon .vg{width:76px;height:54px}.mnv.duo svg{width:24px;height:auto}}
+.mon .mteam .mdv-l{min-height:44px;font-weight:600;font-size:13px;align-items:center}.mon .mteam .mdv-l b{flex:none;min-width:62px;font-size:11px;font-weight:800;text-transform:uppercase;color:var(--otxt)}
+.mon h3.msec>small{flex:none}
+.mon .mjf .mtl{flex:1;min-width:0}.mjf>.mnplus{flex:none}
+.mon .mjou[hidden]{display:none}
+/* au plus près des maquettes */
+.mon .strail.mst{gap:12px;margin:0 -16px 6px;padding:4px 16px 6px}.mon .mst .sb{width:68px;color:var(--ink);font-weight:700;font-size:12.5px}
+.mon .mst .ring{background:var(--o);padding:2.5px}.mon .mst .sb.seen .ring{background:#4a4b50}.mon .mst .in{background:#141518;border-color:var(--bg)}.mon .mst .in:not(.eqp){background:var(--t1,#26272c)}
+.mntabs{gap:0}.mntabs button{font-size:14.5px;border-radius:9px}.mntabs button[aria-selected=false]+button[aria-selected=false]{box-shadow:-1px 0 0 var(--line)}
+.mon h3.msec{font:800 20px/1.15 "Manrope",sans-serif;font-style:normal;margin:16px 0 10px}
+.mnpan[data-t=resume]>h3.msec:first-of-type,.mnpan[data-t=actus] h3.msec:not(:first-child){font:800 italic 22px/1.1 var(--cond)}
+.med h3.msec{font-size:16px}
+.mon .vg,.mnv{width:112px;height:74px}.mna-t>b,.mdv-l>span:not(.mnv):not(.vg){font-weight:800;font-size:14.5px}.mdv-l{min-height:84px}
+.mnl .mna.mnu{display:block;position:relative;margin:0 -10px;border-radius:16px 16px 0 0;overflow:hidden}.mna.mnu .mna-o{width:100%;padding:0 0 10px;gap:8px}.mna.mnu .mnh-ph{border-radius:0;aspect-ratio:16/10}.mna.mnu .mna-t{padding:0 44px 0 12px}.mna.mnu .mncr{margin:-4px 12px 0}.mna.mnu .mna-s{position:absolute;right:6px;bottom:8px}
+/* barre du prochain match */
+.mon .mnm{padding:14px 26px}.mnm span{flex:1;margin:0 14px;border-left:1px solid var(--line);border-right:1px solid var(--line)}.mnm b{font-size:28px}.mnm small{font-size:13px}
+/* fiches joueurs */
+.mon .mjou{grid-template-columns:110px minmax(0,1fr);gap:0 10px;padding:10px 10px 0;border-left-width:1px;border-color:var(--line)}
+.mjph .av{width:110px;height:100%;min-height:150px;max-height:176px;border-radius:12px;box-shadow:none;font-size:34px}.mjph{align-self:stretch}
+.mon .mjou .mth{min-height:28px}.mon .mjou .mth b{font:800 17px/1.15 "Manrope",sans-serif}.mjt{margin:1px 0}.mon .mjou .mst-d{margin:2px 0;font-size:12px;line-height:1.35}
+.mon .mjm{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:2px 6px;padding:6px 0;margin-top:4px;border-top:1px solid var(--line)}.mjm>span:first-child{font-size:12px;color:var(--mut)}.mon .mjm .mbadge{display:block;width:max-content;margin:0 0 2px}
+.mon .mjm .mjl{display:flex;gap:9px;margin:0;font-size:10px;font-weight:700;text-transform:uppercase}.mon .mjm .mjl b{margin:0;font-size:22px}
+.mjm.lock>span{display:flex;align-items:center;gap:6px;color:var(--ink)!important;font-weight:700}
+.mon .mjou .mst-d.mtd{border-top:1px solid var(--line);padding-top:5px;margin:0 0 4px;font-size:12.5px}.mtd b.up{color:#3ecf83}.mtd small{display:block;font-size:11px}
+.mon .mjou .mchip{min-height:28px;border:0;padding:0;background:none;color:var(--otxt)}
+.mjf{margin-top:6px;min-height:40px;font-size:12.5px}.mjf>span{font-weight:600}
+/* fiches équipes */
+.mon .mteam{border-left-width:1px;border-color:var(--line)}.mec{display:grid;place-items:center;width:66px;height:62px;border-radius:12px;background:var(--card2)}
+.mtrow{display:grid;grid-template-columns:auto 1fr;border-top:1px solid var(--line)}.mon .mtrow .mtl{border:0;margin:0;align-content:start}.mon .mtrow .mtl.fo{padding-right:12px}.mon .mtrow .mtl.der{border-left:1px solid var(--line);padding-left:10px;grid-template-columns:1fr auto}.mon .mtrow .mtl.der:first-child{grid-column:1/-1;border:0;padding-left:0}
+.mtl.der small{grid-column:1/-1}.mtl.der>span{grid-column:1;font-size:12px;font-weight:600}.mtl.der>b,.mtl.der>.mscore{grid-column:1/-1}.mtl.der>b{font:800 22px/1.1 var(--cond)}.mtl.der em{font:700 11px "Manrope",sans-serif;margin-left:8px}
+.mscore{display:flex;align-items:center;gap:5px;min-height:28px;padding:0;border:0;background:none;color:inherit;font:700 13px "Manrope",sans-serif;cursor:pointer;white-space:nowrap}.mscore em{font-style:normal;color:var(--otxt);margin-left:4px}
+.mon .mforme{gap:4px}.mon .mforme i{width:26px;line-height:26px;font-size:14px}.mon .mforme i.v{background:#3f9142;border-color:#3f9142;color:#fff}.mon .mforme i.d{background:#c23a34;border-color:#c23a34;color:#fff}.mtl.fo .mchip{grid-column:1/-1;justify-self:start;min-height:26px;border:0;padding:0;color:var(--mut)}
+.mon .mteam .mtl.nx{grid-template-columns:auto auto 1fr auto;gap:10px}.mon .mteam .mtl.nx>small{grid-column:auto;font-weight:800;color:var(--ink);font-size:12px;max-width:66px}.mtl.nx span small,.mtl.nx em small{display:block;font:600 11px "Manrope",sans-serif;color:var(--mut)}.mon .mtl.nx em{font:800 20px/1.1 var(--cond);color:var(--ink);text-align:right}
+.mnv>small{font:800 11px/1.2 var(--cond);text-transform:uppercase;color:var(--mut);text-align:center;padding:0 4px}
+@media(max-width:380px){.mon .vg,.mnv{width:90px;height:64px}.mon .mjou{grid-template-columns:92px minmax(0,1fr)}.mjph .av{width:92px}.mon .mforme i{width:22px;line-height:22px}.mon .mjm .mjl b{font-size:19px}}
+.mjph{display:flex;flex-direction:column;min-height:0}.mjph .av{flex:1;height:auto}.mjph small{flex:none;max-width:110px}
+.mon #monQ{padding-left:40px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23999' stroke-width='2'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-4-4'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:12px 50%;background-size:18px}
+.mnf.petit{gap:6px}.mnf.petit button{flex:1 0 auto;padding:0 10px}
