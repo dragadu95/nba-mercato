@@ -1089,3 +1089,29 @@ vérifié jusqu'à : 2026-12-26T22:37
 
 ### Lectures refusées
 - Hoops Rumors « Bulls Notes » (validation non obtenue) ; pages françaises BeBasket et Parlons Basket non trouvées par recherche.
+
+## 2026-12-27 10:57
+vérifié jusqu'à : 2026-12-27T10:50
+
+9 textes examinés (analyse Wizards, 7 fiches de match, Celtics-Robb), environ 150 faits. Retenir : ligne 4 corrigée. Absences : liste vide, rien à vérifier. Vidéo (l-ba5kZmlus) déjà dans videos/recentes.json ; diffuseurs inchangés. Consignes du chef de projet : appliquées ; aucune écartée.
+
+### À signaler au rédacteur
+- Ne pas attribuer un fait à un média dont la page n'a pas été lue (Akins/Wizards On SI, The Athletic pour Cunningham) ; ne pas donner de totaux d'équipe ou d'absences absents des pages (27/31 lancers, Beal, White/Diabate/Allen, 31 matchs à 10 tirs à 3 points) ; vérifier le sens d'une source avant de la résumer (Basket USA dit que des supporters ne voudront PAS garder Davis).
+
+### Corrections
+- Wizards (analyse) : retiré Akins (« moyen pendant la saison », « sooner rather than later », page SI non lue, source retirée) ; Basket USA : sens corrigé (certains ne voudront pas garder Davis) ; Sarr « 23 décembre » -> « récemment » (citation « AD has been great for us ») ; +16 de Riley : Basket USA seul ; 107 tirs vs 84 -> « 23 tirs de plus » (Bullets Forever 107/84, feuille Basket USA 108/85).
+- Hornets-Hawks : retiré l'interception de James à 10 s et le tir manqué d'Alexander-Walker (absents des pages) ; absences White/Diabate/Allen et détail de Jalen Johnson retirés (SI : n'a pas joué) ; « activité défensive » -> « activité, notamment au rebond ».
+- Nets-Pelicans : retirés Randle 12/24, Murphy 8/12, 13 points de Brown au 4e (11 ou 13 selon les pages), détail Poole/Mann/picks, séquence de 7 défaites, record 31 matchs, « sans rancune », Pelicans à Toronto ; remplacé par Pelicans 8-25 ; source theScore (illisible) -> Express Gazette + Yahoo.
+- Pistons-Bulls : Hunter Patterson/The Athletic -> annonce des Pistons (Hoops Rumors) ; retiré « Chicago à Atlanta mardi ». Retenir idem.
+- Mavericks-Suns : Flagg 7 -> 6 rebonds (NBA.com) ; retiré 27/31 lancers (absent des pages) -> Flagg 15/16 ; sources remplacées par pages lues.
+- Grizzlies-Clippers : Beal retiré (absent), Garland (cheville) et Isaiah Jackson (maladie) selon ABC7/TalkBasket ; source Sporting Tribune retirée, ABC7 et TalkBasket ajoutées.
+- Pacers-Jazz : Peterson « adducteur » -> « aine » (AP).
+
+### Retraits
+- Aucun texte retiré.
+
+### Confirmés
+- Wizards 123-113, Dybantsa 25 (13/13 LF 1re mi-temps, 17 pts, record égalé Miami 3 déc.), Riley 24 (11 pts en 2 min 36), Sarr 24 (10/18, 4 contres), Morant 35, Clingan 22/14/4, bilan 12-20 (AP, Yahoo, Basket USA, RotoWire, Hoops Rumors). Hornets 111-107, Reid 31/10 (SI, ClutchPoints, Yahoo ; contrat et Stein : RealGM, Yahoo). Nets 113-110 (Yahoo/Post, Express Gazette). Pistons 115-106, Joe 28, Cunningham (CBS Chicago/AP, SI, Hoops Rumors). Magic 94-84 (Sentinel, WFTV, WKMG). Mavs 117-109 (AP, NBA.com). Grizzlies 122-100 (ABC7, NerdSports, TalkBasket). Pacers 118-114 (AP, Sportando). Celtics : Robb, 27,6 M$, Hauser 10,7 M$, Queta 12/17 (Hoops Rumors).
+
+### Lectures refusées
+- Bullets Forever, NetsDaily, The Telegraph (robots.txt) ; Wizards On SI (validation non obtenue).
