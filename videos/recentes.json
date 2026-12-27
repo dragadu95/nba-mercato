@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27T17:37Z",
+ "maj": "2026-12-27T20:51Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,22 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "WqqpIYrLPvk",
+   "titre": "🇹🇷 Alperen Şengün fait partie des grands coups de cœur de nos consultants cette saison en NBA 🏀",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-27T20:22:15+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=WqqpIYrLPvk"
+  },
+  {
+   "youtubeId": "p_cI5Wcc3Zg",
+   "titre": "Assez facile à reconnaître pour le coup 😅",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-27T18:39:39+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=p_cI5Wcc3Zg"
+  },
   {
    "youtubeId": "LakDz2EWRxo",
    "titre": "Sa LONGÉVITÉ, son statut de DOYEN , l'intégration de LAMELO BALL…RUDY GOBERT se confie !",
@@ -235,27 +251,6 @@
     "Houston Rockets"
    ],
    "url": "https://www.youtube.com/watch?v=44MhaPPRymY"
-  },
-  {
-   "youtubeId": "XfnjMCvcs_o",
-   "titre": "Le pivot des Sixers pensait vraiment qu’il allait passer inaperçu 😅",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-24T07:35:29+00:00",
-   "equipes": [
-    "Philadelphia 76ers"
-   ],
-   "url": "https://www.youtube.com/watch?v=XfnjMCvcs_o"
-  },
-  {
-   "youtubeId": "WYasV3V9UNk",
-   "titre": "🏀 LAKERS vs NUGGETS ⎜LE RÉSUMÉ COMPLET ⎜Le 24 décembre 2026",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-24T06:10:35+00:00",
-   "equipes": [
-    "Denver Nuggets",
-    "Los Angeles Lakers"
-   ],
-   "url": "https://www.youtube.com/watch?v=WYasV3V9UNk"
   },
   {
    "youtubeId": "g87jk_xLwM4",
