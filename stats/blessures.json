@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27T22:31",
+ "maj": "2026-12-27T23:07",
  "source": "BALLDONTLIE",
  "joueurs": {
   "Henri Veesaar": {
@@ -1365,25 +1365,6 @@
    ],
    "depuis": "2026-12-27"
   },
-  "Amari Williams": {
-   "equipe": "Boston Celtics",
-   "etat": "incertain",
-   "statut": "Day-To-Day",
-   "retour": "2026-12-28",
-   "historique": [
-    {
-     "vu": "2026-12-27",
-     "statut": "Day-To-Day",
-     "retour": ""
-    },
-    {
-     "vu": "2026-12-27",
-     "statut": "Day-To-Day",
-     "retour": "2026-12-28"
-    }
-   ],
-   "depuis": "2026-12-27"
-  },
   "Moussa Diabaté": {
    "equipe": "Charlotte Hornets",
    "etat": "absent",
@@ -2056,7 +2037,7 @@
    "equipe": "Orlando Magic",
    "etat": "incertain",
    "statut": "Questionable",
-   "retour": "2026-12-27",
+   "retour": "",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -2067,6 +2048,11 @@
      "vu": "2026-12-27",
      "statut": "Questionable",
      "retour": "2026-12-27"
+    },
+    {
+     "vu": "2026-12-27",
+     "statut": "Questionable",
+     "retour": ""
     }
    ],
    "depuis": "2026-12-27"
@@ -2566,12 +2552,17 @@
    "equipe": "LA Clippers",
    "etat": "incertain",
    "statut": "Questionable",
-   "retour": "",
+   "retour": "2026-12-27",
    "historique": [
     {
      "vu": "2026-12-27",
      "statut": "Questionable",
      "retour": ""
+    },
+    {
+     "vu": "2026-12-27",
+     "statut": "Questionable",
+     "retour": "2026-12-27"
     }
    ],
    "depuis": "2026-12-27"
@@ -2585,6 +2576,58 @@
     {
      "vu": "2026-12-27",
      "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-27"
+  },
+  "Chris Cenac Jr.": {
+   "equipe": "Boston Celtics",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-27",
+     "statut": "Questionable",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-27"
+  },
+  "Dillon Mitchell": {
+   "equipe": "Boston Celtics",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-27",
+     "statut": "Questionable",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-27"
+  },
+  "Amari Williams": {
+   "equipe": "Boston Celtics",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-27",
+     "statut": "Day-To-Day",
+     "retour": ""
+    },
+    {
+     "vu": "2026-12-27",
+     "statut": "Day-To-Day",
+     "retour": "2026-12-28"
+    },
+    {
+     "vu": "2026-12-27",
+     "statut": "Questionable",
      "retour": ""
     }
    ],
