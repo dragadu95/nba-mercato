@@ -1,8 +1,7 @@
 /* Pick & Scroll · Joueurs : noms, recherche, statistiques d'une fiche */
 /* noms écrits autrement dans les articles que dans les feuilles de match ; entraîneurs, dirigeants et légendes cités dans « joueurs » : jamais proposés comme joueurs */
-const NOMV={"cam johnson":"cameron johnson","lu dort":"luguentz dort"};
 const NONJ=new Set(["adam silver","magic johnson","oscar robertson","brad stevens","ime udoka","jamahl mosley","erik spoelstra","adam caporn","steve kerr","charles lee","j.b. bickerstaff","jb bickerstaff","taylor jenkins","doug christie","rick carlisle","freddy fauthoux","joe mazzulla","rodrigue beaubois"]);
-const kn=n=>{const k=nrm(n);return NOMV[k]||k};
+const kn=n=>nrm(canon(n));
 /* équipe actuelle = équipe de la dernière feuille de match (stats/effectifs.json) ; à défaut seulement, l'équipe la plus citée avec lui */
 const teamOfPlayer=n=>{const e=EFF[kn(n)];if(e&&COL[e])return e;const c={};items.forEach(o=>{if((o.joueurs||[]).includes(n)&&(o.equipes||[]).length==1)c[o.equipes[0]]=(c[o.equipes[0]]||0)+1});return Object.keys(c).sort((a,b)=>c[b]-c[a])[0]||""};
 /* suggestions de recherche : sans accents ni casse, préfixes du prénom ou du nom, surnoms courants, tolérance aux fautes */
@@ -28,7 +27,7 @@ function sgHtml(raw){const R=sgFind(raw);if(!R.q)return"";
   return`<div class="sgl" role="listbox" aria-label="Suggestions">${R.p.length?`<p class="sgh">${R.fz?"Tu cherchais peut-être":"Joueurs"}</p>`+sgRows(R,"data-player"):""}${R.t.length?'<p class="sgh">Équipes</p>'+R.t.map(t=>`<button type="button" class="sg" role="option" data-team="${esc(t)}">${ecu(t,30)}<span class="sgt"><b>${sgHl(t,R.q)}</b><small>Équipe</small></span><span aria-hidden="true">›</span></button>`).join(""):""}</div>`}
 const eqChips=L=>{const T=[...new Set(L||[])].filter(t=>COL[t]).slice(0,4);return T.length?`<p class="rdmeta">Les équipes</p><div class="jchips">${T.map(t=>`<button type="button" class="jchip" data-team="${esc(t)}">${ecu(t,34)}${esc(shortT(t))}</button>`).join("")}</div>`:""};
 const jChips=L=>L.length?`<div class="jchips">${L.map(n=>`<button type="button" class="jchip" data-player="${esc(n)}">${avatar(n,teamOfPlayer(n),34)}${esc(n)}</button>`).join("")}</div>`:"";
-let curPlayer="",prevView="home";
+let curPlayer="",prevView="home",FJ={onglet:"actu",cat:"",n:""};
 /* ---- Fiche joueur : percentiles calculés dans le navigateur sur les feuilles de match (aucune note inventée) ---- */
 const FPMIN={g:8,mn:15};
 const FPM=[["pts","Points","pts/m",1],["trb","Rebonds","reb/m",1],["ast","Passes","pd/m",1],["stl","Interceptions","int/m",1],["blk","Contres","ct/m",1],["t3","Adresse à 3 points","%",0],["t2","Adresse à 2 points","%",0]];
@@ -55,22 +54,25 @@ async function jmRender(n){if(!$("jm"))return;const cle="player|"+n;
   box.innerHTML=`<h3 class="tsec">Dernier match</h3><div class="jlast"><p><b>${ou(x)}</b><span>${esc(longDate(x.d))} · ${res(x)}</span></p><div class="jnb">${jNb(x.j.pts,"points")}${jNb(x.j.trb,"rebonds")}${jNb(x.j.ast,"passes")}${jNb(x.j.mp,"minutes")}</div></div>`
    +(L.length>1?`<h3 class="tsec">Forme · ${L.length} derniers matchs joués</h3><table class="jform"><thead><tr><th>Match</th><th>Pts</th><th>Reb</th><th>Pd</th></tr></thead><tbody>${L.map(g=>`<tr><td><i class="${g.pour>g.contre?"v":"d"}">${g.pour>g.contre?"V":"D"}</i>${ou(g)}<small>${esc(longDate(g.d))}</small></td><td>${g.j.pts}</td><td>${g.j.trb}</td><td>${g.j.ast}</td></tr>`).join("")}</tbody></table>`:"")}
 function prochain(t){if(!CAL||!t)return"";for(const d of Object.keys(CAL.jours).sort())for(const x of CAL.jours[d])if((x.ext==t||x.dom==t)&&aSuivre(x))return`<div class="mtl pm"><small>${etatMatch(x)=="encours"?"En cours":"Prochain match"}</small><span>${x.ext==t?"chez les "+esc(shortT(x.dom)):"contre les "+esc(shortT(x.ext))}</span><em>${esc(fdate(x))}</em></div>`;return""}
-function playerPage(){const n=curPlayer;if(!n)return;const t=teamOfPlayer(n),P=photosOf(n),A=seuls(items.filter(o=>(o.joueurs||[]).includes(n)).sort(byDate)),suivi=MON.players.includes(n);
+/* la fiche unique : même visuel partout ; un joueur hors du catalogue Découvrir garde l'en-tête simple, sans les onglets biographiques */
+function playerPage(){const n=curPlayer;if(!n)return;if(!DPD)dpCharger();if(FJ.n!==n)FJ={onglet:"actu",cat:"",n};const t=teamOfPlayer(n),P=photosOf(n),A=seuls(items.filter(o=>(o.joueurs||[]).includes(n)).sort(byDate)),suivi=MON.players.includes(n);
   const nom=n.split(" ").filter(w=>!/^(jr|sr|ii|iii|iv)\.?$/i.test(w)).pop(),perso=o=>(o.joueurs||[])[0]==n||String(o._t||o.titre).includes(nom),
     R=A.filter(o=>!isGrand(o)&&catsOf(o).some(c=>c=="mercato"||c=="blessures")),N=A.filter(o=>!R.includes(o)&&perso(o)),C=A.filter(o=>!R.includes(o)&&!perso(o)),
     rad=R.some(o=>[].concat(o.rumeur||[]).some(r=>(r.joueurs||[]).includes(n)&&r.type!="sanction")),
     bloc=(titre,L,vide)=>`<h3 class="tsec">${titre}</h3>`+(L.length?`<div class="list">${L.slice(0,3).map(mini).join("")}</div>${L.length>3?`<details class="jplus"><summary>Voir les ${L.length-3} autres</summary><div class="list">${grouped(L.slice(3))}</div></details>`:""}`:`<p class="fpn">${vide}</p>`);
   const cache=nsOn()&&!RV.has("player|"+n),fig=p=>`<figure>${jImg(p,500,n)}<figcaption>${credit(p,true)}</figcaption></figure>`;
-  $("jC").innerHTML=`<button type="button" class="jback" data-jback>← Retour</button><div class="jhead">${avatar(n,t,84)}<div><h2>${esc(n)}</h2>${t?`<p><button type="button" class="ecu-t" data-team="${esc(t)}">${ecu(t,20)}${esc(t)}</button></p>`:""}</div></div>`
-    +`<div class="jact"><button type="button" class="jsuivre" data-follow="${esc(n)}" aria-pressed="${suivi}">${suivi?"★ Suivi":"☆ Suivre"}</button><button type="button" class="shb" data-share="joueur">↗ Partager</button></div>`
-    +prochain(t)+'<div id="jm"><p class="fpn">Chargement des matchs…</p></div>'
+  const actu=prochain(t)+'<div id="jm"><p class="fpn">Chargement des matchs…</p></div>'
     +bloc("Actus",N,"Pas encore d'actu dont il soit le sujet.")+bloc("Rumeurs & blessures",R,"Rien à signaler sur ce joueur.")
     +(rad?`<p><button type="button" class="teamgo" data-dossier="${esc(slugD(n))}">Voir son dossier au Radar →</button></p>`:"")
     +(C.length?bloc("Aussi cité dans",C,""):"")
     +(cache?"":'<div id="fpr" class="fprw"><p class="fpn">Calcul de la fiche…</p></div>')
     +(P.length?`<h3 class="tsec">Photos · ${P.length}</h3><div class="jgal">${P.slice(0,2).map(fig).join("")}</div>${P.length>2?`<details class="jplus"><summary>Voir les ${P.length-2} autres photos</summary><div class="jgal">${P.slice(2).map(fig).join("")}</div></details>`:""}`:"");
+  const retour=`<button type="button" class="jback" data-jback>← Retour</button>`,f=DPD&&DPD.joueurs.find(x=>x.nom==n);
+  $("jC").innerHTML=f?`<div class="dp">${retour}${ficheHTML(f,FJ.cat,FJ.onglet,actu)}</div>`
+    :retour+`<div class="jhead">${avatar(n,t,84)}<div><h2 tabindex="-1">${esc(n)}</h2>${t?`<p><button type="button" class="ecu-t" data-team="${esc(t)}">${ecu(t,20)}${esc(t)}</button></p>`:""}</div></div>`
+    +`<div class="jact"><button type="button" class="jsuivre" data-follow="${esc(n)}" aria-pressed="${suivi}">${suivi?"★ Suivi":"☆ Suivre"}</button><button type="button" class="shb" data-share="joueur">↗ Partager</button></div>`+actu;
   jmRender(n);fpRender(n)}
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-tsuivre]");if(!b)return;const t=b.dataset.tsuivre,i=MON.teams.indexOf(t);if(i<0&&window.umami)try{window.umami.track("suivre_equipe")}catch(x){}i<0?MON.teams.push(t):MON.teams.splice(i,1);monSave();monCard();b.setAttribute("aria-pressed",i<0);b.textContent=i<0?"★ Équipe suivie":"☆ Suivre cette équipe"});
-document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-follow]");if(!b)return;const n=b.dataset.follow,i=MON.players.indexOf(n);if(i<0&&window.umami)try{window.umami.track("suivre_joueur")}catch(x){}i<0?MON.players.push(n):MON.players.splice(i,1);monSave();monCard();b.setAttribute("aria-pressed",i<0);b.textContent=i<0?"★ Suivi":"☆ Suivre"});
+document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-follow]");if(!b)return;const n=b.dataset.follow,i=MON.players.indexOf(n);if(i<0&&window.umami)try{window.umami.track("suivre_joueur")}catch(x){}i<0?MON.players.push(n):MON.players.splice(i,1);monSave();monCard();b.setAttribute("aria-pressed",i<0);b.textContent=i<0?"★ Suivi":b.closest(".dp-fiche")?"☆ Ajouter à Mon NBA":"☆ Suivre"});
 /* actu santé récente dont le joueur est le sujet : même règle dans Mon NBA et le Programme du soir */
 function santeDe(n){const nom=n.split(" ").filter(w=>!/^(jr|sr|ii|iii|iv)\.?$/i.test(w)).pop();return items.filter(o=>catsOf(o).includes("blessures")&&(o.joueurs||[]).includes(n)&&((o.joueurs||[])[0]==n||String(o._t||o.titre).includes(nom))&&dkey(o.date)>=ilya(7)).sort(byDate)[0]}

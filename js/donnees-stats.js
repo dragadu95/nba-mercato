@@ -56,7 +56,7 @@ async function loadStats(){
   const avant=CAL&&CAL.maj;
   const [c,cl,ld,ef,q]=await Promise.all([get("calendrier.json"),get("classement.json"),get("leaders.json"),get("effectifs.json"),get("qualite.json")]);
   if(q&&q.jeux)QUAL=q;
-  if(ef&&ef.joueurs&&typeof ef.joueurs=="object"){const m={};Object.keys(ef.joueurs).forEach(n=>{m[nrm(n)]=ef.joueurs[n].equipe});EFF=m}
+  if(ef&&ef.joueurs&&typeof ef.joueurs=="object"){const m={};Object.keys(ef.joueurs).forEach(n=>{m[nrm(n)]=ef.joueurs[n].equipe});EFF=m;nomsNoter("eff",Object.keys(ef.joueurs));nomsUnifier()}
   /* une lecture ratée garde les dernières données valides */
   const neuf=c&&c.jours&&typeof c.jours=="object"?c:null;
   if(neuf){for(const d in neuf.jours){const vu=new Set();neuf.jours[d]=(neuf.jours[d]||[]).filter(x=>x&&!vu.has(x.ext+"|"+x.dom)&&vu.add(x.ext+"|"+x.dom))}CAL=neuf}

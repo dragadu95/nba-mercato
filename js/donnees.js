@@ -20,7 +20,8 @@ function sains(L){const vus=new Set(),demain=new Date(Date.now()+864e5).toLocale
 function apply(j,keep){J=j||{};
   /* les scores de secours de data.json ne sont montrés que s'ils sont récents : jamais une vieille nuit présentée comme la dernière */
   if(J.scores&&String(J.scores.date||"")<new Date(Date.now()-3*864e5).toLocaleDateString("en-CA",{timeZone:"Europe/Paris"}))delete J.scores;mergeStats();(J.articles||[]).forEach(a=>{if(a&&!a._sz&&/NBA Mercato/.test(a.source||""))a.source=a.source.replace(/NBA Mercato/g,"Pick & Scroll")});
-  items=sains(J.articles).map(a=>{if(!a._sz&&!J.leger)BRUT.set(a.id,JSON.stringify(a));return szWrap(a)});
+  nomsArticles(J.articles);items=sains(J.articles).map(a=>{if(!a._sz&&!J.leger)BRUT.set(a.id,JSON.stringify(a));return szWrap(a)});
+  nomsUnifier();
   evCalc();
   gardes();
   vids=(Array.isArray(J.videos)?J.videos:[]).filter(x=>x&&/^[A-Za-z0-9_-]{11}$/.test(String(x.youtubeId||""))).slice(0,15);
@@ -41,4 +42,4 @@ function normPT(){for(const n in PT){const v=PT[n];if(!v||v.aucune||!v.url)conti
   const L=[main,...A].filter(x=>x&&x.url);
   L.forEach(x=>{const y=anPh(x);if(y&&x.credit&&!x._y){x.credit=x.credit.replace(/^Photo : /,"Photo "+y+" : ");x._y=1}});
   L.sort((a,b)=>anPh(b)-anPh(a));const[h,...r]=L;Object.assign(v,h);v.autres=r}}
-async function loadPT(){try{const c=await fetch("photos/choisis.json").then(r=>r.ok?r.json():null).catch(()=>null);if(c&&c.joueurs)CHOIX=c.joueurs;if(c&&c.cadrages)CADRES=c.cadrages;const r=await fetch("photos/joueurs.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)return;const j=await r.json();if(j&&j.joueurs&&typeof j.joueurs=="object"){PT=j.joueurs;normPT();SAL=j.salles&&j.salles.equipes&&typeof j.salles.equipes=="object"?j.salles.equipes:{};if(items.length){renderGames();home();if(view=="team")teamPage();if(view=="list")list();if(view=="stats")stats();if(view=="player")playerPage();if(view=="search")search()}if(view=="daily")dailyPage()}}catch(e){}}
+async function loadPT(){try{const c=await fetch("photos/choisis.json").then(r=>r.ok?r.json():null).catch(()=>null);if(c&&c.joueurs)CHOIX=c.joueurs;if(c&&c.cadrages)CADRES=c.cadrages;const r=await fetch("photos/joueurs.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)return;const j=await r.json();if(j&&j.joueurs&&typeof j.joueurs=="object"){PT=j.joueurs;normPT();nomsUnifier();SAL=j.salles&&j.salles.equipes&&typeof j.salles.equipes=="object"?j.salles.equipes:{};if(items.length){renderGames();home();if(view=="team")teamPage();if(view=="list")list();if(view=="stats")stats();if(view=="player")playerPage();if(view=="search")search()}if(view=="daily")dailyPage()}}catch(e){}}

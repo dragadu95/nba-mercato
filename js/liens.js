@@ -46,7 +46,7 @@ function dlOpen(){const m=/^#\/([a-z-]+)(?:\/(.+))?$/.exec(location.hash);if(!m)
   if(k=="stats"){const t=Object.keys(STU).find(x=>STU[x]==v);go("stats");if(t){stVoulu=t;setTab(t,true)}return true}
   if(k=="equipe"){const t=TEAMS.find(x=>slugD(x)==v);if(v&&!t)return false;go("team",t);return true}
   if(k!="joueur")return false;
-  const names=new Set([...Object.keys(PT||{}),...items.flatMap(o=>o.joueurs||[])]);const n=[...names].find(x=>slugD(x)==v);if(!n)return false;prevView="home";curPlayer=n;go("player");return true}
+  const names=new Set([...Object.keys(PT||{}),...items.flatMap(o=>o.joueurs||[])]);const n=[...names].find(x=>slugD(x)==v)||Object.keys(NOM_ALIAS).filter(k=>slugD(k)==v).map(k=>canon(k))[0];if(!n)return false;prevView="home";curPlayer=n;go("player");return true}
 let dlFait=false;
 /* Clavier : dans une fenêtre ouverte (article, stories, My Catch Up…), Tab reste dedans, et à la fermeture on revient où l'on était. */
 (function(){const F='a[href],button:not([disabled]),input:not([disabled]),select:not([disabled]),textarea,iframe,summary,[tabindex]:not([tabindex="-1"])';
