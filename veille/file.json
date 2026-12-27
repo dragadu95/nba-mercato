@@ -1,6 +1,42 @@
 {
- "maj": "2026-12-27T10:10",
+ "maj": "2026-12-27T21:45",
  "pistes": [
+  {
+   "id": "2026-12-27-thunder-sans-sga-houston",
+   "type": "actu",
+   "titre": "Thunder à Houston avec huit joueurs valides, sans Gilgeous-Alexander",
+   "resume": "Oklahoma City se déplace chez les Rockets avec le minimum d'effectif autorisé, plusieurs cadres étant forfaits.",
+   "importance": 4,
+   "categories": [
+    "blessures",
+    "matchs"
+   ],
+   "equipes": [
+    "Oklahoma City Thunder",
+    "Houston Rockets"
+   ],
+   "joueurs": [
+    "Shai Gilgeous-Alexander",
+    "Isaiah Hartenstein",
+    "Alex Caruso"
+   ],
+   "faits": [
+    "SGA est forfait à Houston (entorse de la cheville droite), après 38 points contre Minnesota le jour de Noël (Basket USA, d'après The Oklahoman)",
+    "Hartenstein et Caruso sont aussi absents (Basket USA)",
+    "Neuf joueurs au total manquent, dont Holmgren, J. Williams, Mitchell, Wallace, Sorber et Jaylin Williams (Basket USA)",
+    "Mark Daigneault dispose de huit joueurs, le minimum pour éviter le forfait (Basket USA)"
+   ],
+   "sources": [
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/982393/sans-shai-gilgeous-alexander-le-thunder-reduit-au-strict-minimum/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-27",
+   "vuLe": "2026-12-27T21:30"
+  },
   {
    "id": "2026-12-23-dossier-davis-warriors-options-2027",
    "type": "dossier",
@@ -97,159 +133,159 @@
    "vuLe": "2026-12-18T22:05"
   },
   {
-   "id": "2026-12-27-hornets-hawks-111-107-naz-reid",
+   "id": "2026-12-27-cunningham-absent-deux-semaines",
    "type": "actu",
-   "titre": "Hornets 111, Hawks 107 : Naz Reid décisif à Atlanta",
-   "resume": "Charlotte gagne chez les Hawks, privés de Jalen Johnson, grâce à un Naz Reid en forme et à une interception tardive.",
+   "titre": "Pistons : Cade Cunningham absent au moins deux semaines de plus",
+   "resume": "Detroit annonce une prolongation de l'absence de son meneur, déjà privé de la majorité de la saison. Il ne pourra pas atteindre le seuil de 65 matchs pour les trophées individuels.",
    "importance": 3,
    "categories": [
-    "matchs"
+    "blessures"
    ],
    "equipes": [
-    "Charlotte Hornets",
-    "Atlanta Hawks"
+    "Detroit Pistons"
    ],
    "joueurs": [
-    "Naz Reid",
-    "Dyson Daniels",
-    "Onyeka Okongwu"
+    "Cade Cunningham",
+    "Jalen Duren"
    ],
    "faits": [
-    "Score final 111-107 pour Charlotte, à Atlanta (ESPN)",
-    "Naz Reid : 31 points (maximum de sa saison) et 10 rebonds (ESPN)",
-    "Onyeka Okongwu : 29 points et 8 rebonds ; Dyson Daniels : 22 points, 14 rebonds, 4 passes (ESPN)",
-    "Sion James a volé un ballon à environ 10 s de la fin (ESPN)",
-    "Bilans cités par la page : Hawks 18-12, Hornets 12-18 (ESPN)",
-    "Absents : Jalen Johnson côté Atlanta ; Coby White, Moussa Diabate et Grayson Allen côté Charlotte (ESPN)"
-   ],
-   "sources": [
-    {
-     "nom": "ESPN (AP)",
-     "url": "https://www.espn.com/nba/recap/_/gameId/401910188",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-27",
-   "vuLe": "2026-12-27T10:10"
-  },
-  {
-   "id": "2026-12-27-nets-pelicans-113-110-randle",
-   "type": "actu",
-   "titre": "Nets 113, Pelicans 110 : Randle 33 points, Brooklyn tient bon",
-   "resume": "Brooklyn résiste au retour de La Nouvelle-Orléans, Julius Randle et Trey Murphy III en tête, face à Zion Williamson.",
-   "importance": 3,
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Brooklyn Nets",
-    "New Orleans Pelicans"
-   ],
-   "joueurs": [
-    "Julius Randle",
-    "Trey Murphy III",
-    "Zion Williamson"
-   ],
-   "faits": [
-    "Score final 113-110 pour Brooklyn (ESPN)",
-    "Julius Randle : 33 points, 9 rebonds ; Trey Murphy III : 27 points (ESPN)",
-    "Mikel Brown Jr. : 23 points avec 5 tirs à 3 points ; Zion Williamson : 29 points pour les Pelicans (ESPN)",
-    "Brooklyn a signé un record de franchise : au moins 10 tirs à 3 points sur 31 matchs de suite (ESPN)",
-    "Bilans cités : Nets 12-19, Pelicans 8-25, 7e défaite de suite pour La Nouvelle-Orléans (ESPN)"
-   ],
-   "sources": [
-    {
-     "nom": "ESPN (AP)",
-     "url": "https://www.espn.com/nba/recap?gameId=401910190",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-27",
-   "vuLe": "2026-12-27T10:10"
-  },
-  {
-   "id": "2026-12-27-wizards-blazers-123-113-dybantsa-sarr",
-   "type": "actu",
-   "titre": "Wizards 123, Trail Blazers 113 : trio jeune en vue à Washington",
-   "resume": "Washington s'impose avec AJ Dybantsa, Will Riley et Alex Sarr au-dessus de 24 points ; Ja Morant en vain à Portland.",
-   "importance": 3,
-   "categories": [
-    "matchs",
-    "francais"
-   ],
-   "equipes": [
-    "Washington Wizards",
-    "Portland Trail Blazers"
-   ],
-   "joueurs": [
-    "AJ Dybantsa",
-    "Alex Sarr",
-    "Will Riley",
-    "Ja Morant"
-   ],
-   "faits": [
-    "Score final 123-113 pour Washington (ESPN)",
-    "AJ Dybantsa : 25 points, égalant son record en carrière ; Will Riley 24 points ; Alex Sarr 24 points (ESPN)",
-    "Ja Morant : 35 points ; Donovan Clingan : 22 points, 14 rebonds, 4 contres (ESPN)",
-    "Trae Young a mis deux lancers francs à 23 s de la fin (ESPN)",
-    "Gary Trent Jr. a fini sans point avec Portland (ESPN)",
-    "Bilans cités : Wizards 12-20, Blazers 17-14 (ESPN)"
-   ],
-   "sources": [
-    {
-     "nom": "ESPN (AP)",
-     "url": "https://www.espn.com/nba/recap?gameId=401910187",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-27",
-   "vuLe": "2026-12-27T10:10"
-  },
-  {
-   "id": "2026-12-26-analyse-warriors-sous-500-balles-perdues",
-   "type": "analyse",
-   "titre": "Warriors sous les 50 % : 20 ballons perdus et un marché des pivots à surveiller",
-   "resume": "Golden State est à 15-16 après Denver ; au-delà des pertes de balle, tout l'été se joue sur un grand pivot.",
-   "angle": "Les Warriors ont-ils un problème de ballons perdus ou un problème d'effectif que seul un pivot réglera ? Un fan veut comprendre où va leur saison avant le 11 février.",
-   "importance": 3,
-   "categories": [
-    "matchs",
-    "mercato"
-   ],
-   "equipes": [
-    "Golden State Warriors",
-    "Denver Nuggets"
-   ],
-   "joueurs": [
-    "Stephen Curry",
-    "Jimmy Butler",
-    "Draymond Green"
-   ],
-   "faits": [
-    "Golden State perd 20 ballons contre Denver, qui en tire 26 points ; 29 % à 3 points (Basket USA)",
-    "Bilan donné par la page du match : 15-16, premier bilan négatif depuis le 5e match, six défaites en sept (Basket USA)",
-    "Selon Jake Fischer (The Stein Line, via Hoops Rumors), les Warriors rêvent d'un grand pivot l'été prochain (Davis, Jokic ou Towns) (Hoops Rumors)",
-    "Fischer ajoute qu'ils pourraient garder Kristaps Porzingis jusqu'à l'intersaison pour le salary matching (Hoops Rumors)",
-    "Shams Charania (ESPN) juge très improbable un départ de Jokic en 2027 (Hoops Rumors)"
+    "Absence d'au moins deux semaines supplémentaires annoncée par l'équipe (Basket USA)",
+    "Cunningham a disputé 15 matchs cette saison, pour 24,2 points et 8,3 passes de moyenne (Basket USA)",
+    "Il a repris les tirs sur le parquet avant Pistons-Bulls du 26 décembre mais n'a pas rejoué (Basket USA)",
+    "Le coach J.B. Bickerstaff parle d'une bonne progression (Basket USA, d'après ESPN)",
+    "Jalen Duren, qui n'a joué que 3 matchs, est classé day-to-day et absent dimanche contre Portland (Hoops Rumors, d'après ESPN)"
    ],
    "sources": [
     {
      "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/982115/denver-retrouve-des-couleurs-golden-state-passe-dans-le-rouge/",
+     "url": "https://basketusa.com/news/982397/bloque-a-linfirmerie-cade-cunningham-hors-jeu-pour-les-trophees-individuels",
      "langue": "fr"
     },
     {
      "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-ad-jokic-warriors-d-jones-embiid-rollins.html",
+     "url": "https://www.hoopsrumors.com/2026/12/pistons-notes-trade-targets-thompson-collins-duren.html",
      "langue": "en"
     }
    ],
    "payant": false,
-   "date": "2026-12-26",
-   "vuLe": "2026-12-26T09:55"
+   "date": "2026-12-27",
+   "vuLe": "2026-12-27T21:30"
+  },
+  {
+   "id": "2026-12-27-pistons-cibles-meneurs-irving-herro-murray",
+   "type": "actu",
+   "titre": "Pistons : des pistes de meneur ou scoreur évoquées autour de Cunningham",
+   "resume": "Selon Michael Scotto, Detroit serait associé à Kyrie Irving, Tyler Herro et Jamal Murray, mais un échange pour Murray lui paraît peu probable.",
+   "importance": 3,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Detroit Pistons",
+    "Dallas Mavericks",
+    "Miami Heat",
+    "Denver Nuggets"
+   ],
+   "joueurs": [
+    "Kyrie Irving",
+    "Tyler Herro",
+    "Jamal Murray",
+    "Cam Johnson"
+   ],
+   "faits": [
+    "Michael Scotto (HoopsHype, SiriusXM NBA Radio) lie les Pistons à Irving, Herro et Murray ; il doute d'un échange pour Murray (Hoops Rumors)",
+    "Scotto évoque aussi un intérêt passé pour Cam Johnson (Hoops Rumors)",
+    "Herro touche 33 M$ et Johnson 23,1 M$, tous deux en fin de contrat ; Irving a une option joueur de 42,5 M$ (Hoops Rumors)",
+    "Murray est sous contrat max jusqu'en 2028-29 (Hoops Rumors)",
+    "Rumeur d'un seul insider, aucune négociation confirmée (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/pistons-notes-trade-targets-thompson-collins-duren.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-27",
+   "vuLe": "2026-12-27T21:30"
+  },
+  {
+   "id": "2026-12-27-mpj-pelicans-avenir-evasif",
+   "type": "actu",
+   "titre": "Michael Porter Jr. reste évasif sur son avenir à La Nouvelle-Orléans",
+   "resume": "Le joueur, libre à l'été 2027 sans prolongation, dit prendre les choses au jour le jour après la défaite à Brooklyn.",
+   "importance": 3,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "New Orleans Pelicans"
+   ],
+   "joueurs": [
+    "Michael Porter Jr."
+   ],
+   "faits": [
+    "Porter gagne 40,8 M$ cette saison et sera agent libre à l'été 2027 sans prolongation (Hoops Rumors)",
+    "Les Pelicans voulaient le garder à long terme après l'avoir obtenu des Nets (Hoops Rumors)",
+    "Propos recueillis par Michael Scotto (HoopsHype) après la défaite 113-110 à Brooklyn (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/southwest-notes-mpj-flagg-bogdanovic-spurs.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-27",
+   "vuLe": "2026-12-27T21:30"
+  },
+  {
+   "id": "2026-12-27-analyse-mavericks-sans-irving",
+   "type": "analyse",
+   "titre": "Mavericks : Flagg porte Dallas, 6 victoires sur 7 sans Irving",
+   "resume": "Dallas a démarré 0-3 sans Kyrie Irving avant de se stabiliser autour de son rookie.",
+   "importance": 3,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Dallas Mavericks",
+    "Phoenix Suns"
+   ],
+   "joueurs": [
+    "Cooper Flagg",
+    "Kyrie Irving"
+   ],
+   "faits": [
+    "Dallas a gagné 6 de ses 7 derniers matchs sans Irving après un 0-3 (Hoops Rumors, d'après Christian Clark, The Athletic)",
+    "Flagg tourne à 33,7 points, 11,0 passes et 7,9 rebonds sur 10 matchs (Hoops Rumors)",
+    "41 points et 15 passes contre Phoenix, 117-109 (ESPN/AP)",
+    "Dallas compte 19 victoires pour 11 défaites (ESPN/AP)",
+    "Risacher, 1 panier à 1 sur 5 au tir dans ce match (Basket USA)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/southwest-notes-mpj-flagg-bogdanovic-spurs.html",
+     "langue": "en"
+    },
+    {
+     "nom": "ESPN",
+     "url": "https://www.espn.com/nba/recap/_/gameId/401910193",
+     "langue": "en"
+    },
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/982282/cooper-flagg-sort-encore-le-grand-jeu-pour-renverser-les-suns/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-27",
+   "vuLe": "2026-12-27T21:30",
+   "angle": "Comment Dallas a bâti une attaque autour de Flagg sans son meneur, et ce que cela dit de sa profondeur."
   },
   {
    "id": "2026-12-26-wembanyama-refuse-mot-revanche-knicks",
@@ -893,141 +929,223 @@
    "vuLe": "2026-12-19T22:00"
   },
   {
-   "id": "2026-12-27-pacers-jazz-118-114-cam-thomas",
+   "id": "2026-12-27-lavine-heat-rachat-mars",
    "type": "actu",
-   "titre": "Pacers 118, Jazz 114 : Indiana résiste au retour d'Utah",
-   "resume": "Les Pacers gâchent une avance de 20 points mais s'imposent à Salt Lake City ; Jazz toujours privé de Darryn Peterson.",
+   "titre": "Heat : un échange pour Zach LaVine jugé peu probable cette saison",
+   "resume": "Selon Ethan J. Skolnick, Miami hésiterait à lui offrir de l'argent et un rachat de contrat serait difficile à négocier.",
    "importance": 2,
    "categories": [
-    "matchs"
+    "mercato"
    ],
    "equipes": [
-    "Indiana Pacers",
-    "Utah Jazz"
+    "Miami Heat"
    ],
    "joueurs": [
-    "Pascal Siakam",
-    "Lauri Markkanen",
-    "Cam Thomas"
+    "Zach LaVine"
    ],
    "faits": [
-    "Score final 118-114 pour Indiana (ESPN)",
-    "Pascal Siakam 20 points ; Ivica Zubac 14 points et 14 rebonds (ESPN)",
-    "Lauri Markkanen 19 points ; Cam Thomas 18 points dont 16 dans les 17 dernières minutes (ESPN)",
-    "Le Jazz est revenu à 113-112 avant de s'incliner (ESPN)",
-    "Bilans cités : Pacers 14-17, Jazz 8-24 (ESPN)"
+    "Ethan J. Skolnick (Five Reasons Sports Network) estime le Heat peu enclin à offrir de l'argent à LaVine, payé 49 M$ (Hoops Rumors)",
+    "Un rachat vers le 1er mars lui ferait rendre environ 11 à 13 M$ selon Skolnick (Hoops Rumors)",
+    "Skolnick juge que ce transfert ne se fera probablement pas cette saison (Hoops Rumors)",
+    "Opinion d'un journaliste de podcast, pas une information de négociation (Hoops Rumors)"
    ],
    "sources": [
     {
-     "nom": "ESPN (AP)",
-     "url": "https://www.espn.com/nba/recap?gameId=401910189",
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-lavine-heat-ukomadu-steinbach-kpj.html",
      "langue": "en"
     }
    ],
    "payant": false,
    "date": "2026-12-27",
-   "vuLe": "2026-12-27T10:10"
+   "vuLe": "2026-12-27T21:30"
   },
   {
-   "id": "2026-12-27-pistons-bulls-115-106",
+   "id": "2026-12-27-podziemski-pologne-coupe-du-monde",
    "type": "actu",
-   "titre": "Pistons 115, Bulls 106 à Chicago",
-   "resume": "Detroit s'impose au United Center ; la page ne détaille ni marqueurs ni récit.",
+   "titre": "Podziemski n'a pas choisi entre la Pologne et les États-Unis",
+   "resume": "Le joueur des Warriors devrait obtenir la nationalité polonaise et reste indécis pour la Coupe du monde 2027.",
    "importance": 2,
    "categories": [
-    "matchs"
+    "coulisses"
    ],
    "equipes": [
-    "Detroit Pistons",
-    "Chicago Bulls"
-   ],
-   "joueurs": [],
-   "faits": [
-    "Score final 115-106 pour Detroit, à Chicago (ESPN)",
-    "Quart-temps : Detroit 36-27-28-24, Chicago 30-28-25-23 (ESPN)",
-    "Bilans cités : Pistons 18-13, Bulls 13-18 (ESPN)"
-   ],
-   "sources": [
-    {
-     "nom": "ESPN (AP)",
-     "url": "https://www.espn.com/nba/recap?gameId=401910192",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-27",
-   "vuLe": "2026-12-27T10:10"
-  },
-  {
-   "id": "2026-12-27-analyse-hornets-sans-white-sept-sur-huit",
-   "type": "analyse",
-   "titre": "Hornets : 7 victoires en 8 matchs malgré les absents",
-   "resume": "Charlotte gagne à Atlanta sans Coby White ni Moussa Diabate.",
-   "angle": "Comment Charlotte tient son rang avec trois absents et un banc de profondeur.",
-   "importance": 2,
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Charlotte Hornets"
+    "Golden State Warriors"
    ],
    "joueurs": [
-    "Naz Reid",
-    "Dennis Schroder",
-    "Brandon Miller"
+    "Brandin Podziemski"
    ],
    "faits": [
-    "7 victoires sur les 8 derniers matchs (ESPN)",
-    "Naz Reid 31 points ; Schroder 20 ; Brandon Miller 19 (ESPN)",
-    "10 tirs à 3 points sur 20 à Atlanta (ESPN)",
-    "Absents : White, Diabate, Allen (ESPN)"
+    "Toni Canyameras (BasketNews) rapporte qu'il n'a pas tranché entre les deux sélections (Hoops Rumors)",
+    "Il devrait obtenir la nationalité polonaise (BasketNews, via Hoops Rumors)"
    ],
    "sources": [
     {
-     "nom": "ESPN (AP)",
-     "url": "https://www.espn.com/nba/recap/_/gameId/401910188",
+     "nom": "Hoops Rumors",
+     "url": "https://hoopsrumors.com/2026/12/pacific-notes-miller-podziemski-brooks-suns.html",
      "langue": "en"
     }
    ],
    "payant": false,
    "date": "2026-12-27",
-   "vuLe": "2026-12-27T10:10"
+   "vuLe": "2026-12-27T21:30"
   },
   {
-   "id": "2026-12-27-analyse-wizards-jeunes-dybantsa-riley-sarr",
-   "type": "analyse",
-   "titre": "Wizards : un noyau jeune qui existe à côté d'Anthony Davis absent",
-   "resume": "Dybantsa, Riley et Sarr ont porté Washington face à Portland.",
-   "angle": "Le trio jeune de Washington peut-il peser sur le dossier Davis avant le 11 février ?",
+   "id": "2026-12-27-brooks-suns-quatrieme-match-manque",
+   "type": "actu",
+   "titre": "Suns : Dillon Brooks manque un quatrième match de suite",
+   "resume": "Blessé au tendon du genou gauche depuis le 18 décembre, l'ailier était absent contre Dallas.",
    "importance": 2,
    "categories": [
-    "matchs",
+    "blessures"
+   ],
+   "equipes": [
+    "Phoenix Suns"
+   ],
+   "joueurs": [
+    "Dillon Brooks"
+   ],
+   "faits": [
+    "Brooks a manqué son 4e match d'affilée contre Dallas (Hoops Rumors, d'après Dallas Sports Journal)",
+    "Blessure à l'ischio du genou gauche survenue le 18 décembre à Milwaukee (Hoops Rumors)",
+    "Les Suns veulent plus de rebonds et de minutes pour Ryan Dunn et Rasheer Fleming (Hoops Rumors, d'après Sports360AZ)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://hoopsrumors.com/2026/12/pacific-notes-miller-podziemski-brooks-suns.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-27",
+   "vuLe": "2026-12-27T21:30"
+  },
+  {
+   "id": "2026-12-27-ukomadu-wizards-premieres-minutes",
+   "type": "actu",
+   "titre": "Wizards : John Ukomadu s'installe dans la rotation face à Portland",
+   "resume": "Le joueur two-way a saisi sa chance dans la victoire 123-113, avec Coulibaly gêné par les fautes.",
+   "importance": 2,
+   "categories": [
     "francais"
    ],
    "equipes": [
     "Washington Wizards"
    ],
    "joueurs": [
-    "Alex Sarr",
-    "AJ Dybantsa",
-    "Will Riley"
+    "John Ukomadu",
+    "Bilal Coulibaly"
    ],
    "faits": [
-    "Dybantsa 25, Riley 24, Sarr 24 points (ESPN)",
-    "Davis et Kyshawn George absents (ESPN)",
-    "Avance de 17 puis 18 points à plusieurs moments (ESPN)",
-    "Bilan 12-20 (ESPN)"
+    "Ukomadu : 7 points, 6 rebonds, 2 contres et 1 interception en 17 minutes (Hoops Rumors, d'après Bulletsforever)",
+    "Bilal Coulibaly a été limité par les fautes (Hoops Rumors)",
+    "Adam Caporn, coach intérimaire, a salué sa maturité (Hoops Rumors)"
    ],
    "sources": [
     {
-     "nom": "ESPN (AP)",
-     "url": "https://www.espn.com/nba/recap?gameId=401910187",
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-lavine-heat-ukomadu-steinbach-kpj.html",
      "langue": "en"
     }
    ],
    "payant": false,
    "date": "2026-12-27",
-   "vuLe": "2026-12-27T10:10"
+   "vuLe": "2026-12-27T21:30"
+  },
+  {
+   "id": "2026-12-27-kpj-magic-hanche-toronto",
+   "type": "actu",
+   "titre": "Magic : Kevin Porter Jr. sort sur blessure contre Toronto",
+   "resume": "Le meneur a ressenti une gêne à la hanche droite dès le premier quart-temps et n'est pas revenu.",
+   "importance": 2,
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "Orlando Magic"
+   ],
+   "joueurs": [
+    "Kevin Porter Jr."
+   ],
+   "faits": [
+    "Gêne à la hanche droite au premier quart-temps de la victoire contre Toronto (Hoops Rumors)",
+    "Annonce faite par le Magic sur X (Hoops Rumors)",
+    "Durée d'absence inconnue (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-lavine-heat-ukomadu-steinbach-kpj.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-27",
+   "vuLe": "2026-12-27T21:30"
+  },
+  {
+   "id": "2026-12-27-steinbach-hornets-g-league",
+   "type": "actu",
+   "titre": "Hornets : Hannes Steinbach brille en G League mais joue peu en NBA",
+   "resume": "Le rookie allemand cartonne à Greensboro alors que la rotation de pivots de Charlotte est dense.",
+   "importance": 2,
+   "categories": [
+    "draft"
+   ],
+   "equipes": [
+    "Charlotte Hornets"
+   ],
+   "joueurs": [
+    "Hannes Steinbach"
+   ],
+   "faits": [
+    "Très bons chiffres en G League à Greensboro (Hoops Rumors, d'après SI)",
+    "Charles Lee se dit satisfait de ses progrès (Hoops Rumors)",
+    "Les pivots Moussa Diabate et Ryan Kalkbrenner passent devant (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-lavine-heat-ukomadu-steinbach-kpj.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-27",
+   "vuLe": "2026-12-27T21:30"
+  },
+  {
+   "id": "2026-12-27-portrait-ausar-thompson",
+   "type": "portrait",
+   "titre": "Ausar Thompson, polyvalent le plus complet des Pistons",
+   "resume": "Sans Cunningham, l'ailier détient des moyennes records en carrière.",
+   "importance": 2,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Detroit Pistons"
+   ],
+   "joueurs": [
+    "Ausar Thompson"
+   ],
+   "faits": [
+    "Sur 30 matchs : 11,3 points, 8,3 rebonds, 5,7 passes en 29,6 minutes (Hoops Rumors, d'après Detroit Free Press)",
+    "Il présente 1,6 interception et 1,1 contre de moyenne (Hoops Rumors)",
+    "Quasi tous ces chiffres sont des records personnels (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/pistons-notes-trade-targets-thompson-collins-duren.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-27",
+   "vuLe": "2026-12-27T21:30",
+   "angle": "Un ailier défensif devenu relais de création dans une équipe privée de son meneur."
   },
   {
    "id": "2026-12-24-kings-keegan-murray-cheville-capsulite",
