@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27T00:53Z",
+ "maj": "2026-12-27T09:27Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,17 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "l-ba5kZmlus",
+   "titre": "Résumé : HORNETS @ HAWKS, Charlotte veut confirmer sa grande forme !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-27T07:21:03+00:00",
+   "equipes": [
+    "Atlanta Hawks",
+    "Charlotte Hornets"
+   ],
+   "url": "https://www.youtube.com/watch?v=l-ba5kZmlus"
+  },
   {
    "youtubeId": "U3hNJ-gAzGk",
    "titre": "🗣️ « J’ai ouvert un Instagram, j’ai vu ma tête avec marqué “57e position de la Draft”. » 🏀",
@@ -271,14 +282,6 @@
    "publie": "2026-12-22T21:06:28+00:00",
    "equipes": [],
    "url": "https://www.youtube.com/watch?v=G_YM0tP_1vM"
-  },
-  {
-   "youtubeId": "lFLLXparkso",
-   "titre": "Résumé : BESIKTAS - FENERBAHCE, un DERBY d'ISTANBUL en EUROLEAGUE",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-22T19:02:07+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=lFLLXparkso"
   },
   {
    "youtubeId": "K3pX3DIN5X8",
