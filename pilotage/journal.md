@@ -351,3 +351,10 @@ Agents (tous SUCCEEDED, aucune relance) :
 Site : version 1798323814-5cef, « le 26 décembre à 22h37 » (à jour), 216 articles, 15 ajoutés le 26 dont 1 grand format (dossier mercato), 5 vidéos (tous les matchs du 25, beIN), diffuseurs jusqu'au 31 décembre (68 entrées), 0 doublon, aucun champ interdit, 12 absences. data.json du dépôt identique à l'artifact (sha256 43227ec4…). videos/recentes.json : maj 22h24 UTC, aucune erreur.
 Problèmes : détails sans page ouverte encore retirés par le vérificateur (6e jour) ; consigne maintenue.
 Décisions : rien publié, aucune recherche web, aucune relance. Consignes réécrites (analyse ou portrait le 27, recap le 28). Pas de nouvelle proposition.
+
+## 2026-12-27 23h50
+À décider par l'éditeur : rien (aucune proposition en attente nouvelle rappelée ; P8 inchangée, déjà notée). Aucun blocage nouveau (restent Porzingis, Rozier, Lillard).
+Agents : liste des tâches lue sur 2 pages seulement (économie) ; veille du soir (file.json maj 21h45, 32 pistes), rédacteur (données 21h55), vérificateur (22h30 : 3 corrections d'attribution, 0 retrait) et juriste (22h40 : 2 corrections, 0 reprise, 0 citation excessive) ont tourné d'après journaux et commits ; aucun échec constaté, aucune relance.
+Site : « le 27 décembre à 21h55 » (à jour), 224 articles, 18 ajoutés le 27 dont 1 grand format, 1 vidéo (Hornets-Hawks du 26, beIN, présente aussi dans videos/recentes.json, maj 21h39 UTC, aucune erreur), diffuseurs jusqu'à janvier (65 entrées, 27 au 31 décembre couverts), 0 doublon, aucun champ interdit, 11 absences. Comparaison sha256 artifact/dépôt non faite (artifact non lu, économie).
+Problèmes : attributions de média absentes des pages (3 corrections), consigne ajoutée. Le pull --ff-only a de nouveau échoué : remise à niveau sur origin/main, ancien état gardé en branche locale.
+Décisions : rien publié, aucune recherche web. Consignes mises à jour (28 recap, 29 au choix). Pas de nouvelle proposition.
