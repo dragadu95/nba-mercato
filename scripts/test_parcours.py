@@ -186,6 +186,18 @@ async def parcours_safezone(nav, niveau):
         for h in PAGES:
             await s.va(h, 1200)
             await releve(h or "accueil", s)
+        # Découvrir et chaque onglet de la fiche joueur
+        await s.va("", 900)
+        for rubrique in ("pick", "watch"):
+            await s.pg.evaluate("r=>{DVsec=r;go('daily');dailyPage()}", rubrique)
+            await s.pg.wait_for_timeout(900)
+            await releve("découvrir " + rubrique, s)
+        await s.va("#/joueur/nikola-jokic", 1500)
+        onglets = s.pg.locator("#vPlayer [data-dponglet]")
+        for k in range(await onglets.count()):
+            await onglets.nth(k).click()
+            await s.pg.wait_for_timeout(400)
+            await releve(f"joueur onglet {k}", s)
         # recherche
         await s.va("", 1200)
         for mot in ("Jokic", "Lakers", "Denver"):

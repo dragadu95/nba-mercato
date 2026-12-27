@@ -7,7 +7,7 @@ function stats(){
   const parts=[];if(c&&c.maj)parts.push("Classement après les matchs du "+longDate(c.maj));if(hasL&&l.maj)parts.push("leaders jusqu'au "+longDate(l.maj));if(CAL&&CAL.maj)parts.push("scores mis à jour le "+fraiche(CAL.maj));$("stM").textContent=parts.join(" · ");
   const tab=(n,L)=>{if(!Array.isArray(L)||!L.length)return"";const R=L.filter(x=>x&&x.equipe);
     return `<table class="cltab"><caption>Conférence ${n}</caption><thead><tr><th>#</th><th>Équipe</th><th>V</th><th>D</th><th>%</th></tr></thead><tbody>${R.map((x,i)=>{const v=+x.v||0,d=+x.d||0;return `<tr class="${i==5?"po6":i==9?"pi10":""}"><td>${i+1}</td><td><button type="button" class="ecu-t" data-team="${esc(x.equipe)}">${ecu(x.equipe,20)}${esc(x.equipe)}</button></td><td>${v}</td><td>${d}</td><td>${v+d?(v/(v+d)).toFixed(3).replace(/^0/,""):"–"}</td></tr>`}).join("")}</tbody></table>`};
-  $("pC").innerHTML=c?`<div class="stgrid two">${tab("Est",c.est)}${tab("Ouest",c.ouest)}</div><p class="clleg">Trait orange : qualifiés directs pour les playoffs (1 à 6). Pointillés : fin du play-in (7 à 10).${c.source?" Source : "+esc(c.source)+".":""}</p>`:'<p class="empty"><b>Classement bientôt disponible</b></p>';
+  $("pC").innerHTML=c?`<div class="stgrid two">${tab("Est",c.est)}${tab("Ouest",c.ouest)}</div><p class="clleg">Trait orange : qualifiés directs pour les playoffs (1 à 6). Pointillés : fin du play-in (7 à 10). Bilans de saison régulière : la finale de la NBA Cup ne compte pas.${c.source?" Source : "+esc(c.source)+".":""}</p>`:'<p class="empty"><b>Classement bientôt disponible</b></p>';
   if(nsOn()&&c&&!RV.has("classement"))$("pC").innerHTML=szBox("classement","","Le classement et les bilans sont");
   setTab(stTab,true);
 }
