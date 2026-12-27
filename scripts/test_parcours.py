@@ -794,6 +794,8 @@ async def watch(nav):
         vu("Test Montant" not in await s.pg.inner_text("#pW"), "Safe Zone : Watch visible sans demande")
         await s.pg.click('#pW [data-sz="watch"]')
         await s.pg.wait_for_timeout(1500)
+        vu("Test Unsoir" in await s.pg.inner_text("#pW"), "Safe Zone : « Cette nuit » n'affiche pas la dernière soirée")
+        vu("jamais sur un seul match" not in await s.pg.inner_text("#pW"), "note des tendances affichée sous « Cette nuit »")
         await s.pg.click('#pW [data-wk]:not([data-wk="nuit"]) >> nth=0')
         await s.pg.wait_for_timeout(500)
         vu("Test Montant" in await s.pg.inner_text("#pW"), "Safe Zone : révélation sans effet")

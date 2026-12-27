@@ -17,7 +17,8 @@ cas = [a["joueurs"]["Jean Test"]["etat"] == "incertain", a["joueurs"]["Jean Test
        "description" not in x and "texte source" not in str(c),
        b.retour("sometime", j.date()) == "", b.retour("Feb 30", j.date()) == "",
        d["joueurs"] == {} and d["sortis"]["Jean Test"]["sorti"] == "2026-12-30",
-       b.construire(L("Out", "Jan 17"), E, c, j + dt.timedelta(days=4))["joueurs"]["Jean Test"]["historique"] == x["historique"]]
+       b.construire(L("Out", "Jan 17"), E, c, j + dt.timedelta(days=4))["joueurs"]["Jean Test"]["historique"] == x["historique"],
+       b.construire(L("Available"), E, {}, j)["joueurs"] == {}]
 ko = [i for i, ok in enumerate(cas) if not ok]
 print(f"Blessures : {len(cas) - len(ko)} cas réussis sur {len(cas)}", ko or "")
 sys.exit(1 if ko else 0)

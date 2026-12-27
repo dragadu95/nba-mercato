@@ -1,8 +1,9 @@
 /* Pick & Scroll · Analyse : calculs partagés à partir des feuilles de match (aucune valeur inventée) */
 let ANF=null,ANC=null;
 /* feuilles de saison régulière, hors finale de la NBA Cup, soirées encore incomplètes et soirées protégées */
+/* jamais appelé sans une demande explicite en Safe Zone : les dernières soirées comptent, sinon les chiffres sont périmés */
 function anMatchs(){const M=Object.values(FEU||{}),cup={};M.forEach(m=>{if(m.note=="NBA Cup"&&String(m.date).slice(5,7)=="12")cup[m.date]=(cup[m.date]||0)+1});
-  return M.filter(m=>!(m.note=="NBA Cup"&&cup[m.date]==1)&&!m.partiel&&!(CAL&&enCoulisses(m.date))&&!szProt(m.date)).sort((a,b)=>a.date.localeCompare(b.date))}
+  return M.filter(m=>!(m.note=="NBA Cup"&&cup[m.date]==1)&&!m.partiel&&!(CAL&&enCoulisses(m.date))).sort((a,b)=>a.date.localeCompare(b.date))}
 const anMin=v=>{const t=String(v||"").split(":");return(+t[0]||0)+(+t[1]||0)/60};
 function anSaison(){const cle=FEU,sig=nsOn()+"|"+RV.size;if(ANF===cle&&ANC.sig==sig)return ANC;
   const J_={},T={};for(const m of anMatchs()){const E=m.equipes||[];
