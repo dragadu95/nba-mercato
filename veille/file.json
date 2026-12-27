@@ -1,51 +1,6 @@
 {
- "maj": "2026-12-26T21:55",
+ "maj": "2026-12-27T10:10",
  "pistes": [
-  {
-   "id": "2026-12-26-wembanyama-cheville-faute-flagrante-towns-barkley",
-   "type": "actu",
-   "titre": "Wembanyama : cheville gauche tordue sur le pied de Towns, Barkley critique le geste",
-   "resume": "Au troisième quart-temps de Spurs-Knicks, Victor Wembanyama retombe sur le pied de Karl-Anthony Towns et se tord la cheville ; les arbitres sifflent une faute flagrante de niveau 1. Charles Barkley juge l'action dangereuse à l'antenne, Shaquille O'Neal est plus mesuré.",
-   "importance": 4,
-   "categories": [
-    "matchs",
-    "blessures",
-    "francais"
-   ],
-   "equipes": [
-    "San Antonio Spurs",
-    "New York Knicks"
-   ],
-   "joueurs": [
-    "Victor Wembanyama",
-    "Karl-Anthony Towns",
-    "Charles Barkley"
-   ],
-   "faits": [
-    "Wembanyama se tord la cheville gauche au troisième quart-temps en retombant sur le pied de Towns sur un tir à mi-distance (Parlons Basket)",
-    "Il reste au sol, tire ses deux lancers, puis file au vestiaire en boitant avant de revenir (Parlons Basket)",
-    "Towns est sanctionné d'une faute flagrante de niveau 1 (Parlons Basket)",
-    "Barkley critique le geste et dit que Towns l'a déjà fait plusieurs fois ; Shaquille O'Neal est plus nuancé, selon BeBasket (émission Inside the NBA, ESPN)",
-    "Wembanyama termine avec 41 points et 13 rebonds dans la victoire 93-91 des Spurs, dont 18 points au dernier quart-temps (BeBasket)",
-    "Towns finit à 15 points et 11 rebonds ; les Knicks subissent une quatrième défaite de suite (BeBasket)",
-    "Les Spurs affichent 27 victoires pour 6 défaites (Parlons Basket)"
-   ],
-   "sources": [
-    {
-     "nom": "Parlons Basket",
-     "url": "https://www.parlons-basket.com/2026/12/26/nba-tu-peux-blesser-quelquun-comme-ca-karl-anthony-towns-accuse-davoir-volontairement-blesse-wembanyama/",
-     "langue": "fr"
-    },
-    {
-     "nom": "BeBasket",
-     "url": "https://www.bebasket.fr/victor-wembanyama-charles-barkley-denonce-le-sale-geste-de-karl-anthony-towns",
-     "langue": "fr"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-26",
-   "vuLe": "2026-12-26T21:55"
-  },
   {
    "id": "2026-12-23-dossier-davis-warriors-options-2027",
    "type": "dossier",
@@ -142,6 +97,118 @@
    "vuLe": "2026-12-18T22:05"
   },
   {
+   "id": "2026-12-27-hornets-hawks-111-107-naz-reid",
+   "type": "actu",
+   "titre": "Hornets 111, Hawks 107 : Naz Reid décisif à Atlanta",
+   "resume": "Charlotte gagne chez les Hawks, privés de Jalen Johnson, grâce à un Naz Reid en forme et à une interception tardive.",
+   "importance": 3,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Charlotte Hornets",
+    "Atlanta Hawks"
+   ],
+   "joueurs": [
+    "Naz Reid",
+    "Dyson Daniels",
+    "Onyeka Okongwu"
+   ],
+   "faits": [
+    "Score final 111-107 pour Charlotte, à Atlanta (ESPN)",
+    "Naz Reid : 31 points (maximum de sa saison) et 10 rebonds (ESPN)",
+    "Onyeka Okongwu : 29 points et 8 rebonds ; Dyson Daniels : 22 points, 14 rebonds, 4 passes (ESPN)",
+    "Sion James a volé un ballon à environ 10 s de la fin (ESPN)",
+    "Bilans cités par la page : Hawks 18-12, Hornets 12-18 (ESPN)",
+    "Absents : Jalen Johnson côté Atlanta ; Coby White, Moussa Diabate et Grayson Allen côté Charlotte (ESPN)"
+   ],
+   "sources": [
+    {
+     "nom": "ESPN (AP)",
+     "url": "https://www.espn.com/nba/recap/_/gameId/401910188",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-27",
+   "vuLe": "2026-12-27T10:10"
+  },
+  {
+   "id": "2026-12-27-nets-pelicans-113-110-randle",
+   "type": "actu",
+   "titre": "Nets 113, Pelicans 110 : Randle 33 points, Brooklyn tient bon",
+   "resume": "Brooklyn résiste au retour de La Nouvelle-Orléans, Julius Randle et Trey Murphy III en tête, face à Zion Williamson.",
+   "importance": 3,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Brooklyn Nets",
+    "New Orleans Pelicans"
+   ],
+   "joueurs": [
+    "Julius Randle",
+    "Trey Murphy III",
+    "Zion Williamson"
+   ],
+   "faits": [
+    "Score final 113-110 pour Brooklyn (ESPN)",
+    "Julius Randle : 33 points, 9 rebonds ; Trey Murphy III : 27 points (ESPN)",
+    "Mikel Brown Jr. : 23 points avec 5 tirs à 3 points ; Zion Williamson : 29 points pour les Pelicans (ESPN)",
+    "Brooklyn a signé un record de franchise : au moins 10 tirs à 3 points sur 31 matchs de suite (ESPN)",
+    "Bilans cités : Nets 12-19, Pelicans 8-25, 7e défaite de suite pour La Nouvelle-Orléans (ESPN)"
+   ],
+   "sources": [
+    {
+     "nom": "ESPN (AP)",
+     "url": "https://www.espn.com/nba/recap?gameId=401910190",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-27",
+   "vuLe": "2026-12-27T10:10"
+  },
+  {
+   "id": "2026-12-27-wizards-blazers-123-113-dybantsa-sarr",
+   "type": "actu",
+   "titre": "Wizards 123, Trail Blazers 113 : trio jeune en vue à Washington",
+   "resume": "Washington s'impose avec AJ Dybantsa, Will Riley et Alex Sarr au-dessus de 24 points ; Ja Morant en vain à Portland.",
+   "importance": 3,
+   "categories": [
+    "matchs",
+    "francais"
+   ],
+   "equipes": [
+    "Washington Wizards",
+    "Portland Trail Blazers"
+   ],
+   "joueurs": [
+    "AJ Dybantsa",
+    "Alex Sarr",
+    "Will Riley",
+    "Ja Morant"
+   ],
+   "faits": [
+    "Score final 123-113 pour Washington (ESPN)",
+    "AJ Dybantsa : 25 points, égalant son record en carrière ; Will Riley 24 points ; Alex Sarr 24 points (ESPN)",
+    "Ja Morant : 35 points ; Donovan Clingan : 22 points, 14 rebonds, 4 contres (ESPN)",
+    "Trae Young a mis deux lancers francs à 23 s de la fin (ESPN)",
+    "Gary Trent Jr. a fini sans point avec Portland (ESPN)",
+    "Bilans cités : Wizards 12-20, Blazers 17-14 (ESPN)"
+   ],
+   "sources": [
+    {
+     "nom": "ESPN (AP)",
+     "url": "https://www.espn.com/nba/recap?gameId=401910187",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-27",
+   "vuLe": "2026-12-27T10:10"
+  },
+  {
    "id": "2026-12-26-analyse-warriors-sous-500-balles-perdues",
    "type": "analyse",
    "titre": "Warriors sous les 50 % : 20 ballons perdus et un marché des pivots à surveiller",
@@ -218,44 +285,6 @@
      "nom": "Basket USA",
      "url": "https://www.basketusa.com/news/982020/pour-dylan-harper-lheure-de-la-revanche-a-sonne/",
      "langue": "fr"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-26",
-   "vuLe": "2026-12-26T21:55"
-  },
-  {
-   "id": "2026-12-26-trey-murphy-nets-reaction-echange",
-   "type": "actu",
-   "titre": "Trey Murphy III revient sur son échange aux Nets, avant de retrouver les Pelicans",
-   "resume": "Envoyé à Brooklyn il y a un peu plus de deux semaines, Trey Murphy III dit avoir très mal vécu l'annonce de son transfert. Il affronte son ancienne équipe samedi.",
-   "importance": 3,
-   "categories": [
-    "mercato",
-    "matchs"
-   ],
-   "equipes": [
-    "Brooklyn Nets",
-    "New Orleans Pelicans"
-   ],
-   "joueurs": [
-    "Trey Murphy III",
-    "Jordan Poole",
-    "Michael Porter Jr.",
-    "Terance Mann"
-   ],
-   "faits": [
-    "Murphy s'est confié à Jared Weiss (The Athletic) sur le choc de l'annonce de son transfert (Hoops Rumors citant The Athletic)",
-    "L'échange l'a envoyé à Brooklyn avec Jordan Poole ; les Nets ont cédé Michael Porter Jr., Terance Mann, deux premiers tours et deux seconds tours (Hoops Rumors)",
-    "Murphy est dans la 2e année d'un contrat de quatre ans et 112 M$ (Hoops Rumors)",
-    "Il tourne à 15,5 points, 4,2 rebonds et 2,2 passes en cinq matchs sous le maillot des Nets (Hoops Rumors)",
-    "Pelicans-Nets a lieu samedi 26 décembre à Brooklyn (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/trey-murphys-heart-sank-when-pelicans-dealt-him.html",
-     "langue": "en"
     }
    ],
    "payant": false,
@@ -864,74 +893,141 @@
    "vuLe": "2026-12-19T22:00"
   },
   {
-   "id": "2026-12-23-dossier-sixers-pivot-marche",
-   "type": "dossier",
-   "titre": "Pivots : les Sixers et Toronto cherchent, au moins huit équipes sur le marché",
-   "resume": "Philadelphie cherche un pivot de rotation, concurrence nombreuse, Cisse (Dallas) et Hayes (Utah) cités.",
-   "angle": "Qui peut offrir un pivot de rotation à bas prix avant le 11 février ?",
-   "importance": 3,
-   "categories": [
-    "mercato"
-   ],
-   "equipes": [
-    "Philadelphia 76ers",
-    "Dallas Mavericks",
-    "Toronto Raptors",
-    "Utah Jazz"
-   ],
-   "joueurs": [
-    "Moussa Cisse",
-    "Jaxson Hayes"
-   ],
-   "faits": [
-    "Les Sixers cherchent un pivot de rotation ; 8 à 12 équipes aussi, un second tour ne suffira sans doute pas (Chris Hine, Philadelphia Inquirer via Hoops Rumors)",
-    "Cisse et Hayes cités par Adam Aaronson (PhillyVoice via Hoops Rumors)",
-    "Dallas verrait Cisse comme candidat au transfert (Christian Clark, The Athletic via Hoops Rumors)",
-    "Toronto cherche un grand, un ailier tireur ou un meneur, selon Michael Grange (Sportsnet) (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-irving-cisse-sixers-raptors-murray.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-16",
-   "vuLe": "2026-12-23T10:20"
-  },
-  {
-   "id": "2026-12-26-jazz-bufkin-waivers-officiel",
+   "id": "2026-12-27-pacers-jazz-118-114-cam-thomas",
    "type": "actu",
-   "titre": "Le Jazz place officiellement Kobe Bufkin sur la liste des coupes",
-   "resume": "Annoncé deux jours plus tôt par Michael Scotto, le départ de Kobe Bufkin est confirmé par le Jazz : il est placé sur waivers et libérera un emplacement two-way.",
+   "titre": "Pacers 118, Jazz 114 : Indiana résiste au retour d'Utah",
+   "resume": "Les Pacers gâchent une avance de 20 points mais s'imposent à Salt Lake City ; Jazz toujours privé de Darryn Peterson.",
    "importance": 2,
    "categories": [
-    "mercato"
+    "matchs"
    ],
    "equipes": [
+    "Indiana Pacers",
     "Utah Jazz"
    ],
    "joueurs": [
-    "Kobe Bufkin"
+    "Pascal Siakam",
+    "Lauri Markkanen",
+    "Cam Thomas"
    ],
    "faits": [
-    "Le Jazz a placé Bufkin sur waivers le 26 décembre, selon son communiqué cité par Hoops Rumors (Hoops Rumors)",
-    "Le 24 décembre, l'intention du Jazz avait été rapportée par Michael Scotto (HoopsHype, via Hoops Rumors)",
-    "Bufkin, 15e choix de la draft 2023, compte 43 matchs NBA en trois saisons (Hoops Rumors)",
-    "En G League, il tournait à environ 19,9 points et 4,7 passes en 14 matchs avec les Salt Lake City Stars (Hoops Rumors)",
-    "Sans réclamation, il deviendra agent libre ; Utah doit trancher sous deux semaines pour les contrats de Mo Bamba et Cam Thomas (Hoops Rumors)"
+    "Score final 118-114 pour Indiana (ESPN)",
+    "Pascal Siakam 20 points ; Ivica Zubac 14 points et 14 rebonds (ESPN)",
+    "Lauri Markkanen 19 points ; Cam Thomas 18 points dont 16 dans les 17 dernières minutes (ESPN)",
+    "Le Jazz est revenu à 113-112 avant de s'incliner (ESPN)",
+    "Bilans cités : Pacers 14-17, Jazz 8-24 (ESPN)"
    ],
    "sources": [
     {
-     "nom": "Hoops Rumors",
-     "url": "https://hoopsrumors.com/2026/12/jazz-to-waive-kobe-bufkin.html",
+     "nom": "ESPN (AP)",
+     "url": "https://www.espn.com/nba/recap?gameId=401910189",
      "langue": "en"
     }
    ],
    "payant": false,
-   "date": "2026-12-26",
-   "vuLe": "2026-12-26T21:55"
+   "date": "2026-12-27",
+   "vuLe": "2026-12-27T10:10"
+  },
+  {
+   "id": "2026-12-27-pistons-bulls-115-106",
+   "type": "actu",
+   "titre": "Pistons 115, Bulls 106 à Chicago",
+   "resume": "Detroit s'impose au United Center ; la page ne détaille ni marqueurs ni récit.",
+   "importance": 2,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Detroit Pistons",
+    "Chicago Bulls"
+   ],
+   "joueurs": [],
+   "faits": [
+    "Score final 115-106 pour Detroit, à Chicago (ESPN)",
+    "Quart-temps : Detroit 36-27-28-24, Chicago 30-28-25-23 (ESPN)",
+    "Bilans cités : Pistons 18-13, Bulls 13-18 (ESPN)"
+   ],
+   "sources": [
+    {
+     "nom": "ESPN (AP)",
+     "url": "https://www.espn.com/nba/recap?gameId=401910192",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-27",
+   "vuLe": "2026-12-27T10:10"
+  },
+  {
+   "id": "2026-12-27-analyse-hornets-sans-white-sept-sur-huit",
+   "type": "analyse",
+   "titre": "Hornets : 7 victoires en 8 matchs malgré les absents",
+   "resume": "Charlotte gagne à Atlanta sans Coby White ni Moussa Diabate.",
+   "angle": "Comment Charlotte tient son rang avec trois absents et un banc de profondeur.",
+   "importance": 2,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Charlotte Hornets"
+   ],
+   "joueurs": [
+    "Naz Reid",
+    "Dennis Schroder",
+    "Brandon Miller"
+   ],
+   "faits": [
+    "7 victoires sur les 8 derniers matchs (ESPN)",
+    "Naz Reid 31 points ; Schroder 20 ; Brandon Miller 19 (ESPN)",
+    "10 tirs à 3 points sur 20 à Atlanta (ESPN)",
+    "Absents : White, Diabate, Allen (ESPN)"
+   ],
+   "sources": [
+    {
+     "nom": "ESPN (AP)",
+     "url": "https://www.espn.com/nba/recap/_/gameId/401910188",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-27",
+   "vuLe": "2026-12-27T10:10"
+  },
+  {
+   "id": "2026-12-27-analyse-wizards-jeunes-dybantsa-riley-sarr",
+   "type": "analyse",
+   "titre": "Wizards : un noyau jeune qui existe à côté d'Anthony Davis absent",
+   "resume": "Dybantsa, Riley et Sarr ont porté Washington face à Portland.",
+   "angle": "Le trio jeune de Washington peut-il peser sur le dossier Davis avant le 11 février ?",
+   "importance": 2,
+   "categories": [
+    "matchs",
+    "francais"
+   ],
+   "equipes": [
+    "Washington Wizards"
+   ],
+   "joueurs": [
+    "Alex Sarr",
+    "AJ Dybantsa",
+    "Will Riley"
+   ],
+   "faits": [
+    "Dybantsa 25, Riley 24, Sarr 24 points (ESPN)",
+    "Davis et Kyshawn George absents (ESPN)",
+    "Avance de 17 puis 18 points à plusieurs moments (ESPN)",
+    "Bilan 12-20 (ESPN)"
+   ],
+   "sources": [
+    {
+     "nom": "ESPN (AP)",
+     "url": "https://www.espn.com/nba/recap?gameId=401910187",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-27",
+   "vuLe": "2026-12-27T10:10"
   },
   {
    "id": "2026-12-24-kings-keegan-murray-cheville-capsulite",
@@ -990,49 +1086,6 @@
    "payant": false,
    "date": "2026-12-23",
    "vuLe": "2026-12-24T22:10"
-  },
-  {
-   "id": "2026-12-22-autres-resultats-magic-kings-nets",
-   "type": "actu",
-   "titre": "Autres résultats : Orlando 136-103 à Sacramento, Nets vainqueurs de Portland, Suns à Minnesota",
-   "resume": "Résultats du lundi soir américain complétant les matchs déjà traités.",
-   "importance": 2,
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Orlando Magic",
-    "Sacramento Kings",
-    "Brooklyn Nets",
-    "Phoenix Suns",
-    "Minnesota Timberwolves"
-   ],
-   "joueurs": [
-    "Devin Booker",
-    "LaMelo Ball",
-    "Tyler Bilodeau"
-   ],
-   "faits": [
-    "Orlando 136, Sacramento 103 (Basket USA, titres du jour)",
-    "Phoenix 119, Minnesota 113 : Devin Booker 40 points, LaMelo Ball 39 points (Basket USA, titre)",
-    "Brooklyn gagne contre Portland sans Trey Murphy III ni Mikel Brown Jr. ; Tyler Bilodeau 19 points, première titularisation de Grant Nelson (Hoops Rumors)",
-    "Tidjane Salaün (Hornets) a enchaîné 11 tirs à trois points réussis, à deux du record NBA (Basket USA, titre)"
-   ],
-   "sources": [
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/category/news/",
-     "langue": "fr"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-22",
-   "vuLe": "2026-12-22T21:58"
   },
   {
    "id": "2026-12-19-analyse-hornets-quatre-victoires-sans-white-knueppel",
