@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27T10:45",
+ "maj": "2026-12-27T11:00",
  "source": "BALLDONTLIE",
  "note": "Heures de début en heure de Paris. Diffuseurs en France : voir le programme du site.",
  "jours": {
@@ -17145,7 +17145,7 @@
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false,
+    "feuille": true,
     "quarts": {
      "periodes": [
       "Q1",
@@ -17167,7 +17167,8 @@
        28
       ]
      }
-    }
+    },
+    "top": "Morant 35 pts, Dybantsa 25 pts"
    },
    {
     "date": "2026-12-26",
@@ -17181,7 +17182,7 @@
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false,
+    "feuille": true,
     "quarts": {
      "periodes": [
       "Q1",
@@ -17203,7 +17204,8 @@
        18
       ]
      }
-    }
+    },
+    "top": "Reid 31 pts, Okongwu 29 pts"
    },
    {
     "date": "2026-12-26",
@@ -17217,7 +17219,7 @@
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false,
+    "feuille": true,
     "quarts": {
      "periodes": [
       "Q1",
@@ -17239,7 +17241,8 @@
        31
       ]
      }
-    }
+    },
+    "top": "Siakam 20 pts, Markkanen 19 pts"
    },
    {
     "date": "2026-12-26",
@@ -17253,7 +17256,7 @@
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false,
+    "feuille": true,
     "quarts": {
      "periodes": [
       "Q1",
@@ -17275,7 +17278,8 @@
        32
       ]
      }
-    }
+    },
+    "top": "Williamson 29 pts, Randle 33 pts"
    },
    {
     "date": "2026-12-26",
@@ -17289,7 +17293,7 @@
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false,
+    "feuille": true,
     "quarts": {
      "periodes": [
       "Q1",
@@ -17311,7 +17315,8 @@
        23
       ]
      }
-    }
+    },
+    "top": "Barrett 28 pts, Bane 29 pts"
    },
    {
     "date": "2026-12-26",
@@ -17325,7 +17330,7 @@
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false,
+    "feuille": true,
     "quarts": {
      "periodes": [
       "Q1",
@@ -17347,7 +17352,8 @@
        23
       ]
      }
-    }
+    },
+    "top": "Joe 28 pts, Powell 21 pts"
    },
    {
     "date": "2026-12-26",
@@ -17361,7 +17367,7 @@
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false,
+    "feuille": true,
     "quarts": {
      "periodes": [
       "Q1",
@@ -17383,7 +17389,8 @@
        33
       ]
      }
-    }
+    },
+    "top": "Booker 31 pts, Flagg 41 pts"
    },
    {
     "date": "2026-12-26",
@@ -17397,7 +17404,7 @@
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false,
+    "feuille": true,
     "quarts": {
      "periodes": [
       "Q1",
@@ -17419,7 +17426,8 @@
        22
       ]
      }
-    }
+    },
+    "top": "Hendricks 23 pts, Ingram 19 pts"
    }
   ],
   "2026-12-27": [

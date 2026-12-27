@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-25",
+ "maj": "2026-12-26",
  "source": "BALLDONTLIE et API-NBA (API-Sports)",
  "note": "moyenne par match, saison régulière",
  "cats": [
@@ -35,10 +35,10 @@
      "val": 27.8
     },
     {
-     "joueur": "Giannis Antetokounmpo",
+     "joueur": "Cooper Flagg",
      "code": "",
-     "equipe": "Miami Heat",
-     "val": 27.2
+     "equipe": "Dallas Mavericks",
+     "val": 27.6
     }
    ]
   },
@@ -115,7 +115,7 @@
      "joueur": "Cooper Flagg",
      "code": "",
      "equipe": "Dallas Mavericks",
-     "val": 7.9
+     "val": 8.2
     }
    ]
   },
@@ -142,7 +142,7 @@
      "joueur": "Donovan Clingan",
      "code": "",
      "equipe": "Portland Trail Blazers",
-     "val": 2.0
+     "val": 2.1
     },
     {
      "joueur": "Aday Mara",
@@ -212,7 +212,7 @@
      "joueur": "Desmond Bane",
      "code": "",
      "equipe": "Orlando Magic",
-     "val": 4.3
+     "val": 4.2
     },
     {
      "joueur": "LaMelo Ball",
@@ -227,9 +227,9 @@
      "val": 3.5
     },
     {
-     "joueur": "Tristan da Silva",
+     "joueur": "Duncan Robinson",
      "code": "",
-     "equipe": "Orlando Magic",
+     "equipe": "Detroit Pistons",
      "val": 3.3
     }
    ]
