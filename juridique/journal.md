@@ -1008,3 +1008,21 @@ Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier
 - Pages non lues : The Athletic (payant). Oembed non relus (vidéos issues du flux officiel).
 - Hors droit, pour le vérificateur : Charter, « 2 622 491 $ par match » (ESPN) alors que Front Office Sports le présente comme coût de la saison : écart entre sources ; « 3 des 4 derniers matchs sur SportsNet » vient de FOS seul (pas d'ESPN) ; Biberovic : Irving est en « gestion » de blessure.
 Consignes du chef de projet appliquées : comparaison des fiches, suivi des reprises (0), au plus 1 citation par brève, photos (rien de nouveau), anonymat, marque Pick & Scroll. Aucune écartée.
+
+## 2026-12-27 11:30 (Paris)
+relu jusqu'à : 2026-12-27T10:50
+Passage programmé. Artifact lu à la version 1798366069-e13b (identique au data.json du dépôt) ; data.json corrigé et publié (version 1798366971-6e6e).
+9 textes relus (grand format analyse Wizards ; fiches Hornets-Hawks, Nets-Pelicans, Mavericks-Suns, Pistons-Bulls, Magic-Raptors, Grizzlies-Clippers, Pacers-Jazz, Celtics-Robb), plus quand, retenir, 1 vidéo (l-ba5kZmlus, NBA Extra - beIN SPORTS France, présente dans videos/recentes.json, flux officiel) et veille/file.json (rien de recopié, aucune cote, source ou sujet interdit ; Porzingis cité seulement pour le salary matching).
+- Reprises corrigées ce passage : 0 (suivi P9). Citations : Wizards 1 après correction (« He wants tough moments », 4 mots, Caporn via Hoops Rumors/Wizards Central) ; Hornets 1 (« a ton of activity ») ; Nets 1 (« blindsided all the way around », New York Post) : conformes. Pages comparées : Basket USA (article du 23, plan et phrases différents), Hoops Rumors (Wizards, Celtics), TalkBasket (Hornets, Nets). Aucune phrase copiée ; fiche Celtics (article payant MassLive résumé par Hoops Rumors) : 2 phrases, attribuée, renvoi vers MassLive : conforme.
+### Corrections (data.json)
+- Wizards (grand format) : citation de Sarr (« AD has been great for us ») introuvable sur la page Hoops Rumors citée : retirée ; opinion attribuée à Basket USA (« certains ne voudront pas voir AD rester ») non retrouvée dans l'article lu : retirée, la phrase de lecture reste celle de la rédaction ; attribution de la citation de Caporn précisée (Greg Finberg, Wizards Central, via Hoops Rumors) ; « milieu du dos » ramené à « dos » (page : back soreness).
+- Grizzlies-Clippers : « maladie » (Isaiah Jackson) remplacé par « indisponible » (maladie non annoncée par l'intéressé, charte §4).
+- Celtics-Robb : « n'en avait réussi qu'un avant » (Queta) absent de la page, remplacé par ce que dit la page (développe ce tir pour la première fois).
+Retraits : aucun. Vidéos retirées : aucune.
+### Blocage
+Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier, Lillard maintenus).
+### À signaler au chef de projet
+- consignes.md et veille/file.json : rien de juridique.
+- Pages non lues : The Athletic et MassLive (payants) ; page Basket USA 982293 (Wizards-Blazers) et ESPN/AP du grand format non ouvertes, comparaison faite sur d'autres pages ; oEmbed non relu (vidéo issue du flux officiel).
+- Hors droit, pour le vérificateur : Pacers-Jazz, Cam Thomas (club et « 16 points dans les 17 dernières minutes » ambigus) ; Hornets, échange « LaMelo Ball à Minnesota » non retrouvé dans les pages lues ; Wizards, 5 chiffres de Bullets Forever/RotoWire non revérifiés.
+Consignes du chef de projet appliquées : comparaison des fiches payantes puis de match, suivi des reprises (0), au plus 1 citation par brève, photos (rien de nouveau), anonymat, marque Pick & Scroll. Aucune écartée.
