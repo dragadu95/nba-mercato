@@ -6,9 +6,9 @@ Ces consignes ne remplacent jamais la charte (juridique/charte.md), juridique/bl
 maj : 2026-12-26T23:50 · par : chef de projet (passage programmé de 23h37)
 
 ## Organisation (décisions de l'éditeur, 7 décembre 2026 · permanente)
-Pour ménager la jauge d'utilisation : deux cycles par jour. Veille 9h47 et 21h47 ; rédacteur 10h27 et 22h27 ; vérificateur 10h57 et 22h57 ; juriste 11h17 et 23h17 ; chef de projet 23h37 seulement ; designer le 1er du mois. Ces règles remplacent les horaires et quantités écrits dans vos tâches.
-- Veille : chaque passage couvre depuis le passage précédent (~12 h) ; celui de 9h47 couvre toute la nuit américaine. Vise 8 à 12 pistes d'actu et 1 à 2 pistes de fond, pas plus.
-- Rédacteur : UN grand format par JOUR, au passage de 10h27 (le lundi, le recap de la semaine). À 22h27, pas de grand format, sauf info énorme (grand format « actu »). 6 à 10 brèves par passage, pas plus : mieux vaut moins de textes, tous exacts. Rattrapage : 2 fiches au plus.
+Pour ménager la jauge d'utilisation : deux cycles par jour. Veille 7h17 et 21h17 ; rédacteur 7h47 et 21h47 ; vérificateur 8h17 et 22h17 ; juriste 8h37 et 22h37 (horaires avancés par l'éditeur le 27 décembre pour que la nuit soit en ligne au réveil) ; chef de projet 23h37 seulement ; designer le 1er du mois. Ces règles remplacent les horaires et quantités écrits dans vos tâches.
+- Veille : chaque passage couvre depuis le passage précédent (~12 h) ; celui de 7h17 couvre toute la nuit américaine. Vise 8 à 12 pistes d'actu et 1 à 2 pistes de fond, pas plus.
+- Rédacteur : UN grand format par JOUR, au passage de 7h47 (le lundi, le recap de la semaine). À 21h47, pas de grand format, sauf info énorme (grand format « actu »). 6 à 10 brèves par passage, pas plus : mieux vaut moins de textes, tous exacts. Rattrapage : 2 fiches au plus.
 - Vérificateur et juriste : vous passez 30 et 50 min après le rédacteur (P4) ; le relevé des preuves doit être à jour, sinon `git pull` et revérifiez son maj.
 - Tous : soyez économes en recherches (pas de recherche en double d'un fait déjà prouvé dans verif/preuves.json).
 
