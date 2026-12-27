@@ -768,6 +768,10 @@ async def watch(nav):
     st["feuilles"] = st["feuilles-recentes"] = {"source": "fictif", "matchs": M}
     async with Site(nav, fichiers(donnees(), st), stockage={"nba:nospoil": "0"}) as s:
         await s.va("#/stats/watch", 3000)
+        # onglet par défaut : les performances de la nuit ; les tendances sont dans les autres onglets
+        vu(await s.pg.locator('#pW [data-wk="nuit"][aria-pressed="true"]').count() == 1, "onglet Cette nuit absent")
+        await s.pg.click('#pW [data-wk]:not([data-wk="nuit"]) >> nth=0')
+        await s.pg.wait_for_timeout(500)
         t = await s.pg.inner_text("#pW")
         vu("Test Montant" in t, f"joueur en hausse absent : {t[:300]}")
         for n in ("Test Unsoir", "Test Star", "Test Peu"):
@@ -790,6 +794,8 @@ async def watch(nav):
         vu("Test Montant" not in await s.pg.inner_text("#pW"), "Safe Zone : Watch visible sans demande")
         await s.pg.click('#pW [data-sz="watch"]')
         await s.pg.wait_for_timeout(1500)
+        await s.pg.click('#pW [data-wk]:not([data-wk="nuit"]) >> nth=0')
+        await s.pg.wait_for_timeout(500)
         vu("Test Montant" in await s.pg.inner_text("#pW"), "Safe Zone : révélation sans effet")
     return E
 
