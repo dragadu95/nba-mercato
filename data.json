@@ -1,10 +1,10 @@
 {
- "quand": "le 27 décembre à 10h50",
+ "quand": "le 27 décembre à 21h55",
  "retenir": [
-  "Sans Anthony Davis, les Wizards ont battu Portland 123-113 avec Dybantsa (25 points), Riley et Sarr (24 chacun).",
-  "Cooper Flagg a réussi 41 points et 15 passes dans la victoire de Dallas contre Phoenix, 117-109.",
-  "Naz Reid (31 points) a offert à Charlotte une septième victoire en huit matchs, à Atlanta.",
-  "Cade Cunningham manquera encore au moins deux semaines avec Detroit, selon les Pistons."
+  "Le Thunder joue à Houston avec huit joueurs seulement, sans Shai Gilgeous-Alexander (cheville droite), selon Basket USA.",
+  "Selon Michael Scotto de HoopsHype, Detroit serait lié à Kyrie Irving, Tyler Herro et Jamal Murray pour pallier l'absence de Cade Cunningham.",
+  "Ethan J. Skolnick juge peu probable une arrivée de Zach LaVine à Miami cette saison.",
+  "Michael Porter Jr., libre l'été prochain sans prolongation, dit avancer au jour le jour à La Nouvelle-Orléans."
  ],
  "scores": {
   "date": "2026-12-05",
@@ -89,6 +89,398 @@
  ],
  "articles": [
   {
+   "id": "2026-12-27-thunder-huit-joueurs-houston-sans-gilgeous-alexander",
+   "titre": "Thunder : huit joueurs seulement à Houston, sans Gilgeous-Alexander",
+   "resume": "Oklahoma City se présente chez les Rockets avec le strict minimum réglementaire. Shai Gilgeous-Alexander (cheville droite), Isaiah Hartenstein et Alex Caruso rejoignent une infirmerie déjà pleine, selon Basket USA.",
+   "fiche": {
+    "quoi": "Le Thunder affronte Houston ce dimanche avec huit joueurs disponibles, le minimum exigé par la ligue pour ne pas déclarer forfait, rapporte Basket USA.\nShai Gilgeous-Alexander manque le déplacement à cause d'une entorse de la cheville droite, information reprise par Basket USA d'après The Oklahoman. Isaiah Hartenstein (douleurs lombaires) et Alex Caruso (cheville gauche) sont aussi absents.",
+    "chiffres": [
+     "8 joueurs disponibles, le minimum réglementaire",
+     "9 absents au total",
+     "38 points pour Gilgeous-Alexander le jour de Noël contre Minnesota"
+    ],
+    "contexte": "Selon Basket USA, Chet Holmgren, Jalen Williams, Ajay Mitchell, Cason Wallace, Thomas Sorber et Jaylin Williams étaient déjà indisponibles. Gilgeous-Alexander sortait d'un match à 38 points contre les Timberwolves le 25 décembre. Le Thunder doit donc composer avec une rotation réduite à huit joueurs.",
+    "sources": [
+     {
+      "nom": "Basket USA",
+      "url": "https://www.basketusa.com/news/982393/sans-shai-gilgeous-alexander-le-thunder-reduit-au-strict-minimum/"
+     }
+    ]
+   },
+   "categories": [
+    "blessures",
+    "matchs"
+   ],
+   "equipes": [
+    "Oklahoma City Thunder",
+    "Houston Rockets"
+   ],
+   "joueurs": [
+    "Shai Gilgeous-Alexander",
+    "Isaiah Hartenstein",
+    "Alex Caruso"
+   ],
+   "source": "Basket USA",
+   "langue": "fr",
+   "url": "https://www.basketusa.com/news/982393/sans-shai-gilgeous-alexander-le-thunder-reduit-au-strict-minimum/",
+   "date": "2026-12-27",
+   "une": true,
+   "ajouteLe": "2026-12-27T21:55"
+  },
+  {
+   "id": "2026-12-27-pistons-scotto-irving-herro-murray-cameron-johnson",
+   "titre": "Pistons : Irving, Herro et Murray cités comme pistes, selon Michael Scotto",
+   "resume": "Selon Michael Scotto de HoopsHype, Detroit serait lié à Kyrie Irving, Tyler Herro et Jamal Murray pour épauler Cade Cunningham, absent. L'insider doute toutefois d'un échange pour Murray et rappelle un intérêt passé pour Cameron Johnson.",
+   "fiche": {
+    "quoi": "Sur SiriusXM NBA Radio, Michael Scotto (HoopsHype) a expliqué que les Pistons chercheraient un second porteur de balle capable de marquer, rapporte Hoops Rumors. Il a cité Kyrie Irving (Dallas), Tyler Herro (Milwaukee) et Jamal Murray (Denver), tout en disant ne pas croire à un échange pour Murray.\nScotto a ajouté que Detroit s'était déjà intéressé à Cameron Johnson par le passé, et qu'il faudrait surveiller le poste d'ailier fort.",
+    "chiffres": [
+     "Herro : 33 M$, contrat expirant",
+     "Cameron Johnson : 23,1 M$, contrat expirant",
+     "Irving : option joueur de 42,5 M$ pour la saison prochaine",
+     "Pistons : 18-13"
+    ],
+    "contexte": "Cunningham n'a joué que 15 des 31 matchs de Detroit et restera absent au moins deux semaines de plus (genou droit), selon Hoops Rumors. Jalen Duren, gêné aux ischio-jambiers, est au jour le jour et absent ce dimanche contre Portland, d'après ESPN cité par Hoops Rumors. John Collins s'est tordu la cheville gauche dès la première minute du match de samedi à Chicago et ne jouera pas non plus.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/pistons-notes-trade-targets-thompson-collins-duren.html"
+     }
+    ]
+   },
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Detroit Pistons",
+    "Dallas Mavericks",
+    "Milwaukee Bucks",
+    "Denver Nuggets"
+   ],
+   "joueurs": [
+    "Kyrie Irving",
+    "Tyler Herro",
+    "Jamal Murray",
+    "Cameron Johnson"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/pistons-notes-trade-targets-thompson-collins-duren.html",
+   "date": "2026-12-27",
+   "rumeur": [
+    {
+     "degre": "pourrait",
+     "insider": "Michael Scotto",
+     "media": "HoopsHype",
+     "equipes": [
+      "Dallas Mavericks",
+      "Detroit Pistons"
+     ],
+     "joueurs": [
+      "Kyrie Irving"
+     ],
+     "dossier": "pistons-kyrie-irving",
+     "type": "transfert",
+     "resume": "Kyrie Irving fait partie des arrières associés aux Pistons, selon Michael Scotto."
+    },
+    {
+     "degre": "pourrait",
+     "insider": "Michael Scotto",
+     "media": "HoopsHype",
+     "equipes": [
+      "Milwaukee Bucks",
+      "Detroit Pistons"
+     ],
+     "joueurs": [
+      "Tyler Herro"
+     ],
+     "dossier": "pistons-tyler-herro",
+     "type": "transfert",
+     "resume": "Tyler Herro est cité par Michael Scotto parmi les pistes de Detroit pour un second scoreur."
+    },
+    {
+     "degre": "pourrait",
+     "insider": "Michael Scotto",
+     "media": "HoopsHype",
+     "equipes": [
+      "Denver Nuggets",
+      "Detroit Pistons"
+     ],
+     "joueurs": [
+      "Jamal Murray"
+     ],
+     "dossier": "pistons-jamal-murray",
+     "type": "transfert",
+     "resume": "Jamal Murray est associé aux Pistons, mais Michael Scotto ne croit pas à un échange."
+    },
+    {
+     "degre": "intéressé",
+     "insider": "Michael Scotto",
+     "media": "HoopsHype",
+     "equipes": [
+      "Denver Nuggets",
+      "Detroit Pistons"
+     ],
+     "joueurs": [
+      "Cameron Johnson"
+     ],
+     "dossier": "pistons-cameron-johnson",
+     "type": "transfert",
+     "statut": "ancienne",
+     "resume": "Detroit s'est intéressé à Cameron Johnson par le passé, selon Michael Scotto."
+    }
+   ],
+   "ajouteLe": "2026-12-27T21:55"
+  },
+  {
+   "id": "2026-12-27-heat-zach-lavine-rachat-peu-probable-skolnick",
+   "titre": "Heat : l'arrivée de Zach LaVine jugée peu probable cette saison par Ethan Skolnick",
+   "resume": "Associé à Miami en cas de rachat de contrat à Sacramento, Zach LaVine n'aurait guère de raison de renoncer à une partie de son salaire, estime Ethan J. Skolnick. Le journaliste ne voit pas non plus d'échange avec les Kings.",
+   "fiche": {
+    "quoi": "Zach LaVine a récemment été associé au Heat dans l'hypothèse d'un rachat de son contrat par les Kings, rappelle Hoops Rumors. Ethan J. Skolnick (Five Reasons Sports Network) doute du scénario : il ne voit pas d'échange avec Sacramento et pense que LaVine devrait abandonner environ 11 à 13 M$ en cas de rachat vers le 1er mars.\nSelon lui, le joueur ne lâchera pas cet argent, et l'affaire ne se ferait probablement pas cette année.",
+    "chiffres": [
+     "49 M$ de salaire pour LaVine",
+     "11 à 13 M$ à abandonner en cas de rachat vers le 1er mars, selon Skolnick"
+    ],
+    "contexte": "Miami n'a pas beaucoup d'argent à proposer, souligne Hoops Rumors. Skolnick précise que des proches du joueur lui ont tenu le même discours. Il s'agit d'une lecture de journaliste, pas d'une négociation rapportée.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-lavine-heat-ukomadu-steinbach-kpj.html"
+     }
+    ]
+   },
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Miami Heat",
+    "Sacramento Kings"
+   ],
+   "joueurs": [
+    "Zach LaVine"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-lavine-heat-ukomadu-steinbach-kpj.html",
+   "date": "2026-12-27",
+   "rumeur": {
+    "degre": "pourrait",
+    "insider": "Ethan J. Skolnick",
+    "media": "Five Reasons Sports Network",
+    "equipes": [
+     "Sacramento Kings",
+     "Miami Heat"
+    ],
+    "joueurs": [
+     "Zach LaVine"
+    ],
+    "dossier": "heat-zach-lavine",
+    "type": "rachat",
+    "resume": "Un rachat de Zach LaVine suivi d'une signature à Miami ne se ferait probablement pas cette année, selon Ethan J. Skolnick."
+   },
+   "ajouteLe": "2026-12-27T21:55"
+  },
+  {
+   "id": "2026-12-27-pelicans-michael-porter-jr-avenir-jour-le-jour",
+   "titre": "Pelicans : Michael Porter Jr. ne s'engage pas sur son avenir",
+   "resume": "Après la défaite de samedi à Brooklyn, Michael Porter Jr. a dit avancer au jour le jour, selon Michael Scotto de HoopsHype. Il peut devenir agent libre l'été prochain.",
+   "fiche": {
+    "quoi": "Interrogé par Michael Scotto (HoopsHype) après la défaite des Pelicans samedi à Brooklyn, Michael Porter Jr. est resté évasif sur son avenir, rapporte Hoops Rumors. Il a dit prendre les choses « day by day » et chercher comment faire fonctionner ce groupe.",
+    "chiffres": [
+     "40,8 M$ de salaire cette saison",
+     "Agent libre non protégé à l'été 2027, sauf prolongation"
+    ],
+    "contexte": "Les Pelicans espéraient le garder sur la durée après l'avoir obtenu des Nets, et Porter avait reconnu peu après l'échange que des discussions de prolongation existaient, selon Hoops Rumors.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/southwest-notes-mpj-flagg-bogdanovic-spurs.html"
+     }
+    ]
+   },
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "New Orleans Pelicans",
+    "Brooklyn Nets"
+   ],
+   "joueurs": [
+    "Michael Porter Jr."
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/southwest-notes-mpj-flagg-bogdanovic-spurs.html",
+   "date": "2026-12-27",
+   "ajouteLe": "2026-12-27T21:55"
+  },
+  {
+   "id": "2026-12-27-wizards-john-ukomadu-premieres-minutes-blazers",
+   "titre": "Wizards : John Ukomadu saisit ses premières vraies minutes contre Portland",
+   "resume": "Sous contrat two-way depuis ce mois-ci, John Ukomadu a obtenu ses premières minutes de rotation dans la victoire 123-113 contre les Blazers, avec 7 points et 6 rebonds en 17 minutes.",
+   "fiche": {
+    "quoi": "Avec Kyshawn George absent (aine) et Bilal Coulibaly gêné par les fautes, John Ukomadu a reçu ses premières minutes de rotation en NBA, rapporte Hoops Rumors d'après Greg Finberg de Bullets Forever. Il a compilé 7 points, 6 rebonds, 2 contres et 1 interception en 17 minutes, et Washington a gagné de 10 points quand il était sur le terrain.",
+    "chiffres": [
+     "7 points, 6 rebonds, 2 contres, 1 interception",
+     "17 minutes",
+     "+10 pour les Wizards avec lui sur le terrain",
+     "Victoire 123-113 contre Portland"
+    ],
+    "contexte": "Ukomadu a signé un contrat two-way plus tôt ce mois-ci. L'entraîneur par intérim Adam Caporn a salué sa disponibilité dans ce moment, selon Hoops Rumors.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-lavine-heat-ukomadu-steinbach-kpj.html"
+     }
+    ]
+   },
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Washington Wizards",
+    "Portland Trail Blazers"
+   ],
+   "joueurs": [
+    "John Ukomadu",
+    "Bilal Coulibaly",
+    "Kyshawn George"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-lavine-heat-ukomadu-steinbach-kpj.html",
+   "date": "2026-12-27",
+   "ajouteLe": "2026-12-27T21:55"
+  },
+  {
+   "id": "2026-12-27-magic-kevin-porter-jr-hanche-droite-raptors",
+   "titre": "Magic : Kevin Porter Jr. sorti dès le premier quart-temps contre Toronto",
+   "resume": "Gêné à la hanche droite, Kevin Porter Jr. n'est pas revenu en jeu lors de la victoire du Magic samedi contre les Raptors. La durée de son absence n'est pas connue.",
+   "fiche": {
+    "quoi": "Kevin Porter Jr. a ressenti une douleur à la hanche droite au premier quart-temps de la victoire d'Orlando samedi contre Toronto, puis a été déclaré forfait pour le reste du match, a annoncé le Magic sur X, selon Hoops Rumors.",
+    "contexte": "Hoops Rumors précise qu'on ignore encore s'il manquera d'autres matchs. Le compte rendu du match a été publié dimanche matin.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-lavine-heat-ukomadu-steinbach-kpj.html"
+     }
+    ]
+   },
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "Orlando Magic",
+    "Toronto Raptors"
+   ],
+   "joueurs": [
+    "Kevin Porter Jr."
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-lavine-heat-ukomadu-steinbach-kpj.html",
+   "date": "2026-12-27",
+   "ajouteLe": "2026-12-27T21:55"
+  },
+  {
+   "id": "2026-12-27-suns-dillon-brooks-quatrieme-match-manque-genou",
+   "titre": "Suns : Dillon Brooks manque un quatrième match de suite",
+   "resume": "Touché au tendon du genou gauche le 18 décembre à Milwaukee, Dillon Brooks était encore absent samedi lors de la défaite contre Dallas.",
+   "fiche": {
+    "quoi": "Dillon Brooks a manqué samedi contre les Mavericks son quatrième match d'affilée, rapporte Hoops Rumors. Selon Grant Afseth du Dallas Sports Journal, il souffre d'une élongation d'un tendon du genou gauche, survenue au premier quart-temps du match du 18 décembre à Milwaukee.",
+    "contexte": "Phoenix a perdu samedi contre Dallas, porté par les 41 points et 15 passes de Cooper Flagg. Selon Gerald Bourguet de Sports360AZ, cité par Hoops Rumors, les Suns auraient besoin de plus de rebond et de minutes pour les jeunes ailiers Ryan Dunn et Rasheer Fleming.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://hoopsrumors.com/2026/12/pacific-notes-miller-podziemski-brooks-suns.html"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/southwest-notes-mpj-flagg-bogdanovic-spurs.html"
+     }
+    ]
+   },
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "Phoenix Suns",
+    "Dallas Mavericks"
+   ],
+   "joueurs": [
+    "Dillon Brooks",
+    "Ryan Dunn",
+    "Rasheer Fleming"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://hoopsrumors.com/2026/12/pacific-notes-miller-podziemski-brooks-suns.html",
+   "date": "2026-12-27",
+   "ajouteLe": "2026-12-27T21:55"
+  },
+  {
+   "id": "2026-12-27-warriors-podziemski-pologne-etats-unis-coupe-du-monde",
+   "titre": "Warriors : Brandin Podziemski n'a pas choisi entre la Pologne et Team USA",
+   "resume": "Brandin Podziemski ne s'engage ni pour la Pologne à la Coupe du monde 2027 ni pour les États-Unis s'il était appelé, selon Toni Canyameras de BasketNews.",
+   "fiche": {
+    "quoi": "Interrogé par Toni Canyameras (BasketNews), Brandin Podziemski est resté prudent sur son avenir international, rapporte Hoops Rumors : il n'a pas tranché entre jouer pour la Pologne à la Coupe du monde 2027 et une éventuelle sélection avec les États-Unis.",
+    "contexte": "Le joueur des Warriors a fait partie de la Select Team américaine avant les Jeux de 2024, sans jamais représenter officiellement un pays. Jouer pour la Pologne exigerait qu'il obtienne la nationalité polonaise, précise Hoops Rumors.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://hoopsrumors.com/2026/12/pacific-notes-miller-podziemski-brooks-suns.html"
+     }
+    ]
+   },
+   "categories": [
+    "coulisses"
+   ],
+   "equipes": [
+    "Golden State Warriors"
+   ],
+   "joueurs": [
+    "Brandin Podziemski"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://hoopsrumors.com/2026/12/pacific-notes-miller-podziemski-brooks-suns.html",
+   "date": "2026-12-27",
+   "ajouteLe": "2026-12-27T21:55"
+  },
+  {
+   "id": "2026-12-27-clippers-jordan-miller-retour-epaule-proche",
+   "titre": "Clippers : Jordan Miller annonce un retour plus tôt que prévu",
+   "resume": "Opéré d'une déchirure à l'épaule gauche, Jordan Miller dit travailler sur le terrain et pouvoir faire bientôt ses débuts de la saison, alors qu'on l'attendait après le All-Star Game.",
+   "fiche": {
+    "quoi": "Jordan Miller, qui se remet d'une déchirure de la coiffe des rotateurs de l'épaule gauche (celle de son bras de tir), devait initialement être réévalué après la pause du All-Star Game. Il a confié au journaliste Ohm Youngmisuk qu'il travaillait déjà sur le terrain et devrait bientôt faire ses débuts de la saison, selon Grant Mona de The Sporting Tribune, cité par Hoops Rumors.",
+    "chiffres": [
+     "10,0 points, 3,0 rebonds et 2,3 passes en 22,1 minutes la saison dernière (60 matchs)",
+     "Contrat de 3 ans et 15,3 M$, dont 5,3 M$ garantis cette saison"
+    ],
+    "contexte": "Choisi au 48e rang de la draft 2023, Miller était passé d'un contrat two-way à un contrat standard en février dernier, puis avait re-signé cet été, rappelle Hoops Rumors.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://hoopsrumors.com/2026/12/pacific-notes-miller-podziemski-brooks-suns.html"
+     }
+    ]
+   },
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "LA Clippers"
+   ],
+   "joueurs": [
+    "Jordan Miller"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://hoopsrumors.com/2026/12/pacific-notes-miller-podziemski-brooks-suns.html",
+   "date": "2026-12-27",
+   "ajouteLe": "2026-12-27T21:55"
+  },
+  {
    "id": "2026-12-27-analyse-wizards-sans-davis-trio-dybantsa-riley-sarr",
    "titre": "Wizards : sans Anthony Davis, le trio Dybantsa-Riley-Sarr a montré à quoi ressemble l'après",
    "resume": "Privés d'Anthony Davis et de Kyshawn George, les Wizards ont battu Portland 123-113 avec trois jeunes à 24 points ou plus. Une soirée qui ne règle rien, mais qui éclaire la question qui hante Washington avant le 11 février : que construire autour de ce noyau ?",
@@ -113,7 +505,6 @@
    "langue": "fr",
    "url": "https://www.espn.com/nba/recap?gameId=401910187",
    "date": "2026-12-27",
-   "une": true,
    "ajouteLe": "2026-12-27T10:50",
    "papier": {
     "chapo": "Un rookie à 25 points, un ailier de deuxième année à 24, un intérieur français à 24 : samedi, au Capital One Arena, les Wizards ont battu Portland 123-113 sans Anthony Davis ni Kyshawn George. Le match ne transforme pas une équipe à 12 victoires et 20 défaites. Il pose en revanche une question nette : si l'avenir de Washington joue déjà ainsi, à quoi sert encore de garder Davis jusqu'à la date limite des échanges ?",
@@ -12376,5 +12767,83 @@
   "2026-12-27|Miami Heat": "beIN SPORTS 2",
   "2027-01-02|Charlotte Hornets": "beIN SPORTS 3"
  },
- "absences": []
+ "absences": [
+  {
+   "joueur": "Shai Gilgeous-Alexander",
+   "equipe": "Oklahoma City Thunder",
+   "date_match": "2026-12-27",
+   "source": "Basket USA",
+   "url": "https://www.basketusa.com/news/982393/sans-shai-gilgeous-alexander-le-thunder-reduit-au-strict-minimum/"
+  },
+  {
+   "joueur": "Isaiah Hartenstein",
+   "equipe": "Oklahoma City Thunder",
+   "date_match": "2026-12-27",
+   "source": "Basket USA",
+   "url": "https://www.basketusa.com/news/982393/sans-shai-gilgeous-alexander-le-thunder-reduit-au-strict-minimum/"
+  },
+  {
+   "joueur": "Alex Caruso",
+   "equipe": "Oklahoma City Thunder",
+   "date_match": "2026-12-27",
+   "source": "Basket USA",
+   "url": "https://www.basketusa.com/news/982393/sans-shai-gilgeous-alexander-le-thunder-reduit-au-strict-minimum/"
+  },
+  {
+   "joueur": "Chet Holmgren",
+   "equipe": "Oklahoma City Thunder",
+   "date_match": "2026-12-27",
+   "source": "Basket USA",
+   "url": "https://www.basketusa.com/news/982393/sans-shai-gilgeous-alexander-le-thunder-reduit-au-strict-minimum/"
+  },
+  {
+   "joueur": "Jalen Williams",
+   "equipe": "Oklahoma City Thunder",
+   "date_match": "2026-12-27",
+   "source": "Basket USA",
+   "url": "https://www.basketusa.com/news/982393/sans-shai-gilgeous-alexander-le-thunder-reduit-au-strict-minimum/"
+  },
+  {
+   "joueur": "Ajay Mitchell",
+   "equipe": "Oklahoma City Thunder",
+   "date_match": "2026-12-27",
+   "source": "Basket USA",
+   "url": "https://www.basketusa.com/news/982393/sans-shai-gilgeous-alexander-le-thunder-reduit-au-strict-minimum/"
+  },
+  {
+   "joueur": "Cason Wallace",
+   "equipe": "Oklahoma City Thunder",
+   "date_match": "2026-12-27",
+   "source": "Basket USA",
+   "url": "https://www.basketusa.com/news/982393/sans-shai-gilgeous-alexander-le-thunder-reduit-au-strict-minimum/"
+  },
+  {
+   "joueur": "Thomas Sorber",
+   "equipe": "Oklahoma City Thunder",
+   "date_match": "2026-12-27",
+   "source": "Basket USA",
+   "url": "https://www.basketusa.com/news/982393/sans-shai-gilgeous-alexander-le-thunder-reduit-au-strict-minimum/"
+  },
+  {
+   "joueur": "Jaylin Williams",
+   "equipe": "Oklahoma City Thunder",
+   "date_match": "2026-12-27",
+   "source": "Basket USA",
+   "url": "https://www.basketusa.com/news/982393/sans-shai-gilgeous-alexander-le-thunder-reduit-au-strict-minimum/"
+  },
+  {
+   "joueur": "Jalen Duren",
+   "equipe": "Detroit Pistons",
+   "date_match": "2026-12-27",
+   "source": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/pistons-notes-trade-targets-thompson-collins-duren.html"
+  },
+  {
+   "joueur": "John Collins",
+   "equipe": "Detroit Pistons",
+   "date_match": "2026-12-27",
+   "source": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/pistons-notes-trade-targets-thompson-collins-duren.html"
+  }
+ ]
 }
