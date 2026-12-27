@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27T12:10Z",
+ "maj": "2026-12-27T17:26Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,30 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "LakDz2EWRxo",
+   "titre": "Sa LONGÉVITÉ, son statut de DOYEN , l'intégration de LAMELO BALL…RUDY GOBERT se confie !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-27T17:00:38+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=LakDz2EWRxo"
+  },
+  {
+   "youtubeId": "yq8wGED4_3E",
+   "titre": "On connait tous un pote fan d'Arsenal qui serait capable de faire ça 😂",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-27T15:11:30+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=yq8wGED4_3E"
+  },
+  {
+   "youtubeId": "ERo9Vi9Xi6Q",
+   "titre": "REPLAY - NBA Extra (24/12) : Cooper FLAGG dans l’histoire, des RECORDS impressionnants !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-27T14:27:22+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=ERo9Vi9Xi6Q"
+  },
   {
    "youtubeId": "XQwv4aChD6c",
    "titre": "🔥 Alex Sarr s’est régalé face aux Blazers !",
@@ -234,17 +258,6 @@
    "url": "https://www.youtube.com/watch?v=WYasV3V9UNk"
   },
   {
-   "youtubeId": "kHJZEQ4lkpI",
-   "titre": "🏀 76ERS vs ROCKETS ⎜LE RÉSUMÉ COMPLET ⎜Le 24 décembre 2026",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-24T05:41:42+00:00",
-   "equipes": [
-    "Houston Rockets",
-    "Philadelphia 76ers"
-   ],
-   "url": "https://www.youtube.com/watch?v=kHJZEQ4lkpI"
-  },
-  {
    "youtubeId": "g87jk_xLwM4",
    "titre": "Résumé : MILAN - PARIS BASKETBALL, l'équipe EN FORME du moment se mesure à Paris !",
    "chaine": "NBA Extra - beIN SPORTS France",
@@ -273,25 +286,6 @@
     "Oklahoma City Thunder"
    ],
    "url": "https://www.youtube.com/watch?v=xvk9gVwQ9aM"
-  },
-  {
-   "youtubeId": "j824Qdhy1rM",
-   "titre": "Résumé : MAVS @ WARRIORS, COOPER FLAGG encore DÉCISIF ?",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-23T07:09:12+00:00",
-   "equipes": [
-    "Dallas Mavericks",
-    "Golden State Warriors"
-   ],
-   "url": "https://www.youtube.com/watch?v=j824Qdhy1rM"
-  },
-  {
-   "youtubeId": "G_YM0tP_1vM",
-   "titre": "Résumé : ASVEL - Barça, match de FOLIE à l'ASTROBALLE",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-22T21:06:28+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=G_YM0tP_1vM"
   }
  ]
 }
