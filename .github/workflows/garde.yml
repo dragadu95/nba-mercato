@@ -29,6 +29,7 @@ jobs:
       - run: python3 -I scripts/test_sujets.py
       - run: python3 scripts/test_identites.py
       - run: python3 scripts/test_verif.py
+      - run: python3 scripts/test_blessures.py
       - run: python3 -I scripts/controle_integrite.py
       # alerte : une seule fiche ouverte à la fois, avec les erreurs de données (jamais le contrôle des secrets)
       - if: failure() && steps.donnees.outcome == 'failure' && github.event_name != 'pull_request'

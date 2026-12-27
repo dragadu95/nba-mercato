@@ -41,6 +41,8 @@ const RECO=(function(){
   function noterActu(o,{jour,fav,P,pop,propose}){const R=REGLES,c=catsOf(o),t=texte(o),age=Math.max(0,Math.round((Date.parse(jour)-Date.parse(dkey(o.date)))/864e5)),r=o.rumeur&&o.rumeur.degre,parts={};
     const plus=(k,v)=>{if(v)parts[k]=(parts[k]||0)+v};
     plus("rubrique",R.rubrique[["blessures","mercato","francais","draft"].find(k=>c.includes(k))||"autre"]);
+    /* rubrique cochée dans Mon NBA (seulement si la priorité aux favoris est active) */
+    if(fav!==undefined&&typeof S=="object"&&S.boost&&(MON.cats||[]).some(k=>c.includes(k)))plus("préférence",8);
     if(MAJEUR.test(t))plus("fait majeur",R.majeur);if(SEMAINES.test(t))plus("absence longue",R.absenceLongue);
     if(!imm()&&EXCEPT.test(t))plus("performance",R.performance);
     if(o.une)plus("à la une",R.une);

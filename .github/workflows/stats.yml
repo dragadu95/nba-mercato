@@ -6,6 +6,8 @@ on:
     paths:
       - data.json   # nouveaux articles : tout se met à jour en même temps
       - scripts/saison.py
+      - scripts/blessures.py
+      - scripts/identites.py
       - scripts/daily_courante.py
       - scripts/interet.py
       - scripts/effectifs.py
@@ -46,6 +48,10 @@ jobs:
         env:
           BALLDONTLIE_KEY: ${{ secrets.BALLDONTLIE_KEY }}
         run: python3 scripts/saison.py .donnees
+      - name: Indisponibilités (liste officielle BALLDONTLIE ; en cas de panne, la précédente reste)
+        env:
+          BALLDONTLIE_KEY: ${{ secrets.BALLDONTLIE_KEY }}
+        run: python3 scripts/blessures.py || echo "::warning::indisponibilités non actualisées"
       - name: Notes « À revoir ce matin » (calcul local, sans appel externe)
         run: python3 scripts/interet.py
       - name: Équipe actuelle de chaque joueur (dernière feuille de match)

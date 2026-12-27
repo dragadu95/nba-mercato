@@ -24,12 +24,16 @@ const ligne=(k,o)=>`<button type="button" class="mdv-l" data-o="${esc(o.id)}"><b
 /* résumés des équipes suivies arrivés depuis le dernier passage et pas encore vus */
 function monVideosNeuves(){const r=PG.ref();return r?vids.map((v,i)=>[v,i]).filter(([v])=>MON.teams.some(t=>String(v.match||"").includes(t))&&Date.parse(v.publie||v.date)>r&&!vueVideo(v.youtubeId)):[]}
 const compte=(n,mot)=>n?n+" "+mot+(n>1?"s":""):"";
-function monDepuis(G,N){const L=N.slice(0,5).map(o=>ligne(PG.etat("a:"+o.id)=="maj"?"Actualisé":typeNouv(o),o));
+/* l'important d'abord : blessures, annonces officielles, puis le reste dans l'ordre reçu */
+const monRang=o=>{const t=typeNouv(o);return t=="Blessure"?0:t=="Officiel"?1:t=="Rumeur"?2:3};
+let monVus=new Set();
+function monDepuis(G,N){N=[...N].sort((a,b)=>monRang(a)-monRang(b));monVus=new Set(N.slice(0,5).map(o=>o.id));const L=N.slice(0,5).map(o=>ligne(PG.etat("a:"+o.id)=="maj"?"Actualisé":typeNouv(o),o));
   const V=monVideosNeuves(),M=G.manques.filter(x=>!PG.connu("sc:"+cleMatch(x.d,x.dom),1)).sort((a,b)=>String(b.dateParis).localeCompare(String(a.dateParis)));
   for(const [v,i] of V.slice(0,2))L.push(`<div class="mdv-l"><b>Vidéo</b><span>${vt(v)}</span><button type="button" class="mchip" data-vp="${i}">▶ Voir</button></div>`);
   for(const x of M.slice(0,3)){const k=cleMatch(x.d,x.dom),vu=!nsOn()||RV.has(k);L.push(`<div class="mdv-l"><b>Match</b><span>${esc(shortT(x.ext))}${vu?" "+esc(x.sExt)+" – "+esc(x.sDom)+" ":" – "}${esc(shortT(x.dom))} · ${esc(longDate(x.dateParis))}</span>${vu?"":`<button type="button" class="mchip" data-mrev="${esc(k)}">Voir</button>`}</div>`)}
   /* les performances révèlent le match : seulement sans Safe Zone */
-  if(!nsOn()&&FEUok){const pv=PG.refParis().slice(0,10);for(const n of MON.players){const g=jMatchs(n).find(g=>!enCoulisses(g.d));if(g&&g.d>=pv&&+g.j.pts>=30)L.push(`<button type="button" class="mdv-l" data-player="${esc(n)}"><b>Perf</b><span>${esc(n)} : ${esc(g.j.pts)} points</span></button>`)}}
+  if(!nsOn()&&FEUok){const pv=PG.refParis().slice(0,10);for(const n of MON.players){const A=jMatchs(n).filter(g=>!enCoulisses(g.d)),g=A[0];if(!g||g.d<pv)continue;const av=A.slice(1),m=av.length>=8?av.reduce((s,x)=>s+(+x.j.pts||0),0)/av.length:null,dbl=["pts","trb","ast","stl","blk"].filter(k=>g.j[k]>=10).length;
+    if(dbl>=3||+g.j.pts>=30||m!=null&&+g.j.pts>=20&&+g.j.pts>=m+8)L.push(`<button type="button" class="mdv-l" data-player="${esc(n)}"><b>Perf</b><span>${esc(n)} : ${dbl>=3?"triple-double, ":""}${esc(g.j.pts)} points${m!=null?` (${virg(m)} d'habitude)`:""}</span></button>`)}}
   const reste=Math.max(0,N.length-5)+Math.max(0,M.length-3);
   if(!L.length&&!CALKO)return"";
   const bilan=[compte(N.length,"actu"),compte(M.length,"résultat"),compte(V.length,"vidéo")].filter(Boolean).join(" · ");
@@ -42,6 +46,9 @@ function monNouvelles(t){const L=items.filter(o=>!isGrand(o)&&(o.equipes||[]).in
   return(b?ligne("Blessure",b):"")+(r?ligne(typeNouv(r),r):"")}
 function monStatut(n){const a=(Array.isArray(J.absences)?J.absences:[]).filter(q=>q&&nrm(q.joueur)==nrm(n)&&dkey(q.date_match)>=ilya(1)&&/^https:\/\//.test(q.url||"")).sort((x,y)=>String(x.date_match).localeCompare(String(y.date_match)))[0];
   if(a)return`<p class="mst-d off">Forfait annoncé · <a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.source||"source")}</a></p>`;
+  /* liste officielle, puis à défaut l'actu santé */
+  const x=anBles(()=>{if(view=="mon")monKeep()})&&!anPerime()&&BLES.joueurs[canon(n)];
+  if(x)return`<p class="mst-d off">${anStatut(x)}${x.retour?` · retour annoncé le ${esc(anJour(x.retour))}`:""} <small>(BALLDONTLIE, ${esc(anJour(x.depuis))})</small></p>`;
   const o=santeDe(n);
   return o?ligne("Santé",o):'<p class="mst-d">Disponibilité : aucune information vérifiée</p>'}
 /* tendance : 5 derniers matchs contre la saison, à partir de 10 matchs joués */
@@ -50,7 +57,7 @@ function monTendance(n){const L=jMatchs(n).filter(g=>!enCoulisses(g.d));if(L.len
   return`<p class="mst-d">Tendance : <b>${virg(p)} pts</b> sur 5 matchs (${sg(dp)} par rapport à la saison) · ${sg(dm)} min</p>`}
 function monVideo(g){const i=videoFor({dom:g.ext?g.adv:g.eq,ext:g.ext?g.eq:g.adv},g.d);return i>=0?`<button type="button" class="mchip" data-vp="${i}">▶ Résumé de ce match</button>`:""}
 let monFeu=false;
-function monPage(){const el=$("vMon");if(!el)return;const G=monGames(),N=monNew(),MS=monStories(),on=monOn(),
+function monPage(){const el=$("vMon");if(!el)return;monVus=new Set();const G=monGames(),N=monNew(),MS=monStories(),on=monOn(),
     cats=[["mercato","Mercato"],["blessures","Blessures"],["francais","Français"],["draft","Rookies"]],
     nm=[...new Set([...Object.keys(PT),...items.flatMap(o=>o.joueurs||[])])].sort(),teams=Object.keys(COL).sort((a,b)=>shortT(a).localeCompare(shortT(b),"fr")),
     c1=MON.teams[0]&&COL[MON.teams[0]]?COL[MON.teams[0]][0]:"var(--o)";
@@ -73,13 +80,12 @@ function monPage(){const el=$("vMon");if(!el)return;const G=monGames(),N=monNew(
   if(on){const V=vids.map((v,i)=>[v,i]).filter(([v])=>MON.teams.some(t=>String(v.match||"").includes(t))).slice(0,2),vc=([v,i])=>`<div class="vc"><button class="vplay" type="button" data-vp="${i}" aria-label="Lire la vidéo : ${vt(v)}" ${vth(v)}></button><p>${vt(v)}</p><small>${vm(v)}</small></div>`;
     /* un joueur est le sujet d'une actu s'il est cité en premier ou nommé dans le titre : une mention secondaire reste « autour » */
     const sujet=o=>(o.joueurs||[]).some((p,i)=>MON.players.includes(p)&&(i==0||String(o._t||o.titre).includes(p.split(" ").filter(w=>!/^(jr|sr|ii|iii|iv)\.?$/i.test(w)).pop())));
-    const equipes=new Set([...MON.teams,...MON.players.map(teamOfPlayer).filter(Boolean)]),tous=seuls(items.filter(o=>!isGrand(o)).sort(byDate)),
+    const equipes=new Set([...MON.teams,...MON.players.map(teamOfPlayer).filter(Boolean)]),tous=seuls(items.filter(o=>!isGrand(o)&&!monVus.has(o.id)).sort(byDate)),
       A=tous.filter(sujet).slice(0,4),B=tous.filter(o=>!A.includes(o)&&!sujet(o)&&((o.equipes||[]).some(t=>equipes.has(t))||(o.joueurs||[]).some(p=>MON.players.includes(p)))).slice(0,4),
-      C=[...monItems().filter(o=>!isGrand(o)&&!equipes.has((o.equipes||[])[0])),...items.filter(o=>isGrand(o)||o.une)].filter((o,i,L)=>L.indexOf(o)==i&&!A.includes(o)&&!B.includes(o)&&!sujet(o)).sort(byDate).slice(0,3),
       bloc=(t,L,vide,plus)=>`<h3 class="msec">${t}</h3>`+(L.length?`<div class="list">${L.map(mini).join("")}${plus||""}</div>`:`<p class="empty">${vide}</p>`);
     if(MON.players.length)h+=bloc("Actu de mes joueurs",A,"Pas d'actu récente dont ils soient le sujet.");
     h+=bloc(MON.players.length?"Autour de mes joueurs et équipes":"L'actu de mes équipes",B,"Rien de nouveau autour d'eux.",V.map(vc).join(""));
-    h+=bloc("À découvrir",C,"Rien à proposer pour le moment.")}
+  }
   h+=`<details class="med" id="monEd"${on?"":" open"}><summary>Modifier mes favoris</summary><h3 class="msec">Mes équipes</h3><p class="mon-s">Coche les équipes que tu veux suivre.</p><div class="eqg" role="group" aria-label="Mes équipes">${teams.map(t=>`<label class="eqc"><input type="checkbox" data-mtc="${esc(t)}"${MON.teams.includes(t)?" checked":""} aria-label="${esc(t)}">${ecu(t,34)}<span>${esc(shortT(t))}</span></label>`).join("")}</div>
   <h3 class="msec">Mes joueurs</h3><div class="mpl"><input class="in" id="monIn" type="search" autocomplete="off" placeholder="Joueur : steph, wemby…" aria-label="Ajouter un joueur"><button type="button" class="mchip" data-mpa>Ajouter</button></div><p class="merr" id="monErr" hidden></p><div id="monSug"></div>
   <div class="mchips">${MON.players.map(n=>`<button type="button" class="mchip on" data-mpr="${esc(n)}" aria-label="Retirer ${esc(n)}">${esc(n)} ✕</button>`).join("")}</div>
