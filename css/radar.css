@@ -182,3 +182,4 @@
 .rr2-c b{font:800 17px/1 var(--cond);color:var(--ink)}
 .rr2-g{display:inline-flex;align-items:flex-end;gap:1.5px;height:12px;flex:none}.rr2-g s{width:3px;background:var(--line);border-radius:1px}
 .rr2-g s:nth-child(1){height:4px}.rr2-g s:nth-child(2){height:7px}.rr2-g s:nth-child(3){height:10px}.rr2-g s:nth-child(4){height:12px}.rr2-g s.on{background:var(--dg)}
+.rr-srcs .rr-lu{display:inline-block;font-size:12px;padding:0 0 10px;color:inherit;text-decoration:underline}

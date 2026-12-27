@@ -362,6 +362,7 @@ async def donnees_douteuses(nav):
         (T_ / "scripts").mkdir()
         (T_ / "stats").mkdir()
         shutil.copy(R / "scripts/quarantaine.py", T_ / "scripts")
+        shutil.copy(R / "scripts/chiffres.py", T_ / "scripts")
         (T_ / "data.json").write_text(json.dumps(donnees(A)), encoding="utf-8")
         (T_ / "stats/calendrier.json").write_text(json.dumps(calendrier()["calendrier"]), encoding="utf-8")
         subprocess.run([sys.executable, "-I", str(T_ / "scripts/quarantaine.py")], capture_output=True)

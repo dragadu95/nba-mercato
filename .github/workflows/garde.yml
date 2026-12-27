@@ -1,7 +1,7 @@
 name: Garde accueil
 on:
   push:
-    paths: [index.html, css/**, js/**, scripts/garde_accueil.py, scripts/controle_donnees.py, data.json, stats/**]
+    paths: [index.html, css/**, js/**, scripts/garde_accueil.py, scripts/controle_donnees.py, scripts/chiffres.py, data.json, stats/**]
   schedule:
     - cron: '40 6,18 * * *'
   pull_request:
@@ -23,6 +23,7 @@ jobs:
         run: python3 scripts/controle_donnees.py | tee /tmp/controle.txt; exit ${PIPESTATUS[0]}
         shell: bash
       - run: node scripts/test_safezone.js
+      - run: python3 -I scripts/test_chiffres.py
       # alerte : une seule fiche ouverte à la fois, avec les erreurs de données (jamais le contrôle des secrets)
       - if: failure() && steps.donnees.outcome == 'failure' && github.event_name != 'pull_request'
         env:
