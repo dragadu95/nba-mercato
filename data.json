@@ -1,10 +1,10 @@
 {
- "quand": "le 26 décembre à 22h37",
+ "quand": "le 27 décembre à 10h50",
  "retenir": [
-  "Wembanyama a fini à 41 points et 13 rebonds dans la victoire 93-91 des Spurs contre les Knicks à Noël, malgré une cheville tordue au troisième quart-temps.",
-  "Charter et Spectrum SportsNet ont assigné les Lakers en justice pour se dégager d'un contrat TV d'environ 200 M$ par an.",
-  "Le Jazz a officiellement coupé Kobe Bufkin, et Darryn Peterson manquera encore au moins une semaine.",
-  "Mercato : Jalen Smith, Tre Jones et Norman Powell seraient les Bulls les plus échangeables, selon The Athletic."
+  "Sans Anthony Davis, les Wizards ont battu Portland 123-113 avec Dybantsa (25 points), Riley et Sarr (24 chacun).",
+  "Cooper Flagg a réussi 41 points et 15 passes dans la victoire de Dallas contre Phoenix, 117-109.",
+  "Naz Reid (31 points) a offert à Charlotte une septième victoire en huit matchs, à Atlanta.",
+  "Cade Cunningham manquera encore au moins deux semaines avec Detroit, selon The Athletic."
  ],
  "scores": {
   "date": "2026-12-05",
@@ -30,39 +30,11 @@
  },
  "videos": [
   {
-   "titre": "Spurs-Knicks : le résumé",
-   "youtubeId": "lRtmCq9meJU",
+   "titre": "Hawks-Hornets : le résumé",
+   "youtubeId": "l-ba5kZmlus",
    "chaine": "NBA Extra - beIN SPORTS France",
-   "match": "San Antonio Spurs - New York Knicks, 93-91",
-   "date": "2026-12-25"
-  },
-  {
-   "titre": "Heat-Celtics : le résumé",
-   "youtubeId": "IE-tANA4B-c",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "match": "Miami Heat - Boston Celtics, 85-131",
-   "date": "2026-12-25"
-  },
-  {
-   "titre": "Thunder-Timberwolves : le résumé",
-   "youtubeId": "0kXz3lZFG1A",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "match": "Oklahoma City Thunder - Minnesota Timberwolves, 114-107",
-   "date": "2026-12-25"
-  },
-  {
-   "titre": "Sixers-Lakers : le résumé",
-   "youtubeId": "ySfQ6ZiOWDI",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "match": "Philadelphia 76ers - Los Angeles Lakers, 126-104",
-   "date": "2026-12-25"
-  },
-  {
-   "titre": "Nuggets-Warriors : le résumé",
-   "youtubeId": "j-BLtOE9cXw",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "match": "Denver Nuggets - Golden State Warriors, 116-108",
-   "date": "2026-12-25"
+   "match": "Charlotte Hornets - Atlanta Hawks, 111-107",
+   "date": "2026-12-26"
   }
  ],
  "photos": [
@@ -116,6 +88,491 @@
   }
  ],
  "articles": [
+  {
+   "id": "2026-12-27-analyse-wizards-sans-davis-trio-dybantsa-riley-sarr",
+   "titre": "Wizards : sans Anthony Davis, le trio Dybantsa-Riley-Sarr a montré à quoi ressemble l'après",
+   "resume": "Privés d'Anthony Davis et de Kyshawn George, les Wizards ont battu Portland 123-113 avec trois jeunes à 24 points ou plus. Une soirée qui ne règle rien, mais qui éclaire la question qui hante Washington avant le 11 février : que construire autour de ce noyau ?",
+   "format": "grand",
+   "genre": "analyse",
+   "categories": [
+    "matchs",
+    "francais"
+   ],
+   "equipes": [
+    "Washington Wizards",
+    "Portland Trail Blazers"
+   ],
+   "joueurs": [
+    "Alex Sarr",
+    "AJ Dybantsa",
+    "Will Riley",
+    "Anthony Davis",
+    "Ja Morant"
+   ],
+   "source": "Rédaction Pick & Scroll",
+   "langue": "fr",
+   "url": "https://www.espn.com/nba/recap?gameId=401910187",
+   "date": "2026-12-27",
+   "une": true,
+   "ajouteLe": "2026-12-27T10:50",
+   "papier": {
+    "chapo": "Un rookie à 25 points, un ailier de deuxième année à 24, un intérieur français à 24 : samedi, au Capital One Arena, les Wizards ont battu Portland 123-113 sans Anthony Davis ni Kyshawn George. Le match ne transforme pas une équipe à 12 victoires et 20 défaites. Il pose en revanche une question nette : si l'avenir de Washington joue déjà ainsi, à quoi sert encore de garder Davis jusqu'à la date limite des échanges ?",
+    "sections": [
+     {
+      "intertitre": "Treize lancers sur treize avant la pause",
+      "texte": "Le premier signal est venu de la ligne des lancers francs. AJ Dybantsa, premier choix de la dernière draft, en a réussi 13 sur 13 en première mi-temps, pour 17 points avant la pause, selon le compte rendu de l'Associated Press. Il a fini à 25 points, son record en carrière égalé, déjà atteint à Miami le 3 décembre. Le détail compte : avec seulement 5 tirs réussis sur 9, d'après la feuille publiée par Basket USA, le rookie a trouvé ses points en provoquant le contact, ce que font les créateurs installés plus que les débutants.\nWashington a mené de 17 points dès le début du deuxième quart-temps. Les Wizards ont fini à 57,7 % d'adresse effective, contre 43,9 % pour Portland, selon les quatre facteurs relevés par Bullets Forever (SB Nation). La différence s'est faite dans la qualité des tirs, pas dans leur nombre."
+     },
+     {
+      "intertitre": "Will Riley, onze points en deux minutes",
+      "texte": "Le moment charnière appartient à Will Riley. Portland n'était plus qu'à six longueurs quand il est revenu en jeu en fin de troisième quart-temps ; il a alors inscrit 11 points dans les 2 minutes 36 dernières de la période, d'après l'AP. Il a terminé à 24 points et 9 rebonds, avec 4 tirs à 3 points sur 5, pour sa deuxième titularisation de la saison.\nHoops Rumors relie ses progrès à l'arrivée d'Adam Caporn, entraîneur par intérim depuis le renvoi de Brian Keefe et premier entraîneur principal né en Australie de l'histoire de la ligue. Caporn résume son ailier en une formule : « He wants tough moments » (il veut les moments durs), rapportée par Hoops Rumors. Avec Riley sur le terrain, Washington a gagné ses minutes de 16 points, selon Basket USA et Bullets Forever."
+     },
+     {
+      "intertitre": "Alex Sarr, enfin le match qui manquait",
+      "texte": "Le Français était attendu au tournant. Pour Bryson Akins (Wizards On SI), Alex Sarr avait été moyen pendant la majeure partie de la saison. Samedi, il a aligné 24 points à 10 sur 18 aux tirs, dont 4 sur 7 à 3 points, et 4 contres, selon Basket USA et RotoWire. RotoWire note qu'il n'avait plus passé la barre des 20 points depuis le 15 novembre, qu'il a pris 18 tirs, son plus haut total de la saison, et qu'il contre plusieurs tirs par match depuis cinq rencontres.\nC'est le profil que Washington espère depuis son arrivée : un intérieur qui protège le cercle et écarte le jeu en même temps. Le tir extérieur change tout pour le spacing, l'espace laissé aux porteurs de balle. Quand Sarr punit de loin, Dybantsa trouve des lignes de pénétration plus libres, et c'est précisément ce que la soirée a montré."
+     },
+     {
+      "intertitre": "Ce que la victoire ne cache pas",
+      "texte": "Le tableau n'est pas parfait. Portland a pris 107 tirs contre 84 pour Washington et récupéré 40,4 % de ses propres échecs, selon Bullets Forever. Au rebond, la feuille de Basket USA donne 56 prises aux Blazers contre 44. Ja Morant a fini à 35 points, Donovan Clingan à 22 points, 14 rebonds et 4 contres, d'après l'AP. Et avec sept points d'avance dans le money time, les Wizards ont perdu quatre ballons en une quarantaine de secondes : Portland a manqué un tir à 3 points après chacun, avant que Trae Young n'assure deux lancers à 23 secondes de la fin.\nBilal Coulibaly, lui, est resté à 0 sur 5 aux tirs, sans le moindre point. Le noyau jeune existe ; il ne gagne pas encore les matchs serrés tout seul, et l'équipe reste fragile sous les panneaux sans Davis."
+     },
+     {
+      "intertitre": "Le dossier Davis change de nature",
+      "texte": "Davis, gêné au milieu du dos, a manqué la rencontre, comme Kyshawn George (aine), selon l'AP et Hoops Rumors. Sarr disait encore le 23 décembre que Davis avait été formidable pour le groupe, d'après Hoops Rumors. Mais le calcul de la franchise ne se fait plus seulement sur la valeur du vétéran : il se fait sur le temps de jeu et les ballons qu'il prend à Dybantsa, Riley et Sarr.\nMême la presse locale le dit. Akins (Wizards On SI) estime qu'un échange de Davis doit intervenir « sooner rather than later » (plutôt tôt que tard). Basket USA rappelle à l'inverse que certains supporters voudraient le garder. Notre lecture : un match ne prouve rien, mais il fait baisser le coût de l'attente. Plus les jeunes produisent sans lui, moins Washington a besoin de Davis pour exister, et plus il peut viser le meilleur prix d'ici le 11 février. Prochain test dès dimanche soir, à Cleveland, au deuxième soir d'un enchaînement."
+     }
+    ],
+    "encadre": {
+     "titre": "La soirée en chiffres",
+     "lignes": [
+      "73 points pour Dybantsa, Riley et Sarr réunis",
+      "123-113 contre Portland, sans Davis ni George",
+      "13 sur 13 aux lancers pour Dybantsa en première mi-temps",
+      "11 points de Riley dans les 2 min 36 finales du 3e quart",
+      "4 contres et 4 tirs à 3 points pour Sarr",
+      "107 tirs pour Portland, 84 pour Washington"
+     ]
+    },
+    "sources": [
+     {
+      "nom": "ESPN (AP)",
+      "url": "https://www.espn.com/nba/recap?gameId=401910187"
+     },
+     {
+      "nom": "WJLA (AP)",
+      "url": "https://wjla.com/sports/washington-wizards/dybantsa-and-riley-lead-the-wizards-to-a-123-113-win-over-trail-blazers"
+     },
+     {
+      "nom": "Basket USA",
+      "url": "https://www.basketusa.com/news/982293/alex-sarr-et-les-jeunes-wizards-enfoncent-les-blazers/"
+     },
+     {
+      "nom": "Wizards On SI",
+      "url": "https://www.si.com/nba/wizards/onsi/studs-and-duds-from-wizards-shorthanded-win-over-the-trail-blazers-01mat3fje52y"
+     },
+     {
+      "nom": "Bullets Forever (SB Nation, via Yahoo Sports)",
+      "url": "https://sports.yahoo.com/nba/articles/wizards-youth-shines-victory-over-234125789.html"
+     },
+     {
+      "nom": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/alex-sarr-news-stuffs-stat-sheet-in-victory-545603"
+     },
+     {
+      "nom": "Hoops Rumors (Wizards Notes, 26 décembre)",
+      "url": "https://www.hoopsrumors.com/2026/12/wizards-notes-avdija-riley-davis-george-caporn.html"
+     },
+     {
+      "nom": "Hoops Rumors (Wizards Notes, 23 décembre)",
+      "url": "https://www.hoopsrumors.com/2026/12/wizards-notes-davis-coulibaly-george-riley-dybantsa-ukomadu.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-27-hornets-hawks-111-107-naz-reid-31-points",
+   "titre": "Naz Reid fait plier Atlanta : 31 points et une septième victoire en huit matchs pour Charlotte",
+   "resume": "Les Hornets ont gagné 111-107 à Atlanta grâce à Naz Reid, auteur de son record de la saison et du panier décisif. Une série de sept succès en huit matchs, alors que son nom circule toujours sur le marché.",
+   "categories": [
+    "matchs",
+    "mercato"
+   ],
+   "equipes": [
+    "Charlotte Hornets",
+    "Atlanta Hawks"
+   ],
+   "joueurs": [
+    "Naz Reid",
+    "Onyeka Okongwu",
+    "Dyson Daniels",
+    "Sion James"
+   ],
+   "source": "TalkBasket",
+   "langue": "en",
+   "url": "https://www.talkbasket.net/236529-naz-reid-scores-season-high-31-as-hornets-edge-hawks",
+   "fiche": {
+    "quoi": "Charlotte s'est imposé 111-107 samedi à la State Farm Arena. Naz Reid a signé son record de la saison avec 31 points à 12 sur 18 aux tirs, plus 10 rebonds, et a marqué le panier qui a donné l'avance aux Hornets à un peu plus d'une minute de la fin.\nSion James a ensuite intercepté un ballon à 10 secondes du terme, avec un point d'avance. Sur la dernière possession des Hawks, Nickeil Alexander-Walker a manqué à 3 points et Reid a pris le rebond avant de sceller le match sur la ligne des lancers.",
+    "chiffres": [
+     "31 points et 10 rebonds pour Naz Reid, à 12 sur 18",
+     "20 points pour Dennis Schröder, 19 pour Brandon Miller",
+     "15 points pour Sion James en sortie de banc",
+     "29 points et 8 rebonds pour Onyeka Okongwu",
+     "22 points et 14 rebonds pour Dyson Daniels"
+    ],
+    "contexte": "Les Hornets jouaient sans Coby White, Moussa Diabate ni Grayson Allen, et Atlanta sans Jalen Johnson, absent pour un cinquième match de suite (entorse de la cheville gauche), selon TalkBasket. Charlotte avait perdu les deux premiers duels de la saison, de 47 puis de 14 points. Reid est arrivé l'été dernier dans l'échange qui a envoyé LaMelo Ball à Minnesota ; il est sous contrat de cinq ans et 125 millions de dollars, à 23,3 millions cette saison, selon RealGM et Fadeaway World.",
+    "analyse": "Le profil de Reid change. Son entraîneur Charles Lee a salué auprès de ClutchPoints une hausse nette de son activité défensive, évoquant « a ton of activity » (énormément d'activité). Pour un intérieur dont le contrat long pèse sur sa valeur, c'est l'argument qui manquait.\nC'est aussi le paradoxe de Charlotte : selon Marc Stein (The Stein Line), relayé par RealGM le 9 décembre, les Hornets seraient prêts à écouter des offres pour Reid avant le 11 février, et Jake Fischer, du même média, a démenti toute demande de transfert du joueur. Chaque soirée comme celle-ci peut faire monter le prix ou convaincre la franchise de le garder.",
+    "suite": "Charlotte enchaîne dès dimanche à Miami, au deuxième soir d'un back-to-back ; Atlanta se déplace à San Antonio.",
+    "sources": [
+     {
+      "nom": "TalkBasket",
+      "url": "https://www.talkbasket.net/236529-naz-reid-scores-season-high-31-as-hornets-edge-hawks"
+     },
+     {
+      "nom": "ClutchPoints (via Yahoo Sports)",
+      "url": "https://sports.yahoo.com/nba/articles/hornets-charles-lee-gives-naz-073233465.html"
+     },
+     {
+      "nom": "Rookie Wire (via Yahoo Sports)",
+      "url": "https://sports.yahoo.com/nba/articles/naz-reid-comes-alive-4th-230941689.html"
+     },
+     {
+      "nom": "RealGM",
+      "url": "https://basketball.realgm.com/wiretap/288674/Hornets-Expected-To-Be-Open-To-Trading-Naz-Reid-Before-Deadline"
+     },
+     {
+      "nom": "Fadeaway World (via Yahoo Sports)",
+      "url": "https://sports.yahoo.com/nba/articles/hornets-expected-naz-reid-available-150143436.html"
+     }
+    ]
+   },
+   "rumeur": {
+    "degre": "pourrait",
+    "insider": "Marc Stein",
+    "media": "The Stein Line",
+    "equipes": [
+     "Charlotte Hornets"
+    ],
+    "joueurs": [
+     "Naz Reid"
+    ],
+    "dossier": "hornets-naz-reid",
+    "type": "transfert",
+    "resume": "Les Hornets seraient prêts à écouter des offres pour Naz Reid avant la date limite du 11 février."
+   },
+   "ajouteLe": "2026-12-27T10:50",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "2026-12-27-nets-pelicans-113-110-randle-33-porter-retour-brooklyn",
+   "titre": "Nets-Pelicans : Randle à 33 points, Brooklyn gâche le retour de Michael Porter Jr.",
+   "resume": "Pour le premier duel depuis l'échange du 10 décembre, Brooklyn a battu La Nouvelle-Orléans 113-110. Julius Randle et Trey Murphy III ont porté les Nets, les Pelicans enchaînent une septième défaite.",
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Brooklyn Nets",
+    "New Orleans Pelicans"
+   ],
+   "joueurs": [
+    "Julius Randle",
+    "Trey Murphy III",
+    "Michael Porter Jr.",
+    "Zion Williamson",
+    "Mikel Brown Jr."
+   ],
+   "source": "theScore (AP)",
+   "langue": "en",
+   "url": "https://www.thescore.com/nba/news/3693512/julius-randle-scores-33-leads-nets-to-113-110-win-over-pelicans",
+   "fiche": {
+    "quoi": "Brooklyn a battu New Orleans 113-110 samedi au Barclays Center. Julius Randle a mené les Nets avec 33 points à 12 sur 24 et 9 rebonds, Trey Murphy III a ajouté 27 points à 8 sur 12 face à son ancienne équipe, et le rookie Mikel Brown Jr. 23 points avec cinq tirs à 3 points, dont 13 points dans le dernier quart-temps selon le New York Post.\nLes Pelicans, emmenés par Zion Williamson (29 points), étaient passés devant 102-101 à 3 minutes 20 de la fin après un 11-3, avant que Brown ne rende l'avantage aux Nets à 3 points.",
+    "chiffres": [
+     "33 points et 9 rebonds pour Julius Randle",
+     "27 points pour Trey Murphy III",
+     "29 points pour Zion Williamson",
+     "19 points à 5 sur 17 pour Michael Porter Jr.",
+     "31 matchs de suite à au moins 10 tirs à 3 points : record de la franchise"
+    ],
+    "contexte": "Les deux clubs se retrouvaient pour la première fois depuis l'échange conclu le 10 décembre : Murphy et Jordan Poole sont partis à Brooklyn, Porter, Terance Mann et des choix de draft à La Nouvelle-Orléans, selon l'AP. Porter dit au New York Post avoir été « blindsided all the way around » (pris de court sur toute la ligne), sans rancune. Les Nets sont à 12-19 ; les Pelicans ont perdu leurs sept derniers matchs et dix des onze derniers, d'après l'AP.",
+    "analyse": "Pour l'instant, l'échange donne raison à Brooklyn : Murphy apporte un deuxième créateur fiable à côté de Randle, et l'adresse de loin reste la marque de l'équipe, comme le prouve ce record de régularité.\nÀ l'inverse, Porter n'a pas trouvé la cible (1 sur 7 à 3 points selon le Post) et New Orleans s'enfonce. La série de défaites pose une question de fond sur le cap pris par la franchise avant la date limite.",
+    "suite": "Les Nets jouent dimanche chez les New York Knicks ; les Pelicans vont à Toronto lundi.",
+    "sources": [
+     {
+      "nom": "theScore (AP)",
+      "url": "https://www.thescore.com/nba/news/3693512/julius-randle-scores-33-leads-nets-to-113-110-win-over-pelicans"
+     },
+     {
+      "nom": "New York Post (via Yahoo Sports)",
+      "url": "https://sports.yahoo.com/nba/articles/nets-hold-off-pelicans-win-022217480.html"
+     }
+    ]
+   },
+   "ajouteLe": "2026-12-27T10:50",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "2026-12-27-mavericks-suns-117-109-cooper-flagg-41-points-15-passes",
+   "titre": "Cooper Flagg écrase les Suns : 41 points et 15 passes dans la victoire de Dallas",
+   "resume": "Les Mavericks ont battu Phoenix 117-109 à domicile. Cooper Flagg a fini avec 41 points, 7 rebonds et 15 passes décisives, Devin Booker 31 points dans la défaite.",
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Dallas Mavericks",
+    "Phoenix Suns"
+   ],
+   "joueurs": [
+    "Cooper Flagg",
+    "Devin Booker"
+   ],
+   "source": "theScore",
+   "langue": "en",
+   "url": "https://beta.thescore.com/nba/event/2463083",
+   "fiche": {
+    "quoi": "Dallas a battu Phoenix 117-109 samedi à l'American Airlines Center. Cooper Flagg a compilé 41 points, 7 rebonds et 15 passes décisives, selon la feuille de theScore. Devin Booker a marqué 31 points pour les Suns.\nLe match s'est joué dans le dernier quart-temps, remporté 33-20 par les Mavericks, qui ont aussi converti 27 de leurs 31 lancers francs.",
+    "chiffres": [
+     "41 points, 7 rebonds et 15 passes pour Cooper Flagg",
+     "31 points pour Devin Booker",
+     "33-20 pour Dallas dans le 4e quart-temps",
+     "27 lancers réussis sur 31 pour Dallas"
+    ],
+    "contexte": "Avec ce succès, les Mavericks passent à 19 victoires et 11 défaites, les Suns tombent à 15-16, selon NBA.com et theScore.",
+    "sources": [
+     {
+      "nom": "theScore",
+      "url": "https://beta.thescore.com/nba/event/2463083"
+     },
+     {
+      "nom": "NBA.com (résumé vidéo)",
+      "url": "https://www.nba.com/watch/video/game-recap-mavericks-117-suns-109-dec-26?plsrc=nba&collection=2026-27-game-recaps"
+     }
+    ]
+   },
+   "ajouteLe": "2026-12-27T10:50",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "2026-12-27-pistons-bulls-115-106-isaiah-joe-28-cunningham-deux-semaines",
+   "titre": "Pistons : Isaiah Joe et sept tirs à 3 points pour faire tomber Chicago, Cade Cunningham toujours absent",
+   "resume": "Detroit a gagné 115-106 au United Center grâce aux 28 points d'Isaiah Joe. Les Pistons ont perdu John Collins dès la première action, et Cade Cunningham manquera encore au moins deux semaines.",
+   "categories": [
+    "matchs",
+    "blessures"
+   ],
+   "equipes": [
+    "Detroit Pistons",
+    "Chicago Bulls"
+   ],
+   "joueurs": [
+    "Isaiah Joe",
+    "Cade Cunningham",
+    "John Collins",
+    "Caleb Wilson",
+    "Norman Powell"
+   ],
+   "source": "CBS Chicago (AP)",
+   "langue": "en",
+   "url": "https://www.cbsnews.com/chicago/news/pistons-top-bulls-115-106/",
+   "fiche": {
+    "quoi": "Detroit s'est imposé 115-106 samedi à Chicago. Isaiah Joe a signé son meilleur total de la saison, 28 points avec sept tirs à 3 points ; le septième, pris dans le coin, a redonné l'avance aux Pistons à 105-103 après un 8-0 des Bulls au milieu du dernier quart-temps. Duncan Robinson a fini le travail à 3 points à 43,7 secondes de la fin.\nCôté Chicago, Norman Powell a inscrit 21 points et Nic Claxton 18 points et 15 rebonds. Le rookie Caleb Wilson, absent 20 matchs pour une fracture de la main droite, a fait son retour : 8 points à 3 sur 8 en 22 minutes.",
+    "chiffres": [
+     "28 points et 7 tirs à 3 points pour Isaiah Joe",
+     "16 points chacun pour Duncan Robinson et Ronald Holland II",
+     "9 points et 13 passes pour Daniss Jenkins",
+     "21 points pour Norman Powell, 18 points et 15 rebonds pour Nic Claxton",
+     "50 points du banc de Detroit, selon Sports Illustrated"
+    ],
+    "contexte": "John Collins est sorti au bout de 33 secondes, la cheville gauche tordue en retombant sur le pied de Claxton, et n'est pas revenu, selon l'AP et Sports Illustrated. Cade Cunningham, lui, manquait un 14e match de suite. D'après Hunter Patterson (The Athletic), relayé par Hoops Rumors, il souffre d'une tendinopathie rotulienne au genou droit, n'a plus joué depuis le 22 novembre et sera absent au moins deux semaines de plus. Avec déjà 15 matchs manqués sur 30, il ne pourra pas atteindre le seuil de 17 absences au plus exigé pour les récompenses individuelles.",
+    "analyse": "Detroit gagne avec ce qu'il a : 30 passes décisives sur 42 paniers selon Sports Illustrated, et un banc capable de peser lourd. Joe, spécialiste du tir, a été la solution offensive d'une équipe privée de son meneur vedette.\nL'enchaînement des blessures devient pourtant un vrai sujet. Avant ce match, les Pistons avaient perdu cinq de leurs sept derniers matchs, selon l'AP, et la perte possible de Collins arrive au pire moment pour la rotation intérieure.",
+    "suite": "Detroit reçoit Portland dimanche ; Chicago se déplace à Atlanta mardi.",
+    "sources": [
+     {
+      "nom": "CBS Chicago (AP)",
+      "url": "https://www.cbsnews.com/chicago/news/pistons-top-bulls-115-106/"
+     },
+     {
+      "nom": "Sports Illustrated (Pistons On SI)",
+      "url": "https://www.si.com/nba/pistons/onsi/pistons-power-through-another-injury-in-115-106-over-bulls-01mav1py2scn"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/cade-cunningham-out-at-least-two-more-weeks-wont-qualify-for-postseason-awards.html"
+     }
+    ]
+   },
+   "ajouteLe": "2026-12-27T10:50",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "2026-12-27-magic-raptors-94-84-desmond-bane-29-points",
+   "titre": "Magic : Desmond Bane renverse Toronto, Orlando s'impose 94-84 sans Banchero ni Wagner",
+   "resume": "Mené de dix points à la pause, Orlando a battu Toronto 94-84 grâce aux 29 points de Desmond Bane. Les deux équipes étaient privées de leurs stars.",
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Orlando Magic",
+    "Toronto Raptors"
+   ],
+   "joueurs": [
+    "Desmond Bane",
+    "RJ Barrett",
+    "Anthony Black",
+    "Paolo Banchero"
+   ],
+   "source": "Orlando Sentinel (via Yahoo Sports)",
+   "langue": "en",
+   "url": "https://sports.yahoo.com/nba/articles/desmond-bane-scores-29-points-024900622.html",
+   "fiche": {
+    "quoi": "Orlando a battu Toronto 94-84 samedi au Kia Center. Les Raptors avaient fini la première mi-temps sur un 13-3 et menaient 53-43 ; le Magic a remporté la seconde 51-31, selon l'Orlando Sentinel.\nDesmond Bane a terminé avec 29 points, dont son 123e tir à 3 points de la saison, le plus haut total de la ligue selon WFTV ; son troisième tir primé de la soirée a donné l'avance 88-82 à 1 minute 50 de la fin. RJ Barrett a marqué 28 points pour Toronto.",
+    "chiffres": [
+     "29 points pour Desmond Bane",
+     "18 points pour Anthony Black, 17 pour Tristan da Silva",
+     "28 points pour RJ Barrett, 17 pour Immanuel Quickley",
+     "58-28 pour Toronto dans la raquette",
+     "47,8 % aux tirs pour Orlando, 35,3 % pour Toronto"
+    ],
+    "contexte": "Orlando jouait sans Paolo Banchero (entorse haute de la cheville droite) ni Franz Wagner (cheville gauche), et Toronto sans Kawhi Leonard (opéré du genou gauche) ni Scottie Barnes. Kevin Porter Jr. est sorti au premier quart-temps, gêné à la hanche droite. Le Magic passe à 16-14, les Raptors tombent à 12-19 avec six défaites lors de leurs huit derniers matchs, selon l'Orlando Sentinel.",
+    "sources": [
+     {
+      "nom": "Orlando Sentinel (via Yahoo Sports)",
+      "url": "https://sports.yahoo.com/nba/articles/desmond-bane-scores-29-points-024900622.html"
+     },
+     {
+      "nom": "WFTV (via Yahoo Sports)",
+      "url": "https://sports.yahoo.com/nba/articles/orlando-magic-defeat-toronto-raptors-031940429.html"
+     }
+    ]
+   },
+   "ajouteLe": "2026-12-27T10:50",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "2026-12-27-grizzlies-clippers-122-100-taylor-hendricks-23-points",
+   "titre": "Grizzlies : le banc de Memphis étouffe les Clippers, 122-100 à l'Intuit Dome",
+   "resume": "Memphis a battu les Clippers 122-100 avec 70 points de ses remplaçants, dont 23 de Taylor Hendricks en 19 minutes.",
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Memphis Grizzlies",
+    "LA Clippers"
+   ],
+   "joueurs": [
+    "Taylor Hendricks",
+    "Cam Spencer",
+    "Brandon Ingram"
+   ],
+   "source": "NerdSports",
+   "langue": "en",
+   "url": "https://nerdsports.com/2026/12/26/grizzlies-clippers-hendricks-game-recap/",
+   "fiche": {
+    "quoi": "Memphis s'est imposé 122-100 samedi à l'Intuit Dome. Les Grizzlies menaient déjà 68-47 à la pause. Taylor Hendricks a été le meilleur marqueur du match avec 23 points à 10 sur 15 en 19 minutes, Cam Spencer a ajouté 20 points et 11 passes, Scotty Pippen Jr. 18 points.",
+    "chiffres": [
+     "70 points du banc de Memphis",
+     "66-42 dans la raquette",
+     "20 points et 11 passes pour Cam Spencer",
+     "19 points pour Brandon Ingram"
+    ],
+    "contexte": "Les Clippers étaient privés notamment de Darius Garland et Bradley Beal, selon la fiche d'avant-match de VAVEL. Memphis passe à 22-11, les Clippers tombent à 6-24, selon NerdSports.",
+    "sources": [
+     {
+      "nom": "NerdSports",
+      "url": "https://nerdsports.com/2026/12/26/grizzlies-clippers-hendricks-game-recap/"
+     },
+     {
+      "nom": "The Sporting Tribune",
+      "url": "https://www.thesportingtribune.com/2026/12/26/20261226-grizzlies-clippers-images"
+     },
+     {
+      "nom": "VAVEL",
+      "url": "https://www.vavel.com/en-us/nba/2026/12/26/1285188-grizzlies-vs-clippers-live-score-updates-stats-and-nba-regular-season-play-by-play.html"
+     }
+    ]
+   },
+   "ajouteLe": "2026-12-27T10:50",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "2026-12-27-pacers-jazz-118-114-siakam-cam-thomas",
+   "titre": "Pacers : Indiana dilapide 20 points d'avance mais tient à Salt Lake City",
+   "resume": "Les Pacers ont battu le Jazz 118-114 malgré le retour d'Utah, revenu à un point. Pascal Siakam a fini à 20 points, Cam Thomas en a mis 16 dans les 17 dernières minutes.",
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Indiana Pacers",
+    "Utah Jazz"
+   ],
+   "joueurs": [
+    "Pascal Siakam",
+    "Cam Thomas",
+    "Lauri Markkanen",
+    "Ivica Zubac"
+   ],
+   "source": "ABC News (AP)",
+   "langue": "en",
+   "url": "https://abcnews.com/Sports/wireStory/pacers-beat-jazz-118-114-pascal-siakam-scores-139190962",
+   "fiche": {
+    "quoi": "Indiana s'est imposé 118-114 samedi à Salt Lake City. Les Pacers ont laissé filer une avance de 20 points en seconde période et le Jazz est revenu à 113-112, avant que Siakam et Kelly Oubre Jr. ne réussissent chacun deux lancers dans la dernière minute, selon l'AP. Keyonte George a manqué trois tentatives à 3 points en fin de match.",
+    "chiffres": [
+     "20 points pour Pascal Siakam",
+     "18 points pour Aaron Nesmith et Kelly Oubre Jr.",
+     "14 points et 14 rebonds pour Ivica Zubac",
+     "19 points pour Lauri Markkanen, 18 pour Cam Thomas",
+     "13 points sur contre-attaque pour Indiana, aucun pour Utah"
+    ],
+    "contexte": "Utah jouait sans Darryn Peterson (adducteur), Jusuf Nurkic (pied) ni Josh Green (cheville), Indiana sans Tyrese Haliburton, absent jusqu'en janvier. Cam Thomas a signé au Jazz le 30 novembre après huit mois sans contrat. Les Pacers ont gagné trois des quatre premiers matchs de leur tournée, selon l'AP.",
+    "sources": [
+     {
+      "nom": "ABC News (AP)",
+      "url": "https://abcnews.com/Sports/wireStory/pacers-beat-jazz-118-114-pascal-siakam-scores-139190962"
+     }
+    ]
+   },
+   "ajouteLe": "2026-12-27T10:50",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "2026-12-27-celtics-taxe-pas-de-gros-coup-hauser-robb",
+   "titre": "Celtics : la taxe freinerait un gros coup avant le 11 février, selon Brian Robb",
+   "resume": "Pour Brian Robb (MassLive), Boston a peu de chances de dépenser fort d'ici la date limite. Un échange de Sam Hauser pourrait ouvrir une porte, mais le journaliste n'y croit pas.",
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Boston Celtics"
+   ],
+   "joueurs": [
+    "Sam Hauser",
+    "Neemias Queta"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/celtics-notes-giannis-queta-trade-deadline-robinson-conley.html",
+   "fiche": {
+    "quoi": "Selon Brian Robb (MassLive), dont l'article réservé aux abonnés est résumé par Hoops Rumors, les craintes liées à la taxe de luxe devraient empêcher Boston de réaliser un gros échange avant le 11 février.\nLes Celtics disposent d'une exception d'échange de 27,6 millions de dollars. Céder le contrat de Sam Hauser (10,7 millions) avec de petits salaires pourrait leur permettre de récupérer un joueur à environ 19 millions, mais Robb juge ce scénario peu probable.",
+    "contexte": "Toujours selon Hoops Rumors, Neemias Queta réussit 12 de ses 17 tirs à 3 points cette saison, lui qui n'en avait réussi qu'un avant. Les détails de l'analyse de Robb sont à lire sur MassLive.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors (Celtics Notes)",
+      "url": "https://www.hoopsrumors.com/2026/12/celtics-notes-giannis-queta-trade-deadline-robinson-conley.html"
+     }
+    ]
+   },
+   "rumeur": {
+    "degre": "pourrait",
+    "insider": "Brian Robb",
+    "media": "MassLive",
+    "equipes": [
+     "Boston Celtics"
+    ],
+    "joueurs": [
+     "Sam Hauser"
+    ],
+    "dossier": "celtics-sam-hauser",
+    "type": "transfert",
+    "resume": "Un échange du contrat de Sam Hauser pourrait permettre à Boston de récupérer un salaire d'environ 19 millions, scénario jugé peu probable."
+   },
+   "ajouteLe": "2026-12-27T10:50",
+   "date": "2026-12-27"
+  },
   {
    "id": "2026-12-26-jazz-kobe-bufkin-coupe-officielle",
    "titre": "C'est officiel : le Jazz coupe Kobe Bufkin",
@@ -254,21 +711,24 @@
    "titre": "Bulls : Caleb Wilson attendu de retour contre Detroit après plus de six semaines d'absence",
    "resume": "Le rookie, quatrième choix de la dernière draft, est annoncé probable pour le match de samedi contre les Pistons, selon Joel Lorenzi (The Athletic). Il s'était fracturé la main droite le 11 novembre.",
    "fiche": {
-    "quoi": "Caleb Wilson devrait rejouer samedi contre les Detroit Pistons, rapporte Hoops Rumors d'après Joel Lorenzi (The Athletic) : il est désormais annoncé probable. Le rookie des Bulls est absent depuis sa fracture de la main droite, le 11 novembre. L'entraîneur Tiago Splitter avait laissé entendre plus tôt dans la semaine que son retour approchait.",
+    "quoi": "Caleb Wilson était annoncé probable pour le match contre les Detroit Pistons, rapportait Hoops Rumors d'après Joel Lorenzi (The Athletic), et il a bien rejoué samedi. Le rookie des Bulls, blessé à la main droite le 11 novembre, a inscrit 8 points à 3 sur 8 aux tirs, avec 4 rebonds, en 22 minutes en sortie de banc, selon l'AP.\nChicago s'est incliné 115-106 au United Center.",
     "chiffres": [
      "4e choix de la draft 2026",
-     "18,9 points, 6,2 rebonds et 1,8 interception en 10 matchs",
-     "Chicago : 1-9 sur ses 10 premiers matchs, 12-8 sur les 20 manqués par Wilson"
+     "18,9 points, 6,2 rebonds et 1,8 interception en 10 matchs avant sa blessure",
+     "Chicago : 1-9 sur ses 10 premiers matchs, 12-8 sur les 20 manqués par Wilson",
+     "8 points à 3 sur 8 en 22 minutes pour son retour"
     ],
-    "contexte": "Paradoxe, les Bulls se sont redressés en son absence. Josh Giddey assure que Wilson n'aura aucun mal à se réintégrer, selon K.C. Johnson. Noa Essengue (hanche) est lui aussi probable, alors que Jalen Smith (mollet) et Patrick Williams (ischio-jambiers) restent absents.",
+    "contexte": "Absent un peu plus de six semaines, Wilson avait manqué 20 matchs. Paradoxe, les Bulls se sont redressés en son absence ; Josh Giddey assurait qu'il n'aurait aucun mal à se réintégrer, selon K.C. Johnson. Noa Essengue était lui aussi annoncé probable, alors que Jalen Smith et Patrick Williams restaient absents. Contre Detroit, Chicago a perdu un troisième match sur ses quatre derniers, d'après l'AP.",
+    "analyse": "Le retour d'un rookie aussi productif pose une question de rotation plus qu'un problème de niveau : les Bulls ont trouvé un équilibre sans lui, et l'entraîneur Tiago Splitter doit maintenant lui refaire une place sans casser ce qui marchait.\nLes 22 minutes de samedi, en sortie de banc, montrent une réintégration progressive. La vraie mesure viendra quand il retrouvera un temps de jeu de titulaire.",
+    "suite": "Chicago se déplace à Atlanta mardi.",
     "sources": [
      {
       "nom": "Hoops Rumors",
       "url": "https://www.hoopsrumors.com/2026/12/caleb-wilson-expected-to-return-for-bulls-saturday.html"
      },
      {
-      "nom": "Hoops Rumors (Bulls Notes)",
-      "url": "https://www.hoopsrumors.com/2026/12/bulls-notes-deadline-approach-trade-tiers-wilson-more.html"
+      "nom": "CBS Chicago (AP)",
+      "url": "https://www.cbsnews.com/chicago/news/pistons-top-bulls-115-106/"
      }
     ]
    },
@@ -295,17 +755,23 @@
    "titre": "Jazz : Darryn Peterson absent au moins une semaine de plus",
    "resume": "Touché à l'adducteur droit le 14 décembre, le deuxième choix de la draft 2026 manquera encore au moins une semaine, a annoncé Utah. Josh Green, lui, a repris l'entraînement.",
    "fiche": {
-    "quoi": "Le Utah Jazz a annoncé que Darryn Peterson manquerait au moins une semaine de plus à cause d'une élongation de l'adducteur droit, rapporte Hoops Rumors. Il pourrait être réévalué avant le déplacement à Oklahoma City, samedi prochain, au bout d'une semaine à quatre matchs.\nAutre nouvelle : Josh Green, absent des neuf derniers matchs pour une entorse de la cheville droite, a repris l'entraînement.",
+    "quoi": "Le Utah Jazz a annoncé que Darryn Peterson manquerait au moins une semaine de plus à cause d'une élongation de l'adducteur droit, rapporte Hoops Rumors. Il pourrait être réévalué avant le déplacement à Oklahoma City, au bout d'une semaine à quatre matchs.\nSamedi, il était bien absent lors de la défaite 118-114 contre les Indiana Pacers, selon l'AP.",
     "chiffres": [
      "27 matchs joués avant sa blessure du 14 décembre",
      "15,6 points, 4,0 rebonds et 3,9 passes en 30,6 minutes",
      "2e choix de la draft 2026, 19 ans"
     ],
-    "contexte": "Utah, qui vient aussi de couper Kobe Bufkin, devra donc encore patienter pour retrouver son rookie.",
+    "contexte": "Contre Indiana, Utah était aussi privé de Jusuf Nurkic et de Josh Green, qui avait repris l'entraînement après une entorse de la cheville droite, selon l'AP et Hoops Rumors. Le Jazz, qui vient de couper Kobe Bufkin, est revenu à un point des Pacers après avoir été mené de 20 points en seconde période.",
+    "analyse": "Sans son meneur rookie, Utah s'appuie sur Lauri Markkanen et Cam Thomas pour créer, et la fin de match contre Indiana a montré la limite : Keyonte George a manqué trois tentatives à 3 points dans les dernières possessions, selon l'AP.\nL'absence de Peterson coûte surtout en organisation. Le prudent calendrier annoncé par le club laisse penser qu'Utah privilégie une guérison complète à un retour précipité.",
+    "suite": "Le Jazz joue à Sacramento dimanche ; une réévaluation de Peterson est possible avant le match à Oklahoma City.",
     "sources": [
      {
       "nom": "Hoops Rumors (Injury Notes)",
       "url": "https://www.hoopsrumors.com/2026/12/injury-notes-peterson-green-banchero-mathurin-matkovic-clark.html"
+     },
+     {
+      "nom": "ABC News (AP)",
+      "url": "https://abcnews.com/Sports/wireStory/pacers-beat-jazz-118-114-pascal-siakam-scores-139190962"
      }
     ]
    },
@@ -11834,628 +12300,9 @@
    "url": "https://www.espn.com/nba/story/_/id/50784061/hawks-f-johnson-lest-2-weeks-left-ankle-sprain",
    "date": "2026-12-15",
    "ajouteLe": "2026-12-15T10:45"
-  },
-  {
-   "id": "2026-12-14-davis-celtics-cinquieme-equipe-interessee",
-   "titre": "Anthony Davis : Boston serait la cinquième équipe intéressée, selon The Athletic",
-   "resume": "Les Celtics s'intéresseraient à leur tour à Anthony Davis, selon The Athletic, ce qui porterait à cinq le nombre d'équipes citées. Washington pourrait l'échanger avant le 11 février.",
-   "fiche": {
-    "quoi": "Boston rejoindrait Golden State, Toronto, Atlanta et Portland dans la liste des prétendants, d'après Josh Robbins et David Aldridge (The Athletic), cités par Hoops Rumors. Comme aucune prolongation n'est attendue à Washington, un départ de l'intérieur avant la date limite serait jugé probable.",
-    "chiffres": [
-     "5 équipes citées, Boston comprise",
-     "Davis : 33 ans, 10 sélections au All-Star Game",
-     "Davis : 24,5 points, 10,8 rebonds, 1,5 contre en 22 matchs",
-     "Wizards : 9 victoires, 16 défaites",
-     "Date limite des échanges : 11 février"
-    ],
-    "contexte": "Washington reste dans le bas du classement, et Davis garde la main sur son avenir avec une option au salaire maximum pour 2027-28. Aucune offre concrète n'est signalée à ce stade : les montages qui circulent sont des hypothèses.",
-    "analyse": "L'arrivée de Boston dans la liste change surtout l'équilibre du marché : plus les prétendants sont nombreux, plus Washington peut faire monter les enchères, alors que le joueur ne compte pas prolonger chez lui. Pour les Wizards, attendre la dernière semaine avant la date limite reste une option tant que l'intérêt se maintient.\nLe point dur, pour tout acheteur, reste la prolongation pluriannuelle que Davis viserait : s'engager longtemps sur un intérieur de 33 ans au salaire élevé pèse lourd sur une masse salariale, surtout pour des équipes déjà proches des seuils.",
-    "suite": "La date limite des échanges tombe le 11 février. D'ici là, chaque prétendant devra décider s'il accepte de payer à la fois le prix de l'échange et celui de la prolongation.",
-    "sources": [
-     {
-      "nom": "Hoops Rumors (d'après The Athletic)",
-      "url": "https://www.hoopsrumors.com/2026/12/celtics-interested-in-anthony-davis.html"
-     }
-    ]
-   },
-   "categories": [
-    "mercato"
-   ],
-   "equipes": [
-    "Washington Wizards",
-    "Boston Celtics",
-    "Golden State Warriors",
-    "Toronto Raptors",
-    "Atlanta Hawks",
-    "Portland Trail Blazers"
-   ],
-   "joueurs": [
-    "Anthony Davis"
-   ],
-   "source": "Hoops Rumors",
-   "langue": "en",
-   "url": "https://www.hoopsrumors.com/2026/12/celtics-interested-in-anthony-davis.html",
-   "date": "2026-12-14",
-   "rumeur": [
-    {
-     "degre": "intéressé",
-     "insider": "Josh Robbins et David Aldridge",
-     "media": "The Athletic",
-     "equipes": [
-      "Washington Wizards",
-      "Boston Celtics"
-     ],
-     "joueurs": [
-      "Anthony Davis"
-     ],
-     "dossier": "davis-celtics",
-     "type": "transfert"
-    },
-    {
-     "degre": "attendu",
-     "insider": "Josh Robbins et David Aldridge",
-     "media": "The Athletic",
-     "equipes": [
-      "Washington Wizards",
-      "Golden State Warriors",
-      "Toronto Raptors",
-      "Atlanta Hawks",
-      "Portland Trail Blazers",
-      "Boston Celtics"
-     ],
-     "joueurs": [
-      "Anthony Davis"
-     ],
-     "dossier": "davis-wizards",
-     "type": "transfert"
-    }
-   ],
-   "ajouteLe": "2026-12-14T22:32"
-  },
-  {
-   "id": "2026-12-14-cavaliers-fedor-cap-maintenu-allen-mobley",
-   "titre": "Cavaliers : Cleveland garderait le cap, Jarrett Allen susciterait de l'intérêt",
-   "resume": "Malgré la mauvaise passe, les Cavaliers ne précipiteraient rien, selon Chris Fedor de Cleveland.com. Evan Mobley serait très demandé et Jarrett Allen intéresserait aussi.",
-   "fiche": {
-    "quoi": "Selon Chris Fedor de Cleveland.com (réservé aux abonnés), cité par Hoops Rumors, Cleveland ne laisserait voir aucun affolement aux autres franchises. Les appels viseraient d'abord Evan Mobley et Jarrett Allen aurait aussi des amateurs, tandis qu'un départ de James Harden paraît très improbable.",
-    "chiffres": [
-     "Mobley : 11 matchs manqués (orteil)",
-     "Sans lui : 4 victoires, 7 défaites",
-     "Depuis son retour : 2 matchs, 2 défaites"
-    ],
-    "contexte": "Le retour de Mobley n'a pas encore relancé l'équipe, balayée de 50 points à Miami jeudi. Samedi, Peyton Watson a cédé sa place de titulaire à Meleek Thomas.",
-    "sources": [
-     {
-      "nom": "Hoops Rumors (d'après Cleveland.com)",
-      "url": "https://www.hoopsrumors.com/2026/12/cavaliers-notes-mobley-mitchell-harden-allen-trade-talks.html"
-     }
-    ]
-   },
-   "categories": [
-    "mercato",
-    "coulisses"
-   ],
-   "equipes": [
-    "Cleveland Cavaliers"
-   ],
-   "joueurs": [
-    "Jarrett Allen",
-    "Evan Mobley",
-    "James Harden",
-    "Peyton Watson"
-   ],
-   "source": "Hoops Rumors",
-   "langue": "en",
-   "url": "https://www.hoopsrumors.com/2026/12/cavaliers-notes-mobley-mitchell-harden-allen-trade-talks.html",
-   "date": "2026-12-14",
-   "rumeur": {
-    "degre": "intéressé",
-    "insider": "Chris Fedor",
-    "media": "Cleveland.com",
-    "equipes": [
-     "Cleveland Cavaliers"
-    ],
-    "joueurs": [
-     "Jarrett Allen"
-    ],
-    "dossier": "cavaliers-jarrett-allen",
-    "type": "transfert"
-   },
-   "ajouteLe": "2026-12-14T22:32"
-  },
-  {
-   "id": "2026-12-14-knicks-brunson-intouchable-towns-bridges",
-   "titre": "Knicks : Brunson serait le seul intouchable, Towns et Bridges pourraient être discutés",
-   "resume": "Selon The Athletic, Jalen Brunson serait le seul joueur que New York refuse d'échanger. L'avenir de Karl-Anthony Towns, sans prolongation à ce jour, pose la question la plus délicate.",
-   "fiche": {
-    "quoi": "D'après James L. Edwards III (The Athletic), cité par Hoops Rumors, les Knicks ne tiendraient qu'un joueur pour intouchable : Jalen Brunson. La prolongation de Karl-Anthony Towns serait compromise par la volonté du propriétaire James Dolan de rester sous le second seuil salarial, au point qu'un échange pourrait s'étudier faute d'accord. Mikal Bridges ferait aussi partie des départs envisageables.",
-    "chiffres": [
-     "Bilan du champion en titre : 13 victoires, 12 défaites",
-     "Towns : option de 61 M$ pour la saison prochaine",
-     "3e pire départ d'un tenant du titre en 56 ans (New York Post)"
-    ],
-    "contexte": "Le New York Post souligne la lenteur du début de saison du champion. Pour le déplacement à Houston, Miles McBride est annoncé absent (hernie sportive) et Brunson incertain (poignet gauche), selon le New York Post et Newsday.",
-    "analyse": "Le cas Towns résume la contrainte new-yorkaise : garder un intérieur de ce niveau coûte cher, alors que la franchise s'impose un plafond. Le voir partir libre sans contrepartie serait le pire scénario, ce qui explique que l'idée d'un échange ne soit pas écartée.",
-    "suite": "Les Knicks jouent ce lundi à Houston. La date limite des échanges est fixée au 11 février.",
-    "sources": [
-     {
-      "nom": "Hoops Rumors (d'après The Athletic, New York Post, Newsday)",
-      "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-trade-candidates-brunson-towns-mcbride.html"
-     }
-    ]
-   },
-   "categories": [
-    "mercato"
-   ],
-   "equipes": [
-    "New York Knicks"
-   ],
-   "joueurs": [
-    "Jalen Brunson",
-    "Karl-Anthony Towns",
-    "Mikal Bridges",
-    "Miles McBride"
-   ],
-   "source": "Hoops Rumors",
-   "langue": "en",
-   "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-trade-candidates-brunson-towns-mcbride.html",
-   "date": "2026-12-14",
-   "rumeur": [
-    {
-     "degre": "pourrait",
-     "insider": "James L. Edwards III",
-     "media": "The Athletic",
-     "equipes": [
-      "New York Knicks"
-     ],
-     "joueurs": [
-      "Karl-Anthony Towns"
-     ],
-     "dossier": "knicks-towns",
-     "type": "transfert"
-    },
-    {
-     "degre": "pourrait",
-     "insider": "James L. Edwards III",
-     "media": "The Athletic",
-     "equipes": [
-      "New York Knicks"
-     ],
-     "joueurs": [
-      "Mikal Bridges"
-     ],
-     "dossier": "knicks-bridges",
-     "type": "transfert"
-    }
-   ],
-   "ajouteLe": "2026-12-14T22:32"
-  },
-  {
-   "id": "2026-12-14-spurs-tobias-harris-premiers-pas-15-minutes",
-   "titre": "Spurs : Tobias Harris a enfin joué, 15 minutes pour commencer",
-   "resume": "Remis de sa blessure au mollet gauche, Tobias Harris a joué pour la première fois en saison régulière avec San Antonio dimanche, contre les Clippers : un quart d'heure en sortie de banc.",
-   "fiche": {
-    "quoi": "Les Spurs ont enfin pu lancer leur recrue de l'été, au cours d'une victoire 111-106 après prolongation.\nMitch Johnson l'a fait entrer depuis le banc et n'a pas voulu forcer : 15 minutes, pendant lesquelles Harris a pris 4 rebonds et marqué 6 points, avec aussi un contre, une interception et une passe.",
-    "chiffres": [
-     "6 points, 4 rebonds en 15 minutes",
-     "Spurs 111-106 Clippers après prolongation",
-     "Deux mois d'absence (mollet gauche)"
-    ],
-    "contexte": "Une élongation contractée pendant la préparation l'avait privé de tout le début de saison. Son retour a coïncidé avec une soirée hors norme : revenue de 24 points de retard, son équipe a été portée par les 46 points de Victor Wembanyama.",
-    "sources": [
-     {
-      "nom": "Basket USA",
-      "url": "https://www.basketusa.com/news/971834/tobias-harris-a-enfin-pu-lancer-sa-saison/"
-     },
-     {
-      "nom": "KSAT (AP)",
-      "url": "https://www.ksat.com/sports/2026/12/14/wembanyama-has-46-points-15-rebounds-as-spurs-rally-to-topple-clippers-111-106-in-overtime/"
-     }
-    ]
-   },
-   "categories": [
-    "matchs",
-    "blessures"
-   ],
-   "equipes": [
-    "San Antonio Spurs",
-    "LA Clippers"
-   ],
-   "joueurs": [
-    "Tobias Harris",
-    "Victor Wembanyama"
-   ],
-   "source": "Basket USA",
-   "langue": "fr",
-   "url": "https://www.basketusa.com/news/971834/tobias-harris-a-enfin-pu-lancer-sa-saison/",
-   "date": "2026-12-14",
-   "ajouteLe": "2026-12-14T22:32"
-  },
-  {
-   "id": "2026-12-14-recap-semaine-7-13-boston-cup-wembanyama-marche",
-   "titre": "Semaine NBA : Boston gagne la Cup au rebond, Wembanyama répond par 46 points",
-   "resume": "Du 7 au 13 décembre, la NBA a couronné Boston dans une finale au tir laborieux, ouvert son marché des transferts avec un échange Nets-Pelicans et vu Victor Wembanyama effacer la déception par une soirée à 46 points. Retour sur une semaine dense.",
-   "format": "grand",
-   "genre": "recap",
-   "papier": {
-    "chapo": "Une finale gagnée à 35 % au tir, un premier gros échange, des records tombés chez les jeunes et une réponse monumentale de Victor Wembanyama : la semaine du 7 au 13 décembre a montré que la NBA Cup n'est qu'une étape. Le trophée est parti à Boston, mais le reste de la ligue n'a pas attendu pour passer à la suite.",
-    "sections": [
-     {
-      "intertitre": "À Hinkle Fieldhouse, Boston a gagné la bataille des seconds ballons",
-      "texte": "Vendredi 11 décembre, dans la salle historique de l'université Butler à Indianapolis, qui n'avait plus accueilli de match NBA depuis 1953, les Boston Celtics ont battu les San Antonio Spurs 94-84 et remporté la première NBA Cup de leur histoire. Le paradoxe tient en deux pourcentages : San Antonio a tiré à 41 %, Boston à 35 %, selon le compte rendu d'ESPN.\nLa différence s'est faite ailleurs. Les Celtics ont pris 17 rebonds offensifs contre 5 et tenté 98 tirs contre 79, d'après NBA.com. Jayson Tatum, élu MVP du tournoi, n'a marqué que 14 points, mais il a ajouté 18 rebonds et 7 passes : une finale de travailleur plus que de soliste. Paul George a fini le travail avec 22 points, dont 15 dans le dernier quart-temps, Derrick White en a ajouté 19 et Baylor Scheierman a signé 14 points et 10 rebonds.\nEn face, Wembanyama a compilé 30 points et 14 rebonds, et les Spurs sont revenus à trois longueurs (73-70) à 7'51 de la fin, avant de céder. Pour San Antonio, c'est une deuxième place consécutive dans l'épreuve, et une soirée qui a coûté cher : De'Aaron Fox est sorti au troisième quart-temps sur une élongation de l'ischio-jambier droit. Les Spurs ont annoncé au moins trois semaines d'absence, selon l'agence AP."
-     },
-     {
-      "intertitre": "Deux jours plus tard, la réponse de Wembanyama",
-      "texte": "Dimanche, sans Fox, Dylan Harper ni Keldon Johnson, San Antonio a commencé la réception des LA Clippers par un 0 sur 10 au tir et s'est retrouvé mené 36-15 dans le premier quart-temps, puis de 24 points avant la pause. Les Spurs ont gagné 111-106 après prolongation.\nWembanyama a terminé avec 46 points à 18 sur 35, 15 rebonds, 8 passes, 3 contres et 3 interceptions, et il est devenu le 20e joueur le plus rapide de l'histoire à atteindre 5 000 points en carrière, selon AP. Son panier au buzzer du temps réglementaire a été refusé par les arbitres ; la prolongation est ensuite passée par lui, marqueur ou passeur sur les 14 points de son équipe, d'après Basket USA.\nLe déclic est venu d'un inconnu : Ja'Kobi Gillespie, 42e choix de la dernière draft sous contrat two-way, a marqué ses 17 points après la pause, à 5 sur 7 à trois points, avec 5 interceptions. Tobias Harris, lui, a fait ses débuts de la saison après 26 matchs manqués. Le revers de la Cup n'aura pas laissé de trace visible au tableau d'affichage."
-     },
-     {
-      "intertitre": "Le marché s'ouvre à Brooklyn",
-      "texte": "Le mercato a, lui, pris de l'avance. Le 11 décembre, les Brooklyn Nets ont officialisé l'arrivée de Trey Murphy III et Jordan Poole, en échange de Michael Porter Jr., Terance Mann, deux premiers tours de draft et deux seconds tours envoyés aux New Orleans Pelicans. L'accord avait été révélé la veille par Shams Charania d'ESPN, qui précisait que plusieurs équipes s'intéressaient à Murphy.\nLes deux camps ont déjà vu les premiers effets dimanche. À Sacramento, Porter a marqué 28 points pour ses débuts avec La Nouvelle-Orléans, un record de franchise pour un premier match, devant les 27 points de DeMarcus Cousins, et les Pelicans ont gagné 122-110. À Brooklyn, Murphy (12 points, titulaire) et Poole (3 points) ont perdu 115-105 contre Boston, porté par 36 points de Tatum, dont 20 dans un troisième quart-temps remporté 44-22.\nUn détail technique pèse sur la suite : les quatre joueurs ayant été échangés avant le 16 décembre, ils pourront être regroupés dans un autre échange avant la date limite du 11 février, rappelle Hoops Rumors."
-     },
-     {
-      "intertitre": "Barnes, Curry, Flemings : la semaine des chiffres hors normes",
-      "texte": "Le lundi 7 décembre a donné le ton. Scottie Barnes a marqué 54 points contre Charlotte (117-111), son record en carrière, et égalé la marque de franchise de Fred VanVleet, à 23 sur 38 au tir avec un seul panier à trois points, selon AP. Le même soir, Stephen Curry revenait d'une absence de neuf matchs pour une déchirure à l'oblique droit : 47 points à La Nouvelle-Orléans, dont 9 tirs primés sur 12, et une victoire 120-119 des Golden State Warriors.\nSamedi, à Portland, Kingston Flemings a distribué 17 passes décisives dans la victoire d'Atlanta 121-114, le plus haut total jamais réussi par un joueur de moins de 20 ans en NBA, d'après NBA.com et l'Atlanta Journal-Constitution. « Kingston est une pépite », a résumé son coéquipier Nickeil Alexander-Walker dans le quotidien d'Atlanta. Le même soir, Brice Sensabaugh a marqué 35 points pour Utah, battu par Denver, et Bones Hyland a planté 7 paniers à trois points dans la victoire de Minnesota sur Phoenix (131-119)."
-     },
-     {
-      "intertitre": "Ce que le week-end a déplacé",
-      "texte": "Plusieurs dynamiques se sont confirmées. Le Miami Heat a battu les New York Knicks 104-98 grâce à un tir à trois points de Giannis Antetokounmpo à 2'01 de la fin et aligne dix victoires de suite à domicile, la meilleure série de la saison selon NBA.com. Philadelphie a concédé une troisième défaite de suite (118-100 contre Orlando), et le Magic y a perdu Franz Wagner sur une entorse de la cheville gauche.\nDimanche, les Chicago Bulls ont mis fin à la série de sept victoires des Houston Rockets (115-107), grâce à un 15 sur 40 à trois points contre 5 sur 29 en face, selon Basket USA. Et Oklahoma City, privé de Chet Holmgren, Jalen Williams et Isaiah Hartenstein, a battu Toronto 116-110 avec 32 points de Shai Gilgeous-Alexander et un double-double du rookie Aday Mara.\nLa suite se jouera aussi dans les bureaux : Boston a gagné un trophée, et les autres ont jusqu'au 11 février, date limite des échanges, pour se renforcer."
-     }
-    ],
-    "encadre": {
-     "titre": "La semaine en chiffres",
-     "lignes": [
-      "46 points pour Victor Wembanyama contre les Clippers, deux jours après la finale",
-      "17-5 : rebonds offensifs de Boston contre San Antonio en finale de la Cup",
-      "35 % au tir pour les Celtics champions, contre 41 % aux Spurs",
-      "54 points pour Scottie Barnes, record des Raptors égalé",
-      "47 points et 9 tirs à trois points pour Stephen Curry à son retour",
-      "17 passes pour Kingston Flemings, record pour un joueur de moins de 20 ans",
-      "28 points pour Michael Porter Jr., record de débuts chez les Pelicans"
-     ]
-    },
-    "sources": [
-     {
-      "nom": "ESPN (finale de la NBA Cup)",
-      "url": "https://www.espn.com/nba/recap?gameId=401909456"
-     },
-     {
-      "nom": "NBA.com (Starting 5 du 12 décembre)",
-      "url": "https://www.nba.com/news/starting-5-december-12-2026"
-     },
-     {
-      "nom": "NBA.com (Starting 5 du 13 décembre)",
-      "url": "https://www.nba.com/news/starting-5-december-13-2026"
-     },
-     {
-      "nom": "AP via KSAT (Spurs-Clippers)",
-      "url": "https://www.ksat.com/sports/2026/12/14/wembanyama-has-46-points-15-rebounds-as-spurs-rally-to-topple-clippers-111-106-in-overtime/"
-     },
-     {
-      "nom": "Basket USA (Wembanyama)",
-      "url": "https://basketusa.com/news/971754/avec-46-points-15-rebonds-et-8-passes-victor-wembanyama-sort-les-spurs-de-lenfer"
-     },
-     {
-      "nom": "Hoops Rumors (échange Nets-Pelicans)",
-      "url": "https://www.hoopsrumors.com/2026/12/nets-trading-mpj-mann-draft-capital-to-pelicans-for-murphy-poole.html"
-     },
-     {
-      "nom": "AP via WSB-TV (Scottie Barnes)",
-      "url": "https://www.wsbtv.com/sports/scottie-barnes/A3XYZCNMWIZEBC7BNWO7FJBJ2Q/?outputType=amp"
-     },
-     {
-      "nom": "ABC7 / ESPN (Stephen Curry)",
-      "url": "https://abc7news.com/post/stephen-curry-scores-47-return-injury-warriors-hold-off-pelicans-120-119/20130338/"
-     },
-     {
-      "nom": "Atlanta Journal-Constitution (Kingston Flemings)",
-      "url": "https://www.ajc.com/sports/2026/12/kingstons-a-gem-hawks-guard-kingston-flemings-makes-team-nba-history/"
-     },
-     {
-      "nom": "ESPN (Michael Porter Jr.)",
-      "url": "https://www.espn.com/nba/story/_/id/50777507/porter-jr-leads-pelicans-28-points-winning-debut"
-     },
-     {
-      "nom": "Basket USA (Celtics-Nets)",
-      "url": "https://www.basketusa.com/news/971711/un-quart-temps-de-feu-pour-jayson-tatum-et-les-celtics/"
-     }
-    ]
-   },
-   "categories": [
-    "matchs",
-    "mercato"
-   ],
-   "equipes": [
-    "Boston Celtics",
-    "San Antonio Spurs",
-    "Brooklyn Nets",
-    "New Orleans Pelicans",
-    "Toronto Raptors",
-    "Golden State Warriors",
-    "Atlanta Hawks",
-    "Miami Heat"
-   ],
-   "joueurs": [
-    "Jayson Tatum",
-    "Victor Wembanyama",
-    "Trey Murphy III",
-    "Michael Porter Jr.",
-    "Scottie Barnes",
-    "Stephen Curry",
-    "Kingston Flemings"
-   ],
-   "source": "Rédaction NBA Mercato",
-   "langue": "fr",
-   "url": "https://www.espn.com/nba/recap?gameId=401909456",
-   "date": "2026-12-14",
-   "ajouteLe": "2026-12-14T10:39"
-  },
-  {
-   "id": "2026-12-14-spurs-clippers-111-106-wembanyama-46-points-prolongation",
-   "titre": "Wembanyama, 46 points : les Spurs effacent 24 points de retard et battent les Clippers en prolongation",
-   "resume": "Deux jours après la finale perdue de la NBA Cup, San Antonio a renversé les LA Clippers 111-106 après prolongation. Victor Wembanyama a fini avec 46 points, 15 rebonds et 8 passes, épaulé par le rookie Ja'Kobi Gillespie.",
-   "fiche": {
-    "quoi": "Les San Antonio Spurs ont battu les LA Clippers 111-106 après prolongation, dimanche à domicile, alors qu'ils avaient compté 24 points de retard en première mi-temps.\nVictor Wembanyama a signé une feuille complète : 46 points (18 tirs réussis sur 35), 15 prises, 8 offrandes, et 3 unités aux contres comme aux interceptions. Les arbitres lui ont refusé le panier de la gagne à la sirène du temps réglementaire. La prolongation a alors tourné autour de lui, auteur ou passeur sur l'ensemble des 14 points texans, jusqu'au tir primé de Carter Bryant.\nLe rookie Ja'Kobi Gillespie a marqué ses 17 points en seconde période, à 5 sur 7 à trois points, avec 5 interceptions.",
-    "chiffres": [
-     "46 points, 15 rebonds, 8 passes, 3 contres, 3 interceptions pour Wembanyama",
-     "18 sur 35 au tir pour Wembanyama",
-     "36-15 pour les Clippers dans le premier quart-temps",
-     "17 points et 5 interceptions pour Ja'Kobi Gillespie",
-     "28 points pour Darius Garland, 22 pour Brandon Ingram"
-    ],
-    "contexte": "San Antonio jouait sans De'Aaron Fox, Dylan Harper ni Keldon Johnson, tous blessés. Les Spurs avaient perdu la finale de la NBA Cup 94-84 contre Boston vendredi. Tobias Harris a fait ses débuts de la saison après avoir manqué les 26 premiers matchs : 6 points et 4 rebonds en 15 minutes. Avec ce match, Wembanyama est devenu le 20e joueur le plus rapide de l'histoire à atteindre 5 000 points en carrière, selon AP. Côté Clippers, c'est une quatrième défaite de suite et une seule victoire en 13 matchs à l'extérieur, d'après Basket USA.",
-    "analyse": "Ce match dit beaucoup de la profondeur réelle des Spurs privés de trois rotations : quand l'adresse n'est pas là, Wembanyama doit tout porter, et il l'a fait en créant pour les autres autant qu'en marquant. Ses 8 passes, dont celle du tir décisif de Bryant, montrent un joueur qui crée pour les autres quand la défense se resserre sur lui.\nL'émergence de Gillespie, 42e choix de la draft sous contrat two-way, tombe bien avec l'absence de Fox annoncée pour plusieurs semaines. Pour les Clippers, le problème est inverse : une avance de 24 points s'est évaporée et quatre lancers ont été gâchés d'affilée au moment décisif, d'après Basket USA, signe d'une équipe fragile dans les fins de match.",
-    "suite": "Les Spurs se déplacent à Cleveland mardi. Les Clippers jouent à Charlotte mercredi.",
-    "sources": [
-     {
-      "nom": "AP via KSAT",
-      "url": "https://www.ksat.com/sports/2026/12/14/wembanyama-has-46-points-15-rebounds-as-spurs-rally-to-topple-clippers-111-106-in-overtime/"
-     },
-     {
-      "nom": "Basket USA",
-      "url": "https://basketusa.com/news/971754/avec-46-points-15-rebonds-et-8-passes-victor-wembanyama-sort-les-spurs-de-lenfer"
-     },
-     {
-      "nom": "KSAT (blessures des Spurs)",
-      "url": "https://ksat.com/sports/2026/12/13/spurs-guard-deaaron-fox-out-several-weeks-with-hamstring-strain-after-exiting-nba-cup-final"
-     }
-    ]
-   },
-   "categories": [
-    "matchs",
-    "francais"
-   ],
-   "equipes": [
-    "San Antonio Spurs",
-    "LA Clippers"
-   ],
-   "joueurs": [
-    "Victor Wembanyama",
-    "Ja'Kobi Gillespie",
-    "Tobias Harris",
-    "Carter Bryant",
-    "Darius Garland",
-    "Brandon Ingram"
-   ],
-   "source": "AP",
-   "langue": "en",
-   "url": "https://www.ksat.com/sports/2026/12/14/wembanyama-has-46-points-15-rebounds-as-spurs-rally-to-topple-clippers-111-106-in-overtime/",
-   "date": "2026-12-14",
-   "ajouteLe": "2026-12-14T10:39"
-  },
-  {
-   "id": "2026-12-14-celtics-nets-115-105-tatum-36-points-murphy-poole",
-   "titre": "Tatum à 36 points, Boston gâche les débuts de Murphy et Poole à Brooklyn",
-   "resume": "Pour leur premier match depuis le titre en NBA Cup, les Celtics ont gagné 115-105 chez les Nets grâce à un troisième quart-temps remporté 44-22. Jayson Tatum a marqué 20 de ses 36 points dans cette période.",
-   "fiche": {
-    "quoi": "Jayson Tatum a fait basculer à lui seul la soirée de Brooklyn : 36 points et 11 passes décisives, dont 20 points dans le troisième quart-temps avec un sans-faute à cinq tirs primés. Les Boston Celtics, champions de la NBA Cup l'avant-veille, l'ont emporté 115-105 au Barclays Center, dimanche.\nLes Nets menaient pourtant 55-47 à la pause avant de céder la période suivante 44-22.\nPour les deux recrues de Brooklyn, les débuts ont été discrets : 12 points (3 tirs réussis sur 9) pour Trey Murphy III, titulaire, et 3 points pour Jordan Poole.",
-    "chiffres": [
-     "36 points et 11 passes pour Jayson Tatum",
-     "44-22 pour Boston dans le troisième quart-temps",
-     "22 points pour Derrick White, 16 pour Sam Hauser",
-     "26 points pour Julius Randle, 18 pour Mikel Brown Jr.",
-     "17-8 pour Boston, 8-16 pour Brooklyn"
-    ],
-    "contexte": "Boston jouait sans Paul George, Payton Pritchard ni Neemias Queta. Baylor Scheierman a ajouté 12 points, dont 4 tirs primés. Les Nets venaient de recevoir Murphy et Poole des New Orleans Pelicans, en échange notamment de Michael Porter Jr. et Terance Mann, dans un accord officialisé le 11 décembre. Ils restaient sur trois victoires de suite, selon Basket USA.",
-    "analyse": "La victoire montre la marge de Boston quand Tatum chauffe : sans trois rotations, les Celtics ont gagné le match en une seule période, avec quatre joueurs capables de punir de loin.\nPour Brooklyn, la soirée a surtout servi de prise de contact. Murphy a joué 34 minutes pour un rendement modeste (3 sur 9), ce qui n'a rien d'anormal pour un premier match dans un nouveau système. Le vrai test sera sa complémentarité avec Randle et le rookie Mikel Brown Jr., les deux meilleurs marqueurs des Nets ce soir-là.",
-    "suite": "Boston a gagné cinq matchs de suite et poursuit sa saison régulière. Les Nets cherchent à intégrer rapidement leurs deux recrues.",
-    "sources": [
-     {
-      "nom": "ESPN",
-      "url": "https://www.espn.com/nba/recap/_/gameId/401910098"
-     },
-     {
-      "nom": "Basket USA",
-      "url": "https://www.basketusa.com/news/971711/un-quart-temps-de-feu-pour-jayson-tatum-et-les-celtics/"
-     },
-     {
-      "nom": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/nets-trading-mpj-mann-draft-capital-to-pelicans-for-murphy-poole.html"
-     }
-    ]
-   },
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Boston Celtics",
-    "Brooklyn Nets"
-   ],
-   "joueurs": [
-    "Jayson Tatum",
-    "Trey Murphy III",
-    "Jordan Poole",
-    "Derrick White",
-    "Julius Randle",
-    "Mikel Brown Jr."
-   ],
-   "source": "ESPN",
-   "langue": "en",
-   "url": "https://www.espn.com/nba/recap/_/gameId/401910098",
-   "date": "2026-12-14",
-   "ajouteLe": "2026-12-14T10:39"
-  },
-  {
-   "id": "2026-12-14-thunder-raptors-116-110-gilgeous-alexander-mara",
-   "titre": "Gilgeous-Alexander à 32 points, Aday Mara dans la peinture : le Thunder renverse Toronto",
-   "resume": "Mené 88-85 après trois quarts-temps, Oklahoma City a battu les Toronto Raptors 116-110. Shai Gilgeous-Alexander a marqué 32 points à 13 sur 19, et le rookie Aday Mara a signé 17 points, 12 rebonds et 4 contres.",
-   "fiche": {
-    "quoi": "Le Thunder d'Oklahoma City a battu les Toronto Raptors 116-110 dimanche au Paycom Center, en remportant le dernier quart-temps 31-22 après avoir été mené 88-85.\nShai Gilgeous-Alexander a fini avec 32 points à 13 sur 19, dont 13 points sur ses six premiers tirs dans le premier quart-temps.\nLe rookie Aday Mara a compilé 17 points, 12 rebonds et 4 contres ; dans le money time, les Raptors ont choisi de faire faute volontairement sur lui, selon AP.",
-    "chiffres": [
-     "32 points à 13 sur 19 pour Shai Gilgeous-Alexander",
-     "17 points, 12 rebonds, 4 contres pour Aday Mara",
-     "17 points et 4 tirs primés pour Jared McCain",
-     "24 points et 14 rebonds pour Scottie Barnes",
-     "13-12 pour le Thunder après le match"
-    ],
-    "contexte": "Oklahoma City jouait sans Isaiah Hartenstein, forfait de dernière minute pour des spasmes au dos, ni Chet Holmgren, Jalen Williams et Cason Wallace, blessés depuis le 25 octobre, selon AP. Le Thunder enchaîne une deuxième victoire. Côté Raptors, Ja'Kobe Walter a ajouté 21 points. Barnes sortait d'une semaine marquée par ses 54 points contre Charlotte le 7 décembre.",
-    "analyse": "Privé de ses trois grands habituels, le Thunder a trouvé en Mara une présence qui change sa défense : 4 contres et un impact visible dans la fin de match, au point que Toronto l'a envoyé sur la ligne des lancers plutôt que de le laisser finir près du cercle.\nGilgeous-Alexander, lui, a pesé dès l'entame avec 13 points sur ses six premiers tirs. Les Raptors, eux, peinent à conclure les matchs accrochés : d'après Basket USA, sept de leurs revers cette saison se sont joués à six points ou moins.",
-    "suite": "Le Thunder, revenu à un bilan positif, attend toujours le retour de ses intérieurs blessés.",
-    "sources": [
-     {
-      "nom": "AP via ESPN",
-      "url": "https://www.espn.com/nba/recap?gameId=401910099"
-     },
-     {
-      "nom": "Basket USA",
-      "url": "https://www.basketusa.com/news/971732/shai-gilgeous-alexander-et-aday-mara-viennent-a-bout-des-raptors/"
-     }
-    ]
-   },
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Oklahoma City Thunder",
-    "Toronto Raptors"
-   ],
-   "joueurs": [
-    "Shai Gilgeous-Alexander",
-    "Aday Mara",
-    "Jared McCain",
-    "Scottie Barnes"
-   ],
-   "source": "ESPN",
-   "langue": "en",
-   "url": "https://www.espn.com/nba/recap?gameId=401910099",
-   "date": "2026-12-14",
-   "ajouteLe": "2026-12-14T10:39"
-  },
-  {
-   "id": "2026-12-14-bulls-rockets-115-107-fin-serie-houston",
-   "titre": "Les Bulls mettent fin à la série de sept victoires de Houston",
-   "resume": "Chicago a battu les Houston Rockets 115-107 grâce à son adresse extérieure et à son banc. Les Bulls ont gagné 9 de leurs 14 derniers matchs.",
-   "fiche": {
-    "quoi": "Les Chicago Bulls ont battu les Houston Rockets 115-107 dimanche à domicile et stoppé une série de sept victoires des Texans, selon Basket USA.\nL'écart s'est creusé derrière l'arc : 15 sur 40 à trois points pour Chicago, 5 sur 29 pour Houston. Jordan Hawkins a marqué 19 points en sortie de banc, Isaac Okoro 18 à 7 sur 9, et Matas Buzelis 18 points et 8 rebonds.\nCôté Rockets, Amen Thompson a inscrit 31 points, Kevin Durant 26 et Alperen Sengun 18 points avec 11 passes.",
-    "chiffres": [
-     "15 sur 40 à trois points pour Chicago, 5 sur 29 pour Houston",
-     "31 points pour Amen Thompson",
-     "19 points pour Jordan Hawkins en sortie de banc",
-     "10-14 pour les Bulls"
-    ],
-    "contexte": "Chicago, à 10 victoires pour 14 défaites, remonte la pente : après n'avoir gagné qu'une de ses dix premières rencontres, l'équipe en a remporté neuf sur les quatorze suivantes, d'après Basket USA. Houston abordait le match avec un bilan de 19-5 et l'espoir d'une huitième victoire de suite.",
-    "sources": [
-     {
-      "nom": "Basket USA (récit du match)",
-      "url": "https://www.basketusa.com/news/971779/sur-le-fil-les-bulls-stoppent-la-belle-serie-des-rockets/"
-     },
-     {
-      "nom": "Basket USA (résultats de la nuit)",
-      "url": "https://www.basketusa.com/news/971781/stats-highlights-debuts-gagnants-pour-michael-porter-jr/"
-     },
-     {
-      "nom": "ESPN (avant-match)",
-      "url": "https://www.espn.com/nba/recap?gameId=401910101"
-     },
-     {
-      "nom": "NBA.com",
-      "url": "https://www.nba.com/news/starting-5-december-13-2026"
-     }
-    ]
-   },
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Chicago Bulls",
-    "Houston Rockets"
-   ],
-   "joueurs": [
-    "Matas Buzelis",
-    "Isaac Okoro",
-    "Jordan Hawkins",
-    "Amen Thompson",
-    "Kevin Durant",
-    "Alperen Sengun"
-   ],
-   "source": "Basket USA",
-   "langue": "fr",
-   "url": "https://www.basketusa.com/news/971779/sur-le-fil-les-bulls-stoppent-la-belle-serie-des-rockets/",
-   "date": "2026-12-14",
-   "ajouteLe": "2026-12-14T10:39"
-  },
-  {
-   "id": "2026-12-14-pelicans-kings-122-110-porter-debut-record-raynaud",
-   "titre": "Michael Porter Jr. bat un record de franchise pour ses débuts, les Pelicans gagnent à Sacramento",
-   "resume": "Arrivé de Brooklyn dans l'échange de Trey Murphy III, Michael Porter Jr. a marqué 28 points pour son premier match avec La Nouvelle-Orléans, victorieuse 122-110 des Kings. Côté Sacramento, Darius Acuff Jr. a inscrit 36 points et Maxime Raynaud 16.",
-   "fiche": {
-    "quoi": "Les New Orleans Pelicans ont battu les Sacramento Kings 122-110 dimanche à Sacramento, après avoir encaissé un 10-0 d'entrée.\nMichael Porter Jr. a marqué 28 points à 10 sur 17 avec 7 rebonds : un record de franchise pour des débuts, devant les 27 points de DeMarcus Cousins, selon ESPN. Zion Williamson a ajouté 23 points et 3 contres.\nCôté Kings, Darius Acuff Jr. a inscrit 36 points avec 7 tirs primés sur 10, Zach LaVine 20 points pour son retour après six matchs d'absence, et le Français Maxime Raynaud 16 points et 6 rebonds en sortie de banc.",
-    "chiffres": [
-     "28 points et 7 rebonds pour Michael Porter Jr.",
-     "23 points et 3 contres pour Zion Williamson",
-     "36 points à 7 sur 10 à trois points pour Darius Acuff Jr.",
-     "16 points à 6 sur 7 au tir pour Maxime Raynaud",
-     "52-40 pour les Pelicans dans la raquette"
-    ],
-    "contexte": "Porter est arrivé de Brooklyn avec Terance Mann et des choix de draft, en échange de Trey Murphy III et Jordan Poole, dans un accord officialisé le 11 décembre. Les Pelicans restaient sur trois défaites de suite. Pour Acuff, c'est un huitième match à 30 points ou plus cette saison, d'après Basket USA.",
-    "analyse": "Porter a immédiatement apporté ce que l'échange promettait à La Nouvelle-Orléans : un scoreur capable de prendre le relais quand Williamson est surveillé. Le duo a combiné 51 points sans que l'attaque ne paraisse forcée, et les Pelicans ont dominé la raquette.\nÀ Sacramento, la soirée confirme l'éclosion d'Acuff, mais aussi la difficulté des Kings à défendre leur cercle. Raynaud, efficace à 6 sur 7, reste l'une des bonnes nouvelles de leur rotation.",
-    "suite": "Les Pelicans retrouvent un peu d'air après leur série noire ; les Kings récupèrent LaVine pour la suite de leur saison.",
-    "sources": [
-     {
-      "nom": "ESPN",
-      "url": "https://www.espn.com/nba/story/_/id/50777507/porter-jr-leads-pelicans-28-points-winning-debut"
-     },
-     {
-      "nom": "Basket USA (récit)",
-      "url": "https://www.basketusa.com/news/971791/michael-porter-jr-a-laise-dentree-avec-zion-williamson-et-les-pelicans/"
-     },
-     {
-      "nom": "Basket USA (résultats de la nuit)",
-      "url": "https://www.basketusa.com/news/971781/stats-highlights-debuts-gagnants-pour-michael-porter-jr/"
-     },
-     {
-      "nom": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/nets-trading-mpj-mann-draft-capital-to-pelicans-for-murphy-poole.html"
-     }
-    ]
-   },
-   "categories": [
-    "matchs",
-    "francais"
-   ],
-   "equipes": [
-    "New Orleans Pelicans",
-    "Sacramento Kings"
-   ],
-   "joueurs": [
-    "Michael Porter Jr.",
-    "Maxime Raynaud",
-    "Zion Williamson",
-    "Darius Acuff Jr.",
-    "Zach LaVine"
-   ],
-   "source": "ESPN",
-   "langue": "en",
-   "url": "https://www.espn.com/nba/story/_/id/50777507/porter-jr-leads-pelicans-28-points-winning-debut",
-   "date": "2026-12-14",
-   "ajouteLe": "2026-12-14T10:39"
   }
  ],
  "diffuseurs": {
-  "2026-12-25|Boston Celtics": "beIN SPORTS 1",
-  "2026-12-25|Golden State Warriors": "beIN SPORTS 1",
-  "2026-12-25|Los Angeles Lakers": "beIN SPORTS 1",
-  "2026-12-25|Minnesota Timberwolves": "beIN SPORTS 1",
-  "2026-12-25|New York Knicks": "beIN SPORTS 1",
   "2026-12-26|Atlanta Hawks": "beIN SPORTS 1",
   "2026-12-27|Houston Rockets": "Prime Video",
   "2026-12-27|San Antonio Spurs": "beIN SPORTS 2",
@@ -12518,92 +12365,9 @@
   "2027-04-08|Miami Heat": "Prime Video",
   "2027-04-08|Oklahoma City Thunder": "Prime Video",
   "2027-04-09|New York Knicks": "Prime Video",
-  "2027-04-09|San Antonio Spurs": "Prime Video"
+  "2027-04-09|San Antonio Spurs": "Prime Video",
+  "2026-12-27|Miami Heat": "beIN SPORTS 2",
+  "2027-01-02|Charlotte Hornets": "beIN SPORTS 3"
  },
- "absences": [
-  {
-   "joueur": "Kon Knueppel",
-   "equipe": "Charlotte Hornets",
-   "date_match": "2026-12-26",
-   "source": "Athlon Sports",
-   "url": "https://athlonsports.com/nba/atlanta-hawks/charlotte-hornets-vs-atlanta-hawks-injury-report-december-26-2026"
-  },
-  {
-   "joueur": "Coby White",
-   "equipe": "Charlotte Hornets",
-   "date_match": "2026-12-26",
-   "source": "Athlon Sports",
-   "url": "https://athlonsports.com/nba/atlanta-hawks/charlotte-hornets-vs-atlanta-hawks-injury-report-december-26-2026"
-  },
-  {
-   "joueur": "Moussa Diabate",
-   "equipe": "Charlotte Hornets",
-   "date_match": "2026-12-26",
-   "source": "Athlon Sports",
-   "url": "https://athlonsports.com/nba/atlanta-hawks/charlotte-hornets-vs-atlanta-hawks-injury-report-december-26-2026"
-  },
-  {
-   "joueur": "Jalen Johnson",
-   "equipe": "Atlanta Hawks",
-   "date_match": "2026-12-26",
-   "source": "Athlon Sports",
-   "url": "https://athlonsports.com/nba/atlanta-hawks/charlotte-hornets-vs-atlanta-hawks-injury-report-december-26-2026"
-  },
-  {
-   "joueur": "CJ McCollum",
-   "equipe": "Atlanta Hawks",
-   "date_match": "2026-12-26",
-   "source": "Athlon Sports",
-   "url": "https://athlonsports.com/nba/atlanta-hawks/charlotte-hornets-vs-atlanta-hawks-injury-report-december-26-2026"
-  },
-  {
-   "joueur": "Cade Cunningham",
-   "equipe": "Detroit Pistons",
-   "date_match": "2026-12-26",
-   "source": "Athlon Sports",
-   "url": "https://athlonsports.com/nba/chicago-bulls/detroit-pistons-vs-chicago-bulls-injury-report-december-26-2026"
-  },
-  {
-   "joueur": "Jalen Duren",
-   "equipe": "Detroit Pistons",
-   "date_match": "2026-12-26",
-   "source": "Athlon Sports",
-   "url": "https://athlonsports.com/nba/chicago-bulls/detroit-pistons-vs-chicago-bulls-injury-report-december-26-2026"
-  },
-  {
-   "joueur": "Jalen Smith",
-   "equipe": "Chicago Bulls",
-   "date_match": "2026-12-26",
-   "source": "Athlon Sports",
-   "url": "https://athlonsports.com/nba/chicago-bulls/detroit-pistons-vs-chicago-bulls-injury-report-december-26-2026"
-  },
-  {
-   "joueur": "Paolo Banchero",
-   "equipe": "Orlando Magic",
-   "date_match": "2026-12-26",
-   "source": "96.9 The Game",
-   "url": "https://969thegame.iheart.com/content/2026-12-26-raptors-vs-magic-injury-report-dec-26/"
-  },
-  {
-   "joueur": "Franz Wagner",
-   "equipe": "Orlando Magic",
-   "date_match": "2026-12-26",
-   "source": "96.9 The Game",
-   "url": "https://969thegame.iheart.com/content/2026-12-26-raptors-vs-magic-injury-report-dec-26/"
-  },
-  {
-   "joueur": "Kawhi Leonard",
-   "equipe": "Toronto Raptors",
-   "date_match": "2026-12-26",
-   "source": "96.9 The Game",
-   "url": "https://969thegame.iheart.com/content/2026-12-26-raptors-vs-magic-injury-report-dec-26/"
-  },
-  {
-   "joueur": "Scottie Barnes",
-   "equipe": "Toronto Raptors",
-   "date_match": "2026-12-26",
-   "source": "96.9 The Game",
-   "url": "https://969thegame.iheart.com/content/2026-12-26-raptors-vs-magic-injury-report-dec-26/"
-  }
- ]
+ "absences": []
 }
