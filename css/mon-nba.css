@@ -105,3 +105,7 @@ button.plien{border:0;background:none;padding:0;margin:0;color:inherit;font:inhe
 .mjph{display:flex;flex-direction:column;min-height:0}.mjph .av{flex:1;height:auto}.mjph small{flex:none;max-width:110px}
 .mon #monQ{padding-left:40px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23999' stroke-width='2'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-4-4'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:12px 50%;background-size:18px}
 .mnf.petit{gap:6px}.mnf.petit button{flex:1 0 auto;padding:0 10px}
+/* écusson et portrait exactement au centre du rond (une règle générale « .in » ajoutait une marge intérieure) ; séparateurs d'onglets droits */
+.mon .mst .in{padding:0}
+.mntabs button[aria-selected=false]+button[aria-selected=false]{box-shadow:none;position:relative}
+.mntabs button[aria-selected=false]+button[aria-selected=false]::before{content:"";position:absolute;left:0;top:25%;height:50%;width:1px;background:var(--line)}
