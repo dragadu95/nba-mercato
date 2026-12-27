@@ -21,6 +21,8 @@ import urllib.request
 from collections import Counter
 from zoneinfo import ZoneInfo
 
+import identites
+
 ET, PARIS = ZoneInfo("America/New_York"), ZoneInfo("Europe/Paris")
 SAISON = 2026
 DOSSIER = "stats"
@@ -262,6 +264,8 @@ def noms_canoniques():
             noms = {cle(n): n for n in json.load(f)["joueurs"]}
     except Exception:
         noms = {}
+    alias = identites.alias()
+    noms = {k: alias.get(identites.cle(n), n) for k, n in noms.items()}
     noms.update({cle(n): n for n in FRANCAIS})  # les sources écrivent les noms sans accents
     return noms
 
@@ -288,6 +292,7 @@ def main():
     canon, feuilles, ecartes = noms_canoniques(), {}, set()
 
     def ajouter(x, eq, source, lien):
+        ref.appliquer(eq)  # une personne = un seul nom, quelle que soit la source
         k = "%s|%s" % (x["date"], x["dom"])
         # la feuille n'est gardée que si les points des joueurs redonnent le score
         if not eq or any(e["total"]["pts"] != (x["sDom"] if e["equipe"] == x["dom"] else x["sExt"]) for e in eq):
@@ -303,6 +308,10 @@ def main():
             rattrapage = json.load(fh)["lignes"]
     except OSError:
         rattrapage = []
+    ref = identites.Referentiel()
+    for l in rattrapage:
+        j = " ".join(x for x in (l["player"].get("first_name"), l["player"].get("last_name")) if x)
+        ref.ajouter(canon.get(cle(j), j), nom(l["team"]["full_name"]))
     par_match = {}
     for l in rattrapage:
         par_match.setdefault(l["game"]["id"], []).append(l)
@@ -339,9 +348,14 @@ def main():
     for l in lire_stats(cle_bdl, list(manquants)):
         par_match.setdefault(l["game"]["id"], []).append(l)
     for i, lignes in par_match.items():
+        for l in lignes:
+            j = " ".join(x for x in (l["player"].get("first_name"), l["player"].get("last_name")) if x)
+            ref.ajouter(canon.get(cle(j), j), nom(l["team"]["full_name"]))
         x = manquants[i]
         ajouter(x, equipes_rattrapage(lignes, [x["ext"], x["dom"]], canon), BDL, "https://www.balldontlie.io/")
     ecartes -= set(feuilles)
+    for n, equipe, candidats in sorted(ref.inconnus):
+        print("BILAN nom non rattaché : %s (%s, %d candidats)" % (n, equipe, candidats))
     for k in sorted(ecartes):
         print("BILAN feuille écartée", k)
     jours = {}

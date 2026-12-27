@@ -35,10 +35,10 @@
      "val": 27.8
     },
     {
-     "joueur": "Giannis Antetokounmpo",
+     "joueur": "Cooper Flagg",
      "code": "",
-     "equipe": "Miami Heat",
-     "val": 27.2
+     "equipe": "Dallas Mavericks",
+     "val": 27.6
     }
    ]
   },
@@ -115,7 +115,7 @@
      "joueur": "Cooper Flagg",
      "code": "",
      "equipe": "Dallas Mavericks",
-     "val": 7.9
+     "val": 8.2
     }
    ]
   },
@@ -148,7 +148,7 @@
      "joueur": "Aday Mara",
      "code": "",
      "equipe": "Oklahoma City Thunder",
-     "val": 1.8
+     "val": 1.7
     },
     {
      "joueur": "Anthony Davis",

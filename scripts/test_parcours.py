@@ -376,6 +376,8 @@ async def donnees_douteuses(nav):
         (T_ / "scripts").mkdir()
         (T_ / "stats").mkdir()
         shutil.copy(R / "scripts/quarantaine.py", T_ / "scripts")
+        shutil.copy(R / "scripts/verif_articles.py", T_ / "scripts")
+        shutil.copy(R / "scripts/identites.py", T_ / "scripts")
         shutil.copy(R / "scripts/chiffres.py", T_ / "scripts")
         shutil.copy(R / "scripts/attribution.py", T_ / "scripts")
         (T_ / "data.json").write_text(json.dumps(donnees(A)), encoding="utf-8")
@@ -1269,8 +1271,14 @@ async def progres(nav):
         await lire_article(s, "b1", 1.5, bas=False)
         vu(await etat_de(s, "a:b1") == "partiel", "article ouvert un instant : il devrait être « commencé »")
         vu(await s.pg.evaluate("!LUS.has('b1')"), "article ouvert un instant : grisé comme lu")
+        # sur grand écran un article court tient en entier : la fin est alors visible sans défiler, et il peut être terminé
+        await s.pg.evaluate("openRd('b1')")
+        await s.pg.wait_for_timeout(500)
+        entier = await s.pg.evaluate("(()=>{const r=document.getElementById('rd');return r.scrollTop+r.clientHeight>=r.scrollHeight-120})()")
+        await s.pg.evaluate("document.getElementById('rdX').click()")
+        await s.pg.wait_for_timeout(300)
         await lire_article(s, "b1", 7, bas=False)
-        vu(await etat_de(s, "a:b1") == "partiel", "article jamais fait défiler jusqu'en bas : compté comme terminé")
+        vu(await etat_de(s, "a:b1") == ("fini" if entier else "partiel"), "article jamais fait défiler jusqu'en bas : mauvais état")
         await lire_article(s, "b1", 7)
         vu(await etat_de(s, "a:b1") == "fini", "article lu jusqu'au bout : pas « terminé »")
         vu(await s.pg.locator('#home .mini.lu[data-o="b1"]').count() >= 1, "article terminé : la carte de l'accueil ne suit pas")
@@ -1684,6 +1692,14 @@ async def p0(nav):
                 trop = await pg.evaluate("document.documentElement.scrollWidth-document.documentElement.clientWidth")
                 vu(trop <= 1, f"{largeur}px : la page {h or 'accueil'} déborde de {trop}px")
             vu(not s.erreurs, f"{largeur}px : erreurs {s.erreurs[:3]}")
+    # une personne = un seul nom, même si la source l'écrit de deux façons (« Au programme »)
+    st = cal_soir()
+    for n in ("Alexandre Sarr", "Alex Sarr"):
+        st["effectifs"]["joueurs"][n] = {"equipe": "Boston Celtics", "date": J(1), "matchs": 1}
+    async with Site(nav, fichiers(donnees(), st), stockage={"nba:nospoil": "0"}) as s:
+        await s.va("", 2500)
+        t = await s.pg.inner_text("#soir")
+        vu(t.count("Sarr") == 1 and "Alexandre Sarr" in t, f"joueur en double au programme ({t.count('Sarr')})")
     return E
 
 
