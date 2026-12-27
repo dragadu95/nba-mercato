@@ -18,16 +18,16 @@
   {
    "equipe": "Atlanta Hawks",
    "v": 18,
-   "d": 11
+   "d": 12
   },
   {
    "equipe": "Detroit Pistons",
-   "v": 17,
+   "v": 18,
    "d": 13
   },
   {
    "equipe": "Orlando Magic",
-   "v": 15,
+   "v": 16,
    "d": 14
   },
   {
@@ -41,34 +41,34 @@
    "d": 17
   },
   {
+   "equipe": "Indiana Pacers",
+   "v": 14,
+   "d": 17
+  },
+  {
    "equipe": "Chicago Bulls",
    "v": 13,
-   "d": 17
-  },
-  {
-   "equipe": "Indiana Pacers",
-   "v": 13,
-   "d": 17
-  },
-  {
-   "equipe": "Toronto Raptors",
-   "v": 12,
    "d": 18
   },
   {
    "equipe": "Charlotte Hornets",
-   "v": 11,
+   "v": 12,
    "d": 18
+  },
+  {
+   "equipe": "Toronto Raptors",
+   "v": 12,
+   "d": 19
+  },
+  {
+   "equipe": "Brooklyn Nets",
+   "v": 12,
+   "d": 19
   },
   {
    "equipe": "Washington Wizards",
    "v": 12,
    "d": 20
-  },
-  {
-   "equipe": "Brooklyn Nets",
-   "v": 11,
-   "d": 19
   },
   {
    "equipe": "Milwaukee Bucks",
@@ -93,18 +93,18 @@
    "d": 8
   },
   {
+   "equipe": "Memphis Grizzlies",
+   "v": 22,
+   "d": 11
+  },
+  {
    "equipe": "Minnesota Timberwolves",
    "v": 21,
    "d": 11
   },
   {
-   "equipe": "Memphis Grizzlies",
-   "v": 21,
-   "d": 11
-  },
-  {
    "equipe": "Dallas Mavericks",
-   "v": 18,
+   "v": 19,
    "d": 11
   },
   {
@@ -123,29 +123,29 @@
    "d": 14
   },
   {
-   "equipe": "Phoenix Suns",
+   "equipe": "Golden State Warriors",
    "v": 15,
-   "d": 15
+   "d": 16
   },
   {
-   "equipe": "Golden State Warriors",
+   "equipe": "Phoenix Suns",
    "v": 15,
    "d": 16
   },
   {
    "equipe": "Utah Jazz",
    "v": 8,
-   "d": 23
+   "d": 24
   },
   {
    "equipe": "New Orleans Pelicans",
    "v": 8,
-   "d": 24
+   "d": 25
   },
   {
    "equipe": "LA Clippers",
    "v": 6,
-   "d": 23
+   "d": 24
   },
   {
    "equipe": "Sacramento Kings",
