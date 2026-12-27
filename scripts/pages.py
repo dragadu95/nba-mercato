@@ -4,7 +4,7 @@
 Anti-spoil : les articles qui donnent un résultat ont une adresse neutre (a/<code>/) et sont masqués à l'ouverture quand la Safe Zone est active.
 Photos : seulement les portraits sous licence libre de photos/, toujours avec leur crédit.
 Usage : python3 scripts/pages.py   (lit data.json et stats/*.json ; écrit a/, article/, radar/, joueur/, equipe/, sitemap.xml, robots.txt)"""
-import json, pathlib, html, re, unicodedata, shutil, os, datetime as dt
+import json, pathlib, html, re, sys, unicodedata, shutil, os, datetime as dt
 
 R = pathlib.Path(__file__).resolve().parent.parent
 BASE = os.environ.get("NBA_BASE", "https://pickandscroll.fr/").rstrip("/") + "/"
@@ -112,16 +112,24 @@ def li_art(a):
     q = " et ".join(a.get("equipes", [])[:2]) or "Résultat masqué"
     return f'<li data-sp="{esc(a["date"][:10])}" data-quoi="{esc(q)}">{x}</li>' if sensible(a) else f"<li>{x}</li>"
 def liste(arts): return "<ul>" + "".join(li_art(a) for a in arts) + "</ul>" if arts else ""
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from sujets import sujets, partagees
+import attribution
+MASQUE = attribution.douteuses(A)
 PT = J("photos/joueurs.json")["joueurs"]
 try: CHOIX = J("photos/choisis.json")["joueurs"]
 except FileNotFoundError: CHOIX = {}
+PARTAGEES = partagees(PT)
 def portrait(n):
     # même choix que l'appli (portraitOf) : le portrait vérifié, sinon la photo choisie à la main
     f = PT.get(n) or {}
     e = f.get("portrait") or {}
     if not e.get("url") and n in CHOIX:
         e = next((x for x in [f] + (f.get("autres") or []) if x.get("lien") == CHOIX[n]["lien"]), {})
-    return e if e.get("url") and e.get("credit") and e.get("lien") else None
+    return e if e.get("url") and e.get("credit") and e.get("lien") and e["lien"] not in PARTAGEES else None
+def insider(a, x):
+    n = x.get("insider") or ""
+    return "Source non précisée" if not n or n in MASQUE.get(a["id"], {}) else n
 def figure(n, ph):
     return (f'<figure style="margin:14px 0"><img src="{esc(ph["url"])}" alt="{esc(n)}" loading="lazy" style="display:block;max-width:100%;max-height:360px;border-radius:14px">'
             f'<figcaption class="m"><a href="{esc(ph["lien"])}" rel="noopener" target="_blank">{esc(ph["credit"])}</a></figcaption></figure>')
@@ -169,16 +177,15 @@ for a in A:
             onglet = ap
             ld["headline"], ld["description"] = ap   # les données structurées aussi restent neutres
         ld["mainEntityOfPage"] = BASE + url_art(a)
-        # le portrait suit l'ordre alphabétique : le choix du joueur ne dit rien du match
-        haut = next((figure(n, ph) for n in sorted(a.get("joueurs", [])) for ph in [portrait(n)] if ph), "")
+        # résultat masqué : pas de portrait, le choix du joueur pourrait trahir le match
+        haut = ""
         neutre = (f'<div class="neutre"><p class="k">{esc(", ".join(a.get("categories", [])))}</p><p class="t">{esc((eq + " : " if eq else "") + "une actu NBA du " + jour(a["date"]))}</p>'
                   f'<p class="m">Synthèse rédigée par une IA, sources citées</p></div>')
         c = (haut + neutre + f'<div id="art" data-sp="{esc(a["date"][:10])}" data-quoi="Le résultat est caché">{c}</div>'
              + f'<nav class="nx"><p class="k">À lire ensuite</p><a href="{BASE}fil/">Le fil de l\'actu ›</a><a href="{BASE}radar/">Le radar des rumeurs ›</a></nav>')
     else:
-        for n in a.get("joueurs", [])[:1]:
-            ph = portrait(n)
-            if ph: image = ph["url"]; ld["image"] = [image]; c = figure(n, ph) + c; tete += len(figure(n, ph))
+        for n, ph in [(n, portrait(n)) for n in sujets(a) if portrait(n)][:1]:
+            image = ph["url"]; ld["image"] = [image]; c = figure(n, ph) + c; tete += len(figure(n, ph))
         if avant:
             # le résumé reste en tête, le reste est voilé s'il cite un résultat
             r = paras(a.get("resume"))
@@ -252,7 +259,7 @@ for k, (joueur, L) in DOS.items():
     for a, x in L[:12]:
         c += (f'<h2>{esc(a["date"][:10])} · {esc(x.get("degre", ""))}</h2>'
               f'{"<p>" + esc(x["resume"]) + "</p>" if x.get("resume") else ""}'
-              f'<p class="m">{esc(x.get("insider", ""))} ({esc(x.get("media", ""))})</p>' + liste([a]))
+              f'<p class="m">{esc(insider(a, x))} ({esc(x.get("media", ""))})</p>' + liste([a]))
     ph = portrait(joueur) if joueur else None
     if ph: c = c.replace("</h1>", "</h1>" + figure(joueur, ph), 1)
     desc = L[0][1].get("resume") or ""

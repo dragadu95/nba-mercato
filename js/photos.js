@@ -27,14 +27,18 @@ const phAn=x=>{if(!x)return 0;const m=/20[12]\d/.exec(String(x.date||""))||/(?:^
 const phFac=x=>/villanova|ucla|duke|kentucky|kansas|gonzaga|arkansas|alabama|michigan|arizona|baylor|auburn|tennessee|uconn|connecticut|north carolina|wildcats|bruins|ncaa|college|university|nike hoop|mcdonald/i.test(x&&x.titre||"")||/neon tommy/i.test(x&&x.auteur||"");
 const phRang=x=>phFac(x)?0:phAn(x)||1;
 /* les plus récentes d'abord ; à défaut, les autres */
-/* les joueurs que le titre affiché nomme, dans l'ordre du titre : ce sont les sujets de l'image.
-   Titre sans nom de joueur : l'ordre de l'article (le principal en premier). */
+/* Les seuls joueurs qui peuvent illustrer un article : ceux que le titre nomme ; si le titre ne nomme personne,
+   le premier joueur de l'article. Jamais de repli sur un autre : sans photo du sujet, on montre les couleurs du club. */
 function sujets(o){const J=(o&&o.joueurs)||[],n=t=>" "+String(t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim()+" ",T=n(o&&o.titre);
-  const pos=j=>{const c=n(j).replace(/ (jr|sr|ii|iii|iv) $/," "),i=T.indexOf(c);if(i>=0)return i;
-    const d=c.trim().split(" ").pop(),k=T.indexOf(" "+d+" ");return J.some(x=>x!==j&&n(x).replace(/ (jr|sr|ii|iii|iv) $/," ").endsWith(" "+d+" "))?-1:k};
-  /* « Sans Brunson… », « Butler toujours absent » : un absent n'illustre pas l'article à la place des autres */
-  const absent=i=>/ (sans|ni|prive de|privee de|prives de)$/.test(T.slice(0,i))||/^ (?:[a-z]+ ){0,3}?(toujours absente? |absente? |forfait )/.test(T.slice(i));
-  const L=J.map(j=>[pos(j),j]).filter(x=>x[0]>=0&&!absent(x[0])).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);return !L.length?J:L.includes(J[0])?[J[0],...L.filter(x=>x!==J[0])]:L}   /* le choix de la rédaction prime s’il est nommé */
+  const sansSuf=j=>n(j).replace(/ (jr|sr|ii|iii|iv) $/," ");
+  const pos=j=>{const c=sansSuf(j),i=T.indexOf(c);if(i>=0)return i;
+    const d=c.trim().split(" ").pop(),k=T.indexOf(" "+d+" ");return J.some(x=>x!==j&&sansSuf(x).endsWith(" "+d+" "))?-1:k};
+  /* « Sans Brunson… » : Brunson n'est pas le sujet. « Peterson absent… » : il l'est, sauf si un autre joueur est nommé */
+  const ecarte=i=>/ (sans|ni|prive de|privee de|prives de)$/.test(T.slice(0,i)),absent=i=>/^ (?:[a-z]+ ){0,3}?(toujours absente? |absente? |forfait )/.test(T.slice(i));
+  const N=J.map(j=>[pos(j),j]).filter(x=>x[0]>=0).sort((a,b)=>a[0]-b[0]),V=N.filter(x=>!ecarte(x[0])),P=V.filter(x=>!absent(x[0]));
+  const L=(P.length?P:V).map(x=>x[1]);
+  if(L.length)return L.includes(J[0])?[J[0],...L.filter(x=>x!==J[0])]:L;   /* le choix de la rédaction prime s’il est nommé */
+  const ex=new Set(N.map(x=>x[1]));return J.filter(x=>!ex.has(x)).slice(0,1)}
 function phPool(o){for(const j of sujets(o)){const L=photosOf(j);if(!L.length)continue;
     const max=Math.max(...L.map(phRang)),R=L.filter(x=>phRang(x)>=Math.max(max-1,Math.min(max,1))),q=portraitOf(j),A=R.filter(x=>!q||x.lien!=q.lien);
     return(A.length?A:R).sort((a,b)=>phRang(b)-phRang(a))}
@@ -57,7 +61,7 @@ function media(o,cls,label){if(szImg(o))return{h:teamVis((o.equipes||[]).slice(0
 /* portraits (photothèque, licence libre vérifiée) */
 const initials=n=>String(n||"").split(/\s+/).filter(w=>!/^(jr|sr|ii|iii|iv)\.?$/i.test(w)).map(w=>w[0]).slice(0,2).join("").toUpperCase();
 let CHOIX={};
-const portraitOf=n=>{const f=PT[n];if(f&&f.portrait&&okUrl(f.portrait.url))return f.portrait;
+const portraitOf=n=>{const f=PT[n];if(f&&f.portrait&&okUrl(f.portrait.url)&&!phPartagees().has(f.portrait.lien))return f.portrait;
   /* sinon : photo de la photothèque choisie à la main (photos/choisis.json), cadrée sur le visage */
   const c=CHOIX[n],p=c&&photosOf(n).find(x=>x.lien==c.lien);return p?Object.assign({},p,{cadre:c}):null};
 /* miniature Wikimedia à la largeur utile ; l'original reste en secours */
@@ -75,8 +79,18 @@ const keyStat=g=>{for(const l of ((g.papier&&g.papier.encadre||{}).lignes||[]).s
 /* vignettes et fiches joueurs : uniquement les photos de la photothèque, créditées */
 const sized=(u,w)=>vign(u,w);
 const jImg=(p,w,alt)=>`<img src="${esc(sized(p.url,w))}" data-full="${esc(p.url)}" alt="${esc(alt||p.alt||"")}" loading="lazy" onerror="if(this.dataset.full&&this.src!=this.dataset.full){this.src=this.dataset.full;this.dataset.full=''}else{this.closest('.vg,figure').remove()}">`;
+/* une photo où figure un autre joueur ne représente personne : on ne sait pas qui est à l'image */
+let PHM={k:null,s:new Set()};
+const phMots=n=>String(n||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim().split(" ").filter(w=>!/^(jr|sr|ii|iii|iv)$/.test(w));
+/* même personne : « Cam » et « Cameron Johnson », « Yang Hansen » et « Hansen Yang » ; pas Ausar et Amen Thompson */
+const phMeme=(a,b)=>{const x=phMots(a),y=phMots(b);return[...x].sort().join(" ")===[...y].sort().join(" ")||x[x.length-1]===y[y.length-1]&&(x[0].startsWith(y[0])||y[0].startsWith(x[0]))};
+function phPartagees(){if(PHM.k===PT)return PHM.s;const par=new Map(),s=new Set(),noms=Object.keys(PT).map(n=>[n," "+phMots(n).join(" ")+" "]);
+  for(const n of Object.keys(PT)){const f=PT[n];if(!f)continue;for(const x of[f.portrait,f.aucune?null:f,...(f.autres||[])]){if(!x||!x.lien)continue;
+    const q=par.get(x.lien);if(q&&!phMeme(q,n))s.add(x.lien);else par.set(x.lien,n);
+    const t=" "+phMots(String(x.titre||"").replace(/^File:|\.(jpe?g|png)$/gi,"")).join(" ")+" ";if(noms.some(([m,c])=>t.includes(c)&&!phMeme(m,n)))s.add(x.lien)}}
+  PHM={k:PT,s};return s}
 function photosOf(n){const f=PT[n];if(!f)return[];const L=[f.portrait,f.aucune?null:f,...(Array.isArray(f.autres)?f.autres:[])],seen=new Set();
-  return L.filter(x=>{if(!x||!okUrl(x.url)||!x.credit)return false;const k=String(x.titre||x.lien).replace(/_/g," ").replace(/\s*\((cropped[^)]*|\d)\)/gi,"").toLowerCase();return!seen.has(k)&&seen.add(k)})}
+  return L.filter(x=>{if(!x||!okUrl(x.url)||!x.credit||phPartagees().has(x.lien))return false;const k=String(x.titre||x.lien).replace(/_/g," ").replace(/\s*\((cropped[^)]*|\d)\)/gi,"").toLowerCase();return!seen.has(k)&&seen.add(k)})}
 /* petite vignette : le portrait (visage bien visible) s'il est au moins aussi récent que la photo en match */
 function thumb(o){if(szImg(o))return"";let p=libreOf(o);const q=p&&portraitOf(p.joueur||sujets(o)[0]);if(q&&q.credit&&phRang(q)>=phRang(p))p=q;const n=p&&(p.joueur||sujets(o)[0]);if(!p)return"";
   return `<span class="vg" title="${esc(p.credit)}">${jImg(p,250,n)}<small>${esc([p.auteur,p.licence].filter(Boolean).join(" · ").slice(0,60))}</small></span>`}

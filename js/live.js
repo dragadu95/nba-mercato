@@ -4,6 +4,8 @@
 const RELAIS_LIVE="https://nba-mercato-direct.dragadu95.workers.dev/match";
 const LV_PAS=30000;
 let LV=null,lvMin=0;
+/* la source en panne renvoie les derniers scores connus : au-delà de trois minutes, ce n'est plus du direct */
+const lvVieux=maj=>{const t=Date.parse(maj);return Number.isFinite(t)&&Date.now()-t>18e4};
 const directDe=k=>(DIRECT||[]).find(m=>m.date+"|"+m.dom==k);
 const lvFinale=k=>!!(FEU[k]&&!FEU[k].partiel);
 const enDirect=k=>!!directDe(k)&&!lvFinale(k);
@@ -64,8 +66,9 @@ function lvRender(){const L=LV;if(!L)return;const m=L.d||L.m;
   $("fmT").textContent+=", "+m.sExt+" à "+m.sDom;
   const [c0,c1]=lvCouleurs(m),w=+m.sExt>+m.sDom?0:+m.sDom>+m.sExt?1:-1;
   const cote=(t,i)=>`<div class="fh-t ${!m.fini||i==w?"w":"l"}">${COL[t]?ecu(t,60):`<span class="fh-b" aria-hidden="true">${esc(AB[t]||"")}</span>`}<button type="button" class="fh-n" data-team="${esc(t)}">${esc(t)}</button><small>${i?"domicile":"extérieur"}</small></div>`;
-  let h=`<header class="fh" style="--c0:${c0};--c1:${c1}"><p class="fh-k">NBA${m.fini?"":' · <span class="lv-on"><i aria-hidden="true"></i>En direct</span>'}</p><div class="fh-g">${cote(m.ext,0)}<div class="fh-s"><p class="fh-d">${esc(nightLabel(m.date))}</p><p class="fh-sc" aria-label="${esc(m.sExt+" à "+m.sDom)}"><span class="${w==0?"w":""}">${esc(m.sExt)}</span><i>-</i><span class="${w==1?"w":""}">${esc(m.sDom)}</span></p><p class="fh-st">${esc(lvStatut(m))}</p></div>${cote(m.dom,1)}</div></header>`;
-  h+=`<p class="lv-maj${L.panne?" ko":""}" role="status">${L.panne?"Actualisation impossible pour le moment"+(L.d?" · dernières données de "+lvHeure(L.d.maj):""):L.d?"Actualisé à "+lvHeure(L.d.maj)+" (Paris)":"Chargement du direct…"} · <b>données provisoires</b>${m.fini?". La feuille définitive les remplacera après la mise à jour des stats.":""}</p>`;
+  const retard=!m.fini&&lvVieux((L.d||{}).maj);
+  let h=`<header class="fh" style="--c0:${c0};--c1:${c1}"><p class="fh-k">NBA${m.fini?"":lvVieux((L.d||{}).maj)?" · Données en retard":' · <span class="lv-on"><i aria-hidden="true"></i>En direct</span>'}</p><div class="fh-g">${cote(m.ext,0)}<div class="fh-s"><p class="fh-d">${esc(nightLabel(m.date))}</p><p class="fh-sc" aria-label="${esc(m.sExt+" à "+m.sDom)}"><span class="${w==0?"w":""}">${esc(m.sExt)}</span><i>-</i><span class="${w==1?"w":""}">${esc(m.sDom)}</span></p><p class="fh-st">${esc(lvStatut(m))}</p></div>${cote(m.dom,1)}</div></header>`;
+  h+=`<p class="lv-maj${L.panne||retard?" ko":""}" role="status">${L.panne?"Actualisation impossible pour le moment"+(L.d?" · dernières données de "+lvHeure(L.d.maj):""):retard?"La source ne répond plus · dernières données de "+lvHeure(L.d.maj)+" (Paris)":L.d?"Actualisé à "+lvHeure(L.d.maj)+" (Paris)":"Chargement du direct…"} · <b>données provisoires</b>${m.fini?". La feuille définitive les remplacera après la mise à jour des stats.":""}</p>`;
   h+=`<div class="fm-tabs" role="tablist" aria-label="Feuille en direct">${[["d","Détails"],["b","Box score"],["s","Stats"]].map(([k,l])=>`<button type="button" role="tab" data-lvt="${k}" aria-selected="${L.tab==k}">${l}</button>`).join("")}</div><div class="fmb">`;
   const E=L.d?[L.d.equipes.find(e=>e.equipe==m.ext),L.d.equipes.find(e=>e.equipe==m.dom)]:null,ok=E&&E[0]&&E[1],joueurs=ok&&(E[0].joueurs.length||E[1].joueurs.length);
   const attente=`<p class="empty"><b>${L.sans?"Statistiques en direct pas encore disponibles":L.d?"Aucune statistique publiée pour le moment":"Statistiques en cours de chargement"}</b>${L.sans?"Seul le score est disponible.":""}</p>`;
@@ -78,7 +81,9 @@ function lvRender(){const L=LV;if(!L)return;const m=L.d||L.m;
     else h+=attente;
   }else if(L.tab=="b"){
     if(!joueurs)h+=attente;else{
-      const e=E[L.side],J2=[...e.joueurs].sort((a,b)=>parseFloat(b.mp.replace(":","."))-parseFloat(a.mp.replace(":",".")));
+      const e=E[L.side],somme=lvSomme(e.joueurs,"pts"),officiel=+(e.equipe==m.ext?m.sExt:m.sDom);
+      if(somme!=null&&somme!==officiel)h+=`<p class="fpn">Détail des joueurs : ${somme} points pour un score de ${officiel}. Les deux ne sont pas encore à jour au même moment.</p>`;
+      const J2=[...e.joueurs].sort((a,b)=>parseFloat(b.mp.replace(":","."))-parseFloat(a.mp.replace(":",".")));
       const cols=[["mp","Min"],["pts","Pts"],["trb","Reb"],["ast","Pd"],["stl","Int"],["blk","Ct"],["tov","BP"],["pf","F"],["fg","Tirs"],["fg3","3 pts"],["ft","LF"],["plus_minus","+/-"]];
       const tir=k=>k=="fg"||k=="fg3"||k=="ft",val=(j,k)=>tir(k)?(j[k]==null||j[k+"a"]==null?"":j[k]+"/"+j[k+"a"]):(j[k]??""),T=lvTotal(e);
       h+=`<div class="seg seg2" role="tablist" aria-label="Équipe">${E.map((x,i)=>`<button type="button" role="tab" data-lvs="${i}" aria-selected="${L.side==i}" style="--t1:${tcol(x.equipe)}">${esc(shortT(x.equipe))}</button>`).join("")}</div>`;

@@ -60,8 +60,16 @@ def main():
     if len(Q) > max(5, len(A) // 5):
         print(f"ALERTE quarantaine : {len(Q)} articles sur {len(A)}, rien n'est écarté, à vérifier")
         sys.exit(1)
-    (R / "quarantaine.json").write_text(json.dumps({"articles": Q}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print(f"quarantaine : {len(Q)} article(s)")
+    try:                 # attributions du Radar non justifiées : l'article reste, l'insider n'est pas affiché
+        import attribution
+        AT = attribution.douteuses(A)
+    except Exception as e:
+        AT = {}
+        print(f"ALERTE quarantaine : attributions non contrôlées ({type(e).__name__})")
+    (R / "quarantaine.json").write_text(json.dumps({"articles": Q, "attributions": AT}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(f"quarantaine : {len(Q)} article(s), {len(AT)} article(s) avec une attribution masquée")
+    for i, r in AT.items():
+        print(" - attribution", i, ":", r)
     for i, r in Q.items():
         print(" -", i, ":", r)
 

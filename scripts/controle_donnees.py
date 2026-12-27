@@ -44,7 +44,7 @@ for a in sorted(A,key=lambda a:(a.get("date") or "",a["id"])):
         elif x["type"] not in ("transfert","prolongation","signature","agent_libre","rachat","interet","sanction"):E.append(f"type de mouvement inconnu : {a['id']} ({x['type']!r})")
         if x.get("date_fait") and not (re.fullmatch(r"\d{4}-\d\d-\d\d",str(x["date_fait"])) and str(x["date_fait"])<=str(a.get("date",""))[:10]):E.append(f"date du fait invalide ou postérieure à l'article : {a['id']} {k}")
         if x.get("statut") not in (None,"active","ancienne","abandonnee","contredite"):E.append(f"statut de rumeur inconnu : {a['id']} {k}")
-        if not x.get("insider") or not x.get("media"):E.append(f"rumeur sans insider ou média : {a['id']} {k}")
+        if (not x.get("insider") and x.get("attribution")!="incertaine") or not x.get("media"):E.append(f"rumeur sans insider ou média : {a['id']} {k}")
         if not x.get("joueurs"):W.append(f"rumeur sans joueur (équipe seule) : {a['id']} {k}")
         for t in x.get("equipes",[]):
             if t not in teams:E.append(f"rumeur : équipe inconnue : {a['id']} {t}")
@@ -61,6 +61,12 @@ for k,L2 in DS.items():
         cle=(tuple(sorted(x.get("joueurs") or [])),tuple(sorted(x.get("equipes") or [])));n=LVR.get(x["degre"],0)
         if cle[0] and n<der.get(cle,0) and (dt.date.today()-dt.date.fromisoformat(d)).days<=3:W.append(f"degré de rumeur en baisse, à vérifier sur la source : {i} {k}")
         der[cle]=n
+sys.path.insert(0,"scripts");import attribution as AT
+for i,v in AT.douteuses(A).items():
+    for ins,motif in v.items():
+        if motif in ("attribution annoncée incertaine","aucun insider"):continue
+        recent=i[:10]>=(today-dt.timedelta(days=2)).isoformat()
+        (E if recent else W).append(f"attribution non justifiée ({ins}) : {i} : {motif}")
 Q={}
 for k,L2 in DS.items():
     for _,_,x in L2:Q.setdefault((tuple(sorted(x["joueurs"])),tuple(sorted(x["equipes"]))),set()).add(k)
