@@ -27,3 +27,6 @@ async function load(){
   catch(e){pret();if(items.length)return;$("ed").textContent="";$("stw").innerHTML="";$("home").innerHTML='<p class="empty" role="alert"><b>Les actus sont momentanément indisponibles</b>Vérifie ta connexion, puis réessaie.<br><button type="button" class="teamgo" id="encore">Réessayer</button></p>';$("encore").onclick=()=>location.reload()}
 }
 addEventListener("hashchange",()=>{try{if(location.hash==dlHash())return;if(!location.hash)go("home");else dlOpen()}catch(e){}});
+/* appli gardée en arrière-plan : au retour, les résultats sont relus (au plus toutes les 5 minutes) */
+let RELU=Date.now();
+document.addEventListener("visibilitychange",()=>{if(document.hidden||Date.now()-RELU<3e5)return;RELU=Date.now();loadStats().then(()=>sur(rerender))});
