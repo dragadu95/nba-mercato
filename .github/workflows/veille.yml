@@ -1,0 +1,22 @@
+name: "Veille de la nuit (feuilles de match dès la fin)"
+on:
+  schedule:
+    # plusieurs départs : GitHub en retarde ou en saute ; un seul tourne à la fois
+    - cron: "7 0,1,2,3,4,5,6,7 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: write
+concurrency:
+  group: veille
+  cancel-in-progress: false
+jobs:
+  veille:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          BALLDONTLIE_KEY: ${{ secrets.BALLDONTLIE_KEY }}
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/veille_nuit.py

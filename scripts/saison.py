@@ -4,6 +4,8 @@
  - calendrier, scores, quarts-temps et classement : BALLDONTLIE (offre gratuite, secret BALLDONTLIE_KEY) ;
  - feuilles de match (branche « donnees ») : le rattrapage BALLDONTLIE (scripts/rattrapage_bdl.py, du 20 octobre
    au 25 décembre 2026), puis les fichiers API-NBA mis de côté chaque jour par scripts/collecte_feuilles.py.
+   Tant que la feuille API-NBA d'un match terminé manque, celle de BALLDONTLIE (offre All-Star) la remplace :
+   elle est disponible dès la fin du match, sans désigner les titulaires.
 Rien n'est repris des anciens fichiers. Écrit stats/calendrier.json, feuilles.json et classement.json.
 Usage : python3 scripts/saison.py <dossier de la branche « donnees »>
 """
@@ -47,29 +49,56 @@ def num(v):
         return None
 
 
+def appel_bdl(cle_api, chemin, p):
+    req = urllib.request.Request("https://api.balldontlie.io/v1/%s?%s" % (chemin, urllib.parse.urlencode(p, doseq=True)),
+                                 headers={"Authorization": cle_api, "User-Agent": "PickAndScroll/1.0"})
+    for essai in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=40) as r:
+                return json.load(r)
+        except Exception:
+            if essai == 2:
+                raise
+            time.sleep(61)
+
+
 def lire_balldontlie(cle_api):
     tous, curseur = [], None
     for page in range(40):
         p = {"seasons[]": SAISON, "per_page": 100}
         if curseur:
             p["cursor"] = curseur
-        req = urllib.request.Request("https://api.balldontlie.io/v1/games?" + urllib.parse.urlencode(p),
-                                     headers={"Authorization": cle_api, "User-Agent": "PickAndScroll/1.0"})
-        for essai in range(3):
-            try:
-                with urllib.request.urlopen(req, timeout=40) as r:
-                    d = json.load(r)
-                break
-            except Exception as e:
-                if essai == 2:
-                    sys.exit("BALLDONTLIE indisponible (%s) : rien n'est écrit" % type(e).__name__)
-                time.sleep(61)
+        try:
+            d = appel_bdl(cle_api, "games", p)
+        except Exception as e:
+            sys.exit("BALLDONTLIE indisponible (%s) : rien n'est écrit" % type(e).__name__)
         tous += d["data"]
         curseur = (d.get("meta") or {}).get("next_cursor")
         if not curseur:
             return tous
-        time.sleep(13)  # offre gratuite : 5 requêtes par minute
+        time.sleep(1.5)  # offre All-Star : 60 requêtes par minute
     sys.exit("BALLDONTLIE : liste incomplète, rien n'est écrit")
+
+
+def lire_stats(cle_api, ids):
+    """Lignes joueurs des matchs demandés. Une panne n'arrête rien : ces feuilles seront redemandées."""
+    lignes = []
+    try:
+        for i in range(0, len(ids), 8):
+            curseur = None
+            for page in range(5):
+                p = {"game_ids[]": ids[i:i + 8], "per_page": 100}
+                if curseur:
+                    p["cursor"] = curseur
+                d = appel_bdl(cle_api, "stats", p)
+                lignes += d["data"]
+                curseur = (d.get("meta") or {}).get("next_cursor")
+                time.sleep(1.5)
+                if not curseur:
+                    break
+    except Exception as e:
+        print("BILAN stats BALLDONTLIE indisponibles (%s)" % type(e).__name__)
+    return lignes
 
 
 def match(g):
@@ -289,6 +318,29 @@ def main():
         # la feuille API-NBA passe devant celle du rattrapage : elle indique les titulaires
         if x and x["sExt"] is not None:
             ajouter(x, equipes_feuille(d["joueurs"], [x["ext"], x["dom"]], canon), APINBA, "https://www.api-sports.io/sports/nba")
+    # matchs terminés sans feuille API-NBA : celle déjà reprise de BALLDONTLIE, sinon demande à la source
+    try:
+        with open(os.path.join(DOSSIER, "feuilles.json"), encoding="utf-8") as fh:
+            anciennes = json.load(fh)["matchs"]
+    except Exception:
+        anciennes = {}
+    manquants = {}
+    for g in bruts:
+        k = "%s|%s" % (str(g["date"])[:10], nom(g["home_team"]["full_name"]))
+        x = par_cle.get(k)
+        if not x or x["sExt"] is None or k in feuilles or x["date"] < DEPUIS:
+            continue
+        a = anciennes.get(k)
+        if a and a.get("source") == BDL and (a["sExt"], a["sDom"]) == (x["sExt"], x["sDom"]):
+            ajouter(x, a["equipes"], BDL, a["lien"])
+        else:
+            manquants[g["id"]] = x
+    par_match = {}
+    for l in lire_stats(cle_bdl, list(manquants)):
+        par_match.setdefault(l["game"]["id"], []).append(l)
+    for i, lignes in par_match.items():
+        x = manquants[i]
+        ajouter(x, equipes_rattrapage(lignes, [x["ext"], x["dom"]], canon), BDL, "https://www.balldontlie.io/")
     ecartes -= set(feuilles)
     for k in sorted(ecartes):
         print("BILAN feuille écartée", k)
