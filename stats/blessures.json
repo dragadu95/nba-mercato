@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27T22:03",
+ "maj": "2026-12-27T22:26",
  "source": "BALLDONTLIE",
  "joueurs": {
   "Henri Veesaar": {
@@ -884,34 +884,6 @@
    ],
    "depuis": "2026-12-27"
   },
-  "Caris LeVert": {
-   "equipe": "Milwaukee Bucks",
-   "etat": "incertain",
-   "statut": "Available",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-27",
-     "statut": "Available",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-27"
-  },
-  "Landry Shamet": {
-   "equipe": "New York Knicks",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-27",
-     "statut": "Questionable",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-27"
-  },
   "Trevon Brazile": {
    "equipe": "Denver Nuggets",
    "etat": "absent",
@@ -1038,20 +1010,6 @@
    ],
    "depuis": "2026-12-27"
   },
-  "Jabari Smith Jr.": {
-   "equipe": "Houston Rockets",
-   "etat": "incertain",
-   "statut": "Available",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-27",
-     "statut": "Available",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-27"
-  },
   "Amari Williams": {
    "equipe": "Boston Celtics",
    "etat": "incertain",
@@ -1153,12 +1111,17 @@
   "Jamison Battle": {
    "equipe": "Toronto Raptors",
    "etat": "incertain",
-   "statut": "Day-To-Day",
+   "statut": "Questionable",
    "retour": "",
    "historique": [
     {
      "vu": "2026-12-27",
      "statut": "Day-To-Day",
+     "retour": ""
+    },
+    {
+     "vu": "2026-12-27",
+     "statut": "Questionable",
      "retour": ""
     }
    ],
@@ -1208,13 +1171,18 @@
   },
   "Darius Garland": {
    "equipe": "LA Clippers",
-   "etat": "incertain",
-   "statut": "Day-To-Day",
+   "etat": "absent",
+   "statut": "Out",
    "retour": "",
    "historique": [
     {
      "vu": "2026-12-27",
      "statut": "Day-To-Day",
+     "retour": ""
+    },
+    {
+     "vu": "2026-12-27",
+     "statut": "Out",
      "retour": ""
     }
    ],
@@ -1444,20 +1412,6 @@
    ],
    "depuis": "2026-12-27"
   },
-  "Kel'el Ware": {
-   "equipe": "Milwaukee Bucks",
-   "etat": "incertain",
-   "statut": "Available",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-27",
-     "statut": "Available",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-27"
-  },
   "Victor Wembanyama": {
    "equipe": "San Antonio Spurs",
    "etat": "absent",
@@ -1598,34 +1552,6 @@
    ],
    "depuis": "2026-12-27"
   },
-  "Quentin Grimes": {
-   "equipe": "Los Angeles Lakers",
-   "etat": "incertain",
-   "statut": "Available",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-27",
-     "statut": "Available",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-27"
-  },
-  "Adou Thiero": {
-   "equipe": "Los Angeles Lakers",
-   "etat": "incertain",
-   "statut": "Available",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-27",
-     "statut": "Available",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-27"
-  },
   "Kevin Porter Jr.": {
    "equipe": "Orlando Magic",
    "etat": "incertain",
@@ -1649,20 +1575,6 @@
     {
      "vu": "2026-12-27",
      "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-27"
-  },
-  "Lawson Lovering": {
-   "equipe": "Memphis Grizzlies",
-   "etat": "incertain",
-   "statut": "Day-To-Day",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-27",
-     "statut": "Day-To-Day",
      "retour": ""
     }
    ],
@@ -2008,7 +1920,197 @@
     }
    ],
    "depuis": "2026-12-27"
+  },
+  "Kris Murray": {
+   "equipe": "Memphis Grizzlies",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-27",
+     "statut": "Questionable",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-27"
+  },
+  "Scotty Pippen Jr.": {
+   "equipe": "Memphis Grizzlies",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-27",
+     "statut": "Questionable",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-27"
+  },
+  "LeBron James": {
+   "equipe": "Philadelphia 76ers",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-27",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-27"
+  },
+  "Brandon Ingram": {
+   "equipe": "LA Clippers",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-27",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-27"
+  },
+  "Baba Miller": {
+   "equipe": "LA Clippers",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-27",
+     "statut": "Questionable",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-27"
+  },
+  "Tyreke Key": {
+   "equipe": "Toronto Raptors",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-27",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-27"
   }
  },
- "sortis": {}
+ "sortis": {
+  "Caris LeVert": {
+   "equipe": "Milwaukee Bucks",
+   "etat": "incertain",
+   "statut": "Available",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-27",
+     "statut": "Available",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-27",
+   "sorti": "2026-12-27"
+  },
+  "Landry Shamet": {
+   "equipe": "New York Knicks",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-27",
+     "statut": "Questionable",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-27",
+   "sorti": "2026-12-27"
+  },
+  "Jabari Smith Jr.": {
+   "equipe": "Houston Rockets",
+   "etat": "incertain",
+   "statut": "Available",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-27",
+     "statut": "Available",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-27",
+   "sorti": "2026-12-27"
+  },
+  "Kel'el Ware": {
+   "equipe": "Milwaukee Bucks",
+   "etat": "incertain",
+   "statut": "Available",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-27",
+     "statut": "Available",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-27",
+   "sorti": "2026-12-27"
+  },
+  "Quentin Grimes": {
+   "equipe": "Los Angeles Lakers",
+   "etat": "incertain",
+   "statut": "Available",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-27",
+     "statut": "Available",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-27",
+   "sorti": "2026-12-27"
+  },
+  "Adou Thiero": {
+   "equipe": "Los Angeles Lakers",
+   "etat": "incertain",
+   "statut": "Available",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-27",
+     "statut": "Available",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-27",
+   "sorti": "2026-12-27"
+  },
+  "Lawson Lovering": {
+   "equipe": "Memphis Grizzlies",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-27",
+     "statut": "Day-To-Day",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-27",
+   "sorti": "2026-12-27"
+  }
+ }
 }
