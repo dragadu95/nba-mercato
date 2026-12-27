@@ -1115,3 +1115,22 @@ vérifié jusqu'à : 2026-12-27T10:50
 
 ### Lectures refusées
 - Bullets Forever, NetsDaily, The Telegraph (robots.txt) ; Wizards On SI (validation non obtenue).
+
+## 2026-12-27 22:30
+vérifié jusqu'à : 2026-12-27T21:55
+
+7 textes examinés (Thunder à Houston, Pistons-Scotto, LaVine-Skolnick, Porter Jr., Ukomadu, Kevin Porter Jr., Brooks/Podziemski/Miller), environ 70 faits. Retenir : 4 lignes conformes. Absences (Thunder, Duren, Collins) : forfaits confirmés par Basket USA et Hoops Rumors, laissés. Vidéo (l-ba5kZmlus) déjà dans videos/recentes.json ; diffuseurs inchangés. Consignes du chef de projet : appliquées ; aucune écartée.
+
+### Corrections
+- Thunder : « information reprise par Basket USA d'après The Oklahoman » -> « selon Basket USA » (la page ne cite pas The Oklahoman, simple lien).
+- Pistons : Duren « d'après ESPN cité par Hoops Rumors » -> « selon Hoops Rumors » (ESPN absent de la page).
+- Ukomadu : Caporn « a salué sa disponibilité » -> « sa confiance et son calme » (Hoops Rumors).
+
+### Retraits
+- Aucun texte retiré.
+
+### Confirmés
+- Thunder 8 joueurs, 9 absents, 38 points de SGA à Noël (Basket USA) ; Pistons 18-13, Cunningham 15/31, contrats Herro 33 M$, Johnson 23,1 M$, Irving 42,5 M$ ; LaVine 49 M$, 11-13 M$ ; MPJ 40,8 M$ ; Ukomadu 7/6/2/1 en 17 min, 123-113 ; Flagg 41 pts, 15 passes ; Miller 15,3 M$ / 5,3 M$, 10,0/3,0/2,3 ; Brooks 18 décembre (Hoops Rumors).
+
+### Lectures refusées
+- Aucune. Note : date du match Thunder-Rockets ambiguë dans la page Basket USA (« ce soir », 24 h après Noël) ; calendrier des diffuseurs la place le 27, laissée.
