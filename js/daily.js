@@ -8,6 +8,9 @@ const DPC=[["dunker","Dunker",'<circle cx="17" cy="4.5" r="2.5"/><path d="M11 9l
 ["passeur","Passeur",'<circle cx="15" cy="12" r="7"/><path d="M8 12h14M15 5v14M2 8h4M1 12h4M2 16h4"/>',"La passe d'abord"],
 ["contreur","Contreur",'<path d="M8 13V5a1.5 1.5 0 0 1 3 0v6-8a1.5 1.5 0 0 1 3 0v8-7a1.5 1.5 0 0 1 3 0v9-5a1.5 1.5 0 0 1 3 0v8c0 4-3 6-7 6s-5-2-8-7c-1-2 1-3 3-1z"/>',"Le gardien de la raquette"],
 ["defenseur","Défenseur",'<path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z"/>',"Le verrou"],
+["scoreur","Scoreur",'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/>',"Met des points"],
+["rebondeur","Rebondeur",'<path d="M12 20V9M7 13l5-5 5 5"/><circle cx="12" cy="4" r="2"/>',"Maître du rebond"],
+["rookie","Rookie",'<path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6-5.3-3-5.3 3 1.2-6L3.4 9.3l6-.7z"/>',"Première saison"],
 ["espoir","Espoir",'<path d="M12 21v-8M12 13C12 8 8 6 4 6c0 5 4 7 8 7zM12 11c0-5 4-7 8-7 0 5-4 7-8 7z"/>',"À suivre de près"],
 ["radar","Sous les radars",'<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',"Loin des projecteurs"],
 ["surprise","Aléatoire",'<path d="M3 7h4c5 0 6 10 11 10h3M3 17h4c2 0 3-1.5 4-3M14 9c1-1.2 2.200-2 4-2h3M18 4l3 3-3 3M18 14l3 3-3 3"/>',"La découverte du jour"]];
@@ -49,10 +52,15 @@ const dpForts=x=>x?[["r_pts","au scoring","pts","pts"],["r_reb","au rebond","reb
 const dpRang=r=>r+(r==1?"er":"e");
 async function dpCharger(){if(DPD||DPetat=="cours")return;DPetat="cours";try{const r=await fetch("daily/joueurs.json?t="+Date.now(),{cache:"no-store"});const j=await r.json();if(!r.ok||!Array.isArray(j.joueurs)||!j.joueurs.length)throw 0;DPD={maj:String(j.maj||""),joueurs:j.joueurs.filter(f=>f&&/^Q\d+$/.test(f.id)&&f.nom&&f.categories)};nomsNoter("cat",DPD.joueurs.map(f=>f.nom));DPD.joueurs.forEach(f=>f.nom=canon(f.nom));nomsUnifier();DPetat="";dpPlus()}catch(x){DPetat="ko"}if(view=="daily")dailyPage();if(view=="player")playerPage()}
 const dpJoueur=id=>DPD&&DPD.joueurs.find(f=>f.id==id);
-const dpListe=cat=>DPD?DPD.joueurs.filter(f=>cat=="surprise"||f.categories[cat]):[];
+/* profils lus dans les chiffres de la saison de référence (au moins 10 matchs) ou dans la draft : pas d'avis */
+const DPCALC={scoreur:["Au moins 18 points de moyenne",f=>dpStat(f,"pts")>=18],rebondeur:["Au moins 7,5 rebonds de moyenne",f=>dpStat(f,"reb")>=7.5],rookie:["Drafté en 2026",f=>!!f.draft&&f.draft.annee==2026]};
+const dpStat=(f,k)=>{const x=dpRef(dpSaisons(f));return x&&x.gp>=10&&x.an>=2025?+x[k]:-1};
+const dpListe=cat=>DPD?DPD.joueurs.filter(f=>cat=="surprise"||(DPCALC[cat]?DPCALC[cat][1](f):f.categories[cat])):[];
 /* tirage : une seule fois par jour, jamais un joueur déjà découvert tant qu'il en reste */
 function dpTirer(cat){const e=dpEtat(),d=dpJour();if(e.jours[d])return e.jours[d];const L=dpListe(cat);if(!L.length)return null;
-  const deja=new Set(Object.values(e.jours).map(x=>x.id)),neufs=L.filter(f=>!deja.has(f.id)),P=neufs.length?neufs:L;
+  const deja=new Set(Object.values(e.jours).map(x=>x.id)),neufs=L.filter(f=>!deja.has(f.id));
+  /* variété : on évite aussi les franchises des trois dernières découvertes quand le choix le permet */
+  const vues=new Set(Object.keys(e.jours).sort().slice(-3).map(k=>e.jours[k].equipe)),varies=neufs.filter(f=>!vues.has(f.equipe)),P=varies.length?varies:neufs.length?neufs:L;
   const a=new Uint32Array(1);crypto.getRandomValues(a);const f=P[a[0]%P.length];
   const prec=Object.keys(e.jours).sort().pop();
   e.jours[d]={id:f.id,nom:f.nom,cat,equipe:f.equipe||"",poste:(f.postes||[])[0]||"",pays:f.pays||"",revele:true};dpEcrire(e);
@@ -71,12 +79,16 @@ function dpPalmares(f){const w=DPL[f.id],L=w?w.liste.map(x=>(x.n>1?x.n+" × ":""
 function dpFaits(f){const P=(f.postes||[]).join(", ");let t=`${f.nom}, ${dpAge(f.naissance)} ans, évolue au poste de ${P.toLowerCase()} chez les ${f.equipe}.`;
   if(f.draft&&f.draft.annee)t+=` Draft ${f.draft.annee}${f.draft.rang?`, ${f.draft.rang}${f.draft.rang==1?"er":"e"} choix`:""}.`;
   if(f.pays)t+=` Nationalité sportive : ${f.pays}.`;return t}
-function dpPourquoi(f,cat){const mode=f.categories[cat],pris={dunker:/dunks/,shooter:/3 points/,defenseur:/Défens|Defensive/}[cat];
+function dpRaison(f,cat){const mode=f.categories[cat],pris={dunker:/dunks/,shooter:/3 points/,defenseur:/Défens|Defensive/}[cat];
+  if(DPCALC[cat])return`<p>Profil calculé : ${DPCALC[cat][0].toLowerCase()}.</p>`;
   if(cat=="surprise")return`<p>Tiré au hasard parmi les ${DPD.joueurs.length} joueurs du catalogue, stars et inconnus à égalité.</p>`;
   if(cat=="radar")return`<p>Sélection Pick &amp; Scroll : la rédaction (une IA) trouve qu'on parle peu de lui. C'est un avis éditorial, pas une mesure de sa progression.</p>`;
   if(mode=="age")return`<p>Il a ${dpAge(f.naissance)} ans${f.draft&&f.draft.annee?` et a été drafté en ${f.draft.annee}${f.draft.rang?` en ${f.draft.rang}${f.draft.rang==1?"re":"e"} position`:""}`:""}. Ce sont des faits : aucune progression n'est mesurée ni prédite ici.</p>`;
   if(mode=="palmares")return`<p>Choisi sur son palmarès : ${esc((f.palmares||[]).filter(p=>pris&&pris.test(p.titre)).map(p=>p.titre+(p.annee?" "+p.annee:"")).join(", "))}.</p>`;
   return`<p>Sélection Pick &amp; Scroll : la rédaction (une IA) le range parmi les profils « ${esc(DPN[cat])} ». C'est un choix éditorial, pas un classement calculé.</p>`}
+/* la raison du profil, puis ce que disent les chiffres de la saison */
+function dpPourquoi(f,cat){const x=dpRef(dpSaisons(f)),forts=dpForts(x);
+  return dpRaison(f,cat)+(x&&x.gp?`<p>${x.an>=2026?"Cette saison":"En "+dpAn(x.an)} : ${dpN(x.pts)} points, ${dpN(x.reb)} rebonds et ${dpN(x.ast)} passes en ${x.gp} match${x.gp>1?"s":""}${forts.length?`, ${dpRang(x[forts[0][0]])} de la ligue ${forts[0][1]}`:""}.</p>`:"")}
 function dpHero(f){const L=sur(()=>photosOf(f.nom))||[],P=(PT[f.nom]||{}).portrait,p=L.find(x=>x!==P)||sur(()=>portraitOf(f.nom));
   return p?`<img src="${esc(vign(p.url,960))}" data-full="${esc(p.url)}" alt="${esc(f.nom)}" onerror="if(this.dataset.full){this.src=this.dataset.full;this.dataset.full=''}else this.remove()"><small class="dp-cred">${esc(p.credit)}</small>`:""}
 /* saisons affichables : en mode sans spoiler, la saison en cours reste masquée tant que la fiche n'est pas dévoilée */

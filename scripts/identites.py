@@ -56,6 +56,8 @@ class Referentiel:
         if len(a) < 2 or len(b) < 2:
             return False
         meme_prenom = lambda x, y: x.startswith(y) or y.startswith(x) if min(len(x), len(y)) > 2 else x[0] == y[0]
+        if sorted(a) == sorted(b):  # mêmes mots, autre ordre (« Tristan Silva da »)
+            return True
         if a[1:] == b[1:]:
             return meme_prenom(a[0], b[0])
         # ordre inversé (« Y. Hansen » pour « Hansen Yang »)

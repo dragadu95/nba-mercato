@@ -77,7 +77,10 @@ function candidats(m){
   const fav=o=>!!S.boost&&((o.equipes||[]).some(t=>MON.teams.includes(t))||(o.joueurs||[]).some(p=>MON.players.includes(p)));
   const lect=o=>{const f=o.fiche||{};if(m==2)return Math.min(sec(o._t+" "+o._r),25);if(m==5)return Math.min(sec([o._t,o._r,f.quoi].join(" ")),45);if(m==15)return Math.min(sec([o._t,o._r,f.quoi,f.contexte].join(" ")),100);return Math.min(sec([o._r,f.quoi,f.contexte,f.analyse,[].concat(f.chiffres||[]).join(" ")].join(" ")),150)};
   /* les comptes rendus de match font doublon avec les cartes de match, sauf pour un favori */
-  const news=recent.filter(o=>!catsOf(o).includes("matchs")||(fav(o)&&!M.some(y=>(o.equipes||[]).includes(y.x.dom)&&(o.equipes||[]).includes(y.x.ext)))).map(o=>{const f=fav(o),c=catsOf(o);
+  /* d'une nuit à l'autre : une histoire déjà suivie n'est pas resservie sous un autre titre */
+  const suivis=items.filter(o=>d&&nDays(d,dkey(o.date))<=5&&PG.connu("a:"+o.id,1)).map(o=>({o}));
+  const redite=o=>PG.etat("a:"+o.id)!="maj"&&!catsOf(o).includes("officiel")&&suivis.some(v=>v.o.id!=o.id&&dkey(v.o.date)<dkey(o.date)&&doublon(v,{o}));
+  const news=recent.filter(o=>!redite(o)&&(!catsOf(o).includes("matchs")||fav(o)&&!M.some(y=>(o.equipes||[]).includes(y.x.dom)&&(o.equipes||[]).includes(y.x.ext)))).map(o=>{const f=fav(o),c=catsOf(o);
     const n=RECO.noterActu(o,{jour:d,fav:f,P,pop:POP,propose:S.seen[o.id]}),x={id:o.id,type:"news",o,fav:f,cat:c.includes("blessures")?"Blessures":c.includes("mercato")?"Mercato":c.includes("francais")?"Français":"Actus",score:n.score,parts:n.parts,theme:n.theme,sec:lect(o)};
     x.raison=RECO.raison(x,f);return x}).sort((a,b)=>b.score-a.score||byDate(a.o,b.o)).filter((c,i,L)=>!EV.has(c.id)||L.findIndex(z=>EV.get(z.id)===EV.get(c.id))==i);
   const match=M.map(y=>Object.assign({},y,{id:"m-"+y.x.k,type:"match",grp:"Les matchs",sec:m==30?50:25}));

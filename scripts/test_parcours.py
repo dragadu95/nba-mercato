@@ -768,6 +768,10 @@ async def watch(nav):
     st["feuilles"] = st["feuilles-recentes"] = {"source": "fictif", "matchs": M}
     async with Site(nav, fichiers(donnees(), st), stockage={"nba:nospoil": "0"}) as s:
         await s.va("#/stats/watch", 3000)
+        # onglet par défaut : les performances de la nuit ; les tendances sont dans les autres onglets
+        vu(await s.pg.locator('#pW [data-wk="nuit"][aria-pressed="true"]').count() == 1, "onglet Cette nuit absent")
+        await s.pg.click('#pW [data-wk]:not([data-wk="nuit"]) >> nth=0')
+        await s.pg.wait_for_timeout(500)
         t = await s.pg.inner_text("#pW")
         vu("Test Montant" in t, f"joueur en hausse absent : {t[:300]}")
         for n in ("Test Unsoir", "Test Star", "Test Peu"):
@@ -790,6 +794,8 @@ async def watch(nav):
         vu("Test Montant" not in await s.pg.inner_text("#pW"), "Safe Zone : Watch visible sans demande")
         await s.pg.click('#pW [data-sz="watch"]')
         await s.pg.wait_for_timeout(1500)
+        await s.pg.click('#pW [data-wk]:not([data-wk="nuit"]) >> nth=0')
+        await s.pg.wait_for_timeout(500)
         vu("Test Montant" in await s.pg.inner_text("#pW"), "Safe Zone : révélation sans effet")
     return E
 
@@ -1703,7 +1709,61 @@ async def p0(nav):
     return E
 
 
-GROUPES = {"daily": daily, "reco": reco, "progres": progres, "morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "liens": liens, "direct": en_direct, "p0": p0}
+async def p1(nav):
+    E = []
+
+    def vu(cond, msg):
+        if not cond:
+            E.append(msg)
+
+    st = calendrier()
+    maintenant = dt.datetime.now().astimezone().strftime("%Y-%m-%dT%H:%M")
+    st["blessures"] = {"maj": maintenant, "source": "BALLDONTLIE", "sortis": {}, "joueurs": {"Nikola Jokic": {
+        "equipe": "Denver Nuggets", "etat": "incertain", "statut": "Day-To-Day", "retour": "", "depuis": J(0), "historique": [{"vu": J(0), "statut": "Day-To-Day", "retour": ""}]}}}
+    d = donnees()
+    d["articles"] = d["articles"] + [art("gf", ["mercato"], "Analyse fictive", "Résumé fictif.", ["Nikola Jokic"], ["Denver Nuggets"], genre="analyse", format="grand", papier={"sections": [{"titre": "T", "texte": "Texte fictif."}]})]
+    mon = json.dumps({"teams": ["Denver Nuggets"], "players": ["Nikola Jokic"], "cats": []})
+    for largeur, hauteur in ((390, 844), (1280, 800)):
+        for ns in ("0", "1"):
+            async with Site(nav, fichiers(d, st), stockage={"nba:nospoil": ns, "nba:mon": mon}, largeur=largeur, hauteur=hauteur) as s:
+                pg = s.pg
+                await s.va("#/equipe/denver-nuggets", 2500)
+                t = await pg.inner_text("#tC")
+                vu("Incertain" in t and "pas de date de retour" in t, f"{largeur}/{ns} : indisponibilités absentes")
+                vu(("Effectif et contributeurs" in t.replace("\n", " ") or "EFFECTIF ET CONTRIBUTEURS" in t) == (ns == "0"), f"{largeur}/{ns} : effectif (Safe Zone)")
+                await s.va("#/mon-nba", 2000)
+                t = await pg.inner_text("#vMon")
+                vu("Incertain" in t and "découvrir" not in t.lower(), f"{largeur}/{ns} : Mon NBA")
+                await pg.evaluate("openRd('gf')")
+                await pg.wait_for_timeout(1800)
+                vu(await pg.locator("#rdC .angraphes").count() == (1 if ns == "0" else 0), f"{largeur}/{ns} : graphiques du grand format")
+                if ns == "1":
+                    await pg.locator("#rdC .anszg [data-sz]").click()
+                    await pg.wait_for_timeout(1500)
+                    vu(await pg.locator("#rdC .angraphes").count() == 1, f"{largeur}/{ns} : graphiques non révélés à la demande")
+                await pg.evaluate("hideRd()")
+                if ns == "0":
+                    await s.va("#/stats", 1500)
+                    await pg.locator("#tbL").click()
+                    await pg.wait_for_timeout(500)
+                    await pg.locator('[data-ldp="r"]').click()
+                    await pg.wait_for_timeout(1200)
+                    t = await pg.inner_text("#pL")
+                    vu("au moins 7" in t, f"{largeur} : filtre des leaders et seuil non expliqués")
+                    await pg.evaluate("DVsec='watch';go('daily');dailyPage()")
+                    await pg.wait_for_timeout(1500)
+                    vu(await pg.locator('[data-wk="nuit"]').count() == 1, f"{largeur} : NBA Watch sans « Cette nuit »")
+                trop = await pg.evaluate("document.documentElement.scrollWidth-document.documentElement.clientWidth")
+                vu(trop <= 1, f"{largeur}px : débordement de {trop}px")
+                vu(not s.erreurs, f"{largeur}/{ns} : erreurs {s.erreurs[:3]}")
+    st["blessures"]["maj"] = J(5) + "T08:00"
+    async with Site(nav, fichiers(d, st), stockage={"nba:nospoil": "0"}) as s:
+        await s.va("#/equipe/denver-nuggets", 2000)
+        vu("Incertain" not in await s.pg.inner_text("#tC"), "liste d'indisponibilités périmée présentée comme actuelle")
+    return E
+
+
+GROUPES = {"daily": daily, "reco": reco, "progres": progres, "morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "liens": liens, "direct": en_direct, "p0": p0, "p1": p1}
 
 
 async def main():

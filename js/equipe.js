@@ -17,6 +17,7 @@ function teamPage(){const hide=nsOn()&&!RV.has("team|"+curTeam);if(!curTeam){try
   {const sl=SAL[t];if(sl&&okUrl(sl.url)&&sl.credit)h+=`<figure class="tsalle" data-ph><div class="ph">${phImg(sl)}</div><figcaption class="credit"><b>${esc(sl.salle||"La salle")}</b> · ${credit(sl,true)}</figcaption></figure>`}
   if(hide)h+=szBox("team|"+t,"","Bilan, classement et résultats sont");else h+=`<div class="tstats"><div><b>${row?rank+(rank==1?"er":"e"):"–"}</b><span>${conf?"à l'"+conf:"Classement"}</span></div><div><b>${row?v+"-"+d:"–"}</b><span>Bilan</span></div><div><b>${row&&v+d?(v/(v+d)*100).toFixed(0)+" %":"–"}</b><span>Victoires</span></div></div><p class="fpn">Saison régulière 2026-27${c.maj?`, matchs jusqu'au ${esc(longDate(c.maj))}`:""}. La finale de la NBA Cup ne compte pas.</p>`;
   if(g&&!hide)h+=`<h3 class="tsec">${esc(nightLabel(s.date))}</h3>${res(g)}`;
+  h+='<div id="anBl"></div>';if(!hide)h+='<div id="anEq"></div>';
   h+=teamVids(t)+teamNextTV(t);if(!CAL&&n&&!(g&&s.date>=so.date))h+=`<h3 class="tsec">Prochain match</h3><p class="tgame">Cette nuit${n.heure?` à ${esc(heureFr(n.heure))}`:""} · ${n.dom==t?"contre":"à"} ${esc(n.dom==t?n.ext:n.dom)}${n.note?` · ${esc(n.note)}`:""}${n.diffuseur?` · ${esc(n.diffuseur)}`:""}</p>`;
   if(L.length&&!hide)h+=`<h3 class="tsec">Dans les leaders</h3><p class="fpn">Moyennes par match, saison régulière.</p><div class="tlead">${L.map(x=>`<p style="display:flex;gap:10px;align-items:center">${avatar(x.p.joueur,t,36)}<span><b>${esc(x.p.joueur)}</b> : ${x.i+1}${x.i==0?"er":"e"} de la ligue en ${esc((x.cat.libelle||x.cat.nom).toLowerCase())} (${fmt(x.p.val)} ${esc(x.cat.unite||"")})</span></p>`).join("")}</div>`;
   if(CAL){const R=[];Object.keys(CAL.jours).sort().forEach(d=>(CAL.jours[d]||[]).forEach(x=>{if(x&&(x.dom==t||x.ext==t))R.push([d,x])}));
@@ -27,4 +28,4 @@ function teamPage(){const hide=nsOn()&&!RV.has("team|"+curTeam);if(!curTeam){try
       return k?`<button class="cgame" type="button" data-fm="${esc(k)}">${inner}</button>`:`<div class="cgame">${inner}</div>`}).join("")}</div>${P.length>5?`<button type="button" class="tmore" data-tall aria-expanded="${teamAll}">${teamAll?"Voir seulement les 5 derniers":`Voir tous les matchs (${P.length})`}</button>`:""}`}
   {const N=[...new Set(A.filter(o=>(o.equipes||[]).length==1).flatMap(o=>o.joueurs||[]))].filter(n=>photosOf(n).length).slice(0,10);if(N.length)h+=`<h3 class="tsec">Les joueurs dont on parle</h3>${jChips(N)}`}
   h+=`<h3 class="tsec">Les dernières infos · ${A.length}</h3><div class="list">${A.length?grouped(A):'<p class="empty">Pas encore d\'info sur cette équipe.</p>'}</div>`;
-  $("tC").innerHTML=h}
+  $("tC").innerHTML=h;if(!hide)anEquipe(t);anInfirmerie(t)}

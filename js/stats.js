@@ -16,19 +16,19 @@ function setTab(t,quiet){if(!quiet)stVoulu="";else if(stVoulu)t=stVoulu;if(t=="k
   if(!quiet)try{localStorage.setItem("nba:cltab",t)}catch(e){}
   if(t=="l")renderLd();if(t=="k")renderCal();if(view=="stats")dlSet()}
 /* joueurs en progression : moyenne des 10 derniers matchs joués comparée à celle de la saison, feuilles de match seulement */
-let PGK="pts",PGO=false;
+let PGK="pts",PGO=false,PGS=1;
 function progCalc(k){const M=Object.values(FEU||{}),cup={};M.forEach(m=>{if(m.note=="NBA Cup"&&m.date.slice(5,7)=="12")cup[m.date]=(cup[m.date]||0)+1});
   const G={};let fin="";M.forEach(m=>{if(m.note=="NBA Cup"&&cup[m.date]==1)return;if(m.date>fin)fin=m.date;(m.equipes||[]).forEach(E=>(E.joueurs||[]).forEach(j=>{if(!j.mp||j.mp=="0:00")return;(G[j.joueur]=G[j.joueur]||[]).push({d:m.date,e:E.equipe,v:+j[k]||0,mn:+String(j.mp).split(":")[0]+(+String(j.mp).split(":")[1]||0)/60})}))});
   const moy=(L,c)=>L.reduce((a,x)=>a+x[c],0)/L.length,lim=fin?new Date(Date.parse(fin)-10*864e5).toISOString().slice(0,10):"";
   return Object.entries(G).map(([n,L])=>{L.sort((a,b)=>a.d.localeCompare(b.d));const R=L.slice(-10),dern=L[L.length-1];
-    if(L.length<15||dern.d<lim||moy(R,"mn")<20)return null;const a=moy(R,"v"),b=moy(L,"v");return{n,e:dern.e,a,b,d:a-b,g:L.length}}).filter(x=>x&&x.d>0).sort((a,b)=>b.d-a.d).slice(0,5)}
+    if(L.length<15||dern.d<lim||moy(R,"mn")<20)return null;const a=moy(R,"v"),b=moy(L,"v");return{n,e:dern.e,a,b,d:a-b,g:L.length}}).filter(x=>x&&x.d*PGS>0).sort((a,b)=>(b.d-a.d)*PGS).slice(0,5)}
 function progRender(){const box=$("prog");if(!box)return;if(nsOn()&&!RV.has("leaders")){box.innerHTML="";return}
   const f=v=>v.toFixed(1).replace(".",","),K=[["pts","Points"],["trb","Rebonds"],["ast","Passes"]];
-  let h='<h3 class="tsec">En progression</h3>';
-  if(!PGO){box.innerHTML=h+'<button type="button" class="mchip" data-prog="1">Voir qui monte en ce moment</button>';return}
+  let h='<h3 class="tsec">En progression et en recul</h3>';
+  if(!PGO){box.innerHTML=h+'<button type="button" class="mchip" data-prog="1">Voir qui monte et qui recule</button>';return}
   if(!FEUok){box.innerHTML=h+'<p class="fpn">Chargement des feuilles de match…</p>';ensureFeu().then(()=>{if(FEUok)progRender();else{PGO=false;progRender()}});return}
   const L=progCalc(PGK);
-  h+=`<div class="mchips">${K.map(([k,l])=>`<button type="button" class="mchip${PGK==k?" on":""}" data-prog="${k}" aria-pressed="${PGK==k}">${l}</button>`).join("")}</div>`;
-  h+=L.length?`<div class="lcard">${L.map(x=>`<div class="pgr">${avatar(x.n,x.e,36)}<button type="button" data-player="${esc(x.n)}"><b>${esc(x.n)}</b><small>${esc(shortT(x.e))} · ${f(x.b)} sur la saison</small></button><span><b>${f(x.a)}</b><small>+${f(x.d)}</small></span></div>`).join("")}</div>`:'<p class="fpn">Pas assez de matchs pour comparer.</p>';
+  h+=`<div class="mchips">${[[1,"En hausse"],[-1,"En baisse"]].map(([v,l])=>`<button type="button" class="mchip${PGS==v?" on":""}" data-pgs="${v}" aria-pressed="${PGS==v}">${l}</button>`).join("")}</div><div class="mchips">${K.map(([k,l])=>`<button type="button" class="mchip${PGK==k?" on":""}" data-prog="${k}" aria-pressed="${PGK==k}">${l}</button>`).join("")}</div>`;
+  h+=L.length?`<div class="lcard">${L.map(x=>`<div class="pgr">${avatar(x.n,x.e,36)}<button type="button" data-player="${esc(x.n)}"><b>${esc(x.n)}</b><small>${esc(shortT(x.e))} · ${f(x.b)} sur la saison</small></button><span><b>${f(x.a)}</b><small>${x.d>0?"+":""}${f(x.d)}</small></span></div>`).join("")}</div>`:'<p class="fpn">Pas assez de matchs pour comparer.</p>';
   box.innerHTML=h+'<p class="fpn">Moyenne des 10 derniers matchs joués comparée à celle de la saison. Au moins 15 matchs, 20 minutes en moyenne sur les 10 derniers, et un match dans les 10 derniers jours.</p>'}
-document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-prog]");if(!b)return;PGO=true;if(b.dataset.prog!="1")PGK=b.dataset.prog;progRender()});
+document.addEventListener("click",e=>{const s=e.target.closest&&e.target.closest("[data-pgs]");if(s){PGS=+s.dataset.pgs;return progRender()}const b=e.target.closest&&e.target.closest("[data-prog]");if(!b)return;PGO=true;if(b.dataset.prog!="1")PGK=b.dataset.prog;progRender()});

@@ -8,10 +8,11 @@ import identites
 ko = 0
 R = identites.Referentiel()
 for n, e in [("Airious Bailey", "Utah"), ("Dillon Mitchell", "Boston"), ("Hansen Yang", "Portland"), ("Ronald Holland II", "Detroit"),
-             ("Jalen Williams", "OKC"), ("Jaylin Williams", "OKC"), ("Alexandre Sarr", "Washington"), ("Donovan Mitchell", "Cleveland")]:
+             ("Jalen Williams", "OKC"), ("Jaylin Williams", "OKC"), ("Alexandre Sarr", "Washington"), ("Donovan Mitchell", "Cleveland"), ("Tristan da Silva", "Orlando")]:
     R.ajouter(n, e)
 cas = [("A. Bailey", "Utah", "Airious Bailey"), ("D. Mitchell", "Boston", "Dillon Mitchell"), ("D. Mitchell", "Cleveland", "Donovan Mitchell"),
        ("Y. Hansen", "Portland", "Hansen Yang"), ("Ron II Holland", "Detroit", "Ronald Holland II"), ("Alex Sarr", "Washington", "Alexandre Sarr"),
+       ("Tristan Silva da", "Orlando", "Tristan da Silva"),
        ("J. Williams", "OKC", "J. Williams"),        # deux candidats : on ne devine pas
        ("A. Bailey", "Boston", "A. Bailey")]         # autre équipe : on ne devine pas
 for n, e, attendu in cas:
