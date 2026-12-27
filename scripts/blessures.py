@@ -48,7 +48,8 @@ def construire(lignes, equipes, ancien, maintenant, ref=None):
         p = l.get("player") or {}
         nom = " ".join(x for x in (p.get("first_name"), p.get("last_name")) if x).strip()
         eq = equipes.get(p.get("team_id"))
-        if not nom or not eq:
+        # « Available » : le joueur est disponible, il n'a pas sa place dans la liste des indisponibles
+        if not nom or not eq or str(l.get("status") or "").strip().lower() == "available":
             continue
         if ref:
             nom = ref.resoudre(nom, eq)
@@ -106,6 +107,8 @@ def main():
             ref = identites.depuis_feuilles(json.load(f)["matchs"].values())
     except Exception:
         ref = None
+    brutes = [str(l["return_date"]) for l in lignes if l.get("return_date")]
+    print("BILAN retours : %d dates fournies par la source, exemples %s" % (len(brutes), brutes[:3]))
     res = construire(lignes, equipes, ancien, dt.datetime.now(ZoneInfo("Europe/Paris")), ref)
     with open(FICHIER, "w", encoding="utf-8") as f:
         json.dump(res, f, ensure_ascii=False, indent=1)
