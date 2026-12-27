@@ -6235,6 +6235,62 @@
    "portrait": null,
    "pv": 3
   },
+  "Isaiah Hartenstein": {
+   "joueur": "Isaiah Hartenstein",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Isaiah_Hartenstein_OKC_Thunder_2025_NBA_Cup.jpg/1280px-Isaiah_Hartenstein_OKC_Thunder_2025_NBA_Cup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Isaiah_Hartenstein_OKC_Thunder_2025_NBA_Cup.jpg",
+   "auteur": "Daiei Onoguchi",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2025-12-14",
+   "titre": "File:Isaiah Hartenstein OKC Thunder 2025 NBA Cup.jpg",
+   "alt": "Isaiah Hartenstein en match",
+   "credit": "Photo : Daiei Onoguchi, CC BY 4.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-27",
+   "autres": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Isaiah_Hartenstein_OKC_Thunder_2025_NBA_Cup_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "lien": "https://commons.wikimedia.org/wiki/File:Isaiah_Hartenstein_OKC_Thunder_2025_NBA_Cup_(cropped).jpg",
+     "auteur": "Daiei Onoguchi",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+     "date": "2025-12-14",
+     "titre": "File:Isaiah Hartenstein OKC Thunder 2025 NBA Cup (cropped).jpg",
+     "alt": "Isaiah Hartenstein en match",
+     "credit": "Photo : Daiei Onoguchi, CC BY 4.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Isaiah_Hartenstein_2023_New_York_Knicks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "lien": "https://commons.wikimedia.org/wiki/File:Isaiah_Hartenstein_2023_New_York_Knicks.jpg",
+     "auteur": "Erik Drost",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+     "date": "2023-04-26",
+     "titre": "File:Isaiah Hartenstein 2023 New York Knicks.jpg",
+     "alt": "Isaiah Hartenstein en match",
+     "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    }
+   ],
+   "av": 3,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/20171127_FIBA_WCQ_2019_AUT-GER_Isaiah_Hartenstein_850_7283.jpg/500px-20171127_FIBA_WCQ_2019_AUT-GER_Isaiah_Hartenstein_850_7283.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:20171127_FIBA_WCQ_2019_AUT-GER_Isaiah_Hartenstein_850_7283.jpg",
+    "auteur": "Granada",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "titre": "File:20171127 FIBA WCQ 2019 AUT-GER Isaiah Hartenstein 850 7283.jpg",
+    "wikidata": "Q19286282",
+    "v": 2,
+    "alt": "Portrait de Isaiah Hartenstein",
+    "credit": "Photo : Granada, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3,
+   "ne": "1998-05-05"
+  },
   "Isaiah Joe": {
    "aucune": true,
    "verifie": "2026-12-27",
@@ -8244,7 +8300,7 @@
   },
   "John Ukomadu": {
    "aucune": true,
-   "verifie": "2026-12-15",
+   "verifie": "2026-12-27",
    "portrait": null,
    "pv": 3
   },
@@ -8347,6 +8403,25 @@
    "verifie": "2026-12-21",
    "portrait": null,
    "pv": 3
+  },
+  "Jordan Miller": {
+   "aucune": true,
+   "verifie": "2026-12-27",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Jordan_Miller_guarded_by_Fordham_player_from_George_Mason_vs._Fordham_at_Eagle_Bank_Arena_in_Fairfax_VA%2C_February_10%2C_2021_%28Patrick_Rouin_-_All-Pro_Reels_Photography%29.jpg/500px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Jordan_Miller_guarded_by_Fordham_player_from_George_Mason_vs._Fordham_at_Eagle_Bank_Arena_in_Fairfax_VA,_February_10,_2021_(Patrick_Rouin_-_All-Pro_Reels_Photography).jpg",
+    "auteur": "All-Pro Reels",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "titre": "File:Jordan Miller guarded by Fordham player from George Mason vs. Fordham at Eagle Bank Arena in Fairfax VA, February 10, 2021 (Patrick Rouin - All-Pro Reels Photography).jpg",
+    "wikidata": "Q100884789",
+    "v": 2,
+    "alt": "Portrait de Jordan Miller",
+    "credit": "Photo : All-Pro Reels, CC BY-SA 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3,
+   "ne": "2000-01-23"
   },
   "Jordan Poole": {
    "joueur": "Jordan Poole",
@@ -9567,6 +9642,25 @@
    },
    "pv": 3,
    "ne": "1988-09-07"
+  },
+  "Kevin Porter Jr.": {
+   "aucune": true,
+   "verifie": "2026-12-27",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Kevin_Porter_%2848836273567%29_%28cropped%29.jpg/500px-Kevin_Porter_%2848836273567%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Kevin_Porter_(48836273567)_(cropped).jpg",
+    "auteur": "Erik Drost on Flickr",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "titre": "File:Kevin Porter (48836273567) (cropped).jpg",
+    "wikidata": "Q58974788",
+    "v": 2,
+    "alt": "Portrait de Kevin Porter Jr.",
+    "credit": "Photo : Erik Drost on Flickr, CC BY 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3,
+   "ne": "2000-05-04"
   },
   "Keyonte George": {
    "joueur": "Keyonte George",
@@ -13518,6 +13612,12 @@
    "pv": 3,
    "ne": "2000-06-14"
   },
+  "Rasheer Fleming": {
+   "aucune": true,
+   "verifie": "2026-12-27",
+   "portrait": null,
+   "pv": 3
+  },
   "Reece Beekman": {
    "joueur": "Reece Beekman",
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Reece_Beekman.jpg/1280px-Reece_Beekman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -14071,6 +14171,12 @@
    },
    "pv": 3,
    "ne": "2004-06-15"
+  },
+  "Ryan Dunn": {
+   "aucune": true,
+   "verifie": "2026-12-27",
+   "portrait": null,
+   "pv": 3
   },
   "Ryan Kalkbrenner": {
    "joueur": "Ryan Kalkbrenner",
