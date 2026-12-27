@@ -1026,3 +1026,20 @@ Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier
 - Pages non lues : The Athletic et MassLive (payants) ; page Basket USA 982293 (Wizards-Blazers) et ESPN/AP du grand format non ouvertes, comparaison faite sur d'autres pages ; oEmbed non relu (vidéo issue du flux officiel).
 - Hors droit, pour le vérificateur : Pacers-Jazz, Cam Thomas (club et « 16 points dans les 17 dernières minutes » ambigus) ; Hornets, échange « LaMelo Ball à Minnesota » non retrouvé dans les pages lues ; Wizards, 5 chiffres de Bullets Forever/RotoWire non revérifiés.
 Consignes du chef de projet appliquées : comparaison des fiches payantes puis de match, suivi des reprises (0), au plus 1 citation par brève, photos (rien de nouveau), anonymat, marque Pick & Scroll. Aucune écartée.
+
+## 2026-12-27 22:40 (Paris)
+relu jusqu'à : 2026-12-27T21:55
+Passage programmé. Artifact lu à la version 1798406571-4eb0 (identique au data.json du dépôt) ; data.json corrigé et publié (version 1798407561-382f). Dépôt remis à niveau sur origin/main (pull --ff-only impossible, main réécrit à distance).
+9 textes relus (fiches Thunder à Houston, Pistons-Scotto, Heat-LaVine, Pelicans-Porter Jr., Wizards-Ukomadu, Magic-Kevin Porter Jr., Suns-Brooks, Warriors-Podziemski, Clippers-Miller), plus quand, retenir, 1 vidéo (l-ba5kZmlus, déjà relue, flux officiel, laissée) et veille/file.json (rien de recopié, aucune cote, source ou sujet interdit).
+- Reprises corrigées ce passage : 0 (suivi P9). Citations : 1 (« day by day », 3 mots, Michael Porter Jr.) : conforme. Pages ouvertes et comparées : Hoops Rumors (4 pages), Basket USA (Thunder, non payant). Plans différents ; aucune phrase copiée ; rumeurs attribuées et au conditionnel ; aucune affaire judiciaire, vie privée ni cote.
+### Corrections (data.json)
+- Heat-LaVine : « des proches du joueur » (Skolnick) remplacé par « des contacts dans les médias qui connaissent le joueur » (ce que dit la page).
+- Thunder : « minimum réglementaire / exigé par la ligue » remplacé par « minimum autorisé par la NBA pour éviter d'être déclaré forfait » (formule de la page).
+Retraits : aucun. Vidéos retirées : aucune.
+### Blocage
+Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier, Lillard maintenus).
+### À signaler au chef de projet
+- consignes.md et veille/file.json : rien de juridique.
+- Pages non lues : aucune refusée.
+- Hors droit, pour le vérificateur : fiche Suns-Brooks, Gerald Bourguet (Sports360AZ) figure dans la page Pacific Notes (24 déc.) et non dans la page Southwest citée ; fiche Thunder, aucune raison donnée par la page pour six absents (le texte n'en donne pas).
+Consignes du chef de projet appliquées : comparaison des fiches, suivi des reprises (0), au plus 1 citation par brève, photos (rien de nouveau), anonymat, marque Pick & Scroll. Aucune écartée.
