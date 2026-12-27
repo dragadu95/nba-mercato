@@ -1,16 +1,16 @@
 {
- "genere": "2026-12-27T20:26",
+ "genere": "2026-12-27T21:44",
  "jeux": {
   "articles": {
    "maj": "2026-12-27T10:50",
    "statut": "a_jour"
   },
   "calendrier": {
-   "maj": "2026-12-27T20:22",
+   "maj": "2026-12-27T21:43",
    "statut": "a_jour"
   },
   "feuilles": {
-   "maj": "2026-12-27T20:22",
+   "maj": "2026-12-27T21:43",
    "statut": "a_jour"
   },
   "classement": {
@@ -31,29 +31,20 @@
   }
  },
  "matin": {
-  "programmes": 8,
-  "matchs": 8,
-  "scores": 8,
+  "programmes": 12,
+  "matchs": 12,
+  "scores": 0,
   "annules": 0,
   "reportes": 0,
-  "confirmes": 8,
+  "confirmes": 0,
   "provisoires": [],
   "conflits": [],
-  "complets": [
-   "Washington Wizards",
-   "Atlanta Hawks",
-   "Utah Jazz",
-   "Brooklyn Nets",
-   "Orlando Magic",
-   "Chicago Bulls",
-   "Dallas Mavericks",
-   "LA Clippers"
-  ],
-  "recommandations": 8,
-  "videos": 1,
+  "complets": [],
+  "recommandations": 0,
+  "videos": 0,
   "doublons": [],
-  "date": "2026-12-26",
-  "etat": "prete"
+  "date": "2026-12-27",
+  "etat": "encours"
  },
  "soirees": {
   "2026-12-16": {
