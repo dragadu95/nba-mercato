@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-26",
+ "maj": "2026-12-27",
  "source": "Wikimedia Commons (photos d'action) et photo principale des fiches Wikidata (portraits), licences CC0, domaine public, CC BY et CC BY-SA uniquement",
  "joueurs": {
   "AJ Dybantsa": {
@@ -376,7 +376,8 @@
   },
   "Alex Karaban": {
    "aucune": true,
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
+   "ne": "2002-11-11",
    "portrait": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Alex_Karaban_White_House_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "lien": "https://commons.wikimedia.org/wiki/File:Alex_Karaban_White_House_(cropped).jpg",
@@ -390,12 +391,11 @@
     "credit": "Photo : The White House, Public domain, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
-   "pv": 3,
-   "ne": "2002-11-11"
+   "pv": 3
   },
   "Alex Morales": {
    "aucune": true,
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
    "portrait": null,
    "pv": 3
   },
@@ -445,7 +445,8 @@
   },
   "Alexandre Sarr": {
    "aucune": true,
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
+   "ne": "2005-04-26",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/2025_Washington_Wizards_Media_Day_13.jpg/500px-2025_Washington_Wizards_Media_Day_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:2025_Washington_Wizards_Media_Day_13.jpg",
@@ -459,8 +460,7 @@
     "credit": "Photo : All-Pro Reels, CC BY-SA 4.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
-   "pv": 3,
-   "ne": "2005-04-26"
+   "pv": 3
   },
   "Allen Graves": {
    "aucune": true,
@@ -1260,10 +1260,11 @@
    "ne": "2001-08-05"
   },
   "Ariel Hukporti": {
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
    "av": 3,
    "portrait": null,
    "pv": 3,
+   "ne": "2002-04-12",
    "aucune": true
   },
   "Ausar Thompson": {
@@ -1547,7 +1548,7 @@
   },
   "Bennett Stirtz": {
    "aucune": true,
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
    "portrait": null,
    "pv": 3
   },
@@ -1660,7 +1661,7 @@
   },
   "Braden Smith": {
    "aucune": true,
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
    "portrait": null,
    "pv": 3
   },
@@ -2097,7 +2098,8 @@
   },
   "Bruce Brown Jr.": {
    "aucune": true,
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
+   "ne": "1996-08-15",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Bruce_Brown_Jr.jpg/500px-Bruce_Brown_Jr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Bruce_Brown_Jr.jpg",
@@ -2111,18 +2113,17 @@
     "credit": "Photo : Bryan Horowitz, CC BY-SA 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
-   "pv": 3,
-   "ne": "1996-08-15"
+   "pv": 3
   },
   "Bruce Thornton": {
    "aucune": true,
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
    "portrait": null,
    "pv": 3
   },
   "Bryce Hopkins": {
    "aucune": true,
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
    "portrait": null,
    "pv": 3
   },
@@ -2397,7 +2398,8 @@
   },
   "Cam Spencer": {
    "aucune": true,
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
+   "ne": "2000-12-31",
    "portrait": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/SpencerWH.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "lien": "https://commons.wikimedia.org/wiki/File:SpencerWH.jpg",
@@ -2411,8 +2413,7 @@
     "credit": "Photo : The White House, Public domain, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
-   "pv": 3,
-   "ne": "2000-12-31"
+   "pv": 3
   },
   "Cam Thomas": {
    "joueur": "Cam Thomas",
@@ -2453,7 +2454,7 @@
   },
   "Cameron Carr": {
    "aucune": true,
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
    "portrait": null,
    "pv": 3
   },
@@ -2552,7 +2553,7 @@
   },
   "Chris Cenac Jr.": {
    "aucune": true,
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
    "portrait": null,
    "pv": 3
   },
@@ -2564,7 +2565,8 @@
   },
   "Christian Braun": {
    "aucune": true,
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
+   "ne": "2001-04-17",
    "portrait": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Christian_Braun_2023_parade_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "lien": "https://commons.wikimedia.org/wiki/File:Christian_Braun_2023_parade_(cropped).jpg",
@@ -2578,8 +2580,7 @@
     "credit": "Photo : Pbritti, CC BY-SA 4.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
-   "pv": 3,
-   "ne": "2001-04-17"
+   "pv": 3
   },
   "Clint Capela": {
    "aucune": true,
@@ -2871,7 +2872,7 @@
   },
   "Dailyn Swain": {
    "aucune": true,
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
    "portrait": null,
    "pv": 3
   },
@@ -3652,7 +3653,8 @@
   },
   "Deandre Ayton": {
    "aucune": true,
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
+   "ne": "1998-07-23",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Deande_Ayton_Bahamas.jpg/500px-Deande_Ayton_Bahamas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Deande_Ayton_Bahamas.jpg",
@@ -3666,8 +3668,7 @@
     "credit": "Photo : Jmnutt, CC BY-SA 4.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
-   "pv": 3,
-   "ne": "1998-07-23"
+   "pv": 3
   },
   "Dejounte Murray": {
    "joueur": "Dejounte Murray",
@@ -4767,7 +4768,8 @@
   },
   "Dyson Daniels": {
    "aucune": true,
-   "verifie": "2026-12-12",
+   "verifie": "2026-12-27",
+   "ne": "2003-03-17",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Dyson_Daniels.png/500px-Dyson_Daniels.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Dyson_Daniels.png",
@@ -4781,12 +4783,11 @@
     "credit": "Photo : Hoop District, CC BY 3.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
-   "pv": 3,
-   "ne": "2003-03-17"
+   "pv": 3
   },
   "Ebuka Okorie": {
    "aucune": true,
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
    "portrait": null,
    "pv": 3
   },
@@ -4964,7 +4965,7 @@
   },
   "Emanuel Sharp": {
    "aucune": true,
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
    "portrait": null,
    "pv": 3
   },
@@ -5836,7 +5837,8 @@
   },
   "Hannes Steinbach": {
    "aucune": true,
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
+   "ne": "2006-05-01",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Hannes_Steinbach_at_the_2024_U18_EuroBasket.jpg/500px-Hannes_Steinbach_at_the_2024_U18_EuroBasket.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Hannes_Steinbach_at_the_2024_U18_EuroBasket.jpg",
@@ -5850,8 +5852,7 @@
     "credit": "Photo : Pajicz, CC BY-SA 4.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
-   "pv": 3,
-   "ne": "2006-05-01"
+   "pv": 3
   },
   "Harrison Barnes": {
    "joueur": "Harrison Barnes",
@@ -5899,7 +5900,7 @@
   },
   "Henri Veesaar": {
    "aucune": true,
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
    "portrait": null,
    "pv": 3
   },
@@ -6234,6 +6235,25 @@
    "portrait": null,
    "pv": 3
   },
+  "Isaiah Joe": {
+   "aucune": true,
+   "verifie": "2026-12-27",
+   "portrait": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Isaiah_Joe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "lien": "https://commons.wikimedia.org/wiki/File:Isaiah_Joe.jpg",
+    "auteur": "Gamecock Central",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "titre": "File:Isaiah Joe.jpg",
+    "wikidata": "Q74839687",
+    "v": 2,
+    "alt": "Portrait de Isaiah Joe",
+    "credit": "Photo : Gamecock Central, CC BY 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3,
+   "ne": "1999-07-02"
+  },
   "Isaiah Stewart": {
    "verifie": "2026-12-22",
    "portrait": null,
@@ -6299,7 +6319,7 @@
   },
   "Izaiyah Nelson": {
    "aucune": true,
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
    "portrait": null,
    "pv": 3
   },
@@ -6502,7 +6522,8 @@
   },
   "Jack Kayil": {
    "aucune": true,
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
+   "ne": "2006-01-27",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/2025-10-08_ALBA_Berlin_gegen_%C3%89lan_Chalon_%28Basketball_Champions_League_2025-26%29_by_Sandro_Halank%E2%80%93157.jpg/500px-2025-10-08_ALBA_Berlin_gegen_%C3%89lan_Chalon_%28Basketball_Champions_League_2025-26%29_by_Sandro_Halank%E2%80%93157.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:2025-10-08_ALBA_Berlin_gegen_%C3%89lan_Chalon_(Basketball_Champions_League_2025-26)_by_Sandro_Halank%E2%80%93157.jpg",
@@ -6516,8 +6537,7 @@
     "credit": "Photo : Sandro Halank, Wikimedia Commons, CC BY-SA 4.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
-   "pv": 3,
-   "ne": "2006-01-27"
+   "pv": 3
   },
   "Jaden Bradley": {
    "joueur": "Jaden Bradley",
@@ -7248,7 +7268,7 @@
   },
   "Jamal Cain": {
    "aucune": true,
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
    "portrait": null,
    "pv": 3
   },
@@ -7429,13 +7449,14 @@
   },
   "Jaren Jackson Jr.": {
    "aucune": true,
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
    "portrait": null,
-   "pv": 3
+   "pv": 3,
+   "ne": "1999-09-15"
   },
   "Jaron Pierre Jr.": {
    "aucune": true,
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
    "portrait": null,
    "pv": 3
   },
@@ -7497,13 +7518,13 @@
   },
   "Jase Richardson": {
    "aucune": true,
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
    "portrait": null,
    "pv": 3
   },
   "Jayden Quaintance": {
    "aucune": true,
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
    "portrait": null,
    "pv": 3
   },
@@ -7886,7 +7907,8 @@
   },
   "Jevon Carter": {
    "aucune": true,
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
+   "ne": "1995-09-14",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Jevon_Carter_2022.jpg/500px-Jevon_Carter_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Jevon_Carter_2022.jpg",
@@ -7900,8 +7922,7 @@
     "credit": "Photo : All-Pro Reels, CC BY-SA 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
-   "pv": 3,
-   "ne": "1995-09-14"
+   "pv": 3
   },
   "Jimmy Butler": {
    "joueur": "Jimmy Butler",
@@ -8214,6 +8235,12 @@
    },
    "pv": 3,
    "ne": "1994-03-16"
+  },
+  "John Collins": {
+   "aucune": true,
+   "verifie": "2026-12-27",
+   "portrait": null,
+   "pv": 3
   },
   "John Ukomadu": {
    "aucune": true,
@@ -8795,7 +8822,7 @@
   },
   "Joshua Jefferson": {
    "aucune": true,
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
    "portrait": null,
    "pv": 3
   },
@@ -8932,7 +8959,7 @@
   },
   "Karim López": {
    "aucune": true,
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
    "portrait": null,
    "pv": 3
   },
@@ -9593,7 +9620,7 @@
   },
   "Kingston Flemings": {
    "aucune": true,
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
    "portrait": null,
    "pv": 3
   },
@@ -10172,7 +10199,7 @@
   },
   "Lajae Jones": {
    "aucune": true,
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
    "portrait": null,
    "pv": 3
   },
@@ -10197,7 +10224,8 @@
   },
   "Lauri Markkanen": {
    "aucune": true,
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
+   "ne": "1997-05-22",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Lauri_Markkanen%2C_Cavaliers_vs_Rockets_on_December_15%2C_2021_%28cropped%29.jpg/500px-Lauri_Markkanen%2C_Cavaliers_vs_Rockets_on_December_15%2C_2021_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Lauri_Markkanen,_Cavaliers_vs_Rockets_on_December_15,_2021_(cropped).jpg",
@@ -10211,8 +10239,7 @@
     "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
-   "pv": 3,
-   "ne": "1997-05-22"
+   "pv": 3
   },
   "LeBron James": {
    "joueur": "LeBron James",
@@ -10940,13 +10967,14 @@
   },
   "Malique Lewis": {
    "aucune": true,
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
    "portrait": null,
    "pv": 3
   },
   "Marcus Morris Sr.": {
    "aucune": true,
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
+   "ne": "1989-09-02",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Marcus_Morris.jpg/500px-Marcus_Morris.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Marcus_Morris.jpg",
@@ -10960,8 +10988,7 @@
     "credit": "Photo : rrescot, CC BY 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
-   "pv": 3,
-   "ne": "1989-09-02"
+   "pv": 3
   },
   "Marcus Smart": {
    "joueur": "Marcus Smart",
@@ -11368,7 +11395,7 @@
   },
   "Meleek Thomas": {
    "aucune": true,
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
    "portrait": null,
    "pv": 3
   },
@@ -11581,7 +11608,7 @@
   },
   "Mohamed Diawara": {
    "aucune": true,
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
    "portrait": null,
    "pv": 3
   },
@@ -12172,7 +12199,8 @@
   },
   "Nickeil Alexander-Walker": {
    "aucune": true,
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
+   "ne": "1998-09-02",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Nickeil_Alexander-Walker.jpg/500px-Nickeil_Alexander-Walker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Nickeil_Alexander-Walker.jpg",
@@ -12186,12 +12214,12 @@
     "credit": "Photo : SneakinDeacon from New River Valley, Va, United States, CC BY-SA 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
-   "pv": 3,
-   "ne": "1998-09-02"
+   "pv": 3
   },
   "Nicolas Batum": {
    "aucune": true,
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
+   "ne": "1988-12-14",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Nicolas_Batum_2012.jpg/500px-Nicolas_Batum_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Nicolas_Batum_2012.jpg",
@@ -12205,8 +12233,7 @@
     "credit": "Photo : Georges Biard, CC BY-SA 3.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
-   "pv": 3,
-   "ne": "1988-12-14"
+   "pv": 3
   },
   "Nikola Jokic": {
    "joueur": "Nikola Jokic",
@@ -12394,7 +12421,8 @@
   },
   "Nikola Jović": {
    "aucune": true,
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
+   "ne": "2003-06-09",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Nikola-Jovic-2024.jpg/500px-Nikola-Jovic-2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Nikola-Jovic-2024.jpg",
@@ -12408,8 +12436,7 @@
     "credit": "Photo : Košarkaški savez Srbije, CC BY-SA 3.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
-   "pv": 3,
-   "ne": "2003-06-09"
+   "pv": 3
   },
   "Nikola Topic": {
    "aucune": true,
@@ -12918,7 +12945,8 @@
   },
   "Ochai Agbaji": {
    "aucune": true,
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
+   "ne": "2000-04-20",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Ochai_Agbaji.png/500px-Ochai_Agbaji.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Ochai_Agbaji.png",
@@ -12932,8 +12960,7 @@
     "credit": "Photo : Hoop District, CC BY 3.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
-   "pv": 3,
-   "ne": "2000-04-20"
+   "pv": 3
   },
   "Onyeka Okongwu": {
    "joueur": "Onyeka Okongwu",
@@ -13013,7 +13040,8 @@
   },
   "Otega Oweh": {
    "aucune": true,
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
+   "ne": "2003-06-21",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Otega_Oweh_%28250714-Z-OO829-1196%29_%28cropped%29.jpg/500px-Otega_Oweh_%28250714-Z-OO829-1196%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Otega_Oweh_(250714-Z-OO829-1196)_(cropped).jpg",
@@ -13027,8 +13055,7 @@
     "credit": "Photo : Sgt. 1st Class Benjamin Crane, Public domain, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
-   "pv": 3,
-   "ne": "2003-06-21"
+   "pv": 3
   },
   "Ousmane Dieng": {
    "joueur": "Ousmane Dieng",
@@ -13082,7 +13109,8 @@
   },
   "Pacôme Dadiet": {
    "aucune": true,
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
+   "ne": "2005-07-27",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/2023-10-07_ratiopharm_Ulm_gegen_ALBA_Berlin_%28Basketball-Bundesliga_2023-24%29_by_Sandro_Halank%E2%80%93067.jpg/500px-2023-10-07_ratiopharm_Ulm_gegen_ALBA_Berlin_%28Basketball-Bundesliga_2023-24%29_by_Sandro_Halank%E2%80%93067.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:2023-10-07_ratiopharm_Ulm_gegen_ALBA_Berlin_(Basketball-Bundesliga_2023-24)_by_Sandro_Halank%E2%80%93067.jpg",
@@ -13096,8 +13124,7 @@
     "credit": "Photo : Sandro Halank, Wikimedia Commons, CC BY-SA 4.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
-   "pv": 3,
-   "ne": "2005-07-27"
+   "pv": 3
   },
   "Paolo Banchero": {
    "aucune": true,
@@ -13369,22 +13396,10 @@
   },
   "Quentin Grimes": {
    "aucune": true,
-   "verifie": "2026-12-20",
-   "portrait": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Quentin_Grimes_%28cropped%29.jpg/500px-Quentin_Grimes_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "lien": "https://commons.wikimedia.org/wiki/File:Quentin_Grimes_(cropped).jpg",
-    "auteur": "Gamecock Central",
-    "licence": "CC BY 2.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
-    "titre": "File:Quentin Grimes (cropped).jpg",
-    "wikidata": "Q55138272",
-    "v": 2,
-    "alt": "Portrait de Quentin Grimes",
-    "credit": "Photo : Gamecock Central, CC BY 2.0, via Wikimedia Commons",
-    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
-   },
-   "pv": 3,
-   "ne": "2000-05-08"
+   "verifie": "2026-12-27",
+   "ne": "2000-05-08",
+   "portrait": null,
+   "pv": 3
   },
   "Quenton Jackson": {
    "aucune": true,
@@ -14113,6 +14128,25 @@
    "pv": 3,
    "ne": "2002-07-03"
   },
+  "Sam Hauser": {
+   "aucune": true,
+   "verifie": "2026-12-27",
+   "portrait": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Sam_Hauser_2022.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "lien": "https://commons.wikimedia.org/wiki/File:Sam_Hauser_2022.png",
+    "auteur": "Boston Celtics",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "titre": "File:Sam Hauser 2022.png",
+    "wikidata": "Q90729622",
+    "v": 2,
+    "alt": "Portrait de Sam Hauser",
+    "credit": "Photo : Boston Celtics, CC BY 3.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3,
+   "ne": "1997-12-08"
+  },
   "Sam Merrill": {
    "joueur": "Sam Merrill",
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Sam_Merrill.jpg/1280px-Sam_Merrill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -14540,6 +14574,25 @@
    "pv": 3,
    "ne": "1998-07-12"
   },
+  "Sion James": {
+   "aucune": true,
+   "verifie": "2026-12-27",
+   "portrait": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Duke_at_UNC%2C_Mar_2025%2C_James.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "lien": "https://commons.wikimedia.org/wiki/File:Duke_at_UNC,_Mar_2025,_James.jpg",
+    "auteur": "Hameltion",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "titre": "File:Duke at UNC, Mar 2025, James.jpg",
+    "wikidata": "Q106818165",
+    "v": 2,
+    "alt": "Portrait de Sion James",
+    "credit": "Photo : Hameltion, CC0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3,
+   "ne": "2002-12-04"
+  },
   "Spencer Jones": {
    "verifie": "2026-12-12",
    "av": 2,
@@ -14781,7 +14834,8 @@
   },
   "Tarris Reed Jr.": {
    "aucune": true,
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
+   "ne": "2003-08-05",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Tarris_Reed.jpg/500px-Tarris_Reed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Tarris_Reed.jpg",
@@ -14795,8 +14849,26 @@
     "credit": "Photo : MGoBlog, CC BY 4.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
+   "pv": 3
+  },
+  "Taylor Hendricks": {
+   "aucune": true,
+   "verifie": "2026-12-27",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Taylor_Hendricks_Jan_14_2026.jpg/500px-Taylor_Hendricks_Jan_14_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Taylor_Hendricks_Jan_14_2026.jpg",
+    "auteur": "Brady Saylor",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "titre": "File:Taylor Hendricks Jan 14 2026.jpg",
+    "wikidata": "Q116186160",
+    "v": 2,
+    "alt": "Portrait de Taylor Hendricks",
+    "credit": "Photo : Brady Saylor, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
    "pv": 3,
-   "ne": "2003-08-05"
+   "ne": "2003-11-22"
   },
   "Taylor Jenkins": {
    "aucune": true,
@@ -14887,7 +14959,7 @@
   },
   "Tobi Lawal": {
    "aucune": true,
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
    "portrait": null,
    "pv": 3
   },
@@ -15246,13 +15318,13 @@
   },
   "Trey Kaufman-Renn": {
    "aucune": true,
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
    "portrait": null,
    "pv": 3
   },
   "Trey Murphy III": {
    "aucune": true,
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
    "portrait": null,
    "pv": 3
   },
@@ -15457,7 +15529,7 @@
   },
   "Tyler Nickel": {
    "aucune": true,
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
    "portrait": null,
    "pv": 3
   },
@@ -15605,7 +15677,7 @@
   },
   "Ugonna Onyenso": {
    "aucune": true,
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
    "portrait": null,
    "pv": 3
   },
@@ -15974,9 +16046,41 @@
   },
   "Wendell Carter Jr.": {
    "aucune": true,
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
    "portrait": null,
-   "pv": 3
+   "pv": 3,
+   "ne": "1999-04-16"
+  },
+  "Will Riley": {
+   "joueur": "Will Riley",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Will_Riley_2025_Washington_Wizards_Media_Day.jpg/1280px-Will_Riley_2025_Washington_Wizards_Media_Day.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Will_Riley_2025_Washington_Wizards_Media_Day.jpg",
+   "auteur": "All-Pro Reels",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2025-09-29",
+   "titre": "File:Will Riley 2025 Washington Wizards Media Day.jpg",
+   "alt": "Will Riley en match",
+   "credit": "Photo : All-Pro Reels, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-27",
+   "autres": [],
+   "av": 3,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Will_Riley_2025_Washington_Wizards_Media_Day.jpg/500px-Will_Riley_2025_Washington_Wizards_Media_Day.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Will_Riley_2025_Washington_Wizards_Media_Day.jpg",
+    "auteur": "All-Pro Reels",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "titre": "File:Will Riley 2025 Washington Wizards Media Day.jpg",
+    "wikidata": "Q130355819",
+    "v": 2,
+    "alt": "Portrait de Will Riley",
+    "credit": "Photo : All-Pro Reels, CC BY-SA 4.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3,
+   "ne": "2006-02-10"
   },
   "Yang Hansen": {
    "aucune": true,
@@ -16507,7 +16611,8 @@
   },
   "Zuby Ejiofor": {
    "aucune": true,
-   "verifie": "2026-12-20",
+   "verifie": "2026-12-27",
+   "ne": "2004-04-20",
    "portrait": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Zuby_Ejiofor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "lien": "https://commons.wikimedia.org/wiki/File:Zuby_Ejiofor.jpg",
@@ -16521,8 +16626,7 @@
     "credit": "Photo : Kevindudes, CC0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
-   "pv": 3,
-   "ne": "2004-04-20"
+   "pv": 3
   },
   "Zyon Pullin": {
    "joueur": "Zyon Pullin",
