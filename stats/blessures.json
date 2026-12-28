@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-28T22:37",
+ "maj": "2026-12-28T22:44",
  "source": "BALLDONTLIE",
  "joueurs": {
   "Henri Veesaar": {
@@ -58,7 +58,7 @@
    "equipe": "Dallas Mavericks",
    "etat": "absent",
    "statut": "Out",
-   "retour": "2026-12-29",
+   "retour": "2027-01-01",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -69,9 +69,14 @@
      "vu": "2026-12-27",
      "statut": "Out",
      "retour": "2026-12-29"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Out",
+     "retour": "2027-01-01"
     }
    ],
-   "depuis": "2026-12-27"
+   "depuis": "2026-12-28"
   },
   "Kristaps Porzingis": {
    "equipe": "Golden State Warriors",
