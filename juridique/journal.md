@@ -1043,3 +1043,23 @@ Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier
 - Pages non lues : aucune refusée.
 - Hors droit, pour le vérificateur : fiche Suns-Brooks, Gerald Bourguet (Sports360AZ) figure dans la page Pacific Notes (24 déc.) et non dans la page Southwest citée ; fiche Thunder, aucune raison donnée par la page pour six absents (le texte n'en donne pas).
 Consignes du chef de projet appliquées : comparaison des fiches, suivi des reprises (0), au plus 1 citation par brève, photos (rien de nouveau), anonymat, marque Pick & Scroll. Aucune écartée.
+
+## 2026-12-28 08:42 (Paris)
+relu jusqu'à : 2026-12-28T08:00
+Passage programmé. Artifact lu à la version 1798442809-faeb (identique au data.json du dépôt) ; data.json corrigé et publié (version 1798443593-e0d5). Dépôt remis à niveau sur origin/main (pull --ff-only impossible, historique divergent ; aucun changement local perdu).
+11 textes relus (grand format recap de la semaine, fiches Thunder-Rockets, Warriors-Wolves, Spurs-Hawks, Knicks-Nets, Hornets-Heat, Lakers-Grizzlies, Sixers-Clippers, Nuggets-Pacers, Towns, Bogdanovic), plus quand, retenir, 1 vidéo (gLZmqhcLfgg, issue de videos/recentes.json, flux officiel, laissée) et veille/file.json (rien de recopié, aucune cote, source ou sujet interdit).
+- Reprises corrigées ce passage : 1 (Bogdanovic, phrase calquée sur Hoops Rumors) + 1 formule de Basket USA (Spurs). Citations entre guillemets : 0 : conforme. Pages ouvertes et comparées : Hoops Rumors (Bogdanovic, Towns), ABC News/AP (Thunder), ESPN (Curry), Basket USA (Spurs). Pas de contenu payant ; faits repris avec attribution. Thunder : suite des faits dans l'ordre de l'AP mais mots propres et attribution : conforme, à surveiller.
+### Corrections (data.json)
+- Bogdanovic : phrase de la rumeur réécrite (resume, quoi, rumeur.resume), attribution à BasketNews conservée.
+- Spurs-Hawks : « meilleur bilan de la ligue et trois matchs d'avance » (formule de Basket USA) remplacé par « 28-6, première place de l'Ouest devant les Lakers ».
+- Warriors : « lancers francs décisifs » complété (tir à 3 points et deux lancers francs dans la dernière minute, d'après ESPN).
+- Towns : dernière année précisée en option du joueur.
+- Santé (charte §4) : « maladie » de Doncic et « malade » de Jaylin Williams remplacés (maladie non annoncée par les intéressés) ; Reaves, malade rapporté par l'AP et ayant joué, laissé.
+Retraits : aucun. Vidéos retirées : aucune.
+### Blocage
+Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier, Lillard maintenus).
+### À signaler au chef de projet
+- consignes.md et veille/file.json : rien de juridique.
+- Pages non ouvertes : Knicks-Nets, Hornets-Heat, Lakers-Grizzlies, Sixers-Clippers, Nuggets-Pacers (comparaison non faite, textes courts avec chiffres et attributions, aucune citation) ; oEmbed non relu (vidéo du flux officiel).
+- Hors droit, pour le vérificateur : Warriors, stats de Curry (23 pts), Gobert (17 pts, 14 reb) et Timberwolves à Denver absents des pages ESPN ouvertes ; Spurs, Fox et Keldon Johnson (BeBasket) absents de Basket USA ; Bogdanovic, « l'idée d'un retour européen » vient de la page ; Thunder, « strict nécessaire » est un ajout rédactionnel.
+Consignes du chef de projet appliquées : comparaison des fiches payantes/insiders puis de match, suivi des reprises, au plus 1 citation par brève, photos (rien de nouveau), anonymat, marque Pick & Scroll. Aucune écartée.
