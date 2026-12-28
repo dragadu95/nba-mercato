@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-28T18:49",
+ "maj": "2026-12-28T21:24",
  "source": "BALLDONTLIE",
  "joueurs": {
   "Henri Veesaar": {
@@ -396,7 +396,7 @@
    "equipe": "Orlando Magic",
    "etat": "absent",
    "statut": "Out",
-   "retour": "2026-12-29",
+   "retour": "2027-01-05",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -407,9 +407,14 @@
      "vu": "2026-12-27",
      "statut": "Out",
      "retour": "2026-12-29"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Out",
+     "retour": "2027-01-05"
     }
    ],
-   "depuis": "2026-12-27"
+   "depuis": "2026-12-28"
   },
   "Cason Wallace": {
    "equipe": "Oklahoma City Thunder",
@@ -795,7 +800,7 @@
    "equipe": "Memphis Grizzlies",
    "etat": "absent",
    "statut": "Out",
-   "retour": "2027-01-03",
+   "retour": "2027-01-05",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -806,9 +811,14 @@
      "vu": "2026-12-27",
      "statut": "Out",
      "retour": "2027-01-03"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Out",
+     "retour": "2027-01-05"
     }
    ],
-   "depuis": "2026-12-27"
+   "depuis": "2026-12-28"
   },
   "Keldon Johnson": {
    "equipe": "San Antonio Spurs",
@@ -909,7 +919,7 @@
    "equipe": "Orlando Magic",
    "etat": "absent",
    "statut": "Out",
-   "retour": "2026-12-29",
+   "retour": "2026-12-31",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -920,9 +930,14 @@
      "vu": "2026-12-27",
      "statut": "Out",
      "retour": "2026-12-29"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Out",
+     "retour": "2026-12-31"
     }
    ],
-   "depuis": "2026-12-27"
+   "depuis": "2026-12-28"
   },
   "Jalen Johnson": {
    "equipe": "Atlanta Hawks",
@@ -947,7 +962,7 @@
    "equipe": "Dallas Mavericks",
    "etat": "absent",
    "statut": "Out",
-   "retour": "2026-12-29",
+   "retour": "2027-01-01",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -958,9 +973,14 @@
      "vu": "2026-12-27",
      "statut": "Out",
      "retour": "2026-12-29"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Out",
+     "retour": "2027-01-01"
     }
    ],
-   "depuis": "2026-12-27"
+   "depuis": "2026-12-28"
   },
   "Karim López": {
    "equipe": "Memphis Grizzlies",
@@ -1161,7 +1181,7 @@
    "equipe": "Toronto Raptors",
    "etat": "absent",
    "statut": "Out",
-   "retour": "2026-12-30",
+   "retour": "2027-01-05",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -1172,9 +1192,14 @@
      "vu": "2026-12-27",
      "statut": "Out",
      "retour": "2026-12-30"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Out",
+     "retour": "2027-01-05"
     }
    ],
-   "depuis": "2026-12-27"
+   "depuis": "2026-12-28"
   },
   "Keegan Murray": {
    "equipe": "Sacramento Kings",
@@ -1408,7 +1433,7 @@
    "equipe": "Minnesota Timberwolves",
    "etat": "absent",
    "statut": "Out",
-   "retour": "2026-12-28",
+   "retour": "2026-12-31",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -1419,9 +1444,14 @@
      "vu": "2026-12-27",
      "statut": "Out",
      "retour": "2026-12-28"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Out",
+     "retour": "2026-12-31"
     }
    ],
-   "depuis": "2026-12-27"
+   "depuis": "2026-12-28"
   },
   "Leaky Black": {
    "equipe": "Sacramento Kings",
@@ -1447,29 +1477,10 @@
    ],
    "depuis": "2026-12-28"
   },
-  "Patrick Williams": {
-   "equipe": "Chicago Bulls",
-   "etat": "incertain",
-   "statut": "Day-To-Day",
-   "retour": "2026-12-29",
-   "historique": [
-    {
-     "vu": "2026-12-27",
-     "statut": "Day-To-Day",
-     "retour": ""
-    },
-    {
-     "vu": "2026-12-27",
-     "statut": "Day-To-Day",
-     "retour": "2026-12-29"
-    }
-   ],
-   "depuis": "2026-12-27"
-  },
   "Jase Richardson": {
    "equipe": "Orlando Magic",
-   "etat": "absent",
-   "statut": "Out",
+   "etat": "incertain",
+   "statut": "Questionable",
    "retour": "2026-12-29",
    "historique": [
     {
@@ -1481,9 +1492,14 @@
      "vu": "2026-12-27",
      "statut": "Out",
      "retour": "2026-12-29"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Questionable",
+     "retour": "2026-12-29"
     }
    ],
-   "depuis": "2026-12-27"
+   "depuis": "2026-12-28"
   },
   "Jamison Battle": {
    "equipe": "Toronto Raptors",
@@ -1612,9 +1628,9 @@
   },
   "Nah'Shon Hyland": {
    "equipe": "Minnesota Timberwolves",
-   "etat": "incertain",
-   "statut": "Day-To-Day",
-   "retour": "2026-12-28",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2026-12-31",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -1630,48 +1646,39 @@
      "vu": "2026-12-28",
      "statut": "Day-To-Day",
      "retour": "2026-12-28"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Out",
+     "retour": "2026-12-31"
     }
    ],
    "depuis": "2026-12-28"
   },
   "Jonathan Kuminga": {
    "equipe": "Minnesota Timberwolves",
-   "etat": "incertain",
-   "statut": "Day-To-Day",
-   "retour": "2026-12-28",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2026-12-31",
    "historique": [
     {
      "vu": "2026-12-28",
      "statut": "Day-To-Day",
      "retour": "2026-12-28"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Out",
+     "retour": "2026-12-31"
     }
    ],
    "depuis": "2026-12-28"
-  },
-  "DeMar DeRozan": {
-   "equipe": "Denver Nuggets",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "2027-01-02",
-   "historique": [
-    {
-     "vu": "2026-12-27",
-     "statut": "Out",
-     "retour": ""
-    },
-    {
-     "vu": "2026-12-27",
-     "statut": "Out",
-     "retour": "2027-01-02"
-    }
-   ],
-   "depuis": "2026-12-27"
   },
   "Spencer Jones": {
    "equipe": "Denver Nuggets",
    "etat": "absent",
    "statut": "Out",
-   "retour": "2026-12-28",
+   "retour": "2026-12-31",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -1682,14 +1689,19 @@
      "vu": "2026-12-27",
      "statut": "Out",
      "retour": "2026-12-28"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Out",
+     "retour": "2026-12-31"
     }
    ],
-   "depuis": "2026-12-27"
+   "depuis": "2026-12-28"
   },
   "Rui Hachimura": {
    "equipe": "Denver Nuggets",
    "etat": "incertain",
-   "statut": "Day-To-Day",
+   "statut": "Doubtful",
    "retour": "2026-12-28",
    "historique": [
     {
@@ -1710,6 +1722,11 @@
     {
      "vu": "2026-12-28",
      "statut": "Day-To-Day",
+     "retour": "2026-12-28"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Doubtful",
      "retour": "2026-12-28"
     }
    ],
@@ -1765,8 +1782,8 @@
   },
   "Jaylen Clark": {
    "equipe": "Minnesota Timberwolves",
-   "etat": "incertain",
-   "statut": "Day-To-Day",
+   "etat": "absent",
+   "statut": "Out",
    "retour": "2026-12-28",
    "historique": [
     {
@@ -1782,6 +1799,11 @@
     {
      "vu": "2026-12-28",
      "statut": "Day-To-Day",
+     "retour": "2026-12-28"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Out",
      "retour": "2026-12-28"
     }
    ],
@@ -1813,8 +1835,8 @@
   },
   "Kyle Kuzma": {
    "equipe": "Milwaukee Bucks",
-   "etat": "absent",
-   "statut": "Out",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
    "retour": "2026-12-29",
    "historique": [
     {
@@ -1826,9 +1848,14 @@
      "vu": "2026-12-27",
      "statut": "Out",
      "retour": "2026-12-29"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Day-To-Day",
+     "retour": "2026-12-29"
     }
    ],
-   "depuis": "2026-12-27"
+   "depuis": "2026-12-28"
   },
   "Victor Wembanyama": {
    "equipe": "San Antonio Spurs",
@@ -1922,30 +1949,6 @@
      "vu": "2026-12-28",
      "statut": "Day-To-Day",
      "retour": "2026-12-29"
-    }
-   ],
-   "depuis": "2026-12-28"
-  },
-  "Donte DiVincenzo": {
-   "equipe": "Minnesota Timberwolves",
-   "etat": "incertain",
-   "statut": "Day-To-Day",
-   "retour": "2026-12-28",
-   "historique": [
-    {
-     "vu": "2026-12-27",
-     "statut": "Out",
-     "retour": ""
-    },
-    {
-     "vu": "2026-12-27",
-     "statut": "Out",
-     "retour": "2026-12-28"
-    },
-    {
-     "vu": "2026-12-28",
-     "statut": "Day-To-Day",
-     "retour": "2026-12-28"
     }
    ],
    "depuis": "2026-12-28"
@@ -2587,6 +2590,114 @@
     }
    ],
    "depuis": "2026-12-28"
+  },
+  "Zack Austin": {
+   "equipe": "Cleveland Cavaliers",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-28",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-28"
+  },
+  "Norchad Omier": {
+   "equipe": "Cleveland Cavaliers",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-28",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-28"
+  },
+  "Ernest Udeh, Jr.": {
+   "equipe": "Cleveland Cavaliers",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-28",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-28"
+  },
+  "DeMar DeRozan": {
+   "equipe": "Denver Nuggets",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-27",
+     "statut": "Out",
+     "retour": ""
+    },
+    {
+     "vu": "2026-12-27",
+     "statut": "Out",
+     "retour": "2027-01-02"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-28"
+  },
+  "Tobe Awaka": {
+   "equipe": "Chicago Bulls",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-28",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-28"
+  },
+  "Nicolas Claxton": {
+   "equipe": "Chicago Bulls",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "2026-12-29",
+   "historique": [
+    {
+     "vu": "2026-12-28",
+     "statut": "Questionable",
+     "retour": "2026-12-29"
+    }
+   ],
+   "depuis": "2026-12-28"
+  },
+  "Jaylin Sellers": {
+   "equipe": "Chicago Bulls",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-28",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-28"
   }
  },
  "sortis": {
@@ -2815,51 +2926,6 @@
    "depuis": "2026-12-28",
    "sorti": "2026-12-28"
   },
-  "Zack Austin": {
-   "equipe": "Cleveland Cavaliers",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-27",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-27",
-   "sorti": "2026-12-28"
-  },
-  "Norchad Omier": {
-   "equipe": "Cleveland Cavaliers",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-27",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-27",
-   "sorti": "2026-12-28"
-  },
-  "Ernest Udeh, Jr.": {
-   "equipe": "Cleveland Cavaliers",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-27",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-27",
-   "sorti": "2026-12-28"
-  },
   "Jonathan Mogbo": {
    "equipe": "Sacramento Kings",
    "etat": "absent",
@@ -3073,6 +3139,51 @@
     }
    ],
    "depuis": "2026-12-27",
+   "sorti": "2026-12-28"
+  },
+  "Patrick Williams": {
+   "equipe": "Chicago Bulls",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
+   "retour": "2026-12-29",
+   "historique": [
+    {
+     "vu": "2026-12-27",
+     "statut": "Day-To-Day",
+     "retour": ""
+    },
+    {
+     "vu": "2026-12-27",
+     "statut": "Day-To-Day",
+     "retour": "2026-12-29"
+    }
+   ],
+   "depuis": "2026-12-27",
+   "sorti": "2026-12-28"
+  },
+  "Donte DiVincenzo": {
+   "equipe": "Minnesota Timberwolves",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
+   "retour": "2026-12-28",
+   "historique": [
+    {
+     "vu": "2026-12-27",
+     "statut": "Out",
+     "retour": ""
+    },
+    {
+     "vu": "2026-12-27",
+     "statut": "Out",
+     "retour": "2026-12-28"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Day-To-Day",
+     "retour": "2026-12-28"
+    }
+   ],
+   "depuis": "2026-12-28",
    "sorti": "2026-12-28"
   }
  }
