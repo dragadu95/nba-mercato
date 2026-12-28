@@ -1134,3 +1134,28 @@ vérifié jusqu'à : 2026-12-27T21:55
 
 ### Lectures refusées
 - Aucune. Note : date du match Thunder-Rockets ambiguë dans la page Basket USA (« ce soir », 24 h après Noël) ; calendrier des diffuseurs la place le 27, laissée.
+
+## 2026-12-28 10:57
+vérifié jusqu'à : 2026-12-28T08:00
+
+11 textes examinés (recap de la semaine, Thunder-Rockets, Warriors-Wolves, Spurs-Hawks, Knicks-Nets, Hornets-Heat, Lakers-Grizzlies, Sixers-Clippers, Nuggets-Pacers, Towns, Bogdanovic), environ 150 faits. Retenir : 4 lignes conformes. Absence de Curry : forfait annoncé par ESPN, laissée. Vidéo gLZmqhcLfgg déjà dans videos/recentes.json ; diffuseurs inchangés (Heat à Dallas le 29 cohérent). Consignes du chef de projet : appliquées ; aucune écartée.
+
+### À signaler au rédacteur
+- Ne pas citer une page sans rapport avec le fait (Yahoo Hornets-Heat sous Sixers-Clippers) ; ne pas donner de scores de quart-temps ou de bilans absents des pages ; ne pas confondre une série contre un adversaire (4 défaites de suite contre Denver) et une série générale ; vérifier le lieu des matchs (Heat-Bulls non confirmé).
+
+### Corrections
+- Thunder-Rockets : « les remplaçants » ont réussi 11 de 14 à 3 points -> « le Thunder » (AP, équipe entière).
+- Lakers-Grizzlies : retirés 57-49 à la mi-temps, 3e quart-temps 36-16, bilan Memphis 22-12 (absents des pages) ; remplacés par « menés de dix points », série de 27-5 (Fox/AP) ; source Bleacher Report (page non lue) retirée, Wire Report ajouté.
+- Sixers-Clippers : Clippers « reçoivent » Indiana -> « vont à Indiana » (Wire Report) ; « six défaites en sept matchs » (NBC dit sept ou huit) -> « série de défaites » ; « et l'AP » retiré ; source Yahoo Hornets-Heat (hors sujet) retirée.
+- Nuggets-Pacers : « quatrième défaite » (Indiana) -> quatre défaites de suite contre Denver (page des Pacers) ; 21 pertes de balle « record de la saison » -> égale le pire total de la saison.
+- Hornets-Heat : « 143-110 à Chicago » -> « contre Chicago » (lieu absent des pages).
+- Recap : « les remplaçants » ont mené de 20 -> « le Thunder » ; « en difficulté à New York selon Basket USA » retiré (absent) ; « à Chicago » retiré ; Bleacher Report -> Wire Report (24-8) ; « après Noël » -> « à Noël » pour les 11 victoires de Boston.
+
+### Retraits
+- Aucun texte retiré.
+
+### Confirmés
+- Thunder 119-102 à Houston, McCain 29, Topic 20, Stirtz 19/8, Sengun 36/18, 48-15 banc (AP, ESPN) ; Warriors 105-104, Lendeborg 28/11/4, Curry genou droit, IRM, 14e match manqué (ESPN, AP) ; Spurs 132-96, 65-41, Harper 26, Castle 24, Bryant 21, 28-6 (Basket USA, BeBasket) ; Knicks 115-106 (Nets menaient 60-56 à la pause), 21-2, Brunson/Bridges 27, 16-16, Shamet (AP/ESPN, Hoops Rumors) ; Hornets 129-123, remontée de 22, Miller 33, 70-29, Giannis 27/10 (AP, site du Heat) ; Lakers 110-98, Reaves 40, Grimes 23 (AP, Wire Report) ; Sixers 119-117, Maxey 39, Embiid 16/10 (Wire Report, NBC Philadelphie) ; Nuggets 125-102, Murray 38, Jokic 24/7/12, 205 triple-doubles (Pacers) ; Towns 220 M$, 61 M$ (Hoops Rumors) ; Bogdanovic 11,7 min (Hoops Rumors) ; recap : Celtics 131-85 à Boston, 11e victoire (ESPN), Sixers 126-104 (AP), Spurs-Knicks 93-91 et 19/22 lancers (AP), Pistons 104-97, Jazz 122-117, Kings 4-26.
+
+### Lectures refusées
+- Aucune (ESPN, AP, Hoops Rumors, Basket USA, BeBasket, NBA.com lus). Recherches avec filtre de domaine rejetées par le serveur pour 4 requêtes, refaites avec succès autrement.
