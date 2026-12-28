@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-28T22:44",
+ "maj": "2026-12-28T23:30",
  "source": "BALLDONTLIE",
  "joueurs": {
   "Henri Veesaar": {
@@ -39,7 +39,7 @@
    "equipe": "Charlotte Hornets",
    "etat": "absent",
    "statut": "Out",
-   "retour": "2026-12-29",
+   "retour": "2026-12-31",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -50,9 +50,14 @@
      "vu": "2026-12-27",
      "statut": "Out",
      "retour": "2026-12-29"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Out",
+     "retour": "2026-12-31"
     }
    ],
-   "depuis": "2026-12-27"
+   "depuis": "2026-12-28"
   },
   "Dereck Lively II": {
    "equipe": "Dallas Mavericks",
@@ -182,7 +187,7 @@
    "equipe": "Orlando Magic",
    "etat": "absent",
    "statut": "Out",
-   "retour": "2026-12-29",
+   "retour": "2027-01-05",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -193,9 +198,14 @@
      "vu": "2026-12-27",
      "statut": "Out",
      "retour": "2026-12-29"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Out",
+     "retour": "2027-01-05"
     }
    ],
-   "depuis": "2026-12-27"
+   "depuis": "2026-12-28"
   },
   "Izaiyah Nelson": {
    "equipe": "Orlando Magic",
@@ -651,8 +661,8 @@
   },
   "CJ McCollum": {
    "equipe": "Atlanta Hawks",
-   "etat": "absent",
-   "statut": "Out",
+   "etat": "incertain",
+   "statut": "Questionable",
    "retour": "2026-12-29",
    "historique": [
     {
@@ -664,9 +674,14 @@
      "vu": "2026-12-27",
      "statut": "Out",
      "retour": "2026-12-29"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Questionable",
+     "retour": "2026-12-29"
     }
    ],
-   "depuis": "2026-12-27"
+   "depuis": "2026-12-28"
   },
   "Nolan Traoré": {
    "equipe": "Brooklyn Nets",
@@ -996,7 +1011,7 @@
    "equipe": "Memphis Grizzlies",
    "etat": "absent",
    "statut": "Out",
-   "retour": "2026-12-29",
+   "retour": "2027-01-02",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -1007,9 +1022,14 @@
      "vu": "2026-12-27",
      "statut": "Out",
      "retour": "2026-12-29"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Out",
+     "retour": "2027-01-02"
     }
    ],
-   "depuis": "2026-12-27"
+   "depuis": "2026-12-28"
   },
   "Jaime Jaquez Jr.": {
    "equipe": "Milwaukee Bucks",
@@ -1356,8 +1376,8 @@
   },
   "Isaiah Jackson": {
    "equipe": "LA Clippers",
-   "etat": "absent",
-   "statut": "Out",
+   "etat": "incertain",
+   "statut": "Questionable",
    "retour": "2026-12-29",
    "historique": [
     {
@@ -1369,9 +1389,14 @@
      "vu": "2026-12-27",
      "statut": "Out",
      "retour": "2026-12-29"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Questionable",
+     "retour": "2026-12-29"
     }
    ],
-   "depuis": "2026-12-27"
+   "depuis": "2026-12-28"
   },
   "Jalen Smith": {
    "equipe": "Chicago Bulls",
@@ -1413,8 +1438,8 @@
   },
   "Moussa Diabaté": {
    "equipe": "Charlotte Hornets",
-   "etat": "absent",
-   "statut": "Out",
+   "etat": "incertain",
+   "statut": "Probable",
    "retour": "2026-12-29",
    "historique": [
     {
@@ -1426,9 +1451,14 @@
      "vu": "2026-12-27",
      "statut": "Out",
      "retour": "2026-12-29"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Probable",
+     "retour": "2026-12-29"
     }
    ],
-   "depuis": "2026-12-27"
+   "depuis": "2026-12-28"
   },
   "Jaylon Tyson": {
    "equipe": "Cleveland Cavaliers",
@@ -1566,8 +1596,8 @@
   },
   "Coby White": {
    "equipe": "Charlotte Hornets",
-   "etat": "incertain",
-   "statut": "Day-To-Day",
+   "etat": "absent",
+   "statut": "Out",
    "retour": "2026-12-29",
    "historique": [
     {
@@ -1583,6 +1613,11 @@
     {
      "vu": "2026-12-28",
      "statut": "Day-To-Day",
+     "retour": "2026-12-29"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Out",
      "retour": "2026-12-29"
     }
    ],
@@ -1620,7 +1655,7 @@
   "Darius Garland": {
    "equipe": "LA Clippers",
    "etat": "incertain",
-   "statut": "Day-To-Day",
+   "statut": "Questionable",
    "retour": "2026-12-29",
    "historique": [
     {
@@ -1641,6 +1676,11 @@
     {
      "vu": "2026-12-28",
      "statut": "Day-To-Day",
+     "retour": "2026-12-29"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Questionable",
      "retour": "2026-12-29"
     }
    ],
@@ -1703,7 +1743,7 @@
    "equipe": "Denver Nuggets",
    "etat": "absent",
    "statut": "Out",
-   "retour": "2026-12-31",
+   "retour": "2027-01-05",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -1719,6 +1759,11 @@
      "vu": "2026-12-28",
      "statut": "Out",
      "retour": "2026-12-31"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Out",
+     "retour": "2027-01-05"
     }
    ],
    "depuis": "2026-12-28"
@@ -2034,7 +2079,7 @@
   "Naz Reid": {
    "equipe": "Charlotte Hornets",
    "etat": "incertain",
-   "statut": "Day-To-Day",
+   "statut": "Probable",
    "retour": "2026-12-29",
    "historique": [
     {
@@ -2050,6 +2095,11 @@
     {
      "vu": "2026-12-28",
      "statut": "Day-To-Day",
+     "retour": "2026-12-29"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Probable",
      "retour": "2026-12-29"
     }
    ],
@@ -2140,7 +2190,7 @@
   "Corey Kispert": {
    "equipe": "Atlanta Hawks",
    "etat": "incertain",
-   "statut": "Day-To-Day",
+   "statut": "Questionable",
    "retour": "2026-12-29",
    "historique": [
     {
@@ -2157,58 +2207,10 @@
      "vu": "2026-12-28",
      "statut": "Day-To-Day",
      "retour": "2026-12-29"
-    }
-   ],
-   "depuis": "2026-12-28"
-  },
-  "Johnny Furphy": {
-   "equipe": "Indiana Pacers",
-   "etat": "incertain",
-   "statut": "Day-To-Day",
-   "retour": "2026-12-29",
-   "historique": [
+    },
     {
-     "vu": "2026-12-27",
+     "vu": "2026-12-28",
      "statut": "Questionable",
-     "retour": ""
-    },
-    {
-     "vu": "2026-12-27",
-     "statut": "Questionable",
-     "retour": "2026-12-27"
-    },
-    {
-     "vu": "2026-12-28",
-     "statut": "Out",
-     "retour": "2026-12-29"
-    },
-    {
-     "vu": "2026-12-28",
-     "statut": "Day-To-Day",
-     "retour": "2026-12-29"
-    }
-   ],
-   "depuis": "2026-12-28"
-  },
-  "Aaron Nesmith": {
-   "equipe": "Indiana Pacers",
-   "etat": "incertain",
-   "statut": "Day-To-Day",
-   "retour": "2026-12-29",
-   "historique": [
-    {
-     "vu": "2026-12-27",
-     "statut": "Out",
-     "retour": ""
-    },
-    {
-     "vu": "2026-12-27",
-     "statut": "Out",
-     "retour": "2026-12-29"
-    },
-    {
-     "vu": "2026-12-28",
-     "statut": "Day-To-Day",
      "retour": "2026-12-29"
     }
    ],
@@ -2217,7 +2219,7 @@
   "Pascal Siakam": {
    "equipe": "Indiana Pacers",
    "etat": "incertain",
-   "statut": "Day-To-Day",
+   "statut": "Questionable",
    "retour": "2026-12-29",
    "historique": [
     {
@@ -2233,6 +2235,11 @@
     {
      "vu": "2026-12-28",
      "statut": "Day-To-Day",
+     "retour": "2026-12-29"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Questionable",
      "retour": "2026-12-29"
     }
    ],
@@ -2347,34 +2354,10 @@
    ],
    "depuis": "2026-12-28"
   },
-  "Brandon Ingram": {
-   "equipe": "LA Clippers",
-   "etat": "incertain",
-   "statut": "Day-To-Day",
-   "retour": "2026-12-29",
-   "historique": [
-    {
-     "vu": "2026-12-27",
-     "statut": "Out",
-     "retour": ""
-    },
-    {
-     "vu": "2026-12-27",
-     "statut": "Out",
-     "retour": "2026-12-29"
-    },
-    {
-     "vu": "2026-12-28",
-     "statut": "Day-To-Day",
-     "retour": "2026-12-29"
-    }
-   ],
-   "depuis": "2026-12-28"
-  },
   "Baba Miller": {
    "equipe": "LA Clippers",
    "etat": "incertain",
-   "statut": "Day-To-Day",
+   "statut": "Questionable",
    "retour": "2026-12-29",
    "historique": [
     {
@@ -2395,6 +2378,11 @@
     {
      "vu": "2026-12-28",
      "statut": "Day-To-Day",
+     "retour": "2026-12-29"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Questionable",
      "retour": "2026-12-29"
     }
    ],
@@ -2747,6 +2735,48 @@
     {
      "vu": "2026-12-28",
      "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-28"
+  },
+  "Rafael Castro": {
+   "equipe": "Atlanta Hawks",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-28",
+     "statut": "Questionable",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-28"
+  },
+  "Nick Martinelli": {
+   "equipe": "LA Clippers",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-28",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-28"
+  },
+  "Jarace Walker": {
+   "equipe": "Indiana Pacers",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-28",
+     "statut": "Questionable",
      "retour": ""
     }
    ],
@@ -3226,6 +3256,86 @@
   },
   "Ousmane Dieng": {
    "equipe": "Milwaukee Bucks",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
+   "retour": "2026-12-29",
+   "historique": [
+    {
+     "vu": "2026-12-27",
+     "statut": "Out",
+     "retour": ""
+    },
+    {
+     "vu": "2026-12-27",
+     "statut": "Out",
+     "retour": "2026-12-29"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Day-To-Day",
+     "retour": "2026-12-29"
+    }
+   ],
+   "depuis": "2026-12-28",
+   "sorti": "2026-12-28"
+  },
+  "Johnny Furphy": {
+   "equipe": "Indiana Pacers",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
+   "retour": "2026-12-29",
+   "historique": [
+    {
+     "vu": "2026-12-27",
+     "statut": "Questionable",
+     "retour": ""
+    },
+    {
+     "vu": "2026-12-27",
+     "statut": "Questionable",
+     "retour": "2026-12-27"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Out",
+     "retour": "2026-12-29"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Day-To-Day",
+     "retour": "2026-12-29"
+    }
+   ],
+   "depuis": "2026-12-28",
+   "sorti": "2026-12-28"
+  },
+  "Aaron Nesmith": {
+   "equipe": "Indiana Pacers",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
+   "retour": "2026-12-29",
+   "historique": [
+    {
+     "vu": "2026-12-27",
+     "statut": "Out",
+     "retour": ""
+    },
+    {
+     "vu": "2026-12-27",
+     "statut": "Out",
+     "retour": "2026-12-29"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Day-To-Day",
+     "retour": "2026-12-29"
+    }
+   ],
+   "depuis": "2026-12-28",
+   "sorti": "2026-12-28"
+  },
+  "Brandon Ingram": {
+   "equipe": "LA Clippers",
    "etat": "incertain",
    "statut": "Day-To-Day",
    "retour": "2026-12-29",
