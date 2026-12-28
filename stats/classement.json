@@ -13,7 +13,7 @@
   {
    "equipe": "Miami Heat",
    "v": 20,
-   "d": 11
+   "d": 12
   },
   {
    "equipe": "Atlanta Hawks",
@@ -27,17 +27,17 @@
   },
   {
    "equipe": "Orlando Magic",
-   "v": 16,
+   "v": 17,
    "d": 14
   },
   {
    "equipe": "New York Knicks",
-   "v": 15,
+   "v": 16,
    "d": 16
   },
   {
    "equipe": "Cleveland Cavaliers",
-   "v": 14,
+   "v": 15,
    "d": 17
   },
   {
@@ -52,7 +52,7 @@
   },
   {
    "equipe": "Charlotte Hornets",
-   "v": 12,
+   "v": 13,
    "d": 18
   },
   {
@@ -63,17 +63,17 @@
   {
    "equipe": "Brooklyn Nets",
    "v": 12,
-   "d": 19
+   "d": 20
   },
   {
    "equipe": "Washington Wizards",
    "v": 12,
-   "d": 20
+   "d": 21
   },
   {
    "equipe": "Milwaukee Bucks",
    "v": 5,
-   "d": 27
+   "d": 28
   }
  ],
  "ouest": [
@@ -134,7 +134,7 @@
   },
   {
    "equipe": "Utah Jazz",
-   "v": 8,
+   "v": 9,
    "d": 24
   },
   {
@@ -150,7 +150,7 @@
   {
    "equipe": "Sacramento Kings",
    "v": 4,
-   "d": 25
+   "d": 26
   }
  ],
  "maj": "2026-12-27",

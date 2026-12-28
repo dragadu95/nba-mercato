@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-28T01:59",
+ "maj": "2026-12-28T03:14",
  "source": "BALLDONTLIE",
  "note": "Heures de début en heure de Paris. Diffuseurs en France : voir le programme du site.",
  "jours": {
@@ -17475,12 +17475,35 @@
     "dateParis": "2026-12-28",
     "ext": "Washington Wizards",
     "dom": "Cleveland Cavaliers",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 104,
+    "sDom": 123,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": true,
+    "quarts": {
+     "periodes": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ],
+     "equipes": {
+      "Washington Wizards": [
+       29,
+       23,
+       20,
+       32
+      ],
+      "Cleveland Cavaliers": [
+       30,
+       23,
+       39,
+       31
+      ]
+     }
+    },
+    "top": "Young 24 pts, Mitchell 34 pts"
    },
    {
     "date": "2026-12-27",
@@ -17489,12 +17512,35 @@
     "dateParis": "2026-12-28",
     "ext": "Charlotte Hornets",
     "dom": "Miami Heat",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 129,
+    "sDom": 123,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": true,
+    "quarts": {
+     "periodes": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ],
+     "equipes": {
+      "Charlotte Hornets": [
+       27,
+       37,
+       38,
+       27
+      ],
+      "Miami Heat": [
+       38,
+       30,
+       19,
+       36
+      ]
+     }
+    },
+    "top": "Miller 33 pts, Antetokounmpo 27 pts"
    },
    {
     "date": "2026-12-27",
@@ -17503,12 +17549,35 @@
     "dateParis": "2026-12-28",
     "ext": "Brooklyn Nets",
     "dom": "New York Knicks",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 106,
+    "sDom": 115,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": true,
+    "quarts": {
+     "periodes": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ],
+     "equipes": {
+      "Brooklyn Nets": [
+       36,
+       24,
+       22,
+       24
+      ],
+      "New York Knicks": [
+       29,
+       27,
+       31,
+       28
+      ]
+     }
+    },
+    "top": "Randle 23 pts, Bridges 27 pts"
    },
    {
     "date": "2026-12-27",
@@ -17517,12 +17586,35 @@
     "dateParis": "2026-12-28",
     "ext": "Milwaukee Bucks",
     "dom": "Orlando Magic",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 92,
+    "sDom": 113,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": true,
+    "quarts": {
+     "periodes": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ],
+     "equipes": {
+      "Milwaukee Bucks": [
+       24,
+       23,
+       19,
+       26
+      ],
+      "Orlando Magic": [
+       31,
+       23,
+       34,
+       25
+      ]
+     }
+    },
+    "top": "Ware 16 pts, Porter 27 pts"
    },
    {
     "date": "2026-12-27",
@@ -17531,12 +17623,35 @@
     "dateParis": "2026-12-28",
     "ext": "Utah Jazz",
     "dom": "Sacramento Kings",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 122,
+    "sDom": 117,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": true,
+    "quarts": {
+     "periodes": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ],
+     "equipes": {
+      "Utah Jazz": [
+       39,
+       36,
+       22,
+       25
+      ],
+      "Sacramento Kings": [
+       26,
+       34,
+       33,
+       24
+      ]
+     }
+    },
+    "top": "Markkanen 25 pts, Acuff 37 pts"
    },
    {
     "date": "2026-12-27",

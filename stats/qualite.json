@@ -1,16 +1,16 @@
 {
- "genere": "2026-12-28T02:00",
+ "genere": "2026-12-28T03:15",
  "jeux": {
   "articles": {
    "maj": "2026-12-27T21:55",
    "statut": "a_jour"
   },
   "calendrier": {
-   "maj": "2026-12-28T01:59",
+   "maj": "2026-12-28T03:14",
    "statut": "a_jour"
   },
   "feuilles": {
-   "maj": "2026-12-28T01:59",
+   "maj": "2026-12-28T03:14",
    "statut": "a_jour"
   },
   "classement": {
@@ -18,7 +18,7 @@
    "statut": "a_jour"
   },
   "videos": {
-   "maj": "2026-12-27T21:39Z",
+   "maj": "2026-12-28T01:17Z",
    "statut": "a_jour"
   },
   "audio": {
@@ -33,17 +33,22 @@
  "matin": {
   "programmes": 12,
   "matchs": 12,
-  "scores": 1,
+  "scores": 6,
   "annules": 0,
   "reportes": 0,
-  "confirmes": 1,
+  "confirmes": 6,
   "provisoires": [],
   "conflits": [],
   "complets": [
-   "Houston Rockets"
+   "Houston Rockets",
+   "Cleveland Cavaliers",
+   "Miami Heat",
+   "New York Knicks",
+   "Orlando Magic",
+   "Sacramento Kings"
   ],
-  "recommandations": 1,
-  "videos": 0,
+  "recommandations": 6,
+  "videos": 1,
   "doublons": [],
   "date": "2026-12-27",
   "etat": "encours"
@@ -201,7 +206,7 @@
     "Golden State Warriors"
    ],
    "recommandations": 3,
-   "videos": 2,
+   "videos": 1,
    "doublons": [],
    "etat": "prete"
   },
@@ -293,14 +298,9 @@
   "2026-12-27": {
    "statut": "indisponible",
    "matchs": 12,
-   "scores": 1,
-   "feuilles": 1,
+   "scores": 6,
+   "feuilles": 6,
    "manque": [
-    "Washington Wizards @ Cleveland Cavaliers",
-    "Charlotte Hornets @ Miami Heat",
-    "Brooklyn Nets @ New York Knicks",
-    "Milwaukee Bucks @ Orlando Magic",
-    "Utah Jazz @ Sacramento Kings",
     "Portland Trail Blazers @ Detroit Pistons",
     "Atlanta Hawks @ San Antonio Spurs",
     "Indiana Pacers @ Denver Nuggets",
@@ -311,19 +311,24 @@
    "programmes": 12,
    "annules": 0,
    "reportes": 0,
-   "confirmes": 1,
+   "confirmes": 6,
    "provisoires": [],
    "conflits": [],
    "complets": [
-    "Houston Rockets"
+    "Houston Rockets",
+    "Cleveland Cavaliers",
+    "Miami Heat",
+    "New York Knicks",
+    "Orlando Magic",
+    "Sacramento Kings"
    ],
-   "recommandations": 1,
-   "videos": 0,
+   "recommandations": 6,
+   "videos": 1,
    "doublons": [],
    "etat": "encours"
   }
  },
  "anomalies": [
-  "soirée du 2026-12-27 indisponible : Washington Wizards @ Cleveland Cavaliers, Charlotte Hornets @ Miami Heat, Brooklyn Nets @ New York Knicks, Milwaukee Bucks @ Orlando Magic, Utah Jazz @ Sacramento Kings, Portland Trail Blazers @ Detroit Pistons, Atlanta Hawks @ San Antonio Spurs, Indiana Pacers @ Denver Nuggets, Minnesota Timberwolves @ Golden State Warriors, Philadelphia 76ers @ LA Clippers, Memphis Grizzlies @ Los Angeles Lakers"
+  "soirée du 2026-12-27 indisponible : Portland Trail Blazers @ Detroit Pistons, Atlanta Hawks @ San Antonio Spurs, Indiana Pacers @ Denver Nuggets, Minnesota Timberwolves @ Golden State Warriors, Philadelphia 76ers @ LA Clippers, Memphis Grizzlies @ Los Angeles Lakers"
  ]
 }

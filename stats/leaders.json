@@ -74,9 +74,9 @@
      "val": 12.4
     },
     {
-     "joueur": "Anthony Davis",
+     "joueur": "Walker Kessler",
      "code": "",
-     "equipe": "Washington Wizards",
+     "equipe": "Los Angeles Lakers",
      "val": 11.3
     }
    ]
@@ -97,7 +97,7 @@
      "joueur": "Trae Young",
      "code": "",
      "equipe": "Washington Wizards",
-     "val": 8.9
+     "val": 9.1
     },
     {
      "joueur": "Josh Giddey",
@@ -109,7 +109,7 @@
      "joueur": "Davion Mitchell",
      "code": "",
      "equipe": "Miami Heat",
-     "val": 8.7
+     "val": 8.6
     },
     {
      "joueur": "Cooper Flagg",
@@ -151,10 +151,11 @@
      "val": 1.8
     },
     {
-     "joueur": "Anthony Davis",
+     "joueur": "Alexandre Sarr",
      "code": "",
      "equipe": "Washington Wizards",
-     "val": 1.6
+     "val": 1.6,
+     "fr": true
     }
    ]
   },
