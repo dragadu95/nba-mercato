@@ -1,10 +1,10 @@
 {
- "quand": "le 28 décembre à 8h15",
+ "quand": "le 28 décembre à 22h10",
  "retenir": [
-  "Privé de neuf joueurs, dont Shai Gilgeous-Alexander, le Thunder a gagné 119-102 à Houston avec 29 points de Jared McCain.",
-  "Sans Victor Wembanyama, touché à la cheville gauche, les Spurs ont écrasé Atlanta 132-96 et comptent cinq victoires de suite.",
-  "Stephen Curry passera une IRM au genou droit et manquera le match de lundi à Phoenix, selon ESPN.",
-  "La prolongation de Karl-Anthony Towns, quatre ans et 220 M$, est officielle à New York."
+  "Mercato : Utah ne découragerait pas les appels pour Lauri Markkanen, et Indiana devrait en recevoir pour Pascal Siakam et Andrew Nembhard, selon Marc Stein.",
+  "À Philadelphie, Labaron Philon Jr. pourrait devenir une pièce d'échange, avec Miles McBride évoqué comme cible par The Philly Voice.",
+  "Josh Hart se dit prêt à tout, prolongation comme échange, avec une option d'équipe de 22,3 M$ pour la saison prochaine.",
+  "Milwaukee a confié la recherche de son futur directeur général à l'agence The Team ; Tyler Herro a rejoué."
  ],
  "scores": {
   "date": "2026-12-05",
@@ -34,6 +34,13 @@
    "youtubeId": "gLZmqhcLfgg",
    "chaine": "Prime Video Sport France",
    "match": "Oklahoma City Thunder - Houston Rockets, 119-102",
+   "date": "2026-12-27"
+  },
+  {
+   "titre": "Spurs-Hawks : le résumé",
+   "youtubeId": "Vs7OlAHqfho",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "match": "Atlanta Hawks - San Antonio Spurs, 96-132",
    "date": "2026-12-27"
   }
  ],
@@ -88,6 +95,424 @@
   }
  ],
  "articles": [
+  {
+   "id": "2026-12-28-jazz-markkanen-appels-ecoutes-stein",
+   "titre": "Jazz : Utah laisserait venir les appels pour Lauri Markkanen, selon Marc Stein",
+   "resume": "Selon Marc Stein (The Stein Line), le Jazz ne chercherait pas à placer Lauri Markkanen mais ne découragerait pas les équipes qui se renseignent. L'insider doute qu'une offre satisfaisante arrive avant le 11 février.",
+   "fiche": {
+    "quoi": "D'après des sources de la ligue citées par Marc Stein dans sa lettre The Stein Line, et reprises par Hoops Rumors, Utah ne solliciterait pas d'offres pour Lauri Markkanen, sans pour autant fermer la porte aux équipes qui appellent.\nStein se dit sceptique : la contrepartie proposée serait sans doute bien inférieure à celles que le Jazz a refusées par le passé.",
+    "chiffres": [
+     "Jazz : 9-24, à sept matchs et demi d'une place de play-in",
+     "Markkanen : 18,5 points et 6,1 rebonds en 17 matchs",
+     "41,7 % aux tirs, 39,1 % à 3 points",
+     "Contrat jusqu'en 2028-29 : 49,8 M$ puis 53,5 M$ les deux saisons suivantes"
+    ],
+    "contexte": "L'ailier de 29 ans a été gêné cette saison par la main et le poignet droits, rappelle Hoops Rumors. Les autres équipes se demanderaient jusqu'où la direction d'Utah est prête à remanier son effectif avant la date limite des échanges du 11 février. L'essentiel de l'information est à lire chez The Stein Line.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors (d'après Marc Stein, The Stein Line)",
+      "url": "https://www.hoopsrumors.com/2026/12/steins-latest-markkanen-pacers-gordon-lively-trent-bucks.html"
+     }
+    ]
+   },
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Utah Jazz"
+   ],
+   "joueurs": [
+    "Lauri Markkanen"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/steins-latest-markkanen-pacers-gordon-lively-trent-bucks.html",
+   "date": "2026-12-28",
+   "une": true,
+   "rumeur": {
+    "degre": "pourrait",
+    "insider": "Marc Stein",
+    "media": "The Stein Line",
+    "equipes": [
+     "Utah Jazz"
+    ],
+    "joueurs": [
+     "Lauri Markkanen"
+    ],
+    "dossier": "jazz-lauri-markkanen",
+    "type": "transfert",
+    "resume": "Utah ne découragerait pas les équipes qui se renseignent sur Lauri Markkanen, selon Marc Stein."
+   },
+   "ajouteLe": "2026-12-28T21:55"
+  },
+  {
+   "id": "2026-12-28-pacers-siakam-nembhard-appels-walker-sheppard-stein",
+   "titre": "Pacers : Siakam et Nembhard devraient susciter des appels, Walker et Sheppard seraient disponibles",
+   "resume": "Marc Stein s'attend à ce qu'Indiana reçoive de nombreux coups de fil pour Pascal Siakam et Andrew Nembhard. Jarace Walker et Ben Sheppard auraient été proposés dans des discussions, et les Pacers chercheraient un intérieur.",
+   "fiche": {
+    "quoi": "Selon Marc Stein (The Stein Line), repris par Hoops Rumors, les Pacers devraient recevoir beaucoup d'appels au sujet de Pascal Siakam et d'Andrew Nembhard, d'équipes curieuses de savoir si Indiana veut démonter son effectif actuel.\nStein réaffirme aussi que Jarace Walker et Ben Sheppard ont été rendus disponibles dans des discussions d'échange.",
+    "contexte": "Indiana a bien joué pendant la dernière absence de Tyrese Haliburton, note Stein. D'après ses sources, la franchise espérerait plutôt ajouter un intérieur et, si possible, renforcer le poste d'ailier, plutôt que de tout reconstruire. Rien n'indique à ce stade qu'une offre précise soit sur la table : il s'agit d'intérêts et d'appels attendus avant la date limite du 11 février.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors (d'après Marc Stein, The Stein Line)",
+      "url": "https://www.hoopsrumors.com/2026/12/steins-latest-markkanen-pacers-gordon-lively-trent-bucks.html"
+     }
+    ]
+   },
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Indiana Pacers"
+   ],
+   "joueurs": [
+    "Pascal Siakam",
+    "Andrew Nembhard",
+    "Jarace Walker",
+    "Ben Sheppard"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/steins-latest-markkanen-pacers-gordon-lively-trent-bucks.html",
+   "date": "2026-12-28",
+   "rumeur": [
+    {
+     "degre": "pourrait",
+     "insider": "Marc Stein",
+     "media": "The Stein Line",
+     "equipes": [
+      "Indiana Pacers"
+     ],
+     "joueurs": [
+      "Pascal Siakam"
+     ],
+     "dossier": "pacers-pascal-siakam",
+     "type": "transfert",
+     "resume": "Pascal Siakam devrait attirer de nombreux appels d'autres équipes, selon Marc Stein."
+    },
+    {
+     "degre": "pourrait",
+     "insider": "Marc Stein",
+     "media": "The Stein Line",
+     "equipes": [
+      "Indiana Pacers"
+     ],
+     "joueurs": [
+      "Andrew Nembhard"
+     ],
+     "dossier": "pacers-andrew-nembhard",
+     "type": "transfert",
+     "resume": "Andrew Nembhard ferait partie des joueurs des Pacers qui devraient être demandés, selon Marc Stein."
+    },
+    {
+     "degre": "pourrait",
+     "insider": "Marc Stein",
+     "media": "The Stein Line",
+     "equipes": [
+      "Indiana Pacers"
+     ],
+     "joueurs": [
+      "Jarace Walker"
+     ],
+     "dossier": "pacers-jarace-walker",
+     "type": "transfert",
+     "resume": "Jarace Walker aurait été rendu disponible dans des discussions d'échange, selon Marc Stein."
+    },
+    {
+     "degre": "pourrait",
+     "insider": "Marc Stein",
+     "media": "The Stein Line",
+     "equipes": [
+      "Indiana Pacers"
+     ],
+     "joueurs": [
+      "Ben Sheppard"
+     ],
+     "dossier": "pacers-ben-sheppard",
+     "type": "transfert",
+     "resume": "Ben Sheppard aurait été rendu disponible dans des discussions d'échange, selon Marc Stein."
+    }
+   ],
+   "ajouteLe": "2026-12-28T21:55"
+  },
+  {
+   "id": "2026-12-28-sixers-philon-piece-echange-mcbride-aaronson",
+   "titre": "Sixers : Labaron Philon Jr. pourrait servir de monnaie d'échange, Miles McBride évoqué",
+   "resume": "Pour Adam Aaronson (The Philly Voice), le jeune meneur des Sixers pourrait être une pièce importante d'ici le 11 février, avec Miles McBride (Knicks) comme cible possible. Ryan Rollins pourrait entrer dans un montage à trois équipes.",
+   "fiche": {
+    "quoi": "Dans une analyse relayée par Hoops Rumors, Adam Aaronson (The Philly Voice) estime que Labaron Philon Jr., choix de premier tour qui joue peu pour sa première saison, pourrait devenir une pièce d'échange importante avant la date limite.\nSelon lui, Philadelphie pourrait utiliser son contrat pour obtenir Miles McBride des Knicks, Ryan Rollins (Bucks) pouvant éventuellement rejoindre New York dans un échange à trois équipes.",
+    "chiffres": [
+     "Sixers : 18-5 au départ, puis 1 victoire en 7 matchs",
+     "Maxey : 7 sur 40 à 3 points pendant ce passage à vide",
+     "Maxey : 39 points dimanche contre les Clippers, record de sa saison"
+    ],
+    "contexte": "Le creux des Sixers s'explique par les blessures et par la panne d'adresse de Tyrese Maxey, qui pourrait être terminée selon Hoops Rumors. Joel Embiid est revenu dimanche après trois matchs manqués (entorse de la cheville gauche), selon The Philly Voice. D'après Aaronson, Embiid et LeBron James devraient alterner les repos lors du back-to-back à Sacramento et Phoenix, avant un effectif peut-être enfin complet.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors (d'après Adam Aaronson, The Philly Voice)",
+      "url": "https://www.hoopsrumors.com/2026/12/sixers-notes-maxey-embiid-philon-james.html"
+     }
+    ]
+   },
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Philadelphia 76ers",
+    "New York Knicks",
+    "Milwaukee Bucks"
+   ],
+   "joueurs": [
+    "Labaron Philon Jr.",
+    "Miles McBride",
+    "Ryan Rollins",
+    "Tyrese Maxey",
+    "Joel Embiid"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/sixers-notes-maxey-embiid-philon-james.html",
+   "date": "2026-12-28",
+   "rumeur": [
+    {
+     "degre": "pourrait",
+     "insider": "Adam Aaronson",
+     "media": "The Philly Voice",
+     "equipes": [
+      "Philadelphia 76ers"
+     ],
+     "joueurs": [
+      "Labaron Philon Jr."
+     ],
+     "dossier": "sixers-labaron-philon-jr",
+     "type": "transfert",
+     "resume": "Labaron Philon Jr. pourrait être une pièce d'échange importante d'ici le 11 février, selon Adam Aaronson."
+    },
+    {
+     "degre": "pourrait",
+     "insider": "Adam Aaronson",
+     "media": "The Philly Voice",
+     "equipes": [
+      "New York Knicks",
+      "Philadelphia 76ers"
+     ],
+     "joueurs": [
+      "Miles McBride"
+     ],
+     "dossier": "sixers-miles-mcbride",
+     "type": "transfert",
+     "resume": "Philadelphie pourrait utiliser le contrat de Philon pour obtenir Miles McBride, selon Adam Aaronson."
+    },
+    {
+     "degre": "pourrait",
+     "insider": "Adam Aaronson",
+     "media": "The Philly Voice",
+     "equipes": [
+      "Milwaukee Bucks",
+      "New York Knicks"
+     ],
+     "joueurs": [
+      "Ryan Rollins"
+     ],
+     "dossier": "knicks-ryan-rollins",
+     "type": "transfert",
+     "resume": "Ryan Rollins pourrait rejoindre New York dans un échange à trois équipes, selon Adam Aaronson."
+    }
+   ],
+   "ajouteLe": "2026-12-28T21:55"
+  },
+  {
+   "id": "2026-12-28-bucks-the-team-recherche-gm-jenkins-trent-herro-retour",
+   "titre": "Bucks : une agence pour trouver le successeur de Jon Horst, Jenkins assume le départ de Trent",
+   "resume": "Milwaukee a confié la recherche de son prochain directeur général à l'agence The Team, selon Marc Stein. Taylor Jenkins estime que se séparer de Gary Trent Jr. était dans l'intérêt du club, et Tyler Herro a rejoué.",
+   "fiche": {
+    "quoi": "Selon Marc Stein (The Stein Line), repris par Hoops Rumors, les Bucks ont choisi l'agence The Team pour mener la recherche externe d'un nouveau directeur général, déjà lancée. En attendant, Milt Newton (directeur général adjoint), Dave Dean (vice-président des opérations) et Samer Jassar (stratégie et analyse) se partagent les tâches.\nInterrogé par Zak Gilbert de l'AP, l'entraîneur Taylor Jenkins a expliqué que rompre le contrat de Gary Trent Jr. était la meilleure décision pour l'équipe, alors que la ligue ne l'exigeait pas.",
+    "chiffres": [
+     "Sanctions de la NBA : 15 M$ d'amende, premiers tours 2031 et 2032 perdus",
+     "Trent : contrat de 4 ans et 64 M$ jugé irrégulier, ramené à 1 an et 15,2 M$",
+     "Herro : 13 points pour son retour après 4 matchs manqués (dos)",
+     "Herro : 20,9 points et 4,6 passes, meilleur de l'équipe dans les deux cas"
+    ],
+    "contexte": "La ligue a sanctionné Milwaukee pour contournement du plafond salarial et suspendu Jon Horst, limogé depuis. Les Bucks gardent l'intégralité du contrat de Trent dans leurs comptes et ne peuvent pas le récupérer ; une clause spéciale des sanctions a permis à Trent de signer à Portland sans passer par la liste des joueurs libérés, explique Stein. Tyler Herro, sous contrat expirant de 33 M$, a rejoué dimanche sans restriction prévue.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors (d'après Zak Gilbert, AP)",
+      "url": "https://www.hoopsrumors.com/2026/12/central-notes-jenkins-trent-herro-collins-t-smith-wilson.html"
+     },
+     {
+      "nom": "Hoops Rumors (d'après Marc Stein, The Stein Line)",
+      "url": "https://www.hoopsrumors.com/2026/12/steins-latest-markkanen-pacers-gordon-lively-trent-bucks.html"
+     }
+    ]
+   },
+   "categories": [
+    "coulisses"
+   ],
+   "equipes": [
+    "Milwaukee Bucks",
+    "Portland Trail Blazers"
+   ],
+   "joueurs": [
+    "Gary Trent Jr.",
+    "Tyler Herro"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/central-notes-jenkins-trent-herro-collins-t-smith-wilson.html",
+   "date": "2026-12-28",
+   "ajouteLe": "2026-12-28T21:55"
+  },
+  {
+   "id": "2026-12-28-pistons-collins-cheville-tolu-smith-genou",
+   "titre": "Pistons : John Collins en botte de marche, Tolu Smith au jour le jour",
+   "resume": "Blessés samedi à Chicago, John Collins (entorse de la cheville gauche) et Tolu Smith (entorse du genou gauche) ont manqué la victoire de dimanche contre Portland. Aucun délai n'est donné pour Collins.",
+   "fiche": {
+    "quoi": "Detroit a battu Portland dimanche sans John Collins ni Tolu Smith, tous deux touchés la veille contre Chicago, rapporte Coty M. Davis (The Detroit News) cité par Hoops Rumors.\nCollins s'est fait une entorse de la cheville gauche et portait une botte de marche après le match. J.B. Bickerstaff veut attendre de voir comment elle réagit. Smith, entorse du genou gauche, est classé au jour le jour et passera d'autres examens.",
+    "contexte": "Pour Collins, l'entraîneur n'a avancé aucune durée d'absence : les Pistons devront composer sans lui le temps que sa cheville réagisse. Pour Smith, tout dépendra des examens complémentaires.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors (d'après The Detroit News)",
+      "url": "https://www.hoopsrumors.com/2026/12/central-notes-jenkins-trent-herro-collins-t-smith-wilson.html"
+     }
+    ]
+   },
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "Detroit Pistons"
+   ],
+   "joueurs": [
+    "John Collins",
+    "Tolu Smith"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/central-notes-jenkins-trent-herro-collins-t-smith-wilson.html",
+   "date": "2026-12-28",
+   "ajouteLe": "2026-12-28T21:55"
+  },
+  {
+   "id": "2026-12-28-mavericks-lively-retour-espere-janvier",
+   "titre": "Mavericks : Dereck Lively II avance, un retour espéré en janvier",
+   "resume": "Le pivot de Dallas, opéré du pied, progresserait normalement, selon Marc Stein. Aucun calendrier ferme n'est donné, mais un retour dans le courant de janvier est espéré.",
+   "fiche": {
+    "quoi": "D'après une source citée par Marc Stein (The Stein Line), reprise par Hoops Rumors, Dereck Lively II suit le bon rythme dans son retour après son opération au pied de décembre dernier. Dallas n'a fixé aucune date, mais l'espoir serait de le revoir sur le parquet à un moment en janvier.",
+    "chiffres": [
+     "Lively : 7 matchs disputés la saison dernière"
+    ],
+    "contexte": "Les Mavericks aimeraient reformer avec Daniel Gafford, en forme ces derniers matchs, le duo de pivots qui les avait aidés à atteindre la finale NBA en 2024.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors (d'après Marc Stein, The Stein Line)",
+      "url": "https://www.hoopsrumors.com/2026/12/steins-latest-markkanen-pacers-gordon-lively-trent-bucks.html"
+     }
+    ]
+   },
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "Dallas Mavericks"
+   ],
+   "joueurs": [
+    "Dereck Lively II",
+    "Daniel Gafford"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/steins-latest-markkanen-pacers-gordon-lively-trent-bucks.html",
+   "date": "2026-12-28",
+   "ajouteLe": "2026-12-28T21:55"
+  },
+  {
+   "id": "2026-12-28-clippers-aaron-gordon-fenetre-etroite-stein",
+   "titre": "Clippers : une fenêtre étroite pour réutiliser Aaron Gordon dans un échange, selon Marc Stein",
+   "resume": "Selon Marc Stein, les Clippers n'auraient qu'une petite fenêtre, les 10 et 11 février, pour inclure Aaron Gordon dans un échange groupé. L'insider doute que sa valeur remonte d'ici là.",
+   "fiche": {
+    "quoi": "Marc Stein (The Stein Line), repris par Hoops Rumors, explique que les Clippers ne pourraient associer Aaron Gordon à d'autres salaires dans un échange que les 10 ou 11 février. Il n'est pas sûr que la valeur de Gordon sur le marché puisse être relancée d'ici là.",
+    "contexte": "Denver a dû céder le premier tour 2031 de Cleveland, non protégé, pour se débarrasser du salaire de Gordon. Los Angeles espérerait plutôt accumuler des choix de draft à la date limite que d'en céder, selon Stein.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors (d'après Marc Stein, The Stein Line)",
+      "url": "https://www.hoopsrumors.com/2026/12/steins-latest-markkanen-pacers-gordon-lively-trent-bucks.html"
+     }
+    ]
+   },
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "LA Clippers",
+    "Denver Nuggets"
+   ],
+   "joueurs": [
+    "Aaron Gordon"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/steins-latest-markkanen-pacers-gordon-lively-trent-bucks.html",
+   "date": "2026-12-28",
+   "rumeur": {
+    "degre": "pourrait",
+    "insider": "Marc Stein",
+    "media": "The Stein Line",
+    "equipes": [
+     "LA Clippers"
+    ],
+    "joueurs": [
+     "Aaron Gordon"
+    ],
+    "dossier": "clippers-aaron-gordon",
+    "type": "transfert",
+    "resume": "Les Clippers n'auraient qu'une petite fenêtre, les 10 et 11 février, pour inclure Aaron Gordon dans un échange groupé, selon Marc Stein."
+   },
+   "ajouteLe": "2026-12-28T21:55"
+  },
+  {
+   "id": "2026-12-28-rockets-vanvleet-sengun-udoka-apres-thunder",
+   "titre": "Rockets : VanVleet, Sengun et Udoka sans détour après la défaite contre un Thunder décimé",
+   "resume": "Battus 119-102 à domicile par un Thunder privé de Shai Gilgeous-Alexander, les Rockets ont reconnu un manque d'énergie. Fred VanVleet dit que son équipe a été dominée du début à la fin.",
+   "fiche": {
+    "quoi": "Au lendemain de la défaite 119-102 contre Oklahoma City, Basket USA a rassemblé les réactions texanes. Ime Udoka a regretté un manque d'énergie et une tendance à se relâcher contre des équipes plus faibles sur le papier, en citant les défaites contre Chicago et Toronto.\n« On s'est fait dominer, du début à la fin », a reconnu Fred VanVleet, selon Basket USA, qui n'a pas du tout aimé l'attaque de son équipe.",
+    "chiffres": [
+     "Score : 119-102 pour le Thunder, à Houston",
+     "Alperen Sengun : 36 points et 18 rebonds, dont 25 à la pause",
+     "Rockets : 5 sur 26 à 3 points"
+    ],
+    "contexte": "Le Thunder jouait sans Shai Gilgeous-Alexander, Isaiah Hartenstein et Alex Caruso, en plus d'autres absents. Alperen Sengun a estimé que les visiteurs avaient réussi beaucoup de tirs difficiles et appelé à tourner la page. Houston se rend mardi chez les Lakers, présenté par Basket USA comme un duel entre le 2e et le 3e de l'Ouest.",
+    "sources": [
+     {
+      "nom": "Basket USA",
+      "url": "https://www.basketusa.com/news/982587/fred-vanvleet-tres-en-colere-contre-les-rockets/"
+     },
+     {
+      "nom": "ABC News (AP)",
+      "url": "https://abcnews.com/Sports/wireStory/jared-mccain-scores-29-injury-depleted-thunder-beat-139200084"
+     }
+    ]
+   },
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Houston Rockets",
+    "Oklahoma City Thunder"
+   ],
+   "joueurs": [
+    "Fred VanVleet",
+    "Alperen Sengun"
+   ],
+   "source": "Basket USA",
+   "langue": "fr",
+   "url": "https://www.basketusa.com/news/982587/fred-vanvleet-tres-en-colere-contre-les-rockets/",
+   "date": "2026-12-28",
+   "fait": {
+    "id": "thunder-rockets-2026-12-27",
+    "apport": "analyse"
+   },
+   "ajouteLe": "2026-12-28T21:55"
+  },
   {
    "id": "2026-12-28-recap-semaine-noel-remplacants-thunder-spurs-celtics",
    "titre": "La semaine NBA : Noël n'a rien tranché, les remplaçants ont parlé",
@@ -224,7 +649,6 @@
    "langue": "fr",
    "url": "https://abcnews.com/Sports/wireStory/jared-mccain-scores-29-injury-depleted-thunder-beat-139200084",
    "date": "2026-12-28",
-   "une": true,
    "ajouteLe": "2026-12-28T08:00"
   },
   {
@@ -277,7 +701,11 @@
    "langue": "en",
    "url": "https://abcnews.com/Sports/wireStory/jared-mccain-scores-29-injury-depleted-thunder-beat-139200084",
    "date": "2026-12-28",
-   "ajouteLe": "2026-12-28T08:00"
+   "ajouteLe": "2026-12-28T08:00",
+   "fait": {
+    "id": "thunder-rockets-2026-12-27",
+    "apport": "nouveau"
+   }
   },
   {
    "id": "2026-12-28-warriors-timberwolves-105-104-lendeborg-curry-genou-irm",
@@ -695,6 +1123,46 @@
     "id": "towns-prolongation",
     "apport": "confirmation"
    }
+  },
+  {
+   "id": "2026-12-28-knicks-josh-hart-prolonge-ou-echange-option",
+   "titre": "Knicks : Josh Hart, entre prolongation espérée et échange possible",
+   "resume": "Après la prolongation de Karl-Anthony Towns, Josh Hart a dit à ESPN qu'il pouvait aussi bien être prolongé qu'échangé. Il dispose d'une option d'équipe de 22,3 M$ pour la saison prochaine.",
+   "fiche": {
+    "quoi": "Avant le match contre les Nets dimanche au Madison Square Garden, Josh Hart a évoqué son propre contrat, rapporte Vincent Goodwill d'ESPN. « Je peux prolonger ou bien être transféré demain », a-t-il résumé, selon la traduction de Basket USA.\nHart dit avoir confiance dans la direction et le propriétaire James Dolan, aimerait être prolongé, et plaisante sur les sacrifices financiers de Jalen Brunson et Karl-Anthony Towns.",
+    "chiffres": [
+     "Option d'équipe de 22,3 M$ pour la saison prochaine",
+     "Towns : environ 50 M$ de moins que son maximum, selon ESPN",
+     "Hart : 8,3 points, 6,8 rebonds, 4,8 passes en 27 matchs (Basket USA)"
+    ],
+    "contexte": "Hart aura 32 ans en mars. Il relie sa situation au second apron, le seuil de masse salariale dont James Dolan veut tenir les Knicks éloignés, selon ESPN. Les discussions sur son contrat et celui de Towns avaient été suspendues publiquement au camp d'entraînement, avant que New York revienne vers Towns.",
+    "sources": [
+     {
+      "nom": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50895707/knicks-josh-hart-reflects-own-contract-hopes-karl-anthony-towns-extension"
+     },
+     {
+      "nom": "Basket USA",
+      "url": "https://www.basketusa.com/news/982641/prolonge-ou-echange-josh-hart-sattend-a-tout/"
+     }
+    ]
+   },
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "New York Knicks"
+   ],
+   "joueurs": [
+    "Josh Hart",
+    "Karl-Anthony Towns",
+    "Jalen Brunson"
+   ],
+   "source": "ESPN",
+   "langue": "en",
+   "url": "https://www.espn.com/nba/story/_/id/50895707/knicks-josh-hart-reflects-own-contract-hopes-karl-anthony-towns-extension",
+   "date": "2026-12-27",
+   "ajouteLe": "2026-12-28T21:55"
   },
   {
    "id": "2026-12-28-rockets-bogdan-bogdanovic-europe-2027",
