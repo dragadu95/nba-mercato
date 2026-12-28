@@ -372,13 +372,13 @@ function objets(r){const C=candidats(r.min),P={},Q=r.ratt&&INT?bassin(r.min,r.ra
   (Q?[Q.B,...Q.A,...Q.M,...Q.V,C.brief]:[C.flash,C.brief,C.perfs,...C.news,...C.match,...C.video,...C.chiffres,...C.grands]).forEach(x=>{if(x)P[x.id]=P[x.id]||x});
   if(!Q)C.news.forEach(n=>n.grp=n.score>=80?"À la une":n.fav?"Tes favoris":"L’actu");return{P,C}}
 const DEJA="Déjà vu";
-function nouveau(){const old=R()&&R().night==night()?R():null,P=old?objets(old).P:{},avant=old?old.ids.filter(id=>old.done[id]=="ok").map(id=>P[id]).filter(Boolean):[];
+function nouveau(){const old=R()&&R().night==night()?R():null,P=old?objets(old).P:{},avant=old?old.ids.filter(id=>old.done[id]).map(id=>P[id]).filter(Boolean):[];
   let N=absent()&&S.ratt!==false?manquees():null;prog=build();
   let deja=avant.filter(x=>!prog.some(y=>y.id==x.id));
   /* plus rien de neuf (brief, flash et performances mis à part) : la nuit reste à revoir */
   if(!prog.some(i=>!["brief","flash","perfs"].includes(i.type))){REVOIR=true;try{const tout=build();deja=tout.concat(deja.filter(x=>!tout.some(y=>y.id==x.id)))}finally{REVOIR=false}prog=[]}
   deja=deja.map(x=>Object.assign({},x,{grp:DEJA}));prog=prog.concat(deja);S.used=true;
-  S.run={ratt:N||undefined,night:night(),min:S.min,ids:prog.map(i=>i.id),deja:deja.map(i=>i.id),done:Object.fromEntries(deja.map(x=>[x.id,"ok"])),idx:0,t:0,connus:tous(candidats(S.min)).map(x=>x.id),brief:AUM?AUM.date:"",secs:Object.fromEntries(prog.map(x=>[x.id,x.sec]))}}
+  S.run={ratt:N||undefined,night:night(),min:S.min,ids:prog.map(i=>i.id),deja:deja.map(i=>i.id),done:Object.fromEntries(deja.map(x=>[x.id,old&&old.done[x.id]||"ok"])),idx:0,t:0,connus:tous(candidats(S.min)).map(x=>x.id),brief:AUM?AUM.date:"",secs:Object.fromEntries(prog.map(x=>[x.id,x.sec]))}}
 const toutVu=()=>prog.length&&prog.every(i=>R().done[i.id]);
 const REVU="Tu as tout vu pour l’instant : la nuit reste à revoir jusqu’à la prochaine mise à jour.";
 function lancer(){cuPing("demarre");cuPing("duree-"+R().min);screen="play"}
@@ -396,7 +396,7 @@ setInterval(()=>{if(!box.hidden&&screen=="play"&&!document.hidden&&R()){R().t=(R
 function hideCu(){stop();if(screen=="play"&&R()){const i=prog[R().idx];if(i)cuPing("abandon-"+i.type)}box.hidden=true;box.innerHTML="";document.body.style.overflow="";aubRefresh()}
 const close=()=>{if(history.state&&history.state.cu)history.back();else hideCu()};
 window.cuFermer=()=>{if(box.hidden)return false;hideCu();return true};
-function move(st){const r=R(),it=prog[r.idx],id=it.id;if(st=="ok"||r.done[id]!="ok")r.done[id]=st;stop();note="";if(!estDeja(id))retient(it,r.done[id],r.min);
+function move(st){const r=R(),it=prog[r.idx],id=it.id;if(st=="ok"||r.done[id]!="ok")r.done[id]=st;stop();note="";if(!estDeja(id)||st=="ok")retient(it,r.done[id],r.min);
   if(st=="ok"){S.seen[id]=S.seen[id]||night();for(const k in S.seen)if(nDays(night(),S.seen[k])>10)delete S.seen[k]}else cuPing("passe-"+it.type);
   let n=prog.findIndex((x,k)=>k>r.idx&&!r.done[x.id]);if(n<0)n=prog.findIndex(x=>!r.done[x.id]);if(n<0){screen="end";rattrape(r);save();const vus=prog.filter(x=>r.done[x.id]=="ok").length;cuPing("termine");if(vus==prog.length)cuPing("complet");else if(vus>=.75*prog.length)cuPing("essentiel")}else r.idx=n}
 addEventListener("popstate",e=>{if(!box.hidden&&!(e.state&&(e.state.cu||e.state.rd)))hideCu()});
@@ -432,19 +432,20 @@ if(history.state&&history.state.cu)try{history.replaceState(null,"")}catch(e){}
 window.catchUpBanner=()=>{suivi();
   const L=((J.scores||{}).matchs)||[],teams=L.slice(0,3).flatMap(m=>[m.ext,m.dom]),n=night();
   const short={2:"Express",5:"Essentiel",15:"Highlights",30:"Immersion"};
-  const e=matinee(),r=R(),fini=!!(r&&n&&r.night&&nDays(n,r.night)<=1&&r.min==S.min&&r.ids.every(id=>r.done[id])),R2=fini&&!absent()?sur(rattrapable)||[]:[],plus=R2.length,duree=Math.max(1,Math.round(sum(R2)/60));
+  const e=matinee(),r=R(),fini=!!(r&&n&&r.night===n&&r.min==S.min&&r.ids.every(id=>r.done[id])),R2=fini&&!absent()?sur(rattrapable)||[]:[],plus=R2.length,duree=Math.max(1,Math.round(sum(R2)/60));
   const titreE=e&&(e.etat=="sans"?ETATS.sans[1]:e.etat=="retard"?ETATS.retard[1]+" · Dernières données fiables disponibles":ETATS[e.etat][1]+" · "+resultats(e));
   const detail=e&&[n?(e.d&&e.d!=n?nuitCourte(n).replace("Nuit du","Dernière nuit :"):nuitCourte(n)):"",heureMaj(e.maj),e.etat!="retard"&&e.prov?e.prov+" provisoire"+(e.prov>1?"s":""):"",e.etat!="retard"&&e.feuilles>0?e.feuilles+" feuille"+(e.feuilles>1?"s":"")+" à venir":"",e.reportes?e.reportes+" reporté"+(e.reportes>1?"s":""):"",AUM?"audio "+mmss(AUM.duree):""].filter(Boolean).join(" · ");
   /* à jour : seulement si la nuit est complète (Morning Ready) */
-  const ajour=fini&&!plus&&!absent(),sur_=!e||e.etat=="prete"||e.etat=="sans";
+  const ajour=fini&&!plus&&!absent(),sur_=!e||e.etat=="prete"||e.etat=="sans",
+    vu=ajour&&r.night==n&&sur_&&(!e||e.etat!="sans");
   return`<div class="mcu"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="96"/><circle cx="100" cy="100" r="62"/><circle cx="100" cy="100" r="26"/><path d="M4 100H196"/></svg>
-  <span class="k"><span>My Catch <i>Up</i></span>${e?`<small class="mr mr-${e.etat}">${ETATS[e.etat][0]}</small>`:n?`<small>${esc(nightLabel(n))}</small>`:""}</span>
+  <span class="k"><span>My Catch <i>Up</i></span>${e?`<small class="mr mr-${vu?"vu":e.etat}">${vu?"Déjà vu":ETATS[e.etat][0]}</small>`:n?`<small>${esc(nightLabel(n))}</small>`:""}</span>
   <span class="h">Ta nuit NBA,<em>à ton rythme.</em></span>
-  ${e?`<span class="n">${teams.length?`<span>${teams.map(t=>ecu(t,30)).join("")}</span>`:""}<span class="mr-t" role="status"><b>${esc(titreE)}</b><small>${esc(detail)}</small></span></span>`:L.length?`<span class="n"><span>${teams.map(t=>ecu(t,30)).join("")}</span>${L.length} match${L.length>1?"s":""}</span>`:""}
+  ${e?`<span class="n">${teams.length?`<span>${teams.map(t=>ecu(t,30)).join("")}</span>`:""}<span class="mr-t" role="status"><b>${esc(vu?"Tu as déjà vu ta nuit · "+resultats(e):titreE)}</b><small>${esc(detail)}</small></span></span>`:L.length?`<span class="n"><span>${teams.map(t=>ecu(t,30)).join("")}</span>${L.length} match${L.length>1?"s":""}</span>`:""}
   ${absent()?`<span class="mcu-abs"><b>${resumeAbs().txt}</b>${resumeAbs().k?`<small>${resumeAbs().k} infos sur tes joueurs et équipes</small>`:""}</span>`:""}
   <span class="q">Tu as combien de temps ?<button type="button" class="mcu-perso" data-cu="open" aria-label="Personnaliser : favoris et spoilers">⚙ Réglages</button></span>
   <span class="m">${[2,5,15,30].map(k=>`<button type="button" data-cu="pick" data-min="${k}"${S.min==k?' class="on" aria-pressed="true"':' aria-pressed="false"'}><b>${k}<u>min</u></b><small>${short[k]}</small></button>`).join("")}</span>`+
-  (plus?`<span class="mcu-neuf">${plus} nouveauté${plus>1?"s":""} depuis ton dernier passage</span><button type="button" class="mcu-go" data-cu="complement"><i>▶</i>Rattraper les nouveautés · ${duree} min</button>`:ajour?`<span class="mcu-neuf mcu-ok">${sur_?"✓ Tu es à jour":"✓ Programme terminé · la nuit n’est pas encore complète"}</span><button type="button" class="mcu-go" data-cu="resume"><i>▶</i>Revoir mon programme</button>`:unfinished()&&R().min==S.min?`<button type="button" class="mcu-go" data-cu="resume"><i>▶</i>Reprendre mon programme</button>`:`<button type="button" class="mcu-go" data-cu="quick"><i>▶</i>Lancer mes ${S.min} min</button>`)+`</div>`};
+  (plus?`<span class="mcu-neuf">${plus} nouveauté${plus>1?"s":""} depuis ton dernier passage</span><button type="button" class="mcu-go" data-cu="complement"><i>▶</i>Rattraper les nouveautés · ${duree} min</button>`:ajour?`<span class="mcu-neuf mcu-ok">${sur_?"✓ Tu es à jour":"✓ Programme terminé · la nuit n’est pas encore complète"}</span><button type="button" class="mcu-go" data-cu="resume"><i>▶</i>${vu?"Revoir ma nuit":"Revoir mon programme"}</button>`:unfinished()&&R().min==S.min?`<button type="button" class="mcu-go" data-cu="resume"><i>▶</i>Reprendre mon programme</button>`:`<button type="button" class="mcu-go" data-cu="quick"><i>▶</i>Lancer mes ${S.min} min</button>`)+`</div>`};
 /* historique effacé : les favoris et le format choisi restent */
 window.cuOublie=()=>{S.seen={};S.run=null;S.vue="";S.used=false;RV.clear();save()};
 visit();aubRefresh();
