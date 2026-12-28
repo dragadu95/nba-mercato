@@ -1,16 +1,16 @@
 {
- "genere": "2026-12-28T08:12",
+ "genere": "2026-12-28T08:32",
  "jeux": {
   "articles": {
    "maj": "2026-12-28T08:00",
    "statut": "a_jour"
   },
   "calendrier": {
-   "maj": "2026-12-28T08:11",
+   "maj": "2026-12-28T08:31",
    "statut": "a_jour"
   },
   "feuilles": {
-   "maj": "2026-12-28T08:11",
+   "maj": "2026-12-28T08:31",
    "statut": "a_jour"
   },
   "classement": {
@@ -18,7 +18,7 @@
    "statut": "a_jour"
   },
   "videos": {
-   "maj": "2026-12-28T06:52Z",
+   "maj": "2026-12-28T07:09Z",
    "statut": "a_jour"
   },
   "audio": {
@@ -26,7 +26,7 @@
    "statut": "a_jour"
   },
   "photos": {
-   "maj": "2026-12-27",
+   "maj": "2026-12-28",
    "statut": "a_jour"
   }
  },
