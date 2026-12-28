@@ -2,20 +2,20 @@
 const DPK="nba:daily";
 /* icônes au trait, dessinées pour le site */
 const dpSvg=d=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
-const DPC=[["dunker","Dunker",'<circle cx="17" cy="4.5" r="2.5"/><path d="M11 9l4-2.5M11 9l-1 5 4 3v5M10 14l-4 5M11 9L7 7"/><circle cx="8" cy="3.5" r="1.5"/>',"Au-dessus du cercle"],
+const DPC=[["scoreur","Scoreur",'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/>',"Met des points"],
 ["shooter","Shooter",'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3v18M5.6 5.6c4 3.5 4 9.300 0 12.800M18.400 5.600c-4 3.500-4 9.300 0 12.800"/>',"La menace de loin"],
-["dribbleur","Dribbleur",'<circle cx="13" cy="4" r="2"/><path d="M12 8l-2 6 4 3 1 5M10 14l-3 7M12 8l5 4M12 8L8 10"/><circle cx="19" cy="17" r="2.5"/>',"Le ballon au bout des doigts"],
+["dunker","Dunker",'<circle cx="17" cy="4.5" r="2.5"/><path d="M11 9l4-2.5M11 9l-1 5 4 3v5M10 14l-4 5M11 9L7 7"/><circle cx="8" cy="3.5" r="1.5"/>',"Au-dessus du cercle"],
 ["passeur","Passeur",'<circle cx="15" cy="12" r="7"/><path d="M8 12h14M15 5v14M2 8h4M1 12h4M2 16h4"/>',"La passe d'abord"],
-["contreur","Contreur",'<path d="M8 13V5a1.5 1.5 0 0 1 3 0v6-8a1.5 1.5 0 0 1 3 0v8-7a1.5 1.5 0 0 1 3 0v9-5a1.5 1.5 0 0 1 3 0v8c0 4-3 6-7 6s-5-2-8-7c-1-2 1-3 3-1z"/>',"Le gardien de la raquette"],
 ["defenseur","Défenseur",'<path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z"/>',"Le verrou"],
-["scoreur","Scoreur",'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/>',"Met des points"],
+["dribbleur","Dribbleur",'<circle cx="13" cy="4" r="2"/><path d="M12 8l-2 6 4 3 1 5M10 14l-3 7M12 8l5 4M12 8L8 10"/><circle cx="19" cy="17" r="2.5"/>',"Le ballon au bout des doigts"],
 ["rebondeur","Rebondeur",'<path d="M12 20V9M7 13l5-5 5 5"/><circle cx="12" cy="4" r="2"/>',"Maître du rebond"],
 ["rookie","Rookie",'<path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6-5.3-3-5.3 3 1.2-6L3.4 9.3l6-.7z"/>',"Première saison"],
 ["explosion","En explosion",'<path d="M3 17l6-6 4 4 8-9M15 6h6v6"/>',"Ça monte vite"],
 ["polyvalent","Polyvalent",'<circle cx="7" cy="14" r="4"/><circle cx="17" cy="14" r="4"/><path d="M11 14h2M5 11l2-6M19 11l-2-6"/>',"Fait un peu de tout"],
+["surprise","Surprends-moi",'<path d="M3 7h4c5 0 6 10 11 10h3M3 17h4c2 0 3-1.5 4-3M14 9c1-1.2 2.200-2 4-2h3M18 4l3 3-3 3M18 14l3 3-3 3"/>',"La découverte du jour"],
+["contreur","Défenseur",'<path d="M8 13V5a1.5 1.5 0 0 1 3 0v6-8a1.5 1.5 0 0 1 3 0v8-7a1.5 1.5 0 0 1 3 0v9-5a1.5 1.5 0 0 1 3 0v8c0 4-3 6-7 6s-5-2-8-7c-1-2 1-3 3-1z"/>',"Le gardien de la raquette"],
 ["espoir","Espoir",'<path d="M12 21v-8M12 13C12 8 8 6 4 6c0 5 4 7 8 7zM12 11c0-5 4-7 8-7 0 5-4 7-8 7z"/>',"À suivre de près"],
-["radar","Sous les radars",'<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',"Loin des projecteurs"],
-["surprise","Surprends-moi",'<path d="M3 7h4c5 0 6 10 11 10h3M3 17h4c2 0 3-1.5 4-3M14 9c1-1.2 2.200-2 4-2h3M18 4l3 3-3 3M18 14l3 3-3 3"/>',"La découverte du jour"]];
+["radar","Sous les radars",'<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',"Loin des projecteurs"]];
 const DPN=Object.fromEntries(DPC.map(c=>[c[0],c[1]])),DPI=Object.fromEntries(DPC.map(c=>[c[0],dpSvg(c[2])])),DPS=Object.fromEntries(DPC.map(c=>[c[0],c[3]]));
 let DPsel="",DPsous="prod",DPS26={c:[],j:{}},DPW={},DPL={};
 let DPD=null,DPetat="",DPanim=false,DPT=0,DPF={q:"",cat:"",eq:"",poste:"",pays:"",tri:"recent"};
@@ -29,7 +29,11 @@ const dpEtat=()=>{const e=dpLire();if(DPmem)for(const d in DPmem.jours)if(!e.jou
 function dpEcrire(e){DPmem=e;try{localStorage.setItem(DPK,JSON.stringify(e));return true}catch(x){return false}}
 function dpMesure(n,d){if(navigator.doNotTrack||navigator.globalPrivacyControl)return;try{window.umami&&window.umami.track(n,d)}catch(x){}}
 /* fiches rencontrées : une par joueur, même si plusieurs jours */
-function dpCollection(){const vus=new Map();for(const [d,x] of Object.entries(dpEtat().jours).sort()){if(!x.revele)continue;const c=vus.get(x.id);c?c.cats.add(x.cat):vus.set(x.id,{...x,date:d,cats:new Set([x.cat])})}return[...vus.values()]}
+function dpCollection(){const vus=new Map(),ajoute=(x,d,cat)=>{const c=vus.get(x.nom);if(c){c.cats.add(cat);if(d<c.date)c.date=d}else vus.set(x.nom,{...x,cat,date:d,cats:new Set([cat])})};
+  Object.entries(dpEtat().jours).sort().forEach(([d,x])=>{if(x.revele)ajoute(x,d,x.cat)});
+  const e=scEtat();[...Object.entries(e.dec),...Object.entries(e.obs).filter(([n])=>!e.dec[n]).map(([n,o])=>[n,{date:o.le,e:o.e}])].forEach(([n,x])=>{if(vus.has(n))return;const f=DPD&&DPD.joueurs.find(y=>y.nom==n)||{};
+    ajoute({id:f.id||"n:"+n,nom:n,equipe:x.e||f.equipe||"",poste:(f.postes||[])[0]||"",pays:f.pays||"",revele:true},x.date,"radar")});
+  return[...vus.values()]}
 async function dpPlus(){const lis=async f=>{try{const r=await fetch("daily/"+f+"?t="+Date.now(),{cache:"no-store"});return r.ok?await r.json():null}catch(e){return null}};
   const [a,b,c,n]=await Promise.all([lis("saisons.json"),lis("portraits.json"),lis("palmares.json"),fetch("stats/daily-courante.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).catch(()=>null)]);
   /* la saison en cours vient des feuilles de match, mises à jour chaque jour : elle remplace la ligne téléchargée une fois */
@@ -55,23 +59,37 @@ const dpRang=r=>r+(r==1?"er":"e");
 async function dpCharger(){if(DPD||DPetat=="cours")return;DPetat="cours";try{const r=await fetch("daily/joueurs.json?t="+Date.now(),{cache:"no-store"});const j=await r.json();if(!r.ok||!Array.isArray(j.joueurs)||!j.joueurs.length)throw 0;DPD={maj:String(j.maj||""),joueurs:j.joueurs.filter(f=>f&&/^Q\d+$/.test(f.id)&&f.nom&&f.categories)};nomsNoter("cat",DPD.joueurs.map(f=>f.nom));DPD.joueurs.forEach(f=>f.nom=canon(f.nom));nomsUnifier();DPetat="";dpPlus()}catch(x){DPetat="ko"}if(view=="daily")dailyPage();if(view=="player")playerPage()}
 const dpJoueur=id=>DPD&&DPD.joueurs.find(f=>f.id==id);
 /* profils lus dans les chiffres de la saison de référence (au moins 10 matchs) ou dans la draft : pas d'avis */
-const DPCALC={scoreur:["Au moins 18 points de moyenne",f=>dpStat(f,"pts")>=18],rebondeur:["Au moins 7,5 rebonds de moyenne",f=>dpStat(f,"reb")>=7.5],rookie:["Drafté en 2026",f=>!!f.draft&&f.draft.annee==2026],
-  shooter:["Au moins 38 % à 3 points, sur 4 tentatives par match ou plus",f=>dpStat(f,"fg3_pct")>=.38&&dpStat(f,"fg3a")>=4],
-  passeur:["Au moins 6 passes de moyenne",f=>dpStat(f,"ast")>=6],
-  contreur:["Au moins 1,3 contre de moyenne",f=>dpStat(f,"blk")>=1.3],
-  defenseur:["Au moins 2 interceptions et contres cumulés par match",f=>dpStat(f,"stl")>=0&&dpStat(f,"stl")+dpStat(f,"blk")>=2],
+/* une donnée absente reste absente (NaN : aucun critère n'est rempli), jamais un zéro */
+const dpStat=(f,k)=>{const x=dpRef(dpSaisons(f));return x&&x.gp>=10&&x.an>=2025&&x[k]!=null?+x[k]:NaN};
+const dp36=(f,k)=>dpStat(f,"min")>=15?dpStat(f,k)*36/dpStat(f,"min"):NaN;
+/* spécialisation défensive : rang à 36 minutes parmi les joueurs de même poste. Elle décrit les contres et les
+   interceptions, pas toute la défense d'un joueur. */
+const DPSPEC={cercle:["Protecteur du cercle","repéré sur les contres rapportés au temps de jeu"],inter:["Intercepteur","repéré sur les interceptions rapportées au temps de jeu"],poly:["Défenseur polyvalent","présent à la fois sur les interceptions et les contres"]};
+const dpGroupe=f=>{const p=(f.postes||[])[0]||"";return/Pivot|Ailier fort/.test(p)?"int":/Meneur|Arrière/.test(p)?"ext":"aile"};
+let DPREF={d:null,s:null,g:{}};
+function dpRangs(){if(DPREF.d===DPD&&DPREF.s===DPS26)return DPREF.g;const g={};DPD.joueurs.forEach(f=>{const b=dp36(f,"blk"),s=dp36(f,"stl");if(isNaN(b)||isNaN(s))return;const G=g[dpGroupe(f)]=g[dpGroupe(f)]||{b:[],s:[]};G.b.push(b);G.s.push(s)});DPREF={d:DPD,s:DPS26,g};return g}
+function dpSpec(f){if(!DPD||!f||!f.postes)return"";const b=dp36(f,"blk"),s=dp36(f,"stl"),G=dpRangs()[dpGroupe(f)];if(isNaN(b)||isNaN(s)||!G)return"";const r=(L,v)=>L.filter(x=>x<v).length/L.length,rb=r(G.b,b),rs=r(G.s,s);
+  if(rb>=.65&&rs>=.65&&dpStat(f,"blk")+dpStat(f,"stl")>=1.6)return"poly";if(rb>=.85&&b>=1)return"cercle";if(rs>=.85&&s>=1.4)return"inter";return""}
+const dpRookie=f=>!!f.draft&&f.draft.annee==2026||!(f.draft&&f.draft.annee)&&!!f.naissance&&dpAge(f.naissance)<=25&&(S=>S.length>0&&S.every(x=>x.an>=2026))(dpSaisons(f));
+const DPCALC={scoreur:["Au moins 18 points de moyenne, ou 22 à temps de jeu égal (36 minutes)",f=>dpStat(f,"pts")>=18||dpStat(f,"pts")>=11&&dp36(f,"pts")>=22],
+  shooter:["Au moins 37 % à 3 points, sur 4 tentatives par match ou plus",f=>dpStat(f,"fg3_pct")>=.37&&dpStat(f,"fg3a")>=4],
+  passeur:["Au moins 5 passes de moyenne, et deux passes ou plus par ballon perdu",f=>dpStat(f,"ast")>=5&&dpStat(f,"ast")>=2*dpStat(f,"tov")],
+  defenseur:["Nettement au-dessus des joueurs de son poste aux contres ou aux interceptions, à temps de jeu égal",f=>!!dpSpec(f)],
+  rebondeur:["Au moins 7,5 rebonds de moyenne, ou 10 à temps de jeu égal (36 minutes)",f=>dpStat(f,"reb")>=7.5||dpStat(f,"reb")>=4.5&&dp36(f,"reb")>=10],
+  rookie:["Première saison en NBA, drafté ou non",dpRookie],
   polyvalent:["Au moins 12 points, 5 rebonds et 4 passes de moyenne",f=>dpStat(f,"pts")>=12&&dpStat(f,"reb")>=5&&dpStat(f,"ast")>=4],
   explosion:["Production récente nettement au-dessus de sa propre moyenne, d'après les feuilles de match",f=>FEUok&&watchCalc().some(x=>["explosion","role","revelation"].includes(x.cat)&&canon(x.n)==f.nom)]};
-const dpStat=(f,k)=>{const x=dpRef(dpSaisons(f));return x&&x.gp>=10&&x.an>=2025?+x[k]:-1};
-const dpListe=cat=>{if(!DPD)return[];if(cat=="surprise")return DPD.joueurs;const c=DPCALC[cat],L=c?DPD.joueurs.filter(c[1]):[];return L.length?L:DPD.joueurs.filter(f=>f.categories[cat])};
+const dpListe=cat=>{if(!DPD)return[];if(cat=="surprise")return DPD.joueurs;const c=DPCALC[cat],L=c?DPD.joueurs.filter(c[1]):[];return L.length?L:DPD.joueurs.filter(f=>f.categories[cat]||cat=="defenseur"&&f.categories.contreur)};
+/* les profils moins exposés sortent plus souvent, sans écarter les stars */
+const dpPoids=f=>{const p=dpStat(f,"pts");return isNaN(p)?2:p<15?3:p<22?2:1};
 /* tirage : une seule fois par jour, jamais un joueur déjà découvert tant qu'il en reste */
 function dpTirer(cat){const e=dpEtat(),d=dpJour();if(e.jours[d])return e.jours[d];const L=dpListe(cat);if(!L.length)return null;
-  const deja=new Set(Object.values(e.jours).map(x=>x.id)),radars=new Set(((scEtat().trio||{}).L||[]).map(x=>x.n)),neufs=L.filter(f=>!deja.has(f.id)&&!radars.has(f.nom));
+  const deja=new Set(Object.values(e.jours).map(x=>x.id)),radars=new Set([...((scEtat().trio||{}).L||[]).map(x=>x.n),...Object.keys(scEtat().dec)]),neufs=L.filter(f=>!deja.has(f.id)&&!radars.has(f.nom));
   /* variété : on évite aussi les franchises des trois dernières découvertes quand le choix le permet */
   const vues=new Set(Object.keys(e.jours).sort().slice(-3).map(k=>e.jours[k].equipe)),varies=neufs.filter(f=>!vues.has(f.equipe)),V=varies.length?varies:neufs.length?neufs:L;
   /* de préférence un joueur dont les feuilles permettent d'expliquer le choix */
   const lus=FEUok?V.filter(f=>scMatchs(f.nom).length>=6):[],P=lus.length?lus:V;
-  const a=new Uint32Array(1);crypto.getRandomValues(a);const f=P[a[0]%P.length];
+  const a=new Uint32Array(1);crypto.getRandomValues(a);let t=a[0]%P.reduce((s,f)=>s+dpPoids(f),0),f=P[0];for(const x of P){t-=dpPoids(x);if(t<0){f=x;break}}
   const prec=Object.keys(e.jours).sort().pop();
   e.jours[d]={id:f.id,nom:f.nom,cat,equipe:f.equipe||"",poste:(f.postes||[])[0]||"",pays:f.pays||"",revele:true};dpEcrire(e);
   dpMesure("daily_decouverte",{categorie:cat});
@@ -90,7 +108,8 @@ function dpFaits(f){const P=(f.postes||[]).join(", ");let t=`${f.nom}, ${dpAge(f
   if(f.draft&&f.draft.annee)t+=` Draft ${f.draft.annee}${f.draft.rang?`, ${f.draft.rang}${f.draft.rang==1?"er":"e"} choix`:""}.`;
   if(f.pays)t+=` Nationalité sportive : ${f.pays}.`;return t}
 function dpRaison(f,cat){const mode=f.categories[cat],pris={dunker:/dunks/,shooter:/3 points/,defenseur:/Défens|Defensive/}[cat];
-  if(DPCALC[cat]&&DPCALC[cat][1](f))return`<p>Profil calculé : ${DPCALC[cat][0].toLowerCase()}.</p>`;
+  if(cat=="contreur")cat="defenseur";
+  if(DPCALC[cat]&&DPCALC[cat][1](f)){const sp=cat=="defenseur"&&dpSpec(f);return`<p>Profil calculé : ${DPCALC[cat][0].replace(/^./,c=>c.toLowerCase())}.</p>${sp?`<p>${DPSPEC[sp][1].replace(/^./,c=>c.toUpperCase())}. Cela ne mesure pas toute sa défense.</p>`:""}`}
   if(cat=="surprise")return`<p>Tiré au hasard parmi les ${DPD.joueurs.length} joueurs du catalogue, stars et inconnus à égalité.</p>`;
   if(cat=="radar")return`<p>Sélection Pick &amp; Scroll : la rédaction (une IA) trouve qu'on parle peu de lui. C'est un avis éditorial, pas une mesure de sa progression.</p>`;
   if(mode=="age")return`<p>Il a ${dpAge(f.naissance)} ans${f.draft&&f.draft.annee?` et a été drafté en ${f.draft.annee}${f.draft.rang?` en ${f.draft.rang}${f.draft.rang==1?"re":"e"} position`:""}`:""}. Ce sont des faits : aucune progression n'est mesurée ni prédite ici.</p>`;
@@ -126,7 +145,7 @@ function ficheHTML(f,cat,onglet_,actu){const suivi=MON.players.includes(f.nom),c
     corps=(cat?bloc("Pourquoi ce joueur ?",dpPourquoi(f,cat)):"")+(ref?bloc("Saison "+dpAn(ref.an)+" en détail",`<ul class="dp-par">${[["Tirs réussis (efficacité réelle)",ref.ts_pct!=null?dpP(ref.ts_pct)+" %":""],["Part des actions jouées",ref.usg_pct!=null?dpP(ref.usg_pct)+" %":""],["Minutes par match",dpN(ref.min)],...forts.map(([r,l])=>["Rang "+l,dpRang(ref[r])+" de la ligue"])].filter(x=>x[1]).map(([k,v])=>`<li><span>${k}</span><b>${v}</b></li>`).join("")}</ul>`):"")+bloc("Profils",L.length?`<ul class="dp-profils">${L.map(k=>`<li class="dp-c-${k}">${DPI[k]}<span><b>${DPN[k]}</b><small>${DPS[k]}</small></span></li>`).join("")}</ul>`:"")}
   else corps=(DPW[f.id]?bloc("Portrait",`<p>${esc(DPW[f.id].texte)}</p><p class="fpn"><a href="https://fr.wikipedia.org/wiki/${encodeURIComponent(DPW[f.id].titre)}" target="_blank" rel="noopener">Wikipédia</a>, CC BY-SA 4.0</p>`):"")+bloc("En bref",`<p>${esc(dpFaits(f))}${ref?esc(` En ${dpAn(ref.an)} : ${dpN(ref.pts)} points, ${dpN(ref.reb)} rebonds et ${dpN(ref.ast)} passes en ${dpN(ref.min)} minutes, sur ${ref.gp} match${ref.gp>1?"s":""}.`):""}</p>`)+bloc("Identité",`<p>${f.naissance?"Né le "+esc(dpDate(f.naissance)):""}${f.pays?" · "+esc(f.pays):""}</p>`);
   const onglet=(k,l)=>`<button type="button" data-dponglet="${k}" aria-pressed="${onglet_==k}">${l}</button>`;
-  return`<article class="dp-fiche dp-c-${esc(vue)}"><div class="dp-hero" style="${esc(c)}">${dpHero(f)}<div class="dp-titre"><p>${cat?"Daily Pick":"Fiche joueur"}</p><h2 tabindex="-1">${esc(f.nom)}</h2>${cat?`<p>${DPS[cat]}</p>`:""}</div></div>
+  return`<article class="dp-fiche dp-c-${esc(vue)}"><div class="dp-hero" style="${esc(c)}">${dpHero(f)}<div class="dp-titre"><p>${cat?"Daily Pick":"Fiche joueur"}</p><h2 tabindex="-1">${esc(f.nom)}</h2>${cat?`<p>${DPS[cat]}</p>`:""}${(cat=="defenseur"||cat=="contreur")&&dpSpec(f)?`<p><i class="sc-spec">${DPSPEC[dpSpec(f)][0]}</i></p>`:""}</div></div>
   <p class="dp-sous">${esc([(f.postes||[])[0],f.equipe,ref?"saison "+dpAn(ref.an):"",S.length<dpSaisons(f).length?"saison en cours masquée":""].filter(Boolean).join(" · "))}</p>
   <div class="dp-tuiles">${ref?tuile(dpN(ref.pts),"PTS")+tuile(dpN(ref.reb),"REB")+tuile(t3[0],t3[1])+tuile(ref.gp,"MJ"):tuile(f.naissance?dpAge(f.naissance):"","ANS")+tuile(f.taille_cm?dpM(f.taille_cm):"","TAILLE")+tuile(f.poids_kg,"KG")+tuile(f.draft&&f.draft.rang?f.draft.rang:"","CHOIX DRAFT")}</div>
   ${ref?'<p class="fpn">Moyennes par match ; MJ : matchs joués.</p>':""}
@@ -134,19 +153,18 @@ function ficheHTML(f,cat,onglet_,actu){const suivi=MON.players.includes(f.nom),c
   <div class="jact"><button type="button" class="jsuivre" data-follow="${esc(f.nom)}" aria-pressed="${suivi}">${suivi?"★ Suivi":"☆ Ajouter à Mon NBA"}</button><button type="button" class="shb" data-share="joueur">↗ Partager</button></div>
   <p class="fpn">Sources : <a href="https://en.wikipedia.org/wiki/Template:${encodeURIComponent((f.equipe=="LA Clippers"?"Los Angeles Clippers":f.equipe)+" roster")}" target="_blank" rel="noopener">effectif Wikipedia</a> (CC BY-SA 4.0) et <a href="https://www.wikidata.org/wiki/${esc(f.id)}" target="_blank" rel="noopener">Wikidata</a> (CC0), au ${esc(dpDate((DPD||{maj:""}).maj))}. Statistiques : BALLDONTLIE. Un champ absent n'est pas renseigné. Photo : Wikimedia Commons.</p></article>`}
 const DPHERO=`<svg viewBox="0 0 360 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><radialGradient id="dpl"><stop offset="0" stop-color="#ffb066"/><stop offset="1" stop-color="#ff5a1f" stop-opacity="0"/></radialGradient></defs><rect width="360" height="180" fill="#140d0a"/><circle cx="292" cy="40" r="110" fill="url(#dpl)" opacity=".8"/><g fill="#ffd9ae"><circle cx="262" cy="22" r="3"/><circle cx="284" cy="16" r="3"/><circle cx="306" cy="22" r="3"/><circle cx="328" cy="14" r="3"/></g><g fill="none" stroke="#ff7a2f" stroke-opacity=".35" stroke-width="2"><circle cx="255" cy="118" r="54"/><path d="M201 118h108M255 64v108M217 80c26 22 26 54 0 76M293 80c-26 22-26 54 0 76"/></g></svg>`;
-function dpGrille(){let L=dpCollection();const q=nrm(DPF.q);
+function dpGrille(){let L=dpCollection();const q=nrm(DPF.q),e=scEtat();
   L=L.filter(x=>(!q||nrm(x.nom).includes(q))&&(!DPF.cat||x.cats.has(DPF.cat))&&(!DPF.eq||x.equipe==DPF.eq)&&(!DPF.poste||x.poste==DPF.poste)&&(!DPF.pays||x.pays==DPF.pays));
   L.sort((a,b)=>DPF.tri=="ancien"?a.date.localeCompare(b.date):b.date.localeCompare(a.date));
-  return L.length?L.map(x=>`<button type="button" class="dp-mini dp-c-${esc(x.cat)}" data-dpfiche="${esc(x.id)}">${dpVisuel(x.nom,x.equipe,(dpJoueur(x.id)||{}).numero)}<b>${esc(x.nom)}</b><small>${[...x.cats].map(c=>DPN[c]).join(", ")} · ${esc(dpDate(x.date))}</small></button>`).join(""):`<p class="empty">${dpCollection().length?"Aucune carte avec ces filtres.":"Ta première carte arrive avec ta première découverte."}</p>`}
-function dpCollHTML(){const T=dpCollection(),n=T.length,tot=DPD?DPD.joueurs.length:0;
+  return L.length?L.map(x=>`<button type="button" class="dp-mini dp-c-${esc(x.cat)}" data-scfiche data-scnom="${esc(x.nom)}">${dpVisuel(x.nom,x.equipe,(dpJoueur(x.id)||{}).numero)}<b>${esc(x.nom)}</b><small>${[...new Set([...x.cats].map(c=>DPN[c]))].join(", ")} · ${esc(dpDate(x.date))}</small><span class="sc-badges">${e.obs[x.nom]?'<i class="obs">Observé</i>':"<i>Découvert</i>"}${MON.players.includes(x.nom)?'<i class="suivi">★ Suivi</i>':""}</span></button>`).join(""):`<p class="empty">${dpCollection().length?"Aucune carte avec ces filtres.":"Ta première carte arrive avec ta première découverte."}</p>`}
+function dpCollHTML(){const T=dpCollection(),n=T.length;
   const sel=(k,t,V)=>`<select class="in" data-dpf="${k}" aria-label="${t}"><option value="">${t}</option>${V.map(([v,l])=>`<option value="${esc(v)}"${DPF[k]==v?" selected":""}>${esc(l)}</option>`).join("")}</select>`;
-  const uniq=k=>[...new Set(T.map(x=>x[k]).filter(Boolean))].sort().map(v=>[v,v]);
-  return`<p class="dp-lead"><b>${n}</b> joueur${n>1?"s":""} découvert${n>1?"s":""}${tot?" sur "+tot:""}</p>${tot?`<div class="dp-prog" role="progressbar" aria-label="Progression de la collection" aria-valuemin="0" aria-valuemax="${tot}" aria-valuenow="${n}"><i style="width:${Math.min(100,n/tot*100)}%"></i></div>`:""}
-  <input class="in" type="search" data-dpq placeholder="Chercher un nom…" aria-label="Chercher dans ma collection" value="${esc(DPF.q)}">
-  <div class="dp-filtres">${sel("cat","Catégorie",DPC.map(c=>[c[0],c[1]]))}${sel("eq","Franchise",uniq("equipe"))}${sel("poste","Poste",uniq("poste"))}${sel("pays","Nationalité",uniq("pays"))}<select class="in" data-dpf="tri" aria-label="Trier par date de découverte"><option value="recent">Plus récentes</option><option value="ancien"${DPF.tri=="ancien"?" selected":""}>Plus anciennes</option></select></div>
+  const uniq=k=>[...new Set(T.map(x=>x[k]).filter(Boolean))].sort().map(v=>[v,v]),actif=DPF.q||DPF.cat||DPF.eq||DPF.poste||DPF.pays;
+  return`${n>5||actif?`<details class="sc-filtres"${actif?" open":""}><summary>Chercher et filtrer</summary><input class="in" type="search" data-dpq placeholder="Chercher un nom…" aria-label="Chercher dans ma collection" value="${esc(DPF.q)}">
+  <div class="dp-filtres">${sel("cat","Catégorie",DPC.filter(c=>c[0]!="contreur"&&c[0]!="espoir").map(c=>[c[0],c[1]]))}${sel("eq","Franchise",uniq("equipe"))}${sel("poste","Poste",uniq("poste"))}${sel("pays","Nationalité",uniq("pays"))}<select class="in" data-dpf="tri" aria-label="Trier par date de découverte"><option value="recent">Plus récentes</option><option value="ancien"${DPF.tri=="ancien"?" selected":""}>Plus anciennes</option></select></div></details>`:""}
   <div class="dp-col" id="dpCol">${dpGrille()}</div>
   <div class="dp-save"><button type="button" class="mchip" data-dpexport>Exporter ma collection</button><label class="mchip">Importer<input type="file" accept="application/json,.json" data-dpimport hidden></label></div>
-  <p class="fpn" id="dpMsg" role="status">Ta collection reste sur cet appareil. Pense à l'exporter avant de vider ton navigateur.</p>`}
+  <p class="fpn" id="dpMsg" role="status">Découvertes et observations restent sur cet appareil. Pense à les exporter avant de vider ton navigateur.</p>`}
 function dailyPage(){const el=$("dvPick");if(!el||view!="daily")return;clearInterval(DPT);
   if(!DPD&&DPetat!="ko"){dpCharger()}
   const h=!DPD&&DPetat!="ko"?`<p class="empty">Chargement…</p>`:scoutHTML();
@@ -160,10 +178,10 @@ document.addEventListener("click",e=>{const t=e.target.closest&&e.target.closest
   if(d.dpfiche){const f=dpJoueur(d.dpfiche);if(!f)return;const x=dpCollection().find(c=>c.id==d.dpfiche);dpMesure("daily_fiche");prevView="daily";try{history.pushState({pl:1},"")}catch(e){}
     curPlayer=f.nom;FJ={onglet:"evolution",cat:x?x.cat:"",n:f.nom};go("player");scrollTo(0,0);const h=$("vPlayer").querySelector("h2");h&&h.focus({preventScroll:true});return}
   if("dpretry" in d){DPetat="";dailyPage();return}
-  if("dpexport" in d){const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(dpEtat())],{type:"application/json"}));a.download="daily-pick-collection.json";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}});
+  if("dpexport" in d){const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify({v:2,jours:dpEtat().jours,scout:scExport()})],{type:"application/json"}));a.download="daily-pick-collection.json";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}});
 document.addEventListener("input",e=>{if(e.target.matches&&e.target.matches("[data-dpq]")){DPF.q=e.target.value;$("dpCol").innerHTML=dpGrille()}});
 document.addEventListener("change",async e=>{const t=e.target;if(!t.matches)return;
   if(t.matches("[data-dpf]")){DPF[t.dataset.dpf]=t.value;$("dpCol").innerHTML=dpGrille();return}
-  if(t.matches("[data-dpimport]")&&t.files[0]){let msg;try{if(t.files[0].size>2e6)throw 0;const lu=dpPropres(JSON.parse(await t.files[0].text()).jours);if(!Object.keys(lu).length)throw 0;const s=dpEtat();let n=0;for(const d in lu)if(!s.jours[d]&&d<=dpJour()){s.jours[d]=lu[d];n++}msg=dpEcrire(s)?`${n} jour${n>1?"s":""} ajouté${n>1?"s":""}. Rien n'a été effacé.`:"Impossible d'enregistrer sur cet appareil."}catch(x){msg="Fichier non reconnu : rien n'a changé."}dailyPage();if($("dpMsg"))$("dpMsg").textContent=msg}});
+  if(t.matches("[data-dpimport]")&&t.files[0]){let msg;try{if(t.files[0].size>2e6)throw 0;const J_=JSON.parse(await t.files[0].text()),lu=dpPropres(J_.jours),sc=scPropre(J_.scout);if(!Object.keys(lu).length&&!Object.keys(sc.obs).length&&!Object.keys(sc.dec).length)throw 0;const s=dpEtat();let n=0;for(const d in lu)if(!s.jours[d]&&d<=dpJour()){s.jours[d]=lu[d];n++}const m=scImporter(sc);msg=dpEcrire(s)?`${n} jour${n>1?"s":""} et ${m} découverte${m>1?"s":""} ou observation${m>1?"s":""} ajoutés. Rien n'a été effacé.`:"Impossible d'enregistrer sur cet appareil."}catch(x){msg="Fichier non reconnu : rien n'a changé."}dailyPage();if($("dpMsg"))$("dpMsg").textContent=msg}});
 addEventListener("storage",e=>{if(e.key==DPK){DPmem=null;dailyPage()}});
 document.addEventListener("visibilitychange",()=>{if(!document.hidden)dailyPage()});
