@@ -196,3 +196,4 @@ body{padding-bottom:calc(var(--tabh) + env(safe-area-inset-bottom) + 60px)}
 #list .mf-m{flex:none;font-size:11px;font-weight:700;color:var(--mut);border:1px solid var(--line);border-radius:8px;padding:5px 7px}
 #list .mf .mini{border:0;border-top:1px solid var(--line);border-radius:0;background:none}
 @media(max-width:420px){#list .mf-m{font-size:0}#list .mf-m::before{content:"🔒";font-size:13px}#list .mf-ec .mf-e svg{width:28px;height:28px}}
+#list .gf .ph .lb{display:none}
