@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27",
+ "maj": "2026-12-28",
  "source": "Wikimedia Commons (photos d'action) et photo principale des fiches Wikidata (portraits), licences CC0, domaine public, CC BY et CC BY-SA uniquement",
  "joueurs": {
   "AJ Dybantsa": {
@@ -726,7 +726,7 @@
   },
   "Alvydas Pazdrazdis": {
    "aucune": true,
-   "verifie": "2026-12-21",
+   "verifie": "2026-12-28",
    "portrait": null,
    "pv": 3
   },
@@ -1595,6 +1595,25 @@
    },
    "pv": 3,
    "ne": "2004-07-26"
+  },
+  "Bogdan Bogdanovic": {
+   "aucune": true,
+   "verifie": "2026-12-28",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Bogdan_%2851636059777%29_%28cropped%29.jpg/500px-Bogdan_%2851636059777%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Bogdan_(51636059777)_(cropped).jpg",
+    "auteur": "All-Pro Reels",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "titre": "File:Bogdan (51636059777) (cropped).jpg",
+    "wikidata": "Q245990",
+    "v": 2,
+    "alt": "Portrait de Bogdan Bogdanovic",
+    "credit": "Photo : All-Pro Reels, CC BY-SA 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3,
+   "ne": "1992-08-18"
   },
   "Bones Hyland": {
    "joueur": "Bones Hyland",
@@ -4170,7 +4189,8 @@
   },
   "Dillon Brooks": {
    "aucune": true,
-   "verifie": "2026-12-21",
+   "verifie": "2026-12-28",
+   "ne": "1996-01-22",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/2023-08-09_Deutschland_gegen_Kanada_%28Basketball-L%C3%A4nderspiel%29_by_Sandro_Halank%E2%80%93091.jpg/500px-2023-08-09_Deutschland_gegen_Kanada_%28Basketball-L%C3%A4nderspiel%29_by_Sandro_Halank%E2%80%93091.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:2023-08-09_Deutschland_gegen_Kanada_(Basketball-L%C3%A4nderspiel)_by_Sandro_Halank%E2%80%93091.jpg",
@@ -4184,8 +4204,7 @@
     "credit": "Photo : Sandro Halank, Wikimedia Commons, CC BY-SA 4.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
-   "pv": 3,
-   "ne": "1996-01-22"
+   "pv": 3
   },
   "Dillon Mitchell": {
    "joueur": "Dillon Mitchell",
@@ -5906,7 +5925,7 @@
   },
   "Herbert Jones": {
    "aucune": true,
-   "verifie": "2026-12-21",
+   "verifie": "2026-12-28",
    "portrait": null,
    "pv": 3
   },
@@ -7486,7 +7505,8 @@
   },
   "Jared McCain": {
    "aucune": true,
-   "verifie": "2026-12-21",
+   "verifie": "2026-12-28",
+   "ne": "2004-02-20",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Jared_McCain_Duke_v._Michigan_State.jpg/500px-Jared_McCain_Duke_v._Michigan_State.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Jared_McCain_Duke_v._Michigan_State.jpg",
@@ -7500,8 +7520,7 @@
     "credit": "Photo : Brady Saylor, CC BY-SA 4.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
-   "pv": 3,
-   "ne": "2004-02-20"
+   "pv": 3
   },
   "Jaren Jackson Jr.": {
    "aucune": true,
@@ -7577,6 +7596,25 @@
    "verifie": "2026-12-27",
    "portrait": null,
    "pv": 3
+  },
+  "Jay Huff": {
+   "aucune": true,
+   "verifie": "2026-12-28",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/SERVICE_MEMBERS_HONORED_IN_HOOPS_FOR_TROOPS_EVENT_%281%29_10090957_%28cropped%29.jpg/500px-SERVICE_MEMBERS_HONORED_IN_HOOPS_FOR_TROOPS_EVENT_%281%29_10090957_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:SERVICE_MEMBERS_HONORED_IN_HOOPS_FOR_TROOPS_EVENT_(1)_10090957_(cropped).jpg",
+    "auteur": "Capt. Robert Wooldridge",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "titre": "File:SERVICE MEMBERS HONORED IN HOOPS FOR TROOPS EVENT (1) 10090957 (cropped).jpg",
+    "wikidata": "Q91330335",
+    "v": 2,
+    "alt": "Portrait de Jay Huff",
+    "credit": "Photo : Capt. Robert Wooldridge, Public domain, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3,
+   "ne": "1997-08-25"
   },
   "Jayden Quaintance": {
    "aucune": true,
@@ -8394,9 +8432,10 @@
   },
   "Jonathan Kuminga": {
    "aucune": true,
-   "verifie": "2026-12-21",
+   "verifie": "2026-12-28",
    "portrait": null,
-   "pv": 3
+   "pv": 3,
+   "ne": "2002-10-06"
   },
   "Jordan Hawkins": {
    "aucune": true,
@@ -11620,7 +11659,8 @@
   },
   "Miles Bridges": {
    "aucune": true,
-   "verifie": "2026-12-21",
+   "verifie": "2026-12-28",
+   "ne": "1998-03-21",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/20160330_MCDAAG_Miles_Bridges_dunk_%284%29.jpg/500px-20160330_MCDAAG_Miles_Bridges_dunk_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:20160330_MCDAAG_Miles_Bridges_dunk_(4).jpg",
@@ -11634,8 +11674,7 @@
     "credit": "Photo : TonyTheTiger, CC BY-SA 4.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
-   "pv": 3,
-   "ne": "1998-03-21"
+   "pv": 3
   },
   "Miles McBride": {
    "joueur": "Miles McBride",
@@ -11683,7 +11722,8 @@
   },
   "Mitchell Robinson": {
    "aucune": true,
-   "verifie": "2026-12-21",
+   "verifie": "2026-12-28",
+   "ne": "1998-04-01",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/20170329_MCDAAG_Mitchell_Robinson_dunk_%284%29.jpg/500px-20170329_MCDAAG_Mitchell_Robinson_dunk_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:20170329_MCDAAG_Mitchell_Robinson_dunk_(4).jpg",
@@ -11697,8 +11737,7 @@
     "credit": "Photo : TonyTheTiger, CC BY-SA 4.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
-   "pv": 3,
-   "ne": "1998-04-01"
+   "pv": 3
   },
   "Mohamed Diawara": {
    "aucune": true,
