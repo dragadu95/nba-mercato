@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-28T03:15",
+ "maj": "2026-12-28T07:03",
  "source": "BALLDONTLIE",
  "joueurs": {
   "Henri Veesaar": {
@@ -1103,7 +1103,7 @@
    "equipe": "Golden State Warriors",
    "etat": "absent",
    "statut": "Out",
-   "retour": "2026-12-28",
+   "retour": "2026-12-30",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -1114,9 +1114,14 @@
      "vu": "2026-12-27",
      "statut": "Out",
      "retour": "2026-12-28"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Out",
+     "retour": "2026-12-30"
     }
    ],
-   "depuis": "2026-12-27"
+   "depuis": "2026-12-28"
   },
   "Kyrie Irving": {
    "equipe": "Dallas Mavericks",
@@ -1589,6 +1594,20 @@
    ],
    "depuis": "2026-12-27"
   },
+  "Jonathan Kuminga": {
+   "equipe": "Minnesota Timberwolves",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
+   "retour": "2026-12-28",
+   "historique": [
+    {
+     "vu": "2026-12-28",
+     "statut": "Day-To-Day",
+     "retour": "2026-12-28"
+    }
+   ],
+   "depuis": "2026-12-28"
+  },
   "DeMar DeRozan": {
    "equipe": "Denver Nuggets",
    "etat": "absent",
@@ -1913,20 +1932,6 @@
    ],
    "depuis": "2026-12-28"
   },
-  "Rocco Zikarsky": {
-   "equipe": "Minnesota Timberwolves",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-27",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-27"
-  },
   "Naz Reid": {
    "equipe": "Charlotte Hornets",
    "etat": "absent",
@@ -1985,34 +1990,6 @@
      "vu": "2026-12-27",
      "statut": "Out",
      "retour": "2026-12-29"
-    }
-   ],
-   "depuis": "2026-12-27"
-  },
-  "Chris Youngblood": {
-   "equipe": "Portland Trail Blazers",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-27",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-27"
-  },
-  "Ugonna Onyenso": {
-   "equipe": "Detroit Pistons",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-27",
-     "statut": "Out",
-     "retour": ""
     }
    ],
    "depuis": "2026-12-27"
@@ -2348,12 +2325,87 @@
    "equipe": "San Antonio Spurs",
    "etat": "incertain",
    "statut": "Day-To-Day",
+   "retour": "2026-12-29",
+   "historique": [
+    {
+     "vu": "2026-12-28",
+     "statut": "Day-To-Day",
+     "retour": "2026-12-27"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Day-To-Day",
+     "retour": "2026-12-29"
+    }
+   ],
+   "depuis": "2026-12-28"
+  },
+  "Donovan Clingan": {
+   "equipe": "Portland Trail Blazers",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
+   "retour": "2026-12-29",
+   "historique": [
+    {
+     "vu": "2026-12-28",
+     "statut": "Day-To-Day",
+     "retour": "2026-12-29"
+    }
+   ],
+   "depuis": "2026-12-28"
+  },
+  "Lawson Lovering": {
+   "equipe": "Memphis Grizzlies",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
    "retour": "2026-12-27",
    "historique": [
     {
      "vu": "2026-12-28",
      "statut": "Day-To-Day",
      "retour": "2026-12-27"
+    }
+   ],
+   "depuis": "2026-12-28"
+  },
+  "Stephen Curry": {
+   "equipe": "Golden State Warriors",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2026-12-30",
+   "historique": [
+    {
+     "vu": "2026-12-28",
+     "statut": "Out",
+     "retour": "2026-12-30"
+    }
+   ],
+   "depuis": "2026-12-28"
+  },
+  "Al Horford": {
+   "equipe": "Golden State Warriors",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2026-12-30",
+   "historique": [
+    {
+     "vu": "2026-12-28",
+     "statut": "Out",
+     "retour": "2026-12-30"
+    }
+   ],
+   "depuis": "2026-12-28"
+  },
+  "Draymond Green": {
+   "equipe": "Golden State Warriors",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2026-12-30",
+   "historique": [
+    {
+     "vu": "2026-12-28",
+     "statut": "Out",
+     "retour": "2026-12-30"
     }
    ],
    "depuis": "2026-12-28"
@@ -2450,21 +2502,6 @@
    "depuis": "2026-12-27",
    "sorti": "2026-12-27"
   },
-  "Lawson Lovering": {
-   "equipe": "Memphis Grizzlies",
-   "etat": "incertain",
-   "statut": "Day-To-Day",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-27",
-     "statut": "Day-To-Day",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-27",
-   "sorti": "2026-12-27"
-  },
   "Quadir Copeland": {
    "equipe": "Houston Rockets",
    "etat": "absent",
@@ -2505,26 +2542,6 @@
      "vu": "2026-12-27",
      "statut": "Out",
      "retour": ""
-    }
-   ],
-   "depuis": "2026-12-27",
-   "sorti": "2026-12-28"
-  },
-  "Stephen Curry": {
-   "equipe": "Golden State Warriors",
-   "etat": "incertain",
-   "statut": "Probable",
-   "retour": "2026-12-27",
-   "historique": [
-    {
-     "vu": "2026-12-27",
-     "statut": "Probable",
-     "retour": ""
-    },
-    {
-     "vu": "2026-12-27",
-     "statut": "Probable",
-     "retour": "2026-12-27"
     }
    ],
    "depuis": "2026-12-27",
@@ -2618,26 +2635,6 @@
     }
    ],
    "depuis": "2026-12-28",
-   "sorti": "2026-12-28"
-  },
-  "Jonathan Kuminga": {
-   "equipe": "Minnesota Timberwolves",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "2026-12-27",
-   "historique": [
-    {
-     "vu": "2026-12-27",
-     "statut": "Questionable",
-     "retour": ""
-    },
-    {
-     "vu": "2026-12-27",
-     "statut": "Questionable",
-     "retour": "2026-12-27"
-    }
-   ],
-   "depuis": "2026-12-27",
    "sorti": "2026-12-28"
   },
   "Zack Austin": {
@@ -2853,6 +2850,51 @@
     }
    ],
    "depuis": "2026-12-28",
+   "sorti": "2026-12-28"
+  },
+  "Rocco Zikarsky": {
+   "equipe": "Minnesota Timberwolves",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-27",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-27",
+   "sorti": "2026-12-28"
+  },
+  "Chris Youngblood": {
+   "equipe": "Portland Trail Blazers",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-27",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-27",
+   "sorti": "2026-12-28"
+  },
+  "Ugonna Onyenso": {
+   "equipe": "Detroit Pistons",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-27",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-27",
    "sorti": "2026-12-28"
   }
  }

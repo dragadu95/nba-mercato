@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-28T03:14",
+ "maj": "2026-12-28T07:03",
  "source": "BALLDONTLIE",
  "note": "Heures de début en heure de Paris. Diffuseurs en France : voir le programme du site.",
  "jours": {
@@ -17660,12 +17660,35 @@
     "dateParis": "2026-12-28",
     "ext": "Portland Trail Blazers",
     "dom": "Detroit Pistons",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 97,
+    "sDom": 104,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": true,
+    "quarts": {
+     "periodes": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ],
+     "equipes": {
+      "Portland Trail Blazers": [
+       14,
+       26,
+       25,
+       32
+      ],
+      "Detroit Pistons": [
+       34,
+       31,
+       22,
+       17
+      ]
+     }
+    },
+    "top": "Camara 24 pts, Huerter 19 pts"
    },
    {
     "date": "2026-12-27",
@@ -17674,12 +17697,35 @@
     "dateParis": "2026-12-28",
     "ext": "Atlanta Hawks",
     "dom": "San Antonio Spurs",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 96,
+    "sDom": 132,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": true,
+    "quarts": {
+     "periodes": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ],
+     "equipes": {
+      "Atlanta Hawks": [
+       19,
+       22,
+       31,
+       24
+      ],
+      "San Antonio Spurs": [
+       28,
+       37,
+       38,
+       29
+      ]
+     }
+    },
+    "top": "Wilson 16 pts, Harper 26 pts"
    },
    {
     "date": "2026-12-27",
@@ -17688,12 +17734,35 @@
     "dateParis": "2026-12-28",
     "ext": "Indiana Pacers",
     "dom": "Denver Nuggets",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 102,
+    "sDom": 125,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": true,
+    "quarts": {
+     "periodes": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ],
+     "equipes": {
+      "Indiana Pacers": [
+       23,
+       19,
+       29,
+       31
+      ],
+      "Denver Nuggets": [
+       38,
+       20,
+       30,
+       37
+      ]
+     }
+    },
+    "top": "Huff 21 pts, Murray 38 pts"
    },
    {
     "date": "2026-12-27",
@@ -17702,12 +17771,35 @@
     "dateParis": "2026-12-28",
     "ext": "Minnesota Timberwolves",
     "dom": "Golden State Warriors",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 104,
+    "sDom": 105,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": true,
+    "quarts": {
+     "periodes": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ],
+     "equipes": {
+      "Minnesota Timberwolves": [
+       16,
+       32,
+       31,
+       25
+      ],
+      "Golden State Warriors": [
+       33,
+       22,
+       20,
+       30
+      ]
+     }
+    },
+    "top": "McDaniels 22 pts, Lendeborg 28 pts"
    },
    {
     "date": "2026-12-27",
@@ -17716,12 +17808,35 @@
     "dateParis": "2026-12-28",
     "ext": "Philadelphia 76ers",
     "dom": "LA Clippers",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 119,
+    "sDom": 117,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": true,
+    "quarts": {
+     "periodes": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ],
+     "equipes": {
+      "Philadelphia 76ers": [
+       34,
+       27,
+       28,
+       30
+      ],
+      "LA Clippers": [
+       30,
+       28,
+       27,
+       32
+      ]
+     }
+    },
+    "top": "Maxey 39 pts, Lopez 21 pts"
    },
    {
     "date": "2026-12-27",
@@ -17730,12 +17845,35 @@
     "dateParis": "2026-12-28",
     "ext": "Memphis Grizzlies",
     "dom": "Los Angeles Lakers",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 98,
+    "sDom": 110,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": true,
+    "quarts": {
+     "periodes": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ],
+     "equipes": {
+      "Memphis Grizzlies": [
+       30,
+       27,
+       16,
+       25
+      ],
+      "Los Angeles Lakers": [
+       25,
+       24,
+       36,
+       25
+      ]
+     }
+    },
+    "top": "Coward 16 pts, Reaves 40 pts"
    }
   ],
   "2026-12-28": [

@@ -1,16 +1,16 @@
 {
- "genere": "2026-12-28T03:15",
+ "genere": "2026-12-28T07:03",
  "jeux": {
   "articles": {
    "maj": "2026-12-27T21:55",
    "statut": "a_jour"
   },
   "calendrier": {
-   "maj": "2026-12-28T03:14",
+   "maj": "2026-12-28T07:03",
    "statut": "a_jour"
   },
   "feuilles": {
-   "maj": "2026-12-28T03:14",
+   "maj": "2026-12-28T07:03",
    "statut": "a_jour"
   },
   "classement": {
@@ -33,10 +33,10 @@
  "matin": {
   "programmes": 12,
   "matchs": 12,
-  "scores": 6,
+  "scores": 12,
   "annules": 0,
   "reportes": 0,
-  "confirmes": 6,
+  "confirmes": 12,
   "provisoires": [],
   "conflits": [],
   "complets": [
@@ -45,13 +45,19 @@
    "Miami Heat",
    "New York Knicks",
    "Orlando Magic",
-   "Sacramento Kings"
+   "Sacramento Kings",
+   "Detroit Pistons",
+   "San Antonio Spurs",
+   "Denver Nuggets",
+   "Golden State Warriors",
+   "LA Clippers",
+   "Los Angeles Lakers"
   ],
-  "recommandations": 6,
+  "recommandations": 12,
   "videos": 1,
   "doublons": [],
   "date": "2026-12-27",
-  "etat": "encours"
+  "etat": "prete"
  },
  "soirees": {
   "2026-12-17": {
@@ -296,22 +302,15 @@
    "etat": "prete"
   },
   "2026-12-27": {
-   "statut": "indisponible",
+   "statut": "confirmee",
    "matchs": 12,
-   "scores": 6,
-   "feuilles": 6,
-   "manque": [
-    "Portland Trail Blazers @ Detroit Pistons",
-    "Atlanta Hawks @ San Antonio Spurs",
-    "Indiana Pacers @ Denver Nuggets",
-    "Minnesota Timberwolves @ Golden State Warriors",
-    "Philadelphia 76ers @ LA Clippers",
-    "Memphis Grizzlies @ Los Angeles Lakers"
-   ],
+   "scores": 12,
+   "feuilles": 12,
+   "manque": [],
    "programmes": 12,
    "annules": 0,
    "reportes": 0,
-   "confirmes": 6,
+   "confirmes": 12,
    "provisoires": [],
    "conflits": [],
    "complets": [
@@ -320,15 +319,19 @@
     "Miami Heat",
     "New York Knicks",
     "Orlando Magic",
-    "Sacramento Kings"
+    "Sacramento Kings",
+    "Detroit Pistons",
+    "San Antonio Spurs",
+    "Denver Nuggets",
+    "Golden State Warriors",
+    "LA Clippers",
+    "Los Angeles Lakers"
    ],
-   "recommandations": 6,
+   "recommandations": 12,
    "videos": 1,
    "doublons": [],
-   "etat": "encours"
+   "etat": "prete"
   }
  },
- "anomalies": [
-  "soirée du 2026-12-27 indisponible : Portland Trail Blazers @ Detroit Pistons, Atlanta Hawks @ San Antonio Spurs, Indiana Pacers @ Denver Nuggets, Minnesota Timberwolves @ Golden State Warriors, Philadelphia 76ers @ LA Clippers, Memphis Grizzlies @ Los Angeles Lakers"
- ]
+ "anomalies": []
 }

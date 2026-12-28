@@ -91,7 +91,7 @@
      "joueur": "Nikola Jokić",
      "code": "",
      "equipe": "Denver Nuggets",
-     "val": 9.1
+     "val": 9.2
     },
     {
      "joueur": "Trae Young",
@@ -136,7 +136,7 @@
      "joueur": "Walker Kessler",
      "code": "",
      "equipe": "Los Angeles Lakers",
-     "val": 2.3
+     "val": 2.4
     },
     {
      "joueur": "Donovan Clingan",
@@ -175,7 +175,7 @@
      "joueur": "Matisse Thybulle",
      "code": "",
      "equipe": "Los Angeles Lakers",
-     "val": 2.2
+     "val": 2.3
     },
     {
      "joueur": "Cooper Flagg",
@@ -187,7 +187,7 @@
      "joueur": "Kris Dunn",
      "code": "",
      "equipe": "Denver Nuggets",
-     "val": 2.0
+     "val": 1.9
     },
     {
      "joueur": "Paul George",
@@ -216,22 +216,22 @@
      "val": 4.2
     },
     {
-     "joueur": "LaMelo Ball",
-     "code": "",
-     "equipe": "Minnesota Timberwolves",
-     "val": 3.5
-    },
-    {
      "joueur": "Klay Thompson",
      "code": "",
      "equipe": "Miami Heat",
      "val": 3.5
     },
     {
+     "joueur": "LaMelo Ball",
+     "code": "",
+     "equipe": "Minnesota Timberwolves",
+     "val": 3.4
+    },
+    {
      "joueur": "Duncan Robinson",
      "code": "",
      "equipe": "Detroit Pistons",
-     "val": 3.3
+     "val": 3.4
     }
    ]
   }
