@@ -9,13 +9,15 @@ const nsOn=()=>document.body.classList.contains("nospoil"),spT=t=>SPN.test(t||""
 const RV=new Set();let SZRAW=0,SZL=1;try{SZL=localStorage.getItem("nba:szl")=="2"?2:1}catch(e){}
 const imm=()=>SZL==2&&nsOn(),voile=x=>x&&imm()&&!RV.has(x.k)?Object.assign({},x,{niveau:0,accroche:"",tags:[]}):x,neutre=L=>imm()?[...L].sort((a,b)=>String(a.dom).localeCompare(String(b.dom))):L;
 const SZS=/\b\d{2,3}\s?[-–]\s?\d{2,3}\b/,SZR=/(victoires?|défaites?|succès|revers\b|l'emport|s'impos|\bbattus?\b|\bbattent\b|\ba battu\b|triomph|\bvien(t|nent) à bout|invaincu|terrass|surclass|humili)/i,
-  SZM=/(remontée|remontad|come.?back|héroïque|en prolongation|après prolongation|double prolongation|\brecord|triple.double|renvers|enchaîn|domin|écras|\bchut|\bperd|\bgagn|puni|élan|arrach|craqu|buzzer|assomm|corrige|\bcoulent?\b|crucifi|s.effondr|game.?winner|\broulent? sur|\b\d{1,2}-\d{1,2}\b|\b\d+ (points|rebonds|passes)\b)/i;
+  SZM=/(remontée|remontad|come.?back|héroïque|en prolongation|après prolongation|double prolongation|\brecord|triple.double|renvers|enchaîn|domin|écras|\bchut|\bperd|\bgagn|puni|élan|arrach|craqu|buzzer|assomm|corrige|\bcoulent?\b|crucifi|s.effondr|\btombent\b|\bchutent\b|s.inclin|game.?winner|\broulent? sur|\b\d{1,2}-\d{1,2}\b|\b\d+ (points|rebonds|passes)\b)/i;
 function szText(o,t,strict){t=String(t||"");const res=strict||(Array.isArray(o.categories)&&o.categories.includes("matchs"))||o.genre=="recap";return SZS.test(t)||SZR.test(t)||(res&&(spT(t)||SZM.test(t)))}
 /* Période protégée : « 1 » la dernière nuit, « 2 » les 48 dernières heures, « 3 » à « 12 » au choix, « 0 » tout.
    Au-delà, les anciens dossiers restent lisibles. Sans nuit de référence connue, on protège tout. */
 let SZP=2;try{const v=localStorage.getItem("nba:szp");if(v!=null&&/^\d{1,2}$/.test(v))SZP=Math.min(12,+v)}catch(e){}
 function szLimite(){const n=dkey(J.szRef||(J.scores||{}).date||"");if(!SZP||n.length!=10)return"";return new Date(Date.parse(n)-(SZP-1)*864e5).toISOString().slice(0,10)}
-const szDans=d=>{const l=szLimite();return!l||!d||dkey(d)>=l};
+/* My Catch Up : tant qu'un rattrapage de plusieurs nuits est à l'écran, toute la période est protégée */
+let SZCU="";
+const szDans=d=>{let l=szLimite();if(l&&SZCU&&SZCU<l)l=SZCU;return!l||!d||dkey(d)>=l};
 const szProt=d=>nsOn()&&szDans(d);
 const szRaw=f=>{SZRAW++;try{return f()}finally{SZRAW--}};
 const szSens=o=>szRaw(()=>szText(o,o.titre,imm())||szText(o,o.resume,imm()));
