@@ -1,16 +1,16 @@
 {
- "genere": "2026-12-28T14:45",
+ "genere": "2026-12-28T17:35",
  "jeux": {
   "articles": {
    "maj": "2026-12-28T08:00",
    "statut": "a_jour"
   },
   "calendrier": {
-   "maj": "2026-12-28T14:44",
+   "maj": "2026-12-28T17:34",
    "statut": "a_jour"
   },
   "feuilles": {
-   "maj": "2026-12-28T14:44",
+   "maj": "2026-12-28T17:34",
    "statut": "a_jour"
   },
   "classement": {
@@ -18,7 +18,7 @@
    "statut": "a_jour"
   },
   "videos": {
-   "maj": "2026-12-28T07:41Z",
+   "maj": "2026-12-28T14:53Z",
    "statut": "a_jour"
   },
   "audio": {
@@ -54,7 +54,7 @@
    "Los Angeles Lakers"
   ],
   "recommandations": 12,
-  "videos": 1,
+  "videos": 2,
   "doublons": [],
   "date": "2026-12-27",
   "etat": "prete"
@@ -212,7 +212,7 @@
     "Golden State Warriors"
    ],
    "recommandations": 3,
-   "videos": 1,
+   "videos": 0,
    "doublons": [],
    "etat": "prete"
   },
@@ -328,7 +328,7 @@
     "Los Angeles Lakers"
    ],
    "recommandations": 12,
-   "videos": 1,
+   "videos": 2,
    "doublons": [],
    "etat": "prete"
   }
