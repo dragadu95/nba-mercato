@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-26",
+ "maj": "2026-12-27",
  "source": "BALLDONTLIE et API-NBA (API-Sports)",
  "note": "moyenne par match, saison régulière",
  "cats": [
@@ -148,7 +148,7 @@
      "joueur": "Aday Mara",
      "code": "",
      "equipe": "Oklahoma City Thunder",
-     "val": 1.7
+     "val": 1.8
     },
     {
      "joueur": "Anthony Davis",

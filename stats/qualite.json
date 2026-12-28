@@ -1,20 +1,20 @@
 {
- "genere": "2026-12-27T23:07",
+ "genere": "2026-12-28T02:00",
  "jeux": {
   "articles": {
    "maj": "2026-12-27T21:55",
    "statut": "a_jour"
   },
   "calendrier": {
-   "maj": "2026-12-27T23:06",
+   "maj": "2026-12-28T01:59",
    "statut": "a_jour"
   },
   "feuilles": {
-   "maj": "2026-12-27T23:06",
+   "maj": "2026-12-28T01:59",
    "statut": "a_jour"
   },
   "classement": {
-   "maj": "2026-12-26",
+   "maj": "2026-12-27",
    "statut": "a_jour"
   },
   "videos": {
@@ -33,52 +33,22 @@
  "matin": {
   "programmes": 12,
   "matchs": 12,
-  "scores": 0,
+  "scores": 1,
   "annules": 0,
   "reportes": 0,
-  "confirmes": 0,
+  "confirmes": 1,
   "provisoires": [],
   "conflits": [],
-  "complets": [],
-  "recommandations": 0,
+  "complets": [
+   "Houston Rockets"
+  ],
+  "recommandations": 1,
   "videos": 0,
   "doublons": [],
   "date": "2026-12-27",
   "etat": "encours"
  },
  "soirees": {
-  "2026-12-16": {
-   "statut": "confirmee",
-   "matchs": 13,
-   "scores": 13,
-   "feuilles": 13,
-   "manque": [],
-   "programmes": 13,
-   "annules": 0,
-   "reportes": 0,
-   "confirmes": 13,
-   "provisoires": [],
-   "conflits": [],
-   "complets": [
-    "Boston Celtics",
-    "Charlotte Hornets",
-    "Detroit Pistons",
-    "Indiana Pacers",
-    "Orlando Magic",
-    "Brooklyn Nets",
-    "Toronto Raptors",
-    "Chicago Bulls",
-    "Memphis Grizzlies",
-    "New Orleans Pelicans",
-    "Oklahoma City Thunder",
-    "Houston Rockets",
-    "Minnesota Timberwolves"
-   ],
-   "recommandations": 13,
-   "videos": 0,
-   "doublons": [],
-   "etat": "prete"
-  },
   "2026-12-17": {
    "statut": "confirmee",
    "matchs": 3,
@@ -319,7 +289,41 @@
    "videos": 1,
    "doublons": [],
    "etat": "prete"
+  },
+  "2026-12-27": {
+   "statut": "indisponible",
+   "matchs": 12,
+   "scores": 1,
+   "feuilles": 1,
+   "manque": [
+    "Washington Wizards @ Cleveland Cavaliers",
+    "Charlotte Hornets @ Miami Heat",
+    "Brooklyn Nets @ New York Knicks",
+    "Milwaukee Bucks @ Orlando Magic",
+    "Utah Jazz @ Sacramento Kings",
+    "Portland Trail Blazers @ Detroit Pistons",
+    "Atlanta Hawks @ San Antonio Spurs",
+    "Indiana Pacers @ Denver Nuggets",
+    "Minnesota Timberwolves @ Golden State Warriors",
+    "Philadelphia 76ers @ LA Clippers",
+    "Memphis Grizzlies @ Los Angeles Lakers"
+   ],
+   "programmes": 12,
+   "annules": 0,
+   "reportes": 0,
+   "confirmes": 1,
+   "provisoires": [],
+   "conflits": [],
+   "complets": [
+    "Houston Rockets"
+   ],
+   "recommandations": 1,
+   "videos": 0,
+   "doublons": [],
+   "etat": "encours"
   }
  },
- "anomalies": []
+ "anomalies": [
+  "soirée du 2026-12-27 indisponible : Washington Wizards @ Cleveland Cavaliers, Charlotte Hornets @ Miami Heat, Brooklyn Nets @ New York Knicks, Milwaukee Bucks @ Orlando Magic, Utah Jazz @ Sacramento Kings, Portland Trail Blazers @ Detroit Pistons, Atlanta Hawks @ San Antonio Spurs, Indiana Pacers @ Denver Nuggets, Minnesota Timberwolves @ Golden State Warriors, Philadelphia 76ers @ LA Clippers, Memphis Grizzlies @ Los Angeles Lakers"
+ ]
 }

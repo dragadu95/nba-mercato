@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27T23:06",
+ "maj": "2026-12-28T01:59",
  "source": "BALLDONTLIE",
  "note": "Heures de début en heure de Paris. Diffuseurs en France : voir le programme du site.",
  "jours": {
@@ -17438,12 +17438,35 @@
     "dateParis": "2026-12-27",
     "ext": "Oklahoma City Thunder",
     "dom": "Houston Rockets",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 119,
+    "sDom": 102,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": true,
+    "quarts": {
+     "periodes": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ],
+     "equipes": {
+      "Oklahoma City Thunder": [
+       31,
+       25,
+       32,
+       31
+      ],
+      "Houston Rockets": [
+       27,
+       33,
+       19,
+       23
+      ]
+     }
+    },
+    "top": "McCain 29 pts, Şengün 36 pts"
    },
    {
     "date": "2026-12-27",

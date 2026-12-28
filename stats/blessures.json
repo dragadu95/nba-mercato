@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27T23:07",
+ "maj": "2026-12-28T02:00",
  "source": "BALLDONTLIE",
  "joueurs": {
   "Henri Veesaar": {
@@ -1349,7 +1349,7 @@
   "Joel Embiid": {
    "equipe": "Philadelphia 76ers",
    "etat": "incertain",
-   "statut": "Doubtful",
+   "statut": "Questionable",
    "retour": "2026-12-27",
    "historique": [
     {
@@ -1361,9 +1361,14 @@
      "vu": "2026-12-27",
      "statut": "Doubtful",
      "retour": "2026-12-27"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Questionable",
+     "retour": "2026-12-27"
     }
    ],
-   "depuis": "2026-12-27"
+   "depuis": "2026-12-28"
   },
   "Moussa Diabaté": {
    "equipe": "Charlotte Hornets",
@@ -1543,9 +1548,9 @@
   },
   "Luka Dončić": {
    "equipe": "Los Angeles Lakers",
-   "etat": "incertain",
-   "statut": "Doubtful",
-   "retour": "2026-12-27",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2026-12-29",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -1556,9 +1561,14 @@
      "vu": "2026-12-27",
      "statut": "Doubtful",
      "retour": "2026-12-27"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Out",
+     "retour": "2026-12-29"
     }
    ],
-   "depuis": "2026-12-27"
+   "depuis": "2026-12-28"
   },
   "Darius Garland": {
    "equipe": "LA Clippers",
@@ -1662,9 +1672,9 @@
   },
   "Rui Hachimura": {
    "equipe": "Denver Nuggets",
-   "etat": "incertain",
-   "statut": "Doubtful",
-   "retour": "2026-12-27",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2026-12-28",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -1675,9 +1685,14 @@
      "vu": "2026-12-27",
      "statut": "Doubtful",
      "retour": "2026-12-27"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Out",
+     "retour": "2026-12-28"
     }
    ],
-   "depuis": "2026-12-27"
+   "depuis": "2026-12-28"
   },
   "Kyshawn George": {
    "equipe": "Washington Wizards",
@@ -1877,52 +1892,10 @@
    ],
    "depuis": "2026-12-27"
   },
-  "Quadir Copeland": {
-   "equipe": "Houston Rockets",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-27",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-27"
-  },
-  "Julian Phillips": {
-   "equipe": "Houston Rockets",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-27",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-27"
-  },
-  "Bruce Thornton": {
-   "equipe": "Houston Rockets",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-27",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-27"
-  },
   "Alex Caruso": {
    "equipe": "Oklahoma City Thunder",
-   "etat": "absent",
-   "statut": "Out",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
    "retour": "2026-12-29",
    "historique": [
     {
@@ -1934,14 +1907,19 @@
      "vu": "2026-12-27",
      "statut": "Out",
      "retour": "2026-12-29"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Day-To-Day",
+     "retour": "2026-12-29"
     }
    ],
-   "depuis": "2026-12-27"
+   "depuis": "2026-12-28"
   },
   "Shai Gilgeous-Alexander": {
    "equipe": "Oklahoma City Thunder",
-   "etat": "absent",
-   "statut": "Out",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
    "retour": "2026-12-29",
    "historique": [
     {
@@ -1953,14 +1931,19 @@
      "vu": "2026-12-27",
      "statut": "Out",
      "retour": "2026-12-29"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Day-To-Day",
+     "retour": "2026-12-29"
     }
    ],
-   "depuis": "2026-12-27"
+   "depuis": "2026-12-28"
   },
   "Isaiah Hartenstein": {
    "equipe": "Oklahoma City Thunder",
-   "etat": "absent",
-   "statut": "Out",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
    "retour": "2026-12-29",
    "historique": [
     {
@@ -1972,28 +1955,14 @@
      "vu": "2026-12-27",
      "statut": "Out",
      "retour": "2026-12-29"
-    }
-   ],
-   "depuis": "2026-12-27"
-  },
-  "Stephen Curry": {
-   "equipe": "Golden State Warriors",
-   "etat": "incertain",
-   "statut": "Probable",
-   "retour": "2026-12-27",
-   "historique": [
-    {
-     "vu": "2026-12-27",
-     "statut": "Probable",
-     "retour": ""
     },
     {
-     "vu": "2026-12-27",
-     "statut": "Probable",
-     "retour": "2026-12-27"
+     "vu": "2026-12-28",
+     "statut": "Day-To-Day",
+     "retour": "2026-12-29"
     }
    ],
-   "depuis": "2026-12-27"
+   "depuis": "2026-12-28"
   },
   "Donte DiVincenzo": {
    "equipe": "Minnesota Timberwolves",
@@ -2016,28 +1985,9 @@
   },
   "Cameron Carr": {
    "equipe": "Los Angeles Lakers",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "2026-12-27",
-   "historique": [
-    {
-     "vu": "2026-12-27",
-     "statut": "Questionable",
-     "retour": ""
-    },
-    {
-     "vu": "2026-12-27",
-     "statut": "Questionable",
-     "retour": "2026-12-27"
-    }
-   ],
-   "depuis": "2026-12-27"
-  },
-  "Kevin Porter Jr.": {
-   "equipe": "Orlando Magic",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2026-12-29",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -2050,12 +2000,12 @@
      "retour": "2026-12-27"
     },
     {
-     "vu": "2026-12-27",
-     "statut": "Questionable",
-     "retour": ""
+     "vu": "2026-12-28",
+     "statut": "Out",
+     "retour": "2026-12-29"
     }
    ],
-   "depuis": "2026-12-27"
+   "depuis": "2026-12-28"
   },
   "John Collins": {
    "equipe": "Detroit Pistons",
@@ -2072,25 +2022,6 @@
      "vu": "2026-12-27",
      "statut": "Out",
      "retour": "2026-12-30"
-    }
-   ],
-   "depuis": "2026-12-27"
-  },
-  "Will Riley": {
-   "equipe": "Washington Wizards",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "2026-12-27",
-   "historique": [
-    {
-     "vu": "2026-12-27",
-     "statut": "Questionable",
-     "retour": ""
-    },
-    {
-     "vu": "2026-12-27",
-     "statut": "Questionable",
-     "retour": "2026-12-27"
     }
    ],
    "depuis": "2026-12-27"
@@ -2285,9 +2216,9 @@
   },
   "Tolu Smith": {
    "equipe": "Detroit Pistons",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "2026-12-27",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2026-12-30",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -2298,9 +2229,14 @@
      "vu": "2026-12-27",
      "statut": "Questionable",
      "retour": "2026-12-27"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Out",
+     "retour": "2026-12-30"
     }
    ],
-   "depuis": "2026-12-27"
+   "depuis": "2026-12-28"
   },
   "Corey Kispert": {
    "equipe": "Atlanta Hawks",
@@ -2323,9 +2259,9 @@
   },
   "Johnny Furphy": {
    "equipe": "Indiana Pacers",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "2026-12-27",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2026-12-29",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -2336,28 +2272,14 @@
      "vu": "2026-12-27",
      "statut": "Questionable",
      "retour": "2026-12-27"
-    }
-   ],
-   "depuis": "2026-12-27"
-  },
-  "T.J. McConnell": {
-   "equipe": "Indiana Pacers",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "2026-12-27",
-   "historique": [
-    {
-     "vu": "2026-12-27",
-     "statut": "Questionable",
-     "retour": ""
     },
     {
-     "vu": "2026-12-27",
-     "statut": "Questionable",
-     "retour": "2026-12-27"
+     "vu": "2026-12-28",
+     "statut": "Out",
+     "retour": "2026-12-29"
     }
    ],
-   "depuis": "2026-12-27"
+   "depuis": "2026-12-28"
   },
   "Aaron Nesmith": {
    "equipe": "Indiana Pacers",
@@ -2453,25 +2375,6 @@
    ],
    "depuis": "2026-12-27"
   },
-  "Stephon Castle": {
-   "equipe": "San Antonio Spurs",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "2026-12-27",
-   "historique": [
-    {
-     "vu": "2026-12-27",
-     "statut": "Questionable",
-     "retour": ""
-    },
-    {
-     "vu": "2026-12-27",
-     "statut": "Questionable",
-     "retour": "2026-12-27"
-    }
-   ],
-   "depuis": "2026-12-27"
-  },
   "Kris Murray": {
    "equipe": "Memphis Grizzlies",
    "etat": "incertain",
@@ -2550,9 +2453,9 @@
   },
   "Baba Miller": {
    "equipe": "LA Clippers",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "2026-12-27",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2026-12-29",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -2563,9 +2466,14 @@
      "vu": "2026-12-27",
      "statut": "Questionable",
      "retour": "2026-12-27"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Out",
+     "retour": "2026-12-29"
     }
    ],
-   "depuis": "2026-12-27"
+   "depuis": "2026-12-28"
   },
   "Tyreke Key": {
    "equipe": "Toronto Raptors",
@@ -2632,6 +2540,20 @@
     }
    ],
    "depuis": "2026-12-27"
+  },
+  "Austin Reaves": {
+   "equipe": "Los Angeles Lakers",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "2026-12-27",
+   "historique": [
+    {
+     "vu": "2026-12-28",
+     "statut": "Questionable",
+     "retour": "2026-12-27"
+    }
+   ],
+   "depuis": "2026-12-28"
   }
  },
  "sortis": {
@@ -2739,6 +2661,156 @@
    ],
    "depuis": "2026-12-27",
    "sorti": "2026-12-27"
+  },
+  "Quadir Copeland": {
+   "equipe": "Houston Rockets",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-27",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-27",
+   "sorti": "2026-12-28"
+  },
+  "Julian Phillips": {
+   "equipe": "Houston Rockets",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-27",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-27",
+   "sorti": "2026-12-28"
+  },
+  "Bruce Thornton": {
+   "equipe": "Houston Rockets",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-27",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-27",
+   "sorti": "2026-12-28"
+  },
+  "Stephen Curry": {
+   "equipe": "Golden State Warriors",
+   "etat": "incertain",
+   "statut": "Probable",
+   "retour": "2026-12-27",
+   "historique": [
+    {
+     "vu": "2026-12-27",
+     "statut": "Probable",
+     "retour": ""
+    },
+    {
+     "vu": "2026-12-27",
+     "statut": "Probable",
+     "retour": "2026-12-27"
+    }
+   ],
+   "depuis": "2026-12-27",
+   "sorti": "2026-12-28"
+  },
+  "Kevin Porter Jr.": {
+   "equipe": "Orlando Magic",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-27",
+     "statut": "Questionable",
+     "retour": ""
+    },
+    {
+     "vu": "2026-12-27",
+     "statut": "Questionable",
+     "retour": "2026-12-27"
+    },
+    {
+     "vu": "2026-12-27",
+     "statut": "Questionable",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-27",
+   "sorti": "2026-12-28"
+  },
+  "Will Riley": {
+   "equipe": "Washington Wizards",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "2026-12-27",
+   "historique": [
+    {
+     "vu": "2026-12-27",
+     "statut": "Questionable",
+     "retour": ""
+    },
+    {
+     "vu": "2026-12-27",
+     "statut": "Questionable",
+     "retour": "2026-12-27"
+    }
+   ],
+   "depuis": "2026-12-27",
+   "sorti": "2026-12-28"
+  },
+  "T.J. McConnell": {
+   "equipe": "Indiana Pacers",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "2026-12-27",
+   "historique": [
+    {
+     "vu": "2026-12-27",
+     "statut": "Questionable",
+     "retour": ""
+    },
+    {
+     "vu": "2026-12-27",
+     "statut": "Questionable",
+     "retour": "2026-12-27"
+    }
+   ],
+   "depuis": "2026-12-27",
+   "sorti": "2026-12-28"
+  },
+  "Stephon Castle": {
+   "equipe": "San Antonio Spurs",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "2026-12-27",
+   "historique": [
+    {
+     "vu": "2026-12-27",
+     "statut": "Questionable",
+     "retour": ""
+    },
+    {
+     "vu": "2026-12-27",
+     "statut": "Questionable",
+     "retour": "2026-12-27"
+    }
+   ],
+   "depuis": "2026-12-27",
+   "sorti": "2026-12-28"
   }
  }
 }
