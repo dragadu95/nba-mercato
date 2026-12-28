@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27T21:39Z",
+ "maj": "2026-12-28T01:17Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,41 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "EKbikqgnbBM",
+   "titre": "🤯🔥 SANS SGA, JDUB, CHET, IHART ET PLUSIEURS AUTRES CADRES, OKC FAIT TOMBER HOUSTON !",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-27T23:50:21+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=EKbikqgnbBM"
+  },
+  {
+   "youtubeId": "gLZmqhcLfgg",
+   "titre": "🏀 ROCKETS vs THUNDER ⎜ LE RÉSUMÉ COMPLET ⎜ Le 28 décembre 2026",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-27T23:21:32+00:00",
+   "equipes": [
+    "Houston Rockets",
+    "Oklahoma City Thunder"
+   ],
+   "url": "https://www.youtube.com/watch?v=gLZmqhcLfgg"
+  },
+  {
+   "youtubeId": "HJ27hBgCpsA",
+   "titre": "🇹🇷🔥 ALPEREN ŞENGÜN BRILLE, MAIS ADAY MARA NE SE LAISSE PAS IMPRESSIONNER !",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-27T23:02:25+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=HJ27hBgCpsA"
+  },
+  {
+   "youtubeId": "XzkVPs9xWBA",
+   "titre": "🤯🎯 MAIS C'EST QUOI CE TIR À 3 POINTS ?!",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-27T22:40:29+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=XzkVPs9xWBA"
+  },
   {
    "youtubeId": "WqqpIYrLPvk",
    "titre": "🇹🇷 Alperen Şengün fait partie des grands coups de cœur de nos consultants cette saison en NBA 🏀",
@@ -214,43 +249,6 @@
    "publie": "2026-12-24T11:11:27+00:00",
    "equipes": [],
    "url": "https://www.youtube.com/watch?v=4wBpjol3ZUY"
-  },
-  {
-   "youtubeId": "f5eX0E9n4vg",
-   "titre": "😅 Même avec les replays, difficile de savoir qui a cherché l’autre en premier ?",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-24T10:37:11+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=f5eX0E9n4vg"
-  },
-  {
-   "youtubeId": "6lkMzyh3emY",
-   "titre": "🔥 Jamal Murray en feu à Los Angeles pour offrir la victoire à Denver !",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-24T09:56:10+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=6lkMzyh3emY"
-  },
-  {
-   "youtubeId": "4AELi6ZXT_A",
-   "titre": "🤌 On a eu droit à la crème de la crème niveau dunk lors du match 76ers 🆚 Rockets",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-24T09:14:14+00:00",
-   "equipes": [
-    "Houston Rockets",
-    "Philadelphia 76ers"
-   ],
-   "url": "https://www.youtube.com/watch?v=4AELi6ZXT_A"
-  },
-  {
-   "youtubeId": "44MhaPPRymY",
-   "titre": "Kevin Durant et le banc des Rockets n’ont pas épargné Bogdan Bogdanović après sa tentative de dunk😅",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-24T08:12:33+00:00",
-   "equipes": [
-    "Houston Rockets"
-   ],
-   "url": "https://www.youtube.com/watch?v=44MhaPPRymY"
   },
   {
    "youtubeId": "g87jk_xLwM4",
