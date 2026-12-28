@@ -1,7 +1,7 @@
 /* Pick & Scroll · NBA Watch */
 /* ---- NBA Watch : des signaux calculés à partir des feuilles de match, sans IA ni note inventée ; jamais un seul match ---- */
 const WCAT=[["explosion","En explosion"],["role","Nouveau rôle"],["revelation","Révélations"],["retour","Retour en forme"],["radar","Sous les radars"],["special","Spécialistes"]];
-let WK="",WCH=null;
+let WCH=null;
 function ageDe(n){const d=Date.parse(((PT||{})[n]||{}).ne);return d?Math.floor((Date.now()-d)/31557600000):null}
 function watchCalc(){if(WCH&&WCH.f===FEU)return WCH.l;const M=Object.values(FEU||{}),cup={};M.forEach(m=>{if(m.note=="NBA Cup"&&String(m.date).slice(5,7)=="12")cup[m.date]=(cup[m.date]||0)+1});
   const G={};let fin="";M.forEach(m=>{if(m.note=="NBA Cup"&&cup[m.date]==1)return;if(m.date>fin)fin=m.date;(m.equipes||[]).forEach(E=>(E.joueurs||[]).forEach(j=>{if(!j.mp||j.mp=="0:00")return;const t=String(j.mp).split(":");
@@ -28,19 +28,12 @@ function watchCalc(){if(WCH&&WCH.f===FEU)return WCH.l;const M=Object.values(FEU|
   WCH={f:FEU,l:out.sort((a,b)=>b.score-a.score)};return WCH.l}
 function watchCarte(x){const p=portraitOf(x.n),suivi=MON.players.includes(x.n);
   return`<article class="wc"><header>${avatar(x.n,x.e,56)}<div><h4>${esc(x.n)}</h4><p>${esc(shortT(x.e))}${x.age?` · ${x.age} ans`:""}</p></div><p class="wv"><b>${esc(x.val)}</b><small>${esc(x.lib)}</small></p></header><p class="wq">${esc(x.cadre)}</p><p><b>Ce qui le distingue :</b> ${esc(x.quoi)}</p><p><b>Pourquoi le suivre :</b> ${esc(x.pourquoi)}</p><div class="wb"><button type="button" class="mchip" data-follow="${esc(x.n)}" aria-pressed="${suivi}">${suivi?"★ Suivi":"☆ Suivre"}</button><button type="button" class="mchip" data-player="${esc(x.n)}">Fiche joueur →</button></div>${p&&p.credit?`<p class="wcr"><a href="${esc(okUrl(p.lien))}" target="_blank" rel="noopener">${esc(p.credit)}</a></p>`:""}</article>`}
-function watchRender(){const box=$("pW");if(!box)return;
-  if(nsOn()&&!RV.has("watch")){box.innerHTML=szBox("watch","","Les statistiques des joueurs qui montent sont");return}
-  if(!FEUok){box.innerHTML='<p class="fpn" role="status">Chargement des feuilles de match…</p>';ensureFeu().then(()=>{if(FEUok)watchRender();else box.innerHTML='<p class="fpn" role="status">NBA Watch momentanément indisponible.</p>'});return}
-  const L=watchCalc(),C=[["nuit","Cette nuit"],...WCAT.filter(([k])=>L.some(x=>x.cat==k))];if(!C.some(c=>c[0]==WK))WK="nuit";
-  box.innerHTML=`<p class="wintro">Découvre-les avant tout le monde.</p>`+(C.length?`<div class="mchips">${C.map(([k,l])=>`<button type="button" class="mchip${WK==k?" on":""}" data-wk="${k}" aria-pressed="${WK==k}">${l}</button>`).join("")}</div>${WK=="nuit"?anWatch():L.filter(x=>x.cat==WK).slice(0,5).map(watchCarte).join("")}`:'<p class="empty"><b>Aucun signal assez solide pour l\'instant</b>Il faut plusieurs matchs pour comparer.</p>')+
-    (WK=="nuit"?"":`<p class="fpn">Calculé automatiquement à partir des feuilles de match : au moins 8 matchs, un match dans les 10 derniers jours, jamais sur un seul match. Les joueurs à 20 points ou plus de moyenne n'y figurent pas. Aucune note ni prévision.</p>`)}
 /* aperçu sur l'accueil : les feuilles ne sont chargées qu'à l'approche de la section, jamais en Safe Zone */
 function watchApercu(){const box=$("wat");if(!box)return;if(nsOn()){box.hidden=true;return}
   const L=FEUok?watchCalc().slice(0,8):null;if(L&&!L.length){box.hidden=true;return}box.hidden=false;
-  box.innerHTML=`<div class="sec-h"><h2 id="watH">NBA <span>Watch</span></h2><button class="all" type="button" data-watch>Tout voir →</button></div><div class="wap hs">${L?L.map(x=>`<button type="button" data-player="${esc(x.n)}">${avatar(x.n,x.e,40)}<span><b>${esc(x.n)}</b><small>${esc(WCAT.find(c=>c[0]==x.cat)[1])}</small></span><em>${esc(x.val)}<small>${esc(x.lib)}</small></em></button>`).join(""):'<p class="fpn">Les joueurs qui montent…</p>'}</div>`;
+  box.innerHTML=`<div class="sec-h"><h2 id="watH">NBA <span>Scout</span></h2><button class="all" type="button" data-watch>Tout voir →</button></div><div class="wap hs">${L?L.map(x=>`<button type="button" data-player="${esc(x.n)}">${avatar(x.n,x.e,40)}<span><b>${esc(x.n)}</b><small>${esc(WCAT.find(c=>c[0]==x.cat)[1])}</small></span><em>${esc(x.val)}<small>${esc(x.lib)}</small></em></button>`).join(""):'<p class="fpn">Les joueurs qui montent…</p>'}</div>`;
   if(!L&&!box.dataset.obs&&"IntersectionObserver" in window){box.dataset.obs=1;const o=new IntersectionObserver(e=>{if(e.some(x=>x.isIntersecting)){o.disconnect();ensureFeu().then(()=>{if(FEUok)watchApercu();else box.hidden=true})}},{rootMargin:"300px"});o.observe(box)}}
-document.addEventListener("click",e=>{const k=e.target.closest&&e.target.closest("[data-wk]");if(k){WK=k.dataset.wk;watchRender();return}
-  if(e.target.closest&&e.target.closest("[data-watch]")){if(window.umami)try{window.umami.track("watch_ouvrir")}catch(x){}DVsec="watch";DPvue="jour";go("daily");dailyPage();scrollTo(0,0)}});
+document.addEventListener("click",e=>{if(e.target.closest&&e.target.closest("[data-watch]")){if(window.umami)try{window.umami.track("watch_ouvrir")}catch(x){}go("daily");scAller("choisir")}});
 function renderLd(){progRender();const l=J.leaders;if(!l||!Array.isArray(l.cats))return;
   const C=l.cats.filter(c=>c&&Array.isArray(c.top)&&c.top.length);if(!C.length)return;if(ldCat>=C.length)ldCat=0;
   $("ldK").innerHTML=C.map((c,i)=>`<button type="button" class="chip" role="tab" data-k="${i}" aria-selected="${i==ldCat}" tabindex="${i==ldCat?0:-1}" aria-label="${esc(c.libelle||c.nom)}">${esc(c.nom)}</button>`).join("");

@@ -74,7 +74,7 @@ function candidats(m){
   const d=night(),M=matches(),P=habits();POP={};
   const recent=items.filter(o=>{if(isGrand(o)||!d)return false;const k=nDays(dkey(o.date),d);return k>=-1&&k<=2});
   recent.forEach(o=>(o.joueurs||[]).forEach(p=>POP[p]=(POP[p]||0)+1));
-  const fav=o=>!!S.boost&&((o.equipes||[]).some(t=>MON.teams.includes(t))||(o.joueurs||[]).some(p=>MON.players.includes(p)));
+  const fav=o=>!!S.boost&&((o.equipes||[]).some(t=>MON.teams.includes(t))||(o.joueurs||[]).some(favP));
   const lect=o=>{const f=o.fiche||{};if(m==2)return Math.min(sec(o._t+" "+o._r),25);if(m==5)return Math.min(sec([o._t,o._r,f.quoi].join(" ")),45);if(m==15)return Math.min(sec([o._t,o._r,f.quoi,f.contexte].join(" ")),100);return Math.min(sec([o._r,f.quoi,f.contexte,f.analyse,[].concat(f.chiffres||[]).join(" ")].join(" ")),150)};
   /* les comptes rendus de match font doublon avec les cartes de match, sauf pour un favori */
   /* d'une nuit à l'autre : une histoire déjà suivie n'est pas resservie sous un autre titre */
@@ -167,7 +167,7 @@ const nuits=p=>{const d=night();if(!d)return[];if(p=="visite")return manquees();
 const multi=()=>per()!="nuit"&&nuits(per()).length>0;
 const jSem=d=>new Date(d+"T12:00").toLocaleDateString("fr-FR",{weekday:"long"});
 const GF="Tes joueurs et équipes",GM="Les matchs à ne pas rater",GC="Ce qui a changé",GI="Les incontournables",GP="Performances",GR="Au Radar",GG="Grands formats",GA="À ne pas manquer";
-const favP=p=>MON.players.includes(p),favT=t=>MON.teams.includes(t);
+const favP=p=>MON.players.includes(p)||scObserve(p),favT=t=>MON.teams.includes(t);
 /* un compte rendu n'entre que s'il cite un joueur favori : sinon la carte du match suffit */
 const utile=o=>!isGrand(o)&&(!catsOf(o).includes("matchs")||(o.joueurs||[]).some(favP)||actuEss(o));
 /* tout ce qui s'est passé pendant les nuits N ; tout=true garde aussi le déjà vu (reprise d'un programme) */
@@ -250,7 +250,7 @@ function rattrape(r){const n=night();if(!n)return;
   /* une soirée dont il manque des scores ou des feuilles n'est jamais comptée comme rattrapée */
   const N=[...r.ratt].sort();if(S.vue&&soirs().some(k=>k>S.vue&&k<N[0]))return;
   for(const d of N){const e=etatSoiree(d);if([...passe].some(p=>p<=d)||e&&e[0]!="ok")break;S.vue=d}}
-const resumeAbs=()=>{const N=manquees(),k=items.filter(o=>!isGrand(o)&&!PG.connuArticle(o,1)&&utile(o)&&((o.equipes||[]).some(t=>MON.teams.includes(t))||(o.joueurs||[]).some(p=>MON.players.includes(p)))&&dkey(o.date)>=N[0]).length;
+const resumeAbs=()=>{const N=manquees(),k=items.filter(o=>!isGrand(o)&&!PG.connuArticle(o,1)&&utile(o)&&((o.equipes||[]).some(t=>MON.teams.includes(t))||(o.joueurs||[]).some(favP))&&dkey(o.date)>=N[0]).length;
   return{n:N.length,k,txt:"Tu as raté "+N.length+" nuits NBA"}};
 function build(){const C=candidats(S.min);return multi()?rattrapage(S.min,nuits(per())):range(compose(S.min,C,[]))}
 /* un résumé se révèle bloqué : on le retire, on garde la carte du match et on complète le temps libéré */

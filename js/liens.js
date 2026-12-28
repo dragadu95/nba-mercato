@@ -42,7 +42,7 @@ function dlOpen(){const m=/^#\/([a-z-]+)(?:\/(.+))?$/.exec(location.hash);if(!m)
   if(k=="radar"&&v){go("radar");return !window.radarDossier||window.radarDossier(v)}
   if(k=="videos"||k=="radar"){go(k);return true}
   if(k=="mon-nba"){go("mon");return true}
-  if(k=="stats"&&v=="watch"){DVsec="watch";DPvue="jour";go("daily");dailyPage();return true}  /* anciens liens vers NBA Watch */
+  if(k=="stats"&&v=="watch"){go("daily");scAller("choisir");return true}  /* anciens liens vers NBA Watch */
   if(k=="stats"){const t=Object.keys(STU).find(x=>STU[x]==v);go("stats");if(t){stVoulu=t;setTab(t,true)}return true}
   if(k=="equipe"){const t=TEAMS.find(x=>slugD(x)==v);if(v&&!t)return false;go("team",t);return true}
   if(k!="joueur")return false;
