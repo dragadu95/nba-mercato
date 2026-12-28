@@ -27,7 +27,7 @@ Règles : une rubrique n'est appelée par le socle qu'à travers `sur(...)` ; ri
 | `equipe.js` | Page équipe |
 | `stories.js` | Stories |
 | `mon-nba.js` | Mon NBA |
-| `audio.js` | Brief audio et écoute des stories |
+| `audio.js` | Écoute des stories |
 | `navigation.js` | Onglet Équipe et navigation |
 | `lecteur.js` | Lecteur d'article |
 | `donnees-stats.js` | Calendrier, classement, feuilles : chargement et fraîcheur |
