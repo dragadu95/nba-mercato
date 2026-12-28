@@ -4,7 +4,7 @@ const WCAT=[["explosion","En explosion"],["role","Nouveau rôle"],["revelation",
 let WCH=null;
 function ageDe(n){const d=Date.parse(((PT||{})[n]||{}).ne);return d?Math.floor((Date.now()-d)/31557600000):null}
 function watchCalc(){if(WCH&&WCH.f===FEU)return WCH.l;const M=Object.values(FEU||{}),cup={};M.forEach(m=>{if(m.note=="NBA Cup"&&String(m.date).slice(5,7)=="12")cup[m.date]=(cup[m.date]||0)+1});
-  const G={};let fin="";M.forEach(m=>{if(m.note=="NBA Cup"&&cup[m.date]==1)return;if(m.date>fin)fin=m.date;(m.equipes||[]).forEach(E=>(E.joueurs||[]).forEach(j=>{if(!j.mp||j.mp=="0:00")return;const t=String(j.mp).split(":");
+  const G={};let fin="";M.forEach(m=>{if(m.note=="NBA Cup"&&cup[m.date]==1||m.partiel||CAL&&enCoulisses(m.date))return;if(m.date>fin)fin=m.date;(m.equipes||[]).forEach(E=>(E.joueurs||[]).forEach(j=>{if(!j.mp||j.mp=="0:00")return;const t=String(j.mp).split(":");
     (G[j.joueur]=G[j.joueur]||[]).push({d:m.date,e:E.equipe,mn:+t[0]+(+t[1]||0)/60,pts:+j.pts||0,trb:+j.trb||0,ast:+j.ast||0,def:(+j.stl||0)+(+j.blk||0),fga:+j.fga||0,fta:+j.fta||0,f3:+j.fg3||0,f3a:+j.fg3a||0})}))});
   const lim=fin?new Date(Date.parse(fin)-10*864e5).toISOString().slice(0,10):"",som=(L,f)=>L.reduce((a,x)=>a+f(x),0),
     st=L=>{const n=L.length,mn=som(L,x=>x.mn),pra=som(L,x=>x.pts+x.trb+x.ast),tirs=som(L,x=>x.fga+.44*x.fta),pts=som(L,x=>x.pts);
