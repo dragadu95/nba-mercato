@@ -11,12 +11,14 @@ const DPC=[["dunker","Dunker",'<circle cx="17" cy="4.5" r="2.5"/><path d="M11 9l
 ["scoreur","Scoreur",'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/>',"Met des points"],
 ["rebondeur","Rebondeur",'<path d="M12 20V9M7 13l5-5 5 5"/><circle cx="12" cy="4" r="2"/>',"Maître du rebond"],
 ["rookie","Rookie",'<path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6-5.3-3-5.3 3 1.2-6L3.4 9.3l6-.7z"/>',"Première saison"],
+["explosion","En explosion",'<path d="M3 17l6-6 4 4 8-9M15 6h6v6"/>',"Ça monte vite"],
+["polyvalent","Polyvalent",'<circle cx="7" cy="14" r="4"/><circle cx="17" cy="14" r="4"/><path d="M11 14h2M5 11l2-6M19 11l-2-6"/>',"Fait un peu de tout"],
 ["espoir","Espoir",'<path d="M12 21v-8M12 13C12 8 8 6 4 6c0 5 4 7 8 7zM12 11c0-5 4-7 8-7 0 5-4 7-8 7z"/>',"À suivre de près"],
 ["radar","Sous les radars",'<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',"Loin des projecteurs"],
-["surprise","Aléatoire",'<path d="M3 7h4c5 0 6 10 11 10h3M3 17h4c2 0 3-1.5 4-3M14 9c1-1.2 2.200-2 4-2h3M18 4l3 3-3 3M18 14l3 3-3 3"/>',"La découverte du jour"]];
+["surprise","Surprends-moi",'<path d="M3 7h4c5 0 6 10 11 10h3M3 17h4c2 0 3-1.5 4-3M14 9c1-1.2 2.200-2 4-2h3M18 4l3 3-3 3M18 14l3 3-3 3"/>',"La découverte du jour"]];
 const DPN=Object.fromEntries(DPC.map(c=>[c[0],c[1]])),DPI=Object.fromEntries(DPC.map(c=>[c[0],dpSvg(c[2])])),DPS=Object.fromEntries(DPC.map(c=>[c[0],c[3]]));
-let DVsec="pick",DPsel="",DPsous="prod",DPS26={c:[],j:{}},DPW={},DPL={};
-let DPD=null,DPetat="",DPvue="jour",DPanim=false,DPT=0,DPF={q:"",cat:"",eq:"",poste:"",pays:"",tri:"recent"};
+let DPsel="",DPsous="prod",DPS26={c:[],j:{}},DPW={},DPL={};
+let DPD=null,DPetat="",DPanim=false,DPT=0,DPF={q:"",cat:"",eq:"",poste:"",pays:"",tri:"recent"};
 const dpJour=(t=Date.now())=>new Date(t).toLocaleDateString("sv-SE",{timeZone:"Europe/Paris"});
 /* millisecondes avant le prochain minuit de Paris (juste aussi aux changements d'heure) */
 function dpReste(t=Date.now()){const d=dpJour(t);let a=t,b=t+26*36e5;while(b-a>500){const m=(a+b)/2;dpJour(m)==d?a=m:b=m}return b-t}
@@ -53,14 +55,22 @@ const dpRang=r=>r+(r==1?"er":"e");
 async function dpCharger(){if(DPD||DPetat=="cours")return;DPetat="cours";try{const r=await fetch("daily/joueurs.json?t="+Date.now(),{cache:"no-store"});const j=await r.json();if(!r.ok||!Array.isArray(j.joueurs)||!j.joueurs.length)throw 0;DPD={maj:String(j.maj||""),joueurs:j.joueurs.filter(f=>f&&/^Q\d+$/.test(f.id)&&f.nom&&f.categories)};nomsNoter("cat",DPD.joueurs.map(f=>f.nom));DPD.joueurs.forEach(f=>f.nom=canon(f.nom));nomsUnifier();DPetat="";dpPlus()}catch(x){DPetat="ko"}if(view=="daily")dailyPage();if(view=="player")playerPage()}
 const dpJoueur=id=>DPD&&DPD.joueurs.find(f=>f.id==id);
 /* profils lus dans les chiffres de la saison de référence (au moins 10 matchs) ou dans la draft : pas d'avis */
-const DPCALC={scoreur:["Au moins 18 points de moyenne",f=>dpStat(f,"pts")>=18],rebondeur:["Au moins 7,5 rebonds de moyenne",f=>dpStat(f,"reb")>=7.5],rookie:["Drafté en 2026",f=>!!f.draft&&f.draft.annee==2026]};
+const DPCALC={scoreur:["Au moins 18 points de moyenne",f=>dpStat(f,"pts")>=18],rebondeur:["Au moins 7,5 rebonds de moyenne",f=>dpStat(f,"reb")>=7.5],rookie:["Drafté en 2026",f=>!!f.draft&&f.draft.annee==2026],
+  shooter:["Au moins 38 % à 3 points, sur 4 tentatives par match ou plus",f=>dpStat(f,"fg3_pct")>=.38&&dpStat(f,"fg3a")>=4],
+  passeur:["Au moins 6 passes de moyenne",f=>dpStat(f,"ast")>=6],
+  contreur:["Au moins 1,3 contre de moyenne",f=>dpStat(f,"blk")>=1.3],
+  defenseur:["Au moins 2 interceptions et contres cumulés par match",f=>dpStat(f,"stl")>=0&&dpStat(f,"stl")+dpStat(f,"blk")>=2],
+  polyvalent:["Au moins 12 points, 5 rebonds et 4 passes de moyenne",f=>dpStat(f,"pts")>=12&&dpStat(f,"reb")>=5&&dpStat(f,"ast")>=4],
+  explosion:["Production récente nettement au-dessus de sa propre moyenne, d'après les feuilles de match",f=>FEUok&&watchCalc().some(x=>["explosion","role","revelation"].includes(x.cat)&&canon(x.n)==f.nom)]};
 const dpStat=(f,k)=>{const x=dpRef(dpSaisons(f));return x&&x.gp>=10&&x.an>=2025?+x[k]:-1};
-const dpListe=cat=>DPD?DPD.joueurs.filter(f=>cat=="surprise"||(DPCALC[cat]?DPCALC[cat][1](f):f.categories[cat])):[];
+const dpListe=cat=>{if(!DPD)return[];if(cat=="surprise")return DPD.joueurs;const c=DPCALC[cat],L=c?DPD.joueurs.filter(c[1]):[];return L.length?L:DPD.joueurs.filter(f=>f.categories[cat])};
 /* tirage : une seule fois par jour, jamais un joueur déjà découvert tant qu'il en reste */
 function dpTirer(cat){const e=dpEtat(),d=dpJour();if(e.jours[d])return e.jours[d];const L=dpListe(cat);if(!L.length)return null;
-  const deja=new Set(Object.values(e.jours).map(x=>x.id)),neufs=L.filter(f=>!deja.has(f.id));
+  const deja=new Set(Object.values(e.jours).map(x=>x.id)),radars=new Set(((scEtat().trio||{}).L||[]).map(x=>x.n)),neufs=L.filter(f=>!deja.has(f.id)&&!radars.has(f.nom));
   /* variété : on évite aussi les franchises des trois dernières découvertes quand le choix le permet */
-  const vues=new Set(Object.keys(e.jours).sort().slice(-3).map(k=>e.jours[k].equipe)),varies=neufs.filter(f=>!vues.has(f.equipe)),P=varies.length?varies:neufs.length?neufs:L;
+  const vues=new Set(Object.keys(e.jours).sort().slice(-3).map(k=>e.jours[k].equipe)),varies=neufs.filter(f=>!vues.has(f.equipe)),V=varies.length?varies:neufs.length?neufs:L;
+  /* de préférence un joueur dont les feuilles permettent d'expliquer le choix */
+  const lus=FEUok?V.filter(f=>scMatchs(f.nom).length>=6):[],P=lus.length?lus:V;
   const a=new Uint32Array(1);crypto.getRandomValues(a);const f=P[a[0]%P.length];
   const prec=Object.keys(e.jours).sort().pop();
   e.jours[d]={id:f.id,nom:f.nom,cat,equipe:f.equipe||"",poste:(f.postes||[])[0]||"",pays:f.pays||"",revele:true};dpEcrire(e);
@@ -80,7 +90,7 @@ function dpFaits(f){const P=(f.postes||[]).join(", ");let t=`${f.nom}, ${dpAge(f
   if(f.draft&&f.draft.annee)t+=` Draft ${f.draft.annee}${f.draft.rang?`, ${f.draft.rang}${f.draft.rang==1?"er":"e"} choix`:""}.`;
   if(f.pays)t+=` Nationalité sportive : ${f.pays}.`;return t}
 function dpRaison(f,cat){const mode=f.categories[cat],pris={dunker:/dunks/,shooter:/3 points/,defenseur:/Défens|Defensive/}[cat];
-  if(DPCALC[cat])return`<p>Profil calculé : ${DPCALC[cat][0].toLowerCase()}.</p>`;
+  if(DPCALC[cat]&&DPCALC[cat][1](f))return`<p>Profil calculé : ${DPCALC[cat][0].toLowerCase()}.</p>`;
   if(cat=="surprise")return`<p>Tiré au hasard parmi les ${DPD.joueurs.length} joueurs du catalogue, stars et inconnus à égalité.</p>`;
   if(cat=="radar")return`<p>Sélection Pick &amp; Scroll : la rédaction (une IA) trouve qu'on parle peu de lui. C'est un avis éditorial, pas une mesure de sa progression.</p>`;
   if(mode=="age")return`<p>Il a ${dpAge(f.naissance)} ans${f.draft&&f.draft.annee?` et a été drafté en ${f.draft.annee}${f.draft.rang?` en ${f.draft.rang}${f.draft.rang==1?"re":"e"} position`:""}`:""}. Ce sont des faits : aucune progression n'est mesurée ni prédite ici.</p>`;
@@ -124,12 +134,6 @@ function ficheHTML(f,cat,onglet_,actu){const suivi=MON.players.includes(f.nom),c
   <div class="jact"><button type="button" class="jsuivre" data-follow="${esc(f.nom)}" aria-pressed="${suivi}">${suivi?"★ Suivi":"☆ Ajouter à Mon NBA"}</button><button type="button" class="shb" data-share="joueur">↗ Partager</button></div>
   <p class="fpn">Sources : <a href="https://en.wikipedia.org/wiki/Template:${encodeURIComponent((f.equipe=="LA Clippers"?"Los Angeles Clippers":f.equipe)+" roster")}" target="_blank" rel="noopener">effectif Wikipedia</a> (CC BY-SA 4.0) et <a href="https://www.wikidata.org/wiki/${esc(f.id)}" target="_blank" rel="noopener">Wikidata</a> (CC0), au ${esc(dpDate((DPD||{maj:""}).maj))}. Statistiques : BALLDONTLIE. Un champ absent n'est pas renseigné. Photo : Wikimedia Commons.</p></article>`}
 const DPHERO=`<svg viewBox="0 0 360 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><radialGradient id="dpl"><stop offset="0" stop-color="#ffb066"/><stop offset="1" stop-color="#ff5a1f" stop-opacity="0"/></radialGradient></defs><rect width="360" height="180" fill="#140d0a"/><circle cx="292" cy="40" r="110" fill="url(#dpl)" opacity=".8"/><g fill="#ffd9ae"><circle cx="262" cy="22" r="3"/><circle cx="284" cy="16" r="3"/><circle cx="306" cy="22" r="3"/><circle cx="328" cy="14" r="3"/></g><g fill="none" stroke="#ff7a2f" stroke-opacity=".35" stroke-width="2"><circle cx="255" cy="118" r="54"/><path d="M201 118h108M255 64v108M217 80c26 22 26 54 0 76M293 80c-26 22-26 54 0 76"/></g></svg>`;
-function dpJourHTML(){const e=dpEtat(),x=e.jours[dpJour()];
-  const coll=`<button type="button" class="dp-ligne" data-dpvue="coll"><span><b>My Collection</b><small>Tes joueurs découverts · ${dpCollection().length}</small></span><span aria-hidden="true">›</span></button>`;
-  const hero=`<div class="dp-banniere">${DPHERO}<div><b>Daily Pick</b><span>Un jour. Un joueur.<br>Une histoire.</span></div></div>`;
-  if(x){const f=dpJoueur(x.id);return hero+`<div class="dp-rev${DPanim?" go":""}"><button type="button" class="dp-card dp-c-${esc(x.cat)}" data-dpfiche="${esc(x.id)}">${dpVisuel(x.nom,x.equipe,f&&f.numero)}<span class="dp-k">${DPN[x.cat]}</span><b>${esc(x.nom)}</b><small>${esc([x.poste,x.equipe].filter(Boolean).join(" · "))}</small><span class="dp-voir">Voir la fiche</span></button></div><p class="dp-next" role="timer">Prochaine découverte dans <b id="dpCd"></b></p>`+coll}
-  return hero+`<h3 class="msec">Choisis ton profil</h3><div class="dp-grid">${DPC.filter(c=>dpListe(c[0]).length).map(c=>`<button type="button" class="dp-cat" data-dpsel="${c[0]}" aria-pressed="${DPsel==c[0]}">${DPI[c[0]]}<span>${c[1]}</span></button>`).join("")}</div>
-  <button type="button" class="dp-go" data-dpcat="${esc(DPsel)}"${DPsel?"":" disabled"}>Révéler mon joueur</button>`+coll}
 function dpGrille(){let L=dpCollection();const q=nrm(DPF.q);
   L=L.filter(x=>(!q||nrm(x.nom).includes(q))&&(!DPF.cat||x.cats.has(DPF.cat))&&(!DPF.eq||x.equipe==DPF.eq)&&(!DPF.poste||x.poste==DPF.poste)&&(!DPF.pays||x.pays==DPF.pays));
   L.sort((a,b)=>DPF.tri=="ancien"?a.date.localeCompare(b.date):b.date.localeCompare(a.date));
@@ -145,26 +149,16 @@ function dpCollHTML(){const T=dpCollection(),n=T.length,tot=DPD?DPD.joueurs.leng
   <p class="fpn" id="dpMsg" role="status">Ta collection reste sur cet appareil. Pense à l'exporter avant de vider ton navigateur.</p>`}
 function dailyPage(){const el=$("dvPick");if(!el||view!="daily")return;clearInterval(DPT);
   if(!DPD&&DPetat!="ko"){dpCharger()}
-  /* NBA Watch partage la rubrique : deux volets, les fiches et la collection restent côté Daily Pick */
-  const volets=`<div class="sttabs" aria-label="Volets de Découvrir">${[["pick","Daily Pick"],["watch","NBA Watch"]].map(([k,l])=>`<button type="button" data-dvsec="${k}" aria-pressed="${DVsec==k}">${l}</button>`).join("")}</div>`;
-  $("pW").hidden=DVsec!="watch";
-  if(DVsec=="watch"){el.innerHTML=`<div class="wrap dp"><div class="vh"><h2>Découvrir</h2></div>${volets}</div>`;watchRender();return}
-  const tete=DPvue=="coll"?`<button type="button" class="mchip" data-dpvue="jour">← Découvrir</button><div class="vh"><h2>My Collection</h2></div>`:`<div class="vh"><h2>Découvrir</h2></div>${volets}`;
-  let h;
-  if(!DPD&&DPetat!="ko")h=`<p class="empty">Chargement…</p>`;
-  else if(!DPD&&DPvue!="coll")h=`<p class="empty">Les fiches sont momentanément indisponibles. <button type="button" class="mchip" data-dpretry>Réessayer</button></p><button type="button" class="dp-ligne" data-dpvue="coll"><b>My Collection</b><span aria-hidden="true">›</span></button>`;
-  else h=DPvue=="coll"?dpCollHTML():dpJourHTML();
-  el.innerHTML=`<div class="wrap dp">${tete}${h}</div>`;DPanim=false;
+  const h=!DPD&&DPetat!="ko"?`<p class="empty">Chargement…</p>`:scoutHTML();
+  el.innerHTML=`<div class="wrap dp sc">${h}</div>`;DPanim=false;
   if($("dpCd")){const jour=dpJour(),top=()=>{if(dpJour()!=jour){dailyPage();return}const s=Math.floor(dpReste()/1000);if($("dpCd"))$("dpCd").textContent=`${Math.floor(s/3600)} h ${String(Math.floor(s/60)%60).padStart(2,"0")} min ${String(s%60).padStart(2,"0")} s`};top();DPT=setInterval(()=>{view=="daily"?top():clearInterval(DPT)},1000)}}
-document.addEventListener("click",e=>{const t=e.target.closest&&e.target.closest("[data-dpsel],[data-dvsec],[data-dponglet],[data-dpsous],[data-dpcat],[data-dpfiche],[data-dpvue],[data-dpexport],[data-dpretry]");if(!t)return;const d=t.dataset;
-  if(d.dvsec){DVsec=d.dvsec;DPvue="jour";dailyPage();return}
+document.addEventListener("click",e=>{const t=e.target.closest&&e.target.closest("[data-dpsel],[data-dponglet],[data-dpsous],[data-dpcat],[data-dpfiche],[data-dpexport],[data-dpretry]");if(!t)return;const d=t.dataset;
   if(d.dpsel){DPsel=d.dpsel;dailyPage();return}
   if(d.dpsous){DPsous=d.dpsous;dailyPage();return}
   if(d.dponglet){FJ.onglet=d.dponglet;playerPage();return}
-  if(d.dpcat){if(dpTirer(d.dpcat)){DPanim=true;dailyPage()}return}
+  if(d.dpcat){const x=dpTirer(d.dpcat);if(x){DPanim=true;scAller("reveler",x.nom)}return}
   if(d.dpfiche){const f=dpJoueur(d.dpfiche);if(!f)return;const x=dpCollection().find(c=>c.id==d.dpfiche);dpMesure("daily_fiche");prevView="daily";try{history.pushState({pl:1},"")}catch(e){}
     curPlayer=f.nom;FJ={onglet:"portrait",cat:x?x.cat:"",n:f.nom};go("player");scrollTo(0,0);const h=$("vPlayer").querySelector("h2");h&&h.focus({preventScroll:true});return}
-  if(d.dpvue){DPvue=d.dpvue=="retour"?"jour":d.dpvue;dailyPage();return}
   if("dpretry" in d){DPetat="";dailyPage();return}
   if("dpexport" in d){const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(dpEtat())],{type:"application/json"}));a.download="daily-pick-collection.json";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}});
 document.addEventListener("input",e=>{if(e.target.matches&&e.target.matches("[data-dpq]")){DPF.q=e.target.value;$("dpCol").innerHTML=dpGrille()}});

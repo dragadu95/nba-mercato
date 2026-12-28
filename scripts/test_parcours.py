@@ -783,7 +783,7 @@ async def evenements(nav):
     return E
 
 
-# ---------- NBA Watch ----------
+# ---------- NBA Scout : sous les radars et observation ----------
 async def watch(nav):
     E = []
 
@@ -805,39 +805,87 @@ async def watch(nav):
                                                             ligne("Test Star", 36, 28 if not rec else 36),
                                                             ligne("Test Peu", 9 if rec else 5, 9 if rec else 2)]}]}
     st["feuilles"] = st["feuilles-recentes"] = {"source": "fictif", "matchs": M}
-    async with Site(nav, fichiers(donnees(), st), stockage={"nba:nospoil": "0"}) as s:
-        await s.va("#/stats/watch", 3000)
-        # onglet par défaut : les performances de la nuit ; les tendances sont dans les autres onglets
-        vu(await s.pg.locator('#pW [data-wk="nuit"][aria-pressed="true"]').count() == 1, "onglet Cette nuit absent")
-        await s.pg.click('#pW [data-wk]:not([data-wk="nuit"]) >> nth=0')
-        await s.pg.wait_for_timeout(500)
-        t = await s.pg.inner_text("#pW")
-        vu("Test Montant" in t, f"joueur en hausse absent : {t[:300]}")
-        for n in ("Test Unsoir", "Test Star", "Test Peu"):
-            vu(n not in t, f"{n} ne devrait pas apparaître")
-        vu("5 derniers matchs contre les 11" in t, "période de comparaison non affichée")
-        vu("plus de temps" in t.lower(), "temps de jeu non expliqué")
-        await s.pg.click('#pW [data-follow="Test Montant"]')
-        vu("Test Montant" in await s.pg.evaluate("localStorage.getItem('nba:mon')||''"), "suivi non enregistré")
+    async with Site(nav, dict(fichiers(donnees(), st), **{"daily/joueurs.json": daily_fictif()}), stockage={"nba:nospoil": "0"}) as s:
+        await s.va("#/stats/watch", 3000)          # ancien lien NBA Watch : mène à NBA Scout
+        txt = lambda: s.pg.inner_text("#vDaily")
+        etat = lambda: s.pg.evaluate("()=>JSON.parse(localStorage.getItem('nba:scout')||'{}')")
+        vu(await s.pg.locator(".sc-t").count() == 2, f"deux signaux solides dans ce jeu, pas de troisième inventé : {(await txt())[:400]}")
+        t = await txt()
+        vu(all(x.lower() in t.lower() for x in ("En progression", "La surprise", "Test Montant", "Test Unsoir")), f"signaux absents : {t[:500]}")
+        trio = (await etat())["trio"]["L"]
+        vu(len({x["n"] for x in trio}) == len(trio) == 2, f"doublon dans le trio : {trio}")
+        await s.pg.click('.sc-t [data-scprio] >> nth=1')
+        vu((await etat())["prio"]["nom"] == trio[1]["n"], "priorité non enregistrée")
+        await s.pg.click('.sc-t [data-scnom="Test Montant"]')
+        await s.pg.wait_for_timeout(300)
+        t = await txt()
+        vu("son évolution" in t.lower() and "Temps de jeu".lower() in t.lower() and not re.search("undefined|NaN|null", t), f"profil incomplet : {t[:400]}")
+        await s.pg.click('[data-scobs="Test Montant"]')
+        await s.pg.wait_for_timeout(300)
+        t = await txt()
+        vu("0 match sur 5" in t and "à observer" in t.lower(), f"observation neuve mal affichée : {t[:300]}")
+        await s.pg.click('[data-sconglet="decouverts"]')
+        vu(await s.pg.locator(".dp-save").count() == 1, "onglet Découverts absent")
         vu(await s.pg.evaluate("document.documentElement.scrollWidth<=innerWidth"), "débordement horizontal")
-        await s.va("#/", 1500)
+        await s.va("", 1500)
+        vu((await etat())["trio"]["L"] == trio, "le trio change dans la journée")
         await s.pg.locator("#wat").scroll_into_view_if_needed()
         await s.pg.wait_for_timeout(1200)
         vu("Test Montant" in await s.pg.inner_text("#wat"), "aperçu d'accueil absent")
-        vu(await s.pg.evaluate("""(()=>{const g=document.querySelector('#home .gfs'),w=document.querySelector('#wat'),b=[...w.querySelectorAll('.wap button')];return g.nextElementSibling==w&&new Set(b.map(x=>x.offsetTop)).size==1})()"""), "Watch : pas sous À la une, ou pas sur une ligne")
+        vu(await s.pg.evaluate("""(()=>{const g=document.querySelector('#home .gfs'),w=document.querySelector('#wat'),b=[...w.querySelectorAll('.wap button')];return g.nextElementSibling==w&&new Set(b.map(x=>x.offsetTop)).size==1})()"""), "aperçu : pas sous À la une, ou pas sur une ligne")
         vu(not s.erreurs, f"erreurs : {s.erreurs}")
-    async with Site(nav, fichiers(donnees(), st), stockage={"nba:nospoil": "1"}) as s:
+    # cinq matchs réellement joués après la découverte : progression, verdict, prolongation, persistance
+    base = lambda pts: {"n": 10, "pts": pts, "trb": 4, "ast": 3, "stl": 0, "blk": 0, "fg3": 1, "min": 20}
+    ob = lambda pts, d: {"depuis": J(d), "le": J(d), "src": "Sous les radars", "k": "pts", "duree": 5, "base": base(pts), "matchs": [], "e": "Utah Jazz"}
+    vieux = {"obs": {"Test Montant": ob(7, 7), "Test Star": ob(36, 7), "Test Peu": ob(2, 3), "Joueur Absent": ob(10, 7)}}
+    async with Site(nav, dict(fichiers(donnees(), st), **{"daily/joueurs.json": daily_fictif()}), stockage={"nba:nospoil": "0", "nba:scout": json.dumps(vieux)}) as s:
+        await s.va("#/", 1500)
+        await s.pg.click('.tab[data-go="daily"]')
+        await s.pg.wait_for_timeout(2000)
+        await s.pg.click('[data-scvue="coll"]')
+        await s.pg.click('[data-sconglet="observes"]')
+        await s.pg.wait_for_timeout(500)
+        t = await s.pg.inner_text("#vDaily")
+        e = (await s.pg.evaluate("()=>JSON.parse(localStorage.getItem('nba:scout'))"))["obs"]
+        vu([len(e[n]["matchs"]) for n in ("Test Montant", "Test Star", "Test Peu", "Joueur Absent")] == [5, 5, 2, 0], f"matchs observés : {[(n, len(o['matchs'])) for n, o in e.items()]}")
+        statuts = await s.pg.locator(".sc-ob").evaluate_all("L=>Object.fromEntries(L.map(x=>[x.querySelector('b').textContent,x.querySelector('.sc-st').textContent]))")
+        vu(statuts == {"Test Montant": "Signal confirmé", "Test Star": "Signal non confirmé", "Test Peu": "Sous observation", "Joueur Absent": "À observer"}, f"statuts : {statuts}")
+        vu("dernières évolutions" in t.lower() and not re.search("undefined|NaN|null", t), "historique absent ou valeurs cassées")
+        await s.pg.click('[data-scplus="Test Montant"]')
+        await s.pg.click('.sc-ob [data-follow="Test Star"]')
+        await s.pg.wait_for_timeout(400)
+        vu("Test Star" in await s.pg.evaluate("localStorage.getItem('nba:mon')||''"), "suivi Mon NBA non enregistré")
+        e = (await s.pg.evaluate("()=>JSON.parse(localStorage.getItem('nba:scout'))"))["obs"]
+        vu(e["Test Montant"]["duree"] == 10 and len(e["Test Montant"]["matchs"]) == 6, f"prolongation incorrecte {e}")
+        await s.va("#/mon-nba", 1500)
+        vu("sous observation" in await s.pg.inner_text("#vMon"), "Mon NBA : accès au suivi absent")
+        await s.pg.click('#vMon [data-scvue="coll"]')
+        await s.pg.wait_for_timeout(500)
+        vu(await s.pg.locator(".sc-ob").count() == 4, "Mon NBA ne mène pas au suivi")
+        await s.pg.click('[data-scstop="Test Peu"]')
+        vu(await s.pg.locator(".sc-ob").count() == 3, "arrêt de l'observation")
+        vu(not s.erreurs, f"erreurs : {s.erreurs}")
+    async with Site(nav, dict(fichiers(donnees(), st), **{"daily/joueurs.json": daily_fictif()}), stockage={"nba:nospoil": "1", "nba:scout": json.dumps(vieux)}) as s:
         await s.va("#/", 2000)
         vu(await s.pg.locator("#wat").is_hidden(), "Safe Zone : aperçu visible sur l'accueil")
+        await s.pg.click('.tab[data-go="daily"]')
+        await s.pg.wait_for_timeout(2000)
+        t = await s.pg.inner_text("#vDaily")
+        vu("masqué" in t and "d'habitude" not in t and "5 derniers matchs" not in t, f"Safe Zone : signaux visibles : {t[-500:]}")
+        await s.pg.click('[data-scvue="coll"]')
+        await s.pg.click('[data-sconglet="observes"]')
+        t = await s.pg.inner_text("#vDaily")
+        vu("Signal confirmé" not in t and "depuis la découverte" not in t, "Safe Zone : verdict visible")
+        await s.pg.click('.sc [data-sz="scout"]')
+        await s.pg.wait_for_timeout(1200)
+        vu("Signal confirmé" in await s.pg.inner_text("#vDaily"), "Safe Zone : révélation sans effet")
+    # intersaison : aucun signal présenté comme actuel
+    vieilles = {k: dict(v, date=J(60)) for k, v in list(M.items())[:1]}
+    st2 = dict(st, feuilles={"source": "fictif", "matchs": vieilles}, **{"feuilles-recentes": {"source": "fictif", "matchs": vieilles}})
+    async with Site(nav, dict(fichiers(donnees(), st2), **{"daily/joueurs.json": daily_fictif()}), stockage={"nba:nospoil": "0"}) as s:
         await s.va("#/stats/watch", 2500)
-        vu("Test Montant" not in await s.pg.inner_text("#pW"), "Safe Zone : Watch visible sans demande")
-        await s.pg.click('#pW [data-sz="watch"]')
-        await s.pg.wait_for_timeout(1500)
-        vu("Test Unsoir" in await s.pg.inner_text("#pW"), "Safe Zone : « Cette nuit » n'affiche pas la dernière soirée")
-        vu("jamais sur un seul match" not in await s.pg.inner_text("#pW"), "note des tendances affichée sous « Cette nuit »")
-        await s.pg.click('#pW [data-wk]:not([data-wk="nuit"]) >> nth=0')
-        await s.pg.wait_for_timeout(500)
-        vu("Test Montant" in await s.pg.inner_text("#pW"), "Safe Zone : révélation sans effet")
+        vu(await s.pg.locator(".sc-t").count() == 0 and "reviennent avec la saison" in await s.pg.inner_text("#vDaily"), "intersaison : signaux affichés")
+        vu(not s.erreurs, f"erreurs : {s.erreurs}")
     return E
 
 
@@ -1625,7 +1673,7 @@ def daily_fictif():
         J_.append({"id": f"Q{i}", "nom": f"Joueur Fictif{i}", "naissance": "2006-05-01" if i < 4 else "1996-05-01",
                    "equipe": T[i], "numero": i, "pays": "France" if i % 2 else "Canada", "postes": ["Meneur" if i % 2 else "Pivot"],
                    "parcours": [{"club": "Club fictif", "de": 2023, "a": 2025}], "palmares": [],
-                   "categories": {"espoir": "age"} if i < 4 else ({"passeur": "choix"} if i == 4 else {})})
+                   "categories": {"espoir": "age", "dribbleur": "choix"} if i < 4 else ({"passeur": "choix"} if i == 4 else {})})
     J_[0]["taille_cm"] = 198
     J_[1]["nom"] = "<img src=x onerror=window.__pirate=1>"
     return {"maj": J(1), "source": "fictif", "joueurs": J_}
@@ -1640,19 +1688,25 @@ async def daily(nav):
         await s.va("", 2000)
         await s.pg.click('.tab[data-go="daily"]')
         await s.pg.wait_for_timeout(800)
-        vu(await s.pg.locator(".dp-cat").count() == 3, "catégories vides non masquées (attendu : passeur, espoir, aléatoire)")
+        vu(await s.pg.locator(".dp-cat").count() == 12 and await s.pg.locator(".dp-cat:not([disabled])").count() == 3, "attendu : 12 tuiles, 3 actives (dribbleur, passeur, surprise)")
         vu(await s.pg.locator(".dp-go").is_disabled(), "bouton Révéler actif sans choix")
-        await s.pg.click('[data-dpsel="espoir"]')
+        await s.pg.click('[data-dpsel="dribbleur"]')
         await s.pg.click('.dp-go')
         await s.pg.wait_for_timeout(1500)
         e = await stock(s)
-        vu(len(e) == 1 and list(e.values())[0]["id"] in ("Q1", "Q2", "Q3"), f"tirage espoir incorrect : {e}")
+        vu(len(e) == 1 and list(e.values())[0]["id"] in ("Q1", "Q2", "Q3"), f"tirage dribbleur incorrect : {e}")
         await s.va("", 1500)
         await s.pg.click('.tab[data-go="daily"]')
         await s.pg.wait_for_timeout(600)
         vu(await s.pg.locator(".dp-cat").count() == 0 and await s.pg.locator(".dp-card").count() == 1, "le rafraîchissement permet un nouveau tirage")
         vu(await stock(s) == e, "la carte du jour change au rechargement")
         await s.pg.click(".dp-card")
+        await s.pg.wait_for_timeout(300)
+        vu("pourquoi lui" in (await s.pg.inner_text("#vDaily")).lower(), "écran Ta découverte absent")
+        await s.pg.click('#vDaily .dp-go')
+        await s.pg.wait_for_timeout(300)
+        vu("son évolution" in (await s.pg.inner_text("#vDaily")).lower(), "écran Son évolution absent")
+        await s.pg.click('#vDaily [data-dpfiche]')
         await s.pg.wait_for_timeout(300)
         t = await s.pg.inner_text("#vPlayer")        # fiche unique : la même que partout ailleurs
         vu(await s.pg.locator("#vPlayer .dp-onglets button").count() == 5, "fiche unique : cinq onglets attendus")
@@ -1663,7 +1717,8 @@ async def daily(nav):
         await s.pg.click("#vPlayer [data-follow]")
         vu(len(await s.pg.evaluate("()=>JSON.parse(localStorage.getItem('nba:mon')).players")) == 1, "ajout à Mon NBA")
         await s.pg.click('#vPlayer [data-jback]')
-        await s.pg.click('[data-dpvue="coll"]')
+        await s.pg.click('.tab[data-go="daily"]')
+        await s.pg.click('[data-scvue="coll"]')
         vu(await s.pg.locator(".dp-mini").count() == 1, "collection : une carte attendue")
         await s.pg.fill("[data-dpq]", "zzz")
         vu(await s.pg.locator(".dp-mini").count() == 0, "recherche par nom")
@@ -1686,7 +1741,8 @@ async def daily(nav):
             vu(abs(r - h) < 0.01, f"compte à rebours {quand} : {r} h au lieu de {h}")
         vu(await s.pg.evaluate("()=>dpJour(Date.parse('2026-12-26T23:30:00Z'))") == "2026-12-27", "le jour ne suit pas l'heure de Paris")
         # export / import : ajout sans rien effacer, fichier illisible refusé
-        await s.pg.click('[data-dpvue="coll"]')
+        await s.pg.click('.tab[data-go="daily"]')
+        await s.pg.click('[data-scvue="coll"]')
         ajout = {"v": 1, "jours": {J(20): {"id": "Q99", "nom": "Ancien", "cat": "surprise", "revele": True},
                                    J(1): {"id": "Q98", "nom": "Écraseur", "cat": "surprise", "revele": True}}}
         await s.pg.set_input_files("[data-dpimport]", files=[{"name": "c.json", "mimeType": "application/json", "buffer": json.dumps(ajout).encode()}])
@@ -1704,7 +1760,7 @@ async def daily(nav):
             await s.pg.click('.tab[data-go="daily"]')
             await s.pg.wait_for_timeout(800)
             vu("indisponibles" in await s.pg.inner_text("#vDaily"), f"{faute} : pas de message")
-            await s.pg.click('[data-dpvue="coll"]')
+            await s.pg.click('[data-scvue="coll"]')
             vu(await s.pg.locator(".dp-mini").count() == 5, f"{faute} : collection illisible")
             vu(not s.erreurs, f"{faute} : {s.erreurs[:2]}")
     return echecs
@@ -1804,9 +1860,9 @@ async def p1(nav):
                     await pg.wait_for_timeout(1200)
                     t = await pg.inner_text("#pL")
                     vu("au moins 7" in t, f"{largeur} : filtre des leaders et seuil non expliqués")
-                    await pg.evaluate("DVsec='watch';go('daily');dailyPage()")
+                    await pg.evaluate("go('daily');scAller('choisir')")
                     await pg.wait_for_timeout(1500)
-                    vu(await pg.locator('[data-wk="nuit"]').count() == 1, f"{largeur} : NBA Watch sans « Cette nuit »")
+                    vu(await pg.locator('#vDaily .sc-ban').count() == 1, f"{largeur} : NBA Scout absent")
                 trop = await pg.evaluate("document.documentElement.scrollWidth-document.documentElement.clientWidth")
                 vu(trop <= 1, f"{largeur}px : débordement de {trop}px")
                 vu(not s.erreurs, f"{largeur}/{ns} : erreurs {s.erreurs[:3]}")
