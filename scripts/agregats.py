@@ -187,7 +187,7 @@ def qualite(racine, maintenant):
     for nom, fichier, champ, delai in (
             ("articles", "data.json", None, 30), ("calendrier", "stats/calendrier.json", "maj", 30),
             ("feuilles", "stats/feuilles.json", "maj", 30), ("classement", "stats/classement.json", "maj", 72),
-            ("videos", "videos/recentes.json", "maj", 30), ("audio", "audio/brief.json", "date", 36),
+            ("videos", "videos/recentes.json", "maj", 30),
             ("photos", "photos/joueurs.json", "maj", 72)):
         j = r(fichier)
         if j is None:

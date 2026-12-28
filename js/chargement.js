@@ -19,7 +19,7 @@ window.addEventListener("click",e=>{if(COMPLET)return;const b=e.target.closest&&
   const sel=b.id?"#"+b.id:b.tagName.toLowerCase()+[...b.attributes].filter(a=>a.name.startsWith("data-")&&a.name!="data-attend").map(a=>"["+a.name+'="'+CSS.escape(a.value)+'"]').join("");
   completer(SIGL).then(ok=>{delete b.dataset.attend;b.removeAttribute("aria-busy");const n=b.isConnected?b:document.querySelector(sel);if(!ok){COMPLET=true;}if(n)n.click();if(!ok)COMPLET=false})},true);
 async function load(){
-  const autres=[loadPT(),loadStats(),sur(()=>loadAUM())],tout=()=>Promise.allSettled(autres).then(pret),qz=lireQZ();
+  const autres=[loadPT(),loadStats()],tout=()=>Promise.allSettled(autres).then(pret),qz=lireQZ();
   const tot=window.__leger;window.__leger=null;
   if(tot){try{const j=await lireInfos(tot);if(!Array.isArray(j.articles)||!j.leger)throw 0;SIGL=sig(j);COMPLET=false;await qz;apply(j);tout();
       if(!/^#\/(article|radar)/.test(location.hash))ouvreLien();completer(SIGL).then(ouvreLien);return}catch(e){COMPLET=true}}

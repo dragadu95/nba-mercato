@@ -198,3 +198,15 @@ body{padding-bottom:calc(var(--tabh) + env(safe-area-inset-bottom) + 60px)}
 @media(max-width:420px){#list .mf-m{font-size:0}#list .mf-m::before{content:"🔒";font-size:13px}#list .mf-ec .mf-e svg{width:28px;height:28px}}
 #list .gf .ph .lb{display:none}
 #list .gf .ph:not(.tv){height:auto;aspect-ratio:16/9}
+
+/* My Catch Up V2 : période, bilan */
+.cu-h{margin:18px 0 8px}
+.cu-per,.mcu .mcu-per{display:flex;flex-wrap:wrap;gap:6px}
+.cu-per button,.mcu .mcu-per button{min-height:40px;padding:0 12px;border-radius:999px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.04);color:#fff;font:700 13px var(--sans,inherit)}
+.cu-per button.on,.mcu .mcu-per button.on{background:#ff5a1f;border-color:#ff5a1f;color:#111}
+.mcu .mcu-per{position:relative;margin:4px 0}
+.cu-nuits,.cu-ess{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.cu-nuits li{display:flex;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:12px;background:#1a1c1f;border-left:3px solid #55595f;font-size:14px}
+.cu-nuits li.ok{border-left-color:#2fbf71}.cu-nuits span{color:#a9abb0;white-space:nowrap}
+.cu-ess li{padding:9px 12px;border-radius:12px;background:#1a1c1f;font-size:14px;line-height:1.35}
+.cu-ess li::before{content:"✓ ";color:#2fbf71;font-weight:800}.cu-ess.non li::before{content:"• ";color:#ff5a1f}
