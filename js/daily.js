@@ -115,12 +115,12 @@ function ficheHTML(f,cat,onglet_,actu){const suivi=MON.players.includes(f.nom),c
   let corps;
   const manque=q=>`<p class="fpn">Pas encore disponible pour ce joueur : ${q.toLowerCase()}.</p>`;
   if(onglet_=="actu")corps=actu;
+  else if(onglet_=="evolution"){const b=scBloc(f.nom);corps=b+(f.id&&(S.length||!b)?dpEvolution(f,vue,S):b?"":manque("Statistiques par saison"))}
   else if(!f.id&&onglet_!="carriere")corps=manque({portrait:"Informations biographiques",evolution:"Statistiques par saison",jeu:"Profil de jeu et statistiques détaillées"}[onglet_]||"Informations");
   else if(onglet_=="carriere")corps=!f.id?(f.equipe?bloc("Équipe actuelle",`<p>${esc(f.equipe)}</p>`):"")+manque("Parcours, draft et palmarès"):bloc("Équipe actuelle",`<p>${esc(f.equipe)}${ici&&ici.de?" · depuis "+esc(ici.de):""}</p>`)
     +bloc(ancien.length>1?"Anciennes équipes":"Ancienne équipe",ancien.length?`<ul class="dp-par">${ancien.map(x=>`<li><span>${esc(x.club.replace(/ men's basketball$/i," (université)"))}</span>${x.de?`<b>${esc(x.de)}${x.a&&x.a!=x.de?"–"+esc(x.a):""}</b>`:""}</li>`).join("")}</ul>`:"")
     +bloc("Draft",f.draft&&f.draft.annee?`<p>${esc(f.draft.annee)}${f.draft.rang?" · choix "+esc(f.draft.rang):""}</p>`:"")
     +bloc("Palmarès",dpPalmares(f));
-  else if(onglet_=="evolution")corps=dpEvolution(f,vue,S);
   else if(onglet_=="jeu"){const L=[...new Set([vue,...Object.keys(f.categories)])].filter(k=>DPN[k]&&k!="surprise");
     const forts=dpForts(ref);
     corps=(cat?bloc("Pourquoi ce joueur ?",dpPourquoi(f,cat)):"")+(ref?bloc("Saison "+dpAn(ref.an)+" en détail",`<ul class="dp-par">${[["Tirs réussis (efficacité réelle)",ref.ts_pct!=null?dpP(ref.ts_pct)+" %":""],["Part des actions jouées",ref.usg_pct!=null?dpP(ref.usg_pct)+" %":""],["Minutes par match",dpN(ref.min)],...forts.map(([r,l])=>["Rang "+l,dpRang(ref[r])+" de la ligue"])].filter(x=>x[1]).map(([k,v])=>`<li><span>${k}</span><b>${v}</b></li>`).join("")}</ul>`):"")+bloc("Profils",L.length?`<ul class="dp-profils">${L.map(k=>`<li class="dp-c-${k}">${DPI[k]}<span><b>${DPN[k]}</b><small>${DPS[k]}</small></span></li>`).join("")}</ul>`:"")}
@@ -158,7 +158,7 @@ document.addEventListener("click",e=>{const t=e.target.closest&&e.target.closest
   if(d.dponglet){FJ.onglet=d.dponglet;playerPage();return}
   if(d.dpcat){const x=dpTirer(d.dpcat);if(x){DPanim=true;scAller("reveler",x.nom)}return}
   if(d.dpfiche){const f=dpJoueur(d.dpfiche);if(!f)return;const x=dpCollection().find(c=>c.id==d.dpfiche);dpMesure("daily_fiche");prevView="daily";try{history.pushState({pl:1},"")}catch(e){}
-    curPlayer=f.nom;FJ={onglet:"portrait",cat:x?x.cat:"",n:f.nom};go("player");scrollTo(0,0);const h=$("vPlayer").querySelector("h2");h&&h.focus({preventScroll:true});return}
+    curPlayer=f.nom;FJ={onglet:"evolution",cat:x?x.cat:"",n:f.nom};go("player");scrollTo(0,0);const h=$("vPlayer").querySelector("h2");h&&h.focus({preventScroll:true});return}
   if("dpretry" in d){DPetat="";dailyPage();return}
   if("dpexport" in d){const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(dpEtat())],{type:"application/json"}));a.download="daily-pick-collection.json";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}});
 document.addEventListener("input",e=>{if(e.target.matches&&e.target.matches("[data-dpq]")){DPF.q=e.target.value;$("dpCol").innerHTML=dpGrille()}});

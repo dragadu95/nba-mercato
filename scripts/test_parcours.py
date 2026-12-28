@@ -818,7 +818,8 @@ async def watch(nav):
         vu((await etat())["prio"]["nom"] == trio[1]["n"], "priorité non enregistrée")
         await s.pg.click('.sc-t [data-scnom="Test Montant"]')
         await s.pg.wait_for_timeout(300)
-        t = await txt()
+        await s.pg.wait_for_timeout(1500)
+        t = await s.pg.inner_text("#vPlayer")
         vu("son évolution" in t.lower() and "Temps de jeu".lower() in t.lower() and not re.search("undefined|NaN|null", t), f"profil incomplet : {t[:400]}")
         await s.pg.click('[data-scobs="Test Montant"]')
         await s.pg.wait_for_timeout(300)
@@ -1705,9 +1706,8 @@ async def daily(nav):
         vu("pourquoi lui" in (await s.pg.inner_text("#vDaily")).lower(), "écran Ta découverte absent")
         await s.pg.click('#vDaily .dp-go')
         await s.pg.wait_for_timeout(300)
-        vu("son évolution" in (await s.pg.inner_text("#vDaily")).lower(), "écran Son évolution absent")
-        await s.pg.click('#vDaily [data-dpfiche]')
-        await s.pg.wait_for_timeout(300)
+        await s.pg.wait_for_timeout(1500)
+        vu("son évolution" in (await s.pg.inner_text("#vPlayer")).lower(), "fiche : bloc Son évolution absent")
         t = await s.pg.inner_text("#vPlayer")        # fiche unique : la même que partout ailleurs
         vu(await s.pg.locator("#vPlayer .dp-onglets button").count() == 5, "fiche unique : cinq onglets attendus")
         for onglet in ("carriere", "jeu"):
