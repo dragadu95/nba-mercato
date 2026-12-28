@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-28T22:26",
+ "maj": "2026-12-28T22:37",
  "source": "BALLDONTLIE",
  "joueurs": {
   "Henri Veesaar": {
@@ -1674,7 +1674,7 @@
    "equipe": "Minnesota Timberwolves",
    "etat": "absent",
    "statut": "Out",
-   "retour": "2026-12-31",
+   "retour": "2027-01-27",
    "historique": [
     {
      "vu": "2026-12-28",
@@ -1685,6 +1685,11 @@
      "vu": "2026-12-28",
      "statut": "Out",
      "retour": "2026-12-31"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Out",
+     "retour": "2027-01-27"
     }
    ],
    "depuis": "2026-12-28"
