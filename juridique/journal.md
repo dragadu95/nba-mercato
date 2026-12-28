@@ -1063,3 +1063,19 @@ Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier
 - Pages non ouvertes : Knicks-Nets, Hornets-Heat, Lakers-Grizzlies, Sixers-Clippers, Nuggets-Pacers (comparaison non faite, textes courts avec chiffres et attributions, aucune citation) ; oEmbed non relu (vidéo du flux officiel).
 - Hors droit, pour le vérificateur : Warriors, stats de Curry (23 pts), Gobert (17 pts, 14 reb) et Timberwolves à Denver absents des pages ESPN ouvertes ; Spurs, Fox et Keldon Johnson (BeBasket) absents de Basket USA ; Bogdanovic, « l'idée d'un retour européen » vient de la page ; Thunder, « strict nécessaire » est un ajout rédactionnel.
 Consignes du chef de projet appliquées : comparaison des fiches payantes/insiders puis de match, suivi des reprises, au plus 1 citation par brève, photos (rien de nouveau), anonymat, marque Pick & Scroll. Aucune écartée.
+
+## 2026-12-28 22:50 (Paris)
+relu jusqu'à : 2026-12-28T21:55
+Passage programmé. Artifact lu à la version 1798492992-5f47 (identique au data.json du dépôt) ; data.json corrigé et publié (version 1798493963-dbcb). Dépôt à jour (pull réussi).
+9 textes relus (Jazz-Markkanen, Pacers-Siakam/Nembhard, Sixers-Philon, Bucks-recherche de GM, Pistons-Collins, Mavericks-Lively, Clippers-Gordon, Rockets-VanVleet, Knicks-Hart), plus quand, retenir, 2 vidéos (gLZmqhcLfgg déjà relue ; Vs7OlAHqfho issue du flux officiel, titre trouvé par recherche conforme au format NBA Extra, page non lisible : limite de débit) et veille/file.json (rien de recopié, aucune cote, source ou sujet interdit).
+- Reprises corrigées ce passage : 1 (Rockets, « n'a pas du tout aimé l'attaque de son équipe » calqué sur Basket USA). Citations : 1 par texte (VanVleet 7 mots, Basket USA ; Hart 8 mots, Basket USA/ESPN) : conformes. Pages ouvertes et comparées : Basket USA (2), ESPN (Hart), Hoops Rumors (3). Plans différents ; rumeurs attribuées et au conditionnel ; blessures au vocabulaire sportif ; aucune affaire judiciaire, vie privée ni cote.
+### Corrections (data.json)
+- Rockets : formule sur l'attaque réécrite avec mes propres mots.
+Retraits : aucun. Vidéos retirées : aucune.
+### Blocage
+Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier, Lillard maintenus).
+### À signaler au chef de projet
+- consignes.md et veille/file.json : rien de juridique.
+- Pages non lues : YouTube Vs7OlAHqfho (limite de débit), The Stein Line et The Philly Voice (sources d'origine, comparaison faite sur Hoops Rumors).
+- Hors droit, pour le vérificateur : Markkanen, formulation du contrat (49,8 M$ puis 53,5 M$) et motif du scepticisme de Stein (la page parle des blessures et de la baisse de production) à recouper ; Hart, le chiffre 22,3 M$ et l'âge viennent d'ESPN et non de Basket USA ; Rockets, score 119-102 absent de la page Basket USA (donné par l'AP).
+Consignes du chef de projet appliquées : comparaison des fiches payantes/insiders puis de match, suivi des reprises, au plus 1 citation par brève, photos (rien de nouveau), anonymat, marque Pick & Scroll. Aucune écartée.
