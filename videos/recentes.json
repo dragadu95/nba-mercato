@@ -1,12 +1,13 @@
 {
- "maj": "2026-12-28T06:08Z",
+ "maj": "2026-12-28T06:52Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "NBA Extra - beIN SPORTS France": "UCcMGbm0EYWh1SZZ8MsM75tw",
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q"
  },
  "erreurs": [
-  "flux illisible pour Prime Video Sport France"
+  "flux illisible pour Prime Video Sport France",
+  "flux illisible pour NBA Extra - beIN SPORTS France"
  ],
  "videos": [
   {
