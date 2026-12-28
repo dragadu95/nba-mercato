@@ -1,42 +1,6 @@
 {
- "maj": "2026-12-27T21:45",
+ "maj": "2026-12-28T07:50",
  "pistes": [
-  {
-   "id": "2026-12-27-thunder-sans-sga-houston",
-   "type": "actu",
-   "titre": "Thunder à Houston avec huit joueurs valides, sans Gilgeous-Alexander",
-   "resume": "Oklahoma City se déplace chez les Rockets avec le minimum d'effectif autorisé, plusieurs cadres étant forfaits.",
-   "importance": 4,
-   "categories": [
-    "blessures",
-    "matchs"
-   ],
-   "equipes": [
-    "Oklahoma City Thunder",
-    "Houston Rockets"
-   ],
-   "joueurs": [
-    "Shai Gilgeous-Alexander",
-    "Isaiah Hartenstein",
-    "Alex Caruso"
-   ],
-   "faits": [
-    "SGA est forfait à Houston (entorse de la cheville droite), après 38 points contre Minnesota le jour de Noël (Basket USA, d'après The Oklahoman)",
-    "Hartenstein et Caruso sont aussi absents (Basket USA)",
-    "Neuf joueurs au total manquent, dont Holmgren, J. Williams, Mitchell, Wallace, Sorber et Jaylin Williams (Basket USA)",
-    "Mark Daigneault dispose de huit joueurs, le minimum pour éviter le forfait (Basket USA)"
-   ],
-   "sources": [
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/982393/sans-shai-gilgeous-alexander-le-thunder-reduit-au-strict-minimum/",
-     "langue": "fr"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-27",
-   "vuLe": "2026-12-27T21:30"
-  },
   {
    "id": "2026-12-23-dossier-davis-warriors-options-2027",
    "type": "dossier",
@@ -77,60 +41,44 @@
    "vuLe": "2026-12-23T10:20"
   },
   {
-   "id": "2026-12-17-dossier-nuggets-apres-gordon-finances-jokic",
-   "type": "dossier",
-   "titre": "Nuggets : ce que change le départ de Gordon, des finances à Jokic",
-   "resume": "Denver échange un cadre pour trois joueurs et sort de la zone la plus contraignante du plafond salarial, à quelques mois d'un été décisif pour Jokic.",
-   "angle": "Denver gagne-t-il de la profondeur ou perd-il un équilibre, et que dit ce choix de la course au titre avec Jokic ?",
-   "importance": 4,
+   "id": "2026-12-27-nuggets-pacers-125-102-murray-38",
+   "type": "actu",
+   "titre": "Nuggets-Pacers : Murray signe 38 points, Denver écrase Indiana 125-102",
+   "resume": "Denver a mené de bout en bout au Ball Arena. Indiana a perdu 21 ballons, convertis en 22 points par les Nuggets.",
+   "angle": "",
+   "importance": 3,
    "categories": [
-    "mercato",
-    "coulisses"
+    "matchs"
    ],
    "equipes": [
     "Denver Nuggets",
-    "LA Clippers"
+    "Indiana Pacers"
    ],
    "joueurs": [
+    "Jamal Murray",
     "Nikola Jokic",
-    "Aaron Gordon",
-    "Rui Hachimura",
-    "Kris Dunn"
+    "Julian Strawther",
+    "Jay Huff"
    ],
    "faits": [
-    "La taxe de luxe projetée passerait de 75,3 à 29 millions de dollars, selon Bobby Marks (Hoops Rumors)",
-    "Plus de 80 millions de dollars de salaires futurs de Gordon et Nnaji sortent des comptes (ESPN)",
-    "Jokic peut devenir agent libre en 2027 ; un contrat de 5 ans est évalué à environ 359,5 millions de dollars (Hoops Rumors)",
-    "Selon Charania le 15 décembre, Jokic était le seul joueur intouchable de l'effectif (Hoops Rumors)",
-    "Le co-manager général Jon Wallace avait dit début décembre ne pas être inquiet pour le contrat de Jokic (Hoops Rumors)",
-    "Kris Dunn est 8e de la ligue aux interceptions avec 1,7 par match (Basket USA)",
-    "Après l'échange, Denver serait à environ 9,5 M$ de la sortie de la taxe, avec plus de 60 M$ de contrats expirants dont 23 M$ pour Cam Johnson (ESPN)"
+    "Score final : Nuggets 125, Pacers 102, au Ball Arena de Denver, le dimanche 27 décembre (Pacers.com sur NBA.com)",
+    "Jamal Murray : 38 points ; Nikola Jokic : 24 points, 7 rebonds, 12 passes et aucune balle perdue (Pacers.com sur NBA.com)",
+    "Julian Strawther : 18 points, dont 7 lancers francs réussis sur 7 (Pacers.com sur NBA.com)",
+    "Jay Huff mène Indiana avec 21 points sorti du banc ; Ivica Zubac : 13 points, 11 rebonds (Pacers.com sur NBA.com)",
+    "Les Pacers perdent 21 ballons, convertis en 22 points par Denver ; 38-23 après un quart, 58-42 à la mi-temps (Pacers.com sur NBA.com)",
+    "Bilans après le match : Nuggets 18-12, Pacers 14-18 ; Indiana a perdu quatre matchs de suite (Pacers.com sur NBA.com)",
+    "Siakam (raisons personnelles), Nesmith (cheville droite) et Furphy (genou droit) étaient inactifs côté Indiana (Pacers.com sur NBA.com)"
    ],
    "sources": [
     {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/nuggets-to-trade-aaron-gordon-to-clippers-in-five-player-deal.html",
+     "nom": "Pacers.com (NBA.com) - Game Rewind",
+     "url": "https://www.nba.com/pacers/news/rewind-pacers-nuggets-261227",
      "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/charania-jokic-only-untouchable-on-nuggets-roster.html",
-     "langue": "en"
-    },
-    {
-     "nom": "ESPN",
-     "url": "https://www.espn.com/nba/story/_/id/50805584/sources-nuggets-trading-gordon-clippers-three-players",
-     "langue": "en"
-    },
-    {
-     "nom": "Basket USA",
-     "url": "https://basketusa.com/news/974038/aaron-gordon-aux-clippers-rui-hachimura-et-kris-dunn-aux-nuggets",
-     "langue": "fr"
     }
    ],
    "payant": false,
-   "date": "2026-12-17",
-   "vuLe": "2026-12-18T22:05"
+   "date": "2026-12-28",
+   "vuLe": "2026-12-28T07:45"
   },
   {
    "id": "2026-12-27-cunningham-absent-deux-semaines",
@@ -164,76 +112,6 @@
     {
      "nom": "Hoops Rumors",
      "url": "https://www.hoopsrumors.com/2026/12/pistons-notes-trade-targets-thompson-collins-duren.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-27",
-   "vuLe": "2026-12-27T21:30"
-  },
-  {
-   "id": "2026-12-27-pistons-cibles-meneurs-irving-herro-murray",
-   "type": "actu",
-   "titre": "Pistons : des pistes de meneur ou scoreur évoquées autour de Cunningham",
-   "resume": "Selon Michael Scotto, Detroit serait associé à Kyrie Irving, Tyler Herro et Jamal Murray, mais un échange pour Murray lui paraît peu probable.",
-   "importance": 3,
-   "categories": [
-    "mercato"
-   ],
-   "equipes": [
-    "Detroit Pistons",
-    "Dallas Mavericks",
-    "Miami Heat",
-    "Denver Nuggets"
-   ],
-   "joueurs": [
-    "Kyrie Irving",
-    "Tyler Herro",
-    "Jamal Murray",
-    "Cam Johnson"
-   ],
-   "faits": [
-    "Michael Scotto (HoopsHype, SiriusXM NBA Radio) lie les Pistons à Irving, Herro et Murray ; il doute d'un échange pour Murray (Hoops Rumors)",
-    "Scotto évoque aussi un intérêt passé pour Cam Johnson (Hoops Rumors)",
-    "Herro touche 33 M$ et Johnson 23,1 M$, tous deux en fin de contrat ; Irving a une option joueur de 42,5 M$ (Hoops Rumors)",
-    "Murray est sous contrat max jusqu'en 2028-29 (Hoops Rumors)",
-    "Rumeur d'un seul insider, aucune négociation confirmée (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/pistons-notes-trade-targets-thompson-collins-duren.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-27",
-   "vuLe": "2026-12-27T21:30"
-  },
-  {
-   "id": "2026-12-27-mpj-pelicans-avenir-evasif",
-   "type": "actu",
-   "titre": "Michael Porter Jr. reste évasif sur son avenir à La Nouvelle-Orléans",
-   "resume": "Le joueur, libre à l'été 2027 sans prolongation, dit prendre les choses au jour le jour après la défaite à Brooklyn.",
-   "importance": 3,
-   "categories": [
-    "mercato"
-   ],
-   "equipes": [
-    "New Orleans Pelicans"
-   ],
-   "joueurs": [
-    "Michael Porter Jr."
-   ],
-   "faits": [
-    "Porter gagne 40,8 M$ cette saison et sera agent libre à l'été 2027 sans prolongation (Hoops Rumors)",
-    "Les Pelicans voulaient le garder à long terme après l'avoir obtenu des Nets (Hoops Rumors)",
-    "Propos recueillis par Michael Scotto (HoopsHype) après la défaite 113-110 à Brooklyn (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/southwest-notes-mpj-flagg-bogdanovic-spurs.html",
      "langue": "en"
     }
    ],
@@ -929,162 +807,6 @@
    "vuLe": "2026-12-19T22:00"
   },
   {
-   "id": "2026-12-27-lavine-heat-rachat-mars",
-   "type": "actu",
-   "titre": "Heat : un échange pour Zach LaVine jugé peu probable cette saison",
-   "resume": "Selon Ethan J. Skolnick, Miami hésiterait à lui offrir de l'argent et un rachat de contrat serait difficile à négocier.",
-   "importance": 2,
-   "categories": [
-    "mercato"
-   ],
-   "equipes": [
-    "Miami Heat"
-   ],
-   "joueurs": [
-    "Zach LaVine"
-   ],
-   "faits": [
-    "Ethan J. Skolnick (Five Reasons Sports Network) estime le Heat peu enclin à offrir de l'argent à LaVine, payé 49 M$ (Hoops Rumors)",
-    "Un rachat vers le 1er mars lui ferait rendre environ 11 à 13 M$ selon Skolnick (Hoops Rumors)",
-    "Skolnick juge que ce transfert ne se fera probablement pas cette saison (Hoops Rumors)",
-    "Opinion d'un journaliste de podcast, pas une information de négociation (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-lavine-heat-ukomadu-steinbach-kpj.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-27",
-   "vuLe": "2026-12-27T21:30"
-  },
-  {
-   "id": "2026-12-27-podziemski-pologne-coupe-du-monde",
-   "type": "actu",
-   "titre": "Podziemski n'a pas choisi entre la Pologne et les États-Unis",
-   "resume": "Le joueur des Warriors devrait obtenir la nationalité polonaise et reste indécis pour la Coupe du monde 2027.",
-   "importance": 2,
-   "categories": [
-    "coulisses"
-   ],
-   "equipes": [
-    "Golden State Warriors"
-   ],
-   "joueurs": [
-    "Brandin Podziemski"
-   ],
-   "faits": [
-    "Toni Canyameras (BasketNews) rapporte qu'il n'a pas tranché entre les deux sélections (Hoops Rumors)",
-    "Il devrait obtenir la nationalité polonaise (BasketNews, via Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://hoopsrumors.com/2026/12/pacific-notes-miller-podziemski-brooks-suns.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-27",
-   "vuLe": "2026-12-27T21:30"
-  },
-  {
-   "id": "2026-12-27-brooks-suns-quatrieme-match-manque",
-   "type": "actu",
-   "titre": "Suns : Dillon Brooks manque un quatrième match de suite",
-   "resume": "Blessé au tendon du genou gauche depuis le 18 décembre, l'ailier était absent contre Dallas.",
-   "importance": 2,
-   "categories": [
-    "blessures"
-   ],
-   "equipes": [
-    "Phoenix Suns"
-   ],
-   "joueurs": [
-    "Dillon Brooks"
-   ],
-   "faits": [
-    "Brooks a manqué son 4e match d'affilée contre Dallas (Hoops Rumors, d'après Dallas Sports Journal)",
-    "Blessure à l'ischio du genou gauche survenue le 18 décembre à Milwaukee (Hoops Rumors)",
-    "Les Suns veulent plus de rebonds et de minutes pour Ryan Dunn et Rasheer Fleming (Hoops Rumors, d'après Sports360AZ)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://hoopsrumors.com/2026/12/pacific-notes-miller-podziemski-brooks-suns.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-27",
-   "vuLe": "2026-12-27T21:30"
-  },
-  {
-   "id": "2026-12-27-ukomadu-wizards-premieres-minutes",
-   "type": "actu",
-   "titre": "Wizards : John Ukomadu s'installe dans la rotation face à Portland",
-   "resume": "Le joueur two-way a saisi sa chance dans la victoire 123-113, avec Coulibaly gêné par les fautes.",
-   "importance": 2,
-   "categories": [
-    "francais"
-   ],
-   "equipes": [
-    "Washington Wizards"
-   ],
-   "joueurs": [
-    "John Ukomadu",
-    "Bilal Coulibaly"
-   ],
-   "faits": [
-    "Ukomadu : 7 points, 6 rebonds, 2 contres et 1 interception en 17 minutes (Hoops Rumors, d'après Bulletsforever)",
-    "Bilal Coulibaly a été limité par les fautes (Hoops Rumors)",
-    "Adam Caporn, coach intérimaire, a salué sa maturité (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-lavine-heat-ukomadu-steinbach-kpj.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-27",
-   "vuLe": "2026-12-27T21:30"
-  },
-  {
-   "id": "2026-12-27-kpj-magic-hanche-toronto",
-   "type": "actu",
-   "titre": "Magic : Kevin Porter Jr. sort sur blessure contre Toronto",
-   "resume": "Le meneur a ressenti une gêne à la hanche droite dès le premier quart-temps et n'est pas revenu.",
-   "importance": 2,
-   "categories": [
-    "blessures"
-   ],
-   "equipes": [
-    "Orlando Magic"
-   ],
-   "joueurs": [
-    "Kevin Porter Jr."
-   ],
-   "faits": [
-    "Gêne à la hanche droite au premier quart-temps de la victoire contre Toronto (Hoops Rumors)",
-    "Annonce faite par le Magic sur X (Hoops Rumors)",
-    "Durée d'absence inconnue (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-lavine-heat-ukomadu-steinbach-kpj.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-27",
-   "vuLe": "2026-12-27T21:30"
-  },
-  {
    "id": "2026-12-27-steinbach-hornets-g-league",
    "type": "actu",
    "titre": "Hornets : Hannes Steinbach brille en G League mais joue peu en NBA",
@@ -1148,62 +870,67 @@
    "angle": "Un ailier défensif devenu relais de création dans une équipe privée de son meneur."
   },
   {
-   "id": "2026-12-24-kings-keegan-murray-cheville-capsulite",
+   "id": "2026-12-27-bogdanovic-rockets-retour-europe-2027",
    "type": "actu",
-   "titre": "Kings : Keegan Murray souffre d'une capsulite à la cheville",
-   "resume": "L'IRM ne montre pas de lésion structurelle mais une inflammation de la capsule de la cheville gauche. Nouvelle évaluation dans une semaine.",
+   "titre": "Rockets : Bogdan Bogdanovic, 11,7 minutes par match, pense à l'Europe en 2027",
+   "resume": "Le joueur de 34 ans, au plus bas de sa carrière en temps de jeu à Houston, dit qu'il étudiera un retour en Europe à l'été 2027, selon BasketNews relayé par Hoops Rumors.",
+   "angle": "",
    "importance": 2,
    "categories": [
-    "blessures"
+    "mercato"
    ],
    "equipes": [
-    "Sacramento Kings"
+    "Houston Rockets"
    ],
    "joueurs": [
-    "Keegan Murray"
+    "Bogdan Bogdanovic"
    ],
    "faits": [
-    "IRM sans lésion structurelle, capsulite à la cheville gauche (Michael Scotto, HoopsHype, via Hoops Rumors)",
-    "Réévaluation dans une semaine (Hoops Rumors)"
+    "Bogdanovic joue 11,7 minutes par match, son plus bas niveau en carrière, avec un contrat au minimum (Hoops Rumors, d'après BasketNews)",
+    "Il a 34 ans (Hoops Rumors)",
+    "Propos rapportés par Toni Canyameras de BasketNews : il évaluera un retour en Europe lors de la free agency 2027 (Hoops Rumors)"
    ],
    "sources": [
     {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/pacific-notes-k-murray-lakers-suns-lendeborg.html",
+     "nom": "Hoops Rumors - Southwest Notes",
+     "url": "https://www.hoopsrumors.com/2026/12/southwest-notes-mpj-flagg-bogdanovic-spurs.html",
      "langue": "en"
     }
    ],
    "payant": false,
-   "date": "2026-12-23",
-   "vuLe": "2026-12-24T22:10"
+   "date": "2026-12-27",
+   "vuLe": "2026-12-28T07:45"
   },
   {
-   "id": "2026-12-24-bucks-recherche-president-basket-makris",
+   "id": "2026-12-27-spurs-victoires-moches-brooklyn-new-york",
    "type": "actu",
-   "titre": "Bucks : un cabinet de recrutement pour trouver le nouveau patron du basket",
-   "resume": "Après le licenciement de Jon Horst, Milwaukee ferait appel à un cabinet extérieur. Chris Makris (Grizzlies) est cité.",
+   "titre": "Spurs : deux victoires peu séduisantes, 94 et 93 points marqués",
+   "resume": "San Antonio gagne à Brooklyn puis à New York sans briller offensivement ; au Garden, l'adresse a été faible, selon le San Antonio Express-News relayé par Hoops Rumors.",
+   "angle": "",
    "importance": 2,
    "categories": [
-    "coulisses"
+    "matchs"
    ],
    "equipes": [
-    "Milwaukee Bucks"
+    "San Antonio Spurs"
    ],
-   "joueurs": [],
+   "joueurs": [
+    "Victor Wembanyama"
+   ],
    "faits": [
-    "Selon Jake Fischer (The Stein Line), les Bucks recourent à un cabinet de recrutement pour un nouveau président des opérations basket (Hoops Rumors)",
-    "Chris Makris, des Grizzlies, est cité comme candidat (Hoops Rumors)"
+    "Les Spurs ont marqué 94 puis 93 points lors de leurs deux dernières victoires, à Brooklyn et à New York (Hoops Rumors)",
+    "À New York : 33 % au tir et 27 % à trois points (Tom Orsborn, San Antonio Express-News, via Hoops Rumors)"
    ],
    "sources": [
     {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/eastern-notes-j-smith-bucks-raptors-ejiofor.html",
+     "nom": "Hoops Rumors - Southwest Notes",
+     "url": "https://www.hoopsrumors.com/2026/12/southwest-notes-mpj-flagg-bogdanovic-spurs.html",
      "langue": "en"
     }
    ],
    "payant": false,
-   "date": "2026-12-23",
-   "vuLe": "2026-12-24T22:10"
+   "date": "2026-12-27",
+   "vuLe": "2026-12-28T07:45"
   },
   {
    "id": "2026-12-19-analyse-hornets-quatre-victoires-sans-white-knueppel",
