@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-28T07:12",
+ "maj": "2026-12-28T08:12",
  "source": "BALLDONTLIE",
  "joueurs": {
   "Henri Veesaar": {
@@ -2358,12 +2358,17 @@
    "equipe": "Memphis Grizzlies",
    "etat": "incertain",
    "statut": "Day-To-Day",
-   "retour": "2026-12-27",
+   "retour": "2026-12-28",
    "historique": [
     {
      "vu": "2026-12-28",
      "statut": "Day-To-Day",
      "retour": "2026-12-27"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Day-To-Day",
+     "retour": "2026-12-28"
     }
    ],
    "depuis": "2026-12-28"
