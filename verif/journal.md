@@ -1159,3 +1159,20 @@ vérifié jusqu'à : 2026-12-28T08:00
 
 ### Lectures refusées
 - Aucune (ESPN, AP, Hoops Rumors, Basket USA, BeBasket, NBA.com lus). Recherches avec filtre de domaine rejetées par le serveur pour 4 requêtes, refaites avec succès autrement.
+
+## 2026-12-28 22:40
+vérifié jusqu'à : 2026-12-28T21:55
+
+9 textes examinés (Jazz-Markkanen, Pacers-Siakam/Nembhard, Sixers-Philon, Bucks-The Team/Trent/Herro, Pistons-Collins/Smith, Mavericks-Lively, Clippers-Gordon, Rockets-VanVleet, Knicks-Hart), environ 90 faits. Retenir : 4 lignes conformes. Absence de Curry laissée (déjà vérifiée). Vidéos gLZmqhcLfgg et Vs7OlAHqfho déjà dans videos/recentes.json ; diffuseurs inchangés. Consignes du chef de projet : appliquées ; aucune écartée.
+
+### Corrections
+- Jazz-Markkanen : « doute qu'une offre satisfaisante arrive avant le 11 février » -> « doute que le Jazz reçoive une offre qui lui convienne » (Hoops Rumors : le scepticisme de Stein n'est pas lié à la date du 11 février).
+
+### Retraits
+- Aucun.
+
+### Confirmés
+- Jazz 9-24, 18,5 pts/6,1 reb en 17 matchs, 41,7 %/39,1 %, 49,8 M$ puis 53,5 M$ ; Pacers (appels Siakam/Nembhard, Walker/Sheppard disponibles) ; Gordon (fenêtre 10-11 février, 1er tour Cleveland 2031) ; Lively (7 matchs, retour espéré en janvier) ; Trent 4 ans 64 M$ -> 1 an 15,2 M$, sanctions 15 M$, Herro 13 pts, 20,9/4,6, 33 M$ (Hoops Rumors) ; Sixers 18-5 puis 1-6, Maxey 7/40 et 39 pts record, Embiid (Hoops Rumors) ; Collins/Smith (Hoops Rumors) ; Rockets : Sengun 36/18 dont 25 à la pause, 5/26 à 3 pts, « dominer du début à la fin », Lakers mardi (Basket USA) ; Hart : option 22,3 M$, 32 ans en mars, ~50 M$ sous son max (ESPN), 8,3/6,8/4,8 en 27 matchs (Basket USA).
+
+### Lectures refusées
+- Aucune. La page ABC News (AP) citée sous Rockets n'a pas été retrouvée par recherche ; score 119-102 à Houston déjà confirmé par AP et ESPN au passage de 10h57, lien laissé. Note : la page Basket USA Rockets ne donne pas elle-même le score.
