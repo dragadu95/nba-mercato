@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-28T14:53Z",
+ "maj": "2026-12-28T20:51Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,50 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "M5LBWC8zo6k",
+   "titre": "🔥 REVIVEZ LES 5 DES PLUS GROS DUNKS DE 2026 SUR PRIME VIDEO ! 🤯",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-28T17:29:55+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=M5LBWC8zo6k"
+  },
+  {
+   "youtubeId": "cHN-agYSiaY",
+   "titre": "🏀 TOP 10 des PLUS GROS DUNKS de 2026 🍿",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-28T17:17:46+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=cHN-agYSiaY"
+  },
+  {
+   "youtubeId": "HMgfTdOKXHQ",
+   "titre": "Jarrett Allen a ressorti les Converse Chuck Taylor All Star montantes cette nuit face aux Wizards ✨",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-28T16:03:22+00:00",
+   "equipes": [
+    "Washington Wizards"
+   ],
+   "url": "https://www.youtube.com/watch?v=HMgfTdOKXHQ"
+  },
+  {
+   "youtubeId": "e71zCDPi09s",
+   "titre": "Jules Koundé joue au foot avec la jeunesse du Bénin 🇧🇯",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-28T16:02:40+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=e71zCDPi09s"
+  },
+  {
+   "youtubeId": "Hq_SI5yuD58",
+   "titre": "REPLAY - NBA Extra (28/12) : Les WARRIORS gagnent mais PERDENT CURRY sur BLESSURE",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-28T15:06:08+00:00",
+   "equipes": [
+    "Golden State Warriors"
+   ],
+   "url": "https://www.youtube.com/watch?v=Hq_SI5yuD58"
+  },
   {
    "youtubeId": "y_BESiYiaMk",
    "titre": "💥 BAAAAM !! 🤯 L'ÉNORME DUNK de Carter Bryant cette nuit !!!",
@@ -157,14 +201,6 @@
    "url": "https://www.youtube.com/watch?v=Cz3zBcZ6R4g"
   },
   {
-   "youtubeId": "iNPojxPsiAM",
-   "titre": "🥹 LE PREMIER DUEL PÈRE-FILS DE L’HISTOIRE DE LA NBA !",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-26T10:59:05+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=iNPojxPsiAM"
-  },
-  {
    "youtubeId": "zsSSmoH8bR0",
    "titre": "Sa RETRAITE, WEMBY, un futur de COACH ?... Nicolas Batum nous donne de ses nouvelles !",
    "chaine": "NBA Extra - beIN SPORTS France",
@@ -236,32 +272,6 @@
    "url": "https://www.youtube.com/watch?v=lRtmCq9meJU"
   },
   {
-   "youtubeId": "SO6fcnwoaoQ",
-   "titre": "🎄 Wemby a gâché le Noël des Knicks ! 🇫🇷",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-25T20:29:32+00:00",
-   "equipes": [
-    "New York Knicks"
-   ],
-   "url": "https://www.youtube.com/watch?v=SO6fcnwoaoQ"
-  },
-  {
-   "youtubeId": "YJLn9n2cGU8",
-   "titre": "On a tous déjà reçu des cadeaux un peu nuls à Noël… 🎁",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-25T09:10:36+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=YJLn9n2cGU8"
-  },
-  {
-   "youtubeId": "dw7A3HU3qqM",
-   "titre": "🎅😂 WEMBANYAMA EN PÈRE NOËL, C'EST QUELQUE CHOSE !",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-24T16:05:24+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=dw7A3HU3qqM"
-  },
-  {
    "youtubeId": "4THpWz-sT34",
    "titre": "REPLAY - NBA Extra (24/12) : Les CELTICS invincibles, TATUM dans la course au MVP ?",
    "chaine": "NBA Extra - beIN SPORTS France",
@@ -270,14 +280,6 @@
     "Boston Celtics"
    ],
    "url": "https://www.youtube.com/watch?v=4THpWz-sT34"
-  },
-  {
-   "youtubeId": "MqaKPaoUa7k",
-   "titre": "🤧 Victor Wembanyama : “Dur de récupérer des petits rhumes”",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-24T11:37:09+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=MqaKPaoUa7k"
   }
  ]
 }
