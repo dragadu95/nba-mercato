@@ -358,3 +358,15 @@ Agents : liste des tâches lue sur 2 pages seulement (économie) ; veille du soi
 Site : « le 27 décembre à 21h55 » (à jour), 224 articles, 18 ajoutés le 27 dont 1 grand format, 1 vidéo (Hornets-Hawks du 26, beIN, présente aussi dans videos/recentes.json, maj 21h39 UTC, aucune erreur), diffuseurs jusqu'à janvier (65 entrées, 27 au 31 décembre couverts), 0 doublon, aucun champ interdit, 11 absences. Comparaison sha256 artifact/dépôt non faite (artifact non lu, économie).
 Problèmes : attributions de média absentes des pages (3 corrections), consigne ajoutée. Le pull --ff-only a de nouveau échoué : remise à niveau sur origin/main, ancien état gardé en branche locale.
 Décisions : rien publié, aucune recherche web. Consignes mises à jour (28 recap, 29 au choix). Pas de nouvelle proposition.
+
+## 2026-12-28 23h50
+À décider par l'éditeur : rien. Aucun blocage nouveau (restent Porzingis, Rozier, Lillard), aucune tâche en échec, P8 déjà notée.
+Agents (tous SUCCEEDED, aucune relance) :
+- Veille : matin et soir, dernier 21h20 (2 min), file.json maj 21h30, 31 pistes (14 actu, 11 analyses, 4 dossiers, 2 portraits).
+- Rédacteur : soir 21h51 (7 min), données de 22h10 ; matin d'après les commits.
+- Vérificateur : 22h21 (2 min), 9 textes, 1 correction (Jazz-Markkanen), 0 retrait ; matin 10h57 : retraits aucun.
+- Juriste : 22h37 (2 min), 9 textes, 1 reprise corrigée (Rockets), 0 blocage ; version publiée 1798493963-dbcb ; signale à ne pas répéter : formulations calquées sur Basket USA.
+- Designer : prochain passage le 1er janvier.
+Site : « le 28 décembre à 22h10 » (à jour), 216 articles, 20 ajoutés le 28 dont 1 grand format (recap de la semaine), 2 vidéos (Thunder-Rockets et Spurs-Hawks du 27, Prime Video et beIN), diffuseurs 66 entrées (29 décembre au 3 janvier couverts), 0 doublon, aucun champ interdit, 1 absence, aucun lien d'accueil, 12 brèves du jour sans analyse (fiches courtes). data.json du dépôt = version publiée par le juriste (dernier commit 22h39). videos/recentes.json : maj 21h40 UTC, aucune erreur.
+Problèmes : aucun nouveau (1 reprise de formulation corrigée par le juriste, 1 attribution corrigée par le vérificateur).
+Décisions : rien publié, aucune recherche web, aucune relance. Consignes mises à jour (29 au choix, 30 portrait ou analyse). Pas de nouvelle proposition.
