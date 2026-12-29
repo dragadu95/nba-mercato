@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29T16:50",
+ "maj": "2026-12-29T18:37",
  "source": "BALLDONTLIE",
  "joueurs": {
   "Henri Veesaar": {
@@ -667,7 +667,7 @@
   "CJ McCollum": {
    "equipe": "Atlanta Hawks",
    "etat": "incertain",
-   "statut": "Questionable",
+   "statut": "Probable",
    "retour": "2026-12-29",
    "historique": [
     {
@@ -684,9 +684,14 @@
      "vu": "2026-12-28",
      "statut": "Questionable",
      "retour": "2026-12-29"
+    },
+    {
+     "vu": "2026-12-29",
+     "statut": "Probable",
+     "retour": "2026-12-29"
     }
    ],
-   "depuis": "2026-12-28"
+   "depuis": "2026-12-29"
   },
   "Nolan Traoré": {
    "equipe": "Brooklyn Nets",
@@ -1031,7 +1036,7 @@
    "equipe": "Memphis Grizzlies",
    "etat": "absent",
    "statut": "Out",
-   "retour": "2027-01-02",
+   "retour": "2027-01-05",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -1047,9 +1052,14 @@
      "vu": "2026-12-28",
      "statut": "Out",
      "retour": "2027-01-02"
+    },
+    {
+     "vu": "2026-12-29",
+     "statut": "Out",
+     "retour": "2027-01-05"
     }
    ],
-   "depuis": "2026-12-28"
+   "depuis": "2026-12-29"
   },
   "Jaime Jaquez Jr.": {
    "equipe": "Milwaukee Bucks",
@@ -1179,7 +1189,7 @@
    "equipe": "Memphis Grizzlies",
    "etat": "absent",
    "statut": "Out",
-   "retour": "2027-01-03",
+   "retour": "2027-01-05",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -1195,6 +1205,11 @@
      "vu": "2026-12-29",
      "statut": "Out",
      "retour": "2027-01-03"
+    },
+    {
+     "vu": "2026-12-29",
+     "statut": "Out",
+     "retour": "2027-01-05"
     }
    ],
    "depuis": "2026-12-29"
@@ -2433,16 +2448,21 @@
   "Nicolas Claxton": {
    "equipe": "Chicago Bulls",
    "etat": "incertain",
-   "statut": "Questionable",
+   "statut": "Probable",
    "retour": "2026-12-29",
    "historique": [
     {
      "vu": "2026-12-28",
      "statut": "Questionable",
      "retour": "2026-12-29"
+    },
+    {
+     "vu": "2026-12-29",
+     "statut": "Probable",
+     "retour": "2026-12-29"
     }
    ],
-   "depuis": "2026-12-28"
+   "depuis": "2026-12-29"
   },
   "Jaylin Sellers": {
    "equipe": "Chicago Bulls",
@@ -2503,16 +2523,21 @@
   "Rafael Castro": {
    "equipe": "Atlanta Hawks",
    "etat": "incertain",
-   "statut": "Questionable",
+   "statut": "Doubtful",
    "retour": "",
    "historique": [
     {
      "vu": "2026-12-28",
      "statut": "Questionable",
      "retour": ""
+    },
+    {
+     "vu": "2026-12-29",
+     "statut": "Doubtful",
+     "retour": ""
     }
    ],
-   "depuis": "2026-12-28"
+   "depuis": "2026-12-29"
   },
   "Nick Martinelli": {
    "equipe": "LA Clippers",
@@ -2749,6 +2774,34 @@
      "vu": "2026-12-29",
      "statut": "Day-To-Day",
      "retour": "2026-12-31"
+    }
+   ],
+   "depuis": "2026-12-29"
+  },
+  "Zach Collins": {
+   "equipe": "Chicago Bulls",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "2026-12-29",
+   "historique": [
+    {
+     "vu": "2026-12-29",
+     "statut": "Questionable",
+     "retour": "2026-12-29"
+    }
+   ],
+   "depuis": "2026-12-29"
+  },
+  "Dailyn Swain": {
+   "equipe": "Chicago Bulls",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-29",
+     "statut": "Out",
+     "retour": ""
     }
    ],
    "depuis": "2026-12-29"
