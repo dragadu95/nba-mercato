@@ -5,10 +5,15 @@ let WCH=null;
 function ageDe(n){const d=Date.parse(((PT||{})[n]||{}).ne);return d?Math.floor((Date.now()-d)/31557600000):null}
 function watchCalc(){if(WCH&&WCH.f===FEU)return WCH.l;const M=Object.values(FEU||{}),cup={};M.forEach(m=>{if(m.note=="NBA Cup"&&String(m.date).slice(5,7)=="12")cup[m.date]=(cup[m.date]||0)+1});
   const G={};let fin="";M.forEach(m=>{if(m.note=="NBA Cup"&&cup[m.date]==1||m.partiel||CAL&&enCoulisses(m.date))return;if(m.date>fin)fin=m.date;(m.equipes||[]).forEach(E=>(E.joueurs||[]).forEach(j=>{if(!j.mp||j.mp=="0:00")return;const t=String(j.mp).split(":");
-    (G[j.joueur]=G[j.joueur]||[]).push({d:m.date,e:E.equipe,mn:+t[0]+(+t[1]||0)/60,pts:+j.pts||0,trb:+j.trb||0,ast:+j.ast||0,def:(+j.stl||0)+(+j.blk||0),fga:+j.fga||0,fta:+j.fta||0,f3:+j.fg3||0,f3a:+j.fg3a||0})}))});
+    /* un match sans points, rebonds ou passes n'entre pas dans le calcul ; les autres données absentes restent absentes */
+    const v=x=>x==null||x===""?NaN:+x;if([j.pts,j.trb,j.ast].some(x=>isNaN(v(x))))return;
+    (G[j.joueur]=G[j.joueur]||[]).push({d:m.date,e:E.equipe,mn:+t[0]+(+t[1]||0)/60,pts:v(j.pts),trb:v(j.trb),ast:v(j.ast),def:v(j.stl)+v(j.blk),fga:v(j.fga),fta:v(j.fta),f3:v(j.fg3),f3a:v(j.fg3a)})}))});
+  /* NaN quand la donnée manque : aucune comparaison n'est alors vraie */
   const lim=fin?new Date(Date.parse(fin)-10*864e5).toISOString().slice(0,10):"",som=(L,f)=>L.reduce((a,x)=>a+f(x),0),
-    st=L=>{const n=L.length,mn=som(L,x=>x.mn),pra=som(L,x=>x.pts+x.trb+x.ast),tirs=som(L,x=>x.fga+.44*x.fta),pts=som(L,x=>x.pts);
-      return{n,min:mn/n,pts:pts/n,trb:som(L,x=>x.trb)/n,ast:som(L,x=>x.ast)/n,def:som(L,x=>x.def)/n,pra:pra/n,p36:mn?pra*36/mn:0,ts:tirs?pts/(2*tirs):null,f3:som(L,x=>x.f3)/n,f3a:som(L,x=>x.f3a)/n,r36:mn?som(L,x=>x.trb)*36/mn:0,a36:mn?som(L,x=>x.ast)*36/mn:0}};
+    connus=(L,...K)=>{const V=L.filter(x=>K.every(k=>!isNaN(x[k])));return V.length>=Math.max(1,.6*L.length)?V:[]},
+    moy=(L,k)=>{const V=connus(L,k);return V.length?som(V,x=>x[k])/V.length:NaN},
+    st=L=>{const n=L.length,mn=som(L,x=>x.mn),pra=som(L,x=>x.pts+x.trb+x.ast),T=connus(L,"fga","fta"),tirs=som(T,x=>x.fga+.44*x.fta),F=connus(L,"f3","f3a"),f3a=F.length?som(F,x=>x.f3a)/F.length:NaN,f3=F.length?som(F,x=>x.f3)/F.length:NaN,p36=v=>mn>=40?v*36/mn:NaN;
+      return{n,min:mn/n,pts:som(L,x=>x.pts)/n,trb:som(L,x=>x.trb)/n,ast:som(L,x=>x.ast)/n,def:moy(L,"def"),pra:pra/n,p36:p36(pra),ts:tirs>=15?som(T,x=>x.pts)/(2*tirs):null,f3,f3a,r36:p36(som(L,x=>x.trb)),a36:p36(som(L,x=>x.ast))}};
   const f=v=>v.toFixed(1).replace(".",","),sg=v=>(v>0?"+":"")+f(v),out=[];
   for(const [n,L] of Object.entries(G)){L.sort((a,b)=>a.d.localeCompare(b.d));const N=L.length,d=L[N-1];if(N<8||d.d<lim)continue;const S=st(L);if(S.pts>=20||S.min<18&&N<13)continue;
     const age=ageDe(n),base={n,e:d.e,age};let c=null;
