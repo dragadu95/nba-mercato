@@ -810,6 +810,7 @@ async def watch(nav):
         txt = lambda: s.pg.inner_text("#vDaily")
         etat = lambda: s.pg.evaluate("()=>JSON.parse(localStorage.getItem('nba:scout')||'{}')")
         vu(await s.pg.locator(".sc-t").count() == 2, f"deux signaux solides dans ce jeu, pas de troisième inventé : {(await txt())[:400]}")
+        vu("2 talents aujourd'hui" in await txt() and "3 talents" not in await txt(), "nombre réel de recommandations non affiché")
         t = await txt()
         vu(all(x.lower() in t.lower() for x in ("En progression", "La surprise", "Test Montant", "Test Unsoir")), f"signaux absents : {t[:500]}")
         trio = (await etat())["trio"]["L"]
@@ -858,6 +859,7 @@ async def watch(nav):
         vu("Test Star" in await s.pg.evaluate("localStorage.getItem('nba:mon')||''"), "suivi Mon NBA non enregistré")
         e = (await s.pg.evaluate("()=>JSON.parse(localStorage.getItem('nba:scout'))"))["obs"]
         vu(e["Test Montant"]["duree"] == 10 and len(e["Test Montant"]["matchs"]) == 6, f"prolongation incorrecte {e}")
+        vu(e["Test Montant"]["cycles"] == [{"n": 5, "st": "Signal confirmé"}] and "cycles précédents : 5 matchs, signal confirmé" in (await s.pg.inner_text("#vDaily")).lower(), "conclusion du premier cycle perdue à la prolongation")
         await s.va("#/mon-nba", 1500)
         vu("sous observation" in await s.pg.inner_text("#vMon"), "Mon NBA : accès au suivi absent")
         await s.pg.click('#vMon [data-scvue="coll"]')
@@ -893,7 +895,7 @@ async def watch(nav):
         vu(statuts == {"Test Montant": "Signal confirmé", "Test Star": "Signal non confirmé", "Test Unsoir": "Signal confirmé", "Test Peu": "À observer"}
            or statuts == {"Test Montant": "Signal confirmé", "Test Star": "Signal non confirmé", "Test Unsoir": "Signal non confirmé", "Test Peu": "À observer"}, f"verdicts par profil, ou matchs antérieurs comptés : {statuts}")
         kpi = await s.pg.inner_text(".sc-kpi")
-        vu(kpi.split()[0] == "4" and "observés" in kpi.lower(), f"indicateurs personnels : {kpi}")
+        vu(kpi.split()[0] == "4" and all(x in kpi.lower() for x in ("découverts", "en cours", "confirmés", "non confirmés")), f"indicateurs personnels : {kpi}")
         await s.pg.click('[data-sconglet="decouverts"]')
         vu(await s.pg.locator(".dp-mini").count() == 4, "historique commun : observés absents des découvertes")
         async with s.pg.expect_download() as dl:
@@ -916,6 +918,84 @@ async def watch(nav):
         await s.va("#/stats/watch", 2500)
         vu(await s.pg.locator(".sc-t").count() == 0 and "reviennent avec la saison" in await s.pg.inner_text("#vDaily"), "intersaison : signaux affichés")
         vu(not s.erreurs, f"erreurs : {s.erreurs}")
+    return E
+
+
+# ---------- NBA Scout : données partielles, valeurs nulles, petits échantillons, journée ----------
+async def calculs(nav):
+    E = []
+
+    def vu(cond, msg):
+        if not cond:
+            E.append(msg)
+
+    async with Site(nav, stockage={"nba:nospoil": "0"}) as s:
+        await s.va("#/", 1500)
+        ev = s.pg.evaluate
+        m = """(k,sans)=>Array.from({length:k},(_,i)=>{const x={d:'2026-12-0'+(i+1),min:30,pts:10,trb:5,ast:4,stl:2,blk:1,def:3,tov:2,fg3:2,fg3a:5,fga:10,fta:2};
+            for(const [c,n] of Object.entries(sans||{}))if(i<n)x[c]=null;return x})"""
+        r = await ev(f"(()=>{{const m={m};return[scMesures(m(5,{{fta:5}})),scMesures(m(5,{{stl:3,def:3}})),scMesures(m(5,{{stl:1,def:1}})),scMesures(m(1,{{}})),scMesures([])]}})()")
+        vu(r[0]["ts"] is None and r[0]["pts"] == 10, f"efficacité calculée sans les lancers francs : {r[0]}")
+        vu(r[1]["stl"] is None and r[1]["def36"] is None and r[1]["def"] is None, f"moyenne sur trop peu de matchs renseignés : {r[1]}")
+        vu(r[2]["stl"] == 2 and r[2]["def"] == 3 and abs(r[2]["stl36"] - 2.4) < .01, f"donnée manquante comptée comme zéro : {r[2]}")
+        vu(r[3]["pra36"] is None and r[3]["ts"] is None and r[3]["p3"] is None, f"ratio calculé sur un échantillon trop petit : {r[3]}")
+        vu(all(r[4][k] is None for k in ("pts", "min", "ts", "pra", "pra36")), f"liste vide : {r[4]}")
+        svg = await ev(f"(()=>{{const m={m};return scCourbe(m(5,{{pts:2}}),'pts')}})()")
+        vu(svg.count("<circle") == 3 and ">–</text>" in svg and "non renseigné" in svg and ">0</text>" not in svg, f"graphique : donnée absente tracée comme zéro : {svg[:200]}")
+        vu("Données insuffisantes" in await ev(f"(()=>{{const m={m};return scCourbe(m(3,{{pts:2}}),'pts')}})()"), "graphique à un seul point")
+        r = await ev(f"""(()=>{{const m={m},o=(ty,base,L)=>scStatut({{type:ty,duree:5,k:'pts',base,matchs:L}})[1],b={{n:10,pts:10,avantPts:8,min:30,ts:.5,stl36:2}};
+            return[o('scoreur',{{...b,n:4}},m(5)),o('scoreur',b,m(5,{{pts:4}})),o('inter',b,m(5,{{stl:4}})),o('scoreur',b,m(5)),o('surprise',b,m(5)),o('surprise',{{...b,avantPts:10}},m(5)),o('surprise',{{...b,avantPts:undefined}},m(5))]}})()""")
+        vu(r == ["Données insuffisantes"] * 3 + ["Signal confirmé", "Signal confirmé", "Signal non confirmé", "Données insuffisantes"], f"verdicts : {r}")
+        r = await ev("[scMetrique('cercle'),scMetrique('inter'),scMetrique('defenseur'),scMetrique('contreur'),scMetrique('passeur'),SCM.def[0]]")
+        vu(r == ["blk", "stl", "def", "def", "ast", "Contres + interceptions"], f"métrique défensive par défaut : {r}")
+        r = await ev("""(()=>{FEU={};const f=(d,pts)=>({date:d,equipes:[{equipe:'Utah Jazz',joueurs:[{joueur:'Test Trou',mp:'30:00',pts,trb:5,ast:4,stl:null,blk:null,fga:null,fta:null,fg3:null,fg3a:null}]}]});
+            for(let i=1;i<=9;i++)FEU[i]=f('2026-11-0'+i,i==3?null:12);const c=watchCalc().find(x=>x.n=='Test Trou');FEU=null;return c?[c.quoi,c.cadre,c.val]:null})()""")
+        vu(r is None or not re.search("NaN|null|undefined|à 3 points|défense", " ".join(r)), f"NBA Watch : signal tiré d'une donnée absente : {r}")
+        # changement de journée : l'édition attend les résultats consolidés
+        cal = """(prete)=>{CAL={jours:{'2026-12-14':[{ext:'Utah Jazz',dom:'Miami Heat',dateParis:'2026-12-15',heure:'01h30',sExt:prete?100:null,sDom:prete?90:null,feuille:prete}]}}}"""
+        for instant, prete, attendu, quoi in (("2026-12-15T00:30:00+01:00", False, "2026-12-14", "après minuit"), ("2026-12-15T07:00:00+01:00", False, "2026-12-14", "nuit non consolidée"),
+                                              ("2026-12-15T07:00:00+01:00", True, "2026-12-15", "nuit consolidée"), ("2026-12-15T18:00:00+01:00", False, "2026-12-15", "garde-fou de 12 heures"),
+                                              ("2026-12-16T07:00:00+01:00", True, "2026-12-15", "nuit sans match, avant 8 h"), ("2026-12-16T09:00:00+01:00", True, "2026-12-16", "nuit sans match, après 8 h")):
+            await s.pg.clock.set_fixed_time(dt.datetime.fromisoformat(instant))
+            await ev(cal, prete)
+            r = await ev("scEdition()")
+            vu(r == attendu, f"édition ({quoi}) : {r} au lieu de {attendu}")
+        vu(not s.erreurs, f"erreurs : {s.erreurs}")
+    # renouvellement du Daily Pick à l'écran, et grand écran
+    pick = {"v": 1, "jours": {J(1): {"id": "Q1", "nom": "Test Montant", "cat": "scoreur", "equipe": "Utah Jazz", "poste": "Meneur", "pays": "", "revele": True}}}
+    for largeur in (390, 1280):
+        async with Site(nav, dict(fichiers(), **{"daily/joueurs.json": daily_fictif()}), stockage={"nba:nospoil": "0", "nba:daily": json.dumps(pick)}, largeur=largeur) as s:
+            await s.va("#/", 1500)
+            await s.pg.click('.tab[data-go="daily"]' if largeur < 760 else '[data-go="daily"] >> visible=true')
+            await s.pg.wait_for_timeout(2000)
+            await s.pg.evaluate("j=>{window.scEdition=()=>j;dailyPage()}", J(1))
+            vu(await s.pg.locator(".dp-rev").count() == 1 and "après les résultats" in await s.pg.inner_text("#dpCd"), "découverte de l'édition en cours absente")
+            await s.pg.evaluate("j=>{window.scEdition=()=>j;dailyPage()}", J(0))
+            vu(await s.pg.locator(".dp-rev").count() == 0 and await s.pg.locator(".sc-grid .dp-cat").count() == 10, "pas de renouvellement avec la nouvelle édition")
+            vu(await s.pg.evaluate("document.documentElement.scrollWidth<=innerWidth"), f"débordement horizontal à {largeur} px")
+            await s.pg.click('[data-dpsel="surprise"]')
+            vu("plus de chances" in await s.pg.inner_text("#vDaily"), "Surprends-moi : pondération non expliquée")
+            vu((await s.pg.evaluate("()=>JSON.parse(localStorage.getItem('nba:daily'))"))["jours"] == pick["jours"], "collection modifiée")
+            vu(not s.erreurs, f"erreurs : {s.erreurs}")
+    # saison en cours recalculée : une valeur absente reste absente
+    import importlib.util, tempfile, pathlib
+    racine = pathlib.Path(__file__).resolve().parent
+    sys.path.insert(0, str(racine))
+    spec = importlib.util.spec_from_file_location("dc", racine / "daily_courante.py")
+    dc = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(dc)
+    with tempfile.TemporaryDirectory() as t:
+        t = pathlib.Path(t)
+        (t / "stats").mkdir()
+        (t / "daily").mkdir()
+        j = lambda pts, stl: {"joueur": "Test Trou", "mp": "30:00", "pts": pts, "trb": 5, "ast": 4, "blk": 1, "stl": stl, "tov": 2, "fg": 4, "fga": 9, "fg3": None, "fg3a": None, "ft": 2, "fta": None}
+        (t / "stats/feuilles.json").write_text(json.dumps({"matchs": {str(i): {"date": f"2026-11-0{i}", "equipes": [{"equipe": "Utah Jazz", "joueurs": [j(None if i == 1 else 10, None)]}]} for i in range(1, 6)}}))
+        (t / "daily/joueurs.json").write_text(json.dumps({"joueurs": [{"id": "Q9", "nom": "Test Trou"}]}))
+        dc.R = t
+        dc.main()
+        l = json.loads((t / "stats/daily-courante.json").read_text())["joueurs"]["Q9"]
+        # an, gp, min, pts, reb, ast, blk, stl, tov, fg%, 3pts%, lf%, 3pts tentés, ts%
+        vu(l[3] == 10 and l[7] is None and l[10] is None and l[11] is None and l[12] is None and l[13] is None, f"saison : donnée absente comptée comme zéro : {l}")
     return E
 
 
@@ -1753,7 +1833,7 @@ async def daily(nav):
         vu(await s.pg.evaluate("()=>document.documentElement.scrollWidth<=innerWidth"), "débordement horizontal à 360 px")
         vu(not await s.pg.evaluate("()=>window.__pirate"), "injection par le nom d'un joueur")
         vu(not s.erreurs, f"erreurs : {s.erreurs[:2]}")
-    # jours passés : pas de doublon, puis catalogue épuisé ; minuit de Paris et changements d'heure
+    # jours passés : pas de doublon, puis catalogue épuisé ; jour de Paris
     anciens = {"v": 1, "jours": {J(n): {"id": f"Q{n}", "nom": f"Joueur Fictif{n}", "cat": "surprise", "revele": True} for n in range(1, 6)}}
     async with Site(nav, F=F, stockage={"nba:daily": json.dumps(anciens)}) as s:
         await s.va("", 2000)
@@ -1763,9 +1843,6 @@ async def daily(nav):
         await s.pg.click('.dp-go')
         e = await stock(s)
         vu(len(e) == 6 and e[J(0)]["id"] == "Q6", f"doublon alors qu'il restait un joueur : {e.get(J(0))}")
-        for quand, h in (("2026-03-29T00:00:00+01:00", 23), ("2026-10-25T00:00:00+02:00", 25), ("2026-12-26T23:00:00+01:00", 1)):
-            r = await s.pg.evaluate("q=>dpReste(Date.parse(q))/36e5", quand)
-            vu(abs(r - h) < 0.01, f"compte à rebours {quand} : {r} h au lieu de {h}")
         vu(await s.pg.evaluate("()=>dpJour(Date.parse('2026-12-26T23:30:00Z'))") == "2026-12-27", "le jour ne suit pas l'heure de Paris")
         # export / import : ajout sans rien effacer, fichier illisible refusé
         await s.pg.click('.tab[data-go="daily"]')
@@ -1900,7 +1977,7 @@ async def p1(nav):
     return E
 
 
-GROUPES = {"daily": daily, "reco": reco, "progres": progres, "morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "liens": liens, "direct": en_direct, "p0": p0, "p1": p1}
+GROUPES = {"daily": daily, "reco": reco, "progres": progres, "morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "calculs": calculs, "liens": liens, "direct": en_direct, "p0": p0, "p1": p1}
 
 
 async def main():
