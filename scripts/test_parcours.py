@@ -1775,7 +1775,7 @@ async def progres(nav):
         await clic(s, "close")
         passe = [k for k, v in avant["done"].items() if v == "skip"]
         h = await s.pg.evaluate("JSON.parse(localStorage.getItem('nba:progres')).c")
-        vu(any(x["e"] == "i" for x in h.values()) or passe == ["brief"] or passe == ["perfs"], f"contenu passé non retenu : {passe} {list(h)}")
+        vu(any(x["e"] == "i" for x in h.values()) or passe == ["brief"] or passe == ["perfs"] or [p[:4] for p in passe] == ["mod-"], f"contenu passé non retenu : {passe} {list(h)}")
         await s.va("", 2000)
         b = s.pg.locator('.mcu-go[data-cu="resume"]')
         vu(await b.count() == 1, "programme interrompu : reprise non proposée")
@@ -2187,7 +2187,145 @@ async def p1(nav):
     return E
 
 
-GROUPES = {"daily": daily, "reco": reco, "progres": progres, "morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "calculs": calculs, "fiabilite": fiabilite, "liens": liens, "direct": en_direct, "p0": p0, "p1": p1}
+def saison_fictive():
+    """24 nuits : une série à casser, un joueur au-dessus de ses habitudes, des moyennes différentes."""
+    st = qualite_test(calendrier(nuits=24))
+    for n, (d, L) in enumerate(sorted(st["interet"]["nuits"].items())):
+        for k, x in enumerate(L):
+            f = st["feuilles"]["matchs"][x["k"]]
+            for c, E in enumerate(f["equipes"]):
+                j = E["joueurs"][0]
+                j.update(pts=18 + 2 * k + c, trb=5 + k, ast=4 + c, mp="34:00", fg=8, fga=16, ft=4, fta=5, stl=1, blk=0, tov=2)
+    # dernière nuit : le visiteur perd (sa série s'arrête) et un joueur explose
+    x = st["interet"]["nuits"][NUIT][0]
+    for o in [x, st["feuilles"]["matchs"][x["k"]]] + [y for y in st["calendrier"]["jours"][NUIT] if y["dom"] == x["dom"]]:
+        o.update(sExt=101, sDom=140)
+    st["feuilles"]["matchs"][x["k"]]["equipes"][1]["joueurs"][0].update(pts=55, trb=14, ast=12)
+    st["feuilles-recentes"] = st["feuilles"]
+    return st
+
+
+async def emission(nav):
+    E = []
+
+    def vu(cond, msg):
+        if not cond:
+            E.append(msg)
+
+    neutres = [x for x in ARTICLES if x["id"] == "mer"]
+    F = fichiers(donnees(neutres), saison_fictive())
+    libre = {"nba:nospoil": "0"}
+
+    async def programme(m, stockage, fichiers_=F):
+        s = Site(nav, fichiers_, stockage=dict(stockage, **{"nba:catchup": etat(min=m)}))
+        await s.__aenter__()
+        await lance(s)
+        return s
+
+    async def va(s, mod):
+        run = (await lit(s))["run"]
+        k = next((n for n, i in enumerate(run["ids"]) if i.startswith(f"mod-{mod}-")), None)
+        if k is None:
+            return None
+        if await s.pg.locator('#cu [data-cu="plan"]').count():
+            await clic(s, "plan")
+        await s.pg.locator(f'#cu [data-cu="jump"][data-k="{k}"]').click()
+        await s.pg.wait_for_timeout(300)
+        return await s.pg.inner_text("#cu")
+
+    attendus = {2: set(), 5: {"ripple", "spotlight", "mvp"}, 15: {"ripple", "spotlight", "mvp", "pulse", "mystery"}}
+    attendus[30] = attendus[15]
+    for m, veut in attendus.items():
+        s = await programme(m, libre)
+        S_ = await lit(s)
+        if not (S_ or {}).get("run"):
+            vu(False, f"{m} min : pas de programme ; {s.erreurs[:3]} {(await s.pg.inner_text('body'))[:400]}")
+            await s.__aexit__(None, None, None)
+            continue
+        ids = S_["run"]["ids"]
+        eu = {i.split("-")[1] for i in ids if i.startswith("mod-")}
+        vu(eu == veut, f"{m} min : modules {sorted(eu)} au lieu de {sorted(veut)}")
+        vu(len(ids) == len(set(ids)), f"{m} min : doublon {ids}")
+        vu(not s.erreurs, f"{m} min : {s.erreurs[:2]}")
+        await s.__aexit__(None, None, None)
+
+    s = await programme(15, libre)
+    t = await va(s, "ripple") or ""
+    vu("s’arrête" in t and "Aucune projection" in t, f"ripple : {t[:300]}")
+    t = await va(s, "pulse") or ""
+    vu("victoires sur 10" in t and "avant :" in t, f"pulse : {t[:300]}")
+    t = await va(s, "spotlight") or ""
+    vu("Lakers" in t or "Joueur Test" in t or "LeBron" in t, f"spotlight : {t[:300]}")
+    vu("55" in t and "D’habitude".lower() in t.lower(), f"spotlight sans comparaison : {t[:300]}")
+    t = await va(s, "mvp") or ""
+    vu("Score :" not in t and "choix de Pick" not in t and t.count("Je vote pour lui") == 3, f"mvp avant le vote : {t[:400]}")
+    await s.pg.locator("#cu [data-cum=vote]").first.click()
+    await s.pg.wait_for_timeout(300)
+    t = await s.pg.inner_text("#cu")
+    V = (await lit(s, "nba:modules"))["votes"]
+    vu(len(V) == 1 and "Pick & Scroll" in t and "Score :" in t and "Je vote pour lui" not in t, f"mvp après le vote : {t[:400]}")
+    await va(s, "mystery")
+    await s.pg.locator("#cu [data-cum=indice]").click()
+    await s.pg.wait_for_timeout(200)
+    vu(await s.pg.locator("#cu .cum-ind li").count() == 2, "mystery : deuxième indice absent")
+    await s.pg.locator("#cu [data-cum=repond]").first.click()
+    await s.pg.wait_for_timeout(300)
+    R_ = (await lit(s, "nba:modules"))["mystere"]
+    t = await s.pg.inner_text("#cu")
+    vu(len(R_) == 1 and "C’était" in t and await s.pg.locator("#cu [data-cum=repond]:not([disabled])").count() == 0, f"mystery : {t[:300]}")
+    # le bilan reprend les choix, la reprise après rechargement garde les modules
+    ids = (await lit(s))["run"]["ids"]
+    await s.pg.reload()
+    await s.pg.wait_for_timeout(2500)
+    await s.pg.locator(".mcu-go").first.click()
+    await s.pg.wait_for_timeout(900)
+    vu((await lit(s))["run"]["ids"] == ids, "reprise : le programme a changé après rechargement")
+    if await s.pg.locator('#cu [data-cu="plan"]').count():
+        await clic(s, "plan")
+    await s.pg.locator('#cu [data-cu="jump"]').first.click()
+    for _ in range(60):
+        if not await clic(s, "next"):
+            break
+    t = await s.pg.inner_text("#cu")
+    vu("Ton MVP :" in t and "NBA Mystery :" in t, f"bilan : {t[:900]}")
+    largeur = await s.pg.evaluate("document.documentElement.scrollWidth")
+    vu(largeur <= 390, f"débordement : {largeur}")
+    await clic(s, "close")
+    await s.va("", 800)
+    await s.pg.evaluate("go('mon')")
+    await s.pg.wait_for_timeout(600)
+    vu("Tes MVP" in await s.pg.inner_text("#vMon"), "Mon NBA : historique MVP absent")
+    vu(not s.erreurs, f"modules : {s.erreurs[:2]}")
+    await s.__aexit__(None, None, None)
+
+    # Safe Zone : rien avant la demande explicite, ni dans le sommaire ni sur la carte
+    s = await programme(15, {"nba:nospoil": "1"})
+    if await s.pg.locator('#cu [data-cu="plan"]').count():
+        await clic(s, "plan")
+    plan = await s.pg.inner_text("#cu")
+    vu("conséquence" not in plan and "Joueur Test" not in plan and "Masqué" in plan, f"safe zone, sommaire : {plan[:600]}")
+    for mod in ("ripple", "pulse", "spotlight", "mvp"):
+        t = await va(s, mod) or ""
+        vu("Afficher la carte" in t and not re.search(r"victoires|défaites|55|Joueur Test|LeBron|Jokic", t), f"safe zone {mod} : {t[:300]}")
+    await va(s, "mvp")
+    await s.pg.locator('#cu [data-cu="reveal"]').first.click()
+    await s.pg.wait_for_timeout(300)
+    vu(await s.pg.locator("#cu [data-cum=vote]").count() == 3, "safe zone : la carte demandée ne s'affiche pas")
+    vu(not s.erreurs, f"safe zone : {s.erreurs[:2]}")
+    await s.__aexit__(None, None, None)
+
+    # sans feuilles de match : aucun module qui en dépend, aucun chiffre inventé
+    st = saison_fictive()
+    st["feuilles"] = st["feuilles-recentes"] = {"source": "fictif", "matchs": {}}
+    s = await programme(15, libre, fichiers(donnees(neutres), st))
+    eu = {i.split("-")[1] for i in (await lit(s))["run"]["ids"] if i.startswith("mod-")}
+    vu(eu <= {"ripple", "pulse"}, f"sans feuilles : {sorted(eu)}")
+    vu(not s.erreurs, f"sans feuilles : {s.erreurs[:2]}")
+    await s.__aexit__(None, None, None)
+    return E
+
+
+GROUPES = {"daily": daily, "reco": reco, "progres": progres, "morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "calculs": calculs, "fiabilite": fiabilite, "liens": liens, "direct": en_direct, "p0": p0, "p1": p1, "emission": emission}
 
 
 async def main():
