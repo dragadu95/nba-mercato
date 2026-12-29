@@ -2233,8 +2233,11 @@ async def emission(nav):
         await s.pg.wait_for_timeout(300)
         return await s.pg.inner_text("#cu")
 
-    attendus = {2: set(), 5: {"ripple", "spotlight", "mvp"}, 15: {"ripple", "spotlight", "mvp", "pulse", "mystery"}}
+    attendus = {2: set(), 5: {"ripple", "spotlight", "mvp"}, 15: {"ripple", "spotlight", "mvp", "cinq", "pulse", "mystery"}}
     attendus[30] = attendus[15]
+    # postes fictifs pour les joueurs fictifs : le cinq de la nuit a besoin de deux arrières, deux ailiers, un pivot
+    noms = sorted({j["joueur"] for f in F["stats/feuilles.json"]["matchs"].values() for E_ in f["equipes"] for j in E_["joueurs"]})
+    F["daily/joueurs.json"] = {"joueurs": [{"id": f"Q{n}", "nom": x, "equipe": "", "postes": [["Arrière", "Ailier", "Pivot", "Arrière", "Ailier"][n % 5]], "categories": {}} for n, x in enumerate(noms)]}
     for m, veut in attendus.items():
         s = await programme(m, libre)
         S_ = await lit(s)
@@ -2252,6 +2255,9 @@ async def emission(nav):
     s = await programme(15, libre)
     t = await va(s, "ripple") or ""
     vu("s’arrête" in t and "Aucune projection" in t, f"ripple : {t[:300]}")
+    t = await va(s, "cinq") or ""
+    bas = t.lower()
+    vu(bas.count("fiche joueur") == 5 and "arrière" in bas and "ailier" in bas and "pivot" in bas, f"cinq : {t[:400]}")
     t = await va(s, "pulse") or ""
     vu("victoires sur 10" in t and "avant :" in t, f"pulse : {t[:300]}")
     t = await va(s, "spotlight") or ""
@@ -2304,7 +2310,7 @@ async def emission(nav):
         await clic(s, "plan")
     plan = await s.pg.inner_text("#cu")
     vu("conséquence" not in plan and "Joueur Test" not in plan and "Masqué" in plan, f"safe zone, sommaire : {plan[:600]}")
-    for mod in ("ripple", "pulse", "spotlight", "mvp"):
+    for mod in ("ripple", "cinq", "pulse", "spotlight", "mvp"):
         t = await va(s, mod) or ""
         vu("Afficher la carte" in t and not re.search(r"victoires|défaites|55|Joueur Test|LeBron|Jokic", t), f"safe zone {mod} : {t[:300]}")
     await va(s, "mvp")

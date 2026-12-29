@@ -106,7 +106,7 @@ function candidats(m){
   return{news,match,video,perfs:perfs2,mods,scout:d?carteScout([d]):null,stats,chiffres,grands,flash,P}}
 /* les modules (js/modules.js) : sans spoiler total, seuls ceux qui ne révèlent rien sont proposés */
 function modules(m,N){const L=window.CUM?sur(()=>CUM.candidats(m,N,favT))||[]:[];return imm()?L.filter(i=>!CUM.sensible(i)):L}
-const nomsModules=L=>new Set(L.flatMap(i=>i.mod=="spotlight"?[i.d.n]:i.mod=="mvp"?i.d.map(p=>p.n):[]));
+const nomsModules=L=>new Set(L.flatMap(i=>i.mod=="spotlight"?[i.d.n]:i.mod=="mvp"||i.mod=="cinq"?i.d.map(p=>p.n):[]));
 const module_=(C,n)=>(C.mods||[]).find(x=>x.mod==n);
 
 /* My Progress : ce qui est déjà connu n'est pas reproposé ; une évolution le rend de nouveau proposable */
@@ -182,7 +182,7 @@ function completer(m,C,out,budget,add){
   const actu=()=>{for(const c of C.news){if(!manque())return;if(c.score<SEUIL[m]||out.some(x=>x.type=="news"&&doublon(x,c)))continue;a(c,c.fav?"Tes favoris":"L’actu")}};
   actu();C.match.forEach(y=>{if((imm()||y.fav||y.x.niveau>=3)&&!pris(out,{id:"v-"+y.x.k}))a(y)});
   if(m>5)C.stats.forEach(x=>a(x))}
-const RANG=["La nuit en bref","À la une","NBA Ripple","Les matchs","NBA Spotlight","Résumés vidéo","My MVP","Performances","NBA Scout","Les chiffres des matchs","NBA Pulse","Tes favoris","NBA Mystery","L’actu","Grands formats"];
+const RANG=["La nuit en bref","À la une","NBA Ripple","Les matchs","NBA Spotlight","Résumés vidéo","My MVP","Performances","Le cinq de la nuit","NBA Scout","Les chiffres des matchs","NBA Pulse","Tes favoris","NBA Mystery","L’actu","Grands formats"];
 const range=L=>L.sort((a,b)=>RANG.indexOf(a.grp)-RANG.indexOf(b.grp));
 /* ---- Rattrapage depuis la dernière visite (prototype) ---- */
 const manquees=()=>{const d=night(),v=S.vue;if(!v||!d||!INT)return[];return Object.keys(INT.nuits||{}).filter(k=>k>v&&k<=d).sort().slice(-10)};
@@ -299,7 +299,7 @@ function rattrapage(m,N){
   /* temps restant : d'autres faits réels de la période, jamais deux fois le même */
   if(m>2)for(const x of A){if(total>=budget*.95)break;if(x.fav||x.maj||x.o.une||x.score>=SEUIL[m])actu(x)}
   if(m>2)for(const y of M){if(total>=budget*.95)break;if(imm()||y.x.niveau>=3)match(y)}
-  const R2=[GI,"NBA Ripple",GF,GM,"NBA Spotlight","My MVP",GC,GP,"NBA Scout",GR,"NBA Pulse",GG,"NBA Mystery",GA];return out.sort((a,b)=>R2.indexOf(a.grp)-R2.indexOf(b.grp))}
+  const R2=[GI,"NBA Ripple",GF,GM,"NBA Spotlight","My MVP",GC,GP,"Le cinq de la nuit","NBA Scout",GR,"NBA Pulse",GG,"NBA Mystery",GA];return out.sort((a,b)=>R2.indexOf(a.grp)-R2.indexOf(b.grp))}
 /* point de départ : la dernière nuit rattrapée (au premier passage, la dernière visite connue) */
 /* une simple visite ne vaut rattrapage que pour qui n'a jamais lancé de programme */
 /* rien avant le calendrier : sans lui, la « dernière nuit » connue est périmée.
@@ -543,7 +543,7 @@ function maj(){const N=nouveautes(),reste=R().ids.filter(id=>!R().done[id]).leng
   <div class="cu-ft"><button type="button" class="cu-gh" data-cu="garder">Reprendre tel quel</button><button type="button" class="cu-cta" data-cu="actualiser">Actualiser</button></div>`}
 async function open(how){
   if(!items.length||!night())return;
-  await loadINT();AR=await loadARC()||[];await ensureRec();await Promise.race([ensureFeu(),new Promise(r=>setTimeout(r,3000))]);note="";visit();cuPing("ouvert");
+  await loadINT();AR=await loadARC()||[];await ensureRec();await Promise.race([Promise.all([ensureFeu(),dpCharger()]),new Promise(r=>setTimeout(r,3000))]);note="";visit();cuPing("ouvert");
   VDISPO=candidats(15).video.length>0;
   retour(false);const first=box.hidden;box.hidden=false;document.body.style.overflow="hidden";
   if(first)try{history.pushState({cu:1},"")}catch(e){}
@@ -657,5 +657,5 @@ window.cuCarte=id=>prog.find(x=>x.id==id);window.cuRedessine=()=>{if(!box.hidden
 window.cuOublie=()=>{try{localStorage.removeItem("nba:modules")}catch(e){}S.seen={};S.modVus={};S.run=null;S.per="";S.vue="";S.used=false;RV.clear();save()};
 visit();cuAccueil();
 /* préchargement au calme : le programme s'ouvre sans attendre */
-setTimeout(async()=>{try{const[,a]=await Promise.all([loadINT(),loadARC(),ensureRec()]);AR=a||AR;PRET=true;cuAccueil();if(S.used){await ensureFeu();cuAccueil()}}catch(e){}},2500);
+setTimeout(async()=>{try{const[,a]=await Promise.all([loadINT(),loadARC(),ensureRec()]);AR=a||AR;PRET=true;cuAccueil();if(S.used){await Promise.all([ensureFeu(),dpCharger()]);cuAccueil()}}catch(e){}},2500);
 })();
