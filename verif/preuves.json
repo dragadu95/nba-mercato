@@ -1,762 +1,651 @@
 {
- "maj": "2026-12-29T08:05",
+ "maj": "2026-12-29T22:02",
  "articles": {
-  "2026-12-29-dossier-anthony-davis-marche-bloque-11-fevrier": [
+  "2026-12-29-actu-davis-warriors-green-fin-dynastie-curry": [
    {
-    "fait": "46,6 M$ de contrats à envoyer",
-    "url": "https://www.espn.com/nba/story/_/id/50860930/anthony-davis-trades-76ers-warriors-hawks",
-    "extrait": "at least $46.6 million in outgoing contracts"
+    "fait": "accord rapporté par Shams Charania (ESPN)",
+    "url": "https://www.hoopsrumors.com/2026/12/wizards-to-trade-anthony-davis-to-warriors.html",
+    "extrait": "have reached an agreement on a blockbuster trade"
    },
    {
-    "fait": "« Washington needs to trade him » (Tim MacMahon)",
-    "url": "https://www.espn.com/nba/story/_/id/50860930/anthony-davis-trades-76ers-warriors-hawks",
-    "extrait": "Washington needs to trade him"
+    "fait": "Green, Porzingis, Moody et un premier tour 2032 non protégé",
+    "url": "https://www.hoopsrumors.com/2026/12/wizards-to-trade-anthony-davis-to-warriors.html",
+    "extrait": "an unprotected 2032 first-round pick"
    },
    {
-    "fait": "33 ans",
-    "url": "https://www.espn.com/nba/story/_/id/50860930/anthony-davis-trades-76ers-warriors-hawks",
-    "extrait": "the 33-year-old"
+    "fait": "mêmes termes chez TSN",
+    "url": "https://www.tsn.ca/nba/article/report-warriors-acquire-star-c-davis-from-wizards-for-green-porzingis-moody-and-2032-first/",
+    "extrait": "2032 unprotected first-round pick"
    },
    {
-    "fait": "24,3 points, 11,3 rebonds, 52,7 %",
-    "url": "https://www.espn.com/nba/story/_/id/50860930/anthony-davis-trades-76ers-warriors-hawks",
-    "extrait": "24.3 points, 11.3 rebounds, 52.7% shooting"
+    "fait": "UPI évoque un choix de 2028",
+    "url": "https://sports.yahoo.com/nba/articles/wizards-trade-davis-warriors-green-193337265.html",
+    "extrait": "Green, Porzingis, Moody, 2028 pick"
    },
    {
-    "fait": "27 des 33 matchs débutés",
-    "url": "https://www.espn.com/nba/story/_/id/50860930/anthony-davis-trades-76ers-warriors-hawks",
-    "extrait": "started 27 of the Wizards' 33 games"
+    "fait": "salaire de Davis 58,4 M$",
+    "url": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
+    "extrait": "Davis's $58.4M"
    },
    {
-    "fait": "58,8 M$ cette saison",
-    "url": "https://www.espn.com/nba/story/_/id/50860930/anthony-davis-trades-76ers-warriors-hawks",
-    "extrait": "$58.8 million salary this season"
+    "fait": "Green 27,6 M$ expirant",
+    "url": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
+    "extrait": "Green's $27.6M expiring"
    },
    {
-    "fait": "option de 62,8 M$ pour 2027-28",
-    "url": "https://bleacherreport.com/articles/25547799-anthony-davis-contract-stance-revealed-amid-latest-nba-trade-rumors-wizards-76ers-and-more",
-    "extrait": "$62.8 million player option"
+    "fait": "Porzingis 20 M$, Moody 12,5 M$",
+    "url": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
+    "extrait": "Porzingis $20M plus Moody $12.5M"
    },
    {
-    "fait": "Haynes : refuserait son option s'il n'est pas échangé",
-    "url": "https://bleacherreport.com/articles/25547799-anthony-davis-contract-stance-revealed-amid-latest-nba-trade-rumors-wizards-76ers-and-more",
-    "extrait": "he will decline his player option and hit the market"
+    "fait": "Moody 13,4 M$ garantis la saison prochaine",
+    "url": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
+    "extrait": "$13.4M guaranteed next season"
    },
    {
-    "fait": "Washington sans envie d'engagement long (Mannix)",
-    "url": "https://www.si.com/nba/chris-mannix-nba-notebook-celtics-among-teams-interested-anthony-davis-trade",
-    "extrait": "no eagerness to make a long-term commitment"
+    "fait": "juste sous le second apron",
+    "url": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
+    "extrait": "just below the second apron"
    },
    {
-    "fait": "prix : deux premiers tours (Mannix)",
-    "url": "https://www.si.com/nba/chris-mannix-nba-notebook-celtics-among-teams-interested-anthony-davis-trade",
-    "extrait": "asking price includes two first-round picks"
+    "fait": "Porzingis n'a pas joué cette saison",
+    "url": "https://www.basketusa.com/news/983000/anthony-davis-transfere-chez-les-warriors-contre-draymond-green/",
+    "extrait": "Porzingis et Moody absents depuis la reprise"
    },
    {
-    "fait": "Wizards avaient cédé deux premiers tours",
-    "url": "https://www.si.com/nba/chris-mannix-nba-notebook-celtics-among-teams-interested-anthony-davis-trade",
-    "extrait": "surrendered two firsts"
+    "fait": "Moody : rupture du tendon rotulien en mars, retour dans le mois",
+    "url": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
+    "extrait": "expected back in the next month"
    },
    {
-    "fait": "Golden State au-dessus du premier apron",
-    "url": "https://www.espn.com/nba/story/_/id/50860930/anthony-davis-trades-76ers-warriors-hawks",
-    "extrait": "cannot take back more salary than it sends"
+    "fait": "Davis 24,2 points, 11,3 rebonds, 27 matchs",
+    "url": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
+    "extrait": "24.2 points and 11.3 rebounds through 27 games"
    },
    {
-    "fait": "Atlanta, Boston, Toronto, Philadelphie, Portland plafonnés",
-    "url": "https://www.espn.com/nba/story/_/id/50860930/anthony-davis-trades-76ers-warriors-hawks",
-    "extrait": "hard-capped at the first apron"
+    "fait": "2,4 passes, 1,6 contre",
+    "url": "https://sports.yahoo.com/nba/articles/wizards-trade-davis-warriors-green-193337265.html",
+    "extrait": "2.4 assists, 1.6 blocks"
    },
    {
-    "fait": "Toronto à 1 M$ du seuil",
-    "url": "https://www.espn.com/nba/story/_/id/50860930/anthony-davis-trades-76ers-warriors-hawks",
-    "extrait": "only $1 million below that threshold"
+    "fait": "52,7 % aux tirs",
+    "url": "https://www.basketusa.com/news/983000/anthony-davis-transfere-chez-les-warriors-contre-draymond-green/",
+    "extrait": "52,7 %"
    },
    {
-    "fait": "Toronto devrait envoyer 57,8 M$",
-    "url": "https://www.espn.com/nba/story/_/id/50860930/anthony-davis-trades-76ers-warriors-hawks",
-    "extrait": "send at least $57.8M"
+    "fait": "épargné par les blessures cette saison",
+    "url": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
+    "extrait": "healthy this season"
    },
    {
-    "fait": "Butler 56,8 M$ en fin de contrat",
-    "url": "https://www.espn.com/nba/story/_/id/50860930/anthony-davis-trades-76ers-warriors-hawks",
-    "extrait": "Butler $56.8M expiring"
+    "fait": "dix fois All-Star",
+    "url": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
+    "extrait": "10-time NBA All-Star"
    },
    {
-    "fait": "Butler : ligament croisé droit en janvier, pas encore joué",
-    "url": "https://www.espn.com/nba/story/_/id/50860930/anthony-davis-trades-76ers-warriors-hawks",
-    "extrait": "tore his right ACL in January"
+    "fait": "quatrième équipe en trois saisons",
+    "url": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
+    "extrait": "fourth team in three seasons"
    },
    {
-    "fait": "Raptors : Barrett et Poeltl",
-    "url": "https://www.espn.com/nba/story/_/id/50860930/anthony-davis-trades-76ers-warriors-hawks",
-    "extrait": "RJ Barrett, Jakob Poeltl, an unprotected 2029 first"
+    "fait": "arrivé à Washington en février",
+    "url": "https://sports.yahoo.com/nba/articles/wizards-trade-davis-warriors-green-193337265.html",
+    "extrait": "in a February trade from the Dallas Mavericks"
    },
    {
-    "fait": "Hawks : quatre joueurs dont Okongwu",
-    "url": "https://www.espn.com/nba/story/_/id/50860930/anthony-davis-trades-76ers-warriors-hawks",
-    "extrait": "Okongwu, Finney-Smith, Landale, Kispert and a 2030 first"
+    "fait": "deux ans et 121,2 M$ restants, option de 62,7 M$",
+    "url": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
+    "extrait": "two years and $121.2M remaining"
    },
    {
-    "fait": "Philadelphie : un seul premier tour échangeable (2033)",
-    "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-davis-embiid-kings-nets-pacers-pistons-celtics.html",
-    "extrait": "only currently has one future first-round pick (2033)"
+    "fait": "option joueur 62,7 M$ 2027-28",
+    "url": "https://sports.yahoo.com/nba/articles/wizards-trade-davis-warriors-green-193337265.html",
+    "extrait": "$62.7 million player option for 2027-28"
    },
    {
-    "fait": "Embiid : deux saisons et 130 M$ (Marks)",
-    "url": "https://www.espn.com/nba/story/_/id/50860930/anthony-davis-trades-76ers-warriors-hawks",
-    "extrait": "two years and $130 million"
+    "fait": "prolongation maximale 3 ans, 198 M$ (Bobby Marks)",
+    "url": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
+    "extrait": "three years and up to $198M"
    },
    {
-    "fait": "Marks : montage Portland meilleur pour Washington",
-    "url": "https://www.espn.com/nba/story/_/id/50860930/anthony-davis-trades-76ers-warriors-hawks",
-    "extrait": "Portland is the best deal for Washington"
+    "fait": "prolongation probable selon Haynes et The Athletic",
+    "url": "https://www.basketusa.com/news/983000/anthony-davis-transfere-chez-les-warriors-contre-draymond-green/",
+    "extrait": "prolongation probable, jusqu'à 198 millions sur trois ans"
    },
    {
-    "fait": "Boston préférerait l'été (Fischer)",
-    "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-ad-jokic-warriors-d-jones-embiid-rollins.html",
-    "extrait": "Boston would prefer to pursue the 33-year-old in the offseason"
+    "fait": "Green 36 ans, 35e choix 2012",
+    "url": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
+    "extrait": "35th overall in 2012"
    },
    {
-    "fait": "Fischer : Boston et Golden State pourraient attendre",
-    "url": "https://bleacherreport.com/articles/25547799-anthony-davis-contract-stance-revealed-amid-latest-nba-trade-rumors-wizards-76ers-and-more",
-    "extrait": "could be inclined to wait"
+    "fait": "15 saisons, quatre titres",
+    "url": "https://sports.yahoo.com/nba/articles/wizards-trade-davis-warriors-green-193337265.html",
+    "extrait": "15 years with Golden State, four championships"
    },
    {
-    "fait": "Windhorst : pas avant le 11 février",
-    "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-ad-jokic-warriors-d-jones-embiid-rollins.html",
-    "extrait": "doesn't anticipate the 10-time All-Star being dealt until"
+    "fait": "4,3 points en 24 matchs",
+    "url": "https://sports.yahoo.com/nba/articles/wizards-trade-davis-warriors-green-193337265.html",
+    "extrait": "4.3 points per game through 24 appearances"
    },
    {
-    "fait": "Deveney : Washington pourrait garder Davis",
-    "url": "https://www.basketballnews.com/news/basketballnews-nba-active-news-golden-state-warriors-face-major-anthony-davis-trade-setback-as-washington-wizards-consider-keeping-star-beyond-deadline/",
-    "extrait": "it could even keep Davis past the deadline"
+    "fait": "38,8 % aux tirs, plus faible total depuis rookie",
+    "url": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
+    "extrait": "4.3 ppg, fewest since rookie year, 38.8%"
    },
    {
-    "fait": "Deveney : écran de fumée",
-    "url": "https://www.basketballnews.com/news/basketballnews-nba-active-news-golden-state-warriors-face-major-anthony-davis-trade-setback-as-washington-wizards-consider-keeping-star-beyond-deadline/",
-    "extrait": "It is likely a smoke screen"
+    "fait": "5,7 passes, 4,5 rebonds",
+    "url": "https://www.basketusa.com/news/983000/anthony-davis-transfere-chez-les-warriors-contre-draymond-green/",
+    "extrait": "5,7 passes, 4,5 rebonds"
    },
    {
-    "fait": "Kings-Nets : discussions Sabonis-Randle (Mannix)",
-    "url": "https://www.si.com/nba/chris-mannix-nba-notebook-celtics-among-teams-interested-anthony-davis-trade",
-    "extrait": "continue to discuss variations of a deal"
+    "fait": "renoncé à sa clause de refus d'échange l'été dernier",
+    "url": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
+    "extrait": "waived his no-trade clause this summer"
    },
    {
-    "fait": "rien d'imminent (Mannix)",
-    "url": "https://www.si.com/nba/chris-mannix-nba-notebook-celtics-among-teams-interested-anthony-davis-trade",
-    "extrait": "Nothing imminent, I'm told"
+    "fait": "citation de Green",
+    "url": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
+    "extrait": "That's been the discourse forever, man"
    },
    {
-    "fait": "discussions pas encore sérieuses (mi-décembre)",
-    "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-davis-embiid-kings-nets-pacers-pistons-celtics.html",
-    "extrait": "haven't gotten serious to this point"
+    "fait": "échange pourrait s'élargir à trois ou quatre équipes, rachat possible",
+    "url": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
+    "extrait": "could expand to three or four teams"
    },
    {
-    "fait": "Markkanen : Jazz ne sollicite pas mais ne décourage pas",
-    "url": "https://www.hoopsrumors.com/2026/12/steins-latest-markkanen-pacers-gordon-lively-trent-bucks.html",
-    "extrait": "aren't discouraging those inquiries"
+    "fait": "coupé, Green ne pourrait pas revenir à Golden State",
+    "url": "https://www.basketusa.com/news/983000/anthony-davis-transfere-chez-les-warriors-contre-draymond-green/",
+    "extrait": "il ne pourrait pas re-signer avec Golden State"
    },
    {
-    "fait": "Markkanen 49,8 puis 53,5 M$",
-    "url": "https://www.hoopsrumors.com/2026/12/steins-latest-markkanen-pacers-gordon-lively-trent-bucks.html",
-    "extrait": "will earn $49.8MM and $53.5MM over the next two years"
+    "fait": "Toronto, Atlanta, Philadelphie, Minnesota intéressés",
+    "url": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
+    "extrait": "Toronto, Atlanta, Philadelphia and Minnesota expressed interest"
    },
    {
-    "fait": "Siakam et Nembhard : appels attendus (Stein)",
-    "url": "https://www.hoopsrumors.com/2026/12/steins-latest-markkanen-pacers-gordon-lively-trent-bucks.html",
-    "extrait": "expects them to get plenty of calls"
+    "fait": "Porzingis contrat souple, Moody autour de Dybantsa, George, Sarr",
+    "url": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
+    "extrait": "around AJ Dybantsa, Kyshawn George and Alex Sarr"
    },
    {
-    "fait": "Rollins : intérêt considérable, option de 4 M$",
-    "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-ad-jokic-warriors-d-jones-embiid-rollins.html",
-    "extrait": "expected to decline his $4MM player option"
+    "fait": "Wizards 12-21, 14es à l'Est",
+    "url": "https://sports.yahoo.com/nba/articles/wizards-trade-davis-warriors-green-193337265.html",
+    "extrait": "12-21, 14th in the East"
    },
    {
-    "fait": "DeRozan : libération prévue, commun accord (Amick)",
-    "url": "https://www.hoopsrumors.com/2026/12/nuggets-to-waive-demar-derozan.html",
-    "extrait": "refers to the move as a mutual decision"
+    "fait": "Warriors 16-17, 11es, 7 défaites sur 10",
+    "url": "https://sports.yahoo.com/nba/articles/wizards-trade-davis-warriors-green-193337265.html",
+    "extrait": "16-17, lost 7 of last 10, 11th in West"
    },
    {
-    "fait": "Charania confirme",
-    "url": "https://www.hoopsrumors.com/2026/12/nuggets-to-waive-demar-derozan.html",
-    "extrait": "Multiple reporters, including Shams Charania of ESPN"
+    "fait": "Curry 28,4 points",
+    "url": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
+    "extrait": "28.4 points"
    },
    {
-    "fait": "2,45 M$ restent dans les comptes",
-    "url": "https://www.hoopsrumors.com/2026/12/nuggets-to-waive-demar-derozan.html",
-    "extrait": "$2.45MM cap hit would remain on Denver's books"
+    "fait": "Curry au jour le jour, contusion au genou droit",
+    "url": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
+    "extrait": "day-to-day with a right knee bone bruise"
    },
    {
-    "fait": "Kings interdits de le resigner",
-    "url": "https://www.hoopsrumors.com/2026/12/nuggets-to-waive-demar-derozan.html",
-    "extrait": "The Kings are prohibited from signing DeRozan"
+    "fait": "Butler, rupture du ligament croisé",
+    "url": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
+    "extrait": "recovering from a torn ACL"
    },
    {
-    "fait": "Gordon : fenêtre du 10 ou 11 février",
-    "url": "https://www.hoopsrumors.com/2026/12/steins-latest-markkanen-pacers-gordon-lively-trent-bucks.html",
-    "extrait": "on February 10 or 11"
+    "fait": "Butler attendu en cours de saison",
+    "url": "https://sports.yahoo.com/nba/articles/warriors-acquire-anthony-davis-blockbuster-185335369.html",
+    "extrait": "expected back later this season"
    },
    {
-    "fait": "date limite du 11 février",
-    "url": "https://basketnews.com/news-261448-kings-and-nets-in-ongoing-trade-talks-involving-two-nba-all-stars.html",
-    "extrait": "before the February 11 NBA trade deadline"
+    "fait": "Houston 22-9 mercredi à San Francisco ; Wizards à Toronto",
+    "url": "https://sports.yahoo.com/nba/articles/wizards-trade-davis-warriors-green-193337265.html",
+    "extrait": "Houston (22-9) at 10 p.m. EST Wednesday"
    },
    {
-    "fait": "Davis 62,8 M$ (Basket USA)",
-    "url": "https://www.basketusa.com/news/965840/lavenir-danthony-davis-a-washington-se-joue-en-decembre/",
-    "extrait": "62,8 millions de dollars"
+    "fait": "Green partirait à Washington, annonce relayée",
+    "url": "https://www.bebasket.fr/enorme-coup-des-warriors-anthony-davis-debarque-a-golden-state",
+    "extrait": "Shams Charania d'ESPN"
+   },
+   {
+    "fait": "dernière poussée pour Curry",
+    "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-grades-warriors-wizards-draymond-green-kristaps-porzingis-moses-moody/",
+    "extrait": "one last push"
+   },
+   {
+    "fait": "Davis 33 ans",
+    "url": "https://sports.yahoo.com/nba/articles/wizards-trade-davis-warriors-green-193337265.html",
+    "extrait": "Davis, 33"
    }
   ],
-  "2026-12-29-celtics-cavaliers-134-120-pritchard-douzieme-victoire": [
+  "2026-12-29-warriors-davis-accord-green-porzingis-moody-charania": [
    {
-    "fait": "134-120 au TD Garden",
-    "url": "https://www.nba.com/celtics/news/game-recap-keys-20261228-clebos",
-    "extrait": "Celtics 134, Cavaliers 120 at TD Garden"
+    "fait": "accord rapporté par Shams Charania (ESPN)",
+    "url": "https://www.hoopsrumors.com/2026/12/wizards-to-trade-anthony-davis-to-warriors.html",
+    "extrait": "have reached an agreement on a blockbuster trade"
    },
    {
-    "fait": "134-120",
-    "url": "https://sports.yahoo.com/nba/articles/cavaliers-score-vs-celtics-cleveland-053657330.html",
-    "extrait": "The 134 points the Cavaliers allowed"
+    "fait": "Green, Porzingis, Moody et un premier tour 2032 non protégé",
+    "url": "https://www.hoopsrumors.com/2026/12/wizards-to-trade-anthony-davis-to-warriors.html",
+    "extrait": "an unprotected 2032 first-round pick"
    },
    {
-    "fait": "12e victoire de suite, 13e avec la finale de la Cup",
-    "url": "https://www.nba.com/celtics/news/game-recap-keys-20261228-clebos",
-    "extrait": "12th consecutive regular-season win (13th including the NBA Cup Final)"
+    "fait": "UPI évoque un choix de 2028",
+    "url": "https://sports.yahoo.com/nba/articles/wizards-trade-davis-warriors-green-193337265.html",
+    "extrait": "Green, Porzingis, Moody, 2028 pick"
    },
    {
-    "fait": "Cavaliers menaient 89-82 après un 20-9",
-    "url": "https://www.nba.com/celtics/news/game-recap-keys-20261228-clebos",
-    "extrait": "20-9 run late in the third quarter"
+    "fait": "salaire de Davis 58,4 M$",
+    "url": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
+    "extrait": "Davis's $58.4M"
    },
    {
-    "fait": "36-11 en sept minutes",
-    "url": "https://www.nba.com/celtics/news/game-recap-keys-20261228-clebos",
-    "extrait": "36-11 run"
+    "fait": "Porzingis 20 M$, Moody 12,5 M$",
+    "url": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
+    "extrait": "Porzingis $20M plus Moody $12.5M"
    },
    {
-    "fait": "Pritchard 28 points, banc",
-    "url": "https://sports.yahoo.com/nba/articles/cavaliers-score-vs-celtics-cleveland-053657330.html",
-    "extrait": "28 points off the bench and seven 3-pointers"
+    "fait": "Davis 24,2 points, 11,3 rebonds, 27 matchs",
+    "url": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
+    "extrait": "24.2 points and 11.3 rebounds through 27 games"
    },
    {
-    "fait": "Pritchard 10 sur 16",
-    "url": "https://sports.yahoo.com/nba/articles/cavaliers-score-vs-celtics-cleveland-053657330.html",
-    "extrait": "went 10 of 16"
+    "fait": "Wizards 12-21, 14es à l'Est",
+    "url": "https://sports.yahoo.com/nba/articles/wizards-trade-davis-warriors-green-193337265.html",
+    "extrait": "12-21, 14th in the East"
    },
    {
-    "fait": "7 sur 12, record égalé",
-    "url": "https://www.nba.com/celtics/news/game-recap-keys-20261228-clebos",
-    "extrait": "tying his season high"
+    "fait": "Warriors 16-17, 11es, 7 défaites sur 10",
+    "url": "https://sports.yahoo.com/nba/articles/wizards-trade-davis-warriors-green-193337265.html",
+    "extrait": "16-17, lost 7 of last 10, 11th in West"
    },
    {
-    "fait": "George 20 pts, 8 reb, 6 ast, 5 int",
-    "url": "https://www.nba.com/celtics/news/game-recap-keys-20261228-clebos",
-    "extrait": "20 points, 8 rebounds, 6 assists, 5 steals"
+    "fait": "option joueur 62,7 M$ 2027-28",
+    "url": "https://sports.yahoo.com/nba/articles/wizards-trade-davis-warriors-green-193337265.html",
+    "extrait": "$62.7 million player option for 2027-28"
    },
    {
-    "fait": "56-26 banc",
-    "url": "https://www.nba.com/celtics/news/game-recap-keys-20261228-clebos",
-    "extrait": "56-26 bench-scoring edge"
+    "fait": "Toronto, Atlanta, Philadelphie, Minnesota intéressés",
+    "url": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
+    "extrait": "Toronto, Atlanta, Philadelphia and Minnesota expressed interest"
    },
    {
-    "fait": "Harden et Mitchell 24 points",
-    "url": "https://sports.yahoo.com/nba/articles/cavaliers-score-vs-celtics-cleveland-053657330.html",
-    "extrait": "Harden: 24 points; Mitchell: 24 points"
+    "fait": "échange pourrait s'élargir à trois ou quatre équipes, rachat possible",
+    "url": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
+    "extrait": "could expand to three or four teams"
    },
    {
-    "fait": "Mitchell 2 sur 10 à 3 points",
-    "url": "https://sports.yahoo.com/nba/articles/cavaliers-score-vs-celtics-cleveland-053657330.html",
-    "extrait": "2 of 10 from 3"
+    "fait": "rumeur (warriors-anthony-davis) : degré attendu",
+    "url": "https://www.hoopsrumors.com/2026/12/wizards-to-trade-anthony-davis-to-warriors.html",
+    "extrait": "have reached an agreement on a blockbuster trade"
    },
    {
-    "fait": "Tatum 22 points, 7 passes",
-    "url": "https://sports.yahoo.com/nba/articles/cavaliers-score-vs-celtics-cleveland-053657330.html",
-    "extrait": "Tatum: 22 points, 7 assists"
-   },
-   {
-    "fait": "Queta 16 points à 7 sur 9",
-    "url": "https://sports.yahoo.com/nba/articles/cavaliers-score-vs-celtics-cleveland-053657330.html",
-    "extrait": "Queta: 16 points, 7 rebounds, shot 7 of 9"
-   },
-   {
-    "fait": "Mobley 21 points",
-    "url": "https://sports.yahoo.com/nba/articles/cavaliers-score-vs-celtics-cleveland-053657330.html",
-    "extrait": "Mobley: 21 points, 8 rebounds"
-   },
-   {
-    "fait": "fin de la série de quatre victoires de Cleveland",
-    "url": "https://sports.yahoo.com/nba/articles/cavaliers-score-vs-celtics-cleveland-053657330.html",
-    "extrait": "end to Cleveland's four-game winning streak"
-   },
-   {
-    "fait": "139 points contre Miami le 10 décembre",
-    "url": "https://sports.yahoo.com/nba/articles/cavaliers-score-vs-celtics-cleveland-053657330.html",
-    "extrait": "after giving up 139 points to Miami on Dec. 10"
-   },
-   {
-    "fait": "plus longue série depuis 2017-18",
-    "url": "https://sports.yahoo.com/nba/articles/boston-celtics-making-history-epic-054117066.html",
-    "extrait": "longest winning streak since the 2017-18 campaign"
-   },
-   {
-    "fait": "12 rebonds offensifs, un de plus que Cleveland",
-    "url": "https://www.nba.com/celtics/news/game-recap-keys-20261228-clebos",
-    "extrait": "combined for 12 offensive rebounds, one more than Cleveland"
-   },
-   {
-    "fait": "citation Mazzulla",
-    "url": "https://www.nba.com/celtics/news/game-recap-keys-20261228-clebos",
-    "extrait": "You're Paul George, go do your thing."
-   },
-   {
-    "fait": "mercredi à Chicago, 20h ET",
-    "url": "https://sports.yahoo.com/nba/articles/boston-celtics-making-history-epic-054117066.html",
-    "extrait": "Wednesday, 8:00 p.m. ET, United Center"
+    "fait": "rumeur (wizards-draymond-green) : degré attendu",
+    "url": "https://www.hoopsrumors.com/2026/12/wizards-to-trade-anthony-davis-to-warriors.html",
+    "extrait": "have reached an agreement on a blockbuster trade"
    }
   ],
-  "2026-12-29-timberwolves-nuggets-113-101-gobert-20-rebonds-mcdaniels": [
+  "2026-12-29-nuggets-derozan-renonce-salaire-rachat-fischer": [
    {
-    "fait": "113-101 à Denver",
+    "fait": "libéré officiellement lundi",
+    "url": "https://www.hoopsrumors.com/2026/12/derozan-reportedly-gave-up-remaining-salary-to-secure-release-from-nuggets.html",
+    "extrait": "officially placed DeRozan on waivers"
+   },
+   {
+    "fait": "rachat négocié selon Jake Fischer",
+    "url": "https://www.hoopsrumors.com/2026/12/derozan-reportedly-gave-up-remaining-salary-to-secure-release-from-nuggets.html",
+    "extrait": "negotiated a buyout agreement"
+   },
+   {
+    "fait": "2 272 448 $ abandonnés",
+    "url": "https://www.hoopsrumors.com/2026/12/derozan-reportedly-gave-up-remaining-salary-to-secure-release-from-nuggets.html",
+    "extrait": "$2,272,448"
+   },
+   {
+    "fait": "3 876 529 $",
+    "url": "https://www.hoopsrumors.com/2026/12/derozan-reportedly-gave-up-remaining-salary-to-secure-release-from-nuggets.html",
+    "extrait": "$3,876,529"
+   },
+   {
+    "fait": "1 604 081 $",
+    "url": "https://www.hoopsrumors.com/2026/12/derozan-reportedly-gave-up-remaining-salary-to-secure-release-from-nuggets.html",
+    "extrait": "$1,604,081"
+   },
+   {
+    "fait": "près de 3,6 M$ d'économie",
+    "url": "https://www.hoopsrumors.com/2026/12/derozan-reportedly-gave-up-remaining-salary-to-secure-release-from-nuggets.html",
+    "extrait": "nearly $3.6MM"
+   },
+   {
+    "fait": "agent libre mercredi s'il n'est pas réclamé",
+    "url": "https://www.hoopsrumors.com/2026/12/derozan-reportedly-gave-up-remaining-salary-to-secure-release-from-nuggets.html",
+    "extrait": "unrestricted free agent if unclaimed Wednesday"
+   },
+   {
+    "fait": "ne peut pas revenir à Denver cette saison",
+    "url": "https://www.hoopsrumors.com/2026/12/derozan-reportedly-gave-up-remaining-salary-to-secure-release-from-nuggets.html",
+    "extrait": "ineligible to re-sign with Denver"
+   },
+   {
+    "fait": "37 ans, 18e saison",
+    "url": "https://www.hoopsrumors.com/2026/12/derozan-reportedly-gave-up-remaining-salary-to-secure-release-from-nuggets.html",
+    "extrait": "18th-year forward"
+   },
+   {
+    "fait": "au-dessus de la taxe",
+    "url": "https://www.hoopsrumors.com/2026/12/derozan-reportedly-gave-up-remaining-salary-to-secure-release-from-nuggets.html",
+    "extrait": "over the luxury tax line"
+   },
+   {
+    "fait": "citation d'Adelman (Denver Post)",
+    "url": "https://www.hoopsrumors.com/2026/12/derozan-reportedly-gave-up-remaining-salary-to-secure-release-from-nuggets.html",
+    "extrait": "Not all things work out"
+   },
+   {
+    "fait": "rumeur (nuggets-demar-derozan) : degré officiel",
+    "url": "https://www.hoopsrumors.com/2026/12/derozan-reportedly-gave-up-remaining-salary-to-secure-release-from-nuggets.html",
+    "extrait": "officially placed DeRozan on waivers"
+   }
+  ],
+  "2026-12-29-blazers-lillard-feu-vert-retour-nets": [
+   {
+    "fait": "feu vert du Fitness-to-Play Panel",
+    "url": "https://www.nba.com/news/blazers-damian-lillard-cleared-to-return",
+    "extrait": "cleared to return to the court"
+   },
+   {
+    "fait": "incertain, mollet droit",
+    "url": "https://www.nba.com/news/blazers-damian-lillard-cleared-to-return",
+    "extrait": "right calf tightness"
+   },
+   {
+    "fait": "mardi 22h ET contre les Nets",
+    "url": "https://www.nba.com/news/blazers-damian-lillard-cleared-to-return",
+    "extrait": "Tuesday, 10 ET"
+   },
+   {
+    "fait": "14 matchs manqués",
+    "url": "https://www.hoopsrumors.com/2026/12/damian-lillard-upgraded-to-questionable-for-tuesday.html",
+    "extrait": "out for Portland's previous 14 games"
+   },
+   {
+    "fait": "12-6 avec, 5-9 sans",
+    "url": "https://www.nba.com/news/blazers-damian-lillard-cleared-to-return",
+    "extrait": "12-6 with Lillard, 5-9 without"
+   },
+   {
+    "fait": "20,9 points, 4,2 passes en 18 matchs",
+    "url": "https://www.nba.com/news/blazers-damian-lillard-cleared-to-return",
+    "extrait": "20.9 points, 4.2 assists"
+   },
+   {
+    "fait": "17-15, 9e de l'Ouest",
+    "url": "https://www.hoopsrumors.com/2026/12/damian-lillard-upgraded-to-questionable-for-tuesday.html",
+    "extrait": "17-15, ninth in the West"
+   },
+   {
+    "fait": "quatre défaites de suite, dernière à Detroit ; 9 sur 12",
+    "url": "https://www.hoopsrumors.com/2026/12/damian-lillard-upgraded-to-questionable-for-tuesday.html",
+    "extrait": "lost nine of their last 12"
+   },
+   {
+    "fait": "série de trois matchs à domicile",
+    "url": "https://www.hoopsrumors.com/2026/12/damian-lillard-upgraded-to-questionable-for-tuesday.html",
+    "extrait": "three-game home stand"
+   }
+  ],
+  "2026-12-29-hawks-mccollum-retour-probable-bulls": [
+   {
+    "fait": "probable mardi contre Chicago (Brad Rowland)",
+    "url": "https://hoopsrumors.com/2026/12/hawks-mccollum-on-track-to-return-tuesday.html",
+    "extrait": "has been upgraded to probable"
+   },
+   {
+    "fait": "mollet gauche, 15 novembre à Milwaukee",
+    "url": "https://hoopsrumors.com/2026/12/hawks-mccollum-on-track-to-return-tuesday.html",
+    "extrait": "strained left calf in Milwaukee on November 15"
+   },
+   {
+    "fait": "17 matchs manqués",
+    "url": "https://hoopsrumors.com/2026/12/hawks-mccollum-on-track-to-return-tuesday.html",
+    "extrait": "missed Atlanta's past 17 games"
+   },
+   {
+    "fait": "14 matchs, 9 titularisations, 14,5 pts, 3,9 pd, 3,1 rbd",
+    "url": "https://hoopsrumors.com/2026/12/hawks-mccollum-on-track-to-return-tuesday.html",
+    "extrait": "14.5 ppg, 3.9 apg, 3.1 rpg"
+   },
+   {
+    "fait": "5 victoires de suite puis 7 défaites en 12",
+    "url": "https://hoopsrumors.com/2026/12/hawks-mccollum-on-track-to-return-tuesday.html",
+    "extrait": "lost seven of their past 12"
+   },
+   {
+    "fait": "Johnson et Wiggins au moins 7 à 10 jours",
+    "url": "https://hoopsrumors.com/2026/12/hawks-mccollum-on-track-to-return-tuesday.html",
+    "extrait": "at least seven-to-10 more days"
+   },
+   {
+    "fait": "Gueye au moins deux semaines",
+    "url": "https://hoopsrumors.com/2026/12/hawks-mccollum-on-track-to-return-tuesday.html",
+    "extrait": "at least two weeks away"
+   }
+  ],
+  "2026-12-29-amick-gordon-ouvert-herb-jones-retombe-brooks": [
+   {
+    "fait": "Gordon très ouvert à une équipe de playoffs",
+    "url": "https://www.hoopsrumors.com/2026/12/amicks-latest-gordon-jones-brooks-black-suggs.html",
+    "extrait": "very open to being rerouted to a playoff team"
+   },
+   {
+    "fait": "réintégrable dans un échange groupé les 10 ou 11 février",
+    "url": "https://www.hoopsrumors.com/2026/12/amicks-latest-gordon-jones-brooks-black-suggs.html",
+    "extrait": "re-aggregated on Feb. 10 or 11"
+   },
+   {
+    "fait": "échangé aux Clippers le 16 décembre",
+    "url": "https://www.hoopsrumors.com/2026/12/amicks-latest-gordon-jones-brooks-black-suggs.html",
+    "extrait": "Dec. 16"
+   },
+   {
+    "fait": "Herb Jones : agitation retombée",
+    "url": "https://www.hoopsrumors.com/2026/12/amicks-latest-gordon-jones-brooks-black-suggs.html",
+    "extrait": "that chatter has since died down a little"
+   },
+   {
+    "fait": "deux premiers tours demandés, loin du compte",
+    "url": "https://www.hoopsrumors.com/2026/12/amicks-latest-gordon-jones-brooks-black-suggs.html",
+    "extrait": "unlikely to get anything close"
+   },
+   {
+    "fait": "Jones 5,5 pts à 33,5 %",
+    "url": "https://www.hoopsrumors.com/2026/12/amicks-latest-gordon-jones-brooks-black-suggs.html",
+    "extrait": "5.5 ppg on 33.5% shooting"
+   },
+   {
+    "fait": "prolongation 3 ans 67,6 M$ dès 2027",
+    "url": "https://www.hoopsrumors.com/2026/12/amicks-latest-gordon-jones-brooks-black-suggs.html",
+    "extrait": "three-year, $67.6MM extension"
+   },
+   {
+    "fait": "Brooks surveillé, Phoenix sans volonté de l'échanger",
+    "url": "https://www.hoopsrumors.com/2026/12/amicks-latest-gordon-jones-brooks-black-suggs.html",
+    "extrait": "hasn't signaled any desire"
+   },
+   {
+    "fait": "rumeur (clippers-aaron-gordon) : degré pourrait",
+    "url": "https://www.hoopsrumors.com/2026/12/amicks-latest-gordon-jones-brooks-black-suggs.html",
+    "extrait": "would be very open to being rerouted"
+   },
+   {
+    "fait": "rumeur (pelicans-herb-jones) : degré pourrait",
+    "url": "https://www.hoopsrumors.com/2026/12/amicks-latest-gordon-jones-brooks-black-suggs.html",
+    "extrait": "that chatter has since died down a little"
+   },
+   {
+    "fait": "rumeur (suns-dillon-brooks) : degré intéressé",
+    "url": "https://www.hoopsrumors.com/2026/12/amicks-latest-gordon-jones-brooks-black-suggs.html",
+    "extrait": "keeping an eye on"
+   }
+  ],
+  "2026-12-29-magic-anthony-black-jalen-suggs-interet-amick": [
+   {
+    "fait": "Black : grand intérêt",
+    "url": "https://www.hoopsrumors.com/2026/12/amicks-latest-gordon-jones-brooks-black-suggs.html",
+    "extrait": "continues to be a player of great interest"
+   },
+   {
+    "fait": "peu enclin à un gros contrat en RFA 2027",
+    "url": "https://www.hoopsrumors.com/2026/12/amicks-latest-gordon-jones-brooks-black-suggs.html",
+    "extrait": "seem unlikely to sign Black"
+   },
+   {
+    "fait": "Suggs : un certain intérêt",
+    "url": "https://www.hoopsrumors.com/2026/12/amicks-latest-gordon-jones-brooks-black-suggs.html",
+    "extrait": "has drawn some interest too"
+   },
+   {
+    "fait": "Suggs 39,6 % et 31,3 % à 3 pts",
+    "url": "https://www.hoopsrumors.com/2026/12/amicks-latest-gordon-jones-brooks-black-suggs.html",
+    "extrait": "39.6% overall and 31.3% on threes"
+   },
+   {
+    "fait": "cinq titulaires à plus de 180 M$",
+    "url": "https://www.hoopsrumors.com/2026/12/amicks-latest-gordon-jones-brooks-black-suggs.html",
+    "extrait": "$180MM+"
+   },
+   {
+    "fait": "Magic 17-14",
+    "url": "https://www.nba.com/magic/news/orlando-magic-charlotte-hornets-game-preview-injury-report-20261229",
+    "extrait": "17-14"
+   },
+   {
+    "fait": "rumeur (magic-anthony-black) : degré intéressé",
+    "url": "https://www.hoopsrumors.com/2026/12/amicks-latest-gordon-jones-brooks-black-suggs.html",
+    "extrait": "player of great interest"
+   },
+   {
+    "fait": "rumeur (magic-jalen-suggs) : degré intéressé",
+    "url": "https://www.hoopsrumors.com/2026/12/amicks-latest-gordon-jones-brooks-black-suggs.html",
+    "extrait": "has drawn some interest too"
+   }
+  ],
+  "2026-12-29-hornets-magic-absences-banchero-wagner-knueppel-white": [
+   {
+    "fait": "mardi 19h ET à Charlotte",
+    "url": "https://www.nba.com/magic/news/orlando-magic-charlotte-hornets-game-preview-injury-report-20261229",
+    "extrait": "7 p.m. ET"
+   },
+   {
+    "fait": "Magic 17-14, Hornets 13-18",
+    "url": "https://www.nba.com/magic/news/orlando-magic-charlotte-hornets-game-preview-injury-report-20261229",
+    "extrait": "13-18"
+   },
+   {
+    "fait": "Banchero cheville droite, Wagner cheville gauche, absents",
+    "url": "https://www.nba.com/magic/news/orlando-magic-charlotte-hornets-game-preview-injury-report-20261229",
+    "extrait": "Franz Wagner (left ankle sprain)"
+   },
+   {
+    "fait": "Bitadze, Isaac, Nelson, Penda absents ; Richardson incertain",
+    "url": "https://www.nba.com/magic/news/orlando-magic-charlotte-hornets-game-preview-injury-report-20261229",
+    "extrait": "Jase Richardson: QUESTIONABLE"
+   },
+   {
+    "fait": "Knueppel ischio gauche, White aine gauche, absents",
+    "url": "https://www.nba.com/magic/news/orlando-magic-charlotte-hornets-game-preview-injury-report-20261229",
+    "extrait": "Coby White (left groin strain)"
+   },
+   {
+    "fait": "Diabaté et Reid probables",
+    "url": "https://www.nba.com/magic/news/orlando-magic-charlotte-hornets-game-preview-injury-report-20261229",
+    "extrait": "Naz Reid: PROBABLE"
+   },
+   {
+    "fait": "8 victoires sur 9 dont 4 de suite",
+    "url": "https://www.nba.com/magic/news/orlando-magic-charlotte-hornets-game-preview-injury-report-20261229",
+    "extrait": "won 8 of their last 9"
+   },
+   {
+    "fait": "41,0 % / 30,9 %",
+    "url": "https://www.nba.com/magic/news/orlando-magic-charlotte-hornets-game-preview-injury-report-20261229",
+    "extrait": "41.0% in wins, 30.9% in losses"
+   },
+   {
+    "fait": "Miller 21,9 pts",
+    "url": "https://www.nba.com/magic/news/orlando-magic-charlotte-hornets-game-preview-injury-report-20261229",
+    "extrait": "21.9 ppg"
+   },
+   {
+    "fait": "Diabaté 5,3 rebonds offensifs",
+    "url": "https://www.nba.com/magic/news/orlando-magic-charlotte-hornets-game-preview-injury-report-20261229",
+    "extrait": "5.3 offensive rebounds per game"
+   },
+   {
+    "fait": "88 points encaissés en moyenne sur deux matchs",
+    "url": "https://www.nba.com/magic/news/orlando-magic-charlotte-hornets-game-preview-injury-report-20261229",
+    "extrait": "88 points on average"
+   }
+  ],
+  "2026-12-29-raptors-murray-boyles-14-13-plus-37-zion": [
+   {
+    "fait": "14 points, 13 rebonds",
+    "url": "https://www.basketusa.com/news/982829/encore-une-demonstration-de-force-pour-collin-murray-boyles/",
+    "extrait": "14 points et 13 rebonds"
+   },
+   {
+    "fait": "+37 cité par Rajakovic",
+    "url": "https://www.basketusa.com/news/982829/encore-une-demonstration-de-force-pour-collin-murray-boyles/",
+    "extrait": "+37"
+   },
+   {
+    "fait": "Zion 12 pts à 4/6 en 29 min",
+    "url": "https://www.basketusa.com/news/982829/encore-une-demonstration-de-force-pour-collin-murray-boyles/",
+    "extrait": "12 points (4/6) en 29 minutes"
+   },
+   {
+    "fait": "un seul tir face à Murray-Boyles",
+    "url": "https://www.basketusa.com/news/982829/encore-une-demonstration-de-force-pour-collin-murray-boyles/",
+    "extrait": "un seul tir"
+   },
+   {
+    "fait": "décembre : 14 pts, 6,9 rbd, 3,3 pd en 9 matchs",
+    "url": "https://www.basketusa.com/news/982829/encore-une-demonstration-de-force-pour-collin-murray-boyles/",
+    "extrait": "6,9 rebonds et 3,3 passes"
+   },
+   {
+    "fait": "retour de Poeltl",
+    "url": "https://www.basketusa.com/news/982829/encore-une-demonstration-de-force-pour-collin-murray-boyles/",
+    "extrait": "Jakob Poeltl"
+   }
+  ],
+  "videos": [
+   {
+    "fait": "vidéo yBiQJdLJvrA (NBA Extra - beIN SPORTS France)",
+    "url": "https://www.youtube.com/watch?v=yBiQJdLJvrA",
+    "extrait": "Résumé : CAVALIERS @ CELTICS"
+   },
+   {
+    "fait": "Celtics 134-120 à TD Garden",
+    "url": "https://www.nba.com/celtics/news/game-recap-keys-20261228-clebos",
+    "extrait": "Celtics 134, Cavaliers 120"
+   },
+   {
+    "fait": "vidéo mb8yEeUEuKs (NBA Extra - beIN SPORTS France)",
+    "url": "https://www.youtube.com/watch?v=mb8yEeUEuKs",
+    "extrait": "Résumé : TIMBERWOLVES @ NUGGETS"
+   },
+   {
+    "fait": "Wolves 113-101 à Denver",
     "url": "https://www.basketusa.com/news/982850/avec-un-immense-rudy-gobert-les-wolves-donnent-la-lecon-aux-nuggets/",
     "extrait": "les Wolves s'imposent à Denver (113-101)"
-   },
-   {
-    "fait": "113-101",
-    "url": "https://wire.report/article/min-den-recap-2026-12-29",
-    "extrait": "113-101 road win"
-   },
-   {
-    "fait": "sans Edwards",
-    "url": "https://wire.report/article/min-den-recap-2026-12-29",
-    "extrait": "Playing without Anthony Edwards"
-   },
-   {
-    "fait": "68-49 à la pause",
-    "url": "https://wire.report/article/min-den-recap-2026-12-29",
-    "extrait": "Halftime 68-49"
-   },
-   {
-    "fait": "Gobert 17 pts, 20 reb, 6 passes",
-    "url": "https://wire.report/article/min-den-recap-2026-12-29",
-    "extrait": "Gobert 17 PTS, 20 REB, 6 AST"
-   },
-   {
-    "fait": "McDaniels 25 points, 12 sur 21",
-    "url": "https://www.basketusa.com/news/982850/avec-un-immense-rudy-gobert-les-wolves-donnent-la-lecon-aux-nuggets/",
-    "extrait": "McDaniels 12/21, 25 pts"
-   },
-   {
-    "fait": "56-37 au rebond",
-    "url": "https://wire.report/article/min-den-recap-2026-12-29",
-    "extrait": "out-rebounded the Nuggets 56-37"
-   },
-   {
-    "fait": "Jokic 32 pts, 7 reb, 2 passes",
-    "url": "https://wire.report/article/min-den-recap-2026-12-29",
-    "extrait": "Jokic 32 PTS, 7 REB, 2 AST"
-   },
-   {
-    "fait": "2 passes, plus faible total",
-    "url": "https://www.basketusa.com/news/982850/avec-un-immense-rudy-gobert-les-wolves-donnent-la-lecon-aux-nuggets/",
-    "extrait": "son plus faible total de la saison"
-   },
-   {
-    "fait": "Murray 19 pts, 9 passes, 7/21",
-    "url": "https://www.basketusa.com/news/982850/avec-un-immense-rudy-gobert-les-wolves-donnent-la-lecon-aux-nuggets/",
-    "extrait": "Murray 7/21, 19 pts, 9 ast"
-   },
-   {
-    "fait": "série de quatre victoires stoppée",
-    "url": "https://wire.report/article/nuggets-four-game-win-streak-snapped-by-minnesota-2026-12-29",
-    "extrait": "saw their four-game winning streak end"
-   },
-   {
-    "fait": "22-12",
-    "url": "https://www.basketusa.com/news/982850/avec-un-immense-rudy-gobert-les-wolves-donnent-la-lecon-aux-nuggets/",
-    "extrait": "(22-12)"
-   },
-   {
-    "fait": "cinq défaites en six matchs",
-    "url": "https://www.basketusa.com/news/982850/avec-un-immense-rudy-gobert-les-wolves-donnent-la-lecon-aux-nuggets/",
-    "extrait": "cinq défaites en six matches"
-   },
-   {
-    "fait": "tête de la division Nord-Ouest",
-    "url": "https://www.basketusa.com/news/982850/avec-un-immense-rudy-gobert-les-wolves-donnent-la-lecon-aux-nuggets/",
-    "extrait": "reprennent la tête de la division Northwest"
-   },
-   {
-    "fait": "défaite d'un point à Golden State",
-    "url": "https://www.basketusa.com/news/982850/avec-un-immense-rudy-gobert-les-wolves-donnent-la-lecon-aux-nuggets/",
-    "extrait": "défaite d'un point"
-   },
-   {
-    "fait": "Kuminga absent",
-    "url": "https://www.hoopsrumors.com/2026/12/wolves-kuminga-to-miss-3-4-weeks-with-shoulder-sprain.html",
-    "extrait": "will all be out on Monday"
-   },
-   {
-    "fait": "Denver 37 sur 95",
-    "url": "https://wire.report/article/min-den-recap-2026-12-29",
-    "extrait": "37-of-95"
-   },
-   {
-    "fait": "Braun trois paniers à 3 pts, retour à sept",
-    "url": "https://www.basketusa.com/news/982850/avec-un-immense-rudy-gobert-les-wolves-donnent-la-lecon-aux-nuggets/",
-    "extrait": "Braun trois 3-points, écart ramené à sept"
-   },
-   {
-    "fait": "10-0 des Wolves",
-    "url": "https://www.basketusa.com/news/982850/avec-un-immense-rudy-gobert-les-wolves-donnent-la-lecon-aux-nuggets/",
-    "extrait": "10-0"
-   },
-   {
-    "fait": "36 passes",
-    "url": "https://wire.report/article/min-den-recap-2026-12-29",
-    "extrait": "MIN 36 assists"
-   },
-   {
-    "fait": "Cameron Johnson 0 sur 9",
-    "url": "https://www.basketusa.com/news/982850/avec-un-immense-rudy-gobert-les-wolves-donnent-la-lecon-aux-nuggets/",
-    "extrait": "Cameron Johnson 0/9, 0 pts"
-   },
-   {
-    "fait": "jeudi à Minneapolis",
-    "url": "https://www.basketusa.com/news/982850/avec-un-immense-rudy-gobert-les-wolves-donnent-la-lecon-aux-nuggets/",
-    "extrait": "se retrouveront jeudi à Minneapolis"
    }
   ],
-  "2026-12-29-suns-warriors-110-107-booker-32-brandon-williams-34": [
-   {
-    "fait": "110-107 à Phoenix",
-    "url": "https://wire.report/article/gs-phx-recap-2026-12-29",
-    "extrait": "held off the Golden State Warriors 110-107"
-   },
-   {
-    "fait": "110-107",
-    "url": "https://www.basketusa.com/news/982783/devin-booker-navait-pas-de-temps-a-perdre-face-aux-jeunes-warriors/",
-    "extrait": "(110-107)"
-   },
-   {
-    "fait": "Booker 32 points, 12/19",
-    "url": "https://www.basketusa.com/news/982783/devin-booker-navait-pas-de-temps-a-perdre-face-aux-jeunes-warriors/",
-    "extrait": "Booker 12/19, 32 pts"
-   },
-   {
-    "fait": "17 points dans le premier quart",
-    "url": "https://www.basketusa.com/news/982783/devin-booker-navait-pas-de-temps-a-perdre-face-aux-jeunes-warriors/",
-    "extrait": "17 points après 12 minutes"
-   },
-   {
-    "fait": "39 points dans le 2e quart",
-    "url": "https://wire.report/article/gs-phx-recap-2026-12-29",
-    "extrait": "a 39-point second quarter"
-   },
-   {
-    "fait": "60-47 à la pause",
-    "url": "https://wire.report/article/gs-phx-recap-2026-12-29",
-    "extrait": "half PHX 60-47"
-   },
-   {
-    "fait": "74-54",
-    "url": "https://www.basketusa.com/news/982783/devin-booker-navait-pas-de-temps-a-perdre-face-aux-jeunes-warriors/",
-    "extrait": "74-54"
-   },
-   {
-    "fait": "retour à un point",
-    "url": "https://www.basketusa.com/news/982783/devin-booker-navait-pas-de-temps-a-perdre-face-aux-jeunes-warriors/",
-    "extrait": "retour à un point dans les dernières secondes"
-   },
-   {
-    "fait": "Williams 34 pts, 13/15 LF",
-    "url": "https://www.basketusa.com/news/982783/devin-booker-navait-pas-de-temps-a-perdre-face-aux-jeunes-warriors/",
-    "extrait": "Williams 13/15 FT, 34 pts"
-   },
-   {
-    "fait": "Murray 23 pts 6 passes",
-    "url": "https://wire.report/article/gs-phx-recap-2026-12-29",
-    "extrait": "Dejounte Murray: 23 pts, 2 reb, 6 ast"
-   },
-   {
-    "fait": "Bridges 21 pts 9 reb",
-    "url": "https://wire.report/article/gs-phx-recap-2026-12-29",
-    "extrait": "Miles Bridges: 21 pts, 9 reb"
-   },
-   {
-    "fait": "sans Curry",
-    "url": "https://www.basketusa.com/news/982783/devin-booker-navait-pas-de-temps-a-perdre-face-aux-jeunes-warriors/",
-    "extrait": "amputés de Stephen Curry"
-   },
-   {
-    "fait": "sans Green",
-    "url": "https://www.basketusa.com/news/982783/devin-booker-navait-pas-de-temps-a-perdre-face-aux-jeunes-warriors/",
-    "extrait": "Stephen Curry, Draymond Green, Al Horford absents"
-   },
-   {
-    "fait": "Richard blessé au dos",
-    "url": "https://www.basketusa.com/news/982783/devin-booker-navait-pas-de-temps-a-perdre-face-aux-jeunes-warriors/",
-    "extrait": "se blesse au dos"
-   },
-   {
-    "fait": "Niang 17, Lendeborg 16, Podziemski 15",
-    "url": "https://www.basketusa.com/news/982783/devin-booker-navait-pas-de-temps-a-perdre-face-aux-jeunes-warriors/",
-    "extrait": "Niang 17 pts, Lendeborg 16, Podziemski 15"
-   }
-  ],
-  "2026-12-29-raptors-pelicans-108-95-barrett-huitieme-defaite": [
-   {
-    "fait": "108-95 à Toronto",
-    "url": "https://wire.report/article/no-tor-recap-2026-12-29",
-    "extrait": "Toronto 108, New Orleans 95"
-   },
-   {
-    "fait": "108-95",
-    "url": "https://www.talkbasket.net/236886-barrett-helps-raptors-deal-pelicans-11th-loss-in-12-games",
-    "extrait": "Toronto 108-95"
-   },
-   {
-    "fait": "8e défaite de suite, 11e en 12",
-    "url": "https://www.talkbasket.net/236886-barrett-helps-raptors-deal-pelicans-11th-loss-in-12-games",
-    "extrait": "eighth straight loss and 11th in 12 games"
-   },
-   {
-    "fait": "31-17 au 3e quart",
-    "url": "https://www.talkbasket.net/236886-barrett-helps-raptors-deal-pelicans-11th-loss-in-12-games",
-    "extrait": "out-scored NOP 31-17 in Q3"
-   },
-   {
-    "fait": "premier panier à 7:11, dunk de Herb Jones",
-    "url": "https://www.talkbasket.net/236886-barrett-helps-raptors-deal-pelicans-11th-loss-in-12-games",
-    "extrait": "Herb Jones dunked with 7:11 left"
-   },
-   {
-    "fait": "12-0 de 62-54 à 74-54",
-    "url": "https://wire.report/article/no-tor-recap-2026-12-29",
-    "extrait": "62-54 becomes 74-54"
-   },
-   {
-    "fait": "Barrett 27",
-    "url": "https://wire.report/article/no-tor-recap-2026-12-29",
-    "extrait": "RJ Barrett: 27 pts"
-   },
-   {
-    "fait": "Quickley 23 pts 11 passes",
-    "url": "https://wire.report/article/no-tor-recap-2026-12-29",
-    "extrait": "Immanuel Quickley: 23 pts, 4 reb, 11 ast"
-   },
-   {
-    "fait": "Poeltl 20",
-    "url": "https://wire.report/article/no-tor-recap-2026-12-29",
-    "extrait": "Jakob Poeltl: 20 pts, 9 reb"
-   },
-   {
-    "fait": "Murray-Boyles 14 et 13",
-    "url": "https://www.talkbasket.net/236886-barrett-helps-raptors-deal-pelicans-11th-loss-in-12-games",
-    "extrait": "Murray-Boyles: 14 pts, 13 reb"
-   },
-   {
-    "fait": "sans Leonard ni Barnes",
-    "url": "https://wire.report/article/no-tor-recap-2026-12-29",
-    "extrait": "Playing without Kawhi Leonard and Scottie Barnes"
-   },
-   {
-    "fait": "Barnes 6e match manqué",
-    "url": "https://www.talkbasket.net/236886-barrett-helps-raptors-deal-pelicans-11th-loss-in-12-games",
-    "extrait": "sat for the sixth straight game"
-   },
-   {
-    "fait": "trois défaites de suite avant",
-    "url": "https://wire.report/article/raptors-scottie-barnes-resumes-on-court-activities-2026-12-28",
-    "extrait": "on a three-game losing streak"
-   },
-   {
-    "fait": "Bey 16, Green 14, Fears 14, Williamson 12, 6 fautes",
-    "url": "https://www.talkbasket.net/236886-barrett-helps-raptors-deal-pelicans-11th-loss-in-12-games",
-    "extrait": "Bey 16, Green 14, Fears 14, Williamson 12, fouled out"
-   },
-   {
-    "fait": "21 pertes, 29 points",
-    "url": "https://www.talkbasket.net/236886-barrett-helps-raptors-deal-pelicans-11th-loss-in-12-games",
-    "extrait": "29 points off 21 NOP turnovers"
-   },
-   {
-    "fait": "46,7 % aux tirs",
-    "url": "https://wire.report/article/no-tor-recap-2026-12-29",
-    "extrait": "NOP 35-of-75 FG (46.7%)"
-   },
-   {
-    "fait": "mercredi : Pelicans à Detroit, Raptors contre Washington",
-    "url": "https://www.talkbasket.net/236886-barrett-helps-raptors-deal-pelicans-11th-loss-in-12-games",
-    "extrait": "the Pelicans visit Detroit, while the Raptors host the Wizards"
-   }
-  ],
-  "2026-12-29-nuggets-derozan-liberation-commun-accord-amick": [
-   {
-    "fait": "rumeur (nuggets-demar-derozan) : degré attendu",
-    "url": "https://www.hoopsrumors.com/2026/12/nuggets-to-waive-demar-derozan.html",
-    "extrait": "The Nuggets plan to waive"
-   },
-   {
-    "fait": "Amick, The Athletic, sources",
-    "url": "https://www.hoopsrumors.com/2026/12/nuggets-to-waive-demar-derozan.html",
-    "extrait": "team and league sources tell"
-   },
-   {
-    "fait": "décision commune",
-    "url": "https://www.hoopsrumors.com/2026/12/nuggets-to-waive-demar-derozan.html",
-    "extrait": "refers to the move as a mutual decision"
-   },
-   {
-    "fait": "Charania et Durando confirment",
-    "url": "https://www.hoopsrumors.com/2026/12/nuggets-to-waive-demar-derozan.html",
-    "extrait": "Shams Charania of ESPN"
-   },
-   {
-    "fait": "37 ans, un an au minimum en septembre",
-    "url": "https://www.hoopsrumors.com/2026/12/nuggets-to-waive-demar-derozan.html",
-    "extrait": "signed a one-year, minimum-salary deal with Denver"
-   },
-   {
-    "fait": "2,45 M$",
-    "url": "https://www.hoopsrumors.com/2026/12/nuggets-to-waive-demar-derozan.html",
-    "extrait": "$2.45MM cap hit would remain on Denver's books"
-   },
-   {
-    "fait": "signer partout sauf Sacramento",
-    "url": "https://www.hoopsrumors.com/2026/12/nuggets-to-waive-demar-derozan.html",
-    "extrait": "with any team (except Sacramento)"
-   },
-   {
-    "fait": "Kings, 10 M$ étalés sur trois saisons",
-    "url": "https://www.hoopsrumors.com/2026/12/nuggets-to-waive-demar-derozan.html",
-    "extrait": "spread his $10MM cap hit over three seasons"
-   },
-   {
-    "fait": "Bondy : pas aux Knicks",
-    "url": "https://www.hoopsrumors.com/2026/12/nuggets-to-waive-demar-derozan.html",
-    "extrait": "doesn't expect DeRozan to land with the Knicks"
-   },
-   {
-    "fait": "rôle de remplaçant",
-    "url": "https://www.hoopsrumors.com/2026/12/nuggets-to-waive-demar-derozan.html",
-    "extrait": "a reserve role after being a starter"
-   },
-   {
-    "fait": "six minutes, 132-110 contre les Lakers",
-    "url": "https://eurohoops.net/en/nba-news/2055198/demar-derozan-and-the-denver-nuggets-are-parting-ways/",
-    "extrait": "used only six minutes in Denver's 132-110 win"
-   },
-   {
-    "fait": "quitté la salle avant la mi-temps",
-    "url": "https://eurohoops.net/en/nba-news/2055198/demar-derozan-and-the-denver-nuggets-are-parting-ways/",
-    "extrait": "left the arena before halftime"
-   }
-  ],
-  "2026-12-29-timberwolves-kuminga-epaule-trois-quatre-semaines": [
-   {
-    "fait": "entorse AC épaule droite",
-    "url": "https://www.hoopsrumors.com/2026/12/wolves-kuminga-to-miss-3-4-weeks-with-shoulder-sprain.html",
-    "extrait": "AC joint sprain in his right shoulder"
-   },
-   {
-    "fait": "3 à 4 semaines (Charania)",
-    "url": "https://www.hoopsrumors.com/2026/12/wolves-kuminga-to-miss-3-4-weeks-with-shoulder-sprain.html",
-    "extrait": "expected to miss three-to-four weeks"
-   },
-   {
-    "fait": "au moins trois semaines (Basket USA)",
-    "url": "https://www.basketusa.com/news/982850/avec-un-immense-rudy-gobert-les-wolves-donnent-la-lecon-aux-nuggets/",
-    "extrait": "devrait manquer au moins trois semaines"
-   },
-   {
-    "fait": "choc avec Gui Santos, début du 3e quart",
-    "url": "https://www.hoopsrumors.com/2026/12/wolves-kuminga-to-miss-3-4-weeks-with-shoulder-sprain.html",
-    "extrait": "collided with Warriors forward Gui Santos"
-   },
-   {
-    "fait": "retour mi à fin janvier",
-    "url": "https://www.hoopsrumors.com/2026/12/wolves-kuminga-to-miss-3-4-weeks-with-shoulder-sprain.html",
-    "extrait": "return sometime in mid-to-late January"
-   },
-   {
-    "fait": "14,3 / 5,5 / 2,6 en 31,7 min",
-    "url": "https://www.hoopsrumors.com/2026/12/wolves-kuminga-to-miss-3-4-weeks-with-shoulder-sprain.html",
-    "extrait": "averaged 14.3 points, 5.5 rebounds, 2.6 assists"
-   },
-   {
-    "fait": "31 matchs sur 33",
-    "url": "https://www.hoopsrumors.com/2026/12/wolves-kuminga-to-miss-3-4-weeks-with-shoulder-sprain.html",
-    "extrait": "has appeared in 31 of the Wolves' 33 games"
-   },
-   {
-    "fait": "option 6,4 M$",
-    "url": "https://www.hoopsrumors.com/2026/12/wolves-kuminga-to-miss-3-4-weeks-with-shoulder-sprain.html",
-    "extrait": "holds a $6.4MM player option for next season"
-   },
-   {
-    "fait": "deux ans, 12,4 M$",
-    "url": "https://www.hoopsrumors.com/2026/12/wolves-kuminga-to-miss-3-4-weeks-with-shoulder-sprain.html",
-    "extrait": "signing a two-year, $12.4MM deal with Minnesota"
-   },
-   {
-    "fait": "McDaniels et Lyles",
-    "url": "https://www.hoopsrumors.com/2026/12/wolves-kuminga-to-miss-3-4-weeks-with-shoulder-sprain.html",
-    "extrait": "among the candidates to receive more minutes"
-   },
-   {
-    "fait": "Edwards opéré du genou droit",
-    "url": "https://www.hoopsrumors.com/2026/12/wolves-kuminga-to-miss-3-4-weeks-with-shoulder-sprain.html",
-    "extrait": "Anthony Edwards (right knee surgery)"
-   }
-  ],
-  "2026-12-29-raptors-scottie-barnes-reprise-terrain-genou": [
-   {
-    "fait": "reprise des activités sur le terrain",
-    "url": "https://wire.report/article/raptors-scottie-barnes-resumes-on-court-activities-2026-12-28",
-    "extrait": "has resumed on-court activities"
-   },
-   {
-    "fait": "genou droit",
-    "url": "https://wire.report/article/raptors-scottie-barnes-resumes-on-court-activities-2026-12-28",
-    "extrait": "sidelined with a right knee strain"
-   },
-   {
-    "fait": "point dans une semaine",
-    "url": "https://wire.report/article/raptors-scottie-barnes-resumes-on-court-activities-2026-12-28",
-    "extrait": "will provide an update in one week"
-   },
-   {
-    "fait": "6e match manqué",
-    "url": "https://www.talkbasket.net/236886-barrett-helps-raptors-deal-pelicans-11th-loss-in-12-games",
-    "extrait": "sat for the sixth straight game"
-   },
-   {
-    "fait": "Raptors reçoivent Washington mercredi",
-    "url": "https://www.talkbasket.net/236886-barrett-helps-raptors-deal-pelicans-11th-loss-in-12-games",
-    "extrait": "the Raptors host the Wizards"
-   }
-  ],
-  "diffuseurs": [
-   {
-    "fait": "2027-01-01|Houston Rockets : beIN SPORTS 1 (sam. 2 janv. 02h30, Mavericks @ Rockets)",
-    "url": "https://www.agendatv-basket.com/competition/programme-tv-nba",
-    "extrait": "02h30 vend. -> sam. Bein1 Houston Rockets Dallas Mavericks"
-   },
-   {
-    "fait": "2027-01-03|Denver Nuggets : beIN SPORTS 3 (23h, Pistons @ Nuggets)",
-    "url": "https://www.agendatv-basket.com/competition/programme-tv-nba",
-    "extrait": "23h00 Bein3 Denver Nuggets Detroit Pistons"
-   },
-   {
-    "fait": "2027-01-03|Denver Nuggets : Nuggets à domicile",
-    "url": "https://bleublancdunk.com/diffusions",
-    "extrait": "Denver Nuggets DEN · domicile"
-   },
-   {
-    "fait": "2027-01-04|Indiana Pacers : beIN SPORTS 1 (mar. 5 janv. 01h, Bulls)",
-    "url": "https://www.agendatv-basket.com/competition/programme-tv-nba",
-    "extrait": "01h00 lun. -> mar. Bein1 Indiana Pacers Chicago Bulls"
+  "absences": [
+   {
+    "fait": "absences Banchero, Wagner (Magic) 29/12",
+    "url": "https://www.nba.com/magic/news/orlando-magic-charlotte-hornets-game-preview-injury-report-20261229",
+    "extrait": "Paolo Banchero (right high ankle sprain)"
    }
   ]
  }
