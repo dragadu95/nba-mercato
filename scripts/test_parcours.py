@@ -1120,6 +1120,16 @@ async def fiabilite(nav):
         vu("tard" in b["ids"] and [i for i in b["ids"] if i != "tard"] == a["ids"] and b["done"] == a["done"] and b["ratt"] == a["ratt"], f"actualisation : ordre, états ou période modifiés {a['ids']} / {b['ids']}")
         vu(all(b["secs"][i] == a["secs"][i] for i in a["ids"]), "durées modifiées à la reprise")
         vu(not s.erreurs, f"tardif : {s.erreurs[:2]}")
+    # dernière nuit : rien de la veille ni de l'avant-veille, sauf ce qui est arrivé depuis
+    vieux = art("vieux", ["blessures"], "Saison terminée pour un pivot du Magic", "Annonce du club.", [], ["Orlando Magic"], {}, une=True, date=J(2), ajouteLe=J(2) + "T20:00")
+    veille = art("veille", ["blessures"], "Rupture confirmée pour un ailier du Jazz", "Annonce du club.", [], ["Utah Jazz"], {}, une=True, date=NUIT, ajouteLe=NUIT + "T21:00")
+    arrive = art("arrive", ["blessures"], "Forfait pour la saison d'un arrière des Bulls", "Annonce du club.", [], ["Chicago Bulls"], {}, une=True, date=NUIT, ajouteLe=J(0) + "T08:00")
+    for m in (5, 30):
+        async with Site(nav, fichiers(donnees(D["articles"] + [vieux, veille, arrive]), plein), stockage=dict(neutre, **{"nba:catchup": etat(min=m)})) as s:
+            await lance(s)
+            ids = (await lit(s))["run"]["ids"]
+            vu("vieux" not in ids and "veille" not in ids and "arrive" in ids and "off" in ids, f"dernière nuit ({m} min) : contenus d'avant la nuit {ids}")
+            vu(not s.erreurs, f"fenêtre : {s.erreurs[:2]}")
     # tout revoir : mêmes contenus depuis le premier, rien d'effacé, « déjà vu » signalé
     async with Site(nav, fichiers(D, plein), stockage=dict(neutre, **{"nba:catchup": etat(min=5)})) as s:
         await lance(s)
