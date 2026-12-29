@@ -426,7 +426,7 @@ function body(i){
   if(i.type=="scout")return`<p class="cu-k">NBA Scout</p><h2>Tes joueurs observés</h2>${nsOn()?`<p class="cu-s">Masqué par la Safe Zone.</p>`:`<div class="sc">${scListeEv(i.L)}</div>`}`;
   const o=i.o,f=o.fiche||{},pj=(o.joueurs||[])[0],ph=pj&&sur(()=>portraitOf(pj)),masked=nsOn()&&!shown.has(o.id)&&szSens(o),ch=(f.chiffres&&Array.isArray(f.chiffres)?f.chiffres:[]).filter(x=>typeof x=="string"&&!hide(x)).slice(0,4);
   const t0=(o.equipes||[])[0];
-  return`<div class="cu-news" style="--a:${t0?col(t0)[0]:"#ff5a1f"};--b:${t0?col(t0)[1]:"#3a1608"}" data-ab="${esc(t0?AB[t0]||"":"NBA")}">${ph?`<img class="cu-photo" src="${esc(vign(ph.url,500))}" alt="${esc(pj)}" loading="lazy" onerror="this.remove()">`:""}<span class="cu-k">${esc(rub(o))}${i.why||i.raison?" · "+esc(i.why||i.raison):i.fav?" · ★ Favori":""} · ${esc(quand(dkey(o.date)))}</span><h2>${esc(titre(o))}</h2></div>${ph&&ph.credit?`<p class="cu-cred"><a href="${esc(okUrl(ph.lien))}" target="_blank" rel="noopener">${esc(ph.credit)}</a></p>`:""}<p>${esc(o.resume)}</p>${masked?`<button type="button" class="cu-rev" data-cu="reveal" data-v="${esc(o.id)}">Afficher ce texte (peut révéler un résultat)</button>`:""}
+  return`<div class="cu-news" style="--a:${t0?col(t0)[0]:"#ff5a1f"};--b:${t0?col(t0)[1]:"#3a1608"}" data-ab="${esc(t0?AB[t0]||"":"NBA")}">${ph?`<img class="cu-photo" src="${esc(vign(ph.url,500))}" alt="${esc(pj)}" loading="lazy" onerror="this.remove()">`:""}<span class="cu-k">${esc(rub(o))} · ${esc(quand(dkey(o.date)))}</span>${i.why||i.raison||i.fav?`<span class="cu-why">${esc(i.why||i.raison||"★ Favori")}</span>`:""}<h2>${esc(titre(o))}</h2></div>${ph&&ph.credit?`<p class="cu-cred"><a href="${esc(okUrl(ph.lien))}" target="_blank" rel="noopener">${esc(ph.credit)}</a></p>`:""}<p>${esc(o.resume)}</p>${masked?`<button type="button" class="cu-rev" data-cu="reveal" data-v="${esc(o.id)}">Afficher ce texte (peut révéler un résultat)</button>`:""}
   ${i.type=="news"&&(R().min==5||R().min==15)&&!masked?par("Les faits",f.quoi)+(R().min==15?par("Le contexte",f.contexte):""):""}
   ${i.type=="news"&&R().min==30&&!masked?par("Les faits",f.quoi)+(ch.length?`<ul>${ch.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:"")+par("Le contexte",f.contexte)+par("L’analyse",f.analyse):""}
   <p><button type="button" class="cu-gh" data-cu="read" data-v="${esc(o.id)}">${i.type=="grand"?"Lire le grand format ("+mins(o)+" min)":"Lire la fiche complète"}${nsOn()?" · résultats possibles":""} →</button></p><p class="cu-s">Source : ${esc(o.source||"Pick & Scroll")}</p>`}
@@ -465,6 +465,8 @@ function render(){const zr=screen!="setup"&&R()&&R().ratt?R().ratt:screen=="setu
   box.classList.toggle("cu-anim",k!=last);box.innerHTML=({setup,plan,play,end,maj})[screen]();if(k==last){const n=box.querySelector(".cu-sc");if(n)n.scrollTop=y}last=k}
 
 const stop=()=>{};
+function retour(on){let z=$("cuRetour");if(on===false){if(z)z.remove();return}if(z||!R())return;
+  z=document.createElement("div");z.id="cuRetour";z.innerHTML=`<button type="button" data-cu="retour">← Revenir à My Catch Up</button><button type="button" data-cu="sansretour" aria-label="Masquer ce bouton">✕</button>`;document.body.append(z)}
 const unfinished=()=>{const r=R();return!!(r&&r.night&&night()&&nDays(night(),r.night)<=1&&r.ids.some(id=>!r.done[id]))};
 /* ---- Reprise après une actualisation ---- */
 const tous=C=>[C.perfs,C.scout,...C.news,...C.match,...C.video,...C.grands].filter(Boolean);
@@ -529,9 +531,9 @@ async function open(how){
   if(!items.length||!night())return;
   await loadINT();AR=await loadARC()||[];await ensureRec();note="";visit();cuPing("ouvert");
   VDISPO=candidats(15).video.length>0;
-  const first=box.hidden;box.hidden=false;document.body.style.overflow="hidden";
+  retour(false);const first=box.hidden;box.hidden=false;document.body.style.overflow="hidden";
   if(first)try{history.pushState({cu:1},"")}catch(e){}
-  if(how=="complement"){actualiser(true);save();render()}else if(how=="quick")start();else if(how=="resume"){if(nouveautes().length){screen="maj";render()}else resume()}else if(how=="revoir"){revoir();save();render()}else{screen="setup";render()}}
+  if(how=="complement"){actualiser(true);save();render()}else if(how=="quick")start();else if(how=="resume"){if(nouveautes().length){screen="maj";render()}else resume()}else if(how=="revoir"){revoir();save();render()}else if(how=="retour"&&R())resume();else{screen="setup";render()}}
 /* jusqu'à la prochaine nuit, rien de consulté ne disparaît : « deja » reste listé, hors temps et hors compte */
 const estDeja=id=>!!R()&&(R().deja||[]).includes(id);
 const neufs=()=>{const L=prog.filter(i=>!estDeja(i.id));return L.length?L:prog};
@@ -585,9 +587,11 @@ document.addEventListener("click",e=>{
   if(a=="pick"){S.min=+b.dataset.min;save();cuAccueil();const n=document.querySelector(`.mcu [data-min="${S.min}"]`);if(n)n.focus({preventScroll:true});return}
   if(a=="quick"||a=="resume"||a=="complement"||a=="revoir"&&box.hidden)return open(a);
   if(a=="close")return close();
-  if(a=="fiche"){hideCu();try{history.replaceState(null,"")}catch(x){}prevView="home";curPlayer=v;FJ={onglet:"actu",cat:"",n:v};go("player");scrollTo(0,0);return}
-  if(a=="dpick"){hideCu();try{history.replaceState(null,"")}catch(x){}go("daily");scAller("choisir");return}
-  if(a=="mon"){hideCu();try{history.replaceState(null,"")}catch(x){}return go("mon")}
+  if(a=="retour")return open(a);
+  if(a=="sansretour")return retour(false);
+  if(a=="fiche"){hideCu();try{history.replaceState(null,"")}catch(x){}prevView="home";curPlayer=v;FJ={onglet:"actu",cat:"",n:v};go("player");scrollTo(0,0);retour();return}
+  if(a=="dpick"){hideCu();try{history.replaceState(null,"")}catch(x){}go("daily");scAller("choisir");retour();return}
+  if(a=="mon"){const enCours=screen=="play";hideCu();try{history.replaceState(null,"")}catch(x){}go("mon");if(enCours)retour();return}
   if(a=="read")return openRd(v);
   /* le lien YouTube s'ouvre : on redessine juste après, sans gêner l'ouverture */
   if(a=="yt"){shown.add("v"+v);setTimeout(()=>{if(!box.hidden)render()},60);return}

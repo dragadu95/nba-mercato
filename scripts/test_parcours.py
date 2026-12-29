@@ -1149,6 +1149,23 @@ async def fiabilite(nav):
         t = (await s.pg.locator(".mcu").inner_text()).lower()
         vu("reprendre" not in t and "lancer mes 5 min" in t, f"ancienne nuit proposée à la reprise : {t[-300:]}")
         vu(not s.erreurs, f"reprise ancienne : {s.erreurs[:2]}")
+    # Daily Pick : on part tirer sa carte, puis on revient au programme au même endroit
+    async with Site(nav, fichiers(D, plein), stockage=dict(neutre, **{"nba:catchup": etat(min=5)})) as s:
+        await lance(s)
+        r = (await lit(s))["run"]
+        k = next((n for n, i in enumerate(r["ids"]) if i.startswith("pick-")), None)
+        vu(k is not None, f"pas de Daily Pick dans le programme : {r['ids']}")
+        if k is not None:
+            await s.pg.click('#cu [data-cu="plan"]')
+            await s.pg.click(f'#cu [data-cu="jump"][data-k="{k}"]')
+            await s.pg.click('#cu [data-cu="dpick"]')
+            await s.pg.wait_for_timeout(600)
+            vu(not await s.pg.is_visible("#cu") and await s.pg.is_visible("#cuRetour"), "Daily Pick : aucun moyen de revenir")
+            await s.pg.click('#cuRetour [data-cu="retour"]')
+            await s.pg.wait_for_timeout(900)
+            a = (await lit(s))["run"]
+            vu(await s.pg.is_visible("#cu") and a["idx"] == k and a["ids"] == r["ids"] and not await s.pg.locator("#cuRetour").count(), f"retour au programme : {a['idx']} / {k}")
+        vu(not s.erreurs, f"retour : {s.erreurs[:2]}")
     # tout revoir : mêmes contenus depuis le premier, rien d'effacé, « déjà vu » signalé
     async with Site(nav, fichiers(D, plein), stockage=dict(neutre, **{"nba:catchup": etat(min=5)})) as s:
         await lance(s)
