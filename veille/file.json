@@ -1,6 +1,103 @@
 {
- "maj": "2026-12-28T21:30",
+ "maj": "2026-12-29T07:45",
  "pistes": [
+  {
+   "id": "2026-12-29-dossier-mercato-davis-sabonis-randle",
+   "type": "dossier",
+   "titre": "Dossier mercato : Davis, Sabonis, Randle... qui peut bouger avant le 11 février ?",
+   "resume": "Tour d'horizon des dossiers chauds relayés par la presse : Wizards, Kings, Nets, Sixers et les équipes acheteuses.",
+   "importance": 4,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Washington Wizards",
+    "Sacramento Kings",
+    "Brooklyn Nets",
+    "Philadelphia 76ers",
+    "Golden State Warriors",
+    "Atlanta Hawks",
+    "Boston Celtics"
+   ],
+   "joueurs": [
+    "Anthony Davis",
+    "Domantas Sabonis",
+    "Julius Randle",
+    "Ryan Rollins"
+   ],
+   "faits": [
+    "Anthony Davis : Brian Windhorst (ESPN) ne voit pas de trade avant février, le prix posant problème (Hoops Rumors, 19 déc.)",
+    "Jake Fischer (The Stein Line) cite des demandes préliminaires, dont les Warriors et les Hawks (Hoops Rumors)",
+    "Les Celtics préféreraient attendre l'été (Hoops Rumors)",
+    "Chris Mannix (SI) : les Wizards voudraient deux premiers tours, les Sixers n'en ont qu'un échangeable (2033) (Hoops Rumors, 17 déc.)",
+    "Kings-Nets : discussions autour de Sabonis et Randle, pas encore sérieuses selon Mannix (Hoops Rumors)",
+    "Ryan Rollins (Bucks) attirerait un intérêt « considérable », selon Fischer, et déclinerait son option de 4 M$ (Hoops Rumors)",
+    "Nuggets : DeRozan libéré, place sur la masse salariale (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-ad-jokic-warriors-d-jones-embiid-rollins.html",
+     "langue": "en"
+    },
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-davis-embiid-kings-nets-pacers-pistons-celtics.html",
+     "langue": "en"
+    },
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/nuggets-to-waive-demar-derozan.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-29",
+   "vuLe": "2026-12-29T07:45",
+   "angle": "Cartographier les joueurs qui peuvent vraiment bouger avant la date limite et ce que chaque équipe acheteuse peut offrir."
+  },
+  {
+   "id": "2026-12-28-nuggets-derozan-libere",
+   "type": "actu",
+   "titre": "Nuggets : DeMar DeRozan va être libéré, après l'échec des discussions de séparation",
+   "resume": "Denver et DeRozan se séparent d'un commun accord ; le joueur de 37 ans deviendra agent libre s'il passe les waivers.",
+   "importance": 4,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Denver Nuggets",
+    "Sacramento Kings",
+    "New York Knicks"
+   ],
+   "joueurs": [
+    "DeMar DeRozan"
+   ],
+   "faits": [
+    "Les Nuggets vont se séparer de DeRozan (renvoi sur la liste des waivers), d'après des sources citées par Sam Amick (Hoops Rumors, The Athletic)",
+    "Shams Charania (ESPN) et Bennett Durando (Denver Post) confirment, d'après Hoops Rumors",
+    "DeRozan, 37 ans, avait signé en septembre un contrat d'un an au minimum (Hoops Rumors)",
+    "Son salaire de 2,45 M$ resterait dans les comptes de Denver jusqu'à la fin de la saison (Hoops Rumors)",
+    "Les Kings, qui l'avaient coupé en juillet, ne peuvent pas le resigner (Hoops Rumors)",
+    "Stefan Bondy (New York Post) n'imagine pas de retour aux Knicks (Hoops Rumors)",
+    "Il n'avait joué que six minutes lors de Lakers-Nuggets, 132-110 (Eurohoops)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/nuggets-to-waive-demar-derozan.html",
+     "langue": "en"
+    },
+    {
+     "nom": "Eurohoops",
+     "url": "https://eurohoops.net/en/nba-news/2055198/demar-derozan-and-the-denver-nuggets-are-parting-ways/",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-28",
+   "vuLe": "2026-12-29T07:45"
+  },
   {
    "id": "2026-12-23-dossier-davis-warriors-options-2027",
    "type": "dossier",
@@ -41,71 +138,119 @@
    "vuLe": "2026-12-23T10:20"
   },
   {
-   "id": "2026-12-28-jazz-markkanen-offres-stein",
+   "id": "2026-12-28-raptors-pelicans-108-95",
    "type": "actu",
-   "titre": "Jazz : Utah n'écarte pas les offres pour Lauri Markkanen",
-   "resume": "Selon Marc Stein, Utah ne sollicite pas d'offres pour son ailier mais n'en décourage pas non plus. Stein doute qu'une proposition à la hauteur arrive avant le 11 février.",
+   "titre": "Raptors-Pelicans : Toronto s'impose 108-95, la Nouvelle-Orléans à huit défaites de suite",
+   "resume": "Un troisième quart-temps à 19-2 fait basculer le match ; Barrett, Quickley et Poeltl en évidence.",
    "importance": 3,
    "categories": [
-    "mercato"
+    "matchs"
    ],
    "equipes": [
-    "Utah Jazz"
+    "Toronto Raptors",
+    "New Orleans Pelicans"
    ],
    "joueurs": [
-    "Lauri Markkanen"
+    "RJ Barrett",
+    "Immanuel Quickley",
+    "Jakob Poeltl",
+    "Zion Williamson"
    ],
    "faits": [
-    "Utah est à 9-24, à environ 7,5 matchs d'une place de play-in (Hoops Rumors, d'après Marc Stein)",
-    "Markkanen, 29 ans, a disputé 17 matchs : 18,5 points, 6,1 rebonds, 39,1 % à 3 points (Hoops Rumors)",
-    "Son contrat court jusqu'en 2028-29, à 49,8 M$ puis 53,5 M$ les deux saisons suivantes (Hoops Rumors)",
-    "Stein juge que la contrepartie possible serait bien inférieure aux offres refusées par le passé (Hoops Rumors, d'après Marc Stein)"
+    "Raptors 108, Pelicans 95 à Toronto (Basket USA)",
+    "Toronto mène 55-52 à la mi-temps puis 74-54 en début de troisième quart (Basket USA)",
+    "Barrett 27 points, Quickley 23, Poeltl 20 (10/11 aux tirs), Murray-Boyles 14 points et 13 rebonds (Basket USA)",
+    "Pelicans : Bey 16, Green 14, Fears 14, Williamson 12 points en 29 minutes avec 6 fautes (Basket USA)",
+    "Huitième défaite de suite pour la Nouvelle-Orléans, troisième d'affilée pour Toronto avant ce succès (Basket USA)"
    ],
    "sources": [
     {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/steins-latest-markkanen-pacers-gordon-lively-trent-bucks.html",
-     "langue": "en"
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/982822/les-pelicans-plumes-a-toronto/",
+     "langue": "fr"
     }
    ],
    "payant": false,
-   "date": "2026-12-28",
-   "vuLe": "2026-12-28T21:30"
+   "date": "2026-12-29",
+   "vuLe": "2026-12-29T07:45"
   },
   {
-   "id": "2026-12-28-pacers-siakam-nembhard-marche",
-   "type": "actu",
-   "titre": "Pacers : Siakam et Nembhard attendus au téléphone avant le 11 février",
-   "resume": "Marc Stein indique qu'Indiana, qui s'en sort sans Haliburton, devrait recevoir des appels pour Siakam et Nembhard. Walker et Sheppard seraient disponibles dans les discussions.",
+   "id": "2026-12-29-analyse-pelicans-huit-defaites",
+   "type": "analyse",
+   "titre": "Analyse Pelicans : huit défaites de suite après les départs de Murray, Poole et Murphy",
+   "resume": "Que reste-t-il d'une équipe qui a vendu trois joueurs et enchaîne les revers ?",
    "importance": 3,
    "categories": [
+    "matchs",
+    "coulisses"
+   ],
+   "equipes": [
+    "New Orleans Pelicans"
+   ],
+   "joueurs": [
+    "Zion Williamson",
+    "Jeremiah Fears",
+    "Saddiq Bey"
+   ],
+   "faits": [
+    "Huit défaites de suite après la défaite 108-95 à Toronto (Basket USA)",
+    "Départs récents de Dejounte Murray, Jordan Poole et Trey Murphy III rappelés par Basket USA",
+    "Williamson : 12 points en 29 minutes, 6 fautes à Toronto (Basket USA)",
+    "Toronto a pris le match dans un troisième quart-temps à 19-2 (Basket USA)"
+   ],
+   "sources": [
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/982822/les-pelicans-plumes-a-toronto/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-29",
+   "vuLe": "2026-12-29T07:45",
+   "angle": "Mesurer l'impact des trois départs et ce que la série de défaites dit de la reconstruction des Pelicans."
+  },
+  {
+   "id": "2026-12-29-analyse-nuggets-sans-derozan",
+   "type": "analyse",
+   "titre": "Analyse Nuggets : quatre victoires de suite, que change le départ de DeRozan ?",
+   "resume": "Denver gagne avec Murray et Jokic en tête ; la rotation se resserre après le renvoi de DeRozan.",
+   "importance": 3,
+   "categories": [
+    "matchs",
     "mercato"
    ],
    "equipes": [
+    "Denver Nuggets",
     "Indiana Pacers"
    ],
    "joueurs": [
-    "Pascal Siakam",
-    "Andrew Nembhard",
-    "Jarace Walker",
-    "Ben Sheppard"
+    "Jamal Murray",
+    "Nikola Jokic",
+    "DeMar DeRozan"
    ],
    "faits": [
-    "Indiana a bien tenu pendant l'absence de Tyrese Haliburton (Hoops Rumors, d'après Marc Stein)",
-    "Siakam et Nembhard seraient demandés par d'autres équipes (Hoops Rumors, d'après Marc Stein)",
-    "Les Pacers pourraient chercher un intérieur et un ailier en retour (Hoops Rumors, d'après Marc Stein)",
-    "Jarace Walker et Ben Sheppard seraient disponibles dans les discussions (Hoops Rumors, d'après Marc Stein)"
+    "Nuggets 125, Pacers 102 : quatrième victoire de suite, meilleure série de la saison (Basket USA)",
+    "Murray 38 points (14/25), Jokic 24 points et 12 passes (Basket USA)",
+    "Les Nuggets tirent 25/27 aux lancers francs mais 10/32 à 3 points (Basket USA)",
+    "DeRozan va être libéré après six minutes de jeu contre les Lakers (Hoops Rumors, Eurohoops)"
    ],
    "sources": [
     {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/982537/jamal-murray-et-nikola-jokic-trop-forts-pour-les-pacers/",
+     "langue": "fr"
+    },
+    {
      "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/steins-latest-markkanen-pacers-gordon-lively-trent-bucks.html",
+     "url": "https://www.hoopsrumors.com/2026/12/nuggets-to-waive-demar-derozan.html",
      "langue": "en"
     }
    ],
    "payant": false,
-   "date": "2026-12-28",
-   "vuLe": "2026-12-28T21:30"
+   "date": "2026-12-29",
+   "vuLe": "2026-12-29T07:45",
+   "angle": "Voir ce qu'apporte une rotation resserrée à Denver et ce qu'il reste à régler avant la date limite."
   },
   {
    "id": "2026-12-28-absences-soiree-warriors-suns-wolves-nuggets",
@@ -194,6 +339,38 @@
    "payant": false,
    "date": "2026-12-28",
    "vuLe": "2026-12-28T21:30"
+  },
+  {
+   "id": "2026-12-28-wolves-kuminga-epaule",
+   "type": "actu",
+   "titre": "Wolves : Jonathan Kuminga absent trois à quatre semaines (entorse à l'épaule droite)",
+   "resume": "Selon Shams Charania d'ESPN, l'ailier manquera 3 à 4 semaines ; Anthony Edwards vise un retour sur le même créneau.",
+   "importance": 3,
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "Minnesota Timberwolves"
+   ],
+   "joueurs": [
+    "Jonathan Kuminga",
+    "Anthony Edwards"
+   ],
+   "faits": [
+    "Entorse acromio-claviculaire de l'épaule droite, 3 à 4 semaines d'absence (Shams Charania, ESPN, relayé par Hoops Rumors)",
+    "Retour visé entre mi et fin janvier (Hoops Rumors)",
+    "Anthony Edwards, opéré du genou droit, serait de retour sur un créneau proche (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/wolves-kuminga-to-miss-3-4-weeks-with-shoulder-sprain.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-28",
+   "vuLe": "2026-12-29T07:45"
   },
   {
    "id": "2026-12-27-cunningham-absent-deux-semaines",
@@ -453,44 +630,6 @@
    "payant": false,
    "date": "2026-12-25",
    "vuLe": "2026-12-25T22:20"
-  },
-  {
-   "id": "2026-12-24-noel-heat-celtics-giannis-revanche-bulls",
-   "type": "actu",
-   "titre": "Noël : Giannis veut effacer la gifle des Bulls face à Boston",
-   "resume": "Le Heat arrive à Boston après une lourde défaite à domicile contre Chicago, qui a stoppé sa série de 13 victoires au Kaseya Center.",
-   "importance": 3,
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Miami Heat",
-    "Boston Celtics"
-   ],
-   "joueurs": [
-    "Giannis Antetokounmpo"
-   ],
-   "faits": [
-    "Match Heat-Celtics à 14 h 30 ET le 25, sur ABC/ESPN (NBC New York)",
-    "Miami a perdu de 33 points contre Chicago, fin d'une série de 13 victoires à domicile (Basket USA)",
-    "Giannis dit vouloir s'appuyer sur cette frustration pour Noël (Basket USA)",
-    "Boston arrive avec dix victoires de suite (Basket USA)"
-   ],
-   "sources": [
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/976256/giannis-antetokounmpo-ne-veut-pas-oublier-la-gifle-des-bulls/",
-     "langue": "fr"
-    },
-    {
-     "nom": "NBC New York",
-     "url": "https://www.nbcnewyork.com/nba/nba-christmas-schedule-2026-games-times-teams-watch/",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-24",
-   "vuLe": "2026-12-24T22:10"
   },
   {
    "id": "2026-12-24-analyse-lakers-defaite-nuggets-doncic-redick",
@@ -922,217 +1061,213 @@
    "vuLe": "2026-12-19T22:00"
   },
   {
-   "id": "2026-12-28-mavericks-lively-retour-janvier",
+   "id": "2026-12-28-scores-celtics-cavs-suns-warriors",
    "type": "actu",
-   "titre": "Mavericks : Dereck Lively II progresse, retour espéré vers janvier",
-   "resume": "Le pivot, opéré du pied, avance normalement sans calendrier ferme, d'après Marc Stein. Dallas veut le retrouver aux côtés de Daniel Gafford.",
+   "titre": "Soirée du 28 : Boston bat Cleveland 134-120, Phoenix devance Golden State 110-107",
+   "resume": "Deux scores finaux de la soirée du 28 décembre, à compléter par les récits de match.",
+   "importance": 2,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Boston Celtics",
+    "Cleveland Cavaliers",
+    "Phoenix Suns",
+    "Golden State Warriors"
+   ],
+   "joueurs": [
+    "Jayson Tatum"
+   ],
+   "faits": [
+    "Boston 134, Cleveland 120 (page résultats de Basket USA)",
+    "Phoenix 110, Golden State 107 (page résultats de Basket USA)",
+    "Toronto 108, New Orleans 95 (page résultats de Basket USA)",
+    "Récits détaillés non lus : à vérifier avant tout détail de jeu (Basket USA)"
+   ],
+   "sources": [
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/resultats-nba/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-29",
+   "vuLe": "2026-12-29T07:45"
+  },
+  {
+   "id": "2026-12-28-raptors-barnes-genou",
+   "type": "actu",
+   "titre": "Raptors : Scottie Barnes a repris les activités sur le terrain, mais manquera encore des matchs",
+   "resume": "Barnes reste absent au moins une semaine avec son genou droit ; nouvelle évaluation prévue.",
    "importance": 2,
    "categories": [
     "blessures"
    ],
    "equipes": [
-    "Dallas Mavericks"
+    "Toronto Raptors"
    ],
    "joueurs": [
-    "Dereck Lively II",
-    "Daniel Gafford"
+    "Scottie Barnes"
    ],
    "faits": [
-    "Lively se remet d'une opération au pied et progresse normalement (Hoops Rumors, d'après Marc Stein)",
-    "Aucun calendrier ferme, mais un retour vers janvier est espéré (Hoops Rumors)",
-    "Dallas veut reformer le duo de pivots avec Gafford, en forme (Hoops Rumors)"
+    "Genou droit : reprise des activités sur le terrain (Blake Murphy, Sportsnet, relayé par Hoops Rumors)",
+    "Au moins quatre matchs manqués, jusqu'au 3 janvier (Hoops Rumors)",
+    "Nouvelle mise à jour dans une semaine (Hoops Rumors)"
    ],
    "sources": [
     {
      "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/steins-latest-markkanen-pacers-gordon-lively-trent-bucks.html",
+     "url": "https://www.hoopsrumors.com/2026/12/scottie-barnes-right-knee-out-at-least-one-more-week.html",
      "langue": "en"
     }
    ],
    "payant": false,
    "date": "2026-12-28",
-   "vuLe": "2026-12-28T21:30"
+   "vuLe": "2026-12-29T07:45"
   },
   {
-   "id": "2026-12-28-bucks-direction-interim-the-team",
+   "id": "2026-12-28-hawks-johnson-wiggins-gueye",
    "type": "actu",
-   "titre": "Bucks : un trio assure l'intérim en attendant un nouveau directeur général",
-   "resume": "Milwaukee confie la recherche du successeur de Jon Horst à l'agence The Team, selon Marc Stein. Trois dirigeants se partagent l'intérim.",
+   "titre": "Hawks : points blessures sur Jalen Johnson, Aaron Wiggins et Mouhamed Gueye",
+   "resume": "L'équipe annonce des réévaluations dans 7 à 10 jours pour Johnson et Wiggins, deux semaines pour Gueye.",
    "importance": 2,
    "categories": [
-    "coulisses"
+    "blessures"
    ],
    "equipes": [
-    "Milwaukee Bucks"
+    "Atlanta Hawks"
    ],
-   "joueurs": [],
+   "joueurs": [
+    "Jalen Johnson",
+    "Aaron Wiggins",
+    "Mouhamed Gueye"
+   ],
    "faits": [
-    "The Team agency gère la recherche du prochain directeur général (Hoops Rumors, d'après Marc Stein)",
-    "Milt Newton, Dave Dean et Samer Jassar assurent l'intérim collectivement (Hoops Rumors)",
-    "Jon Horst a été limogé après les sanctions de la ligue (Hoops Rumors)"
+    "Johnson (entorse de la cheville gauche) réévalué dans 7 à 10 jours (communiqué des Hawks, via Hoops Rumors)",
+    "Wiggins (tendinite d'Achille gauche, absent depuis le 17 décembre) : même délai (Hoops Rumors)",
+    "Gueye (fracture du pied gauche, pas encore joué cette saison) : réévaluation dans deux semaines (Hoops Rumors)"
    ],
    "sources": [
     {
      "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/steins-latest-markkanen-pacers-gordon-lively-trent-bucks.html",
+     "url": "https://www.hoopsrumors.com/2026/12/hawks-announce-injury-updates-on-johnson-wiggins-gueye.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-28",
+   "vuLe": "2026-12-29T07:45"
+  },
+  {
+   "id": "2026-12-28-notes-blessures-mccollum-claxton",
+   "type": "actu",
+   "titre": "Notes blessures : McCollum questionable, Claxton douteux, Lively à l'entraînement",
+   "resume": "Plusieurs retours possibles : McCollum, Naz Reid, Moussa Diabaté ; Jalen Smith absent encore une semaine.",
+   "importance": 2,
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "New Orleans Pelicans",
+    "Brooklyn Nets",
+    "Chicago Bulls",
+    "Dallas Mavericks",
+    "Charlotte Hornets"
+   ],
+   "joueurs": [
+    "CJ McCollum",
+    "Nic Claxton",
+    "Jalen Smith",
+    "Dereck Lively II"
+   ],
+   "faits": [
+    "CJ McCollum, absent depuis le 14 novembre (mollet gauche), passe questionable (Hoops Rumors)",
+    "Nic Claxton questionable (entorse du médio-pied gauche) (Hoops Rumors)",
+    "Jalen Smith absent au moins une semaine de plus, selon Joel Lorenzi (The Athletic, via Hoops Rumors)",
+    "Naz Reid et Moussa Diabaté probables chez les Hornets (Hoops Rumors)",
+    "Lively reprend l'entraînement, Kyrie Irving au jour le jour (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/injury-notes-mccollum-j-smith-mavericks-hornets.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-28",
+   "vuLe": "2026-12-29T07:45"
+  },
+  {
+   "id": "2026-12-28-flagg-miller-joueurs-de-la-semaine",
+   "type": "actu",
+   "titre": "Cooper Flagg et Brandon Miller élus joueurs de la semaine",
+   "resume": "La NBA distingue le rookie de Dallas à l'Ouest et l'arrière de Charlotte à l'Est.",
+   "importance": 2,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Dallas Mavericks",
+    "Charlotte Hornets"
+   ],
+   "joueurs": [
+    "Cooper Flagg",
+    "Brandon Miller"
+   ],
+   "faits": [
+    "Annonce de la ligue relayée par Hoops Rumors",
+    "Flagg : 41 points et 15 passes contre Phoenix (Basket USA)",
+    "Miller : 33 points dans la remontée de Charlotte à Miami, 129-123 (Basket USA)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/cooper-flagg-brandon-miller-named-players-of-the-week.html",
      "langue": "en"
     },
     {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/central-notes-jenkins-trent-herro-collins-t-smith-wilson.html",
-     "langue": "en"
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/982524/les-hornets-retournent-le-heat-comme-une-crepe/",
+     "langue": "fr"
     }
    ],
    "payant": false,
    "date": "2026-12-28",
-   "vuLe": "2026-12-28T21:30"
+   "vuLe": "2026-12-29T07:45"
   },
   {
-   "id": "2026-12-28-bucks-trent-sanctions-jenkins",
+   "id": "2026-12-28-blazers-morant-nez",
    "type": "actu",
-   "titre": "Bucks : Taylor Jenkins défend la séparation avec Gary Trent Jr.",
-   "resume": "L'entraîneur estime que libérer Trent était la meilleure décision, même si la ligue ne l'exigeait pas. Le contrat de 4 ans a été ramené à 1 an.",
+   "titre": "Blazers : Ja Morant a manqué le match à Boston, fracture du nez",
+   "resume": "Portland a joué sans son meneur ; Hoops Rumors relaie aussi un long portrait du propriétaire par un journal local.",
    "importance": 2,
    "categories": [
-    "coulisses"
+    "blessures"
    ],
    "equipes": [
-    "Milwaukee Bucks",
     "Portland Trail Blazers"
    ],
    "joueurs": [
-    "Gary Trent Jr.",
-    "Taylor Jenkins"
+    "Ja Morant",
+    "Deni Avdija"
    ],
    "faits": [
-    "Sanctions de la NBA pour contournement du plafond : 15 M$ d'amende, premiers tours 2031 et 2032 perdus, suspension de Jon Horst (Hoops Rumors)",
-    "La ligue n'obligeait pas Milwaukee à résilier le contrat (Hoops Rumors, d'après Zak Gilbert, AP)",
-    "Le contrat de 4 ans et 64 M$ est devenu 1 an et 15,2 M$ chez les Blazers (Hoops Rumors, d'après Marc Stein)",
-    "Milwaukee garde le salaire complet à son bilan et ne peut pas re-signer Trent (Hoops Rumors)"
+    "Morant absent à Boston pour une fracture nasale (Hoops Rumors)",
+    "Aaron Mesh (Willamette Week) publie un long article sur la gestion de la franchise (Hoops Rumors)",
+    "Deni Avdija en méforme, relève Hoops Rumors"
    ],
    "sources": [
     {
      "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/central-notes-jenkins-trent-herro-collins-t-smith-wilson.html",
-     "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/steins-latest-markkanen-pacers-gordon-lively-trent-bucks.html",
+     "url": "https://www.hoopsrumors.com/2026/12/blazers-notes-dundon-morant-avdija-clingan.html",
      "langue": "en"
     }
    ],
    "payant": false,
    "date": "2026-12-28",
-   "vuLe": "2026-12-28T21:30"
-  },
-  {
-   "id": "2026-12-28-pistons-collins-cheville-duren",
-   "type": "actu",
-   "titre": "Pistons : John Collins blessé à la cheville, Duren toujours incertain",
-   "resume": "Collins s'est fait une entorse de la cheville gauche à Chicago et porte une botte. Detroit a battu Portland sans lui ni Jalen Duren.",
-   "importance": 2,
-   "categories": [
-    "blessures"
-   ],
-   "equipes": [
-    "Detroit Pistons"
-   ],
-   "joueurs": [
-    "John Collins",
-    "Jalen Duren",
-    "Tolu Smith"
-   ],
-   "faits": [
-    "Entorse de la cheville gauche pour Collins dans la première minute à Chicago (Hoops Rumors, d'après Jamal Collier, ESPN)",
-    "Aucun délai donné par J.B. Bickerstaff pour Collins (Hoops Rumors, d'après Detroit News)",
-    "Tolu Smith (genou gauche) est au jour le jour et passera d'autres examens (Hoops Rumors)",
-    "Jalen Duren (ischio-jambier droit) a manqué le match contre Portland ; Cade Cunningham est absent au moins deux semaines de plus (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/central-notes-jenkins-trent-herro-collins-t-smith-wilson.html",
-     "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/pistons-notes-trade-targets-thompson-collins-duren.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-28",
-   "vuLe": "2026-12-28T21:30"
-  },
-  {
-   "id": "2026-12-28-sixers-philon-piece-echange-mcbride",
-   "type": "actu",
-   "titre": "Sixers : Labaron Philon Jr. cité comme pièce d'échange possible",
-   "resume": "Selon Adam Aaronson de Philly Voice, le jeune meneur pourrait servir de monnaie d'échange avant le 11 février, avec Miles McBride (Knicks) évoqué comme cible.",
-   "importance": 2,
-   "categories": [
-    "mercato"
-   ],
-   "equipes": [
-    "Philadelphia 76ers",
-    "New York Knicks",
-    "Milwaukee Bucks"
-   ],
-   "joueurs": [
-    "Labaron Philon Jr.",
-    "Miles McBride",
-    "Ryan Rollins"
-   ],
-   "faits": [
-    "Philon pourrait être échangé d'ici le 11 février, selon Adam Aaronson de Philly Voice (Hoops Rumors)",
-    "Une piste avec les Knicks pour Miles McBride est évoquée (Hoops Rumors)",
-    "Ryan Rollins (Bucks) pourrait entrer dans un schéma à trois équipes (Hoops Rumors)",
-    "Philadelphie, partie 18-5, a connu une baisse de régime entre blessures et creux de Tyrese Maxey (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/sixers-notes-maxey-embiid-philon-james.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-28",
-   "vuLe": "2026-12-28T21:30"
-  },
-  {
-   "id": "2026-12-28-herro-retour-bucks-jenkins",
-   "type": "actu",
-   "titre": "Bucks : Tyler Herro reprend après quatre matchs manqués",
-   "resume": "L'arrière a marqué 13 points pour son retour d'un souci au dos. Son contrat expirant de 33 M$ en fait une cible attendue du marché.",
-   "importance": 2,
-   "categories": [
-    "mercato",
-    "blessures"
-   ],
-   "equipes": [
-    "Milwaukee Bucks"
-   ],
-   "joueurs": [
-    "Tyler Herro"
-   ],
-   "faits": [
-    "13 points dimanche après quatre matchs manqués pour le dos (Hoops Rumors, d'après Zak Gilbert, AP)",
-    "Meilleur marqueur de Milwaukee : 20,9 points et 4,6 passes (Hoops Rumors)",
-    "Contrat expirant de 33 M$ (Hoops Rumors)",
-    "Taylor Jenkins ne prévoit pas de restriction de jeu (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/central-notes-jenkins-trent-herro-collins-t-smith-wilson.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-28",
-   "vuLe": "2026-12-28T21:30"
+   "vuLe": "2026-12-29T07:45"
   },
   {
    "id": "2026-12-27-steinbach-hornets-g-league",
