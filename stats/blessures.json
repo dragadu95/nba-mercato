@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29T19:50",
+ "maj": "2026-12-29T21:00",
  "source": "BALLDONTLIE",
  "joueurs": {
   "Henri Veesaar": {
@@ -44,7 +44,7 @@
    "equipe": "Charlotte Hornets",
    "etat": "absent",
    "statut": "Out",
-   "retour": "2026-12-31",
+   "retour": "2027-01-07",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -60,9 +60,14 @@
      "vu": "2026-12-28",
      "statut": "Out",
      "retour": "2026-12-31"
+    },
+    {
+     "vu": "2026-12-29",
+     "statut": "Out",
+     "retour": "2027-01-07"
     }
    ],
-   "depuis": "2026-12-28"
+   "depuis": "2026-12-29"
   },
   "Dereck Lively II": {
    "equipe": "Dallas Mavericks",
@@ -735,7 +740,7 @@
    "equipe": "Utah Jazz",
    "etat": "absent",
    "statut": "Out",
-   "retour": "2026-12-30",
+   "retour": "2027-01-01",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -746,9 +751,14 @@
      "vu": "2026-12-27",
      "statut": "Out",
      "retour": "2026-12-30"
+    },
+    {
+     "vu": "2026-12-29",
+     "statut": "Out",
+     "retour": "2027-01-01"
     }
    ],
-   "depuis": "2026-12-27"
+   "depuis": "2026-12-29"
   },
   "Quenton Jackson": {
    "equipe": "Indiana Pacers",
@@ -1046,7 +1056,7 @@
    "equipe": "Phoenix Suns",
    "etat": "absent",
    "statut": "Out",
-   "retour": "2026-12-30",
+   "retour": "2027-01-02",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -1057,15 +1067,20 @@
      "vu": "2026-12-27",
      "statut": "Out",
      "retour": "2026-12-30"
+    },
+    {
+     "vu": "2026-12-29",
+     "statut": "Out",
+     "retour": "2027-01-02"
     }
    ],
-   "depuis": "2026-12-27"
+   "depuis": "2026-12-29"
   },
   "Mohamed Diawara": {
    "equipe": "New York Knicks",
    "etat": "absent",
    "statut": "Out",
-   "retour": "2026-12-30",
+   "retour": "2027-01-02",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -1076,9 +1091,14 @@
      "vu": "2026-12-27",
      "statut": "Out",
      "retour": "2026-12-30"
+    },
+    {
+     "vu": "2026-12-29",
+     "statut": "Out",
+     "retour": "2027-01-02"
     }
    ],
-   "depuis": "2026-12-27"
+   "depuis": "2026-12-29"
   },
   "P.J. Washington": {
    "equipe": "Dallas Mavericks",
@@ -1376,7 +1396,7 @@
    "equipe": "Phoenix Suns",
    "etat": "absent",
    "statut": "Out",
-   "retour": "2026-12-30",
+   "retour": "2027-01-02",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -1387,9 +1407,14 @@
      "vu": "2026-12-27",
      "statut": "Out",
      "retour": "2026-12-30"
+    },
+    {
+     "vu": "2026-12-29",
+     "statut": "Out",
+     "retour": "2027-01-02"
     }
    ],
-   "depuis": "2026-12-27"
+   "depuis": "2026-12-29"
   },
   "Isaiah Jackson": {
    "equipe": "LA Clippers",
@@ -1486,7 +1511,7 @@
    "equipe": "Cleveland Cavaliers",
    "etat": "absent",
    "statut": "Out",
-   "retour": "2026-12-31",
+   "retour": "2027-01-02",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -1497,15 +1522,20 @@
      "vu": "2026-12-27",
      "statut": "Out",
      "retour": "2026-12-31"
+    },
+    {
+     "vu": "2026-12-29",
+     "statut": "Out",
+     "retour": "2027-01-02"
     }
    ],
-   "depuis": "2026-12-27"
+   "depuis": "2026-12-29"
   },
   "Terrence Shannon Jr.": {
    "equipe": "Minnesota Timberwolves",
    "etat": "absent",
    "statut": "Out",
-   "retour": "2026-12-31",
+   "retour": "2027-01-05",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -1521,9 +1551,14 @@
      "vu": "2026-12-28",
      "statut": "Out",
      "retour": "2026-12-31"
+    },
+    {
+     "vu": "2026-12-29",
+     "statut": "Out",
+     "retour": "2027-01-05"
     }
    ],
-   "depuis": "2026-12-28"
+   "depuis": "2026-12-29"
   },
   "Leaky Black": {
    "equipe": "Sacramento Kings",
@@ -1582,7 +1617,7 @@
    "equipe": "Charlotte Hornets",
    "etat": "absent",
    "statut": "Out",
-   "retour": "2026-12-31",
+   "retour": "2027-01-07",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -1608,6 +1643,11 @@
      "vu": "2026-12-29",
      "statut": "Out",
      "retour": "2026-12-31"
+    },
+    {
+     "vu": "2026-12-29",
+     "statut": "Out",
+     "retour": "2027-01-07"
     }
    ],
    "depuis": "2026-12-29"
@@ -2819,6 +2859,20 @@
     }
    ],
    "depuis": "2026-12-29"
+  },
+  "Kristaps Porzingis": {
+   "equipe": "Washington Wizards",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2027-01-15",
+   "historique": [
+    {
+     "vu": "2026-12-29",
+     "statut": "Out",
+     "retour": "2027-01-15"
+    }
+   ],
+   "depuis": "2026-12-29"
   }
  },
  "sortis": {
@@ -3645,31 +3699,6 @@
     }
    ],
    "depuis": "2026-12-29",
-   "sorti": "2026-12-29"
-  },
-  "Kristaps Porzingis": {
-   "equipe": "Golden State Warriors",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "2027-01-06",
-   "historique": [
-    {
-     "vu": "2026-12-27",
-     "statut": "Out",
-     "retour": ""
-    },
-    {
-     "vu": "2026-12-27",
-     "statut": "Out",
-     "retour": "2027-01-02"
-    },
-    {
-     "vu": "2026-12-28",
-     "statut": "Out",
-     "retour": "2027-01-06"
-    }
-   ],
-   "depuis": "2026-12-28",
    "sorti": "2026-12-29"
   },
   "Jase Richardson": {
