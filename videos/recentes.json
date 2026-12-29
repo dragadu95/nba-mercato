@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29T18:56Z",
+ "maj": "2026-12-29T20:52Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,14 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "GEc2TdG7_9w",
+   "titre": "Résumé : FENERBAHCE- PANATHINAÏKÓS, un énorme HOLD-UP en TOUT FIN de MATCH ?",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-29T20:04:19+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=GEc2TdG7_9w"
+  },
   {
    "youtubeId": "veR4L72_mTA",
    "titre": "🇪🇸  La sérénité du groupe espagnol à quelques heures de la finale de la Coupe du monde 🏆",
@@ -264,14 +272,6 @@
     "Golden State Warriors"
    ],
    "url": "https://www.youtube.com/watch?v=j-BLtOE9cXw"
-  },
-  {
-   "youtubeId": "oMWFBirFiuM",
-   "titre": "🔥 LeBron James VS Bronny ! Un père et son fils s'affrontent pour la première fois en NBA !",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-26T08:19:41+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=oMWFBirFiuM"
   }
  ]
 }
