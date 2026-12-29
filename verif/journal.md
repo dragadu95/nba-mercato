@@ -1176,3 +1176,27 @@ vérifié jusqu'à : 2026-12-28T21:55
 
 ### Lectures refusées
 - Aucune. La page ABC News (AP) citée sous Rockets n'a pas été retrouvée par recherche ; score 119-102 à Houston déjà confirmé par AP et ESPN au passage de 10h57, lien laissé. Note : la page Basket USA Rockets ne donne pas elle-même le score.
+
+## 2026-12-29 08:45
+vérifié jusqu'à : 2026-12-29T08:05
+
+8 textes examinés (dossier Anthony Davis, Celtics-Cavaliers, Wolves-Nuggets, Suns-Warriors, Raptors-Pelicans, DeRozan, Kuminga, Barnes), environ 140 faits. Retenir : 4 lignes conformes. Absences (Irving, Washington, Lively, Gueye, Carr) : forfaits confirmés par les pages citées, laissées. Vidéos : liste vide ; diffuseurs inchangés. Consignes du chef de projet : appliquées ; aucune écartée.
+
+### À signaler au rédacteur
+- Ne pas écrire de lignes de stats ni de séries « depuis 2017-18 » absentes des pages ouvertes (Queta, Mitchell 2/10, 139 points de Miami) ; ne pas citer Eurohoops ni un score de match (132-110) absents des pages ; ne pas garder un run (12-0) ou un pourcentage non présents dans la page.
+
+### Corrections
+- Celtics-Cavaliers : retirés Queta 16 pts à 7/9, Mitchell 2/10 à 3 pts, « série de quatre victoires » de Cleveland, 139 points encaissés face à Miami, « plus longue série depuis 2017-18 » (TalkBasket dit 2008-09 : pas de chiffre), « 20h, heure de l'Est » ; Tatum 22/7 passes attribué à TalkBasket ; sources Field Level Media et Roundtable (non lues) remplacées par TalkBasket (nba.com/celtics, TalkBasket).
+- Raptors-Pelicans : retirés le 12-0 (62-54 à 74-54) et 46,7 % aux tirs (absents de TalkBasket) ; « Wire Report » retiré de l'attribution et de la source du récap (non lu) ; « trois défaites de suite » -> déplacement de trois matchs sans victoire (TalkBasket).
+- DeRozan : « 132-110 contre les Lakers » et « selon Eurohoops, quitte la salle avant la mi-temps » retirés (absents de Hoops Rumors) -> six minutes, plus bas de la saison ; sources Eurohoops et Wire Report (hors sujet) retirées.
+- Kuminga : McDaniels et Lyles « devraient récupérer des minutes » -> « figurent parmi les candidats » (Hoops Rumors).
+- Dossier Davis : « Marks juge le montage Portland-Cleveland le meilleur » -> « ESPN juge » (l'article ne l'attribue pas à Marks).
+
+### Retraits
+- Aucun texte retiré.
+
+### Confirmés
+- Celtics 134-120, 12e victoire (13e avec la Cup), 36-11, Pritchard 28 (7/12 à 3 pts), George 20/8/6/5, banc 56-26, Mazzulla (nba.com/celtics, TalkBasket) ; Wolves 113-101 à Denver, 68-49, Gobert 17/20/6, McDaniels 25, Jokic 32/7/2, 22-12, 37/95 (Wire Report, Basket USA) ; Suns 110-107, Booker 32, Williams 34, Murray 23, Bridges 21, Curry et Green absents, Richard au dos (Wire Report, Basket USA) ; Raptors 108-95, Barrett 27, Quickley 23/11, 8e défaite de suite NOP, 21 balles perdues/29 pts (TalkBasket) ; DeRozan (Amick, Charania, Durando, 37 ans, 2,45 M$, Kings, Bondy) et Kuminga (3-4 semaines, 14,3 pts, option 6,4 M$) (Hoops Rumors) ; Barnes (Wire Report) ; Davis : 24,3/11,3, 58,8 M$, option 62,8 M$, 46,6 M$, Toronto 57,8 M$, Butler 56,8 M$ (ESPN) ; Mannix, Haynes, Fischer, Deveney, Windhorst, Rollins, Philadelphie 2033 (SI, Bleacher Report, BasketballNews, Hoops Rumors).
+
+### Lectures refusées
+- Aucune. Note : écart Wire Report/Basket USA sur le 1er quart-temps de Suns-Warriors (non utilisé dans les textes) ; page ESPN du dossier lue (28 décembre) ; recherches avec filtre de domaine rejetées : aucune.
