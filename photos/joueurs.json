@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-28",
+ "maj": "2026-12-29",
  "source": "Wikimedia Commons (photos d'action) et photo principale des fiches Wikidata (portraits), licences CC0, domaine public, CC BY et CC BY-SA uniquement",
  "joueurs": {
   "AJ Dybantsa": {
@@ -1436,7 +1436,7 @@
   },
   "Baba Miller": {
    "aucune": true,
-   "verifie": "2026-12-22",
+   "verifie": "2026-12-29",
    "portrait": null,
    "pv": 3
   },
@@ -1877,6 +1877,12 @@
   "Brandon Miller": {
    "aucune": true,
    "verifie": "2026-12-24",
+   "portrait": null,
+   "pv": 3
+  },
+  "Brandon Williams": {
+   "aucune": true,
+   "verifie": "2026-12-29",
    "portrait": null,
    "pv": 3
   },
@@ -2529,7 +2535,7 @@
   },
   "Cedric Coward": {
    "aucune": true,
-   "verifie": "2026-12-22",
+   "verifie": "2026-12-29",
    "portrait": null,
    "pv": 3
   },
@@ -3887,7 +3893,7 @@
   },
   "Dereck Lively II": {
    "aucune": true,
-   "verifie": "2026-12-22",
+   "verifie": "2026-12-29",
    "portrait": null,
    "pv": 3
   },
@@ -6250,7 +6256,7 @@
   },
   "Isaiah Evans": {
    "aucune": true,
-   "verifie": "2026-12-22",
+   "verifie": "2026-12-29",
    "portrait": null,
    "pv": 3
   },
@@ -9048,7 +9054,8 @@
   },
   "Julius Randle": {
    "aucune": true,
-   "verifie": "2026-12-22",
+   "verifie": "2026-12-29",
+   "ne": "1994-11-29",
    "portrait": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Julius-Randle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "lien": "https://commons.wikimedia.org/wiki/File:Julius-Randle.jpg",
@@ -9062,8 +9069,7 @@
     "credit": "Photo : Acdixon, CC0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
-   "pv": 3,
-   "ne": "1994-11-29"
+   "pv": 3
   },
   "Karim Lopez": {
    "aucune": true,
@@ -11094,7 +11100,7 @@
   },
   "Maliq Brown": {
    "aucune": true,
-   "verifie": "2026-12-22",
+   "verifie": "2026-12-29",
    "portrait": null,
    "pv": 3
   },
@@ -13223,7 +13229,8 @@
   },
   "P.J. Washington": {
    "aucune": true,
-   "verifie": "2026-12-22",
+   "verifie": "2026-12-29",
+   "ne": "1998-08-23",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/20170329_MCDAAG_P._J._Washington_Jr._listens_to_Kevin_Knox_II.jpg/500px-20170329_MCDAAG_P._J._Washington_Jr._listens_to_Kevin_Knox_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:20170329_MCDAAG_P._J._Washington_Jr._listens_to_Kevin_Knox_II.jpg",
@@ -13237,8 +13244,7 @@
     "credit": "Photo : TonyTheTiger, CC BY-SA 4.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
-   "pv": 3,
-   "ne": "1998-08-23"
+   "pv": 3
   },
   "Pacôme Dadiet": {
    "aucune": true,
@@ -13555,7 +13561,7 @@
   },
   "Quinten Post": {
    "aucune": true,
-   "verifie": "2026-12-22",
+   "verifie": "2026-12-29",
    "portrait": null,
    "pv": 3
   },
@@ -14256,7 +14262,8 @@
   },
   "Ryan Rollins": {
    "aucune": true,
-   "verifie": "2026-12-22",
+   "verifie": "2026-12-29",
+   "ne": "2002-07-03",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Ryan_Rollins%2C_Toledo_Rockets_MBB%2C_February_2022.jpg/500px-Ryan_Rollins%2C_Toledo_Rockets_MBB%2C_February_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Ryan_Rollins,_Toledo_Rockets_MBB,_February_2022.jpg",
@@ -14270,8 +14277,7 @@
     "credit": "Photo : MrJacon000, CC BY-SA 4.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
-   "pv": 3,
-   "ne": "2002-07-03"
+   "pv": 3
   },
   "Sam Hauser": {
    "aucune": true,
