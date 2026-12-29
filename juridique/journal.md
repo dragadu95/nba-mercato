@@ -1094,3 +1094,18 @@ Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier
 - Pages non ouvertes : sources d'origine The Athletic (Amick), Sports Illustrated, Bleacher Report, BasketballNews, Wire Report, Hoops Rumors (Kuminga).
 - Hors droit, pour le vérificateur : DeRozan, « six minutes jouées contre les Lakers » absent de la page Hoops Rumors lue (attribué à Hoops Rumors dans le texte) ; Celtics-Cavaliers, le 36-11 est une séquence de jeu (site des Celtics), absent de TalkBasket ; les détails Sabonis-Randle-Markkanen du dossier ne viennent pas de l'article ESPN (autres sources citées).
 Consignes du chef de projet appliquées : comparaison des fiches payantes/insiders puis de match, suivi des reprises (0), au plus 1 citation par brève, photos (rien de nouveau), anonymat, marque Pick & Scroll. Aucune écartée.
+
+## 2026-12-29 22:39 (Paris)
+relu jusqu'à : 2026-12-29T22:02
+Passage programmé. Artifact lu à la version 1798579515-d41b (identique au data.json du dépôt, sha256 égal ; pas de republication). Dépôt réaligné sur origin/main (historique réécrit en amont : pull impossible, reset sur la version distante, aucune modification locale perdue).
+9 textes relus (grand format Davis-Green ; fiches Davis-Warriors/Charania, DeRozan, Lillard, McCollum, échos d'Amick Gordon-Jones-Brooks, Magic Black-Suggs, Hornets-Magic, Raptors Murray-Boyles), plus quand, retenir, absences, 2 vidéos (yBiQJdLJvrA et mb8yEeUEuKs, chaîne NBA Extra - beIN SPORTS France, présentes dans videos/recentes.json issu du flux officiel ; oEmbed non rouvert) et veille/file.json (aucune phrase recopiée, cote, source ni sujet interdit).
+- Reprises corrigées ce passage : 0. Citations : grand format 1 (« That's been the discourse forever, man », 6 mots, Green via ESPN) ; DeRozan 1 (« Not all things work out », 5 mots, Adelman via Denver Post) ; autres textes 0 : conformes. Pages ouvertes et comparées : ESPN (Davis, gratuit ; plan différent : notre grand format suit 5 sections propres, ESPN a un chapeau et 2 intertitres), Hoops Rumors (DeRozan, Amick), Basket USA (Murray-Boyles), NBA.com (Lillard). Aucune phrase calquée ; rumeurs attribuées et au conditionnel ; Porzingis et Lillard : aucun détail de santé au-delà de l'officiel (absence, rapport de blessures « mollet droit », feu vert du panel de la ligue) ; aucune affaire judiciaire, vie privée ni cote (le mot « pari » du grand format est une image sportive).
+### Corrections (data.json)
+Aucune. Retraits : aucun. Vidéos retirées : aucune.
+### Blocage
+Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier, Lillard maintenus).
+### À signaler au chef de projet
+- consignes.md et veille/file.json : rien de juridique.
+- Pages non ouvertes : The Athletic (Amick), Denver Post (Adelman), ESPN Curry/Wizards, TSN, BeBasket, Bleacher Report.
+- Hors droit, pour le vérificateur : grand format, « deuxième plus mauvais bilan de l'Est » pour Washington et « rupture du tendon rotulien en mars » absents de la page ESPN lue (dire d'autres pages ?), Curry « contusion au genou droit » seulement dans un bandeau ESPN ; Raptors, les chiffres de décembre (14 points, 6,9 rebonds, 3,3 passes en 9 matchs) sont rattachés par Basket USA à la comparaison avec Scottie Barnes : à vérifier ; Lillard, NBA.com dit « tightness » au mollet droit et un match à 22h ET.
+Consignes du chef de projet appliquées : comparaison des fiches payantes/insiders puis de match, suivi des reprises (0), au plus 1 citation par brève, photos (rien de nouveau), anonymat, marque Pick & Scroll. Aucune écartée.
