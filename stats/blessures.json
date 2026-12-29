@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29T21:00",
+ "maj": "2026-12-29T22:07",
  "source": "BALLDONTLIE",
  "joueurs": {
   "Henri Veesaar": {
@@ -693,30 +693,6 @@
    ],
    "depuis": "2026-12-27"
   },
-  "Damian Lillard": {
-   "equipe": "Portland Trail Blazers",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "2026-12-29",
-   "historique": [
-    {
-     "vu": "2026-12-27",
-     "statut": "Out",
-     "retour": ""
-    },
-    {
-     "vu": "2026-12-27",
-     "statut": "Out",
-     "retour": "2027-01-02"
-    },
-    {
-     "vu": "2026-12-29",
-     "statut": "Questionable",
-     "retour": "2026-12-29"
-    }
-   ],
-   "depuis": "2026-12-29"
-  },
   "Myles Turner": {
    "equipe": "Milwaukee Bucks",
    "etat": "absent",
@@ -1332,8 +1308,8 @@
   },
   "Jalen Duren": {
    "equipe": "Detroit Pistons",
-   "etat": "absent",
-   "statut": "Out",
+   "etat": "incertain",
+   "statut": "Questionable",
    "retour": "2026-12-30",
    "historique": [
     {
@@ -1345,9 +1321,14 @@
      "vu": "2026-12-27",
      "statut": "Out",
      "retour": "2026-12-30"
+    },
+    {
+     "vu": "2026-12-29",
+     "statut": "Questionable",
+     "retour": "2026-12-30"
     }
    ],
-   "depuis": "2026-12-27"
+   "depuis": "2026-12-29"
   },
   "Jaylin Williams": {
    "equipe": "Oklahoma City Thunder",
@@ -2134,7 +2115,7 @@
   "Tolu Smith": {
    "equipe": "Detroit Pistons",
    "etat": "incertain",
-   "statut": "Day-To-Day",
+   "statut": "Questionable",
    "retour": "2026-12-30",
    "historique": [
     {
@@ -2156,9 +2137,14 @@
      "vu": "2026-12-28",
      "statut": "Day-To-Day",
      "retour": "2026-12-30"
+    },
+    {
+     "vu": "2026-12-29",
+     "statut": "Questionable",
+     "retour": "2026-12-30"
     }
    ],
-   "depuis": "2026-12-28"
+   "depuis": "2026-12-29"
   },
   "Corey Kispert": {
    "equipe": "Atlanta Hawks",
@@ -2796,13 +2782,18 @@
   },
   "Jaylen Brown": {
    "equipe": "Philadelphia 76ers",
-   "etat": "incertain",
-   "statut": "Questionable",
+   "etat": "absent",
+   "statut": "Out",
    "retour": "2026-12-30",
    "historique": [
     {
      "vu": "2026-12-29",
      "statut": "Questionable",
+     "retour": "2026-12-30"
+    },
+    {
+     "vu": "2026-12-29",
+     "statut": "Out",
      "retour": "2026-12-30"
     }
    ],
@@ -2870,6 +2861,62 @@
      "vu": "2026-12-29",
      "statut": "Out",
      "retour": "2027-01-15"
+    }
+   ],
+   "depuis": "2026-12-29"
+  },
+  "Tari Eason": {
+   "equipe": "Houston Rockets",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "2026-12-29",
+   "historique": [
+    {
+     "vu": "2026-12-29",
+     "statut": "Questionable",
+     "retour": "2026-12-29"
+    }
+   ],
+   "depuis": "2026-12-29"
+  },
+  "Ugonna Onyenso": {
+   "equipe": "Detroit Pistons",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-29",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-29"
+  },
+  "Branden Carlson": {
+   "equipe": "Portland Trail Blazers",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-29",
+     "statut": "Questionable",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-29"
+  },
+  "Jayson Kent": {
+   "equipe": "Portland Trail Blazers",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-29",
+     "statut": "Questionable",
+     "retour": ""
     }
    ],
    "depuis": "2026-12-29"
@@ -3113,21 +3160,6 @@
   },
   "Rocco Zikarsky": {
    "equipe": "Minnesota Timberwolves",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-27",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-27",
-   "sorti": "2026-12-28"
-  },
-  "Ugonna Onyenso": {
-   "equipe": "Detroit Pistons",
    "etat": "absent",
    "statut": "Out",
    "retour": "",
@@ -3724,6 +3756,31 @@
     }
    ],
    "depuis": "2026-12-28",
+   "sorti": "2026-12-29"
+  },
+  "Damian Lillard": {
+   "equipe": "Portland Trail Blazers",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "2026-12-29",
+   "historique": [
+    {
+     "vu": "2026-12-27",
+     "statut": "Out",
+     "retour": ""
+    },
+    {
+     "vu": "2026-12-27",
+     "statut": "Out",
+     "retour": "2027-01-02"
+    },
+    {
+     "vu": "2026-12-29",
+     "statut": "Questionable",
+     "retour": "2026-12-29"
+    }
+   ],
+   "depuis": "2026-12-29",
    "sorti": "2026-12-29"
   }
  }
