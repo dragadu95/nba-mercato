@@ -1079,3 +1079,18 @@ Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier
 - Pages non lues : YouTube Vs7OlAHqfho (limite de débit), The Stein Line et The Philly Voice (sources d'origine, comparaison faite sur Hoops Rumors).
 - Hors droit, pour le vérificateur : Markkanen, formulation du contrat (49,8 M$ puis 53,5 M$) et motif du scepticisme de Stein (la page parle des blessures et de la baisse de production) à recouper ; Hart, le chiffre 22,3 M$ et l'âge viennent d'ESPN et non de Basket USA ; Rockets, score 119-102 absent de la page Basket USA (donné par l'AP).
 Consignes du chef de projet appliquées : comparaison des fiches payantes/insiders puis de match, suivi des reprises, au plus 1 citation par brève, photos (rien de nouveau), anonymat, marque Pick & Scroll. Aucune écartée.
+
+## 2026-12-29 08:50 (Paris)
+relu jusqu'à : 2026-12-29T08:05
+Passage programmé. Artifact lu à la version 1798529129-8043 (identique au data.json du dépôt, pas de republication à faire). Dépôt à jour (pull réussi).
+8 textes relus (grand format Anthony Davis ; Celtics-Cavaliers, Wolves-Nuggets, Suns-Warriors, Raptors-Pelicans, DeRozan, Kuminga, Barnes), plus quand, retenir, vidéos (liste vide : rien à contrôler), photos (6 Unsplash, crédits présents) et veille/file.json (34 pistes, rien de recopié, aucune cote, source ni sujet interdit).
+- Reprises corrigées ce passage : 0. Citations : 1 par texte (« Washington needs to trade him », 5 mots, Tim MacMahon/ESPN ; « You're Paul George, go do your thing », 7 mots, Mazzulla, site des Celtics) : conformes. Pages ouvertes et comparées : ESPN (guide Davis, gratuit ; plan thématique différent du nôtre), Basket USA (Gobert, Booker), Hoops Rumors (DeRozan), TalkBasket et site des Celtics (Celtics-Cavaliers). Aucune phrase calquée, plans propres ; rumeurs attribuées et au conditionnel ; blessures au vocabulaire sportif ; aucune affaire judiciaire, vie privée ni cote.
+### Corrections (data.json)
+Aucune. Retraits : aucun. Vidéos retirées : aucune.
+### Blocage
+Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier, Lillard maintenus).
+### À signaler au chef de projet
+- consignes.md et veille/file.json : rien de juridique.
+- Pages non ouvertes : sources d'origine The Athletic (Amick), Sports Illustrated, Bleacher Report, BasketballNews, Wire Report, Hoops Rumors (Kuminga).
+- Hors droit, pour le vérificateur : DeRozan, « six minutes jouées contre les Lakers » absent de la page Hoops Rumors lue (attribué à Hoops Rumors dans le texte) ; Celtics-Cavaliers, le 36-11 est une séquence de jeu (site des Celtics), absent de TalkBasket ; les détails Sabonis-Randle-Markkanen du dossier ne viennent pas de l'article ESPN (autres sources citées).
+Consignes du chef de projet appliquées : comparaison des fiches payantes/insiders puis de match, suivi des reprises (0), au plus 1 citation par brève, photos (rien de nouveau), anonymat, marque Pick & Scroll. Aucune écartée.
