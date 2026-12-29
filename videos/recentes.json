@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29T14:01Z",
+ "maj": "2026-12-29T18:56Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,32 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "veR4L72_mTA",
+   "titre": "🇪🇸  La sérénité du groupe espagnol à quelques heures de la finale de la Coupe du monde 🏆",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-29T17:40:52+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=veR4L72_mTA"
+  },
+  {
+   "youtubeId": "KNrBhv9fXHY",
+   "titre": "REPLAY - NBA Extra (29/12) : GOBZILLA est de RETOUR !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-29T14:43:55+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=KNrBhv9fXHY"
+  },
+  {
+   "youtubeId": "LToVFcC_4iA",
+   "titre": "🇫🇷 MONSIEUR RUDY GOBERT EN MODE PATRON FACE AUX NUGGETS ! 👀💪",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-29T14:26:40+00:00",
+   "equipes": [
+    "Denver Nuggets"
+   ],
+   "url": "https://www.youtube.com/watch?v=LToVFcC_4iA"
+  },
   {
    "youtubeId": "OmkWbjgXZyw",
    "titre": "🤯🔥 Le petit pont incroyable de Mitchell sur Tatum !",
@@ -210,16 +236,6 @@
    "url": "https://www.youtube.com/watch?v=ERo9Vi9Xi6Q"
   },
   {
-   "youtubeId": "XQwv4aChD6c",
-   "titre": "🔥 Alex Sarr s’est régalé face aux Blazers !",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-27T09:27:36+00:00",
-   "equipes": [
-    "Portland Trail Blazers"
-   ],
-   "url": "https://www.youtube.com/watch?v=XQwv4aChD6c"
-  },
-  {
    "youtubeId": "l-ba5kZmlus",
    "titre": "Résumé : HORNETS @ HAWKS, Charlotte veut confirmer sa grande forme !",
    "chaine": "NBA Extra - beIN SPORTS France",
@@ -229,14 +245,6 @@
     "Charlotte Hornets"
    ],
    "url": "https://www.youtube.com/watch?v=l-ba5kZmlus"
-  },
-  {
-   "youtubeId": "U3hNJ-gAzGk",
-   "titre": "🗣️ « J’ai ouvert un Instagram, j’ai vu ma tête avec marqué “57e position de la Draft”. » 🏀",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-26T17:05:43+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=U3hNJ-gAzGk"
   },
   {
    "youtubeId": "zsSSmoH8bR0",
@@ -264,17 +272,6 @@
    "publie": "2026-12-26T08:19:41+00:00",
    "equipes": [],
    "url": "https://www.youtube.com/watch?v=oMWFBirFiuM"
-  },
-  {
-   "youtubeId": "0kXz3lZFG1A",
-   "titre": "Résumé : THUNDER @ TIMBERWOLVES, SGA en feu, DIVINCENZO de retour !",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-26T08:17:38+00:00",
-   "equipes": [
-    "Minnesota Timberwolves",
-    "Oklahoma City Thunder"
-   ],
-   "url": "https://www.youtube.com/watch?v=0kXz3lZFG1A"
   }
  ]
 }
