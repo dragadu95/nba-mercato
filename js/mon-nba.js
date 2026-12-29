@@ -138,7 +138,7 @@ function monPage(){const el=$("vMon");if(!el)return;monVus=new Set();const G=mon
   <h3 class="msec">Ce qui m'intéresse</h3><div class="mchips">${cats.map(([c,t])=>`<button type="button" class="mchip${MON.cats.includes(c)?" on":""}" data-mc="${c}" aria-pressed="${MON.cats.includes(c)}">${t}</button>`).join("")}</div>
   ${on?'<button type="button" class="mrst" data-mreset>Tout effacer</button>':""}</details>`;
   h+='<div class="pg-raz"><p>Le site se souvient, sur cet appareil seulement, de ce que tu as consulté.</p><button type="button" class="mrst" data-pgraz>Effacer mon historique de consultation</button></div></div>';
-  el.innerHTML=h;monFiltre();
+  el.innerHTML=h;monFiltre();if(window.CUM)el.insertAdjacentHTML("beforeend",CUM.historique());
   {const n=Object.keys(scEtat().obs).length;if(n){if(FEUok)scSuivre();const ev=scVoile()?[]:scEvolutions().slice(0,3);el.insertAdjacentHTML("beforeend",`<div class="wrap sc"><button type="button" class="dp-ligne" data-scvue="coll" data-sconglet="observes"><span><b>NBA Scout</b><small>${n} joueur${n>1?"s":""} sous observation</small></span><span aria-hidden="true">›</span></button>${ev.length?scListeEv(ev):""}</div>`)}}}
 function monFiltre(){const q=nrm(monQ||"");document.querySelectorAll("#vMon [data-mnom]").forEach(e=>e.hidden=!!q&&!e.dataset.mnom.includes(q))}
 function monOnglet(t){monTab=t;monPlus=0;monKeep();const b=document.querySelector("#vMon .mntabs");if(b){const p=document.querySelector("#vMon .mnpan"),haut=b.offsetHeight+($("vMon").ownerDocument.querySelector(".mast")||{}).offsetHeight;if(p&&p.getBoundingClientRect().top<haut-4)scrollBy(0,p.getBoundingClientRect().top-haut)}}
