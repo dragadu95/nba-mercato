@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29T16:17",
+ "maj": "2026-12-29T16:50",
  "source": "BALLDONTLIE",
  "joueurs": {
   "Henri Veesaar": {
@@ -811,7 +811,7 @@
    "equipe": "Toronto Raptors",
    "etat": "absent",
    "statut": "Out",
-   "retour": "2026-12-30",
+   "retour": "2027-01-05",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -822,9 +822,14 @@
      "vu": "2026-12-27",
      "statut": "Out",
      "retour": "2026-12-30"
+    },
+    {
+     "vu": "2026-12-29",
+     "statut": "Out",
+     "retour": "2027-01-05"
     }
    ],
-   "depuis": "2026-12-27"
+   "depuis": "2026-12-29"
   },
   "Ty Jerome": {
    "equipe": "Memphis Grizzlies",
@@ -1893,8 +1898,8 @@
   },
   "Jaylen Clark": {
    "equipe": "Minnesota Timberwolves",
-   "etat": "absent",
-   "statut": "Out",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
    "retour": "2026-12-31",
    "historique": [
     {
@@ -1921,9 +1926,14 @@
      "vu": "2026-12-28",
      "statut": "Out",
      "retour": "2026-12-31"
+    },
+    {
+     "vu": "2026-12-29",
+     "statut": "Day-To-Day",
+     "retour": "2026-12-31"
     }
    ],
-   "depuis": "2026-12-28"
+   "depuis": "2026-12-29"
   },
   "Kyle Kuzma": {
    "equipe": "Milwaukee Bucks",
@@ -2337,45 +2347,60 @@
   },
   "Stephen Curry": {
    "equipe": "Golden State Warriors",
-   "etat": "absent",
-   "statut": "Out",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
    "retour": "2026-12-30",
    "historique": [
     {
      "vu": "2026-12-28",
      "statut": "Out",
      "retour": "2026-12-30"
+    },
+    {
+     "vu": "2026-12-29",
+     "statut": "Day-To-Day",
+     "retour": "2026-12-30"
     }
    ],
-   "depuis": "2026-12-28"
+   "depuis": "2026-12-29"
   },
   "Al Horford": {
    "equipe": "Golden State Warriors",
-   "etat": "absent",
-   "statut": "Out",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
    "retour": "2026-12-30",
    "historique": [
     {
      "vu": "2026-12-28",
      "statut": "Out",
      "retour": "2026-12-30"
+    },
+    {
+     "vu": "2026-12-29",
+     "statut": "Day-To-Day",
+     "retour": "2026-12-30"
     }
    ],
-   "depuis": "2026-12-28"
+   "depuis": "2026-12-29"
   },
   "Draymond Green": {
    "equipe": "Golden State Warriors",
-   "etat": "absent",
-   "statut": "Out",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
    "retour": "2026-12-30",
    "historique": [
     {
      "vu": "2026-12-28",
      "statut": "Out",
      "retour": "2026-12-30"
+    },
+    {
+     "vu": "2026-12-29",
+     "statut": "Day-To-Day",
+     "retour": "2026-12-30"
     }
    ],
-   "depuis": "2026-12-28"
+   "depuis": "2026-12-29"
   },
   "Tyler Nickel": {
    "equipe": "New York Knicks",
@@ -2692,13 +2717,18 @@
   },
   "Will Richard": {
    "equipe": "Golden State Warriors",
-   "etat": "absent",
-   "statut": "Out",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
    "retour": "2026-12-30",
    "historique": [
     {
      "vu": "2026-12-29",
      "statut": "Out",
+     "retour": "2026-12-30"
+    },
+    {
+     "vu": "2026-12-29",
+     "statut": "Day-To-Day",
      "retour": "2026-12-30"
     }
    ],
