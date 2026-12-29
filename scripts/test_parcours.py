@@ -1120,6 +1120,28 @@ async def fiabilite(nav):
         vu("tard" in b["ids"] and [i for i in b["ids"] if i != "tard"] == a["ids"] and b["done"] == a["done"] and b["ratt"] == a["ratt"], f"actualisation : ordre, états ou période modifiés {a['ids']} / {b['ids']}")
         vu(all(b["secs"][i] == a["secs"][i] for i in a["ids"]), "durées modifiées à la reprise")
         vu(not s.erreurs, f"tardif : {s.erreurs[:2]}")
+    # dernière nuit : rien de la veille ni de l'avant-veille, sauf ce qui est arrivé depuis
+    vieux = art("vieux", ["blessures"], "Saison terminée pour un pivot du Magic", "Annonce du club.", [], ["Orlando Magic"], {}, une=True, date=J(2), ajouteLe=J(2) + "T20:00")
+    veille = art("veille", ["blessures"], "Rupture confirmée pour un ailier du Jazz", "Annonce du club.", [], ["Utah Jazz"], {}, une=True, date=NUIT, ajouteLe=NUIT + "T21:00")
+    arrive = art("arrive", ["blessures"], "Forfait pour la saison d'un arrière des Bulls", "Annonce du club.", [], ["Chicago Bulls"], {}, une=True, date=NUIT, ajouteLe=J(0) + "T08:00")
+    for m in (5, 30):
+        async with Site(nav, fichiers(donnees(D["articles"] + [vieux, veille, arrive]), plein), stockage=dict(neutre, **{"nba:catchup": etat(min=m)})) as s:
+            await lance(s)
+            ids = (await lit(s))["run"]["ids"]
+            vu("arrive" in ids and "off" in ids, f"dernière nuit ({m} min) : frais manquant {ids}")
+            vu(all(ids.index(x) > max(ids.index("arrive"), ids.index("off")) for x in ("vieux", "veille") if x in ids), f"contenus d'avant la nuit placés avant le frais : {ids}")
+            await s.pg.click('#cu [data-cu="plan"]')
+            t = (await s.pg.inner_text("#cu")).lower()
+            vu("daily pick" in t and ("veille" not in ids or "des jours précédents" in t), f"complément non signalé ({m} min) : {t[:400]}")
+            vu(not s.erreurs, f"fenêtre : {s.erreurs[:2]}")
+    # complément : ce qui a été proposé un jour précédent ne revient pas
+    passe = json.loads(etat(min=30))
+    passe["prop"] = {"veille": J(2)}
+    async with Site(nav, fichiers(donnees(D["articles"] + [vieux, veille, arrive]), plein), stockage=dict(neutre, **{"nba:catchup": json.dumps(passe)})) as s:
+        await lance(s)
+        ids = (await lit(s))["run"]["ids"]
+        vu("veille" not in ids and "vieux" in ids, f"complément : contenu déjà proposé resservi, ou neuf oublié {ids}")
+        vu(not s.erreurs, f"complément : {s.erreurs[:2]}")
     # tout revoir : mêmes contenus depuis le premier, rien d'effacé, « déjà vu » signalé
     async with Site(nav, fichiers(D, plein), stockage=dict(neutre, **{"nba:catchup": etat(min=5)})) as s:
         await lance(s)
@@ -1887,7 +1909,7 @@ async def reco(nav):
         if m == 2:
             vu("flash" in ids, f"express : « La nuit en bref » absente {ids}")
             secondaires = [i for i in ids if i in ("n7", "n8", "n1", "n3")]
-            vu(not secondaires, f"express : informations secondaires {secondaires}")
+            vu(all(ids.index(i) > max(ids.index("flash"), ids.index("off") if "off" in ids else 0) for i in secondaires), f"express : informations secondaires avant l’essentiel {ids}")
         else:
             vu(any(i.startswith(("m-" + NUIT, "v-" + NUIT)) and i.endswith(st["calendrier"]["jours"][NUIT][k]["dom"]) for k in (0, 5) for i in ids),
                f"{m} min : aucun grand match de la nuit")
@@ -1914,7 +1936,8 @@ async def reco(nav):
     merc, _, _, _ = await programme(5, h=hist("mercato", 3, 6))
     nb = lambda r, L: len([i for i in r["ids"] if i in L])
     blessures, mercato = ("n4", "n5", "n6"), ("n0", "n1", "n2", "n3")
-    vu(bless["ids"] != merc["ids"] and nb(bless, blessures) > nb(merc, blessures), f"deux profils, même programme : {bless['ids']} / {merc['ids']}")
+    place = lambda r: sum(r["ids"].index(i) for i in blessures if i in r["ids"])   # plus petit = plus tôt dans le programme
+    vu(bless["ids"] != merc["ids"] and nb(bless, blessures) >= nb(merc, blessures) and place(bless) < place(merc), f"deux profils, même programme : {bless['ids']} / {merc['ids']}")
     vu("off" in bless["ids"], "habitude : l'annonce officielle est évincée")
 
     # Safe Zone : les raisons ne disent rien du résultat
