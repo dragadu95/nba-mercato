@@ -2256,8 +2256,10 @@ async def emission(nav):
     t = await va(s, "ripple") or ""
     vu("s’arrête" in t and "Aucune projection" in t, f"ripple : {t[:300]}")
     t = await va(s, "cinq") or ""
-    bas = t.lower()
-    vu(bas.count("fiche joueur") == 5 and "arrière" in bas and "ailier" in bas and "pivot" in bas, f"cinq : {t[:400]}")
+    noms_ = await s.pg.locator("#cu .cum-pion").evaluate_all("L=>L.map(b=>b.getAttribute('aria-label'))")
+    vu(len(noms_) == 5 and all(sum(f", {p}, " in n for n in noms_) == k for p, k in (("Arrière", 2), ("Ailier", 2), ("Pivot", 1))), f"cinq : {noms_}")
+    hors = await s.pg.evaluate("(()=>{const t=document.querySelector('#cu .cum-terrain').getBoundingClientRect();return[...document.querySelectorAll('#cu .cum-pion')].filter(b=>{const r=b.getBoundingClientRect();return r.left<t.left-1||r.right>t.right+1||r.top<t.top-1||r.bottom>t.bottom+1}).length})()")
+    vu(hors == 0, f"cinq : {hors} joueur(s) hors du terrain")
     t = await va(s, "pulse") or ""
     vu("victoires sur 10" in t and "avant :" in t, f"pulse : {t[:300]}")
     t = await va(s, "spotlight") or ""

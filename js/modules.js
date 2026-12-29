@@ -10,7 +10,8 @@ const fr=v=>v==null?"–":String(Math.round(v*10)/10).replace(".",",");
 const pl=(n,un,des)=>n+" "+(n>1?des:un);
 const hache=s=>{let h=2166136261;for(const c of s)h=Math.imul(h^c.charCodeAt(0),16777619);return h>>>0};
 const fiche=n=>`<button type="button" class="cu-fiche" data-cu="fiche" data-v="${esc(n)}">Fiche joueur →</button>`;
-const photo=(n,cl)=>{const p=sur(()=>portraitOf(n));return p?`<img class="${cl}" src="${esc(vign(p.url,250))}" alt="" loading="lazy" onerror="this.remove()">`:`<span class="${cl} cum-ini" aria-hidden="true">${esc(n.split(" ").map(w=>w[0]).slice(0,2).join(""))}</span>`};
+const initiales=n=>n.split(" ").map(w=>w[0]).slice(0,2).join("");
+const photo=(n,cl)=>{const p=sur(()=>portraitOf(n));return p?`<img class="${cl}" src="${esc(vign(p.url,250))}" alt="" data-i="${esc(initiales(n))}" onerror="const s=document.createElement('span');s.className=this.className+' cum-ini';s.textContent=this.dataset.i;this.replaceWith(s)">`:`<span class="${cl} cum-ini" aria-hidden="true">${esc(initiales(n))}</span>`};
 const credit=n=>{const p=sur(()=>portraitOf(n));return p&&p.credit?`<a href="${esc(okUrl(p.lien))}" target="_blank" rel="noopener">${esc(n)} : ${esc(p.credit)}</a>`:""};
 
 /* ---- les résultats de la saison, équipe par équipe, jusqu'à la nuit d incluse ---- */
@@ -112,6 +113,11 @@ function mystere(d){const reg=[];const idx=sur(()=>scIndex().j)||{};
   const choix=[p,a,b].sort((x,y)=>hache(d+x.n)-hache(d+y.n)).map(x=>x.n);
   return{p,choix}}
 
+/* le demi-terrain : panier en haut, le pivot dessous, les ailiers sur les côtés, les arrières derrière la ligne à trois points */
+const nomFamille=n=>{const M=n.split(" "),suf=/^(jr|sr|ii|iii|iv|v)\.?$/i;let k=M.length-1;while(k>1&&suf.test(M[k]))k--;return M.slice(k).join(" ")};
+const PLACES=[[27,77],[73,77],[18,44],[82,44],[50,20]]; /* dans l'ordre de CINQ */
+function terrain(L){return`<div class="cum-terrain"><svg viewBox="0 0 100 120" preserveAspectRatio="none" aria-hidden="true"><path d="M3 2H97V118H3Z M33 2V47H67V2 M7 2V22C7 92 93 92 93 22V2 M43 8H57 M33 118a17 17 0 0 1 34 0"/><circle cx="50" cy="47" r="17"/><circle cx="50" cy="12" r="3"/></svg>${L.map((p,n)=>{const j=p.m.j;return`<button type="button" class="cum-pion" data-cu="fiche" data-v="${esc(p.n)}" aria-label="${esc(p.n+", "+p.poste+", "+ligne_(j)+". Ouvrir la fiche")}" style="left:${PLACES[n][0]}%;top:${PLACES[n][1]}%;--a:${(COL[p.eq]||["#ff5a1f"])[0]}"><span class="cum-tetes">${photo(p.n,"cum-med")}<em>${j.pts}</em></span><b>${esc(nomFamille(p.n))}</b><small>${esc([nb(j.trb)==null?"":j.trb+" reb",nb(j.ast)==null?"":j.ast+" pd"].filter(Boolean).join(" · "))}</small></button>`}).join("")}</div>`}
+
 /* ---- les cartes du programme ---- */
 const FAITS={2:0,5:2,15:3,30:5};
 function candidats(m,N,favT){if(m<5||!N.length||!CAL)return[];const fin=N[N.length-1],out=[],carte=(mod,sec,d)=>out.push({id:"mod-"+mod+"-"+N[0]+"_"+fin,type:"mod",mod,nuit:fin,N,sec,d,grp:NOMS[mod]});
@@ -137,7 +143,7 @@ function corps(i,cache){const k=`<p class="cu-k">${NOMS[i.mod]}</p>`;
   if(cache)return k+`<h2>${ligne(i,true)[1]}</h2><p>Cette carte révèle des résultats. Ta Safe Zone la garde masquée tant que tu ne l’as pas demandée.</p><button type="button" class="cu-rev" data-cu="reveal" data-v="${esc(i.id)}">Afficher la carte</button>`;
   if(i.mod=="ripple")return k+`<h2>Ce que ça change</h2>${i.d.map(x=>`<div class="cu-perf" style="--a:${(COL[x.t]||["#ff5a1f"])[0]}">${ecu(x.t,40)}<div style="flex:1"><b>${esc(x.txt)}</b><p class="cu-s" style="margin:3px 0 0">${esc(x.fait)}</p></div></div>`).join("")}<p class="cu-s">Uniquement des faits constatés, calculés sur les scores de la saison. Aucune projection.</p>`;
   if(i.mod=="pulse")return k+`<h2>La forme des équipes</h2>${i.d.map(x=>`<div class="cu-perf" style="--a:${(COL[x.t]||["#ff5a1f"])[0]}">${ecu(x.t,40)}<div style="flex:1"><i class="cu-cat">${esc(x.titre)}</i><b>${esc(shortT(x.t))} : ${pl(x.v,"victoire","victoires")} sur 10</b><p class="cu-s" style="margin:3px 0 0">Écart moyen ${x.ec>0?"+":""}${fr(x.ec)} pts · avant : ${x.vp} sur 10</p></div></div>`).join("")}<p class="cu-s">10 derniers matchs de chaque équipe, comparés aux 10 précédents.</p>`;
-  if(i.mod=="cinq")return k+`<h2>Le meilleur par poste</h2><p class="cu-s">${esc(nightLabel(i.nuit))}</p>${i.d.map(p=>`<div class="cum-cand" style="--a:${(COL[p.eq]||["#ff5a1f"])[0]}">${photo(p.n,"cum-ph")}<div style="flex:1"><i class="cu-cat">${p.poste}</i><b>${esc(p.n)}</b> <span class="cu-s">${esc(shortT(p.eq))}</span><p class="cum-l">${esc(ligne_(p.m.j))}</p>${fiche(p.n)}</div></div>`).join("")}<p class="cu-s">${FORMULE}</p><p class="cu-s">${i.d.map(p=>credit(p.n)).filter(Boolean).join(" · ")}</p>`;
+  if(i.mod=="cinq")return k+`<h2>Le meilleur par poste</h2><p class="cu-s">${esc(nightLabel(i.nuit))}</p>${terrain(i.d)}<p class="cu-s">Touche un joueur pour ouvrir sa fiche.</p><p class="cu-s">${FORMULE}</p><p class="cu-s">${i.d.map(p=>credit(p.n)).filter(Boolean).join(" · ")}</p>`;
   if(i.mod=="spotlight"){const s=i.d,j=s.m.j,L=[["Points",j.pts,s.h.pts],["Rebonds",j.trb,s.h.trb],["Passes",j.ast,s.h.ast],["Interceptions",j.stl,s.h.stl],["Contres",j.blk,s.h.blk],["Minutes",j.mp?Math.round(+String(j.mp).split(":")[0]):null,s.h.min]].filter(([,v,h])=>nb(v)!=null&&h!=null),t=tirs(j);
     return k+`<div class="cum-tete">${photo(s.n,"cum-ph")}<div><h2>${esc(s.n)}</h2><p class="cu-s">${esc(shortT(s.eq))} · ${s.m.gagne?"victoire":"défaite"} contre les ${esc(shortT(s.m.adv))}${i.N.length>1?" · "+esc(nightLabel(s.m.d)):""}</p></div></div><div class="cu-card cum-cmp"><div class="cu-st"><small>Ce match</small><span></span><small>D’habitude</small></div>${L.map(([n,v,h])=>`<div class="cu-st"><b>${v}</b><span>${n}</span><b>${fr(h)}</b></div>`).join("")}</div>${t==null?"":`<p>Efficacité au tir : <b>${Math.round(t)} %</b>.</p>`}<p>${fiche(s.n)}</p><p class="cu-s">« D’habitude » : moyenne de ses ${s.base} matchs précédents connus.</p><p class="cu-s">${credit(s.n)}</p>`}
   if(i.mod=="mvp"){const v=lire().votes[cleVote(i.N)],algo=i.d[0],c=i.d.slice().sort((a,b)=>hache(i.id+a.n)-hache(i.id+b.n));
