@@ -7165,7 +7165,7 @@
   },
   "Jalen Johnson": {
    "aucune": true,
-   "verifie": "2026-12-21",
+   "verifie": "2026-12-29",
    "portrait": null,
    "pv": 3
   },
@@ -9844,6 +9844,12 @@
    "pv": 3,
    "ne": "2003-09-21"
   },
+  "Kon Knueppel": {
+   "aucune": true,
+   "verifie": "2026-12-29",
+   "portrait": null,
+   "pv": 3
+  },
   "Kris Dunn": {
    "aucune": true,
    "verifie": "2026-12-23",
@@ -11869,7 +11875,8 @@
   },
   "Moses Moody": {
    "aucune": true,
-   "verifie": "2026-12-19",
+   "verifie": "2026-12-29",
+   "ne": "2002-05-31",
    "portrait": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Moses_Moody_White_House_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "lien": "https://commons.wikimedia.org/wiki/File:Moses_Moody_White_House_2023.jpg",
@@ -11883,8 +11890,7 @@
     "credit": "Photo : The White House, Public domain, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
-   "pv": 3,
-   "ne": "2002-05-31"
+   "pv": 3
   },
   "Moussa Cisse": {
    "aucune": true,
