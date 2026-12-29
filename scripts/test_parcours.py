@@ -1142,6 +1142,13 @@ async def fiabilite(nav):
         ids = (await lit(s))["run"]["ids"]
         vu("veille" not in ids and "vieux" in ids, f"complément : contenu déjà proposé resservi, ou neuf oublié {ids}")
         vu(not s.erreurs, f"complément : {s.erreurs[:2]}")
+    # « Dernière nuit » : un programme laissé en cours la nuit d'avant n'est pas remis en avant, on lance du neuf
+    reste = {"night": J(2), "per": "nuit", "min": 5, "ids": ["b1", "off"], "done": {"b1": "ok"}, "idx": 1, "t": 0}
+    async with Site(nav, fichiers(D, plein), stockage=dict(neutre, **{"nba:catchup": etat(min=5, per="nuit", used=True, run=reste)})) as s:
+        await s.va("", 2500)
+        t = (await s.pg.locator(".mcu").inner_text()).lower()
+        vu("reprendre" not in t and "lancer mes 5 min" in t, f"ancienne nuit proposée à la reprise : {t[-300:]}")
+        vu(not s.erreurs, f"reprise ancienne : {s.erreurs[:2]}")
     # tout revoir : mêmes contenus depuis le premier, rien d'effacé, « déjà vu » signalé
     async with Site(nav, fichiers(D, plein), stockage=dict(neutre, **{"nba:catchup": etat(min=5)})) as s:
         await lance(s)
