@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29T05:17",
+ "maj": "2026-12-29T07:11",
  "source": "BALLDONTLIE",
  "note": "Heures de début en heure de Paris. Diffuseurs en France : voir le programme du site.",
  "jours": {
@@ -17958,12 +17958,35 @@
     "dateParis": "2026-12-29",
     "ext": "Golden State Warriors",
     "dom": "Phoenix Suns",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 107,
+    "sDom": 110,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": true,
+    "quarts": {
+     "periodes": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ],
+     "equipes": {
+      "Golden State Warriors": [
+       26,
+       21,
+       33,
+       27
+      ],
+      "Phoenix Suns": [
+       21,
+       39,
+       31,
+       19
+      ]
+     }
+    },
+    "top": "Williams 34 pts, Booker 32 pts"
    },
    {
     "date": "2026-12-28",

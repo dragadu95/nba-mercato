@@ -1,16 +1,16 @@
 {
- "genere": "2026-12-29T05:18",
+ "genere": "2026-12-29T07:12",
  "jeux": {
   "articles": {
    "maj": "2026-12-28T21:55",
    "statut": "a_jour"
   },
   "calendrier": {
-   "maj": "2026-12-29T05:17",
+   "maj": "2026-12-29T07:11",
    "statut": "a_jour"
   },
   "feuilles": {
-   "maj": "2026-12-29T05:17",
+   "maj": "2026-12-29T07:11",
    "statut": "a_jour"
   },
   "classement": {
@@ -29,17 +29,18 @@
  "matin": {
   "programmes": 4,
   "matchs": 4,
-  "scores": 2,
+  "scores": 3,
   "annules": 0,
   "reportes": 0,
-  "confirmes": 2,
+  "confirmes": 3,
   "provisoires": [],
   "conflits": [],
   "complets": [
    "Toronto Raptors",
-   "Boston Celtics"
+   "Boston Celtics",
+   "Phoenix Suns"
   ],
-  "recommandations": 2,
+  "recommandations": 3,
   "videos": 0,
   "doublons": [],
   "date": "2026-12-28",
@@ -299,29 +300,29 @@
   "2026-12-28": {
    "statut": "indisponible",
    "matchs": 4,
-   "scores": 2,
-   "feuilles": 2,
+   "scores": 3,
+   "feuilles": 3,
    "manque": [
-    "Golden State Warriors @ Phoenix Suns",
     "Minnesota Timberwolves @ Denver Nuggets"
    ],
    "programmes": 4,
    "annules": 0,
    "reportes": 0,
-   "confirmes": 2,
+   "confirmes": 3,
    "provisoires": [],
    "conflits": [],
    "complets": [
     "Toronto Raptors",
-    "Boston Celtics"
+    "Boston Celtics",
+    "Phoenix Suns"
    ],
-   "recommandations": 2,
+   "recommandations": 3,
    "videos": 0,
    "doublons": [],
    "etat": "encours"
   }
  },
  "anomalies": [
-  "soirée du 2026-12-28 indisponible : Golden State Warriors @ Phoenix Suns, Minnesota Timberwolves @ Denver Nuggets"
+  "soirée du 2026-12-28 indisponible : Minnesota Timberwolves @ Denver Nuggets"
  ]
 }

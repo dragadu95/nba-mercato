@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29T05:18",
+ "maj": "2026-12-29T07:12",
  "source": "BALLDONTLIE",
  "joueurs": {
   "Henri Veesaar": {
@@ -2391,30 +2391,6 @@
    ],
    "depuis": "2026-12-28"
   },
-  "DeMar DeRozan": {
-   "equipe": "Denver Nuggets",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-27",
-     "statut": "Out",
-     "retour": ""
-    },
-    {
-     "vu": "2026-12-27",
-     "statut": "Out",
-     "retour": "2027-01-02"
-    },
-    {
-     "vu": "2026-12-28",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-28"
-  },
   "Tobe Awaka": {
    "equipe": "Chicago Bulls",
    "etat": "absent",
@@ -2616,34 +2592,6 @@
    ],
    "depuis": "2026-12-29"
   },
-  "Duop Reath": {
-   "equipe": "Phoenix Suns",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-29",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-29"
-  },
-  "Drew Timme": {
-   "equipe": "Phoenix Suns",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-29",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-29"
-  },
   "John Tonje": {
    "equipe": "Portland Trail Blazers",
    "etat": "incertain",
@@ -2738,6 +2686,34 @@
      "vu": "2026-12-29",
      "statut": "Out",
      "retour": ""
+    }
+   ],
+   "depuis": "2026-12-29"
+  },
+  "Will Richard": {
+   "equipe": "Golden State Warriors",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2026-12-30",
+   "historique": [
+    {
+     "vu": "2026-12-29",
+     "statut": "Out",
+     "retour": "2026-12-30"
+    }
+   ],
+   "depuis": "2026-12-29"
+  },
+  "Derrick Jones Jr.": {
+   "equipe": "Denver Nuggets",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
+   "retour": "2026-12-28",
+   "historique": [
+    {
+     "vu": "2026-12-29",
+     "statut": "Day-To-Day",
+     "retour": "2026-12-28"
     }
    ],
    "depuis": "2026-12-29"
@@ -3512,6 +3488,61 @@
     }
    ],
    "depuis": "2026-12-28",
+   "sorti": "2026-12-29"
+  },
+  "DeMar DeRozan": {
+   "equipe": "Denver Nuggets",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-27",
+     "statut": "Out",
+     "retour": ""
+    },
+    {
+     "vu": "2026-12-27",
+     "statut": "Out",
+     "retour": "2027-01-02"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-28",
+   "sorti": "2026-12-29"
+  },
+  "Duop Reath": {
+   "equipe": "Phoenix Suns",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-29",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-29",
+   "sorti": "2026-12-29"
+  },
+  "Drew Timme": {
+   "equipe": "Phoenix Suns",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-29",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-29",
    "sorti": "2026-12-29"
   }
  }
