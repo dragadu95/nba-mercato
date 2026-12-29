@@ -1,103 +1,6 @@
 {
- "maj": "2026-12-29T07:45",
+ "maj": "2026-12-29T21:14",
  "pistes": [
-  {
-   "id": "2026-12-29-dossier-mercato-davis-sabonis-randle",
-   "type": "dossier",
-   "titre": "Dossier mercato : Davis, Sabonis, Randle... qui peut bouger avant le 11 février ?",
-   "resume": "Tour d'horizon des dossiers chauds relayés par la presse : Wizards, Kings, Nets, Sixers et les équipes acheteuses.",
-   "importance": 4,
-   "categories": [
-    "mercato"
-   ],
-   "equipes": [
-    "Washington Wizards",
-    "Sacramento Kings",
-    "Brooklyn Nets",
-    "Philadelphia 76ers",
-    "Golden State Warriors",
-    "Atlanta Hawks",
-    "Boston Celtics"
-   ],
-   "joueurs": [
-    "Anthony Davis",
-    "Domantas Sabonis",
-    "Julius Randle",
-    "Ryan Rollins"
-   ],
-   "faits": [
-    "Anthony Davis : Brian Windhorst (ESPN) ne voit pas de trade avant février, le prix posant problème (Hoops Rumors, 19 déc.)",
-    "Jake Fischer (The Stein Line) cite des demandes préliminaires, dont les Warriors et les Hawks (Hoops Rumors)",
-    "Les Celtics préféreraient attendre l'été (Hoops Rumors)",
-    "Chris Mannix (SI) : les Wizards voudraient deux premiers tours, les Sixers n'en ont qu'un échangeable (2033) (Hoops Rumors, 17 déc.)",
-    "Kings-Nets : discussions autour de Sabonis et Randle, pas encore sérieuses selon Mannix (Hoops Rumors)",
-    "Ryan Rollins (Bucks) attirerait un intérêt « considérable », selon Fischer, et déclinerait son option de 4 M$ (Hoops Rumors)",
-    "Nuggets : DeRozan libéré, place sur la masse salariale (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-ad-jokic-warriors-d-jones-embiid-rollins.html",
-     "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-davis-embiid-kings-nets-pacers-pistons-celtics.html",
-     "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/nuggets-to-waive-demar-derozan.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-29",
-   "vuLe": "2026-12-29T07:45",
-   "angle": "Cartographier les joueurs qui peuvent vraiment bouger avant la date limite et ce que chaque équipe acheteuse peut offrir."
-  },
-  {
-   "id": "2026-12-28-nuggets-derozan-libere",
-   "type": "actu",
-   "titre": "Nuggets : DeMar DeRozan va être libéré, après l'échec des discussions de séparation",
-   "resume": "Denver et DeRozan se séparent d'un commun accord ; le joueur de 37 ans deviendra agent libre s'il passe les waivers.",
-   "importance": 4,
-   "categories": [
-    "mercato"
-   ],
-   "equipes": [
-    "Denver Nuggets",
-    "Sacramento Kings",
-    "New York Knicks"
-   ],
-   "joueurs": [
-    "DeMar DeRozan"
-   ],
-   "faits": [
-    "Les Nuggets vont se séparer de DeRozan (renvoi sur la liste des waivers), d'après des sources citées par Sam Amick (Hoops Rumors, The Athletic)",
-    "Shams Charania (ESPN) et Bennett Durando (Denver Post) confirment, d'après Hoops Rumors",
-    "DeRozan, 37 ans, avait signé en septembre un contrat d'un an au minimum (Hoops Rumors)",
-    "Son salaire de 2,45 M$ resterait dans les comptes de Denver jusqu'à la fin de la saison (Hoops Rumors)",
-    "Les Kings, qui l'avaient coupé en juillet, ne peuvent pas le resigner (Hoops Rumors)",
-    "Stefan Bondy (New York Post) n'imagine pas de retour aux Knicks (Hoops Rumors)",
-    "Il n'avait joué que six minutes lors de Lakers-Nuggets, 132-110 (Eurohoops)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/nuggets-to-waive-demar-derozan.html",
-     "langue": "en"
-    },
-    {
-     "nom": "Eurohoops",
-     "url": "https://eurohoops.net/en/nba-news/2055198/demar-derozan-and-the-denver-nuggets-are-parting-ways/",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-28",
-   "vuLe": "2026-12-29T07:45"
-  },
   {
    "id": "2026-12-23-dossier-davis-warriors-options-2027",
    "type": "dossier",
@@ -136,43 +39,6 @@
    "payant": false,
    "date": "2026-12-19",
    "vuLe": "2026-12-23T10:20"
-  },
-  {
-   "id": "2026-12-28-raptors-pelicans-108-95",
-   "type": "actu",
-   "titre": "Raptors-Pelicans : Toronto s'impose 108-95, la Nouvelle-Orléans à huit défaites de suite",
-   "resume": "Un troisième quart-temps à 19-2 fait basculer le match ; Barrett, Quickley et Poeltl en évidence.",
-   "importance": 3,
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Toronto Raptors",
-    "New Orleans Pelicans"
-   ],
-   "joueurs": [
-    "RJ Barrett",
-    "Immanuel Quickley",
-    "Jakob Poeltl",
-    "Zion Williamson"
-   ],
-   "faits": [
-    "Raptors 108, Pelicans 95 à Toronto (Basket USA)",
-    "Toronto mène 55-52 à la mi-temps puis 74-54 en début de troisième quart (Basket USA)",
-    "Barrett 27 points, Quickley 23, Poeltl 20 (10/11 aux tirs), Murray-Boyles 14 points et 13 rebonds (Basket USA)",
-    "Pelicans : Bey 16, Green 14, Fears 14, Williamson 12 points en 29 minutes avec 6 fautes (Basket USA)",
-    "Huitième défaite de suite pour la Nouvelle-Orléans, troisième d'affilée pour Toronto avant ce succès (Basket USA)"
-   ],
-   "sources": [
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/982822/les-pelicans-plumes-a-toronto/",
-     "langue": "fr"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-29",
-   "vuLe": "2026-12-29T07:45"
   },
   {
    "id": "2026-12-29-analyse-pelicans-huit-defaites",
@@ -253,47 +119,117 @@
    "angle": "Voir ce qu'apporte une rotation resserrée à Denver et ce qu'il reste à régler avant la date limite."
   },
   {
-   "id": "2026-12-28-absences-soiree-warriors-suns-wolves-nuggets",
+   "id": "2026-12-29-raptors-murray-boyles-demonstration",
    "type": "actu",
-   "titre": "Soirée du 28 : nombreuses absences annoncées, Curry et Edwards forfaits",
-   "resume": "Quatre matchs au programme lundi soir. ESPN liste les forfaits : Curry et Anthony Edwards manquent à l'appel, comme Kawhi Leonard et Scottie Barnes à Toronto.",
+   "titre": "Raptors : Collin Murray-Boyles encore dominant face à Zion Williamson",
+   "resume": "Le rookie de Toronto signe un double-double dans la victoire sur la Nouvelle-Orléans, avec un impact défensif souligné par son coach.",
+   "importance": 3,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Toronto Raptors",
+    "New Orleans Pelicans"
+   ],
+   "joueurs": [
+    "Collin Murray-Boyles",
+    "Zion Williamson"
+   ],
+   "faits": [
+    "Toronto a battu la Nouvelle-Orléans 108-95 (Basket USA).",
+    "Murray-Boyles : 14 points et 13 rebonds (Basket USA).",
+    "Le +/- de +37 du rookie est cité par le coach Darko Rajakovic (Basket USA).",
+    "Zion Williamson a fini à 12 points (4/6) en 29 minutes (Basket USA).",
+    "En décembre : 14 points, 6,9 rebonds et 3,3 passes de moyenne en 9 matchs (Basket USA)."
+   ],
+   "sources": [
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/982829/encore-une-demonstration-de-force-pour-collin-murray-boyles/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-29",
+   "vuLe": "2026-12-29T21:14"
+  },
+  {
+   "id": "2026-12-29-magic-hornets-avant-match-absences",
+   "type": "actu",
+   "titre": "Magic-Hornets : Orlando sans Banchero ni Wagner, Charlotte sans White ni Knueppel",
+   "resume": "Avant le match de mardi soir à Charlotte, les deux équipes alignent de longues listes d'absents.",
+   "importance": 3,
+   "categories": [
+    "matchs",
+    "blessures"
+   ],
+   "equipes": [
+    "Orlando Magic",
+    "Charlotte Hornets"
+   ],
+   "joueurs": [
+    "Paolo Banchero",
+    "Franz Wagner",
+    "Brandon Miller",
+    "Coby White",
+    "Kon Knueppel"
+   ],
+   "faits": [
+    "Match mardi 29 à 19h (heure de l'Est) au Spectrum Center (site des Magic).",
+    "Bilans : Magic 17-14, Hornets 13-18 ; Charlotte a gagné 8 de ses 9 derniers matchs (site des Magic).",
+    "Orlando absent : Banchero (cheville droite), Franz Wagner (cheville gauche), Bitadze, Isaac, Nelson, Penda ; Jase Richardson incertain (site des Magic).",
+    "Charlotte absent : Knueppel (ischio gauche) et Coby White (aine gauche) ; Diabate et Naz Reid probables (site des Magic).",
+    "Les Hornets tirent à 41,0 % à 3 points dans leurs victoires contre 30,9 % dans leurs défaites (site des Magic)."
+   ],
+   "sources": [
+    {
+     "nom": "Site des Orlando Magic (NBA.com)",
+     "url": "https://nba.com/magic/news/orlando-magic-charlotte-hornets-game-preview-injury-report-20261229",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-29",
+   "vuLe": "2026-12-29T21:14"
+  },
+  {
+   "id": "2026-12-29-lillard-fitness-to-play-retour-nets",
+   "type": "actu",
+   "titre": "Blazers : Damian Lillard visé pour un retour contre les Nets",
+   "resume": "Après 14 matchs manqués, le meneur est déclaré apte par le panel de la ligue et vise un retour mardi soir.",
    "importance": 3,
    "categories": [
     "blessures",
     "matchs"
    ],
    "equipes": [
-    "Golden State Warriors",
-    "Phoenix Suns",
-    "Minnesota Timberwolves",
-    "Denver Nuggets",
-    "Toronto Raptors",
-    "New Orleans Pelicans",
-    "Cleveland Cavaliers",
-    "Boston Celtics"
+    "Portland Trail Blazers",
+    "Brooklyn Nets"
    ],
    "joueurs": [
-    "Stephen Curry",
-    "Anthony Edwards",
-    "Kawhi Leonard",
-    "Scottie Barnes"
+    "Damian Lillard"
    ],
    "faits": [
-    "Affiches (heure de l'Est) : Pelicans-Raptors 19h30, Cavaliers-Celtics 20h, Warriors-Suns 21h, Timberwolves-Nuggets 22h30 (ESPN)",
-    "Warriors : Stephen Curry, Draymond Green, Jimmy Butler et Moses Moody forfaits (ESPN)",
-    "Timberwolves : Anthony Edwards forfait ; Joan Beringer et Jonathan Kuminga incertains (ESPN)",
-    "Raptors : Kawhi Leonard et Scottie Barnes forfaits ; Nuggets : DeMar DeRozan forfait (ESPN)"
+    "Le panel « Fitness-to-Play » de la NBA l'a déclaré apte (NBA.com).",
+    "Il a manqué 14 matchs ; il est questionable pour le match de mardi à 22h (heure de l'Est) contre les Nets (NBA.com).",
+    "Portland : 12-6 avec lui, 5-9 sans lui (NBA.com).",
+    "Les Blazers sont 17-15, 9es à l'Ouest, après quatre défaites de suite (Hoops Rumors)."
    ],
    "sources": [
     {
-     "nom": "ESPN",
-     "url": "https://espn.com/fantasy/basketball/story/_/id/50901680/fantasy-basketball-tips-nba-betting-picks-today",
+     "nom": "NBA.com",
+     "url": "https://www.nba.com/news/blazers-damian-lillard-cleared-to-return",
+     "langue": "en"
+    },
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/damian-lillard-upgraded-to-questionable-for-tuesday.html",
      "langue": "en"
     }
    ],
    "payant": false,
-   "date": "2026-12-28",
-   "vuLe": "2026-12-28T21:30"
+   "date": "2026-12-29",
+   "vuLe": "2026-12-29T21:14"
   },
   {
    "id": "2026-12-28-dossier-mercato-pistons-pacers-jazz",
@@ -339,38 +275,6 @@
    "payant": false,
    "date": "2026-12-28",
    "vuLe": "2026-12-28T21:30"
-  },
-  {
-   "id": "2026-12-28-wolves-kuminga-epaule",
-   "type": "actu",
-   "titre": "Wolves : Jonathan Kuminga absent trois à quatre semaines (entorse à l'épaule droite)",
-   "resume": "Selon Shams Charania d'ESPN, l'ailier manquera 3 à 4 semaines ; Anthony Edwards vise un retour sur le même créneau.",
-   "importance": 3,
-   "categories": [
-    "blessures"
-   ],
-   "equipes": [
-    "Minnesota Timberwolves"
-   ],
-   "joueurs": [
-    "Jonathan Kuminga",
-    "Anthony Edwards"
-   ],
-   "faits": [
-    "Entorse acromio-claviculaire de l'épaule droite, 3 à 4 semaines d'absence (Shams Charania, ESPN, relayé par Hoops Rumors)",
-    "Retour visé entre mi et fin janvier (Hoops Rumors)",
-    "Anthony Edwards, opéré du genou droit, serait de retour sur un créneau proche (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/wolves-kuminga-to-miss-3-4-weeks-with-shoulder-sprain.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-28",
-   "vuLe": "2026-12-29T07:45"
   },
   {
    "id": "2026-12-27-cunningham-absent-deux-semaines",
@@ -1061,70 +965,109 @@
    "vuLe": "2026-12-19T22:00"
   },
   {
-   "id": "2026-12-28-scores-celtics-cavs-suns-warriors",
-   "type": "actu",
-   "titre": "Soirée du 28 : Boston bat Cleveland 134-120, Phoenix devance Golden State 110-107",
-   "resume": "Deux scores finaux de la soirée du 28 décembre, à compléter par les récits de match.",
+   "id": "2026-12-29-analyse-hornets-huit-victoires-sur-neuf",
+   "type": "analyse",
+   "titre": "Hornets : huit victoires sur neuf, l'adresse à 3 points fait la différence",
+   "resume": "Charlotte enchaîne malgré deux arrières absents ; l'écart de réussite derrière l'arc entre victoires et défaites éclaire la série.",
    "importance": 2,
    "categories": [
     "matchs"
    ],
    "equipes": [
-    "Boston Celtics",
-    "Cleveland Cavaliers",
-    "Phoenix Suns",
-    "Golden State Warriors"
+    "Charlotte Hornets"
    ],
    "joueurs": [
-    "Jayson Tatum"
+    "Brandon Miller",
+    "Moussa Diabate"
    ],
    "faits": [
-    "Boston 134, Cleveland 120 (page résultats de Basket USA)",
-    "Phoenix 110, Golden State 107 (page résultats de Basket USA)",
-    "Toronto 108, New Orleans 95 (page résultats de Basket USA)",
-    "Récits détaillés non lus : à vérifier avant tout détail de jeu (Basket USA)"
+    "8 victoires sur les 9 derniers matchs, dont 4 de suite (site des Magic).",
+    "41,0 % à 3 points dans les victoires, 30,9 % dans les défaites (site des Magic).",
+    "Brandon Miller : 21,9 points de moyenne sur la série récente (site des Magic).",
+    "Moussa Diabate : 5,3 rebonds offensifs par match (site des Magic).",
+    "Brandon Miller élu joueur de la semaine avec 25,3 points (Hoops Rumors)."
    ],
    "sources": [
     {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/resultats-nba/",
-     "langue": "fr"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-29",
-   "vuLe": "2026-12-29T07:45"
-  },
-  {
-   "id": "2026-12-28-raptors-barnes-genou",
-   "type": "actu",
-   "titre": "Raptors : Scottie Barnes a repris les activités sur le terrain, mais manquera encore des matchs",
-   "resume": "Barnes reste absent au moins une semaine avec son genou droit ; nouvelle évaluation prévue.",
-   "importance": 2,
-   "categories": [
-    "blessures"
-   ],
-   "equipes": [
-    "Toronto Raptors"
-   ],
-   "joueurs": [
-    "Scottie Barnes"
-   ],
-   "faits": [
-    "Genou droit : reprise des activités sur le terrain (Blake Murphy, Sportsnet, relayé par Hoops Rumors)",
-    "Au moins quatre matchs manqués, jusqu'au 3 janvier (Hoops Rumors)",
-    "Nouvelle mise à jour dans une semaine (Hoops Rumors)"
-   ],
-   "sources": [
+     "nom": "Site des Orlando Magic (NBA.com)",
+     "url": "https://nba.com/magic/news/orlando-magic-charlotte-hornets-game-preview-injury-report-20261229",
+     "langue": "en"
+    },
     {
      "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/scottie-barnes-right-knee-out-at-least-one-more-week.html",
+     "url": "https://www.hoopsrumors.com/2026/12/cooper-flagg-brandon-miller-named-players-of-the-week.html",
      "langue": "en"
     }
    ],
    "payant": false,
-   "date": "2026-12-28",
-   "vuLe": "2026-12-29T07:45"
+   "date": "2026-12-29",
+   "vuLe": "2026-12-29T21:14",
+   "angle": "Une équipe sans White ni Knueppel qui gagne sur l'adresse : tient-elle la distance si le tir à 3 points se tasse ?"
+  },
+  {
+   "id": "2026-12-29-international-baldwin-asvel-yurtseven",
+   "type": "actu",
+   "titre": "International : Patrick Baldwin Jr. vers l'ASVEL, Yurtseven courtisé par le PAOK",
+   "resume": "Notes européennes : un ancien de NBA se rapproche de Villeurbanne, et le Parlement européen s'intéresse au projet NBA Europe.",
+   "importance": 2,
+   "categories": [
+    "francais",
+    "mercato"
+   ],
+   "equipes": [
+    "ASVEL"
+   ],
+   "joueurs": [
+    "Patrick Baldwin Jr.",
+    "Omer Yurtseven"
+   ],
+   "faits": [
+    "Baldwin Jr. s'approcherait de l'ASVEL depuis l'Étoile Rouge de Belgrade, rapporte Eurohoops via Hoops Rumors.",
+    "Il tournait à 5,1 points et 1,8 rebond en 8 matchs d'Euroligue (Hoops Rumors).",
+    "Yurtseven aurait une offre longue durée du PAOK ; en G League, 24,1 points et 10,3 rebonds en 16 matchs (Hoops Rumors).",
+    "Le Parlement européen s'interroge sur la future NBA Europe (Hoops Rumors)."
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/international-notes-baldwin-c-jones-satoransky-yurtseven-nba-europe.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-29",
+   "vuLe": "2026-12-29T21:14"
+  },
+  {
+   "id": "2026-12-29-kings-woodson-essai-poste",
+   "type": "actu",
+   "titre": "Kings : Mike Woodson en essai pour le poste d'entraîneur permanent",
+   "resume": "Les notes de l'Ouest évoquent l'avenir du banc de Sacramento, avec un coach intérimaire à l'essai.",
+   "importance": 2,
+   "categories": [
+    "coulisses"
+   ],
+   "equipes": [
+    "Sacramento Kings"
+   ],
+   "joueurs": [
+    "Mike Woodson",
+    "Darius Acuff Jr."
+   ],
+   "faits": [
+    "Woodson, entraîneur intérimaire, serait en « tryout » pour le poste permanent (Hoops Rumors).",
+    "Darius Acuff Jr. est cité dans le même article (Hoops Rumors)."
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/western-notes-reaves-doncic-wemby-woodson-thunder.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-29",
+   "vuLe": "2026-12-29T21:14"
   },
   {
    "id": "2026-12-28-hawks-johnson-wiggins-gueye",
