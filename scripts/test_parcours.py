@@ -2201,8 +2201,31 @@ def saison_fictive():
     for o in [x, st["feuilles"]["matchs"][x["k"]]] + [y for y in st["calendrier"]["jours"][NUIT] if y["dom"] == x["dom"]]:
         o.update(sExt=101, sDom=140)
     st["feuilles"]["matchs"][x["k"]]["equipes"][1]["joueurs"][0].update(pts=55, trb=14, ast=12)
+    # un match renversé, lu dans les quarts-temps
+    y = st["interet"]["nuits"][NUIT][1]
+    st["feuilles"]["matchs"][y["k"]]["quarts"] = {"periodes": ["Q1", "Q2", "Q3", "Q4"], "equipes": {y["ext"]: [30, 30, 37, 90], y["dom"]: [45, 45, 43, 30]}}
+    # trois joueurs sans poste connu : un en hausse, un en baisse, un avec une soirée hors norme
+    def ligne(t, d):
+        return next(j for f in st["feuilles"]["matchs"].values() if f["date"] == d for E in f["equipes"] if E["equipe"] == t for j in E["joueurs"])
+    for n in range(1, 25):
+        if J(n) not in st["interet"]["nuits"]:
+            continue
+        ligne("Chicago Bulls", J(n)).update(pts=26 if n <= 5 else 14, trb=5, ast=4)
+        ligne("Dallas Mavericks", J(n)).update(pts=9 if n <= 5 else 24, trb=5, ast=4)
+        ligne("Phoenix Suns", J(n)).update(pts=22 if n == 1 else 8, trb=3, ast=2)
+    for t in ("Boston Celtics", "Miami Heat", "New York Knicks"):
+        ligne(t, NUIT).update(pts=41, trb=9, ast=9)
     st["feuilles-recentes"] = st["feuilles"]
     return st
+
+
+def catalogue_fictif():
+    """Postes de cinq joueurs, et saisons passées de l'un d'eux."""
+    postes = {"Nikola Jokic": "Pivot", "LeBron James": "Arrière", "Joueur Test Celtics": "Arrière", "Joueur Test Heat": "Ailier", "Joueur Test Knicks": "Ailier"}
+    an = int(NUIT[:4]) - (int(NUIT[5:7]) < 9)
+    return {"daily/joueurs.json": {"joueurs": [{"id": f"Q{n}", "nom": x, "equipe": "", "postes": [p], "categories": {}} for n, (x, p) in enumerate(postes.items(), 1)]},
+            "daily/saisons.json": {"champs": ["an", "gp", "pts", "reb", "ast"], "joueurs": {"Q2": [[an - 3, 70, 14.1, 5, 4], [an - 2, 72, 15.2, 5, 4], [an - 1, 71, 16.3, 5, 4], [an, 24, 21.4, 5, 4]]}},
+            "stats/daily-courante.json": {"joueurs": {}}}
 
 
 async def emission(nav):
@@ -2212,8 +2235,9 @@ async def emission(nav):
         if not cond:
             E.append(msg)
 
-    neutres = [x for x in ARTICLES if x["id"] == "mer"]
-    F = fichiers(donnees(neutres), saison_fictive())
+    base = next(x for x in ARTICLES if x["id"] == "mer")
+    neutres = [dict(base, rumeur=dict(base["rumeur"], degre="attendu")), dict(base, id="mer0", date=J(6), ajouteLe=J(6) + "T06:00", titre="Un premier écho NEUTREAVANT")]
+    F = dict(fichiers(donnees(neutres), saison_fictive()), **catalogue_fictif())
     libre = {"nba:nospoil": "0"}
 
     async def programme(m, stockage, fichiers_=F):
@@ -2233,11 +2257,9 @@ async def emission(nav):
         await s.pg.wait_for_timeout(300)
         return await s.pg.inner_text("#cu")
 
-    attendus = {2: set(), 5: {"ripple", "spotlight", "mvp"}, 15: {"ripple", "spotlight", "mvp", "cinq", "pulse", "mystery"}}
-    attendus[30] = attendus[15]
-    # postes fictifs pour les joueurs fictifs : le cinq de la nuit a besoin de deux arrières, deux ailiers, un pivot
-    noms = sorted({j["joueur"] for f in F["stats/feuilles.json"]["matchs"].values() for E_ in f["equipes"] for j in E_["joueurs"]})
-    F["daily/joueurs.json"] = {"joueurs": [{"id": f"Q{n}", "nom": x, "equipe": "", "postes": [["Arrière", "Ailier", "Pivot", "Arrière", "Ailier"][n % 5]], "categories": {}} for n, x in enumerate(noms)]}
+    fixes = {"ripple", "spotlight", "mvp"}
+    tous = fixes | {"cinq", "call", "turning", "mercato", "anomaly", "pulse", "mystery", "iq", "stock", "story", "time"}
+    attendus = {2: set(), 5: fixes, 15: None, 30: tous}
     for m, veut in attendus.items():
         s = await programme(m, libre)
         S_ = await lit(s)
@@ -2247,12 +2269,17 @@ async def emission(nav):
             continue
         ids = S_["run"]["ids"]
         eu = {i.split("-")[1] for i in ids if i.startswith("mod-")}
-        vu(eu == veut, f"{m} min : modules {sorted(eu)} au lieu de {sorted(veut)}")
+        if veut is None:
+            vu(len(eu) == 9 and fixes | {"cinq", "call"} <= eu <= tous, f"{m} min : modules {sorted(eu)}")
+        else:
+            vu(eu == veut, f"{m} min : modules {sorted(eu)} au lieu de {sorted(veut)}")
+        S_ = (await lit(s))["run"]["secs"]
+        vu(sum(S_.values()) <= m * 60 * 1.03, f"{m} min : programme trop long ({sum(S_.values())} s)")
         vu(len(ids) == len(set(ids)), f"{m} min : doublon {ids}")
         vu(not s.erreurs, f"{m} min : {s.erreurs[:2]}")
         await s.__aexit__(None, None, None)
 
-    s = await programme(15, libre)
+    s = await programme(30, libre)
     t = await va(s, "ripple") or ""
     vu("s’arrête" in t and "Aucune projection" in t, f"ripple : {t[:300]}")
     t = await va(s, "cinq") or ""
@@ -2263,8 +2290,8 @@ async def emission(nav):
     t = await va(s, "pulse") or ""
     vu("victoires sur 10" in t and "avant :" in t, f"pulse : {t[:300]}")
     t = await va(s, "spotlight") or ""
-    vu("Lakers" in t or "Joueur Test" in t or "LeBron" in t, f"spotlight : {t[:300]}")
-    vu("55" in t and "D’habitude".lower() in t.lower(), f"spotlight sans comparaison : {t[:300]}")
+    vu("joueur test" in t.lower(), f"spotlight : {t[:300]}")
+    vu("41" in t and "d’habitude" in t.lower(), f"spotlight sans comparaison : {t[:300]}")
     t = await va(s, "mvp") or ""
     vu("Score :" not in t and "choix de Pick" not in t and t.count("Je vote pour lui") == 3, f"mvp avant le vote : {t[:400]}")
     await s.pg.locator("#cu [data-cum=vote]").first.click()
@@ -2272,6 +2299,21 @@ async def emission(nav):
     t = await s.pg.inner_text("#cu")
     V = (await lit(s, "nba:modules"))["votes"]
     vu(len(V) == 1 and "Pick & Scroll" in t and "Score :" in t and "Je vote pour lui" not in t, f"mvp après le vote : {t[:400]}")
+    for mod, motif in (("turning", r"Menés de 36 points après le 3e quart-temps, les Celtics gagnent le 4e quart-temps 90-30"), ("anomaly", r"22 points[\s\S]*D’habitude 8[\s\S]*jamais dépassé 8"),
+                       ("stock", r"EN HAUSSE[\s\S]*Bulls[\s\S]*EN BAISSE[\s\S]*Mavericks"), ("story", r"23 victoires de suite[\s\S]*Nouveau"), ("time", r"21,4 points par match : au-dessus de sa meilleure saison \(16,3"),
+                       ("mercato", r"SE PRÉCISE[\s\S]*Joueur Libre[\s\S]*« intéressé » à « attendu »")):
+        t = await va(s, mod) or ""
+        vu(re.search(motif, t, re.I), f"{mod} : {t[:500]}")
+    t = await va(s, "call") or ""
+    vu(t.count("Je choisis") == 2 and "ni argent, ni cote" in t, f"call : {t[:400]}")
+    await s.pg.locator("#cu [data-cum=appel]").first.click()
+    await s.pg.wait_for_timeout(300)
+    C_ = (await lit(s, "nba:modules"))["calls"]
+    vu(len(C_) == 1 and "C’est noté" in await s.pg.inner_text("#cu") and await s.pg.locator("#cu [data-cum=appel]").count() == 0, f"call non enregistré : {C_}")
+    await va(s, "iq")
+    await s.pg.locator("#cu [data-cum=iq]").first.click()
+    await s.pg.wait_for_timeout(300)
+    vu(len((await lit(s, "nba:modules"))["iq"]) == 1 and await s.pg.locator("#cu .cum-rep.bon").count() == 1, "iq : réponse non corrigée")
     await va(s, "mystery")
     await s.pg.locator("#cu [data-cum=indice]").click()
     await s.pg.wait_for_timeout(200)
@@ -2295,24 +2337,27 @@ async def emission(nav):
         if not await clic(s, "next"):
             break
     t = await s.pg.inner_text("#cu")
-    vu("Ton MVP :" in t and "NBA Mystery :" in t, f"bilan : {t[:900]}")
+    vu(all(x in t for x in ("Ton MVP :", "NBA Mystery :", "Ta prédiction :", "Capsule découverte :")), f"bilan : {t[:900]}")
     largeur = await s.pg.evaluate("document.documentElement.scrollWidth")
     vu(largeur <= 390, f"débordement : {largeur}")
     await clic(s, "close")
     await s.va("", 800)
     await s.pg.evaluate("go('mon')")
     await s.pg.wait_for_timeout(600)
-    vu("Tes MVP" in await s.pg.inner_text("#vMon"), "Mon NBA : historique MVP absent")
+    t = (await s.pg.inner_text("#vMon")).lower()
+    vu("tes mvp" in t and "1 en attente" in t and "1 capsule découverte" in t, "Mon NBA : historique des jeux absent")
     vu(not s.erreurs, f"modules : {s.erreurs[:2]}")
     await s.__aexit__(None, None, None)
 
     # Safe Zone : rien avant la demande explicite, ni dans le sommaire ni sur la carte
-    s = await programme(15, {"nba:nospoil": "1"})
+    s = await programme(30, {"nba:nospoil": "1"})
     if await s.pg.locator('#cu [data-cu="plan"]').count():
         await clic(s, "plan")
     plan = await s.pg.inner_text("#cu")
     vu("conséquence" not in plan and "Joueur Test" not in plan and "Masqué" in plan, f"safe zone, sommaire : {plan[:600]}")
-    for mod in ("ripple", "cinq", "pulse", "spotlight", "mvp"):
+    t = await va(s, "call") or ""
+    vu("Je choisis" in t and await s.pg.locator("#cu .cum-forme").count() == 0, f"safe zone call : {t[:300]}")
+    for mod in ("ripple", "cinq", "pulse", "spotlight", "mvp", "turning", "anomaly", "stock", "story", "time"):
         t = await va(s, mod) or ""
         vu("Afficher la carte" in t and not re.search(r"victoires|défaites|55|Joueur Test|LeBron|Jokic", t), f"safe zone {mod} : {t[:300]}")
     await va(s, "mvp")
@@ -2322,12 +2367,30 @@ async def emission(nav):
     vu(not s.erreurs, f"safe zone : {s.erreurs[:2]}")
     await s.__aexit__(None, None, None)
 
+    # une prédiction faite avant la nuit : résultat au programme suivant, masqué en Safe Zone, une seule fois
+    x = F["stats/interet.json"]["nuits"][NUIT][1]
+    appel = json.dumps({"calls": {x["k"]: {"choix": x["ext"], "t": 1, "nuit": J(2)}}})
+    s = await programme(5, dict(libre, **{"nba:modules": appel}))
+    t = await va(s, "callr") or ""
+    vu("bien vu" in t and "1 bonne prédiction sur 1" in t, f"call résultat : {t[:300]}")
+    vu(not s.erreurs, f"call résultat : {s.erreurs[:2]}")
+    await s.__aexit__(None, None, None)
+    s = await programme(5, {"nba:nospoil": "1", "nba:modules": appel})
+    t = await va(s, "callr") or ""
+    vu("Afficher la carte" in t and "bien vu" not in t and "187" not in t, f"call résultat en Safe Zone : {t[:300]}")
+    await clic(s, "close")
+    await s.va("", 800)
+    await s.pg.evaluate("go('mon')")
+    await s.pg.wait_for_timeout(500)
+    vu("bonne prédiction" not in await s.pg.inner_text("#vMon"), "Mon NBA révèle une prédiction protégée")
+    await s.__aexit__(None, None, None)
+
     # sans feuilles de match : aucun module qui en dépend, aucun chiffre inventé
     st = saison_fictive()
     st["feuilles"] = st["feuilles-recentes"] = {"source": "fictif", "matchs": {}}
     s = await programme(15, libre, fichiers(donnees(neutres), st))
     eu = {i.split("-")[1] for i in (await lit(s))["run"]["ids"] if i.startswith("mod-")}
-    vu(eu <= {"ripple", "pulse"}, f"sans feuilles : {sorted(eu)}")
+    vu(eu <= {"ripple", "pulse", "call", "iq", "mercato"}, f"sans feuilles : {sorted(eu)}")
     vu(not s.erreurs, f"sans feuilles : {s.erreurs[:2]}")
     await s.__aexit__(None, None, None)
     return E

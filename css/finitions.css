@@ -258,3 +258,14 @@ body{padding-bottom:calc(var(--tabh) + env(safe-area-inset-bottom) + 60px)}
 .cum-tetes em{position:absolute;right:-12px;bottom:-4px;min-width:30px;padding:2px 6px;border-radius:999px;background:#ff5a1f;color:#111;font-style:normal;font-weight:800;font-size:15px;text-align:center;text-shadow:none}
 .cum-pion b{font-size:13px;line-height:1.15;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .cum-pion small{font-size:11px;color:#c9ccd1}
+/* My Catch Up : modules des phases 3 et 4 */
+.cum-duel{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.cum-camp{display:flex;flex-direction:column;align-items:center;gap:4px;padding:14px 8px;border-radius:16px;background:#141518;border:1px solid #2a2c31;border-top:4px solid var(--a);text-align:center}
+.cum-camp.on{border-color:#ff5a1f}.cum-camp p{margin:2px 0;font-weight:700}.cum-camp small{color:#a9adb5}.cum-camp .cu-gh{margin-top:8px;padding:10px 14px}
+.cum-forme{display:flex;gap:4px}.cum-forme i{width:22px;height:22px;border-radius:6px;display:grid;place-items:center;font-style:normal;font-weight:800;font-size:12px;color:#111;background:#3ddc84}.cum-forme i.d{background:#ff7a7a}
+.cum-avap{display:flex;align-items:center;justify-content:center;gap:14px;margin:12px 0}.cum-avap div{flex:1;text-align:center;padding:10px;border-radius:14px;background:#141518;border:1px solid #2a2c31}.cum-avap .on{border-color:#ff5a1f}.cum-avap small{display:block;color:#a9adb5}.cum-avap b{font-size:24px}
+.cum-marge{width:100%;max-width:420px;display:block;margin:6px auto}.cum-marge text{fill:#fff;font-size:13px;font-weight:700;text-anchor:middle}.cum-marge .p{fill:#a9adb5;font-size:11px;font-weight:500}
+.cum-gros{margin:10px 0 4px;font-size:20px;font-weight:700}.cum-gros b{font-size:64px;line-height:1;color:#ff5a1f}
+.cum-fil{list-style:none;margin:14px 0;padding:0 0 0 18px;border-left:2px solid #33363c}.cum-fil li{position:relative;margin:0 0 16px}.cum-fil li::before{content:"";position:absolute;left:-24px;top:5px;width:10px;height:10px;border-radius:50%;background:#6b7079}.cum-fil .neuf::before{background:#ff5a1f}.cum-fil small{display:block;color:#a9adb5}.cum-fil em{margin-left:8px;padding:2px 8px;border-radius:999px;background:#ff5a1f;color:#111;font-style:normal;font-size:11px;font-weight:800}
+.cum-barres div{display:flex;align-items:center;gap:10px;margin:0 0 8px}.cum-barres span{width:50px;color:#a9adb5;font-size:13px}.cum-barres i{height:18px;border-radius:5px;background:#4a4e56}.cum-barres .on i{background:#ff5a1f}
+.cu-sc .cum-fil li,.cu-sc .cum-ind li{border:0;padding-left:0;background:none}
