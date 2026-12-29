@@ -222,3 +222,7 @@ body{padding-bottom:calc(var(--tabh) + env(safe-area-inset-bottom) + 60px)}
 .cu-gardes{margin:0 0 16px}.cu-gardes ul{list-style:none;margin:0;padding:0}.cu-gardes li{display:flex;gap:6px;margin-bottom:8px}
 .cu-gl{flex:1;text-align:left;border:1px solid var(--line);border-radius:14px;background:var(--card);color:inherit;padding:10px 12px;font:inherit}.cu-gl b{display:block;font-size:13.5px}.cu-gl small{color:var(--mut)}
 .cu-gx{border:1px solid var(--line);border-radius:14px;background:none;color:var(--mut);width:44px}
+
+/* My Catch Up : tout revoir et bilan, en second plan */
+.mcu .mcu-sec{display:block;width:100%;margin-top:8px;padding:10px;background:transparent;border:1px solid rgba(255,255,255,.25);border-radius:12px;color:#fff;font:inherit;font-weight:700;cursor:pointer}
+.cu-tout{width:100%}.cu-ft .cu-tout{width:auto;flex:none}

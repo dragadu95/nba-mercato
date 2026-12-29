@@ -1120,6 +1120,30 @@ async def fiabilite(nav):
         vu("tard" in b["ids"] and [i for i in b["ids"] if i != "tard"] == a["ids"] and b["done"] == a["done"] and b["ratt"] == a["ratt"], f"actualisation : ordre, états ou période modifiés {a['ids']} / {b['ids']}")
         vu(all(b["secs"][i] == a["secs"][i] for i in a["ids"]), "durées modifiées à la reprise")
         vu(not s.erreurs, f"tardif : {s.erreurs[:2]}")
+    # tout revoir : mêmes contenus depuis le premier, rien d'effacé, « déjà vu » signalé
+    async with Site(nav, fichiers(D, plein), stockage=dict(neutre, **{"nba:catchup": etat(min=5)})) as s:
+        await lance(s)
+        await parcourt(s)
+        a = (await lit(s))["run"]
+        hist = await s.pg.evaluate("()=>Object.keys(PG.historique()).length")
+        vu(await clic(s, "revoir"), "bilan : « Tout revoir » absent")
+        b = (await lit(s))["run"]
+        vu(b["idx"] == 0 and not b["done"] and set(a["ids"]) <= set(b["ids"]), f"tout revoir : pas depuis le début {a['ids']} / {b}")
+        vu(await s.pg.evaluate("()=>Object.keys(PG.historique()).length") >= hist, "tout revoir a effacé l'historique")
+        await s.pg.click('#cu [data-cu="plan"]')
+        vu("déjà vu" in (await s.pg.inner_text("#cu")).lower(), "tout revoir : contenus vus non signalés")
+        # durée annoncée d'un article = temps de lecture de ce que la carte affiche
+        ecart = await s.pg.evaluate("""()=>{const r=JSON.parse(localStorage.getItem('nba:catchup')).run,o=items.find(x=>x.id=='off');
+            const n=[o._t,o._r,o.fiche.quoi].join(' ').trim().split(/\\s+/).length;return r.secs.off-Math.max(10,Math.round(n/200*60))}""")
+        vu(ecart == 0, f"durée d'un article différente de son contenu : {ecart} s")
+        await s.pg.click('#cu [data-cu="start"]')
+        await clic(s, "next")
+        await s.va("", 2200)
+        await s.pg.locator('.mcu [data-cu="revoir"]').first.click()
+        await s.pg.wait_for_timeout(900)
+        c = (await lit(s))["run"]
+        vu(c["idx"] == 0 and not c["done"] and await s.pg.is_visible("#cu"), f"accueil : tout revoir ne repart pas du début {c}")
+        vu(not s.erreurs, f"revoir : {s.erreurs[:2]}")
     # À revoir : garder depuis le programme, retrouver dans la rubrique, titres protégés
     async with Site(nav, fichiers(D, plein), stockage=dict(neutre, **{"nba:catchup": etat(min=5)})) as s:
         await lance(s)
