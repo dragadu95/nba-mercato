@@ -1,20 +1,20 @@
 {
- "genere": "2026-12-28T23:30",
+ "genere": "2026-12-29T04:41",
  "jeux": {
   "articles": {
    "maj": "2026-12-28T21:55",
    "statut": "a_jour"
   },
   "calendrier": {
-   "maj": "2026-12-28T23:29",
+   "maj": "2026-12-29T04:40",
    "statut": "a_jour"
   },
   "feuilles": {
-   "maj": "2026-12-28T23:29",
+   "maj": "2026-12-29T04:40",
    "statut": "a_jour"
   },
   "classement": {
-   "maj": "2026-12-27",
+   "maj": "2026-12-28",
    "statut": "a_jour"
   },
   "videos": {
@@ -27,57 +27,24 @@
   }
  },
  "matin": {
-  "programmes": 12,
-  "matchs": 12,
-  "scores": 12,
+  "programmes": 4,
+  "matchs": 4,
+  "scores": 1,
   "annules": 0,
   "reportes": 0,
-  "confirmes": 12,
+  "confirmes": 1,
   "provisoires": [],
   "conflits": [],
   "complets": [
-   "Houston Rockets",
-   "Cleveland Cavaliers",
-   "Miami Heat",
-   "New York Knicks",
-   "Orlando Magic",
-   "Sacramento Kings",
-   "Detroit Pistons",
-   "San Antonio Spurs",
-   "Denver Nuggets",
-   "Golden State Warriors",
-   "LA Clippers",
-   "Los Angeles Lakers"
+   "Toronto Raptors"
   ],
-  "recommandations": 12,
-  "videos": 2,
+  "recommandations": 1,
+  "videos": 0,
   "doublons": [],
-  "date": "2026-12-27",
-  "etat": "prete"
+  "date": "2026-12-28",
+  "etat": "encours"
  },
  "soirees": {
-  "2026-12-17": {
-   "statut": "confirmee",
-   "matchs": 3,
-   "scores": 3,
-   "feuilles": 3,
-   "manque": [],
-   "programmes": 3,
-   "annules": 0,
-   "reportes": 0,
-   "confirmes": 3,
-   "provisoires": [],
-   "conflits": [],
-   "complets": [
-    "Indiana Pacers",
-    "Philadelphia 76ers",
-    "Denver Nuggets"
-   ],
-   "recommandations": 3,
-   "videos": 0,
-   "doublons": [],
-   "etat": "prete"
-  },
   "2026-12-18": {
    "statut": "confirmee",
    "matchs": 12,
@@ -327,7 +294,33 @@
    "videos": 2,
    "doublons": [],
    "etat": "prete"
+  },
+  "2026-12-28": {
+   "statut": "indisponible",
+   "matchs": 4,
+   "scores": 1,
+   "feuilles": 1,
+   "manque": [
+    "Cleveland Cavaliers @ Boston Celtics",
+    "Golden State Warriors @ Phoenix Suns",
+    "Minnesota Timberwolves @ Denver Nuggets"
+   ],
+   "programmes": 4,
+   "annules": 0,
+   "reportes": 0,
+   "confirmes": 1,
+   "provisoires": [],
+   "conflits": [],
+   "complets": [
+    "Toronto Raptors"
+   ],
+   "recommandations": 1,
+   "videos": 0,
+   "doublons": [],
+   "etat": "encours"
   }
  },
- "anomalies": []
+ "anomalies": [
+  "soirée du 2026-12-28 indisponible : Cleveland Cavaliers @ Boston Celtics, Golden State Warriors @ Phoenix Suns, Minnesota Timberwolves @ Denver Nuggets"
+ ]
 }

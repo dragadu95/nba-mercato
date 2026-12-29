@@ -57,7 +57,7 @@
   },
   {
    "equipe": "Toronto Raptors",
-   "v": 12,
+   "v": 13,
    "d": 19
   },
   {
@@ -140,7 +140,7 @@
   {
    "equipe": "New Orleans Pelicans",
    "v": 8,
-   "d": 25
+   "d": 26
   },
   {
    "equipe": "LA Clippers",
@@ -153,6 +153,6 @@
    "d": 26
   }
  ],
- "maj": "2026-12-27",
+ "maj": "2026-12-28",
  "source": "BALLDONTLIE"
 }

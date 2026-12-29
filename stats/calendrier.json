@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-28T23:29",
+ "maj": "2026-12-29T04:40",
  "source": "BALLDONTLIE",
  "note": "Heures de début en heure de Paris. Diffuseurs en France : voir le programme du site.",
  "jours": {
@@ -17884,12 +17884,35 @@
     "dateParis": "2026-12-29",
     "ext": "New Orleans Pelicans",
     "dom": "Toronto Raptors",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 95,
+    "sDom": 108,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": true,
+    "quarts": {
+     "periodes": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ],
+     "equipes": {
+      "New Orleans Pelicans": [
+       26,
+       26,
+       17,
+       26
+      ],
+      "Toronto Raptors": [
+       27,
+       28,
+       31,
+       22
+      ]
+     }
+    },
+    "top": "Bey 16 pts, Barrett 27 pts"
    },
    {
     "date": "2026-12-28",
