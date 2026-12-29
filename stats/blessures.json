@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29T07:12",
+ "maj": "2026-12-29T08:00",
  "source": "BALLDONTLIE",
  "joueurs": {
   "Henri Veesaar": {
@@ -2708,12 +2708,17 @@
    "equipe": "Denver Nuggets",
    "etat": "incertain",
    "statut": "Day-To-Day",
-   "retour": "2026-12-28",
+   "retour": "2026-12-31",
    "historique": [
     {
      "vu": "2026-12-29",
      "statut": "Day-To-Day",
      "retour": "2026-12-28"
+    },
+    {
+     "vu": "2026-12-29",
+     "statut": "Day-To-Day",
+     "retour": "2026-12-31"
     }
    ],
    "depuis": "2026-12-29"

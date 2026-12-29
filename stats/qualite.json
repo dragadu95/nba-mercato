@@ -1,16 +1,16 @@
 {
- "genere": "2026-12-29T07:12",
+ "genere": "2026-12-29T08:00",
  "jeux": {
   "articles": {
    "maj": "2026-12-28T21:55",
    "statut": "a_jour"
   },
   "calendrier": {
-   "maj": "2026-12-29T07:11",
+   "maj": "2026-12-29T08:00",
    "statut": "a_jour"
   },
   "feuilles": {
-   "maj": "2026-12-29T07:11",
+   "maj": "2026-12-29T08:00",
    "statut": "a_jour"
   },
   "classement": {
@@ -18,7 +18,7 @@
    "statut": "a_jour"
   },
   "videos": {
-   "maj": "2026-12-29T03:45Z",
+   "maj": "2026-12-29T06:52Z",
    "statut": "a_jour"
   },
   "photos": {
@@ -29,22 +29,23 @@
  "matin": {
   "programmes": 4,
   "matchs": 4,
-  "scores": 3,
+  "scores": 4,
   "annules": 0,
   "reportes": 0,
-  "confirmes": 3,
+  "confirmes": 4,
   "provisoires": [],
   "conflits": [],
   "complets": [
    "Toronto Raptors",
    "Boston Celtics",
-   "Phoenix Suns"
+   "Phoenix Suns",
+   "Denver Nuggets"
   ],
-  "recommandations": 3,
+  "recommandations": 4,
   "videos": 0,
   "doublons": [],
   "date": "2026-12-28",
-  "etat": "encours"
+  "etat": "prete"
  },
  "soirees": {
   "2026-12-18": {
@@ -298,31 +299,28 @@
    "etat": "prete"
   },
   "2026-12-28": {
-   "statut": "indisponible",
+   "statut": "confirmee",
    "matchs": 4,
-   "scores": 3,
-   "feuilles": 3,
-   "manque": [
-    "Minnesota Timberwolves @ Denver Nuggets"
-   ],
+   "scores": 4,
+   "feuilles": 4,
+   "manque": [],
    "programmes": 4,
    "annules": 0,
    "reportes": 0,
-   "confirmes": 3,
+   "confirmes": 4,
    "provisoires": [],
    "conflits": [],
    "complets": [
     "Toronto Raptors",
     "Boston Celtics",
-    "Phoenix Suns"
+    "Phoenix Suns",
+    "Denver Nuggets"
    ],
-   "recommandations": 3,
+   "recommandations": 4,
    "videos": 0,
    "doublons": [],
-   "etat": "encours"
+   "etat": "prete"
   }
  },
- "anomalies": [
-  "soirée du 2026-12-28 indisponible : Minnesota Timberwolves @ Denver Nuggets"
- ]
+ "anomalies": []
 }

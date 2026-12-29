@@ -88,16 +88,16 @@
    "unite": "pd/m",
    "top": [
     {
-     "joueur": "Nikola Jokić",
-     "code": "",
-     "equipe": "Denver Nuggets",
-     "val": 9.2
-    },
-    {
      "joueur": "Trae Young",
      "code": "",
      "equipe": "Washington Wizards",
      "val": 9.1
+    },
+    {
+     "joueur": "Nikola Jokić",
+     "code": "",
+     "equipe": "Denver Nuggets",
+     "val": 8.9
     },
     {
      "joueur": "Josh Giddey",
@@ -193,7 +193,7 @@
      "joueur": "Kris Dunn",
      "code": "",
      "equipe": "Denver Nuggets",
-     "val": 1.9
+     "val": 2.0
     }
    ]
   },

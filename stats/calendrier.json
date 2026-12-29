@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29T07:11",
+ "maj": "2026-12-29T08:00",
  "source": "BALLDONTLIE",
  "note": "Heures de début en heure de Paris. Diffuseurs en France : voir le programme du site.",
  "jours": {
@@ -17995,12 +17995,35 @@
     "dateParis": "2026-12-29",
     "ext": "Minnesota Timberwolves",
     "dom": "Denver Nuggets",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 113,
+    "sDom": 101,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": true,
+    "quarts": {
+     "periodes": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ],
+     "equipes": {
+      "Minnesota Timberwolves": [
+       31,
+       37,
+       18,
+       27
+      ],
+      "Denver Nuggets": [
+       22,
+       27,
+       24,
+       28
+      ]
+     }
+    },
+    "top": "McDaniels 25 pts, Jokić 32 pts"
    }
   ],
   "2026-12-29": [
