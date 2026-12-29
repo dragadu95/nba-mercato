@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29T04:40",
+ "maj": "2026-12-29T05:17",
  "source": "BALLDONTLIE",
  "note": "Heures de début en heure de Paris. Diffuseurs en France : voir le programme du site.",
  "jours": {
@@ -17921,12 +17921,35 @@
     "dateParis": "2026-12-29",
     "ext": "Cleveland Cavaliers",
     "dom": "Boston Celtics",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 120,
+    "sDom": 134,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": true,
+    "quarts": {
+     "periodes": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ],
+     "equipes": {
+      "Cleveland Cavaliers": [
+       26,
+       30,
+       37,
+       27
+      ],
+      "Boston Celtics": [
+       31,
+       29,
+       35,
+       39
+      ]
+     }
+    },
+    "top": "Harden 24 pts, Pritchard 28 pts"
    },
    {
     "date": "2026-12-28",

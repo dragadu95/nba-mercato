@@ -29,15 +29,15 @@
      "val": 30.7
     },
     {
-     "joueur": "Jayson Tatum",
-     "code": "",
-     "equipe": "Boston Celtics",
-     "val": 27.8
-    },
-    {
      "joueur": "Cooper Flagg",
      "code": "",
      "equipe": "Dallas Mavericks",
+     "val": 27.6
+    },
+    {
+     "joueur": "Jayson Tatum",
+     "code": "",
+     "equipe": "Boston Celtics",
      "val": 27.6
     }
    ]
@@ -184,15 +184,15 @@
      "val": 2.1
     },
     {
-     "joueur": "Kris Dunn",
-     "code": "",
-     "equipe": "Denver Nuggets",
-     "val": 1.9
-    },
-    {
      "joueur": "Paul George",
      "code": "",
      "equipe": "Boston Celtics",
+     "val": 2.0
+    },
+    {
+     "joueur": "Kris Dunn",
+     "code": "",
+     "equipe": "Denver Nuggets",
      "val": 1.9
     }
    ]

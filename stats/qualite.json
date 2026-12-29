@@ -1,16 +1,16 @@
 {
- "genere": "2026-12-29T04:41",
+ "genere": "2026-12-29T05:18",
  "jeux": {
   "articles": {
    "maj": "2026-12-28T21:55",
    "statut": "a_jour"
   },
   "calendrier": {
-   "maj": "2026-12-29T04:40",
+   "maj": "2026-12-29T05:17",
    "statut": "a_jour"
   },
   "feuilles": {
-   "maj": "2026-12-29T04:40",
+   "maj": "2026-12-29T05:17",
    "statut": "a_jour"
   },
   "classement": {
@@ -18,7 +18,7 @@
    "statut": "a_jour"
   },
   "videos": {
-   "maj": "2026-12-28T21:40Z",
+   "maj": "2026-12-29T03:45Z",
    "statut": "a_jour"
   },
   "photos": {
@@ -29,16 +29,17 @@
  "matin": {
   "programmes": 4,
   "matchs": 4,
-  "scores": 1,
+  "scores": 2,
   "annules": 0,
   "reportes": 0,
-  "confirmes": 1,
+  "confirmes": 2,
   "provisoires": [],
   "conflits": [],
   "complets": [
-   "Toronto Raptors"
+   "Toronto Raptors",
+   "Boston Celtics"
   ],
-  "recommandations": 1,
+  "recommandations": 2,
   "videos": 0,
   "doublons": [],
   "date": "2026-12-28",
@@ -209,7 +210,7 @@
     "LA Clippers"
    ],
    "recommandations": 15,
-   "videos": 2,
+   "videos": 0,
    "doublons": [],
    "etat": "prete"
   },
@@ -298,29 +299,29 @@
   "2026-12-28": {
    "statut": "indisponible",
    "matchs": 4,
-   "scores": 1,
-   "feuilles": 1,
+   "scores": 2,
+   "feuilles": 2,
    "manque": [
-    "Cleveland Cavaliers @ Boston Celtics",
     "Golden State Warriors @ Phoenix Suns",
     "Minnesota Timberwolves @ Denver Nuggets"
    ],
    "programmes": 4,
    "annules": 0,
    "reportes": 0,
-   "confirmes": 1,
+   "confirmes": 2,
    "provisoires": [],
    "conflits": [],
    "complets": [
-    "Toronto Raptors"
+    "Toronto Raptors",
+    "Boston Celtics"
    ],
-   "recommandations": 1,
+   "recommandations": 2,
    "videos": 0,
    "doublons": [],
    "etat": "encours"
   }
  },
  "anomalies": [
-  "soirée du 2026-12-28 indisponible : Cleveland Cavaliers @ Boston Celtics, Golden State Warriors @ Phoenix Suns, Minnesota Timberwolves @ Denver Nuggets"
+  "soirée du 2026-12-28 indisponible : Golden State Warriors @ Phoenix Suns, Minnesota Timberwolves @ Denver Nuggets"
  ]
 }
