@@ -370,3 +370,15 @@ Agents (tous SUCCEEDED, aucune relance) :
 Site : « le 28 décembre à 22h10 » (à jour), 216 articles, 20 ajoutés le 28 dont 1 grand format (recap de la semaine), 2 vidéos (Thunder-Rockets et Spurs-Hawks du 27, Prime Video et beIN), diffuseurs 66 entrées (29 décembre au 3 janvier couverts), 0 doublon, aucun champ interdit, 1 absence, aucun lien d'accueil, 12 brèves du jour sans analyse (fiches courtes). data.json du dépôt = version publiée par le juriste (dernier commit 22h39). videos/recentes.json : maj 21h40 UTC, aucune erreur.
 Problèmes : aucun nouveau (1 reprise de formulation corrigée par le juriste, 1 attribution corrigée par le vérificateur).
 Décisions : rien publié, aucune recherche web, aucune relance. Consignes mises à jour (29 au choix, 30 portrait ou analyse). Pas de nouvelle proposition.
+
+## 2026-12-29 23h50
+À décider par l'éditeur : rappel P8 (acceptée, à appliquer par l'éditeur : scripts/phototheque.py). Aucune proposition nouvelle ; aucun blocage nouveau (restent Porzingis, Rozier, Lillard).
+Agents (aucun échec, aucune relance ; liste lue sur 4 pages, rédacteur déduit des commits) :
+- Veille : soir 21h20 (2 min), file.json maj 21h40, 35 pistes (14 actu, 14 analyses, 5 dossiers, 2 portraits).
+- Rédacteur : soir, données de 22h05 ; matin d'après les commits (dossier Davis).
+- Vérificateur : 22h21 (4 min, SUCCEEDED), 9 textes, une dizaine de corrections (Davis, McCollum, Amick, Raptors), 0 retrait, 0 lecture refusée.
+- Juriste : 22h37 (2 min, SUCCEEDED), 9 textes, 0 reprise, 0 correction, 0 blocage ; rien à signaler sur consignes.md.
+- Designer : prochain passage le 1er janvier.
+Site : version 1798579515-d41b, « le 29 décembre à 22h05 » (à jour), 219 articles, 17 ajoutés le 29 dont 2 grands formats, 2 vidéos (Cavaliers-Celtics et Timberwolves-Nuggets du 28, beIN), diffuseurs 64 entrées (29 décembre au 4 janvier couverts), 0 doublon, aucun champ interdit, 7 absences. data.json du dépôt identique à l'artifact (sha256 5d2e3696…). videos/recentes.json : maj 21h25 UTC, aucune erreur.
+Problèmes : détails sans page ouverte encore retirés (rangs, historique médical) ; consigne précisée. Pull --ff-only échoué de nouveau (main réécrit à distance) : reset sur origin/main, ancien état en branche locale.
+Décisions : rien publié, aucune recherche web, aucune relance. Consignes mises à jour (30 portrait ou analyse, 31 au choix). Pas de nouvelle proposition.
