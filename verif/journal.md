@@ -1200,3 +1200,26 @@ vérifié jusqu'à : 2026-12-29T08:05
 
 ### Lectures refusées
 - Aucune. Note : écart Wire Report/Basket USA sur le 1er quart-temps de Suns-Warriors (non utilisé dans les textes) ; page ESPN du dossier lue (28 décembre) ; recherches avec filtre de domaine rejetées : aucune.
+
+## 2026-12-29 22:40
+vérifié jusqu'à : 2026-12-29T22:02
+
+10 textes examinés (grand format Davis-Warriors, brève Davis, DeRozan, Lillard, McCollum, Amick Gordon/Jones/Brooks, Magic Black/Suggs, Hornets-Magic, Raptors Murray-Boyles), environ 130 faits. Retenir : 4 lignes conformes. Absences : déjà vérifiées au passage du matin, laissées ; vidéos déjà dans videos/recentes.json ; diffuseurs inchangés. Consignes du chef de projet : appliquées ; aucune écartée.
+
+### À signaler au rédacteur
+- Ne citer que des pages ouvertes : le dossier Davis reposait sur une dépêche UPI/Yahoo (choix de 2028, 7 défaites sur 10, matchs de mercredi, bilan Wizards 12-21) absente des pages lues. Ne pas écrire « opéré » (Gueye) ni « revenu de blessure » (Poeltl) sans que la page le dise.
+
+### Corrections
+- Davis (grand format et brève) : mention d'une dépêche UPI/choix de 2028 retirée (ESPN, TSN, Basket USA : 2032 non protégé) ; « sept défaites sur dix derniers matchs », « Houston (22-9) mercredi », « Washington à Toronto », bilan Wizards 12-21 / 14e retirés (ESPN : deuxième pire bilan de l'Est) ; « dix fois All-Star », « quatre titres » retirés (absents) ; « les deux parties souhaiteraient s'inscrire dans la durée » et « Basket USA juge la prolongation probable » -> aucune prolongation convenue avant l'échange (ESPN) ; « Butler attendu en cours de saison » -> toujours en rééducation (ESPN) ; Green coupé ne peut revenir : ESPN seul (Basket USA dit l'inverse) ; Moody « dont 13,4 garantis » -> « avec 13,4 millions garantis la saison prochaine » (ESPN) ; sources Yahoo UPI, Yahoo USA Today, CBS trade grades retirées (non lues).
+- McCollum : Johnson/Wiggins « manqueraient au moins 7 à 10 jours » -> réévalués dans 7 à 10 jours ; Gueye « opéré » -> fracture du pied gauche, réexamen dans deux semaines (Hoops Rumors).
+- Amick : Brooks « que Phoenix ne chercherait pas à échanger » -> sans que Phoenix ait signalé vouloir s'en séparer (Hoops Rumors).
+- Raptors : Poeltl « revenu de blessure » -> retiré (page : seulement son retour).
+
+### Retraits
+- Aucun texte retiré.
+
+### Confirmés
+- Davis 24,2/11,3 en 27 matchs, 58,4 M$, Green 27,6, Porzingis 20, Moody 12,5, option 62,7, 121,2 M$ restants, 198 M$, Green 4,3 pts en 24 matchs, Warriors 16-17 (ESPN x2, Basket USA, TSN, Hoops Rumors) ; DeRozan 2 272 448 $, 3 876 529 $, 1 604 081 $, ~3,6 M$ (Hoops Rumors) ; Lillard cleared, 14 matchs, 12-6/5-9, 20,9/4,2, 17-15 (NBA.com, Hoops Rumors) ; McCollum probable, 17 matchs, 14,5/3,9/3,1 (Hoops Rumors) ; Gordon, Jones 5,5 pts, 67,6 M$, Black, Suggs 39,6 %/31,3 % (Hoops Rumors) ; Magic 17-14, Hornets 13-18, blessés, 41,0 %/30,9 %, Miller 21,9 (site du Magic) ; Raptors 108-95, Murray-Boyles 14/13/+37, Zion 12 pts 4/6 en 29 min (Basket USA).
+
+### Lectures refusées
+- Aucune. Pages non ouvertes (non retrouvées par recherche) : Yahoo UPI, Yahoo USA Today, CBS trade grades, BeBasket.
