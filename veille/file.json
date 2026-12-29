@@ -1,6 +1,116 @@
 {
- "maj": "2026-12-29T21:14",
+ "maj": "2026-12-29T21:40",
  "pistes": [
+  {
+   "id": "2026-12-29-davis-warriors-green-porzingis-moody",
+   "type": "actu",
+   "titre": "Échange rapporté : Anthony Davis aux Warriors contre Draymond Green, Porzingis, Moody et un premier tour",
+   "resume": "Selon Shams Charania (ESPN), repris par la presse française, Golden State obtiendrait Anthony Davis ; Washington recevrait Green, Porzingis, Moody et un premier tour 2032 non protégé. Aucune confirmation officielle des franchises à ce stade.",
+   "importance": 5,
+   "faits": [
+    "Davis irait aux Warriors ; Washington recevrait Green, Porzingis, Moody et un premier tour de draft 2032 non protégé (Basket USA, BeBasket, Parlons Basket, d'après Shams Charania d'ESPN).",
+    "Statut : accord rapporté, aucune confirmation officielle des équipes sur ces pages (BeBasket, Parlons Basket).",
+    "Écart : la dépêche UPI publiée sur Yahoo Sports parle d'un choix 2028, sans préciser la protection (Yahoo Sports/UPI).",
+    "Davis, 33 ans : 24,2 points, 11,3 rebonds, 2,4 passes en 27 matchs cette saison (Basket USA, Yahoo Sports/UPI).",
+    "Salaire de Davis : 58,4 M$ à absorber pour Golden State (Parlons Basket) ; option joueur de 62,7 M$ en 2027-28 (Yahoo Sports/UPI).",
+    "Green, 36 ans : 4,3 points de moyenne en 24 matchs (Basket USA, BeBasket).",
+    "Bilans : Warriors 16-17, 11es à l'Ouest ; Wizards 12-21 (BeBasket, Yahoo Sports/UPI)."
+   ],
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Golden State Warriors",
+    "Washington Wizards"
+   ],
+   "joueurs": [
+    "Anthony Davis",
+    "Draymond Green",
+    "Kristaps Porzingis",
+    "Moses Moody"
+   ],
+   "sources": [
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/983000/anthony-davis-transfere-chez-les-warriors-contre-draymond-green/",
+     "langue": "fr"
+    },
+    {
+     "nom": "BeBasket",
+     "url": "https://www.bebasket.fr/enorme-coup-des-warriors-anthony-davis-debarque-a-golden-state",
+     "langue": "fr"
+    },
+    {
+     "nom": "Parlons Basket",
+     "url": "https://www.parlons-basket.com/2026/12/29/nba-anthony-davis-debarque-aux-warriors-draymond-green-part-aux-wizards/",
+     "langue": "fr"
+    },
+    {
+     "nom": "Yahoo Sports (dépêche UPI)",
+     "url": "https://sports.yahoo.com/nba/articles/wizards-trade-davis-warriors-green-193337265.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-29",
+   "vuLe": "2026-12-29T21:40"
+  },
+  {
+   "id": "2026-12-29-dossier-davis-warriors-wizards-marche",
+   "type": "dossier",
+   "titre": "Davis-Green : ce que l'échange change pour les Warriors, les Wizards et le marché",
+   "resume": "Demande de l'éditeur : grand format ce soir sur cet échange (info énorme, exception à la règle du soir). Échange rapporté par ESPN, sans confirmation officielle des franchises au moment de la veille : lecture sportive et financière pour les deux équipes et pour le marché avant le 11 février.",
+   "angle": "Golden State sacrifie Green et deux contrats pour un intérieur de premier plan : que gagne l'équipe sur le terrain, que coûte l'opération, et quelle équipe de l'Est ou de l'Ouest bouge ensuite avant la date limite du 11 février ?",
+   "importance": 5,
+   "faits": [
+    "Golden State absorbe le salaire de Davis (58,4 M$), raison financière du départ de Green (Parlons Basket).",
+    "Washington viserait plus de flexibilité financière autour d'AJ Dybantsa et d'Alex Sarr (Parlons Basket).",
+    "Washington chercherait à élargir l'échange pour mieux valoriser Green s'il restait dans l'équipe (Basket USA, citant ESPN et The Stein Line).",
+    "Une fois coupé, Green ne pourrait pas re-signer à Golden State (Basket USA).",
+    "Davis, option joueur de 62,7 M$ en 2027-28 (Yahoo Sports/UPI) ; ESPN avait indiqué plus tôt qu'il ne prolongerait pas à Washington (BeBasket).",
+    "Warriors 16-17 avec 7 défaites sur 10 matchs, prochain match contre Houston (22-9) mercredi (Yahoo Sports/UPI).",
+    "Wizards 12-21, 14es à l'Est, à Toronto mercredi (Yahoo Sports/UPI).",
+    "Choix de draft : 2032 non protégé (Basket USA, BeBasket, Parlons Basket) ou 2028 selon UPI : à trancher à la confirmation officielle."
+   ],
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Golden State Warriors",
+    "Washington Wizards"
+   ],
+   "joueurs": [
+    "Anthony Davis",
+    "Draymond Green",
+    "Kristaps Porzingis",
+    "Moses Moody"
+   ],
+   "sources": [
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/983000/anthony-davis-transfere-chez-les-warriors-contre-draymond-green/",
+     "langue": "fr"
+    },
+    {
+     "nom": "BeBasket",
+     "url": "https://www.bebasket.fr/enorme-coup-des-warriors-anthony-davis-debarque-a-golden-state",
+     "langue": "fr"
+    },
+    {
+     "nom": "Parlons Basket",
+     "url": "https://www.parlons-basket.com/2026/12/29/nba-anthony-davis-debarque-aux-warriors-draymond-green-part-aux-wizards/",
+     "langue": "fr"
+    },
+    {
+     "nom": "Yahoo Sports (dépêche UPI)",
+     "url": "https://sports.yahoo.com/nba/articles/wizards-trade-davis-warriors-green-193337265.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-29",
+   "vuLe": "2026-12-29T21:40"
+  },
   {
    "id": "2026-12-23-dossier-davis-warriors-options-2027",
    "type": "dossier",
