@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29T18:37",
+ "maj": "2026-12-29T19:50",
  "source": "BALLDONTLIE",
  "joueurs": {
   "Henri Veesaar": {
@@ -88,50 +88,7 @@
    ],
    "depuis": "2026-12-28"
   },
-  "Kristaps Porzingis": {
-   "equipe": "Golden State Warriors",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "2027-01-06",
-   "historique": [
-    {
-     "vu": "2026-12-27",
-     "statut": "Out",
-     "retour": ""
-    },
-    {
-     "vu": "2026-12-27",
-     "statut": "Out",
-     "retour": "2027-01-02"
-    },
-    {
-     "vu": "2026-12-28",
-     "statut": "Out",
-     "retour": "2027-01-06"
-    }
-   ],
-   "depuis": "2026-12-28"
-  },
   "Jimmy Butler": {
-   "equipe": "Golden State Warriors",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "2027-01-15",
-   "historique": [
-    {
-     "vu": "2026-12-27",
-     "statut": "Out",
-     "retour": ""
-    },
-    {
-     "vu": "2026-12-27",
-     "statut": "Out",
-     "retour": "2027-01-15"
-    }
-   ],
-   "depuis": "2026-12-27"
-  },
-  "Moses Moody": {
    "equipe": "Golden State Warriors",
    "etat": "absent",
    "statut": "Out",
@@ -1437,7 +1394,7 @@
   "Isaiah Jackson": {
    "equipe": "LA Clippers",
    "etat": "incertain",
-   "statut": "Questionable",
+   "statut": "Probable",
    "retour": "2026-12-29",
    "historique": [
     {
@@ -1454,9 +1411,14 @@
      "vu": "2026-12-28",
      "statut": "Questionable",
      "retour": "2026-12-29"
+    },
+    {
+     "vu": "2026-12-29",
+     "statut": "Probable",
+     "retour": "2026-12-29"
     }
    ],
-   "depuis": "2026-12-28"
+   "depuis": "2026-12-29"
   },
   "Jalen Smith": {
    "equipe": "Chicago Bulls",
@@ -1592,30 +1554,6 @@
    ],
    "depuis": "2026-12-29"
   },
-  "Jase Richardson": {
-   "equipe": "Orlando Magic",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "2026-12-29",
-   "historique": [
-    {
-     "vu": "2026-12-27",
-     "statut": "Out",
-     "retour": ""
-    },
-    {
-     "vu": "2026-12-27",
-     "statut": "Out",
-     "retour": "2026-12-29"
-    },
-    {
-     "vu": "2026-12-28",
-     "statut": "Questionable",
-     "retour": "2026-12-29"
-    }
-   ],
-   "depuis": "2026-12-28"
-  },
   "Tobi Lawal": {
    "equipe": "Dallas Mavericks",
    "etat": "absent",
@@ -1711,7 +1649,7 @@
   "Darius Garland": {
    "equipe": "LA Clippers",
    "etat": "incertain",
-   "statut": "Questionable",
+   "statut": "Doubtful",
    "retour": "2026-12-29",
    "historique": [
     {
@@ -1738,9 +1676,14 @@
      "vu": "2026-12-28",
      "statut": "Questionable",
      "retour": "2026-12-29"
+    },
+    {
+     "vu": "2026-12-29",
+     "statut": "Doubtful",
+     "retour": "2026-12-29"
     }
    ],
-   "depuis": "2026-12-28"
+   "depuis": "2026-12-29"
   },
   "Nah'Shon Hyland": {
    "equipe": "Minnesota Timberwolves",
@@ -2044,9 +1987,9 @@
   },
   "John Collins": {
    "equipe": "Detroit Pistons",
-   "etat": "incertain",
-   "statut": "Day-To-Day",
-   "retour": "2026-12-30",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2027-01-05",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -2062,9 +2005,14 @@
      "vu": "2026-12-28",
      "statut": "Day-To-Day",
      "retour": "2026-12-30"
+    },
+    {
+     "vu": "2026-12-29",
+     "statut": "Out",
+     "retour": "2027-01-05"
     }
    ],
-   "depuis": "2026-12-28"
+   "depuis": "2026-12-29"
   },
   "Will Riley": {
    "equipe": "Washington Wizards",
@@ -2296,7 +2244,7 @@
   "Baba Miller": {
    "equipe": "LA Clippers",
    "etat": "incertain",
-   "statut": "Questionable",
+   "statut": "Probable",
    "retour": "2026-12-29",
    "historique": [
     {
@@ -2323,9 +2271,14 @@
      "vu": "2026-12-28",
      "statut": "Questionable",
      "retour": "2026-12-29"
+    },
+    {
+     "vu": "2026-12-29",
+     "statut": "Probable",
+     "retour": "2026-12-29"
     }
    ],
-   "depuis": "2026-12-28"
+   "depuis": "2026-12-29"
   },
   "Josh Okogie": {
    "equipe": "Utah Jazz",
@@ -2380,25 +2333,6 @@
    "depuis": "2026-12-29"
   },
   "Al Horford": {
-   "equipe": "Golden State Warriors",
-   "etat": "incertain",
-   "statut": "Day-To-Day",
-   "retour": "2026-12-30",
-   "historique": [
-    {
-     "vu": "2026-12-28",
-     "statut": "Out",
-     "retour": "2026-12-30"
-    },
-    {
-     "vu": "2026-12-29",
-     "statut": "Day-To-Day",
-     "retour": "2026-12-30"
-    }
-   ],
-   "depuis": "2026-12-29"
-  },
-  "Draymond Green": {
    "equipe": "Golden State Warriors",
    "etat": "incertain",
    "statut": "Day-To-Day",
@@ -2802,6 +2736,86 @@
      "vu": "2026-12-29",
      "statut": "Out",
      "retour": ""
+    }
+   ],
+   "depuis": "2026-12-29"
+  },
+  "Ryan Rollins": {
+   "equipe": "Milwaukee Bucks",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2026-12-31",
+   "historique": [
+    {
+     "vu": "2026-12-29",
+     "statut": "Out",
+     "retour": "2026-12-31"
+    }
+   ],
+   "depuis": "2026-12-29"
+  },
+  "Jaylen Brown": {
+   "equipe": "Philadelphia 76ers",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "2026-12-30",
+   "historique": [
+    {
+     "vu": "2026-12-29",
+     "statut": "Questionable",
+     "retour": "2026-12-30"
+    }
+   ],
+   "depuis": "2026-12-29"
+  },
+  "Moses Moody": {
+   "equipe": "Washington Wizards",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2027-01-15",
+   "historique": [
+    {
+     "vu": "2026-12-27",
+     "statut": "Out",
+     "retour": ""
+    },
+    {
+     "vu": "2026-12-27",
+     "statut": "Out",
+     "retour": "2027-01-15"
+    }
+   ],
+   "depuis": "2026-12-27"
+  },
+  "Draymond Green": {
+   "equipe": "Washington Wizards",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
+   "retour": "2026-12-30",
+   "historique": [
+    {
+     "vu": "2026-12-28",
+     "statut": "Out",
+     "retour": "2026-12-30"
+    },
+    {
+     "vu": "2026-12-29",
+     "statut": "Day-To-Day",
+     "retour": "2026-12-30"
+    }
+   ],
+   "depuis": "2026-12-29"
+  },
+  "Anthony Davis": {
+   "equipe": "Golden State Warriors",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
+   "retour": "2026-12-30",
+   "historique": [
+    {
+     "vu": "2026-12-29",
+     "statut": "Day-To-Day",
+     "retour": "2026-12-30"
     }
    ],
    "depuis": "2026-12-29"
@@ -3631,6 +3645,56 @@
     }
    ],
    "depuis": "2026-12-29",
+   "sorti": "2026-12-29"
+  },
+  "Kristaps Porzingis": {
+   "equipe": "Golden State Warriors",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2027-01-06",
+   "historique": [
+    {
+     "vu": "2026-12-27",
+     "statut": "Out",
+     "retour": ""
+    },
+    {
+     "vu": "2026-12-27",
+     "statut": "Out",
+     "retour": "2027-01-02"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Out",
+     "retour": "2027-01-06"
+    }
+   ],
+   "depuis": "2026-12-28",
+   "sorti": "2026-12-29"
+  },
+  "Jase Richardson": {
+   "equipe": "Orlando Magic",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "2026-12-29",
+   "historique": [
+    {
+     "vu": "2026-12-27",
+     "statut": "Out",
+     "retour": ""
+    },
+    {
+     "vu": "2026-12-27",
+     "statut": "Out",
+     "retour": "2026-12-29"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Questionable",
+     "retour": "2026-12-29"
+    }
+   ],
+   "depuis": "2026-12-28",
    "sorti": "2026-12-29"
   }
  }
