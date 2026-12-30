@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30T18:22",
+ "maj": "2026-12-30T19:29",
  "source": "BALLDONTLIE",
  "joueurs": {
   "Henri Veesaar": {
@@ -1728,9 +1728,9 @@
   },
   "Kyshawn George": {
    "equipe": "Washington Wizards",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "2026-12-30",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2027-01-01",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -1751,6 +1751,11 @@
      "vu": "2026-12-30",
      "statut": "Questionable",
      "retour": "2026-12-30"
+    },
+    {
+     "vu": "2026-12-30",
+     "statut": "Out",
+     "retour": "2027-01-01"
     }
    ],
    "depuis": "2026-12-30"
@@ -1927,9 +1932,9 @@
   },
   "Will Riley": {
    "equipe": "Washington Wizards",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "2026-12-30",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2027-01-01",
    "historique": [
     {
      "vu": "2026-12-28",
@@ -1940,6 +1945,11 @@
      "vu": "2026-12-30",
      "statut": "Questionable",
      "retour": "2026-12-30"
+    },
+    {
+     "vu": "2026-12-30",
+     "statut": "Out",
+     "retour": "2027-01-01"
     }
    ],
    "depuis": "2026-12-30"
@@ -2285,14 +2295,19 @@
   },
   "Devin Carter": {
    "equipe": "Boston Celtics",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "2026-12-30",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2027-01-01",
    "historique": [
     {
      "vu": "2026-12-30",
      "statut": "Questionable",
      "retour": "2026-12-30"
+    },
+    {
+     "vu": "2026-12-30",
+     "statut": "Out",
+     "retour": "2027-01-01"
     }
    ],
    "depuis": "2026-12-30"
@@ -2443,34 +2458,6 @@
      "vu": "2026-12-30",
      "statut": "Day-To-Day",
      "retour": "2027-01-02"
-    }
-   ],
-   "depuis": "2026-12-30"
-  },
-  "Tyreke Key": {
-   "equipe": "Toronto Raptors",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-30",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-30"
-  },
-  "Malachi Smith": {
-   "equipe": "Toronto Raptors",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-30",
-     "statut": "Out",
-     "retour": ""
     }
    ],
    "depuis": "2026-12-30"
@@ -4052,6 +4039,36 @@
      "vu": "2026-12-30",
      "statut": "Probable",
      "retour": "2026-12-30"
+    }
+   ],
+   "depuis": "2026-12-30",
+   "sorti": "2026-12-30"
+  },
+  "Tyreke Key": {
+   "equipe": "Toronto Raptors",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-30",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-30",
+   "sorti": "2026-12-30"
+  },
+  "Malachi Smith": {
+   "equipe": "Toronto Raptors",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-30",
+     "statut": "Out",
+     "retour": ""
     }
    ],
    "depuis": "2026-12-30",
