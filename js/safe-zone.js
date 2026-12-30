@@ -55,11 +55,18 @@ const lsObj=k=>{try{const v=JSON.parse(localStorage.getItem(k));return v&&typeof
 try{VBAD=lsObj(VBK);for(const k in VBAD)if(Date.now()-VBAD[k]>2592e5)delete VBAD[k];VDUR=lsObj("nba:vdur")}catch(e){}
 let YTP=null;
 const ytApi=()=>YTP||(YTP=new Promise((ok,ko)=>{if(window.YT&&window.YT.Player)return ok();window.onYouTubeIframeAPIReady=ok;const s=document.createElement("script");s.src="https://www.youtube.com/iframe_api";s.onerror=()=>{YTP=null;s.remove();ko()};document.head.append(s)}));
+/* 100 (retirée ou privée), 101 et 150 (lecture refusée hors de YouTube ou dans ce pays) : refus durable, retenu 3 jours.
+   Tout autre code (2, 5, 153…) est une panne du lecteur : rien n'est retenu et on propose de réessayer. */
+const vInterdit=code=>code==100||code==101||code==150;
 function vFail(id,code,f){
-  if(code!=153){VBAD[id]=Date.now();try{localStorage.setItem(VBK,JSON.stringify(VBAD))}catch(e){}}
+  const non=vInterdit(code);
+  if(non){VBAD[id]=Date.now();try{localStorage.setItem(VBK,JSON.stringify(VBAD))}catch(e){}}
   if(window.cuPing)cuPing("video-erreur-"+code);
-  if(f.closest("#cu")&&window.cuVideoFail)return cuVideoFail(id);
-  const d=document.createElement("div");d.className="vko";d.setAttribute("role","status");d.innerHTML=`<b>Vidéo indisponible ici</b><span>Le diffuseur en bloque la lecture dans cette page.</span><a href="https://www.youtube.com/watch?v=${esc(id)}" target="_blank" rel="noopener noreferrer">Essayer sur YouTube ↗</a>`;f.replaceWith(d)}
+  if(non&&f.closest("#cu")&&window.cuVideoFail)return cuVideoFail(id);
+  const [titre,texte]=code==100?["Vidéo retirée","Elle a été supprimée ou rendue privée sur YouTube."]:non?["Lecture non autorisée ici","YouTube ou le détenteur des droits refuse cette vidéo sur ce site ou dans votre pays."]:["Le lecteur n'a pas démarré","Panne passagère du lecteur."];
+  const d=document.createElement("div");d.className="vko";d.setAttribute("role","status");d.innerHTML=`<b>${titre}</b><span>${texte} (code ${esc(String(code))})</span>${non?"":'<button type="button" data-vretry>Réessayer</button>'}<a href="https://www.youtube.com/watch?v=${esc(id)}" target="_blank" rel="noopener noreferrer">Voir sur YouTube ↗</a>`;
+  if(!non)d._lecteur=f.cloneNode(false);f.replaceWith(d)}
+document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-vretry]");if(!b)return;e.stopPropagation();const d=b.closest(".vko");if(d&&d._lecteur)d.replaceWith(d._lecteur)},true);
 function vWatch(f){const m=/youtube-nocookie\.com\/embed\/([\w-]{11})/.exec(f.getAttribute("src")||"");if(!m||f._vw)return;f._vw=1;const id=m[1];
   ytApi().then(()=>{if(!f.isConnected)return;new window.YT.Player(f,{events:{onStateChange:e=>{if(e.data==0)PG.note("v:"+id,"f",3,null);else if(e.data==1)PG.note("v:"+id,"p",1,null)},onError:e=>vFail(id,e.data,e.target.getIframe?e.target.getIframe():f),
     onReady:e=>{const d=e.target.getDuration&&e.target.getDuration();if(d>30){VDUR[id]=Math.round(d);try{localStorage.setItem("nba:vdur",JSON.stringify(VDUR))}catch(x){}}}}})}).catch(()=>{})}

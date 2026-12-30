@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cloud.umami.is https://www.youtube.com https://www.youtube-nocookie.com; style-src 'self' 'unsafe-inline'; img-src 'self' https: data: blob:; media-src 'self' https: blob:; font-src 'self'; connect-src 'self' https://nba-mercato-direct.dragadu95.workers.dev https://cloud.umami.is https://*.umami.is https://*.umami.dev; frame-src https://www.youtube-nocookie.com https://www.youtube.com; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<title>Essai du lecteur vidéo · Pick &amp; Scroll</title>
+<style>body{font:16px/1.4 system-ui,sans-serif;background:#0e0f11;color:#fff;margin:0;padding:16px;max-width:560px}
+button{min-height:44px;padding:0 18px;border-radius:22px;border:0;background:#f26b2b;color:#111;font:inherit;font-weight:700}
+section{margin:18px 0}iframe{width:100%;aspect-ratio:16/9;border:0}textarea{width:100%;height:200px}a{color:#ff7a3d}</style>
+</head>
+<body>
+<h1>Essai du lecteur vidéo</h1>
+<p>Page de diagnostic. Touchez « Tester » sous chaque vidéo, puis lancez la lecture. Attention : les miniatures et titres YouTube peuvent révéler des résultats.</p>
+<div id="L">Chargement…</div>
+<h2>Résultat à envoyer</h2>
+<textarea id="R" readonly></textarea>
+<script>
+const R=document.getElementById("R"),L=document.getElementById("L"),lignes={};
+const ecrire=()=>R.value=navigator.userAgent+"\n"+Object.values(lignes).join("\n");
+const api=new Promise(ok=>{window.onYouTubeIframeAPIReady=ok;const s=document.createElement("script");s.src="https://www.youtube.com/iframe_api";document.head.append(s)});
+function tester(v,boite){
+  const f=document.createElement("iframe");f.referrerPolicy="strict-origin-when-cross-origin";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;
+  f.src="https://www.youtube-nocookie.com/embed/"+v.youtubeId+"?rel=0&playsinline=1&enablejsapi=1&origin="+encodeURIComponent(location.origin);
+  const etat=document.createElement("p");boite.replaceChildren(boite.firstChild,f,etat);
+  const note=t=>{etat.textContent=t;lignes[v.youtubeId]=v.youtubeId+" | "+v.chaine+" | "+(v.match?"résumé":"autre")+" | "+t;ecrire()};
+  note("chargé, lecture pas encore lancée");
+  api.then(()=>new YT.Player(f,{events:{onError:e=>note("erreur "+e.data),onStateChange:e=>{if(e.data==1)note("LECTURE OK")}}}))}
+fetch("videos/archive.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(d=>{
+  const V=d.videos||[],choix=V.filter(v=>v.match).slice(0,4),vus={};
+  for(const v of V)if(!v.match&&!vus[v.chaine]){vus[v.chaine]=1;choix.push(v)}
+  L.textContent="";
+  choix.forEach((v,i)=>{const s=document.createElement("section"),b=document.createElement("button"),boite=document.createElement("div"),h=document.createElement("b");
+    h.textContent=(i+1)+". "+(v.match?"Résumé de match":"Vidéo ordinaire")+" · "+v.chaine;b.type="button";b.textContent="Tester";b.onclick=()=>tester(v,boite);boite.append(h,b);s.append(boite);L.append(s)})
+}).catch(()=>L.textContent="Liste des vidéos illisible.");
+</script>
+</body>
+</html>
