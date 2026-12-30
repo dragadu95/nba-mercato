@@ -2,14 +2,14 @@
 /* ---- My Catch Up ---- */
 (function(){
 const KEY="nba:catchup",box=$("cu"),VID=180; /* résumé : 3 min tant que la durée réelle n'est pas connue, pour que le programme ne repose pas sur une vidéo */
-const MODES={2:["Express","L’incontournable"],5:["L’essentiel","Actus, matchs, performances"],15:["Highlights","L’essentiel, les matchs et les résumés disponibles"],30:["Immersion","Dossiers, mercato, stats"]};
+const MODES={2:["Express","Tout ce qu’il faut savoir, rien d’autre"],5:["L’essentiel","De quoi parler NBA aujourd’hui"],15:["Highlights","Revivre les moments forts et les comprendre"],30:["Immersion","Une émission complète, en profondeur"]};
 let S={min:5,boost:true,used:false,run:null,seen:{},stats:{},last:""};
 Object.assign(S,lsObj(KEY));
 if(!S.seen||typeof S.seen!="object")S.seen={};if(!S.stats||typeof S.stats!="object")S.stats={};if(![2,5,15,30].includes(S.min))S.min=5;
 if(S.run&&!(Array.isArray(S.run.ids)&&S.run.done&&typeof S.run.done=="object"))S.run=null;
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 let VDISPO=null; /* des résumés vidéo existent-ils pour cette nuit ? (inconnu tant que le programme n'est pas ouvert) */
-const modeTxt=k=>k==15&&VDISPO===false?"L’essentiel, les matchs et leurs chiffres":MODES[k][1];
+const modeTxt=k=>k==15&&VDISPO===false?"Décryptage : matchs, performances, jeux":MODES[k][1];
 let REVOIR=false,screen="setup",prog=[],AR=[],timer=null,note="";const shown=RV;
 /* Audience : Umami, sans cookie. Rien n'est envoyé hors de pickandscroll.fr ni si le navigateur demande à ne pas être suivi. */
 const UMAMI="76a8a5ec-e60d-43a8-a8fa-112a1db46d59";
@@ -42,8 +42,8 @@ addEventListener("appinstalled",()=>cuPing("pwa-installee"));
 document.addEventListener("click",e=>{if(e.target.closest&&e.target.closest("#nsp,#szPill"))cuPing("safezone-bascule")});
 const sec=t=>Math.max(10,Math.round(String(t||"").split(/\s+/).filter(Boolean).length/200*60));
 /* Durées annoncées : ce que l'écran affiche, à 200 mots par minute. Aucune durée gonflée ni plafonnée. */
-const lectureActu=(o,m)=>{const f=o.fiche||{};return sec([o._t,o._r,m>=5?f.quoi:"",m>=15?f.contexte:"",m>=30?[].concat(f.chiffres||[]).filter(x=>typeof x=="string").slice(0,4).join(" "):"",m>=30?f.analyse:""].join(" "))};
-const ECRAN={pick:20,match:12,stats:20,perfs:n=>6+4*n,flash:n=>8+5*n,radar:n=>6+5*n,avenir:n=>5+3*n,scout:n=>8+6*n};
+const lectureActu=(o,m)=>{const f=o.fiche||{};return sec([o._t,o._r,m>=5?f.quoi:"",m>=15?f.contexte:"",m>=30?[].concat(f.chiffres||[]).filter(x=>typeof x=="string").slice(0,4).join(" "):"",m>=30?f.analyse:"",m>=30?f.suite:""].join(" "))};
+const ECRAN={pick:20,match:15,stats:20,perfs:n=>8+5*n,radar:n=>6+5*n,avenir:n=>8+5*n,scout:n=>8+6*n};
 const dur=s=>s<60?s+" s":Math.floor(s/60)+" min"+(s%60?" "+String(s%60).padStart(2,"0"):"");
 const nDays=(a,b)=>Math.round((Date.parse(a)-Date.parse(b))/864e5);
 /* sans spoil : un texte qui annonce un score, un vainqueur ou un bilan reste masqué */
@@ -73,44 +73,42 @@ function doublon(a,b){const x=a.o,y=b.o;if(EV.has(x.id)&&EV.get(x.id)===EV.get(y
   return!!(x.rumeur&&y.rumeur&&pisteR(x)==pisteR(y))||jac(x._t+" "+x._r,y._t+" "+y._r)>=.18}
 
 /* ce que la nouvelle apporte et que l'ancienne n'avait pas : annonce officielle, décision ou blessure grave */
-const evolution=(a,b)=>{const deg=o=>[].concat(o.rumeur||[]).map(r=>r.degre),mot=(o,re)=>re.test(o._t+" "+o._r);
-  return deg(b).includes("officiel")&&!deg(a).includes("officiel")||mot(b,GRAVE)&&!mot(a,GRAVE)};
+const evolution=(a,b)=>{const deg=o=>[].concat(o.rumeur||[]).map(r=>r.degre);return deg(b).includes("officiel")&&!deg(a).includes("officiel")||RECO.essentiel(b)&&!RECO.essentiel(a)};
 /* « Dernière nuit » : ce qui est daté d'après la nuit (heure de Paris), ou arrivé sur le site depuis. Rien de la veille ou de l'avant-veille. */
 const depuisNuit=(o,d)=>!!d&&(dkey(o.date)>d||String(o.ajouteLe||"").slice(0,10)>d);
+/* un compte rendu qui ne dit rien d'autre que le match fait doublon avec la carte du match ; une blessure ou une annonce qu'il contient, non */
+const pureMatch=o=>catsOf(o).includes("matchs")&&!["blessures","mercato"].some(c=>catsOf(o).includes(c))&&!RECO.essentiel(o);
+/* d'une nuit à l'autre : une histoire déjà suivie n'est pas resservie sous un autre titre, sauf si elle a évolué */
+const redite=o=>{const d=night();if(PG.etat("a:"+o.id)=="maj"||catsOf(o).includes("officiel"))return false;
+  return items.some(v=>v.id!=o.id&&d&&nDays(d,dkey(v.date))<=5&&dkey(v.date)<dkey(o.date)&&PG.connu("a:"+v.id,1)&&!evolution(v,o)&&doublon({o:v},{o}))};
+/* une info prête à entrer dans une carte */
+const info=(o,m,{jour,P,fav})=>{const c=catsOf(o),n=RECO.noterActu(o,{jour,fav,P,pop:POP,propose:REVOIR?null:S.seen[o.id]}),x={id:o.id,type:"news",o,fav,cat:c.includes("blessures")?"Blessures":c.includes("mercato")?"Mercato":c.includes("francais")?"Français":"Actus",score:n.score,parts:n.parts,theme:n.theme,sec:lectureActu(o,m)};
+  x.raison=RECO.raison(x,fav);return x};
 /* tout ce qui peut entrer dans un programme de m minutes, avec sa durée de lecture dans ce format */
 function candidats(m){
   const d=night(),M=matches(),P=habits();POP={};
   const recent=items.filter(o=>!isGrand(o)&&depuisNuit(o,d));
   recent.forEach(o=>(o.joueurs||[]).forEach(p=>POP[p]=(POP[p]||0)+1));
   const fav=o=>!!S.boost&&((o.equipes||[]).some(t=>MON.teams.includes(t))||(o.joueurs||[]).some(favP));
-  const lect=o=>lectureActu(o,m);
-  /* les comptes rendus de match font doublon avec les cartes de match, sauf pour un favori */
-  /* d'une nuit à l'autre : une histoire déjà suivie n'est pas resservie sous un autre titre */
-  const suivis=items.filter(o=>d&&nDays(d,dkey(o.date))<=5&&PG.connu("a:"+o.id,1)).map(o=>({o}));
-  const redite=o=>PG.etat("a:"+o.id)!="maj"&&!catsOf(o).includes("officiel")&&suivis.some(v=>v.o.id!=o.id&&dkey(v.o.date)<dkey(o.date)&&!evolution(v.o,o)&&doublon(v,{o}));
-  const news=recent.filter(o=>!redite(o)&&(!catsOf(o).includes("matchs")||fav(o)&&!M.some(y=>(o.equipes||[]).includes(y.x.dom)&&(o.equipes||[]).includes(y.x.ext)))).map(o=>{const f=fav(o),c=catsOf(o);
-    const n=RECO.noterActu(o,{jour:d,fav:f,P,pop:POP,propose:REVOIR?null:S.seen[o.id]}),x={id:o.id,type:"news",o,fav:f,cat:c.includes("blessures")?"Blessures":c.includes("mercato")?"Mercato":c.includes("francais")?"Français":"Actus",score:n.score,parts:n.parts,theme:n.theme,sec:lect(o)};
-    x.raison=RECO.raison(x,f);return x}).sort((a,b)=>b.score-a.score||byDate(a.o,b.o)).filter((c,i,L)=>!EV.has(c.id)||L.findIndex(z=>EV.get(z.id)===EV.get(c.id))==i);
+  const news=recent.filter(o=>!redite(o)&&(!pureMatch(o)||fav(o)&&!M.some(y=>(o.equipes||[]).includes(y.x.dom)&&(o.equipes||[]).includes(y.x.ext)))).map(o=>{const x=info(o,m,{jour:d,P,fav:fav(o)});
+    return x}).sort((a,b)=>b.score-a.score||byDate(a.o,b.o)).filter((c,i,L)=>!EV.has(c.id)||L.findIndex(z=>EV.get(z.id)===EV.get(c.id))==i);
   const match=M.map(y=>Object.assign({},y,{id:"m-"+y.x.k,type:"match",grp:"Les matchs",sec:ECRAN.match}));
   const video=M.filter(y=>y.rc).map(y=>Object.assign({},y,{id:"v-"+y.x.k,type:"video",grp:"Résumés vidéo",sec:VDUR[y.rc.youtubeId]||y.rc.duree||VID}));
   /* sans feuille de match, on retombe sur les meilleurs marqueurs annoncés avec les scores */
   const varies=d&&!imm()?vedettes([d],nbPerfs(m)):[],tops=varies.length?varies:M.filter(y=>y.top).sort((a,b)=>b.fav-a.fav||(imm()?0:b.pts-a.pts)).slice(0,nbPerfs(m)),perfs=tops.length?{id:"perfs",type:"perfs",grp:"Performances",L:tops,sec:ECRAN.perfs(tops.length)}:null;
   const chiffres=M.map(y=>({y,f:FEU[feuilleKey(d,y.x)]})).filter(z=>z.f&&z.f.equipes&&z.f.equipes.length==2).map(z=>Object.assign({},z.y,{id:"s-"+z.y.x.k,type:"stats",f:z.f,grp:"Les chiffres des matchs",sec:ECRAN.stats}));
-  const stats=chiffres.slice(0,3); /* « chiffres » garde tous les matchs, pour retrouver ceux déjà consultés */
   const grands=items.filter(o=>isGrand(o)&&depuisNuit(o,d)&&o.genre!="recap").sort(byDate)
     .map(o=>{const h=RECO.habitude(P,RECO.themesDe(o)),x={id:o.id,type:"grand",o,fav:fav(o),grp:"Grands formats",sec:mins(o)*60,score:h.v,theme:h.t};x.raison=RECO.raison(x,x.fav);return x}).sort((a,b)=>b.fav-a.fav||(!!S.seen[a.id])-(!!S.seen[b.id])||b.score-a.score);
-  const flash=match.some(y=>!connuCu(y,m))||news.some(y=>!connuCu(y,m))?{id:"flash",type:"flash",grp:"La nuit en bref",M:M.slice(0,3),N:news.filter(n=>(REVOIR||!PG.connuArticle(n.o,1))&&(m>2||n.fav||RECO.incontournable(n))).slice(0,3),total:M.length}:null;if(flash)flash.sec=ECRAN.flash(flash.M.length+flash.N.length);
-  const mods=d?modules(m,[d]):[],deja_=nomsModules(mods),Lp=perfs?perfs.L.filter(y=>!deja_.has(y.n)):[];
-  /* un joueur déjà à la loupe ou candidat au MVP n'est pas répété dans les performances */
-  const perfs2=perfs&&deja_.size?Lp.length>1?Object.assign({},perfs,{L:Lp,sec:ECRAN.perfs(Lp.length)}):null:perfs;
-  return{news,match,video,perfs:perfs2,mods,scout:d?carteScout([d]):null,stats,chiffres,grands,flash,P}}
+  return{news,match,video,perfs,mods:d?modules(m,[d]):[],scout:d?carteScout([d]):null,chiffres,grands,P}}
 /* les modules (js/modules.js) : sans spoiler total, seuls ceux qui ne révèlent rien sont proposés */
-function modules(m,N,tout){const L=window.CUM?sur(()=>CUM.candidats(m,N,favT,tout))||[]:[];return imm()?L.filter(i=>!CUM.sensible(i)):L}
+function modules(m,N){const L=window.CUM?sur(()=>CUM.candidats(m,N,favT))||[]:[];return imm()?L.filter(i=>!CUM.sensible(i)):L}
 const nomsModules=L=>new Set(L.flatMap(i=>i.mod=="spotlight"?[i.d.n]:i.mod=="mvp"||i.mod=="cinq"?i.d.map(p=>p.n):[]));
-const module_=(C,n)=>(C.mods||[]).find(x=>x.mod==n);
 
 /* My Progress : ce qui est déjà connu n'est pas reproposé ; une évolution le rend de nouveau proposable */
 const sait=id=>PG.connu(id,1);
+/* une carte groupée contient des infos ou des matchs : c'est chacun d'eux qui est connu, masqué ou retenu, jamais la carte en bloc */
+const articlesDe=i=>i.type=="journal"?i.L:i.o?[i]:[],matchsDe=i=>i.type=="recapm"?i.M.map(y=>y.x.k):i.x?[i.x.k]:[];
+const contient=(i,e)=>e.type=="match"?matchsDe(i).includes(e.x.k):articlesDe(i).some(y=>y.id==e.id);
 function connuCu(x,m){if(!x||REVOIR)return false;
   if(x.type=="mod")return!!(S.modVus||{})[x.id];
   if(x.type=="news")return PG.connuArticle(x.o,m>=30?3:1);
@@ -122,75 +120,31 @@ function connuCu(x,m){if(!x||REVOIR)return false;
 const evolue=x=>x.o?PG.etat("a:"+x.o.id)=="maj":x.type=="match"?PG.etat("sc:"+x.x.k)=="maj":x.type=="stats"?PG.etat("fm:"+x.x.k)=="maj":false;
 /* ce que « Vu, suivant » ou « Passer » apprend au site ; un score resté masqué n'est pas compté comme connu */
 /* ce que « suivant » veut vraiment dire : une vidéo non lancée n'est pas regardée, un contenu resté masqué n'est pas lu */
-const lancee=i=>shown.has("v"+i.rc.youtubeId);
+const lancee=i=>shown.has("v"+i.rc.youtubeId),cachee=o=>!shown.has(o.id)&&(szSens(o)||isGrand(o)&&szCorps(o));
 const masque=i=>{if(!nsOn())return false;if(i.type=="mod")return CUM.sensible(i)&&!shown.has(i.id);
-  if(i.o)return!shown.has(i.o.id)&&(szSens(i.o)||i.type=="grand"&&szCorps(i.o));
+  if(i.type=="journal")return i.L.some(y=>cachee(y.o));if(i.type=="recapm")return i.M.some(y=>!shown.has(y.x.k));
+  if(i.o)return cachee(i.o);
   if(i.type=="match"||i.type=="stats")return!shown.has(i.x.k);if(i.type=="perfs")return!i.L.some(y=>shown.has(y.x.k));return false};
 const etatApres=(i,st)=>st!="ok"?st:i.type=="video"?lancee(i)?"ok":"nv":masque(i)?"mq":"ok";
 const ETAT={ok:"✓ vu",skip:"passé",nv:"non regardée",mq:"masqué"};
-function retient(i,st,m){if(st=="nv"||st=="mq"&&i.type!="match")return;
+function retient(i,st,m){
+  /* la carte vidéo affiche aussi le score et le décryptage : le résultat est connu même sans regarder le résumé */
+  if(i.type=="video"&&st=="nv"&&m>=15&&(!nsOn()||shown.has(i.x.k)))PG.note("sc:"+i.x.k,"f",3);
+if(st=="nv"||st=="mq"&&!["match","journal","recapm"].includes(i.type))return;
   if(i.type=="mod"){cuPing("module-"+i.mod+(st=="ok"?"":"-passe"));const V=S.modVus=S.modVus||{};V[i.id]=1;if(st=="ok"&&window.CUM)CUM.vu(i);const K=Object.keys(V);while(K.length>60)delete V[K.shift()];return}
   const e=st=="skip"?"i":"f",vu=k=>!nsOn()||shown.has(k);
+  /* carte groupée : ce qui est resté masqué n'est pas acquis, le reste l'est */
+  if(i.type=="journal"){i.L.forEach(y=>{if(st=="skip"||!nsOn()||!cachee(y.o))PG.note("a:"+y.id,e,1)});return}
+  if(i.type=="recapm"){i.M.forEach(y=>{PG.note("mc:"+y.x.k,e,1);if(st!="skip"&&vu(y.x.k))PG.note("sc:"+y.x.k,"f",3)});return}
+  if(st=="ok"&&i.prof&&i.x&&vu(i.x.k)&&lienRecit(i,i.x.k))PG.note("a:"+i.recits[i.x.k],"f",2);
   if(i.o)PG.note("a:"+i.o.id,e,i.type=="grand"||m<15?1:m<30?2:3);
   else if(i.type=="match"){PG.note("mc:"+i.x.k,e,1);if(st=="ok"&&vu(i.x.k))PG.note("sc:"+i.x.k,"f",3)}
   else if(i.type=="video"){PG.note("v:"+i.rc.youtubeId,e,3,null);PG.note("vm:"+i.x.k,e,3,null)}
   else if(i.type=="stats"){if(st!="ok"||vu(i.x.k))PG.note("fm:"+i.x.k,e,3)}}
 const SEUIL=RECO.REGLES.seuil,INC=RECO.incontournable;
-const pris=(L,x)=>L.some(y=>y.id==x.id);
+const pris=(L,x)=>L.some(y=>y.id==x.id),sansDoublon=(L,x)=>!L.some(y=>y.id==x.id||doublon(y,x));
 /* personnalisé : mis en avant par un favori ou une habitude, sans être un fait majeur */
 const perso=x=>(x.fav||!!x.theme)&&!INC(x);
-/* à partir de 15 minutes, les articles ne prennent que la moitié du temps tant qu'il reste autre chose à montrer */
-const article=i=>i.type=="news"||i.type=="grand";
-const tropArticles=(L,it,max)=>article(it)&&!it.fav&&!INC(it)&&sum(L.filter(article))+it.sec>max;
-function compose(m,C,out){
-  const budget=m*60;let total=out.reduce((a,i)=>a+i.sec,0),plafond=m>=15?budget*.5:Infinity;
-  const add=it=>{if(!it||pris(out,it)||connuCu(it,m)||total+it.sec>budget*1.03||tropArticles(out,it,plafond))return false;
-    if(it.o&&out.some(y=>y.o&&doublon(y,it)))return false;out.push(it);total+=it.sec;return true};
-  /* en express, les infos déjà listées dans « La nuit en bref » ne reviennent pas */
-  const deja0=m==2&&C.flash?C.flash.N.map(n=>n.id):[];
-  const libre=c=>!deja0.includes(c.id)&&!pris(out,c)&&!connuCu(c,m)&&total+c.sec<=budget*1.03&&!out.some(x=>x.o&&doublon(x,c));
-  /* express : l'incontournable et les favoris, rien d'autre */
-  const admis=c=>c.score>=SEUIL[m]&&(m>2||INC(c)||c.fav)||INC(c)&&c.score>=SEUIL[5];
-  const poser=c=>add(Object.assign(c,{grp:c.score>=80||INC(c)?"À la une":c.fav?"Tes favoris":"L’actu"}));
-  /* actus : la meilleure d'abord, chaque nouvelle info d'une même rubrique pèse un peu moins (pas de quota) */
-  const actus=max=>{for(let n=0;n<max;){const deja=out.filter(i=>i.type=="news");
-      let L=C.news.filter(c=>libre(c)&&admis(c));
-      /* pas de bulle : après deux infos personnalisées pour une générale, la suivante est générale */
-      const p=deja.filter(perso).length;if(p>=RECO.REGLES.bulle*(deja.length-p+1)){const G=L.filter(c=>!perso(c));if(G.length)L=G}
-      let best=null,bs=-1e9;for(const c of L){const s=c.score-13*deja.filter(x=>x.cat==c.cat).length;if(s>bs){bs=s;best=c}}
-      if(!best||!poser(best))break;n++}};
-  /* le fait majeur et le grand match de la nuit entrent avant les favoris et les habitudes */
-  const majeurActu=()=>{const c=C.news.filter(c=>libre(c)&&INC(c)).sort((a,b)=>(b.score-(b.parts.favori||0)-(b.parts.habitude||0))-(a.score-(a.parts.favori||0)-(a.parts.habitude||0)))[0];if(c)poser(c)};
-  const grandMatch=()=>{const y=C.match.filter(y=>INC(y)&&!pris(out,{id:"v-"+y.x.k})&&!connuCu(y,m)).sort((a,b)=>b.x.niveau-a.x.niveau||b.pts-a.pts)[0];
-    if(!y||out.some(i=>i.type=="video"&&INC(i)))return;const v=m>=15&&C.video.find(v=>v.x.k==y.x.k);if(!v||!add(v))add(y)};
-  /* un match déjà pris en vidéo n'est pas répété en carte */
-  const cartes=(max,niv)=>{let n=out.filter(i=>i.type=="match").length;for(const y of C.match){if(n>=max)break;if(!(imm()||y.x.niveau>=niv||y.fav)||pris(out,{id:"v-"+y.x.k}))continue;if(add(y))n++}};
-  const videos=(max,niv)=>{let n=out.filter(i=>i.type=="video").length;for(const v of C.video){if(n>=max)break;if((imm()||v.x.niveau>=niv||v.fav)&&!pris(out,{id:"m-"+v.x.k})&&add(v))n++}};
-  /* les habitudes déplacent le curseur entre les types de contenus */
-  const h=t=>((C.P||{})[t]||0)>0?1:0,moins=t=>((C.P||{})[t]||0)<0?1:0;
-  const essentielsDAbord=()=>essentiels([night()]).forEach(e=>{if(e.type=="news"){const c=C.news.find(c=>c.id==e.id);if(c&&libre(c))poser(c);return}
-    if(out.some(i=>i.x&&i.x.k==e.x.k))return;const v=m>=15&&C.video.find(v=>v.x.k==e.x.k),y=C.match.find(y=>y.x.k==e.x.k);if(!(v&&!connuCu(v,m)&&add(v))&&y)add(y)});
-  if(m==2){add(C.flash);add(module_(C,"chiffre"));essentielsDAbord();majeurActu();actus(2-out.filter(i=>i.type=="news").length)}
-  if(m==5){essentielsDAbord();majeurActu();grandMatch();add(module_(C,"callr"));add(module_(C,"ripple"));cartes(3+h("matchs")-moins("matchs"),4);add(module_(C,"spotlight"));add(C.perfs);add(C.scout);add(module_(C,"mvp"));actus(6+h("mercato")+h("blessures"))}
-  if(m==15){essentielsDAbord();majeurActu();grandMatch();videos(1+h("videos"),3);cartes(3+h("matchs")-moins("matchs"),3);(C.mods||[]).forEach(add);add(C.perfs);add(C.scout);
-    if(h("stats"))C.stats.slice(0,2).forEach(add);if(h("grands"))C.grands.slice(0,1).forEach(add);
-    actus(5);videos(2+h("videos")-moins("videos"),3);actus(3);if(!C.video.length){C.stats.slice(0,2).forEach(add);C.grands.slice(0,1).forEach(add)}}
-  if(m==30){essentielsDAbord();majeurActu();grandMatch();(C.mods||[]).forEach(add);add(C.scout);videos(2+h("videos"),3);C.grands.slice(0,3+h("grands")).forEach(add);if(!moins("stats"))C.stats.forEach(add);cartes(4+h("matchs"),2);add(C.perfs);actus(9);videos(3+h("videos")-moins("videos"),3)}
-  completer(m,C,out,budget,add,()=>plafond=Infinity);
-  return out}
-/* le temps annoncé n'est pas atteint : on élargit seulement avec ce qui vaut le détour, jamais pour remplir */
-function completer(m,C,out,budget,add,libere){
-  if(m==2)return;
-  const tot=()=>out.reduce((a,i)=>a+i.sec,0),manque=()=>tot()<budget*.95,a=(it,grp)=>{if(it&&manque()&&add(it)&&grp)it.grp=grp};
-  const actu=()=>{for(const c of C.news){if(!manque())return;if(c.score<SEUIL[m]||out.some(x=>x.type=="news"&&doublon(x,c)))continue;a(c,c.fav?"Tes favoris":"L’actu")}};
-  actu();C.match.forEach(y=>{if((imm()||y.fav||y.x.niveau>=3)&&!pris(out,{id:"v-"+y.x.k}))a(y)});
-  if(m>5)C.stats.forEach(x=>a(x));
-  if(m<15)return;
-  /* d'abord tout ce qui n'est pas un article, puis seulement les articles au-delà de la moitié */
-  C.video.forEach(v=>{if(!pris(out,{id:"m-"+v.x.k}))a(v)});C.match.forEach(y=>{if(!pris(out,{id:"v-"+y.x.k}))a(y)});C.chiffres.forEach(x=>a(x));
-  libere();actu()}
-const RANG=["La nuit en bref","Le chiffre de la nuit","À la une","NBA Call : ton résultat","NBA Ripple","Les matchs","NBA Turning Point","NBA Spotlight","Résumés vidéo","My MVP","Performances","Le cinq de la nuit","NBA IQ","NBA Scout","NBA Anomaly","Les chiffres des matchs","NBA Pulse","Tes favoris","NBA Mystery","L’actu","Mercato Evolution","NBA Stock Watch","Grands formats","NBA Storyline","NBA Time Machine","NBA Call"];
-const range=L=>L.sort((a,b)=>RANG.indexOf(a.grp)-RANG.indexOf(b.grp));
 /* ---- Rattrapage depuis la dernière visite (prototype) ---- */
 const manquees=()=>{const d=night(),v=S.vue;if(!v||!d||!INT)return[];return Object.keys(INT.nuits||{}).filter(k=>k>v&&k<=d).sort().slice(-10)};
 const absent=()=>manquees().length>=2;
@@ -201,41 +155,45 @@ const soirs=()=>{const d=night();return!d||!INT?[]:Object.keys(INT.nuits||{}).fi
 const nuits=p=>{const d=night();if(!d)return[];if(p=="visite")return manquees();if(p=="nuit")return[d];return soirs().filter(k=>nDays(d,k)<+p)};
 const multi=()=>per()!="nuit"&&nuits(per()).length>0;
 const jSem=d=>new Date(d+"T12:00").toLocaleDateString("fr-FR",{weekday:"long"});
-const GF="Tes joueurs et équipes",GM="Les matchs à ne pas rater",GC="Ce qui a changé",GI="Les incontournables",GP="Performances",GR="Au Radar",GG="Grands formats",GA="À ne pas manquer";
 /* « Priorité à mes favoris » coupée : aucun favori, aucun joueur observé, aucune habitude ne joue */
 const favP=p=>!!S.boost&&(MON.players.includes(p)||scObserve(p)),favT=t=>!!S.boost&&MON.teams.includes(t);
 window.cuBoost=()=>!!S.boost;
 /* un compte rendu n'entre que s'il cite un joueur favori : sinon la carte du match suffit */
-const utile=o=>!isGrand(o)&&(!catsOf(o).includes("matchs")||(o.joueurs||[]).some(favP)||actuEss(o));
+const utile=o=>!isGrand(o)&&(!pureMatch(o)||(o.joueurs||[]).some(favP));
 /* tout ce qui s'est passé pendant les nuits N ; tout=true garde aussi le déjà vu (reprise d'un programme) */
 function bassin(m,N,tout){
   const M=[],V=[];N.forEach((d,i)=>(INT.nuits[d]||[]).forEach(x=>{if(!tout&&(sait("mc:"+x.k)||sait("sc:"+x.k)||sait("vm:"+x.k)))return;const f=[x.ext,x.dom].find(favT),j=S.boost?MON.players.find(p=>[x.ext,x.dom].includes(teamOfPlayer(p))):null;
     const why=(f?"Ton équipe : "+shortT(f):j?"L’équipe de "+j:imm()?"Match de ton absence":x.niveau>=5?"Parmi les plus intenses":"Bien noté")+" · "+jSem(d);
     const base={x,nuit:d,top:"",fav:!!(f||j),why,score:(imm()?0:x.niveau*14+x.note)+(f||j?45:0)-(N.length-1-i)*3};
-    M.push(Object.assign({},base,{id:"m-"+x.k,type:"match",sec:ECRAN.match,grp:base.fav?GF:GM}));
-    const r=recapOf(d,x,AR);if(r&&r.lecture!==false&&!VBAD[r.youtubeId])V.push(Object.assign({},base,{id:"v-"+x.k,type:"video",rc:r,sec:VDUR[r.youtubeId]||r.duree||VID,grp:base.fav?GF:GM}))}));
+    M.push(Object.assign({},base,{id:"m-"+x.k,type:"match",sec:ECRAN.match}));
+    const r=recapOf(d,x,AR);if(r&&r.lecture!==false&&!VBAD[r.youtubeId])V.push(Object.assign({},base,{id:"v-"+x.k,type:"video",rc:r,sec:VDUR[r.youtubeId]||r.duree||VID}))}));
   const P=habits();
-  const A=items.filter(o=>utile(o)&&(tout||!PG.connuArticle(o,1))&&depuisNuit(o,N[0])).map(o=>{
-    const p=(o.joueurs||[]).find(favP),t=(o.equipes||[]).find(favT),c=catsOf(o),maj=MAJEUR.test(o._t+" "+o._r);
+  const A=items.filter(o=>utile(o)&&(tout||!PG.connuArticle(o,m>=30?3:1)&&!redite(o))&&(dans(o,N)||N[N.length-1]==night()&&depuisNuit(o,N[0]))).map(o=>{
+    const p=(o.joueurs||[]).find(favP),t=(o.equipes||[]).find(favT),c=catsOf(o),maj=RECO.essentiel(o);
     const why=p?"Ton joueur : "+p:t?"Ton équipe : "+shortT(t):o.rumeur&&o.rumeur.degre=="officiel"?"Annonce officielle":maj?"Fait marquant":c.includes("francais")?"Un Français concerné":o.une?"À la une":"Actu récente";
-    return{id:o.id,type:"news",o,fav:!!(p||t),cat:rub(o),why,maj,grp:p||t?GF:GC,score:RECO.noterActu(o,{jour:night(),fav:!!(p||t),P,pop:POP,propose:S.seen[o.id]}).score+(p?20:0)+Math.max(0,nDays(night(),dkey(o.date)))*9,
+    return{id:o.id,type:"news",o,fav:!!(p||t),cat:rub(o),why,maj,score:RECO.noterActu(o,{jour:night(),fav:!!(p||t),P,pop:POP,propose:REVOIR?null:S.seen[o.id]}).score+(p?20:0)+Math.max(0,nDays(night(),dkey(o.date)))*9,
       sec:lectureActu(o,m)}}).sort((a,b)=>b.score-a.score).filter((c,i,L)=>!EV.has(c.id)||L.findIndex(z=>EV.get(z.id)===EV.get(c.id))==i);
   M.sort((a,b)=>b.score-a.score);V.sort((a,b)=>b.score-a.score);
   return{M,V,A}}
-/* ---- L'essentiel d'une période : court, déterministe, et le seul critère pour dire « à jour » ---- */
-const GRAVE=/transfert|échangé|échange officiel|saison terminée|forfait pour la saison|rupture|limogé|licencié|suspendu|retraite/i;
-const actuEss=o=>!isGrand(o)&&(!!o.une||!!(o.rumeur&&o.rumeur.degre=="officiel"&&MAJEUR.test(o._t+" "+o._r))||!o.rumeur&&GRAVE.test(o._t+" "+o._r));
+/* ---- L'essentiel d'une période : court, déterministe, et le seul critère pour dire « rattrapé ».
+   Il repose sur RECO.importance, exactement comme le choix des infos du programme : ce qui est jugé majeur ici l'est aussi là-bas. ---- */
+const actuEss=o=>!isGrand(o)&&RECO.essentiel(o);
 /* les articles d'une nuit (date américaine) paraissent le lendemain à Paris : on les rattache à la nuit qu'ils racontent */
 const nuitDe=o=>new Date(Date.parse(dkey(o.date))-864e5).toISOString().slice(0,10);
-const dansNuit=(o,d)=>nuitDe(o)==d||d==night()&&depuisNuit(o,d),dans=(o,N)=>N.some(d=>dansNuit(o,d));
-function essentiels(N){const out=[];N.forEach(d=>{
-    ((INT&&INT.nuits&&INT.nuits[d])||[]).filter(x=>!imm()&&x.niveau>=5).sort((a,b)=>b.note-a.note).slice(0,1).forEach(x=>out.push({id:"m-"+x.k,type:"match",x,nuit:d}));
-    items.filter(o=>!isGrand(o)&&dansNuit(o,d)&&actuEss(o)&&!(EV.has(o.id)&&out.some(y=>y.o&&EV.get(y.id)===EV.get(o.id)))).map(o=>({id:o.id,type:"news",o,nuit:d,p:RECO.noterActu(o,{jour:d,P:{},pop:POP}).score}))
-      .sort((a,b)=>b.p-a.p).filter((y,i,L)=>!L.slice(0,i).some(z=>doublon(z,y))&&!out.some(z=>z.o&&doublon(z,y))).slice(0,2).forEach(y=>out.push(y))});
-  return out}
+const dansNuit=(o,d)=>nuitDe(o)==d&&!(d!=night()&&depuisNuit(o,night()))||d==night()&&depuisNuit(o,d),dans=(o,N)=>N.some(d=>dansNuit(o,d));
+function essentiels(N){const M=[],A=[],n=N.length;N.forEach(d=>{
+    /* le match de la nuit : le mieux noté, s'il est au moins « bon ». Une soirée sans grand match n'en invente pas. */
+    const L=((INT&&INT.nuits&&INT.nuits[d])||[]).filter(x=>!imm()&&x.niveau>=3).sort((a,b)=>b.niveau-a.niveau||b.note-a.note);
+    if(L[0])M.push({id:"m-"+L[0].k,type:"match",x:L[0],nuit:d,p:L[0].niveau*10+L[0].note/20});
+    items.filter(o=>!isGrand(o)&&dansNuit(o,d)&&actuEss(o)).forEach(o=>A.push({id:o.id,type:"news",o,nuit:d,p:RECO.importance(o)}))});
+  /* même événement raconté plusieurs fois : une seule entrée, la plus importante, puis la plus récente */
+  const infos_=A.sort((a,b)=>b.p-a.p||byDate(a.o,b.o)).filter((y,i,L)=>!L.slice(0,i).some(z=>doublon(z,y))).slice(0,n==1?3:n<=3?5:6),
+    matchs_=M.sort((a,b)=>b.p-a.p||String(b.nuit).localeCompare(a.nuit)).slice(0,n==1?1:n<=3?2:3);
+  return matchs_.concat(infos_).sort((a,b)=>String(a.nuit).localeCompare(b.nuit)||(a.type=="news")-(b.type=="news")||b.p-a.p)}
+/* couvert : consulté pour de bon. Ni passé, ni resté masqué, ni seulement proposé. */
 function couvert(e){const d=(R()&&R().done)||{},lu=(id,n)=>PG.connu(id,n)&&PG.etat(id)!="ignore";
   if(e.type=="match"){const k=e.x.k;return d["m-"+k]=="ok"||d["v-"+k]=="ok"||lu("sc:"+k,1)||lu("fm:"+k,1)||lu("vm:"+k,1)}
-  return d[e.id]=="ok"||PG.etat("a:"+e.o.id)!="ignore"&&PG.connuArticle(e.o,1)||prog.some(y=>y.o&&d[y.id]=="ok"&&doublon(y,e))}
+  return d[e.id]=="ok"||PG.etat("a:"+e.o.id)!="ignore"&&PG.connuArticle(e.o,1)||PG.etat("a:"+e.o.id)!="ignore"&&redite(e.o)||prog.some(i=>d[i.id]=="ok"&&!masque(i)&&articlesDe(i).some(y=>y.id==e.id||doublon(y,e)))}
 const periodeRun=r=>r&&r.ratt?r.ratt:[(r&&r.night)||night()];
 /* les données encore attendues sur les nuits N : tant qu'il en manque, on ne dit pas « à jour » */
 function attendues(N){const out=[],pl=(n,un,des)=>n+" "+(n>1?des:un);N.forEach(d=>{const c=couverture(d),m=[];if(!c.A.length)return;
@@ -270,45 +228,6 @@ function carteScout(N){if(!S.boost||nsOn()||!FEUok)return null;sur(()=>scSuivre(
   Object.entries(scEtat().obs).forEach(([n,o])=>{const fin=o.matchs[o.matchs.length-1];if(o.matchs.length<o.duree||!fin||!jours.has(fin.d))return;const st=scStatut(o);
     if(st[0]=="ok"||st[0]=="non")L.unshift({n,d:fin.d,t:st[1]+" après "+o.matchs.length+" matchs"})});
   return L.length?{id:"scout-"+N[N.length-1],type:"scout",grp:"NBA Scout",L:L.slice(0,3),sec:ECRAN.scout(Math.min(3,L.length))}:null}
-function blocs(m,N){const fin=N[N.length-1],out={mods:modules(m,N)},deja_=nomsModules(out.mods);
-  if(!imm()){const L=vedettes(N,nbPerfs(m)).filter(y=>!deja_.has(y.n));if(L.length)out.perfs={id:"perfs",type:"perfs",per:true,grp:GP,L,sec:ECRAN.perfs(L.length)}}
-  const sc=carteScout(N);if(sc)out.scout=sc;
-  const S0=soiree();if(S0&&S0.L.length)out.avenir={id:"avenir-"+S0.d,type:"avenir",grp:GA,d:S0.d,L:S0.L.slice().sort((a,b)=>([b.ext,b.dom].some(favT)-[a.ext,a.dom].some(favT))||a.t-b.t).slice(0,m==5?2:4)};
-  if(out.avenir)out.avenir.sec=ECRAN.avenir(out.avenir.L.length);
-  const R0=items.filter(o=>!isGrand(o)&&o.rumeur&&dans(o,N)&&(REVOIR||!PG.connuArticle(o,1))).map(o=>({id:o.id,o,p:RECO.noterActu(o,{jour:fin,P:{},pop:POP}).score})).sort((a,b)=>b.p-a.p)
-    .filter((y,i,A)=>!A.slice(0,i).some(z=>doublon(z,y)));
-  if(R0.length>1)out.radar={id:"radar-"+fin,type:"radar",grp:GR,L:R0,sec:ECRAN.radar(Math.min(R0.length,m==5?3:5))};
-  return out}
-/* ---- Rattrapage d'une période : l'essentiel d'abord, puis tes favoris, puis la profondeur que permet le temps ---- */
-function rattrapage(m,N){
-  const {M,V,A}=bassin(m,N,REVOIR),budget=m*60,out=[];let total=0,plafond=m>=15?budget*.5:Infinity;
-  const add=(it,grp)=>{if(!it||total+it.sec>budget*1.03||pris(out,it)||tropArticles(out,it,plafond))return false;out.push(grp?Object.assign(it,{grp}):it);total+=it.sec;return true};
-  const actu=(x,grp)=>!out.some(y=>y.type=="news"&&doublon(x,y))&&add(x,grp);
-  const match=(y,grp)=>!out.some(z=>z.x&&z.x.k==y.x.k)&&add(y,grp);
-  const E=essentiels(N),news=new Map(A.map(x=>[x.id,x])),mats=new Map(M.map(y=>[y.id,y]));
-  /* les plus récents d'abord : en 2 minutes, ce sont eux qui comptent */
-  E.slice().reverse().forEach(e=>{if(e.type=="match"){const y=mats.get(e.id);if(!y)return;const v=m>=15&&V.find(v=>v.x.k==e.x.k);if(!(v&&match(v,GI)))match(y,GI)}
-    else{const x=news.get(e.id);if(x)actu(x,GI)}});
-  const max={2:[2,1,1,0,0],5:[3,2,3,0,0],15:[5,4,8,3,1],30:[8,7,14,5,3]}[m];
-  let n=0;for(const x of A){if(n>=max[0])break;if(x.fav&&actu(x))n++}
-  n=0;for(const y of M){if(n>=max[0])break;if(y.fav&&match(y))n++}
-  const X=blocs(m,N);
-  X.mods.forEach(x=>add(x));if(m>=5){add(X.perfs);add(X.scout);add(X.avenir)}
-  let nv=0;for(const v of V){if(nv>=max[3])break;if((v.fav||imm()||v.x.niveau>=(m<30?4:3))&&match(v))nv++}
-  n=0;for(const y of M){if(n>=max[1])break;if((imm()||y.x.niveau>=(m<15?4:3))&&match(y))n++}
-  /* Mercato Evolution dit déjà ce qui a changé : la liste du Radar ne la double pas */
-  if(m>=5&&X.radar&&!out.some(z=>z.mod=="mercato")){const L=X.radar.L.filter(y=>!out.some(z=>z.o&&doublon(z,y))).slice(0,m==5?3:5);if(L.length>1)add(Object.assign({},X.radar,{L,sec:ECRAN.radar(L.length)}))}
-  /* une rubrique à la fois : blessures, mercato, Français, rookies ne se font pas évincer par la plus fournie */
-  const vus={};n=0;const reste=A.filter(x=>!x.fav&&!(X.radar&&out.some(z=>z.type=="radar"&&z.L.some(y=>y.id==x.id))));
-  for(let tour=1;tour<=max[2]&&n<max[2];tour++)for(const x of reste){if(n>=max[2])break;if((vus[x.cat]||0)>=tour)continue;if(actu(x)){vus[x.cat]=(vus[x.cat]||0)+1;n++}}
-  const GFm=items.filter(o=>isGrand(o)&&dans(o,N)&&(REVOIR||!PG.connu("a:"+o.id,1))).sort(byDate);
-  for(const o of GFm.slice(0,max[4]))add({id:o.id,type:"grand",o,fav:false,sec:mins(o)*60,grp:GG,why:GENRES[o.genre]||"Grand format"});
-  if(m==30)M.slice(0,4).forEach(y=>{const f=FEU[feuilleKey(y.nuit,y.x)];if(f&&f.equipes&&f.equipes.length==2)add(Object.assign({},y,{id:"s-"+y.x.k,type:"stats",f,sec:ECRAN.stats,grp:GM}))});
-  /* temps restant : d'autres faits réels de la période, jamais deux fois le même */
-  if(m>2)for(const x of A){if(total>=budget*.95)break;if(x.fav||x.maj||x.o.une||x.score>=SEUIL[m])actu(x)}
-  if(m>2)for(const y of M){if(total>=budget*.95)break;if(imm()||y.x.niveau>=3)match(y)}
-  if(m>=15){for(const y of M){if(total>=budget*.95)break;match(y)}plafond=Infinity;for(const x of A){if(total>=budget*.95)break;if(x.fav||x.maj||x.o.une||x.score>=SEUIL[m])actu(x)}}
-  const R2=["Le chiffre de la nuit",GI,"NBA Call : ton résultat","NBA Ripple",GF,GM,"NBA Turning Point","NBA Spotlight","My MVP",GC,GP,"Le cinq de la nuit","NBA IQ","NBA Scout","NBA Anomaly",GR,"Mercato Evolution","NBA Pulse",GG,"NBA Mystery","NBA Stock Watch","NBA Storyline","NBA Time Machine",GA,"NBA Call"];return out.sort((a,b)=>R2.indexOf(a.grp)-R2.indexOf(b.grp))}
 /* point de départ : la dernière nuit rattrapée (au premier passage, la dernière visite connue) */
 /* une simple visite ne vaut rattrapage que pour qui n'a jamais lancé de programme */
 /* rien avant le calendrier : sans lui, la « dernière nuit » connue est périmée.
@@ -319,66 +238,203 @@ function suivi(){const n=CAL?night():"";if(!n||!INT)return;let p="";try{p=(JSON.
 /* fin d'un programme : le repère avance nuit par nuit, tant que les données sont là et les essentiels réellement couverts */
 function rattrape(r){if(!night())return;const N=[...periodeRun(r)].sort();
   if(S.vue&&soirs().some(k=>k>S.vue&&k<N[0]))return;
-  for(const d of N){const e=etatSoiree(d);if(e&&e[0]!="ok"||attendues([d]).length)break;const E=essentiels([d]);
+  const T=essentiels(N);for(const d of N){const e=etatSoiree(d);if(e&&e[0]!="ok"||attendues([d]).length)break;const E=T.filter(x=>x.nuit==d);
     if(E.some(x=>!couvert(x)))break;
-    if(!E.length&&!prog.some(x=>r.done[x.id]=="ok"&&dateDe(x)>=d))break;
+    /* une nuit sans incontournable n'est pas rattrapée d'office : il faut avoir réellement parcouru l'essentiel du programme */
+    if(!E.length&&prog.filter(x=>r.done[x.id]=="ok").length<.6*prog.length)break;
     if(!S.vue||S.vue<d)S.vue=d}}
 const dateDe=i=>i.nuit||(i.o?dkey(i.o.date):"")||(i.x?String(i.x.k||"").split("|")[0]:"")||night();
 const quand=d=>new Date(d+"T12:00").toLocaleDateString("fr-FR",{weekday:"short",day:"numeric",month:"short"});
 const dates=N=>!N.length?"":N.length==1?nightLabel(N[0]):N.length+" nuits, du "+quand(N[0])+" au "+quand(N[N.length-1]);
 const resumeAbs=()=>{const N=manquees(),k=items.filter(o=>!isGrand(o)&&!PG.connuArticle(o,1)&&utile(o)&&((o.equipes||[]).some(t=>MON.teams.includes(t))||(o.joueurs||[]).some(favP))&&dkey(o.date)>=N[0]).length;
   return{n:N.length,k,txt:"Tu as raté "+N.length+" nuits NBA"}};
-/* ---- Un programme complet : le frais d'abord, puis ce qui manque, jamais ce qui a déjà été proposé un jour précédent ---- */
-const AUSSI="Aussi cette nuit",PICK="Daily Pick",AVANT="Des jours précédents";
-/* tout ce qui peut compléter, dans l'ordre de priorité ; « depuis » est la première nuit du programme */
-function reserve(m,depuis,C){const d=night(),L=[],met=(x,grp)=>L.push(Object.assign({},x,{grp}));if(!d)return L;
-  if(depuis==d){C.news.forEach(x=>met(x,AUSSI));
-    C.match.forEach(y=>{const v=m>=15&&C.video.find(v=>v.x.k==y.x.k);met(v||y,AUSSI)});
-    if(C.perfs)met(C.perfs,AUSSI);if(m>=15)C.chiffres.forEach(x=>met(x,AUSSI))}
-  const jour=sur(()=>scEdition());if(jour)L.push({id:"pick-"+jour,type:"pick",jour,grp:PICK,sec:ECRAN.pick});
-  const S0=sur(()=>soiree());if(S0&&S0.L.length){const M=S0.L.slice().sort((a,b)=>([b.ext,b.dom].some(favT)-[a.ext,a.dom].some(favT))||a.t-b.t).slice(0,4);L.push({id:"avenir-"+S0.d,type:"avenir",grp:GA,d:S0.d,L:M,sec:ECRAN.avenir(M.length)})}
-  const recent=o=>!depuisNuit(o,depuis)&&nDays(depuis,dkey(o.date))<=6;
-  items.filter(o=>!isGrand(o)&&recent(o)&&utile(o)).sort((a,b)=>byDate(a,b)).forEach(o=>{const t=(o.equipes||[]).find(favT),j=(o.joueurs||[]).find(favP);met({id:o.id,type:"news",o,fav:!!(t||j),cat:rub(o),sec:lectureActu(o,m)},AVANT)});
-  if(m>=15){items.filter(o=>isGrand(o)&&o.genre!="recap"&&recent(o)).sort(byDate).forEach(o=>met({id:o.id,type:"grand",o,fav:false,sec:mins(o)*60},AVANT));
-    soirs().filter(k=>k<depuis&&nDays(depuis,k)<=3).reverse().forEach(k=>(INT.nuits[k]||[]).filter(x=>x.niveau>=3).forEach(x=>met({id:"m-"+x.k,type:"match",x,nuit:k,top:"",fav:[x.ext,x.dom].some(favT),sec:ECRAN.match},AVANT)))}
+/* ==== Le conducteur : chaque format est une émission, avec ses chapitres dans un ordre fixe ====
+   [clé, titre, durée indicative en secondes]. Les durées guident le choix ; elles ne sont jamais à remplir. */
+const CH={
+  2:[["une","Les incontournables",40],["matchs","Les matchs marquants",35],["joueurs","La performance",25],["retenir","À retenir",20]],
+  5:[["une","Le journal NBA",55],["matchs","Les matchs importants",60],["joueurs","La performance à retenir",35],["change","Ce que ça change",35],["mvp","My MVP",45],["moi","Mon actualité NBA",40],["suite","À surveiller",30]],
+  15:[["une","Le journal NBA",150],["matchs","Les matchs à ne pas manquer",300],["joueurs","Les joueurs de la période",120],["mvp","My MVP",60],["ligue","Comprendre la ligue",120],["pause","La pause interactive",90],["suite","La prochaine nuit",60]],
+  30:[["une","Le journal NBA",240],["matchs","Le débrief des matchs",360],["joueurs","Les joueurs qui ont marqué la période",240],["mvp","Le débat My MVP",120],["ligue","Les grandes dynamiques",240],["dossier","Le dossier approfondi",300],["culture","Culture NBA et découverte",180],["suite","La suite du programme NBA",120]]};
+/* nombre d'écrans visé, puis plafond ; nombre maximal de cartes par chapitre */
+const ECRANS={2:[4,5],5:[6,9],15:[10,16],30:[16,24]},
+  MAXI={2:{une:1,matchs:1,joueurs:1,retenir:2},5:{une:2,matchs:1,joueurs:1,change:1,mvp:1,moi:1,suite:1},15:{une:4,matchs:4,joueurs:3,mvp:1,ligue:3,pause:2,suite:1},30:{une:6,matchs:6,joueurs:4,mvp:1,ligue:4,dossier:2,culture:4,suite:2}};
+const EXTRA=[["ext","Extension facultative"],["neuf","Nouveautés"]],chapNom=(k,m)=>((CH[m]||[]).concat(EXTRA).find(c=>c[0]==k)||["","Au programme"])[1];
+/* le rôle d'une carte : ce qui part en premier quand le temps manque est à la fin */
+const ROLES={indispensable:"Indispensable",utile:"Complément",approfondi:"Approfondissement",jeu:"Interaction",facultatif:"Facultatif"},RANG_ROLE=Object.keys(ROLES);
+const cleListe=L=>{let h=2166136261;for(const c of L.join("~"))h=Math.imul(h^c.charCodeAt(0),16777619);return(h>>>0).toString(36)};
+/* la première phrase d'un résumé, sans couper après « Jr. » ou une initiale */
+const phrase=t=>{t=String(t||"");const re=/[.!?](?=\s+[A-ZÀ-Ý«"0-9])/g;let m;while(m=re.exec(t)){if(m.index<45||/\b(Jr|Sr|St|M|Mr|vs|[A-Z])$/.test(t.slice(0,m.index)))continue;return t.slice(0,m.index+1)}return t};
+/* cartes groupées : leur contenu est gardé avec le programme (compo), pour une reprise à l'identique */
+const journal=(L,fin,court)=>L.length?{id:"jr-"+fin+"-"+cleListe(L.map(x=>x.id)),type:"journal",nuit:fin,L,court:!!court,compo:L.map(x=>x.id),sec:sec(L.map(x=>x.o._t+" "+(court?phrase(x.o._r):x.o._r)).join(" "))+2*L.length}:null;
+const affiche=(M,fin,autres)=>M.length?{id:"mm-"+fin+"-"+cleListe(M.map(y=>y.x.k)),type:"recapm",nuit:fin,M,autres:!!autres,compo:M.map(y=>y.x.k),sec:3+sum(M.map(y=>({sec:6+Math.round(String(y.x.accroche||"").split(/\s+/).length*.3)})))}:null;
+/* ce que la feuille et les quarts-temps ajoutent à la carte d'un match : Turning Point, chiffres explicatifs, performances clés. Une carte enrichie au lieu de trois écrans. */
+const nuitK=k=>String(k).split("|")[0];
+function renfort(i,m){if(m<15||!i.x)return{};const d=nuitK(i.x.k),f=FEU[feuilleKey(d,i.x)];
+  return{t:window.CUM&&CAL?sur(()=>CUM.bascule(d,i.x))||null:null,f:f&&f.equipes&&f.equipes.length==2?f:null}}
+const secRenfort=(i,m)=>{const r=renfort(i,m);return(r.t?22:0)+(r.f?m>=30?14:6:0)};
+const enrichi=(i,m)=>i?Object.assign({},i,{sec:i.sec+secRenfort(i,m)}):i;
+function carteAvenir(m,N){const S0=sur(()=>soiree());if(!S0||!S0.L.length)return null;const favori=x=>[x.ext,x.dom].some(favT),B=sur(()=>bilans())||{},pc=t=>B[t]?B[t].v/(B[t].v+B[t].d):0;
+  const L=S0.L.slice().sort((a,b)=>favori(b)-favori(a)||pc(b.ext)+pc(b.dom)-pc(a.ext)-pc(a.dom)||a.t-b.t).slice(0,{2:1,5:2,15:3,30:4}[m]);
+  return{id:"avenir-"+S0.d,type:"avenir",d:S0.d,nuit:N[N.length-1],N,L,riche:m>=30,sec:ECRAN.avenir(L.length)+(m>=30?18:0)}}
+/* les performances variées : scoring, rebonds, création, défense, rookies… sans reprendre un joueur déjà raconté */
+function cartePerfs(m,N,C,hors,max){let L=imm()?[]:vedettes(N,max+hors.size).filter(y=>!hors.has(y.n)).slice(0,max);
+  if(!L.length&&C&&C.perfs)L=C.perfs.L.filter(y=>!y.n||!hors.has(y.n)).slice(0,max);
+  return L.length?{id:"perfs",type:"perfs",per:N.length>1,L,sec:ECRAN.perfs(L.length)}:null}
+/* ---- La profondeur : quand il reste du temps, on approfondit les cartes déjà choisies au lieu d'en ajouter.
+   Tout vient des articles et des feuilles du site : contexte, analyse, récit du match, meilleurs joueurs. Rien n'est généré, rien n'est répété. ---- */
+const mots_=t=>String(t||"").split(/\s+/).filter(Boolean).length/200*60;
+const PARTIES=o=>{const f=o.fiche||{};return[["Ce qui s’est passé",f.quoi],["Le contexte",f.contexte],["Pourquoi c’est important",f.analyse],["Ce qu’il faut surveiller",f.suite]].filter(x=>x[1])};
+/* nombre de parties affichées d'office par une info seule, avant approfondissement */
+const PARTS_BASE={2:0,5:1,15:2,30:4};
+/* la partie qui éclaire une info du journal : l'analyse, sinon le contexte */
+const eclairage=o=>{const f=o.fiche||{};return f.analyse?["Pourquoi c’est important",f.analyse]:f.contexte?["Le contexte",f.contexte]:null};
+/* le compte rendu d'un match : l'article de cette nuit-là qui cite les deux équipes */
+const recitDe=x=>{const d=nuitK(x.k),L=items.filter(o=>!isGrand(o)&&catsOf(o).includes("matchs")&&(o.equipes||[]).length==2&&o.equipes.includes(x.ext)&&o.equipes.includes(x.dom)&&nuitDe(o)==d&&(o.fiche||{}).quoi);
+  return L.sort((a,b)=>mots_(b.fiche.quoi)-mots_(a.fiche.quoi))[0]||null};
+const meilleurs=x=>{const f=FEU[feuilleKey(nuitK(x.k),x)];return((f&&f.equipes)||[]).map(E=>[E.equipe,(E.joueurs||[]).filter(j=>!isNaN(NB(j.pts))).sort((a,b)=>b.pts-a.pts)[0]]).filter(z=>z[1])};
+const lienRecit=(i,k)=>(i.recits||{})[k]&&items.find(o=>o.id==i.recits[k]);
+const PROF_MAX={news:2,journal:3,match:4,video:4,recapm:2};
+/* secondes ajoutées par le niveau p d'une carte : le texte réellement affiché en plus */
+function secProf(i,m,p){if(!p)return 0;
+  if(i.type=="news"){const P=PARTIES(i.o),b=PARTS_BASE[m];return Math.round(P.slice(b,b+p).reduce((a,x)=>a+mots_(x[1]),0))}
+  if(i.type=="journal"){const E=i.L.map(y=>mots_((eclairage(y.o)||[])[1]));return Math.round((i.court?i.L.reduce((a,y)=>a+mots_(y.o._r)-mots_(phrase(y.o._r)),0):0)+(p>1?E[0]:0)+(p>2?E.slice(1).reduce((a,b)=>a+b,0):0))}
+  if(i.type=="recapm")return i.M.reduce((a,y)=>a+(meilleurs(y.x).length?6:0)+(p>1&&lienRecit(i,y.x.k)?Math.round(mots_(lienRecit(i,y.x.k)._r)):0),0);
+  if(i.x){const o=lienRecit(i,i.x.k);if(!o)return p<2||!renfort(i,m).f?0:14;return o?Math.round(PARTIES(o).slice(0,p).reduce((a,x)=>a+mots_(x[1]),0)):0}
+  return 0}
+/* dans quel ordre on approfondit, format par format : d'abord ce qui informe le plus par seconde */
+const PROFONDEUR={2:["journal1","recapm1","recapm2","journal2"],5:["journal1","recapm1","journal2","news1","recapm2","journal3","news2"],
+  15:["journal1","match1","video1","news1","journal2","recapm1","match2","video2","news2","recapm2","journal3","match3","video3"],30:["journal1","match1","video1","match2","video2","recapm1","journal2","match3","video3","recapm2","journal3","match4","video4"]};
+function approfondir(L,m){const lus=new Set(L.flatMap(articlesDe).map(y=>y.id)),total=()=>sum(L);
+  /* un compte rendu déjà au journal, ou déjà lu, n'est pas raconté une seconde fois dans la carte du match */
+  L.forEach(i=>{if(!["match","video","recapm"].includes(i.type))return;const T={};matchsDe(i).forEach(k=>{const y=i.type=="recapm"?i.M.find(z=>z.x.k==k).x:i.x,o=recitDe(y);if(o&&!lus.has(o.id)&&(REVOIR||!PG.connuArticle(o,2))){T[k]=o.id;lus.add(o.id)}});if(Object.keys(T).length)i.recits=T});
+  for(const pas of PROFONDEUR[m]){const t=pas.slice(0,-1),p=+pas.slice(-1);for(const i of L){if(i.type!=t||(i.prof||0)!=p-1)continue;const plus=secProf(i,m,p)-secProf(i,m,p-1);
+      if(t=="journal"&&p==1&&!i.court||!plus){i.prof=p;continue}if(total()+plus>m*60)continue;i.prof=p;i.sec+=plus}}
   return L}
+/* tout ce qui peut entrer dans l'émission, sur la période N */
+function vivier(m,N){const fin=N[N.length-1],seul=N.length==1&&fin==night(),C=seul?candidats(m):null,B=seul?null:bassin(m,N,REVOIR),neuf=x=>!connuCu(x,m);
+  const mods=(seul?C.mods:modules(m,N)).filter(neuf);
+  const grands=seul?C.grands:items.filter(o=>isGrand(o)&&dans(o,N)&&(o.genre!="recap"||N.length>=5)).sort(byDate).map(o=>({id:o.id,type:"grand",o,fav:(o.equipes||[]).some(favT)||(o.joueurs||[]).some(favP),sec:mins(o)*60,score:0,why:GENRES[o.genre]||"Grand format"})).sort((a,b)=>b.fav-a.fav);
+  return{N,fin,seul,C,mods,news:(seul?C.news:B.A).filter(neuf),matchs:(seul?C.match:B.M).filter(neuf),videos:new Map((seul?C.video:B.V).filter(neuf).map(v=>[v.x.k,v])),grands:grands.filter(neuf),
+    perfs:hors=>cartePerfs(m,N,C,hors,nbPerfs(m)),scout:seul?C.scout:carteScout(N),avenir:carteAvenir(m,N),E:essentiels(N)}}
+/* les infos du journal : d'abord l'essentiel, puis les plus utiles. Une rubrique ne prend pas toute la place, une rumeur ne passe jamais devant un fait en express. */
+function infos(V,m,max){const out=[],libre=x=>sansDoublon(out,x),legere=x=>{const r=[].concat(x.o.rumeur||[])[0];return r&&!["officiel","attendu"].includes(r.degre)};
+  V.E.filter(e=>e.type=="news").sort((a,b)=>b.p-a.p).forEach(e=>{const x=V.news.find(n=>n.id==e.id);if(x&&out.length<max&&libre(x))out.push(x)});
+  while(out.length<max){let L=V.news.filter(x=>libre(x)&&(INC(x)||x.score>=SEUIL[m]||out.length<(m==2?2:4)&&x.score>=(m==2?SEUIL[5]:SEUIL[30])&&x.cat!="Actus")&&!(m==2&&legere(x)));
+    /* pas de bulle : après deux infos personnalisées pour une générale, la suivante est générale */
+    const p=out.filter(perso).length;if(p>=RECO.REGLES.bulle*(out.length-p+1)){const G=L.filter(x=>!perso(x));if(G.length)L=G}
+    let best=null,bs=-1e9;for(const x of L){const s=x.score+(INC(x)?60:0)-13*out.filter(y=>y.cat==x.cat).length;if(s>bs){bs=s;best=x}}
+    if(!best)break;out.push(best)}
+  return out}
+const pourquoi=x=>RECO.essentiel(x.o)?"fait majeur (importance "+RECO.importance(x.o)+")":x.fav?"favori":x.raison||x.why||"actualité utile";
+function conducteur(m,N){
+  const V=vivier(m,N),{fin}=V,budget=m*60,out=[],tard=[],bornes={};let cumul=0;CH[m].forEach(([k,,s])=>bornes[k]=cumul+=s);
+  const nb=k=>out.filter(y=>y.chap==k).length,mod=n=>V.mods.find(x=>x.mod==n);
+  const admis=it=>!!it&&!pris(out,it)&&!connuCu(it,m)&&!articlesDe(it).some(a=>out.some(y=>articlesDe(y).some(b=>a.id==b.id||doublon(a,b))))&&!matchsDe(it).some(k=>out.some(y=>matchsDe(y).includes(k)));
+  /* aucun chapitre n'est sacrifié : tant qu'il est vide, sa place est gardée (deux pour la clôture des 30 minutes) */
+  const places=k=>CH[m].reduce((a,[c])=>a+Math.max(0,(c=="suite"&&m==30?2:1)-nb(c)-(c==k?9:0)),0);
+  /* une carte entre si elle est nouvelle et si le temps le permet ; la première d'un chapitre peut dépasser sa durée indicative */
+  const poser=(k,it,role,just,o={})=>{if(!admis(it)||nb(k)>=MAXI[m][k]||out.length>=ECRANS[m][1])return false;
+    if(sum(out)+it.sec>budget)return false;
+    if(!o.fin&&nb(k)&&(!o.force&&sum(out)+it.sec>bornes[k]*1.08||out.length+places(k)>=ECRANS[m][1])){tard.push([k,it,role,just]);return false}
+    out.push(Object.assign({},it,{chap:k,role,just,chapN:o.nom||"",grp:o.nom||chapNom(k,m)}));return true};
+  /* 1. Le journal */
+  const appel=mod("callr");if(m>2&&appel)poser("une",appel,"jeu","résultat attendu de ta prédiction, en ouverture",{force:true});
+  const I=infos(V,m,{2:3,5:4,15:N.length>1?8:6,30:N.length>1?10:8}[m]);
+  if(m<15){let L=I;const max={2:46,5:80}[m];while(L.length>(m==2?2:3)&&journal(L,fin,m==2).sec>max)L=L.slice(0,-1);while(L.length>1&&journal(L,fin,m==2).sec>max*1.4)L=L.slice(0,-1);
+    poser("une",journal(L,fin,m==2),"indispensable",L.map(pourquoi).join(" ; "),{force:true})}
+  else{const nE=V.E.filter(e=>e.type=="news").length,seules=I.slice(0,Math.max(m==15?2:3,Math.min(nE,m==15?3:4)));
+    seules.forEach(x=>poser("une",x,INC(x)?"indispensable":"utile",pourquoi(x),{force:INC(x)}));
+    const reste=I.filter(x=>admis(x)).slice(0,5);if(reste.length>1)poser("une",journal(reste,fin),"utile",reste.map(pourquoi).join(" ; "),{force:true});else if(reste[0])poser("une",reste[0],"utile",pourquoi(reste[0]))}
+  /* 2. Les matchs : l'essentiel, puis les mieux notés. « Peut attendre » et « Résumé suffisant » n'entrent jamais pour remplir. */
+  const EM=new Set(V.E.filter(e=>e.type=="match").map(e=>e.x.k)),bon=(y,n)=>EM.has(y.x.k)||y.fav||imm()||y.x.niveau>=n;
+  const auJournal=o=>out.some(i=>articlesDe(i).some(a=>a.id==o.id)),racontable=y=>{const o=recitDe(y.x);return!!o&&!auJournal(o)};
+  /* à intérêt comparable, un match que l'on peut revoir ou raconter passe devant un match dont on n'a que le score */
+  const rang=y=>(EM.has(y.x.k)?1000:0)+y.score+(m>=15&&V.videos.has(y.x.k)?14:0)+(m>=15&&racontable(y)?14:0),parRang=L=>L.slice().sort((a,b)=>rang(b)-rang(a));
+  const ditM=y=>EM.has(y.x.k)?"match de la nuit":y.fav?"favori":imm()?"ordre neutre":"intérêt "+y.x.niveau+"/5";
+  let decrypt=false;
+  if(m<15){const L=parRang(V.matchs.filter(y=>bon(y,4))),top=L.length?L:parRang(V.matchs.filter(y=>bon(y,3))).slice(0,1);if(L.length&&L.length<(m==5?3:2))top.push(...parRang(V.matchs.filter(y=>!L.includes(y)&&bon(y,3))).slice(0,m==5?3-L.length:1));
+    const G=top.slice(0,3);poser("matchs",affiche(G,fin,m==5&&V.seul),"indispensable",G.map(ditM).join(" ; "),{force:true})}
+  else{/* « Peut attendre » n'entre jamais ; « Résumé suffisant » seulement s'il a un vrai compte rendu à lire */
+    const L=parRang(V.matchs.filter(y=>bon(y,3)||y.x.niveau==2&&racontable(y))).map(y=>({y,r:renfort(y,m)})),excep=!imm()&&V.matchs.filter(y=>y.x.niveau>=5).length>=3;
+    /* le match au basculement le plus fort passe juste après le match de la nuit */
+    const tp=L.filter(z=>z.r.t).sort((a,b)=>b.r.t.p-a.r.t.p)[0];if(tp&&!nsOn()){const n=L.indexOf(tp);if(n>1){L.splice(n,1);L.splice(1,0,tp)}}
+    const avecVideo=L.filter(z=>V.videos.has(z.y.x.k)).length;decrypt=!avecVideo;
+    let max=(m==15?3:decrypt&&L.filter(z=>racontable(z.y)).length>=3?5:4)+(excep?1:0)-(decrypt?1:0),nv=0,n=0;const mv=m==15?2:3;
+    for(const{y,r}of L){if(n>=max)break;const v=V.videos.get(y.x.k),j=ditM(y)+(r.t&&!nsOn()?", basculement expliqué":""),role=EM.has(y.x.k)?"indispensable":n<2?"utile":"approfondi",q=tard.length;
+      if(v&&nv<mv&&poser("matchs",enrichi(v,m),role,j+", résumé vidéo")){nv++;n++;continue}
+      tard.length=q;if(poser("matchs",enrichi(y,m),role,j,{force:EM.has(y.x.k)}))n++}
+    decrypt=!nv;
+    const reste=L.map(z=>z.y).filter(y=>admis(y)&&bon(y,4)).slice(0,3);if(reste.length)poser("matchs",affiche(reste,fin),"utile","autres matchs bien notés, regroupés : "+reste.map(ditM).join(" ; "),{force:true})}
+  /* 3. Les joueurs : la singularité avant le volume, jamais deux fois le même nom */
+  const hors=new Set(nomsModules(V.mods.filter(i=>["mvp","spotlight","anomaly"].includes(i.mod)&&(m>2||i.mod!="mvp"))));V.mods.forEach(i=>{if(i.mod=="anomaly")hors.add(i.d.n)});
+  const sp=mod("spotlight"),an=mod("anomaly"),pf=()=>V.perfs(hors);
+  if(m==2){const c=mod("chiffre");poser("joueurs",c&&(!sp||c.d.s>=1||sp.d.gain<20)?c:sp||c,"utile","la performance la plus singulière de la période",{force:true})}
+  else if(m==5)poser("joueurs",sp||an||pf(),"utile",sp||an?"très au-dessus de ses habitudes":"performances variées");
+  else{poser("joueurs",sp,"utile","très au-dessus de ses habitudes");poser("joueurs",an,"utile","chiffre inhabituel pour ce joueur");poser("joueurs",V.scout,"utile","tes joueurs observés ont un signal nouveau");
+    if(m==30)poser("joueurs",mod("cinq"),"utile","le meilleur par poste");poser("joueurs",pf(),"approfondi","profils variés : défense, création, rookies")}
+  /* 4. Le débat */
+  if(m>2)poser("mvp",mod("mvp"),"jeu","trois candidats, le vote avant le verdict");
+  /* 5. Ce qui change */
+  const lus=()=>out.flatMap(articlesDe),me0=mod("mercato"),mL=me0?me0.d.filter(e=>{const o=items.find(x=>x.id==e.aid);return o&&sansDoublon(lus(),{id:o.id,o})}):[],
+    me=()=>mL.length?Object.assign({},me0,{d:mL,compo:mL.map(e=>e.aid),sec:Math.max(12,6+6*mL.length)}):null;
+  const ri=mod("ripple");
+  if(m==5)poser("change",ri,"utile","conséquences constatées");
+  if(m==15||m==30){poser("ligue",ri,"utile","conséquences constatées");poser("ligue",mod("pulse"),"utile","forme sur 10 matchs, autres équipes que Ripple");
+    if(m==15){if(decrypt){const g=V.grands.find(g=>g.sec<=300);poser("ligue",g,"approfondi","sans vidéo : une analyse à la place",{force:true})}
+      poser("ligue",me(),"utile","dossiers dont l’état a changé");poser("ligue",mod("cinq"),"utile","le meilleur par poste");}
+    else{poser("ligue",mod("stock"),"approfondi","5 derniers matchs contre les 10 précédents");poser("ligue",mod("story"),"approfondi","l’histoire d’une équipe qui a évolué")}}
+  /* 6. Le dossier, puis les jeux : un autre que la dernière fois */
+  if(m==30){V.grands.slice(0,3).forEach((g,n)=>nb("dossier")<(n?2:1)&&poser("dossier",g,"approfondi","grand format de la période, lecture complète comptée",{force:!n}));poser("dossier",me(),"utile","dossiers dont l’état a changé")}
+  if(m>=15){const k=m==15?"pause":"culture",jour=sur(()=>scEdition()),pick=jour?{id:"pick-"+jour,type:"pick",jour,mod:"",sec:ECRAN.pick}:null,J_=["mystery","iq"].concat(m==30?["time"]:[],pick?["pick"]:[]);
+    const dep=nDays(fin,"2026-01-01")%J_.length,tour=J_.slice(dep).concat(J_.slice(0,dep)).sort((a,b)=>REVOIR?0:(a==S.jeu)-(b==S.jeu));let n=0;
+    for(const j of tour){if(n>=(m==30?4:decrypt?2:1))break;if(poser(k,j=="pick"?pick:mod(j),j=="time"?"approfondi":"jeu","un jeu ou une découverte, en alternance"))n++}}
+  if(m==5){const f=V.news.find(x=>x.fav&&admis(x)),sc=V.scout,g=infos(V,5,9).find(x=>admis(x));
+    if(!(sc&&poser("moi",sc,"utile","tes joueurs observés ont un signal nouveau"))&&!(f&&poser("moi",f,"utile",pourquoi(f)))&&!(S.boost&&MON.teams.length+MON.players.length&&me()&&poser("moi",me(),"utile","dossiers dont l’état a changé"))&&g)poser("moi",g,"utile",pourquoi(g),{nom:"À savoir aussi"})}
+  /* 7. La suite */
+  const ca=mod("call"),av=V.avenir;
+  if(m==2){const f=V.news.find(x=>x.fav&&admis(x));if(appel)poser("retenir",appel,"jeu","résultat attendu de ta prédiction",{force:true});
+    else if(ri&&(ri.d[0].p>=30||!f))poser("retenir",ri,"utile","la conséquence la plus forte");
+    if(!nb("retenir")&&f)poser("retenir",journal([f],fin,true),"utile",pourquoi(f));if(!V.seul||nb("retenir")<2)poser("retenir",ca||av,"facultatif","prochain rendez-vous",{force:true})}
+  else if(m==30){poser("suite",av,"utile","prochains matchs, joueurs et histoires à suivre",{force:true});poser("suite",ca,"jeu","une prédiction avant le coup d’envoi",{fin:true,force:true})}
+  else if(!poser("suite",ca,"jeu","le prochain match à surveiller, avec ta prédiction",{fin:true}))poser("suite",av,"facultatif","prochains matchs");
+  /* s'il reste du temps : seulement ce qui avait été retenu puis écarté faute de place, le plus important d'abord. Rien d'autre. */
+  tard.sort((a,b)=>RANG_ROLE.indexOf(a[2])-RANG_ROLE.indexOf(b[2])).forEach(([k,it,role,just])=>poser(k,it,role,just,{fin:true}));
+  const ordre=CH[m].map(c=>c[0]),place=i=>i.mod=="call"?1:0;
+  return approfondir(out.map((i,n)=>({i,n})).sort((a,b)=>ordre.indexOf(a.i.chap)-ordre.indexOf(b.i.chap)||place(a.i)-place(b.i)||a.n-b.n).map(z=>z.i),m)}
+const nuitsVoulues=()=>multi()?nuits(per()):night()?[night()]:[];
+function build(){const N=nuitsVoulues();return N.length?conducteur(S.min,N):[]}
+/* ce qui date d'avant la période ne complète jamais un programme : c'est une extension, demandée par le lecteur et signalée comme telle */
 const proposeAvant=id=>{const d=(S.prop||{})[id];return!!d&&d<night()};
-function remplir(m,L,depuis,C){const budget=m*60,out=L.slice();let total=sum(out);
-  for(const x of reserve(m,depuis,C)){if(total>=budget*.95)break;
-    if(total+x.sec>budget*1.03||pris(out,x)||x.x&&out.some(y=>y.x&&y.x.k==x.x.k)||x.type=="perfs"&&out.some(y=>y.type=="perfs")||x.type=="avenir"&&out.some(y=>y.type=="avenir")||x.o&&out.some(y=>y.o&&doublon(y,x)))continue;
-    if(!REVOIR&&(connuCu(x,m)||x.grp==AVANT&&proposeAvant(x.id)))continue;
-    out.push(x);total+=x.sec}
-  return out}
-/* ce qui entre dans un programme est retenu : le lendemain, le complément propose autre chose */
-function noterProposes(){const d=night();S.prop=S.prop||{};prog.forEach(i=>{if(!S.prop[i.id])S.prop[i.id]=d});for(const k in S.prop)if(nDays(d,S.prop[k])>14)delete S.prop[k]}
-/* le rythme : jamais plus de deux cartes du même genre à la suite (info, match, chiffres, jeu, carte masquée) */
-const genre=i=>i.type=="mod"&&masque(i)?"masque":article(i)||i.type=="radar"||i.mod=="mercato"?"info":["match","video","flash","avenir"].includes(i.type)?"match":i.type=="pick"||["mvp","mystery","iq","call","callr"].includes(i.mod)?"jeu":"chiffres";
-function alterner(L){const tranche=i=>i.grp==DEJA?2:i.grp==AVANT?1:0,out=[];
-  for(const t of[0,1,2]){const Q=L.filter(i=>tranche(i)==t),n={},place=new Map();if(!Q.length)continue;
-    /* chaque genre est réparti sur toute la durée, dans son ordre de priorité ; l'ouverture reste, le « prochain soir » ferme */
-    Q.forEach(i=>{const g=genre(i);n[g]=(n[g]||0)+1});const vu={};Q.forEach(i=>{const g=genre(i);vu[g]=(vu[g]||0)+1;place.set(i,i.type=="avenir"||i.mod=="call"?2:i.mod=="chiffre"||i.mod=="callr"?-1:(vu[g]-.5)/n[g])});
-    let premier=true;while(Q.length){const g1=out.length&&genre(out[out.length-1]),bloque=out.length>1&&genre(out[out.length-2])==g1?g1:"";
-      let C=Q.filter(i=>genre(i)!=bloque);if(!C.length)C=Q;
-      /* le genre le plus fourni passe avant de se retrouver seul à la fin */
-      const gros=C.find(i=>{const k=Q.filter(x=>genre(x)==genre(i)).length;return k>2*(Q.length-k)});if(gros)C=C.filter(i=>genre(i)==genre(gros));
-      const x=premier&&!out.length?Q[0]:C.reduce((a,b)=>place.get(b)<place.get(a)?b:a);premier=false;out.push(x);Q.splice(Q.indexOf(x),1)}}
-  return out}
-function build(){const C=candidats(S.min),N=multi()?nuits(per()):null;return alterner(remplir(S.min,N?rattrapage(S.min,N):range(compose(S.min,C,[])),N?N[0]:night(),C))}
-/* un résumé se révèle bloqué : on le retire, on garde la carte du match et on complète le temps libéré */
+function extension(m,N){if(!N.length||m<5)return[];const dep=N[0],L=[],recent=o=>!dans(o,N)&&!depuisNuit(o,N[N.length-1])&&nDays(dep,dkey(o.date))>=0&&nDays(dep,dkey(o.date))<=6;
+  const A=items.filter(recent),j=o=>"du "+quand(dkey(o.date));
+  A.filter(actuEss).sort((a,b)=>RECO.importance(b)-RECO.importance(a)||byDate(a,b)).slice(0,m==5?2:4).forEach(o=>L.push({id:o.id,type:"news",o,fav:false,sec:lectureActu(o,m),just:"fait majeur "+j(o)}));
+  if(m>=15)A.filter(o=>isGrand(o)&&o.genre!="recap").sort(byDate).slice(0,m==15?2:5).forEach(o=>L.push({id:o.id,type:"grand",o,fav:false,sec:mins(o)*60,just:"grand format "+j(o)}));
+  if(!imm())soirs().filter(k=>k<dep&&nDays(dep,k)<=3).reverse().forEach(k=>(INT.nuits[k]||[]).filter(x=>x.niveau>=4).slice(0,1).forEach(x=>L.push(enrichi({id:"m-"+x.k,type:"match",x,nuit:k,top:"",fav:[x.ext,x.dom].some(favT),sec:ECRAN.match,just:"grand match du "+quand(k)},m))));
+  /* elle vise la durée choisie : ce qui manque au programme, ou un petit complément s'il est déjà à l'heure */
+  const manque=m*60-sum(prog.filter(i=>i.grp!=DEJA)),but=manque>=60?manque:m==5?60:300,out=[];
+  L.forEach(x=>{if(out.length<8&&sum(out)+x.sec<=but*1.03&&!connuCu(x,m)&&!proposeAvant(x.id)&&!prog.some(i=>i.id==x.id||x.x&&matchsDe(i).includes(x.x.k)||x.o&&articlesDe(i).some(y=>doublon(y,x)))&&(!x.o||sansDoublon(out.filter(y=>y.o),x)))out.push(Object.assign(x,{chap:"ext",role:"facultatif",grp:chapNom("ext")}))});return out}
+const boutonExtension=()=>{const L=R()&&!prog.some(i=>i.chap=="ext")?sur(()=>extension(R().min,periodeRun(R())))||[]:[];return L.length?`<p><button type="button" class="cu-gh cu-tout" data-cu="extension">${R().min*60-sum(neufs())>=60&&sum(neufs())+sum(L)>=R().min*60*.85?`＋ Compléter jusqu’à ${R().min} min · extension facultative`:"＋ Extension facultative"} : ${L.length} contenu${L.length>1?"s":""} des jours précédents, ${dur(sum(L))}</button></p>`:""};
+function etendre(){const L=extension(R().min,periodeRun(R()));if(!L.length)return;prog=prog.concat(L);L.forEach(i=>{(S.prop=S.prop||{})[i.id]=night()});Object.assign(R(),empreinteProg(prog));const k=prog.findIndex(x=>!R().done[x.id]);if(k>=0){if(screen=="end"){R().idx=k;screen="play"}else screen="plan"}cuPing("extension")}
+/* ce qu'un programme enregistré garde : l'ordre, les durées, le contenu des cartes groupées, le chapitre, le rôle et la raison de chaque choix */
+const empreinteProg=L=>({ids:L.map(i=>i.id),secs:Object.fromEntries(L.map(x=>[x.id,x.sec])),compo:Object.fromEntries(L.filter(x=>x.compo).map(x=>[x.id,[x.type,x.compo,x.nuit||"",x.court?1:x.autres?2:0]])),plan:Object.fromEntries(L.map(x=>[x.id,[x.chap||"",x.role||"",x.just||"",x.chapN||"",x.prof||0,x.recits||0]]))});
+/* pour les contrôles : la liste ordonnée, le chapitre, la durée, le rôle et la raison de chaque carte */
+window.cuConducteur=(m,p)=>{const a=S.min,b=S.per;S.min=m;if(p)S.per=p;try{return build().map(i=>({id:i.id,carte:i.type=="mod"?i.mod:i.type,chapitre:i.grp,sec:i.sec,role:ROLES[i.role],raison:i.just,n:(i.compo||[]).length,prof:i.prof||0,articles:articlesDe(i).map(y=>y.id),matchs:matchsDe(i)}))}finally{S.min=a;S.per=b}};
+window.cuExtension=(m,p)=>{const a=S.min,b=S.per,c=prog;S.min=m;if(p)S.per=p;try{prog=build();return[sum(prog),sum(extension(m,nuitsVoulues()))]}finally{S.min=a;S.per=b;prog=c}};
+window.cuEssentiels=p=>{const b=S.per;if(p)S.per=p;try{const N=nuitsVoulues();return essentiels(N).map(e=>({id:e.id,type:e.type,nuit:e.nuit,p:e.p}))}finally{S.per=b}};
+/* ce qui entre dans un programme est retenu : une extension ne le repropose pas, et le prochain jeu sera différent */
+function noterProposes(){const d=night();S.prop=S.prop||{};prog.forEach(i=>[i.id,...(i.type=="journal"?i.compo:i.type=="recapm"?i.compo.map(k=>"m-"+k):[])].forEach(id=>{if(!S.prop[id])S.prop[id]=d}));for(const k in S.prop)if(nDays(d,S.prop[k])>14)delete S.prop[k];
+  const j=prog.find(i=>i.chap=="pause"||i.chap=="culture");if(j)S.jeu=j.type=="pick"?"pick":j.mod}
+/* un résumé se révèle bloqué : la carte du match, avec son décryptage, prend sa place ; rien n'est ajouté pour combler */
 window.cuVideoFail=id=>{if(!R())return;const k=prog.findIndex(i=>i.type=="video"&&i.rc.youtubeId==id);if(k<0)return;
-  if(prog[k].nuit){const o=prog[k],c=Object.assign({},o,{id:"m-"+o.x.k,type:"match",sec:ECRAN.match});delete c.rc;prog[k]=c;R().ids=prog.map(i=>i.id);R().idx=k;note="Résumé indisponible ici : voici la fiche du match.";save();render();return}
-  const old=prog[k],C=candidats(R().min),carte=C.match.find(y=>y.x.k==old.x.k);
-  const before=prog.slice(0,k),after=prog.slice(k+1);if(carte)before.push(carte);
-  (R().bad=R().bad||{})["m-"+old.x.k]=id;
-  const base=before.concat(after),n0=base.length;compose(R().min,C,base);
-  prog=before.concat(after,base.slice(n0));R().ids=prog.map(i=>i.id);R().idx=Math.min(k,prog.length-1);delete R().done[old.id];
-  note="Résumé indisponible ici : le programme a été recalculé et dure "+dur(sum(prog))+".";save();render()};
+  const o=prog[k],c=Object.assign({},o,{id:"m-"+o.x.k,type:"match",sec:ECRAN.match+secRenfort(o,R().min)+secProf(o,R().min,o.prof)});delete c.rc;(R().bad=R().bad||{})[c.id]=id;delete R().done[o.id];
+  if(prog.some(i=>i.id==c.id))prog.splice(k,1);else prog[k]=c;Object.assign(R(),empreinteProg(prog));R().idx=Math.min(k,prog.length-1);
+  note="Résumé indisponible ici : voici la fiche du match.";save();render()};
 
 const gardes=()=>Array.isArray(S.aRevoir)?S.aRevoir:[];
 const garde=id=>gardes().some(g=>g.id==id);
-function garder(id){if(garde(id)){S.aRevoir=gardes().filter(g=>g.id!=id);cuGardes();return}const i=prog.find(x=>x.id==id);if(!i)return;
+function garder(id){if(garde(id)){S.aRevoir=gardes().filter(g=>g.id!=id);cuGardes();return}const i=prog.find(x=>x.id==id)||prog.flatMap(x=>x.L&&x.type=="journal"?x.L:x.type=="recapm"?x.M:[]).find(x=>x.id==id);if(!i)return;
   S.aRevoir=[{id,type:i.type,o:i.o?i.o.id:"",k:i.x?i.x.k:"",nom:i.x?name(i.x):"",yt:i.rc?i.rc.youtubeId:"",d:dateDe(i)}].concat(gardes()).slice(0,40);cuPing("garde");cuGardes()}
-const boutonGarde=i=>["news","grand","match","video","stats"].includes(i.type)?`<p><button type="button" class="cu-gh cu-garde" data-cu="garde" data-v="${esc(i.id)}" aria-pressed="${garde(i.id)}">${garde(i.id)?"✓ Gardé dans À revoir":"🔖 Garder pour À revoir"}</button></p>`:"";
+const boutonGarde=i=>["news","grand","match","video"].includes(i.type)?`<p><button type="button" class="cu-gh cu-garde" data-cu="garde" data-v="${esc(i.id)}" aria-pressed="${garde(i.id)}">${garde(i.id)?"✓ Gardé dans À revoir":"🔖 Garder pour À revoir"}</button></p>`:"";
 /* la liste gardée, dans la rubrique À revoir : les titres suivent la Safe Zone */
 window.cuGardes=()=>{const z=$("cuG");if(!z)return;const L=gardes().map(g=>{const o=g.o&&items.find(x=>x.id==g.o);if(g.o&&!o)return"";
     const t=o?titre(o):(g.type=="video"?"Résumé vidéo : ":g.type=="stats"?"Les chiffres : ":"Match : ")+g.nom,fk=g.k&&sur(()=>feuilleKey(g.d,{dom:g.k.split("|")[1],ext:""}));
@@ -403,15 +459,16 @@ const R=()=>S.run,sum=L=>L.reduce((a,i)=>a+i.sec,0),left=()=>sum(prog.filter(i=>
 const name=x=>shortT(x.ext)+" – "+shortT(x.dom);
 function line(i){
   if(i.type=="mod")return CUM.ligne(i,masque(i));
+  if(i.type=="journal"){const n=i.L.length,q=[...new Set(i.L.map(y=>y.why||y.raison).filter(Boolean))].slice(0,2).join(" · ");return["🗞",n>1?n+(i.court?" infos à connaître":" infos en bref"):titre(i.L[0].o),q||(n>1?i.L.slice(0,2).map(y=>rub(y.o)).join(" · "):rub(i.L[0].o))]}
+  if(i.type=="recapm"){const q=[...new Set(i.M.map(y=>y.raison||y.why).filter(Boolean))][0];return["🏀",i.M.length>1?i.M.length+" matchs en une carte":name(i.M[0].x),i.M.map(y=>AB[y.x.ext]+"–"+AB[y.x.dom]).join(" · ")+(q&&!imm()?" · "+q:"")]}
   if(i.why&&i.type=="match")return[ecu(i.x.dom,30),name(i.x),imm()?i.why.replace(/^(Parmi les plus intenses|Bien noté)/,"Match"):i.why];
   if(i.why&&i.type=="video")return["▶","Résumé vidéo : "+name(i.x),i.why+" · YouTube"];
   if(i.why&&i.type=="news")return[ecu((i.o.equipes||[])[0],28)||"📰",titre(i.o),i.why+(dateDe(i)!=night()?" · "+quand(dateDe(i)):"")];
   if(i.type=="scout")return["🔭","NBA Scout : tes joueurs observés",i.L.length+" signal"+(i.L.length>1?"s":"")+" nouveau"+(i.L.length>1?"x":"")];
   if(i.type=="pick"){const x=dpEtat().jours[i.jour];return["🎴","Daily Pick du jour",x?"Ta carte : "+x.nom:"Un joueur à découvrir"]}
-  if(i.type=="avenir")return["📅","Prochains matchs à suivre",i.L.map(x=>AB[x.ext]+"–"+AB[x.dom]).join(" · ")];
+  if(i.type=="avenir")return["📅",i.riche?"La suite : matchs, joueurs, histoires":"Prochains matchs à suivre",i.L.map(x=>AB[x.ext]+"–"+AB[x.dom]).join(" · ")];
   if(i.type=="radar")return["📡","Ce qui a bougé au Radar",i.L.length+" rumeurs et annonces"];
-  if(i.type=="perfs")return["📊",i.per?"Performances de la période":"Performances de la nuit",nsOn()?"Masquées, à révéler":i.L.length+" matchs"];
-  if(i.type=="flash")return["⚡","La nuit en bref",i.total+" matchs, l’essentiel en un écran"];
+  if(i.type=="perfs")return["📊",i.per?"Performances de la période":"Performances de la nuit",nsOn()?"Masquées, à révéler":i.L.length+" joueur"+(i.L.length>1?"s":"")];
   if(i.type=="stats")return["📈","Les chiffres : "+name(i.x),nsOn()&&!shown.has(i.x.k)?"Masqués, à révéler":"Comparatif des deux équipes"];
   if(i.type=="match")return[ecu(i.x.dom,30),name(i.x),(imm()?"Match de la nuit":(NIV[i.x.niveau]||"")+" · "+"🔥".repeat(i.x.niveau))+(i.raison?" · "+i.raison:"")];
   if(i.type=="video")return["▶","Résumé vidéo : "+name(i.x),(i.rc.verifie?"YouTube":"YouTube · lecture non garantie")+(i.raison?" · "+i.raison:"")];
@@ -420,13 +477,19 @@ const row=(i,k)=>{const [ic,t,s]=line(i),st=R().done[i.id];return`<button type="
 const top=r=>`<div class="cu-top"><button type="button" class="cu-t" data-cu="close">✕ Accueil</button>${r||""}<button type="button" class="cu-t${nsOn()?" on":""}" data-cu="spoil" aria-pressed="${nsOn()}">${imm()?"🙈 Immersion":nsOn()?"🙈 Sans spoiler":"👁 Scores visibles"}</button></div>`;
 
 const choixPeriode=cl=>`<span class="${cl}" role="group" aria-label="Période à rattraper">${Object.entries(PERIODES).filter(([k])=>k!="visite"||historique()).sort(([a],[b])=>["nuit","3","7","visite"].indexOf(a)-["nuit","3","7","visite"].indexOf(b)).map(([k,t])=>`<button type="button" data-cu="per" data-v="${k}" class="${per()==k?"on":""}" aria-pressed="${per()==k}">${t}</button>`).join("")}</span>`;
-/* ce que contiendrait le programme, avant de le lancer : des nombres, jamais un résultat */
-function apercu(){const L=sur(build)||[],n=(t,un,des)=>{const k=L.filter(i=>t.includes(i.type)).length;return k?k+" "+(k>1?des:un):""};
-  if(!L.length)return`<p class="cu-apercu">Rien de nouveau sur cette période : la nuit reste à revoir.</p>`;
-  return`<p class="cu-apercu" role="status"><b>≈ ${dur(sum(L))}</b> ${[n(["match"],"match","matchs"),n(["video"],"résumé vidéo","résumés vidéo"),n(["news"],"actu","actus"),L.some(i=>i.type=="perfs")?"performances":"",L.some(i=>i.type=="pick")?"Daily Pick":"",n(["stats"],"comparatif chiffré","comparatifs chiffrés"),L.some(i=>i.type=="scout")?"NBA Scout":"",L.some(i=>i.type=="radar")?"Radar":"",L.some(i=>i.type=="avenir")?"prochains matchs":"",n(["grand"],"grand format","grands formats")].filter(Boolean).join(" · ")}</p>`}
+/* les chapitres d'une liste de cartes, dans l'ordre où ils sont joués */
+const chapDe=i=>i.grp==DEJA?DEJA:i.chapN&&i.chap!="une"?i.chapN:i.chap?chapNom(i.chap,R()&&prog.includes(i)?R().min:S.min):"Au programme";
+const chapitres=L=>{const C=[];L.forEach(i=>{const t=chapDe(i),c=C[C.length-1];if(c&&c.t==t)c.L.push(i);else C.push({t,L:[i]})});return C};
+/* le nom de chaque contenu, pour l'aperçu : jamais un résultat, jamais un nom protégé */
+const nomCarte=i=>i.type=="mod"?CUM.NOMS[i.mod]:i.type=="journal"?i.L.length+" info"+(i.L.length>1?"s":""):i.type=="recapm"?i.M.length+" match"+(i.M.length>1?"s regroupés":""):i.type=="match"?"match décrypté":i.type=="video"?"résumé vidéo":i.type=="news"?"actu":i.type=="grand"?"grand format":i.type=="perfs"?"performances":i.type=="scout"?"NBA Scout":i.type=="pick"?"Daily Pick":i.type=="avenir"?"prochains matchs":"";
+const contenus=L=>{const n=new Map();L.forEach(i=>{const k=nomCarte(i);if(k)n.set(k,(n.get(k)||0)+1);if(!nsOn()&&["match","video"].includes(i.type)&&renfort(i,R()&&prog.includes(i)?R().min:S.min).t)n.set("NBA Turning Point",1)});const pl2=k=>/s$/.test(k)?k:k=="résumé vidéo"?"résumés vidéo":k.split(" ").map(w=>w+"s").join(" ");return[...n].map(([k,c])=>c>1?c+" "+pl2(k):k).join(" · ")};
+/* le programme avant de le lancer : chapitres, durées et modules */
+function apercu(){const L=sur(build)||[],N=nuitsVoulues(),att=sur(()=>attendues(N))||[];
+  if(!L.length)return`<p class="cu-apercu">Rien de nouveau sur cette période : elle reste à revoir.</p>`;
+  return`<div class="cu-apercu" role="status"><b>≈ ${dur(sum(L))} · ${L.length} écrans</b><ol class="cu-chs">${chapitres(L).map(c=>`<li><span><strong>${esc(c.t)}</strong><small>${esc(contenus(c.L))}</small></span><time>${dur(sum(c.L))}</time></li>`).join("")}</ol>${sum(L)<S.min*60*(S.min==2?.6:.75)?`<p class="cu-s">Plus court que ${S.min} min : on ne complète pas avec du secondaire.</p>`:""}${att.length?`<p class="cu-s">Encore attendu : ${att.map(a=>esc(quand(a.d)+" ("+a.txt+")")).join(", ")}.</p>`:""}</div>`}
 function setup(){
   return top()+`<div class="cu-sc"><h2 style="font-size:52px;font-style:italic">My Catch <span style="color:#ff5a1f">Up</span></h2><p><b>Ta nuit NBA, à ton rythme.</b></p>${note?`<p class="cu-warn" role="status">${esc(note)}</p>`:""}${avisNuit()}
-  <h3 class="cu-h">Depuis quand ?</h3>${choixPeriode("cu-per")}<p class="cu-s">${(N=>{if(!N.length)return"";const e=essentiels(N).length;return dates(N)+" · "+e+" incontournable"+(e>1?"s":"")})(nuits(per()))}</p>${(p=>p?`<p class="cu-s cu-prep">${esc(nightLabel(p.d))} : en préparation (${p.dispo}/${p.total} résultats). La dernière nuit prête reste affichée.</p>`:"")(enPreparation())}
+  <h3 class="cu-h">Depuis quand ?</h3>${choixPeriode("cu-per")}<p class="cu-s">${(N=>{if(!N.length)return"";const e=essentiels(N).length;return dates(N)+(N.length>1?" · "+N.length+" nuits avec matchs":"")+" · "+(e?e+" incontournable"+(e>1?"s":""):"aucun incontournable identifié pour l’instant")})(nuits(per()))}</p>${(p=>p?`<p class="cu-s cu-prep">${esc(nightLabel(p.d))} : en préparation (${p.dispo}/${p.total} résultats). La dernière nuit prête reste affichée.</p>`:"")(enPreparation())}
   <h3 class="cu-h">Combien de temps ?</h3>
   <div class="cu-times">${Object.entries(MODES).map(([k,[n,t]])=>`<button type="button" class="cu-time${S.min==k?" on":""}" data-cu="min" data-v="${k}" aria-pressed="${S.min==k}"><b>${k}<small style="font-size:18px"> min</small></b><strong>${n}</strong><span>${modeTxt(k)}</span></button>`).join("")}</div>
   ${apercu()}
@@ -434,69 +497,112 @@ function setup(){
   ${S.boost?`<details class="cu-fav"${MON.teams.length?"":" open"}><summary>Mes favoris (${MON.teams.length+MON.players.length})</summary><p>${MON.teams.map(t=>`<button type="button" class="cu-t" data-cu="unteam" data-v="${esc(t)}" aria-label="Retirer ${esc(t)}">${esc(shortT(t))} ✕</button>`).join(" ")} ${MON.players.map(p=>`<span class="cu-t" style="display:inline-block">${esc(p)}</span>`).join(" ")}</p>
   <p><select class="cu-t" id="cuTeam" aria-label="Ajouter une équipe favorite" style="background:#1a1c1f"><option value="">+ Ajouter une équipe</option>${TEAMS.filter(t=>!MON.teams.includes(t)).map(t=>`<option>${esc(t)}</option>`).join("")}</select> <button type="button" class="cu-t" data-cu="mon">Mes joueurs →</button></p><p class="cu-s">Les mêmes favoris que dans « Mon NBA ».</p>${(L=>L.length?`<p class="cu-s">Ton programme tient aussi compte de ce que tu consultes souvent : ${L.join(", ")}.</p>`:"")(Object.entries(habits()).filter(([,v])=>v>0).sort((a,b)=>b[1]-a[1]).slice(0,3).map(([t])=>RECO.THEMES[t]))}</details>`:`<p class="cu-s">Programme généraliste : ni favoris, ni habitudes.</p>`}
   </div><div class="cu-ft"><button type="button" class="cu-cta" data-cu="go">Préparer mon programme</button>${R()||S.used?`<button type="button" class="cu-gh cu-tout" data-cu="revoir">↺ Tout revoir</button>`:""}</div>`}
-function plan(){let last="",h="";const chap=i=>i.grp==DEJA||i.grp==AVANT?i.grp:"Au programme";prog.forEach((i,k)=>{if(chap(i)!=last){last=chap(i);h+=`<h3>${esc(last)}<span>${dur(sum(prog.filter(x=>chap(x)==last)))}</span></h3>`}h+=row(i,k)});
-  const t=sum(neufs()),vu=prog.filter(i=>R().done[i.id]=="ok").length,pa=prog.filter(i=>R().done[i.id]&&R().done[i.id]!="ok").length;
-  return top()+`<div class="cu-sc">${note?`<p class="cu-warn" role="status">${esc(note)}</p>`:""}${avisNuit()}<div class="cu-hero">${prog.some(i=>i.why)?"Ton rattrapage · "+esc(MODES[S.min][0]):"Ton programme "+MODES[S.min][0]}<b>${Math.floor(t/60)}:${String(t%60).padStart(2,"0")}</b>sur ${S.min} min choisies · ${neufs().length} contenu${neufs().length>1?"s":""}<div class="cu-mix" aria-hidden="true">${[...new Set(prog.map(x=>x.grp))].map((g,n)=>`<i style="flex:${sum(prog.filter(x=>x.grp==g))};opacity:${n%2?.55:1}"></i>`).join("")}</div></div>
-  ${t<S.min*60*(S.min==2?.6:.85)?`<p class="cu-warn" style="margin-top:10px">${prog.some(i=>i.why)?"Ce que tu as manqué d’utile tient en":"L’actu de la nuit tient en"} ${Math.max(1,Math.round(t/60))} min : on ne remplit pas avec du secondaire.</p>`:""}${vu+pa?`<p class="cu-s">✓ Vus : ${vu} · ↷ Laissés de côté : ${pa} · À voir : ${prog.length-vu-pa} (${dur(left())})</p>`:""}${consulte()?`<p><button type="button" class="cu-gh cu-tout" data-cu="revoir">↺ Tout revoir depuis le début</button></p>`:""}${voiles().length>1?toutVoir(voiles().length):""}${h}</div><div class="cu-ft"><button type="button" class="cu-gh" data-cu="setup">Modifier</button><button type="button" class="cu-cta" data-cu="start">C’est parti ▶</button></div>`}
+function plan(){const C=chapitres(prog);let k=0,n=0;const h=C.map(c=>{const ext=c.L[0].chap=="ext"||c.t==DEJA,t=`<h3>${ext?"":`<em class="cu-no">${++n}</em>`}${esc(c.t)}<span>${dur(sum(c.L))}</span></h3>${c.L[0].chap=="ext"?'<p class="cu-s">Contenus d’avant la période choisie. À lire seulement si tu veux.</p>':""}`;return t+c.L.map(i=>row(i,k++)).join("")}).join("");
+  const N=neufs().filter(i=>i.chap!="ext"),t=sum(N),vu=prog.filter(i=>R().done[i.id]=="ok").length,pa=prog.filter(i=>R().done[i.id]&&R().done[i.id]!="ok").length,court=t<R().min*60*(R().min==2?.6:.75),decrypt=R().min==15&&!prog.some(i=>i.type=="video");
+  return top()+`<div class="cu-sc">${note?`<p class="cu-warn" role="status">${esc(note)}</p>`:""}${avisNuit()}<div class="cu-hero">${(R().ratt||[]).length>1?"Ton rattrapage · ":"Ton programme "}${esc(MODES[R().min][0])}${decrypt?" · Décryptage":""}<b>${Math.floor(t/60)}:${String(t%60).padStart(2,"0")}</b>sur ${R().min} min choisies · ${N.length} écran${N.length>1?"s":""}<br><small>${esc(dates(periodeRun(R())))}</small><div class="cu-mix" aria-hidden="true">${chapitres(N).map((c,n)=>`<i style="flex:${sum(c.L)};opacity:${n%2?.55:1}"></i>`).join("")}</div></div>
+  ${court?`<p class="cu-warn" style="margin-top:10px">Ce qui compte sur cette période tient en ${Math.max(1,Math.round(t/60))} min : on ne remplit pas avec du secondaire.</p>`:""}${vu+pa?`<p class="cu-s">✓ Vus : ${vu} · ↷ Laissés de côté : ${pa} · À voir : ${prog.length-vu-pa} (${dur(left())})</p>`:""}${consulte()?`<p><button type="button" class="cu-gh cu-tout" data-cu="revoir">↺ Tout revoir depuis le début</button></p>`:""}${voiles().length>1?toutVoir(voiles().length):""}${h}${boutonExtension()}</div><div class="cu-ft"><button type="button" class="cu-gh" data-cu="setup">Modifier</button><button type="button" class="cu-cta" data-cu="start">C’est parti ▶</button></div>`}
 function card(x){x=voile(x);const v=!nsOn()||shown.has(x.k),t=(n,p)=>`<div class="cu-team">${ecu(n,38)}<span>${esc(shortT(n))}</span><em style="${v?"":"color:#55595f"}">${v?esc(p):"••"}</em></div>`;
   return`<div class="cu-card">${t(x.ext,x.sExt)}${t(x.dom,x.sDom)}<p style="margin:8px 0 2px">${"🔥".repeat(x.niveau)} <b>${esc(v?x.accroche||"":NIV[x.niveau]||"")}</b></p><p class="cu-s">${x.tags.map(g=>esc(g[0])).join(" · ")}</p>${v?"":`<button type="button" class="cu-rev" data-cu="reveal" data-v="${esc(x.k)}">Voir le score</button>`}</div>`}
 const par=(h,t)=>{const L=String(t||"").split(/\n+/).filter(Boolean),ok=L.filter(x=>!hide(x));return ok.length?`<p class="cu-k">${h}</p>${ok.map(x=>`<p>${esc(x)}</p>`).join("")}`:""};
 const voiles=()=>prog.filter(i=>i.type=="mod"&&masque(i)&&!R().done[i.id]);
 const toutVoir=n=>`<p><button type="button" class="cu-gh" data-cu="devoile" style="width:100%">Afficher les ${n} cartes masquées</button></p>`;
+/* Turning Point, performances clés et chiffres vraiment explicatifs, dans la carte du match. Rien n'est annoncé tant que le score est masqué. */
+const EXPLIQUE=[["Adresse aux tirs",(p)=>p("fg","fga"),"%",5],["Adresse à 3 points",(p)=>p("fg3","fg3a"),"%",8],["Rebonds",(p,t)=>t("trb"),"",7],["Passes décisives",(p,t)=>t("ast"),"",7],["Balles perdues",(p,t)=>t("tov"),"",5]];
+function blocRenfort(i){const m=R()?R().min:S.min,v=!nsOn()||shown.has(i.x.k);if(!v)return"";const{t,f}=renfort(i,m);let h="";
+  if(t)h+=`<p class="cu-k">NBA Turning Point</p>${CUM.dessinBascule(t)}`;
+  if(f){const E=f.equipes,best=e=>(e.joueurs||[]).filter(j=>!isNaN(NB(j.pts))).sort((a,b)=>b.pts-a.pts)[0],n=x=>isNaN(NB(x))?"–":x;
+    if(m>=30){const V=EXPLIQUE.map(([n,g,u,min])=>{const val=E.map(e=>{const tot=k=>{const L=(e.joueurs||[]).map(j=>NB(j[k])).filter(x=>!isNaN(x));return L.length?L.reduce((a,b)=>a+b,0):NaN};return g((a,b)=>tot(b)?Math.round(100*tot(a)/tot(b)):NaN,tot)});return{n,u,val,e:Math.abs(val[0]-val[1])/min}}).filter(x=>x.e>=1).sort((a,b)=>b.e-a.e).slice(0,3);
+      if(V.length)h+=`<p class="cu-k">Les chiffres qui expliquent</p><div class="cu-card"><div class="cu-st cu-st0"><small>${esc(shortT(E[0].equipe))}</small><span></span><small>${esc(shortT(E[1].equipe))}</small></div>${V.map(x=>`<div class="cu-st"><b>${x.val[0]}${x.u}</b><span>${x.n}</span><b>${x.val[1]}${x.u}</b></div>`).join("")}</div>`}
+    const P=E.map(e=>[e,best(e)]).filter(x=>x[1]);if(P.length)h+=`<p class="cu-k">Meilleurs marqueurs</p><ul>${P.map(([e,j])=>`<li><b>${esc(canon(j.joueur))}</b> (${esc(shortT(e.equipe))}) : ${esc(n(j.pts))} pts, ${esc(n(j.trb))} reb, ${esc(n(j.ast))} pd</li>`).join("")}</ul>`}
+  return h}
+/* ce qui a changé sur un sujet suivi par plusieurs articles : les étapes, dans l'ordre */
+const etapes=o=>{const g=EV.get(o.id);if(!g||g.length<2)return"";const L=[...g].reverse().slice(-4);return`<p class="cu-k">Ce qui a changé</p><ul class="cu-etapes">${L.map((x,n)=>`<li><small>${esc(quand(dkey(x.date)))}${n?" · "+esc(APPORT[(x.fait||{}).apport]||"Suite"):" · Au départ"}</small>${esc(titre(x))}</li>`).join("")}</ul>`};
+const nbSources=o=>{const g=EV.get(o.id);return g&&g.length>1?g.length+" articles · "+sourcesDe(g).length+" source"+(sourcesDe(g).length>1?"s":""):"Source : "+(o.source||"Pick & Scroll")};
+const petitGarde=id=>`<button type="button" class="cu-fiche cu-pg" data-cu="garde" data-v="${esc(id)}" aria-pressed="${garde(id)}">${garde(id)?"✓ Gardé dans À revoir":"🔖 Garder"}</button>`;
+const blocInfo=(y,i,n)=>{const o=y.o,c=nsOn()&&cachee(o),court=i.court&&!i.prof,e=!c&&((i.prof||0)>2||(i.prof||0)>1&&!n)?eclairage(o):null;return`<article class="cu-bref${n?"":" un"}" style="--a:${tint(y)}"><p class="cu-k">${esc(rub(o))}${y.why||y.raison?` <span>${esc(y.why||y.raison)}</span>`:""}</p><h3>${esc(titre(o))}</h3><p>${esc(court&&!c?phrase(o.resume):o.resume)}</p>${e?par(e[0],e[1]):""}${c?`<button type="button" class="cu-rev" data-cu="reveal" data-v="${esc(o.id)}">Afficher ce texte (peut révéler un résultat)</button>`:""}<button type="button" class="cu-fiche" data-cu="read" data-v="${esc(o.id)}">${esc(nbSources(o))} · Lire l’article →</button>${petitGarde(o.id)}</article>`};
+/* aucun compte rendu publié : les trois meilleurs marqueurs de chaque équipe et le score par période, lus dans la feuille */
+const blocRotation=x=>{const f=FEU[feuilleKey(nuitK(x.k),x)],E=(f&&f.equipes)||[];if(E.length!=2)return"";const Q=f.quarts&&f.quarts.equipes;
+  return(Q&&Array.isArray(Q[x.ext])&&Array.isArray(Q[x.dom])?`<p class="cu-k">Période par période</p><ul>${[x.ext,x.dom].map(t=>`<li><b>${esc(shortT(t))}</b> : ${Q[t].map(esc).join(" · ")}</li>`).join("")}</ul>`:"")+`<p class="cu-k">Derrière eux</p>${E.map(e=>`<p><b>${esc(shortT(e.equipe))}</b> : ${(e.joueurs||[]).filter(j=>!isNaN(NB(j.pts))).sort((a,b)=>b.pts-a.pts).slice(1,4).map(j=>esc(canon(j.joueur))+" "+esc(j.pts)+" pts").join(", ")||"–"}</p>`).join("")}`};
+/* le récit du match, une fois le score visible : il en donne le résultat */
+const paras=t=>String(t||"").split(/\n+/).filter(Boolean).map(x=>`<p>${esc(x)}</p>`).join("");
+const blocRecit=i=>{const vis=!nsOn()||shown.has(i.x.k),o=i.prof&&vis&&lienRecit(i,i.x.k);if(!o)return i.prof>1&&vis?blocRotation(i.x):"";const T={"Ce qui s’est passé":"Le récit du match"};
+  return PARTIES(o).slice(0,i.prof).map(([h,t])=>`<p class="cu-k">${T[h]||h}</p>${paras(t)}`).join("")+`<button type="button" class="cu-fiche" data-cu="read" data-v="${esc(o.id)}">${esc(nbSources(o))} · Lire l’article →</button>`};
+const blocMatch=(y,n,i)=>{const x=voile(y.x),v=!nsOn()||shown.has(x.k),fk=feuilleKey(nuitK(x.k),x),e=(t,p,g)=>`<div class="${v&&g?"g":""}">${ecu(t,40)}<b>${esc(shortT(t))}</b><em>${v?esc(p):"••"}</em></div>`;
+  return`<article class="cu-aff${n?"":" un"}" style="--a:${col(x.ext)[0]};--b:${col(x.dom)[0]}">${e(x.ext,x.sExt,+x.sExt>+x.sDom)}${e(x.dom,x.sDom,+x.sDom>+x.sExt)}${v&&x.accroche?`<p>${esc(x.accroche)}</p>`:""}${v&&i.prof?(M=>M.length?`<p class="cu-tops">${M.map(([t,j])=>`<b>${esc(canon(j.joueur))}</b> ${esc(j.pts)} pts, ${esc(j.trb??"–")} reb, ${esc(j.ast??"–")} pd`).join("<br>")}</p>`:"")(meilleurs(y.x)):""}${v&&i.prof>1&&lienRecit(i,x.k)?`<p>${esc(lienRecit(i,x.k)._r)}</p>`:""}<p class="cu-s">${[imm()&&!v?"":(NIV[x.niveau]||""),y.nuit||nuitK(x.k)!=night()?quand(nuitK(x.k)):"",y.fav?"★ Favori":""].filter(Boolean).map(esc).join(" · ")}</p>${v?"":`<button type="button" class="cu-rev" data-cu="reveal" data-v="${esc(x.k)}">Voir le score</button>`}${fk&&v?`<button type="button" class="cu-fiche" data-fm="${esc(fk)}">Feuille de match →</button>`:""}${petitGarde("m-"+x.k)}</article>`};
+/* la carte qui ouvre un chapitre a déjà son titre */
+const enTete=i=>!prog.some(x=>x.chap==i.chap&&prog.indexOf(x)<prog.indexOf(i));
+/* la dernière carte des 30 minutes : joueurs à suivre, séries remises en jeu, lectures gardées pour plus tard */
+function blocSuite(i){const D=window.CUM&&!nsOn()?sur(()=>CUM.aSuivre(i.L,i.N,favP)):null,G=items.filter(o=>isGrand(o)&&nDays(night(),dkey(o.date))<=6&&!prog.some(x=>x.id==o.id)&&!PG.connu("a:"+o.id,1)).sort(byDate).slice(0,2);
+  return(D&&D.series.length?`<p class="cu-k">Les histoires à suivre</p><ul>${D.series.map(s=>`<li>Les <b>${esc(shortT(s.t))}</b> remettent en jeu ${s.n>0?"leur série de "+s.n+" victoires":"une série de "+-s.n+" défaites"}.</li>`).join("")}</ul>`:"")+
+  (D&&D.joueurs.length?`<p class="cu-k">Les joueurs à surveiller</p><ul>${D.joueurs.map(p=>`<li><b>${esc(p.n)}</b>, ${esc(shortT(p.eq))}${favP(p.n)?" · ★ Tu le suis":""}</li>`).join("")}</ul>`:nsOn()?`<p class="cu-s">Séries et joueurs en forme : masqués par ta Safe Zone.</p>`:"")+
+  (G.length?`<p class="cu-k">À approfondir plus tard</p>${G.map(o=>`<button type="button" class="cu-row" data-cu="read" data-v="${esc(o.id)}"><span class="cu-ic">📖</span><span><b>${esc(titre(o))}</b><span class="cu-s">${esc(quand(dkey(o.date)))} · ${mins(o)} min</span></span></button>`).join("")}`:"")}
 function body(i){
+  if(i.type=="journal")return`${enTete(i)?"":`<h2>En bref</h2>`}${i.L.map((y,n)=>blocInfo(y,i,n)).join("")}`;
+  if(i.type=="recapm"){const dedans=new Set(i.M.map(y=>y.x.k)),A=i.autres?((INT&&INT.nuits&&INT.nuits[i.nuit])||[]).filter(x=>!dedans.has(x.k)):[],sc=x=>!nsOn()||shown.has(x.k)?esc(x.sExt)+" – "+esc(x.sDom):"•• – ••";
+    return`${enTete(i)?"":`<h2>Aussi à retenir</h2>`}${i.M.map((y,n)=>blocMatch(y,n,i)).join("")}${A.length?`<details class="cu-autres"><summary>Les autres résultats (${A.length})</summary><ul>${A.map(x=>`<li><button type="button" class="cu-fiche" data-fm="${esc(feuilleKey(i.nuit,x))}"><b>${esc(name(x))}</b> <span>${sc(x)}</span></button></li>`).join("")}</ul></details>`:""}<p class="cu-s">Intérêt estimé par Pick &amp; Scroll. Scores : BALLDONTLIE (non officiels).</p>`}
   if(i.type=="mod"){const c=masque(i),n=c?voiles().length:0;return CUM.corps(i,c)+(n>1?toutVoir(n)+`<p><button type="button" class="cu-gh" data-cu="sautevoiles" style="width:100%">Passer les ${n} cartes masquées</button></p>`:"")}
   if(i.type=="pick"){const x=dpEtat().jours[i.jour];return`<p class="cu-k">Daily Pick</p><h2>${x?esc(x.nom):"Ta carte du jour"}</h2><p>${x?"Tu as tiré ce joueur aujourd’hui.":"Un joueur à découvrir : choisis une catégorie et tire ta carte."}</p><p><button type="button" class="cu-gh" data-cu="dpick" style="width:100%">${x?"Voir ma carte":"Tirer ma carte"} →</button></p>`}
-  if(i.type=="avenir")return`<p class="cu-k">À ne pas manquer</p><h2>${esc(nightLabel(i.d))}</h2>${i.L.map(x=>`<div class="cu-perf" style="--a:${col(x.dom)[0]}">${ecu(x.ext,34)}${ecu(x.dom,34)}<div style="flex:1"><b>${esc(name(x))}</b><p class="cu-s" style="margin:2px 0 0">${esc(x.h)} · heure de Paris${[x.ext,x.dom].some(favT)?" · ★ Ton équipe":""}</p></div></div>`).join("")}`;
+  if(i.type=="avenir")return`<p class="cu-k">À ne pas manquer</p><h2>${esc(nightLabel(i.d))}</h2>${i.L.map(x=>`<div class="cu-perf" style="--a:${col(x.dom)[0]}">${ecu(x.ext,34)}${ecu(x.dom,34)}<div style="flex:1"><b>${esc(name(x))}</b><p class="cu-s" style="margin:2px 0 0">${esc(x.h)} · heure de Paris${[x.ext,x.dom].some(favT)?" · ★ Ton équipe":""}</p></div></div>`).join("")}${i.riche?blocSuite(i):""}`;
   if(i.type=="radar")return`<p class="cu-k">Radar</p><h2>Ce qui a bougé</h2>${i.L.map(y=>{const d=y.o.rumeur&&y.o.rumeur.degre;return`<button type="button" class="cu-row" data-cu="read" data-v="${esc(y.id)}" style="--a:${tint(y)}"><span class="cu-ic">${ecu((y.o.equipes||[])[0],28)||"📡"}</span><span><b>${esc(titre(y.o))}</b><span class="cu-s">${d=="officiel"?"Officiel":d=="attendu"?"Attendu":"Rumeur"} · ${esc(y.o.source||"")}</span></span></button>`}).join("")}`;
   if(i.type=="match"){const x=voile(i.x),v=!nsOn()||shown.has(x.k),fk=feuilleKey(i.nuit||night(),x);
-    return`${duel(x,(NIV[x.niveau]||"Match")+(i.fav?" · ★ Favori":""))}${v&&x.accroche?`<p class="cu-lead">${esc(x.accroche)}</p>`:""}<div class="cu-chips"><span>${"🔥".repeat(x.niveau)}</span>${x.tags.map(g=>`<span>${esc(g[0])}</span>`).join("")}</div>${v?card(x):`<button type="button" class="cu-rev" data-cu="reveal" data-v="${esc(x.k)}">Voir le score</button>`}${v&&i.top?`<ul><li>${esc(i.top)}</li></ul>`:""}${fk?`<p><button type="button" class="cu-gh" data-fm="${esc(fk)}" style="width:100%">Feuille de match${nsOn()?" (affiche le score)":""} →</button></p>`:""}${(R().bad||{})[i.id]?`<p class="cu-warn">Le résumé vidéo est bloqué ici. <a style="color:#ff7a3d" href="https://www.youtube.com/watch?v=${esc(R().bad[i.id])}" target="_blank" rel="noopener noreferrer">Essayer sur YouTube ↗</a></p>`:""}<p class="cu-s">Intérêt estimé par Pick &amp; Scroll. Scores et chiffres : BALLDONTLIE (non officiels).</p>`}
-  if(i.type=="flash")return`<p class="cu-k">La nuit en bref</p><h2>${i.total?i.total+" match"+(i.total>1?"s":"")+" cette nuit":"Pas de match cette nuit"}</h2>${i.M.length?`<p class="cu-k">${imm()?"Au programme":"Les plus intéressants"}</p>${i.M.map(y=>`<div class="cu-perf" style="--a:${col(y.x.dom)[0]}">${ecu(y.x.ext,30)}${ecu(y.x.dom,30)}<div style="flex:1"><b>${esc(name(y.x))}</b><p class="cu-s" style="margin:2px 0 0">${imm()?"":esc(NIV[y.x.niveau]||"")+" "+"🔥".repeat(y.x.niveau)}</p></div></div>`).join("")}`:""}${i.N.length?`<p class="cu-k">À savoir</p>${i.N.map(n=>`<button type="button" class="cu-row" data-cu="read" data-v="${esc(n.id)}" style="--a:${tint(n)}"><span class="cu-ic">${ecu((n.o.equipes||[])[0],28)||"📰"}</span><span><b>${esc(titre(n.o))}</b><span class="cu-s">${esc(rub(n.o))}</span></span></button>`).join("")}`:""}`;
+    return`${duel(x,(NIV[x.niveau]||"Match")+(i.fav?" · ★ Favori":""))}${v&&x.accroche?`<p class="cu-lead">${esc(x.accroche)}</p>`:""}<div class="cu-chips"><span>${"🔥".repeat(x.niveau)}</span>${x.tags.map(g=>`<span>${esc(g[0])}</span>`).join("")}</div>${v?card(x):`<button type="button" class="cu-rev" data-cu="reveal" data-v="${esc(x.k)}">Voir le score</button>`}${v&&i.top&&!(R().min>=15&&renfort(i,R().min).f)?`<ul><li>${esc(i.top)}</li></ul>`:""}${blocRenfort(i)}${blocRecit(i)}${fk?`<p><button type="button" class="cu-gh" data-fm="${esc(fk)}" style="width:100%">Feuille de match${nsOn()?" (affiche le score)":""} →</button></p>`:""}${(R().bad||{})[i.id]?`<p class="cu-warn">Le résumé vidéo est bloqué ici. <a style="color:#ff7a3d" href="https://www.youtube.com/watch?v=${esc(R().bad[i.id])}" target="_blank" rel="noopener noreferrer">Essayer sur YouTube ↗</a></p>`:""}<p class="cu-s">Intérêt estimé par Pick &amp; Scroll. Scores et chiffres : BALLDONTLIE (non officiels).</p>`}
   if(i.type=="stats"){const x=i.x,v=!nsOn()||shown.has(x.k),E=i.f.equipes,tot=(e,k)=>(e.joueurs||[]).reduce((a,j)=>a+(+j[k]||0),0),pc=(e,a,b)=>tot(e,b)?Math.round(100*tot(e,a)/tot(e,b)):0;
     const L=[["Adresse aux tirs",e=>pc(e,"fg","fga"),"%"],["Adresse à 3 points",e=>pc(e,"fg3","fg3a"),"%"],["Rebonds",e=>tot(e,"trb"),""],["Passes décisives",e=>tot(e,"ast"),""],["Balles perdues",e=>tot(e,"tov"),""]];
     return`${duel(x,"Les chiffres du match")}${v?`<div class="cu-card">${L.map(([n,f,u])=>`<div class="cu-st"><b>${f(E[0])}${u}</b><span>${n}</span><b>${f(E[1])}${u}</b></div>`).join("")}</div><p class="cu-s">${esc(shortT(E[0].equipe))} à gauche, ${esc(shortT(E[1].equipe))} à droite. Source : BALLDONTLIE (non officiel).</p>`:`<button type="button" class="cu-rev" data-cu="reveal" data-v="${esc(x.k)}">Révéler les chiffres de ce match</button>`}`}
   if(i.type=="video"){const id=i.rc.youtubeId,play=shown.has("v"+id),warn=nsOn()?'<div class="cu-warn">⚠ Le titre affiché par YouTube peut révéler le résultat.</div>':"";
-    const x=voile(i.x),btn=(t,sub)=>`<i>▶</i><span><b>${t}</b><small>${sub}</small></span>`;
+    const x=voile(i.x),v_=!nsOn()||shown.has(x.k),btn=(t,sub)=>`<i>▶</i><span><b>${t}</b><small>${sub}</small></span>`;
     return`${i.rc.lecture===true&&play?`<iframe class="cu-vid" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="Résumé ${esc(name(x))}" src="https://www.youtube-nocookie.com/embed/${esc(id)}?autoplay=1&rel=0&playsinline=1&enablejsapi=1&origin=${encodeURIComponent(location.origin)}"></iframe>`:duel(x,"Résumé vidéo · env. "+Math.max(1,Math.round(i.sec/60))+" min")}${i.rc.lecture!==true?`<a class="cu-play" style="text-decoration:none;color:#111" href="https://www.youtube.com/watch?v=${esc(id)}" data-cu="yt" data-v="${esc(id)}" target="_blank" rel="noopener noreferrer">${btn("Regarder le résumé","Ouvre YouTube ↗")}</a>`:play?"":`<button type="button" class="cu-play" data-cu="video" data-v="${esc(id)}">${btn("Lancer le résumé","Sans quitter Pick &amp; Scroll")}</button>`}
-    <p class="cu-lead">${esc(!nsOn()||shown.has(x.k)?x.accroche||"":NIV[x.niveau]||"")}</p><div class="cu-chips"><span>${"🔥".repeat(x.niveau)}</span>${x.tags.map(g=>`<span>${esc(g[0])}</span>`).join("")}</div>${i.rc.verifie?"":`<p class="cu-s">Disponibilité non confirmée : si le diffuseur la bloque, elle est remplacée automatiquement.</p>`}${warn}`}
+    <p class="cu-lead">${esc(!nsOn()||shown.has(x.k)?x.accroche||"":NIV[x.niveau]||"")}</p><div class="cu-chips"><span>${"🔥".repeat(x.niveau)}</span>${x.tags.map(g=>`<span>${esc(g[0])}</span>`).join("")}</div>${i.rc.verifie?"":`<p class="cu-s">Disponibilité non confirmée : si le diffuseur la bloque, elle est remplacée automatiquement.</p>`}${warn}${!v_?`<button type="button" class="cu-rev" data-cu="reveal" data-v="${esc(x.k)}">Voir le score et le décryptage</button>`:(R().min>=15?`<p class="cu-lead">${esc(shortT(x.ext))} ${esc(x.sExt)} – ${esc(x.sDom)} ${esc(shortT(x.dom))}</p>`:"")+blocRenfort(i)+blocRecit(i)}`}
   if(i.type=="perfs")return`<p class="cu-k">Performances individuelles</p><h2>Qui a brillé ?</h2>${i.L.map(y=>{const v=!nsOn()||shown.has(y.x.k);return`<div class="cu-perf" style="--a:${col(y.x.dom)[0]}">${ecu(y.x.dom,40)}<div style="flex:1"><p class="cu-s" style="margin:0 0 3px">${esc(name(y.x))}${y.nuit?" · "+esc(jSem(y.nuit)):""}</p>${v?`${y.cat?`<i class="cu-cat">${esc(y.cat)}</i>`:""}<b>${esc(y.top)}</b>${y.n?`<button type="button" class="cu-fiche" data-cu="fiche" data-v="${esc(y.n)}">Fiche joueur →</button>`:""}`:`<button type="button" class="cu-rev" style="margin:0;padding:8px" data-cu="reveal" data-v="${esc(y.x.k)}">Révéler</button>`}</div></div>`}).join("")}`;
   if(i.type=="scout")return`<p class="cu-k">NBA Scout Update</p><h2>Du nouveau chez tes joueurs observés</h2>${nsOn()?`<p class="cu-s">Masqué par la Safe Zone.</p>`:`<div class="sc">${scListeEv(i.L)}</div><p>${[...new Set(i.L.map(x=>x.n))].map(n=>`<button type="button" class="cu-fiche" data-cu="scout" data-v="${esc(n)}">Suivre ${esc(n)} →</button>`).join(" ")}</p>`}`;
   const o=i.o,f=o.fiche||{},pj=(o.joueurs||[])[0],ph=pj&&sur(()=>portraitOf(pj)),masked=nsOn()&&!shown.has(o.id)&&szSens(o),ch=(f.chiffres&&Array.isArray(f.chiffres)?f.chiffres:[]).filter(x=>typeof x=="string"&&!hide(x)).slice(0,4);
   const t0=(o.equipes||[])[0];
   return`<div class="cu-news" style="--a:${t0?col(t0)[0]:"#ff5a1f"};--b:${t0?col(t0)[1]:"#3a1608"}" data-ab="${esc(t0?AB[t0]||"":"NBA")}">${ph?`<img class="cu-photo" src="${esc(vign(ph.url,500))}" alt="${esc(pj)}" loading="lazy" onerror="this.remove()">`:""}<span class="cu-k">${esc(rub(o))} · ${esc(quand(dkey(o.date)))}</span>${i.why||i.raison||i.fav?`<span class="cu-why">${esc(i.why||i.raison||"★ Favori")}</span>`:""}<h2>${esc(titre(o))}</h2></div>${ph&&ph.credit?`<p class="cu-cred"><a href="${esc(okUrl(ph.lien))}" target="_blank" rel="noopener">${esc(ph.credit)}</a></p>`:""}<p>${esc(o.resume)}</p>${masked?`<button type="button" class="cu-rev" data-cu="reveal" data-v="${esc(o.id)}">Afficher ce texte (peut révéler un résultat)</button>`:""}
-  ${i.type=="news"&&(R().min==5||R().min==15)&&!masked?par("Les faits",f.quoi)+(R().min==15?par("Le contexte",f.contexte):""):""}
-  ${i.type=="news"&&R().min==30&&!masked?par("Les faits",f.quoi)+(ch.length?`<ul>${ch.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:"")+par("Le contexte",f.contexte)+par("L’analyse",f.analyse):""}
-  <p><button type="button" class="cu-gh" data-cu="read" data-v="${esc(o.id)}">${i.type=="grand"?"Lire le grand format ("+mins(o)+" min)":"Lire la fiche complète"}${nsOn()?" · résultats possibles":""} →</button></p><p class="cu-s">Source : ${esc(o.source||"Pick & Scroll")}</p>`}
-function play(){const i=prog[R().idx],segs=prog.map((x,k)=>`<i class="${k==R().idx?"cur":R().done[x.id]=="ok"?"ok":R().done[x.id]?"skip":""}"></i>`).join(""),sansVoir=i.type=="video"&&!lancee(i),cache=i.type!="video"&&masque(i);
-  return top(`<span class="cu-s"><b>${R().idx+1}/${prog.length}</b> · reste ${left()>=600?Math.round(left()/60)+" min":dur(left())}</span>`)+`<div class="cu-segs">${segs}</div><div class="cu-sc">${note?`<p class="cu-warn" role="status">${esc(note)}</p>`:""}<p style="margin-top:10px"><button type="button" class="cu-t" data-cu="plan">☰ Mon programme</button></p>${body(i)}${boutonGarde(i)}</div><div class="cu-ft"><button type="button" class="cu-gh" data-cu="prev" aria-label="Précédent"${R().idx?"":" disabled"}>←</button><button type="button" class="cu-gh" data-cu="skip">Passer</button><button type="button" class="cu-cta" data-cu="next">${sansVoir?"Suivant sans regarder":cache?"Suivant sans dévoiler":i.type=="video"?"J’ai regardé":"Vu, suivant"}</button></div>`}
+  ${i.type=="news"&&(R().min==5||R().min==15)&&!masked?par("Ce qui s’est passé",f.quoi)+(PARTIES(o).slice(1,PARTS_BASE[R().min]+(i.prof||0)).map(x=>par(x[0],x[1])).join("")):""}
+  ${i.type=="news"&&R().min==30&&!masked?par("Ce qui s’est passé",f.quoi)+(ch.length?`<ul>${ch.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:"")+par("Pourquoi c’est important",f.analyse)+etapes(o)+par("Le contexte",f.contexte)+par("Ce qu’il faut surveiller",f.suite):""}
+  <p><button type="button" class="cu-gh" data-cu="read" data-v="${esc(o.id)}">${i.type=="grand"?"Lire le grand format ("+mins(o)+" min)":"Lire la fiche complète"}${nsOn()?" · résultats possibles":""} →</button></p><p class="cu-s">${esc(nbSources(o))}</p>`}
+function play(){const i=prog[R().idx],C=chapitres(prog),nc=C.findIndex(c=>c.L.includes(i)),ch=C[nc],
+  segs=C.map((c,n)=>`<b class="${n==nc?"ici":""}" style="flex:${c.L.length}">${c.L.map(x=>`<i class="${x==i?"cur":R().done[x.id]=="ok"?"ok":R().done[x.id]?"skip":""}"></i>`).join("")}</b>`).join(""),sansVoir=i.type=="video"&&!lancee(i),cache=i.type!="video"&&masque(i);
+  /* l'ouverture d'un chapitre se voit sur sa première carte, sans écran de séparation */
+  return top(`<span class="cu-s"><b>${R().idx+1}/${prog.length}</b> · reste ${left()>=600?Math.round(left()/60)+" min":dur(left())}</span>`)+`<div class="cu-segs" aria-hidden="true">${segs}</div><div class="cu-sc">${note?`<p class="cu-warn" role="status">${esc(note)}</p>`:""}<div class="cu-chap${ch.L[0]==i?" neuf":""}"><p><small>${ch.L[0].chap=="ext"||ch.t==DEJA?"En plus":"Chapitre "+(nc+1)}</small><b>${esc(ch.t)}</b></p><button type="button" class="cu-t" data-cu="plan">☰ Mon programme</button></div>${body(i)}${boutonGarde(i)}</div><div class="cu-ft"><button type="button" class="cu-gh" data-cu="prev" aria-label="Précédent"${R().idx?"":" disabled"}>←</button><button type="button" class="cu-gh" data-cu="skip">Passer</button><button type="button" class="cu-cta" data-cu="next">${sansVoir?"Suivant sans regarder":cache?"Suivant sans dévoiler":i.type=="video"?"J’ai regardé":"Vu, suivant"}</button></div>`}
 function completerEssentiel(){const M=manquants();if(!M.length)return;const Q=bassin(R().min,periodeRun(R()),true),P=new Map([...Q.M,...Q.A].map(x=>[x.id,x]));
-  M.forEach(e=>{const i=prog.findIndex(x=>x.id==e.id||x.id=="v-"+(e.x&&e.x.k));if(i>=0){delete R().done[prog[i].id];return}
-    const it=P.get(e.id)||(e.type=="news"?{id:e.id,type:"news",o:e.o,sec:lectureActu(e.o,R().min),why:"Incontournable"}:null);if(it)prog.push(Object.assign({},it,{grp:GI}))});
-  R().ids=prog.map(i=>i.id);const k=prog.findIndex(x=>!R().done[x.id]);if(k>=0){R().idx=k;screen="play"}}
+  M.forEach(e=>{const i=prog.findIndex(x=>contient(x,e));if(i>=0){delete R().done[prog[i].id];return}
+    const it=P.get(e.id)||(e.type=="news"?{id:e.id,type:"news",o:e.o,sec:lectureActu(e.o,R().min),why:"Incontournable"}:null);if(it)prog.push(Object.assign({},it,{chap:"neuf",role:"indispensable",just:"essentiel resté à voir",grp:chapNom("neuf")}))});
+  Object.assign(R(),empreinteProg(prog));const k=prog.findIndex(x=>!R().done[x.id]);if(k>=0){R().idx=k;screen="play"}}
 const libelle=e=>e.type=="match"?name(e.x):titre(e.o);
-function bilan(N){const E=essentiels(N),nb=prog.filter(i=>i.x&&R().done[i.id]=="ok").length,att=attendues(N),prep=enPreparation();
+/* où en est vraiment le lecteur : cinq états distincts, jamais confondus.
+   « Rattrapé » demande des incontournables identifiés ET tous consultés ; aucun incontournable identifié ne vaut pas couverture complète. */
+function situation(N){const E=essentiels(N),non=E.filter(e=>!couvert(e)),d=R().done,L=neufs().filter(i=>i.chap!="ext"),proteges=non.filter(e=>prog.some(i=>(d[i.id]=="mq"||d[i.id]=="nv"&&nsOn()&&!shown.has(i.x.k))&&contient(i,e))),att=attendues(N),prep=enPreparation(),
+    fini=L.every(i=>d[i.id]),laisses=L.filter(i=>d[i.id]=="skip"||d[i.id]=="nv").length,masques=L.filter(i=>d[i.id]=="mq").length,attente=!!(att.length||prep||incomplete());
+  const code=attente?"attente":!E.length?"vide":non.length?proteges.length==non.length?"protege":"reste":"rattrape";
+  return{E,non,proteges,att,prep,fini,laisses,masques,attente,code,ajour:code=="rattrape"}}
+const TITRE_SIT={rattrape:["Tu es à jour !","L’essentiel est réellement rattrapé"],protege:["Programme terminé !","L’essentiel est protégé par ta Safe Zone"],reste:["Il reste de l’essentiel","Tous les incontournables ne sont pas vus"],vide:["Programme terminé !","Aucun incontournable identifié sur cette période : ce n’est pas une couverture complète"],attente:["Programme terminé !","Des données sont encore attendues"]};
+function blocSituation(s){const l=(ok,t,v)=>`<li class="${ok}"><b>${t}</b><span>${v}</span></li>`,n=(k,un,des)=>k+" "+(k>1?des:un);
+  return`<ul class="cu-etats" aria-label="Où tu en es">${l(s.fini?"ok":"","Programme",s.fini?"terminé":"en cours")}${l(s.ajour||s.E.length&&!s.non.length?"ok":"non","Essentiel",s.E.length?s.E.length-s.non.length+"/"+s.E.length+" rattrapé"+(s.E.length-s.non.length>1?"s":""):"aucun identifié")}${s.laisses?l("non","Laissés de côté",n(s.laisses,"contenu","contenus")):""}${s.masques?l("sz","Protégés par la Safe Zone",n(s.masques,"carte","cartes")):""}${s.attente?l("att","Données en attente",s.att.length?s.att.map(a=>esc(a.txt)).join(" ; "):"nuit en préparation"):""}</ul>`}
+function bilan(N){const E=essentiels(N),nb=new Set(prog.filter(i=>R().done[i.id]=="ok").flatMap(matchsDe)).size,att=attendues(N),prep=enPreparation();
   const soir=N.map(d=>{const L=E.filter(e=>e.nuit==d),ok=L.filter(couvert).length;return`<li class="${ok==L.length?"ok":""}"><b>${esc(nightLabel(d))}</b><span>${L.length?ok+"/"+L.length+" essentiel"+(L.length>1?"s":""):"Aucun incontournable"}</span></li>`}).join("");
   const vus=E.filter(couvert),non=E.filter(e=>!couvert(e));
   const jours=new Set(N),suivis=S.boost?items.filter(o=>!isGrand(o)&&dans(o,N)&&(o.joueurs||[]).some(favP)&&!PG.connuArticle(o,1)).slice(0,3):[],ev=S.boost&&!nsOn()?(sur(()=>scEvolutions())||[]).filter(x=>jours.has(x.d)).slice(0,3):[];
-  return`<h3>Essentiels couverts : ${vus.length}/${E.length}</h3><ul class="cu-nuits">${soir}</ul>
+  return`<h3>Essentiels couverts : ${vus.length}/${E.length}</h3>${N.length>1?`<ul class="cu-nuits">${soir}</ul>`:""}
   ${vus.length?`<h3>L’essentiel consulté</h3><ul class="cu-ess">${vus.slice(-6).map(e=>`<li>${esc(libelle(e))}</li>`).join("")}</ul>`:""}
   ${non.length?`<h3>Encore à voir</h3><ul class="cu-ess non">${non.slice(-6).map(e=>`<li>${esc(libelle(e))}</li>`).join("")}</ul><p><button type="button" class="cu-cta" data-cu="essentiels" style="width:100%">Voir ${non.length>1?"les "+non.length+" essentiels restants":"l’essentiel restant"}</button></p>`:""}
   ${att.length||prep?`<h3>Données encore attendues</h3><ul class="cu-ess non">${att.map(a=>`<li>${esc(nightLabel(a.d))} : ${esc(a.txt)}</li>`).join("")}${prep?`<li>${esc(nightLabel(prep.d))} : en préparation</li>`:""}</ul>`:""}
   ${suivis.length||ev.length?`<h3>Du côté de tes joueurs</h3>${ev.length?`<div class="sc">${scListeEv(ev)}</div>`:""}${suivis.map(o=>`<button type="button" class="cu-row" data-cu="read" data-v="${esc(o.id)}"><span class="cu-ic">📰</span><span><b>${esc(titre(o))}</b><span class="cu-s">${esc(quand(dkey(o.date)))}</span></span></button>`).join("")}`:""}
   ${window.CUM?CUM.bilan(prog):""}
   <p class="cu-s">${nb} match${nb>1?"s":""} parcouru${nb>1?"s":""}</p>`}
-const FIN=pc=>pc>=75?"L’essentiel est rattrapé !":pc>=25?"Encore quelques infos à découvrir.":"Reprends ta nuit NBA quand tu veux.";
+const FIN=pc=>pc>=25?"Encore quelques infos à découvrir.":"Reprends ta nuit NBA quand tu veux.";
 function end(){const r=R(),L=neufs(),ok=L.filter(i=>r.done[i.id]=="ok"),pa=L.filter(i=>r.done[i.id]=="skip").length,nv=L.filter(i=>r.done[i.id]=="nv").length,mq=L.filter(i=>r.done[i.id]=="mq").length,rst=L.length-ok.length-pa-nv-mq,pc=L.length?Math.floor(100*ok.length/L.length):0;
   /* suggestions : jamais un contenu déjà au programme ou déjà vu ; les favoris d'abord, les sujets passés en dernier */
-  const C=candidats(r.min),sautes=new Set(prog.filter(i=>r.done[i.id]=="skip").flatMap(i=>i.o?(i.o.joueurs||[]).concat(i.o.equipes||[]):[])),
+  const C=candidats(Math.max(5,r.min)),sautes=new Set(prog.filter(i=>r.done[i.id]=="skip").flatMap(i=>i.o?(i.o.joueurs||[]).concat(i.o.equipes||[]):[])),
   poids=x=>(x.fav?2:0)-((x.o.joueurs||[]).concat(x.o.equipes||[]).some(n=>sautes.has(n))?1:0),
-  plus=[...C.grands,...C.news].filter(x=>!pris(prog,x)&&!connuCu(x,1)).sort((a,b)=>poids(b)-poids(a)).slice(0,3),tps=Math.max(0,Math.round(r.t||0)),partiel=incomplete(),N=periodeRun(r),manque=manquants().length,att=attendues(N).length,ajour=ok.length&&!manque&&!att&&!partiel&&!enPreparation();
-  return top()+`<div class="cu-sc"><div style="text-align:center;padding-top:6vh">${ajour?'<div class="cu-done" aria-hidden="true">🏀</div>':""}<h2 style="font-size:${ajour?54:34}px;text-transform:uppercase">${ajour?"Tu es à jour !":!rst?manque&&!att&&!partiel?"Il reste de l’essentiel":"Programme terminé !":FIN(Math.min(pc,99))}</h2><p class="cu-s">${esc(dates(N))}</p>${partiel?`<p class="cu-warn" role="status">La nuit n’est pas complète${partiel.total&&partiel.dispo<partiel.total?" : "+resultats(partiel):""}. Un complément te sera proposé à l’arrivée des nouveautés.</p>`:""}</div>
-  <div class="cu-kpi cu-kpi3"><p><b>${ok.length}</b><span>vus</span></p><p><b>${pa}</b><span>ignorés</span></p><p><b>${rst}</b><span>restants</span></p></div>${nv||mq?`<p class="cu-s">${[nv?nv+" vidéo"+(nv>1?"s":"")+" non regardée"+(nv>1?"s":""):"",mq?mq+" contenu"+(mq>1?"s":"")+" resté"+(mq>1?"s":"")+" masqué"+(mq>1?"s":""):""].filter(Boolean).join(" · ")}</p>`:""}
-  <div class="cu-bar" role="img" aria-label="${pc} % du programme vu"><i style="width:${pc}%"></i></div><p class="cu-s">${pc} % du programme vu · temps passé : ${dur(tps)}</p>
+  plus=[...C.grands,...C.news].filter(x=>!prog.some(i=>articlesDe(i).some(y=>y.id==x.id))&&!connuCu(x,1)).sort((a,b)=>poids(b)-poids(a)).slice(0,3),tps=Math.max(0,Math.round(r.t||0)),partiel=incomplete(),N=periodeRun(r),sit=situation(N),ajour=ok.length&&sit.ajour,[t1,t2]=TITRE_SIT[sit.code];
+  return top()+`<div class="cu-sc"><div style="text-align:center;padding-top:6vh">${ajour?'<div class="cu-done" aria-hidden="true">🏀</div>':""}<h2 style="font-size:${ajour?54:34}px;text-transform:uppercase">${rst?FIN(Math.min(pc,74)):ok.length||sit.code!="rattrape"?t1:"Programme terminé !"}</h2>${rst?"":`<p><b>${t2}.</b></p>`}<p class="cu-s">${esc(dates(N))}</p>${partiel?`<p class="cu-warn" role="status">La nuit n’est pas complète${partiel.total&&partiel.dispo<partiel.total?" : "+resultats(partiel):""}. Un complément te sera proposé à l’arrivée des nouveautés.</p>`:""}</div>
+  <div class="cu-kpi cu-kpi3"><p><b>${ok.length}</b><span>vus</span></p><p><b>${pa}</b><span>ignorés</span></p><p><b>${rst}</b><span>restants</span></p></div>${nv?`<p class="cu-s">${nv} vidéo${nv>1?"s":""} non regardée${nv>1?"s":""}</p>`:""}
+  <div class="cu-bar" role="img" aria-label="${pc} % du programme vu"><i style="width:${pc}%"></i></div><p class="cu-s">${pc} % du programme vu · temps passé : ${dur(tps)}</p>${blocSituation(sit)}
   ${L.length-ok.length?`<p><button type="button" class="cu-gh" data-cu="passes" style="width:100%">Voir ce que j’ai laissé de côté (${L.length-ok.length})</button></p>`:""}
   ${bilan(N)}
   ${plus.length?`<h3>Pour approfondir</h3>${plus.map(x=>`<button type="button" class="cu-row" data-cu="read" data-v="${esc(x.id)}" style="--a:${tint(x)}"><span class="cu-ic">${ecu((x.o.equipes||[])[0],28)||"📰"}</span><span><b>${esc(titre(x.o))}</b><span class="cu-s">${x.fav?"★ Favori · ":""}${esc(x.type=="grand"?"Grand format":rub(x.o))}</span></span><time>${dur(x.sec)}</time></button>`).join("")}`:""}
-  <p style="text-align:center;margin-top:22px"><b>Reviens demain matin.</b><br><span class="cu-s">La NBA ne dort jamais. Toi, si.</span></p></div><div class="cu-ft"><button type="button" class="cu-gh" data-cu="revoir">↺ Tout revoir</button><button type="button" class="cu-cta" data-cu="close">Retour à l’accueil</button></div>`}
+  ${boutonExtension()}<p style="text-align:center;margin-top:22px"><b>Reviens demain matin.</b><br><span class="cu-s">La NBA ne dort jamais. Toi, si.</span></p></div><div class="cu-ft"><button type="button" class="cu-gh" data-cu="revoir">↺ Tout revoir</button><button type="button" class="cu-cta" data-cu="close">Retour à l’accueil</button></div>`}
 let last="";
 function render(){const zr=screen!="setup"&&R()&&R().ratt?R().ratt:screen=="setup"&&multi()?nuits(per()):null;SZCU=zr&&zr[0]||"";const sc=box.querySelector(".cu-sc"),y=sc?sc.scrollTop:0,k=screen+(R()?R().idx:"");
   box.classList.toggle("cu-anim",k!=last);box.innerHTML=({setup,plan,play,end,maj})[screen]();if(k==last){const n=box.querySelector(".cu-sc");if(n)n.scrollTop=y}last=k}
@@ -520,43 +626,37 @@ function nouveautes(){const r=R(),C=candidats(r.min),connus=new Set(r.connus||[]
   const sc=C.scout&&neuf(C.scout)&&!r.done[C.scout.id]&&r.min>=5?[C.scout]:[];
   return[...M,...L].sort((a,b)=>majeur(b)-majeur(a)||b.score-a.score).concat(sc,G)}
 /* période de plusieurs nuits : un essentiel arrivé après la préparation, ou un contenu consulté puis actualisé */
+const dedansRun=(r,e)=>Object.values(r.compo||{}).some(c=>c[1].includes(e.type=="match"?e.x.k:e.id));
 function tardifs(r){if(!INT||!r.ess)return[];const su=new Set(r.ess),ids=new Set(r.ids),Q=bassin(r.min,r.ratt,true),P=new Map([...Q.M,...Q.A].map(x=>[x.id,x]));
-  const neufs_=essentiels(r.ratt).filter(e=>!su.has(e.id)&&!ids.has(e.id)&&!ids.has("v-"+(e.x&&e.x.k))&&!couvert(e)).map(e=>P.get(e.id)).filter(Boolean);
+  const neufs_=essentiels(r.ratt).filter(e=>!su.has(e.id)&&!ids.has(e.id)&&!ids.has("v-"+(e.x&&e.x.k))&&!dedansRun(r,e)&&!couvert(e)).map(e=>P.get(e.id)).filter(Boolean);
   const maj_=r.ids.filter(id=>r.done[id]=="ok").map(id=>P.get(id)).filter(x=>x&&evolue(x));
   return neufs_.concat(maj_)}
-function actualiserPeriode(){const r=R(),N=nouveautes();if(!N.length)return resume();const{P}=objets(r);prog=r.ids.map(id=>P[id]).filter(Boolean).map(x=>(r.secs||{})[x.id]?Object.assign({},x,{sec:r.secs[x.id]}):x);
-  const ajout=N.filter(x=>!r.ids.includes(x.id)).map(x=>Object.assign({},x,{grp:GI}));N.forEach(x=>delete r.done[x.id]);
+function actualiserPeriode(){const r=R(),N=nouveautes();if(!N.length)return resume();prog=retrouve(r);
+  const ajout=N.filter(x=>!r.ids.includes(x.id)).map(x=>Object.assign({},x,{chap:"neuf",role:"indispensable",just:"arrivé après la préparation",grp:chapNom("neuf")}));N.forEach(x=>delete r.done[x.id]);
   let k=prog.findIndex(x=>!r.done[x.id]);if(k<0)k=prog.length;prog.splice(k,0,...ajout);
-  r.ids=prog.map(i=>i.id);r.secs=Object.fromEntries(prog.map(x=>[x.id,x.sec]));r.ess=essentiels(r.ratt).map(e=>e.id);r.idx=Math.max(0,prog.findIndex(x=>!r.done[x.id]));
+  Object.assign(r,empreinteProg(prog));r.ess=essentiels(r.ratt).map(e=>e.id);r.idx=Math.max(0,prog.findIndex(x=>!r.done[x.id]));
   note=ajout.length?ajout.length+(ajout.length>1?" nouveautés ajoutées":" nouveauté ajoutée")+" à ton programme.":"";screen="plan";cuPing("actualise")}
 /* les nouveautés qui tiennent dans le temps choisi : le nombre et la durée annoncés sont ceux du programme */
 function choisir(nouv,F,m,base,total,max){const budget=m*60;let n=0;
   for(const x of nouv){if(n>=max)break;if(base.some(y=>y.id==x.id||y.type=="news"&&x.type=="news"&&doublon(y,x)))continue;if(total+x.sec>budget*1.03)continue;
-    if(x.type=="news")x.grp=x.score>=80||majeur(x)?"À la une":x.fav?"Tes favoris":"L’actu";base.push(x);total+=x.sec;n++}
+    base.push(x);total+=x.sec;n++}
   return total}
 const rattrapable=()=>{const L=[],C=nouveautes();if(C.length)choisir(C,{},R().min,L,0,12);return L};
 /* nouveau programme : les contenus consultés restent, les nouveautés importantes passent devant, le temps restant est recalculé */
-function actualiser(complement){if(R().ratt)return actualiserPeriode();const r=R(),m=r.min,nouv=nouveautes(),C=candidats(m),memeNuit=r.night==night(),P={};
+function actualiser(complement){if(R().ratt)return actualiserPeriode();const r=R(),m=r.min,nouv=nouveautes(),memeNuit=r.night==night();
+  /* une autre nuit : une nouvelle émission, pas un programme rafistolé */
+  if(!memeNuit){S.min=m;S.per="nuit";nouveau();note="";screen=prog.length?"plan":"setup";cuPing("actualise");return}
   /* un contenu consulté puis actualisé redevient à voir */
   nouv.filter(evolue).forEach(x=>delete r.done[x.id]);
-  tous(C).concat(C.flash||[],C.chiffres,reserve(m,night(),C)).forEach(x=>{P[x.id]=P[x.id]||x});
-  const faits=memeNuit?r.ids.filter(id=>r.done[id]).map(id=>P[id]).filter(Boolean):[];
-  const consomme=memeNuit&&!complement?r.ids.filter(id=>r.done[id]=="ok").reduce((a,id)=>a+((r.secs||{})[id]||(P[id]||{}).sec||0),0):0;
-  const exclu=x=>!x||!jamaisVu(x);
-  const F={news:C.news.filter(x=>!exclu(x)),match:C.match.filter(x=>!exclu(x)),video:C.video.filter(x=>!exclu(x)),stats:C.stats.filter(x=>!exclu(x)),grands:C.grands.filter(x=>!exclu(x)),
-    perfs:exclu(C.perfs)?null:C.perfs,mods:C.mods.filter(x=>!exclu(x)),flash:memeNuit&&r.done.flash?null:C.flash,P:C.P};
-  /* le temps déjà passé est décompté du budget : un « jalon » le réserve pendant la composition */
-  const jalon={id:"-deja",type:"jalon",sec:consomme},base=[jalon],budget=m*60;
-  let total=consomme;
-  total=choisir(nouv,F,m,base,total,complement?12:m==2?2:m==5?4:6);
-  /* un complément, après un programme terminé, n'ajoute que les nouveautés */
-  if(!complement&&total<budget*.95)compose(m,F,base);
-  const suite=alterner(range(base.filter(x=>x.type!="jalon"&&!faits.some(y=>y.id==x.id))));
-  const vus=complement?faits.map(x=>Object.assign({},x,{grp:DEJA})):faits;
-  prog=complement?suite.concat(vus):vus.concat(suite);
-  const done={};faits.forEach(x=>done[x.id]=r.done[x.id]);
-  const deja=(complement?faits.map(x=>x.id):(r.deja||[]).filter(id=>done[id]));
-  S.run={per:"nuit",ess:essentiels([night()]).map(e=>e.id),night:night(),min:m,ids:prog.map(i=>i.id),deja,done,idx:0,t:memeNuit?r.t:0,connus:tous(C).map(x=>x.id),secs:Object.fromEntries(prog.map(x=>[x.id,x.sec]))};
+  const avant=retrouve(r),faits=avant.filter(x=>r.done[x.id]),fait=x=>r.done[x.id]=="ok",consomme=complement?0:sum(avant.filter(fait)),base=[{id:"-deja",type:"jalon",sec:consomme}];
+  choisir(nouv,{},m,base,consomme,complement?12:m==2?2:m==5?4:6);
+  const ajout=base.slice(1).map(x=>Object.assign({},x,{chap:"neuf",role:"utile",just:"arrivé après la préparation",grp:chapNom("neuf")})),dejaLa=x=>ajout.some(y=>y.id==x.id);
+  /* ce qui restait à voir garde son ordre ; si le temps manque, le facultatif part en premier */
+  let reste=complement?[]:avant.filter(x=>!r.done[x.id]&&!dejaLa(x));
+  for(const role of RANG_ROLE.slice(1).reverse())while(consomme+sum(ajout)+sum(reste)>m*60&&reste.some(x=>x.role==role)){const k=reste.map(x=>x.role).lastIndexOf(role);reste=reste.filter((x,n)=>n!=k)}
+  const vus=complement?faits.map(x=>Object.assign({},x,{grp:DEJA})):faits;prog=complement?ajout.concat(vus):vus.concat(ajout,reste);
+  const done=Object.fromEntries(faits.map(x=>[x.id,r.done[x.id]])),deja=complement?faits.map(x=>x.id):(r.deja||[]).filter(id=>done[id]);
+  S.run=Object.assign({per:"nuit",ess:essentiels([night()]).map(e=>e.id),night:night(),min:m,deja,done,idx:0,t:r.t,connus:tous(candidats(m)).map(x=>x.id)},empreinteProg(prog));
   S.min=m;S.used=true;const k=prog.findIndex(x=>!done[x.id]);S.run.idx=Math.max(0,k);
   note=k<0?"Ton temps est écoulé : choisis un format plus long pour voir les nouveautés.":"";
   screen=prog.length?"plan":"setup";cuPing("actualise")}
@@ -574,37 +674,49 @@ async function open(how){
 /* jusqu'à la prochaine nuit, rien de consulté ne disparaît : « deja » reste listé, hors temps et hors compte */
 const estDeja=id=>!!R()&&(R().deja||[]).includes(id);
 const neufs=()=>{const L=prog.filter(i=>!estDeja(i.id));return L.length?L:prog};
-/* les contenus d'un programme enregistré, retrouvés par leur identifiant */
-function objets(r){const avant_=REVOIR;if(r.revoir)REVOIR=true;try{const C=candidats(r.min),P={},Q=r.ratt&&INT?bassin(r.min,r.ratt,true):null;
-  (Q?[...modules(r.min,r.ratt,true),...Object.values(blocs(r.min,r.ratt)).flat(),...Q.A,...Q.M,...Q.V,...Q.A.filter(x=>x.o),...items.filter(o=>isGrand(o)).map(o=>({id:o.id,type:"grand",o,fav:false,sec:mins(o)*60,grp:GG,why:GENRES[o.genre]||"Grand format"})),...C.stats,...C.chiffres,...reserve(r.min,r.ratt[0],C)]:[C.flash,C.perfs,C.scout,...C.mods,...modules(r.min,[night()],true),...C.news,...C.match,...C.video,...C.chiffres,...C.grands,...reserve(r.min,night(),C)]).forEach(x=>{if(x)P[x.id]=P[x.id]||x});
-  if(!Q)C.news.forEach(n=>n.grp=n.score>=80?"À la une":n.fav?"Tes favoris":"L’actu");return{P,C}}finally{REVOIR=avant_}}
+/* les contenus d'un programme enregistré, retrouvés par leur identifiant ; les cartes groupées sont refaites avec leur contenu d'origine */
+function objets(r){const avant_=REVOIR;REVOIR=true;try{const N=periodeRun(r),m=r.min,seul=!r.ratt,C=candidats(m),P={},Q=seul||!INT?null:bassin(m,N,true),met=x=>{if(x)P[x.id]=P[x.id]||x};
+  if(Q)Q.A.concat(Q.M.map(y=>enrichi(y,m)),Q.V.map(y=>enrichi(y,m)),modules(m,N),carteScout(N)||[]).forEach(met);
+  else C.news.concat(C.match.map(y=>enrichi(y,m)),C.video.map(y=>enrichi(y,m)),C.mods,C.scout||[]).forEach(met);
+  C.chiffres.forEach(met);const hors=new Set(nomsModules((Q?modules(m,N):C.mods).filter(i=>["mvp","spotlight","anomaly"].includes(i.mod))));(Q?modules(m,N):C.mods).forEach(i=>{if(i.mod=="anomaly")hors.add(i.d.n)});
+  met(cartePerfs(m,N,seul?C:null,hors,nbPerfs(m)));met(carteAvenir(m,N));
+  const article=id=>{if(P[id]&&P[id].o)return P[id];const o=items.find(x=>x.id==id);return o?isGrand(o)?{id,type:"grand",o,fav:false,sec:mins(o)*60,why:GENRES[o.genre]||"Grand format"}:info(o,m,{jour:night(),P:{},fav:(o.equipes||[]).some(favT)||(o.joueurs||[]).some(favP)}):null},
+    match=k=>{if(P["m-"+k])return P["m-"+k];const d=nuitK(k),x=((INT&&INT.nuits&&INT.nuits[d])||[]).find(x=>x.k==k);return x?enrichi({id:"m-"+k,type:"match",x,nuit:d,top:"",fav:[x.ext,x.dom].some(favT),sec:ECRAN.match},m):null};
+  for(const id of r.ids||[]){const c=(r.compo||{})[id];
+    if(c&&c[0]=="journal"){const L=c[1].map(article).filter(Boolean);if(L.length)P[id]={id,type:"journal",nuit:c[2],L,court:c[3]==1,compo:L.map(x=>x.id),sec:0}}
+    else if(c&&c[0]=="recapm"){const M=c[1].map(match).filter(Boolean);if(M.length)P[id]={id,type:"recapm",nuit:c[2],M,autres:c[3]==2,compo:M.map(y=>y.x.k),sec:0}}
+    else if(c&&P[id])P[id]=Object.assign({},P[id],{d:P[id].d.filter(e=>c[1].includes(e.aid)),compo:c[1]});
+    else if(!P[id]){const p=/^pick-(.+)$/.exec(id),g=/^m-(.+)$/.exec(id),x=p?{id,type:"pick",jour:p[1],sec:ECRAN.pick}:g?match(g[1]):article(id);if(x)P[id]=x}}
+  return{P,C}}finally{REVOIR=avant_}}
+/* le programme tel qu'il a été préparé : mêmes cartes, même ordre, mêmes durées, mêmes chapitres */
+const retrouve=r=>{const{P}=objets(r);return r.ids.map(id=>{const x=P[id];if(!x)return null;const p=(r.plan||{})[id]||[];return Object.assign({},x,{sec:(r.secs||{})[id]||x.sec,chap:p[0]||"",role:p[1]||"",just:p[2]||"",chapN:p[3]||"",prof:p[4]||0,recits:p[5]||null,grp:(r.deja||[]).includes(id)?DEJA:p[3]||(p[0]?chapNom(p[0],r.min):"")})}).filter(Boolean)};
 /* tout revoir : le programme complet de la période et du format choisis, comme si rien n'avait été vu.
    L'historique n'est pas effacé : ce qui a déjà été consulté reste signalé « déjà vu ». */
 function revoir(){const N=multi()?nuits(per()):null;REVOIR=true;let connus;try{prog=build();connus=tous(candidats(S.min)).map(x=>x.id)}finally{REVOIR=false}
   if(!prog.length){note=RIEN;screen="setup";return}
-  S.used=true;noterProposes();S.run={revoir:true,ratt:N||undefined,per:per(),night:night(),min:S.min,ids:prog.map(i=>i.id),deja:[],done:{},idx:0,t:0,connus,secs:Object.fromEntries(prog.map(x=>[x.id,x.sec])),ess:essentiels(N||[night()]).map(e=>e.id)};
+  S.used=true;noterProposes();S.run=Object.assign({revoir:true,ratt:N||undefined,per:per(),night:night(),min:S.min,deja:[],done:{},idx:0,t:0,connus},empreinteProg(prog),{ess:essentiels(N||[night()]).map(e=>e.id)});
   note="";cuPing("revoir");lancer()}
 const consulte=()=>!!R()&&Object.keys(R().done).length>0;
 const DEJA="Déjà vu";
-function nouveau(){const old=R()&&R().night==night()?R():null,P=old?objets(old).P:{},avant=old?old.ids.filter(id=>old.done[id]).map(id=>P[id]).filter(Boolean):[];
+function nouveau(){const old=R()&&R().night==night()?R():null,avant=old?retrouve(old).filter(x=>old.done[x.id]):[];
   let N=multi()?nuits(per()):null;prog=build();
   let deja=avant.filter(x=>!prog.some(y=>y.id==x.id));
   /* plus rien de neuf (brief, flash et performances mis à part) : la nuit reste à revoir */
-  if(!prog.some(i=>!["flash","perfs","radar","avenir","pick"].includes(i.type))){REVOIR=true;try{const tout=build();deja=tout.concat(deja.filter(x=>!tout.some(y=>y.id==x.id)))}finally{REVOIR=false}prog=[]}
+  if(!prog.some(i=>!["perfs","radar","avenir","pick","scout"].includes(i.type)&&!(i.type=="mod"&&["mystery","iq","call"].includes(i.mod)))){REVOIR=true;try{const tout=build();deja=tout.concat(deja.filter(x=>!tout.some(y=>y.id==x.id)))}finally{REVOIR=false}prog=[]}
   deja=deja.map(x=>Object.assign({},x,{grp:DEJA}));prog=prog.concat(deja);S.used=true;
-  S.run={ratt:N||undefined,per:per(),night:night(),min:S.min,ids:prog.map(i=>i.id),deja:deja.map(i=>i.id),done:Object.fromEntries(deja.map(x=>[x.id,old&&old.done[x.id]||"ok"])),idx:0,t:0,connus:tous(candidats(S.min)).map(x=>x.id),secs:Object.fromEntries(prog.map(x=>[x.id,x.sec])),ess:essentiels(N||[night()]).map(e=>e.id)};noterProposes()}
+  S.run=Object.assign({ratt:N||undefined,per:per(),night:night(),min:S.min,deja:deja.map(i=>i.id),done:Object.fromEntries(deja.map(x=>[x.id,old&&old.done[x.id]||"ok"])),idx:0,t:0,connus:tous(candidats(S.min)).map(x=>x.id),ess:essentiels(N||[night()]).map(e=>e.id)},empreinteProg(prog));noterProposes()}
 const toutVu=()=>prog.length&&prog.every(i=>R().done[i.id]);
 const REVU="Tu as tout vu pour l’instant : la nuit reste à revoir jusqu’à la prochaine mise à jour.";
 function lancer(){cuPing("demarre");cuPing("duree-"+R().min);screen="play"}
 const RIEN="Rien à afficher pour l’instant. Les nouveautés apparaîtront ici dès leur arrivée.";
 function start(){nouveau();if(!prog.length){note=RIEN;screen="setup";return render()}if(toutVu()){note=REVU;screen="plan"}else lancer();save();render()}
 /* reprise : exactement les mêmes contenus, dans le même ordre */
-function resume(){S.min=R().min;const{P}=objets(R());
+function resume(){S.min=R().min;
   /* programme d'une nuit précédente repris « tel quel » : ce qui n'existe plus n'est pas inventé, il sort de la liste */
   /* un article retiré depuis le programme est annoncé, jamais compté comme consulté */
-  const otes=R().ids.filter(id=>!/^([mvs]-|radar-|avenir-|brief$|perfs$|flash$|pick-|mod-)/.test(id)&&!items.some(o=>o.id==id)).length;
+  const otes=R().ids.filter(id=>!/^([mvs]-|radar-|avenir-|brief$|perfs$|flash$|pick-|mod-|scout-|jr-|mm-)/.test(id)&&!items.some(o=>o.id==id)).length+Object.values(R().compo||{}).filter(c=>c[0]=="journal").flatMap(c=>c[1]).filter(id=>!items.some(o=>o.id==id)).length;
   if(otes)note=otes+(otes>1?" contenus de ton programme ont été retirés ou corrigés : ils en sortent.":" contenu de ton programme a été retiré ou corrigé : il en sort.");
-  const cur=R().ids[R().idx];prog=R().ids.map(id=>P[id]&&estDeja(id)?Object.assign({},P[id],{grp:DEJA}):P[id]).filter(x=>x&&!(x.type=="video"&&VBAD[x.rc.youtubeId])).map(x=>(R().secs||{})[x.id]?Object.assign({},x,{sec:R().secs[x.id]}):x);if(!prog.length)nouveau();R().ids=prog.map(i=>i.id);
+  const cur=R().ids[R().idx];prog=retrouve(R()).filter(x=>!(x.type=="video"&&VBAD[x.rc.youtubeId]));if(!prog.length)nouveau();else Object.assign(R(),empreinteProg(prog));
   let k=prog.findIndex(x=>x.id==cur&&!R().done[x.id]);if(k<0)k=prog.findIndex(x=>!R().done[x.id]);R().idx=Math.max(0,k);screen=k<0?"end":"play";save();render()}
 setInterval(()=>{if(!box.hidden&&screen=="play"&&!document.hidden&&R()){R().t=(R().t||0)+1;if(R().t%10==0)save()}},1000);
 function hideCu(){stop();SZCU="";if(screen=="play"&&R()){const i=prog[R().idx];if(i)cuPing("abandon-"+i.type)}box.hidden=true;box.innerHTML="";document.body.style.overflow="";cuAccueil()}
@@ -614,7 +726,7 @@ function fin(r){screen="end";rattrape(r);save();const vus=prog.filter(x=>r.done[
 /* toutes les cartes masquées passées d'un geste : elles restent « masquées », rien n'est compté comme lu */
 function sauterVoiles(){const r=R();voiles().forEach(x=>r.done[x.id]="mq");note="";let n=prog.findIndex((x,k)=>k>r.idx&&!r.done[x.id]);if(n<0)n=prog.findIndex(x=>!r.done[x.id]);if(n<0)fin(r);else r.idx=n}
 function move(voulu){const r=R(),it=prog[r.idx],id=it.id,st=etatApres(it,voulu);if(st=="ok"||r.done[id]!="ok")r.done[id]=st;stop();note="";if(!estDeja(id)||st=="ok")retient(it,r.done[id],r.min);
-  if(st=="ok"){S.seen[id]=S.seen[id]||night();for(const k in S.seen)if(nDays(night(),S.seen[k])>10)delete S.seen[k]}else if(st=="skip")cuPing("passe-"+it.type);
+  if(st=="ok"){[id,...(it.type=="journal"?it.compo:[])].forEach(k=>S.seen[k]=S.seen[k]||night());for(const k in S.seen)if(nDays(night(),S.seen[k])>10)delete S.seen[k]}else if(st=="skip")cuPing("passe-"+it.type);
   let n=prog.findIndex((x,k)=>k>r.idx&&!r.done[x.id]);if(n<0)n=prog.findIndex(x=>!r.done[x.id]);if(n<0)fin(r);else r.idx=n}
 addEventListener("popstate",e=>{if(!box.hidden&&!(e.state&&(e.state.cu||e.state.rd)))hideCu()});
 document.addEventListener("keydown",e=>{if(e.key=="Escape"&&!box.hidden&&$("rd").hidden&&$("fmd").hidden)close()});
@@ -641,7 +753,7 @@ document.addEventListener("click",e=>{
   else if(a=="actualiser")actualiser();else if(a=="revoir")revoir();
   else if(a=="passes"){const k=prog.findIndex(i=>R().done[i.id]!="ok");if(k>=0){prog.forEach(i=>{if(R().done[i.id]&&R().done[i.id]!="ok")delete R().done[i.id]});R().idx=k;screen="play"}}
   else if(a=="garder"){R().connus=tous(candidats(R().min)).map(x=>x.id);resume();return}
-  else if(a=="min")S.min=+v;else if(a=="boost")S.boost=!S.boost;else if(a=="essentiels")completerEssentiel();else if(a=="unteam")monToggle("teams",v);
+  else if(a=="min")S.min=+v;else if(a=="boost")S.boost=!S.boost;else if(a=="essentiels")completerEssentiel();else if(a=="extension")etendre();else if(a=="unteam")monToggle("teams",v);
   else if(a=="go"){nouveau();if(prog.length){note=toutVu()?REVU:"";screen="plan"}else{note=RIEN;screen="setup"}}
   else if(a=="setup")screen="setup";else if(a=="start"){if(Object.keys(R().done).length)screen="play";else lancer()}else if(a=="plan"){stop();screen="plan"}
   else if(a=="jump"){stop();R().idx=+b.dataset.k;screen="play"}
@@ -657,7 +769,7 @@ box.addEventListener("touchend",e=>{if(screen!="play"||e.target.closest("iframe,
 /* après un rechargement, l'entrée d'historique de l'ancien écran ne doit pas bloquer « retour » */
 if(history.state&&history.state.cu)try{history.replaceState(null,"")}catch(e){}
 /* le format choisi est un maximum : quand la matière manque, l'accueil le dit avant le lancement */
-const reel=()=>{if(!PRET)return"";const L=sur(build)||[],t=sum(L);return L.length&&t<S.min*60*(S.min==2?.6:.85)?`<span class="mcu-neuf">≈ ${dur(t)} de contenu réel pour l’instant</span>`:""};
+const reel=()=>{if(!PRET)return"";const L=sur(build)||[],t=sum(L);return L.length&&t<S.min*60*(S.min==2?.6:.75)?`<span class="mcu-neuf">≈ ${dur(t)} de contenu réel pour l’instant</span>`:""};
 let PRET=false;
 window.catchUpBanner=()=>{suivi();
   const L=((J.scores||{}).matchs)||[],teams=L.slice(0,3).flatMap(m=>[m.ext,m.dom]),n=night();
@@ -666,9 +778,9 @@ window.catchUpBanner=()=>{suivi();
   const titreE=e&&(e.etat=="sans"?ETATS.sans[1]:e.etat=="retard"?ETATS.retard[1]+" · Dernières données fiables disponibles":ETATS[e.etat][1]+" · "+resultats(e));
   const detail=e&&[n?(e.d&&e.d!=n?nuitCourte(n).replace("Nuit du","Dernière nuit :"):nuitCourte(n)):"",heureMaj(e.maj),e.etat!="retard"&&e.prov?e.prov+" provisoire"+(e.prov>1?"s":""):"",e.etat!="retard"&&e.feuilles>0?e.feuilles+" feuille"+(e.feuilles>1?"s":"")+" à venir":"",e.reportes?e.reportes+" reporté"+(e.reportes>1?"s":""):""].filter(Boolean).join(" · ");
   /* à jour : seulement si la nuit est complète (Morning Ready) */
-  if(fini){const{P}=objets(r);prog=box.hidden?r.ids.map(id=>P[id]).filter(Boolean):prog}
-  const reste=fini?manquants().length:0,ajour=fini&&!plus&&!absent()&&!reste,sur_=(!e||e.etat=="prete"||e.etat=="sans")&&!(fini&&(attendues(periodeRun(r)).length||enPreparation())),
-    vu=!!(r&&n&&r.night===n&&r.ids.length&&r.ids.every(id=>r.done[id]))&&!plus&&!absent()&&sur_&&(!e||e.etat!="sans")&&(r.min==S.min||!(sur(rattrapable)||[]).length);
+  if(fini&&box.hidden)prog=retrouve(r);
+  const sit=fini&&INT?situation(periodeRun(r)):null,reste=sit?sit.non.length:0,ajour=fini&&!plus&&!absent()&&!reste,sur_=(!e||e.etat=="prete"||e.etat=="sans")&&!(fini&&(attendues(periodeRun(r)).length||enPreparation())),
+    vu=!!(r&&n&&r.night===n&&r.ids.length&&r.ids.every(id=>r.done[id]))&&!plus&&!absent()&&sur_&&(!e||e.etat!="sans")&&(r.min==S.min||!(sur(rattrapable)||[]).length)&&!!sit&&sit.ajour;
   return`<div class="mcu"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="96"/><circle cx="100" cy="100" r="62"/><circle cx="100" cy="100" r="26"/><path d="M4 100H196"/></svg>
   <span class="k"><span>My Catch <i>Up</i></span>${e?`<small class="mr mr-${vu?"vu":e.etat}">${vu?"Déjà vu":ETATS[e.etat][0]}</small>`:n?`<small>${esc(nightLabel(n))}</small>`:""}</span>
   <span class="h">Ta nuit NBA,<em>à ton rythme.</em></span>
@@ -677,7 +789,7 @@ window.catchUpBanner=()=>{suivi();
   ${n?choixPeriode("mcu-per"):""}
   <span class="q">Tu as combien de temps ?<button type="button" class="mcu-perso" data-cu="open" aria-label="Personnaliser : favoris et spoilers">⚙ Réglages</button></span>
   <span class="m">${[2,5,15,30].map(k=>`<button type="button" data-cu="pick" data-min="${k}"${S.min==k?' class="on" aria-pressed="true"':' aria-pressed="false"'}><b>${k}<u>min</u></b><small>${short[k]}</small></button>`).join("")}</span>`+
-  (plus?`<span class="mcu-neuf">${plus} nouveauté${plus>1?"s":""} depuis ton dernier passage</span><button type="button" class="mcu-go" data-cu="complement"><i>▶</i>Rattraper les nouveautés · ${duree} min</button>`:ajour?`<span class="mcu-neuf mcu-ok">${sur_?"✓ Tu es à jour":"✓ Programme terminé · la nuit n’est pas encore complète"}</span><button type="button" class="mcu-go" data-cu="revoir"><i>▶</i>${vu?"Revoir ma nuit":"Revoir mon programme"} depuis le début</button><button type="button" class="mcu-sec" data-cu="resume">Voir mon bilan</button>`:fini&&reste?`<span class="mcu-neuf">${reste} incontournable${reste>1?"s":""} encore à voir</span><button type="button" class="mcu-go" data-cu="resume"><i>▶</i>Voir mon bilan</button>`:unfinished()&&R().min==S.min&&(!R().per||R().per==per())&&(per()!="nuit"||R().night==n)?`<button type="button" class="mcu-go" data-cu="resume"><i>▶</i>Reprendre mon programme${R().night!=n?" du "+esc(quand(R().night)):""}</button>`:reel()+`<button type="button" class="mcu-go" data-cu="quick"><i>▶</i>Lancer mes ${S.min} min</button>`)+(!ajour&&r&&r.night===n&&Object.keys(r.done).length?`<button type="button" class="mcu-sec" data-cu="revoir">↺ Tout revoir depuis le début</button>`:"")+`</div>`};
+  (plus?`<span class="mcu-neuf">${plus} nouveauté${plus>1?"s":""} depuis ton dernier passage</span><button type="button" class="mcu-go" data-cu="complement"><i>▶</i>Rattraper les nouveautés · ${duree} min</button>`:ajour?`<span class="mcu-neuf mcu-ok">${sit&&sit.code=="vide"?"✓ Programme terminé · aucun incontournable identifié pour l’instant":sur_?"✓ Tu es à jour":"✓ Programme terminé · la nuit n’est pas encore complète"}</span><button type="button" class="mcu-go" data-cu="revoir"><i>▶</i>${vu?"Revoir ma nuit":"Revoir mon programme"} depuis le début</button><button type="button" class="mcu-sec" data-cu="resume">Voir mon bilan</button>`:fini&&reste?`<span class="mcu-neuf">${sit.code=="protege"?`Programme terminé · ${reste} incontournable${reste>1?"s":""} protégé${reste>1?"s":""} par ta Safe Zone`:`${reste} incontournable${reste>1?"s":""} encore à voir`}</span><button type="button" class="mcu-go" data-cu="resume"><i>▶</i>Voir mon bilan</button>`:unfinished()&&R().min==S.min&&(!R().per||R().per==per())&&(per()!="nuit"||R().night==n)?`<button type="button" class="mcu-go" data-cu="resume"><i>▶</i>Reprendre mon programme${R().night!=n?" du "+esc(quand(R().night)):""}</button>`:reel()+`<button type="button" class="mcu-go" data-cu="quick"><i>▶</i>Lancer mes ${S.min} min</button>`)+(!ajour&&r&&r.night===n&&Object.keys(r.done).length?`<button type="button" class="mcu-sec" data-cu="revoir">↺ Tout revoir depuis le début</button>`:"")+`</div>`};
 /* pour js/modules.js : retrouver une carte du programme et redessiner après un vote ou une réponse */
 window.cuCarte=id=>prog.find(x=>x.id==id);window.cuRedessine=()=>{if(!box.hidden)render()};
 /* historique effacé : les favoris et le format choisi restent */

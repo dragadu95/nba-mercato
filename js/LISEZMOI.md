@@ -12,7 +12,7 @@ Règles : une rubrique n'est appelée par le socle qu'à travers `sur(...)` ; ri
 | `safe-zone.js` | Safe Zone : ce qui est masqué, et jusqu'à quand |
 | `communs.js` | Règles communes : heure, état d'un match, score révélé, favoris, articles lus |
 | `favoris.js` | Favoris (gardés sur l'appareil), partagés par toutes les rubriques |
-| `reco.js` | Recommandations de My Catch Up : barème, habitudes, raisons |
+| `reco.js` | Recommandations de My Catch Up : importance d'une info (seul critère de l'essentiel), barème, habitudes, raisons |
 | `progres.js` | My Progress : ce que le lecteur a déjà consulté, commun à toutes les rubriques |
 | `photos.js` | Photos, couleurs des équipes, écussons |
 | `joueurs.js` | Joueurs : noms, recherche, statistiques d'une fiche |
@@ -37,7 +37,8 @@ Règles : une rubrique n'est appelée par le socle qu'à travers `sur(...)` ; ri
 | `chargement.js` | Chargement en deux temps |
 | `direct.js` | Scores en direct |
 | `radar.js` | Radar des rumeurs |
-| `catch-up.js` | My Catch Up (et mesure d'audience sans cookie) |
+| `modules.js` | My Catch Up : calcul et affichage des modules (Ripple, Pulse, Spotlight, My MVP…) |
+| `catch-up.js` | My Catch Up : le conducteur (chapitres par format, `CH`), les écrans, l'état de couverture (et la mesure d'audience sans cookie). Dans la console, `cuConducteur(15,"nuit")` liste les cartes choisies, leur chapitre, leur durée et la raison du choix |
 | `recherche.js` | Recherche de l'accueil |
 | `demarrage.js` | Démarrage : chargé en dernier, une fois toutes les rubriques en place |
 

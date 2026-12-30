@@ -34,8 +34,31 @@ const RECO=(function(){
   /* le thème le plus fort d'un contenu, parmi les habitudes P */
   const habitude=(P,T)=>{let best=null,v=0;for(const t of T){const p=P[t]||0;if(p>v){v=p;best=t}}
     if(best)return{t:best,v};const m=Math.min(0,...T.map(t=>P[t]||0));return{t:null,v:m}};
+  /* ---- Importance d'une info, la même pour tous les lecteurs. C'est l'unique critère de l'essentiel : le programme choisit avec elle,
+     le bilan de couverture compte avec elle. Le lien avec un match ne la diminue pas : une blessure annoncée dans un compte rendu compte. ---- */
+  const MOUV=/transf(ert|éré)|échang|\bsign(e|é|ent|ature)\b|prolong|s'engage|rejoint|recrut|accord/i,DEPART=/coup[ée]|libér|renonc|sépar/i,
+    GRAVE=/saison (est )?terminée|fin de saison|forfait (pour|jusqu'à) la (fin de )?(la )?saison|\brupture\b|opérée?\b|opération|fracture/i,
+    LONGUE=/(plusieurs|deux|trois|quatre|cinq|six|sept|huit|dix|\d+)( ou | à |-)?(trois|quatre|cinq|six|sept|huit|dix|\d+)? (semaines|mois)\b|durée indéterminée/i,
+    ALERTE=/touchée? (à|au|aux)\b|se blesse|s'est blessé|blessée? (à|au)\b|sort(i)? (sur blessure|blessé|touché)|\bIRM\b|béquilles/i,RETOUR=/retour|reven|rejou|avance|repris|reprend|autorisé/i,
+    SANCTION=/limogé|licencié|suspendu|suspension|retraite|démission|assigne|expansion/i,RECORDS=/record (NBA|de la NBA|de franchise|de la franchise|historique|absolu|all-time)|\bhistorique\b|inédit/i;
+  const CONCLU=/accord|entendu|trouvé|s'apprête|va (rejoindre|signer|quitter)|d'un commun/i;
+  const ESSENTIEL=30;
+  /* notoriété : le nombre d'articles du site où le joueur est cité */
+  let NOTO=null,NOTOn=-1;
+  const cite=p=>{if(!NOTO||NOTOn!=items.length){NOTO={};NOTOn=items.length;items.forEach(o=>new Set(o.joueurs||[]).forEach(j=>NOTO[j]=(NOTO[j]||0)+1))}return NOTO[p]||0};
+  function importance(o){if(isGrand(o))return 0;const c=catsOf(o),ti=o._t!==undefined?o._t:o.titre,t=texte(o),L=[].concat(o.rumeur||[]),d=L.map(r=>r.degre),match=c.includes("matchs"),seulMatch=match&&!c.some(k=>["blessures","mercato","coulisses"].includes(k));let n=0;
+    if(o.une)n+=40;
+    if(d.includes("officiel"))n+=MOUV.test(ti)&&!DEPART.test(ti)?36:22;else if(d.includes("attendu"))n+=CONCLU.test(t)?26:12;
+    if(!seulMatch){if(!L.length&&GRAVE.test(ti)&&!RETOUR.test(ti))n+=36;else if(c.includes("blessures")&&LONGUE.test(ti)&&!RETOUR.test(ti))n+=28;else if(c.includes("blessures")&&ALERTE.test(ti)&&!RETOUR.test(ti))n+=22;
+      if(!L.length&&SANCTION.test(ti))n+=30}
+    if(RECORDS.test(ti))n+=24;if(EXCEPT.test(ti))n+=14;
+    if(!n)return 0;
+    const v=Math.max(0,...(o.joueurs||[]).slice(0,3).map(cite));n+=v>=12?14:v>=6?8:0;
+    const g=typeof EV!="undefined"&&EV.get(o.id);if(g&&g.length>=3)n+=6;
+    return n}
+  const essentiel=o=>importance(o)>=ESSENTIEL;
   /* ---- Incontournable : passe devant les favoris et les habitudes ---- */
-  function incontournable(x){if(x.type=="news"){const o=x.o,r=o.rumeur&&o.rumeur.degre;return r=="officiel"||!o.rumeur&&MAJEUR.test(texte(o))||!imm()&&EXCEPT.test(texte(o))||!!o.une}
+  function incontournable(x){if(x.type=="news")return essentiel(x.o);
     if(x.type=="match"||x.type=="video")return!imm()&&(x.pts>=45||x.x.niveau>=5);
     return false}
   function noterActu(o,{jour,fav,P,pop,propose}){const R=REGLES,c=catsOf(o),t=texte(o),age=Math.max(0,Math.round((Date.parse(jour)-Date.parse(dkey(o.date)))/864e5)),r=o.rumeur&&o.rumeur.degre,parts={};
@@ -79,4 +102,4 @@ const RECO=(function(){
     if(o&&o.une)return"À la une";
     if(o&&catsOf(o).includes("francais"))return"Un Français concerné";
     return""}
-  return{REGLES,THEMES,MAJEUR,EXCEPT,themesDe,habitudes,habitude,incontournable,noterActu,noterMatch,raison}})();
+  return{importance,essentiel,ESSENTIEL,REGLES,THEMES,MAJEUR,EXCEPT,themesDe,habitudes,habitude,incontournable,noterActu,noterMatch,raison}})();
