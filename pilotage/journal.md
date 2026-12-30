@@ -382,3 +382,15 @@ Agents (aucun échec, aucune relance ; liste lue sur 4 pages, rédacteur déduit
 Site : version 1798579515-d41b, « le 29 décembre à 22h05 » (à jour), 219 articles, 17 ajoutés le 29 dont 2 grands formats, 2 vidéos (Cavaliers-Celtics et Timberwolves-Nuggets du 28, beIN), diffuseurs 64 entrées (29 décembre au 4 janvier couverts), 0 doublon, aucun champ interdit, 7 absences. data.json du dépôt identique à l'artifact (sha256 5d2e3696…). videos/recentes.json : maj 21h25 UTC, aucune erreur.
 Problèmes : détails sans page ouverte encore retirés (rangs, historique médical) ; consigne précisée. Pull --ff-only échoué de nouveau (main réécrit à distance) : reset sur origin/main, ancien état en branche locale.
 Décisions : rien publié, aucune recherche web, aucune relance. Consignes mises à jour (30 portrait ou analyse, 31 au choix). Pas de nouvelle proposition.
+
+## 2026-12-30 23h50
+À décider par l'éditeur : rappel P8 (acceptée, à appliquer par l'éditeur : scripts/phototheque.py). Aucune proposition nouvelle ; aucun blocage nouveau (restent Porzingis, Rozier, Lillard).
+Agents (aucun échec, aucune relance ; liste lue sur 3 pages, rédacteur déduit des commits) :
+- Veille : soir 21h20 (7 min, SUCCEEDED), file.json maj 21h50, 33 pistes (16 actu, 12 analyses, 3 dossiers, 2 portraits).
+- Rédacteur : soir, données de 22h00 ; matin d'après les commits.
+- Vérificateur : 22h21 (3 min, SUCCEEDED), 6 textes, 3 corrections (Kings-Sixers, Lakers-Rockets, Green), 0 retrait ; 1 lecture refusée.
+- Juriste : 22h37 (7 min, SUCCEEDED), 6 textes, 0 reprise, 0 blocage ; consignes appliquées.
+- Designer : prochain passage le 1er janvier.
+Site : version 1798665864-67ed, « le 30 décembre à 22h00 » (à jour), 211 articles, 14 ajoutés le 30 dont 1 grand format (analyse Mavericks), 2 vidéos (Rockets-Lakers et Heat-Mavericks du 29, beIN), diffuseurs 64 entrées (30 décembre au 4 janvier couverts), 0 doublon, aucun champ interdit, 0 absence. data.json du dépôt identique à l'artifact. videos/recentes.json : maj 21h44 UTC, aucune erreur.
+Problèmes : chiffres attribués à Basket USA absents de ses pages (3 corrections) ; consigne ajoutée au vérificateur.
+Décisions : rien publié, aucune recherche web, aucune relance. Consignes mises à jour (31 au choix, 1er janvier au choix). Pas de nouvelle proposition.
