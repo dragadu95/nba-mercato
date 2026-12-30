@@ -20,6 +20,34 @@ def api(chemin, **p):
         return json.load(r)
 
 
+ALTS = {"Atlanta Hawks": ["atlantahawks", "ATLHawks"], "Dallas Mavericks": ["mavs", "dallasmavericks"], "Denver Nuggets": ["denvernuggets", "Nuggets"],
+        "Detroit Pistons": ["pistons", "DetroitPistonsNBA"], "Houston Rockets": ["rockets", "HoustonRocketsNBA"], "Memphis Grizzlies": ["memphisgrizzlies", "grizzlies", "MemGrizz"],
+        "New Orleans Pelicans": ["pelicans", "neworleanspelicans", "PelicansNBA"], "Toronto Raptors": ["torontoraptors", "TorontoRaptorsOfficial"],
+        "Sacramento Kings": ["kings", "SacramentoKingsNBA"]}
+
+wd = 'SELECT ?tLabel ?c WHERE { ?t wdt:P118 wd:Q155223; wdt:P2397 ?c. SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } }'
+W = {}
+try:
+    req = urllib.request.Request("https://query.wikidata.org/sparql?" + urllib.parse.urlencode({"query": wd, "format": "json"}), headers={"User-Agent": "pickandscroll-sonde/1.0"})
+    for b in json.load(urllib.request.urlopen(req, timeout=60))["results"]["bindings"]:
+        W.setdefault(b["tLabel"]["value"], []).append(b["c"]["value"])
+except Exception as e:  # noqa: BLE001
+    print("ECHEC wikidata", e)
+for equipe, hs in ALTS.items():
+    for h in hs:
+        try:
+            it = api("channels", part="snippet,statistics", forHandle="@" + h).get("items") or []
+            if it: print(f"ALT {equipe} @{h} {it[0]['id']} {it[0]['snippet']['title']!r} abonnés={it[0]['statistics'].get('subscriberCount')}")
+        except Exception as e:  # noqa: BLE001
+            print("ECHEC alt", h, e)
+for equipe in HANDLES:
+    for cid in W.get(equipe, []):
+        try:
+            it = api("channels", part="snippet,statistics", id=cid).get("items") or []
+            if it: print(f"WD {equipe} {cid} {it[0]['snippet']['title']!r} abonnés={it[0]['statistics'].get('subscriberCount')}")
+        except Exception as e:  # noqa: BLE001
+            print("ECHEC wd", cid, e)
+raise SystemExit
 noms = V.catalogue_joueurs()
 for equipe, h in HANDLES.items():
     try:
