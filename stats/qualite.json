@@ -1,24 +1,24 @@
 {
- "genere": "2026-12-30T02:54",
+ "genere": "2026-12-30T03:48",
  "jeux": {
   "articles": {
    "maj": "2026-12-29T22:02",
    "statut": "a_jour"
   },
   "calendrier": {
-   "maj": "2026-12-30T02:53",
+   "maj": "2026-12-30T03:47",
    "statut": "a_jour"
   },
   "feuilles": {
-   "maj": "2026-12-30T02:53",
+   "maj": "2026-12-30T03:47",
    "statut": "a_jour"
   },
   "classement": {
-   "maj": "2026-12-28",
+   "maj": "2026-12-29",
    "statut": "a_jour"
   },
   "videos": {
-   "maj": "2026-12-29T21:25Z",
+   "maj": "2026-12-30T01:54Z",
    "statut": "a_jour"
   },
   "photos": {
@@ -29,51 +29,24 @@
  "matin": {
   "programmes": 9,
   "matchs": 9,
-  "scores": 0,
+  "scores": 3,
   "annules": 0,
   "reportes": 0,
-  "confirmes": 0,
+  "confirmes": 3,
   "provisoires": [],
   "conflits": [],
-  "complets": [],
-  "recommandations": 0,
+  "complets": [
+   "Atlanta Hawks",
+   "Charlotte Hornets",
+   "Indiana Pacers"
+  ],
+  "recommandations": 3,
   "videos": 0,
   "doublons": [],
   "date": "2026-12-29",
   "etat": "encours"
  },
  "soirees": {
-  "2026-12-18": {
-   "statut": "confirmee",
-   "matchs": 12,
-   "scores": 12,
-   "feuilles": 12,
-   "manque": [],
-   "programmes": 12,
-   "annules": 0,
-   "reportes": 0,
-   "confirmes": 12,
-   "provisoires": [],
-   "conflits": [],
-   "complets": [
-    "Charlotte Hornets",
-    "Washington Wizards",
-    "Toronto Raptors",
-    "Boston Celtics",
-    "Brooklyn Nets",
-    "Detroit Pistons",
-    "Miami Heat",
-    "Memphis Grizzlies",
-    "Milwaukee Bucks",
-    "Minnesota Timberwolves",
-    "New Orleans Pelicans",
-    "San Antonio Spurs"
-   ],
-   "recommandations": 12,
-   "videos": 0,
-   "doublons": [],
-   "etat": "prete"
-  },
   "2026-12-19": {
    "statut": "confirmee",
    "matchs": 4,
@@ -231,7 +204,7 @@
     "Golden State Warriors"
    ],
    "recommandations": 5,
-   "videos": 5,
+   "videos": 3,
    "doublons": [],
    "etat": "prete"
   },
@@ -315,7 +288,38 @@
    "videos": 2,
    "doublons": [],
    "etat": "prete"
+  },
+  "2026-12-29": {
+   "statut": "indisponible",
+   "matchs": 9,
+   "scores": 3,
+   "feuilles": 3,
+   "manque": [
+    "Miami Heat @ Dallas Mavericks",
+    "San Antonio Spurs @ Memphis Grizzlies",
+    "Milwaukee Bucks @ Oklahoma City Thunder",
+    "Brooklyn Nets @ Portland Trail Blazers",
+    "Philadelphia 76ers @ Sacramento Kings",
+    "Houston Rockets @ Los Angeles Lakers"
+   ],
+   "programmes": 9,
+   "annules": 0,
+   "reportes": 0,
+   "confirmes": 3,
+   "provisoires": [],
+   "conflits": [],
+   "complets": [
+    "Atlanta Hawks",
+    "Charlotte Hornets",
+    "Indiana Pacers"
+   ],
+   "recommandations": 3,
+   "videos": 0,
+   "doublons": [],
+   "etat": "encours"
   }
  },
- "anomalies": []
+ "anomalies": [
+  "soirée du 2026-12-29 indisponible : Miami Heat @ Dallas Mavericks, San Antonio Spurs @ Memphis Grizzlies, Milwaukee Bucks @ Oklahoma City Thunder, Brooklyn Nets @ Portland Trail Blazers, Philadelphia 76ers @ Sacramento Kings, Houston Rockets @ Los Angeles Lakers"
+ ]
 }

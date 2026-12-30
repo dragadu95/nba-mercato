@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-28",
+ "maj": "2026-12-29",
  "source": "BALLDONTLIE et API-NBA (API-Sports)",
  "note": "moyenne par match, saison régulière",
  "cats": [
@@ -94,15 +94,15 @@
      "val": 9.1
     },
     {
-     "joueur": "Nikola Jokić",
-     "code": "",
-     "equipe": "Denver Nuggets",
-     "val": 8.9
-    },
-    {
      "joueur": "Josh Giddey",
      "code": "",
      "equipe": "Chicago Bulls",
+     "val": 9.0
+    },
+    {
+     "joueur": "Nikola Jokić",
+     "code": "",
+     "equipe": "Denver Nuggets",
      "val": 8.9
     },
     {
@@ -169,7 +169,7 @@
      "joueur": "Dyson Daniels",
      "code": "",
      "equipe": "Atlanta Hawks",
-     "val": 2.9
+     "val": 3.0
     },
     {
      "joueur": "Matisse Thybulle",
@@ -213,7 +213,7 @@
      "joueur": "Desmond Bane",
      "code": "",
      "equipe": "Orlando Magic",
-     "val": 4.2
+     "val": 4.1
     },
     {
      "joueur": "Klay Thompson",

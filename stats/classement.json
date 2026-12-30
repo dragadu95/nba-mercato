@@ -16,19 +16,19 @@
    "d": 12
   },
   {
+   "equipe": "Atlanta Hawks",
+   "v": 19,
+   "d": 13
+  },
+  {
    "equipe": "Detroit Pistons",
    "v": 19,
    "d": 13
   },
   {
-   "equipe": "Atlanta Hawks",
-   "v": 18,
-   "d": 13
-  },
-  {
    "equipe": "Orlando Magic",
    "v": 17,
-   "d": 14
+   "d": 15
   },
   {
    "equipe": "New York Knicks",
@@ -42,21 +42,21 @@
   },
   {
    "equipe": "Indiana Pacers",
-   "v": 14,
-   "d": 18
-  },
-  {
-   "equipe": "Chicago Bulls",
-   "v": 13,
+   "v": 15,
    "d": 18
   },
   {
    "equipe": "Charlotte Hornets",
-   "v": 13,
+   "v": 14,
    "d": 18
   },
   {
    "equipe": "Toronto Raptors",
+   "v": 13,
+   "d": 19
+  },
+  {
+   "equipe": "Chicago Bulls",
    "v": 13,
    "d": 19
   },
@@ -145,7 +145,7 @@
   {
    "equipe": "LA Clippers",
    "v": 6,
-   "d": 25
+   "d": 26
   },
   {
    "equipe": "Sacramento Kings",
@@ -153,6 +153,6 @@
    "d": 26
   }
  ],
- "maj": "2026-12-28",
+ "maj": "2026-12-29",
  "source": "BALLDONTLIE"
 }

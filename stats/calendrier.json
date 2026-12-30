@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30T02:53",
+ "maj": "2026-12-30T03:47",
  "source": "BALLDONTLIE",
  "note": "Heures de début en heure de Paris. Diffuseurs en France : voir le programme du site.",
  "jours": {
@@ -18034,12 +18034,35 @@
     "dateParis": "2026-12-30",
     "ext": "Chicago Bulls",
     "dom": "Atlanta Hawks",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 111,
+    "sDom": 112,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": true,
+    "quarts": {
+     "periodes": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ],
+     "equipes": {
+      "Chicago Bulls": [
+       28,
+       22,
+       22,
+       39
+      ],
+      "Atlanta Hawks": [
+       22,
+       22,
+       33,
+       35
+      ]
+     }
+    },
+    "top": "Powell 17 pts, Alexander-Walker 28 pts"
    },
    {
     "date": "2026-12-29",
@@ -18048,12 +18071,35 @@
     "dateParis": "2026-12-30",
     "ext": "Orlando Magic",
     "dom": "Charlotte Hornets",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 79,
+    "sDom": 102,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": true,
+    "quarts": {
+     "periodes": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ],
+     "equipes": {
+      "Orlando Magic": [
+       23,
+       23,
+       16,
+       17
+      ],
+      "Charlotte Hornets": [
+       31,
+       19,
+       29,
+       23
+      ]
+     }
+    },
+    "top": "Porter 19 pts, Reid 20 pts"
    },
    {
     "date": "2026-12-29",
@@ -18062,12 +18108,35 @@
     "dateParis": "2026-12-30",
     "ext": "LA Clippers",
     "dom": "Indiana Pacers",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 118,
+    "sDom": 120,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": true,
+    "quarts": {
+     "periodes": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ],
+     "equipes": {
+      "LA Clippers": [
+       30,
+       37,
+       30,
+       21
+      ],
+      "Indiana Pacers": [
+       30,
+       18,
+       32,
+       40
+      ]
+     }
+    },
+    "top": "Wagler 21 pts, Siakam 26 pts"
    },
    {
     "date": "2026-12-29",
