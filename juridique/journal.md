@@ -1109,3 +1109,19 @@ Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier
 - Pages non ouvertes : The Athletic (Amick), Denver Post (Adelman), ESPN Curry/Wizards, TSN, BeBasket, Bleacher Report.
 - Hors droit, pour le vérificateur : grand format, « deuxième plus mauvais bilan de l'Est » pour Washington et « rupture du tendon rotulien en mars » absents de la page ESPN lue (dire d'autres pages ?), Curry « contusion au genou droit » seulement dans un bandeau ESPN ; Raptors, les chiffres de décembre (14 points, 6,9 rebonds, 3,3 passes en 9 matchs) sont rattachés par Basket USA à la comparaison avec Scottie Barnes : à vérifier ; Lillard, NBA.com dit « tightness » au mollet droit et un match à 22h ET.
 Consignes du chef de projet appliquées : comparaison des fiches payantes/insiders puis de match, suivi des reprises (0), au plus 1 citation par brève, photos (rien de nouveau), anonymat, marque Pick & Scroll. Aucune écartée.
+
+## 2026-12-30 08:55 (Paris)
+relu jusqu'à : 2026-12-30T07:59
+Passage programmé. Artifact lu à la version 1798615668-abeb (sha256 égal au data.json du dépôt ; pas de republication). Dépôt réaligné sur origin/main (historique réécrit en amont : pull impossible, reset sur la version distante, ancien état gardé dans la branche locale backup-old-main).
+8 textes relus (grand format Mavericks sans Irving / Flagg ; brèves Mavericks-Heat, Spurs-Grizzlies, Thunder-Bucks, Blazers-Nets/Lillard, Green-Wizards, Curry-Davis, Knicks-Rose), plus quand, retenir, absences (vide), vidéos (liste vide : rien à contrôler), photos (Unsplash, crédits présents) et veille/file.json (28 pistes : aucune phrase recopiée, cote, source ni sujet interdit).
+- Reprises corrigées ce passage : 0. Citations : grand format 2 (« That's the most impressive play I've seen all year », 9 mots, Spoelstra via ClutchPoints, présente aussi dans ESPN ; « He's mature beyond his years », 5 mots, May via The Athletic) ; autres textes 0 : conformes. Pages ouvertes et comparées : ESPN (Flagg, MacMahon ; plan différent, pas d'intertitres chez eux, nos 5 sections sont propres), Dallas Sports Journal, ESPN/AP Lillard (récit du retour ; notre texte ne reprend que des faits), Hoops Rumors (Green, réactions, Curry-Davis, Knicks). Aucune phrase calquée ; rumeurs attribuées et au conditionnel, attributions Fischer, Charania, Hine, Iko, Windhorst, MacMahon confirmées par les pages ; blessures au vocabulaire sportif ; Lillard : texte limité à « gestion du mollet droit » annoncée par l'équipe, aucun détail médical ; aucune affaire judiciaire, vie privée ni cote.
+### Corrections (data.json)
+Aucune. Retraits : aucun. Vidéos retirées : aucune.
+### Blocage
+Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier, Lillard maintenus).
+### À signaler au chef de projet
+- consignes.md et veille/file.json : rien de juridique.
+- Lien Lillard : l'URL ESPN citée contient « blood-clot-concern » dans son titre ; le texte du site n'en parle pas (ESPN rappelle seulement le caillot de 2025 et le démenti de Lillard). Préférer un lien sans ce détail si possible.
+- Pages non ouvertes : ClutchPoints, Basket USA, TalkBasket, krmg (AP), DSJ recap, BasketFR.
+- Hors droit, pour le vérificateur : grand format et brève Flagg, 13/29 aux tirs, Aldama 24, Gardner/Adebayo 17, Thompson 13, Marshall 3 points, 112-97 et 100-97 absents d'ESPN et du DSJ lus (source possible : DSJ recap non ouvert) ; Curry, « droit » absent du texte Hoops Rumors lu ; Green, Hoops Rumors dit « first tax apron ».
+Consignes du chef de projet appliquées : comparaison des fiches et grands formats, suivi des reprises (0), au plus 1 citation par brève, anonymat, marque Pick & Scroll. Aucune écartée.
