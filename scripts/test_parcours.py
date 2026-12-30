@@ -2290,9 +2290,9 @@ async def emission(nav):
 
     fixes = {"ripple", "spotlight", "mvp", "call"}
     tous = fixes | {"cinq", "anomaly", "pulse", "mystery", "iq", "stock", "story", "time"}
-    ordre = {2: ["une", "matchs", "joueurs", "retenir"], 5: ["une", "matchs", "joueurs", "change", "mvp", "moi", "suite"], 15: ["une", "matchs", "joueurs", "mvp", "ligue", "pause", "suite"],
+    ordre = {2: ["une", "matchs", "joueurs", "retenir", "suite"], 5: ["une", "matchs", "joueurs", "change", "mvp", "suite"], 15: ["une", "matchs", "joueurs", "mvp", "ligue", "pause", "suite"],
              30: ["une", "matchs", "joueurs", "mvp", "ligue", "dossier", "culture", "suite"]}
-    attendus = {2: {"chiffre", "ripple", "call"}, 5: fixes, 15: None, 30: tous}
+    attendus = {2: {"chiffre", "ripple"}, 5: fixes, 15: None, 30: tous}
     for m, veut in attendus.items():
         s = await programme(m, libre)
         S_ = await lit(s)
@@ -2541,13 +2541,23 @@ async def conducteur(nav):
                     if m == 2:
                         vu("rum" not in arts, f"{q} : rumeur secondaire en express")
                         vu(not any(x["carte"] in ("grand", "video", "mystery", "iq", "match") for x in L), f"{q} : contenu interdit en express")
+                        vu([x["chapitre"] for x in L] == [c for c in ("Les faits incontournables", "Les matchs marquants", "Le joueur ou le chiffre", "La conséquence majeure", "Le prochain rendez-vous") if c in [x["chapitre"] for x in L]], f"{q} : ordre ou séquence répétée {[x['chapitre'] for x in L]}")
+                        vu(all(len(x["matchs"]) <= 2 and len(x["articles"]) <= 3 for x in L), f"{q} : plus de deux matchs ou de trois faits")
+                        vu(not any(x["role"] == "Interaction" for x in L), f"{q} : jeu en express")
+                    if m >= 15:
+                        vu(L[-1]["chapitre"] in ("La prochaine nuit", "La suite du programme NBA"), f"{q} : dernière séquence sacrifiée")
+                    if m == 15:
+                        vu(len(mats) <= 4, f"{q} : {len(mats)} matchs")
+                        vu(all(x["sec"] < 120 for x in L if x["carte"] == "grand"), f"{q} : grand format imposé")
+                    if m == 30:
+                        vu(sum(x["carte"] == "grand" for x in L) <= 1, f"{q} : plusieurs dossiers")
                     if m == 5:
                         vu(not any(x["carte"] == "grand" for x in L), f"{q} : dossier imposé")
                     if m >= 15:
                         vu(sum(x["carte"] in ("match", "video") for x in L) <= (6 if m == 30 else 4), f"{q} : trop de fiches de match")
                         vu(not any(x["carte"] in ("stats", "turning") for x in L), f"{q} : comparatif ou Turning Point isolé")
                     if nom == "sans vidéo" and m == 15:
-                        vu(sum(x["carte"] in ("match", "video") for x in L) <= 3 and sum(x["role"] == "Interaction" for x in L) >= 3, f"{q} : vidéos remplacées par des fiches {[x['carte'] for x in L]}")
+                        vu(sum(x["carte"] in ("match", "video") for x in L) <= 3 and (nom != "sans vidéo" or sum(x["role"] == "Interaction" for x in L) >= 3), f"{q} : vidéos remplacées par des fiches {[x['carte'] for x in L]}")
                     if nom == "personnalisation coupée":
                         vu(not any("favori" in x["raison"] for x in L), f"{q} : favori pris en compte")
                     if nom == "immersion totale":
@@ -2597,6 +2607,8 @@ async def conducteur(nav):
         await s.va("", 2500)
         await s.pg.locator(".mcu-perso").click()
         await s.pg.wait_for_timeout(900)
+        vu("recommandé" in (await s.pg.inner_text('#cu [data-cu="min"][data-v="5"]')).lower(), "nouveau lecteur : Essentiel non recommandé")
+        vu("highlights" in (await s.pg.inner_text('#cu [data-cu="min"][data-v="15"]')).lower(), "vidéos disponibles : Highlights absent")
         vu("25" in await s.pg.inner_text('#cu [data-cu="min"][data-v="30"]'), "Immersion : durée de 25 min non affichée")
         t = await s.pg.inner_text("#cu .cu-apercu")
         vu(all(x in t for x in ("Le journal NBA", "My MVP", "NBA Ripple", "NBA Pulse", "NBA Turning Point", "NBA Call", "Le dossier approfondi")) and "≈" in t, f"aperçu incomplet : {t}")
@@ -2613,6 +2625,29 @@ async def conducteur(nav):
         vu(all(a[k] == b[k] for k in ("ids", "secs", "compo", "plan", "done", "idx")), "reprise : programme, chapitres ou position modifiés")
         vu("chapitre 2" in (await s.pg.inner_text("#cu")).lower(), "reprise : chapitre absent")
         vu(not s.erreurs, f"aperçu : {s.erreurs[:2]}")
+
+    # sans vidéo, le format de 15 minutes s'appelle Décryptage, au réglage, au sommaire et à l'accueil ; un grand format n'y est qu'une synthèse
+    async with Site(nav, sans_video(riche([ech] + [x for x in A if x["id"] in ("b1", "g1")], videos=[])), stockage=dict(libre, **{"nba:catchup": etat(min=15)})) as s:
+        await s.va("", 3500)
+        vu("décryptage" in (await s.pg.inner_text(".mcu .m")).lower(), "sans vidéo : accueil sans Décryptage")
+        await s.pg.locator(".mcu-perso").click()
+        await s.pg.wait_for_timeout(900)
+        t = await s.pg.inner_text("#cu")
+        vu("décryptage" in t.lower() and "highlights" not in t.lower(), f"sans vidéo : nom du format {t[:400]}")
+        await clic(s, "go")
+        t = await s.pg.inner_text("#cu")
+        vu("décryptage" in t.lower() and "highlights" not in t.lower(), f"sans vidéo : nom au sommaire {t[:300]}")
+        run = (await lit(s))["run"]
+        g = [i for i in run["ids"] if i == "g1"]
+        if g:
+            await s.pg.locator(f'#cu [data-cu="jump"][data-k="{run["ids"].index("g1")}"]').click()
+            await s.pg.wait_for_timeout(300)
+            vu("lire le grand format" in (await s.pg.inner_text("#cu")).lower(), "synthèse sans accès à l'article")
+            await clic(s, "next")
+            vu(not await s.pg.evaluate("PG.connu('a:g1',1)"), "synthèse vue comptée comme article lu")
+        else:
+            vu(False, f"synthèse du grand format absente {run['ids']}")
+        vu(not s.erreurs, f"décryptage : {s.erreurs[:2]}")
 
     # P0 : aucun incontournable identifié et presque rien consulté, jamais « à jour »
     calme = calendrier(matchs_par_nuit=2)
