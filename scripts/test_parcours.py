@@ -2989,6 +2989,13 @@ async def videos_(nav):
             await s.pg.wait_for_timeout(300)
             t = await s.pg.inner_text("#cu")
             vu("Source : Prime Video Sport France" in t and "TITREYT" not in t, f"{m} min : source {t[:300]}")
+            k = next((n for n, i in enumerate(r["ids"]) if i == f"m-{d['k']}"), None)
+            if k is not None:
+                await clic(s, "plan")
+                await s.pg.locator(f'#cu [data-cu="jump"][data-k="{k}"]').click()
+                await s.pg.wait_for_timeout(300)
+                t = (await s.pg.inner_text("#cu")).lower()
+                vu("en option · 25 min" in t and "source : nba europe" in t, f"{m} min : résumé long non proposé en option {t[:300]}")
             vu(not s.erreurs, f"{m} min : {s.erreurs[:2]}")
     return E
 
