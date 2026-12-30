@@ -169,6 +169,21 @@ window.radarRefresh=function(){DATA=build(typeof items!="undefined"?items:[],12)
     const tb=document.querySelector('.tab[data-go="radar"]');if(tb&&!tb.querySelector("em")){const em=document.createElement("em");tb.appendChild(em)}if(tb)tb.querySelector("em").textContent=n||""}}
   if(q("vRadar")&&!q("vRadar").hidden)window.radarPage()};
 window.radarPage=function(){shell();body()};
+/* My Catch Up : ce qui a réellement changé dans un dossier après la nuit « depuis » (jamais une vieille rumeur redonnée comme neuve) */
+window.radarEvolution=function(depuis){const g={};
+  for(const a of items)for(const r of [].concat(a.rumeur||[])){if(!r||!LV[r.degre]||r.type&&!TY[r.type])continue;for(const j of r.joueurs||[]){(g[slugD(j)]=g[slugD(j)]||{j,L:[]}).L.push({a,r,q:String(a.date)+String(a.ajouteLe||"")})}}
+  const out=[],faux=r=>r.statut=="contredite"||r.statut=="abandonnee",vis=r=>arrivee(r.type)?r.equipes||[]:(r.equipes||[]).slice(1);
+  for(const {j,L} of Object.values(g)){L.sort((x,y)=>x.q.localeCompare(y.q));const neuf=L.filter(p=>String(p.a.date).slice(0,10)>depuis),av=L.filter(p=>!neuf.includes(p)),d=neuf[neuf.length-1];if(!d||etatDe(d.r,d.a,j)=="ancienne")continue;
+    const e={joueur:j,club:(d.r.equipes||[])[0]||"",aid:d.a.id,media:d.r.media||d.a.source||""},met=(p,type,txt,x)=>out.push(Object.assign(e,{p,type,txt,aid:(x||d).a.id,media:(x||d).r.media||(x||d).a.source||""}));
+    const off=neuf.find(p=>p.r.degre=="officiel"),der=av[av.length-1],dit=p=>LV[p.r.degre].l.toLowerCase();
+    if(faux(d.r)){if(!der||!faux(der.r))met(18,d.r.statut=="contredite"?"Démenti":"Abandonné","La piste n’est plus d’actualité")}
+    else if(off&&!av.some(p=>p.r.degre=="officiel"))met(25,"Officiel",der?"Passe de « "+dit(der)+" » à « officiel »":"Annoncé par l’équipe",off);
+    else if(!der)met(6+LV[d.r.degre].n*2,"Nouveau dossier",LV[d.r.degre].l+(vis(d.r).length?" · "+vis(d.r).map(shortT).join(", "):""));
+    else{const su=new Set(av.flatMap(p=>p.r.equipes||[])),x=neuf.map(p=>({p,t:vis(p.r).filter(t=>!su.has(t))})).filter(y=>y.t.length).pop(),mx=Math.max(...av.map(p=>LV[p.r.degre].n)),h=neuf.find(p=>LV[p.r.degre].n>mx);
+      if(h)met(14,"Se précise","Passe de « "+dit(der)+" » à « "+dit(h)+" »",h);
+      else if(x)met(12,"Nouvelle équipe",x.t.map(shortT).join(", ")+(x.t.length>1?" entrent":" entre")+" dans le dossier",x.p);
+      else if(LV[d.r.degre].n<LV[der.r.degre].n)met(8,"Recule","Passe de « "+dit(der)+" » à « "+dit(d)+" »")}}
+  return out.sort((x,y)=>y.p-x.p||x.joueur.localeCompare(y.joueur))};
 /* lien partagé : le dossier s'ouvre même s'il n'est plus parmi les 12 suivis */
 window.radarDossier=function(id){const r=DATA.find(x=>x.id==id)||build(items,999).find(x=>x.id==id);if(!r)return false;fiche(r);return true};
 if(typeof items!="undefined"&&items.length)window.radarRefresh();

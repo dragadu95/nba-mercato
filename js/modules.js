@@ -3,8 +3,9 @@
    Aucune donnée manquante n'est remplacée par zéro ; un module sans données suffisantes n'est pas proposé. */
 (function(){
 const KEY="nba:modules";
-const lire=()=>{const e=lsObj(KEY);return{votes:e.votes&&typeof e.votes=="object"?e.votes:{},mystere:e.mystere&&typeof e.mystere=="object"?e.mystere:{}}};
-const ecrire=e=>{for(const k of["votes","mystere"]){const K=Object.keys(e[k]).sort();while(K.length>60)delete e[k][K.shift()]}try{localStorage.setItem(KEY,JSON.stringify(e))}catch(x){}};
+const obj=x=>x&&typeof x=="object"&&!Array.isArray(x)?x:{};
+const lire=()=>{const e=lsObj(KEY);return{votes:obj(e.votes),mystere:obj(e.mystere),calls:obj(e.calls),iq:obj(e.iq)}};
+const ecrire=e=>{for(const k of["votes","mystere","calls"]){const K=Object.keys(e[k]).sort();while(K.length>60)delete e[k][K.shift()]}try{localStorage.setItem(KEY,JSON.stringify(e))}catch(x){}};
 const nb=v=>v==null||v===""||isNaN(+v)?null:+v;
 const fr=v=>v==null?"–":String(Math.round(v*10)/10).replace(".",",");
 const pl=(n,un,des)=>n+" "+(n>1?des:un);
@@ -15,8 +16,10 @@ const photo=(n,cl)=>{const p=sur(()=>portraitOf(n));return p?`<img class="${cl}"
 const credit=n=>{const p=sur(()=>portraitOf(n));return p&&p.credit?`<a href="${esc(okUrl(p.lien))}" target="_blank" rel="noopener">${esc(n)} : ${esc(p.credit)}</a>`:""};
 
 /* ---- les résultats de la saison, équipe par équipe, jusqu'à la nuit d incluse ---- */
-function saison(d){const T={};if(!CAL||!CAL.jours)return T;
-  for(const j of Object.keys(CAL.jours).sort()){if(j>d)break;for(const x of CAL.jours[j]){const e=nb(x.sExt),h=nb(x.sDom);if(e==null||h==null||e==h)continue;
+function saison(d){const T={},cup={};if(!CAL||!CAL.jours)return T;
+  /* la finale de la NBA Cup ne compte pas dans le bilan : c'est le seul match « NBA Cup » de sa date en décembre */
+  const estCup=x=>x.note=="NBA Cup"&&String(x.dateParis).slice(5,7)=="12";for(const L of Object.values(CAL.jours))for(const x of L)if(estCup(x))cup[x.dateParis]=(cup[x.dateParis]||0)+1;
+  for(const j of Object.keys(CAL.jours).sort()){if(j>d)break;for(const x of CAL.jours[j]){if(estCup(x)&&cup[x.dateParis]==1)continue;const e=nb(x.sExt),h=nb(x.sDom);if(e==null||h==null||e==h)continue;
     (T[x.ext]=T[x.ext]||[]).push({d:j,v:e>h,ecart:e-h});(T[x.dom]=T[x.dom]||[]).push({d:j,v:h>e,ecart:h-e})}}
   return T}
 /* série en cours à la fin de la liste : positive pour des victoires, négative pour des défaites */
@@ -113,6 +116,77 @@ function mystere(d){const reg=[];const idx=sur(()=>scIndex().j)||{};
   const choix=[p,a,b].sort((x,y)=>hache(d+x.n)-hache(d+y.n)).map(x=>x.n);
   return{p,choix}}
 
+/* ==== Phase 3 et 4 ==== */
+/* ---- NBA Turning Point : la bascule, lue dans les scores par quart-temps (jamais action par action) ---- */
+const PER=(i,n)=>i<4?["1er","2e","3e","4e"][i]+" quart-temps":n>5?(i-3)+"e prolongation":"prolongation";
+function bascule(d,x){const c=(CAL.jours[d]||[]).find(y=>y.dom==x.dom&&y.ext==x.ext)||{},f=FEU[feuilleKey(d,x)]||{},Q=[f.quarts,c.quarts].find(q=>q&&q.equipes&&Array.isArray(q.equipes[x.ext])&&Array.isArray(q.equipes[x.dom]));if(!Q)return null;
+  const E=Q.equipes[x.ext].map(nb),H=Q.equipes[x.dom].map(nb),e=nb(x.sExt),h=nb(x.sDom),som=L=>L.reduce((a,b)=>a+b,0);
+  if(E.length<4||E.length!=H.length||E.concat(H).some(v=>v==null)||e==null||h==null||e==h||som(E)!=e||som(H)!=h)return null;
+  const g=e>h,A=g?E:H,B=g?H:E;let a=0,b=0;const M=A.map((v,i)=>{a+=v;b+=B[i];return a-b}),S=[];a=b=0;A.forEach((v,i)=>{a+=v;b+=B[i];S.push([a,b])});
+  let k=-1;M.forEach((m,i)=>{if(m<=0)k=i});if(k<0||k>=M.length-1)return null;
+  const rem=Math.max(0,...M.map(m=>-m)),q=k+1,gain=M[q]-M[k];if(rem<8&&gain<12)return null;
+  return{d,x,win:g?x.ext:x.dom,los:g?x.dom:x.ext,M,S,q,rem,ou:M.indexOf(-rem),part:[A[q],B[q]],p:rem+gain/2}}
+function tournant(N){let best=null;for(const d of N)for(const x of((INT&&INT.nuits&&INT.nuits[d])||[])){const t=bascule(d,x);if(t&&(!best||t.p>best.p))best=t}return best}
+
+/* ---- NBA Anomaly : une ligne statistique hors norme pour ce joueur-là, sur un historique suffisant ---- */
+const ANO=[["pts","points",18,4],["trb","rebonds",10,2],["ast","passes",8,1.5],["stl","interceptions",4,.8],["blk","contres",4,.8],["fg3","paniers à 3 points",5,1]];
+function anomalie(N,hors){let best=null;
+  for(const p of performances(N)){if(hors.has(p.n))continue;const T=sur(()=>scMatchs(p.n))||[];
+    for(const m of p.M){const H=T.filter(z=>z.d<m.d);if(H.length<10)continue;const mp=moyenne(H,"pts");if(mp==null||mp>=16)continue;
+      for(const[k,nom,min,plancher]of ANO){const v=nb(m.j[k]),V=H.map(z=>nb(z[k])).filter(y=>y!=null);if(v==null||v<min||V.length<10)continue;
+        const h=V.reduce((a,b)=>a+b,0)/V.length,et=Math.sqrt(V.reduce((a,b)=>a+(b-h)**2,0)/V.length),max=Math.max(...V),z=(v-h)/Math.max(et,plancher);
+        if(z<2.5||v<=max)continue;if(!best||z>best.z)best={n:p.n,eq:p.eq,m,k,nom,v,h,max,z,base:V.length,min:nb(String(m.j.mp).split(":")[0]),hmin:moyenne(H,"min")}}}}
+  return best}
+
+/* ---- NBA Stock Watch : cinq derniers matchs contre les dix précédents, production et temps de jeu ---- */
+function bourse(N,hors){const idx=sur(()=>scIndex().j)||{},fin=N[N.length-1],L=[];
+  for(const[n,T]of Object.entries(idx)){if(hors.has(n))continue;const H=T.filter(z=>z.d<=fin);if(H.length<15||nDaysM(fin,H[H.length-1].d)>4)continue;
+    const a=H.slice(-5),b=H.slice(-15,-5),r=X=>{const o={};for(const k of["pts","trb","ast","min"]){o[k]=moyenne(X,k);if(o[k]==null)return null}o.v=o.pts+1.2*o.trb+1.5*o.ast;return o},A=r(a),B=r(b);
+    if(!A||!B||Math.max(A.min,B.min)<20)continue;const e=A.v-B.v;if(Math.abs(e)<6||Math.abs(e)<.25*B.v)continue;L.push({n,eq:H[H.length-1].e,A,B,e})}
+  L.sort((x,y)=>y.e-x.e||x.n.localeCompare(y.n));const h=L.filter(x=>x.e>0).slice(0,2),b=L.filter(x=>x.e<0).slice(-2).reverse();
+  return h.length+b.length>=2?h.concat(b):null}
+const nDaysM=(a,b)=>Math.round((Date.parse(a)-Date.parse(b))/864e5);
+
+/* ---- NBA Storyline : la saison d'une équipe en dates, seulement si la période y ajoute quelque chose ---- */
+function recit(N,favT){const fin=N[N.length-1],T=saison(fin),L=[];
+  for(const[t,M]of Object.entries(T)){if(M.length<15)continue;const S=[];for(const m of M){const s=S[S.length-1];if(s&&s.v==m.v){s.n++;s.a=m.d}else S.push({v:m.v,n:1,de:m.d,a:m.d})}
+    const E=[];S.forEach((s,i)=>{if(s.n<4)return;const cours=i==S.length-1,apres=S[i+1];E.push({d:s.a,n:s.n,v:s.v,neuf:cours&&s.a>=N[0]||!!apres&&apres.de>=N[0],
+      txt:`${s.n} ${s.v?"victoires":"défaites"} de suite`+(cours?", série en cours":""),de:s.de})});
+    const g=M.reduce((a,m)=>m.ecart>a.ecart?m:a),p=M.reduce((a,m)=>m.ecart<a.ecart?m:a);
+    if(g.ecart>=20)E.push({d:g.d,n:0,neuf:g.d>=N[0],txt:`Plus large victoire : ${g.ecart} points d’écart`});if(p.ecart<=-20)E.push({d:p.d,n:0,neuf:p.d>=N[0],txt:`Plus lourde défaite : ${-p.ecart} points d’écart`});
+    if(E.length<3||!E.some(e=>e.neuf))continue;
+    const garde=E.slice().sort((a,b)=>b.neuf-a.neuf||(b.n?b.n:3)-(a.n?a.n:3)).slice(0,5).sort((a,b)=>a.d.localeCompare(b.d)),v=M.filter(m=>m.v).length;
+    L.push({t,E:garde,v,d:M.length-v,p:(favT(t)?100:0)+Math.max(...E.filter(e=>e.neuf).map(e=>e.n||3))})}
+  return L.sort((a,b)=>b.p-a.p||a.t.localeCompare(b.t))[0]||null}
+
+/* ---- NBA Time Machine : un joueur face à ses propres saisons (moyennes BALLDONTLIE). Rien si l'historique est trop court ---- */
+const TM=[["pts","points",15,1.5],["reb","rebonds",8,.8],["ast","passes",6,.8]];
+function machine(N){if(!DPD||!DPS26.c.length)return null;const fin=N[N.length-1],an=+fin.slice(0,4)-(+fin.slice(5,7)<9?1:0),L=[];
+  for(const p of performances([fin])){const f=scFiche(p.n);if(!f)continue;const S=sur(()=>dpSaisons(f))||[],c=S.find(s=>s.an==an),A=S.filter(s=>s.an<an&&s.gp>=30);if(!c||c.gp<15||A.length<3)continue;
+    for(const[k,nom,min,ec]of TM){if(c[k]==null||c[k]<min)continue;const R=A.filter(s=>s[k]!=null).sort((a,b)=>b[k]-a[k]);if(R.length<3||c[k]-R[0][k]<ec)continue;L.push({n:p.n,eq:p.eq,k,nom,c,R:R.slice(0,3),nbs:R.length,de:Math.min(...R.map(s=>s.an)),e:(c[k]-R[0][k])/R[0][k]})}}
+  L.sort((a,b)=>b.e-a.e||a.n.localeCompare(b.n));return L.length?L[hache("tm"+fin)%Math.min(5,L.length)]:null}
+
+/* ---- NBA IQ : une capsule de la bibliothèque, liée à l'actu quand c'est possible. Celle de la nuit reste la même. ---- */
+function capsule(N){if(typeof IQ=="undefined")return null;const fin=N[N.length-1],V=lire().iq,fait=IQ.find(c=>V[c.id]&&V[c.id].d==fin);
+  const rec=(typeof items=="undefined"?[]:items).filter(o=>dkey(o.date)>=N[0]&&dkey(o.date)<=isoPlus(fin,1)),lien=c=>c.m?rec.find(o=>c.m.test(o._t+" "+o._r+" "+((o.fiche||{}).quoi||"")+" "+((o.fiche||{}).contexte||""))):null;
+  if(fait)return{c:fait,o:lien(fait)||null};
+  const libres=IQ.filter(c=>!V[c.id]),P=libres.length?libres:IQ.slice().sort((a,b)=>V[a.id].d.localeCompare(V[b.id].d)).slice(0,3),lie=P.map(c=>({c,o:lien(c)})).filter(x=>x.o);
+  return lie.length?lie[hache("iq"+fin)%lie.length]:{c:P[hache("iq"+fin)%P.length],o:null}}
+const isoPlus=(d,n)=>new Date(Date.parse(d+"T12:00:00Z")+n*864e5).toISOString().slice(0,10);
+
+/* ---- NBA Call : une prédiction personnelle, enregistrée avant le coup d'envoi. Ni argent, ni cote. ---- */
+const matchDe=k=>{const[d,dom]=k.split("|");return((CAL&&CAL.jours[d])||[]).find(x=>x.dom==dom)};
+const resolu=k=>{const x=matchDe(k);if(!x)return null;const e=nb(x.sExt),h=nb(x.sDom);return e==null||h==null||e==h?null:{x,g:e>h?x.ext:x.dom}};
+function appel(N,favT){const fin=N[N.length-1],C=lire().calls,now=maintenantParis(),deja=Object.entries(C).find(([k,c])=>c.nuit==fin&&matchDe(k));
+  const B=sur(()=>bilans())||{},fait=x=>{const a=B[x.ext],b=B[x.dom];return{B:[a,b]}};
+  if(deja){const x=matchDe(deja[0]);return Object.assign({k:deja[0],x,t:deja[1].t},fait(x))}
+  const S=sur(()=>soiree());if(!S)return null;const L=S.L.filter(x=>x.t>now&&!C[S.d+"|"+x.dom]&&B[x.ext]&&B[x.dom]&&B[x.ext].v+B[x.ext].d>=8&&B[x.dom].v+B[x.dom].d>=8);if(!L.length)return null;
+  const pc=t=>B[t].v/(B[t].v+B[t].d),note=x=>(favT(x.ext)||favT(x.dom)?1:0)+pc(x.ext)+pc(x.dom)-Math.abs(pc(x.ext)-pc(x.dom)),x=L.sort((a,b)=>note(b)-note(a)||a.t-b.t)[0];
+  return Object.assign({k:S.d+"|"+x.dom,x,t:x.t},fait(x))}
+function resultatsAppels(N){const fin=N[N.length-1],L=Object.entries(lire().calls).filter(([k,c])=>k.split("|")[0]<=fin&&(!c.vu||c.vu==fin)).map(([k,c])=>Object.assign({k,c},resolu(k))).filter(y=>y.x);return L.length?L.slice(-4):null}
+/* bilan des prédictions ; en Safe Zone, une soirée protégée n'y entre pas tant que son résultat n'a pas été affiché */
+function reussite(tout){const L=Object.entries(lire().calls).filter(([k,c])=>tout||!szProt(k.split("|")[0])||c.vu).map(([k,c])=>({c,r:resolu(k)})).filter(y=>y.r);return{n:L.length,ok:L.filter(y=>y.r.g==y.c.choix).length}}
+
 /* le demi-terrain : panier en haut, le pivot dessous, les ailiers sur les côtés, les arrières derrière la ligne à trois points */
 const nomFamille=n=>{const M=n.split(" "),suf=/^(jr|sr|ii|iii|iv|v)\.?$/i;let k=M.length-1;while(k>1&&suf.test(M[k]))k--;return M.slice(k).join(" ")};
 const PLACES=[[27,77],[73,77],[18,44],[82,44],[50,20]]; /* dans l'ordre de CINQ */
@@ -120,19 +194,33 @@ function terrain(L){return`<div class="cum-terrain"><svg viewBox="0 0 100 120" p
 
 /* ---- les cartes du programme ---- */
 const FAITS={2:0,5:2,15:3,30:5};
-function candidats(m,N,favT){if(m<5||!N.length||!CAL)return[];const fin=N[N.length-1],out=[],carte=(mod,sec,d)=>out.push({id:"mod-"+mod+"-"+N[0]+"_"+fin,type:"mod",mod,nuit:fin,N,sec,d,grp:NOMS[mod]});
-  const R=(sur(()=>ripple(N))||[]).sort((a,b)=>b.p+(favT(b.t)?15:0)-a.p-(favT(a.t)?15:0));if(R.length){const L=R.slice(0,FAITS[m]);carte("ripple",8+8*L.length,L)}
-  const mv=sur(()=>candidatsMVP(N));
-  const sp=sur(()=>spotlight(N,new Set((mv||[]).map(p=>p.n))));if(sp)carte("spotlight",m==5?20:30,sp);
-  if(mv)carte("mvp",m==5?20:30,mv);
-  if(m>=15){const c5=sur(()=>cinq(fin));if(c5)carte("cinq",35,c5);
-    const P=sur(()=>pulse(N))||[];if(P.length>=2){const L=P.slice(0,m==15?3:5);carte("pulse",8+8*L.length,L)}
-    const y=sur(()=>mystere(fin));if(y)carte("mystery",30,y)}
-  return out}
-const NOMS={cinq:"Le cinq de la nuit",ripple:"NBA Ripple",pulse:"NBA Pulse",spotlight:"NBA Spotlight",mvp:"My MVP",mystery:"NBA Mystery"};
-/* la carte mystère ne révèle aucun résultat de la nuit ; toutes les autres, si */
-const sensible=i=>i.mod!="mystery";
-function ligne(i,cache){const N=i.N;
+/* tous les modules possibles sont calculés, puis les plus importants sont retenus : tous ne passent pas chaque nuit */
+const PLACE={5:4,15:9,30:99};
+function candidats(m,N,favT,tout){if(m<5||!N.length||!CAL)return[];const fin=N[N.length-1],out=[],tour=mod=>hache(mod+fin)%20,carte=(mod,sec,d,p)=>out.push({id:"mod-"+mod+"-"+N[0]+"_"+fin,type:"mod",mod,nuit:fin,N,sec,d,p,grp:NOMS[mod]});
+  const ca=sur(()=>resultatsAppels(N));if(ca)carte("callr",6+6*ca.length,ca,100);
+  const R=(sur(()=>ripple(N))||[]).sort((a,b)=>b.p+(favT(b.t)?15:0)-a.p-(favT(a.t)?15:0));if(R.length){const L=R.slice(0,FAITS[m]);carte("ripple",8+6*L.length,L,86)}
+  const mv=sur(()=>candidatsMVP(N)),hors=new Set((mv||[]).map(p=>p.n)),sp=sur(()=>spotlight(N,hors));if(sp){carte("spotlight",20,sp,84);hors.add(sp.n)}
+  if(mv)carte("mvp",35,mv,90);
+  if(m>=15){const c5=sur(()=>cinq(fin));if(c5){carte("cinq",35,c5,88);c5.forEach(p=>hors.add(p.n))}
+    const cl=sur(()=>appel(N,favT));if(cl)carte("call",25,cl,80);
+    const tp=sur(()=>tournant(N));if(tp)carte("turning",25,tp,58+Math.min(20,tp.rem));
+    const me=sur(()=>window.radarEvolution?radarEvolution(N[0]):[])||[];if(me.length){const L=me.slice(0,m==15?3:5);carte("mercato",8+7*L.length,L,55+L[0].p+tour("mercato")/2)}
+    const an=sur(()=>anomalie(N,hors));if(an){carte("anomaly",20,an,54+Math.min(12,3*an.z)+tour("anomaly")/2);hors.add(an.n)}
+    const P=sur(()=>pulse(N))||[];if(P.length>=2){const L=P.slice(0,m==15?3:5);carte("pulse",6+5*L.length,L,50+tour("pulse"))}
+    const y=sur(()=>mystere(fin));if(y)carte("mystery",30,y,52+tour("mystery"));
+    const iq=sur(()=>capsule(N));if(iq)carte("iq",35,iq,50+(iq.o?12:0)+tour("iq"))}
+  if(m>=30){const b=sur(()=>bourse(N,hors));if(b)carte("stock",10+8*b.length,b,40);
+    const h=sur(()=>recit(N,favT));if(h)carte("story",20,h,45);const t=sur(()=>machine(N));if(t)carte("time",20,t,42)}
+  if(tout)return out;const max=PLACE[m];return out.sort((a,b)=>b.p-a.p).slice(0,max)}
+const NOMS={callr:"NBA Call : ton résultat",call:"NBA Call",turning:"NBA Turning Point",anomaly:"NBA Anomaly",mercato:"Mercato Evolution",iq:"NBA IQ",stock:"NBA Stock Watch",story:"NBA Storyline",time:"NBA Time Machine",cinq:"Le cinq de la nuit",ripple:"NBA Ripple",pulse:"NBA Pulse",spotlight:"NBA Spotlight",mvp:"My MVP",mystery:"NBA Mystery"};
+/* ces cartes ne disent rien d'un résultat récent ; toutes les autres sont masquées par la Safe Zone */
+const NEUTRES=new Set(["mystery","iq","call","mercato"]),sensible=i=>!NEUTRES.has(i.mod);
+const LIGNES={callr:["🎯","Ta prédiction et le résultat",i=>pl(i.d.length,"match terminé","matchs terminés")],turning:["🔄","Le quart-temps qui a tout changé",i=>shortT(i.d.x.ext)+" – "+shortT(i.d.x.dom)],anomaly:["🧪","Le chiffre insolite",i=>i.d.n],stock:["💹","Qui monte, qui baisse",()=>"5 derniers matchs contre les 10 précédents"],story:["🧵","Le fil d’une saison",i=>shortT(i.d.t)],time:["🕰","Face à ses propres saisons",i=>i.d.n]};
+function ligne(i,cache){const N=i.N,z=LIGNES[i.mod];
+  if(z)return[z[0],z[1],cache?"Masqué, à révéler":z[2](i)];
+  if(i.mod=="call")return["🎯","Qui va gagner ?",shortT(i.d.x.ext)+" – "+shortT(i.d.x.dom)+" · "+(lire().calls[i.d.k]?"prédiction enregistrée":"à toi de choisir")];
+  if(i.mod=="iq")return["🧠",i.d.c.t,i.d.o?"En lien avec l’actu":"Comprendre le jeu en une minute"];
+  if(i.mod=="mercato")return["🔁","Ce qui a vraiment changé",pl(i.d.length,"dossier a bougé","dossiers ont bougé")];
   if(i.mod=="cinq")return["🖐","Le meilleur par poste",cache?"Masqué, à révéler":"Deux arrières, deux ailiers, un pivot"];
   if(i.mod=="ripple")return["🌊","Ce que ça change",cache?"Masqué, à révéler":pl(i.d.length,"conséquence constatée","conséquences constatées")];
   if(i.mod=="pulse")return["📈","La forme des équipes",cache?"Masqué, à révéler":"10 derniers matchs comparés aux 10 précédents"];
@@ -143,6 +231,23 @@ function corps(i,cache){const k=`<p class="cu-k">${NOMS[i.mod]}</p>`;
   if(cache)return k+`<h2>${ligne(i,true)[1]}</h2><p>Cette carte révèle des résultats. Ta Safe Zone la garde masquée tant que tu ne l’as pas demandée.</p><button type="button" class="cu-rev" data-cu="reveal" data-v="${esc(i.id)}">Afficher la carte</button>`;
   if(i.mod=="ripple")return k+`<h2>Ce que ça change</h2>${i.d.map(x=>`<div class="cu-perf" style="--a:${(COL[x.t]||["#ff5a1f"])[0]}">${ecu(x.t,40)}<div style="flex:1"><b>${esc(x.txt)}</b><p class="cu-s" style="margin:3px 0 0">${esc(x.fait)}</p></div></div>`).join("")}<p class="cu-s">Uniquement des faits constatés, calculés sur les scores de la saison. Aucune projection.</p>`;
   if(i.mod=="pulse")return k+`<h2>La forme des équipes</h2>${i.d.map(x=>`<div class="cu-perf" style="--a:${(COL[x.t]||["#ff5a1f"])[0]}">${ecu(x.t,40)}<div style="flex:1"><i class="cu-cat">${esc(x.titre)}</i><b>${esc(shortT(x.t))} : ${pl(x.v,"victoire","victoires")} sur 10</b><p class="cu-s" style="margin:3px 0 0">Écart moyen ${x.ec>0?"+":""}${fr(x.ec)} pts · avant : ${x.vp} sur 10</p></div></div>`).join("")}<p class="cu-s">10 derniers matchs de chaque équipe, comparés aux 10 précédents.</p>`;
+  if(i.mod=="callr"){const b=reussite(true);return k+`<h2>Ta prédiction et le résultat</h2>${i.d.map(y=>{const ok=y.g==y.c.choix;return`<div class="cu-perf" style="--a:${ok?"#3ddc84":"#ff5252"}">${ecu(y.g,40)}<div style="flex:1"><b>${esc(shortT(y.x.ext))} ${esc(y.x.sExt)} – ${esc(y.x.sDom)} ${esc(shortT(y.x.dom))}</b><p class="cu-s" style="margin:3px 0 0">Tu avais choisi les ${esc(shortT(y.c.choix))} : ${ok?"bien vu.":"manqué."}</p></div></div>`}).join("")}<p class="cu-lead">${pl(b.ok,"bonne prédiction","bonnes prédictions")} sur ${b.n}.</p>`}
+  if(i.mod=="call"){const c=lire().calls[i.d.k],x=i.d.x,L=[x.ext,x.dom],ferme=!c&&maintenantParis()>=i.d.t,T=nsOn()?null:saison(i.nuit);
+    return k+`<h2>Qui va gagner ?</h2><p class="cu-s">${esc(nightLabel(i.d.k.split("|")[0]))} · ${esc(x.h||x.heure||"")}, heure de Paris</p><div class="cum-duel">${L.map((t,n)=>{const b=i.d.B[n],f=T&&T[t]?T[t].slice(-5):[];return`<div class="cum-camp${c&&c.choix==t?" on":""}" style="--a:${(COL[t]||["#ff5a1f"])[0]}">${ecu(t,64)}<b>${esc(shortT(t))}</b><small>${n?"à domicile":"à l’extérieur"}</small>${b?`<p>${b.v} v. – ${b.d} d.</p>`:""}${f.length?`<span class="cum-forme" aria-label="5 derniers matchs : ${f.map(m=>m.v?"victoire":"défaite").join(", ")}">${f.map(m=>`<i class="${m.v?"v":"d"}">${m.v?"V":"D"}</i>`).join("")}</span>`:""}${c||ferme?"":`<button type="button" class="cu-gh" data-cum="appel" data-id="${esc(i.id)}" data-v="${esc(t)}">Je choisis</button>`}</div>`}).join("")}</div>
+      ${c?`<p class="cu-lead">C’est noté : les ${esc(shortT(c.choix))}.</p><p>Le résultat t’attendra dans ton prochain My Catch Up.</p>`:ferme?`<p class="cu-warn">Le match a commencé : les prédictions sont fermées.</p>`:`<p class="cu-s">Ta prédiction reste sur ton appareil. C’est pour le plaisir : ni argent, ni cote.</p>`}${nsOn()?`<p class="cu-s">Bilans avant les soirées masquées ; la forme récente est cachée par ta Safe Zone.</p>`:""}`}
+  if(i.mod=="turning"){const t=i.d,k0=t.q-1,max=Math.max(...t.M.map(Math.abs)),W=300/t.M.length,etat=m=>m>0?"+"+m:String(m),n=t.M.length;
+    return k+`<h2>Le quart-temps qui a tout changé</h2><p class="cu-s">${esc(shortT(t.x.ext))} ${esc(t.x.sExt)} – ${esc(t.x.sDom)} ${esc(shortT(t.x.dom))} · ${esc(nightLabel(t.d))}</p>
+      <p class="cu-lead">${t.M[k0]==0?"À égalité":"Menés de "+pl(-t.M[k0],"point","points")} après ${t.q>4?"la "+PER(k0,n):k0==3?"le temps réglementaire":"le "+PER(k0,n)}, les ${esc(shortT(t.win))} gagnent ${t.q>3&&n>4?"la "+PER(t.q,n):"le "+PER(t.q,n)} ${t.part[0]}-${t.part[1]} ${t.q==n-1?"et l’emportent":"et restent devant à chaque pause"}.</p>
+      <div class="cum-avap"><div><small>Avant</small><b>${t.S[k0][0]} – ${t.S[k0][1]}</b></div><span aria-hidden="true">→</span><div class="on"><small>Après</small><b>${t.S[t.q][0]} – ${t.S[t.q][1]}</b></div></div>
+      <svg class="cum-marge" viewBox="0 0 300 150" role="img" aria-label="Écart des ${esc(shortT(t.win))} à la fin de chaque période : ${t.M.map(etat).join(", ")}"><path d="M0 70H300" stroke="#ffffff40"/>${t.M.map((m,j)=>{const h=Math.max(2,Math.abs(m)/max*46);return`<rect x="${(j*W+W*.2).toFixed(1)}" y="${m>=0?70-h:70}" width="${(W*.6).toFixed(1)}" height="${h.toFixed(1)}" rx="3" fill="${j==t.q?"#ff5a1f":m>0?"#ff5a1f88":"#6b7079"}"/><text x="${j*W+W/2}" y="${m>=0?70-h-6:70+h+16}">${etat(m)}</text><text class="p" x="${j*W+W/2}" y="146">${j<4?"Q"+(j+1):"Prol."}</text>`}).join("")}</svg>
+      <p class="cu-s">Écart des ${esc(shortT(t.win))} à la fin de chaque période${t.rem&&t.ou!=k0?` ; ils ont compté jusqu’à ${t.rem} points de retard`:""}. On ne connaît pas le détail des actions entre deux pauses.</p>`}
+  if(i.mod=="anomaly"){const s=i.d;return k+`<div class="cum-tete">${photo(s.n,"cum-ph")}<div><h2>${esc(s.n)}</h2><p class="cu-s">${esc(shortT(s.eq))} · contre les ${esc(shortT(s.m.adv))}${i.N.length>1?" · "+esc(nightLabel(s.m.d)):""}</p></div></div>
+    <p class="cum-gros"><b>${s.v}</b> ${esc(s.nom)}</p><p class="cu-lead">D’habitude ${fr(s.h)}. Il n’avait jamais dépassé ${s.max} cette saison.</p><p>${esc(ligne_(s.m.j))}${s.min!=null&&s.hmin!=null?` en ${s.min} minutes (${Math.round(s.hmin)} en moyenne)`:""}.</p><p>${fiche(s.n)}</p><p class="cu-s">Comparé à ses ${s.base} matchs précédents connus cette saison.</p><p class="cu-s">${credit(s.n)}</p>`}
+  if(i.mod=="stock")return k+`<h2>Qui monte, qui baisse</h2>${i.d.map(p=>`<div class="cum-cand" style="--a:${p.e>0?"#3ddc84":"#ff5252"}">${photo(p.n,"cum-ph")}<div style="flex:1"><i class="cu-cat">${p.e>0?"▲ En hausse":"▼ En baisse"}</i><b>${esc(p.n)}</b> <span class="cu-s">${esc(shortT(p.eq))}</span><p class="cum-l">${fr(p.A.pts)} pts · ${fr(p.A.trb)} reb · ${fr(p.A.ast)} pd</p><p class="cu-s">Avant : ${fr(p.B.pts)} pts · ${fr(p.B.trb)} reb · ${fr(p.B.ast)} pd${Math.abs(p.A.min-p.B.min)>=3?` · temps de jeu ${Math.round(p.B.min)} → ${Math.round(p.A.min)} min`:""}</p>${fiche(p.n)}</div></div>`).join("")}<p class="cu-s">Moyennes de leurs 5 derniers matchs, comparées aux 10 précédents.</p><p class="cu-s">${i.d.map(p=>credit(p.n)).filter(Boolean).join(" · ")}</p>`;
+  if(i.mod=="story"){const s=i.d;return k+`<div class="cum-tete">${ecu(s.t,56)}<div><h2>La saison des ${esc(shortT(s.t))}</h2><p class="cu-s">${pl(s.v,"victoire","victoires")}, ${pl(s.d,"défaite","défaites")}</p></div></div><ol class="cum-fil">${s.E.map(e=>`<li class="${e.neuf?"neuf":""}"><small>${esc(jour(e.de&&e.de!=e.d?e.de:e.d))}${e.de&&e.de!=e.d?" au "+esc(jour(e.d)):""}</small><b>${esc(e.txt)}</b>${e.neuf?"<em>Nouveau</em>":""}</li>`).join("")}</ol><p class="cu-s">Séries d’au moins 4 matchs et écarts records, d’après tous les scores de la saison.</p>`}
+  if(i.mod=="time"){const s=i.d,mx=s.c[s.k],B=[s.c,...s.R];return k+`<div class="cum-tete">${photo(s.n,"cum-ph")}<div><h2>${esc(s.n)}</h2><p class="cu-s">${esc(shortT(s.eq))}</p></div></div><p class="cu-lead">${fr(s.c[s.k])} ${esc(s.nom)} par match : au-dessus de sa meilleure saison (${fr(s.R[0][s.k])} en ${dpAn(s.R[0].an)}).</p><div class="cum-barres">${B.map((x,n)=>`<div class="${n?"":"on"}"><span>${dpAn(x.an)}</span><i style="width:${Math.round(68*x[s.k]/mx)}%"></i><b>${fr(x[s.k])}</b></div>`).join("")}</div><p>${fiche(s.n)}</p><p class="cu-s">Saison en cours : ${s.c.gp} matchs seulement. Comparée à ses saisons d’au moins 30 matchs dans nos données (depuis ${dpAn(s.de)}).</p><p class="cu-s">${credit(s.n)}</p>`}
+  if(i.mod=="mercato")return k+`<h2>Ce qui a vraiment changé</h2>${i.d.map(e=>`<button type="button" class="cu-row" data-cu="read" data-v="${esc(e.aid)}" style="--a:${(COL[e.club]||["#ff5a1f"])[0]}"><span class="cu-ic">${ecu(e.club,28)||"🔁"}</span><span><i class="cu-cat">${esc(e.type)}</i><b>${esc(e.joueur)}</b><span class="cu-s">${esc(e.txt)} · ${esc(e.media)}</span></span></button>`).join("")}<p class="cu-s">Seulement les dossiers dont l’état a changé, comparés aux articles encore en ligne. Touche un dossier pour lire la source.</p>`;
+  if(i.mod=="iq"){const c=i.d.c,r=lire().iq[c.id],rep=r&&r.r!=null;return k+`<h2>${esc(c.t).replace(/ ([:?])/g,"\u00a0$1")}</h2>${c.x.map(t=>`<p>${esc(t)}</p>`).join("")}${i.d.o?`<p><button type="button" class="cu-gh" data-cu="read" data-v="${esc(i.d.o.id)}">Dans l’actu : lire l’article →</button></p>`:""}<p class="cu-lead">${esc(c.q)}</p>${c.r.map((t,n)=>`<button type="button" class="cum-rep${rep?n==c.b?" bon":n==r.r?" faux":"":""}" data-cum="iq" data-id="${esc(i.id)}" data-v="${n}"${rep?" disabled":""}>${esc(t)}</button>`).join("")}${rep?`<p>${r.r==c.b?"<b>Exact.</b> ":"<b>Pas tout à fait.</b> "}${esc(c.e)}</p>`:""}${c.s?`<p class="cu-s">Pour aller plus loin : <a href="${esc(c.s[1])}" target="_blank" rel="noopener">${esc(c.s[0])}</a></p>`:""}`}
   if(i.mod=="cinq")return k+`<h2>Le meilleur par poste</h2><p class="cu-s">${esc(nightLabel(i.nuit))}</p>${terrain(i.d)}<p class="cu-s">Touche un joueur pour ouvrir sa fiche.</p><p class="cu-s">${FORMULE}</p><p class="cu-s">${i.d.map(p=>credit(p.n)).filter(Boolean).join(" · ")}</p>`;
   if(i.mod=="spotlight"){const s=i.d,j=s.m.j,L=[["Points",j.pts,s.h.pts],["Rebonds",j.trb,s.h.trb],["Passes",j.ast,s.h.ast],["Interceptions",j.stl,s.h.stl],["Contres",j.blk,s.h.blk],["Minutes",j.mp?Math.round(+String(j.mp).split(":")[0]):null,s.h.min]].filter(([,v,h])=>nb(v)!=null&&h!=null),t=tirs(j);
     return k+`<div class="cum-tete">${photo(s.n,"cum-ph")}<div><h2>${esc(s.n)}</h2><p class="cu-s">${esc(shortT(s.eq))} · ${s.m.gagne?"victoire":"défaite"} contre les ${esc(shortT(s.m.adv))}${i.N.length>1?" · "+esc(nightLabel(s.m.d)):""}</p></div></div><div class="cu-card cum-cmp"><div class="cu-st"><small>Ce match</small><span></span><small>D’habitude</small></div>${L.map(([n,v,h])=>`<div class="cu-st"><b>${v}</b><span>${n}</span><b>${fr(h)}</b></div>`).join("")}</div>${t==null?"":`<p>Efficacité au tir : <b>${Math.round(t)} %</b>.</p>`}<p>${fiche(s.n)}</p><p class="cu-s">« D’habitude » : moyenne de ses ${s.base} matchs précédents connus.</p><p class="cu-s">${credit(s.n)}</p>`}
@@ -153,22 +258,30 @@ function corps(i,cache){const k=`<p class="cu-k">${NOMS[i.mod]}</p>`;
   return k+`<h2>Qui est ce joueur ?</h2><ol class="cum-ind">${indices.slice(0,vus).map(t=>`<li>${esc(t)}</li>`).join("")}</ol>${!r&&vus<indices.length?`<p><button type="button" class="cu-t" data-cum="indice" data-id="${esc(i.id)}">Un indice de plus</button></p>`:""}
     ${choix.map(n=>`<button type="button" class="cum-rep${r?n==p.n?" bon":n==r.choix?" faux":"":""}" data-cum="repond" data-id="${esc(i.id)}" data-v="${esc(n)}"${r?" disabled":""}>${esc(n)}</button>`).join("")}
     ${r?`<p class="cu-lead">${r.bon?"Bien vu !":"Raté."} C’était ${esc(p.n)}, des ${esc(shortT(p.eq))}.</p><p>${fiche(p.n)}</p>`:""}`}
+const jour=d=>new Date(d+"T12:00").toLocaleDateString("fr-FR",{day:"numeric",month:"short"});
 const VUS={};let EST=new Set();
+/* une carte passée avec « Vu, suivant » : la capsule est découverte, le résultat d'une prédiction est connu */
+function vu(i){const e=lire();if(i.mod=="iq"){const c=i.d.c.id;if(!e.iq[c]||e.iq[c].d!=i.nuit){e.iq[c]=Object.assign({},e.iq[c],{d:i.nuit});ecrire(e)}}else if(i.mod=="callr"){i.d.forEach(y=>{if(e.calls[y.k]&&!e.calls[y.k].vu)e.calls[y.k].vu=i.nuit});ecrire(e)}}
 /* ce que le joueur a fait pendant ce programme, pour le bilan */
 function bilan(prog){const e=lire(),L=[];
   for(const i of prog){if(i.type!="mod")continue;
     if(i.mod=="mvp"){const v=e.votes[cleVote(i.N)];if(v)L.push("Ton MVP : "+v.choix)}
-    if(i.mod=="mystery"){const r=e.mystere[i.nuit];if(r)L.push("NBA Mystery : "+(r.bon?"trouvé":"manqué"))}}
+    if(i.mod=="mystery"){const r=e.mystere[i.nuit];if(r)L.push("NBA Mystery : "+(r.bon?"trouvé":"manqué"))}
+    if(i.mod=="call"){const c=e.calls[i.d.k];if(c)L.push("Ta prédiction : "+shortT(c.choix)+" ("+shortT(i.d.x.ext)+" – "+shortT(i.d.x.dom)+")")}
+    if(i.mod=="iq"&&e.iq[i.d.c.id])L.push("Capsule découverte : "+i.d.c.t)}
   return L.length?`<h3>Tes choix</h3><ul class="cu-ess">${L.map(t=>`<li>${esc(t)}</li>`).join("")}</ul>`:""}
 /* l'historique des votes, dans Mon NBA ; un vote ne nomme que des joueurs choisis par le lecteur */
-function historique(){const V=lire().votes,K=Object.keys(V).sort().reverse().slice(0,10);
-  return K.length?`<div class="wrap cum-hist"><h3>Tes MVP</h3><ul>${K.map(k=>{const[a,b]=k.split("_");return`<li><span>${esc(a==b?nightLabel(a):"Du "+nightLabel(a).replace(/^Nuit du /,"")+" au "+nightLabel(b).replace(/^Nuit du /,""))}</span><b>${esc(V[k].choix)}</b></li>`}).join("")}</ul></div>`:""}
+function historique(){const e=lire(),V=e.votes,K=Object.keys(V).sort().reverse().slice(0,10),b=reussite(false),at=Object.keys(e.calls).filter(k=>!resolu(k)&&matchDe(k)).length,cap=Object.keys(e.iq).length,my=Object.values(e.mystere);
+  const L=[b.n||at?["NBA Call",(b.n?pl(b.ok,"bonne prédiction","bonnes prédictions")+" sur "+b.n:"")+(b.n&&at?" · ":"")+(at?at+" en attente":"")]:0,my.length?["NBA Mystery",pl(my.filter(r=>r.bon).length,"joueur trouvé","joueurs trouvés")+" sur "+my.length]:0,cap&&typeof IQ!="undefined"?["NBA IQ",pl(Math.min(cap,IQ.length),"capsule découverte","capsules découvertes")+" sur "+IQ.length]:0].filter(Boolean);
+  return(L.length?`<div class="wrap cum-hist"><h3>Tes jeux</h3><ul>${L.map(([n,t])=>`<li><span>${n}</span><b>${esc(t)}</b></li>`).join("")}</ul></div>`:"")+(K.length?`<div class="wrap cum-hist"><h3>Tes MVP</h3><ul>${K.map(k=>{const[a,b]=k.split("_");return`<li><span>${esc(a==b?nightLabel(a):"Du "+nightLabel(a).replace(/^Nuit du /,"")+" au "+nightLabel(b).replace(/^Nuit du /,""))}</span><b>${esc(V[k].choix)}</b></li>`}).join("")}</ul></div>`:"")}
 
 document.addEventListener("click",ev=>{const b=ev.target.closest&&ev.target.closest("[data-cum]");if(!b)return;const a=b.dataset.cum,i=window.cuCarte&&cuCarte(b.dataset.id);if(!i)return;const e=lire();
   if(a=="vote"){if(!e.votes[cleVote(i.N)]){e.votes[cleVote(i.N)]={choix:b.dataset.v,algo:i.d[0].n};ecrire(e);cuPing("mvp-vote")}}
   else if(a=="indice")VUS[i.id]=(VUS[i.id]||1)+1;
   else if(a=="repond"){if(!e.mystere[i.nuit]){e.mystere[i.nuit]={choix:b.dataset.v,bon:b.dataset.v==i.d.p.n};ecrire(e);cuPing("mystere-reponse")}}
+  else if(a=="appel"){if(!e.calls[i.d.k]&&maintenantParis()<i.d.t){e.calls[i.d.k]={choix:b.dataset.v,t:i.d.t,nuit:i.nuit};ecrire(e);cuPing("call-prediction")}}
+  else if(a=="iq"){const c=i.d.c.id;if(!e.iq[c]||e.iq[c].r==null){e.iq[c]={d:i.nuit,r:+b.dataset.v};ecrire(e);cuPing("iq-reponse")}}
   cuRedessine()});
 
-window.CUM={candidats(m,N,favT){EST=new Set(((J.classement||{}).est||[]).map(t=>t.equipe));return candidats(m,N,favT)},ligne,corps,sensible,bilan,historique,NOMS};
+window.CUM={vu,candidats(m,N,favT,tout){EST=new Set(((J.classement||{}).est||[]).map(t=>t.equipe));return candidats(m,N,favT,tout)},ligne,corps,sensible,bilan,historique,NOMS};
 })();
