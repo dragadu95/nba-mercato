@@ -16,6 +16,7 @@ import os
 import re
 import sys
 import time
+import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -25,6 +26,8 @@ OUT = "videos/recentes.json"
 ARCHIVE = "videos/archive.json"  # vidéos gardées 8 jours : My Catch Up remonte jusqu'à une semaine
 CALENDRIER = "stats/calendrier.json"
 JOURS_ARCHIVE = 8
+JOURS_SHOWTIME = 30  # NBA Showtime : les vidéos qui ne sont pas un résumé de match restent disponibles plus longtemps
+CATALOGUE_JOUEURS = "daily/joueurs.json"
 RECONTROLE_H = 5   # l'oEmbed d'une vidéo est refait au plus tôt après ce délai
 PERIME_H = 48      # sans confirmation depuis ce délai (YouTube muet), la vidéo est retirée
 UA = "Mozilla/5.0 (compatible; NBA-Mercato-videos/1.0; +https://github.com/dragadu95/nba-mercato)"
@@ -135,6 +138,80 @@ def match_de(v, jours):
     return f"{C[0][0].isoformat()}|{C[0][1]['dom']}" if len(C) == 1 else None
 
 
+# ---- NBA Showtime : de quoi parle la vidéo, d'après son titre seul. Au moindre doute, rien n'est associé. ----
+HORS_SUJET = re.compile(r"\bwnba\b|g[- ]league|summer league|\b2k\d*\b|fantasy|\bbet(s|ting)?\b|\bodds\b|parlay|\bparis sportifs\b|for kids|arrest|police|lawsuit|\bcharged\b|tribunal|justice|trailer|preview|avant[- ]match", re.I)
+ANCIEN = re.compile(r"classic|throwback|on this day|all[- ]time|\bcareer (?:best|highlights|plays)|\bbest of (?:his )?career|anniversary|flashback|rétro|\barchives?\b|en carrière", re.I)
+CATEGORIES = [("top10", r"\btop[ -]?\d+\b"), ("dunks", r"\bdunks?\b"),
+              ("interview", r"interview|post[- ]?game|press conference|presser|mic'?d up|walk[- ]?off|conférence de presse|\bentretien\b"),
+              ("docu", r"documentary|documentaire|mini[- ]movie|all[- ]access|untold|\bstory of\b|behind the scenes|coulisses"),
+              ("debat", r"débat|\bdebate\b|analy[sz]|décryptage|breakdown|podcast|clutch hour|\btactique"),
+              ("emission", r"prime time[- ]?out|frenchies night|\bémission\b|\bshow\b"),
+              ("perf", r"\b\d+[ -]?(?:pts?|points?|reb(?:ounds?)?|ast|assists?|threes|blocks?|steals?)\b|triple[- ]double|career[- ]high|full highlights|\bdrops\b|\berupts\b|performance"),
+              ("actions", r"highlights|best plays|plays of|meilleures? actions?|\bbest\b|\bassists?\b|\bblocks?\b|\bdimes\b|crossover|handles")]
+PROFILS = {"dunker": r"\bdunks?\b|poster", "shooter": r"3[- ]?point|\bthrees?\b|from deep|3pt|à trois points|buzzer[- ]beaters?",
+           "passeur": r"\bassists?\b|\bdimes?\b|passes? décisives?", "defenseur": r"\bblocks?\b|\bsteals?\b|defen[sc]|\bcontres\b|interceptions?",
+           "dribbleur": r"handles|crossover|ankle|dribble", "rookie": r"rookie", "explosion": r"career[- ]high|record en carrière"}
+SURNOMS = {"wemby": "Victor Wembanyama", "wembanyama": "Victor Wembanyama", "giannis": "Giannis Antetokounmpo", "lebron": "LeBron James", "sga": "Shai Gilgeous-Alexander"}
+
+
+def plat(t):
+    t = unicodedata.normalize("NFD", str(t or "")).encode("ascii", "ignore").decode().lower()
+    return " " + " ".join(re.findall(r"[a-z0-9]+", re.sub(r"['.’]", "", t))) + " "
+
+
+def catalogue_joueurs():
+    """{nom sans accents ni suffixe: nom affiché}. Un nom porté par deux joueurs est écarté."""
+    N, doubles = {}, set()
+    for j in lire_json(CATALOGUE_JOUEURS, {}).get("joueurs", []):
+        k = re.sub(r" (jr|sr|ii|iii|iv) $", " ", plat(j.get("nom")))
+        if len(k.split()) < 2:
+            continue
+        if k in N and N[k] != j["nom"]:
+            doubles.add(k)
+        N[k] = j["nom"]
+    return {k: v for k, v in N.items() if k not in doubles}
+
+
+def joueurs_de(titre, noms):
+    """Joueurs nommés en toutes lettres (ou par un surnom sans ambiguïté). Au-delà de trois, c'est une compilation."""
+    t = plat(titre)
+    L = [n for k, n in noms.items() if k in t]
+    L += [n for s, n in SURNOMS.items() if f" {s} " in t and n in noms.values()]
+    L = list(dict.fromkeys(L))
+    return L if len(L) <= 3 else []
+
+
+def classer(v, noms):
+    """Champs NBA Showtime d'une vidéo, ou {} si le titre ne dit pas clairement que c'est un contenu NBA d'un type connu."""
+    titre, chaine = v.get("titre") or "", v.get("chaine") or ""
+    j = joueurs_de(titre, noms)
+    basket = chaine.startswith("NBA") or "🏀" in titre or re.search(r"\bNBA\b", titre, re.I) or equipes(titre) or j
+    if not basket or HORS_SUJET.search(titre):
+        return {}
+    cat = next((c for c, motif in CATEGORIES if re.search(motif, titre, re.I)), None)
+    if not cat:
+        return {}
+    out = {"cat": cat, "joueurs": j, "langue": "fr" if chaine == "Prime Video Sport France" else "en",
+           "profils": [p for p, motif in PROFILS.items() if re.search(motif, titre, re.I)]}
+    d = date_anglaise(titre) or date_francaise(titre)
+    if d:
+        out["evenement"] = d.isoformat()
+    if ANCIEN.search(titre) or re.search(r"\b(19|20[01])\d\b|\b202[0-5]\b", titre):
+        out["ancien"] = True
+    return out
+
+
+MOIS_FR = ("janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre")
+
+
+def date_francaise(titre):
+    m = re.search(r"\b(\d{1,2})(?:er)?\s+(" + "|".join(MOIS_FR) + r")\s+(\d{4})\b", titre, re.I)
+    try:
+        return dt.date(int(m.group(3)), MOIS_FR.index(m.group(2).lower()) + 1, int(m.group(1))) if m else None
+    except ValueError:
+        return None
+
+
 def duree(iso):
     m = re.fullmatch(r"P(?:(\d+)D)?T?(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", iso or "")
     j, h, mn, sec = (int(g or 0) for g in m.groups()) if m else (0, 0, 0, 0)
@@ -192,10 +269,11 @@ def heures(iso, maintenant):
         return 1e9
 
 
-def trier(candidates, anciennes, jours, cle="", oembed=None, api=None, maintenant=None):
+def trier(candidates, anciennes, jours, cle="", oembed=None, api=None, maintenant=None, noms=None):
     """Le cœur : ce qui est affichable, et pourquoi le reste ne l'est pas. Aucune vidéo n'entre sans contrôle réussi."""
     oembed, now = oembed or lisible, maintenant or dt.datetime.now(dt.timezone.utc)
     limite, refus = (now - dt.timedelta(days=JOURS_ARCHIVE)).strftime("%Y-%m-%d"), []
+    longue, noms = (now - dt.timedelta(days=JOURS_SHOWTIME)).strftime("%Y-%m-%d"), catalogue_joueurs() if noms is None else noms
     P = {v["youtubeId"]: dict(v) for v in anciennes if isinstance(v, dict) and v.get("youtubeId")}
     for v in candidates:
         garde = {k: P.get(v["youtubeId"], {})[k] for k in ("lecture", "verifie", "duree", "controle", "match") if k in P.get(v["youtubeId"], {})}
@@ -203,15 +281,21 @@ def trier(candidates, anciennes, jours, cle="", oembed=None, api=None, maintenan
     L = []
     for v in P.values():
         c = PAR_NOM.get(v.get("chaine"))
-        if not c or (v.get("publie") or "")[:10] < limite:
+        if not c or (v.get("publie") or "")[:10] < longue:
             continue
         m = match_de(v, jours)
         if m:
             v["match"] = m
         elif jours:
             v.pop("match", None)
-        if c.get("api") and not v.get("match"):
-            refus.append((v, "pas le résumé d'un match identifié"))
+        for k in ("cat", "joueurs", "langue", "profils", "evenement", "ancien"):
+            v.pop(k, None)
+        if not v.get("match"):
+            v.update(classer(v, noms))
+        if c.get("api") and not v.get("match") and not (c["nom"] == "NBA" and v.get("cat")):
+            refus.append((v, "ni résumé d'un match identifié, ni contenu NBA Showtime reconnu"))
+            continue
+        if (v.get("publie") or "")[:10] < limite and not v.get("cat"):
             continue
         L.append(v)
     R, out = controle_api(L, cle, api), []
@@ -220,7 +304,8 @@ def trier(candidates, anciennes, jours, cle="", oembed=None, api=None, maintenan
         if a and not a[0]:
             refus.append((v, a[2]))
             continue
-        if v.get("lecture") is not True or heures(v.get("controle"), now) >= RECONTROLE_H:
+        ancienne = (v.get("publie") or "")[:10] < limite
+        if v.get("lecture") is not True or heures(v.get("controle"), now) >= (24 if ancienne else RECONTROLE_H):
             o = oembed(v)
         else:
             o = True
@@ -298,7 +383,7 @@ def main(diagnostic=False):
     jours = lire_json(CALENDRIER, {}).get("jours", {})
     garde, refus = trier(videos + nouvelles, lire_json(ARCHIVE, {}).get("videos", []), jours, cle)
     maj, attente = now.strftime("%Y-%m-%dT%H:%MZ"), [c["nom"] for c in CHAINES if c.get("api") and not cle]
-    for v, motif in refus:
+    for v, motif in refus[:80]:
         print(f"  exclue [{v['chaine']}] {v['titre'][:90]!r} : {motif}")
     if diagnostic:
         print("\nDIAGNOSTIC, rien n'est écrit. Résumés reconnus :")
@@ -310,6 +395,10 @@ def main(diagnostic=False):
     print(f"clé API : {'oui' if cle else 'non'} ; lues : {lues} ; en attente de la clé : {attente} ; erreurs : {erreurs}")
     print(f"archive : {len(garde)} vidéos {par}, dont {sum('match' in v for v in garde)} résumés de match")
     if diagnostic:
+        print("\nNBA Showtime :")
+        for v in garde:
+            if v.get("cat"):
+                print(f"  {v['cat']:9} {v.get('duree', 0):>4}s {v.get('joueurs')} {v.get('profils')} [{v['chaine'][:5]}] {v['titre'][:80]!r}")
         return 0
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:

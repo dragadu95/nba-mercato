@@ -8,10 +8,9 @@ on:
       - scripts/videos.py
       - .github/workflows/videos.yml
   schedule:
-    # la nuit, les résumés tombent toutes les heures et un flux ne montre que 15 vidéos
+    # un flux ne montre que 15 vidéos et la chaîne NBA publie beaucoup : passage toutes les deux heures, plus souvent la nuit
     - cron: "20 2-8 * * *"
-    - cron: "20 11 * * *"
-    - cron: "20 21 * * *"
+    - cron: "20 10-22/2 * * *"
   workflow_dispatch:
     inputs:
       diagnostic:

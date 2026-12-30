@@ -21,6 +21,7 @@ Règles : une rubrique n'est appelée par le socle qu'à travers `sur(...)` ; ri
 | `programme.js` | Programme du soir |
 | `accueil.js` | Accueil et vidéos |
 | `a-revoir.js` | À revoir |
+| `showtime.js` | NBA Showtime : sélection et carte vidéo (`stZone` place un emplacement dans une page) |
 | `fil.js` | Le fil |
 | `stats.js` | Stats : classement, leaders, progression |
 | `watch.js` | NBA Watch |

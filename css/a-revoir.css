@@ -22,3 +22,15 @@
 .rc.cls button{font:800 20px/1.05 var(--cond);text-transform:uppercase;color:var(--otxt);background:none;border:0;min-height:44px}
 body:not(.norev) #nrow .game:not(.live){display:none}
 body:not(.norev) #nrow:not(:has(.game.live,.game.soon)){display:none}
+/* ---- NBA Showtime ---- */
+.st{margin:14px 0}.st-h{font:800 20px/1.1 var(--cond);text-transform:uppercase;margin:0 0 10px;padding-left:10px;border-left:4px solid var(--o)}
+.st-c{display:grid;grid-template-columns:minmax(0,112px) minmax(0,1fr);gap:12px;align-items:start;margin:0 0 14px}
+.st-c.st-1{grid-template-columns:minmax(0,1fr);gap:8px}
+.st-img{position:relative;display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:12px;background:#16171a center/cover;cursor:pointer;padding:0}
+.st-img i{position:absolute;inset:0;margin:auto;width:34px;height:34px;border-radius:99px;background:var(--o);color:#111;font:normal 13px/34px var(--sans,sans-serif)}
+.st-1 .st-img i{width:54px;height:54px;line-height:54px;font-size:18px}
+.st-img span{position:absolute;right:6px;bottom:6px;background:#000c;color:#fff;border-radius:6px;padding:2px 6px;font:700 11px var(--sans,sans-serif)}
+.st-v iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:12px}
+.st-c:has(iframe){grid-template-columns:minmax(0,1fr)}
+.st-t{display:flex;flex-direction:column;gap:3px;min-width:0}.st-t b{font-size:15px;line-height:1.25}.st-t small{font-size:12px;color:var(--mut)}.st-t small a{color:inherit}.st-t em{font-style:normal;font-weight:800;color:var(--otxt)}
+#vVideos .st-tabs{margin:12px 0}#stPage{display:none}#vVideos.st-on #stPage{display:block}#vVideos.st-on .wrap>:not(.st-tabs):not(#stPage){display:none}
