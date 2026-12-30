@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30T13:13Z",
+ "maj": "2026-12-30T18:33Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -7,6 +7,56 @@
  },
  "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "W26im5oCDN8",
+   "titre": "Un moment totalement lunaire devenu culte en NBA avec LeBron James et LANCE STEPHENSON ! 💨",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-30T18:05:31+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=W26im5oCDN8"
+  },
+  {
+   "youtubeId": "1EEvlZhxd4k",
+   "titre": "Après Anthony Davis, qui sera le prochain ?",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-30T17:13:15+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=1EEvlZhxd4k"
+  },
+  {
+   "youtubeId": "Kg5lZX2tLXA",
+   "titre": "🥹👑 QUELLES ÉMOTIONS QUAND ON SE REMÉMORE TOUTE LA CARRIÈRE DE LEBRON JAMES…",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-30T15:26:37+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=Kg5lZX2tLXA"
+  },
+  {
+   "youtubeId": "4atvGjEFVEE",
+   "titre": "👽 Victor Wembanyama égale un record historique des San Antonio Spurs ! 🇫🇷🔥",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-30T13:57:38+00:00",
+   "equipes": [
+    "San Antonio Spurs"
+   ],
+   "url": "https://www.youtube.com/watch?v=4atvGjEFVEE"
+  },
+  {
+   "youtubeId": "lhawlLKgtg4",
+   "titre": "REPLAY - NBA Extra (30/12) : COOPER FLAGG et LUKA DONCIC MONSTRUEUX !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-30T13:44:04+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=lhawlLKgtg4"
+  },
+  {
+   "youtubeId": "E4JyN4D3EuU",
+   "titre": "Anthony Davis TRADÉ à Golden State contre Draymond Green ! On debrief ce TRADE HISTORIQUE !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-30T13:19:45+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=E4JyN4D3EuU"
+  },
   {
    "youtubeId": "CTvsaOd_TM0",
    "titre": "🇫🇷🏀 FRENCHIES NIGHT : les Français à l’honneur en NBA ⎜ Le 30 décembre 2026",
@@ -221,60 +271,6 @@
    "publie": "2026-12-27T23:50:21+00:00",
    "equipes": [],
    "url": "https://www.youtube.com/watch?v=EKbikqgnbBM"
-  },
-  {
-   "youtubeId": "gLZmqhcLfgg",
-   "titre": "🏀 ROCKETS vs THUNDER ⎜ LE RÉSUMÉ COMPLET ⎜ Le 28 décembre 2026",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-27T23:21:32+00:00",
-   "equipes": [
-    "Houston Rockets",
-    "Oklahoma City Thunder"
-   ],
-   "url": "https://www.youtube.com/watch?v=gLZmqhcLfgg"
-  },
-  {
-   "youtubeId": "HJ27hBgCpsA",
-   "titre": "🇹🇷🔥 ALPEREN ŞENGÜN BRILLE, MAIS ADAY MARA NE SE LAISSE PAS IMPRESSIONNER !",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-27T23:02:25+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=HJ27hBgCpsA"
-  },
-  {
-   "youtubeId": "XzkVPs9xWBA",
-   "titre": "🤯🎯 MAIS C'EST QUOI CE TIR À 3 POINTS ?!",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-27T22:40:29+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=XzkVPs9xWBA"
-  },
-  {
-   "youtubeId": "LakDz2EWRxo",
-   "titre": "Sa LONGÉVITÉ, son statut de DOYEN , l'intégration de LAMELO BALL…RUDY GOBERT se confie !",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-27T17:00:38+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=LakDz2EWRxo"
-  },
-  {
-   "youtubeId": "ERo9Vi9Xi6Q",
-   "titre": "REPLAY - NBA Extra (24/12) : Cooper FLAGG dans l’histoire, des RECORDS impressionnants !",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-27T14:27:22+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=ERo9Vi9Xi6Q"
-  },
-  {
-   "youtubeId": "l-ba5kZmlus",
-   "titre": "Résumé : HORNETS @ HAWKS, Charlotte veut confirmer sa grande forme !",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-27T07:21:03+00:00",
-   "equipes": [
-    "Atlanta Hawks",
-    "Charlotte Hornets"
-   ],
-   "url": "https://www.youtube.com/watch?v=l-ba5kZmlus"
   }
  ]
 }
