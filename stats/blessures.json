@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30T16:10",
+ "maj": "2026-12-30T18:22",
  "source": "BALLDONTLIE",
  "joueurs": {
   "Henri Veesaar": {
@@ -1980,8 +1980,8 @@
   },
   "Kris Murray": {
    "equipe": "Memphis Grizzlies",
-   "etat": "absent",
-   "statut": "Out",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
    "retour": "2027-01-03",
    "historique": [
     {
@@ -2012,6 +2012,11 @@
     {
      "vu": "2026-12-30",
      "statut": "Out",
+     "retour": "2027-01-03"
+    },
+    {
+     "vu": "2026-12-30",
+     "statut": "Day-To-Day",
      "retour": "2027-01-03"
     }
    ],
@@ -2160,26 +2165,36 @@
    "equipe": "Detroit Pistons",
    "etat": "absent",
    "statut": "Out",
-   "retour": "",
+   "retour": "2026-12-31",
    "historique": [
     {
      "vu": "2026-12-29",
      "statut": "Out",
      "retour": ""
+    },
+    {
+     "vu": "2026-12-30",
+     "statut": "Out",
+     "retour": "2026-12-31"
     }
    ],
-   "depuis": "2026-12-29"
+   "depuis": "2026-12-30"
   },
   "Saddiq Bey": {
    "equipe": "New Orleans Pelicans",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "2026-12-30",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2026-12-31",
    "historique": [
     {
      "vu": "2026-12-30",
      "statut": "Questionable",
      "retour": "2026-12-30"
+    },
+    {
+     "vu": "2026-12-30",
+     "statut": "Out",
+     "retour": "2026-12-31"
     }
    ],
    "depuis": "2026-12-30"
@@ -2282,20 +2297,6 @@
    ],
    "depuis": "2026-12-30"
   },
-  "Landry Shamet": {
-   "equipe": "New York Knicks",
-   "etat": "incertain",
-   "statut": "Probable",
-   "retour": "2026-12-30",
-   "historique": [
-    {
-     "vu": "2026-12-30",
-     "statut": "Probable",
-     "retour": "2026-12-30"
-    }
-   ],
-   "depuis": "2026-12-30"
-  },
   "Jonas Aidoo": {
    "equipe": "Utah Jazz",
    "etat": "absent",
@@ -2386,6 +2387,90 @@
      "vu": "2026-12-30",
      "statut": "Day-To-Day",
      "retour": "2026-12-31"
+    }
+   ],
+   "depuis": "2026-12-30"
+  },
+  "Cooper Flagg": {
+   "equipe": "Dallas Mavericks",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
+   "retour": "2027-01-01",
+   "historique": [
+    {
+     "vu": "2026-12-30",
+     "statut": "Day-To-Day",
+     "retour": "2027-01-01"
+    }
+   ],
+   "depuis": "2026-12-30"
+  },
+  "Chris Youngblood": {
+   "equipe": "Portland Trail Blazers",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
+   "retour": "2026-12-31",
+   "historique": [
+    {
+     "vu": "2026-12-30",
+     "statut": "Day-To-Day",
+     "retour": "2026-12-31"
+    }
+   ],
+   "depuis": "2026-12-30"
+  },
+  "Michael Porter Jr.": {
+   "equipe": "New Orleans Pelicans",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "2026-12-30",
+   "historique": [
+    {
+     "vu": "2026-12-30",
+     "statut": "Questionable",
+     "retour": "2026-12-30"
+    }
+   ],
+   "depuis": "2026-12-30"
+  },
+  "Julian Phillips": {
+   "equipe": "Houston Rockets",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
+   "retour": "2027-01-02",
+   "historique": [
+    {
+     "vu": "2026-12-30",
+     "statut": "Day-To-Day",
+     "retour": "2027-01-02"
+    }
+   ],
+   "depuis": "2026-12-30"
+  },
+  "Tyreke Key": {
+   "equipe": "Toronto Raptors",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-30",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-30"
+  },
+  "Malachi Smith": {
+   "equipe": "Toronto Raptors",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-30",
+     "statut": "Out",
+     "retour": ""
     }
    ],
    "depuis": "2026-12-30"
@@ -2855,21 +2940,6 @@
     }
    ],
    "depuis": "2026-12-28",
-   "sorti": "2026-12-29"
-  },
-  "Tyreke Key": {
-   "equipe": "Toronto Raptors",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-27",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-27",
    "sorti": "2026-12-29"
   },
   "Chris Cenac Jr.": {
@@ -3892,37 +3962,7 @@
    "depuis": "2026-12-30",
    "sorti": "2026-12-30"
   },
-  "Chris Youngblood": {
-   "equipe": "Portland Trail Blazers",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-29",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-29",
-   "sorti": "2026-12-30"
-  },
   "Quadir Copeland": {
-   "equipe": "Houston Rockets",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-29",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-29",
-   "sorti": "2026-12-30"
-  },
-  "Julian Phillips": {
    "equipe": "Houston Rockets",
    "etat": "absent",
    "statut": "Out",
@@ -3997,6 +4037,21 @@
      "vu": "2026-12-30",
      "statut": "Out",
      "retour": ""
+    }
+   ],
+   "depuis": "2026-12-30",
+   "sorti": "2026-12-30"
+  },
+  "Landry Shamet": {
+   "equipe": "New York Knicks",
+   "etat": "incertain",
+   "statut": "Probable",
+   "retour": "2026-12-30",
+   "historique": [
+    {
+     "vu": "2026-12-30",
+     "statut": "Probable",
+     "retour": "2026-12-30"
     }
    ],
    "depuis": "2026-12-30",
