@@ -3063,6 +3063,7 @@ async def showtime(nav):
         r = await s.pg.evaluate("""()=>{document.querySelector('#stPage [data-rpe="ttttttttttt"]').click();const f=document.querySelector("#stPage iframe");
             const ouvert=!!f&&f.src.includes("ttttttttttt");if(!ouvert)return{ouvert,texte:"DBG "+(document.querySelector("#stPage [data-rpe]").outerHTML)+" "+location.hash};if(f)vFail("ttttttttttt",150,f);return{ouvert,texte:document.getElementById("stPage").textContent}}""")
         vu(r["ouvert"], "lecteur non ouvert au toucher")
+        vu(await s.pg.evaluate("()=>{const vus=[],f=window.cuPing;window.cuPing=n=>vus.push(n);const b=document.querySelector('#stPage .st-img');if(b)b.click();window.cuPing=f;return vus}") == ["showtime-lecture"], "lecture non comptée")
         vu("code 150" in r["texte"], f"refus non expliqué : {r['texte'][:200]}")
         r = await zone(s, "opt", {"m": 5, "n": [], "top": 1})
         vu(r["ids"] == [], f"vidéo refusée encore proposée : {r}")

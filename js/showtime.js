@@ -73,4 +73,6 @@ function stOnglet(s){SHW.filtre=s?"st":"";const v=$("vVideos");if(!v)return;v.cl
 document.addEventListener("click",e=>{const t=e.target.closest&&e.target.closest("[data-sto],[data-stp],[data-stg]");if(!t)return;
   if(t.dataset.sto!=null)return stOnglet(t.dataset.sto=="st");
   const z=t.closest("[data-shw]");if(t.dataset.stp){SHW.periode=t.dataset.stp}else z.dataset.g=t.dataset.stg;stRemplir(z)});
+/* compteur anonyme de lectures (Umami, sans cookie) : « cu/showtime-lecture » */
+document.addEventListener("click",e=>{if(e.target.closest&&e.target.closest(".st-img")&&window.cuPing)cuPing("showtime-lecture")});
 $("nsp")&&$("nsp").addEventListener("click",()=>setTimeout(stTout,0));
