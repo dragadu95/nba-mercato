@@ -1,12 +1,21 @@
 {
- "maj": "2026-12-30T18:33Z",
+ "maj": "2026-12-30T19:51Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
   "NBA Extra - beIN SPORTS France": "UCcMGbm0EYWh1SZZ8MsM75tw"
  },
  "erreurs": [],
+ "attente": [],
  "videos": [
+  {
+   "youtubeId": "qypYlVrGzK4",
+   "titre": "DeRozan, le bon coup à faire avant les Playoffs ?",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-30T19:01:21+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=qypYlVrGzK4"
+  },
   {
    "youtubeId": "W26im5oCDN8",
    "titre": "Un moment totalement lunaire devenu culte en NBA avec LeBron James et LANCE STEPHENSON ! 💨",
@@ -252,17 +261,6 @@
    "publie": "2026-12-28T08:47:21+00:00",
    "equipes": [],
    "url": "https://www.youtube.com/watch?v=KAVqQrBVkeU"
-  },
-  {
-   "youtubeId": "Vs7OlAHqfho",
-   "titre": "Résumé : HAWKS @ SPURS, SAN ANTONIO aussi fort sans WEMBANYAMA ?",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-28T08:04:28+00:00",
-   "equipes": [
-    "Atlanta Hawks",
-    "San Antonio Spurs"
-   ],
-   "url": "https://www.youtube.com/watch?v=Vs7OlAHqfho"
   },
   {
    "youtubeId": "EKbikqgnbBM",
