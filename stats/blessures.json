@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30T22:05",
+ "maj": "2026-12-30T22:29",
  "source": "BALLDONTLIE",
  "joueurs": {
   "Henri Veesaar": {
@@ -2171,7 +2171,7 @@
   "Tari Eason": {
    "equipe": "Houston Rockets",
    "etat": "incertain",
-   "statut": "Day-To-Day",
+   "statut": "Questionable",
    "retour": "2026-12-30",
    "historique": [
     {
@@ -2192,6 +2192,11 @@
     {
      "vu": "2026-12-30",
      "statut": "Day-To-Day",
+     "retour": "2026-12-30"
+    },
+    {
+     "vu": "2026-12-30",
+     "statut": "Questionable",
      "retour": "2026-12-30"
     }
    ],
@@ -2476,13 +2481,18 @@
   },
   "Julian Phillips": {
    "equipe": "Houston Rockets",
-   "etat": "incertain",
-   "statut": "Day-To-Day",
+   "etat": "absent",
+   "statut": "Out",
    "retour": "2027-01-02",
    "historique": [
     {
      "vu": "2026-12-30",
      "statut": "Day-To-Day",
+     "retour": "2027-01-02"
+    },
+    {
+     "vu": "2026-12-30",
+     "statut": "Out",
      "retour": "2027-01-02"
     }
    ],
@@ -2610,6 +2620,48 @@
      "vu": "2026-12-30",
      "statut": "Questionable",
      "retour": "2026-12-30"
+    }
+   ],
+   "depuis": "2026-12-30"
+  },
+  "Kevin Durant": {
+   "equipe": "Houston Rockets",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-30",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-30"
+  },
+  "Alperen Şengün": {
+   "equipe": "Houston Rockets",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-30",
+     "statut": "Questionable",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-30"
+  },
+  "Fred VanVleet": {
+   "equipe": "Houston Rockets",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-30",
+     "statut": "Out",
+     "retour": ""
     }
    ],
    "depuis": "2026-12-30"
