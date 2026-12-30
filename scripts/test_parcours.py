@@ -2261,7 +2261,7 @@ async def emission(nav):
 
     fixes = {"ripple", "spotlight", "mvp"}
     tous = fixes | {"cinq", "call", "turning", "mercato", "anomaly", "pulse", "mystery", "iq", "stock", "story", "time"}
-    attendus = {2: set(), 5: fixes, 15: None, 30: tous}
+    attendus = {2: {"chiffre"}, 5: fixes, 15: None, 30: tous}
     for m, veut in attendus.items():
         s = await programme(m, libre)
         S_ = await lit(s)
@@ -2281,7 +2281,24 @@ async def emission(nav):
         vu(not s.erreurs, f"{m} min : {s.erreurs[:2]}")
         await s.__aexit__(None, None, None)
 
+    s = await programme(2, libre)
+    t = await va(s, "chiffre") or ""
+    vu(re.search(r"55\s*points", t) and "fiche joueur" in t.lower(), f"chiffre de la nuit : {t[:300]}")
+    await s.__aexit__(None, None, None)
+
     s = await programme(30, libre)
+    # le rythme : jamais trois cartes du même genre à la suite tant qu'un autre genre reste à placer
+    def genre(i):
+        if i.startswith("mod-"):
+            n = i.split("-")[1]
+            return "jeu" if n in ("mvp", "mystery", "iq", "call", "callr") else "info" if n == "mercato" else "chiffres"
+        t = i.split("-")[0]
+        return "match" if t in ("m", "v", "flash", "avenir") else "jeu" if t == "pick" else "chiffres" if t in ("s", "perfs", "scout") else "info"
+    g = [genre(i) for i in (await lit(s))["run"]["ids"]]
+    for k in range(2, len(g)):
+        if g[k] == g[k - 1] == g[k - 2]:
+            vu(set(g[k:]) == {g[k]}, f"trois cartes « {g[k]} » de suite : {g}")
+            break
     t = await va(s, "ripple") or ""
     vu("s’arrête" in t and "Aucune projection" in t, f"ripple : {t[:300]}")
     t = await va(s, "cinq") or ""
@@ -2366,7 +2383,30 @@ async def emission(nav):
     await s.pg.locator('#cu [data-cu="reveal"]').first.click()
     await s.pg.wait_for_timeout(300)
     vu(await s.pg.locator("#cu [data-cum=vote]").count() == 3, "safe zone : la carte demandée ne s'affiche pas")
+    # un seul geste pour toutes les cartes masquées
+    await va(s, "ripple")
+    vu(await s.pg.locator('#cu [data-cu="devoile"]').count() == 1, "safe zone : pas de bouton pour tout afficher")
+    await s.pg.locator('#cu [data-cu="devoile"]').click()
+    await s.pg.wait_for_timeout(300)
+    vu("Afficher la carte" not in await s.pg.inner_text("#cu") and "Afficher la carte" not in (await va(s, "turning") or ""), "safe zone : tout afficher ne révèle pas les autres cartes")
     vu(not s.erreurs, f"safe zone : {s.erreurs[:2]}")
+    await s.__aexit__(None, None, None)
+    s = await programme(30, {"nba:nospoil": "1"})
+    await va(s, "ripple")
+    await s.pg.locator('#cu [data-cu="sautevoiles"]').click()
+    await s.pg.wait_for_timeout(300)
+    r = (await lit(s))["run"]
+    saut = [r["done"].get(i) for i in r["ids"] if i.startswith("mod-") and i.split("-")[1] not in ("mystery", "iq", "call", "mercato")]
+    vu(saut and set(saut) == {"mq"}, f"safe zone : cartes masquées non passées {saut}")
+    vu(not s.erreurs, f"safe zone : {s.erreurs[:2]}")
+    await s.__aexit__(None, None, None)
+
+    # un sujet déjà raconté ne revient pas dans la semaine
+    s = await programme(30, dict(libre, **{"nba:modules": json.dumps({"sujets": {"time:LeBron James": J(3)}})}))
+    vu(await va(s, "time") is None, "Time Machine reprend un joueur raconté il y a deux jours")
+    await va(s, "story")
+    await clic(s, "next")
+    vu(any(k.startswith("story:") for k in (await lit(s, "nba:modules"))["sujets"]), "Storyline lue mais non retenue")
     await s.__aexit__(None, None, None)
 
     # une prédiction faite avant la nuit : résultat au programme suivant, masqué en Safe Zone, une seule fois
