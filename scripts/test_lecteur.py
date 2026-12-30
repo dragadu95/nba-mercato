@@ -65,11 +65,11 @@ def message(page):
         if "/embed/" not in f.url:
             continue
         try:
-            t = f.evaluate("() => [...document.querySelectorAll('.ytp-error-content-wrap-reason, .ytp-error-content-wrap-subreason')].map(e => e.innerText.trim()).filter(Boolean).join(' | ')")
+            t = f.evaluate("() => (document.body && document.body.innerText || '').trim()")
         except Exception:
             t = ""
         if t:
-            return t.replace("\n", " ")[:200]
+            return " ".join(t.split())[:300]
     return ""
 
 
@@ -87,6 +87,7 @@ def main(moteur):
                     page.goto(ORIGINE + "/__essai-lecteur")
                     r = page.evaluate(JS, [vid, hote])
                     r["message"] = message(page)
+                    r["etats"] = r.get("etats", [])[:6]
                 except Exception as e:
                     r = {"panne": str(e).split("\n")[0][:160]}
                 page.close()
