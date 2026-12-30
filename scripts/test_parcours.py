@@ -2929,7 +2929,78 @@ async def interactions(nav):
     return E
 
 
-GROUPES = {"interactions": interactions, "daily": daily, "reco": reco, "progres": progres, "morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "calculs": calculs, "fiabilite": fiabilite, "liens": liens, "direct": en_direct, "p0": p0, "p1": p1, "emission": emission, "conducteur": conducteur}
+# ---------- Vidéos : chaînes autorisées, un résumé par match, source affichée, jamais de lecteur vide ----------
+async def videos_(nav):
+    E = []
+
+    def vu(cond, msg):
+        if not cond:
+            E.append(msg)
+
+    st = saison_fictive()
+    L = st["interet"]["nuits"][NUIT]
+    a, b, c, d = L[0], L[1], L[2], L[3]
+    vid = lambda i, x, chaine, titre=None, **k: dict({"youtubeId": i * 11, "titre": titre or f"TITREYT {x['ext']} at {x['dom']} | FULL GAME HIGHLIGHTS", "chaine": chaine, "publie": J(0) + "T06:00:00Z",
+                                                       "equipes": [x["ext"], x["dom"]], "match": x["k"], "lecture": True, "verifie": "api", "duree": 200}, **k)
+    arch = [vid("n", a, "NBA"), vid("p", a, "Prime Video Sport France"), vid("t", b, "Chaîne de fans"), vid("m", b, "NBA", match=c["k"], equipes=[b["ext"], b["dom"]]),
+            vid("l", d, "NBA Europe", duree=1500)]
+    F = dict(fichiers(donnees(videos=[]), st), **catalogue_fictif())
+    F["videos/archive.json"] = {"maj": J(0), "videos": arch}
+    for ns in ("0", "1"):
+        async with Site(nav, F, stockage={"nba:nospoil": ns}) as s:
+            s.pg.on("dialog", lambda x: asyncio.ensure_future(x.accept()))
+            await s.va("#/a-revoir", 2500)
+            await s.pg.evaluate("go('videos')")
+            await s.pg.wait_for_timeout(1500)
+            await s.pg.locator('[data-rpf="all"]').click()
+            await s.pg.wait_for_timeout(500)
+            ids = await s.pg.locator("#rpl [data-rpe]").evaluate_all("L=>L.map(b=>[b.closest('.rpr').dataset.k,b.dataset.rpe[0]])")
+            vu(sorted(map(tuple, ids)) == sorted([(a["k"], "p"), (c["k"], "m"), (d["k"], "l")]), f"À revoir (Safe Zone {ns}) : {ids}")
+            t = await s.pg.inner_text("#rpl")
+            vu("Source : Prime Video Sport France" in t and "Source : NBA" in t and "Chaîne de fans" not in t and "TITREYT" not in t, f"À revoir : source ou titre {t[:400]}")
+            vu(await s.pg.locator(f'#rpl a[href="https://www.youtube.com/watch?v={"p" * 11}"]').count() == 1, "À revoir : lien YouTube d'origine absent")
+            # la fiche du match : résumé trouvé dans l'archive, rien quand il n'y en a pas
+            for x, attendu in ((a, 1), (b, 0)):
+                await s.pg.evaluate("k=>openFm(k)", x["k"])
+                await s.pg.wait_for_timeout(700)
+                if ns == "1":
+                    vu(await s.pg.locator("#fmd [data-rpe]").count() == 0, "fiche : vidéo visible avant d'avoir levé la Safe Zone")
+                    await s.pg.locator("#fmd [data-sz]").first.click()
+                    await s.pg.wait_for_timeout(500)
+                vu(await s.pg.locator("#fmd [data-rpe]").count() == attendu, f"fiche {x['k']} : {attendu} résumé attendu")
+                vu(await s.pg.locator("#fmd iframe").count() == 0, "fiche : lecteur chargé sans demande")
+                if attendu:
+                    vu("Source : Prime Video Sport France" in await s.pg.inner_text("#fmC"), "fiche : source absente")
+                    await s.pg.locator("#fmd [data-rpe]").click()
+                    await s.pg.wait_for_timeout(300)
+                    vu(await s.pg.locator('#fmd iframe[src*="youtube-nocookie.com/embed/ppppppppppp"]').count() == 1, "fiche : lecteur officiel absent")
+                await s.pg.evaluate("$('fmd').hidden=true;document.body.style.overflow=''")
+            vu(not s.erreurs, f"vidéos : {s.erreurs[:2]}")
+    # My Catch Up : durée réelle comptée, vidéo trop longue écartée, source affichée
+    for m in (15, 30):
+        async with Site(nav, F, stockage={"nba:nospoil": "0", "nba:catchup": etat(min=m)}) as s:
+            await lance(s)
+            r = (await lit(s))["run"]
+            v = [i for i in r["ids"] if i.startswith("v-")]
+            vu(f"v-{a['k']}" in v and f"v-{d['k']}" not in v, f"{m} min : vidéos {v}")
+            vu(sum(r["secs"].values()) <= 60 * MINUTES[m] and r["secs"].get(f"v-{a['k']}", 0) >= 200, f"{m} min : durée {r['secs']}")
+            await clic(s, "plan")
+            await s.pg.locator(f'#cu [data-cu="jump"][data-k="{r["ids"].index("v-" + a["k"])}"]').click()
+            await s.pg.wait_for_timeout(300)
+            t = await s.pg.inner_text("#cu")
+            vu("Source : Prime Video Sport France" in t and "TITREYT" not in t, f"{m} min : source {t[:300]}")
+            k = next((n for n, i in enumerate(r["ids"]) if i == f"m-{d['k']}"), None)
+            if k is not None:
+                await clic(s, "plan")
+                await s.pg.locator(f'#cu [data-cu="jump"][data-k="{k}"]').click()
+                await s.pg.wait_for_timeout(300)
+                t = (await s.pg.inner_text("#cu")).lower()
+                vu("en option · 25 min" in t and "source : nba europe" in t, f"{m} min : résumé long non proposé en option {t[:300]}")
+            vu(not s.erreurs, f"{m} min : {s.erreurs[:2]}")
+    return E
+
+
+GROUPES = {"videos": videos_, "interactions": interactions, "daily": daily, "reco": reco, "progres": progres, "morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "calculs": calculs, "fiabilite": fiabilite, "liens": liens, "direct": en_direct, "p0": p0, "p1": p1, "emission": emission, "conducteur": conducteur}
 
 
 async def main():

@@ -56,6 +56,10 @@ def a_video(d, x, videos):
     """Même règle que recapOf (js/a-revoir.js)."""
     for v in videos:
         t = v.get("titre") or ""
+        if v.get("match"):
+            if v["match"] == f"{d}|{x['dom']}":
+                return True
+            continue
         if not re.search(r"(résumé|\s@\s|\bvs\b)", t, re.I) or re.search(r"replay\s*-\s*nba extra", t, re.I):
             continue
         try:
@@ -64,7 +68,7 @@ def a_video(d, x, videos):
             continue
         e = v.get("equipes") or []
         a, b = x["ext"] in e, x["dom"] in e
-        if 0 <= ecart <= 2 and (a or b) and (len(e) <= 2 or (a and b)) and (ecart == 1 or (a and b)):
+        if 0 <= ecart <= 2 and a and b:
             return True
     return False
 

@@ -1,4 +1,4 @@
-name: Vidéos (flux YouTube des diffuseurs français)
+name: Vidéos (chaînes YouTube officielles)
 
 on:
   push:
@@ -8,10 +8,16 @@ on:
       - scripts/videos.py
       - .github/workflows/videos.yml
   schedule:
-    - cron: "50 5 * * *"
+    # la nuit, les résumés tombent toutes les heures et un flux ne montre que 15 vidéos
+    - cron: "20 2-8 * * *"
     - cron: "20 11 * * *"
     - cron: "20 21 * * *"
   workflow_dispatch:
+    inputs:
+      diagnostic:
+        description: Montrer les vidéos reconnues et refusées, sans rien enregistrer
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -26,17 +32,18 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - name: Lire les flux des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France
+      - name: Lire les flux des chaînes autorisées et contrôler chaque vidéo
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
-        run: python3 scripts/videos.py
+        run: python3 scripts/videos.py ${{ inputs.diagnostic && '--diagnostic' || '' }}
       - name: Enregistrer la liste
+        if: ${{ !inputs.diagnostic }}
         run: |
           if [ -z "$(git status --porcelain videos)" ]; then echo "Rien de nouveau"; exit 0; fi
           git config user.name "Vidéos Pick & Scroll"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add videos/recentes.json videos/archive.json
-          git commit -m "Vidéos : résumés récents des diffuseurs français (flux YouTube)"
+          git commit -m "Vidéos : résumés récents des chaînes officielles (flux YouTube)"
           for i in 1 2 3; do
             git pull --rebase origin main && git push origin main && exit 0
             sleep 5
