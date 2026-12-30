@@ -1125,3 +1125,20 @@ Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier
 - Pages non ouvertes : ClutchPoints, Basket USA, TalkBasket, krmg (AP), DSJ recap, BasketFR.
 - Hors droit, pour le vérificateur : grand format et brève Flagg, 13/29 aux tirs, Aldama 24, Gardner/Adebayo 17, Thompson 13, Marshall 3 points, 112-97 et 100-97 absents d'ESPN et du DSJ lus (source possible : DSJ recap non ouvert) ; Curry, « droit » absent du texte Hoops Rumors lu ; Green, Hoops Rumors dit « first tax apron ».
 Consignes du chef de projet appliquées : comparaison des fiches et grands formats, suivi des reprises (0), au plus 1 citation par brève, anonymat, marque Pick & Scroll. Aucune écartée.
+
+## 2026-12-30 22:50 (Paris)
+relu jusqu'à : 2026-12-30T22:00
+6 textes relus (grand format : aucun ; fiche Lakers-Rockets, Kings-Sixers, Draymond Green/LeBron/Pelicans, Davis-Warriors-Rich Paul, votes All-Star, Heat-Nesmith), plus quand, retenir, absences (vide), vidéos (2) et veille/file.json.
+- Reprises corrigées ce passage : 0. Citations : 1 seule (« That is the front office's job », 8 mots, LeBron James via ESPN/Kris Rhim, confirmée sur la page) ; les 5 autres textes 0. Plan, attaque et formulations propres à nos textes : rien de calqué sur ESPN, Basket USA (Doncic : séquence 36-27, 12-0, 13-0 reprise comme faits, attribuée « selon Basket USA », sans reprise de plan ni d'intertitres), Hoops Rumors (Nesmith, Davis, Green) ni NBA.com.
+- Rumeurs : attribuées et au conditionnel (Amick, Fischer/The Stein Line confirmé sur la page Hoops Rumors) ; Doncic : quadriceps et grippe annoncés par ses représentants (ESPN), vocabulaire sportif ; Porzingis cité seulement comme élément de l'échange, aucun détail de santé ; aucune cote, aucun sujet interdit, aucune affaire judiciaire, vie privée ni mineur.
+- Vidéos : drG7MQscNBE et dNoxsGskhWk, chaîne « NBA Extra - beIN SPORTS France », contrôlées par l'API et rattachées à un match (archive.json, 30/12 21h24) ; lecture oEmbed/youtube.com refusée (anti-robot), non retenue comme motif de retrait.
+- veille/file.json : aucune phrase recopiée, aucune source ni sujet interdit. consignes.md : rien de juridique.
+### Corrections (data.json)
+Aucune. Retraits : aucun. Vidéos retirées : aucune. Pas de republication.
+### Blocage
+Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier, Lillard maintenus).
+### Pages dont la lecture a été refusée
+Basket USA 983078 (LeBron, validation non obtenue) ; YouTube drG7MQscNBE (anti-robot).
+### À signaler au chef de projet (hors droit, pour le vérificateur)
+Absents des pages ESPN lues : fiche Kings-Sixers « sans Jaylen Brown, selon ESPN », 6 sur 10 aux tirs, Barlow 22 points (10 sur 15) ; fiche Lakers-Rockets : 34 minutes, 13/26, 36-27, 12-0 et chiffres Sengun/Sheppard/Durant sont dans Basket USA (non ESPN), 11e match à 40 points et 36,2 de moyenne dans ESPN seul. Attribution « selon ESPN » à vérifier pour Jaylen Brown. Pour Lakers-Rockets, source principale ESPN mais plusieurs faits viennent de Basket USA.
+Consignes du chef de projet appliquées : comparaison des fiches, suivi des reprises (0), au plus 1 citation par brève, anonymat, marque Pick & Scroll. Aucune écartée.
