@@ -106,7 +106,7 @@ function candidats(m){
   return{news,match,video,perfs,mods:d?modules(m,[d]):[],scout:d?carteScout([d]):null,chiffres,grands,P}}
 /* les modules (js/modules.js) : sans spoiler total, seuls ceux qui ne révèlent rien sont proposés */
 function modules(m,N){const L=window.CUM?sur(()=>CUM.candidats(m,N,favT))||[]:[];return imm()?L.filter(i=>!CUM.sensible(i)):L}
-const nomsModules=L=>new Set(L.flatMap(i=>i.mod=="spotlight"?[i.d.n]:i.mod=="mvp"||i.mod=="cinq"?i.d.map(p=>p.n):[]));
+const nomsModules=L=>new Set(L.flatMap(i=>i.mod=="spotlight"?[i.d.n]:i.mod=="mvp"?i.d.map(p=>p.n):[]));
 
 /* My Progress : ce qui est déjà connu n'est pas reproposé ; une évolution le rend de nouveau proposable */
 const sait=id=>PG.connu(id,1);
@@ -162,7 +162,7 @@ const multi=()=>per()!="nuit"&&nuits(per()).length>0;
 const jSem=d=>new Date(d+"T12:00").toLocaleDateString("fr-FR",{weekday:"long"});
 /* « Priorité à mes favoris » coupée : aucun favori, aucun joueur observé, aucune habitude ne joue */
 const favP=p=>!!S.boost&&(MON.players.includes(p)||scObserve(p)),favT=t=>!!S.boost&&MON.teams.includes(t);
-window.cuBoost=()=>!!S.boost;
+window.cuBoost=()=>!!S.boost;window.cuTitre=titre;
 /* un compte rendu n'entre que s'il cite un joueur favori : sinon la carte du match suffit */
 const utile=o=>!isGrand(o)&&(!pureMatch(o)||(o.joueurs||[]).some(favP));
 /* tout ce qui s'est passé pendant les nuits N ; tout=true garde aussi le déjà vu (reprise d'un programme) */
@@ -258,11 +258,11 @@ const resumeAbs=()=>{const N=manquees(),k=items.filter(o=>!isGrand(o)&&!PG.connu
 const CH={
   2:[["une","Les faits incontournables",40],["matchs","Les matchs marquants",35],["joueurs","Le joueur ou le chiffre",25],["retenir","La conséquence majeure",20],["suite","Le prochain rendez-vous",0]],
   5:[["une","Le journal NBA",60],["matchs","Les matchs importants",60],["joueurs","La performance à retenir",35],["change","Ce que ça change",45],["mvp","My MVP",60],["suite","À surveiller",40]],
-  15:[["une","Le journal NBA",120],["matchs","Les matchs à ne pas manquer",240],["joueurs","Les joueurs marquants",120],["mvp","My MVP",90],["ligue","Comprendre la ligue",150],["pause","La pause interactive",120],["suite","La prochaine nuit",60]],
-  30:[["une","Le journal NBA",180],["matchs","Le débrief des matchs",300],["joueurs","Les joueurs qui ont marqué la période",180],["mvp","Le débat My MVP",120],["ligue","Les grandes dynamiques",240],["dossier","Le dossier approfondi",240],["culture","Culture NBA et découverte",150],["suite","La suite du programme NBA",90]]};
+  15:[["une","Le journal NBA",110],["matchs","Les matchs à ne pas manquer",220],["joueurs","Les joueurs marquants",100],["mvp","My MVP",80],["ligue","Comprendre la ligue",120],["debat","NBA Debate",90],["pause","La pause interactive",110],["suite","La prochaine nuit",70]],
+  30:[["une","Le journal NBA",160],["matchs","Le débrief des matchs",260],["joueurs","Les joueurs qui ont marqué la période",140],["mvp","Le débat My MVP",110],["ligue","Les grandes dynamiques",190],["debat","NBA Debate",150],["dossier","Le dossier approfondi",220],["cinq","My Starting Five",150],["culture","Culture NBA et découverte",70],["suite","La suite du programme NBA",50]]};
 /* nombre d'écrans visé, puis plafond ; nombre maximal de cartes par chapitre */
 const ECRANS={2:[4,5],5:[6,9],15:[10,16],30:[16,24]},
-  MAXI={2:{une:1,matchs:1,joueurs:1,retenir:1,suite:1},5:{une:1,matchs:1,joueurs:1,change:1,mvp:1,suite:3},15:{une:3,matchs:4,joueurs:4,mvp:1,ligue:4,pause:2,suite:3},30:{une:4,matchs:5,joueurs:5,mvp:1,ligue:4,dossier:1,culture:4,suite:3}};
+  MAXI={2:{une:1,matchs:1,joueurs:1,retenir:1,suite:1},5:{une:1,matchs:1,joueurs:1,change:1,mvp:1,suite:3},15:{une:3,matchs:4,joueurs:4,mvp:1,ligue:4,debat:1,pause:2,suite:3},30:{une:4,matchs:5,joueurs:5,mvp:1,ligue:4,debat:1,dossier:1,cinq:1,culture:4,suite:3}};
 const EXTRA=[["ext","Extension facultative"],["neuf","Nouveautés"],["moi","Mon actualité NBA"]],chapNom=(k,m)=>((CH[m]||[]).concat(EXTRA).find(c=>c[0]==k)||["","Au programme"])[1];
 /* le rôle d'une carte : ce qui part en premier quand le temps manque est à la fin */
 const ROLES={indispensable:"Indispensable",utile:"Complément",approfondi:"Approfondissement",jeu:"Interaction",facultatif:"Facultatif"},RANG_ROLE=Object.keys(ROLES);
@@ -342,11 +342,13 @@ function conducteur(m,N){
   const V=vivier(m,N),{fin}=V,budget=mnt(m)*60,out=[],tard=[],bornes={};let cumul=0;CH[m].forEach(([k,,s])=>bornes[k]=cumul+=s);
   const nb=k=>out.filter(y=>y.chap==k).length,mod=n=>V.mods.find(x=>x.mod==n);
   const admis=it=>!!it&&!pris(out,it)&&!connuCu(it,m)&&!articlesDe(it).some(a=>out.some(y=>articlesDe(y).some(b=>a.id==b.id||doublon(a,b))))&&!matchsDe(it).some(k=>out.some(y=>matchsDe(y).includes(k)));
+  /* pas de débat ou de cinq possible : le chapitre n'existe pas, sa place revient aux autres */
+  const clos=new Set(["debat","cinq"].filter(k=>!mod(k)));
   /* aucun chapitre n'est sacrifié : sa place est gardée (deux écrans pour la pause et pour la clôture) */
-  const places=k=>CH[m].reduce((a,[c])=>a+Math.max(0,(c=="suite"&&m>=15||c=="pause"?2:1)-nb(c)-(c==k?9:0)),0);
+  const places=k=>CH[m].reduce((a,[c])=>a+Math.max(0,(clos.has(c)?0:c=="suite"&&m>=15||c=="pause"&&clos.has("debat")?2:1)-nb(c)-(c==k?9:0)),0);
   /* une carte entre si elle est nouvelle et si le temps le permet ; la première d'un chapitre peut dépasser sa durée indicative */
   /* ni en temps : la moitié de la durée des chapitres encore vides reste réservée */
-  const reserve=k=>CH[m].reduce((a,[c,,s],n)=>a+(c!=k&&!nb(c)&&!clos.has(c)?s*.5:0),0),clos=new Set();
+  const reserve=k=>CH[m].reduce((a,[c,,s],n)=>a+(c!=k&&!nb(c)&&!clos.has(c)?s*.5:0),0);
   const poser=(k,it,role,just,o={})=>{if(!admis(it)||nb(k)>=MAXI[m][k]||out.length>=ECRANS[m][1])return false;
     if(sum(out)+it.sec>budget)return false;
     if(!o.fin&&nb(k)&&(sum(out)+it.sec+reserve(k)>budget||!o.force&&sum(out)+it.sec>bornes[k]*1.08||out.length+places(k)>=ECRANS[m][1])){tard.push([k,it,role,just]);return false}
@@ -384,7 +386,7 @@ function conducteur(m,N){
   if(m==2){const c=mod("chiffre");poser("joueurs",c&&(!sp||c.d.s>=1||sp.d.gain<20)?c:sp||c,"utile","la performance la plus singulière de la période",{force:true})}
   else if(m==5)poser("joueurs",sp||an||pf(),"utile",sp||an?"très au-dessus de ses habitudes":"performances variées");
   else{poser("joueurs",sp,"utile","très au-dessus de ses habitudes");poser("joueurs",an,"utile","chiffre inhabituel pour ce joueur");poser("joueurs",V.scout,"utile","tes joueurs observés ont un signal nouveau");
-    if(m==30)poser("joueurs",mod("cinq"),"utile","le meilleur par poste");poser("joueurs",pf(),"approfondi","profils variés : défense, création, rookies")}
+    poser("joueurs",pf(),"approfondi","profils variés : défense, création, rookies")}
   /* 4. Le débat */
   if(m>2)poser("mvp",mod("mvp"),"jeu","trois candidats, le vote avant le verdict");
   /* 5. Ce qui change */
@@ -393,13 +395,16 @@ function conducteur(m,N){
   const ri=mod("ripple");
   if(m==5)poser("change",ri,"utile","conséquences constatées");
   if(m==15||m==30){poser("ligue",ri,"utile","conséquences constatées");poser("ligue",mod("pulse"),"utile","forme sur 10 matchs, autres équipes que Ripple");
-    if(m==15){poser("ligue",me(),"utile","dossiers dont l’état a changé");const g=V.grands[0];if(g)poser("ligue",Object.assign({},g,{sec:secSynthese(g.o)}),"approfondi","synthèse du grand format, article complet en option");poser("ligue",mod("cinq"),"utile","le meilleur par poste")}
+    if(m==15){poser("ligue",me(),"utile","dossiers dont l’état a changé");const g=V.grands[0];if(g)poser("ligue",Object.assign({},g,{sec:secSynthese(g.o)}),"approfondi","synthèse du grand format, article complet en option")}
     else{poser("ligue",mod("stock"),"approfondi","5 derniers matchs contre les 10 précédents");poser("ligue",mod("story"),"approfondi","l’histoire d’une équipe qui a évolué")}}
+  /* le débat, puis le cinq : une prise de position et une composition, jamais obligatoires */
+  if(m>=15)poser("debat",mod("debat"),"jeu","sujet du moment, arguments chiffrés des deux côtés");
+  if(m==30)poser("cinq",mod("cinq"),"jeu","compose ton cinq avant de voir celui de Pick & Scroll");
   /* 6. Le dossier, puis les jeux : un autre que la dernière fois */
   if(m==30){V.grands.some(g=>poser("dossier",g,"approfondi","un seul sujet, lecture complète comptée"));poser("dossier",me(),"utile","dossiers dont l’état a changé")}
   if(m>=15){const k=m==15?"pause":"culture",jour=sur(()=>scEdition()),pick=jour?{id:"pick-"+jour,type:"pick",jour,mod:"",sec:ECRAN.pick}:null,J_=["mystery","iq"].concat(m==30?["time"]:[],pick?["pick"]:[]);
     const dep=nDays(fin,"2026-01-01")%J_.length,tour=J_.slice(dep).concat(J_.slice(0,dep)).sort((a,b)=>REVOIR?0:(a==S.jeu)-(b==S.jeu));let n=0;
-    for(const j of tour){if(n>=(m==30?4:2))break;if(poser(k,j=="pick"?pick:mod(j),j=="time"?"approfondi":"jeu","un jeu ou une découverte, en alternance"))n++}}
+    for(const j of tour){if(n>=(m==30?4:nb("debat")?1:2))break;if(poser(k,j=="pick"?pick:mod(j),j=="time"?"approfondi":"jeu","un jeu ou une découverte, en alternance"))n++}}
   /* 7. La suite : le résultat d'une prédiction, l'actualité personnelle si elle existe, puis le prochain match */
   const ca=mod("call"),av=V.avenir;
   if(m==2){poser("retenir",ri,"utile","la conséquence la plus forte",{force:true});poser("suite",av,"facultatif","prochain rendez-vous, s’il reste du temps",{fin:true})}
@@ -755,6 +760,7 @@ document.addEventListener("click",e=>{
   if(a=="close")return close();
   if(a=="retour")return open(a);
   if(a=="sansretour")return retour(false);
+  if(a=="equipe"){hideCu();try{history.replaceState(null,"")}catch(x){}prevView="home";curTeam=v;teamPick=false;go("team");scrollTo(0,0);retour();return}
   if(a=="fiche"){hideCu();try{history.replaceState(null,"")}catch(x){}prevView="home";curPlayer=v;FJ={onglet:"actu",cat:"",n:v};go("player");scrollTo(0,0);retour();return}
   if(a=="scout"){hideCu();try{history.replaceState(null,"")}catch(x){}scOuvrir(v);retour();return}
   if(a=="dpick"){hideCu();try{history.replaceState(null,"")}catch(x){}go("daily");scAller("choisir");retour();return}

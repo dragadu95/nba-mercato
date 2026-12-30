@@ -4,11 +4,11 @@
 (function(){
 const KEY="nba:modules";
 const obj=x=>x&&typeof x=="object"&&!Array.isArray(x)?x:{};
-const lire=()=>{const e=lsObj(KEY);return{votes:obj(e.votes),mystere:obj(e.mystere),calls:obj(e.calls),iq:obj(e.iq),sujets:obj(e.sujets)}};
+const lire=()=>{const e=lsObj(KEY);return{votes:obj(e.votes),mystere:obj(e.mystere),calls:obj(e.calls),iq:obj(e.iq),sujets:obj(e.sujets),debats:obj(e.debats),cinqs:obj(e.cinqs)}};
 /* une saison ou un joueur déjà raconté ne revient pas avant 7 jours ; la nuit même, la carte reste la même */
-const sujet=i=>i.mod=="story"?"story:"+i.d.t:i.mod=="time"?"time:"+i.d.n:"";
+const sujet=i=>i.mod=="story"?"story:"+i.d.t:i.mod=="time"?"time:"+i.d.n:i.mod=="debat"?"debat:"+i.d.id:"";
 const raconte=(k,fin)=>{const d=lire().sujets[k];if(!d)return false;const j=nDaysM(fin,d);return j>0&&j<7};
-const ecrire=e=>{for(const k of["votes","mystere","calls"]){const K=Object.keys(e[k]).sort();while(K.length>60)delete e[k][K.shift()]}try{localStorage.setItem(KEY,JSON.stringify(e))}catch(x){}};
+const ecrire=e=>{for(const k of["votes","mystere","calls","debats","cinqs"]){const K=Object.keys(e[k]).sort();while(K.length>60)delete e[k][K.shift()]}try{localStorage.setItem(KEY,JSON.stringify(e))}catch(x){}};
 const nb=v=>v==null||v===""||isNaN(+v)?null:+v;
 const fr=v=>v==null?"–":String(Math.round(v*10)/10).replace(".",",");
 const pl=(n,un,des)=>n+" "+(n>1?des:un);
@@ -23,7 +23,7 @@ function saison(d){const T={},cup={};if(!CAL||!CAL.jours)return T;
   /* la finale de la NBA Cup ne compte pas dans le bilan : c'est le seul match « NBA Cup » de sa date en décembre */
   const estCup=x=>x.note=="NBA Cup"&&String(x.dateParis).slice(5,7)=="12";for(const L of Object.values(CAL.jours))for(const x of L)if(estCup(x))cup[x.dateParis]=(cup[x.dateParis]||0)+1;
   for(const j of Object.keys(CAL.jours).sort()){if(j>d)break;for(const x of CAL.jours[j]){if(estCup(x)&&cup[x.dateParis]==1)continue;const e=nb(x.sExt),h=nb(x.sDom);if(e==null||h==null||e==h)continue;
-    (T[x.ext]=T[x.ext]||[]).push({d:j,v:e>h,ecart:e-h});(T[x.dom]=T[x.dom]||[]).push({d:j,v:h>e,ecart:h-e})}}
+    (T[x.ext]=T[x.ext]||[]).push({d:j,v:e>h,ecart:e-h,adv:x.dom,dom:false});(T[x.dom]=T[x.dom]||[]).push({d:j,v:h>e,ecart:h-e,adv:x.ext,dom:true})}}
   return T}
 /* série en cours à la fin de la liste : positive pour des victoires, négative pour des défaites */
 const serie=L=>{if(!L.length)return 0;const v=L[L.length-1].v;let n=0;for(let i=L.length-1;i>=0&&L[i].v==v;i--)n++;return v?n:-n};
@@ -96,12 +96,23 @@ function spotlight(N,hors){let best=null,autre=null;
       if(!best||gain>best.gain)best=c;if(!hors.has(p.n)&&(!autre||gain>autre.gain))autre=c}
   return autre||best}
 
-/* ---- Le cinq de la nuit : deux arrières, deux ailiers, un pivot. Les fiches ne distinguent pas meneur et ailier fort de façon fiable. ---- */
-const POSTE={Meneur:"Arrière",Arrière:"Arrière",Ailier:"Ailier","Ailier fort":"Ailier",Pivot:"Pivot"},CINQ=["Arrière","Arrière","Ailier","Ailier","Pivot"];
-function cinq(d){if(!DPD)return null;const F=new Map(DPD.joueurs.map(f=>[canon(f.nom),POSTE[(f.postes||[])[0]]]));
-  const L=performances([d]).filter(p=>F.get(p.n)).map(p=>({n:p.n,eq:p.eq,m:p.M[0],poste:F.get(p.n)})).sort((a,b)=>b.m.s-a.m.s||a.n.localeCompare(b.n));
-  const pris=new Set(),out=CINQ.map(poste=>{const p=L.find(p=>p.poste==poste&&!pris.has(p.n));if(p)pris.add(p.n);return p});
-  return out.every(Boolean)?out:null}
+/* ---- My Starting Five : deux arrières, deux ailiers, un pivot. Les fiches ne distinguent pas meneur et ailier fort de façon fiable.
+   Jusqu'à trois candidats par place (six arrières, six ailiers, trois pivots), au meilleur score moyen de la période. ---- */
+const POSTE={Meneur:"Arrière",Arrière:"Arrière",Ailier:"Ailier","Ailier fort":"Ailier",Pivot:"Pivot"},CINQ=["Arrière","Arrière","Ailier","Ailier","Pivot"],PLURIEL={Arrière:"Arrières",Ailier:"Ailiers",Pivot:"Pivot"};
+function cinq(N){if(!DPD)return null;const F=new Map(DPD.joueurs.map(f=>[canon(f.nom),[...new Set((f.postes||[]).map(p=>POSTE[p]).filter(Boolean))]]));
+  let L=performances(N).map(p=>({n:p.n,eq:p.eq,M:p.M,s:p.M.reduce((a,m)=>a+m.s,0)/p.M.length,postes:F.get(p.n)||[]})).filter(p=>p.postes.length);
+  const min=N.length>1?minimum(N,L):1;L=L.filter(p=>p.M.length>=min).sort((a,b)=>b.s-a.s||a.n.localeCompare(b.n));
+  const G={};for(const p of["Arrière","Ailier","Pivot"])G[p]=L.filter(x=>x.postes.includes(p)).slice(0,p=="Pivot"?3:6);
+  /* sans vrai choix à chaque poste, pas de module */
+  if(G.Arrière.length<3||G.Ailier.length<3||G.Pivot.length<2)return null;
+  /* le cinq de Pick & Scroll : la meilleure somme, un joueur ne comptant qu'une fois même s'il a deux postes */
+  let best=null,bs=-1e9;const paires=A=>A.flatMap((x,i)=>A.slice(i+1).map(y=>[x,y]));
+  for(const a of paires(G.Arrière))for(const b of paires(G.Ailier))for(const c of G.Pivot){const T=[...a,...b,c];if(new Set(T.map(x=>x.n)).size<5)continue;const t=T.reduce((q,x)=>q+x.s,0);if(t>bs){bs=t;best=T}}
+  return best?{G,algo:best,min}:null}
+const titreCinq=N=>N.length==1?"Ton cinq de la nuit":N.length>=6?"Ton cinq de la semaine":"Ton cinq des "+N.length+" nuits";
+/* la composition en cours : gardée sur l'appareil dès le premier choix, donc retrouvée après une interruption */
+const compo=i=>{const c=lire().cinqs[cleVote(i.N)];if(c&&Array.isArray(c.choix)){/* un joueur sorti des candidats (données corrigées) libère sa place */const P=new Set(Object.values(i.d.G).flat().map(p=>p.n)),choix=CINQ.map((_,k)=>P.has(c.choix[k])?c.choix[k]:"");return{choix,ok:!!c.ok&&choix.every(Boolean)}}return{choix:CINQ.map(()=>""),ok:false}};
+const ONGLET={};
 
 /* plusieurs nuits : un minimum de matchs, plus élevé sur une semaine, et toujours affiché sur la carte */
 const minimum=(N,L)=>N.length>=6&&L.filter(p=>p.M.length>=3).length>=3?3:2;
@@ -206,10 +217,29 @@ function resultatsAppels(N){const fin=N[N.length-1],L=Object.entries(lire().call
 /* bilan des prédictions ; en Safe Zone, une soirée protégée n'y entre pas tant que son résultat n'a pas été affiché */
 function reussite(tout){const L=Object.entries(lire().calls).filter(([k,c])=>tout||!szProt(k.split("|")[0])||c.vu).map(([k,c])=>({c,r:resolu(k)})).filter(y=>y.r);return{n:L.length,ok:L.filter(y=>y.r.g==y.c.choix).length}}
 
-/* le demi-terrain : panier en haut, le pivot dessous, les ailiers sur les côtés, les arrières derrière la ligne à trois points */
 const nomFamille=n=>{const M=n.split(" "),suf=/^(jr|sr|ii|iii|iv|v)\.?$/i;let k=M.length-1;while(k>1&&suf.test(M[k]))k--;return M.slice(k).join(" ")};
 const PLACES=[[27,77],[73,77],[18,44],[82,44],[50,20]]; /* dans l'ordre de CINQ */
-function terrain(L){return`<div class="cum-terrain"><svg viewBox="0 0 100 120" preserveAspectRatio="none" aria-hidden="true"><path d="M3 2H97V118H3Z M33 2V47H67V2 M7 2V22C7 92 93 92 93 22V2 M43 8H57 M33 118a17 17 0 0 1 34 0"/><circle cx="50" cy="47" r="17"/><circle cx="50" cy="12" r="3"/></svg>${L.map((p,n)=>{const j=p.m.j;return`<button type="button" class="cum-pion" data-cu="fiche" data-v="${esc(p.n)}" aria-label="${esc(p.n+", "+p.poste+", "+ligne_(j)+". Ouvrir la fiche")}" style="left:${PLACES[n][0]}%;top:${PLACES[n][1]}%;--a:${(COL[p.eq]||["#ff5a1f"])[0]}"><span class="cum-tetes">${photo(p.n,"cum-med")}<em>${j.pts}</em></span><b>${esc(nomFamille(p.n))}</b><small>${esc([nb(j.trb)==null?"":j.trb+" reb",nb(j.ast)==null?"":j.ast+" pd"].filter(Boolean).join(" · "))}</small></button>`}).join("")}</div>`}
+/* le demi-terrain : panier en haut, le pivot dessous, les ailiers sur les côtés, les arrières derrière la ligne à trois points.
+   L contient cinq joueurs ou des places vides ; quoi() donne les attributs du bouton. */
+const LIGNES_T='<svg viewBox="0 0 100 120" preserveAspectRatio="none" aria-hidden="true"><path d="M3 2H97V118H3Z M33 2V47H67V2 M7 2V22C7 92 93 92 93 22V2 M43 8H57 M33 118a17 17 0 0 1 34 0"/><circle cx="50" cy="47" r="17"/><circle cx="50" cy="12" r="3"/></svg>';
+const pts_=p=>p.M.length==1?p.M[0].j.pts:fr(moyenne(p.M.map(m=>m.j),"pts"));
+function terrain(L,quoi,marque=()=>""){return`<div class="cum-terrain">${LIGNES_T}${L.map((p,n)=>`<button type="button" class="cum-pion${p?"":" vide"} ${marque(p,n)}" ${quoi(p,n)} style="left:${PLACES[n][0]}%;top:${PLACES[n][1]}%;--a:${p?(COL[p.eq]||["#ff5a1f"])[0]:"#2a2c31"}"><span class="cum-tetes">${p?photo(p.n,"cum-med")+`<em>${pts_(p)}</em>`:'<span class="cum-med cum-plus" aria-hidden="true">+</span>'}</span><b>${p?esc(nomFamille(p.n)):CINQ[n]}</b><small>${p?CINQ[n]:"à choisir"}</small></button>`).join("")}</div>`}
+/* cinq facettes, additionnées sur le cinq : elles expliquent le score, elles n'en sont pas un autre */
+const FACETTES=[["Points","pts"],["Rebonds","trb"],["Passes","ast"],["Interceptions + contres","def"],["Efficacité","ts"]];
+const facette=(L,k)=>{const v=k=="def"?L.map(p=>(moyenne(p.M.map(m=>m.j),"stl")||0)+(moyenne(p.M.map(m=>m.j),"blk")||0)):k=="ts"?L.map(p=>{const V=p.M.map(m=>tirs(m.j)).filter(x=>x!=null);return V.length?V.reduce((a,b)=>a+b,0)/V.length:null}).filter(x=>x!=null):L.map(p=>moyenne(p.M.map(m=>m.j),k)||0);
+  return v.length?v.reduce((a,b)=>a+b,0)/(k=="ts"?v.length:1):null};
+function corpsCinq(i,k){const c=compo(i),{G,algo,min}=i.d,tous=new Map([...G.Arrière,...G.Ailier,...G.Pivot].map(p=>[p.n,p])),L=c.choix.map(n=>tous.get(n)||null),reste=L.filter(p=>!p).length,note=i.N.length>1?`<p class="cu-s">Moyennes par match, au moins ${pl(min,"match joué","matchs joués")} sur les ${i.N.length} nuits de la période.</p>`:"";
+  if(!c.ok||reste){const vide=L.findIndex(p=>!p),n=Math.min(4,ONGLET[i.id]??(vide<0?0:vide)),poste=CINQ[n];
+    return k+`<h2>${titreCinq(i.N)}</h2><p>Touche une place, puis choisis ton joueur. Tu peux changer d’avis jusqu’à la validation.</p>${terrain(L,(p,m)=>`data-cum="place" data-id="${esc(i.id)}" data-v="${m}" aria-pressed="${m==n}" aria-label="${esc(CINQ[m]+" : "+(p?p.n+", changer":"à choisir"))}"`,(p,m)=>m==n?"ici":"")}
+      <p class="cu-k" id="cumPoste">${n<4?PLURIEL[poste]+" · place "+(n%2+1)+" sur 2":PLURIEL[poste]}</p>${G[poste].map(p=>{const a=c.choix.indexOf(p.n),ici=a==n,ailleurs=a>=0&&!ici,s=stats(p);return`<button type="button" class="cum-cand cum-pick${ici?" on":""}" data-cum="prend" data-id="${esc(i.id)}" data-n="${n}" data-v="${esc(p.n)}" aria-pressed="${ici}"${ailleurs?" disabled":""} style="--a:${(COL[p.eq]||["#ff5a1f"])[0]}">${photo(p.n,"cum-ph")}<span><b>${esc(p.n)}</b> <small>${esc(shortT(p.eq))}</small><strong>${esc(s.l)}</strong><small>${esc([s.t||(x=>x==null?"":Math.round(x)+" % d’efficacité au tir")(facette([p],"ts")),s.c].filter(Boolean).join(" · "))}</small></span><i aria-hidden="true">${ici?"✓":ailleurs?"Déjà pris":"+"}</i></button>`}).join("")}${note}
+      <p><button type="button" class="cu-cta" data-cum="valide" data-id="${esc(i.id)}" style="width:100%"${reste?" disabled":""}>${reste?"Encore "+pl(reste,"place à remplir","places à remplir"):"Valider mon cinq"}</button></p><p class="cu-s">Le cinq de Pick &amp; Scroll apparaît après ta validation. Tu peux aussi passer cette carte.</p><p class="cu-s">${G[poste].map(p=>credit(p.n)).filter(Boolean).join(" · ")}</p>`}
+  const A=new Set(algo.map(p=>p.n)),M=new Set(L.map(p=>p.n)),commun=L.filter(p=>A.has(p.n)).length,vue=ONGLET[i.id]=="algo"?algo:L,moi=vue==L,
+    groupes=[["Arrière",[0,1]],["Ailier",[2,3]],["Pivot",[4]]].map(([p,I])=>{const a=I.map(x=>algo[x]).filter(x=>!M.has(x.n)),b=I.map(x=>L[x]).filter(x=>!A.has(x.n));return a.map((x,z)=>b[z]?[x,b[z]]:null).filter(Boolean)}).flat();
+  return k+`<h2>${titreCinq(i.N)}</h2><p class="cum-gros cum-revele"><b>${commun}/5</b> ${commun==5?"exactement le même cinq":commun>1?"joueurs en commun":commun?"joueur en commun":"joueur en commun : deux équipes différentes"}</p>
+    <div class="cum-onglets" role="group" aria-label="Cinq affiché"><button type="button" data-cum="vue" data-id="${esc(i.id)}" data-v="moi" aria-pressed="${moi}">Ton cinq</button><button type="button" data-cum="vue" data-id="${esc(i.id)}" data-v="algo" aria-pressed="${!moi}">Pick &amp; Scroll</button></div>
+    ${terrain(vue,p=>`data-cu="fiche" data-v="${esc(p.n)}" aria-label="${esc(p.n+". Ouvrir la fiche")}"`,p=>(moi?A:M).has(p.n)?"commun":"")}<p class="cu-s">Cercle orange : joueur présent dans les deux cinq. Touche un joueur pour ouvrir sa fiche.</p>
+    <table class="cum-tab"><thead><tr><th></th><th scope="col">Toi</th><th scope="col">Pick &amp; Scroll</th></tr></thead><tbody>${FACETTES.map(([n,f])=>{const a=facette(L,f),b=facette(algo,f),z=x=>x==null?"–":f=="ts"?Math.round(x)+" %":fr(x);return`<tr><th scope="row">${n}</th><td${a>=b?' class="on"':""}>${z(a)}</td><td${b>=a?' class="on"':""}>${z(b)}</td></tr>`}).join("")}</tbody></table>
+    ${groupes.length?`<p class="cu-k">Là où vous n’êtes pas d’accord</p>${groupes.map(([a,b])=>`<p><b>${esc(a.n)} plutôt que ${esc(b.n)}.</b> ${esc(a.s-b.s<1?"Ça se joue à presque rien : les deux choix se défendent.":verdict(a,b))}</p>`).join("")}`:""}${note}${calcul()}<p class="cu-s">${vue.map(p=>credit(p.n)).filter(Boolean).join(" · ")}</p>`}
 
 /* la bascule d’un match : la phrase, l’avant/après et l’écart à chaque pause */
 function dessinBascule(t){const k0=t.q-1,max=Math.max(...t.M.map(Math.abs)),W=300/t.M.length,etat=m=>m>0?"+"+m:String(m),n=t.M.length;
@@ -223,9 +253,11 @@ const calcul=()=>`<details class="cum-calc"><summary>Comment ce score est calcul
 /* tous les modules possibles sont calculés ; c'est le conducteur (js/catch-up.js) qui choisit, chapitre par chapitre */
 const FAITS={2:1,5:2,15:3,30:4};
 /* durée d'une carte : le texte réellement affiché à 200 mots par minute, plus le temps de regarder un graphique ou de répondre */
-const GESTE={mvp:20,mystery:20,iq:8,call:10,callr:2,turning:10,spotlight:14,cinq:16,time:8,pulse:4,stock:4,story:4,ripple:5,anomaly:6,chiffre:5,mercato:2};
-const mesure=i=>{const t=String(sur(()=>corps(i,false))||"").replace(/<details[\s\S]*?<\/details>|<svg[\s\S]*?<\/svg>|<button[^>]*class="cu-fiche"[\s\S]*?<\/button>|<p class="cu-s">[\s\S]*?<\/p>/g," ").replace(/<[^>]+>/g," ");
+const GESTE={mvp:20,mystery:20,iq:8,call:10,callr:2,turning:10,spotlight:14,cinq:0,time:8,pulse:4,stock:4,story:4,ripple:5,anomaly:6,chiffre:5,mercato:2};
+const mesure=i=>{if(i.mod=="debat")return DEBAT.duree(i.d);if(i.mod=="cinq")return 45+7*new Set(Object.values(i.d.G).flat().map(p=>p.n)).size; /* lire les candidats, composer, comparer */
+  const t=String(sur(()=>corps(i,false))||"").replace(/<details[\s\S]*?<\/details>|<svg[\s\S]*?<\/svg>|<button[^>]*class="cu-fiche"[\s\S]*?<\/button>|<p class="cu-s">[\s\S]*?<\/p>/g," ").replace(/<[^>]+>/g," ");
   return Math.max(15,Math.round(t.split(/\s+/).filter(x=>/[\wÀ-ÿ]/.test(x)).length/200*60+(GESTE[i.mod]||0)+(i.mod=="mvp"&&i.m>=15?15:0)))};
+const OUTILS={saison,serie,nb,fr,pl,hache,photo,credit,fiche,nomFamille,nDaysM,lire};
 function candidats(m,N,favT){if(!N.length||!CAL)return[];const fin=N[N.length-1],out=[],carte=(mod,d,p)=>{const i={id:"mod-"+mod+"-"+N[0]+"_"+fin,type:"mod",mod,nuit:fin,N,m,d,p,grp:NOMS[mod]};i.sec=mesure(i);out.push(i)};
   const c=sur(()=>chiffre(N));if(c)carte("chiffre",c,c.s);
   const ca=sur(()=>resultatsAppels(N));if(ca)carte("callr",ca,100);
@@ -234,7 +266,8 @@ function candidats(m,N,favT){if(!N.length||!CAL)return[];const fin=N[N.length-1]
   const mv=sur(()=>candidatsMVP(N)),hors=new Set(m<5?[]:(mv||[]).map(p=>p.n)),sp=sur(()=>spotlight(N,hors));if(sp){carte("spotlight",sp,sp.gain);hors.add(sp.n)}
   if(mv)carte("mvp",mv,90);
   const an=sur(()=>anomalie(N,hors));if(an){carte("anomaly",an,an.z);hors.add(an.n)}
-  const c5=sur(()=>cinq(fin));if(c5)carte("cinq",c5,60);
+  if(m>=30){const c5=sur(()=>cinq(N));if(c5)sur(()=>carte("cinq",c5,60))}
+  if(m>=15&&window.DEBAT){const de=sur(()=>DEBAT.choisir(OUTILS,N,m,favT));if(de)sur(()=>carte("debat",de,de.p))}
   const cl=sur(()=>appel(N,favT));if(cl)carte("call",cl,80);
   const tp=sur(()=>tournant(N));if(tp)carte("turning",tp,tp.p);
   const me=sur(()=>window.radarEvolution?radarEvolution(N[0]):[])||[];if(me.length){const L=me.slice(0,m<15?2:m==15?3:5);carte("mercato",L,L[0].p)}
@@ -248,7 +281,7 @@ function candidats(m,N,favT){if(!N.length||!CAL)return[];const fin=N[N.length-1]
 function aSuivre(L,N,suivis){const T=saison(N[N.length-1]),j=new Set(L.flatMap(x=>[x.ext,x.dom])),S=[...j].map(t=>({t,n:serie(T[t]||[])})).filter(x=>Math.abs(x.n)>=4).sort((a,b)=>Math.abs(b.n)-Math.abs(a.n)).slice(0,3);
   const F=performances(N).filter(p=>j.has(p.eq)).map(p=>({n:p.n,eq:p.eq,s:p.M.reduce((a,m)=>a+m.s,0)/p.M.length+(suivis(p.n)?100:0)})).sort((a,b)=>b.s-a.s||a.n.localeCompare(b.n)).slice(0,3);
   return{series:S,joueurs:F}}
-const NOMS={chiffre:"Le chiffre de la nuit",callr:"NBA Call : ton résultat",call:"NBA Call",turning:"NBA Turning Point",anomaly:"NBA Anomaly",mercato:"Mercato Evolution",iq:"NBA IQ",stock:"NBA Stock Watch",story:"NBA Storyline",time:"NBA Time Machine",cinq:"Le cinq de la nuit",ripple:"NBA Ripple",pulse:"NBA Pulse",spotlight:"NBA Spotlight",mvp:"My MVP",mystery:"NBA Mystery"};
+const NOMS={chiffre:"Le chiffre de la nuit",callr:"NBA Call : ton résultat",call:"NBA Call",turning:"NBA Turning Point",anomaly:"NBA Anomaly",mercato:"Mercato Evolution",iq:"NBA IQ",stock:"NBA Stock Watch",story:"NBA Storyline",time:"NBA Time Machine",debat:"NBA Debate",cinq:"My Starting Five",ripple:"NBA Ripple",pulse:"NBA Pulse",spotlight:"NBA Spotlight",mvp:"My MVP",mystery:"NBA Mystery"};
 /* ces cartes ne disent rien d'un résultat récent ; toutes les autres sont masquées par la Safe Zone */
 const NEUTRES=new Set(["mystery","iq","call","mercato"]),sensible=i=>!NEUTRES.has(i.mod);
 const LIGNES={chiffre:["🔢","Le chiffre marquant",i=>i.d.v+" "+i.d.nom+" · "+i.d.n],callr:["🎯","Ta prédiction et le résultat",i=>pl(i.d.length,"match terminé","matchs terminés")],turning:["🔄","Le quart-temps qui a tout changé",i=>shortT(i.d.x.ext)+" – "+shortT(i.d.x.dom)],anomaly:["🧪","Le chiffre insolite",i=>i.d.n],stock:["💹","Qui monte, qui baisse",()=>"5 derniers matchs contre les 10 précédents"],story:["🧵","Le fil d’une saison",i=>shortT(i.d.t)],time:["🕰","Face à ses propres saisons",i=>i.d.n]};
@@ -257,7 +290,8 @@ function ligne(i,cache){const N=i.N,z=LIGNES[i.mod];
   if(i.mod=="call")return["🎯","Qui va gagner ?",shortT(i.d.x.ext)+" – "+shortT(i.d.x.dom)+" · "+(lire().calls[i.d.k]?"prédiction enregistrée":"à toi de choisir")];
   if(i.mod=="iq")return["🧠",i.d.c.t,i.d.o?"En lien avec l’actu":"Comprendre le jeu en une minute"];
   if(i.mod=="mercato")return["🔁","Ce qui a vraiment changé",pl(i.d.length,"dossier a bougé","dossiers ont bougé")];
-  if(i.mod=="cinq")return["🖐","Le meilleur par poste",cache?"Masqué, à révéler":"Deux arrières, deux ailiers, un pivot"];
+  if(i.mod=="cinq")return["🖐",cache?"Ton cinq majeur":titreCinq(N),cache?"Masqué, à révéler":"Compose, valide, compare"];
+  if(i.mod=="debat")return["⚖️","Le débat du jour",cache?"Masqué, à révéler":i.d.q];
   if(i.mod=="ripple")return["🌊","Ce que ça change",cache?"Masqué, à révéler":pl(i.d.length,"conséquence constatée","conséquences constatées")];
   if(i.mod=="pulse")return["📈","La forme des équipes",cache?"Masqué, à révéler":"10 derniers matchs comparés aux 10 précédents"];
   if(i.mod=="spotlight")return["🔦","Une performance à la loupe",cache?"Masquée, à révéler":i.d.n];
@@ -283,7 +317,8 @@ function corps(i,cache){const k=`<p class="cu-k">${NOMS[i.mod]}</p>`;
   if(i.mod=="time"){const s=i.d,mx=s.c[s.k],B=[s.c,...s.R];return k+`<div class="cum-tete">${photo(s.n,"cum-ph")}<div><h2>${esc(s.n)}</h2><p class="cu-s">${esc(shortT(s.eq))}</p></div></div><p class="cu-lead">${fr(s.c[s.k])} ${esc(s.nom)} par match : au-dessus de sa meilleure saison (${fr(s.R[0][s.k])} en ${dpAn(s.R[0].an)}).</p><div class="cum-barres">${B.map((x,n)=>`<div class="${n?"":"on"}"><span>${dpAn(x.an)}</span><i style="width:${Math.round(68*x[s.k]/mx)}%"></i><b>${fr(x[s.k])}</b></div>`).join("")}</div><p>${fiche(s.n)}</p><p class="cu-s">Saison en cours : ${s.c.gp} matchs seulement. Comparée à ses saisons d’au moins 30 matchs dans nos données (depuis ${dpAn(s.de)}).</p><p class="cu-s">${credit(s.n)}</p>`}
   if(i.mod=="mercato")return k+`<h2>Ce qui a vraiment changé</h2>${i.d.map(e=>`<button type="button" class="cu-row" data-cu="read" data-v="${esc(e.aid)}" style="--a:${(COL[e.club]||["#ff5a1f"])[0]}"><span class="cu-ic">${ecu(e.club,28)||"🔁"}</span><span><i class="cu-cat">${esc(e.type)}</i><b>${esc(e.joueur)}</b><span class="cu-s">${esc(e.txt)} · ${esc(e.media)}</span></span></button>`).join("")}<p class="cu-s">Seulement les dossiers dont l’état a changé, comparés aux articles encore en ligne. Touche un dossier pour lire la source.</p>`;
   if(i.mod=="iq"){const c=i.d.c,r=lire().iq[c.id],rep=r&&r.r!=null;return k+`<h2>${esc(c.t).replace(/ ([:?])/g,"\u00a0$1")}</h2>${c.x.map(t=>`<p>${esc(t)}</p>`).join("")}${i.d.o?`<p><button type="button" class="cu-gh" data-cu="read" data-v="${esc(i.d.o.id)}">Dans l’actu : lire l’article →</button></p>`:""}<p class="cu-lead">${esc(c.q)}</p>${c.r.map((t,n)=>`<button type="button" class="cum-rep${rep?n==c.b?" bon":n==r.r?" faux":"":""}" data-cum="iq" data-id="${esc(i.id)}" data-v="${n}"${rep?" disabled":""}>${esc(t)}</button>`).join("")}${rep?`<p>${r.r==c.b?"<b>Exact.</b> ":"<b>Pas tout à fait.</b> "}${esc(c.e)}</p>`:""}${c.s?`<p class="cu-s">Pour aller plus loin : <a href="${esc(c.s[1])}" target="_blank" rel="noopener">${esc(c.s[0])}</a></p>`:""}`}
-  if(i.mod=="cinq")return k+`<h2>Le meilleur par poste</h2><p class="cu-s">${esc(nightLabel(i.nuit))}</p>${terrain(i.d)}<p class="cu-s">Touche un joueur pour ouvrir sa fiche.</p>${calcul()}<p class="cu-s">${i.d.map(p=>credit(p.n)).filter(Boolean).join(" · ")}</p>`;
+  if(i.mod=="cinq")return corpsCinq(i,k);
+  if(i.mod=="debat")return k+DEBAT.corps(i);
   if(i.mod=="spotlight"){const s=i.d,j=s.m.j,L=[["Points",j.pts,s.h.pts],["Rebonds",j.trb,s.h.trb],["Passes",j.ast,s.h.ast],["Interceptions",j.stl,s.h.stl],["Contres",j.blk,s.h.blk],["Minutes",j.mp?Math.round(+String(j.mp).split(":")[0]):null,s.h.min]].filter(([,v,h])=>nb(v)!=null&&h!=null).slice(0,i.m==2?3:6),t=tirs(j);
     return k+`<div class="cum-tete">${photo(s.n,"cum-ph")}<div><h2>${esc(s.n)}</h2><p class="cu-s">${esc(shortT(s.eq))} · ${s.m.gagne?"victoire":"défaite"} contre les ${esc(shortT(s.m.adv))}${i.N.length>1?" · "+esc(nightLabel(s.m.d)):""}</p></div></div><div class="cu-card cum-cmp"><div class="cu-st"><small>Ce match</small><span></span><small>D’habitude</small></div>${L.map(([n,v,h])=>`<div class="cu-st"><b>${v}</b><span>${n}</span><b>${fr(h)}</b></div>`).join("")}</div>${t==null||i.m==2?"":`<p>Efficacité au tir : <b>${Math.round(t)} %</b>.</p>`}<p>${fiche(s.n)}</p><p class="cu-s">« D’habitude » : moyenne de ses ${s.base} matchs précédents connus.</p><p class="cu-s">${credit(s.n)}</p>`}
   if(i.mod=="mvp"){const v=lire().votes[cleVote(i.N)],algo=i.d[0],c=i.d.slice().sort((a,b)=>hache(i.id+a.n)-hache(i.id+b.n));
@@ -296,19 +331,23 @@ function corps(i,cache){const k=`<p class="cu-k">${NOMS[i.mod]}</p>`;
 const jour=d=>new Date(d+"T12:00").toLocaleDateString("fr-FR",{day:"numeric",month:"short"});
 const VUS={};let EST=new Set();
 /* une carte passée avec « Vu, suivant » : la capsule est découverte, le résultat d'une prédiction est connu */
-function vu(i){const e=lire(),s=sujet(i);if(s){for(const k in e.sujets)if(nDaysM(i.nuit,e.sujets[k])>14)delete e.sujets[k];e.sujets[s]=i.nuit;ecrire(e)}if(i.mod=="iq"){const c=i.d.c.id;if(!e.iq[c]||e.iq[c].d!=i.nuit){e.iq[c]=Object.assign({},e.iq[c],{d:i.nuit});ecrire(e)}}else if(i.mod=="callr"){i.d.forEach(y=>{if(e.calls[y.k]&&!e.calls[y.k].vu)e.calls[y.k].vu=i.nuit});ecrire(e)}}
+function vu(i){const e=lire(),s=sujet(i);if(s){for(const k in e.sujets)if(nDaysM(i.nuit,e.sujets[k])>21)delete e.sujets[k];e.sujets[s]=i.nuit;ecrire(e)}if(i.mod=="iq"){const c=i.d.c.id;if(!e.iq[c]||e.iq[c].d!=i.nuit){e.iq[c]=Object.assign({},e.iq[c],{d:i.nuit});ecrire(e)}}else if(i.mod=="callr"){i.d.forEach(y=>{if(e.calls[y.k]&&!e.calls[y.k].vu)e.calls[y.k].vu=i.nuit});ecrire(e)}}
 /* ce que le joueur a fait pendant ce programme, pour le bilan */
 function bilan(prog){const e=lire(),L=[];
   for(const i of prog){if(i.type!="mod")continue;
     if(i.mod=="mvp"){const v=e.votes[cleVote(i.N)];if(v)L.push("Ton MVP : "+v.choix)}
     if(i.mod=="mystery"){const r=e.mystere[i.nuit];if(r)L.push("NBA Mystery : "+(r.bon?"trouvé":"manqué"))}
     if(i.mod=="call"){const c=e.calls[i.d.k];if(c)L.push("Ta prédiction : "+shortT(c.choix)+" ("+shortT(i.d.x.ext)+" – "+shortT(i.d.x.dom)+")")}
+    if(i.mod=="debat"){const v=e.debats[DEBAT.cle(i.N,i.d)];if(v)L.push("Ton avis : "+v.q+" "+v.lab)}
+    if(i.mod=="cinq"){const c=e.cinqs[cleVote(i.N)];if(c&&c.ok)L.push("Ton cinq : "+c.choix.map(nomFamille).join(", "))}
     if(i.mod=="iq"&&e.iq[i.d.c.id])L.push("Capsule découverte : "+i.d.c.t)}
   return L.length?`<h3>Tes choix</h3><ul class="cu-ess">${L.map(t=>`<li>${esc(t)}</li>`).join("")}</ul>`:""}
 /* l'historique des votes, dans Mon NBA ; un vote ne nomme que des joueurs choisis par le lecteur */
+const periode=k=>{const[a,b]=k.split("_");return a==b?nightLabel(a):"Du "+nightLabel(a).replace(/^Nuit du /,"")+" au "+nightLabel(b).replace(/^Nuit du /,"")};
 function historique(){const e=lire(),V=e.votes,K=Object.keys(V).sort().reverse().slice(0,10),b=reussite(false),at=Object.keys(e.calls).filter(k=>!resolu(k)&&matchDe(k)).length,cap=Object.keys(e.iq).length,my=Object.values(e.mystere);
   const L=[b.n||at?["NBA Call",(b.n?pl(b.ok,"bonne prédiction","bonnes prédictions")+" sur "+b.n:"")+(b.n&&at?" · ":"")+(at?at+" en attente":"")]:0,my.length?["NBA Mystery",pl(my.filter(r=>r.bon).length,"joueur trouvé","joueurs trouvés")+" sur "+my.length]:0,cap&&typeof IQ!="undefined"?["NBA IQ",pl(Math.min(cap,IQ.length),"capsule découverte","capsules découvertes")+" sur "+IQ.length]:0].filter(Boolean);
-  return(L.length?`<div class="wrap cum-hist"><h3>Tes jeux</h3><ul>${L.map(([n,t])=>`<li><span>${n}</span><b>${esc(t)}</b></li>`).join("")}</ul></div>`:"")+(K.length?`<div class="wrap cum-hist"><h3>Tes MVP</h3><ul>${K.map(k=>{const[a,b]=k.split("_");return`<li><span>${esc(a==b?nightLabel(a):"Du "+nightLabel(a).replace(/^Nuit du /,"")+" au "+nightLabel(b).replace(/^Nuit du /,""))}</span><b>${esc(V[k].choix)}</b></li>`}).join("")}</ul></div>`:"")}
+  return(L.length?`<div class="wrap cum-hist"><h3>Tes jeux</h3><ul>${L.map(([n,t])=>`<li><span>${n}</span><b>${esc(t)}</b></li>`).join("")}</ul></div>`:"")+(K.length?`<div class="wrap cum-hist"><h3>Tes MVP</h3><ul>${K.map(k=>{const[a,b]=k.split("_");return`<li><span>${esc(a==b?nightLabel(a):"Du "+nightLabel(a).replace(/^Nuit du /,"")+" au "+nightLabel(b).replace(/^Nuit du /,""))}</span><b>${esc(V[k].choix)}</b></li>`}).join("")}</ul></div>`:"")+(Q=>Q.length?`<div class="wrap cum-hist"><h3>Tes cinq majeurs</h3><ul>${Q.map(([k,c])=>`<li><span>${esc(periode(k))}</span><b>${esc(c.choix.map(nomFamille).join(", "))}</b></li>`).join("")}</ul></div>`:"")(Object.entries(e.cinqs).filter(([,c])=>c&&c.ok&&Array.isArray(c.choix)).sort().reverse().slice(0,10))
+  +(Q=>Q.length?`<div class="wrap cum-hist"><h3>Tes prises de position</h3><ul>${Q.map(v=>`<li><span>${esc(v.q)}</span><b>${esc(v.lab)}</b></li>`).join("")}</ul></div>`:"")(Object.entries(e.debats).filter(([,v])=>v&&v.q&&v.lab).sort().reverse().slice(0,10).map(x=>x[1]))}
 
 document.addEventListener("click",ev=>{const b=ev.target.closest&&ev.target.closest("[data-cum]");if(!b)return;const a=b.dataset.cum,i=window.cuCarte&&cuCarte(b.dataset.id);if(!i)return;const e=lire();
   if(a=="vote"){if(!e.votes[cleVote(i.N)]){e.votes[cleVote(i.N)]={choix:b.dataset.v,algo:i.d[0].n};ecrire(e);cuPing("mvp-vote")}}
@@ -316,7 +355,13 @@ document.addEventListener("click",ev=>{const b=ev.target.closest&&ev.target.clos
   else if(a=="repond"){if(!e.mystere[i.nuit]){e.mystere[i.nuit]={choix:b.dataset.v,bon:b.dataset.v==i.d.p.n};ecrire(e);cuPing("mystere-reponse")}}
   else if(a=="appel"){if(!e.calls[i.d.k]&&maintenantParis()<i.d.t){e.calls[i.d.k]={choix:b.dataset.v,t:i.d.t,nuit:i.nuit};ecrire(e);cuPing("call-prediction")}}
   else if(a=="iq"){const c=i.d.c.id;if(!e.iq[c]||e.iq[c].r==null){e.iq[c]={d:i.nuit,r:+b.dataset.v};ecrire(e);cuPing("iq-reponse")}}
-  cuRedessine()});
+  else if(a=="debat"){const k=DEBAT.cle(i.N,i.d),C=i.d.camps[+b.dataset.v];if(!e.debats[k]&&C){e.debats[k]={choix:+b.dataset.v,q:i.d.q,lab:C.court,id:i.d.id,type:i.d.type};e.sujets["debat:"+i.d.id]=i.nuit;ecrire(e);cuPing("debat-vote")}}
+  else if(a=="place")ONGLET[i.id]=+b.dataset.v;
+  else if(a=="vue")ONGLET[i.id]=b.dataset.v;
+  else if(a=="prend"){const c=compo(i),n=+b.dataset.n,v=b.dataset.v;if(c.ok)return;if(c.choix[n]==v)c.choix[n]="";else if(!c.choix.includes(v))c.choix[n]=v;
+    e.cinqs[cleVote(i.N)]={choix:c.choix};ecrire(e);const libre=c.choix.findIndex(x=>!x);ONGLET[i.id]=c.choix[n]&&libre>=0?libre:n}
+  else if(a=="valide"){const c=compo(i);if(c.ok||new Set(c.choix.filter(Boolean)).size<5)return;e.cinqs[cleVote(i.N)]={choix:c.choix,ok:1};ecrire(e);ONGLET[i.id]="moi";cuPing("cinq-valide")}
+  cuRedessine();const S_=document.querySelector("#cu .cu-sc");if(S_&&["debat","valide"].includes(a)){S_.scrollTop=0;const R_=S_.querySelector(".cum-revele");if(R_){R_.classList.add("go");if(a=="debat")R_.scrollIntoView({block:"start"})}}});
 
 window.CUM={vu,candidats(m,N,favT){EST=new Set(((J.classement||{}).est||[]).map(t=>t.equipe));return candidats(m,N,favT)},bascule,dessinBascule,aSuivre,ligne,corps,sensible,bilan,historique,NOMS};
 })();

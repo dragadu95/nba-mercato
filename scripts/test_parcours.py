@@ -2250,6 +2250,15 @@ def saison_fictive():
     return st
 
 
+def catalogue_cinq():
+    """Assez de postes connus pour composer un cinq ; un joueur éligible à deux postes."""
+    postes = {"LeBron James": ["Arrière"], "Joueur Test Celtics": ["Arrière"], "Joueur Test Bulls": ["Arrière"], "Joueur Test Heat": ["Ailier"], "Joueur Test Knicks": ["Ailier"],
+              "Joueur Test Mavericks": ["Ailier"], "Nikola Jokic": ["Pivot"], "Joueur Test Suns": ["Pivot", "Ailier fort"]}
+    F = catalogue_fictif()
+    F["daily/joueurs.json"] = {"joueurs": [{"id": f"Q{n}", "nom": x, "equipe": "", "postes": p, "categories": {}} for n, (x, p) in enumerate(postes.items(), 1)]}
+    return F
+
+
 def catalogue_fictif():
     """Postes de cinq joueurs, et saisons passées de l'un d'eux."""
     postes = {"Nikola Jokic": "Pivot", "LeBron James": "Arrière", "Joueur Test Celtics": "Arrière", "Joueur Test Heat": "Ailier", "Joueur Test Knicks": "Ailier"}
@@ -2289,9 +2298,9 @@ async def emission(nav):
         return await s.pg.inner_text("#cu")
 
     fixes = {"ripple", "spotlight", "mvp", "call"}
-    tous = fixes | {"cinq", "anomaly", "pulse", "mystery", "iq", "stock", "story", "time"}
-    ordre = {2: ["une", "matchs", "joueurs", "retenir", "suite"], 5: ["une", "matchs", "joueurs", "change", "mvp", "suite"], 15: ["une", "matchs", "joueurs", "mvp", "ligue", "pause", "suite"],
-             30: ["une", "matchs", "joueurs", "mvp", "ligue", "dossier", "culture", "suite"]}
+    tous = fixes | {"debat", "anomaly", "pulse", "mystery", "iq", "stock", "story", "time"}
+    ordre = {2: ["une", "matchs", "joueurs", "retenir", "suite"], 5: ["une", "matchs", "joueurs", "change", "mvp", "suite"], 15: ["une", "matchs", "joueurs", "mvp", "ligue", "debat", "pause", "suite"],
+             30: ["une", "matchs", "joueurs", "mvp", "ligue", "debat", "dossier", "cinq", "culture", "suite"]}
     attendus = {2: {"chiffre", "ripple"}, 5: fixes, 15: None, 30: tous}
     for m, veut in attendus.items():
         s = await programme(m, libre)
@@ -2329,11 +2338,6 @@ async def emission(nav):
     vu(eq["m"] == ["mer"] and "mer" in plat(r0) and not any("mercato" in i for i in r0["ids"]), f"mercato : dossier répété {eq['m']} {r0['ids']}")
     t = await va(s, "ripple") or ""
     vu("s’arrête" in t and "Aucune projection" in t, f"ripple : {t[:300]}")
-    t = await va(s, "cinq") or ""
-    noms_ = await s.pg.locator("#cu .cum-pion").evaluate_all("L=>L.map(b=>b.getAttribute('aria-label'))")
-    vu(len(noms_) == 5 and all(sum(f", {p}, " in n for n in noms_) == k for p, k in (("Arrière", 2), ("Ailier", 2), ("Pivot", 1))), f"cinq : {noms_}")
-    hors = await s.pg.evaluate("(()=>{const t=document.querySelector('#cu .cum-terrain').getBoundingClientRect();return[...document.querySelectorAll('#cu .cum-pion')].filter(b=>{const r=b.getBoundingClientRect();return r.left<t.left-1||r.right>t.right+1||r.top<t.top-1||r.bottom>t.bottom+1}).length})()")
-    vu(hors == 0, f"cinq : {hors} joueur(s) hors du terrain")
     t = await va(s, "pulse") or ""
     vu("victoires sur 10" in t and "avant :" in t, f"pulse : {t[:300]}")
     t = await va(s, "spotlight") or ""
@@ -2411,7 +2415,7 @@ async def emission(nav):
     vu("conséquence" not in plan and "Joueur Test" not in plan and "Masqué" in plan, f"safe zone, sommaire : {plan[:600]}")
     t = await va(s, "call") or ""
     vu("Je choisis" in t and await s.pg.locator("#cu .cum-forme").count() == 0, f"safe zone call : {t[:300]}")
-    for mod in ("ripple", "cinq", "pulse", "spotlight", "mvp", "anomaly", "stock", "story", "time"):
+    for mod in ("ripple", "pulse", "spotlight", "mvp", "anomaly", "stock", "story", "time"):
         t = await va(s, mod) or ""
         vu("Afficher la carte" in t and not re.search(r"victoires|défaites|55|Joueur Test|LeBron|Jokic", t), f"safe zone {mod} : {t[:300]}")
     await va(s, "mvp")
@@ -2720,7 +2724,199 @@ async def conducteur(nav):
     return E
 
 
-GROUPES = {"daily": daily, "reco": reco, "progres": progres, "morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "calculs": calculs, "fiabilite": fiabilite, "liens": liens, "direct": en_direct, "p0": p0, "p1": p1, "emission": emission, "conducteur": conducteur}
+# ---------- NBA Debate et My Starting Five ----------
+async def interactions(nav):
+    E = []
+
+    def vu(cond, msg):
+        if not cond:
+            E.append(msg)
+
+    F = dict(fichiers(donnees(), saison_fictive()), **catalogue_cinq())
+    libre = {"nba:nospoil": "0"}
+    cu = lambda m, **k: {"nba:catchup": etat(min=m, **k)}
+
+    async def va(s, mod):
+        run = (await lit(s))["run"]
+        k = next((n for n, i in enumerate(run["ids"]) if i.startswith(f"mod-{mod}-")), None)
+        if k is None:
+            return ""
+        if await s.pg.locator('#cu [data-cu="plan"]').count():
+            await clic(s, "plan")
+        await s.pg.locator(f'#cu [data-cu="jump"][data-k="{k}"]').click()
+        await s.pg.wait_for_timeout(300)
+        return await s.pg.inner_text("#cu")
+
+    place = lambda s, n: s.pg.locator(f'#cu [data-cum="place"][data-v="{n}"]')
+
+    # une saison où les données permettent un débat : ordre des chapitres, équilibre, vote unique, rien avant le vote
+    for m in (2, 5, 15, 30):
+        async with Site(nav, F, stockage=dict(libre, **cu(m))) as s:
+            await lance(s)
+            run = (await lit(s))["run"]
+            eu = [i.split("-")[1] for i in run["ids"] if i.startswith("mod-")]
+            vu(("debat" in eu) == (m >= 15), f"{m} min : débat {eu}")
+            vu(("cinq" in eu) == (m == 30), f"{m} min : cinq {eu}")
+            chap = list(dict.fromkeys(run["plan"][i][0] for i in run["ids"]))
+            if m == 15:
+                vu(chap == ["une", "matchs", "joueurs", "mvp", "ligue", "debat", "pause", "suite"], f"ordre Décryptage : {chap}")
+            if m == 30:
+                vu([c for c in chap if c != "dossier"] == ["une", "matchs", "joueurs", "mvp", "ligue", "debat", "cinq", "culture", "suite"], f"ordre Immersion : {chap}")
+            vu(sum(run["secs"].values()) <= 60 * MINUTES[m], f"{m} min : trop long")
+            if m < 15:
+                continue
+            t = await va(s, "debat")
+            vu(await s.pg.locator("#cu .cum-pos").count() == 2 and await s.pg.locator("#cu [data-cum=debat]").count() == 2, f"{m} min : deux positions attendues : {t[:300]}")
+            n0, n1 = [await s.pg.locator(f"#cu .cum-pos.c{c} .cum-args li").count() for c in (0, 1)]
+            vu(n0 == n1 >= 2 and n0 <= (3 if m == 30 else 2), f"{m} min : arguments {n0}/{n1}")
+            vu(await s.pg.locator("#cu .cum-revele").count() == 0 and "pèse le plus" not in t and "arguments complémentaires" not in t.lower(), f"{m} min : analyse visible avant le vote")
+            vu(not re.search(r"NaN|undefined|null|Infinity", t), f"{m} min : valeur absente affichée : {t[:500]}")
+            await s.pg.locator("#cu [data-cum=debat]").last.click()
+            await s.pg.wait_for_timeout(400)
+            t = await s.pg.inner_text("#cu")
+            D = (await lit(s, "nba:modules"))["debats"]
+            vu(len(D) == 1 and list(D.values())[0]["choix"] == 1, f"vote non enregistré : {D}")
+            vu("pèse le plus" in t and "ce qu’on ne sait pas" in t.lower() and "Ta position" in t and await s.pg.locator("#cu [data-cum=debat]").count() == 0, f"{m} min : analyse absente après le vote : {t[:500]}")
+            vu(not re.search(r"NaN|undefined|null|Infinity", t) and "% des lecteurs" not in t, f"{m} min : analyse : {t[:600]}")
+            vu(await s.pg.locator('#cu .cu-sc [data-cu="fiche"], #cu .cu-sc [data-cu="equipe"]').count() > 0, "débat sans fiche ni équipe")
+            q = (await s.pg.locator("#cu .cu-sc h2").first.inner_text()).lower()
+            # reprise : même débat, même position
+            await s.va("", 2500)
+            await s.pg.evaluate("ensureFeu()")
+            await s.pg.locator(".mcu-go").first.click()
+            await s.pg.wait_for_timeout(900)
+            t = await va(s, "debat")
+            vu(q in t.lower() and "Ta position" in t, f"{m} min : débat différent à la reprise")
+            vu(not s.erreurs, f"{m} min : {s.erreurs[:2]}")
+
+    # composer, changer d'avis, valider, comparer
+    async with Site(nav, F, stockage=dict(libre, **cu(30))) as s:
+        await lance(s)
+        t = await va(s, "cinq")
+        vu("Pick & Scroll apparaît après" in t and "en commun" not in t and "Là où" not in t, f"cinq : résultat visible avant validation : {t[:400]}")
+        vu(await s.pg.locator("#cu .cum-pion.vide").count() == 5 and await s.pg.locator("#cu [data-cum=valide]").is_disabled(), "cinq : terrain de départ")
+        noms = []
+        for n in range(5):
+            c = s.pg.locator("#cu [data-cum=prend]:not([disabled])[aria-pressed=false]").last
+            noms.append(await c.get_attribute("data-v"))
+            vu(await c.get_attribute("data-n") == str(n), f"cinq : place {n} non proposée d'elle-même")
+            await c.click()
+            await s.pg.wait_for_timeout(150)
+        vu(len(set(noms)) == 5, f"cinq : joueur pris deux fois {noms}")
+        # le même joueur ne peut pas occuper l'autre place d'arrière
+        await place(s, 0).click()
+        await s.pg.wait_for_timeout(150)
+        vu(await s.pg.locator(f'#cu [data-cum=prend][data-v="{noms[1]}"]').is_disabled(), "cinq : doublon possible")
+        libre_ = s.pg.locator("#cu [data-cum=prend]:not([disabled])[aria-pressed=false]").first
+        nouveau = await libre_.get_attribute("data-v")
+        await libre_.click()
+        await s.pg.wait_for_timeout(150)
+        c = list((await lit(s, "nba:modules"))["cinqs"].values())[0]
+        vu(c["choix"][0] == nouveau and not c.get("ok"), f"cinq : changement perdu {c}")
+        # interruption avant validation : la composition est retrouvée
+        await s.va("", 2500)
+        await s.pg.evaluate("Promise.all([ensureFeu(),dpTout()])")
+        await s.pg.locator(".mcu-go").first.click()
+        await s.pg.wait_for_timeout(900)
+        t = await va(s, "cinq")
+        vu(await s.pg.locator("#cu .cum-pion.vide").count() == 0 and "en commun" not in t, "cinq : composition perdue à la reprise")
+        await s.pg.locator("#cu [data-cum=valide]").click()
+        await s.pg.wait_for_timeout(400)
+        t = await s.pg.inner_text("#cu")
+        vu("/5" in t and "efficacité" in t.lower() and await s.pg.locator("#cu .cum-tab").count() == 1 and await s.pg.locator("#cu [data-cum=prend]").count() == 0, f"cinq : comparaison absente : {t[:500]}")
+        await s.pg.locator('#cu [data-cum=vue][data-v="algo"]').click()
+        await s.pg.wait_for_timeout(200)
+        algo = await s.pg.locator("#cu .cum-pion").evaluate_all("L=>L.map(b=>b.dataset.v)")
+        vu(len(set(algo)) == 5 and "LeBron James" in algo and "Nikola Jokic" in algo, f"cinq de Pick & Scroll : {algo}")
+        hors = await s.pg.evaluate("(()=>{const t=document.querySelector('#cu .cum-terrain').getBoundingClientRect();return[...document.querySelectorAll('#cu .cum-pion')].filter(b=>{const r=b.getBoundingClientRect();return r.left<t.left-1||r.right>t.right+1||r.top<t.top-1||r.bottom>t.bottom+1}).length})()")
+        vu(hors == 0, f"cinq : {hors} joueur(s) hors du terrain")
+        await clic(s, "next")
+        for _ in range(40):
+            if not await clic(s, "next"):
+                break
+        vu("Ton cinq :" in await s.pg.inner_text("#cu"), "bilan sans le cinq")
+        await clic(s, "close")
+        await s.va("", 800)
+        await s.pg.evaluate("go('mon')")
+        await s.pg.wait_for_timeout(600)
+        vu("tes cinq majeurs" in (await s.pg.inner_text("#vMon")).lower(), "Mon NBA : historique des cinq absent")
+        vu(not s.erreurs, f"cinq : {s.erreurs[:2]}")
+
+    # passer sans jouer ne bloque rien
+    async with Site(nav, F, stockage=dict(libre, **cu(30))) as s:
+        await lance(s)
+        for mod in ("debat", "cinq"):
+            await va(s, mod)
+            await clic(s, "skip")
+            r_ = (await lit(s))["run"]
+            vu(any(i.startswith(f"mod-{mod}-") and r_["done"].get(i) == "skip" for i in r_["ids"]), f"{mod} : passage bloqué")
+        vu(not s.erreurs, f"passer : {s.erreurs[:2]}")
+
+    # Safe Zone : ni question, ni statistique, ni candidat avant la demande
+    async with Site(nav, F, stockage=dict({"nba:nospoil": "1"}, **cu(30))) as s:
+        await lance(s)
+        plan = await s.pg.inner_text("#cu")
+        for mod in ("debat", "cinq"):
+            t = await va(s, mod)
+            vu("Afficher la carte" in t and not re.search(r"Joueur Test|LeBron|Jokic|matchs de suite|points par", t), f"Safe Zone {mod} : {t[:300]}")
+            await s.pg.locator('#cu [data-cu="reveal"]').first.click()
+            await s.pg.wait_for_timeout(300)
+            vu("Afficher la carte" not in await s.pg.inner_text("#cu .cu-sc"), f"Safe Zone {mod} : la carte demandée ne s'affiche pas")
+        vu(not s.erreurs, f"Safe Zone : {s.erreurs[:2]}")
+
+    # périodes : titre et échantillon adaptés ; écrans étroits et larges sans débordement, avant et après
+    for per, mot in (("3", "3 nuits"), ("7", "semaine")):
+        for largeur in (320, 1280):
+            async with Site(nav, F, stockage=dict(libre, **cu(30, per=per)), largeur=largeur) as s:
+                await lance(s)
+                deborde = lambda: s.pg.evaluate("[...document.querySelectorAll('#cu .cu-sc')].some(e=>e.scrollWidth>e.clientWidth+1)")
+                t = await va(s, "cinq")
+                vu(mot in t.lower() and "au moins" in t, f"cinq {per} : période ou échantillon absent : {t[:300]}")
+                vu(not await deborde(), f"cinq {per} {largeur}px : déborde")
+                for n in range(5):
+                    await s.pg.locator("#cu [data-cum=prend]:not([disabled])[aria-pressed=false]").first.click()
+                    await s.pg.wait_for_timeout(80)
+                await s.pg.locator("#cu [data-cum=valide]").click()
+                await s.pg.wait_for_timeout(300)
+                vu(not await deborde(), f"cinq {per} {largeur}px : comparaison déborde")
+                if await va(s, "debat"):
+                    vu(not await deborde(), f"débat {per} {largeur}px : déborde")
+                    await s.pg.locator("#cu [data-cum=debat]").first.click()
+                    await s.pg.wait_for_timeout(300)
+                    vu(not await deborde(), f"débat {per} {largeur}px : analyse déborde")
+                vu(not s.erreurs, f"{per} {largeur}px : {s.erreurs[:2]}")
+
+    # le moteur : jamais de sujet bancal, jamais deux fois le même en trois semaines, jamais une piste dépassée
+    rum = lambda i, d, club, n: art(i, ["mercato"], f"Sujet {i}", "Une piste.", ["Joueur Test Suns"], [club], {}, rumeur={"dossier": f"{club.split()[-1].lower()}-test-suns", "degre": d, "type": "transfert", "insider": "I", "media": "M", "joueurs": ["Joueur Test Suns"], "equipes": [club], "resume": "Une piste relayée."})
+    MOTEUR = """fait=>{const N=[J.scores.date],out=[],suj={};for(let k=0;k<12;k++){localStorage.setItem('nba:modules',JSON.stringify({sujets:suj}));const i=CUM.candidats(30,N,()=>false).find(x=>x.mod=='debat');if(!i)break;
+        out.push({id:i.d.id,q:i.d.q,g:i.d.G.map(g=>g.length),txt:i.d.G.flat().map(a=>a.n+' '+a.t).join('|'),lies:i.d.lies.length});suj['debat:'+i.d.id]=new Date(Date.parse(N[0])-3*864e5).toISOString().slice(0,10)}localStorage.removeItem('nba:modules');return out}"""
+    async with Site(nav, dict(fichiers(donnees([rum("a", "attendu", "Miami Heat", 1), rum("b", "pourrait", "Dallas Mavericks", 2)] + ARTICLES), saison_fictive()), **catalogue_cinq()), stockage=libre) as s:
+        await s.va("", 2500)
+        await s.pg.evaluate("Promise.all([loadINT(),ensureFeu(),dpTout()])")
+        L = await s.pg.evaluate(MOTEUR, None)
+        vu(L and len({x["id"] for x in L}) == len(L), f"débat répété : {[x['id'] for x in L]}")
+        vu(all(min(x["g"]) >= 2 for x in L), f"débat à un seul camp : {L}")
+        vu(not any(re.search(r"NaN|undefined|null|Infinity", x["txt"] + x["q"]) for x in L), f"argument sans donnée : {L}")
+        vu(not any(x["id"] == "mercato:mavericks-test-suns" for x in L), "piste dépassée par un accord annoncé")
+        vu(not s.erreurs, f"moteur : {s.erreurs[:2]}")
+
+    # données manquantes : ni débat ni cinq, et le programme reste complet
+    st = saison_fictive()
+    st["feuilles"] = st["feuilles-recentes"] = {"source": "fictif", "matchs": {}}
+    async with Site(nav, dict(fichiers(donnees(), st), **{"daily/joueurs.json": {"joueurs": []}}), stockage=dict(libre, **cu(30))) as s:
+        await lance(s)
+        run = (await lit(s))["run"]
+        vu(run["ids"] and not any("mod-cinq" in i for i in run["ids"]), f"sans feuilles : {run['ids']}")
+        vu(not s.erreurs, f"sans feuilles : {s.erreurs[:2]}")
+    async with Site(nav, fichiers(donnees(), qualite_test(calendrier(nuits=4))), stockage=dict(libre, **cu(15))) as s:
+        await lance(s)
+        run = (await lit(s))["run"]
+        vu(run["ids"] and not any("mod-debat" in i for i in run["ids"]), f"saison trop courte : débat quand même {run['ids']}")
+        vu(not s.erreurs, f"saison courte : {s.erreurs[:2]}")
+    return E
+
+
+GROUPES = {"interactions": interactions, "daily": daily, "reco": reco, "progres": progres, "morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "calculs": calculs, "fiabilite": fiabilite, "liens": liens, "direct": en_direct, "p0": p0, "p1": p1, "emission": emission, "conducteur": conducteur}
 
 
 async def main():

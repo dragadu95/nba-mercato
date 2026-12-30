@@ -297,3 +297,25 @@ body{padding-bottom:calc(var(--tabh) + env(safe-area-inset-bottom) + 60px)}
 .cu-bref .cu-fiche,.cu-aff .cu-fiche{display:inline-block;padding:8px 14px 4px 0;text-align:left}.cu-pg[aria-pressed=true]{color:#ff7a3d}
 .cu-tops{font-size:14px;color:#c9ccd1}.cu-tops b{color:#fff}
 .cu-bref p+.cu-k,.cu-bref p+p{margin-top:9px}
+/* My Catch Up : NBA Debate */
+.cum-type{display:flex;gap:6px;margin:0 0 10px}.cum-type span{padding:3px 10px;border-radius:999px;background:#1f2125;border:1px solid #33363c;font-size:12px;font-weight:700;color:#c9ccd1}
+.cum-debat{display:grid;gap:12px;margin:14px 0}
+.cum-pos{--c:#ff7a3d;padding:14px;border-radius:18px;background:linear-gradient(150deg,color-mix(in srgb,var(--c) 16%,#141518),#141518 55%);border:1px solid #2a2c31;border-top:4px solid var(--c)}
+.cum-pos.c1,.cum-args.c1,.cum-votes .c1{--c:#6aa8ff}.cum-args.c0,.cum-votes .c0{--c:#ff7a3d}
+.cum-pos.on{border-color:var(--c)}.cu .cum-pos h3{display:block;margin:0 0 8px;font-size:23px;line-height:1.1}.cu .cum-pos h3::after{display:none}
+.cum-args{list-style:none;margin:0;padding:0}.cu .cu-sc .cum-args li{display:grid;grid-template-columns:74px 1fr;gap:12px;align-items:center;margin:0;padding:9px 0;border:0;border-top:1px solid rgba(255,255,255,.08);background:none;border-radius:0}
+.cum-args b{font:800 25px/1 var(--cond);color:var(--c);white-space:nowrap}.cum-args span{font-size:14.5px;line-height:1.4}
+.cum-moi{margin:8px 0 0;font-weight:800;color:var(--c)}
+.cum-votes{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}.cum-votes button{min-height:56px;padding:10px;border-radius:14px;border:2px solid var(--c);background:color-mix(in srgb,var(--c) 14%,#141518);color:#fff;font:800 18px/1.1 var(--cond);text-transform:uppercase;cursor:pointer}
+.cu .cum-verdict{display:block;margin:4px 0 10px;font-size:27px;line-height:1.1}.cu .cum-verdict::after{display:none}
+.cum-balance{height:14px;border-radius:999px;background:#6aa8ff;overflow:hidden}.cum-balance i{display:block;height:100%;background:#ff7a3d;border-right:3px solid #0e0f11}
+.cum-bal{display:flex;justify-content:space-between;gap:12px;margin:6px 0 12px;font-size:13px;font-weight:700;color:#c9ccd1}
+.cum-revele.go{animation:cumRev .5s cubic-bezier(.2,.8,.3,1) both}.cum-revele.go .cum-balance i{animation:cumBal .8s .2s cubic-bezier(.2,.8,.3,1) both}
+@keyframes cumRev{from{opacity:0;transform:translateY(16px)}}@keyframes cumBal{from{width:50%}}
+@media(min-width:760px){.cum-debat{grid-template-columns:1fr 1fr}}
+/* My Catch Up : My Starting Five */
+.cum-pion.ici .cum-med{border-color:#ff5a1f;box-shadow:0 0 0 4px #ff5a1f66,0 8px 18px #0009}.cum-pion.commun .cum-med{border-color:#ff5a1f;box-shadow:0 0 0 4px #ff5a1f88}
+.cum-plus{border-style:dashed;border-color:#8a8f98;background:#0e0f11cc;font-size:28px;color:#fff}
+.cum-pick{width:100%;align-items:center;color:#fff;font:inherit;text-align:left;cursor:pointer}.cum-pick>span:not(.cum-ph){flex:1;min-width:0}.cum-pick strong{display:block;margin:3px 0;font-size:14.5px}.cum-pick small{font-size:12.5px;color:#a9adb5}.cum-pick>i{flex:none;font-style:normal;font-weight:800;color:#ff7a3d;font-size:20px}.cum-pick:disabled{opacity:.45;cursor:default}.cum-pick:disabled>i{font-size:12px;color:#a9adb5}
+.cum-onglets{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;border-radius:14px;background:#141518;border:1px solid #2a2c31}.cum-onglets button{padding:12px;border:0;border-radius:11px;background:none;color:#c9ccd1;font:inherit;font-weight:800;cursor:pointer}.cum-onglets [aria-pressed=true]{background:#ff5a1f;color:#111}
+.cu .cu-cta:disabled{opacity:.5;cursor:default}

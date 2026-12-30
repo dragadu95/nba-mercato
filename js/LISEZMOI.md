@@ -37,7 +37,8 @@ Règles : une rubrique n'est appelée par le socle qu'à travers `sur(...)` ; ri
 | `chargement.js` | Chargement en deux temps |
 | `direct.js` | Scores en direct |
 | `radar.js` | Radar des rumeurs |
-| `modules.js` | My Catch Up : calcul et affichage des modules (Ripple, Pulse, Spotlight, My MVP…) |
+| `modules.js` | My Catch Up : calcul et affichage des modules (Ripple, Pulse, Spotlight, My MVP, My Starting Five…) |
+| `debat.js` | My Catch Up : NBA Debate, questions en gabarits et arguments calculés (moins de deux faits par camp : pas de débat) |
 | `catch-up.js` | My Catch Up : le conducteur (chapitres par format, `CH`), les écrans, l'état de couverture (et la mesure d'audience sans cookie). Dans la console, `cuConducteur(15,"nuit")` liste les cartes choisies, leur chapitre, leur durée et la raison du choix |
 | `recherche.js` | Recherche de l'accueil |
 | `demarrage.js` | Démarrage : chargé en dernier, une fois toutes les rubriques en place |
