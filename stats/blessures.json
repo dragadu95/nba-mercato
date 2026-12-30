@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30T07:26",
+ "maj": "2026-12-30T08:08",
  "source": "BALLDONTLIE",
  "joueurs": {
   "Henri Veesaar": {
@@ -1859,8 +1859,8 @@
   },
   "Cameron Carr": {
    "equipe": "Los Angeles Lakers",
-   "etat": "absent",
-   "statut": "Out",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
    "retour": "2026-12-31",
    "historique": [
     {
@@ -1887,9 +1887,14 @@
      "vu": "2026-12-29",
      "statut": "Out",
      "retour": "2026-12-31"
+    },
+    {
+     "vu": "2026-12-30",
+     "statut": "Day-To-Day",
+     "retour": "2026-12-31"
     }
    ],
-   "depuis": "2026-12-29"
+   "depuis": "2026-12-30"
   },
   "John Collins": {
    "equipe": "Detroit Pistons",
@@ -2124,8 +2129,8 @@
   },
   "Tari Eason": {
    "equipe": "Houston Rockets",
-   "etat": "absent",
-   "statut": "Out",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
    "retour": "2026-12-30",
    "historique": [
     {
@@ -2141,6 +2146,11 @@
     {
      "vu": "2026-12-30",
      "statut": "Out",
+     "retour": "2026-12-30"
+    },
+    {
+     "vu": "2026-12-30",
+     "statut": "Day-To-Day",
      "retour": "2026-12-30"
     }
    ],
