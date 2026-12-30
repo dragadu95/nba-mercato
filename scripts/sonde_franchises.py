@@ -3,9 +3,10 @@
 import re
 import videos as V
 
-L = {"Knicks": ("user/nyknicks", "UC0hb8f0OXHEzDrJDUq-YVVw"), "Suns": ("c/suns", "UCLxlWVVHz2a8SdCfxzVXzQw"),
-     "Bucks": ("bucks", "UCRZDEVva3Z8h_Q0VetTgDUA"), "Hawks": ("atlhawks", "UCpfcwELvR1wtcRJ0UxNXHYw"),
-     "Blazers": ("user/portlandtrailblazers", "UCXk66yyzXo7-2M1BMqLhltQ")}
+L = {"Pacers": ("c/Pacers", "UCUQDCnAwU-35cOo8WCzg6zA"), "Wizards": ("c/WashingtonWizards", "UChvzoBPvORuNGtHTMzjUsIQ"),
+     "Grizzlies": ("memphisgrizzlies", "UCCK5EpWKYrAmILfaZThCV-Q"), "Clippers": ("laclippers", "UCoK6pw3iIVF9WAWnQd3hj-g"),
+     "Nets": ("channel/UCTenKHt0h3VjdMvRWP6Lbvw", "UCTenKHt0h3VjdMvRWP6Lbvw"),
+     "Hornets": ("channel/UCPhFI5lIFnSggz7HgY9UuuQ", "UCPhFI5lIFnSggz7HgY9UuuQ"), "Bulls": ("chicagobulls", "UCvZi1jVVZ2yq0k5kkjzmuGw")}
 for nom, (chemin, attendu) in L.items():
     p = V.get("https://www.youtube.com/" + chemin, essais=2) or ""
     m = re.search(r'<link rel="canonical" href="https://www\.youtube\.com/channel/([\w-]{24})"', p)
