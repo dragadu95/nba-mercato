@@ -1,154 +1,120 @@
 {
- "maj": "2026-12-29T21:40",
+ "maj": "2026-12-30T07:45",
  "pistes": [
   {
-   "id": "2026-12-29-davis-warriors-green-porzingis-moody",
+   "id": "2026-12-30-mavericks-heat-flagg-triple-double-biceps",
    "type": "actu",
-   "titre": "Échange rapporté : Anthony Davis aux Warriors contre Draymond Green, Porzingis, Moody et un premier tour",
-   "resume": "Selon Shams Charania (ESPN), repris par la presse française, Golden State obtiendrait Anthony Davis ; Washington recevrait Green, Porzingis, Moody et un premier tour 2032 non protégé. Aucune confirmation officielle des franchises à ce stade.",
-   "importance": 5,
-   "faits": [
-    "Davis irait aux Warriors ; Washington recevrait Green, Porzingis, Moody et un premier tour de draft 2032 non protégé (Basket USA, BeBasket, Parlons Basket, d'après Shams Charania d'ESPN).",
-    "Statut : accord rapporté, aucune confirmation officielle des équipes sur ces pages (BeBasket, Parlons Basket).",
-    "Écart : la dépêche UPI publiée sur Yahoo Sports parle d'un choix 2028, sans préciser la protection (Yahoo Sports/UPI).",
-    "Davis, 33 ans : 24,2 points, 11,3 rebonds, 2,4 passes en 27 matchs cette saison (Basket USA, Yahoo Sports/UPI).",
-    "Salaire de Davis : 58,4 M$ à absorber pour Golden State (Parlons Basket) ; option joueur de 62,7 M$ en 2027-28 (Yahoo Sports/UPI).",
-    "Green, 36 ans : 4,3 points de moyenne en 24 matchs (Basket USA, BeBasket).",
-    "Bilans : Warriors 16-17, 11es à l'Ouest ; Wizards 12-21 (BeBasket, Yahoo Sports/UPI)."
-   ],
-   "categories": [
-    "mercato"
-   ],
-   "equipes": [
-    "Golden State Warriors",
-    "Washington Wizards"
-   ],
-   "joueurs": [
-    "Anthony Davis",
-    "Draymond Green",
-    "Kristaps Porzingis",
-    "Moses Moody"
-   ],
-   "sources": [
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/983000/anthony-davis-transfere-chez-les-warriors-contre-draymond-green/",
-     "langue": "fr"
-    },
-    {
-     "nom": "BeBasket",
-     "url": "https://www.bebasket.fr/enorme-coup-des-warriors-anthony-davis-debarque-a-golden-state",
-     "langue": "fr"
-    },
-    {
-     "nom": "Parlons Basket",
-     "url": "https://www.parlons-basket.com/2026/12/29/nba-anthony-davis-debarque-aux-warriors-draymond-green-part-aux-wizards/",
-     "langue": "fr"
-    },
-    {
-     "nom": "Yahoo Sports (dépêche UPI)",
-     "url": "https://sports.yahoo.com/nba/articles/wizards-trade-davis-warriors-green-193337265.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-29",
-   "vuLe": "2026-12-29T21:40"
-  },
-  {
-   "id": "2026-12-29-dossier-davis-warriors-wizards-marche",
-   "type": "dossier",
-   "titre": "Davis-Green : ce que l'échange change pour les Warriors, les Wizards et le marché",
-   "resume": "Demande de l'éditeur : grand format ce soir sur cet échange (info énorme, exception à la règle du soir). Échange rapporté par ESPN, sans confirmation officielle des franchises au moment de la veille : lecture sportive et financière pour les deux équipes et pour le marché avant le 11 février.",
-   "angle": "Golden State sacrifie Green et deux contrats pour un intérieur de premier plan : que gagne l'équipe sur le terrain, que coûte l'opération, et quelle équipe de l'Est ou de l'Ouest bouge ensuite avant la date limite du 11 février ?",
-   "importance": 5,
-   "faits": [
-    "Golden State absorbe le salaire de Davis (58,4 M$), raison financière du départ de Green (Parlons Basket).",
-    "Washington viserait plus de flexibilité financière autour d'AJ Dybantsa et d'Alex Sarr (Parlons Basket).",
-    "Washington chercherait à élargir l'échange pour mieux valoriser Green s'il restait dans l'équipe (Basket USA, citant ESPN et The Stein Line).",
-    "Une fois coupé, Green ne pourrait pas re-signer à Golden State (Basket USA).",
-    "Davis, option joueur de 62,7 M$ en 2027-28 (Yahoo Sports/UPI) ; ESPN avait indiqué plus tôt qu'il ne prolongerait pas à Washington (BeBasket).",
-    "Warriors 16-17 avec 7 défaites sur 10 matchs, prochain match contre Houston (22-9) mercredi (Yahoo Sports/UPI).",
-    "Wizards 12-21, 14es à l'Est, à Toronto mercredi (Yahoo Sports/UPI).",
-    "Choix de draft : 2032 non protégé (Basket USA, BeBasket, Parlons Basket) ou 2028 selon UPI : à trancher à la confirmation officielle."
-   ],
-   "categories": [
-    "mercato"
-   ],
-   "equipes": [
-    "Golden State Warriors",
-    "Washington Wizards"
-   ],
-   "joueurs": [
-    "Anthony Davis",
-    "Draymond Green",
-    "Kristaps Porzingis",
-    "Moses Moody"
-   ],
-   "sources": [
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/983000/anthony-davis-transfere-chez-les-warriors-contre-draymond-green/",
-     "langue": "fr"
-    },
-    {
-     "nom": "BeBasket",
-     "url": "https://www.bebasket.fr/enorme-coup-des-warriors-anthony-davis-debarque-a-golden-state",
-     "langue": "fr"
-    },
-    {
-     "nom": "Parlons Basket",
-     "url": "https://www.parlons-basket.com/2026/12/29/nba-anthony-davis-debarque-aux-warriors-draymond-green-part-aux-wizards/",
-     "langue": "fr"
-    },
-    {
-     "nom": "Yahoo Sports (dépêche UPI)",
-     "url": "https://sports.yahoo.com/nba/articles/wizards-trade-davis-warriors-green-193337265.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-29",
-   "vuLe": "2026-12-29T21:40"
-  },
-  {
-   "id": "2026-12-23-dossier-davis-warriors-options-2027",
-   "type": "dossier",
-   "titre": "Davis, Jokic, Towns : le pari de Golden State sur 2027",
-   "resume": "Les options de joueur 2027-28 de trois stars nourrissent les scénarios des Warriors ; Washington ne serait pas pressé de vendre Davis.",
-   "angle": "Quelles stars pourraient vraiment bouger en 2027 et que cela change-t-il pour les prétendants de la date limite ?",
+   "titre": "Mavericks-Heat : triple-double de Flagg, mais une alerte au biceps",
+   "resume": "Dallas s'impose 115-99 contre Miami grâce à un triple-double de Cooper Flagg, qui est sorti en fin de match après une gêne au bras droit. Les radios sont négatives, selon son coach.",
    "importance": 4,
    "categories": [
+    "matchs",
+    "blessures"
+   ],
+   "equipes": [
+    "Dallas Mavericks",
+    "Miami Heat"
+   ],
+   "joueurs": [
+    "Cooper Flagg",
+    "Santi Aldama",
+    "Bam Adebayo",
+    "Giannis Antetokounmpo"
+   ],
+   "faits": [
+    "Dallas bat Miami 115-99 le mardi 29 décembre (ESPN, crédit AP).",
+    "Flagg termine avec 39 points, 11 rebonds et 10 passes : son 2e triple-double en carrière (ESPN).",
+    "Il tire 13 sur 29, dont 5 sur 8 à 3 points, et 8 sur 8 aux lancers francs ; 26 points en première mi-temps (ESPN).",
+    "Il quitte le match après un temps mort à 2:28 de la fin, touché au biceps droit ; les radios sont négatives d'après Dusty May, sans délai de retour annoncé (ESPN).",
+    "Dallas enchaîne une 5e victoire de suite ; Miami subit une 4e défaite de suite, sa plus longue série de la saison (ESPN).",
+    "Santi Aldama marque 24 points côté Dallas ; Giannis Antetokounmpo 12 points à 4 sur 15 (ESPN)."
+   ],
+   "sources": [
+    {
+     "nom": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50916901/cooper-flagg-hurts-arm-caps-39-point-triple-double-mavs-win",
+     "langue": "en"
+    },
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/982998/programme-du-soir-cooper-flagg-face-au-heat-les-spurs-a-memphis/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-30",
+   "vuLe": "2026-12-30T07:45"
+  },
+  {
+   "id": "2026-12-30-spurs-grizzlies-sixieme-victoire",
+   "type": "actu",
+   "titre": "Spurs : 123-104 à Memphis, sixième victoire de suite",
+   "resume": "San Antonio signe un succès net contre Memphis le 29 décembre et prolonge sa série à six victoires, d'après NBA.com. Les détails individuels restent à confirmer.",
+   "angle": "",
+   "importance": 3,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "San Antonio Spurs",
+    "Memphis Grizzlies"
+   ],
+   "joueurs": [
+    "Victor Wembanyama"
+   ],
+   "faits": [
+    "Score final : Spurs 123, Grizzlies 104, le mardi 29 décembre (NBA.com, titre du résumé vidéo).",
+    "La page du match évoque une 6e victoire de suite des Spurs (NBA.com).",
+    "Avant le match, la présence de Victor Wembanyama était incertaine, une gêne à la cheville gauche étant évoquée (Basket USA) ; sa ligne de stats n'est pas confirmée à ce stade."
+   ],
+   "sources": [
+    {
+     "nom": "NBA.com",
+     "url": "https://www.nba.com/game/0022600466",
+     "langue": "en"
+    },
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/982998/programme-du-soir-cooper-flagg-face-au-heat-les-spurs-a-memphis/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-30",
+   "vuLe": "2026-12-30T07:45"
+  },
+  {
+   "id": "2026-12-30-wizards-green-garde-ou-liberation",
+   "type": "actu",
+   "titre": "Wizards : Draymond Green pourrait rester si aucun échange ne se présente",
+   "resume": "Selon la newsletter de Jake Fischer (The Stein Line), relayée par Hoops Rumors, Washington cherche un échange pour Green mais pourrait le garder ou envisager une libération.",
+   "importance": 3,
+   "categories": [
     "mercato"
    ],
    "equipes": [
-    "Golden State Warriors",
     "Washington Wizards",
-    "Denver Nuggets"
+    "Detroit Pistons",
+    "Los Angeles Lakers"
    ],
    "joueurs": [
-    "Anthony Davis",
-    "Nikola Jokic",
-    "Karl-Anthony Towns"
+    "Draymond Green"
    ],
    "faits": [
-    "Davis, Jokic et Towns ont chacun une option joueur au salaire maximum pour 2027-28 (Hoops Rumors)",
-    "Brian Windhorst (ESPN) ne voit pas de départ de Davis avant le 11 février (Hoops Rumors)",
-    "Jake Fischer (The Stein Line) : Warriors, Hawks, Raptors cités pour Davis, demandes préliminaires nombreuses (Hoops Rumors)",
-    "Shams Charania (ESPN) juge un départ de Jokic en 2027 très improbable (Hoops Rumors)",
-    "Les Warriors rêveraient d'un grand nom puis de re-signer Butler et Green, selon Fischer (Hoops Rumors)",
-    "Rollins (Bucks) très courtisé, option de 4 M$ probablement déclinée (Fischer, Hoops Rumors)"
+    "Rapporté par Jake Fischer (The Stein Line), repris par Hoops Rumors le 29 décembre : aucun échange confirmé pour Green.",
+    "En cas de libération, les Pistons et les Lakers seraient cités comme prétendants (Hoops Rumors, d'après Fischer).",
+    "Washington aurait aussi envie de le garder comme mentor pour ses jeunes joueurs (Hoops Rumors, d'après Fischer)."
    ],
    "sources": [
     {
      "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-ad-jokic-warriors-d-jones-embiid-rollins.html",
+     "url": "https://hoopsrumors.com/2026/12/wizards-could-retain-draymond-green-if-no-trade-emerges.html",
      "langue": "en"
     }
    ],
-   "payant": false,
-   "date": "2026-12-19",
-   "vuLe": "2026-12-23T10:20"
+   "payant": true,
+   "date": "2026-12-30",
+   "vuLe": "2026-12-30T07:45"
   },
   {
    "id": "2026-12-29-analyse-pelicans-huit-defaites",
@@ -227,119 +193,6 @@
    "date": "2026-12-29",
    "vuLe": "2026-12-29T07:45",
    "angle": "Voir ce qu'apporte une rotation resserrée à Denver et ce qu'il reste à régler avant la date limite."
-  },
-  {
-   "id": "2026-12-29-raptors-murray-boyles-demonstration",
-   "type": "actu",
-   "titre": "Raptors : Collin Murray-Boyles encore dominant face à Zion Williamson",
-   "resume": "Le rookie de Toronto signe un double-double dans la victoire sur la Nouvelle-Orléans, avec un impact défensif souligné par son coach.",
-   "importance": 3,
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Toronto Raptors",
-    "New Orleans Pelicans"
-   ],
-   "joueurs": [
-    "Collin Murray-Boyles",
-    "Zion Williamson"
-   ],
-   "faits": [
-    "Toronto a battu la Nouvelle-Orléans 108-95 (Basket USA).",
-    "Murray-Boyles : 14 points et 13 rebonds (Basket USA).",
-    "Le +/- de +37 du rookie est cité par le coach Darko Rajakovic (Basket USA).",
-    "Zion Williamson a fini à 12 points (4/6) en 29 minutes (Basket USA).",
-    "En décembre : 14 points, 6,9 rebonds et 3,3 passes de moyenne en 9 matchs (Basket USA)."
-   ],
-   "sources": [
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/982829/encore-une-demonstration-de-force-pour-collin-murray-boyles/",
-     "langue": "fr"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-29",
-   "vuLe": "2026-12-29T21:14"
-  },
-  {
-   "id": "2026-12-29-magic-hornets-avant-match-absences",
-   "type": "actu",
-   "titre": "Magic-Hornets : Orlando sans Banchero ni Wagner, Charlotte sans White ni Knueppel",
-   "resume": "Avant le match de mardi soir à Charlotte, les deux équipes alignent de longues listes d'absents.",
-   "importance": 3,
-   "categories": [
-    "matchs",
-    "blessures"
-   ],
-   "equipes": [
-    "Orlando Magic",
-    "Charlotte Hornets"
-   ],
-   "joueurs": [
-    "Paolo Banchero",
-    "Franz Wagner",
-    "Brandon Miller",
-    "Coby White",
-    "Kon Knueppel"
-   ],
-   "faits": [
-    "Match mardi 29 à 19h (heure de l'Est) au Spectrum Center (site des Magic).",
-    "Bilans : Magic 17-14, Hornets 13-18 ; Charlotte a gagné 8 de ses 9 derniers matchs (site des Magic).",
-    "Orlando absent : Banchero (cheville droite), Franz Wagner (cheville gauche), Bitadze, Isaac, Nelson, Penda ; Jase Richardson incertain (site des Magic).",
-    "Charlotte absent : Knueppel (ischio gauche) et Coby White (aine gauche) ; Diabate et Naz Reid probables (site des Magic).",
-    "Les Hornets tirent à 41,0 % à 3 points dans leurs victoires contre 30,9 % dans leurs défaites (site des Magic)."
-   ],
-   "sources": [
-    {
-     "nom": "Site des Orlando Magic (NBA.com)",
-     "url": "https://nba.com/magic/news/orlando-magic-charlotte-hornets-game-preview-injury-report-20261229",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-29",
-   "vuLe": "2026-12-29T21:14"
-  },
-  {
-   "id": "2026-12-29-lillard-fitness-to-play-retour-nets",
-   "type": "actu",
-   "titre": "Blazers : Damian Lillard visé pour un retour contre les Nets",
-   "resume": "Après 14 matchs manqués, le meneur est déclaré apte par le panel de la ligue et vise un retour mardi soir.",
-   "importance": 3,
-   "categories": [
-    "blessures",
-    "matchs"
-   ],
-   "equipes": [
-    "Portland Trail Blazers",
-    "Brooklyn Nets"
-   ],
-   "joueurs": [
-    "Damian Lillard"
-   ],
-   "faits": [
-    "Le panel « Fitness-to-Play » de la NBA l'a déclaré apte (NBA.com).",
-    "Il a manqué 14 matchs ; il est questionable pour le match de mardi à 22h (heure de l'Est) contre les Nets (NBA.com).",
-    "Portland : 12-6 avec lui, 5-9 sans lui (NBA.com).",
-    "Les Blazers sont 17-15, 9es à l'Ouest, après quatre défaites de suite (Hoops Rumors)."
-   ],
-   "sources": [
-    {
-     "nom": "NBA.com",
-     "url": "https://www.nba.com/news/blazers-damian-lillard-cleared-to-return",
-     "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/damian-lillard-upgraded-to-questionable-for-tuesday.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-29",
-   "vuLe": "2026-12-29T21:14"
   },
   {
    "id": "2026-12-28-dossier-mercato-pistons-pacers-jazz",
@@ -995,124 +848,43 @@
    "angle": "Comment Phoenix, à 14-14, s'est relancé autour d'un Booker en feu et de l'arrivée de Murray, et jusqu'où peut aller ce groupe."
   },
   {
-   "id": "2026-12-19-dossier-denver-taxe-marges-windhorst",
-   "type": "dossier",
-   "titre": "Denver après Gordon : taxe et expirants",
-   "resume": "Denver est à environ 9,5 M$ de sortir de la taxe selon ESPN.",
-   "angle": "Denver peut-il encore rester sous la taxe tout en cherchant du renfort ?",
-   "importance": 3,
-   "categories": [
-    "mercato"
-   ],
-   "equipes": [
-    "Denver Nuggets"
-   ],
-   "joueurs": [
-    "Nikola Jokic",
-    "Cameron Johnson"
-   ],
-   "faits": [
-    "Environ 9,5 M$ sous le seuil de la taxe (Windhorst, ESPN)",
-    "Facture de taxe avant l'échange : 75 M$ (ESPN)",
-    "Plus de 50 M$ de taxe et salaires économisés selon un dirigeant anonyme (ESPN)",
-    "Défense de Denver 22e, 116,1 points par 100 possessions (MacMahon, ESPN)",
-    "Environ 60 M$ de contrats expirants, Windhorst (ESPN)"
-   ],
-   "sources": [
-    {
-     "nom": "ESPN",
-     "url": "https://www.espn.com/nba/story/_/id/50810719/trade-deadline-nuggets-clippers-gordon-cavaliers",
-     "langue": "en"
-    },
-    {
-     "nom": "ESPN",
-     "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-19",
-   "vuLe": "2026-12-19T10:00"
-  },
-  {
-   "id": "2026-12-19-analyse-thunder-vendeur-apres-mitchell",
+   "id": "2026-12-30-analyse-heat-quatre-defaites-defense",
    "type": "analyse",
-   "titre": "Le Thunder doit-il devenir vendeur ?",
-   "resume": "Sous les 50 % de victoires début décembre puis privé de Mitchell, Oklahoma City voit se poser la question d'une saison sacrifiée.",
-   "angle": "Passer en revue ce que le Thunder peut vendre et à quel prix, sans toucher à Shai Gilgeous-Alexander, et ce que cela dit de la fragilité d'un effectif construit pour durer.",
-   "importance": 3,
-   "categories": [
-    "mercato",
-    "blessures"
-   ],
-   "equipes": [
-    "Oklahoma City Thunder"
-   ],
-   "joueurs": [
-    "Ajay Mitchell",
-    "Shai Gilgeous-Alexander"
-   ],
-   "faits": [
-    "Mitchell est out pour la saison avec une double rupture ligamentaire au genou gauche (CBS Sports, 19 décembre)",
-    "Le Thunder était passé à 11-12 début décembre, sous 50 % pour la première fois depuis près de quatre ans (CBS Sports, 9 décembre)",
-    "Sam Quinn (CBS Sports) défend l'idée d'une vente à la date limite, Gilgeous-Alexander exclu",
-    "Date limite des échanges : 11 février (ESPN)"
-   ],
-   "sources": [
-    {
-     "nom": "CBS Sports (Mitchell)",
-     "url": "https://www.cbssports.com/nba/news/ajay-mitchell-knee-injury-thunder-trade-options/",
-     "langue": "en"
-    },
-    {
-     "nom": "CBS Sports (vendeurs)",
-     "url": "https://www.cbssports.com/nba/news/thunder-trade-deadline-sellers-blow-it-up-injuries/",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-19",
-   "vuLe": "2026-12-19T22:00"
-  },
-  {
-   "id": "2026-12-29-analyse-hornets-huit-victoires-sur-neuf",
-   "type": "analyse",
-   "titre": "Hornets : huit victoires sur neuf, l'adresse à 3 points fait la différence",
-   "resume": "Charlotte enchaîne malgré deux arrières absents ; l'écart de réussite derrière l'arc entre victoires et défaites éclaire la série.",
+   "titre": "Heat : quatre défaites de suite, la défense en question",
+   "resume": "Miami vient de subir sa plus longue série noire de la saison à Dallas, avec un Antetokounmpo maladroit.",
+   "angle": "Que reste-t-il du Heat quand la défense lâche : Adebayo seul, un Giannis à 4 sur 15, et une série de quatre défaites à décortiquer.",
    "importance": 2,
    "categories": [
     "matchs"
    ],
    "equipes": [
-    "Charlotte Hornets"
+    "Miami Heat",
+    "Dallas Mavericks"
    ],
    "joueurs": [
-    "Brandon Miller",
-    "Moussa Diabate"
+    "Bam Adebayo",
+    "Giannis Antetokounmpo"
    ],
    "faits": [
-    "8 victoires sur les 9 derniers matchs, dont 4 de suite (site des Magic).",
-    "41,0 % à 3 points dans les victoires, 30,9 % dans les défaites (site des Magic).",
-    "Brandon Miller : 21,9 points de moyenne sur la série récente (site des Magic).",
-    "Moussa Diabate : 5,3 rebonds offensifs par match (site des Magic).",
-    "Brandon Miller élu joueur de la semaine avec 25,3 points (Hoops Rumors)."
+    "Miami perd 115-99 à Dallas, sa 4e défaite de suite, la plus longue série de la saison (ESPN).",
+    "Antetokounmpo : 12 points à 4 sur 15 ; Adebayo 17 points (ESPN).",
+    "Basket USA évoque de gros soucis défensifs avant ce match après trois défaites de suite (Basket USA)."
    ],
    "sources": [
     {
-     "nom": "Site des Orlando Magic (NBA.com)",
-     "url": "https://nba.com/magic/news/orlando-magic-charlotte-hornets-game-preview-injury-report-20261229",
+     "nom": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50916901/cooper-flagg-hurts-arm-caps-39-point-triple-double-mavs-win",
      "langue": "en"
     },
     {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/cooper-flagg-brandon-miller-named-players-of-the-week.html",
-     "langue": "en"
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/982998/programme-du-soir-cooper-flagg-face-au-heat-les-spurs-a-memphis/",
+     "langue": "fr"
     }
    ],
    "payant": false,
-   "date": "2026-12-29",
-   "vuLe": "2026-12-29T21:14",
-   "angle": "Une équipe sans White ni Knueppel qui gagne sur l'adresse : tient-elle la distance si le tir à 3 points se tasse ?"
+   "date": "2026-12-30",
+   "vuLe": "2026-12-30T07:45"
   },
   {
    "id": "2026-12-29-international-baldwin-asvel-yurtseven",
@@ -1178,39 +950,6 @@
    "payant": false,
    "date": "2026-12-29",
    "vuLe": "2026-12-29T21:14"
-  },
-  {
-   "id": "2026-12-28-hawks-johnson-wiggins-gueye",
-   "type": "actu",
-   "titre": "Hawks : points blessures sur Jalen Johnson, Aaron Wiggins et Mouhamed Gueye",
-   "resume": "L'équipe annonce des réévaluations dans 7 à 10 jours pour Johnson et Wiggins, deux semaines pour Gueye.",
-   "importance": 2,
-   "categories": [
-    "blessures"
-   ],
-   "equipes": [
-    "Atlanta Hawks"
-   ],
-   "joueurs": [
-    "Jalen Johnson",
-    "Aaron Wiggins",
-    "Mouhamed Gueye"
-   ],
-   "faits": [
-    "Johnson (entorse de la cheville gauche) réévalué dans 7 à 10 jours (communiqué des Hawks, via Hoops Rumors)",
-    "Wiggins (tendinite d'Achille gauche, absent depuis le 17 décembre) : même délai (Hoops Rumors)",
-    "Gueye (fracture du pied gauche, pas encore joué cette saison) : réévaluation dans deux semaines (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/hawks-announce-injury-updates-on-johnson-wiggins-gueye.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-28",
-   "vuLe": "2026-12-29T07:45"
   },
   {
    "id": "2026-12-28-notes-blessures-mccollum-claxton",
@@ -1384,42 +1123,6 @@
    "date": "2026-12-27",
    "vuLe": "2026-12-27T21:30",
    "angle": "Un ailier défensif devenu relais de création dans une équipe privée de son meneur."
-  },
-  {
-   "id": "2026-12-19-analyse-hornets-quatre-victoires-sans-white-knueppel",
-   "type": "analyse",
-   "titre": "Charlotte gagne sans ses deux arrières : la recette des Hornets",
-   "resume": "Quatre victoires de suite avec Coby White et Kon Knueppel absents.",
-   "angle": "Comment un effectif amputé de ses deux arrières enchaîne les victoires grâce au tir à trois points et aux rebonds offensifs ?",
-   "importance": 2,
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Charlotte Hornets"
-   ],
-   "joueurs": [
-    "Grayson Allen",
-    "Ryan Kalkbrenner",
-    "Naz Reid"
-   ],
-   "faits": [
-    "121-109 contre Oklahoma City : 23 tirs à trois points réussis sur 50 (Basket USA)",
-    "Kalkbrenner 13 rebonds dont 9 offensifs (Basket USA)",
-    "Tidjane Salaün 12 points, 4 tirs à trois points sur 4 (Basket USA)",
-    "Charlotte 44 tirs réussis sur 82, 30 passes (Basket USA)",
-    "Naz Reid 14 points, 8 rebonds, 6 passes, au coeur des rumeurs d'échange (Basket USA, Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/974666/les-hornets-passent-la-4e-face-au-malheureux-thunder/",
-     "langue": "fr"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-19",
-   "vuLe": "2026-12-19T10:00"
   }
  ]
 }
