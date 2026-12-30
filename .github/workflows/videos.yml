@@ -8,11 +8,8 @@ on:
       - scripts/videos.py
       - .github/workflows/videos.yml
   schedule:
-    # le matin de Paris, les résumés tombent toutes les heures et un flux ne montre que 15 vidéos
-    - cron: "20 4 * * *"
-    - cron: "50 5 * * *"
-    - cron: "20 7 * * *"
-    - cron: "50 8 * * *"
+    # la nuit, les résumés tombent toutes les heures et un flux ne montre que 15 vidéos
+    - cron: "20 2-8 * * *"
     - cron: "20 11 * * *"
     - cron: "20 21 * * *"
   workflow_dispatch:

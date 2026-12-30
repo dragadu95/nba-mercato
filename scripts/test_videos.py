@@ -26,12 +26,15 @@ BON = "LAKERS at SUNS | FULL GAME HIGHLIGHTS | December 29, 2026"
 for t, m in ((BON, "2026-12-29|Phoenix Suns"), ("Résumé : LAKERS @ SUNS, quel final !", "2026-12-29|Phoenix Suns"),
              ("LA CLIPPERS at INDIANA PACERS | FULL GAME HIGHLIGHTS", "2026-12-29|Indiana Pacers"),
              ("LAKERS at SUNS | FULL GAME HIGHLIGHTS | December 25, 2026", None), ("LAKERS at SUNS | FULL GAME HIGHLIGHTS | 2019", None),
-             ("HEAT at CELTICS | FULL GAME HIGHLIGHTS", None),  # deux matchs possibles : on ne choisit pas
              ("HEAT at CELTICS | FULL GAME HIGHLIGHTS | December 28, 2026", "2026-12-28|Boston Celtics"),
              ("Final 5:17 INSANE ENDING Clippers at Pacers | December 29, 2026", None), ("SGA with 40 PTS vs Bucks | Full Highlights", None),
              ("Luka Leads Lakers Past Suns | Full Highlights", None), ("THROWBACK: Lakers at Suns | Full Game Highlights", None),
              ("Résumé : FENERBAHCE - PANATHINAIKOS", None), ("Résumé : KNICKS @ BULLS", None)):
     vu(t, V.match_de(v(t), JOURS), m)
+
+
+# deux matchs possibles entre les mêmes équipes : on ne choisit pas
+vu("deux matchs possibles", V.match_de(v("HEAT at CELTICS | FULL GAME HIGHLIGHTS", pub="2026-12-29T06:00:00+00:00"), JOURS), None)
 
 
 def x(**k):
