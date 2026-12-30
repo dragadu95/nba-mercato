@@ -1223,3 +1223,25 @@ vérifié jusqu'à : 2026-12-29T22:02
 
 ### Lectures refusées
 - Aucune. Pages non ouvertes (non retrouvées par recherche) : Yahoo UPI, Yahoo USA Today, CBS trade grades, BeBasket.
+
+## 2026-12-30 08:45
+vérifié jusqu'à : 2026-12-30T07:59
+
+8 textes examinés (grand format Dallas sans Irving, brève Flagg-Heat, Spurs-Grizzlies, Thunder-Bucks, Blazers-Nets, Draymond Green, Curry/Davis, Knicks-Rose), environ 120 faits. Retenir : 4 lignes conformes. Vidéos : liste vide (videos/recentes.json) ; diffuseurs inchangés (Rockets-Mavs beIN SPORTS 1 dans la nuit du 1er au 2 janvier confirmé par BasketFR). Absences : liste vide, laissée. Consignes du chef de projet : appliquées ; aucune écartée.
+
+### À signaler au rédacteur
+- Ne pas attribuer à ESPN des chiffres (26 points à la mi-temps, 4/15, « meilleure mi-temps », pire série depuis 0-4) absents de la page ; ne pas mettre en source la page ESPN d'un autre match (Spurs-Grizzlies sous Flagg) ; ne pas citer des pages non ouvertes (Yahoo Spoelstra, Basket USA 982282 et 982337).
+
+### Corrections
+- Flagg (grand format et brève) : 26 points à la pause -> 27 (Dallas Sports Journal, ESPN) ; « meilleure mi-temps en carrière selon ESPN » retiré (absent) ; blessure : « mal réceptionné » -> a heurté la jambe de Davion Mitchell, bras engourdi (ESPN) ; « bras bandé », « s'est dit confiant » retirés ; Giannis « 4 sur 15 » retiré (12 points, 9 rebonds) ; Thompson « tous dans le troisième quart-temps » et « depuis son rachat » retirés ; « pire série depuis le 0-4 » retiré ; Gardner « deux 3 points consécutifs » -> un ; avance de 26 = à la pause (69-43) ; « 4,5 passes la saison passée sur 70 matchs », « trois matchs de suite à 39 points selon ClutchPoints », Phoenix 117-109, « 15 derniers points », 6 points aux lancers, 3 points de Martin, 1 min 29, Max Christie, Aldama 18 pts contre Phoenix retirés (absents) -> « six derniers paniers » (Hoops Rumors) ; « record de la saison » (Dallas, 6e victoire) et bilan Houston 22-9 (ESPN se contredit) retirés ; sources Basket USA 982282/982337, Yahoo Spoelstra, ESPN Spurs-Grizzlies retirées ; ClutchPoints et Dallas Sports Journal (recap) ajoutés.
+- Draymond Green : « échange pas encore officiel mardi » (contredit par l'autre page Hoops Rumors) -> envoyé à Washington dans l'échange à quatre joueurs.
+- Knicks-Rose : « Brunson et Towns » nommés comme All-Stars (page ne les nomme pas) retirés.
+
+### Retraits
+- Aucun texte retiré (Flagg : 12 corrections mineures, aucune info principale fausse).
+
+### Confirmés
+- Spurs 123-104 à Memphis (FedExForum), Wembanyama 25/9/7, 41-18, 65-35, 2/22, 29-6, 22-13 (ESPN/AP) ; Thunder 116-104, SGA 40 (17/25), McCain 16, Hartenstein 16, Burries 24, Herro 21, 19-14, 5-29 (AP, ESPN, Basket USA) ; Blazers 132-118, Lillard 24 en 26 min, Avdija 34, 18-15/12-21 (ESPN-AP, TalkBasket) ; Green : Fischer, Charania, Hine, Iko (Hoops Rumors) ; Curry/Davis (Hoops Rumors, ESPN) ; Knicks (Hoops Rumors) ; Flagg 115-99, 39/11/10, 5/8 à 3 pts, 8/8, 100e match, 20-11 (ESPN, Dallas Sports Journal, ClutchPoints).
+
+### Lectures refusées
+- Aucune ; Yahoo « ridiculous first half » en limite de débit (non relue). Pages non ouvertes : The Athletic, Stein Line. Recherche avec filtre ESPN+AP+CBS rejetée une fois, refaite.
