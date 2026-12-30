@@ -20,35 +20,54 @@ def api(chemin, **p):
         return json.load(r)
 
 
-ALTS = {"Atlanta Hawks": ["atlantahawks", "ATLHawks"], "Dallas Mavericks": ["mavs", "dallasmavericks"], "Denver Nuggets": ["denvernuggets", "Nuggets"],
-        "Detroit Pistons": ["pistons", "DetroitPistonsNBA"], "Houston Rockets": ["rockets", "HoustonRocketsNBA"], "Memphis Grizzlies": ["memphisgrizzlies", "grizzlies", "MemGrizz"],
-        "New Orleans Pelicans": ["pelicans", "neworleanspelicans", "PelicansNBA"], "Toronto Raptors": ["torontoraptors", "TorontoRaptorsOfficial"],
-        "Sacramento Kings": ["kings", "SacramentoKingsNBA"]}
-
-wd = 'SELECT ?tLabel ?c WHERE { ?t wdt:P118 wd:Q155223; wdt:P2397 ?c. SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } }'
-W = {}
-try:
-    req = urllib.request.Request("https://query.wikidata.org/sparql?" + urllib.parse.urlencode({"query": wd, "format": "json"}), headers={"User-Agent": "pickandscroll-sonde/1.0"})
-    for b in json.load(urllib.request.urlopen(req, timeout=60))["results"]["bindings"]:
-        W.setdefault(b["tLabel"]["value"], []).append(b["c"]["value"])
-except Exception as e:  # noqa: BLE001
-    print("ECHEC wikidata", e)
-for equipe, hs in ALTS.items():
-    for h in hs:
-        try:
-            it = api("channels", part="snippet,statistics", forHandle="@" + h).get("items") or []
-            if it: print(f"ALT {equipe} @{h} {it[0]['id']} {it[0]['snippet']['title']!r} abonnés={it[0]['statistics'].get('subscriberCount')}")
-        except Exception as e:  # noqa: BLE001
-            print("ECHEC alt", h, e)
-for equipe in HANDLES:
-    for cid in W.get(equipe, []):
-        try:
-            it = api("channels", part="snippet,statistics", id=cid).get("items") or []
-            if it: print(f"WD {equipe} {cid} {it[0]['snippet']['title']!r} abonnés={it[0]['statistics'].get('subscriberCount')}")
-        except Exception as e:  # noqa: BLE001
-            print("ECHEC wd", cid, e)
-raise SystemExit
+from collections import Counter
+SLUGS = {"LA Clippers": "clippers", "Portland Trail Blazers": "blazers", "Philadelphia 76ers": "sixers"}
+IDS = {"Atlanta Hawks": "@ATLHawks", "Denver Nuggets": "UCl8hzdP5wVlhuzNG3WCJa1w", "Memphis Grizzlies": "UCCK5EpWKYrAmILfaZThCV-Q",
+       "New Orleans Pelicans": "UCHvG7tf62PwI04ZRfoptRSw", "Toronto Raptors": "@torontoraptors"}
 noms = V.catalogue_joueurs()
+tous, avec_cat = Counter(), Counter()
+total = Counter()
+for equipe, h in HANDLES.items():
+    slug = SLUGS.get(equipe, equipe.split()[-1].lower())
+    site = V.get("https://www.nba.com/" + slug, essais=1) or ""
+    liens = sorted(set(re.findall(r'youtube\.com/((?:@|channel/|user/|c/)?[A-Za-z0-9_\-]+)', site)) - {"watch", "embed", "vi"})[:5]
+    ref = IDS.get(equipe, "@" + h)
+    try:
+        q = {"forHandle": ref} if ref.startswith("@") else {"id": ref}
+        it = api("channels", part="snippet,statistics", **q).get("items") or []
+        if not it or int(it[0]["statistics"].get("subscriberCount", 0)) < 20000:
+            print(f"ABSENTE {equipe} site={len(site)} liens={liens}"); continue
+        cid = it[0]["id"]
+        L, err = V.flux({"nom": equipe, "id": cid}, dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=10))
+        R = api("videos", part="status,contentDetails", id=",".join(v["youtubeId"] for v in L)).get("items", []) if L else []
+        ok = set()
+        for x in R:
+            st, cd = x.get("status", {}), x.get("contentDetails", {})
+            z = cd.get("regionRestriction", {})
+            if (st.get("privacyStatus") == "public" and st.get("embeddable") and not st.get("madeForKids") and "FR" not in z.get("blocked", [])
+                    and ("allowed" not in z or "FR" in z["allowed"]) and 45 <= V.duree(cd.get("duration")) <= 3600):
+                ok.add(x["id"])
+        n = 0; premier = ""
+        for v in L or []:
+            if v["youtubeId"] not in ok: continue
+            j = V.joueurs_de(v["titre"], noms)
+            if not j: continue
+            n += 1; premier = premier or v["youtubeId"]
+            c = V.classer(dict(v, chaine="NBA"), noms)
+            for nom in j:
+                tous[str(nom)] += 1
+                if c: avec_cat[str(nom)] += 1
+            total["cat" if c else "sans"] += 1
+        print(f"CH {equipe} {cid} {it[0]['snippet']['title']!r} flux={len(L or [])} lisibles={len(ok)} joueur={n} test={premier} liens={liens}")
+    except Exception as e:  # noqa: BLE001
+        print(f"ECHEC {equipe} : {type(e).__name__} {e}")
+print("TOTAL", dict(total), "joueurs", len(tous), "avec catégorie", len(avec_cat))
+print("TOP", tous.most_common(15))
+try:
+    A = json.load(open("data/videos/archive.json"))
+except Exception:  # noqa: BLE001
+    A = None
+raise SystemExit
 for equipe, h in HANDLES.items():
     try:
         it = api("channels", part="snippet,statistics", forHandle="@" + h).get("items") or []
