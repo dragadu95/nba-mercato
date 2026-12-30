@@ -1078,6 +1078,8 @@ async def fiabilite(nav):
     del d0["feuille"]
     st["feuilles"]["matchs"].pop(f"{NUIT}|{d0['dom']}")
     async with Site(nav, fichiers(D, st), stockage=dict(neutre, **{"nba:catchup": etat(min=5, vue=J(2), used=True)})) as s:
+        # à 20 h : avant 17 h 30, une nuit incomplète laisse encore la précédente à l'écran, et ce test dépendrait de l'heure
+        await s.pg.clock.set_fixed_time(dt.datetime.combine(AUJ, dt.time(20), ZoneInfo("Europe/Paris")))
         await lance(s)
         await clic(s, "start")
         await parcourt(s)
