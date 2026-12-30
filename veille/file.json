@@ -1,120 +1,188 @@
 {
- "maj": "2026-12-30T07:45",
+ "maj": "2026-12-30T21:50",
  "pistes": [
   {
-   "id": "2026-12-30-mavericks-heat-flagg-triple-double-biceps",
+   "id": "2026-12-30-davis-warriors-rich-paul-dirigeants-amick",
    "type": "actu",
-   "titre": "Mavericks-Heat : triple-double de Flagg, mais une alerte au biceps",
-   "resume": "Dallas s'impose 115-99 contre Miami grâce à un triple-double de Cooper Flagg, qui est sorti en fin de match après une gêne au bras droit. Les radios sont négatives, selon son coach.",
-   "importance": 4,
-   "categories": [
-    "matchs",
-    "blessures"
-   ],
-   "equipes": [
-    "Dallas Mavericks",
-    "Miami Heat"
-   ],
-   "joueurs": [
-    "Cooper Flagg",
-    "Santi Aldama",
-    "Bam Adebayo",
-    "Giannis Antetokounmpo"
-   ],
-   "faits": [
-    "Dallas bat Miami 115-99 le mardi 29 décembre (ESPN, crédit AP).",
-    "Flagg termine avec 39 points, 11 rebonds et 10 passes : son 2e triple-double en carrière (ESPN).",
-    "Il tire 13 sur 29, dont 5 sur 8 à 3 points, et 8 sur 8 aux lancers francs ; 26 points en première mi-temps (ESPN).",
-    "Il quitte le match après un temps mort à 2:28 de la fin, touché au biceps droit ; les radios sont négatives d'après Dusty May, sans délai de retour annoncé (ESPN).",
-    "Dallas enchaîne une 5e victoire de suite ; Miami subit une 4e défaite de suite, sa plus longue série de la saison (ESPN).",
-    "Santi Aldama marque 24 points côté Dallas ; Giannis Antetokounmpo 12 points à 4 sur 15 (ESPN)."
-   ],
-   "sources": [
-    {
-     "nom": "ESPN",
-     "url": "https://www.espn.com/nba/story/_/id/50916901/cooper-flagg-hurts-arm-caps-39-point-triple-double-mavs-win",
-     "langue": "en"
-    },
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/982998/programme-du-soir-cooper-flagg-face-au-heat-les-spurs-a-memphis/",
-     "langue": "fr"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-30",
-   "vuLe": "2026-12-30T07:45"
-  },
-  {
-   "id": "2026-12-30-spurs-grizzlies-sixieme-victoire",
-   "type": "actu",
-   "titre": "Spurs : 123-104 à Memphis, sixième victoire de suite",
-   "resume": "San Antonio signe un succès net contre Memphis le 29 décembre et prolonge sa série à six victoires, d'après NBA.com. Les détails individuels restent à confirmer.",
-   "angle": "",
-   "importance": 3,
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "San Antonio Spurs",
-    "Memphis Grizzlies"
-   ],
-   "joueurs": [
-    "Victor Wembanyama"
-   ],
-   "faits": [
-    "Score final : Spurs 123, Grizzlies 104, le mardi 29 décembre (NBA.com, titre du résumé vidéo).",
-    "La page du match évoque une 6e victoire de suite des Spurs (NBA.com).",
-    "Avant le match, la présence de Victor Wembanyama était incertaine, une gêne à la cheville gauche étant évoquée (Basket USA) ; sa ligne de stats n'est pas confirmée à ce stade."
-   ],
-   "sources": [
-    {
-     "nom": "NBA.com",
-     "url": "https://www.nba.com/game/0022600466",
-     "langue": "en"
-    },
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/982998/programme-du-soir-cooper-flagg-face-au-heat-les-spurs-a-memphis/",
-     "langue": "fr"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-30",
-   "vuLe": "2026-12-30T07:45"
-  },
-  {
-   "id": "2026-12-30-wizards-green-garde-ou-liberation",
-   "type": "actu",
-   "titre": "Wizards : Draymond Green pourrait rester si aucun échange ne se présente",
-   "resume": "Selon la newsletter de Jake Fischer (The Stein Line), relayée par Hoops Rumors, Washington cherche un échange pour Green mais pourrait le garder ou envisager une libération.",
+   "titre": "Davis-Warriors : Rich Paul parle de l'accord, 8 dirigeants sur 12 croient aux Warriors",
+   "resume": "Le patron de Klutch s'est exprimé sur l'échange ; un sondage de Sam Amick auprès de dirigeants partage les avis sur le potentiel de Golden State.",
    "importance": 3,
    "categories": [
     "mercato"
    ],
    "equipes": [
-    "Washington Wizards",
-    "Detroit Pistons",
-    "Los Angeles Lakers"
+    "Golden State Warriors",
+    "Washington Wizards"
    ],
    "joueurs": [
-    "Draymond Green"
+    "Anthony Davis",
+    "Draymond Green",
+    "Moses Moody",
+    "Kristaps Porzingis"
    ],
    "faits": [
-    "Rapporté par Jake Fischer (The Stein Line), repris par Hoops Rumors le 29 décembre : aucun échange confirmé pour Green.",
-    "En cas de libération, les Pistons et les Lakers seraient cités comme prétendants (Hoops Rumors, d'après Fischer).",
-    "Washington aurait aussi envie de le garder comme mentor pour ses jeunes joueurs (Hoops Rumors, d'après Fischer)."
+    "Rich Paul dit, dans son podcast, que l'accord avait déjà été envisagé l'an dernier (Hoops Rumors, relayant The Athletic)",
+    "Les Warriors envoient Green, Moody, Porzingis et un premier tour 2032 pour Davis (Hoops Rumors)",
+    "Sam Amick (The Athletic) a interrogé 12 dirigeants : 8 voient les Warriors en vrais prétendants, 4 non (Hoops Rumors)",
+    "Les sceptiques citent l'âge des trois meilleurs joueurs (33, 37 et 38 ans) (Hoops Rumors)",
+    "Josh Robbins (The Athletic) note que Washington l'a échangé moins de 11 mois après son arrivée (Hoops Rumors)"
    ],
    "sources": [
     {
      "nom": "Hoops Rumors",
-     "url": "https://hoopsrumors.com/2026/12/wizards-could-retain-draymond-green-if-no-trade-emerges.html",
+     "url": "https://www.hoopsrumors.com/2026/12/more-notes-on-warriors-wizards-trade.html",
+     "langue": "en"
+    },
+    {
+     "nom": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
      "langue": "en"
     }
    ],
-   "payant": true,
+   "payant": false,
    "date": "2026-12-30",
-   "vuLe": "2026-12-30T07:45"
+   "vuLe": "2026-12-30T21:50"
+  },
+  {
+   "id": "2026-12-30-doncic-40-points-lakers-rockets",
+   "type": "actu",
+   "titre": "Doncic revient avec 40 points, les Lakers dominent les Rockets",
+   "resume": "Selon le titre d'ESPN, Luka Doncic signe son 11e match à 40 points de la saison, le plus haut total de la ligue.",
+   "importance": 3,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Los Angeles Lakers",
+    "Houston Rockets"
+   ],
+   "joueurs": [
+    "Luka Doncic"
+   ],
+   "faits": [
+    "40 points pour Doncic, son 11e match à 40 points, le plus grand nombre de la NBA (ESPN, Dave McMenamin)",
+    "Les Lakers l'emportent face aux Rockets (ESPN)"
+   ],
+   "sources": [
+    {
+     "nom": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50918357/luka-doncic-returns-style-drops-40-lakers-top-rockets",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-30",
+   "vuLe": "2026-12-30T21:50"
+  },
+  {
+   "id": "2026-12-30-vote-all-star-wembanyama-giannis",
+   "type": "actu",
+   "titre": "All-Star Game : Wembanyama et Antetokounmpo en tête du premier vote",
+   "resume": "D'après ESPN, le Français et le Grec dominent le premier décompte des votes du public.",
+   "importance": 3,
+   "categories": [
+    "francais"
+   ],
+   "equipes": [
+    "San Antonio Spurs",
+    "Milwaukee Bucks"
+   ],
+   "joueurs": [
+    "Victor Wembanyama",
+    "Giannis Antetokounmpo"
+   ],
+   "faits": [
+    "Wembanyama et Antetokounmpo mènent le premier vote pour le All-Star Game (ESPN)",
+    "Basket USA publie un article sur le sujet le 30 décembre à 8 h 01 (Basket USA, liste de la rubrique News)"
+   ],
+   "sources": [
+    {
+     "nom": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50913113/victor-wembanyama-giannis-antetokounmpo-lead-all-star-vote",
+     "langue": "en"
+    },
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/category/news/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-30",
+   "vuLe": "2026-12-30T21:50"
+  },
+  {
+   "id": "2026-12-30-analyse-bpi-janvier-hawks-heat-grizzlies",
+   "type": "analyse",
+   "titre": "Ce que dix victoires en janvier changeraient, selon le BPI d'ESPN",
+   "resume": "Les projections de Dean Oliver chiffrent l'effet d'un mois de janvier à 10 victoires sur les chances de plusieurs équipes.",
+   "angle": "Quelles équipes ont le plus à gagner en janvier avant la date limite du 11 février, et qu'est-ce que cela dit de leur marché ?",
+   "importance": 3,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Atlanta Hawks",
+    "Miami Heat",
+    "Memphis Grizzlies",
+    "Dallas Mavericks",
+    "Golden State Warriors",
+    "Portland Trail Blazers"
+   ],
+   "joueurs": [],
+   "faits": [
+    "Avec 10 victoires en janvier, les Hawks passeraient de 51 % à 81 % de chances de finir dans le top 4 (ESPN, Dean Oliver, BPI)",
+    "Le Heat passerait de 41 % à 66 % (ESPN)",
+    "Les Grizzlies de 34 % à 76 % pour éviter le play-in (ESPN)",
+    "Les Mavericks de 25 % à 49 %, les Warriors de 20 % à 38 %, les Blazers de 16 % à 33 % (ESPN)"
+   ],
+   "sources": [
+    {
+     "nom": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50910184/nba-2026-2027-season-storylines-awards-standings",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-30",
+   "vuLe": "2026-12-30T21:50"
+  },
+  {
+   "id": "2026-12-30-dossier-heat-marge-mercato",
+   "type": "dossier",
+   "titre": "Heat : un marché sous contrainte avant le 11 février",
+   "resume": "Miami cherche des renforts, mais ses premiers tours futurs sont presque tous cédés.",
+   "angle": "Quelle marge a vraiment le Heat pour acheter (Nesmith, ailiers des Pacers) quand ses choix de draft sont engagés et que Hardaway et Wiggins déçoivent ?",
+   "importance": 3,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Miami Heat",
+    "Indiana Pacers"
+   ],
+   "joueurs": [
+    "Aaron Nesmith",
+    "Tim Hardaway Jr.",
+    "Andrew Wiggins"
+   ],
+   "faits": [
+    "Premiers tours 2027, 2031 et 2033 cédés ; 2029 non échangeable sans condition (Hoops Rumors)",
+    "Un second tour 2027 projeté au n° 60 (Hoops Rumors)",
+    "Hardaway Jr. et Wiggins produisent moins que prévu, selon Hoops Rumors",
+    "Intérêt pour Nesmith rapporté par Sam Amick (The Athletic via Hoops Rumors)",
+    "Pacers à 14-18 selon Hoops Rumors (29 décembre), Haliburton à réévaluer vers le 8 janvier"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/heat-have-interest-in-pacers-aaron-nesmith.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-30",
+   "vuLe": "2026-12-30T21:50"
   },
   {
    "id": "2026-12-29-analyse-pelicans-huit-defaites",
@@ -193,6 +261,40 @@
    "date": "2026-12-29",
    "vuLe": "2026-12-29T07:45",
    "angle": "Voir ce qu'apporte une rotation resserrée à Denver et ce qu'il reste à régler avant la date limite."
+  },
+  {
+   "id": "2026-12-30-heat-interet-nesmith-pacers",
+   "type": "actu",
+   "titre": "Heat : intérêt pour Aaron Nesmith, des Pacers à 14-18",
+   "resume": "Selon Sam Amick (The Athletic), Miami s'intéresse à l'ailier fort d'Indiana. Rien n'indique que les Pacers veuillent le céder.",
+   "importance": 3,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Miami Heat",
+    "Indiana Pacers"
+   ],
+   "joueurs": [
+    "Aaron Nesmith"
+   ],
+   "faits": [
+    "Sam Amick (The Athletic) rapporte l'intérêt du Heat pour Nesmith (Hoops Rumors, 29 décembre)",
+    "Nesmith : 13,6 points, 3,4 rebonds et 2,4 passes en 28 matchs, 37,1 % à 3 points (Hoops Rumors)",
+    "Contrat : 11 M$ cette saison, extension de deux ans à 40,4 M$ à partir de la saison prochaine (Hoops Rumors)",
+    "Aucun signe que les Pacers veuillent l'échanger ; date limite des échanges le 11 février (Hoops Rumors)",
+    "Les premiers tours 2027, 2031 et 2033 du Heat sont déjà cédés (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/heat-have-interest-in-pacers-aaron-nesmith.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-29",
+   "vuLe": "2026-12-30T21:50"
   },
   {
    "id": "2026-12-28-dossier-mercato-pistons-pacers-jazz",
@@ -277,52 +379,6 @@
    "payant": false,
    "date": "2026-12-27",
    "vuLe": "2026-12-27T21:30"
-  },
-  {
-   "id": "2026-12-27-analyse-mavericks-sans-irving",
-   "type": "analyse",
-   "titre": "Mavericks : Flagg porte Dallas, 6 victoires sur 7 sans Irving",
-   "resume": "Dallas a démarré 0-3 sans Kyrie Irving avant de se stabiliser autour de son rookie.",
-   "importance": 3,
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Dallas Mavericks",
-    "Phoenix Suns"
-   ],
-   "joueurs": [
-    "Cooper Flagg",
-    "Kyrie Irving"
-   ],
-   "faits": [
-    "Dallas a gagné 6 de ses 7 derniers matchs sans Irving après un 0-3 (Hoops Rumors, d'après Christian Clark, The Athletic)",
-    "Flagg tourne à 33,7 points, 11,0 passes et 7,9 rebonds sur 10 matchs (Hoops Rumors)",
-    "41 points et 15 passes contre Phoenix, 117-109 (ESPN/AP)",
-    "Dallas compte 19 victoires pour 11 défaites (ESPN/AP)",
-    "Risacher, 1 panier à 1 sur 5 au tir dans ce match (Basket USA)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/southwest-notes-mpj-flagg-bogdanovic-spurs.html",
-     "langue": "en"
-    },
-    {
-     "nom": "ESPN",
-     "url": "https://www.espn.com/nba/recap/_/gameId/401910193",
-     "langue": "en"
-    },
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/982282/cooper-flagg-sort-encore-le-grand-jeu-pour-renverser-les-suns/",
-     "langue": "fr"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-27",
-   "vuLe": "2026-12-27T21:30",
-   "angle": "Comment Dallas a bâti une attaque autour de Flagg sans son meneur, et ce que cela dit de sa profondeur."
   },
   {
    "id": "2026-12-26-wembanyama-refuse-mot-revanche-knicks",
@@ -887,6 +943,79 @@
    "vuLe": "2026-12-30T07:45"
   },
   {
+   "id": "2026-12-30-barlow-sixers-kings-lebron-passes",
+   "type": "actu",
+   "titre": "Sixers : Dominick Barlow score 22 points à Sacramento, LeBron James distribue",
+   "resume": "Nuit du 29 au 30 : Philadelphie s'impose largement chez les Kings ; Barlow, non drafté, est le meilleur marqueur du match.",
+   "importance": 2,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Philadelphia 76ers",
+    "Sacramento Kings"
+   ],
+   "joueurs": [
+    "Dominick Barlow",
+    "LeBron James"
+   ],
+   "faits": [
+    "Barlow : 22 points à 10/15, 2 contres, 2 tirs à 3 points, meilleur marqueur du match (Basket USA)",
+    "LeBron James : 11 passes décisives, plusieurs pour Barlow (Basket USA)",
+    "Les Sixers ont marqué 23 points en contre-attaque contre 11 pour les Kings (Basket USA)",
+    "Jaylen Brown absent (Basket USA)",
+    "Barlow avait manqué les 16 premiers matchs de la saison (Basket USA) ; 9,0 points en 15 matchs cette saison (encadré Basket USA)"
+   ],
+   "sources": [
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/983216/dominick-barlow-prend-la-lumiere-aux-cotes-des-superstars-des-sixers/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-30",
+   "vuLe": "2026-12-30T21:50"
+  },
+  {
+   "id": "2026-12-30-lebron-green-atout-pretendants-sixers",
+   "type": "actu",
+   "titre": "LeBron James : Draymond Green a de la valeur pour un prétendant, décision aux Sixers",
+   "resume": "Interrogé sur Green, LeBron s'en remet à la direction de Philadelphie, selon ESPN.",
+   "importance": 2,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Philadelphia 76ers",
+    "Washington Wizards"
+   ],
+   "joueurs": [
+    "LeBron James",
+    "Draymond Green"
+   ],
+   "faits": [
+    "LeBron James dit que la valeur de Green est importante pour un prétendant, tout en s'en remettant au front office des Sixers (ESPN, Kris Rhim)",
+    "Shams Charania (ESPN) juge très probable que Green ne joue pas à Washington, rachat ou nouvel échange possible, Philadelphie citée (ESPN)",
+    "Bobby Marks (ESPN) : Green ne peut pas être resigné par les Warriors s'il est coupé (ESPN)"
+   ],
+   "sources": [
+    {
+     "nom": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50918248/lebron-draymond-green-asset-contender",
+     "langue": "en"
+    },
+    {
+     "nom": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-30",
+   "vuLe": "2026-12-30T21:50"
+  },
+  {
    "id": "2026-12-29-international-baldwin-asvel-yurtseven",
    "type": "actu",
    "titre": "International : Patrick Baldwin Jr. vers l'ASVEL, Yurtseven courtisé par le PAOK",
@@ -1060,6 +1189,41 @@
    "payant": false,
    "date": "2026-12-28",
    "vuLe": "2026-12-29T07:45"
+  },
+  {
+   "id": "2026-12-30-hawks-johnson-wiggins-gueye-points-blessures",
+   "type": "actu",
+   "titre": "Hawks : Jalen Johnson et Aaron Wiggins réévalués dans 7 à 10 jours",
+   "resume": "Atlanta a annoncé lundi des nouvelles de trois joueurs ; Johnson (cheville) et Wiggins (tendon d'Achille) sont revus dans 7 à 10 jours, Gueye dans deux semaines.",
+   "importance": 2,
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "Atlanta Hawks"
+   ],
+   "joueurs": [
+    "Jalen Johnson",
+    "Aaron Wiggins",
+    "Mouhamed Gueye"
+   ],
+   "faits": [
+    "Annonce officielle des Hawks lundi 28 décembre (Hoops Rumors)",
+    "Johnson : entorse à la cheville gauche subie le 12 décembre à Portland, activités sur le parquet reprises (Hoops Rumors)",
+    "Wiggins : absent depuis le 17 décembre, tendinite du tendon d'Achille gauche (Hoops Rumors)",
+    "Gueye : fracture du pied gauche, pas encore joué cette saison, réexamen dans deux semaines (Hoops Rumors)",
+    "Johnson tournait à 19,7 points, 8,9 rebonds et 6,2 passes en 21 matchs (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/hawks-announce-injury-updates-on-johnson-wiggins-gueye.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-28",
+   "vuLe": "2026-12-30T21:50"
   },
   {
    "id": "2026-12-27-steinbach-hornets-g-league",
