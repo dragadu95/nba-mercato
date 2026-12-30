@@ -1245,3 +1245,25 @@ vérifié jusqu'à : 2026-12-30T07:59
 
 ### Lectures refusées
 - Aucune ; Yahoo « ridiculous first half » en limite de débit (non relue). Pages non ouvertes : The Athletic, Stein Line. Recherche avec filtre ESPN+AP+CBS rejetée une fois, refaite.
+
+## 2026-12-30 22:40
+vérifié jusqu'à : 2026-12-30T22:00
+
+6 textes examinés (Lakers-Rockets, Kings-Sixers, Draymond Green/LeBron/Pelicans, Davis-Warriors Rich Paul/Amick, vote All-Star, Heat-Nesmith), environ 90 faits. Retenir : 4 lignes conformes. Vidéos : Rockets-Lakers 113-131 et Heat-Mavericks 99-115 déjà dans videos/recentes.json, laissées. Diffuseurs inchangés. Absences : liste vide. Consignes du chef de projet : appliquées ; aucune écartée.
+
+### À signaler au rédacteur
+- Ne pas attribuer à Basket USA des chiffres absents de ses pages (contre-attaque 23-11, titulaires à 30 minutes ou moins, dunks de Barlow, 9,0 points en 15 matchs) ; ne pas mettre en source une page non ouverte (Basket USA 983216 et 983133) ; « parmi les équipes les plus intéressées » et non « l'équipe la plus intéressée » ; ne pas écrire « mercredi matin » pour un statut d'échange qu'aucune page ne date de ce moment.
+
+### Corrections
+- Kings-Sixers : LeBron « 3 sur 5 à 3 points » (feuille 3 sur 6, article 3 sur 5) -> retiré, reste 6 sur 10 aux tirs ; « 23 points en contre-attaque contre 11 », « 9,0 points en 15 matchs » pour Barlow, titulaires à 30 minutes ou moins, « dunks » retirés (absents des pages lues) ; absence de Jaylen Brown attribuée à ESPN et non Basket USA ; source Basket USA 983216 retirée.
+- Lakers-Rockets : Doncic « a salué Grimes et LaRavia, selon Basket USA » retiré (absent des pages lues).
+- Green : « l'équipe qui a montré le plus d'intérêt » -> parmi les équipes (Hoops Rumors citant Fischer), dans titre, résumé, contexte et rumeur ; « pas officiel mercredi matin » -> dans l'article du 30 décembre ; source Basket USA 983133 retirée (non ouverte).
+
+### Retraits
+- Aucun texte retiré.
+
+### Confirmés
+- Lakers 131-113, Doncic 40/10 en 34 min (13/26, 6/16, 8/10), 18 points au 1er quart, 36-27, 12-0, un point à la pause, 13-0, Grimes 7/7 et 21, LaRavia 15, Kessler 13/14/3, Reaves 19/7, Sengun 30, Sheppard 23 (7/9 à 3 pts), Durant 16 (4/13, 0/5), banc 44, raquette 54-42, 11e match à 40, 36,2 (ESPN, Basket USA). Sixers 128-85, LeBron 16/10/11/3 en 23 min, 127e triple-double, sixième plus rapide, 5e à 41 ans, Barlow 22 (10/15, 2 contres) (ESPN, Basket USA). All-Star : tous les décomptes, 50/25/25, 19 janvier, 21 février à Phoenix, 12 janvier (NBA.com, ESPN). Nesmith 13,6/3,4/2,4, 28 matchs, 37,1 %, 11 M$, 40,4 M$, Pacers 14-18, picks Heat, 11 février (Hoops Rumors). Davis : Rich Paul, sondage 8-4 sur 12, 33/37/38 ans, 16-17, 12-21, Green/Moody/Porzingis/1er tour 2032 (Hoops Rumors). Green : LeBron « front office's job », Marks, Klutch (ESPN, Hoops Rumors).
+
+### Lectures refusées
+- nba.com starting-5-december-30-2026 (erreur client, non relue). Recherches avec filtre de domaine rejetées deux fois (Lakers-Rockets, Kings-Sixers), refaites avec filtre ESPN ou Basket USA.
