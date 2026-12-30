@@ -585,7 +585,7 @@ function body(i){
 function play(){const i=prog[R().idx],C=chapitres(prog),nc=C.findIndex(c=>c.L.includes(i)),ch=C[nc],
   segs=C.map((c,n)=>`<b class="${n==nc?"ici":""}" style="flex:${c.L.length}">${c.L.map(x=>`<i class="${x==i?"cur":R().done[x.id]=="ok"?"ok":R().done[x.id]?"skip":""}"></i>`).join("")}</b>`).join(""),sansVoir=i.type=="video"&&!lancee(i),cache=i.type!="video"&&masque(i);
   /* l'ouverture d'un chapitre se voit sur sa première carte, sans écran de séparation */
-  return top(`<span class="cu-s"><b>${R().idx+1}/${prog.length}</b> · reste ${left()>=600?Math.round(left()/60)+" min":dur(left())}</span>`)+`<div class="cu-segs" aria-hidden="true">${segs}</div><div class="cu-sc">${note?`<p class="cu-warn" role="status">${esc(note)}</p>`:""}<div class="cu-chap${ch.L[0]==i?" neuf":""}"><p><small>${ch.L[0].chap=="ext"||ch.t==DEJA?"En plus":"Chapitre "+(nc+1)}</small><b>${esc(ch.t)}</b></p><button type="button" class="cu-t" data-cu="plan">☰ Mon programme</button></div>${body(i)}${stCu(i,R().min,R().idx==0)}${boutonGarde(i)}</div><div class="cu-ft"><button type="button" class="cu-gh" data-cu="prev" aria-label="Précédent"${R().idx?"":" disabled"}>←</button><button type="button" class="cu-gh" data-cu="skip">Passer</button><button type="button" class="cu-cta" data-cu="next">${sansVoir?"Suivant sans regarder":cache?"Suivant sans dévoiler":i.type=="video"?"J’ai regardé":"Vu, suivant"}</button></div>`}
+  return top(`<span class="cu-s"><b>${R().idx+1}/${prog.length}</b> · reste ${left()>=600?Math.round(left()/60)+" min":dur(left())}</span>`)+`<div class="cu-segs" aria-hidden="true">${segs}</div><div class="cu-sc">${note?`<p class="cu-warn" role="status">${esc(note)}</p>`:""}<div class="cu-chap${ch.L[0]==i?" neuf":""}"><p><small>${ch.L[0].chap=="ext"||ch.t==DEJA?"En plus":"Chapitre "+(nc+1)}</small><b>${esc(ch.t)}</b></p><button type="button" class="cu-t" data-cu="plan">☰ Mon programme</button></div>${body(i)}${stCu(i,R().min)}${boutonGarde(i)}</div><div class="cu-ft"><button type="button" class="cu-gh" data-cu="prev" aria-label="Précédent"${R().idx?"":" disabled"}>←</button><button type="button" class="cu-gh" data-cu="skip">Passer</button><button type="button" class="cu-cta" data-cu="next">${sansVoir?"Suivant sans regarder":cache?"Suivant sans dévoiler":i.type=="video"?"J’ai regardé":"Vu, suivant"}</button></div>`}
 function completerEssentiel(){const M=manquants();if(!M.length)return;const Q=bassin(R().min,periodeRun(R()),true),P=new Map([...Q.M,...Q.A].map(x=>[x.id,x]));
   M.forEach(e=>{const i=prog.findIndex(x=>contient(x,e));if(i>=0){delete R().done[prog[i].id];return}
     const it=P.get(e.id)||(e.type=="news"?{id:e.id,type:"news",o:e.o,sec:lectureActu(e.o,R().min),why:"Incontournable"}:null);if(it)prog.push(Object.assign({},it,{chap:"neuf",role:"indispensable",just:"essentiel resté à voir",grp:chapNom("neuf")}))});
@@ -626,7 +626,7 @@ function end(){const r=R(),L=neufs(),ok=L.filter(i=>r.done[i.id]=="ok"),pa=L.fil
   ${boutonExtension()}<p style="text-align:center;margin-top:22px"><b>Reviens demain matin.</b><br><span class="cu-s">La NBA ne dort jamais. Toi, si.</span></p></div><div class="cu-ft"><button type="button" class="cu-gh" data-cu="revoir">↺ Tout revoir</button><button type="button" class="cu-cta" data-cu="close">Retour à l’accueil</button></div>`}
 let last="";
 function render(){const zr=screen!="setup"&&R()&&R().ratt?R().ratt:screen=="setup"&&multi()?nuits(per()):null;SZCU=zr&&zr[0]||"";const sc=box.querySelector(".cu-sc"),y=sc?sc.scrollTop:0,k=screen+(R()?R().idx:"");
-  box.classList.toggle("cu-anim",k!=last);box.innerHTML=({setup,plan,play,end,maj})[screen]();if(k==last){const n=box.querySelector(".cu-sc");if(n)n.scrollTop=y}last=k}
+  box.classList.toggle("cu-anim",k!=last);box.innerHTML=({setup,plan,play,end,maj,show:showEcran})[screen]();if(k==last){const n=box.querySelector(".cu-sc");if(n)n.scrollTop=y}last=k}
 
 const stop=()=>{};
 function retour(on){let z=$("cuRetour");if(on===false){if(z)z.remove();return}if(z||!R())return;
@@ -687,7 +687,7 @@ function maj(){const N=nouveautes(),reste=R().ids.filter(id=>!R().done[id]).leng
   <div class="cu-ft"><button type="button" class="cu-gh" data-cu="garder">Reprendre tel quel</button><button type="button" class="cu-cta" data-cu="actualiser">Actualiser</button></div>`}
 /* le programme de 15 minutes contient-il un résumé vidéo ? Une vidéo d'un match non retenu ne compte pas. */
 function voirVideos(){const N=nuitsVoulues(),av=REVOIR;REVOIR=true;try{VDISPO=N.length?conducteur(15,N).some(i=>i.type=="video"):null}finally{REVOIR=av}}
-async function open(how){
+async function open(how){stPrep();
   if(!items.length||!night())return;
   await loadINT();AR=await loadARC()||[];await ensureRec();await Promise.race([Promise.all([ensureFeu(),dpTout()]),new Promise(r=>setTimeout(r,3000))]);note="";visit();cuPing("ouvert");
   voirVideos();
@@ -730,7 +730,7 @@ function nouveau(){const old=R()&&R().night==night()?R():null,avant=old?retrouve
   S.run=Object.assign({ratt:N||undefined,per:per(),night:night(),min:S.min,deja:deja.map(i=>i.id),done:Object.fromEntries(deja.map(x=>[x.id,old&&old.done[x.id]||"ok"])),idx:0,t:0,connus:tous(candidats(S.min)).map(x=>x.id),ess:essentiels(N||[night()]).map(e=>e.id)},empreinteProg(prog));noterProposes()}
 const toutVu=()=>prog.length&&prog.every(i=>R().done[i.id]);
 const REVU="Tu as tout vu pour l’instant : la nuit reste à revoir jusqu’à la prochaine mise à jour.";
-function lancer(){cuPing("demarre");cuPing("duree-"+R().min);screen="play"}
+function lancer(){stPrep();cuPing("demarre");cuPing("duree-"+R().min);screen="play"}
 const RIEN="Rien à afficher pour l’instant. Les nouveautés apparaîtront ici dès leur arrivée.";
 function start(){nouveau();if(!prog.length){note=RIEN;screen="setup";return render()}if(toutVu()){note=REVU;screen="plan"}else lancer();save();render()}
 /* reprise : exactement les mêmes contenus, dans le même ordre */
@@ -783,8 +783,11 @@ document.addEventListener("click",e=>{
   else if(a=="jump"){stop();R().idx=+b.dataset.k;screen="play"}
   else if(a=="reveal"){shown.add(v);rerender();renderGames()}else if(a=="video")shown.add("v"+v);
   else if(a=="devoile")voiles().forEach(x=>shown.add(x.id));else if(a=="sautevoiles")sauterVoiles();
-  else if(a=="next")move("ok");else if(a=="skip")move("skip");else if(a=="prev"){stop();R().idx--}
+  else if(a=="next"){move("ok");showtime()}else if(a=="skip"){move("skip");showtime()}else if(a=="prev"){stop();R().idx--}else if(a=="showfin")screen="play";
   save();render()});
+/* une seule fois par programme, vers le milieu, et seulement s'il y a une vidéo à montrer */
+function showtime(){if(screen!="play"||R().shw||R().idx<Math.floor(prog.length/2)||!stSelection(R().min,[]).length)return;R().shw=1;screen="show";cuPing("showtime-ecran")}
+const showEcran=()=>`${top("")}<div class="cu-sc">${stEcran(R().min,[...new Set(prog.flatMap(i=>(i.o&&i.o.joueurs)||[]))])}</div><div class="cu-ft"><button type="button" class="cu-cta" data-cu="showfin">Continuer</button></div>`;
 /* une main : glisser vers la gauche = suivant, vers la droite = précédent */
 let tx=0,ty=0;
 box.addEventListener("touchstart",e=>{tx=e.touches[0].clientX;ty=e.touches[0].clientY},{passive:true});

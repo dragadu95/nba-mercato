@@ -4,9 +4,14 @@ const ST_LIB={top10:"Top 10",dunks:"Dunks",actions:"Actions",perf:"Performance",
   ST_POIDS={top10:9,dunks:7,perf:7,actions:6,resume:6,debat:5,interview:4,docu:3,emission:2},
   ST_GROUPE={top10:"Highlights",actions:"Highlights",perf:"Highlights",resume:"Highlights",dunks:"Dunks",interview:"Interviews",debat:"Analyses",emission:"Émissions",docu:"Reportages"},
   ST_PROFIL={dunker:"Dunker",shooter:"Shooter",passeur:"Passeur",defenseur:"Défenseur",cercle:"Défenseur",inter:"Défenseur",dribbleur:"Dribbleur",role:"Rookie",rookie:"Rookie",souscote:"Sous les radars",explosion:"En explosion"};
-let SHW={periode:"nuit",filtre:""};
+let SHW={periode:"nuit",filtre:""},STA=[];
 const stCat=v=>v.match?"resume":v.cat;
 async function stListe(){const A=await loadARC(),vu=new Set();return A.filter(v=>{if(!v||!(v.cat||v.match)||v.lecture!==true||VBAD[v.youtubeId]||!SOURCES.includes(v.chaine)||SANS_LECTEUR.includes(v.chaine)||vu.has(v.youtubeId))return false;vu.add(v.youtubeId);return true})}
+const stPrep=()=>stListe().then(L=>{STA=L}).catch(()=>{});
+/* l'écran NBA Showtime de My Catch Up : 1 vidéo en 5 min, 3 en 15 min, 5 en 25 min ; rien en 2 min. Toujours en option. */
+function stSelection(m,noms){if(m<5)return[];const sport=["top10","dunks","actions","perf"],L=STA.filter(v=>v.cat&&!v.ancien&&!VBAD[v.youtubeId]&&stAge(v)<=4&&(m>=30||sport.includes(v.cat)));
+  return stTri(L,{joueurs:noms||[]}).slice(0,m>=30?5:m>=15?3:1)}
+const stEcran=(m,noms)=>`<h2>NBA Showtime</h2><p class="cu-s">En option, hors durée du programme.</p>${stSelection(m,noms).map((v,n)=>stCarte(v,!n)).join("")}`;
 const stAge=v=>(Date.now()-new Date(v.evenement?v.evenement+"T23:00:00Z":v.publie).getTime())/864e5;
 const stA=(v,n)=>(v.joueurs||[]).some(j=>kn(j)==kn(n));
 function stScore(v,c){let s=ST_POIDS[stCat(v)]||0;

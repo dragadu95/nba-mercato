@@ -3087,6 +3087,25 @@ async def showtime(nav):
         await s.va("#/a-revoir", 2500)
         r = await zone(s, "liste", {"n": ["Anthony Edwards"], "max": 3})
         vu(r["ids"] and not r["fonds"] and "Edwards" not in r["texte"] and "miniature masquée" in r["texte"], f"Safe Zone : {r}")
+    # My Catch Up : un écran à part, une seule fois, vers le milieu ; 1, 3 ou 5 vidéos ; rien en 2 minutes
+    H = dict(fichiers(donnees(), st), **catalogue_fictif())
+    H["videos/archive.json"] = {"maj": J(0), "videos": [base(i, c, chaine="Prime Video Sport France" if i in "fg" else "NBA") for i, c in zip("cdefgh", ("top10", "dunks", "actions", "interview", "debat", "perf"))]}
+    H["videos/recentes.json"] = {"videos": []}
+    for m, n in ((2, 0), (5, 1), (15, 3), (30, 5)):
+        async with Site(nav, H, stockage={"nba:nospoil": "0", "nba:catchup": etat(min=m)}) as s:
+            await lance(s)
+            await clic(s, "start")
+            vus, cartes, position = 0, 0, ""
+            for _ in range(60):
+                if await s.pg.locator('#cu [data-cu="showfin"]').count():
+                    vus += 1
+                    cartes = await s.pg.locator("#cu .st-c").count()
+                    await clic(s, "showfin")
+                    vu(await s.pg.locator('#cu [data-cu="next"]').count() == 1, f"{m} min : le programme ne reprend pas")
+                if not await clic(s, "next"):
+                    break
+            vu((vus, cartes) == ((1, n) if n else (0, 0)), f"écran Showtime, {m} min : vu {vus} fois, {cartes} vidéo(s)")
+            vu(not s.erreurs, f"{m} min : {s.erreurs[:2]}")
     return E
 
 
