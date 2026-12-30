@@ -1,16 +1,16 @@
 {
- "genere": "2026-12-29T22:29",
+ "genere": "2026-12-30T02:54",
  "jeux": {
   "articles": {
    "maj": "2026-12-29T22:02",
    "statut": "a_jour"
   },
   "calendrier": {
-   "maj": "2026-12-29T22:28",
+   "maj": "2026-12-30T02:53",
    "statut": "a_jour"
   },
   "feuilles": {
-   "maj": "2026-12-29T22:28",
+   "maj": "2026-12-30T02:53",
    "statut": "a_jour"
   },
   "classement": {
@@ -18,7 +18,7 @@
    "statut": "a_jour"
   },
   "videos": {
-   "maj": "2026-12-29T21:03Z",
+   "maj": "2026-12-29T21:25Z",
    "statut": "a_jour"
   },
   "photos": {
@@ -27,25 +27,20 @@
   }
  },
  "matin": {
-  "programmes": 4,
-  "matchs": 4,
-  "scores": 4,
+  "programmes": 9,
+  "matchs": 9,
+  "scores": 0,
   "annules": 0,
   "reportes": 0,
-  "confirmes": 4,
+  "confirmes": 0,
   "provisoires": [],
   "conflits": [],
-  "complets": [
-   "Toronto Raptors",
-   "Boston Celtics",
-   "Phoenix Suns",
-   "Denver Nuggets"
-  ],
-  "recommandations": 4,
-  "videos": 2,
+  "complets": [],
+  "recommandations": 0,
+  "videos": 0,
   "doublons": [],
-  "date": "2026-12-28",
-  "etat": "prete"
+  "date": "2026-12-29",
+  "etat": "encours"
  },
  "soirees": {
   "2026-12-18": {
