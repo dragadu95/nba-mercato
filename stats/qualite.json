@@ -1,16 +1,16 @@
 {
- "genere": "2026-12-30T07:12",
+ "genere": "2026-12-30T07:26",
  "jeux": {
   "articles": {
    "maj": "2026-12-29T22:02",
    "statut": "a_jour"
   },
   "calendrier": {
-   "maj": "2026-12-30T07:11",
+   "maj": "2026-12-30T07:25",
    "statut": "a_jour"
   },
   "feuilles": {
-   "maj": "2026-12-30T07:11",
+   "maj": "2026-12-30T07:25",
    "statut": "a_jour"
   },
   "classement": {
@@ -18,7 +18,7 @@
    "statut": "a_jour"
   },
   "videos": {
-   "maj": "2026-12-30T01:54Z",
+   "maj": "2026-12-30T06:09Z",
    "statut": "a_jour"
   },
   "photos": {
@@ -29,10 +29,10 @@
  "matin": {
   "programmes": 9,
   "matchs": 9,
-  "scores": 8,
+  "scores": 9,
   "annules": 0,
   "reportes": 0,
-  "confirmes": 8,
+  "confirmes": 9,
   "provisoires": [],
   "conflits": [],
   "complets": [
@@ -43,13 +43,14 @@
    "Memphis Grizzlies",
    "Oklahoma City Thunder",
    "Portland Trail Blazers",
-   "Sacramento Kings"
+   "Sacramento Kings",
+   "Los Angeles Lakers"
   ],
-  "recommandations": 8,
+  "recommandations": 9,
   "videos": 0,
   "doublons": [],
   "date": "2026-12-29",
-  "etat": "encours"
+  "etat": "prete"
  },
  "soirees": {
   "2026-12-19": {
@@ -295,17 +296,15 @@
    "etat": "prete"
   },
   "2026-12-29": {
-   "statut": "indisponible",
+   "statut": "confirmee",
    "matchs": 9,
-   "scores": 8,
-   "feuilles": 8,
-   "manque": [
-    "Houston Rockets @ Los Angeles Lakers"
-   ],
+   "scores": 9,
+   "feuilles": 9,
+   "manque": [],
    "programmes": 9,
    "annules": 0,
    "reportes": 0,
-   "confirmes": 8,
+   "confirmes": 9,
    "provisoires": [],
    "conflits": [],
    "complets": [
@@ -316,15 +315,14 @@
     "Memphis Grizzlies",
     "Oklahoma City Thunder",
     "Portland Trail Blazers",
-    "Sacramento Kings"
+    "Sacramento Kings",
+    "Los Angeles Lakers"
    ],
-   "recommandations": 8,
+   "recommandations": 9,
    "videos": 0,
    "doublons": [],
-   "etat": "encours"
+   "etat": "prete"
   }
  },
- "anomalies": [
-  "soirée du 2026-12-29 indisponible : Houston Rockets @ Los Angeles Lakers"
- ]
+ "anomalies": []
 }

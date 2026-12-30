@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30T07:11",
+ "maj": "2026-12-30T07:25",
  "source": "BALLDONTLIE",
  "note": "Heures de début en heure de Paris. Diffuseurs en France : voir le programme du site.",
  "jours": {
@@ -18330,12 +18330,35 @@
     "dateParis": "2026-12-30",
     "ext": "Houston Rockets",
     "dom": "Los Angeles Lakers",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 113,
+    "sDom": 131,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": true,
+    "quarts": {
+     "periodes": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ],
+     "equipes": {
+      "Houston Rockets": [
+       27,
+       32,
+       24,
+       30
+      ],
+      "Los Angeles Lakers": [
+       36,
+       24,
+       34,
+       37
+      ]
+     }
+    },
+    "top": "Şengün 30 pts, Dončić 40 pts"
    }
   ],
   "2026-12-30": [
