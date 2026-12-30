@@ -676,8 +676,8 @@ function maj(){const N=nouveautes(),reste=R().ids.filter(id=>!R().done[id]).leng
   return top()+`<div class="cu-sc"><h2 style="font-size:34px">De nouvelles informations sont disponibles</h2><p><b>Actualiser mon programme ?</b></p><p class="cu-s">Tes contenus déjà consultés sont conservés. ${N.length} nouveauté${N.length>1?"s":""} · ${reste} contenu${reste>1?"s":""} restant${reste>1?"s":""} dans ton programme actuel.</p>
   ${N.slice(0,5).map(x=>{const [ic,t,u]=line(x);return`<div class="cu-row" style="--a:${tint(x)}"><span class="cu-ic">${ic}</span><span><b>${esc(t)}</b><span class="cu-s">${esc(u)}</span></span></div>`}).join("")}</div>
   <div class="cu-ft"><button type="button" class="cu-gh" data-cu="garder">Reprendre tel quel</button><button type="button" class="cu-cta" data-cu="actualiser">Actualiser</button></div>`}
-/* des résumés vidéo existent-ils sur la période choisie ? */
-const voirVideos=()=>{const N=nuitsVoulues();VDISPO=!N.length?null:(multi()?bassin(15,N,true).V:candidats(15).video).length>0};
+/* le programme de 15 minutes contient-il un résumé vidéo ? Une vidéo d'un match non retenu ne compte pas. */
+function voirVideos(){const N=nuitsVoulues(),av=REVOIR;REVOIR=true;try{VDISPO=N.length?conducteur(15,N).some(i=>i.type=="video"):null}finally{REVOIR=av}}
 async function open(how){
   if(!items.length||!night())return;
   await loadINT();AR=await loadARC()||[];await ensureRec();await Promise.race([Promise.all([ensureFeu(),dpTout()]),new Promise(r=>setTimeout(r,3000))]);note="";visit();cuPing("ouvert");

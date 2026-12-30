@@ -2649,6 +2649,17 @@ async def conducteur(nav):
             vu(False, f"synthèse du grand format absente {run['ids']}")
         vu(not s.erreurs, f"décryptage : {s.erreurs[:2]}")
 
+    # une vidéo d'un match sans intérêt, absent du programme, ne fait pas revenir le nom Highlights
+    F_v = riche()
+    for x in F_v["stats/interet.json"]["nuits"][NUIT]:
+        if x["k"].endswith("Los Angeles Lakers"):
+            x["niveau"], x["note"] = 1, 5
+    async with Site(nav, F_v, stockage=dict(libre, **{"nba:catchup": etat(min=15)})) as s:
+        await s.va("", 3500)
+        L = await s.pg.evaluate("cuConducteur(15,'nuit').map(x=>x.carte)")
+        nom = "highlights" if "video" in L else "décryptage"
+        vu("video" not in L and nom in (await s.pg.inner_text(".mcu .m")).lower(), f"nom du format 15 min différent du programme : {L}")
+
     # P0 : aucun incontournable identifié et presque rien consulté, jamais « à jour »
     calme = calendrier(matchs_par_nuit=2)
     for L in calme["interet"]["nuits"].values():
