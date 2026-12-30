@@ -24,7 +24,7 @@ function apply(j,keep){J=j||{};
   nomsUnifier();
   evCalc();
   gardes();
-  vids=(Array.isArray(J.videos)?J.videos:[]).filter(x=>x&&/^[A-Za-z0-9_-]{11}$/.test(String(x.youtubeId||""))).slice(0,15);
+  vids=(Array.isArray(J.videos)?J.videos:[]).filter(x=>x&&/^[A-Za-z0-9_-]{11}$/.test(String(x.youtubeId||""))&&!SANS_LECTEUR.includes(x.chaine)).slice(0,15);
   bank=(Array.isArray(J.photos)?J.photos:[]).filter(p=>p&&okUrl(p.url));
   if(J.phototheque&&J.phototheque.joueurs&&typeof J.phototheque.joueurs=="object")PT=Object.assign({},J.phototheque.joueurs,PT);
   const now=new Date();

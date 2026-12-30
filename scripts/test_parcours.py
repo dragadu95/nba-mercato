@@ -3068,6 +3068,21 @@ async def showtime(nav):
         r = await zone(s, "opt", {"m": 5, "n": [], "top": 1})
         vu(r["ids"] == [], f"vidéo refusée encore proposée : {r}")
         vu(not s.erreurs, f"erreurs : {s.erreurs[:3]}")
+    # beIN : un lien, jamais de lecteur, y compris pour les vidéos livrées avec les articles
+    bein = {"youtubeId": "kkkkkkkkkkk", "titre": "Résumé : " + a["ext"] + " @ " + a["dom"], "chaine": "NBA Extra - beIN SPORTS France", "publie": J(0) + "T06:00:00Z", "date": NUIT, "equipes": [a["ext"], a["dom"]], "match": a["ext"] + " @ " + a["dom"]}
+    G = dict(fichiers(donnees(videos=[bein]), st), **catalogue_fictif())
+    G["videos/archive.json"] = {"maj": J(0), "videos": [dict(bein, match=a["k"], lecture=True)]}
+    G["videos/recentes.json"] = {"videos": []}
+    async with Site(nav, G, stockage={"nba:nospoil": "0"}) as s:
+        await s.va("#/a-revoir", 2500)
+        await s.pg.evaluate("go('videos')")
+        await s.pg.wait_for_timeout(1200)
+        lecteurs = await s.pg.locator('[data-rpv],[data-vp],[data-rpe="kkkkkkkkkkk"]').count()
+        liens = await s.pg.locator('#rpl a.bt[href$="kkkkkkkkkkk"]').count()
+        vu(lecteurs == 0 and liens == 1, f"beIN, À revoir : {lecteurs} lecteur(s), {liens} lien")
+        await s.pg.evaluate("k=>openFm(k)", a["k"])
+        await s.pg.wait_for_timeout(900)
+        vu(await s.pg.locator("#fmd [data-rpe],#fmd [data-vp],#fmd [data-v]").count() == 0 and await s.pg.locator('#fmd a[href$="kkkkkkkkkkk"]').count() >= 1, "beIN, feuille de match : lien seul attendu")
     async with Site(nav, F, stockage={"nba:nospoil": "1"}) as s:
         await s.va("#/a-revoir", 2500)
         r = await zone(s, "liste", {"n": ["Anthony Edwards"], "max": 3})
