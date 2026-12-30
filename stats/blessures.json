@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30T19:29",
+ "maj": "2026-12-30T20:33",
  "source": "BALLDONTLIE",
  "joueurs": {
   "Henri Veesaar": {
@@ -116,7 +116,7 @@
    "equipe": "LA Clippers",
    "etat": "absent",
    "statut": "Out",
-   "retour": "2026-12-31",
+   "retour": "2027-01-05",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -127,9 +127,14 @@
      "vu": "2026-12-27",
      "statut": "Out",
      "retour": "2026-12-31"
+    },
+    {
+     "vu": "2026-12-30",
+     "statut": "Out",
+     "retour": "2027-01-05"
     }
    ],
-   "depuis": "2026-12-27"
+   "depuis": "2026-12-30"
   },
   "Jordan Miller": {
    "equipe": "LA Clippers",
@@ -178,7 +183,7 @@
    "equipe": "Orlando Magic",
    "etat": "absent",
    "statut": "Out",
-   "retour": "2027-01-01",
+   "retour": "2027-01-05",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -189,9 +194,14 @@
      "vu": "2026-12-27",
      "statut": "Out",
      "retour": "2027-01-01"
+    },
+    {
+     "vu": "2026-12-30",
+     "statut": "Out",
+     "retour": "2027-01-05"
     }
    ],
-   "depuis": "2026-12-27"
+   "depuis": "2026-12-30"
   },
   "Ariel Hukporti": {
    "equipe": "Philadelphia 76ers",
@@ -254,7 +264,7 @@
    "equipe": "San Antonio Spurs",
    "etat": "absent",
    "statut": "Out",
-   "retour": "2027-01-01",
+   "retour": "2027-01-03",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -265,9 +275,14 @@
      "vu": "2026-12-27",
      "statut": "Out",
      "retour": "2027-01-01"
+    },
+    {
+     "vu": "2026-12-30",
+     "statut": "Out",
+     "retour": "2027-01-03"
     }
    ],
-   "depuis": "2026-12-27"
+   "depuis": "2026-12-30"
   },
   "Tristan Vukcevic": {
    "equipe": "Washington Wizards",
@@ -687,7 +702,7 @@
    "equipe": "Utah Jazz",
    "etat": "absent",
    "statut": "Out",
-   "retour": "2027-01-01",
+   "retour": "2027-01-04",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -703,9 +718,14 @@
      "vu": "2026-12-29",
      "statut": "Out",
      "retour": "2027-01-01"
+    },
+    {
+     "vu": "2026-12-30",
+     "statut": "Out",
+     "retour": "2027-01-04"
     }
    ],
-   "depuis": "2026-12-29"
+   "depuis": "2026-12-30"
   },
   "Quenton Jackson": {
    "equipe": "Indiana Pacers",
@@ -778,7 +798,7 @@
    "equipe": "San Antonio Spurs",
    "etat": "absent",
    "statut": "Out",
-   "retour": "2027-01-01",
+   "retour": "2027-01-03",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -789,9 +809,14 @@
      "vu": "2026-12-27",
      "statut": "Out",
      "retour": "2027-01-01"
+    },
+    {
+     "vu": "2026-12-30",
+     "statut": "Out",
+     "retour": "2027-01-03"
     }
    ],
-   "depuis": "2026-12-27"
+   "depuis": "2026-12-30"
   },
   "Joan Beringer": {
    "equipe": "Minnesota Timberwolves",
@@ -883,7 +908,7 @@
    "equipe": "Orlando Magic",
    "etat": "absent",
    "statut": "Out",
-   "retour": "2026-12-31",
+   "retour": "2027-01-01",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -899,9 +924,14 @@
      "vu": "2026-12-28",
      "statut": "Out",
      "retour": "2026-12-31"
+    },
+    {
+     "vu": "2026-12-30",
+     "statut": "Out",
+     "retour": "2027-01-01"
     }
    ],
-   "depuis": "2026-12-28"
+   "depuis": "2026-12-30"
   },
   "Jalen Johnson": {
    "equipe": "Atlanta Hawks",
@@ -931,7 +961,7 @@
    "equipe": "Dallas Mavericks",
    "etat": "absent",
    "statut": "Out",
-   "retour": "2027-01-01",
+   "retour": "2027-01-04",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -947,9 +977,14 @@
      "vu": "2026-12-28",
      "statut": "Out",
      "retour": "2027-01-01"
+    },
+    {
+     "vu": "2026-12-30",
+     "statut": "Out",
+     "retour": "2027-01-04"
     }
    ],
-   "depuis": "2026-12-28"
+   "depuis": "2026-12-30"
   },
   "Karim López": {
    "equipe": "Memphis Grizzlies",
@@ -2461,6 +2496,90 @@
     }
    ],
    "depuis": "2026-12-30"
+  },
+  "Tobe Awaka": {
+   "equipe": "Chicago Bulls",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-30",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-30"
+  },
+  "Nicolas Claxton": {
+   "equipe": "Chicago Bulls",
+   "etat": "incertain",
+   "statut": "Probable",
+   "retour": "2026-12-30",
+   "historique": [
+    {
+     "vu": "2026-12-30",
+     "statut": "Probable",
+     "retour": "2026-12-30"
+    }
+   ],
+   "depuis": "2026-12-30"
+  },
+  "Zach Collins": {
+   "equipe": "Chicago Bulls",
+   "etat": "incertain",
+   "statut": "Probable",
+   "retour": "2026-12-30",
+   "historique": [
+    {
+     "vu": "2026-12-30",
+     "statut": "Probable",
+     "retour": "2026-12-30"
+    }
+   ],
+   "depuis": "2026-12-30"
+  },
+  "Jaylin Sellers": {
+   "equipe": "Chicago Bulls",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-30",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-30"
+  },
+  "Dailyn Swain": {
+   "equipe": "Chicago Bulls",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-30",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-30"
+  },
+  "Jaxson Hayes": {
+   "equipe": "Utah Jazz",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "2026-12-30",
+   "historique": [
+    {
+     "vu": "2026-12-30",
+     "statut": "Questionable",
+     "retour": "2026-12-30"
+    }
+   ],
+   "depuis": "2026-12-30"
   }
  },
  "sortis": {
@@ -3484,26 +3603,6 @@
    "depuis": "2026-12-28",
    "sorti": "2026-12-30"
   },
-  "Nicolas Claxton": {
-   "equipe": "Chicago Bulls",
-   "etat": "incertain",
-   "statut": "Probable",
-   "retour": "2026-12-29",
-   "historique": [
-    {
-     "vu": "2026-12-28",
-     "statut": "Questionable",
-     "retour": "2026-12-29"
-    },
-    {
-     "vu": "2026-12-29",
-     "statut": "Probable",
-     "retour": "2026-12-29"
-    }
-   ],
-   "depuis": "2026-12-29",
-   "sorti": "2026-12-30"
-  },
   "Jarace Walker": {
    "equipe": "Indiana Pacers",
    "etat": "incertain",
@@ -3515,21 +3614,6 @@
      "statut": "Questionable",
      "retour": ""
     },
-    {
-     "vu": "2026-12-29",
-     "statut": "Questionable",
-     "retour": "2026-12-29"
-    }
-   ],
-   "depuis": "2026-12-29",
-   "sorti": "2026-12-30"
-  },
-  "Zach Collins": {
-   "equipe": "Chicago Bulls",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "2026-12-29",
-   "historique": [
     {
      "vu": "2026-12-29",
      "statut": "Questionable",
@@ -3639,36 +3723,6 @@
    "depuis": "2026-12-29",
    "sorti": "2026-12-30"
   },
-  "Tobe Awaka": {
-   "equipe": "Chicago Bulls",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-28",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-28",
-   "sorti": "2026-12-30"
-  },
-  "Jaylin Sellers": {
-   "equipe": "Chicago Bulls",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-28",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-28",
-   "sorti": "2026-12-30"
-  },
   "Rafael Castro": {
    "equipe": "Atlanta Hawks",
    "etat": "absent",
@@ -3734,21 +3788,6 @@
      "vu": "2026-12-29",
      "statut": "Questionable",
      "retour": "2026-12-29"
-    }
-   ],
-   "depuis": "2026-12-29",
-   "sorti": "2026-12-30"
-  },
-  "Dailyn Swain": {
-   "equipe": "Chicago Bulls",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-29",
-     "statut": "Out",
-     "retour": ""
     }
    ],
    "depuis": "2026-12-29",
