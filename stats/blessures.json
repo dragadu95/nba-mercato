@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30T20:33",
+ "maj": "2026-12-30T20:55",
  "source": "BALLDONTLIE",
  "joueurs": {
   "Henri Veesaar": {
@@ -2119,7 +2119,7 @@
    "equipe": "Denver Nuggets",
    "etat": "incertain",
    "statut": "Day-To-Day",
-   "retour": "2026-12-31",
+   "retour": "2027-01-02",
    "historique": [
     {
      "vu": "2026-12-29",
@@ -2130,9 +2130,14 @@
      "vu": "2026-12-29",
      "statut": "Day-To-Day",
      "retour": "2026-12-31"
+    },
+    {
+     "vu": "2026-12-30",
+     "statut": "Day-To-Day",
+     "retour": "2027-01-02"
     }
    ],
-   "depuis": "2026-12-29"
+   "depuis": "2026-12-30"
   },
   "Ryan Rollins": {
    "equipe": "Milwaukee Bucks",
