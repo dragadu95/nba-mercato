@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30T20:51Z",
+ "maj": "2026-12-30T21:01Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -8,6 +8,14 @@
  "erreurs": [],
  "attente": [],
  "videos": [
+  {
+   "youtubeId": "MzGCYVbM_B0",
+   "titre": "Résumé : ASVEL - OLYMPIAKOS, enfin une VICTOIRE pour l'équipe de TONY PARKER ?",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-30T20:50:48+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=MzGCYVbM_B0"
+  },
   {
    "youtubeId": "qypYlVrGzK4",
    "titre": "DeRozan, le bon coup à faire avant les Playoffs ?",
@@ -253,14 +261,6 @@
     "Golden State Warriors"
    ],
    "url": "https://www.youtube.com/watch?v=lp6knZ7c6rI"
-  },
-  {
-   "youtubeId": "KAVqQrBVkeU",
-   "titre": "😱🚨 Le BUZZER BEATER complètement FOU de Dylan Harper !",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-28T08:47:21+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=KAVqQrBVkeU"
   },
   {
    "youtubeId": "EKbikqgnbBM",
