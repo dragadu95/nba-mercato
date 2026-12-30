@@ -45,6 +45,13 @@ CHAINES = [
     {"nom": "Milwaukee Bucks", "id": "UCRZDEVva3Z8h_Q0VetTgDUA", "api": True, "equipe": True},
     {"nom": "Atlanta Hawks", "id": "UCpfcwELvR1wtcRJ0UxNXHYw", "api": True, "equipe": True},
     {"nom": "Portland Trail Blazers", "id": "UCXk66yyzXo7-2M1BMqLhltQ", "api": True, "equipe": True},
+    {"nom": "Indiana Pacers", "id": "UCUQDCnAwU-35cOo8WCzg6zA", "api": True, "equipe": True},
+    {"nom": "Washington Wizards", "id": "UChvzoBPvORuNGtHTMzjUsIQ", "api": True, "equipe": True},
+    {"nom": "Memphis Grizzlies", "id": "UCCK5EpWKYrAmILfaZThCV-Q", "api": True, "equipe": True},
+    {"nom": "LA Clippers", "id": "UCoK6pw3iIVF9WAWnQd3hj-g", "api": True, "equipe": True},
+    {"nom": "Brooklyn Nets", "id": "UCTenKHt0h3VjdMvRWP6Lbvw", "api": True, "equipe": True},
+    {"nom": "Charlotte Hornets", "id": "UCPhFI5lIFnSggz7HgY9UuuQ", "api": True, "equipe": True},
+    {"nom": "Chicago Bulls", "id": "UCvZi1jVVZ2yq0k5kkjzmuGw", "api": True, "equipe": True},
 ]
 PAR_NOM = {c["nom"]: c for c in CHAINES}
 NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015",

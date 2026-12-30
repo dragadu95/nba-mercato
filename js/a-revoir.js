@@ -7,7 +7,7 @@ function avecDirect(){const A=ARC||[],vu=new Set(A.map(v=>v.youtubeId));return A
 /* ces chaînes bloquent la lecture hors de YouTube (constaté le 30 décembre 2026) : un lien, jamais de lecteur */
 const SANS_LECTEUR=["NBA Extra - beIN SPORTS France","beIN SPORTS France"];
 /* liste fermée des chaînes, par priorité : la même que scripts/videos.py. Une autre chaîne n'est jamais affichée. */
-const SOURCES=["Prime Video Sport France","NBA Extra - beIN SPORTS France","beIN SPORTS France","NBA Europe","NBA","New York Knicks","Phoenix Suns","Milwaukee Bucks","Atlanta Hawks","Portland Trail Blazers"];
+const SOURCES=["Prime Video Sport France","NBA Extra - beIN SPORTS France","beIN SPORTS France","NBA Europe","NBA","New York Knicks","Phoenix Suns","Milwaukee Bucks","Atlanta Hawks","Portland Trail Blazers","Indiana Pacers","Washington Wizards","Memphis Grizzlies","LA Clippers","Brooklyn Nets","Charlotte Hornets","Chicago Bulls"];
 /* le résumé d'un match : celui que le programme a rattaché à ce match précis, sinon un titre « Résumé / @ / vs » qui cite les deux équipes, publié dans les deux jours. Le meilleur : chaîne prioritaire, puis vrai résumé. */
 function recapOf(d,x,A){const t0=new Date(d+"T00:00:00Z").getTime();let best=null;
   for(const v of A){const r=SOURCES.indexOf(v.chaine);if(r<0||v.lecture===false)continue;
