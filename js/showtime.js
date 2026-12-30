@@ -20,7 +20,7 @@ const stTri=(L,c)=>[...L].sort((a,b)=>stScore(b,c)-stScore(a,c)||String(b.publie
 /* titre écrit par le site, jamais celui de YouTube (il peut donner le résultat). Sous Safe Zone : ni joueur, ni équipe. */
 function stTitre(v){const c=stCat(v);if(szProt(v.publie))return imm()?"Vidéo NBA":c=="resume"?"Résumé d'un match":c=="top10"?"Le Top 10 NBA":ST_LIB[c]+" NBA";
   const j=(v.joueurs||[]).slice(0,2).join(" et "),de=j&&(/^[aeiouyéè]/i.test(j)?"d'":"de ")+j,m=(v.equipes||[]).length==2?v.equipes.map(shortT).join(" – "):"",d=v.evenement?" du "+longDate(v.evenement):"";
-  if(c=="top10")return"Le Top 10"+(j?" "+de:" des actions")+d;
+  if(c=="top10")return"Le Top 10"+(j?" "+de:(v.profils||[]).includes("dunker")?" des dunks":(v.profils||[]).includes("dribbleur")?" des dribbles":" des actions")+d;
   if(c=="dunks")return j?"Les dunks "+de:"Les dunks à voir";
   if(c=="actions")return j?"Les actions "+de:m?"Les actions de "+m:"Les meilleures actions"+d;
   if(c=="perf")return j?"La performance "+de:"Une performance à voir"+d;
