@@ -2789,6 +2789,19 @@ async def interactions(nav):
             vu(q in t.lower() and "Ta position" in t, f"{m} min : débat différent à la reprise")
             vu(not s.erreurs, f"{m} min : {s.erreurs[:2]}")
 
+    # accueil d'un nouveau visiteur : la durée annoncée est celle du programme, jamais un calcul fait avant les statistiques
+    async with Site(nav, F, stockage=dict(libre, **cu(5))) as s:
+        await s.va("", 3500)
+        await s.pg.locator('.mcu [data-cu="pick"][data-min="30"]').click()
+        await s.pg.wait_for_timeout(1500)
+        t = await s.pg.inner_text(".mcu")
+        m_ = re.search(r"≈ (.+?) de contenu réel", t)
+        await s.pg.locator(".mcu-perso").click()
+        await s.pg.wait_for_timeout(900)
+        vrai = re.search(r"≈ (.+?) ·", await s.pg.inner_text("#cu .cu-apercu"))
+        vu(m_ and vrai and m_.group(1) == vrai.group(1), f"accueil : {m_ and m_.group(1)} annoncé, {vrai and vrai.group(1)} réel")
+        vu(not s.erreurs, f"accueil : {s.erreurs[:2]}")
+
     # composer, changer d'avis, valider, comparer
     async with Site(nav, F, stockage=dict(libre, **cu(30))) as s:
         await lance(s)

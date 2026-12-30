@@ -755,7 +755,7 @@ document.addEventListener("click",e=>{
   if(a=="open"){const p=e.target.closest("[data-min]");if(p){S.min=+p.dataset.min;save()}return open()}
   if(a=="per"&&box.hidden){S.per=v;save();cuAccueil();const n=document.querySelector(`.mcu [data-cu="per"][data-v="${v}"]`);if(n)n.focus({preventScroll:true});return}
   if(a=="per"){S.per=v;note=""}
-  if(a=="pick"){S.min=+b.dataset.min;save();cuAccueil();const n=document.querySelector(`.mcu [data-min="${S.min}"]`);if(n)n.focus({preventScroll:true});return}
+  if(a=="pick"){S.min=+b.dataset.min;save();cuAccueil();if(!FEUok||!DPD)Promise.all([ensureFeu(),dpTout()]).then(()=>{if(PRET&&box.hidden){const f=document.activeElement&&document.activeElement.closest&&document.activeElement.closest(".mcu [data-min]");cuAccueil();if(f){const n=document.querySelector(`.mcu [data-min="${S.min}"]`);if(n)n.focus({preventScroll:true})}}}).catch(()=>{});const n=document.querySelector(`.mcu [data-min="${S.min}"]`);if(n)n.focus({preventScroll:true});return}
   if(a=="quick"||a=="resume"||a=="complement"||a=="revoir"&&box.hidden)return open(a);
   if(a=="close")return close();
   if(a=="retour")return open(a);
@@ -789,7 +789,8 @@ box.addEventListener("touchend",e=>{if(screen!="play"||e.target.closest("iframe,
 /* après un rechargement, l'entrée d'historique de l'ancien écran ne doit pas bloquer « retour » */
 if(history.state&&history.state.cu)try{history.replaceState(null,"")}catch(e){}
 /* le format choisi est un maximum : quand la matière manque, l'accueil le dit avant le lancement */
-const reel=()=>{if(!PRET)return"";const L=sur(build)||[],t=sum(L);return L.length&&t<mnt(S.min)*60*(S.min==2?.6:.75)?`<span class="mcu-neuf">≈ ${dur(t)} de contenu réel pour l’instant</span>`:""};
+/* jamais d'estimation avant les feuilles de match et les fiches : sans elles, plusieurs cartes manquent au calcul */
+const reel=()=>{if(!PRET||!FEUok||!DPD)return"";const L=sur(build)||[],t=sum(L);return L.length&&t<mnt(S.min)*60*(S.min==2?.6:.75)?`<span class="mcu-neuf">≈ ${dur(t)} de contenu réel pour l’instant</span>`:""};
 let PRET=false;
 window.catchUpBanner=()=>{suivi();
   const L=((J.scores||{}).matchs)||[],teams=L.slice(0,3).flatMap(m=>[m.ext,m.dom]),n=night();
