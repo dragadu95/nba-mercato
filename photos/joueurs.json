@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29",
+ "maj": "2026-12-30",
  "source": "Wikimedia Commons (photos d'action) et photo principale des fiches Wikidata (portraits), licences CC0, domaine public, CC BY et CC BY-SA uniquement",
  "joueurs": {
   "AJ Dybantsa": {
@@ -1517,9 +1517,10 @@
   },
   "Ben Saraf": {
    "aucune": true,
-   "verifie": "2026-12-23",
+   "verifie": "2026-12-30",
    "portrait": null,
-   "pv": 3
+   "pv": 3,
+   "ne": "2006-04-14"
   },
   "Ben Sheppard": {
    "aucune": true,
@@ -2383,6 +2384,37 @@
    },
    "pv": 3,
    "ne": "2001-09-25"
+  },
+  "Caleb Martin": {
+   "joueur": "Caleb Martin",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Caleb_Martin_-_University_of_Nevada.jpg/1280px-Caleb_Martin_-_University_of_Nevada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Caleb_Martin_-_University_of_Nevada.jpg",
+   "auteur": "Mekanem",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-02-09",
+   "titre": "File:Caleb Martin - University of Nevada.jpg",
+   "alt": "Caleb Martin en match",
+   "credit": "Photo : Mekanem, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-30",
+   "autres": [],
+   "av": 3,
+   "portrait": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Caleb_Martin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "lien": "https://commons.wikimedia.org/wiki/File:Caleb_Martin.jpg",
+    "auteur": "SneakinDeacon",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "titre": "File:Caleb Martin.jpg",
+    "wikidata": "Q55367789",
+    "v": 2,
+    "alt": "Portrait de Caleb Martin",
+    "credit": "Photo : SneakinDeacon, CC BY-SA 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3,
+   "ne": "1995-09-28"
   },
   "Caleb Wilson": {
    "aucune": true,
@@ -4300,8 +4332,34 @@
    "ne": "1996-05-03"
   },
   "Donovan Clingan": {
-   "aucune": true,
-   "verifie": "2026-12-12",
+   "joueur": "Donovan Clingan",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Donovan_Clingan_Blazers_2026.jpg/1280px-Donovan_Clingan_Blazers_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Donovan_Clingan_Blazers_2026.jpg",
+   "auteur": "Rh723",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2026-12-26",
+   "titre": "File:Donovan Clingan Blazers 2026.jpg",
+   "alt": "Donovan Clingan en match",
+   "credit": "Photo : Rh723, CC BY 4.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-30",
+   "autres": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Donovan_Clingan_Blazers_2026_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "lien": "https://commons.wikimedia.org/wiki/File:Donovan_Clingan_Blazers_2026_(cropped).jpg",
+     "auteur": "Rh723",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+     "date": "2026-12-26",
+     "titre": "File:Donovan Clingan Blazers 2026 (cropped).jpg",
+     "alt": "Donovan Clingan en match",
+     "credit": "Photo : Rh723, CC BY 4.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    }
+   ],
+   "av": 3,
+   "ne": "2004-02-23",
    "portrait": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Donovan_Clingan_White_House_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "lien": "https://commons.wikimedia.org/wiki/File:Donovan_Clingan_White_House_(cropped).jpg",
@@ -4315,8 +4373,7 @@
     "credit": "Photo : The White House, Public domain, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
-   "pv": 3,
-   "ne": "2004-02-23"
+   "pv": 3
   },
   "Donovan Mitchell": {
    "joueur": "Donovan Mitchell",
@@ -4486,7 +4543,8 @@
   },
   "Drake Powell": {
    "aucune": true,
-   "verifie": "2026-12-23",
+   "verifie": "2026-12-30",
+   "ne": "2005-09-08",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/UNC_vs_NCSU_%28Feb_2024%29_27_%28Powell%29.jpg/500px-UNC_vs_NCSU_%28Feb_2024%29_27_%28Powell%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:UNC_vs_NCSU_(Feb_2024)_27_(Powell).jpg",
@@ -4500,8 +4558,7 @@
     "credit": "Photo : Hameltion, CC BY-SA 4.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
-   "pv": 3,
-   "ne": "2005-09-08"
+   "pv": 3
   },
   "Draymond Green": {
    "joueur": "Draymond Green",
@@ -9852,7 +9909,8 @@
   },
   "Kris Dunn": {
    "aucune": true,
-   "verifie": "2026-12-23",
+   "verifie": "2026-12-30",
+   "ne": "1994-03-18",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Kris_Dunn.jpg/500px-Kris_Dunn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Kris_Dunn.jpg",
@@ -9866,8 +9924,7 @@
     "credit": "Photo : Ken Jancef, CC BY-SA 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
-   "pv": 3,
-   "ne": "1994-03-18"
+   "pv": 3
   },
   "Kristaps Porzingis": {
    "joueur": "Kristaps Porzingis",
@@ -11360,8 +11417,34 @@
    "ne": "1997-03-04"
   },
   "Max Christie": {
-   "aucune": true,
-   "verifie": "2026-12-23",
+   "joueur": "Max Christie",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Max_Christie_%2853368718915%29_%28cropped%29.jpg/1280px-Max_Christie_%2853368718915%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Max_Christie_(53368718915)_(cropped).jpg",
+   "auteur": "Erik Drost",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2023-11-25",
+   "titre": "File:Max Christie (53368718915) (cropped).jpg",
+   "alt": "Max Christie en match",
+   "credit": "Photo : Erik Drost, CC BY 2.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2026-12-30",
+   "autres": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Max_Christie.jpg/1280px-Max_Christie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Max_Christie.jpg",
+     "auteur": "AlexanderJonesi",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "date": "2022-02-01",
+     "titre": "File:Max Christie.jpg",
+     "alt": "Max Christie en match",
+     "credit": "Photo : AlexanderJonesi, CC BY-SA 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    }
+   ],
+   "av": 3,
+   "ne": "2003-02-10",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Max_Christie.jpg/500px-Max_Christie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "lien": "https://commons.wikimedia.org/wiki/File:Max_Christie.jpg",
@@ -11375,8 +11458,7 @@
     "credit": "Photo : AlexanderJonesi, CC BY-SA 2.0, via Wikimedia Commons",
     "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
    },
-   "pv": 3,
-   "ne": "2003-02-10"
+   "pv": 3
   },
   "Max Strus": {
    "joueur": "Max Strus",
@@ -16444,7 +16526,7 @@
   },
   "Yves Missi": {
    "aucune": true,
-   "verifie": "2026-12-23",
+   "verifie": "2026-12-30",
    "portrait": null,
    "pv": 3
   },
