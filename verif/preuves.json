@@ -1,659 +1,514 @@
 {
- "maj": "2026-12-30T07:59",
+ "maj": "2026-12-30T22:00",
  "articles": {
-  "2026-12-30-analyse-mavericks-sans-irving-flagg-biceps": [
+  "2026-12-30-lakers-rockets-131-113-doncic-40-points-retour": [
    {
-    "fait": "115-99 contre Miami",
+    "fait": "131-113",
+    "url": "https://espn.com/nba/story/_/id/50918357/luka-doncic-returns-style-drops-40-lakers-top-rockets",
+    "extrait": "Lakers' 131-113 win over the Rockets"
+   },
+   {
+    "fait": "131-113, Lakers à domicile",
+    "url": "https://www.basketusa.com/news/983058/pour-son-retour-luka-doncic-samuse-avec-les-rockets/",
+    "extrait": "réception des Rockets"
+   },
+   {
+    "fait": "mardi 29 décembre",
+    "url": "https://espn.com/nba/story/_/id/50918357/luka-doncic-returns-style-drops-40-lakers-top-rockets",
+    "extrait": "Tuesday night"
+   },
+   {
+    "fait": "40 points, 10 passes",
+    "url": "https://espn.com/nba/story/_/id/50918357/luka-doncic-returns-style-drops-40-lakers-top-rockets",
+    "extrait": "40 points ... 10 assists"
+   },
+   {
+    "fait": "13 sur 26, 6 sur 16 à 3 pts, 8 sur 10 LF, 34 min",
+    "url": "https://www.basketusa.com/news/983058/pour-son-retour-luka-doncic-samuse-avec-les-rockets/",
+    "extrait": "Doncic 34 13/26 6/16 8/10"
+   },
+   {
+    "fait": "18 points dans le premier quart-temps",
+    "url": "https://espn.com/nba/story/_/id/50918357/luka-doncic-returns-style-drops-40-lakers-top-rockets",
+    "extrait": "18 of them in the first quarter"
+   },
+   {
+    "fait": "36-27 après le premier quart",
+    "url": "https://www.basketusa.com/news/983058/pour-son-retour-luka-doncic-samuse-avec-les-rockets/",
+    "extrait": "36-27"
+   },
+   {
+    "fait": "12-0 de Houston début du 2e quart",
+    "url": "https://www.basketusa.com/news/983058/pour-son-retour-luka-doncic-samuse-avec-les-rockets/",
+    "extrait": "12-0"
+   },
+   {
+    "fait": "un point d'écart à la pause",
+    "url": "https://www.basketusa.com/news/983058/pour-son-retour-luka-doncic-samuse-avec-les-rockets/",
+    "extrait": "une petite longueur"
+   },
+   {
+    "fait": "13-0 en début de 3e quart",
+    "url": "https://espn.com/nba/story/_/id/50918357/luka-doncic-returns-style-drops-40-lakers-top-rockets",
+    "extrait": "13-0 run"
+   },
+   {
+    "fait": "Grimes 21 points, 7 sur 7 à 3 pts",
+    "url": "https://espn.com/nba/story/_/id/50918357/luka-doncic-returns-style-drops-40-lakers-top-rockets",
+    "extrait": "21 points off the bench, 7-of-7 from 3"
+   },
+   {
+    "fait": "LaRavia 15 points à 6 sur 8",
+    "url": "https://espn.com/nba/story/_/id/50918357/luka-doncic-returns-style-drops-40-lakers-top-rockets",
+    "extrait": "15 points on 6-of-8 shooting"
+   },
+   {
+    "fait": "Kessler 13 points, 14 rebonds, 3 contres",
+    "url": "https://espn.com/nba/story/_/id/50918357/luka-doncic-returns-style-drops-40-lakers-top-rockets",
+    "extrait": "13 points, 14 rebounds, three blocks"
+   },
+   {
+    "fait": "Reaves 19 points, 7 passes",
+    "url": "https://espn.com/nba/story/_/id/50918357/luka-doncic-returns-style-drops-40-lakers-top-rockets",
+    "extrait": "19 points, seven assists"
+   },
+   {
+    "fait": "Sengun 30 points, 11 sur 12 LF",
+    "url": "https://www.basketusa.com/news/983058/pour-son-retour-luka-doncic-samuse-avec-les-rockets/",
+    "extrait": "Sengun 38 9/14 1/2 11/12 ... 30"
+   },
+   {
+    "fait": "Sheppard 23 points, 7 sur 9 à 3 pts",
+    "url": "https://www.basketusa.com/news/983058/pour-son-retour-luka-doncic-samuse-avec-les-rockets/",
+    "extrait": "Sheppard 23 8/12 7/9 ... 23"
+   },
+   {
+    "fait": "Durant 16 points, 4 sur 13, 0 sur 5 à 3 pts",
+    "url": "https://www.basketusa.com/news/983058/pour-son-retour-luka-doncic-samuse-avec-les-rockets/",
+    "extrait": "Durant 32 4/13 0/5 8/8 ... 16"
+   },
+   {
+    "fait": "contusion au quadriceps droit et grippe selon ses représentants",
+    "url": "https://espn.com/nba/story/_/id/50918357/luka-doncic-returns-style-drops-40-lakers-top-rockets",
+    "extrait": "right quadriceps contusion and what his representatives said"
+   },
+   {
+    "fait": "absent à Noël",
+    "url": "https://espn.com/nba/story/_/id/50918357/luka-doncic-returns-style-drops-40-lakers-top-rockets",
+    "extrait": "to even show up to the arena on Christmas"
+   },
+   {
+    "fait": "feu vert peu avant l'entre-deux",
+    "url": "https://espn.com/nba/story/_/id/50918357/luka-doncic-returns-style-drops-40-lakers-top-rockets",
+    "extrait": "cleared to play shortly before tipoff"
+   },
+   {
+    "fait": "11e match à 40 points, le plus grand nombre, deux de plus que Wembanyama",
+    "url": "https://espn.com/nba/story/_/id/50918357/luka-doncic-returns-style-drops-40-lakers-top-rockets",
+    "extrait": "NBA-leading 11th 40-point game of the season, two more"
+   },
+   {
+    "fait": "cinq matchs à 40 points et 10 passes",
+    "url": "https://espn.com/nba/story/_/id/50918357/luka-doncic-returns-style-drops-40-lakers-top-rockets",
+    "extrait": "fifth game this season with at least 40 points"
+   },
+   {
+    "fait": "36,2 points de moyenne, meilleur marqueur",
+    "url": "https://espn.com/nba/story/_/id/50918357/luka-doncic-returns-style-drops-40-lakers-top-rockets",
+    "extrait": "NBA's leading scorer at 36.2 points per game"
+   },
+   {
+    "fait": "banc à 44 points",
+    "url": "https://www.basketusa.com/news/983058/pour-son-retour-luka-doncic-samuse-avec-les-rockets/",
+    "extrait": "banc 44 points"
+   },
+   {
+    "fait": "profondeur (Doncic)",
+    "url": "https://espn.com/nba/story/_/id/50918357/luka-doncic-returns-style-drops-40-lakers-top-rockets",
+    "extrait": "We have a deep team"
+   },
+   {
+    "fait": "Doncic salue Grimes et LaRavia",
+    "url": "https://www.basketusa.com/news/983127/luka-doncic-un-retour-tonitruant/",
+    "extrait": "Grimes et LaRavia"
+   },
+   {
+    "fait": "peinture 54-42",
+    "url": "https://www.basketusa.com/news/983058/pour-son-retour-luka-doncic-samuse-avec-les-rockets/",
+    "extrait": "points dans la peinture 54-42"
+   },
+   {
+    "fait": "Doncic 1 114 127 voix, 2e à l'Ouest",
+    "url": "https://www.nba.com/news/victor-wembanyama-giannis-antetokounmpo-first-fan-returns-nba-all-star-voting-2027",
+    "extrait": "Luka Doncic, Lakers: 1,114,127"
+   },
+   {
+    "fait": "prochaine mise à jour le 12 janvier",
+    "url": "https://www.nba.com/news/victor-wembanyama-giannis-antetokounmpo-first-fan-returns-nba-all-star-voting-2027",
+    "extrait": "Tuesday, Jan. 12"
+   },
+   {
+    "fait": "Dave McMenamin, ESPN",
+    "url": "https://espn.com/nba/story/_/id/50918357/luka-doncic-returns-style-drops-40-lakers-top-rockets",
+    "extrait": "Dave McMenamin"
+   }
+  ],
+  "2026-12-30-kings-sixers-85-128-lebron-triple-double-23-minutes-barlow": [
+   {
+    "fait": "128-85 à Sacramento",
+    "url": "https://www.basketusa.com/news/983078/lebron-james-fete-ses-42-ans-avec-son-triple-double-le-plus-rapide-en-carriere/",
+    "extrait": "128-85"
+   },
+   {
+    "fait": "chez les Kings",
+    "url": "https://www.basketusa.com/news/983216/dominick-barlow-prend-la-lumiere-aux-cotes-des-superstars-des-sixers/",
+    "extrait": "sur le parquet des Kings"
+   },
+   {
+    "fait": "mardi 29 décembre",
+    "url": "https://www.basketusa.com/news/983078/lebron-james-fete-ses-42-ans-avec-son-triple-double-le-plus-rapide-en-carriere/",
+    "extrait": "fête ses 42 ans avec son triple-double"
+   },
+   {
+    "fait": "16 pts, 10 reb, 11 passes, 3 interceptions, 23 min",
+    "url": "https://www.espn.com/nba/story/_/id/50918248/lebron-draymond-green-asset-contender",
+    "extrait": "16 points, 10 rebounds, 11 assists in 23 minutes"
+   },
+   {
+    "fait": "6 sur 10, 3 sur 5 à 3 pts",
+    "url": "https://www.basketusa.com/news/983078/lebron-james-fete-ses-42-ans-avec-son-triple-double-le-plus-rapide-en-carriere/",
+    "extrait": "6/10 aux tirs, 3/5 à 3-points"
+   },
+   {
+    "fait": "moins de minutes en carrière, 6e de l'histoire",
+    "url": "https://www.espn.com/nba/story/_/id/50918248/lebron-draymond-green-asset-contender",
+    "extrait": "fewest minutes ... sixth fewest in NBA history"
+   },
+   {
+    "fait": "5e triple-double à 41 ans, aucun autre joueur",
+    "url": "https://www.espn.com/nba/story/_/id/50918248/lebron-draymond-green-asset-contender",
+    "extrait": "fifth triple-double at age 41"
+   },
+   {
+    "fait": "127e triple-double",
+    "url": "https://www.basketusa.com/news/983078/lebron-james-fete-ses-42-ans-avec-son-triple-double-le-plus-rapide-en-carriere/",
+    "extrait": "127e triple-double"
+   },
+   {
+    "fait": "42 ans le 30 décembre",
+    "url": "https://www.basketusa.com/news/983078/lebron-james-fete-ses-42-ans-avec-son-triple-double-le-plus-rapide-en-carriere/",
+    "extrait": "fête ses 42 ans"
+   },
+   {
+    "fait": "Barlow 22 points à 10 sur 15, 2 à 3 pts, 2 contres, meilleur marqueur",
+    "url": "https://www.basketusa.com/news/983216/dominick-barlow-prend-la-lumiere-aux-cotes-des-superstars-des-sixers/",
+    "extrait": "22 points à 10/15"
+   },
+   {
+    "fait": "23 points en contre-attaque contre 11",
+    "url": "https://www.basketusa.com/news/983216/dominick-barlow-prend-la-lumiere-aux-cotes-des-superstars-des-sixers/",
+    "extrait": "23 points en contre-attaque contre 11"
+   },
+   {
+    "fait": "Jaylen Brown absent",
+    "url": "https://www.basketusa.com/news/983216/dominick-barlow-prend-la-lumiere-aux-cotes-des-superstars-des-sixers/",
+    "extrait": "à l'exception de Jaylen Brown"
+   },
+   {
+    "fait": "Barlow 9,0 points en 15 matchs",
+    "url": "https://www.basketusa.com/news/983216/dominick-barlow-prend-la-lumiere-aux-cotes-des-superstars-des-sixers/",
+    "extrait": "9,0 pts ... 15 matchs"
+   },
+   {
+    "fait": "titulaires à 16+ points, 30 minutes ou moins",
+    "url": "https://www.basketusa.com/news/983216/dominick-barlow-prend-la-lumiere-aux-cotes-des-superstars-des-sixers/",
+    "extrait": "30 minutes ou moins"
+   },
+   {
+    "fait": "points sur dunks",
+    "url": "https://www.basketusa.com/news/983216/dominick-barlow-prend-la-lumiere-aux-cotes-des-superstars-des-sixers/",
+    "extrait": "la plupart de ses points sur des dunks"
+   },
+   {
+    "fait": "Sixers cherchent un pivot remplaçant",
+    "url": "https://www.espn.com/nba/story/_/id/50918248/lebron-draymond-green-asset-contender",
+    "extrait": "The Sixers have needed a backup big man all season"
+   },
+   {
+    "fait": "James 5e des votes à l'Est",
+    "url": "https://www.nba.com/news/victor-wembanyama-giannis-antetokounmpo-first-fan-returns-nba-all-star-voting-2027",
+    "extrait": "LeBron James, 76ers: 579,527"
+   },
+   {
+    "fait": "accord Davis le 29 décembre",
+    "url": "https://www.hoopsrumors.com/2026/12/wizards-to-trade-anthony-davis-to-warriors.html",
+    "extrait": "Wizards To Trade Anthony Davis To Warriors"
+   }
+  ],
+  "2026-12-30-all-star-premiers-votes-wembanyama-antetokounmpo-en-tete": [
+   {
+    "fait": "publié le 29 décembre",
+    "url": "https://www.nba.com/news/victor-wembanyama-giannis-antetokounmpo-first-fan-returns-nba-all-star-voting-2027",
+    "extrait": "December 29, 2026"
+   },
+   {
+    "fait": "Wembanyama 1 257 681, en tête",
+    "url": "https://www.nba.com/news/victor-wembanyama-giannis-antetokounmpo-first-fan-returns-nba-all-star-voting-2027",
+    "extrait": "Victor Wembanyama, Spurs: 1,257,681"
+   },
+   {
+    "fait": "Antetokounmpo 1 232 560",
+    "url": "https://www.nba.com/news/victor-wembanyama-giannis-antetokounmpo-first-fan-returns-nba-all-star-voting-2027",
+    "extrait": "Giannis Antetokounmpo, Heat: 1,232,560"
+   },
+   {
+    "fait": "Doncic 1 114 127",
+    "url": "https://www.nba.com/news/victor-wembanyama-giannis-antetokounmpo-first-fan-returns-nba-all-star-voting-2027",
+    "extrait": "Luka Doncic, Lakers: 1,114,127"
+   },
+   {
+    "fait": "Curry 1 091 712",
+    "url": "https://www.nba.com/news/victor-wembanyama-giannis-antetokounmpo-first-fan-returns-nba-all-star-voting-2027",
+    "extrait": "Stephen Curry, Warriors: 1,091,712"
+   },
+   {
+    "fait": "Flagg 878 116",
+    "url": "https://www.nba.com/news/victor-wembanyama-giannis-antetokounmpo-first-fan-returns-nba-all-star-voting-2027",
+    "extrait": "Cooper Flagg, Mavericks: 878,116"
+   },
+   {
+    "fait": "SGA 636 068",
+    "url": "https://www.nba.com/news/victor-wembanyama-giannis-antetokounmpo-first-fan-returns-nba-all-star-voting-2027",
+    "extrait": "Shai Gilgeous-Alexander, Thunder: 636,068"
+   },
+   {
+    "fait": "Tatum 1 086 735",
+    "url": "https://www.nba.com/news/victor-wembanyama-giannis-antetokounmpo-first-fan-returns-nba-all-star-voting-2027",
+    "extrait": "Jayson Tatum, Celtics: 1,086,735"
+   },
+   {
+    "fait": "Barnes 832 018",
+    "url": "https://www.nba.com/news/victor-wembanyama-giannis-antetokounmpo-first-fan-returns-nba-all-star-voting-2027",
+    "extrait": "Scottie Barnes, Raptors: 832,018"
+   },
+   {
+    "fait": "Brunson 622 024",
+    "url": "https://www.nba.com/news/victor-wembanyama-giannis-antetokounmpo-first-fan-returns-nba-all-star-voting-2027",
+    "extrait": "Jalen Brunson, Knicks: 622,024"
+   },
+   {
+    "fait": "James 579 527",
+    "url": "https://www.nba.com/news/victor-wembanyama-giannis-antetokounmpo-first-fan-returns-nba-all-star-voting-2027",
+    "extrait": "LeBron James, 76ers: 579,527"
+   },
+   {
+    "fait": "50/25/25",
+    "url": "https://www.nba.com/news/victor-wembanyama-giannis-antetokounmpo-first-fan-returns-nba-all-star-voting-2027",
+    "extrait": "fans 50%, players 25%, media 25%"
+   },
+   {
+    "fait": "sans tenir compte des postes",
+    "url": "https://www.nba.com/news/victor-wembanyama-giannis-antetokounmpo-first-fan-returns-nba-all-star-voting-2027",
+    "extrait": "without regard to position"
+   },
+   {
+    "fait": "vote jusqu'au 19 janvier",
+    "url": "https://www.nba.com/news/victor-wembanyama-giannis-antetokounmpo-first-fan-returns-nba-all-star-voting-2027",
+    "extrait": "through Tuesday, Jan. 19"
+   },
+   {
+    "fait": "14 autres choisis par les entraîneurs",
+    "url": "https://www.espn.com/nba/story/_/id/50913113/victor-wembanyama-giannis-antetokounmpo-lead-all-star-vote",
+    "extrait": "other 14 All-Stars ... head coaches"
+   },
+   {
+    "fait": "21 février 2027 à Phoenix, Mortgage Matchup Center",
+    "url": "https://www.nba.com/news/victor-wembanyama-giannis-antetokounmpo-first-fan-returns-nba-all-star-voting-2027",
+    "extrait": "Sunday, Feb. 21, 2027 ... Mortgage Matchup Center"
+   },
+   {
+    "fait": "USA contre Monde, 4 matchs de 12 minutes",
+    "url": "https://www.nba.com/news/victor-wembanyama-giannis-antetokounmpo-first-fan-returns-nba-all-star-voting-2027",
+    "extrait": "four 12-minute games"
+   },
+   {
+    "fait": "déjà dans l'équipe du Monde la saison passée",
+    "url": "https://www.espn.com/nba/story/_/id/50913113/victor-wembanyama-giannis-antetokounmpo-lead-all-star-vote",
+    "extrait": "both on the World team last season"
+   }
+  ],
+  "2026-12-30-heat-interet-aaron-nesmith-pacers-amick": [
+   {
+    "fait": "rumeur (heat-aaron-nesmith) : degré intéressé",
+    "url": "https://www.hoopsrumors.com/2026/12/heat-have-interest-in-pacers-aaron-nesmith.html",
+    "extrait": "has drawn trade interest from the Heat"
+   },
+   {
+    "fait": "Sam Amick, The Athletic",
+    "url": "https://www.hoopsrumors.com/2026/12/heat-have-interest-in-pacers-aaron-nesmith.html",
+    "extrait": "Sam Amick of The Athletic"
+   },
+   {
+    "fait": "aucun signe que les Pacers veuillent l'échanger",
+    "url": "https://www.hoopsrumors.com/2026/12/heat-have-interest-in-pacers-aaron-nesmith.html",
+    "extrait": "there's no indication at this point"
+   },
+   {
+    "fait": "Pacers 14-18",
+    "url": "https://www.hoopsrumors.com/2026/12/heat-have-interest-in-pacers-aaron-nesmith.html",
+    "extrait": "14-18"
+   },
+   {
+    "fait": "13,6 pts, 3,4 reb, 2,4 passes, 28 matchs",
+    "url": "https://www.hoopsrumors.com/2026/12/heat-have-interest-in-pacers-aaron-nesmith.html",
+    "extrait": "13.6 points, 3.4 rebounds ... 28 outings"
+   },
+   {
+    "fait": "37,1 % à 3 pts",
+    "url": "https://www.hoopsrumors.com/2026/12/heat-have-interest-in-pacers-aaron-nesmith.html",
+    "extrait": "37.1%"
+   },
+   {
+    "fait": "11 M$, extension 2 ans 40,4 M$",
+    "url": "https://www.hoopsrumors.com/2026/12/heat-have-interest-in-pacers-aaron-nesmith.html",
+    "extrait": "two-year, $40.4MM extension"
+   },
+   {
+    "fait": "1ers tours 2027, 2031, 2033 cédés ; 2029 conditionnel",
+    "url": "https://www.hoopsrumors.com/2026/12/heat-have-interest-in-pacers-aaron-nesmith.html",
+    "extrait": "2027, 2031 and 2033"
+   },
+   {
+    "fait": "11 février",
+    "url": "https://www.hoopsrumors.com/2026/12/heat-have-interest-in-pacers-aaron-nesmith.html",
+    "extrait": "February 11"
+   }
+  ],
+  "2026-12-30-draymond-green-lebron-sixers-pelicans-fischer": [
+   {
+    "fait": "citation LeBron",
+    "url": "https://www.espn.com/nba/story/_/id/50918248/lebron-draymond-green-asset-contender",
+    "extrait": "That is the front office's job"
+   },
+   {
+    "fait": "atout pour une équipe qui vise le titre",
+    "url": "https://www.espn.com/nba/story/_/id/50918248/lebron-draymond-green-asset-contender",
+    "extrait": "could be an asset to any team"
+   },
+   {
+    "fait": "Kris Rhim, ESPN",
+    "url": "https://www.espn.com/nba/story/_/id/50918248/lebron-draymond-green-asset-contender",
+    "extrait": "Kris Rhim"
+   },
+   {
+    "fait": "rachat de contrat expirant ou nouvel échange",
+    "url": "https://www.espn.com/nba/story/_/id/50918248/lebron-draymond-green-asset-contender",
+    "extrait": "could seek a buyout of his expiring contract"
+   },
+   {
+    "fait": "échange pas encore officiel mercredi matin",
+    "url": "https://www.hoopsrumors.com/2026/12/draymond-green-notes-sixers-celtics-pelicans-warriors.html",
+    "extrait": "isn't yet official"
+   },
+   {
+    "fait": "rumeur (pelicans-draymond-green) : degré intéressé",
+    "url": "https://www.hoopsrumors.com/2026/12/draymond-green-notes-sixers-celtics-pelicans-warriors.html",
+    "extrait": "have showed the most trade interest in Green"
+   },
+   {
+    "fait": "Jake Fischer, The Stein Line",
+    "url": "https://www.hoopsrumors.com/2026/12/draymond-green-notes-sixers-celtics-pelicans-warriors.html",
+    "extrait": "Jake Fischer of The Stein Line"
+   },
+   {
+    "fait": "pas de voie simple pour un échange",
+    "url": "https://www.hoopsrumors.com/2026/12/draymond-green-notes-sixers-celtics-pelicans-warriors.html",
+    "extrait": "wouldn't really have a clean path"
+   },
+   {
+    "fait": "Marks : pas de retour à Golden State cette saison",
+    "url": "https://www.hoopsrumors.com/2026/12/draymond-green-notes-sixers-celtics-pelicans-warriors.html",
+    "extrait": "would still be ineligible to re-sign with Golden State"
+   },
+   {
+    "fait": "clients de Klutch Sports",
+    "url": "https://www.hoopsrumors.com/2026/12/draymond-green-notes-sixers-celtics-pelicans-warriors.html",
+    "extrait": "share Klutch Sports"
+   },
+   {
+    "fait": "Sixers cités",
+    "url": "https://www.basketusa.com/news/983133/lebron-james-et-draymond-green-bientot-reunis-aux-sixers/",
+    "extrait": "mentionnées parmi les équipes intéressées"
+   }
+  ],
+  "2026-12-30-davis-warriors-rich-paul-sondage-amick-huit-sur-douze": [
+   {
+    "fait": "Rich Paul, podcast Game Over, relayé par Devon Henderson",
+    "url": "https://www.hoopsrumors.com/2026/12/more-notes-on-warriors-wizards-trade.html",
+    "extrait": "Game Over podcast"
+   },
+   {
+    "fait": "pensait le voir à Golden State l'an dernier",
+    "url": "https://www.hoopsrumors.com/2026/12/more-notes-on-warriors-wizards-trade.html",
+    "extrait": "thought he was going to end up in Golden State"
+   },
+   {
+    "fait": "Amick, 12 dirigeants",
+    "url": "https://www.hoopsrumors.com/2026/12/more-notes-on-warriors-wizards-trade.html",
+    "extrait": "posed that question to 12 high-level executives"
+   },
+   {
+    "fait": "question : vrais prétendants ?",
+    "url": "https://www.hoopsrumors.com/2026/12/more-notes-on-warriors-wizards-trade.html",
+    "extrait": "Will the Warriors be legitimate contenders"
+   },
+   {
+    "fait": "8 oui, 4 non",
+    "url": "https://www.hoopsrumors.com/2026/12/more-notes-on-warriors-wizards-trade.html",
+    "extrait": "Eight said yes and four said no"
+   },
+   {
+    "fait": "33, 37 et 38 ans",
+    "url": "https://www.hoopsrumors.com/2026/12/more-notes-on-warriors-wizards-trade.html",
+    "extrait": "33, 37, and 38"
+   },
+   {
+    "fait": "Robbins : moins de onze mois",
+    "url": "https://www.hoopsrumors.com/2026/12/more-notes-on-warriors-wizards-trade.html",
+    "extrait": "only to flip him less than 11 months later"
+   },
+   {
+    "fait": "Warriors 16-17, Wizards 12-21",
+    "url": "https://www.hoopsrumors.com/2026/12/more-notes-on-warriors-wizards-trade.html",
+    "extrait": "16-17 ... 12-21"
+   },
+   {
+    "fait": "Green, Moody, Porzingis, 1er tour 2032, Charania",
+    "url": "https://www.hoopsrumors.com/2026/12/wizards-to-trade-anthony-davis-to-warriors.html",
+    "extrait": "2032 first-round pick"
+   }
+  ],
+  "videos": [
+   {
+    "fait": "drG7MQscNBE Rockets @ Lakers",
+    "url": "https://www.youtube.com/watch?v=drG7MQscNBE",
+    "extrait": "Résumé : ROCKETS @ LAKERS, DONCIC fait un retour"
+   },
+   {
+    "fait": "score 113-131",
+    "url": "https://espn.com/nba/story/_/id/50918357/luka-doncic-returns-style-drops-40-lakers-top-rockets",
+    "extrait": "Lakers' 131-113 win over the Rockets"
+   },
+   {
+    "fait": "dNoxsGskhWk Heat @ Mavs",
+    "url": "https://www.youtube.com/watch?v=dNoxsGskhWk",
+    "extrait": "Résumé : HEAT @ MAVS, COOPER FLAGG une nouvelle fois"
+   },
+   {
+    "fait": "score 99-115",
     "url": "https://www.espn.com/nba/story/_/id/50916901/cooper-flagg-hurts-arm-caps-39-point-triple-double-mavs-win",
     "extrait": "Dallas Mavericks 115, Miami Heat 99"
-   },
-   {
-    "fait": "39 pts, 11 rbds, 10 passes",
-    "url": "https://www.espn.com/nba/story/_/id/50916901/cooper-flagg-hurts-arm-caps-39-point-triple-double-mavs-win",
-    "extrait": "39 points, 11 rebounds, 10 assists"
-   },
-   {
-    "fait": "13 sur 29, 5 sur 8 à 3 pts, 8 sur 8 LF",
-    "url": "https://www.espn.com/nba/story/_/id/50916901/cooper-flagg-hurts-arm-caps-39-point-triple-double-mavs-win",
-    "extrait": "13-of-29, 5-of-8 from 3, 8-of-8"
-   },
-   {
-    "fait": "26 points à la pause, meilleure mi-temps",
-    "url": "https://www.espn.com/nba/story/_/id/50916901/cooper-flagg-hurts-arm-caps-39-point-triple-double-mavs-win",
-    "extrait": "highest-scoring first half of his career"
-   },
-   {
-    "fait": "blessure au biceps droit",
-    "url": "https://www.espn.com/nba/story/_/id/50916901/cooper-flagg-hurts-arm-caps-39-point-triple-double-mavs-win",
-    "extrait": "injured his right biceps late in the fourth quarter"
-   },
-   {
-    "fait": "bras droit ballant",
-    "url": "https://www.espn.com/nba/story/_/id/50916901/cooper-flagg-hurts-arm-caps-39-point-triple-double-mavs-win",
-    "extrait": "With his right arm hanging loosely at his side"
-   },
-   {
-    "fait": "sorti à 2 min 28",
-    "url": "https://www.espn.com/nba/story/_/id/50916901/cooper-flagg-hurts-arm-caps-39-point-triple-double-mavs-win",
-    "extrait": "timeout with 2:28 remaining"
-   },
-   {
-    "fait": "radios négatives, biceps",
-    "url": "https://dallassportsjournal.com/dusty-may-cooper-flagg-x-rays-negative-bicep/",
-    "extrait": "I think it was more the bicep"
-   },
-   {
-    "fait": "May n'a pas dit s'il jouera",
-    "url": "https://dallassportsjournal.com/dusty-may-cooper-flagg-x-rays-negative-bicep/",
-    "extrait": "May did not say whether Flagg will play"
-   },
-   {
-    "fait": "3 int, 3 contres, 0 balle perdue",
-    "url": "https://dallassportsjournal.com/dusty-may-cooper-flagg-x-rays-negative-bicep/",
-    "extrait": "3 steals, 3 blocks, no turnovers"
-   },
-   {
-    "fait": "100e match, 2e triple-double",
-    "url": "https://dallassportsjournal.com/dusty-may-cooper-flagg-x-rays-negative-bicep/",
-    "extrait": "second triple-double of his career"
-   },
-   {
-    "fait": "20-11, cinq victoires de suite",
-    "url": "https://dallassportsjournal.com/dusty-may-cooper-flagg-x-rays-negative-bicep/",
-    "extrait": "20-11 after winning its fifth in a row"
-   },
-   {
-    "fait": "plongeon sur ballon perdu, bras droit",
-    "url": "https://sports.yahoo.com/nba/articles/even-erik-spoelstra-impressed-cooper-060644906.html",
-    "extrait": "land awkwardly on his right arm"
-   },
-   {
-    "fait": "citation Spoelstra",
-    "url": "https://sports.yahoo.com/nba/articles/even-erik-spoelstra-impressed-cooper-060644906.html",
-    "extrait": "That's the most impressive play I've seen all year"
-   },
-   {
-    "fait": "contusion selon Flagg",
-    "url": "https://sports.yahoo.com/nba/articles/even-erik-spoelstra-impressed-cooper-060644906.html",
-    "extrait": "it's just kind of a contusion"
-   },
-   {
-    "fait": "trois matchs de suite à 39 points ou plus",
-    "url": "https://sports.yahoo.com/nba/articles/even-erik-spoelstra-impressed-cooper-060644906.html",
-    "extrait": "third consecutive game with at least 39 points"
-   },
-   {
-    "fait": "Houston le 1er janvier, sixième victoire possible",
-    "url": "https://sports.yahoo.com/nba/articles/mavericks-dusty-may-provides-crucial-052322107.html",
-    "extrait": "season-high six-game winning streak"
-   },
-   {
-    "fait": "0-3 sans Irving puis 6 sur 7",
-    "url": "https://www.hoopsrumors.com/2026/12/southwest-notes-mpj-flagg-bogdanovic-spurs.html",
-    "extrait": "won six of their past seven contests"
-   },
-   {
-    "fait": "33,7 pts, 11,0 passes, 7,9 rbds",
-    "url": "https://www.hoopsrumors.com/2026/12/southwest-notes-mpj-flagg-bogdanovic-spurs.html",
-    "extrait": "averaging 33.7 points, 11.0 assists, 7.9 rebounds"
-   },
-   {
-    "fait": "2,1 int, 1,3 contre, 38,4 min, 10 matchs",
-    "url": "https://www.hoopsrumors.com/2026/12/southwest-notes-mpj-flagg-bogdanovic-spurs.html",
-    "extrait": "2.1 steals, 1.3 blocks, 10 games, 38.4 minutes"
-   },
-   {
-    "fait": "point forward",
-    "url": "https://www.hoopsrumors.com/2026/12/southwest-notes-mpj-flagg-bogdanovic-spurs.html",
-    "extrait": "has thrived in a point forward role"
-   },
-   {
-    "fait": "citation May",
-    "url": "https://www.hoopsrumors.com/2026/12/southwest-notes-mpj-flagg-bogdanovic-spurs.html",
-    "extrait": "He's mature beyond his years"
-   },
-   {
-    "fait": "Irving 5e match manqué, genou gauche",
-    "url": "https://www.hoopsrumors.com/2026/12/southwest-notes-wembanyama-champagnie-bogdanovic-irving.html",
-    "extrait": "fifth straight game on Saturday due to left knee"
-   },
-   {
-    "fait": "8,2 passes, 5e passeur",
-    "url": "https://www.basketusa.com/news/982403/super-passeur-cooper-flagg-change-de-dimension/",
-    "extrait": "Cinquième meilleur passeur de la NBA"
-   },
-   {
-    "fait": "39 points et 15 passes à Sacramento",
-    "url": "https://www.basketusa.com/news/982403/super-passeur-cooper-flagg-change-de-dimension/",
-    "extrait": "a inscrit 39 points à Sacramento"
-   },
-   {
-    "fait": "prises à deux selon May",
-    "url": "https://www.basketusa.com/news/982403/super-passeur-cooper-flagg-change-de-dimension/",
-    "extrait": "Les adversaires envoient deux joueurs sur lui"
-   },
-   {
-    "fait": "six Mavericks à 10 points à Golden State",
-    "url": "https://www.basketusa.com/news/982403/super-passeur-cooper-flagg-change-de-dimension/",
-    "extrait": "six Mavericks avaient inscrit au moins 10 points"
-   },
-   {
-    "fait": "4,5 passes en 2025-26 sur 70 matchs",
-    "url": "https://www.basketusa.com/news/982337/le-mvp-de-la-nuit-cooper-flagg-avait-encore-reponse-a-tout/",
-    "extrait": "tableau 2025-26 : 70 matchs, 4,5 passes"
-   },
-   {
-    "fait": "117-109 contre Phoenix, 41 pts 15 passes",
-    "url": "https://www.basketusa.com/news/982282/cooper-flagg-sort-encore-le-grand-jeu-pour-renverser-les-suns/",
-    "extrait": "41 points et 15 passes de Cooper Flagg"
-   },
-   {
-    "fait": "15 derniers points sans tir dans le jeu",
-    "url": "https://www.basketusa.com/news/982337/le-mvp-de-la-nuit-cooper-flagg-avait-encore-reponse-a-tout/",
-    "extrait": "n'a pourtant pas tenté le moindre tir dans le jeu"
-   },
-   {
-    "fait": "six points sur lancers francs",
-    "url": "https://www.basketusa.com/news/982282/cooper-flagg-sort-encore-le-grand-jeu-pour-renverser-les-suns/",
-    "extrait": "il inscrit six points, tous sur lancers francs"
-   },
-   {
-    "fait": "13e passe, Martin 109-109",
-    "url": "https://www.basketusa.com/news/982403/super-passeur-cooper-flagg-change-de-dimension/",
-    "extrait": "sur la 13e passe décisive de son coéquipier"
-   },
-   {
-    "fait": "Gafford 111-109 à 1:29",
-    "url": "https://www.basketusa.com/news/982337/le-mvp-de-la-nuit-cooper-flagg-avait-encore-reponse-a-tout/",
-    "extrait": "Gafford (111-109) avec 1:29 à jouer"
-   },
-   {
-    "fait": "15e passe, dunk de Christie",
-    "url": "https://www.basketusa.com/news/982337/le-mvp-de-la-nuit-cooper-flagg-avait-encore-reponse-a-tout/",
-    "extrait": "15e passe de la soirée"
-   },
-   {
-    "fait": "Aldama 18 pts à 6 sur 8",
-    "url": "https://www.basketusa.com/news/982282/cooper-flagg-sort-encore-le-grand-jeu-pour-renverser-les-suns/",
-    "extrait": "Aldama : 26 min, 6/8, 18 pts"
-   },
-   {
-    "fait": "Aldama 24 points",
-    "url": "https://www.espn.com/nba/story/_/id/50916901/cooper-flagg-hurts-arm-caps-39-point-triple-double-mavs-win",
-    "extrait": "Santi Aldama: 24 points"
-   },
-   {
-    "fait": "avance de 26 points",
-    "url": "https://www.espn.com/nba/story/_/id/50916901/cooper-flagg-hurts-arm-caps-39-point-triple-double-mavs-win",
-    "extrait": "squandering most of a 26-point lead"
-   },
-   {
-    "fait": "Gardner, 100-97",
-    "url": "https://www.espn.com/nba/story/_/id/50916901/cooper-flagg-hurts-arm-caps-39-point-triple-double-mavs-win",
-    "extrait": "within three at 100-97"
-   },
-   {
-    "fait": "Marshall 112-97 à 2:53",
-    "url": "https://www.espn.com/nba/story/_/id/50916901/cooper-flagg-hurts-arm-caps-39-point-triple-double-mavs-win",
-    "extrait": "112-97 lead with 2:53 remaining"
-   },
-   {
-    "fait": "Thompson 13 pts au 3e quart, rachat",
-    "url": "https://www.espn.com/nba/story/_/id/50916901/cooper-flagg-hurts-arm-caps-39-point-triple-double-mavs-win",
-    "extrait": "13 points, all in the third quarter"
-   },
-   {
-    "fait": "Heat 4e défaite, pire depuis 0-4",
-    "url": "https://www.espn.com/nba/story/_/id/50916901/cooper-flagg-hurts-arm-caps-39-point-triple-double-mavs-win",
-    "extrait": "longest skid since starting the season 0-4"
-   },
-   {
-    "fait": "classement : SA 29-6, HOU 22-9, DAL 20-11",
-    "url": "https://www.espn.com/nba/recap?gameId=401910215",
-    "extrait": "San Antonio 29-6; Houston 22-9; Dallas 20-11"
-   },
-   {
-    "fait": "Houston-Dallas beIN SPORTS 1, 2 janvier 2h40",
-    "url": "https://www.basketfr.com/programme-tv",
-    "extrait": "02:40 beIN SPORTS 1 Houston Rockets / Dallas Mavericks"
    }
-  ],
-  "2026-12-30-mavericks-heat-115-99-flagg-triple-double-biceps": [
-   {
-    "fait": "115-99 contre Miami",
-    "url": "https://www.espn.com/nba/story/_/id/50916901/cooper-flagg-hurts-arm-caps-39-point-triple-double-mavs-win",
-    "extrait": "Dallas Mavericks 115, Miami Heat 99"
-   },
-   {
-    "fait": "39 pts, 11 rbds, 10 passes",
-    "url": "https://www.espn.com/nba/story/_/id/50916901/cooper-flagg-hurts-arm-caps-39-point-triple-double-mavs-win",
-    "extrait": "39 points, 11 rebounds, 10 assists"
-   },
-   {
-    "fait": "13 sur 29, 5 sur 8 à 3 pts, 8 sur 8 LF",
-    "url": "https://www.espn.com/nba/story/_/id/50916901/cooper-flagg-hurts-arm-caps-39-point-triple-double-mavs-win",
-    "extrait": "13-of-29, 5-of-8 from 3, 8-of-8"
-   },
-   {
-    "fait": "26 points à la pause, meilleure mi-temps",
-    "url": "https://www.espn.com/nba/story/_/id/50916901/cooper-flagg-hurts-arm-caps-39-point-triple-double-mavs-win",
-    "extrait": "highest-scoring first half of his career"
-   },
-   {
-    "fait": "blessure au biceps droit",
-    "url": "https://www.espn.com/nba/story/_/id/50916901/cooper-flagg-hurts-arm-caps-39-point-triple-double-mavs-win",
-    "extrait": "injured his right biceps late in the fourth quarter"
-   },
-   {
-    "fait": "sorti à 2 min 28",
-    "url": "https://www.espn.com/nba/story/_/id/50916901/cooper-flagg-hurts-arm-caps-39-point-triple-double-mavs-win",
-    "extrait": "timeout with 2:28 remaining"
-   },
-   {
-    "fait": "radios négatives, biceps",
-    "url": "https://dallassportsjournal.com/dusty-may-cooper-flagg-x-rays-negative-bicep/",
-    "extrait": "I think it was more the bicep"
-   },
-   {
-    "fait": "May n'a pas dit s'il jouera",
-    "url": "https://dallassportsjournal.com/dusty-may-cooper-flagg-x-rays-negative-bicep/",
-    "extrait": "May did not say whether Flagg will play"
-   },
-   {
-    "fait": "3 int, 3 contres, 0 balle perdue",
-    "url": "https://dallassportsjournal.com/dusty-may-cooper-flagg-x-rays-negative-bicep/",
-    "extrait": "3 steals, 3 blocks, no turnovers"
-   },
-   {
-    "fait": "100e match, 2e triple-double",
-    "url": "https://dallassportsjournal.com/dusty-may-cooper-flagg-x-rays-negative-bicep/",
-    "extrait": "second triple-double of his career"
-   },
-   {
-    "fait": "20-11, cinq victoires de suite",
-    "url": "https://dallassportsjournal.com/dusty-may-cooper-flagg-x-rays-negative-bicep/",
-    "extrait": "20-11 after winning its fifth in a row"
-   },
-   {
-    "fait": "Aldama 24 points",
-    "url": "https://www.espn.com/nba/story/_/id/50916901/cooper-flagg-hurts-arm-caps-39-point-triple-double-mavs-win",
-    "extrait": "Santi Aldama: 24 points"
-   },
-   {
-    "fait": "avance de 26 points",
-    "url": "https://www.espn.com/nba/story/_/id/50916901/cooper-flagg-hurts-arm-caps-39-point-triple-double-mavs-win",
-    "extrait": "squandering most of a 26-point lead"
-   },
-   {
-    "fait": "Marshall 112-97 à 2:53",
-    "url": "https://www.espn.com/nba/story/_/id/50916901/cooper-flagg-hurts-arm-caps-39-point-triple-double-mavs-win",
-    "extrait": "112-97 lead with 2:53 remaining"
-   },
-   {
-    "fait": "Thompson 13 pts au 3e quart, rachat",
-    "url": "https://www.espn.com/nba/story/_/id/50916901/cooper-flagg-hurts-arm-caps-39-point-triple-double-mavs-win",
-    "extrait": "13 points, all in the third quarter"
-   },
-   {
-    "fait": "Heat 4e défaite, pire depuis 0-4",
-    "url": "https://www.espn.com/nba/story/_/id/50916901/cooper-flagg-hurts-arm-caps-39-point-triple-double-mavs-win",
-    "extrait": "longest skid since starting the season 0-4"
-   },
-   {
-    "fait": "classement : SA 29-6, HOU 22-9, DAL 20-11",
-    "url": "https://www.espn.com/nba/recap?gameId=401910215",
-    "extrait": "San Antonio 29-6; Houston 22-9; Dallas 20-11"
-   },
-   {
-    "fait": "Gardner et Adebayo 17 points",
-    "url": "https://www.espn.com/nba/story/_/id/50916901/cooper-flagg-hurts-arm-caps-39-point-triple-double-mavs-win",
-    "extrait": "Myron Gardner 17 points; Bam Adebayo 17 points"
-   },
-   {
-    "fait": "Antetokounmpo 12 pts à 4 sur 15",
-    "url": "https://www.espn.com/nba/story/_/id/50916901/cooper-flagg-hurts-arm-caps-39-point-triple-double-mavs-win",
-    "extrait": "12 points on 4-of-15 shooting"
-   },
-   {
-    "fait": "plongeon ballon perdu",
-    "url": "https://sports.yahoo.com/nba/articles/mavericks-dusty-may-provides-crucial-052322107.html",
-    "extrait": "got hurt while diving for a loose ball"
-   },
-   {
-    "fait": "Houston-Dallas beIN SPORTS 1, 2 janvier 2h40",
-    "url": "https://www.basketfr.com/programme-tv",
-    "extrait": "02:40 beIN SPORTS 1 Houston Rockets / Dallas Mavericks"
-   }
-  ],
-  "2026-12-30-grizzlies-spurs-104-123-wembanyama-retour-sept-contres": [
-   {
-    "fait": "123-104 à Memphis",
-    "url": "https://www.espn.com/nba/recap?gameId=401910215",
-    "extrait": "Spurs past Grizzlies 123-104"
-   },
-   {
-    "fait": "FedExForum",
-    "url": "https://www.espn.com/nba/recap?gameId=401910215",
-    "extrait": "FedExForum, Memphis, TN"
-   },
-   {
-    "fait": "entorse cheville gauche, absent dimanche",
-    "url": "https://www.espn.com/nba/recap?gameId=401910215",
-    "extrait": "sat out the Spurs win Sunday over Atlanta"
-   },
-   {
-    "fait": "25 pts, 9 rbds, 7 contres",
-    "url": "https://www.espn.com/nba/recap?gameId=401910215",
-    "extrait": "25 points, 9 rebounds, 7 blocks"
-   },
-   {
-    "fait": "2e quart 41-18, 65-35 à la pause",
-    "url": "https://www.espn.com/nba/recap?gameId=401910215",
-    "extrait": "lead eventually would reach 65-35 at the break"
-   },
-   {
-    "fait": "2 sur 22",
-    "url": "https://www.espn.com/nba/recap?gameId=401910215",
-    "extrait": "only two of their first 22 shots"
-   },
-   {
-    "fait": "Harper 20/6, Castle 19/8, Bryant 18",
-    "url": "https://www.espn.com/nba/recap?gameId=401910215",
-    "extrait": "Harper 20 points, 6 assists; Castle 19, 8"
-   },
-   {
-    "fait": "Memphis 35 %, 22 % en 1re mi-temps",
-    "url": "https://www.espn.com/nba/recap?gameId=401910215",
-    "extrait": "35% for the game and 22% in the first half"
-   },
-   {
-    "fait": "29-6, 16-2 extérieur ; 22-13",
-    "url": "https://www.espn.com/nba/recap?gameId=401910215",
-    "extrait": "Spurs 29-6, 16-2 Away; Grizzlies 22-13"
-   },
-   {
-    "fait": "sixième victoire de suite",
-    "url": "https://www.espn.com/nba/recap?gameId=401910215",
-    "extrait": "sixth straight win"
-   },
-   {
-    "fait": "8 décembre 109-91",
-    "url": "https://www.espn.com/nba/recap?gameId=401910215",
-    "extrait": "Dec. 8, Spurs 109-91"
-   },
-   {
-    "fait": "Coward 19, Stewart 16",
-    "url": "https://www.espn.com/nba/recap?gameId=401910215",
-    "extrait": "Cedric Coward 19 points; Isaiah Stewart 16"
-   },
-   {
-    "fait": "94-76 après trois quarts",
-    "url": "https://www.espn.com/nba/recap?gameId=401910215",
-    "extrait": "got within 94-76 after three quarters"
-   },
-   {
-    "fait": "Charlotte jeudi, Orlando dimanche",
-    "url": "https://www.espn.com/nba/recap?gameId=401910215",
-    "extrait": "Spurs at Charlotte on Thursday"
-   },
-   {
-    "fait": "score confirmé",
-    "url": "https://www.basketusa.com/news/983095/stats-highlights-portland-retrouve-damian-lillard-et-le-sourire/",
-    "extrait": "MEM 104 SAS 123"
-   }
-  ],
-  "2026-12-30-thunder-bucks-116-104-gilgeous-alexander-40-points": [
-   {
-    "fait": "116-104",
-    "url": "https://krmg.com/2026/12/29/gilgeous-alexander-scores-40-as-thunder-beat-bucks-116-104-in-his-return-from-injury/",
-    "extrait": "Thunder beat Bucks 116-104 in his return"
-   },
-   {
-    "fait": "40 pts à 17 sur 25, 3 sur 3",
-    "url": "https://krmg.com/2026/12/29/gilgeous-alexander-scores-40-as-thunder-beat-bucks-116-104-in-his-return-from-injury/",
-    "extrait": "40 points, 17 of 25, 3 of 3"
-   },
-   {
-    "fait": "entorse de la cheville, absent contre Houston",
-    "url": "https://krmg.com/2026/12/29/gilgeous-alexander-scores-40-as-thunder-beat-bucks-116-104-in-his-return-from-injury/",
-    "extrait": "sprained ankle"
-   },
-   {
-    "fait": "9 passes",
-    "url": "https://www.basketusa.com/news/983095/stats-highlights-portland-retrouve-damian-lillard-et-le-sourire/",
-    "extrait": "40 points et 9 passes décisives à 17/25"
-   },
-   {
-    "fait": "62-47 à la pause",
-    "url": "https://krmg.com/2026/12/29/gilgeous-alexander-scores-40-as-thunder-beat-bucks-116-104-in-his-return-from-injury/",
-    "extrait": "62-47 advantage at the break"
-   },
-   {
-    "fait": "99-88 puis jamais à moins de huit",
-    "url": "https://krmg.com/2026/12/29/gilgeous-alexander-scores-40-as-thunder-beat-bucks-116-104-in-his-return-from-injury/",
-    "extrait": "never got within eight"
-   },
-   {
-    "fait": "McCain et Hartenstein 16",
-    "url": "https://krmg.com/2026/12/29/gilgeous-alexander-scores-40-as-thunder-beat-bucks-116-104-in-his-return-from-injury/",
-    "extrait": "Jared McCain 16; Isaiah Hartenstein 16"
-   },
-   {
-    "fait": "Burries 24, Herro 21, 2e match",
-    "url": "https://krmg.com/2026/12/29/gilgeous-alexander-scores-40-as-thunder-beat-bucks-116-104-in-his-return-from-injury/",
-    "extrait": "in his second game back from injury"
-   },
-   {
-    "fait": "4 de suite, 8 sur 10",
-    "url": "https://krmg.com/2026/12/29/gilgeous-alexander-scores-40-as-thunder-beat-bucks-116-104-in-his-return-from-injury/",
-    "extrait": "has won four straight and eight of 10"
-   },
-   {
-    "fait": "11 défaites de suite",
-    "url": "https://krmg.com/2026/12/29/gilgeous-alexander-scores-40-as-thunder-beat-bucks-116-104-in-his-return-from-injury/",
-    "extrait": "losers of 11 straight"
-   },
-   {
-    "fait": "19-14 et 5-29",
-    "url": "https://www.espn.com/nba/recap?gameId=401910216",
-    "extrait": "Thunder 19-14; Bucks 5-29"
-   },
-   {
-    "fait": "Paycom Center",
-    "url": "https://www.espn.com/nba/recap?gameId=401910216",
-    "extrait": "Paycom Center, Oklahoma City"
-   },
-   {
-    "fait": "Miami jeudi, Bucks à Atlanta",
-    "url": "https://krmg.com/2026/12/29/gilgeous-alexander-scores-40-as-thunder-beat-bucks-116-104-in-his-return-from-injury/",
-    "extrait": "Bucks visit the Atlanta Hawks on Thursday"
-   }
-  ],
-  "2026-12-30-blazers-nets-132-118-lillard-retour-avdija-34": [
-   {
-    "fait": "132-118",
-    "url": "https://www.espn.com/nba/story/_/id/50917713/blazers-damian-lillard-scores-24-points-missing-due-calf-blood-clot-concern",
-    "extrait": "Portland Trail Blazers 132, Brooklyn Nets 118"
-   },
-   {
-    "fait": "24 points en 26 minutes, 3 tirs à 3 pts",
-    "url": "https://www.espn.com/nba/story/_/id/50917713/blazers-damian-lillard-scores-24-points-missing-due-calf-blood-clot-concern",
-    "extrait": "26 minutes, 24 points, three 3-pointers"
-   },
-   {
-    "fait": "14 matchs manqués",
-    "url": "https://www.espn.com/nba/story/_/id/50917713/blazers-damian-lillard-scores-24-points-missing-due-calf-blood-clot-concern",
-    "extrait": "missing the last 14 games"
-   },
-   {
-    "fait": "temps de jeu limité",
-    "url": "https://www.espn.com/nba/story/_/id/50917713/blazers-damian-lillard-scores-24-points-missing-due-calf-blood-clot-concern",
-    "extrait": "was playing on a minutes limit"
-   },
-   {
-    "fait": "gestion du mollet droit",
-    "url": "https://www.espn.com/nba/story/_/id/50917713/blazers-damian-lillard-scores-24-points-missing-due-calf-blood-clot-concern",
-    "extrait": "right calf injury management"
-   },
-   {
-    "fait": "titulaire",
-    "url": "https://www.espn.com/nba/story/_/id/50917713/blazers-damian-lillard-scores-24-points-missing-due-calf-blood-clot-concern",
-    "extrait": "Started"
-   },
-   {
-    "fait": "Avdija 34 à 13 sur 18, 9 rbds, 7 passes",
-    "url": "https://www.talkbasket.net/237197-avdija-scores-34-as-trail-blazers-welcome-back-lillard-with-win",
-    "extrait": "34 points, 13-of-18, 9 rebounds, 7 assists"
-   },
-   {
-    "fait": "Holiday 23",
-    "url": "https://www.talkbasket.net/237197-avdija-scores-34-as-trail-blazers-welcome-back-lillard-with-win",
-    "extrait": "Jrue Holiday 23 points"
-   },
-   {
-    "fait": "Clingan 13 et 16",
-    "url": "https://www.talkbasket.net/237197-avdija-scores-34-as-trail-blazers-welcome-back-lillard-with-win",
-    "extrait": "13 points, 16 rebounds"
-   },
-   {
-    "fait": "Randle 26",
-    "url": "https://www.talkbasket.net/237197-avdija-scores-34-as-trail-blazers-welcome-back-lillard-with-win",
-    "extrait": "Julius Randle 26 points"
-   },
-   {
-    "fait": "Morant 11 et 7",
-    "url": "https://www.talkbasket.net/237197-avdija-scores-34-as-trail-blazers-welcome-back-lillard-with-win",
-    "extrait": "Ja Morant 11 points, 7 assists"
-   },
-   {
-    "fait": "71-58, 58 %, 30 passes",
-    "url": "https://www.talkbasket.net/237197-avdija-scores-34-as-trail-blazers-welcome-back-lillard-with-win",
-    "extrait": "71-58 at halftime"
-   },
-   {
-    "fait": "18-15 et 12-21",
-    "url": "https://www.talkbasket.net/237197-avdija-scores-34-as-trail-blazers-welcome-back-lillard-with-win",
-    "extrait": "Portland 18-15; Brooklyn 12-21"
-   },
-   {
-    "fait": "fin de série de quatre défaites",
-    "url": "https://www.basketusa.com/news/983095/stats-highlights-portland-retrouve-damian-lillard-et-le-sourire/",
-    "extrait": "série noire de quatre revers consécutifs"
-   },
-   {
-    "fait": "Nets à Sacramento jeudi, Boston samedi",
-    "url": "https://www.talkbasket.net/237197-avdija-scores-34-as-trail-blazers-welcome-back-lillard-with-win",
-    "extrait": "Nets at Sacramento Kings, Thursday"
-   }
-  ],
-  "2026-12-30-wizards-draymond-green-garder-rachat-pistons-lakers": [
-   {
-    "fait": "intérêt à garder Green (Fischer)",
-    "url": "https://www.hoopsrumors.com/2026/12/wizards-could-retain-draymond-green-if-no-trade-emerges.html",
-    "extrait": "does have some level of interest in retaining Green"
-   },
-   {
-    "fait": "rumeur (pistons-draymond-green) : degré intéressé",
-    "url": "https://www.hoopsrumors.com/2026/12/wizards-could-retain-draymond-green-if-no-trade-emerges.html",
-    "extrait": "expected suitors for his services"
-   },
-   {
-    "fait": "rumeur (lakers-draymond-green) : degré intéressé",
-    "url": "https://www.hoopsrumors.com/2026/12/wizards-could-retain-draymond-green-if-no-trade-emerges.html",
-    "extrait": "Pistons and Lakers have emerged as expected suitors"
-   },
-   {
-    "fait": "rumeur (sixers-draymond-green) : degré pourrait",
-    "url": "https://www.hoopsrumors.com/2026/12/more-on-ad-blockbuster-green-reactions-grades.html",
-    "extrait": "would definitely be one to watch"
-   },
-   {
-    "fait": "rumeur (rockets-draymond-green) : degré intéressé",
-    "url": "https://www.hoopsrumors.com/2026/12/more-on-ad-blockbuster-green-reactions-grades.html",
-    "extrait": "are also expected to be among the teams"
-   },
-   {
-    "fait": "échange pas encore officiel",
-    "url": "https://www.hoopsrumors.com/2026/12/more-on-ad-blockbuster-green-reactions-grades.html",
-    "extrait": "isn't official yet"
-   },
-   {
-    "fait": "Charania : bonnes chances qu'il ne reste pas",
-    "url": "https://www.hoopsrumors.com/2026/12/more-on-ad-blockbuster-green-reactions-grades.html",
-    "extrait": "very good chance Green doesn't end up"
-   },
-   {
-    "fait": "premier seuil (first apron)",
-    "url": "https://www.hoopsrumors.com/2026/12/more-on-ad-blockbuster-green-reactions-grades.html",
-    "extrait": "can't join a team above the first apron"
-   }
-  ],
-  "2026-12-29-knicks-leon-rose-telephone-titulaires-windhorst": [
-   {
-    "fait": "rumeur (knicks-changement-majeur) : degré intéressé",
-    "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-trade-talks-bridges-shamet-clarkson.html",
-    "extrait": "definitely heard that the Knicks were on the phone"
-   },
-   {
-    "fait": "Rose appelle des équipes",
-    "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-trade-talks-bridges-shamet-clarkson.html",
-    "extrait": "Leon Rose was calling some teams, which is unusual"
-   },
-   {
-    "fait": "titulaires oui, All-Stars non",
-    "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-trade-talks-bridges-shamet-clarkson.html",
-    "extrait": "willing to talk about starters"
-   },
-   {
-    "fait": "16-16",
-    "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-trade-talks-bridges-shamet-clarkson.html",
-    "extrait": "the 16-16 Knicks"
-   },
-   {
-    "fait": "Bridges 11,9 pts, 17,2 en décembre",
-    "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-trade-talks-bridges-shamet-clarkson.html",
-    "extrait": "11.9 PPG; 17.2 PPG in December"
-   }
-  ],
-  "2026-12-30-warriors-curry-absent-rockets-davis-debut-nets": [
-   {
-    "fait": "Curry absent mercredi, genou droit",
-    "url": "https://www.hoopsrumors.com/2026/12/pacific-notes-davis-curry-garland-grimes.html",
-    "extrait": "bone bruise in his right knee"
-   },
-   {
-    "fait": "Davis débuts samedi contre Nets au plus tôt",
-    "url": "https://www.hoopsrumors.com/2026/12/pacific-notes-davis-curry-garland-grimes.html",
-    "extrait": "earliest debut is Saturday's home game against the Nets"
-   },
-   {
-    "fait": "deux matchs en sept jours",
-    "url": "https://www.hoopsrumors.com/2026/12/pacific-notes-davis-curry-garland-grimes.html",
-    "extrait": "just two games in the next seven days"
-   },
-   {
-    "fait": "98 matchs sur trois ans",
-    "url": "https://www.hoopsrumors.com/2026/12/pacific-notes-davis-curry-garland-grimes.html",
-    "extrait": "Davis has played 98 games over the last three years"
-   }
-  ],
-  "diffuseurs": [
-   {
-    "fait": "2027-01-05|Houston Rockets : beIN SPORTS 1",
-    "url": "https://www.basketfr.com/programme-tv",
-    "extrait": "6 janv. 02:10 beIN SPORTS 1 Houston Rockets / Minnesota"
-   },
-   {
-    "fait": "2027-01-05|Denver Nuggets : beIN SPORTS 2",
-    "url": "https://www.basketfr.com/programme-tv",
-    "extrait": "6 janv. 04:10 beIN SPORTS 2 Denver Nuggets / Phoenix"
-   },
-   {
-    "fait": "confirmation 2026-12-29 Dallas et Lakers beIN 1",
-    "url": "https://www.basketusa.com/news/982998/programme-du-soir-cooper-flagg-face-au-heat-les-spurs-a-memphis/",
-    "extrait": "Dallas – Miami (beIN Sports 1)"
-   }
-  ],
-  "videos": []
+  ]
  }
 }
