@@ -62,7 +62,7 @@ function playerPage(){const n=curPlayer;if(!n)return;if(FJ.n!==n){FJ={onglet:"ac
     rad=R.some(o=>[].concat(o.rumeur||[]).some(r=>(r.joueurs||[]).includes(n)&&r.type!="sanction")),
     bloc=(titre,L,vide)=>`<h3 class="tsec">${titre}</h3>`+(L.length?`<div class="list">${L.slice(0,3).map(mini).join("")}</div>${L.length>3?`<details class="jplus"><summary>Voir les ${L.length-3} autres</summary><div class="list">${grouped(L.slice(3))}</div></details>`:""}`:`<p class="fpn">${vide}</p>`);
   const cache=nsOn()&&!RV.has("player|"+n),fig=p=>`<figure>${jImg(p,500,n)}<figcaption>${credit(p,true)}</figcaption></figure>`;
-  const actu=prochain(t)+'<div id="jm"><p class="fpn">Chargement des matchs…</p></div>'
+  const actu=prochain(t)+'<div id="jm"><p class="fpn">Chargement des matchs…</p></div>'+stZone("joueur",{n})
     +bloc("Actus",N,"Pas encore d'actu dont il soit le sujet.")+bloc("Rumeurs & blessures",R,"Rien à signaler sur ce joueur.")
     +(rad?`<p><button type="button" class="teamgo" data-dossier="${esc(slugD(n))}">Voir son dossier au Radar →</button></p>`:"")
     +(C.length?bloc("Aussi cité dans",C,""):"")

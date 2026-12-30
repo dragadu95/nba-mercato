@@ -3,7 +3,9 @@
 let RPF="vid",ARC=null;
 async function loadARC(){if(ARC)return avecDirect();try{const r=await fetch("videos/archive.json?t="+Date.now(),{cache:"no-store"});if(r.ok){const j=await r.json();ARC=(j&&Array.isArray(j.videos)?j.videos:[]).filter(v=>v&&/^[A-Za-z0-9_-]{11}$/.test(String(v.youtubeId||"")))}}catch(e){}return avecDirect()}
 /* résumés publiés depuis la dernière mise à jour : ceux que le relais lit sur les flux des chaînes */
-function avecDirect(){const A=ARC||[],vu=new Set(A.map(v=>v.youtubeId));return A.concat(DIRV.filter(v=>!vu.has(v.youtubeId)))}
+function avecDirect(){const A=ARC||[],vu=new Set(A.map(v=>v.youtubeId));return A.concat(DIRV.filter(v=>!vu.has(v.youtubeId))).map(v=>SANS_LECTEUR.includes(v.chaine)?Object.assign({},v,{lecture:"lien"}):v)}
+/* ces chaînes bloquent la lecture hors de YouTube (constaté le 30 décembre 2026) : un lien, jamais de lecteur */
+const SANS_LECTEUR=["NBA Extra - beIN SPORTS France","beIN SPORTS France"];
 /* liste fermée des chaînes, par priorité : la même que scripts/videos.py. Une autre chaîne n'est jamais affichée. */
 const SOURCES=["Prime Video Sport France","NBA Extra - beIN SPORTS France","beIN SPORTS France","NBA Europe","NBA"];
 /* le résumé d'un match : celui que le programme a rattaché à ce match précis, sinon un titre « Résumé / @ / vs » qui cite les deux équipes, publié dans les deux jours. Le meilleur : chaîne prioritaire, puis vrai résumé. */

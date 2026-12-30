@@ -3010,7 +3010,71 @@ async def videos_(nav):
     return E
 
 
-GROUPES = {"videos": videos_, "interactions": interactions, "daily": daily, "reco": reco, "progres": progres, "morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "calculs": calculs, "fiabilite": fiabilite, "liens": liens, "direct": en_direct, "p0": p0, "p1": p1, "emission": emission, "conducteur": conducteur}
+async def showtime(nav):
+    """NBA Showtime : les neuf parcours de recette, avec des données fictives."""
+    E = []
+
+    def vu(cond, msg):
+        if not cond:
+            E.append(msg)
+
+    st = saison_fictive()
+    a = st["interet"]["nuits"][NUIT][0]
+    base = lambda i, cat, joueurs=(), chaine="NBA", **k: dict({"youtubeId": i * 11, "titre": "TITREYT 187-163", "chaine": chaine, "publie": J(0) + "T06:00:00Z", "equipes": [],
+                                                              "lecture": True, "verifie": "api", "duree": 200, "cat": cat, "joueurs": list(joueurs), "profils": [], "langue": "en"}, **k)
+    arch = [base("d", "dunks", ["Anthony Edwards"], profils=["dunker"]), base("r", "perf", ["Joueur Rookie"]), base("t", "top10"),
+            base("i", "interview", ["Anthony Edwards"], "Prime Video Sport France", langue="fr"), base("b", "actions", ["Anthony Edwards"], "NBA Extra - beIN SPORTS France"),
+            base("m", None, chaine="Prime Video Sport France", equipes=[a["ext"], a["dom"]], match=a["k"]), base("o", "actions", ["Vieux Joueur"], publie=J(20) + "T06:00:00Z")]
+    F = dict(fichiers(donnees(videos=[]), st), **catalogue_fictif())
+    F["videos/archive.json"] = {"maj": J(0), "videos": arch}
+    F["videos/recentes.json"] = {"videos": []}
+
+    async def zone(s, vue, o):
+        await s.pg.evaluate("""async a=>{document.getElementById("essai")?.remove();document.body.insertAdjacentHTML("beforeend",'<div id="essai">'+stZone(a[0],a[1])+'</div>')}""", [vue, o])
+        await s.pg.wait_for_timeout(350)
+        return await s.pg.evaluate("""()=>{const z=document.querySelector("#essai [data-shw]");return{cache:z.hidden,texte:z.textContent,ids:[...z.querySelectorAll("[data-rpe]")].map(b=>b.dataset.rpe[0]),fonds:[...z.querySelectorAll(".st-img")].filter(b=>b.style.backgroundImage).length,iframes:z.querySelectorAll("iframe").length}}""")
+
+    async with Site(nav, F, stockage={"nba:nospoil": "0"}) as s:
+        await s.va("#/a-revoir", 2500)
+        r = await zone(s, "profil", {"n": "Anthony Edwards", "p": "dunker"})
+        vu(r["ids"][:1] == ["d"] and "b" not in r["ids"] and "profil Dunker" in r["texte"] and not r["iframes"], f"Edwards, profil Dunker : {r}")
+        r = await zone(s, "profil", {"n": "Joueur Rookie", "p": "souscote"})
+        vu(r["ids"] == ["r"], f"rookie sous les radars : {r}")
+        r = await zone(s, "joueur", {"n": "Sans Video"})
+        vu(r["cache"] and not r["texte"], f"joueur sans vidéo : {r}")
+        r = await zone(s, "liste", {"n": ["Anthony Edwards"], "max": 3})
+        vu("i" in r["ids"] and "Anthony Edwards en interview" in r["texte"] and "Prime Video Sport France" in r["texte"] and "TITREYT" not in r["texte"], f"interview Prime liée à une actu : {r}")
+        r = await zone(s, "liste", {"k": a["k"], "max": 1})
+        vu(r["ids"] == ["m"] and "résumé" in r["texte"].lower(), f"match avec résumé : {r}")
+        for m, attendu in ((2, []), (5, ["t"]), (15, ["t"])):
+            r = await zone(s, "opt", {"m": m, "n": [], "top": 1})
+            vu(r["ids"] == attendu, f"My Catch Up {m} min, premier écran : {r}")
+        r = await zone(s, "opt", {"m": 15, "n": ["Anthony Edwards"]})
+        vu(r["ids"] == ["d"] and "hors durée" in r["texte"], f"My Catch Up, performance : {r}")
+        await s.pg.evaluate("go('videos')")
+        await s.pg.wait_for_timeout(800)
+        await s.pg.locator('[data-sto="st"]').click()
+        await s.pg.wait_for_timeout(600)
+        t = await s.pg.inner_text("#vVideos")
+        ids = await s.pg.locator("#stPage [data-rpe]").evaluate_all("L=>L.map(b=>b.dataset.rpe[0])")
+        vu("Le meilleur de la NBA".upper() in t.upper() and len(ids) == len(set(ids)) and "b" not in ids and "o" not in ids, f"À revoir, onglet Showtime : {ids}")
+        vu(await s.pg.evaluate("document.documentElement.scrollWidth<=innerWidth"), "Showtime : débordement horizontal")
+        # lecture à la demande puis vidéo soudain refusée
+        r = await s.pg.evaluate("""()=>{document.querySelector('#stPage [data-rpe="ttttttttttt"]').click();const f=document.querySelector("#stPage iframe");
+            const ouvert=!!f&&f.src.includes("ttttttttttt");if(!ouvert)return{ouvert,texte:"DBG "+(document.querySelector("#stPage [data-rpe]").outerHTML)+" "+location.hash};if(f)vFail("ttttttttttt",150,f);return{ouvert,texte:document.getElementById("stPage").textContent}}""")
+        vu(r["ouvert"], "lecteur non ouvert au toucher")
+        vu("code 150" in r["texte"], f"refus non expliqué : {r['texte'][:200]}")
+        r = await zone(s, "opt", {"m": 5, "n": [], "top": 1})
+        vu(r["ids"] == [], f"vidéo refusée encore proposée : {r}")
+        vu(not s.erreurs, f"erreurs : {s.erreurs[:3]}")
+    async with Site(nav, F, stockage={"nba:nospoil": "1"}) as s:
+        await s.va("#/a-revoir", 2500)
+        r = await zone(s, "liste", {"n": ["Anthony Edwards"], "max": 3})
+        vu(r["ids"] and not r["fonds"] and "Edwards" not in r["texte"] and "miniature masquée" in r["texte"], f"Safe Zone : {r}")
+    return E
+
+
+GROUPES = {"showtime": showtime, "videos": videos_, "interactions": interactions, "daily": daily, "reco": reco, "progres": progres, "morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "calculs": calculs, "fiabilite": fiabilite, "liens": liens, "direct": en_direct, "p0": p0, "p1": p1, "emission": emission, "conducteur": conducteur}
 
 
 async def main():

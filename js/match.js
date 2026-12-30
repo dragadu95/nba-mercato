@@ -32,6 +32,7 @@ function renderFm(){const m=FM;if(!m)return;
     else{const x={ext:m.ext,dom:m.dom},v=ARC?recapOf(m.date,x,avecDirect()):null;if(!ARC)loadARC().then(()=>{if(FM===m&&fmTab=="d"&&!$("fmd").hidden&&ARC&&recapOf(m.date,x,avecDirect()))renderFm()});
       if(v&&v.lecture===true&&VBAD[v.youtubeId])h+=`<section class="fm-card"><h3>Le résumé</h3><div class="fmv vc">${sourceVideo(v)}</div></section>`;
       else if(v&&v.lecture===true)h+=`<section class="fm-card"><h3>Le résumé</h3><div class="fmv vc"><button class="vplay" type="button" data-rpe="${esc(v.youtubeId)}" data-t="Résumé ${esc(shortT(m.ext))} – ${esc(shortT(m.dom))}" aria-label="Lire le résumé vidéo" ${vth(v)}></button>${sourceVideo(v)}</div></section>`}
+    if(!h.includes("<h3>Le résumé</h3>"))h+=stZone("liste",{k:m.date+"|"+m.dom,max:1});
   }else if(fmTab=="b"){
     const e=T[fmSide],J2=e.joueurs||[],tit=J2.filter(j=>j.titulaire&&!j.absent),ban=J2.filter(j=>!j.titulaire&&!j.absent),abs=J2.filter(j=>j.absent);
     const cols=[["mp","Min"],["pts","Pts"],["trb","Reb"],["ast","Pd"],["stl","Int"],["blk","Ct"],["fg","Tirs"],["fg3","3 pts"],["ft","LF"],["tov","BP"],["pf","F"],["plus_minus","+/-"]];
