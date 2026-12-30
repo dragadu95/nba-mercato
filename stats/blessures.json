@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30T20:55",
+ "maj": "2026-12-30T22:05",
  "source": "BALLDONTLIE",
  "joueurs": {
   "Henri Veesaar": {
@@ -1726,7 +1726,7 @@
    "equipe": "Denver Nuggets",
    "etat": "absent",
    "statut": "Out",
-   "retour": "2026-12-31",
+   "retour": "2027-01-02",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -1757,9 +1757,14 @@
      "vu": "2026-12-29",
      "statut": "Out",
      "retour": "2026-12-31"
+    },
+    {
+     "vu": "2026-12-30",
+     "statut": "Out",
+     "retour": "2027-01-02"
     }
    ],
-   "depuis": "2026-12-29"
+   "depuis": "2026-12-30"
   },
   "Kyshawn George": {
    "equipe": "Washington Wizards",
@@ -2117,8 +2122,8 @@
   },
   "Derrick Jones Jr.": {
    "equipe": "Denver Nuggets",
-   "etat": "incertain",
-   "statut": "Day-To-Day",
+   "etat": "absent",
+   "statut": "Out",
    "retour": "2027-01-02",
    "historique": [
     {
@@ -2134,6 +2139,11 @@
     {
      "vu": "2026-12-30",
      "statut": "Day-To-Day",
+     "retour": "2027-01-02"
+    },
+    {
+     "vu": "2026-12-30",
+     "statut": "Out",
      "retour": "2027-01-02"
     }
    ],
@@ -2154,30 +2164,6 @@
      "vu": "2026-12-30",
      "statut": "Day-To-Day",
      "retour": "2026-12-31"
-    }
-   ],
-   "depuis": "2026-12-30"
-  },
-  "Jaylen Brown": {
-   "equipe": "Philadelphia 76ers",
-   "etat": "incertain",
-   "statut": "Day-To-Day",
-   "retour": "2026-12-30",
-   "historique": [
-    {
-     "vu": "2026-12-29",
-     "statut": "Questionable",
-     "retour": "2026-12-30"
-    },
-    {
-     "vu": "2026-12-29",
-     "statut": "Out",
-     "retour": "2026-12-30"
-    },
-    {
-     "vu": "2026-12-30",
-     "statut": "Day-To-Day",
-     "retour": "2026-12-30"
     }
    ],
    "depuis": "2026-12-30"
@@ -2574,6 +2560,48 @@
   },
   "Jaxson Hayes": {
    "equipe": "Utah Jazz",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "2026-12-30",
+   "historique": [
+    {
+     "vu": "2026-12-30",
+     "statut": "Questionable",
+     "retour": "2026-12-30"
+    }
+   ],
+   "depuis": "2026-12-30"
+  },
+  "Joel Embiid": {
+   "equipe": "Philadelphia 76ers",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2027-01-01",
+   "historique": [
+    {
+     "vu": "2026-12-30",
+     "statut": "Out",
+     "retour": "2027-01-01"
+    }
+   ],
+   "depuis": "2026-12-30"
+  },
+  "LeBron James": {
+   "equipe": "Philadelphia 76ers",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2027-01-01",
+   "historique": [
+    {
+     "vu": "2026-12-30",
+     "statut": "Out",
+     "retour": "2027-01-01"
+    }
+   ],
+   "depuis": "2026-12-30"
+  },
+  "Gary Payton II": {
+   "equipe": "Golden State Warriors",
    "etat": "incertain",
    "statut": "Questionable",
    "retour": "2026-12-30",
@@ -3698,36 +3726,6 @@
    "depuis": "2026-12-29",
    "sorti": "2026-12-30"
   },
-  "LeBron James": {
-   "equipe": "Philadelphia 76ers",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "2026-12-29",
-   "historique": [
-    {
-     "vu": "2026-12-27",
-     "statut": "Out",
-     "retour": ""
-    },
-    {
-     "vu": "2026-12-27",
-     "statut": "Out",
-     "retour": "2026-12-29"
-    },
-    {
-     "vu": "2026-12-28",
-     "statut": "Day-To-Day",
-     "retour": "2026-12-29"
-    },
-    {
-     "vu": "2026-12-29",
-     "statut": "Questionable",
-     "retour": "2026-12-29"
-    }
-   ],
-   "depuis": "2026-12-29",
-   "sorti": "2026-12-30"
-  },
   "Rafael Castro": {
    "equipe": "Atlanta Hawks",
    "etat": "absent",
@@ -3778,21 +3776,6 @@
      "vu": "2026-12-29",
      "statut": "Questionable",
      "retour": ""
-    }
-   ],
-   "depuis": "2026-12-29",
-   "sorti": "2026-12-30"
-  },
-  "Joel Embiid": {
-   "equipe": "Philadelphia 76ers",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "2026-12-29",
-   "historique": [
-    {
-     "vu": "2026-12-29",
-     "statut": "Questionable",
-     "retour": "2026-12-29"
     }
    ],
    "depuis": "2026-12-29",
@@ -4113,6 +4096,31 @@
      "vu": "2026-12-30",
      "statut": "Out",
      "retour": ""
+    }
+   ],
+   "depuis": "2026-12-30",
+   "sorti": "2026-12-30"
+  },
+  "Jaylen Brown": {
+   "equipe": "Philadelphia 76ers",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
+   "retour": "2026-12-30",
+   "historique": [
+    {
+     "vu": "2026-12-29",
+     "statut": "Questionable",
+     "retour": "2026-12-30"
+    },
+    {
+     "vu": "2026-12-29",
+     "statut": "Out",
+     "retour": "2026-12-30"
+    },
+    {
+     "vu": "2026-12-30",
+     "statut": "Day-To-Day",
+     "retour": "2026-12-30"
     }
    ],
    "depuis": "2026-12-30",
