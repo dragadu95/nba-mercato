@@ -6,7 +6,7 @@ publics de ces chaînes, jamais d'une recherche. L'API YouTube Data v3 ne sert q
 (chaîne, publique, intégrable, lisible en France, durée) : elle n'apporte ni titre ni classement.
 - diffuseurs français historiques : oEmbed obligatoire, API en plus quand la clé YOUTUBE_API_KEY existe ;
 - chaînes ajoutées le 30 décembre 2026 (« api ») : oEmbed ET API obligatoires, et la vidéo doit être le résumé d'un match
-  précis du calendrier. Sans clé, elles ne sont pas lues. Au moindre doute, la vidéo est exclue.
+  précis du calendrier ; les chaînes de franchise (« equipe ») n'apportent que des vidéos nommant un joueur. Sans clé, elles ne sont pas lues. Au moindre doute, la vidéo est exclue.
 Écrit videos/recentes.json (diffuseurs français, pour le rédacteur) et videos/archive.json (affiché par le site, 8 jours).
 Tourne dans GitHub Actions (.github/workflows/videos.yml). « --diagnostic » montre les choix sans rien écrire.
 """
@@ -39,6 +39,12 @@ CHAINES = [
     {"nom": "beIN SPORTS France", "id": "UCfj4kQ6_mYO5r4hzX5KloVw", "api": True},
     {"nom": "NBA Europe", "id": "UCbOixsLe8WLQXiIHTUTMAeQ", "api": True},
     {"nom": "NBA", "id": "UCWJ2lWNubArHWmf3FIHbfcQ", "api": True},
+    # franchises : lien YouTube du site officiel de l'équipe et badge vérifié, constatés le 30 décembre 2026
+    {"nom": "New York Knicks", "id": "UC0hb8f0OXHEzDrJDUq-YVVw", "api": True, "equipe": True},
+    {"nom": "Phoenix Suns", "id": "UCLxlWVVHz2a8SdCfxzVXzQw", "api": True, "equipe": True},
+    {"nom": "Milwaukee Bucks", "id": "UCRZDEVva3Z8h_Q0VetTgDUA", "api": True, "equipe": True},
+    {"nom": "Atlanta Hawks", "id": "UCpfcwELvR1wtcRJ0UxNXHYw", "api": True, "equipe": True},
+    {"nom": "Portland Trail Blazers", "id": "UCXk66yyzXo7-2M1BMqLhltQ", "api": True, "equipe": True},
 ]
 PAR_NOM = {c["nom"]: c for c in CHAINES}
 NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015",
@@ -140,9 +146,10 @@ def match_de(v, jours):
 
 # ---- NBA Showtime : de quoi parle la vidéo, d'après son titre seul. Au moindre doute, rien n'est associé. ----
 HORS_SUJET = re.compile(r"\bwnba\b|g[- ]league|summer league|\b2k\d*\b|fantasy|\bbet(s|ting)?\b|\bodds\b|parlay|\bparis sportifs\b|for kids|arrest|police|lawsuit|\bcharged\b|tribunal|justice|trailer|preview|avant[- ]match", re.I)
+HOMMAGE = re.compile(r"tribute|hommage|birthday|anniversa", re.I)  # franchises : ni hommage ni anniversaire
 ANCIEN = re.compile(r"classic|throwback|on this day|all[- ]time|\bcareer (?:best|highlights|plays)|\bbest of (?:his )?career|anniversary|flashback|rétro|\barchives?\b|en carrière", re.I)
 CATEGORIES = [("top10", r"\btop[ -]?\d+\b"), ("dunks", r"\bdunks?\b"),
-              ("interview", r"interview|post[- ]?game|press conference|presser|mic'?d up|walk[- ]?off|conférence de presse|\bentretien\b"),
+              ("interview", r"interview|media availability|postgame (?:media|sound)|practice (?:media|sound)|post[- ]?game|press conference|presser|mic'?d up|walk[- ]?off|conférence de presse|\bentretien\b"),
               ("docu", r"documentary|documentaire|mini[- ]movie|all[- ]access|untold|\bstory of\b|behind the scenes|coulisses"),
               ("debat", r"débat|\bdebate\b|analy[sz]|décryptage|breakdown|podcast|clutch hour|\btactique"),
               ("emission", r"prime time[- ]?out|frenchies night|\bémission\b|\bshow\b"),
@@ -283,7 +290,7 @@ def trier(candidates, anciennes, jours, cle="", oembed=None, api=None, maintenan
         c = PAR_NOM.get(v.get("chaine"))
         if not c or (v.get("publie") or "")[:10] < longue:
             continue
-        m = match_de(v, jours)
+        m = None if c.get("equipe") else match_de(v, jours)  # une franchise ne sert jamais de résumé de match
         if m:
             v["match"] = m
         elif jours:
@@ -292,7 +299,10 @@ def trier(candidates, anciennes, jours, cle="", oembed=None, api=None, maintenan
             v.pop(k, None)
         if not v.get("match"):
             v.update(classer(v, noms))
-        if c.get("api") and not v.get("match") and not (c["nom"] == "NBA" and v.get("cat")):
+        if c.get("equipe") and not (v.get("cat") and v.get("joueurs") and not HOMMAGE.search(v["titre"])):
+            refus.append((v, "franchise : aucun joueur nommé, type non reconnu ou hommage"))
+            continue
+        if c.get("api") and not c.get("equipe") and not v.get("match") and not (c["nom"] == "NBA" and v.get("cat")):
             refus.append((v, "ni résumé d'un match identifié, ni contenu NBA Showtime reconnu"))
             continue
         if (v.get("publie") or "")[:10] < limite and not v.get("cat"):
@@ -388,7 +398,7 @@ def main(diagnostic=False):
     if diagnostic:
         print("\nDIAGNOSTIC, rien n'est écrit. Résumés reconnus :")
         for v in videos + nouvelles:
-            m = match_de(v, jours)
+            m = None if PAR_NOM[v["chaine"]].get("equipe") else match_de(v, jours)
             if m:
                 print(f"  {m} <- [{v['chaine']}] {v['titre'][:90]!r} · oEmbed {lisible(v)}")
     par = {n: sum(v["chaine"] == n for v in garde) for n in PAR_NOM}
