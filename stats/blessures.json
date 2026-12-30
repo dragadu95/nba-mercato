@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30T07:03",
+ "maj": "2026-12-30T07:12",
  "source": "BALLDONTLIE",
  "joueurs": {
   "Henri Veesaar": {
@@ -2100,8 +2100,8 @@
   },
   "Jaylen Brown": {
    "equipe": "Philadelphia 76ers",
-   "etat": "absent",
-   "statut": "Out",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
    "retour": "2026-12-30",
    "historique": [
     {
@@ -2113,9 +2113,14 @@
      "vu": "2026-12-29",
      "statut": "Out",
      "retour": "2026-12-30"
+    },
+    {
+     "vu": "2026-12-30",
+     "statut": "Day-To-Day",
+     "retour": "2026-12-30"
     }
    ],
-   "depuis": "2026-12-29"
+   "depuis": "2026-12-30"
   },
   "Tari Eason": {
    "equipe": "Houston Rockets",
