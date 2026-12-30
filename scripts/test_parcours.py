@@ -2946,6 +2946,16 @@ async def videos_(nav):
             vid("l", d, "NBA Europe", duree=1500)]
     F = dict(fichiers(donnees(videos=[]), st), **catalogue_fictif())
     F["videos/archive.json"] = {"maj": J(0), "videos": arch}
+    # erreurs du lecteur : un refus est retenu, une panne passagère ne l'est pas et se relance
+    async with Site(nav, F, stockage={"nba:nospoil": "0"}) as s:
+        await s.va("#/a-revoir", 2500)
+        for code, retenu in ((150, True), (101, True), (100, True), (5, False), (2, False), (153, False)):
+            r = await s.pg.evaluate("""c=>{const id="e"+String(c).padStart(10,"0"),b=document.createElement("div"),f=document.createElement("iframe");
+                f.className="rpe";b.append(f);document.body.append(b);vFail(id,c,f);
+                const r={retenu:!!VBAD[id],texte:b.innerText,retry:!!b.querySelector("[data-vretry]"),lien:!!b.querySelector('a[href$="'+id+'"]')};
+                if(r.retry){b.querySelector("[data-vretry]").click();r.relance=!!b.querySelector("iframe.rpe")}b.remove();return r}""", code)
+            vu(r["retenu"] == retenu and r["retry"] == (not retenu) and r["lien"] and f"code {code}" in r["texte"], f"lecteur, code {code} : {r}")
+            vu(retenu or r.get("relance"), f"lecteur, code {code} : relance impossible")
     for ns in ("0", "1"):
         async with Site(nav, F, stockage={"nba:nospoil": ns}) as s:
             s.pg.on("dialog", lambda x: asyncio.ensure_future(x.accept()))
