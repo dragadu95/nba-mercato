@@ -1,15 +1,58 @@
 {
- "maj": "2026-12-30T07:28Z",
+ "maj": "2026-12-30T13:13Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
   "NBA Extra - beIN SPORTS France": "UCcMGbm0EYWh1SZZ8MsM75tw"
  },
- "erreurs": [
-  "flux illisible pour Prime Video Sport France",
-  "flux illisible pour NBA Extra - beIN SPORTS France"
- ],
+ "erreurs": [],
  "videos": [
+  {
+   "youtubeId": "CTvsaOd_TM0",
+   "titre": "🇫🇷🏀 FRENCHIES NIGHT : les Français à l’honneur en NBA ⎜ Le 30 décembre 2026",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-30T12:06:09+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=CTvsaOd_TM0"
+  },
+  {
+   "youtubeId": "r6o05UAvOd4",
+   "titre": "🎂👑 LEBRON JAMES S’EST OFFERT UN BEAU CADEAU POUR SES 42 ANS !",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-30T11:07:09+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=r6o05UAvOd4"
+  },
+  {
+   "youtubeId": "pGwDElU6Zas",
+   "titre": "🤯🏀 LES 5 DERNIÈRES MINUTES LES PLUS FOLLES DE 2026 !",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-30T10:20:23+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=pGwDElU6Zas"
+  },
+  {
+   "youtubeId": "drG7MQscNBE",
+   "titre": "Résumé : ROCKETS @ LAKERS, DONCIC fait un retour FRACASSANT !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-30T08:46:53+00:00",
+   "equipes": [
+    "Houston Rockets",
+    "Los Angeles Lakers"
+   ],
+   "url": "https://www.youtube.com/watch?v=drG7MQscNBE"
+  },
+  {
+   "youtubeId": "dNoxsGskhWk",
+   "titre": "Résumé : HEAT @ MAVS, COOPER FLAGG une nouvelle fois IMMENSE ?",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-30T07:49:57+00:00",
+   "equipes": [
+    "Dallas Mavericks",
+    "Miami Heat"
+   ],
+   "url": "https://www.youtube.com/watch?v=dNoxsGskhWk"
+  },
   {
    "youtubeId": "GEc2TdG7_9w",
    "titre": "Résumé : FENERBAHCE- PANATHINAÏKÓS, un énorme HOLD-UP en TOUT FIN de MATCH ?",
@@ -207,36 +250,12 @@
    "url": "https://www.youtube.com/watch?v=XzkVPs9xWBA"
   },
   {
-   "youtubeId": "WqqpIYrLPvk",
-   "titre": "🇹🇷 Alperen Şengün fait partie des grands coups de cœur de nos consultants cette saison en NBA 🏀",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-27T20:22:15+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=WqqpIYrLPvk"
-  },
-  {
-   "youtubeId": "p_cI5Wcc3Zg",
-   "titre": "Assez facile à reconnaître pour le coup 😅",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-27T18:39:39+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=p_cI5Wcc3Zg"
-  },
-  {
    "youtubeId": "LakDz2EWRxo",
    "titre": "Sa LONGÉVITÉ, son statut de DOYEN , l'intégration de LAMELO BALL…RUDY GOBERT se confie !",
    "chaine": "NBA Extra - beIN SPORTS France",
    "publie": "2026-12-27T17:00:38+00:00",
    "equipes": [],
    "url": "https://www.youtube.com/watch?v=LakDz2EWRxo"
-  },
-  {
-   "youtubeId": "yq8wGED4_3E",
-   "titre": "On connait tous un pote fan d'Arsenal qui serait capable de faire ça 😂",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-27T15:11:30+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=yq8wGED4_3E"
   },
   {
    "youtubeId": "ERo9Vi9Xi6Q",
@@ -256,25 +275,6 @@
     "Charlotte Hornets"
    ],
    "url": "https://www.youtube.com/watch?v=l-ba5kZmlus"
-  },
-  {
-   "youtubeId": "zsSSmoH8bR0",
-   "titre": "Sa RETRAITE, WEMBY, un futur de COACH ?... Nicolas Batum nous donne de ses nouvelles !",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-26T08:56:05+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=zsSSmoH8bR0"
-  },
-  {
-   "youtubeId": "j-BLtOE9cXw",
-   "titre": "Résumé : NUGGETS @ WARRIORS, JOKIC contre CURRY, énorme CHOC en vue !",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-26T08:48:26+00:00",
-   "equipes": [
-    "Denver Nuggets",
-    "Golden State Warriors"
-   ],
-   "url": "https://www.youtube.com/watch?v=j-BLtOE9cXw"
   }
  ]
 }
