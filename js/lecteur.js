@@ -31,6 +31,7 @@ function openRd(id){const o=article(id);if(!o)return;openId=id;
   {const J1=(o.joueurs||[]).filter(hasPlayer);if(J1.length)h+=`<p class="rdmeta">Les joueurs : photos et infos</p>${jChips(J1)}`;h+=eqChips(o.equipes)}
   h+=`<div class="rdsrc"><p class="rdmeta">Sources</p><ul>${srcs.map(x=>`<li><a href="${esc(okUrl(x.url))}" target="_blank" rel="noopener">${esc(x.nom||"Article")}</a></li>`).join("")}</ul>${!isGrand(o)?(srcLink(o.url)?`<a class="orig" href="${esc(okUrl(o.url))}" target="_blank" rel="noopener">Article d'origine (${esc(o.source)}) →</a>`:(o.source?`<p class="rdmeta">Source : ${esc(o.source)}</p>`:"")):""}</div>`;
   {const j0=sujets(o)[0],pp=j0&&portraitOf(j0);if(pp)h=`<div class="rdwho">${avatar(j0,(o.equipes||[])[0],52)}<div><b>${esc(j0)}</b><small><a href="${esc(okUrl(pp.lien))}" target="_blank" rel="noopener">${esc(pp.credit)}</a></small></div></div>`+h}
+  h+=stZone("liste",{n:o.joueurs||[],e:o.equipes||[],strict:1});
   $("rdC").innerHTML=h;$("rdFav").textContent=favs.has(id)?"★ Gardé":"☆ Garder";$("rdP").style.width="0";
   const was=!$("rd").hidden;$("rd").hidden=false;$("rd").scrollTop=0;document.body.style.overflow="hidden";$("rdT").focus({preventScroll:true});if(!was)try{history.pushState({rd:1},"")}catch(e){}dlSet()}
 function hideRd(){$("rd").hidden=true;openId=null;document.body.style.overflow="";dlSet()}

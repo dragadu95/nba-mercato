@@ -62,7 +62,7 @@ function vFail(id,code,f){
   const non=vInterdit(code);
   if(non){VBAD[id]=Date.now();try{localStorage.setItem(VBK,JSON.stringify(VBAD))}catch(e){}}
   if(window.cuPing)cuPing("video-erreur-"+code);
-  if(non&&f.closest("#cu")&&window.cuVideoFail)return cuVideoFail(id);
+  if(non&&f.closest("#cu")&&!f.closest("[data-shw]")&&window.cuVideoFail)return cuVideoFail(id);
   const [titre,texte]=code==100?["Vidéo retirée","Elle a été supprimée ou rendue privée sur YouTube."]:non?["Lecture non autorisée ici","YouTube ou le détenteur des droits refuse cette vidéo sur ce site ou dans votre pays."]:["Le lecteur n'a pas démarré","Panne passagère du lecteur."];
   const d=document.createElement("div");d.className="vko";d.setAttribute("role","status");d.innerHTML=`<b>${titre}</b><span>${texte} (code ${esc(String(code))})</span>${non?"":'<button type="button" data-vretry>Réessayer</button>'}<a href="https://www.youtube.com/watch?v=${esc(id)}" target="_blank" rel="noopener noreferrer">Voir sur YouTube ↗</a>`;
   if(!non)d._lecteur=f.cloneNode(false);f.replaceWith(d)}

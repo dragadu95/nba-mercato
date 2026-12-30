@@ -16,7 +16,7 @@ window.__leger=fetch("data-accueil.json?t="+Date.now(),{cache:"no-store"});windo
 <link rel="stylesheet" href="css/stories-equipes.css?v=10de6dd1">
 <link rel="stylesheet" href="css/radar.css?v=0c02392c">
 <link rel="stylesheet" href="css/mon-nba.css?v=9a491c9e">
-<link rel="stylesheet" href="css/a-revoir.css?v=bc16600b">
+<link rel="stylesheet" href="css/a-revoir.css?v=826d85e3">
 <link rel="stylesheet" href="css/daily.css?v=ceca4b0d">
 <link rel="stylesheet" href="css/finitions.css?v=b0731e1a">
 </head>
@@ -55,6 +55,8 @@ window.__leger=fetch("data-accueil.json?t="+Date.now(),{cache:"no-store"});windo
 
 <div id="vVideos" class="view" hidden><div class="wrap">
   
+  <div class="mchips st-tabs"><button type="button" class="mchip on" data-sto="m" aria-pressed="true">Matchs</button><button type="button" class="mchip" data-sto="st" aria-pressed="false">NBA Showtime</button></div>
+  <div id="stPage"><div data-shw="page"></div></div>
   <div id="cuG" class="cu-gardes" hidden></div>
   <section id="rpl" class="rpl" hidden></section>
   <div class="vh" id="vhN"><h2>Vidéos de la nuit</h2></div>
@@ -121,7 +123,7 @@ window.__leger=fetch("data-accueil.json?t="+Date.now(),{cache:"no-store"});windo
     <h3>Hébergement</h3><p class="t">Version publique : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis (github.com).<br>Version appli : Anthropic PBC, San Francisco, États-Unis (anthropic.com), dans Claude.</p>
     <h3>Daily Pick</h3><p class="t">Les effectifs viennent des pages de Wikipedia en anglais (licence CC BY-SA 4.0), les autres informations de Wikidata (CC0).</p>
     <h3>Contenus et intelligence artificielle</h3><p class="t">Les textes (brèves, fiches, grands formats) sont rédigés par Claude, une intelligence artificielle, à partir de plusieurs sources de presse citées et liées sous chaque texte. Ils reprennent des faits, jamais la forme des articles d'origine, qui restent la propriété de leurs médias. Les citations sont courtes et attribuées.</p>
-    <p class="t">Les vidéos sont des intégrations YouTube de chaînes officielles : les diffuseurs de la NBA en France (Prime Video Sport France, NBA Extra - beIN SPORTS France, beIN SPORTS France) et la NBA (NBA, NBA Europe). Elles restent hébergées par YouTube ; la chaîne et le lien d'origine sont indiqués sous chaque résumé. Leur disponibilité peut être contrôlée avec les services de l'API YouTube. Les regarder, c'est accepter les <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">conditions de YouTube</a> ; voir aussi les <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">règles de confidentialité de Google</a>. Les photos sont soit des photos génériques de basket publiées sur Unsplash sous la licence Unsplash, soit des photos de Wikimedia Commons sous licence libre ; chacune est créditée avec un lien vers sa page d'origine. Aucun logo n'est repris : les écussons des équipes sont des dessins originaux du site (forme, couleurs et sigle), sans lien avec les logos officiels. Les scores, le classement et les statistiques sont des données factuelles, vérifiées à chaque mise à jour.</p>
+    <p class="t">Les vidéos sont des intégrations YouTube de chaînes officielles : les diffuseurs de la NBA en France (Prime Video Sport France, NBA Extra - beIN SPORTS France, beIN SPORTS France) et la NBA (NBA, NBA Europe). Elles restent hébergées par YouTube ; la chaîne et le lien d'origine sont indiqués sous chaque vidéo. Les miniatures sont chargées depuis YouTube (i.ytimg.com), et le lecteur seulement si tu le touches. Les vidéos de beIN ne sont proposées que par un lien. Leur disponibilité peut être contrôlée avec les services de l'API YouTube. Les regarder, c'est accepter les <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">conditions de YouTube</a> ; voir aussi les <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">règles de confidentialité de Google</a>. Les photos sont soit des photos génériques de basket publiées sur Unsplash sous la licence Unsplash, soit des photos de Wikimedia Commons sous licence libre ; chacune est créditée avec un lien vers sa page d'origine. Aucun logo n'est repris : les écussons des équipes sont des dessins originaux du site (forme, couleurs et sigle), sans lien avec les logos officiels. Les scores, le classement et les statistiques sont des données factuelles, vérifiées à chaque mise à jour.</p>
     <p class="t">NBA et les noms des franchises sont des marques de leurs propriétaires. Ce site n'est ni affilié à la NBA ou aux équipes, ni approuvé par elles.</p>
     <h3>Données personnelles</h3><p class="t">Le site ne dépose ni cookie ni traceur publicitaire. L'audience est mesurée avec Umami, sans cookie : pages vues, provenance, type d'appareil, pays et quelques actions (partage, My Catch Up, ouverture d'un article, d'une story, d'une vidéo ou d'une rubrique). Aucune mesure si ton navigateur demande à ne pas être suivi. Les infos « gardées », la liste des articles déjà lus et tes préférences d'affichage sont enregistrées uniquement dans ton navigateur. Daily Pick garde dans ton navigateur les joueurs découverts ; quelques actions (découverte, catégorie, ouverture d'une fiche, ajout à Mon NBA, délai depuis ta dernière découverte) sont comptées de façon anonyme. My Catch Up garde aussi dans ton navigateur ta progression et quelques compteurs d'usage, comptés aussi de façon anonyme dans la mesure d'audience. La lecture d'une vidéo charge le lecteur YouTube (mode sans cookie publicitaire, youtube-nocookie.com). Pour les scores en direct, ton navigateur interroge un relais hébergé par Cloudflare, qui reçoit ton adresse IP.</p>
     <h3>Retrait, rectification, droit de réponse</h3><p class="t">Pour demander le retrait ou la correction d'un contenu (ayant droit, personne citée), ouvre une demande sur <a href="https://github.com/dragadu95/nba-mercato/issues" target="_blank" rel="noopener">github.com/dragadu95/nba-mercato/issues</a>. Le contenu visé est retiré en attendant l'examen de la demande.</p>
@@ -132,32 +134,33 @@ window.__leger=fetch("data-accueil.json?t="+Date.now(),{cache:"no-store"});windo
 <div class="cu" id="cu" hidden role="dialog" aria-modal="true" aria-label="My Catch Up"></div>
 <script src="js/noms.js?v=7bc8303c"></script>
 <script src="js/socle.js?v=1f37e450"></script>
-<script src="js/safe-zone.js?v=1cfdde61"></script>
+<script src="js/safe-zone.js?v=31bfd923"></script>
 <script src="js/communs.js?v=1bcd95e8"></script>
 <script src="js/favoris.js?v=e3d1c8d4"></script>
 <script src="js/reco.js?v=6d85a443"></script>
 <script src="js/progres.js?v=6464806f"></script>
 <script src="js/photos.js?v=eae90093"></script>
-<script src="js/joueurs.js?v=f261f135"></script>
+<script src="js/joueurs.js?v=c04d6667"></script>
 <script src="js/cartes.js?v=e46f8d35"></script>
 <script src="js/nuit.js?v=ce138bf9"></script>
 <script src="js/programme.js?v=18e2138c"></script>
 <script src="js/accueil.js?v=962ab9d6"></script>
-<script src="js/a-revoir.js?v=ab41a3ac"></script>
+<script src="js/a-revoir.js?v=54c5add3"></script>
+<script src="js/showtime.js?v=a6b3a237"></script>
 <script src="js/daily.js?v=1d64a673"></script>
-<script src="js/scout.js?v=fd05281c"></script>
+<script src="js/scout.js?v=0a11952b"></script>
 <script src="js/fil.js?v=c4425178"></script>
 <script src="js/stats.js?v=4687f528"></script>
 <script src="js/watch.js?v=5a27e80a"></script>
-<script src="js/equipe.js?v=1f85bff6"></script>
+<script src="js/equipe.js?v=5c15a177"></script>
 <script src="js/stories.js?v=d834f943"></script>
-<script src="js/mon-nba.js?v=2c059816"></script>
+<script src="js/mon-nba.js?v=7ca88ec3"></script>
 <script src="js/audio.js?v=9e015c9d"></script>
 <script src="js/navigation.js?v=7e58fd5f"></script>
-<script src="js/lecteur.js?v=3354543f"></script>
+<script src="js/lecteur.js?v=3d74a785"></script>
 <script src="js/live.js?v=77310aef"></script>
 <script src="js/donnees-stats.js?v=f732910c"></script>
-<script src="js/match.js?v=0139f9b5"></script>
+<script src="js/match.js?v=60feaead"></script>
 <script src="js/donnees.js?v=5fe65311"></script>
 <script src="js/analyse.js?v=45d1c198"></script>
 <script src="js/liens.js?v=52831108"></script>
@@ -167,7 +170,7 @@ window.__leger=fetch("data-accueil.json?t="+Date.now(),{cache:"no-store"});windo
 <script src="js/iq.js?v=b42d9224"></script>
 <script src="js/debat.js?v=5aeb2e5d"></script>
 <script src="js/modules.js?v=b469f383"></script>
-<script src="js/catch-up.js?v=37f14bb0"></script>
+<script src="js/catch-up.js?v=7fac534e"></script>
 <script src="js/recherche.js?v=fcfcdd50"></script>
 <script src="js/demarrage.js?v=7fbff8fe"></script>
 <script>try{if("serviceWorker" in navigator&&location.protocol==="https:"&&!/claude|anthropic|usercontent/.test(location.hostname))addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))}catch(e){}</script>
