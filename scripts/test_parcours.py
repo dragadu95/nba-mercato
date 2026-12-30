@@ -13,6 +13,7 @@ BASE = "https://pickandscroll.fr/"
 AUJ = dt.datetime.now(ZoneInfo("Europe/Paris")).date()
 J = lambda n: (AUJ - dt.timedelta(days=n)).isoformat()   # n jours avant aujourd'hui
 NUIT = J(1)
+MINUTES = {2: 2, 5: 5, 15: 15, 30: 25}   # durée promise par format (la clé d'Immersion reste 30)
 T = ["Denver Nuggets", "Los Angeles Lakers", "Boston Celtics", "Miami Heat", "New York Knicks", "Chicago Bulls",
      "Dallas Mavericks", "Phoenix Suns", "Utah Jazz", "Orlando Magic", "Detroit Pistons", "Toronto Raptors",
      "Atlanta Hawks", "Brooklyn Nets", "Charlotte Hornets", "Cleveland Cavaliers", "Golden State Warriors",
@@ -518,7 +519,7 @@ async def catchup(nav):
             await lance(s)
             r = (await lit(s) or {}).get("run") or {}
             vu(r.get("ids") and not doublons(r), f"{nom} : programme vide ou en double")
-            vu(sum(r.get("secs", {}).values()) <= 30 * 60 * 1.1, f"{nom} : programme plus long qu'annoncé")
+            vu(sum(r.get("secs", {}).values()) <= 25 * 60 * 1.1, f"{nom} : programme plus long qu'annoncé")
             vu(not s.erreurs, f"{nom} : {s.erreurs[:2]}")
     return echecs
 
@@ -1951,7 +1952,7 @@ async def reco(nav):
         tailles.append(len(ids))
         vu(hab == {}, f"nouvel utilisateur : habitudes inventées {hab}")
         vu(not re.search(r"Ton équipe|Tu suis", texte), f"{m} min : raison personnelle sans préférence")
-        vu(total <= m * 60 * 1.1, f"{m} min : {total} s, durée dépassée")
+        vu(total <= MINUTES[m] * 60 * 1.1, f"{m} min : {total} s, durée dépassée")
         vu(not doublons(r), f"{m} min : doublons {doublons(r)}")
         vu(not {i[2:] for i in ids if i.startswith("m-")} & {i[2:] for i in ids if i.startswith("v-")}, f"{m} min : match répété en carte et en vidéo")
         if m > 2:
@@ -2310,7 +2311,7 @@ async def emission(nav):
         vu({"une", "matchs", "joueurs"} <= set(chap) and chap[-1] in ("suite", "retenir"), f"{m} min : chapitre manquant {chap}")
         vu(all(S_["run"]["plan"][i][1] and S_["run"]["plan"][i][2] for i in ids), f"{m} min : carte sans rôle ou sans justification")
         S_ = S_["run"]["secs"]
-        vu(sum(S_.values()) <= m * 60, f"{m} min : programme trop long ({sum(S_.values())} s)")
+        vu(sum(S_.values()) <= MINUTES[m] * 60, f"{m} min : programme trop long ({sum(S_.values())} s)")
         vu(not doublons((await lit(s))["run"]), f"{m} min : doublon {ids}")
         vu(not s.erreurs, f"{m} min : {s.erreurs[:2]}")
         await s.__aexit__(None, None, None)
@@ -2528,7 +2529,7 @@ async def conducteur(nav):
                     L = await s.pg.evaluate("([m,p])=>cuConducteur(m,p)", [m, per])
                     vu(L, f"{q} : programme vide")
                     vu(len(L) <= PL[m], f"{q} : {len(L)} écrans")
-                    vu(sum(x["sec"] for x in L) <= m * 60, f"{q} : trop long")
+                    vu(sum(x["sec"] for x in L) <= MINUTES[m] * 60, f"{q} : trop long")
                     vu(len(L) >= avant, f"{q} : moins riche que le format plus court")
                     avant = len(L)
                     arts, mats = [a for x in L for a in x["articles"]], [k for x in L for k in x["matchs"]]
@@ -2568,7 +2569,7 @@ async def conducteur(nav):
             await lance(s)
             r = (await lit(s))["run"]
             tot = sum(r["secs"].values())
-            vu(plancher * 60 * m <= tot <= 60 * m and len(r["ids"]) <= PL[m], f"timing {m} min : {tot} s, {len(r['ids'])} écrans")
+            vu(plancher * 60 * MINUTES[m] <= tot <= 60 * MINUTES[m] and len(r["ids"]) <= PL[m], f"timing {m} min : {tot} s, {len(r['ids'])} écrans")
             if m == 15:
                 k = next((n for n, i in enumerate(r["ids"]) if i.startswith("m-") and r["plan"][i][5]), None)
                 vu(k is not None, f"aucun récit de match : {r['plan']}")
@@ -2596,6 +2597,7 @@ async def conducteur(nav):
         await s.va("", 2500)
         await s.pg.locator(".mcu-perso").click()
         await s.pg.wait_for_timeout(900)
+        vu("25" in await s.pg.inner_text('#cu [data-cu="min"][data-v="30"]'), "Immersion : durée de 25 min non affichée")
         t = await s.pg.inner_text("#cu .cu-apercu")
         vu(all(x in t for x in ("Le journal NBA", "My MVP", "NBA Ripple", "NBA Pulse", "NBA Turning Point", "NBA Call", "Le dossier approfondi")) and "≈" in t, f"aperçu incomplet : {t}")
         vu(not re.search(r"Test|LeBron|187|140", t), f"aperçu : un nom ou un résultat est donné : {t}")
