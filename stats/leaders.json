@@ -19,20 +19,20 @@
      "joueur": "Victor Wembanyama",
      "code": "",
      "equipe": "San Antonio Spurs",
-     "val": 31.9,
+     "val": 31.7,
      "fr": true
     },
     {
      "joueur": "Shai Gilgeous-Alexander",
      "code": "",
      "equipe": "Oklahoma City Thunder",
-     "val": 30.7
+     "val": 31.0
     },
     {
      "joueur": "Cooper Flagg",
      "code": "",
      "equipe": "Dallas Mavericks",
-     "val": 27.6
+     "val": 28.0
     },
     {
      "joueur": "Jayson Tatum",
@@ -58,20 +58,20 @@
      "joueur": "Domantas Sabonis",
      "code": "",
      "equipe": "Sacramento Kings",
-     "val": 12.7
+     "val": 12.6
     },
     {
      "joueur": "Victor Wembanyama",
      "code": "",
      "equipe": "San Antonio Spurs",
-     "val": 12.6,
+     "val": 12.5,
      "fr": true
     },
     {
      "joueur": "Giannis Antetokounmpo",
      "code": "",
      "equipe": "Miami Heat",
-     "val": 12.3
+     "val": 12.2
     },
     {
      "joueur": "Walker Kessler",
@@ -129,7 +129,7 @@
      "joueur": "Victor Wembanyama",
      "code": "",
      "equipe": "San Antonio Spurs",
-     "val": 3.6,
+     "val": 3.7,
      "fr": true
     },
     {

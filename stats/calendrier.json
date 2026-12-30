@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30T03:47",
+ "maj": "2026-12-30T07:03",
  "source": "BALLDONTLIE",
  "note": "Heures de début en heure de Paris. Diffuseurs en France : voir le programme du site.",
  "jours": {
@@ -18145,12 +18145,35 @@
     "dateParis": "2026-12-30",
     "ext": "Miami Heat",
     "dom": "Dallas Mavericks",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 99,
+    "sDom": 115,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": true,
+    "quarts": {
+     "periodes": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ],
+     "equipes": {
+      "Miami Heat": [
+       17,
+       26,
+       34,
+       22
+      ],
+      "Dallas Mavericks": [
+       41,
+       28,
+       23,
+       23
+      ]
+     }
+    },
+    "top": "Adebayo 17 pts, Flagg 39 pts"
    },
    {
     "date": "2026-12-29",
@@ -18159,12 +18182,35 @@
     "dateParis": "2026-12-30",
     "ext": "San Antonio Spurs",
     "dom": "Memphis Grizzlies",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 123,
+    "sDom": 104,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": true,
+    "quarts": {
+     "periodes": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ],
+     "equipes": {
+      "San Antonio Spurs": [
+       24,
+       41,
+       29,
+       29
+      ],
+      "Memphis Grizzlies": [
+       17,
+       18,
+       41,
+       28
+      ]
+     }
+    },
+    "top": "Wembanyama 25 pts, Coward 19 pts"
    },
    {
     "date": "2026-12-29",
@@ -18173,12 +18219,35 @@
     "dateParis": "2026-12-30",
     "ext": "Milwaukee Bucks",
     "dom": "Oklahoma City Thunder",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 104,
+    "sDom": 116,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": true,
+    "quarts": {
+     "periodes": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ],
+     "equipes": {
+      "Milwaukee Bucks": [
+       25,
+       22,
+       30,
+       27
+      ],
+      "Oklahoma City Thunder": [
+       30,
+       32,
+       26,
+       28
+      ]
+     }
+    },
+    "top": "Burries 24 pts, Gilgeous-Alexander 40 pts"
    },
    {
     "date": "2026-12-29",
@@ -18187,12 +18256,35 @@
     "dateParis": "2026-12-30",
     "ext": "Brooklyn Nets",
     "dom": "Portland Trail Blazers",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 118,
+    "sDom": 132,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": true,
+    "quarts": {
+     "periodes": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ],
+     "equipes": {
+      "Brooklyn Nets": [
+       28,
+       30,
+       34,
+       26
+      ],
+      "Portland Trail Blazers": [
+       29,
+       42,
+       29,
+       32
+      ]
+     }
+    },
+    "top": "Randle 26 pts, Avdija 34 pts"
    },
    {
     "date": "2026-12-29",
@@ -18201,12 +18293,35 @@
     "dateParis": "2026-12-30",
     "ext": "Philadelphia 76ers",
     "dom": "Sacramento Kings",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 128,
+    "sDom": 85,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": true,
+    "quarts": {
+     "periodes": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ],
+     "equipes": {
+      "Philadelphia 76ers": [
+       33,
+       29,
+       38,
+       28
+      ],
+      "Sacramento Kings": [
+       11,
+       21,
+       25,
+       28
+      ]
+     }
+    },
+    "top": "Barlow 22 pts, Acuff 14 pts"
    },
    {
     "date": "2026-12-29",

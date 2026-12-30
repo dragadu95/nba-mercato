@@ -1,16 +1,16 @@
 {
- "genere": "2026-12-30T03:48",
+ "genere": "2026-12-30T07:03",
  "jeux": {
   "articles": {
    "maj": "2026-12-29T22:02",
    "statut": "a_jour"
   },
   "calendrier": {
-   "maj": "2026-12-30T03:47",
+   "maj": "2026-12-30T07:03",
    "statut": "a_jour"
   },
   "feuilles": {
-   "maj": "2026-12-30T03:47",
+   "maj": "2026-12-30T07:03",
    "statut": "a_jour"
   },
   "classement": {
@@ -29,18 +29,23 @@
  "matin": {
   "programmes": 9,
   "matchs": 9,
-  "scores": 3,
+  "scores": 8,
   "annules": 0,
   "reportes": 0,
-  "confirmes": 3,
+  "confirmes": 8,
   "provisoires": [],
   "conflits": [],
   "complets": [
    "Atlanta Hawks",
    "Charlotte Hornets",
-   "Indiana Pacers"
+   "Indiana Pacers",
+   "Dallas Mavericks",
+   "Memphis Grizzlies",
+   "Oklahoma City Thunder",
+   "Portland Trail Blazers",
+   "Sacramento Kings"
   ],
-  "recommandations": 3,
+  "recommandations": 8,
   "videos": 0,
   "doublons": [],
   "date": "2026-12-29",
@@ -292,34 +297,34 @@
   "2026-12-29": {
    "statut": "indisponible",
    "matchs": 9,
-   "scores": 3,
-   "feuilles": 3,
+   "scores": 8,
+   "feuilles": 8,
    "manque": [
-    "Miami Heat @ Dallas Mavericks",
-    "San Antonio Spurs @ Memphis Grizzlies",
-    "Milwaukee Bucks @ Oklahoma City Thunder",
-    "Brooklyn Nets @ Portland Trail Blazers",
-    "Philadelphia 76ers @ Sacramento Kings",
     "Houston Rockets @ Los Angeles Lakers"
    ],
    "programmes": 9,
    "annules": 0,
    "reportes": 0,
-   "confirmes": 3,
+   "confirmes": 8,
    "provisoires": [],
    "conflits": [],
    "complets": [
     "Atlanta Hawks",
     "Charlotte Hornets",
-    "Indiana Pacers"
+    "Indiana Pacers",
+    "Dallas Mavericks",
+    "Memphis Grizzlies",
+    "Oklahoma City Thunder",
+    "Portland Trail Blazers",
+    "Sacramento Kings"
    ],
-   "recommandations": 3,
+   "recommandations": 8,
    "videos": 0,
    "doublons": [],
    "etat": "encours"
   }
  },
  "anomalies": [
-  "soirée du 2026-12-29 indisponible : Miami Heat @ Dallas Mavericks, San Antonio Spurs @ Memphis Grizzlies, Milwaukee Bucks @ Oklahoma City Thunder, Brooklyn Nets @ Portland Trail Blazers, Philadelphia 76ers @ Sacramento Kings, Houston Rockets @ Los Angeles Lakers"
+  "soirée du 2026-12-29 indisponible : Houston Rockets @ Los Angeles Lakers"
  ]
 }
