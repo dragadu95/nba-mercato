@@ -14,6 +14,7 @@ section{margin:18px 0}iframe{width:100%;aspect-ratio:16/9;border:0}textarea{widt
 <body>
 <h1>Essai du lecteur vidéo</h1>
 <p>Page de diagnostic. Touchez « Tester » sous chaque vidéo, puis lancez la lecture. Attention : les miniatures et titres YouTube peuvent révéler des résultats.</p>
+<p><label for="U">Autre vidéo : collez son lien YouTube</label><br><input id="U" type="url" style="width:100%;min-height:44px;font:inherit" placeholder="https://youtu.be/…"> <button type="button" id="UB">Ajouter</button></p>
 <div id="L">Chargement…</div>
 <h2>Résultat à envoyer</h2>
 <textarea id="R" readonly></textarea>
@@ -29,12 +30,16 @@ function tester(v,boite){
   note("chargé, lecture pas encore lancée");
   api.then(()=>new YT.Player(f,{events:{onError:e=>note("erreur "+e.data),onStateChange:e=>{if(e.data==1)note("LECTURE OK")}}}))}
 fetch("videos/archive.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(d=>{
-  const V=d.videos||[],choix=V.filter(v=>v.match).slice(0,4),vus={};
+  const V=d.videos||[],choix=[],vus={};
+  choix.push({youtubeId:"c-0UOR10xh8",chaine:"NBA",nom:"Top 10 du 28 décembre"},{youtubeId:"CTvsaOd_TM0",chaine:"Prime Video Sport France",nom:"Frenchies Night du 30 décembre"},...V.filter(v=>v.match).slice(0,2));
   for(const v of V)if(!v.match&&!vus[v.chaine]){vus[v.chaine]=1;choix.push(v)}
-  L.textContent="";
-  choix.forEach((v,i)=>{const s=document.createElement("section"),b=document.createElement("button"),boite=document.createElement("div"),h=document.createElement("b");
-    h.textContent=(i+1)+". "+(v.match?"Résumé de match":"Vidéo ordinaire")+" · "+v.chaine;b.type="button";b.textContent="Tester";b.onclick=()=>tester(v,boite);boite.append(h,b);s.append(boite);L.append(s)})
+  L.textContent="";choix.forEach(v=>ajouter(v));
 }).catch(()=>L.textContent="Liste des vidéos illisible.");
+let n=0;
+function ajouter(v,devant){const s=document.createElement("section"),b=document.createElement("button"),boite=document.createElement("div"),h=document.createElement("b");
+  h.textContent=(++n)+". "+(v.nom||(v.match?"Résumé de match":"Vidéo ordinaire"))+" · "+v.chaine+" ";b.type="button";b.textContent="Tester";b.onclick=()=>tester(v,boite);boite.append(h,b);s.append(boite);devant?L.prepend(s):L.append(s)}
+document.getElementById("UB").onclick=()=>{const U=document.getElementById("U"),m=/(?:youtu\.be\/|[?&]v=|\/shorts\/|\/embed\/)([\w-]{11})/.exec(U.value);
+  if(!m){U.value="";U.placeholder="Lien non reconnu";return}ajouter({youtubeId:m[1],chaine:"lien collé"},true);U.value=""};
 </script>
 </body>
 </html>
