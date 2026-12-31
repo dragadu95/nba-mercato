@@ -3049,6 +3049,11 @@ async def showtime(nav):
         for m, attendu in ((2, []), (5, ["t"]), (15, ["t"])):
             r = await zone(s, "opt", {"m": m, "n": [], "top": 1})
             vu(r["ids"] == attendu, f"My Catch Up {m} min, premier écran : {r}")
+        # sous une info : seuls les joueurs nommés dans le titre
+        for titre, attendu in (("Anthony Edwards forfait ce soir", ["Anthony Edwards"]), ("Edwards forfait ce soir", ["Anthony Edwards"]), ("L’absence d’Edwards inquiète", ["Anthony Edwards"]),
+                               ("Les Wolves changent de cinq majeur", []), ("James Harden prolonge", ["James Harden"]), ("LeBron s’arrête", ["LeBron James"])):
+            r = await s.pg.evaluate("t=>stNommes({titre:t,joueurs:['Anthony Edwards','LeBron James','James Harden']})", titre)
+            vu(r == attendu, f"joueurs nommés dans « {titre} » : {r}")
         r = await zone(s, "opt", {"m": 15, "n": ["Anthony Edwards"]})
         vu(r["ids"] == ["d"] and "hors durée" in r["texte"], f"My Catch Up, performance : {r}")
         await s.pg.evaluate("go('videos')")

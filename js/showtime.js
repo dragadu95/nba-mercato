@@ -72,8 +72,16 @@ new MutationObserver(M=>M.forEach(m=>m.addedNodes.forEach(n=>{if(n.nodeType!=1)r
 /* emplacement vide à glisser dans une page */
 const stZone=(vue,o)=>`<div class="st" data-shw="${vue}" ${Object.entries(o).map(([k,v])=>`data-${k}="${esc(Array.isArray(v)?v.join("|"):v==null?"":v)}"`).join(" ")} hidden></div>`;
 /* la carte « Top 10 de la nuit » n'est proposée qu'une fois, sur le premier écran du programme */
+/* sous une info : seuls les joueurs que son titre nomme (nom complet, nom de famille ou surnom courant) */
+const ST_SURNOMS={lebron:"LeBron James",giannis:"Giannis Antetokounmpo"};
+function stNommes(o){const brut=String(o&&(o._t||o.titre)||"");let t=[brut,brut.replace(/['’]/g," ")].map(x=>" "+nomCle(x)+" ").join("|");
+  const L=(o&&o.joueurs)||[],oui=new Set(L.filter(n=>t.includes(" "+nomCle(n)+" ")));
+  oui.forEach(n=>t=t.split(" "+nomCle(n)+" ").join(" | "));
+  const S=Object.entries(Object.assign({},ALIAS,ST_SURNOMS)).filter(([k])=>k.length>2);
+  L.forEach(n=>{const fam=nomCle(n).split(" ").slice(1).join(" ");if((fam&&t.includes(" "+fam+" "))||S.some(([k,v])=>kn(v)==kn(n)&&t.includes(" "+nomCle(k)+" ")))oui.add(n)});
+  return L.filter(n=>oui.has(n))}
 function stCu(i,min,prem){if(min<5)return"";const x=i.x,o=i.o,d=x&&(i.nuit||String(x.k).split("|")[0]),k=d?d+"|"+x.dom:"";
-  return stZone("opt",{m:min,k,n:(o&&o.joueurs)||[],top:prem?1:0})}
+  return stZone("opt",{m:min,k,n:stNommes(o),top:prem?1:0})}
 function stOnglet(s){SHW.filtre=s?"st":"";const v=$("vVideos");if(!v)return;v.classList.toggle("st-on",s);v.querySelectorAll("[data-sto]").forEach(b=>{const on=(b.dataset.sto=="st")==s;b.classList.toggle("on",on);b.setAttribute("aria-pressed",on)});if(s)stRemplir($("stPage").firstElementChild)}
 document.addEventListener("click",e=>{const t=e.target.closest&&e.target.closest("[data-sto],[data-stp],[data-stg]");if(!t)return;
   if(t.dataset.sto!=null)return stOnglet(t.dataset.sto=="st");
