@@ -1,8 +1,8 @@
 {
- "maj": "2026-12-31T08:49Z",
- "collectees": 525,
- "retenues": 151,
- "classees": 138,
+ "maj": "2026-12-31T09:37Z",
+ "collectees": 527,
+ "retenues": 153,
+ "classees": 140,
  "exclues": 374,
  "motifs": {
   "franchise : aucun joueur nommé, type non reconnu ou hommage": 311,
@@ -11,10 +11,10 @@
   "bloquée en France": 5,
   "doublon": 3
  },
- "joueurs_couverts": 88,
+ "joueurs_couverts": 89,
  "franchises_couvertes": 25,
  "categories": {
-  "interview": 48,
+  "interview": 50,
   "perf": 47,
   "actions": 22,
   "resume": 11,
@@ -25,11 +25,11 @@
   "emission": 1
  },
  "langues": {
-  "en": 115,
+  "en": 117,
   "fr": 23
  },
  "associees_a_un_match": 80,
- "taux_association": 0.58,
+ "taux_association": 0.57,
  "doublons": 3,
  "joueurs_par_profil": {
   "dunker": 0,
