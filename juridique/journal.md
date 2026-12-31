@@ -1142,3 +1142,18 @@ Basket USA 983078 (LeBron, validation non obtenue) ; YouTube drG7MQscNBE (anti-r
 ### À signaler au chef de projet (hors droit, pour le vérificateur)
 Absents des pages ESPN lues : fiche Kings-Sixers « sans Jaylen Brown, selon ESPN », 6 sur 10 aux tirs, Barlow 22 points (10 sur 15) ; fiche Lakers-Rockets : 34 minutes, 13/26, 36-27, 12-0 et chiffres Sengun/Sheppard/Durant sont dans Basket USA (non ESPN), 11e match à 40 points et 36,2 de moyenne dans ESPN seul. Attribution « selon ESPN » à vérifier pour Jaylen Brown. Pour Lakers-Rockets, source principale ESPN mais plusieurs faits viennent de Basket USA.
 Consignes du chef de projet appliquées : comparaison des fiches, suivi des reprises (0), au plus 1 citation par brève, anonymat, marque Pick & Scroll. Aucune écartée.
+
+## 2026-12-31 08:55 (Paris)
+relu jusqu'à : 2026-12-31T08:05
+7 textes relus (grand format Celtics décembre invaincus ; fiches Warriors-Rockets, Suns-Sixers, Knicks-Jazz, Vincent, Duren/Pistons, Bilodeau), plus quand, retenir, absences (vide), vidéos (aucune) et veille/file.json.
+- Reprises : 0 (plan, attaque et formulations propres comparés à TSN/ESPN, Basket USA, AP, TalkBasket ; faits seulement).
+### Corrections (data.json)
+- Grand format Celtics : citation de Paul George « He's as good as it gets » retirée (absente des pages AP/TSN et Basket USA lues, donc non sourcée) ; citation de Mazzulla attribuée à l'AP retirée (non vérifiée sur la page) ; « absent pour raisons personnelles » (Pritchard) changé en « absent » (vie privée) ; « 28,6 % à 3 points » des Bulls retiré (absent de la page AP lue) ; faute « la efficacité » corrigée.
+- Retraits d'articles : aucun. Vidéos retirées : aucune (liste vide).
+### Blocage
+Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier, Lillard maintenus).
+### Pages dont la lecture a été refusée
+Aucune. Non ouvertes : ESPN, NBA.com, Hoops Rumors, TalkBasket Warriors-Rockets.
+### À signaler au chef de projet
+consignes.md et veille/file.json : rien de juridique. Hors droit, pour le vérificateur : Warriors-Rockets, « 6 sur 27 à 3 points » est le chiffre après le premier quart-temps seulement (Basket USA), pas du match ; Suns-Sixers et autres chiffres non recoupés.
+Consignes du chef de projet appliquées : comparaison des fiches, suivi des reprises (0), au plus 1 citation par brève, anonymat, marque Pick & Scroll. Aucune écartée.
