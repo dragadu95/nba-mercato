@@ -112,3 +112,15 @@ body #vHome .mx #rvRow .rc .vs em::after{content:"vs";font:700 11px Manrope,sans
 #apSh .st-img .ap-duo>span{right:auto;bottom:auto;padding:0;border-radius:0;font:inherit}
 @media(max-width:359px){body #vHome .mx #rvRow .rc .vs{font-size:14px;gap:1px}body #vHome .mx #rvRow .rc .vs svg{width:22px;height:22px}}
 #apSh .st-img .ap-duo>span{border:0}
+/* une seule rangée : les matchs en direct puis les matchs terminés, à faire glisser */
+body #vHome .mx .night>.wrap{display:grid;grid-auto-flow:column;grid-auto-columns:calc(50% - 4px);grid-template-rows:auto auto;column-gap:8px;row-gap:6px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 16px;scrollbar-width:none}
+body #vHome .mx .night>.wrap::-webkit-scrollbar{display:none}
+body #vHome .mx .night #nrow,body #vHome .mx .night #dG,body #vHome .mx .night #games,body #vHome .mx .night #rvRow:not([hidden]){display:contents}
+body #vHome .mx .night>.wrap>.sec-h{display:none}
+body #vHome .mx .night #dG>.game:not(.stats),body #vHome .mx .night #games>.game:not(.stats),body #vHome .mx #rvRow .rc:not(.cls){grid-row:1;margin:0;min-width:0;width:auto;scroll-snap-align:start}
+body #vHome .mx .night #dM,body #vHome .mx .night #nmatch,body #vHome .mx .night #player{grid-row:2;grid-column:1/3;position:sticky;left:0;margin:0;padding:0!important}
+body #vHome .mx .night .game.live{display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:8px;padding:10px 6px;border-radius:14px}
+body #vHome .mx .night .game.live .st{display:flex;flex-direction:column;align-items:center;gap:2px;flex:none;width:100%;margin:0;font-size:11px;text-transform:none;letter-spacing:0;white-space:nowrap}
+/* score affiché : sur une seule ligne, feuille de match dessous (Safe Zone désactivée comme après un toucher) */
+body #vHome .mx #rvRow .rc .rv{flex-direction:column;align-items:center;gap:6px;white-space:nowrap;margin:auto 0 0}
+#vHome .mcu .q .mcu-pop,#vHome .mcu .q .mcu-pop *{font-size:14px}

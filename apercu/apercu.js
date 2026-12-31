@@ -28,7 +28,8 @@ function matchs(){
   qa(".soir .sm:not([data-ap])").forEach(c=>{const t=qa(".sm-m [data-team]",c).map(b=>b.dataset.team);if(t.length<2)return;c.dataset.ap="1";
     const h=q(".sm-m time",c).textContent,fr=qa("p",c).map(p=>p.textContent).find(x=>/^Français/.test(x));
     c.insertAdjacentHTML("afterbegin",`<p class="vs">${ecu(t[0],30)}<b>${esc(AB[t[0]]||"")}</b><em>vs</em><b>${esc(AB[t[1]]||"")}</b>${ecu(t[1],30)}</p><p class="ap-h">${esc(h)}${q(".lv-go",c)?" · En direct":""}</p>${fr?`<p class="ap-f">${esc(fr.replace(/^Français[^:]*:\s*/,"").replace(/\.$/,""))}</p>`:""}`)});
-  const row=q("#rvRow"),box=q("#mx");if(!row||!box)return;const stats=q('#vHome [data-go="stats"]',box);
+  const row=q("#rvRow"),box=q("#mx");if(!row||!box)return;
+  const rang=q(".night>.wrap",box),nl=String(qa("#dG .game",box).length);if(rang&&rang.dataset.nl!==nl){rang.dataset.nl=nl;rang.scrollLeft=0;requestAnimationFrame(()=>rang.scrollLeft=0)}const stats=q('#vHome [data-go="stats"]',box);
   if(stats&&!q(".ap-cl",box))(q(".night",box)||box).insertAdjacentHTML("beforeend",`<button type="button" class="ap-cl" data-go="stats">Classement &amp; leaders <span>→</span></button>`);
   qa('.mx-on [role="tab"]').forEach(b=>{const m=b.textContent.match(/^(.*?)\s*·\s*(\d+)$/);if(m&&!q("span",b))b.innerHTML=`${esc(m[1])} <span class="ap-n">${m[2]}</span>`});
   const z=q(".mx-t .nsp");if(z&&/activée/.test(z.textContent)&&!/désactivée/.test(z.textContent))z.textContent="🛡 Safe Zone"}
