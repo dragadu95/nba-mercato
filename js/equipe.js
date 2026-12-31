@@ -27,6 +27,6 @@ function teamPage(){const hide=nsOn()&&!RV.has("team|"+curTeam);if(!curTeam){try
       const inner=`<span class="h ${w?"wv":"lv"}">${w?"V":"D"}</span><span class="tm2">${x.dom==t?"contre":"à"} ${ecu(x.dom==t?x.ext:x.dom,16)} ${esc(shortT(x.dom==t?x.ext:x.dom))}<small>${esc(longDate(d))}${x.note?" · "+esc(x.note=="NBA Cup"?"Finale de la NBA Cup, hors bilan":x.note):""}${x.top?" · "+esc(x.top):""}</small></span><span class="r">${esc(me)}-${esc(op)}${k?"<small>Feuille de match →</small>":""}</span>`;
       return k?`<button class="cgame" type="button" data-fm="${esc(k)}">${inner}</button>`:`<div class="cgame">${inner}</div>`}).join("")}</div>${P.length>5?`<button type="button" class="tmore" data-tall aria-expanded="${teamAll}">${teamAll?"Voir seulement les 5 derniers":`Voir tous les matchs (${P.length})`}</button>`:""}`}
   {const N=[...new Set(A.filter(o=>(o.equipes||[]).length==1).flatMap(o=>o.joueurs||[]))].filter(n=>photosOf(n).length).slice(0,10);if(N.length)h+=`<h3 class="tsec">Les joueurs dont on parle</h3>${jChips(N)}`}
-  h+=stZone("liste",{e:[t],max:3});
+  h+=stZone("liste",{e:[t],max:3})+oaZone("equipe",{e:t});
   h+=`<h3 class="tsec">Les dernières infos · ${A.length}</h3><div class="list">${A.length?grouped(A):'<p class="empty">Pas encore d\'info sur cette équipe.</p>'}</div>`;
   $("tC").innerHTML=h;if(!hide)anEquipe(t);anInfirmerie(t)}

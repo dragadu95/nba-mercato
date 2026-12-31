@@ -47,6 +47,7 @@ VILLES = {"atlanta": "Atlanta Hawks", "boston": "Boston Celtics", "brooklyn": "B
           "portland": "Portland Trail Blazers", "sacramento": "Sacramento Kings", "san antonio": "San Antonio Spurs", "toronto": "Toronto Raptors", "utah": "Utah Jazz"}
 # prénoms de légendes : « Dwight Howard » n'est pas Jett Howard
 LEGENDES = set("dwight derrick john marc pau dirk tony tim michael magic larry shaquille allen kobe scottie dennis karl charles patrick david kemba khris roy jason paul carmelo tracy vince chris isiah".split())
+LIAISONS = {"Les", "Le", "La", "Et", "Pour", "Trade", "Avec", "Sans", "Chez", "Quand", "Pourquoi", "Comment", "Que", "Qui"}
 # le format de l'émission d'abord : un CQFR reste un débrief du jour, même s'il parle d'un transfert ou d'une légende
 FORMAT = re.compile(r"cqfr|libre antenne|\bhebdo\b|\bgame \d|preview|avant[- ]match|debrief|débrief|\brécap\b|\brecap\b(?! draft)|\bnews de\b", re.I)
 GENRES = [("histoire", r"\bhistoire\b|origines? de|parmi les légendes|souvenir|rétro|il y a \d+ ans|hoop culture|hors[- ]s[ée]rie|double team|\bdynastie"),
@@ -55,7 +56,7 @@ GENRES = [("histoire", r"\bhistoire\b|origines? de|parmi les légendes|souvenir|
           ("mercato", r"\btrades?\b|\btrad(?:é|er)\b|échang|transfert|mercato|free agen|deadline|\bsigne à\b|prolong|rachat|buyout|rumeur|débarque|sur le départ|\bfoncer sur\b"),
           ("debat", r"\?|\bdébat|faut-il|doit-il|doivent|peuvent|qui sera|\btop \d|\bmeilleur|surcoté|sous-coté|\bclasse\b|classement|power ranking|tier list|mvp"),
           ("analyse", r"")]
-RESULTAT = re.compile(r"\b(bat|battent|battu|gagne|gagnent|s'impose|remporte|victoires?|défaites?|perd|perdent|écrase|assomme|corrige|domine|qualifi|élimin|sacre|champion|série de|invaincu|chute|frappe|renvers|remontada|comeback|succès|revers|humili|claque|\d{2,3}[- ]\d{2,3}|\d+ points|triple[- ]double|record)\w*", re.I)
+RESULTAT = re.compile(r"\b(bat|battent|battu|gagne|gagnent|s'impose|remporte|victoires?|défaites?|perd|perdent|écrase|assomme|terrasse|corrige|domine|qualifi|élimin|sacre|champion|série de|invaincu|chute|frappe|renvers|remontada|comeback|succès|revers|humili|claque|\d{2,3}[- ]\d{2,3}|\d+ points|triple[- ]double|record)\w*", re.I)
 PUB = re.compile(r"(Learn more about your ad choices|Hébergé par|Hosted (?:on|by)|Visitez|Pour nous soutenir|Retrouvez[- ]nous|Suivez[- ]nous|Nos réseaux|Abonnez).*", re.I | re.S)
 
 
@@ -99,7 +100,9 @@ def nommes(titre, noms, F, complet, prenoms):
         if len(sur) == 1:
             L += sur
         elif len(C) == 1 and len(f) > 3 and f not in COURANTS:
-            avant = (m.group(1) or "").lower()
+            avant, nu = (m.group(1) or "").lower(), m.group(1) or ""
+            if titre != titre.upper() and nu[:1].isupper() and nu not in LIAISONS and avant not in prenoms:
+                continue  # « Monta Ellis », « Angel Reese » : une autre personne du même nom
             if avant in LEGENDES or avant in prenoms and avant != videos.plat(next(iter(C))).split()[0]:
                 continue  # un autre prénom : c'est quelqu'un d'autre
             L += C
@@ -115,9 +118,15 @@ def joueurs(titre, desc, noms, F):
     L = nommes(titre, noms, F, complet, prenoms)
     invite = re.match(r"(?:interview\s*[-:|]\s*)?([^,:|]{4,40}?)\s*[,:|]\s*(?:l.entretien|interview)|interview\s*[-:|]\s*([^:|,]{4,40})", titre, re.I)
     ecartes = []
+    liste = re.sub(r"\([^)]*,[^)]*\)", " ", titre)  # « (Celtics, Wembanyama, Tatum...) » : une énumération, pas des sujets
+    if re.search(r"hoop culture", titre, re.I) and titre.count(",") >= 2:
+        liste = ""
+    if liste != titre:
+        qui = nommes(liste, noms, F, complet, prenoms)
+        ecartes, L = [n for n in L if n not in qui], qui
     if invite:  # dans un entretien, le sujet est l'invité ; ceux dont il parle sont secondaires
         qui = nommes(next(g for g in invite.groups() if g), noms, F, complet, prenoms)
-        ecartes, L = [n for n in L if n not in qui], qui
+        ecartes, L = ecartes + [n for n in L if n not in qui], qui
     debut = videos.plat(desc[:320])
     autres = [n for n in complet if n not in L and n not in ecartes]
     second = ecartes + [n for n in autres if videos.plat(re.sub(r"\b(Jr\.?|Sr\.?|II|III|IV)$", "", n)) in debut or d.count(videos.plat(n)) > 1]

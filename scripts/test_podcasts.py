@@ -28,9 +28,14 @@ r = e("Les Pistons doivent-ils foncer sur Siakam ?")[0]
 assert r["joueurs"] == ["Pascal Siakam"] and r["equipes"] == ["Detroit Pistons"] and r["themes"] == ["mercato", "debat"], r
 r = e("Après Davis, qui sera le prochain trade ?", "Anthony Davis aux Warriors, on fait le point.")[0]
 assert r["joueurs"] == ["Anthony Davis"] and r["genre"] == "mercato", r
-assert e("Origines de Stars d'avant : Dwight Howard !")[0]["joueurs"] == [], "Dwight Howard pris pour un joueur actuel"
+assert e("Origines de Stars d'avant : Dwight Howard !", "La NBA des années 2000.")[0]["joueurs"] == [], "Dwight Howard pris pour un joueur actuel"
 r = e("RUDY GOBERT, L’ENTRETIEN : SA DÉFENSE SUR JOKIC")[0]
 assert r["joueurs"] == ["Rudy Gobert"] and r["second"] == ["Nikola Jokić"] and r["genre"] == "interview", r
+assert e("Origines de Stars d'avant : Monta Ellis !", "La NBA des années 2010.")[0]["joueurs"] == []
+r = e("Hoop Culture : Kobe Bryant, LeBron James, Angel Reese...", "La NBA et la culture.")[0]
+assert r is None or r["joueurs"] == [], r
+r = e("NBA CUP : QUELS ENSEIGNEMENTS (CELTICS, WEMBANYAMA, TATUM...)")[0]
+assert r["joueurs"] == [] and "Victor Wembanyama" in r["second"], r
 r = e("CQFR : Stephen Curry signe un retour de légende ! Un trade se prépare")[0]
 assert r["genre"] == "debrief" and "mercato" in r["themes"], r
 assert e("Boston est-elle la meilleure équipe de NBA ?")[0]["equipes"] == ["Boston Celtics"]

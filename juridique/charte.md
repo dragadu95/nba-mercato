@@ -60,6 +60,14 @@ Textes : Code civil art. 9, RGPD.
 
 - Aucune cote, aucun pronostic de pari, aucun lien ou mention promotionnelle d'opérateur de paris.
 
+## 5 bis. Podcasts (NBA On Air)
+
+- Liste fermée de podcasts dans scripts/podcasts.py ; en ajouter un demande de vérifier d'abord que son lecteur officiel fonctionne.
+- L'écoute passe uniquement par le lecteur officiel Apple Podcasts, chargé au toucher, publicités comprises. Jamais de fichier audio téléchargé, découpé, transformé ni hébergé ici.
+- Les informations sur les épisodes viennent de l'API publique d'Apple. Le texte de présentation du producteur n'est ni gardé ni publié, et chaque carte porte le lien vers Apple Podcasts.
+- Un flux RSS public ou un lecteur intégrable ne vaut pas autorisation générale. En cas de doute, ou si le producteur le demande, l'épisode est retiré ou réduit à un simple lien.
+- Le site ne dit d'un épisode que ce que son titre et ses sujets reconnus établissent : ni résumé inventé, ni horodatage.
+
 ## 6. Transparence
 
 - Les textes sont signés comme rédigés par Claude, une IA, à partir de sources citées (obligation de transparence du règlement européen sur l'IA pour les textes générés par IA publiés pour informer le public).

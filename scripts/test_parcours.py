@@ -146,7 +146,7 @@ class Site:
         f = R / q
         if f.is_dir():
             f = f / "index.html"
-        if f.is_file() and not q.startswith(("stats/", "data", "videos/", "daily/")):
+        if f.is_file() and not q.startswith(("stats/", "data", "videos/", "daily/", "podcasts/")):
             return await route.fulfill(path=str(f), content_type=mimetypes.guess_type(f.name)[0] or "text/plain")
         await route.fulfill(status=404, path=str(R / "404.html"), content_type="text/html")
 
@@ -3468,7 +3468,131 @@ async def finalisation(nav):
     return E
 
 
-GROUPES = {"finalisation": finalisation, "emission": emission, "passerelles": passerelles, "showtime": showtime, "videos": videos_, "interactions": interactions, "daily": daily, "reco": reco, "progres": progres, "morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "calculs": calculs, "fiabilite": fiabilite, "liens": liens, "direct": en_direct, "p0": p0, "p1": p1, "emission": emission, "conducteur": conducteur}
+def podcasts_fictifs():
+    """Catalogue NBA On Air fictif : sujets, mention, débrief à résultat, épisodes ancien et intemporel."""
+    ep = lambda i, titre, genre, h=5, p="a", **k: dict({"id": str(1000 + i), "p": p, "titre": titre, "publie": (dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=h)).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                                                        "duree": 1200, "genre": genre, "themes": [genre], "joueurs": [], "second": [], "equipes": [], "equipes2": []}, **k)
+    return {"maj": J(0) + "T08:00+00:00", "podcasts": [{"cle": c, "nom": n, "producteur": n, "apple": a, "image": ""} for c, n, a in (("a", "Podcast Alpha", 111), ("b", "Podcast Beta", 222))],
+            "episodes": [ep(1, "Que vaut Joueur Phare ?", "analyse", joueurs=["Joueur Phare"], duree=500), ep(2, "Le tour de la ligue", "debrief", second=["Joueur Phare"], resultat=True),
+                         ep(3, "Les Bulls battent les Heat 120-99", "debrief", p="b", equipes=["Chicago Bulls", "Miami Heat"], resultat=True), ep(4, "Vieux débrief sur Joueur Phare", "debrief", h=200, joueurs=["Joueur Phare"]),
+                         ep(5, "Origines : Joueur Phare", "histoire", h=5000, p="b", joueurs=["Joueur Phare"], duree=4000), ep(6, "Une simple mention", "debat", mentions=["Joueur Phare"]),
+                         ep(7, "Faut-il échanger Joueur Phare ?", "mercato", h=60, p="b", joueurs=["Joueur Phare"], duree=2400)]}
+
+
+async def onair(nav):
+    """NBA On Air : onglet, sections, filtres, lecteur au toucher, états déclarés, Safe Zone, associations, pannes."""
+    E = []
+
+    def vu(cond, msg):
+        if not cond:
+            E.append(msg)
+
+    st = saison_fictive()
+    F = dict(fichiers(donnees(), st), **catalogue_fictif())
+    F["podcasts/catalogue.json"] = podcasts_fictifs()
+    ids = "()=>[...document.querySelectorAll('#oaPage [data-oae]')].map(e=>e.dataset.oae)"
+    async with Site(nav, F, stockage={"nba:nospoil": "0"}) as s:
+        await s.va("#/on-air", 2500)
+        t = await s.pg.inner_text("#vVideos")
+        L = await s.pg.evaluate(ids)
+        vu(len(L) == len(set(L)) and len(L) >= 5, f"épisode répété ou manquant : {L}")
+        vu("Les derniers épisodes".upper() in t.upper() and "POUR TOI" not in t.upper(), f"sections : {t[:300]}")
+        vu(await s.pg.locator("iframe").count() == 0, "lecteur chargé sans toucher")
+        vu(s.pg.url.endswith("#/on-air"), f"adresse : {s.pg.url}")
+        # les deux autres onglets restent en place
+        await s.pg.click('[data-sto="st"]')
+        vu(await s.pg.locator("#stPage").is_visible() and not await s.pg.locator("#oaPage").is_visible(), "onglet Showtime perdu")
+        await s.pg.click('[data-sto="m"]')
+        vu(await s.pg.locator("#rpl").is_visible() and not await s.pg.locator("#oaPage").is_visible(), "onglet Matchs perdu")
+        await s.pg.click('[data-sto="oa"]')
+        # filtres
+        await s.pg.click("[data-oaplus]")
+        await s.pg.select_option('[data-oafil="duree"]', "10")
+        await s.pg.wait_for_timeout(200)
+        vu(await s.pg.evaluate(ids) == ["1001"], "filtre de durée")
+        await s.pg.click("[data-oaraz]")
+        await s.pg.select_option('[data-oafil="theme"]', "histoire")
+        await s.pg.wait_for_timeout(200)
+        vu(await s.pg.evaluate(ids) == ["1005"], "filtre de thème")
+        await s.pg.click("[data-oaraz]")
+        # sauvegarde : gardée après rechargement
+        await s.pg.locator('#oaPage [data-oas="1001"]').click()
+        await s.va("#/on-air", 2500)
+        await s.pg.click('[data-oaq="sauve"]')
+        await s.pg.wait_for_timeout(200)
+        vu(await s.pg.evaluate(ids) == ["1001"], "sauvegarde perdue")
+        # lecture : au toucher, un seul lecteur, conservé d'une rubrique à l'autre ; l'ouvrir ne vaut pas une écoute
+        await s.pg.locator('#oaPage [data-oaj="1001"]').click()
+        await s.pg.wait_for_timeout(300)
+        u = await s.pg.locator("#oaDock iframe").get_attribute("src")
+        vu("embed.podcasts.apple.com/fr/podcast/id111?i=1001" in u, f"lecteur : {u}")
+        vu(await s.pg.evaluate("oaSuivi('1001')") == "neuf", "lecteur ouvert compté comme écoute")
+        await s.pg.evaluate("document.querySelector('#oaDock iframe').dataset.temoin='1'")
+        await s.pg.evaluate("go('list')")
+        await s.pg.evaluate("go('stats')")
+        vu(await s.pg.locator('#oaDock iframe[data-temoin="1"]').count() == 1 and await s.pg.locator("#oaDock").is_visible(), "lecteur perdu en changeant de rubrique")
+        b = await s.pg.evaluate("()=>[document.querySelector('.tabs').getBoundingClientRect().bottom,document.querySelector('#oaDock').getBoundingClientRect().top]")
+        vu(abs(b[0] - b[1]) < 2, f"le lecteur recouvre la navigation : {b}")
+        await s.pg.click("[data-oac]")
+        vu(await s.pg.evaluate("oaSuivi('1001')") == "partiel", "« En cours » non enregistré")
+        await s.pg.click("[data-oaf]")
+        vu(await s.pg.evaluate("oaSuivi('1001')") == "fini", "« Écouté » non enregistré")
+        await s.pg.click("[data-oax]")
+        vu(await s.pg.locator("iframe").count() == 0 and not await s.pg.locator("#oaDock").is_visible(), "lecteur non fermé")
+        # associations : sujet principal seulement, encore valable, pas déjà écouté
+        r = await s.pg.evaluate("async()=>{const d=document.createElement('div');d.innerHTML=oaZone('joueur',{n:'Joueur Phare'});document.querySelector('#vStats').append(d);await new Promise(r=>setTimeout(r,200));return [...d.querySelectorAll('[data-oae]')].map(e=>e.dataset.oae).sort()}")
+        vu(r == ["1005", "1007"], f"associations du joueur : {r}")
+        vu(await s.pg.evaluate("document.documentElement.scrollWidth<=innerWidth"), "débordement horizontal")
+        vu(not s.erreurs, f"erreurs : {s.erreurs[:3]}")
+    # favoris : « Pour toi » apparaît, avec sa raison
+    async with Site(nav, F, stockage={"nba:nospoil": "0", "nba:mon": json.dumps({"teams": [], "players": ["Joueur Phare"], "cats": []})}) as s:
+        await s.va("#/on-air", 2500)
+        vu("Parce que tu suis Joueur Phare" in await s.pg.inner_text("#oaPage"), "raison du favori absente")
+    # Safe Zone, deux niveaux : titres neutres, confirmation, puis seulement cet épisode
+    for szl in ("1", "2"):
+        async with Site(nav, F, stockage={"nba:nospoil": "1", "nba:szl": szl}) as s:
+            await s.va("#/on-air", 2500)
+            t = await s.pg.inner_text("#oaPage")
+            vu("120-99" not in t and "battent" not in t, f"Safe Zone {szl} : résultat visible {t[:300]}")
+            await s.pg.locator('#oaPage [data-oaj="1003"]').first.click()
+            await s.pg.wait_for_timeout(200)
+            vu(await s.pg.locator("iframe").count() == 0 and await s.pg.locator("[data-oaok]").count() == 1, f"Safe Zone {szl} : pas de confirmation")
+            await s.pg.click("[data-oaok]")
+            await s.pg.wait_for_timeout(200)
+            vu(await s.pg.locator("#oaDock iframe").count() == 1 and await s.pg.evaluate("nsOn()"), f"Safe Zone {szl} : coupée ou lecteur absent")
+            vu(not s.erreurs, f"Safe Zone {szl} : {s.erreurs[:3]}")
+    # My Catch Up : jamais en 2 minutes, au plus une ou deux ensuite, jamais dans la durée
+    F2 = dict(F)
+    c = podcasts_fictifs()
+    for e in c["episodes"]:
+        e["joueurs"] = e["joueurs"] and ["LeBron James"]
+    F2["podcasts/catalogue.json"] = c
+    for m, mx in ((2, 0), (5, 1), (15, 1), (25, 2)):
+        async with Site(nav, F2, stockage={"nba:nospoil": "0", "nba:catchup": etat(min=m)}) as s:
+            await lance(s)
+            affiches = set()
+            for _ in range(80):
+                await s.pg.wait_for_timeout(120)
+                affiches |= set(await s.pg.evaluate("()=>[...document.querySelectorAll('#cu [data-oae]')].map(e=>e.dataset.oae)"))
+                if not (await clic(s, "start") or await clic(s, "next") or await clic(s, "showfin")):
+                    break
+            await s.pg.wait_for_timeout(300)
+            vu(len(affiches) <= mx, f"{m} min : podcasts affichés {affiches}")
+            n = await s.pg.evaluate("()=>Object.keys((JSON.parse(localStorage.getItem('nba:catchup')).run||{}).oa||{}).length")
+            vu(n <= mx, f"{m} min : {n} podcasts proposés")
+            vu(m > 2 or await s.pg.locator("#cu [data-oae]").count() == 0, "podcast en 2 minutes")
+            vu(not s.erreurs, f"{m} min : {s.erreurs[:3]}")
+    # panne : aucun bloc vide ailleurs, un message dans l'onglet
+    async with Site(nav, dict(fichiers(donnees(), st), **catalogue_fictif()), stockage={"nba:nospoil": "0"}) as s:
+        await s.va("#/on-air", 2500)
+        vu("momentanément indisponibles" in await s.pg.inner_text("#oaPage"), "panne non dite")
+        await s.pg.evaluate("go('home')")
+        await s.pg.wait_for_timeout(400)
+        vu(not await s.pg.locator("#oaHome").is_visible(), "bloc vide sur l'accueil")
+    return E
+
+
+GROUPES = {"onair": onair, "finalisation": finalisation, "emission": emission, "passerelles": passerelles, "showtime": showtime, "videos": videos_, "interactions": interactions, "daily": daily, "reco": reco, "progres": progres, "morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "calculs": calculs, "fiabilite": fiabilite, "liens": liens, "direct": en_direct, "p0": p0, "p1": p1, "emission": emission, "conducteur": conducteur}
 
 
 async def main():

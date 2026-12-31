@@ -26,7 +26,7 @@ function dlHash(){if(!$("rd").hidden&&openId)return"#/article/"+codeA(openId);
   if(view=="team")return"#/equipe"+(curTeam&&!teamPick?"/"+slugD(curTeam):"");
   if(view=="list")return"#/fil"+(cat!="tout"?"/"+cat:"");
   if(view=="stats")return"#/stats/"+STU[stTab];
-  return view=="videos"?"#/videos":view=="radar"?"#/radar":view=="mon"?"#/mon-nba":view=="daily"?"#/decouvrir":""}
+  return view=="videos"?($("vVideos").classList.contains("oa-on")?"#/on-air":"#/videos"):view=="radar"?"#/radar":view=="mon"?"#/mon-nba":view=="daily"?"#/decouvrir":""}
 function dlSet(){try{if(!dlFait)return;const h=dlHash(),u=location.pathname+location.search+h;if(location.hash!=h&&(h||location.hash))history.replaceState(history.state,"",u);
   const ov=$("rrOv"),o=!$("rd").hidden&&openId&&items.find(x=>x.id==openId);
   /* onglet, historique et partage du navigateur : jamais le titre d'un résultat tant que la Safe Zone est active */
@@ -41,6 +41,7 @@ function dlOpen(){const m=/^#\/([a-z-]+)(?:\/(.+))?$/.exec(location.hash);if(!m)
   if(k=="fil"){go("list",CL[v]?v:"tout");return true}
   if(k=="radar"&&v){go("radar");return !window.radarDossier||window.radarDossier(v)}
   if(k=="videos"||k=="radar"){go(k);return true}
+  if(k=="on-air"){go("videos");stOnglet("oa");return true}
   if(k=="mon-nba"){go("mon");return true}
   if(k=="decouvrir"){go("daily");return true}
   if(k=="stats"&&v=="watch"){go("daily");scAller("choisir");return true}  /* anciens liens vers NBA Watch */

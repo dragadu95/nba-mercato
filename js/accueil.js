@@ -28,7 +28,7 @@ function home(){
     /* un article déjà montré dans une rubrique plus haut n'est pas répété ; « Tout voir » garde la liste complète */
     const T=S.filter(o=>!vus.has(o.id)).slice(0,3);if(!T.length)return"";T.forEach(o=>vus.add(o.id));
     return `<section class="shelf" aria-labelledby="sh-${c}"><div class="sec-h"><h2 id="sh-${c}">${esc(CL[c])}</h2><em>${S.length}</em><button class="all" type="button" data-cat="${c}">Tout voir →</button></div>${T.map(mini).join("")}</section>`}).join("")}</div>`;
-  $("home").innerHTML=h;$("stw").innerHTML=rail();monCard();try{watchApercu()}catch(e){console.error(e)}
+  $("home").innerHTML=h;$("stw").innerHTML=rail();monCard();try{oaAccueil()}catch(e){console.error(e)}try{watchApercu()}catch(e){console.error(e)}
 }
 
 /* vidéos */

@@ -62,7 +62,7 @@ function playerPage(){const n=curPlayer;if(!n)return;if(FJ.n!==n){FJ={onglet:"ac
     rad=R.some(o=>[].concat(o.rumeur||[]).some(r=>(r.joueurs||[]).includes(n)&&r.type!="sanction")),
     bloc=(titre,L,vide)=>`<h3 class="tsec">${titre}</h3>`+(L.length?`<div class="list">${L.slice(0,3).map(mini).join("")}</div>${L.length>3?`<details class="jplus"><summary>${L.length>4?`Voir les ${L.length-3} autres`:"Voir l'autre article"}</summary><div class="list">${grouped(L.slice(3))}</div></details>`:""}`:`<p class="fpn">${vide}</p>`);
   const cache=nsOn()&&!RV.has("player|"+n),fig=p=>`<figure>${jImg(p,500,n)}<figcaption>${credit(p,true)}</figcaption></figure>`;
-  const actu=prochain(t)+'<div id="jm"><p class="fpn">Chargement des matchs…</p></div>'+stZone("joueur",{n})
+  const actu=prochain(t)+'<div id="jm"><p class="fpn">Chargement des matchs…</p></div>'+stZone("joueur",{n})+oaZone("joueur",{n})
     +(N.length||!R.length?bloc("Actus",N,"Pas encore d'actu dont il soit le sujet."):"")+(R.length?bloc("Rumeurs & blessures",R,""):"")+(typeof scLien=="function"?scLien(n):"")
     +(rad?radarLignes([n],[],"Au Radar des rumeurs","",true):"")
     +(C.length?bloc("Aussi cité dans",C,""):"")

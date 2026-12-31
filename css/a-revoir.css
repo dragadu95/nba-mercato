@@ -33,4 +33,4 @@ body:not(.norev) #nrow:not(:has(.game.live,.game.soon)){display:none}
 .st-v iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:12px}
 .st-c:has(iframe){grid-template-columns:minmax(0,1fr)}
 .st-t{display:flex;flex-direction:column;gap:3px;min-width:0}.st-t b{font-size:15px;line-height:1.25}.st-t small{font-size:12px;color:var(--mut)}.st-t small a{color:inherit}.st-t em{font-style:normal;font-weight:800;color:var(--otxt)}
-#vVideos .st-tabs{margin:12px 0}#stPage{display:none}#vVideos.st-on #stPage{display:block}#vVideos.st-on .wrap>:not(.st-tabs):not(#stPage){display:none}
+#vVideos .st-tabs{margin:12px 0}#stPage{display:none}#vVideos.st-on #stPage{display:block}#vVideos.st-on .wrap>:not(.st-tabs):not(#stPage){display:none}#oaPage{display:none}#vVideos.oa-on #oaPage{display:block}#vVideos.oa-on .wrap>:not(.st-tabs):not(#oaPage){display:none}#vVideos .st-tabs{flex-wrap:nowrap;overflow-x:auto}#vVideos .st-tabs .mchip{flex:none}

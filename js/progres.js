@@ -91,7 +91,9 @@ const PG=(function(){
   document.addEventListener("click",()=>{if(Date.now()-dernier>60e3){dernier=Date.now();D.actif=dernier;ecrire()}},true);
   addEventListener("pagehide",()=>{D.actif=Date.now();ecrire()});
   addEventListener("storage",e=>{if(e.key==CLE){const n=lire();if(n)D=n}});
-  return{etat,note,connu,connuArticle,etiquette,emp,effacer,
+  /* le lecteur revient sur ce qu'il a déclaré */
+  const oublier=id=>{delete D.c[id];ecrire()};
+  return{etat,note,oublier,connu,connuArticle,etiquette,emp,effacer,
     historique:()=>D.c,
     ref:()=>D.ref,
     /* date du dernier passage, à l'heure de Paris, comparable aux dates des données */

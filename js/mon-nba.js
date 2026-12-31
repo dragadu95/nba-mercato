@@ -160,7 +160,7 @@ function monPage(){const el=$("vMon");if(!el)return;monVus=new Set();const G=mon
   if(on){h+=`<div class="mntabs" role="tablist" aria-label="Mon NBA">${[["resume","Résumé"],["joueurs","Joueurs"],["equipes","Équipes"],["actus","Actus"]].map(([k,l])=>`<button type="button" role="tab" data-mtab="${k}" aria-selected="${monTab==k}">${l}</button>`).join("")}</div>`;
     const d=CAL&&Object.keys(CAL.jours).sort().find(d=>CAL.jours[d].some(x=>x.sExt!=null)&&enCoulisses(d));
     if(d)h+=`<p class="fpn" role="status">${esc(nightLabel(d))} en cours : ses résultats s'afficheront quand tous les matchs seront complets.</p>`;
-    h+=`<div class="mnpan" role="tabpanel" data-t="${monTab}">${monTab=="joueurs"?monJoueurs():monTab=="equipes"?monTeams(G):monTab=="actus"?monActus():monResume(G,N)}${monTab=="resume"?stZone("liste",{n:MON.players,e:MON.teams,max:3,neuf:1}):""}</div>`}
+    h+=`<div class="mnpan" role="tabpanel" data-t="${monTab}">${monTab=="joueurs"?monJoueurs():monTab=="equipes"?monTeams(G):monTab=="actus"?monActus():monResume(G,N)}${monTab=="resume"?stZone("liste",{n:MON.players,e:MON.teams,max:3,neuf:1})+oaZone("mon",{}):""}</div>`}
   h+=monEspace();
   /* favoris : fermés par défaut, chaque partie se déplie à part ; le résumé dit déjà ce qui est suivi */
   const sect=(k,t,n,c)=>`<details class="med-s" data-meds="${k}"${monSec[k]?" open":""}><summary><span>${t}</span><small>${esc(n)}</small></summary>${c}</details>`,liste=(L,f)=>L.length>3?L.slice(0,3).map(f).join(", ")+" +"+(L.length-3):L.map(f).join(", ")||"aucun";
