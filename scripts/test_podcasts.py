@@ -36,6 +36,11 @@ r = e("Hoop Culture : Kobe Bryant, LeBron James, Angel Reese...", "La NBA et la 
 assert r is None or r["joueurs"] == [], r
 r = e("NBA CUP : QUELS ENSEIGNEMENTS (CELTICS, WEMBANYAMA, TATUM...)")[0]
 assert r["joueurs"] == [] and "Victor Wembanyama" in r["second"], r
+assert e("PHILADELPHIA 76ERS : FAUT-IL TRADER EMBIID ? First Day Show 270")[0]["joueurs"] == ["Joel Embiid"]
+r = e("E617 - L'HEBDO NBA Semaine 7 : Wembanyama, Rockets très forts et les Celtics")[0]
+assert r["joueurs"] == [] and r["equipes"] == [] and "Victor Wembanyama" in r["second"] and "Houston Rockets" in r["equipes2"], r
+r = e("Après Davis, on respire", "Anthony Davis. Un trade, puis un autre trade ?")[0]
+assert r["genre"] == "analyse" and r["themes2"] == ["mercato"], r
 r = e("CQFR : Stephen Curry signe un retour de légende ! Un trade se prépare")[0]
 assert r["genre"] == "debrief" and "mercato" in r["themes"], r
 assert e("Boston est-elle la meilleure équipe de NBA ?")[0]["equipes"] == ["Boston Celtics"]

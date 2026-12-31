@@ -5,8 +5,11 @@ const ST_LIB={top10:"Top 10",dunks:"Dunks",perf:"Performance",actions:"Actions",
   ST_GROUPE={top10:"Highlights",actions:"Highlights",perf:"Highlights",resume:"Highlights",dunks:"Dunks",dribbles:"Dribbles",passes:"Passes",tirs:"Tirs",defense:"Défense",interview:"Interviews",debat:"Analyses",emission:"Émissions",docu:"Reportages"},
   ST_JEU=["top10","dunks","perf","actions","resume","dribbles","passes","tirs","defense"],ST_PAROLE=["debat","interview","emission","docu"],
   ST_PROFIL={dunker:"Dunker",shooter:"Shooter",passeur:"Passeur",defenseur:"Défenseur",cercle:"Défenseur",inter:"Défenseur",dribbleur:"Dribbleur",rebondeur:"Rebondeur",polyvalent:"Polyvalent",role:"Rookie",rookie:"Rookie",souscote:"Sous les radars",explosion:"En explosion"};
+const ST_LIRE='<svg viewBox="0 0 24 24" width="22" height="22"><path d="M7 4.5v15l12-7.5Z" fill="currentColor"/></svg>';
 let SHW={periode:"nuit",plus:{}},STA=[];
 const stCat=v=>v.match?"resume":v.cat;
+/* un résumé court n'est pas un résumé long : la durée connue le dit, sinon rien n'est précisé */
+const stType=v=>{const c=stCat(v),d=v.duree||VDUR[v.youtubeId]||0;return c=="resume"&&d?d<300?"Résumé court":d>=480?"Résumé long":"Résumé":c=="actions"?"Extraits":c=="perf"?"Performance individuelle":ST_LIB[c]};
 const stGroupe=v=>v.compil||v.ancien?"Archives":ST_GROUPE[stCat(v)];
 const stVue=id=>typeof PG!="undefined"&&vueVideo(id);
 /* de qui la vidéo parle : l'équipe du joueur ou la franchise qui publie ; l'adversaire n'en est pas le sujet */
@@ -14,14 +17,14 @@ const stSujet=v=>v.match?v.equipes||[]:v.equipe||v.franchise?[v.equipe,v.franchi
 const stDuMatch=(v,k)=>!!k&&(v.match==k||v.rencontre==k);
 async function stListe(){const A=await loadARC(),vu=new Set();return A.filter(v=>{if(!v||!(v.cat||v.match)||v.lecture!==true||VBAD[v.youtubeId]||!SOURCES.includes(v.chaine)||SANS_LECTEUR.includes(v.chaine)||vu.has(v.youtubeId))return false;vu.add(v.youtubeId);return true}).filter(stUnique)}
 /* deux vidéos du même joueur, du même match et du même type racontent la même chose : la française d'abord, sinon la plus complète */
-function stUnique(v,i,L){const cle=x=>(x.joueurs||[]).length&&(x.evenement||x.rencontre)&&!x.compil?[...x.joueurs].map(kn).sort().join()+"|"+(x.rencontre||x.evenement).slice(0,10)+"|"+stCat(x):"",k=cle(v);if(!k)return true;
+function stUnique(v,i,L){const cle=x=>stCat(x)=="resume"&&(x.match||x.rencontre)?"r|"+(x.match||x.rencontre):(x.joueurs||[]).length&&(x.evenement||x.rencontre)&&!x.compil?[...x.joueurs].map(kn).sort().join()+"|"+(x.rencontre||x.evenement).slice(0,10)+"|"+stCat(x):"",k=cle(v);if(!k)return true;
   const G=L.filter(x=>cle(x)==k);if(G.length<2)return true;const n=x=>(x.langue=="fr"?1e4:0)+Math.min(600,x.duree||0);return G.slice().sort((a,b)=>n(b)-n(a)||a.youtubeId.localeCompare(b.youtubeId))[0]===v}
 const stPrep=()=>stListe().then(L=>{STA=L}).catch(()=>{});
 /* My Catch Up : au plus 1 vidéo en 5 min, 3 en 15 min, 5 en 25 min, aucune en 2 min ; tous emplacements confondus */
 const stMax=m=>m>=25?5:m>=15?3:m>=5?1:0;
-const stRun=()=>{const r=typeof R=="function"&&R();return r?(r.stv||(r.stv={}),r):null};
+const stRun=()=>{const r=window.cuRun&&cuRun();return r?(r.stv||(r.stv={}),r):null};
 /* déjà dans le programme (ailleurs que dans cet emplacement), comme étape vidéo, ou déjà regardée */
-const stPris=(run,v,ici)=>stVue(v.youtubeId)||!!run&&(run.stv[v.youtubeId]!=null&&run.stv[v.youtubeId]!==ici||typeof prog!="undefined"&&prog.some(i=>i.rc&&i.rc.youtubeId==v.youtubeId));
+const stPris=(run,v,ici)=>stVue(v.youtubeId)||!!run&&(run.stv[v.youtubeId]!=null&&run.stv[v.youtubeId]!==ici||window.cuProg&&cuProg().some(i=>i.rc&&i.rc.youtubeId==v.youtubeId));
 /* le Top 10 de la nuit, toujours présent en 15 et 25 minutes, même déjà regardé : le plus récent, jamais une compilation, jamais plus vieux que 3 jours */
 const stTop=A=>(A||STA).filter(v=>v.cat=="top10"&&!v.compil&&!v.ancien&&!VBAD[v.youtubeId]&&stAge(v)<=3.5).sort((a,b)=>String(b.evenement||b.publie).localeCompare(String(a.evenement||a.publie)))[0]||null;
 function stSelection(m,noms){const top=m>=15?stTop():null,L=stComplement(m,noms,top);return top?[top,...L]:L}
@@ -79,7 +82,7 @@ function stSource(v){const q=dkey(v.publie),m=v.rencontre&&v.rencontre.split("|"
 /* Safe Zone : un visuel neutre à la place de la miniature ; le portrait seulement là où le joueur est déjà nommé */
 function stCarte(v,principal,pourquoi,joueur){const cache=szProt(v.publie),t=stTitre(v),c=stCat(v),d=stDuree(v.duree||VDUR[v.youtubeId]),ph=cache&&joueur?portraitOf(canon(joueur)):null;
   const fond=!cache?`https://i.ytimg.com/vi/${esc(v.youtubeId)}/hqdefault.jpg`:ph?esc(ph.url):"";
-  return`<article class="st-c${principal?" st-1":""}"><div class="st-v"><button type="button" class="st-img${cache?ph?" st-portrait":" st-neutre":""}" data-rpe="${esc(v.youtubeId)}" data-t="${esc(t)}" aria-label="Lire : ${esc(t)}"${fond?` style="background-image:url(${fond})"`:""}><i aria-hidden="true">▶</i>${cache&&!ph?`<u>${imm()?"NBA":esc(ST_LIB[c])}</u>`:""}${d?`<span>${d}</span>`:""}</button></div><div class="st-t"><b>${esc(t)}</b><small>${cache&&imm()?"":`<em>${esc(ST_LIB[c])}</em> · `}${stSource(v)} · <a href="https://www.youtube.com/watch?v=${esc(v.youtubeId)}" target="_blank" rel="noopener noreferrer">YouTube ↗</a></small>${pourquoi&&!cache?`<small class="st-why">${esc(pourquoi)}</small>`:""}${cache?`<small class="st-why">Safe Zone : miniature masquée${ph&&ph.credit?" · "+credit(ph,true):""}</small>`:""}</div></article>`}
+  return`<article class="st-c${principal?" st-1":""}"><div class="st-v"><button type="button" class="st-img${cache?ph?" st-portrait":" st-neutre":""}" data-rpe="${esc(v.youtubeId)}" data-t="${esc(t)}" aria-label="Lire : ${esc(t)}"${fond?` style="background-image:url(${fond})"`:""}><i aria-hidden="true">${ST_LIRE}</i>${cache&&!ph?`<u>${imm()?"NBA":esc(ST_LIB[c])}</u>`:""}${d?`<span>${d}</span>`:""}</button></div><div class="st-t"><b>${esc(t)}</b><small>${cache&&imm()?"":`<em>${esc(stType(v))}</em> · `}${stSource(v)} · <a href="https://www.youtube.com/watch?v=${esc(v.youtubeId)}" target="_blank" rel="noopener noreferrer">YouTube ↗</a></small>${pourquoi&&!cache?`<small class="st-why">${esc(pourquoi)}</small>`:""}${cache?`<small class="st-why">Safe Zone : miniature masquée${ph&&ph.credit?" · "+credit(ph,true):""}</small>`:""}</div></article>`}
 const stTete='<h3 class="st-h">NBA Showtime</h3>';
 const stBloc=(L,why,max,joueur)=>L.slice(0,max||3).map((v,n)=>stCarte(v,!n,why&&why(v),joueur)).join("");
 const stListeAttr=v=>String(v||"").split("|").filter(Boolean);
@@ -104,6 +107,9 @@ const ST_VUES={
     L=stTri(L,{joueurs:J,match:k,prefs:P});if(!L.length)return"";
     if(run){for(const id in run.stv)if(run.stv[id]===ici)delete run.stv[id];run.stv[L[0].youtubeId]=ici}
     return`<h3 class="st-h">NBA Showtime · en option, hors durée</h3>`+stCarte(L[0],true,top?"L'incontournable de la nuit":stDuMatch(L[0],k)?"Le match que tu viens de voir":"En lien avec cette info")},
+  /* fin des longs programmes : une vidéo de plus, sur un sujet du programme, si la limite n'est pas atteinte */
+  fin(el,A){const m=+el.dataset.m,J=stListeAttr(el.dataset.n),run=stRun();if(!run||m<15)return"";const mis=Object.keys(run.stv).find(k=>run.stv[k]=="fin");if(!mis&&Object.keys(run.stv).length>=stMax(m))return"";
+    const L=mis?A.filter(v=>v.youtubeId==mis):stTri(A.filter(v=>!v.ancien&&!v.compil&&stAge(v)<=7&&!stPris(run,v,"fin")&&(v.joueurs||[]).length<=2&&J.some(n=>stA(v,n))),{joueurs:J});if(!L.length)return"";run.stv[L[0].youtubeId]="fin";window.cuSauve&&cuSauve();return stCarte(L[0])},
   page(el,A){const periode=SHW.periode,frais=A.filter(v=>!v.compil&&!v.ancien),recent=frais.length?Math.min(...frais.map(stAge)):0,
       P=periode=="archives"?A.filter(v=>v.compil||v.ancien||stAge(v)>7):periode=="semaine"?A.filter(v=>stAge(v)<=7):(L=>L.length?L:frais.filter(v=>v.cat!="top10"&&stAge(v)<=recent+.8))(frais.filter(stDeLaNuit)),
       actuel=P.filter(v=>periode=="archives"||!v.compil&&!v.ancien),vu=new Set(),S={};

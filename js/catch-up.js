@@ -503,7 +503,7 @@ const nuitCourte=d=>nightLabel(d).replace(/janvier|février|juillet|septembre|oc
 const incomplete=()=>{const e=matinee();return e&&e.etat!="prete"&&e.etat!="sans"?e:null};
 const avisNuit=()=>{const e=incomplete();return e?`<p class="cu-warn">${e.total&&e.dispo<e.total?"Nuit incomplète : "+resultats(e)+".":"Données de la nuit en cours de vérification."} Tu peux lancer ton programme maintenant.</p>`:""};
 const heureMaj=v=>{const m=/^(\d{4}-\d\d-\d\d)T(\d\d):(\d\d)/.exec(String(v||""));if(!m)return"";const auj=new Date(maintenantParis()).toISOString().slice(0,10);return"maj "+(m[1]==auj?"":+m[1].slice(8)+"/"+m[1].slice(5,7)+" ")+m[2]+"h"+m[3]};
-window.cuRun=()=>S.run;window.cuSauve=()=>save(); /* NBA On Air y range ses propositions */
+window.cuRun=()=>S.run;window.cuSauve=()=>save();window.cuProg=()=>prog; /* NBA On Air y range ses propositions */
 const R=()=>S.run,sum=L=>L.reduce((a,i)=>a+i.sec,0),left=()=>sum(prog.filter(i=>!R().done[i.id]));
 const name=x=>shortT(x.ext)+" – "+shortT(x.dom);
 function line(i){
@@ -663,13 +663,14 @@ function end(){const r=R(),L=neufs(),ok=L.filter(i=>r.done[i.id]=="ok"),pa=L.fil
   const C=candidats(Math.max(5,r.min)),sautes=new Set(prog.filter(i=>r.done[i.id]=="skip").flatMap(i=>i.o?(i.o.joueurs||[]).concat(i.o.equipes||[]):[])),
   poids=x=>(x.fav?2:0)-((x.o.joueurs||[]).concat(x.o.equipes||[]).some(n=>sautes.has(n))?1:0),
   plus=[...C.grands,...C.news].filter(x=>!prog.some(i=>articlesDe(i).some(y=>y.id==x.id))&&!connuCu(x,1)).sort((a,b)=>poids(b)-poids(a)).slice(0,3),tps=Math.max(0,Math.round(r.t||0)),partiel=incomplete(),N=periodeRun(r),sit=situation(N),ajour=ok.length&&sit.ajour,[t1,t2]=TITRE_SIT[sit.code];
+  const ligne=x=>`<button type="button" class="cu-row" data-cu="read" data-v="${esc(x.id)}" style="--a:${tint(x)}"><span class="cu-ic">${ecu((x.o.equipes||[])[0],28)||"📰"}</span><span><b>${esc(titre(x.o))}</b><span class="cu-s">${x.fav?"★ Favori · ":""}${esc(x.type=="grand"?"Grand format":rub(x.o))}</span></span><time>${dur(x.sec)}</time></button>`;
   return top()+`<div class="cu-sc"><div style="text-align:center;padding-top:6vh">${ajour?'<div class="cu-done" aria-hidden="true">🏀</div>':""}<h2 style="font-size:${ajour?54:34}px;text-transform:uppercase">${rst?FIN(Math.min(pc,74)):ok.length||sit.code!="rattrape"?t1:"Programme terminé !"}</h2>${rst?"":`<p><b>${t2}.</b></p>`}<p class="cu-s">${esc(dates(N))}</p>${partiel?`<p class="cu-warn" role="status">La nuit n’est pas complète${partiel.total&&partiel.dispo<partiel.total?" : "+resultats(partiel):""}. Un complément te sera proposé à l’arrivée des nouveautés.</p>`:""}</div>
   <div class="cu-kpi cu-kpi3"><p><b>${ok.length}</b><span>vus</span></p><p><b>${pa}</b><span>ignorés</span></p><p><b>${rst}</b><span>restants</span></p></div>${nv?`<p class="cu-s">${nv} vidéo${nv>1?"s":""} non regardée${nv>1?"s":""}</p>`:""}
   <div class="cu-bar" role="img" aria-label="${pc} % du programme vu"><i style="width:${pc}%"></i></div><p class="cu-s">${pc} % du programme vu · temps passé : ${dur(tps)}</p>${blocSituation(sit)}
   ${L.length-ok.length?`<p><button type="button" class="cu-gh" data-cu="passes" style="width:100%">Voir ce que j’ai laissé de côté (${L.length-ok.length})</button></p>`:""}
   ${bilan(N)}
-  ${plus.length?`<h3>Pour approfondir</h3>${plus.map(x=>`<button type="button" class="cu-row" data-cu="read" data-v="${esc(x.id)}" style="--a:${tint(x)}"><span class="cu-ic">${ecu((x.o.equipes||[])[0],28)||"📰"}</span><span><b>${esc(titre(x.o))}</b><span class="cu-s">${x.fav?"★ Favori · ":""}${esc(x.type=="grand"?"Grand format":rub(x.o))}</span></span><time>${dur(x.sec)}</time></button>`).join("")}`:""}
-  ${rst?"":oaCuFin(r.min,prog)}${boutonExtension()}<p style="text-align:center;margin-top:22px"><b>Reviens demain matin.</b><br><span class="cu-s">La NBA ne dort jamais. Toi, si.</span></p></div><div class="cu-ft"><button type="button" class="cu-gh" data-cu="revoir">↺ Tout revoir</button><button type="button" class="cu-cta" data-cu="close">Retour à l’accueil</button></div>`}
+  ${plus.length&&(rst||r.min<15)?`<h3>Pour approfondir</h3>${plus.map(ligne).join("")}`:""}
+  ${rst?"":r.min>=15?`<section class="cu-loin"><h3>Pour aller plus loin</h3><p class="cu-s">En option, hors durée du programme.</p>${stZone("fin",{m:r.min,n:oaNoms(prog)})}${oaCuFin(r.min,prog)}${plus.slice(0,1).map(ligne).join("")}</section>`:oaCuFin(r.min,prog)}${boutonExtension()}<p style="text-align:center;margin-top:22px"><b>Reviens demain matin.</b><br><span class="cu-s">La NBA ne dort jamais. Toi, si.</span></p></div><div class="cu-ft"><button type="button" class="cu-gh" data-cu="revoir">↺ Tout revoir</button><button type="button" class="cu-cta" data-cu="close">Retour à l’accueil</button></div>`}
 let last="";
 function render(){const zr=screen!="setup"&&R()&&R().ratt?R().ratt:screen=="setup"&&multi()?nuits(per()):null;SZCU=zr&&zr[0]||"";const sc=box.querySelector(".cu-sc"),y=sc?sc.scrollTop:0,k=screen+(R()?R().idx:"");
   box.classList.toggle("cu-anim",k!=last);box.innerHTML=({setup,plan,play,end,maj,show:showEcran})[screen]();if(k==last){const n=box.querySelector(".cu-sc");if(n)n.scrollTop=y}last=k}

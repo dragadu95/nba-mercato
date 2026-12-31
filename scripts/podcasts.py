@@ -56,6 +56,8 @@ GENRES = [("histoire", r"\bhistoire\b|origines? de|parmi les légendes|souvenir|
           ("mercato", r"\btrades?\b|\btrad(?:é|er)\b|échang|transfert|mercato|free agen|deadline|\bsigne à\b|prolong|rachat|buyout|rumeur|débarque|sur le départ|\bfoncer sur\b"),
           ("debat", r"\?|\bdébat|faut-il|doit-il|doivent|peuvent|qui sera|\btop \d|\bmeilleur|surcoté|sous-coté|\bclasse\b|classement|power ranking|tier list|mvp"),
           ("analyse", r"")]
+# un tour d'horizon de la semaine effleure dix sujets : aucun n'en est le sujet principal
+TOUR = re.compile(r"\bhebdo\b|libre antenne", re.I)
 RESULTAT = re.compile(r"\b(bat|battent|battu|gagne|gagnent|s'impose|remporte|victoires?|défaites?|perd|perdent|écrase|assomme|terrasse|corrige|domine|qualifi|élimin|sacre|champion|série de|invaincu|chute|frappe|renvers|remontada|comeback|succès|revers|humili|claque|\d{2,3}[- ]\d{2,3}|\d+ points|triple[- ]double|record)\w*", re.I)
 PUB = re.compile(r"(Learn more about your ad choices|Hébergé par|Hosted (?:on|by)|Visitez|Pour nous soutenir|Retrouvez[- ]nous|Suivez[- ]nous|Nos réseaux|Abonnez).*", re.I | re.S)
 
@@ -101,7 +103,7 @@ def nommes(titre, noms, F, complet, prenoms):
             L += sur
         elif len(C) == 1 and len(f) > 3 and f not in COURANTS:
             avant, nu = (m.group(1) or "").lower(), m.group(1) or ""
-            if titre != titre.upper() and nu[:1].isupper() and nu not in LIAISONS and avant not in prenoms:
+            if titre != titre.upper() and not (len(nu) > 2 and nu.isupper()) and nu[:1].isupper() and nu not in LIAISONS and avant not in prenoms:
                 continue  # « Monta Ellis », « Angel Reese » : une autre personne du même nom
             if avant in LEGENDES or avant in prenoms and avant != videos.plat(next(iter(C))).split()[0]:
                 continue  # un autre prénom : c'est quelqu'un d'autre
@@ -159,10 +161,18 @@ def episode(x, s, noms, F):
         return None, "hors NBA"
     if not (E or L or NBA.search(titre) or (equipes(desc) or second or NBA.search(desc)) and not re.search(r"hoop culture|faq|quiz", titre, re.I)):
         return None, "aucun sujet NBA reconnu"
-    ed = [q for q in equipes(desc[:320]) if q not in E]
+    if TOUR.search(titre):
+        second, L, E2, E = (L + second)[:6], [], E, []
+    else:
+        E2 = []
+    ed = E2 + [q for q in equipes(desc[:320]) if q not in E + E2]
     g, themes = genre(titre)
     e = {"id": str(x["trackId"]), "p": s["cle"], "titre": titre, "publie": date, "duree": sec, "genre": g, "themes": themes,
          "joueurs": L, "second": second, "equipes": E if len(E) <= 3 else [], "equipes2": (ed if len(E) <= 3 else E)[:4]}
+    # thèmes complémentaires : lus dans la présentation, seulement s'ils y reviennent au moins deux fois ; ils n'en font pas le genre
+    plus = [k for k, motif in GENRES[:-1] if k not in themes and k not in ("debat", "histoire") and len(re.findall(motif, desc[:900], re.I)) >= 2]
+    if plus:
+        e["themes2"] = plus
     if mention:
         e["mentions"] = mention
     if g == "debrief" or RESULTAT.search(titre):

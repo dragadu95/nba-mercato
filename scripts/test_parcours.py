@@ -3536,8 +3536,21 @@ async def onair(nav):
         vu(await s.pg.locator('#oaDock iframe[data-temoin="1"]').count() == 1 and await s.pg.locator("#oaDock").is_visible(), "lecteur perdu en changeant de rubrique")
         b = await s.pg.evaluate("()=>[document.querySelector('.tabs').getBoundingClientRect().bottom,document.querySelector('#oaDock').getBoundingClientRect().top]")
         vu(abs(b[0] - b[1]) < 2, f"le lecteur recouvre la navigation : {b}")
+        # réduire puis agrandir : la même instance, ni rechargée ni redimensionnée
+        haut = await s.pg.evaluate("document.querySelector('#oaDock').offsetHeight")
+        await s.pg.evaluate("window.__f=document.querySelector('#oaDock iframe');__f.addEventListener('load',()=>window.__recharge=1)")
+        await s.pg.click("[data-oar]")
+        m = await s.pg.evaluate("()=>({h:document.querySelector('#oaDock').offsetHeight,meme:document.querySelector('#oaDock iframe')===__f,ih:__f.offsetHeight,t:document.querySelector('.tabs').getBoundingClientRect().bottom,d:document.querySelector('#oaDock').getBoundingClientRect().top})")
+        vu(m["h"] < 80 < haut and m["meme"] and m["ih"] == 175 and abs(m["t"] - m["d"]) < 2, f"lecteur réduit : {m}")
+        await s.pg.evaluate("go('mon')")
+        await s.pg.click("[data-oar]")
+        await s.pg.wait_for_timeout(200)
+        vu(await s.pg.evaluate("document.querySelector('#oaDock iframe')===__f&&!window.__recharge&&document.querySelector('#oaDock').offsetHeight>200"), "lecteur rechargé ou non agrandi")
         await s.pg.click("[data-oac]")
         vu(await s.pg.evaluate("oaSuivi('1001')") == "partiel", "« En cours » non enregistré")
+        await s.pg.evaluate("()=>{go('videos');stOnglet('oa');OAF.q='tout';oaTout()}")
+        await s.pg.wait_for_timeout(300)
+        vu("REPRENDRE MON ÉCOUTE" in (await s.pg.inner_text("#oaPage")).upper(), "« Reprendre mon écoute » absent")
         await s.pg.click("[data-oaf]")
         vu(await s.pg.evaluate("oaSuivi('1001')") == "fini", "« Écouté » non enregistré")
         await s.pg.click("[data-oax]")
@@ -3547,6 +3560,16 @@ async def onair(nav):
         vu(r == ["1005", "1007"], f"associations du joueur : {r}")
         vu(await s.pg.evaluate("document.documentElement.scrollWidth<=innerWidth"), "débordement horizontal")
         vu(not s.erreurs, f"erreurs : {s.erreurs[:3]}")
+    # dossier : l'heure tranche dans une même journée ; une affirmation n'est jamais prise pour une rumeur ; sans preuve, rien n'est dépassé
+    async with Site(nav, F, stockage={"nba:nospoil": "0"}) as s:
+        await s.va("#/on-air", 2500)
+        r = await s.pg.evaluate("""()=>{const j=ilya(1),o={id:"x-off",resume:"",_r:"",equipes:[],titre:"C'est officiel : Joueur Phare change d'équipe",_t:"C'est officiel : Joueur Phare change d'équipe",date:j,ajouteLe:j+"T15:00",categories:["mercato"],joueurs:["Joueur Phare"],rumeur:[{degre:"officiel",joueurs:["Joueur Phare"]}]};items.unshift(o);
+            const e=(h,t)=>({id:"1",p:"a",titre:t,publie:new Date(j+"T"+h+":00+01:00").toISOString(),genre:"mercato",themes:["mercato"],joueurs:["Joueur Phare"],second:[],equipes:[]}),f=(h,t)=>{const D=oaDossier(e(h,t));return D&&[D.k,D.depasse].join()};
+            return[statutDe(o),f("10:00","Faut-il échanger Joueur Phare ?"),f("18:00","Joueur Phare, et maintenant ?"),f("10:00","Joueur Phare tradé"),oaDossier(Object.assign(e("10:00","Trade ?"),{joueurs:["Un Autre"]}))]}""")
+        vu(r == ["officiel", "avant,true", "apres,false", "apres,false", None], f"évolution d'une même journée : {r}")
+        # descriptions : rien si le titre dit déjà tout, sinon ce qu'il ne dit pas
+        r = await s.pg.evaluate("()=>{const e={publie:'2026-01-01T00:00:00Z',genre:'debat',themes:[],joueurs:['Joueur Phare'],second:[],equipes:[]};return[oaResume({...e,titre:'Que vaut Phare ?'}),oaResume({...e,titre:'Que vaut Phare ?',second:['Autre Nom']})]}")
+        vu(r == ["", "Avec aussi Autre Nom."], f"description redondante : {r}")
     # favoris : « Pour toi » apparaît, avec sa raison
     async with Site(nav, F, stockage={"nba:nospoil": "0", "nba:mon": json.dumps({"teams": [], "players": ["Joueur Phare"], "cats": []})}) as s:
         await s.va("#/on-air", 2500)
