@@ -1,10 +1,10 @@
 {
- "quand": "le 31 décembre à 8h05",
+ "quand": "le 31 décembre à 21h59",
  "retenir": [
-  "Boston boucle 2026 sans avoir perdu en décembre : 115-100 à Chicago, treizième victoire de suite en saison régulière.",
-  "Golden State, sans Curry ni Green, bat Houston d'un point ; Phoenix fait tomber les Sixers privés de LeBron James et Joel Embiid.",
-  "À Utah, les Knicks gagnent 115-111 malgré l'expulsion de leur entraîneur Mike Brown.",
-  "Mercato : Detroit pourrait chercher un renfort intérieur, selon Hunter Patterson (The Athletic)."
+  "Josh Kushner et Bob Iger ont signé l'accord définitif de rachat des Lakers, à 12,5 milliards de dollars selon ESPN ; les gouverneurs voteront début 2027.",
+  "New Orleans s'enfonce : neuvième défaite de suite, 115-97 à Detroit.",
+  "Brandin Podziemski passe une IRM à la hanche gauche, VJ Edgecombe s'en tire avec des radios négatives.",
+  "Draymond Green, bientôt aux Wizards, aurait déjà des prétendants en cas de rachat, dont Boston et San Antonio."
  ],
  "scores": {
   "date": "2026-12-05",
@@ -28,7 +28,15 @@
    }
   ]
  },
- "videos": [],
+ "videos": [
+  {
+   "titre": "Suns-Sixers : le résumé",
+   "youtubeId": "ps20LhrCM5s",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "match": "Philadelphia 76ers - Phoenix Suns, 117-123",
+   "date": "2026-12-30"
+  }
+ ],
  "photos": [
   {
    "url": "https://images.unsplash.com/photo-1546519638-68e109498ffc?fm=jpg&q=70&w=1200&auto=format&fit=crop",
@@ -80,6 +88,300 @@
   }
  ],
  "articles": [
+  {
+   "id": "2026-12-31-lakers-vente-kushner-iger-accord-definitif-12-5-milliards",
+   "titre": "Lakers : Kushner et Iger signent pour 12,5 milliards, la ligue doit encore voter",
+   "resume": "Selon Ramona Shelburne d'ESPN, Josh Kushner et Bob Iger ont signé jeudi l'accord définitif de rachat des Lakers à Mark Walter, au prix de 12,5 milliards de dollars convenu en août. Les gouverneurs de la NBA doivent encore approuver la vente, début 2027.",
+   "fiche": {
+    "quoi": "Le rachat des Los Angeles Lakers est passé du stade de l'entente orale à celui de l'engagement écrit. Selon Ramona Shelburne d'ESPN, Josh Kushner et Bob Iger ont signé jeudi un accord d'achat définitif avec le propriétaire sortant, Mark Walter, pour les 12,5 milliards de dollars sur lesquels les parties s'étaient entendues en août.\nKushner, fondateur du fonds Thrive Capital, deviendrait le gouverneur de la franchise. Iger, ancien patron de Disney, serait gouverneur suppléant et dirigerait les opérations au quotidien. Jeanie Buss, gouverneure actuelle, reviendrait au capital comme actionnaire minoritaire et gouverneure suppléante, tandis que la fiducie de la famille Buss céderait ses dernières parts.",
+    "chiffres": [
+     "12,5 milliards de dollars : le prix rapporté par ESPN",
+     "12,2 milliards : le prix final évoqué par Dan Woike (The Athletic), selon Hoops Rumors",
+     "17,8 % : la part que vendrait la fiducie de la famille Buss (Hoops Rumors)",
+     "Environ 200 millions de dollars par an : les droits que Spectrum SportsNet dit ne pas vouloir payer (ESPN)"
+    ],
+    "contexte": "L'entente initiale avait été rapportée le 12 août. Les deux médias qui ont révélé la signature ne s'accordent pas tout à fait sur le montant : ESPN parle de la totalité des 12,5 milliards, Dan Woike de The Athletic, cité par Hoops Rumors, d'un prix final plus proche de 12,2 milliards. La signature intervient en plein conflit avec le diffuseur local : Spectrum SportsNet a fait savoir aux Lakers qu'il ne comptait pas verser sa redevance annuelle d'environ 200 millions de dollars, et Charter a attaqué la franchise devant un tribunal fédéral la semaine dernière. Selon ESPN, ce litige n'a pas pesé sur l'accord.",
+    "analyse": "À court terme, rien ne bouge : la vente ne sera bouclée qu'après le feu vert des propriétaires des autres franchises. Mais la signature lève une incertitude qui durait depuis août et fixe l'organigramme : un gouverneur venu de la finance, un dirigeant opérationnel venu du divertissement, et Jeanie Buss qui garde un pied dans la maison.\nLe vrai dossier chaud est ailleurs. Une redevance télé d'environ 200 millions par an qui ne serait pas versée, c'est une ligne de recettes qui vacille au moment même où les nouveaux propriétaires prennent la main. La façon dont ce bras de fer se règle pèsera davantage sur les moyens des Lakers que le prix exact de la vente.",
+    "suite": "Le sous-comité finances de la NBA mène ses vérifications ; le vote du conseil des gouverneurs est attendu début 2027, selon ESPN. Le contentieux avec Charter et Spectrum SportsNet suit son cours devant la justice fédérale.",
+    "sources": [
+     {
+      "nom": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50930925/kushner-iger-sign-purchase-agreement-lakers"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/kushner-iger-sign-purchase-agreement-to-buy-lakers.html"
+     }
+    ]
+   },
+   "categories": [
+    "coulisses"
+   ],
+   "equipes": [
+    "Los Angeles Lakers"
+   ],
+   "joueurs": [],
+   "source": "ESPN",
+   "langue": "en",
+   "url": "https://www.espn.com/nba/story/_/id/50930925/kushner-iger-sign-purchase-agreement-lakers",
+   "date": "2026-12-31",
+   "une": true,
+   "ajouteLe": "2026-12-31T21:59"
+  },
+  {
+   "id": "2026-12-31-warriors-podziemski-irm-hanche-gauche",
+   "titre": "Warriors : Brandin Podziemski passe une IRM à la hanche gauche",
+   "resume": "Meilleur marqueur de Golden State contre Houston avec 26 points, Brandin Podziemski est sorti à 3 min 57 de la fin après un choc avec Amen Thompson. Steve Kerr a annoncé une IRM.",
+   "fiche": {
+    "quoi": "Brandin Podziemski s'est blessé à la hanche gauche dans le quatrième quart-temps de la victoire des Warriors contre les Rockets (106-105) mercredi. En défense sur Reed Sheppard, il a heurté Amen Thompson et a quitté le match à 3 min 57 de la fin, sans revenir, rapporte Hoops Rumors.\nIl avait inscrit 26 points, le meilleur total de son équipe. Selon Anthony Slater d'ESPN, cité par Hoops Rumors, Steve Kerr a indiqué après le match qu'une IRM dirait la gravité de la blessure.",
+    "chiffres": [
+     "26 points contre Houston, meilleur marqueur des Warriors",
+     "17,3 points et 3,8 passes en 32 matchs cette saison (Hoops Rumors)"
+    ],
+    "contexte": "Golden State est déjà privé de De'Anthony Melton (genou gauche) depuis le 14 décembre, et Gary Payton II a manqué le match à cause d'un genou gauche enflé, selon Hoops Rumors. Stephen Curry, touché au genou droit, est proche d'un retour : Steve Kerr a évoqué la possibilité de le revoir samedi contre Brooklyn, selon ESPN. Toujours selon ESPN, Anthony Davis devrait s'entraîner vendredi et débuter samedi, une fois l'échange avec Washington finalisé.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/brandin-podziemski-to-undergo-mri-on-hip.html"
+     },
+     {
+      "nom": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50927071/warriors-expect-anthony-davis-make-debut-saturday-vs-nets"
+     }
+    ]
+   },
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "Golden State Warriors"
+   ],
+   "joueurs": [
+    "Brandin Podziemski",
+    "Stephen Curry",
+    "Anthony Davis"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/brandin-podziemski-to-undergo-mri-on-hip.html",
+   "date": "2026-12-31",
+   "ajouteLe": "2026-12-31T21:59"
+  },
+  {
+   "id": "2026-12-31-sixers-edgecombe-radios-negatives-dos-booker",
+   "titre": "Sixers : radios négatives pour VJ Edgecombe après la faute de Devin Booker",
+   "resume": "Tombé lourdement sur une contre-attaque à Phoenix, VJ Edgecombe a passé des radios du dos qui se sont révélées négatives. Il devait être réexaminé jeudi.",
+   "fiche": {
+    "quoi": "VJ Edgecombe a lourdement chuté au milieu du quatrième quart-temps de la défaite des Philadelphia 76ers à Phoenix (123-117) mercredi. Sur une contre-attaque, il tentait un dunk quand Devin Booker l'a gêné en tirant sur son épaule, rapporte Hoops Rumors. Booker a écopé d'une faute flagrante 1 ; Nick Nurse estimait qu'elle méritait une flagrante 2.\nSelon Kris Rhim d'ESPN, les radios du dos sont négatives. Nurse a indiqué que l'arrière serait réévalué jeudi, d'après Tony Jones de The Athletic, cité par Hoops Rumors. Booker s'est excusé après le match.",
+    "chiffres": [
+     "123-117 : la victoire des Suns (Basket USA)",
+     "Faute flagrante 1 sifflée contre Devin Booker"
+    ],
+    "contexte": "Edgecombe, 21 ans, dispute sa deuxième saison. Ce soir-là, Devin Booker (36 points) et Miles Bridges (33) ont fait la différence pour Phoenix, selon Basket USA.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/x-rays-negative-on-vj-edgecombes-back.html"
+     },
+     {
+      "nom": "Basket USA",
+      "url": "https://basketusa.com/news/983244/devin-booker-et-miles-bridges-font-tomber-la-foudre-sur-les-sixers"
+     }
+    ]
+   },
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "Philadelphia 76ers",
+    "Phoenix Suns"
+   ],
+   "joueurs": [
+    "VJ Edgecombe",
+    "Devin Booker"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/x-rays-negative-on-vj-edgecombes-back.html",
+   "date": "2026-12-31",
+   "ajouteLe": "2026-12-31T21:59"
+  },
+  {
+   "id": "2026-12-31-thunder-exception-joueur-blesse-ajay-mitchell-fischer",
+   "titre": "Thunder : OKC aurait demandé une exception pour joueur blessé pour Ajay Mitchell",
+   "resume": "Selon Jake Fischer, le Thunder aurait sollicité auprès de la ligue une disabled player exception après la blessure de fin de saison d'Ajay Mitchell. Elle vaudrait 1 425 000 dollars.",
+   "fiche": {
+    "quoi": "Selon Jake Fischer (The Stein Line, Bleacher Report), cité par Hoops Rumors, l'Oklahoma City Thunder aurait déposé une demande de disabled player exception (exception pour joueur blessé) pour Ajay Mitchell, opéré après une rupture des ligaments croisé et latéral interne du genou gauche qui le prive du reste de la saison.\nUn médecin désigné par la ligue doit juger probable qu'il ne pourra pas rejouer avant le 15 juin pour que l'exception soit accordée.",
+    "chiffres": [
+     "1 425 000 $ : la valeur de l'exception, la moitié de son salaire de 2 850 000 $",
+     "10 mars : la date d'expiration de l'exception"
+    ],
+    "contexte": "L'exception permet de signer un agent libre pour une saison, ou d'acquérir par échange ou en sortie de waivers un joueur en dernière année de contrat. Hoops Rumors la juge trop faible pour un échange, mais utile pour signer un joueur au-delà du minimum. Aucune demande n'aurait été faite pour Jalen Williams ni Cason Wallace.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/thunder-apply-for-dpe-for-ajay-mitchell.html"
+     }
+    ]
+   },
+   "categories": [
+    "mercato",
+    "blessures"
+   ],
+   "equipes": [
+    "Oklahoma City Thunder"
+   ],
+   "joueurs": [
+    "Ajay Mitchell"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2026/12/thunder-apply-for-dpe-for-ajay-mitchell.html",
+   "date": "2026-12-31",
+   "ajouteLe": "2026-12-31T21:59"
+  },
+  {
+   "id": "2026-12-31-pacers-quenton-jackson-caillot-mollet",
+   "titre": "Pacers : un caillot au mollet gauche pour Quenton Jackson",
+   "resume": "Déjà absent jusqu'en mars au moins après une opération au pied, Quenton Jackson souffre d'un caillot sanguin au mollet gauche, a annoncé Rick Carlisle.",
+   "fiche": {
+    "quoi": "Rick Carlisle a annoncé jeudi que Quenton Jackson souffre d'un caillot sanguin au mollet gauche, rapporte Hoops Rumors d'après Tony East (Circle City Spin). Les Indiana Pacers consultent la NBA et des spécialistes ; selon son entraîneur, le joueur de 28 ans va bien.\nJackson est absent depuis le 2 décembre à cause d'une fracture de Jones au pied gauche, opérée, et n'était pas attendu avant mars au moins. Hoops Rumors estime que ce caillot devrait allonger encore son absence.",
+    "chiffres": [
+     "9,1 points, 3,2 rebonds, 2,6 passes et 1,5 interception en 21 matchs (Hoops Rumors)",
+     "2,58 M$ de salaire cette saison"
+    ],
+    "contexte": "Son salaire de 2,93 M$ pour 2027-28 n'est pas garanti et le deviendrait s'il reste sous contrat en juillet, selon Hoops Rumors.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://hoopsrumors.com/2026/12/pacers-quenton-jackson-has-blood-clot-in-calf.html"
+     }
+    ]
+   },
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "Indiana Pacers"
+   ],
+   "joueurs": [
+    "Quenton Jackson"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://hoopsrumors.com/2026/12/pacers-quenton-jackson-has-blood-clot-in-calf.html",
+   "date": "2026-12-31",
+   "ajouteLe": "2026-12-31T21:59"
+  },
+  {
+   "id": "2026-12-31-draymond-green-rachat-celtics-spurs",
+   "titre": "Draymond Green : Boston et San Antonio se positionneraient en cas de rachat",
+   "resume": "Avant même la finalisation de son échange à Washington, Draymond Green aurait déjà des prétendants pour l'après-rachat. Les Celtics pourraient lui offrir le minimum vétéran, selon Brian Robb, et les Spurs seraient intéressés, selon Basket USA.",
+   "fiche": {
+    "quoi": "L'échange qui envoie Draymond Green aux Washington Wizards contre Anthony Davis n'était pas encore officiel mercredi soir : selon Anthony Slater d'ESPN, il devait être finalisé jeudi soir au plus tard. Les Wizards doivent libérer deux places dans leur effectif.\nDavid Aldridge (The Athletic), cité par Bleacher Report, a écrit que Washington pourrait racheter son contrat ou le transférer à nouveau. Selon Brian Robb (MassLive), les Celtics ne l'acquerraient pas par échange mais pourraient lui proposer le minimum vétéran en cas de rachat. Basket USA ajoute que les Spurs seraient intéressés.",
+    "chiffres": [
+     "27,6 millions de dollars : son salaire cette saison (Bleacher Report)",
+     "4,3 points, 4,5 rebonds et 5,7 passes en 24 matchs (Basket USA)"
+    ],
+    "contexte": "Les Sixers, les Lakers, les Rockets et les Pistons ont déjà été cités comme points de chute possibles par d'autres insiders. Marc Stein (The Stein Line), cité par Hoops Rumors, indiquait que l'échange serait bouclé jeudi à deux équipes si aucun troisième club ne récupérait Green.",
+    "sources": [
+     {
+      "nom": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50927071/warriors-expect-anthony-davis-make-debut-saturday-vs-nets"
+     },
+     {
+      "nom": "Bleacher Report",
+      "url": "https://bleacherreport.com/articles/25550323-draymond-greens-top-buyout-landing-spots-reportedly-revealed-after-warriors-anthony-davis-trade"
+     },
+     {
+      "nom": "Basket USA",
+      "url": "https://www.basketusa.com/news/983442/les-spurs-a-laffut-pour-recuperer-draymond-green/"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://hoopsrumors.com/2026/12/more-anthony-davis-draymond-green-notes.html"
+     }
+    ]
+   },
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Washington Wizards",
+    "Boston Celtics",
+    "San Antonio Spurs"
+   ],
+   "joueurs": [
+    "Draymond Green"
+   ],
+   "source": "Basket USA",
+   "langue": "fr",
+   "url": "https://www.basketusa.com/news/983442/les-spurs-a-laffut-pour-recuperer-draymond-green/",
+   "date": "2026-12-31",
+   "rumeur": [
+    {
+     "degre": "pourrait",
+     "type": "rachat",
+     "insider": "Brian Robb",
+     "media": "MassLive",
+     "equipes": [
+      "Washington Wizards",
+      "Boston Celtics"
+     ],
+     "joueurs": [
+      "Draymond Green"
+     ],
+     "dossier": "celtics-draymond-green",
+     "resume": "Selon Brian Robb, les Celtics pourraient offrir le minimum vétéran à Draymond Green si Washington rachète son contrat."
+    },
+    {
+     "degre": "intéressé",
+     "type": "rachat",
+     "insider": "",
+     "attribution": "incertaine",
+     "media": "Basket USA",
+     "equipes": [
+      "Washington Wizards",
+      "San Antonio Spurs"
+     ],
+     "joueurs": [
+      "Draymond Green"
+     ],
+     "dossier": "spurs-draymond-green",
+     "resume": "Selon Basket USA, les Spurs seraient intéressés par Draymond Green en cas de rachat de son contrat."
+    }
+   ],
+   "ajouteLe": "2026-12-31T21:59"
+  },
+  {
+   "id": "2026-12-31-boulazac-se-separe-de-patrick-beverley",
+   "titre": "Betclic Élite : Boulazac se sépare déjà de Patrick Beverley",
+   "resume": "Arrivé l'été dernier, l'ancien meneur NBA n'aura disputé que quatre matchs de Betclic Élite avec Boulazac, qui a annoncé son départ jeudi.",
+   "fiche": {
+    "quoi": "Boulazac Basket Dordogne a annoncé jeudi la fin de sa collaboration avec Patrick Beverley, rapporte Basket USA. Recruté cet été, l'ancien joueur NBA n'a disputé que quatre matchs de Betclic Élite, souvent freiné par des pépins physiques.\nLe club a résumé sa décision d'une formule : « Personne n'est au-dessus de l'institution », selon son communiqué cité par Basket USA.",
+    "chiffres": [
+     "4 matchs de Betclic Élite joués",
+     "11,8 points, 4 rebonds et 6 passes de moyenne, à 38,7 % aux tirs (Basket USA)"
+    ],
+    "contexte": "Boulazac est avant-dernier du championnat, selon Basket USA.",
+    "sources": [
+     {
+      "nom": "Basket USA",
+      "url": "https://www.basketusa.com/news/983481/cest-deja-termine-pour-patrick-beverley-a-boulazac/"
+     }
+    ]
+   },
+   "categories": [
+    "coulisses"
+   ],
+   "equipes": [],
+   "joueurs": [],
+   "source": "Basket USA",
+   "langue": "fr",
+   "url": "https://www.basketusa.com/news/983481/cest-deja-termine-pour-patrick-beverley-a-boulazac/",
+   "date": "2026-12-31",
+   "ajouteLe": "2026-12-31T21:59"
+  },
   {
    "id": "2026-12-31-recap-celtics-decembre-invaincus-treize-victoires",
    "titre": "Boston termine 2026 sans perdre : comment la crise de novembre est devenue treize victoires de suite",
@@ -179,7 +481,6 @@
    "langue": "fr",
    "url": "https://www.basketusa.com/news/983273/invaincus-en-decembre-les-celtics-enchainent-une-13e-victoire-daffilee-a-chicago/",
    "date": "2026-12-31",
-   "une": true,
    "ajouteLe": "2026-12-31T08:05"
   },
   {
@@ -333,6 +634,91 @@
    "url": "https://www.thescore.com/nba/news/3697068/knicks-rally-past-jazz-for-115-111-victory-brown-ejected-in-third",
    "date": "2026-12-31",
    "ajouteLe": "2026-12-31T08:05"
+  },
+  {
+   "id": "2026-12-30-pistons-pelicans-115-97-neuvieme-defaite-quatuor-jordan",
+   "titre": "Pistons-Pelicans 115-97 : neuf défaites de suite et un cinq de départ qui coule",
+   "resume": "Battus à Detroit, les Pelicans ont concédé leur neuvième revers d'affilée et tombent à 8-27. Isaiah Joe a mené les Pistons, et le quatuor Jordan-Williamson-Fears-Green affiche le pire net rating de la ligue.",
+   "fiche": {
+    "quoi": "Les Detroit Pistons ont battu les New Orleans Pelicans 115-97 mercredi à la Little Caesars Arena, infligeant à leurs visiteurs une neuvième défaite consécutive, selon l'AP.\nIsaiah Joe a terminé meilleur marqueur de Detroit avec 20 points, devant Daniss Jenkins (15). Pour son quatrième match de la saison, Jalen Duren a compilé 12 points et 11 rebonds en 16 minutes, limité par la prudence et les fautes. Côté Pelicans, Jalen Green a inscrit 19 points, Zion Williamson 17 et Derik Queen 15 points et 10 rebonds. Detroit menait 88-71 après trois quart-temps.",
+    "chiffres": [
+     "20 balles perdues et 4 sur 15 à 3 points pour New Orleans (AP)",
+     "8-27 : le bilan des Pelicans ; 20-13 pour les Pistons (AP)",
+     "-65,5 de net rating pour le quatuor Jordan-Williamson-Fears-Green (Hoops Rumors)",
+     "1 251 : le nombre de quatuors à 40 minutes ou plus, celui-ci est dernier (Hoops Rumors)"
+    ],
+    "contexte": "Michael Porter Jr. était absent. Pour la troisième fois de suite, DeAndre Jordan a débuté aux côtés de Zion Williamson, Jeremiah Fears et Jalen Green, rapporte Hoops Rumors ; Bryce McGowens complétait le cinq mercredi. Selon Shamit Dua (In The NO), cité par Hoops Rumors, ce quatuor marque 66,7 points et en encaisse 132,1 sur 100 possessions en 41 minutes. Trendon Watford, resté dans l'effectif après la date du 30 décembre, aurait désormais la totalité de son salaire de 2 845 883 dollars garantie.",
+    "analyse": "Le chiffre du quatuor dit l'essentiel : un groupe qui encaisse près du double de ce qu'il marque n'a rien d'un cinq de départ viable. Faire débuter un vétéran pivot avec deux arrières jeunes et un Williamson qui a besoin d'espace près du cercle resserre la raquette sans protéger le cercle de l'autre côté.\nMercredi, ce sont surtout les 20 pertes de balle et l'adresse lointaine qui ont tué tout espoir de retour. Detroit, avec un Duren encore dosé, a pu s'appuyer sur Isaiah Joe et Daniss Jenkins.",
+    "suite": "Les Pelicans reçoivent les Los Angeles Lakers jeudi soir ; les Pistons accueillent Orlando vendredi.",
+    "sources": [
+     {
+      "nom": "ESPN (AP)",
+      "url": "https://www.espn.com/nba/recap/_/gameId/401910220"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/pelicans-notes-watford-starting-lineup-zion-benson.html"
+     }
+    ]
+   },
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "New Orleans Pelicans",
+    "Detroit Pistons"
+   ],
+   "joueurs": [
+    "Jalen Green",
+    "Zion Williamson",
+    "Isaiah Joe",
+    "Jalen Duren",
+    "DeAndre Jordan",
+    "Jeremiah Fears"
+   ],
+   "source": "ESPN (AP)",
+   "langue": "en",
+   "url": "https://www.espn.com/nba/recap/_/gameId/401910220",
+   "date": "2026-12-30",
+   "ajouteLe": "2026-12-31T21:59"
+  },
+  {
+   "id": "2026-12-30-raptors-wizards-113-100-barrett-35-points",
+   "titre": "Raptors-Wizards 113-100 : RJ Barrett à 35 points, Washington encore battu",
+   "resume": "RJ Barrett a inscrit 35 points à 12 sur 20 dans la victoire de Toronto contre les Wizards, deuxième succès de suite à domicile pour les Raptors. Alex Sarr (24 points) n'a pas suffi à Washington, désormais 12-22.",
+   "fiche": {
+    "quoi": "Les Toronto Raptors ont battu les Washington Wizards 113-100 mercredi à Toronto. RJ Barrett a porté l'attaque avec 35 points à 12 sur 20 aux tirs, 9 sur 13 aux lancers, 5 rebonds et 6 passes, selon Basket USA.\nJakob Poeltl (19 points), Jamal Shead (17 points et 10 passes) et Collin Murray-Boyles (16 points) ont complété le travail. Chez les Wizards, Alex Sarr a marqué 24 points, AJ Dybantsa 19, Trae Young 17 et Tre Johnson 12.",
+    "chiffres": [
+     "35 points à 12 sur 20 pour RJ Barrett, +18 en 35 minutes (Basket USA)",
+     "17 points et 10 passes pour Jamal Shead (Basket USA)",
+     "12-22 : le bilan des Wizards (Basket USA)"
+    ],
+    "contexte": "Toronto jouait sans Immanuel Quickley, blessé à la main droite, selon Basket USA. Washington ne compte plus Anthony Davis, dont l'échange vers Golden State a été convenu mardi. Les Raptors recevront les LA Clippers le 1er janvier.",
+    "sources": [
+     {
+      "nom": "Basket USA",
+      "url": "https://basketusa.com/news/983275/rj-barrett-et-les-raptors-enfoncent-les-wizards"
+     }
+    ]
+   },
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Toronto Raptors",
+    "Washington Wizards"
+   ],
+   "joueurs": [
+    "RJ Barrett",
+    "Alex Sarr",
+    "Jamal Shead",
+    "Jakob Poeltl"
+   ],
+   "source": "Basket USA",
+   "langue": "fr",
+   "url": "https://basketusa.com/news/983275/rj-barrett-et-les-raptors-enfoncent-les-wizards",
+   "date": "2026-12-30",
+   "ajouteLe": "2026-12-31T21:59"
   },
   {
    "id": "2026-12-31-kings-gabe-vincent-entorse-genou-deux-quatre-semaines",
