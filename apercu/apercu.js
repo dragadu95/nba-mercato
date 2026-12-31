@@ -12,11 +12,11 @@ function une(){const box=q("#uneH");if(!box)return;qa(".hs>[data-o]",box).forEac
   if(/masqué/i.test(c.textContent)){c.dataset.ap="m";return}const n=visage([o]);if(!n)return;const p=photo(n);c.dataset.ap="1";c.classList.add("ap-ph");
   c.style.setProperty("--ph",`url("${vign(p.url,960)}")`);if(p.credit)c.insertAdjacentHTML("beforeend",`<span class="ap-cr">${esc(p.credit)}</span>`)});
   /* la première carte est une carte avec photo */
-  const hs=q(".hs",box),a=hs&&q(".ap-ph",hs);if(a&&!hs.dataset.ap){hs.dataset.ap="1";hs.prepend(a)}}
-function francaisListe(){const box=q("#frH");if(!box||box.hidden||q(".ap-fr",box))return;const cartes=qa(".fr-c",box);if(!cartes.length)return;const L=[];
+  const hs=q(".hs",box),a=hs&&q(".ap-ph",hs);if(a&&!hs.dataset.ap){hs.dataset.ap="1";hs.prepend(a);hs.scrollLeft=0;requestAnimationFrame(()=>hs.scrollLeft=0)}}
+function francaisListe(){const box=q("#frH");if(!box||box.hidden)return;const cartes=qa(".fr-c",box);if(!cartes.length)return;const L=[];let vus=0;
   for(const c of cartes){const [d,dom]=c.dataset.fm.split("|"),x=((CAL&&CAL.jours&&CAL.jours[d])||[]).find(y=>y.dom==dom)||games.find(g=>g.dom==dom);if(!x)continue;
-    for(const n of francais(x,[])){const t=(EFF[nrm(n)]||x.dom),autre=t==x.dom?x.ext:x.dom;L.push(`<button type="button" data-fm="${esc(c.dataset.fm)}"><span class="ap-r">${photo(n)?avatar(n,t,54):ecu(t,40)}</span><span><b>${esc(n)}</b><small>${ecu(t,18)} ${esc(t)}</small><small>contre ${esc(shortT(autre))}</small></span><i>›</i></button>`)}}
-  if(L.length){q(".hs",box).hidden=true;q(".hs",box).insertAdjacentHTML("afterend",`<div class="ap-fr">${L.join("")}</div>`)}}
+    for(const n of francais(x,[])){const t=(EFF[nrm(n)]||x.dom),autre=t==x.dom?x.ext:x.dom;if(photo(n))vus++;L.push(`<button type="button" data-fm="${esc(c.dataset.fm)}"><span class="ap-r">${photo(n)?avatar(n,t,54):ecu(t,40)}</span><span><b>${esc(n)}</b><small>${ecu(t,18)} ${esc(t)}</small><small>contre ${esc(shortT(autre))}</small></span><i>›</i></button>`)}}
+  const deja=q(".ap-fr",box);if(deja&&deja.dataset.v==String(vus))return;if(L.length){deja&&deja.remove();q(".hs",box).hidden=true;q(".hs",box).insertAdjacentHTML("afterend",`<div class="ap-fr" data-v="${vus}">${L.join("")}</div>`)}}
 function fil(){qa("#home .mini[data-o]").forEach(c=>{if(q(".ap-v",c))return;const o=item(c.dataset.o);if(!o)return;const n=/masqué/i.test(q("h3",c).textContent)?"":visage([o]),t=(o.equipes||[])[0];
   c.insertAdjacentHTML("afterbegin",`<span class="ap-v">${n?avatar(n,t,64):t?ecu(t,44):"<b>NBA</b>"}</span>`)})}
 let stEnCours=false;
@@ -27,5 +27,5 @@ document.addEventListener("click",e=>{if(e.target.closest&&e.target.closest("[da
 let prevu=false;
 function passe(){prevu=false;for(const f of[stories,une,francaisListe,fil,showtime])try{f()}catch(e){console.error(f.name,e)}}
 const prevoir=()=>{if(!prevu){prevu=true;setTimeout(passe,60)}};
-new MutationObserver(prevoir).observe(q("#vHome"),{childList:true,subtree:true});[500,1500,4000,8000].forEach(t=>setTimeout(passe,t));
+new MutationObserver(prevoir).observe(q("#vHome"),{childList:true,subtree:true});[500,1500,4000,8000,14000].forEach(t=>setTimeout(passe,t));
 })();
