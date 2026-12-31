@@ -66,6 +66,7 @@ Textes : Code civil art. 9, RGPD.
 - L'écoute passe uniquement par le lecteur officiel Apple Podcasts, chargé au toucher, publicités comprises. Jamais de fichier audio téléchargé, découpé, transformé ni hébergé ici.
 - Les informations sur les épisodes viennent de l'API publique d'Apple. Le texte de présentation du producteur n'est ni gardé ni publié, et chaque carte porte le lien vers Apple Podcasts.
 - Un flux RSS public ou un lecteur intégrable ne vaut pas autorisation générale. En cas de doute, ou si le producteur le demande, l'épisode est retiré ou réduit à un simple lien.
+- Un épisode au langage cru n'est pas lu par le lecteur intégré d'Apple sans compte connecté : il est présenté comme une écoute hors du site, avec son lien.
 - Le site ne dit d'un épisode que ce que son titre et ses sujets reconnus établissent : ni résumé inventé, ni horodatage.
 
 ## 6. Transparence

@@ -41,7 +41,7 @@ function oaNote(e,c,deja){c=c||{};const J_=c.joueurs||[],T=c.equipes||[],p={},nJ
   return{total:Object.values(p).reduce((a,v)=>a+v,0),parts:p,pj,sj,pt,fj,ft}}
 const oaTri=(L,c)=>{const sort=L.map(e=>({e,n:oaNote(e,c)})).sort((a,b)=>b.n.total-a.n.total||b.e.publie.localeCompare(a.e.publie));const out=[];
   /* à pertinence proche, on alterne les producteurs */
-  while(sort.length){let k=0,m=-1e9;sort.slice(0,12).forEach((x,i)=>{const v=x.n.total-out.slice(-3).filter(y=>y.e.p==x.e.p).length*9;if(v>m){m=v;k=i}});out.push(sort.splice(k,1)[0])}return out};
+  while(sort.length){let k=0,m=-1e9;sort.slice(0,12).forEach((x,i)=>{const v=x.n.total-out.slice(-3).filter(y=>y.e.p==x.e.p).length*9-(oaHors(x.e)?8:0);if(v>m){m=v;k=i}});out.push(sort.splice(k,1)[0])}return out};
 /* associations d'une page : le joueur ou l'équipe doit être le sujet de l'épisode, qui doit être encore valable et pas déjà écouté */
 function oaLies(c,max,filtre){if(!OA)return[];return oaTri(OA.L.filter(e=>!oaEcoute(e.id)&&oaValide(e)&&(!filtre||filtre(e))),c).filter(x=>x.n.total>=OA_SEUIL&&(x.n.pj||x.n.pt)).slice(0,max)}
 /* ---- Safe Zone ---- */
@@ -65,18 +65,21 @@ function oaPourquoi(e,n,ctx){if(oaCache(e))return"";if(ctx=="debat")return"Pour 
   if(ctx=="article"&&e.themes.includes("mercato"))return"Pour comprendre ce mouvement";
   if(ctx=="actu"&&n&&(n.pj||n.pt))return"Au cœur de l'actualité : "+(n.pj||shortT(n.pt));return""}
 /* ---- Cartes ---- */
+/* Apple demande un compte connecté pour les épisodes au langage cru : le lecteur intégré ne les lit pas. Ils sont présentés pour ce qu'ils sont, une écoute hors du site. */
+const oaHors=e=>!!e.explicite;
+const oaRisque=e=>szProt(e.publie)&&!RV.has("oa"+e.id)&&(oaCache(e)||e.genre=="debrief");
 const oaImg=e=>{const p=OA.P[e.p],u=okUrl(p.image);return`<span class="oa-img" aria-hidden="true"><b>${esc(p.nom.replace(/^CQFR · /,"").split(" ").map(x=>x[0]).join("").slice(0,3))}</b>${u?`<img src="${esc(u)}" alt="" loading="lazy" width="96" height="96" onerror="this.remove()">`:""}</span>`};
 const oaLien=e=>`https://podcasts.apple.com/fr/podcast/id${OA.P[e.p].apple}?i=${e.id}`;
 function oaCarte(e,o){o=o||{};const p=OA.P[e.p],s=oaSauve(e.id),w=oaPourquoi(e,o.n,o.ctx),av=oaEcoute(e.id)?"✓ Écouté":oaCours(e.id)?"En cours":"";
   return`<article class="oa-c${o.une?" oa-une":""}${OAJ==e.id?" oa-joue":""}" data-oae="${esc(e.id)}">${oaImg(e)}<div class="oa-t"><small class="oa-p">${esc(p.nom)} · ${esc(oaJour(e))}</small><h4>${esc(oaTitre(e))}</h4>${w?`<small class="oa-w">${esc(w)}</small>`:""}<p>${esc(oaResume(e))}</p>
-    <small class="oa-m"><em>${esc(OA_G[e.genre])}</em> · ${oaDuree(e.duree)}${e.explicite?" · langage cru":""}${av?` · <b>${av}</b>`:""}</small>
-    <div class="oa-a"><button type="button" class="oa-go" data-oaj="${esc(e.id)}">${OAJ==e.id?"Dans le lecteur":"▶ Écouter"}</button><button type="button" class="oa-s" data-oas="${esc(e.id)}" aria-pressed="${s}" aria-label="${s?"Retirer de « À écouter plus tard »":"Garder pour plus tard"}">${ICO.garde}</button><a href="${oaLien(e)}" target="_blank" rel="noopener noreferrer">Apple Podcasts ↗</a></div>
-    ${OAC==e.id?`<div class="oa-av" role="alert"><p><b>Attention, résultats possibles.</b> Cet épisode et le titre affiché par le lecteur peuvent révéler des scores. Ta Safe Zone reste active partout ailleurs.</p><button type="button" class="mchip on" data-oaok="${esc(e.id)}">Écouter quand même</button><button type="button" class="mchip" data-oano>Annuler</button></div>`:""}</div></article>`}
+    <small class="oa-m"><em>${esc(OA_G[e.genre])}</em> · ${oaDuree(e.duree)}${oaHors(e)?" · langage cru · hors du site":""}${av?` · <b>${av}</b>`:""}</small>
+    <div class="oa-a">${oaHors(e)?`<a class="oa-go" data-oal="${esc(e.id)}" href="${oaLien(e)}" target="_blank" rel="noopener noreferrer">Ouvrir dans Apple Podcasts ↗</a>`:`<button type="button" class="oa-go" data-oaj="${esc(e.id)}">${OAJ==e.id?"Dans le lecteur":"▶ Écouter"}</button>`}<button type="button" class="oa-s" data-oas="${esc(e.id)}" aria-pressed="${s}" aria-label="${s?"Retirer de « À écouter plus tard »":"Garder pour plus tard"}">${ICO.garde}</button>${oaHors(e)?"":`<a data-oal="${esc(e.id)}" href="${oaLien(e)}" target="_blank" rel="noopener noreferrer">Apple Podcasts ↗</a>`}</div>
+    ${OAC==e.id?`<div class="oa-av" role="alert"><p><b>Attention, résultats possibles.</b> Cet épisode et son titre peuvent révéler des scores. Ta Safe Zone reste active partout ailleurs.</p>${oaHors(e)?`<a class="mchip on" href="${oaLien(e)}" target="_blank" rel="noopener noreferrer">Ouvrir quand même ↗</a>`:`<button type="button" class="mchip on" data-oaok="${esc(e.id)}">Écouter quand même</button>`}<button type="button" class="mchip" data-oano>Annuler</button></div>`:""}</div></article>`}
 /* ---- Lecteur : un seul à la fois, en bas de l'écran, toujours visible tant qu'il est ouvert. Il reste en place d'une rubrique à l'autre. ---- */
 function oaDock(){let d=$("oaDock");if(!d){d=document.createElement("section");d.id="oaDock";d.className="oa-dock";d.hidden=true;d.setAttribute("aria-label","Lecteur NBA On Air");document.body.appendChild(d)}return d}
 function oaBarre(){const d=oaDock(),b=d.querySelector(".oa-b");if(!b||!OAJ)return;const f=oaEcoute(OAJ),c=oaCours(OAJ);
   b.innerHTML=`<span>NBA On Air</span><button type="button" data-oac="${esc(OAJ)}" aria-pressed="${c}">En cours</button><button type="button" data-oaf="${esc(OAJ)}" aria-pressed="${f}">✓ Écouté</button><button type="button" data-oax aria-label="Fermer le lecteur">✕</button>`}
-function oaJouer(id){const e=OA&&OA.L.find(x=>x.id==id);if(!e)return;OAC="";OAJ=id;const d=oaDock();
+function oaJouer(id){const e=OA&&OA.L.find(x=>x.id==id);if(!e||oaHors(e))return;OAC="";OAJ=id;const d=oaDock();
   d.innerHTML=`<div class="oa-b"></div><iframe title="Lecteur Apple Podcasts" height="175" allow="autoplay *; encrypted-media *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" src="https://embed.podcasts.apple.com/fr/podcast/id${esc(OA.P[e.p].apple)}?i=${esc(id)}&amp;theme=dark"></iframe><p>Lecteur fourni par Apple, qui mesure son utilisation. <a href="https://www.apple.com/fr/legal/privacy/data/fr/apple-podcasts-web" target="_blank" rel="noopener noreferrer">Confidentialité</a> · Rien ne s'affiche ? <a href="${oaLien(e)}" target="_blank" rel="noopener noreferrer">Ouvrir dans Apple Podcasts ↗</a></p>`;
   d.hidden=false;document.body.classList.add("oa-on");oaBarre();oaHaut();if(window.cuPing)cuPing("onair-lecteur");oaTout()}
 const oaHaut=()=>{const d=$("oaDock");document.documentElement.style.setProperty("--oah",d&&!d.hidden?d.offsetHeight+"px":"0px")};
@@ -101,13 +104,13 @@ const OA_VUES={
   cu(el){const m=+el.dataset.m,run=oaRun(),fin=el.dataset.fin=="1",ctx=el.dataset.ctx;if(!run||!oaMax(m)||m<15&&!fin)return"";const ici=fin?"fin":String((run.ids||[])[run.idx]);
     const pris=run.oa[ici];let x=pris&&OA.L.find(e=>e.id==pris);x=x&&{e:x,n:null};
     if(!x){if(Object.keys(run.oa).length>=oaMax(m))return"";const deja=new Set(Object.values(run.oa)),J_=oaListe(el.dataset.n),T=oaListe(el.dataset.e);if(!J_.length&&!T.length)return"";
-      x=oaLies({joueurs:J_,equipes:T,themes:ctx=="debat"?["debat","analyse"]:ctx=="decouverte"?["scouting","histoire","interview"]:[]},6,e=>!deja.has(e.id)).filter(y=>!fin||m>=15||y.n.total>=80)[0];if(!x)return"";run.oa[ici]=x.e.id;cuSauve()}
+      x=oaLies({joueurs:J_,equipes:T,themes:ctx=="debat"?["debat","analyse"]:ctx=="decouverte"?["scouting","histoire","interview"]:[]},6,e=>!deja.has(e.id)&&!oaHors(e)).filter(y=>!fin||m>=15||y.n.total>=80)[0];if(!x)return"";run.oa[ici]=x.e.id;cuSauve()}
     return`<h3 class="st-h">${ctx=="debat"?"Pour prolonger le débat":fin?"À écouter après ton programme":"Pour aller plus loin"}</h3><p class="cu-s">NBA On Air · en option, hors durée du programme.</p>`+oaCarte(x.e,{n:x.n,ctx:ctx=="debat"?"":ctx})},
   mon(){const ref=PG.ref(),L=OA.L.filter(e=>!oaEcoute(e.id)&&oaValide(e)&&(MON.players.some(n=>oaEst(e.joueurs,n))||MON.teams.some(t=>e.equipes.includes(t)))),neuf=e=>ref&&Date.parse(e.publie)>ref;
     if(!L.length)return"";const X=oaTri(L,{joueurs:MON.players,equipes:MON.teams}).sort((a,b)=>neuf(b.e)-neuf(a.e)).slice(0,3),k=L.filter(neuf).length;return`<h3 class="msec">À écouter<small>${k?compte(k,"nouvel épisode").replace("nouvel épisodes","nouveaux épisodes"):""}</small></h3>`+X.map(x=>oaCarte(x.e,{n:x.n,ctx:"mon"})).join("")},
   accueil(){const x=oaDuJour();return x&&x.n.total>=80?`<h3 class="st-h">À écouter aujourd'hui</h3>`+oaCarte(x.e,{n:x.n,ctx:"actu"}):""}};
 /* la recommandation principale : l'actualité majeure des trois derniers jours, puis les favoris ; un débrief protégé n'y passe pas en Safe Zone */
-function oaDuJour(){const c=oaSujets(),L=OA.L.filter(e=>!oaEcoute(e.id)&&oaValide(e)&&oaAge(e)<=24*7&&!oaCache(e));return oaTri(L,c)[0]||null}
+function oaDuJour(){const c=oaSujets(),L=OA.L.filter(e=>!oaEcoute(e.id)&&oaValide(e)&&oaAge(e)<=24*7&&!oaCache(e)&&!oaHors(e));return oaTri(L,c)[0]||null}
 function oaTexte(L){return L.map(e=>oaCarte(e.e||e,{n:e.n})).join("")}
 function oaPage(){const F=OAF,E=oaEtat(),vus=new Set(),out=[],libre=e=>!vus.has(e.id)&&!E.sauve[e.id],prend=(cle,titre,L,n,ctx)=>{const X=L.filter(x=>libre(x.e)).slice(0,n);if(!X.length)return;X.forEach(x=>vus.add(x.e.id));out.push(`<h3 class="tsec">${titre}</h3>`+X.map(x=>oaCarte(x.e,{n:x.n,ctx,une:cle=="une"})).join(""))};
   const actif=F.duree||F.pod||F.theme||F.eq||F.j||F.q!="tout";
@@ -144,8 +147,8 @@ new MutationObserver(M=>M.forEach(m=>m.addedNodes.forEach(n=>{if(n.nodeType!=1)r
 function oaCu(i,m){if(m<15)return"";const o=i.o;if(i.mod=="debat")return oaZone("cu",{m,ctx:"debat",n:(i.d&&i.d.js)||[],e:(i.d&&i.d.eq)||[]});
   if(m>=25&&(i.type=="grand"||i.mod=="spotlight"||i.type=="scout"||i.mod=="time"))return oaZone("cu",{m,ctx:"decouverte",n:o?stNommes(o):i.mod?[i.d&&i.d.n].filter(Boolean):(i.L||[]).map(x=>x.n)});return""}
 const oaCuFin=(m,prog)=>oaZone("cu",{m,fin:1,n:[...new Set(prog.filter(i=>i.o||i.type=="journal").flatMap(i=>i.o?stNommes(i.o):i.L.flatMap(y=>stNommes(y.o))))].slice(0,8),e:[...new Set(prog.flatMap(i=>i.mod=="ripple"?i.d.map(x=>x.t):[]))]});
-document.addEventListener("click",ev=>{const t=ev.target.closest&&ev.target.closest("[data-oaj],[data-oas],[data-oaok],[data-oano],[data-oac],[data-oaf],[data-oax],[data-oaq],[data-oaplus],[data-oaraz],[data-oan],[data-oare]");if(!t)return;const d=t.dataset;
-  if(d.oaj){const e=OA&&OA.L.find(x=>x.id==d.oaj);if(!e||OAJ==d.oaj)return;if(szProt(e.publie)&&!RV.has("oa"+e.id)&&(oaCache(e)||e.genre=="debrief")){OAC=d.oaj;oaTout();return}return oaJouer(d.oaj)}
+document.addEventListener("click",ev=>{const t=ev.target.closest&&ev.target.closest("[data-oaj],[data-oal],[data-oas],[data-oaok],[data-oano],[data-oac],[data-oaf],[data-oax],[data-oaq],[data-oaplus],[data-oaraz],[data-oan],[data-oare]");if(!t)return;const d=t.dataset;
+  if(d.oaj||d.oal){const id=d.oaj||d.oal,e=OA&&OA.L.find(x=>x.id==id);if(!e||OAJ==d.oaj)return;if(oaRisque(e)){ev.preventDefault();OAC=id;const c=t.closest("[data-oa]");oaTout();setTimeout(()=>{const v=(c||document).querySelector(".oa-av");v&&v.scrollIntoView({block:"center"})},60);return}return d.oaj?oaJouer(d.oaj):undefined}
   if(d.oaok){RV.add("oa"+d.oaok);return oaJouer(d.oaok)} /* cet épisode seulement : la Safe Zone n'est pas touchée */
   if("oano" in d){OAC="";return oaTout()}
   if(d.oas){const s=oaEtat(),e=OA&&OA.L.find(x=>x.id==d.oas);if(s.sauve[d.oas])delete s.sauve[d.oas];else if(e)s.sauve[d.oas]={d:ilya(0),a:OA.P[e.p].apple,t:OA.P[e.p].nom+" du "+jourC({date:parisOf(e.publie).slice(0,10)})};oaEcrire(s);const on=!!s.sauve[d.oas];document.querySelectorAll(`[data-oas="${CSS.escape(d.oas)}"]`).forEach(b=>b.setAttribute("aria-pressed",on));if(!e)oaTout();return}

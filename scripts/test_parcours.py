@@ -3475,7 +3475,7 @@ def podcasts_fictifs():
     return {"maj": J(0) + "T08:00+00:00", "podcasts": [{"cle": c, "nom": n, "producteur": n, "apple": a, "image": ""} for c, n, a in (("a", "Podcast Alpha", 111), ("b", "Podcast Beta", 222))],
             "episodes": [ep(1, "Que vaut Joueur Phare ?", "analyse", joueurs=["Joueur Phare"], duree=500), ep(2, "Le tour de la ligue", "debrief", second=["Joueur Phare"], resultat=True),
                          ep(3, "Les Bulls battent les Heat 120-99", "debrief", p="b", equipes=["Chicago Bulls", "Miami Heat"], resultat=True), ep(4, "Vieux débrief sur Joueur Phare", "debrief", h=200, joueurs=["Joueur Phare"]),
-                         ep(5, "Origines : Joueur Phare", "histoire", h=5000, p="b", joueurs=["Joueur Phare"], duree=4000), ep(6, "Une simple mention", "debat", mentions=["Joueur Phare"]),
+                         ep(5, "Origines : Joueur Phare", "histoire", h=5000, p="b", joueurs=["Joueur Phare"], duree=4000), ep(8, "Langage cru", "analyse", h=20, explicite=True, equipes=["Miami Heat"]), ep(6, "Une simple mention", "debat", mentions=["Joueur Phare"]),
                          ep(7, "Faut-il échanger Joueur Phare ?", "mercato", h=60, p="b", joueurs=["Joueur Phare"], duree=2400)]}
 
 
@@ -3515,6 +3515,9 @@ async def onair(nav):
         await s.pg.wait_for_timeout(200)
         vu(await s.pg.evaluate(ids) == ["1005"], "filtre de thème")
         await s.pg.click("[data-oaraz]")
+        # langage cru : Apple ne le lit pas dans son lecteur intégré, donc jamais présenté comme lisible ici
+        c8 = s.pg.locator('#oaPage [data-oae="1008"]').first
+        vu(await c8.locator("[data-oaj]").count() == 0 and "hors du site" in await c8.inner_text(), "écoute externe présentée comme intégrée")
         # sauvegarde : gardée après rechargement
         await s.pg.locator('#oaPage [data-oas="1001"]').click()
         await s.va("#/on-air", 2500)
