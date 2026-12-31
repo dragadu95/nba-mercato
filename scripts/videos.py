@@ -24,6 +24,7 @@ import xml.etree.ElementTree as ET
 
 OUT = "videos/recentes.json"
 ARCHIVE = "videos/archive.json"  # vidéos gardées 8 jours : My Catch Up remonte jusqu'à une semaine
+INDICATEURS = "videos/indicateurs.json"  # suivi du catalogue : collecte, exclusions, couverture
 CALENDRIER = "stats/calendrier.json"
 JOURS_ARCHIVE = 8
 JOURS_SHOWTIME = 30  # NBA Showtime : les vidéos qui ne sont pas un résumé de match restent disponibles plus longtemps
@@ -142,12 +143,49 @@ def resume_de_match(titre):
     return e if len(e) == 2 and e == set(equipes(titre)) else None
 
 
+MOIS_COURTS = {m[:3]: i for m, i in MOIS_EN.items()}
+
+
 def date_anglaise(titre):
-    m = re.search(r"\b(" + "|".join(MOIS_EN) + r")\s+(\d{1,2}),?\s+(\d{4})\b", titre, re.I)
+    """Date écrite dans le titre : « December 29, 2026 », « Dec. 29, 2026 », « 12.29.26 », « 12/29/2026 ». Une date impossible est ignorée."""
+    m = re.search(r"\b(" + "|".join(MOIS_EN) + "|" + "|".join(MOIS_COURTS) + r"|sept)\.?\s+(\d{1,2}),?\s+(\d{4})\b", titre, re.I)
     try:
-        return dt.date(int(m.group(3)), MOIS_EN[m.group(1).lower()], int(m.group(2))) if m else None
+        if m:
+            mois = m.group(1).lower()
+            return dt.date(int(m.group(3)), MOIS_EN.get(mois) or MOIS_COURTS[mois[:3]], int(m.group(2)))
+        m = re.search(r"(?<![\d./-])(\d{1,2})([./-])(\d{1,2})\2(20\d\d|\d\d)(?![\d./-])", titre)
+        if m:
+            an = int(m.group(4))
+            return dt.date(an + 2000 if an < 100 else an, int(m.group(1)), int(m.group(3)))
     except ValueError:
         return None
+    return None
+
+
+ABREV = dict(zip("ATL BOS BKN CHA CHI CLE DAL DEN DET GSW HOU IND LAC LAL MEM MIA MIL MIN NOP NYK OKC ORL PHI PHX POR SAC SAS TOR UTA WAS".split(), EQUIPES))
+
+
+def rencontre_de(v, jours):
+    """Le match dont parle un extrait ou une interview : les deux équipes sont établies et le calendrier n'en donne qu'un.
+    « rencontre » n'est pas « match » : ce dernier est réservé au résumé complet."""
+    if v.get("match") or v.get("ancien") or v.get("compil") or v.get("cat") not in ("perf", "actions", "interview", "dunks", "tirs", "passes", "defense", "dribbles"):
+        return None
+    titre = v.get("titre") or ""
+    e = set(equipes(titre))
+    m = re.search(r"\b([A-Z]{3}) (?:vs\.?|@|at) ([A-Z]{3})\b", titre)
+    if m and m.group(1) in ABREV and m.group(2) in ABREV:
+        e |= {ABREV[m.group(1)], ABREV[m.group(2)]}
+    e |= {x for x in (v.get("equipe"), v.get("adversaire")) if x}
+    if len(e) != 2:
+        return None
+    pub, dit = dt.date.fromisoformat(v["publie"][:10]), v.get("evenement")
+    C = []
+    for k in range(3):
+        d = (pub - dt.timedelta(days=k)).isoformat()
+        C += [(d, x) for x in jours.get(d, []) if {x.get("ext"), x.get("dom")} == e]
+    if dit:
+        C = [c for c in C if c[0] == dit]
+    return f"{C[0][0]}|{C[0][1]['dom']}" if len(C) == 1 else None
 
 
 def match_de(v, jours):
@@ -172,17 +210,37 @@ def match_de(v, jours):
 HORS_SUJET = re.compile(r"\bwnba\b|g[- ]league|summer league|\b2k\d*\b|fantasy|\bbet(s|ting)?\b|\bodds\b|parlay|\bparis sportifs\b|for kids|arrest|police|lawsuit|\bcharged\b|tribunal|justice|trailer|preview|avant[- ]match", re.I)
 HOMMAGE = re.compile(r"tribute|hommage|birthday|anniversa", re.I)  # franchises : ni hommage ni anniversaire
 ANCIEN = re.compile(r"classic|throwback|on this day|all[- ]time|\bcareer (?:best|highlights|plays)|\bbest of (?:his )?career|anniversary|flashback|rétro|\barchives?\b|en carrière", re.I)
-CATEGORIES = [("top10", r"\btop[ -]?\d+\b"), ("dunks", r"\bdunks?\b"),
-              ("interview", r"interview|media availability|postgame (?:media|sound)|practice (?:media|sound)|post[- ]?game|press conference|presser|mic'?d up|walk[- ]?off|conférence de presse|\bentretien\b"),
+# compilation d'une saison ou d'une année : publiée aujourd'hui, elle n'est pas un événement de la nuit
+COMPIL = re.compile(r"\b(?:of|de|in) 20\d\d\b|\b20\d\d highlights\b|of the year|de l'année|most .{0,30}\bof the\b|\bevery\b.{0,40}\bplays?\b|best .{0,30}so far|this season so far|minutes of\b.{0,60}highlights|dernières minutes les plus", re.I)
+CATEGORIES = [("top10", r"\btop[ -]?\d+\b"),
+              ("interview", r"interview|media availability|media avail\b|(?:postgame|post game|practice|shootaround) (?:media|sound|press)|post[- ]?game (?:interview|media|sound|press|on[- ]court)|press conference|presser|mic'?d up|walk[- ]?off|conférence de presse|\bentretien\b|\bpostgame\b|post game(?! highlights)|\bspeaks (?:on|about)\b|\bpractice sound\b"),
               ("docu", r"documentary|documentaire|mini[- ]movie|all[- ]access|untold|\bstory of\b|behind the scenes|coulisses"),
-              ("debat", r"débat|\bdebate\b|analy[sz]|décryptage|breakdown|podcast|clutch hour|\btactique"),
-              ("emission", r"prime time[- ]?out|frenchies night|\bémission\b|\bshow\b"),
-              ("perf", r"\b\d+[ -]?(?:pts?|points?|reb(?:ounds?)?|ast|assists?|threes|blocks?|steals?)\b|triple[- ]double|career[- ]high|full highlights|\bdrops\b|\berupts\b|performance"),
-              ("actions", r"highlights|best plays|plays of|meilleures? actions?|\bbest\b|\bassists?\b|\bblocks?\b|\bdimes\b|crossover|handles")]
-PROFILS = {"dunker": r"\bdunks?\b|poster", "shooter": r"3[- ]?point|\bthrees?\b|from deep|3pt|à trois points|buzzer[- ]beaters?",
-           "passeur": r"\bassists?\b|\bdimes?\b|passes? décisives?", "defenseur": r"\bblocks?\b|\bsteals?\b|defen[sc]|\bcontres\b|interceptions?",
-           "dribbleur": r"handles|crossover|ankle|dribble", "rookie": r"rookie", "explosion": r"career[- ]high|record en carrière"}
-SURNOMS = {"wemby": "Victor Wembanyama", "wembanyama": "Victor Wembanyama", "giannis": "Giannis Antetokounmpo", "lebron": "LeBron James", "sga": "Shai Gilgeous-Alexander"}
+              ("debat", r"débat|\bdebate\b|analy[sz]|décryptage|breakdown|podcast|clutch hour|\btactique|nos consultants"),
+              ("emission", r"prime time[- ]?out|frenchies night|\bémission\b|\bnba show\b"),
+              ("dunks", r"\bdunks?\b|poster(?:ise|ize)?[sd]?\b"),
+              ("perf", r"\b\d+[ -]?(?:pts?|points?|reb(?:ounds?)?|rebonds?|ast|assists?|threes|blocks?|steals?)\b|triple[- ]double|(?:career|season)[- ]high|full highlights|player highlights|\bdrops\b|\berupts\b|performance|dominat|light(?:s)? up|steal the show|game[- ]?winner"),
+              ("dribbles", r"\bhandles\b|crossover|ankle[- ]?break|\bdribbles?\b"),
+              ("passes", r"\bassists?\b|\bdimes?\b|passes? décisives?"),
+              ("defense", r"\bblocks?\b|\bsteals?\b|defensive|\bcontres\b|interceptions?"),
+              ("tirs", r"\bshots?\b|buzzer[- ]beaters?|3[- ]point|\bthrees\b|clutch shot|\btirs\b|\bpaniers?\b"),
+              ("actions", r"highlights|best plays|plays of|meilleures? actions?|\bbest\b|insane plays|shows out")]
+# Prime Video Sport France titre en français : un joueur nommé avec l'un de ces mots, c'est son match
+PERF_FR = re.compile(r"\bface (?:à|au|aux)\b|régal|\bbrille|\bpatron\b|\brecord\b|monstrueu|\bperf\b|\bclaque\b|offert un beau cadeau|historique|\bdéroule|\bexplose|en feu", re.I)
+PROFILS = {"dunker": r"\bdunks?\b|poster", "shooter": r"3[- ]?point|\bthrees?\b|from deep|3pt|à trois points|buzzer[- ]beaters?|game[- ]?winner",
+           "passeur": r"\bassists?\b|\bdimes?\b|passes? décisives?|\b1\d ?ast\b", "defenseur": r"\bblocks?\b|\bsteals?\b|defen[sc]|\bcontres\b|interceptions?",
+           "dribbleur": r"handles|crossover|ankle|dribble", "rebondeur": r"\b[12]\d ?(?:reb(?:ounds?)?|rebonds?)\b|\brebounding\b",
+           "polyvalent": r"triple[- ]double|does it all|versatility", "rookie": r"rookie", "explosion": r"(?:career|season)[- ]high|record en carrière|breakout"}
+# surnoms sans ambiguïté
+SURNOMS = {"wemby": "Victor Wembanyama", "giannis": "Giannis Antetokounmpo", "lebron": "LeBron James", "sga": "Shai Gilgeous-Alexander",
+           "greek freak": "Giannis Antetokounmpo", "steph curry": "Stephen Curry", "chef curry": "Stephen Curry", "ant edwards": "Anthony Edwards",
+           "kd": "Kevin Durant", "shai": "Shai Gilgeous-Alexander"}
+# noms de famille admis seuls, à condition qu'un seul joueur du catalogue les porte
+FAMILLES = ("wembanyama", "gobert", "doncic", "jokic", "lillard", "booker", "embiid", "sengun", "flagg", "risacher", "batum", "brunson", "tatum",
+            "gilgeous alexander", "dybantsa", "yabusele", "raynaud", "salaun", "diabate", "dieng", "dadiet", "essengue", "penda", "beringer")
+# autres écritures d'un même joueur (les mêmes que js/noms.js)
+VARIANTES = {"alex sarr": "alexandre sarr", "yang hansen": "hansen yang", "cam johnson": "cameron johnson", "lu dort": "luguentz dort",
+             "nic claxton": "nicolas claxton", "ace bailey": "airious bailey", "ron holland": "ronald holland", "bub carrington": "carlton carrington",
+             "bones hyland": "nahshon hyland", "herb jones": "herbert jones", "mo wagner": "moritz wagner"}
 
 
 def plat(t):
@@ -204,31 +262,89 @@ def catalogue_joueurs():
 
 
 def joueurs_de(titre, noms):
-    """Joueurs nommés en toutes lettres (ou par un surnom sans ambiguïté). Au-delà de trois, c'est une compilation."""
-    t = plat(titre)
-    L = [n for k, n in noms.items() if k in t]
-    L += [n for s, n in SURNOMS.items() if f" {s} " in t and n in noms.values()]
-    L = list(dict.fromkeys(L))
+    """Joueurs nommés : nom complet, autre écriture, surnom, nom de famille sans homonyme ou « A. Edwards ».
+    Une citation entre guillemets ne compte pas quand le titre nomme quelqu'un d'autre. Au-delà de trois, compilation."""
+    hors = re.sub(r"“[^”]*”|\"[^\"]*\"|«[^»]*»", " ", titre)
+    for texte in (hors, titre):
+        t = plat(texte)
+        L = [n for k, n in noms.items() if k in t]
+        L += [noms[f" {c} "] for a, c in VARIANTES.items() if f" {a} " in t and f" {c} " in noms]
+        L += [n for s, n in SURNOMS.items() if f" {s} " in t and n in noms.values()]
+        familles = {}
+        for k, n in noms.items():
+            mots = k.split()
+            familles.setdefault(" ".join(mots[1:]), set()).add(n)
+        for f in FAMILLES:
+            if f" {f} " in t and len(familles.get(f, ())) == 1:
+                L += familles[f]
+        for initiale, nom in re.findall(r"\b([A-Z])\.\s?([A-ZÀ-Ž][\w’'-]+)", texte):
+            f = plat(nom).strip()
+            C = [n for n in familles.get(f, ()) if plat(n).strip().startswith(initiale.lower())]
+            if len(C) == 1:
+                L += C
+        L = list(dict.fromkeys(L))
+        if L:
+            break
     return L if len(L) <= 3 else []
+
+
+def fiches_joueurs():
+    """{nom affiché: (identifiant, équipe actuelle)} d'après le catalogue Découvrir."""
+    return {j["nom"]: (j.get("id"), j.get("equipe")) for j in lire_json(CATALOGUE_JOUEURS, {}).get("joueurs", [])}
+
+
+def nom_equipe(n):
+    return next((e for e in EQUIPES if n and e.lower() == str(n).lower()), None)
+
+
+def associer(v, fiches):
+    """Champs distincts : franchise qui publie, équipe du joueur, adversaire. Ce qui n'est pas établi n'est pas écrit."""
+    for k in ("ids", "franchise", "equipe", "adversaire"):
+        v.pop(k, None)
+    franchise = nom_equipe(v.get("chaine")) if PAR_NOM.get(v.get("chaine"), {}).get("equipe") else None
+    J = v.get("joueurs") or []
+    ids = [fiches[n][0] for n in J if n in fiches and fiches[n][0]]
+    if ids:
+        v["ids"] = ids
+    if franchise:
+        v["franchise"] = franchise
+    eq = {nom_equipe(fiches.get(n, (None, None))[1]) for n in J} - {None}
+    if len(J) == 1 and len(eq) == 1 and not v.get("ancien"):
+        e = eq.pop()
+        if franchise in (None, e):  # une franchise qui parle d'un joueur d'ailleurs : on ne tranche pas
+            v["equipe"] = e
+    sujet = v.get("equipe") or franchise
+    autres = [e for e in equipes(v.get("titre") or "") if e != sujet]
+    if sujet and len(autres) == 1:
+        v["adversaire"] = autres[0]
 
 
 def classer(v, noms):
     """Champs NBA Showtime d'une vidéo, ou {} si le titre ne dit pas clairement que c'est un contenu NBA d'un type connu."""
     titre, chaine = v.get("titre") or "", v.get("chaine") or ""
     j = joueurs_de(titre, noms)
-    basket = chaine.startswith("NBA") or "🏀" in titre or re.search(r"\bNBA\b", titre, re.I) or equipes(titre) or j
+    basket = chaine.startswith("NBA") or "🏀" in titre or re.search(r"\bNBA\b", titre, re.I) or equipes(titre) or j or re.search(r"\bdunks?\b", titre, re.I)
     if not basket or HORS_SUJET.search(titre):
         return {}
     cat = next((c for c, motif in CATEGORIES if re.search(motif, titre, re.I)), None)
+    if resume_de_match(titre) and not PAR_NOM.get(chaine, {}).get("equipe"):  # une franchise ne fait jamais de résumé
+        cat = "resume"
+    if not cat and chaine == "Prime Video Sport France" and j and PERF_FR.search(titre):
+        cat = "perf"
+    if not cat and chaine == "Prime Video Sport France" and COMPIL.search(titre):
+        cat = "actions"
     if not cat:
         return {}
-    out = {"cat": cat, "joueurs": j, "langue": "fr" if chaine == "Prime Video Sport France" else "en",
+    out = {"cat": cat, "joueurs": j, "langue": "fr" if chaine == "Prime Video Sport France" or "beIN" in chaine else "en",
            "profils": [p for p, motif in PROFILS.items() if re.search(motif, titre, re.I)]}
     d = date_anglaise(titre) or date_francaise(titre)
     if d:
         out["evenement"] = d.isoformat()
     if ANCIEN.search(titre) or re.search(r"\b(19|20[01])\d\b|\b202[0-5]\b", titre):
         out["ancien"] = True
+    if COMPIL.search(titre):
+        out["compil"] = True
+        out.pop("evenement", None)
     return out
 
 
@@ -300,11 +416,37 @@ def heures(iso, maintenant):
         return 1e9
 
 
-def trier(candidates, anciennes, jours, cle="", oembed=None, api=None, maintenant=None, noms=None):
+def titre_nu(t):
+    return plat(re.sub(r"#\w+|player highlights \|", " ", t or "", flags=re.I)).strip()
+
+
+def doublon(a, b):
+    """Même chaîne, à moins de 36 h : même titre (versions courte et longue), ou mêmes joueurs, même type, même durée."""
+    if a["chaine"] != b["chaine"] or abs(heures(a["publie"], dt.datetime.fromisoformat(b["publie"].replace("Z", "+00:00")))) > 36:
+        return False
+    if len(titre_nu(a["titre"]).split()) >= 4 and titre_nu(a["titre"]) == titre_nu(b["titre"]):
+        return True
+    return bool(a.get("joueurs")) and a.get("joueurs") == b.get("joueurs") and a.get("cat") == b.get("cat") \
+        and bool(a.get("duree")) and abs(a["duree"] - b.get("duree", 0)) <= 2
+
+
+def sans_doublons(L):
+    """La version la plus longue est gardée."""
+    garde, refus = [], []
+    for v in sorted(L, key=lambda v: (v.get("duree", 0), v["publie"]), reverse=True):
+        if any(doublon(v, g) for g in garde):
+            refus.append((v, "doublon"))
+        else:
+            garde.append(v)
+    return garde, refus
+
+
+def trier(candidates, anciennes, jours, cle="", oembed=None, api=None, maintenant=None, noms=None, fiches=None):
     """Le cœur : ce qui est affichable, et pourquoi le reste ne l'est pas. Aucune vidéo n'entre sans contrôle réussi."""
     oembed, now = oembed or lisible, maintenant or dt.datetime.now(dt.timezone.utc)
     limite, refus = (now - dt.timedelta(days=JOURS_ARCHIVE)).strftime("%Y-%m-%d"), []
     longue, noms = (now - dt.timedelta(days=JOURS_SHOWTIME)).strftime("%Y-%m-%d"), catalogue_joueurs() if noms is None else noms
+    fiches = fiches_joueurs() if fiches is None else fiches
     P = {v["youtubeId"]: dict(v) for v in anciennes if isinstance(v, dict) and v.get("youtubeId")}
     for v in candidates:
         garde = {k: P.get(v["youtubeId"], {})[k] for k in ("lecture", "verifie", "duree", "controle", "match") if k in P.get(v["youtubeId"], {})}
@@ -319,17 +461,21 @@ def trier(candidates, anciennes, jours, cle="", oembed=None, api=None, maintenan
             v["match"] = m
         elif jours:
             v.pop("match", None)
-        for k in ("cat", "joueurs", "langue", "profils", "evenement", "ancien"):
+        for k in ("cat", "joueurs", "langue", "profils", "evenement", "ancien", "compil", "rencontre"):
             v.pop(k, None)
         if not v.get("match"):
             v.update(classer(v, noms))
+        associer(v, fiches)
+        r = None if v.get("match") else rencontre_de(v, jours)
+        if r:
+            v["rencontre"], v["evenement"] = r, r.split("|")[0]
         if c.get("equipe") and not (v.get("cat") and v.get("joueurs") and not HOMMAGE.search(v["titre"])):
             refus.append((v, "franchise : aucun joueur nommé, type non reconnu ou hommage"))
             continue
         if c.get("api") and not c.get("equipe") and not v.get("match") and not (c["nom"] == "NBA" and v.get("cat")):
             refus.append((v, "ni résumé d'un match identifié, ni contenu NBA Showtime reconnu"))
             continue
-        if (v.get("publie") or "")[:10] < limite and not v.get("cat"):
+        if (v.get("publie") or "")[:10] < limite and v.get("cat") in (None, "resume"):
             continue
         L.append(v)
     R, out = controle_api(L, cle, api), []
@@ -355,8 +501,31 @@ def trier(candidates, anciennes, jours, cle="", oembed=None, api=None, maintenan
             refus.append((v, "contrôle sans réponse"))
             continue
         out.append(v)
+    out, en_double = sans_doublons(out)
+    refus += en_double
     out.sort(key=lambda v: v["publie"], reverse=True)
     return out, refus
+
+
+def indicateurs(collectees, garde, refus, erreurs):
+    """Ce que contient le catalogue et pourquoi le reste est écarté."""
+    def compter(L):
+        C = {}
+        for x in L:
+            C[x] = C.get(x, 0) + 1
+        return dict(sorted(C.items(), key=lambda c: (-c[1], str(c[0]))))
+    showtime = [v for v in garde if v.get("cat") or v.get("match")]
+    liees = sum(bool(v.get("match") or v.get("rencontre")) for v in showtime)
+    profils = {p: len({j for v in showtime if p in v.get("profils", []) for j in v.get("joueurs", [])}) for p in PROFILS}
+    return {"collectees": collectees, "retenues": len(garde), "classees": len(showtime), "exclues": len(refus),
+            "motifs": compter(m for _, m in refus),
+            "joueurs_couverts": len({j for v in showtime for j in v.get("joueurs", [])}),
+            "franchises_couvertes": len({v["franchise"] for v in showtime if v.get("franchise")}),
+            "categories": compter("resume" if v.get("match") else v.get("cat") for v in showtime),
+            "langues": compter(v.get("langue") or ("fr" if v["chaine"] == "Prime Video Sport France" or "beIN" in v["chaine"] else "en") for v in showtime),
+            "associees_a_un_match": liees, "taux_association": round(liees / len(showtime), 2) if showtime else 0,
+            "doublons": sum(m == "doublon" for _, m in refus), "joueurs_par_profil": profils,
+            "flux_illisibles": len(erreurs)}
 
 
 def lire_json(p, defaut):
@@ -441,6 +610,10 @@ def main(diagnostic=False):
         f.write("\n")
     with open(ARCHIVE, "w", encoding="utf-8") as f:
         json.dump({"maj": maj, "videos": garde}, f, ensure_ascii=False, separators=(",", ":"))
+    with open(INDICATEURS, "w", encoding="utf-8") as f:
+        collectees = len({v["youtubeId"] for v in videos + nouvelles} | {v["youtubeId"] for v in garde} | {v["youtubeId"] for v, _ in refus})
+        json.dump(dict(maj=maj, **indicateurs(collectees, garde, refus, erreurs)), f, ensure_ascii=False, indent=1)
+        f.write("\n")
     return 0
 
 

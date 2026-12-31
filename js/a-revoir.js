@@ -9,13 +9,18 @@ const SANS_LECTEUR=["NBA Extra - beIN SPORTS France","beIN SPORTS France"];
 /* liste fermée des chaînes, par priorité : la même que scripts/videos.py. Une autre chaîne n'est jamais affichée. */
 const SOURCES=["Prime Video Sport France","NBA Extra - beIN SPORTS France","beIN SPORTS France","NBA Europe","NBA","New York Knicks","Phoenix Suns","Milwaukee Bucks","Atlanta Hawks","Portland Trail Blazers","Indiana Pacers","Washington Wizards","Memphis Grizzlies","LA Clippers","Brooklyn Nets","Charlotte Hornets","Chicago Bulls","Cleveland Cavaliers","Golden State Warriors","New Orleans Pelicans","Philadelphia 76ers","Oklahoma City Thunder","Utah Jazz","Minnesota Timberwolves","Denver Nuggets","Orlando Magic","San Antonio Spurs","Toronto Raptors","Boston Celtics","Los Angeles Lakers","Dallas Mavericks","Houston Rockets","Miami HEAT","Sacramento Kings"];
 /* le résumé d'un match : celui que le programme a rattaché à ce match précis, sinon un titre « Résumé / @ / vs » qui cite les deux équipes, publié dans les deux jours. Le meilleur : chaîne prioritaire, puis vrai résumé. */
+const PAS_RESUME=/interview|press conference|media|post[- ]?game|player highlights|\b\d+[ -]?(?:pts|points)\b|\bsound\b/i;
 function recapOf(d,x,A){const t0=new Date(d+"T00:00:00Z").getTime();let best=null;
+  const franchises=SOURCES.indexOf("New York Knicks");
   for(const v of A){const r=SOURCES.indexOf(v.chaine);if(r<0||v.lecture===false)continue;
+    /* une franchise ne publie que des extraits et des interviews : jamais un résumé ; un type reconnu autre qu'un résumé non plus */
+    if(r>=franchises||v.cat&&v.cat!="resume"||PAS_RESUME.test(v.titre||""))continue;
     if(v.match){if(v.match!=d+"|"+x.dom)continue}
     else{if(!/(résumé|\s@\s|\bvs\b)/i.test(v.titre||"")||/replay\s*-\s*nba extra/i.test(v.titre||""))continue;
       const dp=(new Date(String(v.publie||"").slice(0,10)+"T00:00:00Z").getTime()-t0)/864e5;if(!(dp>=0&&dp<=2))continue;
       const e=v.equipes||[];if(!e.includes(x.ext)||!e.includes(x.dom))continue}
-    const sc=(/résumé|highlights|recap/i.test(v.titre)?10:0)-r;if(!best||sc>best.sc)best={v,sc}}
+    /* d'abord ce qui se lit sur le site, puis le vrai résumé, puis la chaîne prioritaire */
+    const sc=(v.lecture===true?100:0)+(/résumé|highlights|recap/i.test(v.titre)?10:0)-r;if(!best||sc>best.sc)best={v,sc}}
   return best&&best.v}
 /* sous chaque vidéo : la chaîne et l'original. Le titre YouTube n'est jamais repris, il peut donner le résultat. */
 const sourceVideo=v=>v?`<small class="pg-l">Source : ${esc(v.chaine||"YouTube")} · <a href="https://www.youtube.com/watch?v=${esc(v.youtubeId)}" target="_blank" rel="noopener noreferrer">ouvrir sur YouTube ↗</a></small>`:"";

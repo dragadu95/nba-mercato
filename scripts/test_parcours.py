@@ -3062,7 +3062,7 @@ async def showtime(nav):
         await s.pg.wait_for_timeout(600)
         t = await s.pg.inner_text("#vVideos")
         ids = await s.pg.locator("#stPage [data-rpe]").evaluate_all("L=>L.map(b=>b.dataset.rpe[0])")
-        vu("Le meilleur de la NBA".upper() in t.upper() and len(ids) == len(set(ids)) and "b" not in ids and "o" not in ids, f"À revoir, onglet Showtime : {ids}")
+        vu("Les meilleures actions".upper() in t.upper() and len(ids) == len(set(ids)) and "b" not in ids and "o" not in ids, f"À revoir, onglet Showtime : {ids}")
         vu(await s.pg.evaluate("document.documentElement.scrollWidth<=innerWidth"), "Showtime : débordement horizontal")
         # lecture à la demande puis vidéo soudain refusée
         r = await s.pg.evaluate("""()=>{document.querySelector('#stPage [data-rpe="ttttttttttt"]').click();const f=document.querySelector("#stPage iframe");
@@ -3092,6 +3092,63 @@ async def showtime(nav):
         await s.va("#/a-revoir", 2500)
         r = await zone(s, "liste", {"n": ["Anthony Edwards"], "max": 3})
         vu(r["ids"] and not r["fonds"] and "Edwards" not in r["texte"] and "miniature masquée" in r["texte"], f"Safe Zone : {r}")
+    # À revoir : interview et performance individuelle ne passent jamais pour le résumé du match
+    async with Site(nav, F, stockage={"nba:nospoil": "0"}) as s:
+        await s.va("#/a-revoir", 2500)
+        r = await s.pg.evaluate("""([d,x])=>{const base={publie:d+"T23:30:00Z",equipes:[x.ext,x.dom],lecture:true},deux=x.ext+" vs "+x.dom;
+            const faux=[{...base,youtubeId:"a",chaine:"Phoenix Suns",titre:"Star Highlights "+deux},{...base,youtubeId:"b",chaine:"NBA",titre:deux+" Postgame Press Conference",cat:"interview"},
+              {...base,youtubeId:"c",chaine:"NBA",titre:"Star (32 PTS) "+deux,cat:"perf"}];
+            const vrai={...base,youtubeId:"v",chaine:"Prime Video Sport France",titre:"Résumé : "+deux},lien={...base,youtubeId:"l",chaine:"NBA Extra - beIN SPORTS France",titre:"Résumé : "+deux,lecture:"lien"};
+            return[recapOf(d,x,faux),(recapOf(d,x,[lien,...faux,vrai])||{}).youtubeId,(recapOf(d,x,[lien,...faux])||{}).youtubeId]}""", [NUIT, {"ext": a["ext"], "dom": a["dom"]}])
+        vu(r == [None, "v", "l"], f"faux résumés écartés, vrai résumé intégrable d'abord : {r}")
+    # périodes, compilations, sections, « voir plus »
+    K = dict(F)
+    K["videos/archive.json"] = {"maj": J(0), "videos": [base(i, "perf", [f"Joueur {i}"]) for i in "abcdefg"] + [base("z", "top10", compil=True), base("y", "top10"), base("x", "top10")]}
+    async with Site(nav, K, stockage={"nba:nospoil": "0"}) as s:
+        await s.va("#/a-revoir", 2500)
+        await s.pg.evaluate("go('videos')")
+        await s.pg.locator('[data-sto="st"]').click()
+        await s.pg.wait_for_timeout(600)
+        lire = "()=>[...document.querySelectorAll('#stPage [data-rpe]')].map(b=>b.dataset.rpe[0]).join('')"
+        nuit = await s.pg.evaluate(lire)
+        vu("z" not in nuit and sum(c in "xy" for c in nuit) == 1 and sum(c in "abcdefg" for c in nuit) == 4, f"dernière nuit : un Top 10, pas de compilation : {nuit}")
+        await s.pg.locator('#stPage [data-stm="perf"]').click()
+        await s.pg.wait_for_timeout(400)
+        vu(sum(c in "abcdefg" for c in await s.pg.evaluate(lire)) == 7, "voir plus : toutes les performances attendues")
+        await s.pg.locator('#stPage [data-stp="archives"]').click()
+        await s.pg.wait_for_timeout(400)
+        vu(await s.pg.evaluate(lire) == "z", f"archives : {await s.pg.evaluate(lire)}")
+    # Safe Zone : visuel neutre et catégorie, sans miniature YouTube ; l'adversaire n'est pas le sujet d'une fiche équipe
+    A = [base("p", "perf", ["Anthony Edwards"], "Phoenix Suns", franchise="Phoenix Suns", equipe="Phoenix Suns", adversaire="Golden State Warriors", equipes=["Golden State Warriors"])]
+    K["videos/archive.json"] = {"maj": J(0), "videos": A}
+    for nospoil in ("0", "1"):
+        async with Site(nav, K, stockage={"nba:nospoil": nospoil}) as s:
+            await s.va("#/a-revoir", 2500)
+            r = await zone(s, "liste", {"e": ["Golden State Warriors"], "max": 3})
+            vu(r["cache"], f"équipe adverse : rien attendu : {r}")
+            r = await zone(s, "liste", {"e": ["Phoenix Suns"], "max": 3})
+            vu(r["ids"] == ["p"], f"équipe sujet : {r}")
+            if nospoil == "1":
+                neutre = await s.pg.locator("#essai .st-neutre u").all_inner_texts()
+                vu(not r["fonds"] and [t.lower() for t in neutre] in (["performance"], ["nba"]) and "Edwards" not in r["texte"], f"visuel neutre : {neutre} {r}")
+    # My Catch Up : jamais plus de vidéos que le plafond, tous emplacements confondus, ni deux fois la même
+    Q = dict(fichiers(donnees(), st), **catalogue_fictif())
+    for m, n in ((2, 0), (5, 1), (15, 3), (30, 5)):
+        Q["videos/archive.json"] = {"maj": J(0), "videos": [base(i, c, chaine="NBA") for i, c in zip("cdefghjk", ("top10", "dunks", "actions", "interview", "debat", "perf", "tirs", "passes"))]}
+        Q["videos/recentes.json"] = {"videos": []}
+        async with Site(nav, Q, stockage={"nba:nospoil": "0", "nba:catchup": etat(min=m)}) as s:
+            await lance(s)
+            await clic(s, "start")
+            tous = {}
+            for k in range(70):
+                await s.pg.wait_for_timeout(120)
+                for i in await s.pg.locator("#cu .st-c [data-rpe]").evaluate_all("L=>L.map(b=>b.dataset.rpe[0])"):
+                    tous.setdefault(i, set()).add(k)
+                if await s.pg.locator('#cu [data-cu="showfin"]').count():
+                    await clic(s, "showfin")
+                elif not await clic(s, "next"):
+                    break
+            vu(len(tous) <= n and all(max(v) - min(v) == len(v) - 1 for v in tous.values()), f"{m} min : plafond {n}, vu {sorted(tous)}")
     # My Catch Up : un écran à part, une seule fois, vers le milieu ; 1, 3 ou 5 vidéos ; rien en 2 minutes
     H = dict(fichiers(donnees(), st), **catalogue_fictif())
     H["videos/archive.json"] = {"maj": J(0), "videos": [base(i, c, chaine="Prime Video Sport France" if i in "fg" else "NBA") for i, c in zip("cdefgh", ("top10", "dunks", "actions", "interview", "debat", "perf"))]}

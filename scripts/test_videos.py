@@ -101,6 +101,47 @@ vu("au-delà de 8 jours", ids([PV(pub="2026-12-21T06:00:00+00:00")], cle=""), []
 vu("7 jours", ids([PV(pub="2026-12-23T06:00:00+00:00")], cle=""), ["PPPPPPPPPPP"])
 L, _ = V.trier([v(BON), v(BON)], [], JOURS, "k", OUI, API(x()), NOW)
 vu("sans doublon, durée réelle", [(y["youtubeId"], y["duree"], y["match"]) for y in L], [("AAAAAAAAAAA", 581, "2026-12-29|Phoenix Suns")])
+# NBA Showtime : les sept joueurs suivis, à partir de titres tels que les chaînes les écrivent
+P7 = ["Damian Lillard", "Stephen Curry", "Seth Curry", "Nikola Jokić", "Devin Booker", "Anthony Edwards", "Victor Wembanyama", "Alexandre Sarr", "Mikal Bridges", "Miles Bridges"]
+N7 = {V.plat(n): n for n in P7}
+for t, attendu in (("Damian Lillard Highlights (24 PTS, 3 AST) | Trail Blazers 132, Brooklyn Nets 118", ["Damian Lillard"]),
+                   ("MONSIEUR LILLARD EN MODE PATRON 🏀", ["Damian Lillard"]), ("COUNT ’EM! Every Steph Curry 4-Point Play", ["Stephen Curry"]),
+                   ("S. Curry drops 40", []), ("A. Edwards drops 40", ["Anthony Edwards"]), ("Curry drops 40", []), ("Nikola Jokic 32 Points", ["Nikola Jokić"]), ("JOKIC en mode record", ["Nikola Jokić"]),
+                   ("Devin Booker DROPS 32 PTS", ["Devin Booker"]), ("Ant Edwards poster dunk", ["Anthony Edwards"]), ("Wemby égale un record", ["Victor Wembanyama"]),
+                   ("🔥 Alex Sarr s’est régalé face aux Blazers !", ["Alexandre Sarr"]), ("Bridges Highlights", []),
+                   ("“Wemby is unreal” | Devin Booker Postgame Media", ["Devin Booker"])):
+    vu("joueurs : " + t, V.joueurs_de(t, N7), attendu)
+C7 = lambda t, c="NBA": V.classer(v(t, c), N7)
+for t, cat in (("Victor Wembanyama Best Blocks of the Night", "defense"), ("Jokic Best Assists vs. Suns", "passes"), ("Devin Booker Crossover", "dribbles"),
+               ("Curry buzzer beater", "tirs"), ("Damian Lillard Postgame Interview", "interview"), ("Christian Sarr Speaks on Big Performance", "interview"),
+               ("Jayson Tatum STEAL THE SHOW", "perf")):
+    vu("catégorie : " + t, C7(t).get("cat"), cat)
+vu("Prime : performance en français", C7("🔥 Alex Sarr s’est régalé face aux Blazers !", "Prime Video Sport France").get("cat"), "perf")
+vu("Prime : compilation de dunks", (C7("REVIVEZ LES 5 DES PLUS GROS DUNKS DE 2026 SUR PRIME VIDEO !", "Prime Video Sport France").get("cat"),
+                                    C7("REVIVEZ LES 5 DES PLUS GROS DUNKS DE 2026", "Prime Video Sport France").get("compil")), ("dunks", True))
+vu("compilation annuelle : pas un événement de la nuit", (C("TOP 10 HANDLES OF 2026").get("compil"), C("TOP 10 HANDLES OF 2026").get("evenement")), (True, None))
+for t, d in (("Highlights | 12.29.26", "2026-12-29"), ("Postgame | 12/29/2026", "2026-12-29"), ("Interview | Dec. 29, 2026", "2026-12-29"), ("13/45/26", None), ("Lakers 132-118", None)):
+    vu("date : " + t, str(V.date_anglaise(t)) if V.date_anglaise(t) else None, d)
+F = {"Devin Booker": (7, "Phoenix Suns"), "Alexandre Sarr": (8, "Washington Wizards")}
+x1 = v("Devin Booker DROPS 32 PTS | Player Highlights vs Golden State Warriors", "Phoenix Suns", joueurs=["Devin Booker"], cat="perf")
+V.associer(x1, F)
+vu("franchise, joueur, adversaire", (x1.get("franchise"), x1.get("equipe"), x1.get("adversaire"), x1.get("ids")), ("Phoenix Suns", "Phoenix Suns", "Golden State Warriors", [7]))
+x2 = v("Devin Booker Highlights", "Washington Wizards", joueurs=["Devin Booker"], cat="actions")
+V.associer(x2, F)
+vu("équipe non établie : rien", x2.get("equipe"), None)
+JR = {"2026-12-29": [{"ext": "Phoenix Suns", "dom": "Golden State Warriors"}]}
+vu("extrait rattaché à son match", V.rencontre_de(x1, JR), "2026-12-29|Golden State Warriors")
+vu("date qui ne correspond pas", V.rencontre_de(dict(x1, evenement="2026-12-25"), JR), None)
+vu("une seule équipe : aucun match", V.rencontre_de(v("Devin Booker Highlights", "NBA", cat="actions"), JR), None)
+court = v("Zion Williamson Highlights vs. Brooklyn Nets", i="c", joueurs=["Zion"], cat="actions", duree=142)
+autre = v("Zion shows out vs. Brooklyn Nets", i="d", joueurs=["Zion"], cat="actions", duree=142)
+long_ = v("TOP 10 HANDLES OF 2026 🔥", i="e", duree=178)
+bref = v("TOP 10 HANDLES OF 2026 🍿", i="f", duree=82)
+g, r = V.sans_doublons([court, autre, bref, long_])
+vu("doublons : la version longue reste", ("e" in [y["youtubeId"] for y in g], "f" in [y["youtubeId"] for y in g], len(g), len(r)), (True, False, 2, 2))
+vu("Top 10 de deux soirs : pas un doublon", len(V.sans_doublons([v("Top 10 Plays | December 29, 2026", i="g"), v("Top 10 Plays | December 30, 2026", i="h")])[0]), 2)
+I = V.indicateurs(3, g, r, [])
+vu("indicateurs", (I["collectees"], I["retenues"], I["doublons"], I["motifs"]), (3, 2, 2, {"doublon": 2}))
 if echecs:
     print("\n".join(echecs))
     sys.exit(1)

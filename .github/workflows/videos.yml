@@ -41,7 +41,7 @@ jobs:
           if [ -z "$(git status --porcelain videos)" ]; then echo "Rien de nouveau"; exit 0; fi
           git config user.name "Vidéos Pick & Scroll"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add videos/recentes.json videos/archive.json
+          git add videos/recentes.json videos/archive.json videos/indicateurs.json
           git commit -m "Vidéos : résumés récents des chaînes officielles (flux YouTube)"
           for i in 1 2 3; do
             git pull --rebase origin main && git push origin main && exit 0
