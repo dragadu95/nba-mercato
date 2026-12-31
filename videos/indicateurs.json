@@ -1,15 +1,15 @@
 {
- "maj": "2026-12-31T21:00Z",
- "collectees": 545,
+ "maj": "2026-12-31T21:29Z",
+ "collectees": 547,
  "retenues": 160,
  "classees": 142,
- "exclues": 385,
+ "exclues": 387,
  "motifs": {
-  "franchise : aucun joueur nommé, type non reconnu ou hommage": 321,
+  "franchise : aucun joueur nommé, type non reconnu ou hommage": 325,
   "ni résumé d'un match identifié, ni contenu NBA Showtime reconnu": 39,
-  "durée inattendue": 20,
-  "doublon": 3,
-  "bloquée en France": 2
+  "durée inattendue": 19,
+  "bloquée en France": 2,
+  "doublon": 2
  },
  "joueurs_couverts": 90,
  "franchises_couvertes": 25,
@@ -30,7 +30,7 @@
  },
  "associees_a_un_match": 80,
  "taux_association": 0.56,
- "doublons": 3,
+ "doublons": 2,
  "joueurs_par_profil": {
   "dunker": 0,
   "shooter": 6,
