@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30",
+ "maj": "2026-12-31",
  "source": "BALLDONTLIE et API-NBA (API-Sports)",
  "note": "moyenne par match, saison régulière",
  "cats": [
@@ -64,7 +64,7 @@
      "joueur": "Victor Wembanyama",
      "code": "",
      "equipe": "San Antonio Spurs",
-     "val": 12.5,
+     "val": 12.6,
      "fr": true
     },
     {
@@ -129,7 +129,7 @@
      "joueur": "Victor Wembanyama",
      "code": "",
      "equipe": "San Antonio Spurs",
-     "val": 3.7,
+     "val": 3.8,
      "fr": true
     },
     {

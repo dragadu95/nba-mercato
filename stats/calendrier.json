@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31T20:51",
+ "maj": "2026-12-31T22:03",
  "source": "BALLDONTLIE",
  "note": "Heures de début en heure de Paris. Diffuseurs en France : voir le programme du site.",
  "jours": {
@@ -18593,12 +18593,35 @@
     "dateParis": "2026-12-31",
     "ext": "San Antonio Spurs",
     "dom": "Charlotte Hornets",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 115,
+    "sDom": 93,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": true,
+    "quarts": {
+     "periodes": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ],
+     "equipes": {
+      "San Antonio Spurs": [
+       24,
+       31,
+       27,
+       33
+      ],
+      "Charlotte Hornets": [
+       29,
+       29,
+       14,
+       21
+      ]
+     }
+    },
+    "top": "Wembanyama 31 pts, Allen 18 pts"
    },
    {
     "date": "2026-12-31",

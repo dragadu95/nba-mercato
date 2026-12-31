@@ -48,7 +48,7 @@
   {
    "equipe": "Charlotte Hornets",
    "v": 14,
-   "d": 18
+   "d": 19
   },
   {
    "equipe": "Toronto Raptors",
@@ -79,7 +79,7 @@
  "ouest": [
   {
    "equipe": "San Antonio Spurs",
-   "v": 29,
+   "v": 30,
    "d": 6
   },
   {
@@ -153,6 +153,6 @@
    "d": 27
   }
  ],
- "maj": "2026-12-30",
+ "maj": "2026-12-31",
  "source": "BALLDONTLIE"
 }
