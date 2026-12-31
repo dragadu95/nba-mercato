@@ -1286,3 +1286,25 @@ Scores, stats et bilans des matchs (Basket USA, TalkBasket, AP/theScore, NBA.com
 
 ### Non vérifié
 - Liens ESPN des recaps Warriors-Rockets (401910225) et Suns-Sixers (401910223) non ouverts ; laissés.
+
+## 2026-12-31 22:30
+vérifié jusqu'à : 2026-12-31T21:59
+
+9 textes examinés (Lakers-vente, Podziemski, Edgecombe, Thunder-DPE Mitchell, Quenton Jackson, Green-rachat, Beverley, Pistons-Pelicans, Raptors-Wizards), environ 110 faits. Vidéos : 1 déjà vue, inchangée. Diffuseurs : aucune entrée nouvelle. Absences : liste vide. Retenir : 4 lignes conformes. Consignes du chef de projet : appliquées ; aucune écartée.
+
+### Corrections
+- Pistons-Pelicans : « 20 balles perdues » -> 19 (feuille Basket USA) ; bilans 8-27 / 20-13, « 88-71 après trois quarts », « quatrième match » de Duren, « Little Caesars Arena », « selon l'AP », « limité par la prudence et les fautes » et la « suite » (prochains matchs) retirés (absents des pages lues ; page ESPN 401910220 non lisible) ; source remplacée par Basket USA 983265.
+- Edgecombe : radios négatives attribuées à Rhim -> Rhim rapporte les radios, c'est Nurse qui les dit négatives ; « Booker 36 points, Bridges 33 » retiré (page Basket USA 983244 non lue).
+- Green : « selon Slater, jeudi soir au plus tard » et « Wizards doivent libérer deux places » retirés (page ESPN non lue) ; jeudi attribué à Stein (Hoops Rumors) ; source ESPN retirée.
+- Podziemski : Curry « samedi contre Brooklyn, selon ESPN » et Davis « s'entraîner vendredi, selon ESPN » -> formulation selon Hoops Rumors (ESPN non lue).
+- Thunder : « pas avant le 15 juin » -> « plus probable qu'improbable qu'il ne pourra pas jouer jusqu'au 15 juin ».
+- Pacers : « Hoops Rumors estime » -> Carlisle indique que le caillot allongerait la convalescence.
+
+### Retraits
+- Aucun texte retiré.
+
+### Confirmés
+Lakers (12,5 Md$, 12,2 Woike, 17,8 %, Spectrum 200 M$, Charter, vote début 2027), Podziemski (3:57, 26 pts, 17,3/3,8), Thunder (1 425 000 $, 10 mars), Jackson (stats, salaires), Beverley (4 matchs, 11,8/4/6, citation du club), Green (27,6 M$, Robb, Aldridge, Basket USA), Raptors-Wizards (tous chiffres, Basket USA), quatuor Pelicans (Hoops Rumors), 123-117 Suns-Sixers (titre ESPN).
+
+### Lectures refusées
+- ESPN 50927071 (Davis/Warriors), ESPN recap 401910220, Basket USA 983244 : validation non obtenue. Recoupé par d'autres pages quand possible.
