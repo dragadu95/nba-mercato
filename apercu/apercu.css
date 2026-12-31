@@ -59,3 +59,56 @@
 .ap-v .av{--s:64px!important;border-radius:10px}.ap-v>b{font:800 18px var(--cond);color:var(--mut)}
 .fil-p .chip[aria-pressed=true]{background:#ff6a1f;border-color:#ff6a1f;color:#14110f}
 #frH .hs[hidden]{display:none!important}
+/* matchs comme sur la maquette : deux cartes côte à côte */
+body #vHome .mx .soir .hs,body #vHome .mx #rvRow:not([hidden]),body #vHome .mx #nrow{display:grid;grid-template-rows:auto;grid-auto-flow:column;grid-auto-columns:calc(50% - 4px);gap:8px;overflow-x:auto;scroll-snap-type:x mandatory}
+body #vHome .mx .night .sec-h,body #vHome .mx .soir .sec-h,body #vHome .mx .soir .sm-d{display:none}
+body #vHome .mx #rvRow .rc:not(.cls),body #vHome .mx .soir .sm{position:relative;display:flex;flex-direction:column;gap:6px;padding:11px 8px;min-width:0;width:auto;border-radius:14px;scroll-snap-align:start}
+body #vHome .mx .rc .vs,body #vHome .mx .sm .vs{display:flex;align-items:center;justify-content:space-between;gap:3px;margin:0;font:800 17px var(--cond)}
+body #vHome .mx .vs svg{width:30px;height:30px;flex:none}
+body #vHome .mx .vs em{font:700 11px Manrope,sans-serif;font-style:normal;color:var(--mut);margin:0}
+body #vHome .mx .rc .rh{margin:0;color:#ff7a45;font:800 13px Manrope,sans-serif;text-transform:none}
+body #vHome .mx .rc .rh .fl,body #vHome .mx .rc .tg{display:none}
+body #vHome .mx .rc .ac{margin:0;font:700 12.5px/1.3 Manrope,sans-serif;color:var(--fg,#fff);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+body #vHome .mx .rc .ac::after{content:""}
+body #vHome .mx .rc .ft{margin:auto 0 0;padding:0}
+body #vHome .mx .rc .sbtn{border:0;background:none;padding:0;color:var(--mut);font:700 11.5px Manrope,sans-serif;min-height:0}
+body #vHome .mx .rc .sbtn::after{content:" ›"}
+body #vHome .mx .rc:not(.on) .sbtn::before{content:"";position:absolute;inset:0}
+body #vHome .mx .rc.on .ac{display:none}
+body #vHome .mx .rc.on .rv{position:relative;z-index:1;margin:0}
+body #vHome .mx .soir .sm>:not(.vs,.ap-h,.ap-f,.sm-av,.lv-go){display:none}
+.ap-h{margin:0;color:#ff7a45;font:800 13px Manrope,sans-serif}
+.ap-f{margin:0;font:700 12px Manrope,sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ap-f::before{content:"🇫🇷 "}
+body #vHome .mx .soir .sm .sm-av,body #vHome .mx .soir .sm .lv-go{margin:auto 0 0;align-self:flex-start;border:0;background:none;padding:0;min-height:0;color:var(--mut);font:700 11.5px Manrope,sans-serif}
+body #vHome .mx .soir .sm .sm-av::before,body #vHome .mx .soir .sm .lv-go::before{content:"";position:absolute;inset:0}
+body #vHome .mx #nrow .game.live{min-width:0;width:auto;padding:10px 8px}
+body #vHome .mx #nrow .game.stats,body #vHome .mx #rvRow .cls{display:none}
+.ap-cl{display:block;margin:8px auto 0;background:none;border:0;color:inherit;font:800 15px Manrope,sans-serif;padding:8px;cursor:pointer}.ap-cl span{color:#ff6a1f}
+.ap-n{color:#ff6a1f}
+body #vHome .mx .mx-on button{white-space:nowrap}
+/* Showtime : visuel des deux équipes quand la miniature est masquée */
+#apSh .st-img{position:relative;overflow:hidden}
+.ap-duo{position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr;pointer-events:none}
+.ap-duo>span{position:relative;display:grid;place-items:center;overflow:hidden;background:linear-gradient(160deg,var(--t),#101114)}
+.ap-duo u{text-decoration:none;position:absolute;inset:0;background-size:cover;background-position:center 15%}
+.ap-duo>span svg{position:relative}
+.ap-duo u+svg{position:absolute;top:10px;left:10px}.ap-duo>span+span u+svg{left:auto;right:10px}
+.ap-duo>b{position:absolute;left:50%;bottom:10px;transform:translateX(-50%);font:800 22px var(--cond);background:#0f1012;border-radius:99px;padding:2px 11px}
+.ap-mn{margin:6px 0 0;display:grid;gap:4px;justify-items:start}
+.ap-mn button{background:none;border:0;padding:4px 0;color:#ff7a45;font:700 12px Manrope,sans-serif;text-decoration:underline;cursor:pointer}
+#apSh,#apSh .st,#apSh .st-c,#apSh .st-v,.ap-mn{min-width:0;max-width:100%}
+.ap-mn .ap-cr{white-space:normal}
+body #vHome .mx .vs em{font-size:0!important}
+body #vHome .mx .vs em::before{content:none}
+body #vHome .mx .vs em::after{content:"vs";font:700 11px Manrope,sans-serif}
+body #vHome .mx .vs{flex-wrap:nowrap}
+body #vHome .mx .rc.on .rv{display:flex;flex-direction:column;align-items:center;gap:6px;white-space:nowrap}
+body #vHome .mx .rc.on .ft{display:none}
+@media(max-width:359px){body #vHome .mx .vs svg{width:22px;height:22px}body #vHome .mx .rc .vs,body #vHome .mx .sm .vs{font-size:14px;gap:1px}
+body #vHome .mx .mx-on button{font-size:13px!important;padding-left:4px;padding-right:4px}body #vHome .mx .mx-t .nsp{font-size:11px;padding:0 2px}}
+body #vHome .mx #rvRow .rc .vs{flex-wrap:nowrap;gap:3px;font-size:17px}
+body #vHome .mx #rvRow .rc .vs em::after{content:"vs";font:700 11px Manrope,sans-serif}
+#apSh .st-img .ap-duo>span{right:auto;bottom:auto;padding:0;border-radius:0;font:inherit}
+@media(max-width:359px){body #vHome .mx #rvRow .rc .vs{font-size:14px;gap:1px}body #vHome .mx #rvRow .rc .vs svg{width:22px;height:22px}}
+#apSh .st-img .ap-duo>span{border:0}
