@@ -1,20 +1,20 @@
 {
- "maj": "2026-12-31T17:55Z",
- "collectees": 531,
- "retenues": 156,
- "classees": 140,
- "exclues": 375,
+ "maj": "2026-12-31T20:52Z",
+ "collectees": 545,
+ "retenues": 159,
+ "classees": 141,
+ "exclues": 386,
  "motifs": {
-  "franchise : aucun joueur nommé, type non reconnu ou hommage": 311,
-  "ni résumé d'un match identifié, ni contenu NBA Showtime reconnu": 38,
-  "durée inattendue": 20,
-  "bloquée en France": 3,
-  "doublon": 3
+  "franchise : aucun joueur nommé, type non reconnu ou hommage": 321,
+  "ni résumé d'un match identifié, ni contenu NBA Showtime reconnu": 39,
+  "durée inattendue": 21,
+  "doublon": 3,
+  "bloquée en France": 2
  },
- "joueurs_couverts": 89,
+ "joueurs_couverts": 90,
  "franchises_couvertes": 25,
  "categories": {
-  "interview": 50,
+  "interview": 51,
   "perf": 47,
   "actions": 22,
   "resume": 11,
@@ -25,7 +25,7 @@
   "emission": 1
  },
  "langues": {
-  "en": 117,
+  "en": 118,
   "fr": 23
  },
  "associees_a_un_match": 79,

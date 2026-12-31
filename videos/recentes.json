@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31T17:55Z",
+ "maj": "2026-12-31T20:52Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -8,6 +8,46 @@
  "erreurs": [],
  "attente": [],
  "videos": [
+  {
+   "youtubeId": "YIKziIb4Zgk",
+   "titre": "🇫🇷💥 WEMBANYAMA POSTÉRISE SON COMPATRIOTE TIDJANE SALAÜN !",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-31T20:22:52+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=YIKziIb4Zgk"
+  },
+  {
+   "youtubeId": "TyTYGbOO_5E",
+   "titre": "👽🚀 LA ZONE 51 ! STEPHON CASTLE ENVOIE WEMBY SUR LA LUNE À PLUSIEURS REPRISES !",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-31T20:07:35+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=TyTYGbOO_5E"
+  },
+  {
+   "youtubeId": "Rmf-D0E64as",
+   "titre": "🤯💥 NAZ REID DÉTRUIT LUKE KORNET AVEC UN POSTER MONUMENTAL !",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-31T19:52:00+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=Rmf-D0E64as"
+  },
+  {
+   "youtubeId": "nbuZ3lNdWqg",
+   "titre": "🍿🔥 ÇA COMMENCE À CHAUFFER ENTRE NAZ REID ET STEPHON CASTLE !",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-31T19:36:31+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=nbuZ3lNdWqg"
+  },
+  {
+   "youtubeId": "d0TX6toxLpY",
+   "titre": "🤯🔥 QUEL DÉBUT DE MATCH DE VICTOR WEMBANYAMA !",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-31T19:04:01+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=d0TX6toxLpY"
+  },
   {
    "youtubeId": "XLlG9nxvMrI",
    "titre": "🎆 Le 𝐁𝐄𝐒𝐓-𝐎𝐅 𝐏𝐫𝐢𝐦𝐞 2️⃣0️⃣2️⃣6️⃣🍿",
@@ -222,50 +262,6 @@
    "publie": "2026-12-29T08:14:18+00:00",
    "equipes": [],
    "url": "https://www.youtube.com/watch?v=bCCYzCgQOUA"
-  },
-  {
-   "youtubeId": "M5LBWC8zo6k",
-   "titre": "🔥 REVIVEZ LES 5 DES PLUS GROS DUNKS DE 2026 SUR PRIME VIDEO ! 🤯",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-28T17:29:55+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=M5LBWC8zo6k"
-  },
-  {
-   "youtubeId": "cHN-agYSiaY",
-   "titre": "🏀 TOP 10 des PLUS GROS DUNKS de 2026 🍿",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-28T17:17:46+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=cHN-agYSiaY"
-  },
-  {
-   "youtubeId": "HMgfTdOKXHQ",
-   "titre": "Jarrett Allen a ressorti les Converse Chuck Taylor All Star montantes cette nuit face aux Wizards ✨",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-28T16:03:22+00:00",
-   "equipes": [
-    "Washington Wizards"
-   ],
-   "url": "https://www.youtube.com/watch?v=HMgfTdOKXHQ"
-  },
-  {
-   "youtubeId": "e71zCDPi09s",
-   "titre": "Jules Koundé joue au foot avec la jeunesse du Bénin 🇧🇯",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-28T16:02:40+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=e71zCDPi09s"
-  },
-  {
-   "youtubeId": "lp6knZ7c6rI",
-   "titre": "🚨 Coup dur pour les WARRIORS ? Stephen Curry touché au genou droit !",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-28T10:20:43+00:00",
-   "equipes": [
-    "Golden State Warriors"
-   ],
-   "url": "https://www.youtube.com/watch?v=lp6knZ7c6rI"
   }
  ]
 }
