@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31T15:47",
+ "maj": "2026-12-31T16:20",
  "source": "BALLDONTLIE",
  "joueurs": {
   "Henri Veesaar": {
@@ -2946,6 +2946,20 @@
     {
      "vu": "2026-12-31",
      "statut": "Day-To-Day",
+     "retour": "2027-01-02"
+    }
+   ],
+   "depuis": "2026-12-31"
+  },
+  "Grant Williams": {
+   "equipe": "Charlotte Hornets",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2027-01-02",
+   "historique": [
+    {
+     "vu": "2026-12-31",
+     "statut": "Out",
      "retour": "2027-01-02"
     }
    ],
