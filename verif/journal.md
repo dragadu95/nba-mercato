@@ -1267,3 +1267,22 @@ vérifié jusqu'à : 2026-12-30T22:00
 
 ### Lectures refusées
 - nba.com starting-5-december-30-2026 (erreur client, non relue). Recherches avec filtre de domaine rejetées deux fois (Lakers-Rockets, Kings-Sixers), refaites avec filtre ESPN ou Basket USA.
+
+## 2026-12-31 08:40
+vérifié jusqu'à : 2026-12-31T08:05
+
+7 textes examinés (recap Celtics, Warriors-Rockets, Suns-Sixers, Knicks-Jazz, Vincent, Duren, Bilodeau), environ 110 faits. Vidéos : aucune. Diffuseurs : aucune entrée nouvelle. Absences : liste vide. Retenir : 4 lignes conformes. Consignes du chef de projet : appliquées ; aucune écartée.
+
+### Corrections
+- Recap Celtics : « Utah vendredi, d'après l'AP » -> ESPN ; « meilleure défense de la ligue » -> « la défense de Boston » (ESPN : 2e en efficacité, NBA.com : en tête, pages divergentes) ; « trois des six joueurs les plus utilisés » -> « trois des six premiers joueurs de la rotation » ; « Paul George arrivé dans l'échange de Jaylen Brown », « recrues de l'intersaison », « après la sortie précoce en playoffs » retirés (absents des pages lues) ; « au TD Garden » -> « à Boston » (page ESPN sans arène).
+- Warriors-Rockets : « dont quatre de suite pour porter l'écart à 106-101 » retiré (absent) ; bilans avant match « selon ESPN » remplacés par bilans après match (17-17, 22-11) selon TalkBasket, source ajoutée.
+- Suns-Sixers : « Knicks jeudi, selon l'AP » -> TalkBasket ; source AP via theScore (Knicks-Jazz) retirée.
+
+### Retraits
+- Aucun texte retiré.
+
+### Confirmés
+Scores, stats et bilans des matchs (Basket USA, TalkBasket, AP/theScore, NBA.com Celtics, ESPN), Vincent (entorse grade 2, 2 à 4 semaines), Duren, Bilodeau, TSN (1-6, 104,7/118,9, 94-84), ESPN (131-85, 12-0 en décembre).
+
+### Non vérifié
+- Liens ESPN des recaps Warriors-Rockets (401910225) et Suns-Sixers (401910223) non ouverts ; laissés.
