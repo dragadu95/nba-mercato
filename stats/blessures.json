@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31T16:35",
+ "maj": "2026-12-31T18:35",
  "source": "BALLDONTLIE",
  "joueurs": {
   "Henri Veesaar": {
@@ -2858,20 +2858,6 @@
    ],
    "depuis": "2026-12-31"
   },
-  "Felix Okpara": {
-   "equipe": "Washington Wizards",
-   "etat": "incertain",
-   "statut": "Day-To-Day",
-   "retour": "2026-12-30",
-   "historique": [
-    {
-     "vu": "2026-12-31",
-     "statut": "Day-To-Day",
-     "retour": "2026-12-30"
-    }
-   ],
-   "depuis": "2026-12-31"
-  },
   "Kristaps Porzingis": {
    "equipe": "Washington Wizards",
    "etat": "absent",
@@ -2966,6 +2952,76 @@
      "vu": "2026-12-31",
      "statut": "Out",
      "retour": "2027-01-02"
+    }
+   ],
+   "depuis": "2026-12-31"
+  },
+  "Tobe Awaka": {
+   "equipe": "Chicago Bulls",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
+   "retour": "2027-01-01",
+   "historique": [
+    {
+     "vu": "2026-12-31",
+     "statut": "Day-To-Day",
+     "retour": "2027-01-01"
+    }
+   ],
+   "depuis": "2026-12-31"
+  },
+  "Harrison Ingram": {
+   "equipe": "Utah Jazz",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
+   "retour": "2027-01-02",
+   "historique": [
+    {
+     "vu": "2026-12-31",
+     "statut": "Day-To-Day",
+     "retour": "2027-01-02"
+    }
+   ],
+   "depuis": "2026-12-31"
+  },
+  "Chucky Hepburn": {
+   "equipe": "Utah Jazz",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
+   "retour": "2027-01-02",
+   "historique": [
+    {
+     "vu": "2026-12-31",
+     "statut": "Day-To-Day",
+     "retour": "2027-01-02"
+    }
+   ],
+   "depuis": "2026-12-31"
+  },
+  "Maliq Brown": {
+   "equipe": "San Antonio Spurs",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2026-12-31",
+   "historique": [
+    {
+     "vu": "2026-12-31",
+     "statut": "Out",
+     "retour": "2026-12-31"
+    }
+   ],
+   "depuis": "2026-12-31"
+  },
+  "David Jones": {
+   "equipe": "San Antonio Spurs",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-31",
+     "statut": "Out",
+     "retour": ""
     }
    ],
    "depuis": "2026-12-31"
@@ -4032,21 +4088,6 @@
    "depuis": "2026-12-30",
    "sorti": "2026-12-30"
   },
-  "David Jones": {
-   "equipe": "San Antonio Spurs",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-30",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-30",
-   "sorti": "2026-12-30"
-  },
   "Landry Shamet": {
    "equipe": "New York Knicks",
    "etat": "incertain",
@@ -4242,31 +4283,6 @@
    "depuis": "2026-12-30",
    "sorti": "2026-12-31"
   },
-  "Maliq Brown": {
-   "equipe": "San Antonio Spurs",
-   "etat": "incertain",
-   "statut": "Day-To-Day",
-   "retour": "2026-12-31",
-   "historique": [
-    {
-     "vu": "2026-12-30",
-     "statut": "Out",
-     "retour": "2026-12-29"
-    },
-    {
-     "vu": "2026-12-30",
-     "statut": "Day-To-Day",
-     "retour": "2026-12-29"
-    },
-    {
-     "vu": "2026-12-30",
-     "statut": "Day-To-Day",
-     "retour": "2026-12-31"
-    }
-   ],
-   "depuis": "2026-12-30",
-   "sorti": "2026-12-31"
-  },
   "Nicolas Claxton": {
    "equipe": "Chicago Bulls",
    "etat": "incertain",
@@ -4392,51 +4408,6 @@
    "depuis": "2026-12-30",
    "sorti": "2026-12-31"
   },
-  "Chucky Hepburn": {
-   "equipe": "Utah Jazz",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-30",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-30",
-   "sorti": "2026-12-31"
-  },
-  "Harrison Ingram": {
-   "equipe": "Utah Jazz",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-30",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-30",
-   "sorti": "2026-12-31"
-  },
-  "Tobe Awaka": {
-   "equipe": "Chicago Bulls",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-30",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-30",
-   "sorti": "2026-12-31"
-  },
   "Jaylin Sellers": {
    "equipe": "Chicago Bulls",
    "etat": "absent",
@@ -4477,6 +4448,21 @@
      "vu": "2026-12-31",
      "statut": "Out",
      "retour": ""
+    }
+   ],
+   "depuis": "2026-12-31",
+   "sorti": "2026-12-31"
+  },
+  "Felix Okpara": {
+   "equipe": "Washington Wizards",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
+   "retour": "2026-12-30",
+   "historique": [
+    {
+     "vu": "2026-12-31",
+     "statut": "Day-To-Day",
+     "retour": "2026-12-30"
     }
    ],
    "depuis": "2026-12-31",
