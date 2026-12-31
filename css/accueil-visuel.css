@@ -152,3 +152,5 @@ body #vHome .mx .night #dG>.game[data-ap] .vs em::after{content:none}
 /* encadré « matchs en cours » : de l'air autour du texte */
 body #vHome .mx .night #nmatch{padding:10px 14px!important;margin:0 0 4px}
 body #vHome .mx .night #dG>.game[data-ap],body #vHome .mx #rvRow .rc:not(.cls){align-self:stretch;height:auto}
+body #vHome .mx #nrow #dG>.game[data-ap]{flex-wrap:nowrap;max-width:none;min-height:150px}
+body #vHome .mx #nrow #dG>.game[data-ap] .st{flex:none;justify-content:center;font-size:12px}
