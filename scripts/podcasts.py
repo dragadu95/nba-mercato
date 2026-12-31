@@ -130,7 +130,7 @@ def joueurs(titre, desc, noms, F):
         qui = nommes(next(g for g in invite.groups() if g), noms, F, complet, prenoms)
         ecartes, L = ecartes + [n for n in L if n not in qui], qui
     debut = videos.plat(desc[:320])
-    autres = [n for n in complet if n not in L and n not in ecartes]
+    autres = sorted((n for n in complet if n not in L and n not in ecartes), key=lambda n: (d.find(videos.plat(n)) % 10**6, n))  # dans l'ordre où l'épisode les cite
     second = ecartes + [n for n in autres if videos.plat(re.sub(r"\b(Jr\.?|Sr\.?|II|III|IV)$", "", n)) in debut or d.count(videos.plat(n)) > 1]
     if len(L) > 3:  # une liste de noms n'est pas un épisode consacré à chacun
         second, L = L + second, []
