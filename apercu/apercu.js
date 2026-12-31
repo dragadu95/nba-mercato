@@ -36,13 +36,14 @@ function matchs(){
 function vedette(t){const n=new Map();for(const o of items)for(const j of o.joueurs||[]){const c=canon(j);if(EFF[nrm(c)]==t&&photo(c))n.set(c,(n.get(c)||0)+1)}
   return [...n].sort((a,b)=>b[1]-a[1]).map(x=>x[0])[0]||""}
 /* Safe Zone : la miniature d'origine peut montrer le résultat ; on la remplace par les deux affiches, avec le choix de la voir */
-function visuel(v){const img=q("#apSh .st-img");if(!img||q(".ap-duo",img)||!img.matches(".st-neutre,.st-portrait"))return;
+function visuel(v){const img=q("#apSh .st-img");if(!img||!img.matches(".st-neutre,.st-portrait")||img.dataset.apvu)return;
   const E=v.equipe&&v.adversaire?[v.equipe,v.adversaire]:(v.equipes||[]).slice(0,2);if(E.length<2)return;
+  const nb=String(E.filter(t=>vedette(t)).length),ancien=q(".ap-duo",img);if(ancien&&img.dataset.n==nb)return;ancien&&ancien.remove();q("#apSh .ap-mn")?.remove();img.dataset.n=nb;
   const cote=t=>{const n=vedette(t),p=n&&photo(n);return`<span style="--t:${(COL[t]||["#333"])[0]}">${p?`<u style="background-image:url('${esc(vign(p.url,960))}')"></u>`:""}${ecu(t,p?34:72)}</span>`};
   img.style.backgroundImage="";img.insertAdjacentHTML("afterbegin",`<span class="ap-duo">${E.map(cote).join("")}<b>VS</b></span>`);
   const cr=E.map(t=>{const n=vedette(t),p=n&&photo(n);return p&&p.credit?`${n} : ${p.credit}`:""}).filter(Boolean).join(" · ");
   img.closest(".st-v").insertAdjacentHTML("afterend",`<p class="ap-mn">${cr?`<span class="ap-cr">${esc(cr)}</span>`:""}<button type="button" data-apmin="${esc(v.youtubeId)}">Voir la miniature d’origine (peut montrer le résultat)</button></p>`)}
-document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-apmin]");if(!b)return;const img=q("#apSh .st-img");q(".ap-duo",img)?.remove();
+document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-apmin]");if(!b)return;const img=q("#apSh .st-img");img.dataset.apvu="1";q(".ap-duo",img)?.remove();
   img.style.backgroundImage=`url(https://i.ytimg.com/vi/${encodeURIComponent(b.dataset.apmin)}/hqdefault.jpg)`;img.style.backgroundSize="cover";img.style.backgroundPosition="center";b.closest(".ap-mn").remove()});
 let stV=null;
 let stEnCours=false;
