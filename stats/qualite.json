@@ -1,16 +1,16 @@
 {
- "genere": "2026-12-30T22:29",
+ "genere": "2026-12-31T02:43",
  "jeux": {
   "articles": {
    "maj": "2026-12-30T22:00",
    "statut": "a_jour"
   },
   "calendrier": {
-   "maj": "2026-12-30T22:28",
+   "maj": "2026-12-31T02:42",
    "statut": "a_jour"
   },
   "feuilles": {
-   "maj": "2026-12-30T22:28",
+   "maj": "2026-12-31T02:42",
    "statut": "a_jour"
   },
   "classement": {
@@ -18,7 +18,7 @@
    "statut": "a_jour"
   },
   "videos": {
-   "maj": "2026-12-30T21:01Z",
+   "maj": "2026-12-31T01:23Z",
    "statut": "a_jour"
   },
   "photos": {
@@ -27,30 +27,20 @@
   }
  },
  "matin": {
-  "programmes": 9,
-  "matchs": 9,
-  "scores": 9,
+  "programmes": 6,
+  "matchs": 6,
+  "scores": 0,
   "annules": 0,
   "reportes": 0,
-  "confirmes": 9,
+  "confirmes": 0,
   "provisoires": [],
   "conflits": [],
-  "complets": [
-   "Atlanta Hawks",
-   "Charlotte Hornets",
-   "Indiana Pacers",
-   "Dallas Mavericks",
-   "Memphis Grizzlies",
-   "Oklahoma City Thunder",
-   "Portland Trail Blazers",
-   "Sacramento Kings",
-   "Los Angeles Lakers"
-  ],
-  "recommandations": 9,
-  "videos": 2,
+  "complets": [],
+  "recommandations": 0,
+  "videos": 0,
   "doublons": [],
-  "date": "2026-12-29",
-  "etat": "prete"
+  "date": "2026-12-30",
+  "etat": "encours"
  },
  "soirees": {
   "2026-12-19": {
@@ -186,7 +176,7 @@
     "LA Clippers"
    ],
    "recommandations": 15,
-   "videos": 0,
+   "videos": 1,
    "doublons": [],
    "etat": "prete"
   },
@@ -237,7 +227,7 @@
     "LA Clippers"
    ],
    "recommandations": 8,
-   "videos": 1,
+   "videos": 3,
    "doublons": [],
    "etat": "prete"
   },
@@ -268,7 +258,7 @@
     "Los Angeles Lakers"
    ],
    "recommandations": 12,
-   "videos": 2,
+   "videos": 5,
    "doublons": [],
    "etat": "prete"
   },
@@ -291,7 +281,7 @@
     "Denver Nuggets"
    ],
    "recommandations": 4,
-   "videos": 2,
+   "videos": 3,
    "doublons": [],
    "etat": "prete"
   },
@@ -319,7 +309,7 @@
     "Los Angeles Lakers"
    ],
    "recommandations": 9,
-   "videos": 2,
+   "videos": 5,
    "doublons": [],
    "etat": "prete"
   }
