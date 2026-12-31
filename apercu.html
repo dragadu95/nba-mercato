@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cloud.umami.is https://www.youtube.com https://www.youtube-nocookie.com; style-src 'self' 'unsafe-inline'; img-src 'self' https: data: blob:; media-src 'self' https: blob:; font-src 'self'; connect-src 'self' https://nba-mercato-direct.dragadu95.workers.dev https://cloud.umami.is https://*.umami.is https://*.umami.dev; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://embed.podcasts.apple.com; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<script>/* l'accueil demande son fichier léger dès l'ouverture */
+window.__leger=fetch("data-accueil.json?t="+Date.now(),{cache:"no-store"});window.__leger.catch(function(){});</script>
+<meta name="robots" content="noindex,nofollow"><title>Essai · Pick &amp; Scroll · l'actu NBA</title><meta name="description" content="Pick &amp; Scroll — La NBA ne dort jamais. Toi, si. Résultats, mercato, rumeurs et stats en français, avec un mode sans spoiler. My Catch Up : ta nuit NBA, à ton rythme."><link rel="canonical" href="https://pickandscroll.fr/"><meta property="og:type" content="website"><meta property="og:site_name" content="Pick &amp; Scroll"><meta property="og:locale" content="fr_FR"><meta property="og:title" content="Pick &amp; Scroll — La NBA ne dort jamais. Toi, si."><meta property="og:description" content="My Catch Up — Ta nuit NBA, à ton rythme. L'actu NBA en français, sans spoiler si tu veux."><meta property="og:url" content="https://pickandscroll.fr/"><meta property="og:image" content="https://pickandscroll.fr/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Pick & Scroll","url":"https://pickandscroll.fr/","inLanguage":"fr"}</script><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#111214"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Pick &amp; Scroll"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png">
+<link rel="preload" href="polices/manrope.woff" as="font" type="font/woff" crossorigin><link rel="preload" href="polices/barlow-800.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="css/base.css?v=4a542cfb">
+<link rel="stylesheet" href="css/accueil.css?v=e5bdf60a">
+<link rel="stylesheet" href="css/stats-equipes.css?v=e5edc70b">
+<link rel="stylesheet" href="css/lecteur-match.css?v=8baabab2">
+<link rel="stylesheet" href="css/stories-equipes.css?v=10de6dd1">
+<link rel="stylesheet" href="css/radar.css?v=0c02392c">
+<link rel="stylesheet" href="css/mon-nba.css?v=3e2749a2">
+<link rel="stylesheet" href="css/a-revoir.css?v=f537097b">
+<link rel="stylesheet" href="css/daily.css?v=ceca4b0d">
+<link rel="stylesheet" href="css/finitions.css?v=c43aff06">
+<link rel="stylesheet" href="css/maison.css?v=b691aeb6">
+<link rel="stylesheet" href="apercu/apercu.css?v=01747bde">
+</head>
+<body class="boot"><div class="ap-bandeau">PAGE D'ESSAI · l'accueil actuel n'a pas changé</div>
+<header class="mast"><div class="wrap"><h1 class="logo"><button type="button" id="logoHome" aria-label="Pick &amp; Scroll : revenir à l'accueil">Pick <span>&amp; Scroll</span><small>La NBA ne dort jamais. Toi, si.</small></button></h1><div class="hsr-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input class="in" id="q" type="search" placeholder="Chercher…" aria-label="Rechercher"><button type="button" id="hsrX" aria-label="Effacer la recherche" hidden>✕</button></div></div></header>
+
+<main id="contenu">
+<div id="vHome" class="view">
+  <div class="wrap hsr" id="hsr">
+  <div class="hsr-more" id="hsrMore" hidden><select class="in" id="team" aria-label="Filtrer par équipe"><option value="">Toutes les équipes</option></select></div>
+  <div id="sTeam"></div><div class="list" id="slist"></div></div>
+  <div id="hRest">
+  <section class="stw" aria-label="La nuit en stories"><div class="wrap" id="stw"><!-- affiché dès l'ouverture, remplacé quand les infos arrivent -->
+<div class="mcu"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="96"/><circle cx="100" cy="100" r="62"/><circle cx="100" cy="100" r="26"/><path d="M4 100H196"/></svg>
+  <span class="k"><span>My Catch <i>Up</i></span></span>
+  <span class="h">Ta nuit NBA,<em>à ton rythme.</em></span>
+  <span class="n" style="min-height:30px">Les infos de la nuit arrivent…</span>
+  <span class="q">Tu as combien de temps ?<span class="mcu-menu"><span class="mcu-sum">Dernière nuit ▾</span></span></span>
+  <span class="m"><button type="button" disabled><b>2<u>min</u></b><small>Express</small></button><button type="button" disabled class="on"><b>5<u>min</u></b><small>Essentiel</small></button><button type="button" disabled><b>15<u>min</u></b><small>Highlights</small></button><button type="button" disabled><b>25<u>min</u></b><small>Immersion</small></button></span><button type="button" class="mcu-go" disabled><i>▶</i>Lancer mes 5 min</button></div></div></section>
+  <div class="mx" id="mx" data-on="nuit">
+  <div class="wrap"><div class="mx-t"><div class="mx-on" role="tablist" aria-label="Matchs"><button type="button" role="tab" id="mxN" data-mx="nuit" aria-selected="true">La nuit</button><button type="button" role="tab" id="mxS" data-mx="soir" aria-selected="false">Ce soir</button></div><button type="button" class="nsp" id="nsp" aria-pressed="true">Voir les scores</button><button type="button" class="szg" id="szG" aria-expanded="false" aria-controls="szCfg" aria-label="Réglages de la Safe Zone" hidden>⚙</button></div>
+    <div class="szcfg" id="szCfg" hidden><div class="szl" role="group" aria-label="Niveau de protection"><button type="button" data-szl="1">Sans score<small>Résultats masqués</small></button><button type="button" data-szl="2">Immersion totale<small>Ni scores, ni scénario</small></button></div><label>Protéger <select id="szP"><option value="1">la dernière nuit</option><option value="2">les 48 dernières heures</option><option value="n">un nombre de nuits…</option><option value="0">tout</option></select></label><label id="szNl" hidden><input id="szN" type="number" min="3" max="12" inputmode="numeric" aria-label="Nombre de nuits protégées, de 3 à 12"> nuits</label><details id="szM"><summary>Matchs concernés</summary><div id="szML"></div></details></div></div>
+  <section class="soir" id="soir" aria-labelledby="soirH" hidden></section>
+  <section class="night" aria-labelledby="nH"><div class="wrap">
+    <div class="sec-h"><h2 id="nH">La nuit</h2><span class="dlive" id="direct" hidden><i aria-hidden="true"></i>En direct</span></div>
+    <p class="nmatch" id="nmatch" role="status" hidden></p>
+    <div class="hs" id="nrow"><div class="dg" id="dG"></div><div class="dg" id="games"></div></div>
+    <p class="clleg" id="dM" style="padding:0 16px" hidden></p>
+    <div class="hs" id="rvRow" hidden></div>
+    <div class="player" id="player" hidden></div>
+  </div></section>
+  </div>
+  <div class="wrap"><button class="rr-ban rr2" id="rrBan" type="button" data-go="radar" hidden aria-label="Radar des rumeurs : ouvrir">
+    <span class="rr2-top"><svg class="rr2-rad" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-opacity=".35"/><circle cx="20" cy="20" r="12" fill="none" stroke="currentColor" stroke-opacity=".35"/><circle cx="20" cy="20" r="6" fill="none" stroke="currentColor" stroke-opacity=".35"/><g class="rr2-sw"><path d="M20 20 L20 2 A18 18 0 0 1 36.6 13z" fill="var(--g4)" fill-opacity=".38"/><path d="M20 20 L20 2" stroke="var(--g4)" stroke-width="1.6" stroke-linecap="round"/></g><circle cx="29" cy="11" r="2.2" fill="var(--g4)"/><circle cx="12" cy="26" r="2" fill="var(--g3)"/><circle cx="26" cy="29" r="1.8" fill="var(--g2)"/></svg><span class="rr2-t"><b>Radar des rumeurs</b><small id="rrBanT"></small></span><span class="rr2-j"><b id="rrJ"></b><small>jours</small></span></span>
+    <span class="rr2-dg" id="rrDg"></span></button></div>
+  <div class="wrap" id="uneH"></div>
+  <div class="wrap"><div class="oa" id="oaHome" data-oa="accueil" hidden></div></div>
+  <div class="wrap" id="frH" hidden></div>
+  <div class="wrap home" id="home"><p class="empty"><b>Chargement des infos…</b></p></div>
+  <div class="wrap"><p class="ed" id="ed">Chargement…</p></div>
+</div></div>
+
+<div id="vVideos" class="view" hidden><div class="wrap">
+  
+  <div class="mchips st-tabs"><button type="button" class="mchip on" data-sto="m" aria-pressed="true">Matchs</button><button type="button" class="mchip" data-sto="st" aria-pressed="false">NBA Showtime</button><button type="button" class="mchip" data-sto="oa" aria-pressed="false">NBA On Air</button></div>
+  <div id="stPage"><div data-shw="page"></div></div>
+  <div id="oaPage"><div data-oa="page"></div></div>
+  <div id="cuG" class="cu-gardes" hidden></div>
+  <section id="rpl" class="rpl" hidden></section>
+  <div class="vh" id="vhN"><h2>Vidéos de la nuit</h2></div>
+  <p class="fpn" id="vMaj" hidden></p>
+  <div class="vlist" id="vlist"></div>
+</div></div>
+
+<div id="vList" class="view" hidden><div class="wrap">
+  <div class="vh"><h2 id="lT">Le fil</h2><p id="lP"></p></div>
+  <div class="chips" id="cats" role="toolbar" aria-label="Rubriques"></div>
+  <div class="list" id="list"></div>
+</div></div>
+
+<div id="vStats" class="view" hidden><div class="wrap">
+  <div class="vh"><h2>Classement & leaders</h2><p id="stM"></p></div>
+  <div class="sttabs" role="tablist" aria-label="Classement ou leaders"><button type="button" role="tab" id="tbC" aria-controls="pC" aria-selected="true">Classement</button><button type="button" role="tab" id="tbL" aria-controls="pL" aria-selected="false" tabindex="-1">Leaders</button><button type="button" role="tab" id="tbK" aria-controls="pK" aria-selected="false" tabindex="-1">Calendrier</button><button type="button" data-go="team">Équipe</button></div>
+  <div id="pC" role="tabpanel" aria-labelledby="tbC"></div>
+  <div id="pK" role="tabpanel" aria-labelledby="tbK" hidden></div>
+  <div id="pL" role="tabpanel" aria-labelledby="tbL" hidden><div class="chips" id="ldK" role="tablist" aria-label="Catégories"></div><div id="ldB" aria-live="polite"></div><p class="clleg" id="ldM"></p><div id="prog"></div></div>
+</div></div>
+
+<div id="vTeam" class="view" hidden><div class="wrap"><div class="sttabs"><button type="button" data-go="stats">← Stats</button></div></div><div class="wrap" id="tC"></div></div>
+
+<div id="vRadar" class="view" hidden></div>
+<div id="vMon" class="view" hidden></div>
+<div id="vDaily" class="view" hidden><div id="dvPick"></div></div>
+<div id="vPlayer" class="view" hidden><div class="wrap" id="jC"></div></div>
+
+<div id="vSearch" class="view" hidden></div>
+
+</main>
+<div class="wrap"><p class="note"><b>Pick &amp; Scroll — La NBA ne dort jamais. Toi, si.</b></p><p class="note">Infos, fiches et grands formats rédigés par Claude, une IA, à partir de plusieurs sources citées sous chaque texte. Les articles d'origine appartiennent à leurs médias ; vidéos des diffuseurs officiels, lues depuis YouTube ; photos sous licence libre, créditées.<br><button type="button" id="mlO">Mentions légales</button> · <button type="button" id="crO">Crédits photos</button></p></div>
+
+<button type="button" class="szpill off" id="szPill" aria-pressed="true"></button>
+<nav class="tabs" aria-label="Navigation principale"><div class="wrap">
+  <button class="tab" type="button" data-go="home" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7v9h-6v-6H9v6H3z"/></svg>Accueil</button>
+  <button class="tab" type="button" data-go="list"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>Le fil</button>
+  <button class="tab" type="button" data-go="mon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>Mon NBA<em id="monN"></em></button>
+  <button class="tab" type="button" data-go="daily"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg>Découvrir</button>
+  <button class="tab" type="button" data-go="videos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3z" fill="currentColor"/></svg>À revoir<em id="vN"></em></button>
+  <button class="tab" type="button" data-go="radar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12 18.4 5.6"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg>Radar</button>
+  <button class="tab" type="button" data-go="stats"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 20V11M12 20V5M19 20v-7"/></svg>Stats</button>
+</div></nav>
+
+<div class="sv" id="sv" hidden role="dialog" aria-modal="true" aria-label="Stories de la nuit"></div>
+<div class="rd" id="rd" hidden role="dialog" aria-modal="true" aria-labelledby="rdT">
+  <div class="rdbar"><button id="rdX" type="button">← Retour</button><span class="sp"></span><button type="button" data-share="article">↗ Partager</button><button id="rdFav" type="button">☆ Garder</button></div>
+  <div class="rdprog" aria-hidden="true"><i id="rdP"></i></div>
+  <article class="rdbody"><p class="rdk" id="rdK"></p><h2 id="rdT" tabindex="-1"></h2><p class="rdmeta" id="rdM"></p><div id="rdC"></div></article>
+</div>
+<div class="rd" id="fmd" hidden role="dialog" aria-modal="true" aria-labelledby="fmT">
+  <div class="rdbar"><button id="fmX" type="button">← Retour</button><h2 id="fmT" class="fmtt" tabindex="-1">Feuille de match</h2><button type="button" data-share="match">↗ Partager</button></div>
+  <div id="fmC"></div>
+</div>
+<div class="rd" id="crd" hidden role="dialog" aria-modal="true" aria-labelledby="crT">
+  <div class="rdbar"><button id="crX" type="button">← Retour</button></div>
+  <article class="rdbody"><h2 id="crT" tabindex="-1">Crédits photos</h2><p class="rdmeta">Toutes les photos de joueurs viennent de Wikimedia Commons, sous licence libre (CC0, domaine public, CC BY ou CC BY-SA), avec l'auteur et la licence indiqués sur leur page d'origine. Elles sont seulement recadrées à l'affichage. Les photos des salles viennent aussi de Wikimedia Commons, sous les mêmes licences. Les photos génériques viennent d'Unsplash.</p><div id="crC"></div></article>
+</div>
+<div class="rd" id="ml" hidden role="dialog" aria-modal="true" aria-labelledby="mlT">
+  <div class="rdbar"><button id="mlX" type="button">← Retour</button></div>
+  <article class="rdbody">
+    <h2 id="mlT" tabindex="-1">Mentions légales</h2>
+    <h3>Éditeur</h3><p class="t">Pick &amp; Scroll est un site d'information non commercial, édité à titre non professionnel par un particulier, qui a choisi de rester anonyme comme le permet la loi pour la confiance dans l'économie numérique (art. 1-1, II) ; ses coordonnées sont connues de l'hébergeur.</p>
+    <h3>Hébergement</h3><p class="t">Version publique : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis (github.com).<br>Version appli : Anthropic PBC, San Francisco, États-Unis (anthropic.com), dans Claude.</p>
+    <h3>Daily Pick</h3><p class="t">Les effectifs viennent des pages de Wikipedia en anglais (licence CC BY-SA 4.0), les autres informations de Wikidata (CC0).</p>
+    <h3>Contenus et intelligence artificielle</h3><p class="t">Les textes (brèves, fiches, grands formats) sont rédigés par Claude, une intelligence artificielle, à partir de plusieurs sources de presse citées et liées sous chaque texte. Ils reprennent des faits, jamais la forme des articles d'origine, qui restent la propriété de leurs médias. Les citations sont courtes et attribuées.</p>
+    <p class="t">Les vidéos sont des intégrations YouTube de chaînes officielles : les diffuseurs de la NBA en France (Prime Video Sport France, NBA Extra - beIN SPORTS France, beIN SPORTS France), la NBA (NBA, NBA Europe) et des franchises (Knicks, Suns, Bucks, Hawks, Trail Blazers, Pacers, Wizards, Grizzlies, Clippers, Nets, Hornets, Bulls, Cavaliers, Warriors, Pelicans, 76ers, Thunder, Jazz, Timberwolves, Nuggets, Magic, Spurs, Raptors, Celtics, Lakers, Mavericks, Rockets, Heat, Kings). Elles restent hébergées par YouTube ; la chaîne et le lien d'origine sont indiqués sous chaque vidéo. Les miniatures sont chargées depuis YouTube (i.ytimg.com), et le lecteur seulement si tu le touches. Les vidéos de beIN ne sont proposées que par un lien. Leur disponibilité peut être contrôlée avec les services de l'API YouTube. Les regarder, c'est accepter les <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">conditions de YouTube</a> ; voir aussi les <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">règles de confidentialité de Google</a>. Les photos sont soit des photos génériques de basket publiées sur Unsplash sous la licence Unsplash, soit des photos de Wikimedia Commons sous licence libre ; chacune est créditée avec un lien vers sa page d'origine. Aucun logo n'est repris : les écussons des équipes sont des dessins originaux du site (forme, couleurs et sigle), sans lien avec les logos officiels. Les scores, le classement et les statistiques sont des données factuelles, vérifiées à chaque mise à jour.</p>
+    <p class="t">NBA On Air propose des épisodes de podcasts hébergés et diffusés par leurs producteurs (beIN SPORTS France, BasketSession, First Team, Le Basket Lab, L'Équipe). Aucun fichier audio n'est copié, découpé ni hébergé ici : l'écoute se fait dans le lecteur officiel Apple Podcasts, chargé seulement si tu le touches, publicités comprises. Les informations sur les épisodes viennent de l'API publique d'Apple.</p>
+    <p class="t">NBA et les noms des franchises sont des marques de leurs propriétaires. Ce site n'est ni affilié à la NBA ou aux équipes, ni approuvé par elles.</p>
+    <h3>Données personnelles</h3><p class="t">Si tu ouvres un podcast, le lecteur d'Apple enregistre le site où il est affiché, des informations sur ton appareil, ta zone géographique approximative et ce que tu écoutes, avec un identifiant renouvelé chaque jour ou lié à ton compte si tu es connecté à un service Apple (<a href="https://www.apple.com/fr/legal/privacy/data/fr/apple-podcasts-web" target="_blank" rel="noopener">détails chez Apple</a>). Tes épisodes gardés et écoutés restent dans ton navigateur. </p><p class="t">Le site ne dépose ni cookie ni traceur publicitaire. L'audience est mesurée avec Umami, sans cookie : pages vues, provenance, type d'appareil, pays et quelques actions (partage, My Catch Up, ouverture d'un article, d'une story, d'une vidéo ou d'une rubrique). Aucune mesure si ton navigateur demande à ne pas être suivi. Les infos « gardées », la liste des articles déjà lus et tes préférences d'affichage sont enregistrées uniquement dans ton navigateur. Daily Pick garde dans ton navigateur les joueurs découverts ; quelques actions (découverte, catégorie, ouverture d'une fiche, ajout à Mon NBA, délai depuis ta dernière découverte) sont comptées de façon anonyme. My Catch Up garde aussi dans ton navigateur ta progression et quelques compteurs d'usage, comptés aussi de façon anonyme dans la mesure d'audience. La lecture d'une vidéo charge le lecteur YouTube (mode sans cookie publicitaire, youtube-nocookie.com). Pour les scores en direct, ton navigateur interroge un relais hébergé par Cloudflare, qui reçoit ton adresse IP.</p>
+    <h3>Retrait, rectification, droit de réponse</h3><p class="t">Pour demander le retrait ou la correction d'un contenu (ayant droit, personne citée), ouvre une demande sur <a href="https://github.com/dragadu95/nba-mercato/issues" target="_blank" rel="noopener">github.com/dragadu95/nba-mercato/issues</a>. Le contenu visé est retiré en attendant l'examen de la demande.</p>
+  </article>
+</div>
+
+<!-- MY CATCH UP : le programme de la nuit selon le temps disponible. N'utilise que les données déjà chargées par le site. -->
+<div class="cu" id="cu" hidden role="dialog" aria-modal="true" aria-label="My Catch Up"></div>
+<script src="js/noms.js?v=c3e45985"></script>
+<script src="js/socle.js?v=1f37e450"></script>
+<script src="js/safe-zone.js?v=cb294b4f"></script>
+<script src="js/communs.js?v=2b3ba756"></script>
+<script src="js/favoris.js?v=d4f0113c"></script>
+<script src="js/reco.js?v=f1dad43d"></script>
+<script src="js/progres.js?v=798b2ab8"></script>
+<script src="js/photos.js?v=eae90093"></script>
+<script src="js/joueurs.js?v=ba1e4518"></script>
+<script src="js/cartes.js?v=9028ce8d"></script>
+<script src="js/nuit.js?v=ce138bf9"></script>
+<script src="js/programme.js?v=7e189c93"></script>
+<script src="js/accueil.js?v=6aac40e9"></script>
+<script src="js/maison.js?v=fb4489ba"></script>
+<script src="js/a-revoir.js?v=ec8fd164"></script>
+<script src="js/showtime.js?v=05b759d9"></script>
+<script src="js/onair.js?v=78cab2a4"></script>
+<script src="js/daily.js?v=72b374b3"></script>
+<script src="js/scout.js?v=2969c99b"></script>
+<script src="js/fil.js?v=0b2ddcd7"></script>
+<script src="js/stats.js?v=810ae5a8"></script>
+<script src="js/watch.js?v=08b9b5c1"></script>
+<script src="js/equipe.js?v=c200bd2f"></script>
+<script src="js/stories.js?v=0dea27bd"></script>
+<script src="js/mon-nba.js?v=99596444"></script>
+<script src="js/audio.js?v=9e015c9d"></script>
+<script src="js/navigation.js?v=92104a87"></script>
+<script src="js/lecteur.js?v=2f347400"></script>
+<script src="js/live.js?v=77310aef"></script>
+<script src="js/donnees-stats.js?v=e725ccf5"></script>
+<script src="js/match.js?v=c18ca559"></script>
+<script src="js/donnees.js?v=eac360c9"></script>
+<script src="js/analyse.js?v=5ed12333"></script>
+<script src="js/liens.js?v=f673c3a0"></script>
+<script src="js/chargement.js?v=3764e7e6"></script>
+<script src="js/direct.js?v=5b810409"></script>
+<script src="js/radar.js?v=974ff0e1"></script>
+<script src="js/iq.js?v=b42d9224"></script>
+<script src="js/debat.js?v=c3e81f78"></script>
+<script src="js/modules.js?v=18ae7b7b"></script>
+<script src="js/catch-up.js?v=6aa80fe8"></script>
+<script src="js/recherche.js?v=fcfcdd50"></script>
+<script src="js/demarrage.js?v=7fbff8fe"></script>
+<script>try{if("serviceWorker" in navigator&&location.protocol==="https:"&&!/claude|anthropic|usercontent/.test(location.hostname))addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))}catch(e){}</script>
+<script src="apercu/apercu.js?v=bd5a9388"></script>
+</body>
+</html>
