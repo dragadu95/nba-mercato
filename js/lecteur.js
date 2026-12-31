@@ -19,6 +19,7 @@ function openRd(id){const o=article(id);if(!o)return;openId=id;
   const M=media(o,"ph",""),ph=M.p;
   const fig=M.h?`<figure class="rdph" data-ph style="margin-left:0;margin-right:0">${M.h.replace(/^<span class="ph/,'<div class="ph').replace(/<\/span>$/,"</div>")}${ph&&ph.credit?`<figcaption class="credit">${credit(ph,true)}</figcaption>`:""}</figure>`:"";
   $("rdT").textContent=o.titre||"";
+  {const r=remplaceePar(o);if(r)h+=`<button type="button" class="rdst rdnew${r.k=="devenue"?" ok":""}" data-o="${esc(r.n.id)}"><b>${{devenue:"Officialisé depuis",depassee:"Info dépassée",suite:"Une info plus récente existe",avant:"Publié avant cette annonce"}[r.k]}</b> · ${esc(jourC(r.n))} : ${esc(r.n.titre)} ›</button>`}
   if(isGrand(o)){const p=o.papier,secs=(p.sections||[]).filter(s=>s&&s.texte);
     $("rdK").textContent=(GENRES[o.genre]||"Grand format")+(eq?" · "+eq:"");
     h+=fig+`<p class="rdlead chapo">${esc(p.chapo||o.resume)}</p>`;
@@ -27,8 +28,7 @@ function openRd(id){const o=article(id);if(!o)return;openId=id;
     srcs=(p.sources||[]).filter(x=>x&&okUrl(x.url));
   }else{const f=o.fiche&&typeof o.fiche=="object"?o.fiche:null;
     $("rdK").textContent=catsOf(o).map(c=>CL[c]).filter(Boolean).join(" · ")+(eq?" · "+eq:"");
-    {const n=remplaceePar(o);if(n)h+=`<button type="button" class="rdst rdnew" data-o="${esc(n.id)}"><b>Info dépassée</b> par une plus récente, du ${esc(jourC(n))} : ${esc(n.titre)} ›</button>`}
-    h+=rdStatut(o)+`<p class="rdlead">${esc(o.resume)}</p>`+fig;
+    h+=(["depassee","devenue"].includes(statutDe(o))?"":rdStatut(o))+`<p class="rdlead">${esc(o.resume)}</p>`+fig;
     if(f){const ch=(f.chiffres||[]).filter(x=>typeof x=="string"&&x).slice(0,6);
       if(f.quoi)h+=`<h3>Ce qui s'est passé</h3>${par(f.quoi)}`;
       if(ch.length)h+=`<div class="kpi"><p class="rdmeta">Les chiffres clés</p><ul>${ch.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`;

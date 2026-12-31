@@ -14,12 +14,13 @@ function play(i){const v=vids[i];if(!v)return;const p=$("player");p.hidden=false
   p.scrollIntoView({behavior:"smooth",block:"center"})}
 
 /* accueil */
+const o_=u=>{const e=etiq(u);return e?" · "+e.replace(/<[^>]+>/g,""):""};
 function home(){
   const L=[...items].sort(byDate),u=L.find(o=>o.une)||L[0];
   if(!u){$("home").innerHTML='<p class="empty"><b>Les infos arrivent bientôt</b>Repasse dans quelques minutes.</p>';return}
     const G=L.filter(o=>isGrand(o)&&o!==u).slice(0,8);
   const s=isGrand(u)&&!(szProt(u.date)&&(u.genre=="recap"||u.genre=="portrait"||szSens(u)||szCorps(u)))?keyStat(u):null,M=media(u,"ph",""),ph=M.p;
-  const une=`<button class="une${PG.etat("a:"+u.id)!="maj"&&LUS.has(u.id)?" lu":""}" data-o="${esc(u.id)}" data-ph type="button">${M.h}${ph&&ph.credit?`<span class="cr">${esc(ph.credit)}</span>`:""}<span class="k">${esc(isGrand(u)?(GENRES[u.genre]||"Grand format"):(CL[catsOf(u).filter(c=>c!="grands")[0]]||"NBA"))}</span>${s?`<span class="stat"><b>${esc(s.n)}</b><span>${esc(s.t)}</span></span>`:""}<h2>${esc(u.titre)}</h2><p>${esc(u.resume)}</p><span class="m"><span>${esc(u.source)}${isGrand(u)?" · "+mins(u)+" min":""}</span><b>${isGrand(u)?"Lire l'article":u.fiche?"Lire la fiche":"Lire"}</b></span></button>`;
+  const une=`<button class="une${PG.etat("a:"+u.id)!="maj"&&LUS.has(u.id)?" lu":""}" data-o="${esc(u.id)}" data-ph type="button">${M.h}${ph&&ph.credit?`<span class="cr">${esc(ph.credit)}</span>`:""}<span class="k">${esc(isGrand(u)?(GENRES[u.genre]||"Grand format"):(CL[catsOf(u).filter(c=>c!="grands")[0]]||"NBA"))}${o_(u)}</span>${s?`<span class="stat"><b>${esc(s.n)}</b><span>${esc(s.t)}</span></span>`:""}<h2>${esc(u.titre)}</h2><p>${esc(u.resume)}</p><span class="m"><span>${esc(u.source)}${isGrand(u)?" · "+mins(u)+" min":""}</span><b>${isGrand(u)?"Lire l'article":u.fiche?"Lire la fiche":"Lire"}</b></span></button>`;
   /* à la une et grands formats réunis en une seule rangée ; seule la une reste en orange */
   let h=`<section class="gfs full" aria-labelledby="gH"><div class="sec-h"><h2 id="gH">À la <span>une</span></h2>${G.length?`<button class="all" type="button" data-cat="grands">Grands formats →</button>`:""}</div><div class="hs">${une}${G.map(gfCard).join("")}</div></section><section class="wat full" id="wat" aria-labelledby="watH" hidden></section>`;
   const vus=new Set();

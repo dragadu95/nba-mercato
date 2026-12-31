@@ -30,7 +30,7 @@ function soirMatch(d,x,B,haut,enFeuille){const abs=absences(d,x),fr=francais(x,a
   else if(!nsOn())for(const[t,q]of[[x.ext,a],[x.dom,b]])if(q&&q.s>=5){R.push(shortT(t)+" : "+q.s+" victoires de suite");break}
   if(fr.length)R.push((fr.length>1?"Français dans les effectifs : ":"Français dans l'effectif : ")+fr.join(", "));
   const bil=a&&b?shortT(x.ext)+" "+a.v+"-"+a.d+" · "+shortT(x.dom)+" "+b.v+"-"+b.d:"";
-  return{fav:eqFav||jFav?1:0,poids:R.length,t:x.t,h:`<article class="sm${eqFav||jFav?" fav":""}"><div class="sm-k"><span>${eqFav?"<b>★ TON ÉQUIPE</b>":jFav?"<b>★ TON JOUEUR</b>":x.commence?"EN COURS":""}</span><span>${tv?esc(tv):"Diffuseur non confirmé"}</span></div>
+  return{x,R,fav:eqFav||jFav?1:0,poids:R.length,t:x.t,h:`<article class="sm${eqFav||jFav?" fav":""}"><div class="sm-k"><span>${eqFav?"<b>★ TON ÉQUIPE</b>":jFav?"<b>★ TON JOUEUR</b>":x.commence?"EN COURS":""}</span><span>${tv?esc(tv):"Diffuseur non confirmé"}</span></div>
     <div class="sm-m"><time>${esc(x.h)}</time><span><button type="button" data-team="${esc(x.ext)}">${esc(shortT(x.ext))}</button> – <button type="button" data-team="${esc(x.dom)}">${esc(shortT(x.dom))}</button></span></div>
     ${x.commence&&window.liveOuvre&&enDirect(d+"|"+x.dom)?`<button type="button" class="lv-go" data-fm="${esc(d+"|"+x.dom)}"><i aria-hidden="true"></i>Suivre en direct</button>`:enFeuille?"":`<button type="button" class="sm-av" data-fm="${esc(d+"|"+x.dom)}">Avant-match ›</button>`}
     ${R.length?`<p>${esc(R.join(". "))}.</p>`:""}${bil?`<p class="sm-s">${nsOn()?"Bilans avant les soirées masquées : ":"Bilans : "}${esc(bil)}</p>`:""}

@@ -4,7 +4,7 @@ const SCK="nba:scout",SC={vue:"choisir",nom:"",onglet:"",stat:""};
 const scPropre=e=>{e=e&&typeof e=="object"?e:{};const obj=x=>x&&typeof x=="object"?x:{},D=/^\d{4}-\d\d-\d\d$/,obs={},dec={};
   for(const [n,o] of Object.entries(obj(e.obs)))if(o&&D.test(o.depuis)&&Array.isArray(o.matchs)&&o.base&&typeof o.base=="object")obs[n]={...o,le:D.test(o.le)?o.le:o.depuis,duree:o.duree>0?+o.duree:5,k:SCM[o.k]?o.k:"pts",src:String(o.src||"NBA Scout"),e:String(o.e||""),matchs:o.matchs.filter(m=>m&&D.test(m.d)),cycles:(Array.isArray(o.cycles)?o.cycles:[]).filter(c=>c&&typeof c.st=="string").map(c=>({n:+c.n||5,st:c.st.slice(0,40)}))};
   for(const [n,x] of Object.entries(obj(e.dec)))if(x&&D.test(x.date))dec[n]={date:x.date,tag:String(x.tag||""),type:String(x.type||""),signal:String(x.signal||""),e:String(x.e||""),...(D.test(x.d)?{d:x.d}:{})};
-  return{v:2,obs,dec,prio:e.prio&&e.prio.nom?e.prio:null,trio:e.trio&&Array.isArray(e.trio.L)?e.trio:null}};
+  return{v:2,obs,dec,prio:e.prio&&e.prio.nom?e.prio:null,trio:e.trio&&Array.isArray(e.trio.L)?e.trio:null,vus:Object.fromEntries(Object.entries(obj(e.vus)).filter(([,d])=>D.test(d)))}};
 function scLire(){let e={};try{e=JSON.parse(localStorage.getItem(SCK))||{}}catch(x){}return scPropre(e)}
 let SCmem=null;
 const scEtat=()=>SCmem||scLire(),scEcrire=e=>{SCmem=null;try{localStorage.setItem(SCK,JSON.stringify(e))}catch(x){SCmem=e}};
@@ -78,23 +78,26 @@ const scAbsent=n=>(Array.isArray(J.absences)?J.absences:[]).some(a=>a&&canon(a.j
 /* renouvelé une fois par nuit consolidée (celle que montre l'application), stable le reste de la journée */
 function scTrio(){if(!FEUok||!scVivant())return[];const e=scEtat(),cle=scEdition();
   if(e.trio&&e.trio.cle==cle)return e.trio.L;
-  const W=watchCalc(),pris=new Set([...Object.values(dpEtat().jours).map(x=>x.nom),...Object.keys(e.dec),...Object.keys(e.obs)]),hier=new Set(e.trio?e.trio.L.map(x=>x.n):[]);
+  const W=watchCalc(),pris=new Set([...Object.values(dpEtat().jours).map(x=>x.nom),...Object.keys(e.dec),...Object.keys(e.obs)]),veille=e.trio?e.trio.L.map(x=>x.n):[],
+    /* un joueur déjà proposé ne revient pas avant dix jours, tant qu'il en reste d'autres */
+    hier=new Set([...veille,...Object.keys(e.vus).filter(n=>Date.parse(dpJour())-Date.parse(e.vus[n])<10*864e5)]);
   const choix=L=>{const libres=L.filter(x=>!pris.has(x.n)&&!scAbsent(x.n)),neufs=libres.filter(x=>!hier.has(x.n)),P=(neufs.length?neufs:libres).slice(0,6);
     if(!P.length)return null;const x=P[scHache(cle+P.map(y=>y.n).join())%P.length];pris.add(x.n);return x};
   const type=x=>x.cat=="special"?/3 points/.test(x.lib)?"shooter":/contres|interceptions/.test(x.lib)?"defenseur":/reb/.test(x.lib)?"rebondeur":/pass/.test(x.lib)?"passeur":"souscote":{explosion:"explosion",revelation:"explosion",role:"role",retour:"scoreur",radar:"souscote"}[x.cat]||"scoreur";
   /* ce qui le rend intéressant, dit avec précision : un inconnu n'est pas un joueur établi dont le rôle change */
-  const inconnu=n=>{const f=scFiche(n);return!!f&&RECO.cite(n)<2&&!(f.palmares||[]).length&&!(f.draft&&f.draft.rang<=14)}; /* ni cité, ni distingué, ni choisi haut à la draft */
-  const nature=x=>x.s?"Performance surprenante":(inconnu(x.n)?"Méconnu · ":"")+({role:"rôle en évolution",retour:"retour en forme",radar:"sous-utilisé"}[x.cat]||"révélation statistique");
-  const carte=(tag,x,signal)=>x&&{n:x.n,e:x.e,tag,signal,nature:(t=>t[0].toUpperCase()+t.slice(1))(nature(x)),...(x.s?{}:{quoi:x.quoi}),type:x.s?"surprise":type(x),...(x.s?{d:x.s.d}:{})};
-  const prog=choix(W.filter(x=>["explosion","role","revelation","retour"].includes(x.cat))),/* sous-coté : ni vétéran établi, ni joueur dont le site parle déjà souvent */
-    discret=x=>!(ageDe(x.n)>=31)&&RECO.cite(x.n)<8,SC_=W.filter(x=>["radar","special"].includes(x.cat)),sous=choix(SC_.some(x=>discret(x)&&!pris.has(x.n))?SC_.filter(discret):SC_);
-  /* la surprise : un dernier match très au-dessus de son habitude, chez un joueur peu en vue */
-  const S=Object.keys(scIndex().j).map(n=>{const s=scSignal(n,"pts"),L=scMatchs(n);return s&&s.d>=scIndex().fin&&s.h<14&&s.n>=8&&s.v>=s.h+8?{n,e:L[L.length-1].e,ecart:s.v-s.h,s}:null}).filter(Boolean).sort((a,b)=>b.ecart-a.ecart||a.n.localeCompare(b.n));
-  const sur=choix(S.length?S:W);
-  const L=[carte("En progression",prog,prog&&`${prog.val} ${prog.lib} : ${prog.cadre}`),carte("Sous-coté",sous,sous&&`${sous.val} ${sous.lib} : ${sous.cadre}`),
-    carte("La surprise",sur,sur&&(sur.s?`${dpN(sur.s.v,0)} points au dernier match, contre ${dpN(sur.s.h)} d'habitude`:`${sur.val} ${sur.lib} : ${sur.cadre}`))].filter(Boolean);
+  /* une précision seulement quand elle apprend quelque chose */
+  const nature=x=>x.s?"dernier match":{revelation:"jeune joueur",special:"spécialiste",retour:"retour en forme"}[x.cat]||"";
+  const carte=(tag,x,signal)=>x&&{n:x.n,e:x.e,tag,signal,nature:nature(x),...(x.s?{}:{quoi:x.quoi}),type:x.s?"surprise":type(x),...(x.s?{d:x.s.d}:{})};
+  /* sous-exposé : peu cité par le site, moins de 14 points par match, sans distinction majeure, pas un vétéran établi */
+  const discret=n=>{const f=scFiche(n);const P=(f&&f.palmares||[]).concat(f&&DPL&&DPL[f.id]&&DPL[f.id].liste||[]),pts=scMoy(scMatchs(n),"pts");
+    return RECO.cite(n)<5&&!((ageDe(n)||f&&f.naissance&&dpAge(f.naissance))>=31)&&!(pts>=14)&&!P.some(x=>/All-Star|All-NBA|MVP|Rookie de l|Sixi|6e homme|Sixth/i.test(x.titre||""))},C_=W.filter(x=>discret(x.n)),parmi=(...K)=>C_.filter(x=>K.includes(x.cat));
+  /* trois signaux : un nouveau rôle (minutes), une progression (production sur 5 à 10 matchs), une révélation (jeune joueur, spécialiste, ou dernier match très au-dessus de l'habitude) */
+  const S=Object.keys(scIndex().j).filter(discret).map(n=>{const s=scSignal(n,"pts"),L=scMatchs(n);return s&&s.d>=scIndex().fin&&s.h<14&&s.n>=8&&s.v>=s.h+8?{n,e:L[L.length-1].e,ecart:s.v-s.h,s}:null}).filter(Boolean).sort((a,b)=>b.ecart-a.ecart||a.n.localeCompare(b.n));
+  const role=choix(parmi("role"))||choix(parmi("radar")),prog=choix(parmi("explosion","retour")),rev=choix(parmi("revelation"))||choix(S)||choix(parmi("special"));
+  const dit=x=>x&&(x.s?`${dpN(x.s.v,0)} points au dernier match, contre ${dpN(x.s.h)} d'habitude`:`${x.val} ${x.lib} : ${x.cadre}`);
+  const L=[carte("Révélation",rev,dit(rev)),carte("En progression",prog,dit(prog)),carte(role&&role.cat=="radar"?"Mérite plus de minutes":"Nouveau rôle",role,dit(role))].filter(Boolean);
   /* feuilles pas encore arrivées : on montre sans figer */
-  if(L.length&&scAJour()){e.trio={cle,L};scEcrire(e)}return L}
+  if(L.length&&scAJour()){e.trio={cle,L};L.forEach(x=>e.vus[x.n]=dpJour());for(const n in e.vus)if(Date.parse(dpJour())-Date.parse(e.vus[n])>30*864e5)delete e.vus[n];scEcrire(e)}return L}
 /* une carte « sous les radars » devient une découverte quand on l'ouvre ou qu'on l'observe */
 function scDecouvrir(n){const e=scEtat(),t=((e.trio||{}).L||[]).find(x=>x.n==n);if(!t||e.dec[n])return;e.dec[n]={date:scEdition(),tag:t.tag,type:t.type||"",signal:t.signal,e:t.e,...(t.d?{d:t.d}:{})};scEcrire(e)}
 /* ---- Observation : les cinq prochains matchs réellement disputés après l'activation ---- */
@@ -156,12 +159,14 @@ function scChoisir(){const e=dpEtat(),jour=scEdition(),x=e.jours[jour],E=scEtat(
     :`<div class="dp-grid sc-grid">${cats.map(c=>tuile(c)).join("")}</div>${tuile(DPC.find(c=>c[0]=="surprise"),"sc-surprise")}
       ${DPsel=="dunker"||DPsel=="dribbleur"?`<p class="fpn" role="status">${DPsel=="dunker"?"Les dunks ne sont pas mesurés":"Le dribble n'est pas mesuré"} par les données disponibles : cette liste est un choix éditorial.</p>`:DPsel=="surprise"?`<p class="fpn" role="status">Tirage au hasard, avec plus de chances pour les joueurs qui marquent moins.</p>`:""}
       <button type="button" class="dp-go" data-dpcat="${esc(DPsel)}"${DPsel?"":" disabled"}>Révéler mon joueur →</button>`;
-  const cl={"En progression":"prog","Sous-coté":"sous","La surprise":"sur"},choisi=T&&T.find(t=>t.n==prio);
+  const cl={"En progression":"prog","Nouveau rôle":"sous","Mérite plus de minutes":"sous","Révélation":"sur","Sous-coté":"sous","La surprise":"sur"},choisi=T&&T.find(t=>t.n==prio);
   const radars=T===null?`<p class="fpn" role="status">Chargement des feuilles de match…</p>`:!T.length?`<p class="fpn" role="status">${scVivant()?"Aucun signal assez solide aujourd'hui : il faut plusieurs matchs pour comparer.":"Pas de match récent : les signaux reviennent avec la saison."}</p>`
-    :`<div class="sc-trio">${T.map(t=>`<div class="sc-t ${cl[t.tag]||""}${prio==t.n?" prio":""}"><button type="button" class="sc-tm" data-scnom="${esc(t.n)}" data-scfiche>${scVisuel(t.n,t.e,"petit")}<span><b>${esc(t.n)}</b><i class="sc-club">${esc([(((scFiche(t.n)||{}).postes)||[])[0],shortT(t.e)].filter(Boolean).join(" · "))}</i><em>${esc(t.tag)}${t.nature?` · <i class="sc-nat">${esc(t.nature.replace(/^Performance surprenante$/,"dernier match"))}</i>`:""}</em><small>${scVoile()?"Signal masqué par la Safe Zone":esc(t.quoi?t.quoi+" ("+t.signal.split(" : ").pop()+")":t.signal)}</small></span></button>${E.obs[t.n]?`<span class="sc-o" title="Observé">✓</span>`:`<button type="button" class="sc-o" data-scprio="${esc(t.n)}" aria-pressed="${prio==t.n}" aria-label="Choisir ${esc(t.n)} à observer en priorité">${prio==t.n?"●":"○"}</button>`}</div>`).join("")}</div>
+    :`<div class="sc-trio">${T.map(t=>`<div class="sc-t ${cl[t.tag]||""}${prio==t.n?" prio":""}"><button type="button" class="sc-tm" data-scnom="${esc(t.n)}" data-scfiche>${scVisuel(t.n,t.e,"petit")}<span><b>${esc(t.n)}</b><i class="sc-club">${esc([(((scFiche(t.n)||{}).postes)||[])[0],shortT(t.e)].filter(Boolean).join(" · "))}</i><em>${esc(t.tag)}${t.nature?` · <i class="sc-nat">${esc(t.nature)}</i>`:""}</em><small>${scVoile()?"Signal masqué par la Safe Zone":esc(t.quoi?t.quoi+" ("+t.signal.split(" : ").pop()+")":t.signal)}</small></span></button>${E.obs[t.n]?`<span class="sc-o" title="Observé">✓</span>`:`<button type="button" class="sc-o" data-scprio="${esc(t.n)}" aria-pressed="${prio==t.n}" aria-label="Choisir ${esc(t.n)} à observer en priorité">${prio==t.n?"●":"○"}</button>`}</div>`).join("")}</div>
       ${choisi&&!E.obs[choisi.n]?`<button type="button" class="dp-go" data-scobs="${esc(choisi.n)}">Observer ${esc(choisi.n)} →</button>`:""}${scVoile()?scMasque():""}`;
+  /* ce qui a bougé chez les joueurs observés : avancement et tendance, le plus avancé d'abord */
+  const O_=Object.entries(E.obs).sort((a,b)=>b[1].matchs.length-a[1].matchs.length||b[1].le.localeCompare(a[1].le)).slice(0,3),suivis=O_.length?`<h3 class="msec">Tes joueurs observés</h3>${O_.map(([n,o])=>{const T_=scVoile()?null:scTendance(o),f=o.matchs.length,fini=f>=o.duree;return`<button type="button" class="dp-ligne" data-scvue="coll" data-sconglet="observes"><span><b>${esc(n)}</b><small>${f} match${f>1?"s":""} sur ${o.duree}${scVoile()?"":fini?" · "+esc(scStatut(o)[1].toLowerCase()):T_?` · ${esc(T_.t.toLowerCase())} (${esc(SCI_[T_.k][0].toLowerCase())})`:f?" · trop tôt pour conclure":" · en attente de son prochain match"}</small></span><span aria-hidden="true">›</span></button>`}).join("")}`:"";
   return`<div class="sc-ban">${SCHERO}<div><i>Pick &amp; Scroll</i><h2>Découvrir<br><b>NBA Scout</b></h2><span>Découvre-les avant tout le monde.</span></div></div>
-  <h3 class="msec">Daily Pick</h3>${pick}
+  ${suivis}<h3 class="msec">Daily Pick</h3>${pick}
   <h3 class="msec">Sous les radars</h3><p class="sc-sous">${T&&T.length?`${T.length} talent${T.length>1?"s":""}${T.length<3?" aujourd'hui : pas d'autre signal assez solide":""} · `:""}consulte${T&&T.length==1?"-le":"-les"}, puis choisis celui à observer</p>${radars}
   <button type="button" class="dp-ligne" data-scvue="coll"><span><b>Ma collection</b><small>${dpCollection().length} découvert${dpCollection().length>1?"s":""} · ${n} observé${n>1?"s":""}</small></span><span aria-hidden="true">›</span></button>`}
 /* origine d'une découverte : le tirage du jour, ou l'un des trois « sous les radars » */

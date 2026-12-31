@@ -64,7 +64,7 @@ function playerPage(){const n=curPlayer;if(!n)return;if(FJ.n!==n){FJ={onglet:"ac
   const cache=nsOn()&&!RV.has("player|"+n),fig=p=>`<figure>${jImg(p,500,n)}<figcaption>${credit(p,true)}</figcaption></figure>`;
   const actu=prochain(t)+'<div id="jm"><p class="fpn">Chargement des matchs…</p></div>'+stZone("joueur",{n})
     +(N.length||!R.length?bloc("Actus",N,"Pas encore d'actu dont il soit le sujet."):"")+(R.length?bloc("Rumeurs & blessures",R,""):"")+(typeof scLien=="function"?scLien(n):"")
-    +(rad?`<p><button type="button" class="teamgo" data-dossier="${esc(slugD(n))}">Voir son dossier au Radar →</button></p>`:"")
+    +(rad?radarLignes([n],[],"Au Radar des rumeurs","",true):"")
     +(C.length?bloc("Aussi cité dans",C,""):"")
     +(cache?"":'<div id="fpr" class="fprw"><p class="fpn">Calcul de la fiche…</p></div>')
     +(P.length?`<h3 class="tsec">Photos · ${P.length}</h3><div class="jgal">${P.slice(0,2).map(fig).join("")}</div>${P.length>2?`<details class="jplus"><summary>${P.length>3?`Voir les ${P.length-2} autres photos`:"Voir l'autre photo"}</summary><div class="jgal">${P.slice(2).map(fig).join("")}</div></details>`:""}`:"");

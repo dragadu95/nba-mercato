@@ -12,7 +12,10 @@ const stVue=id=>typeof PG!="undefined"&&vueVideo(id);
 /* de qui la vidéo parle : l'équipe du joueur ou la franchise qui publie ; l'adversaire n'en est pas le sujet */
 const stSujet=v=>v.match?v.equipes||[]:v.equipe||v.franchise?[v.equipe,v.franchise].filter(Boolean):(v.equipes||[]).filter(t=>t!=v.adversaire);
 const stDuMatch=(v,k)=>!!k&&(v.match==k||v.rencontre==k);
-async function stListe(){const A=await loadARC(),vu=new Set();return A.filter(v=>{if(!v||!(v.cat||v.match)||v.lecture!==true||VBAD[v.youtubeId]||!SOURCES.includes(v.chaine)||SANS_LECTEUR.includes(v.chaine)||vu.has(v.youtubeId))return false;vu.add(v.youtubeId);return true})}
+async function stListe(){const A=await loadARC(),vu=new Set();return A.filter(v=>{if(!v||!(v.cat||v.match)||v.lecture!==true||VBAD[v.youtubeId]||!SOURCES.includes(v.chaine)||SANS_LECTEUR.includes(v.chaine)||vu.has(v.youtubeId))return false;vu.add(v.youtubeId);return true}).filter(stUnique)}
+/* deux vidéos du même joueur, du même match et du même type racontent la même chose : la française d'abord, sinon la plus complète */
+function stUnique(v,i,L){const cle=x=>(x.joueurs||[]).length&&(x.evenement||x.rencontre)&&!x.compil?[...x.joueurs].map(kn).sort().join()+"|"+(x.rencontre||x.evenement).slice(0,10)+"|"+stCat(x):"",k=cle(v);if(!k)return true;
+  const G=L.filter(x=>cle(x)==k);if(G.length<2)return true;const n=x=>(x.langue=="fr"?1e4:0)+Math.min(600,x.duree||0);return G.slice().sort((a,b)=>n(b)-n(a)||a.youtubeId.localeCompare(b.youtubeId))[0]===v}
 const stPrep=()=>stListe().then(L=>{STA=L}).catch(()=>{});
 /* My Catch Up : au plus 1 vidéo en 5 min, 3 en 15 min, 5 en 25 min, aucune en 2 min ; tous emplacements confondus */
 const stMax=m=>m>=25?5:m>=15?3:m>=5?1:0;
@@ -54,6 +57,11 @@ function stTitre(v){const c=stCat(v);if(szProt(v.publie)){if(imm())return"Vidéo
     return c=="resume"?(aff?"Résumé : "+aff:"Résumé d'un match")+le:c=="top10"?"Le Top 10 des actions"+le:c=="interview"?"Interview NBA"+le:ST_JEU.includes(c)?"Actions choisies"+(aff?" : "+aff:"")+le:ST_LIB[c]+" NBA"+le}
   const j=(v.joueurs||[]).slice(0,2).join(" et "),de=j&&(/^[aeiouyéè]/i.test(j)?"d'":"de ")+j,m=(v.equipes||[]).length==2?v.equipes.map(shortT).join(" – "):"",d=v.evenement?" du "+longDate(v.evenement):"",
     face=v.adversaire&&v.equipe?" ("+shortT(v.equipe)+" – "+shortT(v.adversaire)+")":"",th=(v.profils||[]).includes("dunker")?" des dunks":(v.profils||[]).includes("dribbleur")?" des dribbles":(v.profils||[]).includes("defenseur")?" des actions défensives":" des actions";
+  /* un titre plus parlant quand la vidéo ou la feuille de match l'établit ; jamais le résultat */
+  const seul=(v.joueurs||[]).length==1?v.joueurs[0]:"";
+  if(seul&&ST_JEU.includes(c)&&c!="resume"&&!v.compil&&!v.ancien){const de1=(/^[aeiouyéè]/i.test(seul)?"d'":"de ")+seul,y=String(v.titre||"");
+    if(/game[- ]?winner|buzzer|clutch/i.test(y))return"Le moment décisif "+de1+face;if(/career[- ]high/i.test(y))return"Le record en carrière "+de1+face;
+    const g=c=="perf"&&FEUok&&v.evenement&&jMatchs(seul).find(q=>q.d==v.evenement);if(g&&!enCoulisses(g.d)&&+g.j.pts>=20)return seul+" : "+g.j.pts+" points"+(+g.j.trb>=10?", "+g.j.trb+" rebonds":+g.j.ast>=10?", "+g.j.ast+" passes":"")+face}
   if(c=="top10")return"Le Top 10"+(j?" "+de:th)+(v.compil?" de la saison ou de l'année":d);
   if(v.compil||v.ancien)return j?"Compilation : "+j:"Compilation "+(c=="dunks"?"de dunks":"NBA");
   if(c=="dunks")return j?"Les dunks "+de:"Les dunks à voir";

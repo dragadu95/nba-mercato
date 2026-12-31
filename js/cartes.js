@@ -1,6 +1,7 @@
 /* Pick & Scroll · Cartes d'article et regroupement par événement */
 /* officiel et rumeur sont signalés ; une actu ordinaire ne porte pas d'étiquette */
-function etiq(o){const r=[].concat(o.rumeur||[]).filter(x=>x&&x.type!="sanction");if(!r.length||!catsOf(o).includes("mercato"))return"";const dep=window.radarDepasse&&radarDepasse(o.id);return dep?'<span class="etq">Dépassée</span>':r.every(x=>x.degre=="officiel")?'<span class="etq off">Officiel</span>':window.radarAccord&&radarAccord(o)?'<span class="etq rum">Accord rapporté</span>':'<span class="etq rum">Rumeur</span>'}
+const statutDe=o=>{const x=window.radarStatut&&radarStatut(o.id);if(x)return x.k;const r=[].concat(o.rumeur||[]).filter(y=>y&&y.type!="sanction");return!r.length?"":r.every(y=>y.degre=="officiel")?"officiel":"rumeur"};
+function etiq(o){const r=[].concat(o.rumeur||[]).filter(x=>x&&x.type!="sanction");if(!r.length||!catsOf(o).includes("mercato"))return"";const k=statutDe(o);return k=="depassee"?'<span class="etq">Dépassée</span>':k=="devenue"?'<span class="etq">Officialisée depuis</span>':k=="officiel"?'<span class="etq off">Officiel</span>':k=="accord"?'<span class="etq rum">Accord rapporté</span>':'<span class="etq rum">Rumeur</span>'}
 /* ---- Un même événement = une seule carte. Sûr d'abord : le champ « fait » du rédacteur ; sinon même joueur principal, 2 jours d'écart au plus, textes proches. Dans le doute, on ne réunit pas. ---- */
 let EV=new Map();
 const evMots=t=>new Set(String(t||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").match(/[a-z]{4,}/g)||[]),
@@ -27,16 +28,24 @@ function evBloc(o){const g=EV.get(o.id);if(!g)return"";const C=[...g].reverse(),
 /* ---- Événement majeur : un transfert, une annonce ou une blessure essentiels, et ce qui a été écrit ensuite sur les joueurs concernés (6 jours).
    Le lien est celui des joueurs nommés par la rédaction ; un simple compte rendu de match n'y entre pas. ---- */
 let EVM={L:null,m:new Map()};
-function evenementDe(o){if(EVM.L!==items){const m=new Map(),C=items.filter(x=>!isGrand(x)&&!catsOf(x).includes("matchs")&&(catsOf(x).includes("mercato")||catsOf(x).includes("blessures"))&&sur(()=>RECO.essentiel(x))).sort((a,b)=>RECO.importance(b)-RECO.importance(a)||byDate(b,a));EVM={L:items,m};
-    for(const h of C){if(m.has(h.id))continue;const P=new Set([].concat(h.rumeur||[]).flatMap(r=>r.joueurs||[]).concat((h.joueurs||[]).slice(0,1))),t0=Date.parse(dkey(h.date));
-      const S=items.filter(x=>x.id!=h.id&&!m.has(x.id)&&!isGrand(x)&&(!catsOf(x).includes("matchs"))&&P.has((x.joueurs||[])[0])&&(EV.get(x.id)===EV.get(h.id)&&EV.has(h.id)||(n=>n>=0&&n<=6)((Date.parse(dkey(x.date))-t0)/864e5))).sort(byDate);
+function evenementDe(o){if(EVM.L!==items){const offi=x=>[].concat(x.rumeur||[]).some(r=>r.degre=="officiel")?1:0,DOS_=x=>[].concat(x.rumeur||[]).map(r=>r.dossier).filter(Boolean),TYP=x=>[].concat(x.rumeur||[]).map(r=>r.type),
+      m=new Map(),C=items.filter(x=>!isGrand(x)&&!catsOf(x).includes("matchs")&&(catsOf(x).includes("mercato")||catsOf(x).includes("blessures"))&&sur(()=>RECO.essentiel(x))).sort((a,b)=>offi(b)-offi(a)||RECO.importance(b)-RECO.importance(a)||byDate(b,a));EVM={L:items,m};
+    for(const h of C){if(m.has(h.id))continue;const P=new Set([].concat(h.rumeur||[]).flatMap(r=>r.joueurs||[]).concat((h.joueurs||[]).slice(0,1))),t0=Date.parse(dkey(h.date)),mer=catsOf(h).includes("mercato"),dh=DOS_(h),pro=TYP(h).length&&TYP(h).every(t=>t=="prolongation"),
+        /* le même fait, pas seulement le même joueur : même dossier, même « fait » de la rédaction, ou un article mercato (ou santé) dont il est le sujet et qui parle du même mouvement */
+        meme=x=>{if(x.fait&&h.fait&&x.fait.id==h.fait.id||EV.has(h.id)&&EV.get(x.id)===EV.get(h.id)||DOS_(x).some(d=>dh.includes(d)))return true;const J_=x.joueurs||[],sujet=P.has(J_[0])||J_.filter(j=>P.has(j)).length>1;if(!sujet)return false;
+          if(!mer)return catsOf(x).includes("blessures")&&!catsOf(x).includes("mercato");if(!catsOf(x).includes("mercato"))return false;const t=TYP(x);return!t.length||(pro?t.includes("prolongation"):!t.every(y=>y=="prolongation"))};
+      const S=items.filter(x=>x.id!=h.id&&!m.has(x.id)&&!isGrand(x)&&(!catsOf(x).includes("matchs"))&&meme(x)&&(n=>n<=6&&(n>=0||n>=-10&&(!mer||["depassee","devenue"].includes(statutDe(x))||EV.get(x.id)===EV.get(h.id)&&EV.has(h.id))))((Date.parse(dkey(x.date))-t0)/864e5)).sort(byDate);
       if(!S.length)continue;const g={tete:h,L:[h,...S],P:[...P]};g.L.forEach(x=>m.set(x.id,g))}}
   return EVM.m.get(o.id)||null}
 /* le rôle d'un article dans l'événement, lu dans ce que la rédaction a écrit */
-const evRole=(g,x)=>x==g.tete?"L'info principale":(x.fait||{}).apport=="analyse"?"Analyse":RECO.echo(x)?"Réaction":(x.fait||{}).apport=="confirmation"||x.rumeur&&[].concat(x.rumeur).every(r=>r.degre=="officiel")?"Confirmation":Date.parse(x.date)<Date.parse(g.tete.date)?"Avant l'annonce":x.rumeur?"Conséquence":"Suite";
+const evRole=(g,x)=>x==g.tete?"L'info principale":["depassee","devenue"].includes(statutDe(x))||dkey(x.date)<dkey(g.tete.date)?"Avant l'annonce":(x.fait||{}).apport=="analyse"?"Analyse":RECO.echo(x)?"Réaction":(x.fait||{}).apport=="confirmation"||x.rumeur&&[].concat(x.rumeur).every(r=>r.degre=="officiel")?"Confirmation":x.rumeur?"Conséquence":"Suite";
 /* une info plus récente a remplacé celle-ci : dit en clair, sans retirer l'article */
-function remplaceePar(o){if(isGrand(o))return null;const r=window.radarDepasse&&radarDepasse(o.id),x=r&&items.find(y=>y.id==r);if(x)return x;
-  const g=EV.get(o.id);if(!g||g[0]===o||!catsOf(o).some(c=>c=="mercato"||c=="blessures"))return null;const n=g[0];return dkey(n.date)>dkey(o.date)&&!RECO.echo(n)&&(n.fait||{}).apport!="analyse"?n:null}
+function remplaceePar(o){const d=dkey(o.date);
+  /* un grand format publié avant l'annonce qui change son sujet : il le dit aussi */
+  if(isGrand(o)){const J_=stNommes(o),h=catsOf(o).includes("mercato")&&J_.length&&items.map(x=>evenementDe(x)).find(g=>g&&g.tete.date&&dkey(g.tete.date)>d&&g.P.some(p=>J_.includes(p)));return h?{n:h.tete,k:"avant"}:null}
+  const s=window.radarStatut&&radarStatut(o.id),x=s&&s.par&&items.find(y=>y.id==s.par);if(x)return{n:x,k:s.k};
+  const j=(o.joueurs||[])[0];if(!catsOf(o).includes("blessures")||catsOf(o).includes("matchs")||!j)return null;
+  const n=items.filter(y=>y.id!=o.id&&!isGrand(y)&&catsOf(y).includes("blessures")&&(y.joueurs||[])[0]==j&&dkey(y.date)>d&&stNommes(y).includes(j)).sort(byDate)[0];return n?{n,k:"suite"}:null}
 function evMajeur(o){const g=evenementDe(o);if(!g)return"";const rang=["L'info principale","Confirmation","Conséquence","Suite","Analyse","Réaction","Avant l'annonce"],lg=(attr,k,t,s)=>`<li><button type="button" ${attr}><b>${esc(k)}</b><span>${esc(t)}</span><small>${esc(s)}</small></button></li>`,
     A=g.L.filter(x=>x.id!=o.id).map(x=>[evRole(g,x),x]).sort((a,b)=>rang.indexOf(a[0])-rang.indexOf(b[0])||byDate(a[1],b[1])),t0=Date.parse(dkey(g.tete.date)),
     F=items.filter(x=>isGrand(x)&&x.id!=o.id&&x.genre!="recap"&&stNommes(x).some(p=>g.P.includes(p))&&(n=>n>=0&&n<=6)((Date.parse(dkey(x.date))-t0)/864e5)).sort(byDate).slice(0,1),

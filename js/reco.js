@@ -49,7 +49,7 @@ const RECO=(function(){
   /* notoriété : le nombre d'articles du site où le joueur est cité */
   let NOTO=null,NOTOn=-1;
   const cite=p=>{if(!NOTO||NOTOn!=items.length){NOTO={};NOTOn=items.length;items.forEach(o=>new Set(o.joueurs||[]).forEach(j=>NOTO[j]=(NOTO[j]||0)+1))}return NOTO[p]||0};
-  function importance(o){if(isGrand(o))return 0;const c=catsOf(o),ti=o._t!==undefined?o._t:o.titre,t=texte(o),L=[].concat(o.rumeur||[]),d=L.map(r=>r.degre),match=c.includes("matchs"),connu=Math.max(0,...(o.joueurs||[]).slice(0,3).map(cite)),premier=cite((o.joueurs||[])[0]),
+  function importance(o){if(o._imp!=null)return o._imp;if(isGrand(o))return 0;const c=catsOf(o),ti=o._t!==undefined?o._t:o.titre,t=texte(o),L=[].concat(o.rumeur||[]),d=L.map(r=>r.degre),match=c.includes("matchs"),connu=Math.max(0,...(o.joueurs||[]).slice(0,3).map(cite)),premier=cite((o.joueurs||[])[0]),
       /* la blessure d'un joueur rarement cité ne pèse pas comme celle d'une star */
       gravite=premier>=12?1:premier>=6?.8:.5,seulMatch=match&&!c.some(k=>["blessures","mercato","coulisses"].includes(k));let n=0;
     if(o.une)n+=40;

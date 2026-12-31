@@ -368,5 +368,7 @@ document.addEventListener("click",ev=>{const b=ev.target.closest&&ev.target.clos
   else if(a=="valide"){const c=compo(i);if(c.ok||new Set(c.choix.filter(Boolean)).size<5)return;e.cinqs[cleVote(i.N)]={choix:c.choix,ok:1};ecrire(e);ONGLET[i.id]="moi";cuPing("cinq-valide")}
   cuRedessine();const S_=document.querySelector("#cu .cu-sc");if(S_&&["debat","valide"].includes(a)){S_.scrollTop=0;const R_=S_.querySelector(".cum-revele");if(R_){R_.classList.add("go");if(a=="debat")R_.scrollIntoView({block:"start"})}}});
 
-window.CUM={vu,candidats(m,N,favT){EST=new Set(((J.classement||{}).est||[]).map(t=>t.equipe));return candidats(m,N,favT)},bascule,dessinBascule,aSuivre,ligne,corps,sensible,bilan,historique,NOMS};
+/* la carte Ripple sans les équipes déjà racontées ailleurs, ou réduite à celles d'un programme repris */
+const rippleSans=(i,favT,sauf,seules)=>{const L=(sur(()=>ripple(i.N))||[]).filter(x=>seules?seules.includes(x.t):!sauf.has(x.t)).sort((a,b)=>b.p+(favT(b.t)?15:0)-a.p-(favT(a.t)?15:0)).slice(0,FAITS[i.m]);if(!L.length)return null;const c=Object.assign({},i,{d:L,p:L[0].p,compo:L.map(x=>x.t)});c.sec=mesure(c);return c};
+window.CUM={saison,serie,rippleSans,vu,candidats(m,N,favT){EST=new Set(((J.classement||{}).est||[]).map(t=>t.equipe));return candidats(m,N,favT)},bascule,dessinBascule,aSuivre,ligne,corps,sensible,bilan,historique,NOMS};
 })();

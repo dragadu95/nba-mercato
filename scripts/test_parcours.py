@@ -706,7 +706,7 @@ async def mon_nba(nav):
         await garde.click()
         await pg.wait_for_timeout(400)
         vu(ident in json.loads(await pg.evaluate("localStorage.getItem('nba:fav')") or "[]"), "article non gardé")
-        vu(await pg.locator(f'#vMon [data-mfav="{ident}"]').get_attribute("aria-pressed") == "true", "marque-page non actualisé")
+        vu(await pg.locator(f'#vMon .mnpan [data-mfav="{ident}"]').get_attribute("aria-pressed") == "true", "marque-page non actualisé")
         await pg.click("#vMon .monh [data-madd]")
         vu(await pg.evaluate("document.activeElement.id=='monIn'&&$('monEd').open"), "« + Suivre » n'ouvre pas la saisie")
         vu(not s.erreurs, f"erreurs : {s.erreurs}")
@@ -829,7 +829,7 @@ async def watch(nav):
         vu(await s.pg.locator(".sc-t").count() == 2, f"deux signaux solides dans ce jeu, pas de troisième inventé : {(await txt())[:400]}")
         vu("2 talents aujourd'hui" in await txt() and "3 talents" not in await txt(), "nombre réel de recommandations non affiché")
         t = await txt()
-        vu(all(x.lower() in t.lower() for x in ("En progression", "La surprise", "Test Montant", "Test Unsoir")), f"signaux absents : {t[:500]}")
+        vu(all(x.lower() in t.lower() for x in ("Nouveau rôle", "Révélation", "Test Montant", "Test Unsoir")), f"signaux absents : {t[:500]}")
         trio = (await etat())["trio"]["L"]
         vu(len({x["n"] for x in trio}) == len(trio) == 2, f"doublon dans le trio : {trio}")
         await s.pg.click('.sc-t [data-scprio] >> nth=1')
@@ -839,7 +839,7 @@ async def watch(nav):
         await s.pg.wait_for_timeout(1500)
         t = await s.pg.inner_text("#vPlayer")
         vu("son évolution" in t.lower() and "Temps de jeu".lower() in t.lower() and not re.search("undefined|NaN|null", t), f"profil incomplet : {t[:400]}")
-        await s.pg.click('[data-scobs="Test Montant"]')
+        await s.pg.click('#vPlayer [data-scobs="Test Montant"]')
         await s.pg.wait_for_timeout(300)
         t = await txt()
         vu("0 match sur 5" in t and "à observer" in t.lower(), f"observation neuve mal affichée : {t[:300]}")
@@ -1206,7 +1206,7 @@ async def fiabilite(nav):
         await s.pg.click('#cu [data-cu="plan"]')
         vu("déjà vu" in (await s.pg.inner_text("#cu")).lower(), "tout revoir : contenus vus non signalés")
         # durée annoncée d'un article = temps de lecture de ce que la carte affiche
-        ecart = await s.pg.evaluate("""()=>{const r=JSON.parse(localStorage.getItem('nba:catchup')).run,k=Object.keys(r.compo).find(k=>r.compo[k][0]=='journal'),L=r.compo[k][1].map(i=>items.find(x=>x.id==i));
+        ecart = await s.pg.evaluate("""()=>{const r=JSON.parse(localStorage.getItem('nba:catchup')).run,k=Object.keys(r.compo).find(k=>r.compo[k][0]=='journal'),L=r.compo[k][1].map(i=>items.find(x=>x.id==i)||cuFaits(r.ratt||[r.night]).find(x=>x.id==i));
             const n=L.flatMap(o=>[o._t,o._r]).join(' ').trim().split(/\\s+/).length;const f=o=>{const x=o.fiche||{};return(x.analyse||x.contexte||'').split(/\\s+/).filter(Boolean).length/200*60},p=r.plan[k][4],plus=(p>1?f(L[0]):0)+(p>2?L.slice(1).reduce((a,o)=>a+f(o),0):0);return Math.round(r.secs[k]-Math.max(10,Math.round(n/200*60))-2*L.length-Math.round(plus))}""")
         vu(ecart == 0, f"durée d'un article différente de son contenu : {ecart} s")
         await s.pg.click('#cu [data-cu="start"]')
@@ -2854,7 +2854,7 @@ async def interactions(nav):
         await s.va("", 800)
         await s.pg.evaluate("go('mon')")
         await s.pg.wait_for_timeout(600)
-        vu("tes cinq majeurs" in (await s.pg.inner_text("#vMon")).lower(), "Mon NBA : historique des cinq absent")
+        vu("tes cinq majeurs" in (await s.pg.locator("#vMon").evaluate("e=>e.textContent")).lower(), "Mon NBA : historique des cinq absent")
         vu(not s.erreurs, f"cinq : {s.erreurs[:2]}")
 
     # passer sans jouer ne bloque rien
@@ -3415,16 +3415,56 @@ async def finalisation(nav):
         vu(await s.pg.locator('#list [data-o="vieille"]').count() == 1, "article dépassé retiré du fil")
         await s.pg.evaluate("openRd('vieille')")
         vu("Info dépassée" in await s.pg.inner_text("#rdC"), "article dépassé sans avertissement")
+        # un seul statut par article, le même partout ; un article dépassé n'ouvre aucun programme
+        r = await s.pg.evaluate("()=>['accord','vieille','reaction'].map(i=>statutDe(items.find(o=>o.id==i)))")
+        vu(r == ["accord", "depassee", ""], f"statuts : {r}")
+        r = await s.pg.evaluate("()=>[5,15,25].flatMap(m=>cuConducteur(m,'7')).flatMap(x=>x.articles)")
+        vu("vieille" not in r, f"article dépassé au programme : {r}")
+        # le même joueur ne suffit pas : une blessure n'entre pas dans l'événement du transfert
+        r = await s.pg.evaluate("()=>{const o=Object.assign({},items.find(o=>o.id=='bobo'),{id:'autre',joueurs:['Grande Star'],titre:'Grande Star malade',_t:'Grande Star malade'});items=[...items,o];const e=evenementDe(items.find(o=>o.id=='accord'));return e.L.map(x=>x.id)}")
+        vu("autre" not in r and "reaction" in r, f"événement réuni par le seul nom du joueur : {r}")
         await s.pg.evaluate("hideRd()")
         # Français : le référentiel seul fait foi
         vu(await s.pg.evaluate("FRA.length==9&&!FRA.includes('Mouhamed Gueye')"), "référentiel des Français non lu")
         # Top 10 : « de la nuit » seulement si l'événement l'est, jamais d'après la mise en ligne
         r = await s.pg.evaluate("""n=>{const v=(e,x)=>stDeLaNuit(Object.assign({cat:'top10',publie:new Date().toISOString(),evenement:e},x));const av=new Date(Date.parse(n)-864e5).toISOString().slice(0,10);return[v(n),v(av),v(undefined),v(n,{compil:true})]}""", NUIT)
         vu(r == [True, False, False, False], f"Top 10 de la nuit : {r}")
+        # deux vidéos du même joueur, du même match, du même type : une seule, la française
+        r = await s.pg.evaluate("n=>{const v=(i,l,d)=>({youtubeId:i,cat:'perf',joueurs:['Grande Star'],evenement:n,langue:l,duree:d});const L=[v('a','en',300),v('b','fr',90),Object.assign(v('c','en',60),{cat:'interview'})];return L.filter(stUnique).map(x=>x.youtubeId).join('')}", NUIT)
+        vu(r == "bc", f"doublons vidéo : {r}")
         # Safe Zone : l'affiche et la date, ni joueur ni performance
         r = await s.pg.evaluate("""n=>{const b=document.body.classList.contains('nospoil');if(!b)$('nsp').click();const v={cat:'perf',publie:new Date().toISOString(),evenement:n,joueurs:['Grande Star'],equipe:'Utah Jazz',adversaire:'Boston Celtics',titre:'Grande Star 50 PTS'};const t=stTitre(v);if(!b)$('nsp').click();return t}""", NUIT)
         vu("Celtics – Jazz" in r and "Star" not in r and "erformance" not in r, f"titre en Safe Zone : {r}")
         vu(not s.erreurs, f"erreurs : {s.erreurs[:3]}")
+    # un fait établi par les chiffres entre au journal sans article, se retrouve à la reprise, et disparaît en Safe Zone
+    st2 = saison_fictive()
+    x = st2["interet"]["nuits"][NUIT][0]
+    f = st2["feuilles"]["matchs"][x["k"]]
+    f["equipes"][0]["joueurs"][0].update(pts=52, trb=8, ast=5)
+    heros = f["equipes"][0]["joueurs"][0]["joueur"]
+    F2 = dict(fichiers(donnees(A[:1] + A[3:], videos=[]), st2), **catalogue_fictif())
+    for sz in ("0", "1"):
+        async with Site(nav, F2, stockage={"nba:nospoil": sz, "nba:catchup": etat(min=2)}) as s:
+            await lance(s)
+            r = await s.pg.evaluate("()=>JSON.parse(localStorage.getItem('nba:catchup')).run")
+            ids = [i for c in r["compo"].values() if c[0] == "journal" for i in c[1]]
+            vu(any(i.startswith("stat-") for i in ids) == (sz == "0"), f"fait statistique, Safe Zone {sz} : {ids}")
+            if sz == "0":
+                t = await s.pg.inner_text("#cu")
+                vu("52 points" in t and heros.split()[-1].lower() in t.lower() and "undefined" not in t, f"fait statistique : {t[:300]}")
+                await s.pg.reload()
+                await s.pg.wait_for_timeout(2500)
+                await s.pg.evaluate("document.querySelector('.mcu-go').click()")
+                await s.pg.wait_for_timeout(1500)
+                vu("52 points" in await s.pg.inner_text("#cu"), "fait statistique perdu à la reprise")
+            vu(not s.erreurs, f"faits, erreurs : {s.erreurs[:3]}")
+    # Mon NBA : gardés, votes et jeux au même endroit
+    async with Site(nav, F, stockage={"nba:nospoil": "0", "nba:fav": json.dumps(["accord"]), "nba:modules": json.dumps({"votes": {f"{NUIT}_{NUIT}": {"choix": "Grande Star", "algo": "Grande Star"}}})}) as s:
+        await s.va("", 2000)
+        await s.pg.evaluate("go('mon')")
+        t = (await s.pg.locator("#vMon").evaluate("e=>e.textContent"))
+        vu("Mon espace" in t and "Articles gardés" in t and "Tes MVP" in t, f"Mon espace : {t[-500:]}")
+        vu(not s.erreurs, f"Mon NBA, erreurs : {s.erreurs[:3]}")
     return E
 
 
