@@ -30,7 +30,7 @@ function dlHash(){if(!$("rd").hidden&&openId)return"#/article/"+codeA(openId);
 function dlSet(){try{if(!dlFait)return;const h=dlHash(),u=location.pathname+location.search+h;if(location.hash!=h&&(h||location.hash))history.replaceState(history.state,"",u);
   const ov=$("rrOv"),o=!$("rd").hidden&&openId&&items.find(x=>x.id==openId);
   /* onglet, historique et partage du navigateur : jamais le titre d'un résultat tant que la Safe Zone est active */
-  const n=o?(nsOn()&&szSens(o)?"Une info NBA (sans spoiler)":o.titre):ov&&!ov.hidden?$("rrT").textContent+" · dossier mercato":view=="player"?curPlayer:view=="team"&&curTeam&&!teamPick?curTeam:VUT[view];
+  const n=o?(nsOn()&&szSens(o)?"Une info NBA (sans spoiler)":o.titre):ov&&!ov.hidden?$("rrT").textContent+" · dossier mercato":!$("fmd").hidden&&fmKey&&!FM&&!LV?$("fmT").textContent:view=="player"?curPlayer:view=="team"&&curTeam&&!teamPick?curTeam:VUT[view];
   document.title=n?n+" · Pick & Scroll":TITRE0}catch(e){}}
 function dlOpen(){const m=/^#\/([a-z-]+)(?:\/(.+))?$/.exec(location.hash);if(!m)return false;const k=m[1],v=decodeURIComponent(m[2]||"");
   if(k=="article"){const o=items.concat(ARCH).find(x=>x.id==v||codeA(x.id)==v);

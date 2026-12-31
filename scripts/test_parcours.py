@@ -3231,6 +3231,11 @@ async def passerelles(nav):
             await s.pg.wait_for_timeout(1200)
             t = await propre("#fmC", "avant-match")
             vu("à surveiller" not in t.lower(), f"Safe Zone {szl} : statistiques visibles avant le match")
+            n = await s.pg.locator("#fmC [data-sz^='team|']").count()
+            if n:
+                await s.pg.locator("#fmC [data-sz^='team|']").first.click()
+                await s.pg.wait_for_timeout(300)
+                vu(await s.pg.locator("#fmC [data-sz^='team|']").count() == n - 1 and "–" in await s.pg.title(), f"Safe Zone {szl} : forme récente non révélée sur demande")
             await s.pg.evaluate("$('fmX').click();go('list')")
             await propre("#list", "fil compact")
             await s.pg.evaluate("go('mon')")

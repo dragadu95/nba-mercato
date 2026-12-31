@@ -47,6 +47,7 @@ document.addEventListener("click",e=>{if(e.target.closest&&e.target.closest("[da
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-sz]");if(!b)return;e.stopPropagation();RV.add(b.dataset.sz);
   if(!$("fmd").hidden&&sur(()=>LV)){lvRender();lvTour();return}
   if(!$("fmd").hidden&&sur(()=>FM)){renderFm();return}
+  if(!$("fmd").hidden&&fmKey&&sur(()=>avantMatch(fmKey)))return;
   if(!$("rd").hidden&&openId)openRd(openId);else{rerender();sur(()=>{if(view=="stats")stats()});sur(()=>{if(view=="daily")dailyPage()});sur(()=>renderGames())}},true);
 /* Vidéos : le lecteur YouTube signale lui-même une vidéo bloquée (droits, pays, intégration). On la retient 3 jours. */
 const VBK="nba:vbad";let VBAD={},VDUR={};
