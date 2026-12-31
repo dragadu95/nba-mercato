@@ -16,12 +16,12 @@
    "d": 13
   },
   {
-   "equipe": "Atlanta Hawks",
-   "v": 19,
+   "equipe": "Detroit Pistons",
+   "v": 20,
    "d": 13
   },
   {
-   "equipe": "Detroit Pistons",
+   "equipe": "Atlanta Hawks",
    "v": 19,
    "d": 13
   },
@@ -140,7 +140,7 @@
   {
    "equipe": "New Orleans Pelicans",
    "v": 8,
-   "d": 26
+   "d": 27
   },
   {
    "equipe": "LA Clippers",
@@ -153,6 +153,6 @@
    "d": 27
   }
  ],
- "maj": "2026-12-29",
+ "maj": "2026-12-30",
  "source": "BALLDONTLIE"
 }

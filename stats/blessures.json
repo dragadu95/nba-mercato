@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31T02:43",
+ "maj": "2026-12-31T03:50",
  "source": "BALLDONTLIE",
  "joueurs": {
   "Henri Veesaar": {
@@ -2149,9 +2149,9 @@
   },
   "Tari Eason": {
    "equipe": "Houston Rockets",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "2026-12-30",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2027-01-01",
    "historique": [
     {
      "vu": "2026-12-29",
@@ -2177,14 +2177,19 @@
      "vu": "2026-12-30",
      "statut": "Questionable",
      "retour": "2026-12-30"
+    },
+    {
+     "vu": "2026-12-31",
+     "statut": "Out",
+     "retour": "2027-01-01"
     }
    ],
-   "depuis": "2026-12-30"
+   "depuis": "2026-12-31"
   },
   "Ugonna Onyenso": {
    "equipe": "Detroit Pistons",
-   "etat": "absent",
-   "statut": "Out",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
    "retour": "2026-12-31",
    "historique": [
     {
@@ -2196,9 +2201,14 @@
      "vu": "2026-12-30",
      "statut": "Out",
      "retour": "2026-12-31"
+    },
+    {
+     "vu": "2026-12-31",
+     "statut": "Day-To-Day",
+     "retour": "2026-12-31"
     }
    ],
-   "depuis": "2026-12-30"
+   "depuis": "2026-12-31"
   },
   "Saddiq Bey": {
    "equipe": "New Orleans Pelicans",
@@ -2215,62 +2225,6 @@
      "vu": "2026-12-30",
      "statut": "Out",
      "retour": "2026-12-31"
-    }
-   ],
-   "depuis": "2026-12-30"
-  },
-  "Malik Dia": {
-   "equipe": "New Orleans Pelicans",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-30",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-30"
-  },
-  "AJ Johnson": {
-   "equipe": "New Orleans Pelicans",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-30",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-30"
-  },
-  "Jaron Pierre Jr.": {
-   "equipe": "New Orleans Pelicans",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-30",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-30"
-  },
-  "Julian Reese": {
-   "equipe": "New Orleans Pelicans",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-30",
-     "statut": "Out",
-     "retour": ""
     }
    ],
    "depuis": "2026-12-30"
@@ -2577,25 +2531,6 @@
      "vu": "2026-12-31",
      "statut": "Out",
      "retour": "2027-01-01"
-    }
-   ],
-   "depuis": "2026-12-31"
-  },
-  "Alperen Şengün": {
-   "equipe": "Houston Rockets",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "2026-12-30",
-   "historique": [
-    {
-     "vu": "2026-12-30",
-     "statut": "Questionable",
-     "retour": ""
-    },
-    {
-     "vu": "2026-12-31",
-     "statut": "Questionable",
-     "retour": "2026-12-30"
     }
    ],
    "depuis": "2026-12-31"
@@ -4337,6 +4272,86 @@
     }
    ],
    "depuis": "2026-12-30",
+   "sorti": "2026-12-31"
+  },
+  "Malik Dia": {
+   "equipe": "New Orleans Pelicans",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-30",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-30",
+   "sorti": "2026-12-31"
+  },
+  "AJ Johnson": {
+   "equipe": "New Orleans Pelicans",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-30",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-30",
+   "sorti": "2026-12-31"
+  },
+  "Jaron Pierre Jr.": {
+   "equipe": "New Orleans Pelicans",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-30",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-30",
+   "sorti": "2026-12-31"
+  },
+  "Julian Reese": {
+   "equipe": "New Orleans Pelicans",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-30",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-30",
+   "sorti": "2026-12-31"
+  },
+  "Alperen Şengün": {
+   "equipe": "Houston Rockets",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "2026-12-30",
+   "historique": [
+    {
+     "vu": "2026-12-30",
+     "statut": "Questionable",
+     "retour": ""
+    },
+    {
+     "vu": "2026-12-31",
+     "statut": "Questionable",
+     "retour": "2026-12-30"
+    }
+   ],
+   "depuis": "2026-12-31",
    "sorti": "2026-12-31"
   }
  }

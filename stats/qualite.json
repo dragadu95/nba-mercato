@@ -1,20 +1,20 @@
 {
- "genere": "2026-12-31T02:43",
+ "genere": "2026-12-31T03:50",
  "jeux": {
   "articles": {
    "maj": "2026-12-30T22:00",
    "statut": "a_jour"
   },
   "calendrier": {
-   "maj": "2026-12-31T02:42",
+   "maj": "2026-12-31T03:49",
    "statut": "a_jour"
   },
   "feuilles": {
-   "maj": "2026-12-31T02:42",
+   "maj": "2026-12-31T03:49",
    "statut": "a_jour"
   },
   "classement": {
-   "maj": "2026-12-29",
+   "maj": "2026-12-30",
    "statut": "a_jour"
   },
   "videos": {
@@ -29,43 +29,22 @@
  "matin": {
   "programmes": 6,
   "matchs": 6,
-  "scores": 0,
+  "scores": 1,
   "annules": 0,
   "reportes": 0,
-  "confirmes": 0,
+  "confirmes": 1,
   "provisoires": [],
   "conflits": [],
-  "complets": [],
-  "recommandations": 0,
+  "complets": [
+   "Detroit Pistons"
+  ],
+  "recommandations": 1,
   "videos": 0,
   "doublons": [],
   "date": "2026-12-30",
   "etat": "encours"
  },
  "soirees": {
-  "2026-12-19": {
-   "statut": "confirmee",
-   "matchs": 4,
-   "scores": 4,
-   "feuilles": 4,
-   "manque": [],
-   "programmes": 4,
-   "annules": 0,
-   "reportes": 0,
-   "confirmes": 4,
-   "provisoires": [],
-   "conflits": [],
-   "complets": [
-    "Charlotte Hornets",
-    "Atlanta Hawks",
-    "Dallas Mavericks",
-    "Denver Nuggets"
-   ],
-   "recommandations": 4,
-   "videos": 0,
-   "doublons": [],
-   "etat": "prete"
-  },
   "2026-12-20": {
    "statut": "confirmee",
    "matchs": 10,
@@ -312,7 +291,35 @@
    "videos": 5,
    "doublons": [],
    "etat": "prete"
+  },
+  "2026-12-30": {
+   "statut": "indisponible",
+   "matchs": 6,
+   "scores": 1,
+   "feuilles": 1,
+   "manque": [
+    "Washington Wizards @ Toronto Raptors",
+    "Boston Celtics @ Chicago Bulls",
+    "Philadelphia 76ers @ Phoenix Suns",
+    "New York Knicks @ Utah Jazz",
+    "Houston Rockets @ Golden State Warriors"
+   ],
+   "programmes": 6,
+   "annules": 0,
+   "reportes": 0,
+   "confirmes": 1,
+   "provisoires": [],
+   "conflits": [],
+   "complets": [
+    "Detroit Pistons"
+   ],
+   "recommandations": 1,
+   "videos": 0,
+   "doublons": [],
+   "etat": "encours"
   }
  },
- "anomalies": []
+ "anomalies": [
+  "soirée du 2026-12-30 indisponible : Washington Wizards @ Toronto Raptors, Boston Celtics @ Chicago Bulls, Philadelphia 76ers @ Phoenix Suns, New York Knicks @ Utah Jazz, Houston Rockets @ Golden State Warriors"
+ ]
 }

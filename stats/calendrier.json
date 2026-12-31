@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31T02:42",
+ "maj": "2026-12-31T03:49",
  "source": "BALLDONTLIE",
  "note": "Heures de début en heure de Paris. Diffuseurs en France : voir le programme du site.",
  "jours": {
@@ -18369,12 +18369,35 @@
     "dateParis": "2026-12-31",
     "ext": "New Orleans Pelicans",
     "dom": "Detroit Pistons",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 97,
+    "sDom": 115,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": true,
+    "quarts": {
+     "periodes": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ],
+     "equipes": {
+      "New Orleans Pelicans": [
+       23,
+       34,
+       14,
+       26
+      ],
+      "Detroit Pistons": [
+       31,
+       23,
+       34,
+       27
+      ]
+     }
+    },
+    "top": "Mathurin 20 pts, Joe 20 pts"
    },
    {
     "date": "2026-12-30",

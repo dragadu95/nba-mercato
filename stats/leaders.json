@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29",
+ "maj": "2026-12-30",
  "source": "BALLDONTLIE et API-NBA (API-Sports)",
  "note": "moyenne par match, saison régulière",
  "cats": [
@@ -231,7 +231,7 @@
      "joueur": "Duncan Robinson",
      "code": "",
      "equipe": "Detroit Pistons",
-     "val": 3.4
+     "val": 3.3
     }
    ]
   }
