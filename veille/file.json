@@ -1,6 +1,121 @@
 {
- "maj": "2026-12-31T07:25",
+ "maj": "2026-12-31T21:50",
  "pistes": [
+  {
+   "id": "2026-12-31-lakers-vente-kushner-iger-accord-definitif",
+   "type": "actu",
+   "titre": "Lakers : Kushner et Iger signent l'accord d'achat définitif à 12,5 milliards de dollars",
+   "resume": "Le groupe mené par Josh Kushner et Bob Iger a signé l'accord ferme de rachat des Lakers avec Mark Walter. Il reste le vote des gouverneurs de la NBA, attendu début 2027.",
+   "angle": "",
+   "importance": 5,
+   "categories": [
+    "coulisses"
+   ],
+   "equipes": [
+    "Los Angeles Lakers"
+   ],
+   "joueurs": [],
+   "faits": [
+    "Accord d'achat définitif signé pour 12,5 milliards de dollars, le montant convenu à l'oral en août (ESPN, Ramona Shelburne)",
+    "Kushner serait le gouverneur de la franchise, Iger gouverneur suppléant en charge des opérations quotidiennes (ESPN)",
+    "Jeanie Buss rachèterait une participation minoritaire ; la fiducie de la famille Buss vend le reste de ses parts (ESPN)",
+    "Le vote du conseil des gouverneurs de la NBA est attendu début 2027 (ESPN, Hoops Rumors)",
+    "Selon Dan Woike (The Athletic, via Hoops Rumors), le prix serait plutôt d'environ 12,2 milliards : les deux médias divergent",
+    "Le litige avec Spectrum SportsNet (droits TV d'environ 200 M$ par an) n'empêche pas la vente, selon ESPN"
+   ],
+   "sources": [
+    {
+     "nom": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50930925/kushner-iger-sign-purchase-agreement-lakers",
+     "langue": "en"
+    },
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/kushner-iger-sign-purchase-agreement-to-buy-lakers.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-31",
+   "vuLe": "2026-12-31T21:50"
+  },
+  {
+   "id": "2026-12-31-warriors-podziemski-irm-hanche",
+   "type": "actu",
+   "titre": "Warriors : Brandin Podziemski passe une IRM à la hanche",
+   "resume": "Sorti dans le dernier quart du succès contre Houston, l'arrière doit passer une IRM de la hanche gauche pour connaître l'ampleur de la blessure.",
+   "angle": "",
+   "importance": 3,
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "Golden State Warriors"
+   ],
+   "joueurs": [
+    "Brandin Podziemski"
+   ],
+   "faits": [
+    "Blessure à la hanche gauche dans le 4e quart du 106-105 contre Houston, après un contact avec Amen Thompson (Hoops Rumors, d'après Anthony Slater d'ESPN)",
+    "Il avait inscrit 26 points avant de sortir à 3:57 de la fin (Hoops Rumors)",
+    "Steve Kerr a annoncé une IRM, sans diagnostic à ce stade (Hoops Rumors, d'après ESPN)",
+    "Stephen Curry (contusion osseuse au genou droit) serait proche d'un retour (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/brandin-podziemski-to-undergo-mri-on-hip.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-31",
+   "vuLe": "2026-12-31T21:50"
+  },
+  {
+   "id": "2026-12-31-analyse-classement-entree-2027",
+   "type": "analyse",
+   "titre": "Entrée en 2027 : Spurs premiers du classement ESPN, Celtics et Lakers derrière",
+   "resume": "Le panel d'ESPN place San Antonio en tête, devant Boston et les Lakers ; photo de la hiérarchie à l'approche de la date limite des échanges.",
+   "angle": "Bilan de l'année : qui a vraiment l'étoffe d'un champion à six semaines de la date limite du 11 février, entre Spurs en tête, Celtics en feu et Lakers en pleine vente ?",
+   "importance": 3,
+   "categories": [
+    "matchs",
+    "coulisses"
+   ],
+   "equipes": [
+    "San Antonio Spurs",
+    "Boston Celtics",
+    "Los Angeles Lakers",
+    "Houston Rockets",
+    "Memphis Grizzlies"
+   ],
+   "joueurs": [
+    "Victor Wembanyama"
+   ],
+   "faits": [
+    "Top 5 du classement ESPN du 30 décembre : Spurs, Celtics, Lakers, Rockets, Grizzlies (ESPN)",
+    "Spurs 29-6 selon l'en-tête de la page, Celtics 24-8, Lakers 25-8 (ESPN, bilans au 30 décembre)",
+    "Celtics décrits comme l'équipe la plus en forme, 13 victoires de suite et NBA Cup (ESPN) ; 25-8 après Chicago selon Basket USA",
+    "Rockets : quatre défaites sur les sept derniers matchs, banc 25e en points (ESPN)",
+    "Celtics : décembre parfait, 12-0, une première depuis 1959 (Basket USA)"
+   ],
+   "sources": [
+    {
+     "nom": "ESPN",
+     "url": "https://espn.com/nba/story/_/id/50913007/nba-power-rankings-where-all-30-teams-stand-entering-2027",
+     "langue": "en"
+    },
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/983337/un-mois-parfait-pour-les-celtics-une-premiere-depuis-1959/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-31",
+   "vuLe": "2026-12-31T21:50"
+  },
   {
    "id": "2026-12-30-analyse-bpi-janvier-hawks-heat-grizzlies",
    "type": "analyse",
@@ -73,35 +188,6 @@
    "payant": false,
    "date": "2026-12-30",
    "vuLe": "2026-12-30T21:50"
-  },
-  {
-   "id": "2026-12-30-warriors-rockets-106-105",
-   "type": "actu",
-   "titre": "Warriors 106, Rockets 105 : succès d'un point à Golden State",
-   "resume": "Golden State s'impose d'un point face à Houston, selon le récap ESPN.",
-   "importance": 3,
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Golden State Warriors",
-    "Houston Rockets"
-   ],
-   "joueurs": [],
-   "faits": [
-    "Score Warriors 106, Rockets 105 le 30 décembre (titre du récap ESPN)",
-    "Avant le match : Rockets 22-10, Warriors 16-17 (ESPN)"
-   ],
-   "sources": [
-    {
-     "nom": "ESPN",
-     "url": "https://www.espn.com/nba/recap/_/gameId/401910225",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-30",
-   "vuLe": "2026-12-31T07:25"
   },
   {
    "id": "2026-12-29-analyse-pelicans-huit-defaites",
@@ -564,37 +650,139 @@
    "vuLe": "2026-12-25T10:05"
   },
   {
-   "id": "2026-12-31-dossier-pistons-cibles-marche",
-   "type": "dossier",
-   "titre": "Pistons : quelles cibles avant le 11 février ?",
-   "resume": "Les Pistons, ménagés par les absences intérieures, voient leur nom lié à plusieurs profils de pivots et d'ailiers forts.",
+   "id": "2026-12-31-sixers-edgecombe-radios-dos",
+   "type": "actu",
+   "titre": "Sixers : radios négatives pour VJ Edgecombe après sa chute à Phoenix",
+   "resume": "Le jeune arrière est tombé lourdement sur une faute flagrante de Devin Booker ; les radios du dos sont négatives, nouvel examen jeudi.",
+   "angle": "",
    "importance": 2,
    "categories": [
-    "mercato"
+    "blessures"
    ],
    "equipes": [
-    "Detroit Pistons"
+    "Philadelphia 76ers"
    ],
    "joueurs": [
-    "Ron Holland",
-    "Jalen Duren"
+    "VJ Edgecombe"
    ],
    "faits": [
-    "The Athletic (Hunter Patterson) cite Jalen Smith, Brook Lopez, Day'Ron Sharpe, Santi Aldama et Bobby Portis comme cibles possibles (Hoops Rumors)",
-    "Duren de retour après 4 matchs seulement joués (Hoops Rumors)",
-    "Holland : 11,5 M$ garantis en 2027/28 (Hoops Rumors)"
+    "Chute au milieu du 4e quart de la défaite à Phoenix, faute flagrante de type 1 sur Devin Booker (Hoops Rumors)",
+    "Nick Nurse indique des radios du dos négatives et une réévaluation jeudi (Hoops Rumors, d'après ESPN et The Athletic)",
+    "Booker s'est excusé après l'action (Hoops Rumors)"
    ],
    "sources": [
     {
      "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/pistons-notes-duren-holland-trade-targets.html",
+     "url": "https://www.hoopsrumors.com/2026/12/x-rays-negative-on-vj-edgecombes-back.html",
      "langue": "en"
     }
    ],
    "payant": false,
    "date": "2026-12-31",
-   "vuLe": "2026-12-31T07:25",
-   "angle": "Quel pivot de complément peut aller à Detroit, compte tenu d'une rotation intérieure fragilisée par les blessures de Duren ?"
+   "vuLe": "2026-12-31T21:50"
+  },
+  {
+   "id": "2026-12-31-thunder-dpe-ajay-mitchell",
+   "type": "actu",
+   "titre": "Thunder : une exception pour joueur blessé demandée pour Ajay Mitchell",
+   "resume": "OKC a demandé à la ligue une disabled player exception pour Mitchell, blessé au genou gauche pour le reste de la saison, ce qui donnerait une marge de manœuvre au mercato.",
+   "angle": "",
+   "importance": 2,
+   "categories": [
+    "mercato",
+    "blessures"
+   ],
+   "equipes": [
+    "Oklahoma City Thunder"
+   ],
+   "joueurs": [
+    "Ajay Mitchell"
+   ],
+   "faits": [
+    "Demande de DPE déposée, selon Jake Fischer (The Stein Line / Bleacher Report, via Hoops Rumors)",
+    "Montant possible : 1 425 000 $, la moitié du salaire de 2 850 000 $ ; elle expire le 10 mars (Hoops Rumors)",
+    "Pas encore accordée : la ligue doit valider l'avis médical (Hoops Rumors)",
+    "Aucune demande pour Jalen Williams ni Cason Wallace (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/thunder-apply-for-dpe-for-ajay-mitchell.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-31",
+   "vuLe": "2026-12-31T21:50"
+  },
+  {
+   "id": "2026-12-31-pelicans-neuf-defaites-quintette",
+   "type": "actu",
+   "titre": "Pelicans : neuvième défaite de suite et un cinq majeur au bilan catastrophique",
+   "resume": "Battus par les Pistons, les Pelicans enchaînent un neuvième revers, avec un quatuor Williamson-Fears-Green-Jordan à -65,5 de net rating.",
+   "angle": "",
+   "importance": 2,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "New Orleans Pelicans",
+    "Detroit Pistons"
+   ],
+   "joueurs": [
+    "Zion Williamson",
+    "Jeremiah Fears",
+    "Jalen Green",
+    "DeAndre Jordan"
+   ],
+   "faits": [
+    "Défaite contre les Pistons mercredi, la 9e de suite (Hoops Rumors)",
+    "DeAndre Jordan titularisé trois matchs de suite avec Williamson, Fears et Green (Hoops Rumors)",
+    "Ce quatuor affiche -65,5 de net rating, le pire de 1 251 quatuors ayant joué 40 minutes au moins (Hoops Rumors)",
+    "Trendon Watford a passé la date de garantie : 2 845 883 $ garantis pour la saison (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/pelicans-notes-watford-starting-lineup-zion-benson.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-31",
+   "vuLe": "2026-12-31T21:50"
+  },
+  {
+   "id": "2026-12-31-yurtseven-paok-beverley-boulazac",
+   "type": "actu",
+   "titre": "Yurtseven signe au PAOK, Beverley quitte Boulazac",
+   "resume": "Omer Yurtseven quitte la G League pour la Grèce ; en France, Boulazac se sépare de Patrick Beverley.",
+   "angle": "",
+   "importance": 2,
+   "categories": [
+    "francais",
+    "mercato"
+   ],
+   "equipes": [],
+   "joueurs": [
+    "Omer Yurtseven",
+    "Patrick Beverley"
+   ],
+   "faits": [
+    "Yurtseven (28 ans) signe au PAOK jusqu'en 2028/29, annonce du club jeudi (Hoops Rumors)",
+    "Il tournait à 24,1 points et 10,3 rebonds en 16 matchs de G League avec Rio Grande Valley (Hoops Rumors)",
+    "Boulazac Basket Dordogne s'est séparé de Beverley jeudi, sans motif officiel, selon Alessandro Maggi de Sportando (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/and-ones-yurtseven-beverley-beasley-d-jones.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-31",
+   "vuLe": "2026-12-31T21:50"
   },
   {
    "id": "2026-12-30-analyse-heat-quatre-defaites-defense",
@@ -634,71 +822,6 @@
    "payant": false,
    "date": "2026-12-30",
    "vuLe": "2026-12-30T07:45"
-  },
-  {
-   "id": "2026-12-30-kings-vincent-entorse-mcl",
-   "type": "actu",
-   "titre": "Kings : Gabe Vincent absent 2 à 4 semaines (entorse du genou)",
-   "resume": "Les Kings annoncent une entorse du ligament latéral interne du genou droit pour Gabe Vincent, réévalué dans 2 à 4 semaines.",
-   "importance": 2,
-   "categories": [
-    "blessures"
-   ],
-   "equipes": [
-    "Sacramento Kings"
-   ],
-   "joueurs": [
-    "Gabe Vincent"
-   ],
-   "faits": [
-    "Entorse MCL de grade 2 au genou droit, annoncée par les Kings, réévaluation dans 2 à 4 semaines (Hoops Rumors)",
-    "Blessé au deuxième quart-temps de la défaite face aux Sixers, après 7 minutes de jeu (Hoops Rumors)",
-    "14 matchs cette saison, 3,9 points et 1,4 passe en 12,1 minutes (Hoops Rumors)",
-    "Rapporté par James Ham (The Kings Beat) : la rookie Darius Acuff Jr. garde l'essentiel des minutes de meneur (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/gabe-vincent-out-at-least-two-weeks-with-mcl-sprain.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-30",
-   "vuLe": "2026-12-31T07:25"
-  },
-  {
-   "id": "2026-12-30-pistons-duren-retour-quatrieme-match",
-   "type": "actu",
-   "titre": "Pistons : Jalen Duren de retour, sous restriction de minutes",
-   "resume": "Jalen Duren dispute sa quatrième apparition de la saison face aux Pelicans, avec un temps de jeu limité.",
-   "importance": 2,
-   "categories": [
-    "blessures"
-   ],
-   "equipes": [
-    "Detroit Pistons",
-    "New Orleans Pelicans"
-   ],
-   "joueurs": [
-    "Jalen Duren"
-   ],
-   "faits": [
-    "Quatrième apparition de la saison, minutes limitées selon Omari Sankofa II (Detroit Free Press, via Hoops Rumors)",
-    "Contrat de 5 ans et 200 M$ signé au camp d'entraînement (Hoops Rumors)",
-    "Touché aux ischio-jambiers au 2e match, puis une entorse de cheville ; 17 minutes contre Phoenix le 16 décembre avant une rechute (Hoops Rumors)",
-    "Ron Holland : 11,5 M$ garantis en 2027/28, éligible à une prolongation cet été (Coty Davis, Detroit News via Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/pistons-notes-duren-holland-trade-targets.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-30",
-   "vuLe": "2026-12-31T07:25"
   },
   {
    "id": "2026-12-30-hawks-daniels-18-15-7-5-bulls",
@@ -764,116 +887,6 @@
     {
      "nom": "NBA.com",
      "url": "https://www.nba.com/watch/video/game-recap-raptors-113-wizards-100-dec-30?plsrc=nba&collection=2026-27-game-recaps",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-30",
-   "vuLe": "2026-12-31T07:25"
-  },
-  {
-   "id": "2026-12-30-sixers-embiid-lebron-repos-brown-ischios",
-   "type": "actu",
-   "titre": "Sixers : LeBron James et Embiid au repos, Jaylen Brown absent mardi",
-   "resume": "Après le triple-double express de LeBron, les Sixers reposent leurs deux cadres au 2e match d'un back-to-back.",
-   "importance": 2,
-   "categories": [
-    "matchs",
-    "blessures"
-   ],
-   "equipes": [
-    "Philadelphia 76ers",
-    "Boston Celtics"
-   ],
-   "joueurs": [
-    "LeBron James",
-    "Joel Embiid",
-    "Jaylen Brown"
-   ],
-   "faits": [
-    "Triple-double le plus rapide de sa carrière en 23 minutes : 16 points, 11 passes, 10 rebonds, victoire 123-85 sur les Kings (Chris Hine, Philadelphia Inquirer via Hoops Rumors)",
-    "Repos mercredi pour James et Embiid (Derek Bodner, PHLY Sports via Hoops Rumors)",
-    "Jaylen Brown absent mardi pour gestion des ischio-jambiers gauches (Hoops Rumors)",
-    "Sixers 22-11 avant Phoenix (ESPN)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-james-embiid-brown-bilodeau-celtics-offseason.html",
-     "langue": "en"
-    },
-    {
-     "nom": "ESPN",
-     "url": "https://www.espn.com/nba/recap?gameId=401910223",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-30",
-   "vuLe": "2026-12-31T07:25"
-  },
-  {
-   "id": "2026-12-30-suns-sixers-123-117",
-   "type": "actu",
-   "titre": "Suns 123, Sixers 117 à Phoenix",
-   "resume": "Phoenix bat Philadelphie, privé de LeBron James et Joel Embiid au repos, 123-117 selon ESPN.",
-   "importance": 2,
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Phoenix Suns",
-    "Philadelphia 76ers"
-   ],
-   "joueurs": [],
-   "faits": [
-    "Score final Suns 123, Sixers 117 le 30 décembre (titre du récap ESPN)",
-    "Avant le match : Sixers 22-11, Suns 16-16 (ESPN)",
-    "LeBron James et Joel Embiid au repos (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "ESPN",
-     "url": "https://www.espn.com/nba/recap?gameId=401910223",
-     "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-james-embiid-brown-bilodeau-celtics-offseason.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-30",
-   "vuLe": "2026-12-31T07:25"
-  },
-  {
-   "id": "2026-12-30-celtics-bulls-115-100",
-   "type": "actu",
-   "titre": "Celtics 115, Bulls 100",
-   "resume": "Boston s'impose 115-100 face à Chicago, selon le résumé NBA.com.",
-   "importance": 2,
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Boston Celtics",
-    "Chicago Bulls"
-   ],
-   "joueurs": [],
-   "faits": [
-    "Score Celtics 115, Bulls 100 le 30 décembre (titre du résumé NBA.com)",
-    "Paul George, Mitchell Robinson et Mike Conley aident Boston à varier son attaque (Chad Finn, Boston Globe via Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "NBA.com",
-     "url": "https://www.nba.com/watch/video/game-recap-celtics-115-bulls-100-dec-30?plsrc=nba&collection=2026-27-game-recaps",
-     "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-james-embiid-brown-bilodeau-celtics-offseason.html",
      "langue": "en"
     }
    ],
@@ -1153,36 +1166,6 @@
    "date": "2026-12-27",
    "vuLe": "2026-12-27T21:30",
    "angle": "Un ailier défensif devenu relais de création dans une équipe privée de son meneur."
-  },
-  {
-   "id": "2026-12-30-nets-bilodeau-minutes",
-   "type": "actu",
-   "titre": "Nets : Tyler Bilodeau enchaîne cinq matchs à 15 minutes ou plus",
-   "resume": "Le joueur sous contrat two-way gagne du temps de jeu à Brooklyn.",
-   "importance": 1,
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Brooklyn Nets"
-   ],
-   "joueurs": [
-    "Tyler Bilodeau"
-   ],
-   "faits": [
-    "Au moins 15 minutes lors de ses 5 derniers matchs (Brian Lewis, New York Post via Hoops Rumors)",
-    "6e joueur le plus utilisé de l'équipe sur la période (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-james-embiid-brown-bilodeau-celtics-offseason.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-30",
-   "vuLe": "2026-12-31T07:25"
   }
  ]
 }
