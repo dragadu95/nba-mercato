@@ -114,8 +114,8 @@ try:
 except Exception as e:E.append(f"contrôle des moyennes impossible : {e}")
 print("chiffres contrôlés :",nverif)
 # un accord rapporté doit finir officiel, ou être corrigé : rappel dès le lendemain tant que rien ne l'a confirmé
-_officiels={j for a in d["articles"] for r in ([a.get("rumeur")] if isinstance(a.get("rumeur"),dict) else a.get("rumeur") or []) if r.get("degre")=="officiel" for j in r.get("joueurs") or []}
-for a in d["articles"]:
+_officiels={j for a in A for r in ([a.get("rumeur")] if isinstance(a.get("rumeur"),dict) else a.get("rumeur") or []) if r.get("degre")=="officiel" for j in r.get("joueurs") or []}
+for a in A:
     for r in ([a.get("rumeur")] if isinstance(a.get("rumeur"),dict) else a.get("rumeur") or []):
         if r.get("degre")=="attendu" and re.search(r"\baccord\b|entendu",str(r.get("resume") or "")+" "+a["titre"],re.I) and str(a["date"])[:10]<dt.date.today().isoformat():
             for j in r.get("joueurs") or []:
