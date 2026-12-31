@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31T18:35",
+ "maj": "2026-12-31T19:44",
  "source": "BALLDONTLIE",
  "joueurs": {
   "Henri Veesaar": {
@@ -741,7 +741,7 @@
    "equipe": "Indiana Pacers",
    "etat": "absent",
    "statut": "Out",
-   "retour": "2027-03-02",
+   "retour": "2027-03-22",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -752,9 +752,14 @@
      "vu": "2026-12-27",
      "statut": "Out",
      "retour": "2027-03-02"
+    },
+    {
+     "vu": "2026-12-31",
+     "statut": "Out",
+     "retour": "2027-03-22"
     }
    ],
-   "depuis": "2026-12-27"
+   "depuis": "2026-12-31"
   },
   "Trayce Jackson-Davis": {
    "equipe": "Toronto Raptors",
@@ -1246,7 +1251,7 @@
    "equipe": "Dallas Mavericks",
    "etat": "absent",
    "statut": "Out",
-   "retour": "2027-01-01",
+   "retour": "2027-01-02",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -1262,9 +1267,14 @@
      "vu": "2026-12-29",
      "statut": "Out",
      "retour": "2027-01-01"
+    },
+    {
+     "vu": "2026-12-31",
+     "statut": "Out",
+     "retour": "2027-01-02"
     }
    ],
-   "depuis": "2026-12-29"
+   "depuis": "2026-12-31"
   },
   "Scottie Barnes": {
    "equipe": "Toronto Raptors",
@@ -1289,30 +1299,6 @@
     }
    ],
    "depuis": "2026-12-28"
-  },
-  "Keegan Murray": {
-   "equipe": "Sacramento Kings",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "2026-12-31",
-   "historique": [
-    {
-     "vu": "2026-12-27",
-     "statut": "Out",
-     "retour": ""
-    },
-    {
-     "vu": "2026-12-27",
-     "statut": "Out",
-     "retour": "2026-12-31"
-    },
-    {
-     "vu": "2026-12-31",
-     "statut": "Questionable",
-     "retour": "2026-12-31"
-    }
-   ],
-   "depuis": "2026-12-31"
   },
   "Aaron Wiggins": {
    "equipe": "Atlanta Hawks",
@@ -2605,12 +2591,17 @@
    "equipe": "LA Clippers",
    "etat": "incertain",
    "statut": "Questionable",
-   "retour": "2026-12-31",
+   "retour": "2027-01-01",
    "historique": [
     {
      "vu": "2026-12-31",
      "statut": "Questionable",
      "retour": "2026-12-31"
+    },
+    {
+     "vu": "2026-12-31",
+     "statut": "Questionable",
+     "retour": "2027-01-01"
     }
    ],
    "depuis": "2026-12-31"
@@ -2762,42 +2753,19 @@
   },
   "De'Andre Hunter": {
    "equipe": "Sacramento Kings",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "2026-12-31",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2027-01-02",
    "historique": [
     {
      "vu": "2026-12-31",
      "statut": "Questionable",
      "retour": "2026-12-31"
-    }
-   ],
-   "depuis": "2026-12-31"
-  },
-  "Jonathan Mogbo": {
-   "equipe": "Sacramento Kings",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
+    },
     {
      "vu": "2026-12-31",
      "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-31"
-  },
-  "Sean Pedulla": {
-   "equipe": "Sacramento Kings",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-31",
-     "statut": "Out",
-     "retour": ""
+     "retour": "2027-01-02"
     }
    ],
    "depuis": "2026-12-31"
@@ -3022,6 +2990,20 @@
      "vu": "2026-12-31",
      "statut": "Out",
      "retour": ""
+    }
+   ],
+   "depuis": "2026-12-31"
+  },
+  "Tim Hardaway Jr.": {
+   "equipe": "Miami Heat",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "2026-12-31",
+   "historique": [
+    {
+     "vu": "2026-12-31",
+     "statut": "Questionable",
+     "retour": "2026-12-31"
     }
    ],
    "depuis": "2026-12-31"
@@ -4463,6 +4445,61 @@
      "vu": "2026-12-31",
      "statut": "Day-To-Day",
      "retour": "2026-12-30"
+    }
+   ],
+   "depuis": "2026-12-31",
+   "sorti": "2026-12-31"
+  },
+  "Keegan Murray": {
+   "equipe": "Sacramento Kings",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "2026-12-31",
+   "historique": [
+    {
+     "vu": "2026-12-27",
+     "statut": "Out",
+     "retour": ""
+    },
+    {
+     "vu": "2026-12-27",
+     "statut": "Out",
+     "retour": "2026-12-31"
+    },
+    {
+     "vu": "2026-12-31",
+     "statut": "Questionable",
+     "retour": "2026-12-31"
+    }
+   ],
+   "depuis": "2026-12-31",
+   "sorti": "2026-12-31"
+  },
+  "Jonathan Mogbo": {
+   "equipe": "Sacramento Kings",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-31",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-31",
+   "sorti": "2026-12-31"
+  },
+  "Sean Pedulla": {
+   "equipe": "Sacramento Kings",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-31",
+     "statut": "Out",
+     "retour": ""
     }
    ],
    "depuis": "2026-12-31",

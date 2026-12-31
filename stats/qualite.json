@@ -1,16 +1,16 @@
 {
- "genere": "2026-12-31T18:35",
+ "genere": "2026-12-31T19:44",
  "jeux": {
   "articles": {
    "maj": "2026-12-31T08:05",
    "statut": "a_jour"
   },
   "calendrier": {
-   "maj": "2026-12-31T18:34",
+   "maj": "2026-12-31T19:43",
    "statut": "a_jour"
   },
   "feuilles": {
-   "maj": "2026-12-31T18:34",
+   "maj": "2026-12-31T19:43",
    "statut": "a_jour"
   },
   "classement": {
@@ -18,7 +18,7 @@
    "statut": "a_jour"
   },
   "videos": {
-   "maj": "2026-12-31T09:37Z",
+   "maj": "2026-12-31T17:55Z",
    "statut": "a_jour"
   },
   "photos": {
@@ -27,27 +27,20 @@
   }
  },
  "matin": {
-  "programmes": 6,
-  "matchs": 6,
-  "scores": 6,
+  "programmes": 9,
+  "matchs": 9,
+  "scores": 0,
   "annules": 0,
   "reportes": 0,
-  "confirmes": 6,
+  "confirmes": 0,
   "provisoires": [],
   "conflits": [],
-  "complets": [
-   "Detroit Pistons",
-   "Toronto Raptors",
-   "Chicago Bulls",
-   "Phoenix Suns",
-   "Utah Jazz",
-   "Golden State Warriors"
-  ],
-  "recommandations": 6,
-  "videos": 1,
+  "complets": [],
+  "recommandations": 0,
+  "videos": 0,
   "doublons": [],
-  "date": "2026-12-30",
-  "etat": "prete"
+  "date": "2026-12-31",
+  "etat": "encours"
  },
  "soirees": {
   "2026-12-20": {
