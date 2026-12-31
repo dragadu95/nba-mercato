@@ -5,7 +5,7 @@ R = pathlib.Path.cwd(); S = R / "_site"
 AUTORISE = ["index.html", "404.html", "lecteur.html", "CNAME", ".nojekyll", "manifest.webmanifest", "sw.js", "robots.txt", "sitemap.xml",
             "icon-180.png", "icon-192.png", "icon-512.png", "icon-512-m.png", "og.png", "data.json", "data-accueil.json", "quarantaine.json",
             "polices/*", "css/*.css", "js/*.js", "a/**/*", "article/**/*", "joueur/**/*", "equipe/**/*", "fil/**/*", "radar/**/*",
-            "stats/*.json", "stats/index.html", "videos/*.json", "daily/*.json", "photos/*.json", "audio/*.json", "audio/*.mp3"]
+            "stats/*.json", "stats/index.html", "videos/*.json", "daily/*.json", "podcasts/*.json", "photos/*.json", "audio/*.json", "audio/*.mp3"]
 shutil.rmtree(S, ignore_errors=True)
 n = 0
 for motif in AUTORISE:
