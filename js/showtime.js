@@ -19,9 +19,12 @@ const stMax=m=>m>=30?5:m>=15?3:m>=5?1:0;
 const stRun=()=>{const r=typeof R=="function"&&R();return r?(r.stv||(r.stv={}),r):null};
 /* déjà dans le programme (ailleurs que dans cet emplacement), comme étape vidéo, ou déjà regardée */
 const stPris=(run,v,ici)=>stVue(v.youtubeId)||!!run&&(run.stv[v.youtubeId]!=null&&run.stv[v.youtubeId]!==ici||typeof prog!="undefined"&&prog.some(i=>i.rc&&i.rc.youtubeId==v.youtubeId));
-function stSelection(m,noms){const run=stRun(),max=stMax(m)-(run?Object.values(run.stv).filter(c=>c!="ecran").length:0);if(max<=0)return[];
-  if(run&&run.stsel)return run.stsel.map(id=>STA.find(v=>v.youtubeId==id)).filter(v=>v&&!VBAD[v.youtubeId]);
-  const L=STA.filter(v=>(v.cat||v.match)&&!v.ancien&&!v.compil&&!VBAD[v.youtubeId]&&stAge(v)<=4&&!stPris(run,v,"ecran")&&(m>=30||ST_JEU.includes(stCat(v))));
+/* le Top 10 de la nuit, toujours présent en 15 et 25 minutes, même déjà regardé : le plus récent, jamais une compilation, jamais plus vieux que 3 jours */
+const stTop=A=>(A||STA).filter(v=>v.cat=="top10"&&!v.compil&&!v.ancien&&!VBAD[v.youtubeId]&&stAge(v)<=3.5).sort((a,b)=>String(b.evenement||b.publie).localeCompare(String(a.evenement||a.publie)))[0]||null;
+function stSelection(m,noms){const top=m>=15?stTop():null,L=stComplement(m,noms,top);return top?[top,...L]:L}
+function stComplement(m,noms,top){const run=stRun(),max=(top?-1:0)+stMax(m)-(run?Object.values(run.stv).filter(c=>c!="ecran").length:0);if(max<=0)return[];
+  if(run&&run.stsel)return run.stsel.map(id=>STA.find(v=>v.youtubeId==id)).filter(v=>v&&v!=top&&!VBAD[v.youtubeId]).slice(0,max);
+  const L=STA.filter(v=>(v.cat||v.match)&&!v.ancien&&!v.compil&&!VBAD[v.youtubeId]&&stAge(v)<=4&&v!=top&&!stPris(run,v,"ecran")&&(m>=30||ST_JEU.includes(stCat(v))));
   return stDiverse(L,max,{joueurs:noms||[]})}
 function stEcran(m,noms){const L=stSelection(m,noms),run=stRun();if(run&&!run.stsel){run.stsel=L.map(v=>v.youtubeId);L.forEach(v=>run.stv[v.youtubeId]="ecran")}
   return`<h2>NBA Showtime</h2><p class="cu-s">En option, hors durée du programme.</p>${L.map((v,n)=>stCarte(v,!n)).join("")}`}
@@ -79,9 +82,9 @@ const ST_VUES={
     return L.length?stTete+stBloc(L,v=>{const n=J.find(n=>stA(v,n));return neuf(v)?"Nouveau depuis ta dernière visite":stDuMatch(v,k)?"Le match dont il est question":n?"À propos de "+n:""},+el.dataset.max||2):""},
   /* My Catch Up : toujours en complément, hors durée du programme. 2 min : rien. 5 : une action. 15 : actions et résumés, et la parole sur une info. 25 : tout. */
   opt(el,A){const m=+el.dataset.m,J=stListeAttr(el.dataset.n),k=el.dataset.k||"",P=stListeAttr(el.dataset.p);if(!stMax(m))return"";
-    const run=el.closest("#cu")?stRun():null,ici=run?String((run.ids||[])[run.idx]):"";
-    if(run&&!Object.values(run.stv).includes(ici)&&Object.keys(run.stv).length>=stMax(m))return"";
-    const jeu=v=>ST_JEU.includes(stCat(v)),libre=A.filter(v=>stAge(v)<=4&&!v.ancien&&!v.compil&&!stPris(run,v,ici));
+    const run=el.closest("#cu")?stRun():null,ici=run?String((run.ids||[])[run.idx]):"",garde=m>=15?stTop(A):null; /* la place du Top 10 est réservée */
+    if(run&&!Object.values(run.stv).includes(ici)&&Object.keys(run.stv).length>=stMax(m)-(garde&&!run.stv[garde.youtubeId]?1:0))return"";
+    const jeu=v=>ST_JEU.includes(stCat(v)),libre=A.filter(v=>stAge(v)<=4&&!v.ancien&&!v.compil&&v!=garde&&!stPris(run,v,ici));
     let L=libre.filter(v=>(m>=30||jeu(v)||m>=15&&P.includes(stCat(v)))&&(stDuMatch(v,k)||J.some(n=>stA(v,n)))),top=false;
     if(!L.length&&el.dataset.top=="1"){L=libre.filter(v=>v.cat=="top10"&&stAge(v)<=2);top=true}
     L=stTri(L,{joueurs:J,match:k,prefs:P});if(!L.length)return"";

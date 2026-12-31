@@ -1141,12 +1141,14 @@ async def fiabilite(nav):
         vu(not s.erreurs, f"tardif : {s.erreurs[:2]}")
     # dernière nuit : rien de la veille ni de l'avant-veille, sauf ce qui est arrivé depuis
     vieux = art("vieux", ["blessures"], "Saison terminée pour un pivot du Magic", "Annonce du club.", [], ["Orlando Magic"], {}, une=True, date=J(2), ajouteLe=J(2) + "T20:00")
-    veille = art("veille", ["blessures"], "Rupture confirmée pour un ailier du Jazz", "Annonce du club.", [], ["Utah Jazz"], {}, une=True, date=NUIT, ajouteLe=NUIT + "T21:00")
+    veille = art("veille", ["blessures"], "Rupture confirmée pour un ailier du Jazz", "Annonce du club.", [], ["Utah Jazz"], {}, une=True, date=NUIT, ajouteLe=NUIT + "T15:00")
+    soiree_ = art("soiree", ["blessures"], "Opération du genou pour un intérieur des Hornets", "Annonce du club.", [], ["Charlotte Hornets"], {}, une=True, date=NUIT, ajouteLe=NUIT + "T21:00")
     arrive = art("arrive", ["blessures"], "Forfait pour la saison d'un arrière des Bulls", "Annonce du club.", [], ["Chicago Bulls"], {}, une=True, date=NUIT, ajouteLe=J(0) + "T08:00")
     for m in (5, 30):
-        async with Site(nav, fichiers(donnees(D["articles"] + [vieux, veille, arrive]), plein), stockage=dict(neutre, **{"nba:catchup": etat(min=m)})) as s:
+        async with Site(nav, fichiers(donnees(D["articles"] + [vieux, veille, arrive, soiree_]), plein), stockage=dict(neutre, **{"nba:catchup": etat(min=m)})) as s:
             await lance(s)
             ids = plat((await lit(s))["run"])
+            vu("soiree" in ids, f"info de la veille au soir absente ({m} min) : {ids}")
             vu("arrive" in ids and "off" in ids, f"dernière nuit ({m} min) : frais manquant {ids}")
             vu("vieux" not in ids and "veille" not in ids, f"contenus d'avant la nuit injectés d'office : {ids}")
             await s.pg.click('#cu [data-cu="plan"]')
@@ -2492,7 +2494,7 @@ async def conducteur(nav):
     ble = art("ble", ["matchs", "blessures"], "Rupture confirmée pour un meneur de Miami", "Le club l'annonce après le match.", ["Meneur Fictif"], ["Miami Heat"], {})
     rum = art("rum", ["mercato"], "Un ailier intéresserait Utah", "Une piste parmi d'autres.", ["Ailier Fictif"], ["Utah Jazz"], {},
               rumeur={"dossier": "af", "degre": "pourrait", "type": "interet", "insider": "I", "media": "M", "joueurs": ["Ailier Fictif"], "equipes": ["Utah Jazz"], "resume": "x"})
-    vieux = art("vieux", ["blessures"], "Saison terminée pour un pivot du Magic", "Annonce du club.", [], ["Orlando Magic"], {}, date=J(2), ajouteLe=J(2) + "T20:00")
+    vieux = art("vieux", ["blessures"], "Saison terminée pour un pivot du Magic", "Annonce du club.", [], ["Orlando Magic"], {}, date=J(2), ajouteLe=J(2) + "T10:00")
     A = [ech, ble, rum, vieux] + [x for x in ARTICLES if x["id"] in ("m1", "b1", "c1", "g1")]
     libre = {"nba:nospoil": "0"}
     riche = lambda arts=A, st=None, **k: dict(fichiers(donnees(arts, **k), saison_fictive() if st is None else st), **catalogue_fictif())
@@ -3046,7 +3048,7 @@ async def showtime(nav):
         vu("i" in r["ids"] and "Anthony Edwards en interview" in r["texte"] and "Prime Video Sport France" in r["texte"] and "TITREYT" not in r["texte"], f"interview Prime liée à une actu : {r}")
         r = await zone(s, "liste", {"k": a["k"], "max": 1})
         vu(r["ids"] == ["m"] and "résumé" in r["texte"].lower(), f"match avec résumé : {r}")
-        for m, attendu in ((2, []), (5, ["t"]), (15, ["t"])):
+        for m, attendu in ((2, []), (5, ["t"]), (15, [])):  # en 15 et 25 min, le Top 10 a sa place dans l’écran Showtime
             r = await zone(s, "opt", {"m": m, "n": [], "top": 1})
             vu(r["ids"] == attendu, f"My Catch Up {m} min, premier écran : {r}")
         # sous une info : seuls les joueurs nommés dans le titre
@@ -3149,6 +3151,30 @@ async def showtime(nav):
                 elif not await clic(s, "next"):
                     break
             vu(len(tous) <= n and all(max(v) - min(v) == len(v) - 1 for v in tous.values()), f"{m} min : plafond {n}, vu {sorted(tous)}")
+            vu(m < 15 or "c" in tous, f"{m} min : Top 10 absent, vu {sorted(tous)}")
+    # le Top 10 reste obligatoire en 15 et 25 min : déjà regardé, tout passé d'un coup, Safe Zone, ou très demandé par d'autres vidéos
+    top = base("t", "top10", chaine="NBA")
+    pleins = [base(i, "perf", [n], chaine="NBA") for i, n in zip("ABCDEFGH", ["Nikola Jokic", "LeBron James", "Jamal Murray", "Jayson Tatum", "Anthony Edwards", "Victor Wembanyama", "Stephen Curry", "Devin Booker"])]
+    Q["videos/archive.json"] = {"maj": J(0), "videos": pleins + [top, base("z", "top10", compil=True)]}
+    for m in (15, 30):
+        for cas, sz in (("normal", "0"), ("déjà regardé", "0"), ("tout passé", "0"), ("Safe Zone", "1")):
+            async with Site(nav, Q, stockage={"nba:nospoil": sz, "nba:catchup": etat(min=m)}) as s:
+                if cas == "déjà regardé":
+                    await s.va("", 1500)
+                    await s.pg.evaluate("i=>PG.note('v:'+i,'f',3)", top["youtubeId"])
+                await lance(s)
+                await clic(s, "start")
+                n, tous = 0, []
+                for k in range(70):
+                    await s.pg.wait_for_timeout(100)
+                    tous += await s.pg.locator("#cu .st-c [data-rpe]").evaluate_all("L=>L.map(b=>b.dataset.rpe[0])")
+                    if await s.pg.locator('#cu [data-cu="showfin"]').count():
+                        n += 1
+                        await clic(s, "showfin")
+                    elif not await clic(s, "skip" if cas == "tout passé" else "next"):
+                        break
+                vu(tous.count("t") == 1 and "z" not in tous and n == 1, f"Top 10, {m} min, {cas} : {tous}, écrans {n}")
+                vu(not s.erreurs, f"Top 10, {m} min, {cas}, erreurs : {s.erreurs[:2]}")
     # My Catch Up : un écran à part, une seule fois, vers le milieu ; 1, 3 ou 5 vidéos ; rien en 2 minutes
     H = dict(fichiers(donnees(), st), **catalogue_fictif())
     H["videos/archive.json"] = {"maj": J(0), "videos": [base(i, c, chaine="Prime Video Sport France" if i in "fg" else "NBA") for i, c in zip("cdefgh", ("top10", "dunks", "actions", "interview", "debat", "perf"))]}

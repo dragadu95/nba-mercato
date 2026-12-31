@@ -78,8 +78,9 @@ function doublon(a,b){const x=a.o,y=b.o;if(EV.has(x.id)&&EV.get(x.id)===EV.get(y
 
 /* ce que la nouvelle apporte et que l'ancienne n'avait pas : annonce officielle, décision ou blessure grave */
 const evolution=(a,b)=>{const deg=o=>[].concat(o.rumeur||[]).map(r=>r.degre);return deg(b).includes("officiel")&&!deg(a).includes("officiel")||RECO.essentiel(b)&&!RECO.essentiel(a)};
-/* « Dernière nuit » : ce qui est daté d'après la nuit (heure de Paris), ou arrivé sur le site depuis. Rien de la veille ou de l'avant-veille. */
-const depuisNuit=(o,d)=>!!d&&(dkey(o.date)>d||String(o.ajouteLe||"").slice(0,10)>d);
+/* « Dernière nuit » : ce qui est daté d'après la nuit (heure de Paris), ou arrivé sur le site depuis la veille à 18 h : la soirée fait partie de la nuit.
+   Rien d'antérieur. Ce qui a déjà été lu est écarté ailleurs (connuCu), ce qui a déjà été proposé passe derrière (RECO). */
+const depuisNuit=(o,d)=>!!d&&(dkey(o.date)>d||String(o.ajouteLe||"")>=d+"T18:00");
 /* un compte rendu qui ne dit rien d'autre que le match fait doublon avec la carte du match ; une blessure ou une annonce qu'il contient, non */
 const pureMatch=o=>catsOf(o).includes("matchs")&&!["blessures","mercato"].some(c=>catsOf(o).includes(c))&&!RECO.essentiel(o);
 /* d'une nuit à l'autre : une histoire déjà suivie n'est pas resservie sous un autre titre, sauf si elle a évolué */
@@ -523,7 +524,7 @@ function setup(){sur(voirVideos);
 function plan(){const C=chapitres(prog);let k=0,n=0;const h=C.map(c=>{const ext=c.L[0].chap=="ext"||c.t==DEJA,t=`<h3>${ext?"":`<em class="cu-no">${++n}</em>`}${esc(c.t)}<span>${dur(sum(c.L))}</span></h3>${c.L[0].chap=="ext"?'<p class="cu-s">Contenus d’avant la période choisie. À lire seulement si tu veux.</p>':""}`;return t+c.L.map(i=>row(i,k++)).join("")}).join("");
   const N=neufs().filter(i=>i.chap!="ext"),t=sum(N),vu=prog.filter(i=>R().done[i.id]=="ok").length,pa=prog.filter(i=>R().done[i.id]&&R().done[i.id]!="ok").length,court=t<mnt(R().min)*60*(R().min==2?.6:.75),decrypt=R().min==15&&!prog.some(i=>i.type=="video");
   return top()+`<div class="cu-sc">${note?`<p class="cu-warn" role="status">${esc(note)}</p>`:""}${avisNuit()}<div class="cu-hero">${(R().ratt||[]).length>1?"Ton rattrapage · ":"Ton programme "}${esc(modeNom(R().min,decrypt))}<b>${Math.floor(t/60)}:${String(t%60).padStart(2,"0")}</b>sur ${mnt(R().min)} min choisies · ${N.length} écran${N.length>1?"s":""}<br><small>${esc(dates(periodeRun(R())))}</small><div class="cu-mix" aria-hidden="true">${chapitres(N).map((c,n)=>`<i style="flex:${sum(c.L)};opacity:${n%2?.55:1}"></i>`).join("")}</div></div>
-  ${court?`<p class="cu-warn" style="margin-top:10px">Ce qui compte sur cette période tient en ${Math.max(1,Math.round(t/60))} min : on ne remplit pas avec du secondaire.</p>`:""}${vu+pa?`<p class="cu-s">✓ Vus : ${vu} · ↷ Laissés de côté : ${pa} · À voir : ${prog.length-vu-pa} (${dur(left())})</p>`:""}${consulte()?`<p><button type="button" class="cu-gh cu-tout" data-cu="revoir">↺ Tout revoir depuis le début</button></p>`:""}${voiles().length>1?toutVoir(voiles().length):""}${h}${boutonExtension()}</div><div class="cu-ft"><button type="button" class="cu-gh" data-cu="setup">Modifier</button><button type="button" class="cu-cta" data-cu="start">C’est parti ▶</button></div>`}
+  ${court?`<p class="cu-warn" style="margin-top:10px">Ce qui compte sur cette période tient en ${Math.max(1,Math.round(t/60))} min : on ne remplit pas avec du secondaire.</p>`:""}${vu+pa?`<p class="cu-s">✓ Vus : ${vu} · ↷ Laissés de côté : ${pa} · À voir : ${prog.length-vu-pa} (${dur(left())})</p>`:""}${consulte()?`<p><button type="button" class="cu-gh cu-tout" data-cu="revoir">↺ Tout revoir depuis le début</button></p>`:""}${voiles().length>1?toutVoir(voiles().length):""}${h}${R().min>=15&&sur(()=>stTop())?`<p class="cu-s"><b>▶ NBA Showtime</b> · le Top 10 NBA, en option, hors durée</p>`:""}${boutonExtension()}</div><div class="cu-ft"><button type="button" class="cu-gh" data-cu="setup">Modifier</button><button type="button" class="cu-cta" data-cu="start">C’est parti ▶</button></div>`}
 function card(x){x=voile(x);const v=!nsOn()||shown.has(x.k),t=(n,p)=>`<div class="cu-team">${ecu(n,38)}<span>${esc(shortT(n))}</span><em style="${v?"":"color:#55595f"}">${v?esc(p):"••"}</em></div>`;
   return`<div class="cu-card">${t(x.ext,x.sExt)}${t(x.dom,x.sDom)}<p style="margin:8px 0 2px">${"🔥".repeat(x.niveau)} <b>${esc(v?x.accroche||"":NIV[x.niveau]||"")}</b></p><p class="cu-s">${x.tags.map(g=>esc(g[0])).join(" · ")}</p>${v?"":`<button type="button" class="cu-rev" data-cu="reveal" data-v="${esc(x.k)}">Voir le score</button>`}</div>`}
 const par=(h,t)=>{const L=String(t||"").split(/\n+/).filter(Boolean),ok=L.filter(x=>!hide(x));return ok.length?`<p class="cu-k">${h}</p>${ok.map(x=>`<p>${esc(x)}</p>`).join("")}`:""};
@@ -803,11 +804,12 @@ document.addEventListener("click",e=>{
   else if(a=="setup")screen="setup";else if(a=="start"){if(Object.keys(R().done).length)screen="play";else lancer()}else if(a=="plan"){stop();screen="plan"}
   else if(a=="jump"){stop();R().idx=+b.dataset.k;screen="play"}
   else if(a=="reveal"){shown.add(v);rerender();renderGames()}else if(a=="video")shown.add("v"+v);
-  else if(a=="devoile")voiles().forEach(x=>shown.add(x.id));else if(a=="sautevoiles")sauterVoiles();
-  else if(a=="next"){move("ok");showtime()}else if(a=="skip"){move("skip");showtime()}else if(a=="prev"){stop();R().idx--}else if(a=="showfin")screen="play";
+  else if(a=="devoile")voiles().forEach(x=>shown.add(x.id));else if(a=="sautevoiles"){sauterVoiles();showtime()}
+  else if(a=="next"){move("ok");showtime()}else if(a=="skip"){move("skip");showtime()}else if(a=="prev"){stop();R().idx--}else if(a=="showfin")screen=prog.every(i=>R().done[i.id])?"end":"play";
   save();render()});
 /* une seule fois par programme, vers le milieu, et seulement s'il y a une vidéo à montrer */
-function showtime(){if(screen!="play"||R().shw||R().idx<Math.floor(prog.length/2)||prog[R().idx-1]&&chapDe(prog[R().idx-1])==chapDe(prog[R().idx])&&R().idx<Math.floor(prog.length*.8)||!stSelection(R().min,[]).length)return;R().shw=1;screen="show";cuPing("showtime-ecran")}
+function showtime(){if(R()&&!R().shw&&screen=="end"&&R().min>=15&&sur(()=>stTop())){R().shw=1;screen="show";return} /* programme fini sans l'avoir croisé : le Top 10 passe avant le bilan */
+  if(screen!="play"||R().shw||R().idx<Math.floor(prog.length/2)||prog[R().idx-1]&&chapDe(prog[R().idx-1])==chapDe(prog[R().idx])&&R().idx<Math.floor(prog.length*.8)||!stSelection(R().min,[]).length)return;R().shw=1;screen="show";cuPing("showtime-ecran")}
 const showEcran=()=>`${top("")}<div class="cu-sc">${stEcran(R().min,[...new Set(prog.flatMap(i=>(i.o&&i.o.joueurs)||[]))])}</div><div class="cu-ft"><button type="button" class="cu-cta" data-cu="showfin">Continuer</button></div>`;
 /* une main : glisser vers la gauche = suivant, vers la droite = précédent */
 let tx=0,ty=0;
