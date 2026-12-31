@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31T20:52Z",
+ "maj": "2026-12-31T21:00Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -8,6 +8,17 @@
  "erreurs": [],
  "attente": [],
  "videos": [
+  {
+   "youtubeId": "71tMPTq9ZMg",
+   "titre": "🏀 HORNETS vs SPURS | LE RÉSUMÉ COMPLET DU MATCH ⎜ Le 31 décembre 2026",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-31T20:58:20+00:00",
+   "equipes": [
+    "Charlotte Hornets",
+    "San Antonio Spurs"
+   ],
+   "url": "https://www.youtube.com/watch?v=71tMPTq9ZMg"
+  },
   {
    "youtubeId": "YIKziIb4Zgk",
    "titre": "🇫🇷💥 WEMBANYAMA POSTÉRISE SON COMPATRIOTE TIDJANE SALAÜN !",
@@ -246,14 +257,6 @@
    "publie": "2026-12-29T12:51:48+00:00",
    "equipes": [],
    "url": "https://www.youtube.com/watch?v=OmkWbjgXZyw"
-  },
-  {
-   "youtubeId": "3O6s9cRryXE",
-   "titre": "Ça s'est joué à quelques centimètres près pour Rudy Gobert 🥲",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-29T09:57:07+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=3O6s9cRryXE"
   },
   {
    "youtubeId": "bCCYzCgQOUA",

@@ -1,13 +1,13 @@
 {
- "maj": "2026-12-31T20:52Z",
+ "maj": "2026-12-31T21:00Z",
  "collectees": 545,
- "retenues": 159,
- "classees": 141,
- "exclues": 386,
+ "retenues": 160,
+ "classees": 142,
+ "exclues": 385,
  "motifs": {
   "franchise : aucun joueur nommé, type non reconnu ou hommage": 321,
   "ni résumé d'un match identifié, ni contenu NBA Showtime reconnu": 39,
-  "durée inattendue": 21,
+  "durée inattendue": 20,
   "doublon": 3,
   "bloquée en France": 2
  },
@@ -17,7 +17,7 @@
   "interview": 51,
   "perf": 47,
   "actions": 22,
-  "resume": 11,
+  "resume": 12,
   "top10": 5,
   "docu": 2,
   "debat": 1,
@@ -26,9 +26,9 @@
  },
  "langues": {
   "en": 118,
-  "fr": 23
+  "fr": 24
  },
- "associees_a_un_match": 79,
+ "associees_a_un_match": 80,
  "taux_association": 0.56,
  "doublons": 3,
  "joueurs_par_profil": {
