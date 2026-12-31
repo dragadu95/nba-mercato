@@ -4,7 +4,7 @@ const slugD=t=>String(t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toL
 const TITRE0=document.title;
 /* identifiant neutre d'un article (mêmes lettres que scripts/pages.py) : les adresses ne contiennent jamais le titre, donc jamais le score */
 function codeA(id){let h=2166136261;for(const c of new TextEncoder().encode(String(id))){h^=c;h=Math.imul(h,16777619)}return(h>>>0).toString(16).padStart(8,"0")}
-const STU={c:"classement",l:"leaders",k:"calendrier"},VUT={list:"Le fil",videos:"À revoir",radar:"Radar des rumeurs",stats:"Stats",mon:"Mon NBA",team:"Équipe"};
+const STU={c:"classement",l:"leaders",k:"calendrier"},VUT={list:"Le fil",videos:"À revoir",radar:"Radar des rumeurs",stats:"Stats",mon:"Mon NBA",team:"Équipe",daily:"Découvrir"};
 let fmKey="";
 /* Partage : la page statique (avec aperçu) quand elle ne peut rien dévoiler, sinon le lien direct dans l'appli (aperçu neutre) */
 const SITE="https://pickandscroll.fr/";
@@ -26,7 +26,7 @@ function dlHash(){if(!$("rd").hidden&&openId)return"#/article/"+codeA(openId);
   if(view=="team")return"#/equipe"+(curTeam&&!teamPick?"/"+slugD(curTeam):"");
   if(view=="list")return"#/fil"+(cat!="tout"?"/"+cat:"");
   if(view=="stats")return"#/stats/"+STU[stTab];
-  return view=="videos"?"#/videos":view=="radar"?"#/radar":view=="mon"?"#/mon-nba":""}
+  return view=="videos"?"#/videos":view=="radar"?"#/radar":view=="mon"?"#/mon-nba":view=="daily"?"#/decouvrir":""}
 function dlSet(){try{if(!dlFait)return;const h=dlHash(),u=location.pathname+location.search+h;if(location.hash!=h&&(h||location.hash))history.replaceState(history.state,"",u);
   const ov=$("rrOv"),o=!$("rd").hidden&&openId&&items.find(x=>x.id==openId);
   /* onglet, historique et partage du navigateur : jamais le titre d'un résultat tant que la Safe Zone est active */
@@ -42,6 +42,7 @@ function dlOpen(){const m=/^#\/([a-z-]+)(?:\/(.+))?$/.exec(location.hash);if(!m)
   if(k=="radar"&&v){go("radar");return !window.radarDossier||window.radarDossier(v)}
   if(k=="videos"||k=="radar"){go(k);return true}
   if(k=="mon-nba"){go("mon");return true}
+  if(k=="decouvrir"){go("daily");return true}
   if(k=="stats"&&v=="watch"){go("daily");scAller("choisir");return true}  /* anciens liens vers NBA Watch */
   if(k=="stats"){const t=Object.keys(STU).find(x=>STU[x]==v);go("stats");if(t){stVoulu=t;setTab(t,true)}return true}
   if(k=="equipe"){const t=TEAMS.find(x=>slugD(x)==v);if(v&&!t)return false;go("team",t);return true}

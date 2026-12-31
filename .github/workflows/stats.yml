@@ -41,6 +41,8 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # une exécution mise en attente repart de la dernière version, jamais de celle de son déclenchement
       # feuilles de match mises de côté chaque jour par collecte.yml
       - uses: actions/checkout@v4
         with: { ref: donnees, path: .donnees }
@@ -70,6 +72,7 @@ jobs:
           git commit -m "Stats : calendrier, feuilles de match, classement, leaders, qualité"
           for i in 1 2 3; do
             git pull --rebase origin main && git push origin main && exit 0
+            git rebase --abort 2>/dev/null || true
             sleep 5
           done
           exit 1

@@ -1,5 +1,7 @@
 /* Pick & Scroll · Référentiel des joueurs : une personne = un seul nom dans toute l'application.
    Écriture de référence : celle des feuilles de match (effectifs), sinon le catalogue Découvrir, sinon la photothèque. */
+/* « 1 janvier » s'écrit « 1er janvier » : appliqué à toutes les dates affichées */
+const J1=/\b1 (?=[a-zéû])/;
 const NOM_ALIAS={"alex sarr":"Alexandre Sarr","yang hansen":"Hansen Yang","cam johnson":"Cameron Johnson","lu dort":"Luguentz Dort","nic claxton":"Nicolas Claxton",
   "ace bailey":"Airious Bailey","ron holland":"Ronald Holland II","sviatoslav mykhailiuk":"Svi Mykhailiuk","bub carrington":"Carlton Carrington","bones hyland":"Nah'Shon Hyland"};
 const nomCle=n=>String(n||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[.'’,]/g,"").replace(/[^a-z0-9]+/g," ").trim().replace(/\b([a-z]) (?=[a-z]\b)/g,"$1").replace(/ (jr|sr|ii|iii|iv)$/,"");

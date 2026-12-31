@@ -60,14 +60,14 @@ function playerPage(){const n=curPlayer;if(!n)return;if(FJ.n!==n){FJ={onglet:"ac
   const nom=n.split(" ").filter(w=>!/^(jr|sr|ii|iii|iv)\.?$/i.test(w)).pop(),perso=o=>(o.joueurs||[])[0]==n||String(o._t||o.titre).includes(nom),
     R=A.filter(o=>!isGrand(o)&&catsOf(o).some(c=>c=="mercato"||c=="blessures")),N=A.filter(o=>!R.includes(o)&&perso(o)),C=A.filter(o=>!R.includes(o)&&!perso(o)),
     rad=R.some(o=>[].concat(o.rumeur||[]).some(r=>(r.joueurs||[]).includes(n)&&r.type!="sanction")),
-    bloc=(titre,L,vide)=>`<h3 class="tsec">${titre}</h3>`+(L.length?`<div class="list">${L.slice(0,3).map(mini).join("")}</div>${L.length>3?`<details class="jplus"><summary>Voir les ${L.length-3} autres</summary><div class="list">${grouped(L.slice(3))}</div></details>`:""}`:`<p class="fpn">${vide}</p>`);
+    bloc=(titre,L,vide)=>`<h3 class="tsec">${titre}</h3>`+(L.length?`<div class="list">${L.slice(0,3).map(mini).join("")}</div>${L.length>3?`<details class="jplus"><summary>${L.length>4?`Voir les ${L.length-3} autres`:"Voir l'autre article"}</summary><div class="list">${grouped(L.slice(3))}</div></details>`:""}`:`<p class="fpn">${vide}</p>`);
   const cache=nsOn()&&!RV.has("player|"+n),fig=p=>`<figure>${jImg(p,500,n)}<figcaption>${credit(p,true)}</figcaption></figure>`;
   const actu=prochain(t)+'<div id="jm"><p class="fpn">Chargement des matchs…</p></div>'+stZone("joueur",{n})
-    +bloc("Actus",N,"Pas encore d'actu dont il soit le sujet.")+bloc("Rumeurs & blessures",R,"Rien à signaler sur ce joueur.")
+    +(N.length||!R.length?bloc("Actus",N,"Pas encore d'actu dont il soit le sujet."):"")+(R.length?bloc("Rumeurs & blessures",R,""):"")+(typeof scLien=="function"?scLien(n):"")
     +(rad?`<p><button type="button" class="teamgo" data-dossier="${esc(slugD(n))}">Voir son dossier au Radar →</button></p>`:"")
     +(C.length?bloc("Aussi cité dans",C,""):"")
     +(cache?"":'<div id="fpr" class="fprw"><p class="fpn">Calcul de la fiche…</p></div>')
-    +(P.length?`<h3 class="tsec">Photos · ${P.length}</h3><div class="jgal">${P.slice(0,2).map(fig).join("")}</div>${P.length>2?`<details class="jplus"><summary>Voir les ${P.length-2} autres photos</summary><div class="jgal">${P.slice(2).map(fig).join("")}</div></details>`:""}`:"");
+    +(P.length?`<h3 class="tsec">Photos · ${P.length}</h3><div class="jgal">${P.slice(0,2).map(fig).join("")}</div>${P.length>2?`<details class="jplus"><summary>${P.length>3?`Voir les ${P.length-2} autres photos`:"Voir l'autre photo"}</summary><div class="jgal">${P.slice(2).map(fig).join("")}</div></details>`:""}`:"");
   const retour=`<button type="button" class="jback" data-jback>← Retour</button>`;
   if(!DPD&&DPetat!="ko"){$("jC").innerHTML=retour+`<h2 tabindex="-1">${esc(n)}</h2><p class="fpn">Chargement de la fiche…</p>`;return}
   const f=DPD&&DPD.joueurs.find(x=>x.nom==n)||{id:"",nom:n,equipe:t||"",postes:[],categories:{}};

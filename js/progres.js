@@ -66,8 +66,6 @@ const PG=(function(){
     let cle="";const rd=!$("rd").hidden&&openId,fm=!$("fmd").hidden&&fmKey,rr=$("rrOv")&&!$("rrOv").hidden&&window.radarCle,sv=!$("sv").hidden&&ST[stI]&&ST[stI].sl[slI];
     cle=sv?"sv"+stI+":"+slI:rd?"rd"+openId:fm?"fm"+fmKey:rr?"rr"+window.radarCle:"";
     if(cle!=quoi){quoi=cle;sec=0}if(cle)sec++;
-    
-    document.querySelectorAll("iframe[src*='youtube-nocookie.com/embed/']").forEach(f=>{const m=/embed\/([\w-]{11})/.exec(f.src);if(m&&f.getClientRects().length&&sec%5==0)note("v:"+m[1],"p",1,null)});
     if(sv){if(sec>=3&&!$("sv").querySelector("[data-strev]")){if(sv.id)note("a:"+sv.id,"p",1);else if(sv.rk)note("sc:"+sv.rk,"f",3)}}
     else if(rd){const o=article(openId),el=$("rd");if(!o||$("rdC").querySelector(".szbox"))return;
       if(sec==1)commence("a:"+o.id);

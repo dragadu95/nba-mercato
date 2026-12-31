@@ -4,14 +4,16 @@ let ANF=null,ANC=null;
 /* jamais appelé sans une demande explicite en Safe Zone : les dernières soirées comptent, sinon les chiffres sont périmés */
 function anMatchs(){const M=Object.values(FEU||{}),cup={};M.forEach(m=>{if(m.note=="NBA Cup"&&String(m.date).slice(5,7)=="12")cup[m.date]=(cup[m.date]||0)+1});
   return M.filter(m=>!(m.note=="NBA Cup"&&cup[m.date]==1)&&!m.partiel&&!(CAL&&enCoulisses(m.date))).sort((a,b)=>a.date.localeCompare(b.date))}
+/* une donnée absente reste absente : elle n'entre dans aucune moyenne */
+const anVal=v=>v==null||v===""||isNaN(+v)?null:+v;
 const anMin=v=>{const t=String(v||"").split(":");return(+t[0]||0)+(+t[1]||0)/60};
 function anSaison(){const cle=FEU,sig=nsOn()+"|"+RV.size;if(ANF===cle&&ANC.sig==sig)return ANC;
   const J_={},T={};for(const m of anMatchs()){const E=m.equipes||[];
     E.forEach(e=>{const adv=m.dom==e.equipe?m.ext:m.dom,dom=m.dom==e.equipe,pour=+(dom?m.sDom:m.sExt),contre=+(dom?m.sExt:m.sDom);
       (T[e.equipe]=T[e.equipe]||[]).push({d:m.date,adv,dom,pour,contre,k:m.date+"|"+m.dom});
-      (e.joueurs||[]).forEach(j=>{if(!j.mp||j.mp=="0:00")return;const n=canon(j.joueur);(J_[n]=J_[n]||[]).push({d:m.date,e:e.equipe,adv,dom,k:m.date+"|"+m.dom,mn:anMin(j.mp),pts:+j.pts||0,trb:+j.trb||0,ast:+j.ast||0,stl:+j.stl||0,blk:+j.blk||0,fg3:+j.fg3||0,fg:+j.fg||0,fga:+j.fga||0})})})}
+      (e.joueurs||[]).forEach(j=>{if(!j.mp||j.mp=="0:00")return;const n=canon(j.joueur);(J_[n]=J_[n]||[]).push({d:m.date,e:e.equipe,adv,dom,k:m.date+"|"+m.dom,mn:anMin(j.mp),pts:anVal(j.pts),trb:anVal(j.trb),ast:anVal(j.ast),stl:anVal(j.stl),blk:anVal(j.blk),fg3:anVal(j.fg3),fg:anVal(j.fg),fga:anVal(j.fga)})})})}
   ANF=cle;return ANC={sig,J:J_,T}}
-const anMoy=(L,c)=>L.length?L.reduce((a,x)=>a+x[c],0)/L.length:0;
+const anMoy=(L,c)=>{const V=L.filter(x=>x[c]!=null);return V.length?V.reduce((a,x)=>a+x[c],0)/V.length:0};
 const an1=v=>(Math.round(v*10)/10).toFixed(1).replace(".",",");
 const anSg=v=>(Math.round(v*10)>0?"+":"")+an1(v);
 function anFeu(suite){if(FEUok)return true;ensureFeu().then(()=>{if(FEUok)suite()});return false}

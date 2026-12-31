@@ -1,7 +1,9 @@
 /* Pick & Scroll · Le fil */
 /* le fil */
+let NLU=false;const dejaLu=o=>{const e=PG.etat("a:"+o.id);return e!="maj"&&(e=="fini"||LUS.has(o.id))};
+document.addEventListener("click",e=>{if(e.target.closest&&e.target.closest("[data-nlu]")){NLU=!NLU;LIM=30;list()}});
 function chips(){const n={};CATS.forEach(([k])=>n[k]=0);const T=[...items].sort(byDate);n.tout=seuls(T).length;CATS.forEach(([k])=>{if(k!="tout"&&k!="fav")n[k]=seuls(T.filter(o=>catsOf(o).includes(k))).length});items.forEach(o=>{if(favs.has(o.id))n.fav++});n.fav+=ARCH.filter(o=>favs.has(o.id)).length;
-  $("cats").innerHTML=CATS.map(([k,l])=>`<button class="chip" type="button" data-c="${k}" aria-pressed="${cat==k}">${l} <span style="opacity:.6;font-size:12px">${n[k]}</span></button>`).join("")}
+  $("cats").innerHTML=`<button class="chip nlu" type="button" data-nlu aria-pressed="${NLU}">Non lus</button>`+CATS.map(([k,l])=>`<button class="chip" type="button" data-c="${k}" aria-pressed="${cat==k}">${l} <span style="opacity:.6;font-size:12px">${n[k]}</span></button>`).join("")}
 /* Le fil : les infos d'un même match sont réunies sous son affiche */
 function matchDe(o,idx){if(isGrand(o)||o.rumeur)return null;const c=catsOf(o),e=o.equipes||[];
   if(c.includes("mercato")||!(e.length==2||(e.length==1&&c.includes("matchs"))))return null;
@@ -11,12 +13,17 @@ function matchHead(g){const x=g.x,fk=feuilleKey(g.d,x),masque=nsOn(),sc=!masque&
   const eq=(t,v)=>`<button type="button" class="mf-t" data-team="${esc(t)}">${esc(shortT(t))}${sc?` <b>${v}</b>`:""}</button>`,
     ec=t=>`<button type="button" class="mf-e" data-team="${esc(t)}" aria-label="${esc(shortT(t))}">${ecu(t,34)}</button>`;
   return `<header class="mf-h"><div class="mf-ec">${ec(x.ext)}${ec(x.dom)}</div><div class="mf-c"><div class="mf-r">${eq(x.ext,x.sExt)}<em>–</em>${eq(x.dom,x.sDom)}</div><p class="mf-d">${fk?`<button type="button" class="mf-f" data-fm="${esc(fk)}">Feuille de match ›</button>`:""}<span>${esc(nightLabel(g.d).replace(/janvier|février|septembre|octobre|novembre|décembre/,m=>({janvier:"janv.",février:"févr.",septembre:"sept.",octobre:"oct.",novembre:"nov.",décembre:"déc."})[m]))}</span></p></div>${masque&&x.sExt!=null?'<span class="mf-m">🔒 Score masqué</span>':""}</header>`}
-function parMatch(L,fav){if(!L.length||!CAL)return grouped(L,fav);
-  const idx={};Object.keys(CAL.jours).forEach(d=>(CAL.jours[d]||[]).forEach(x=>[x.dom,x.ext].forEach(t=>(idx[t]=idx[t]||[]).push({d,x}))));
+/* un match : l'article principal en entier, les autres en lignes compactes ; au-delà de trois, le reste se déplie */
+function groupeMatch(A){const cp=(o,i)=>mini(o,true).replace('class="mini ','class="mini cp ').replace("<h3>Résumé du match (masqué)</h3>","<h3>Autre récit du match (masqué)</h3>");
+  return mini(A[0],true)+A.slice(1,3).map(cp).join("")+(A.length>3?`<details class="mf-p"><summary>${A.length>4?`${A.length-3} autres articles`:"1 autre article"} sur ce match</summary>${A.slice(3).map(cp).join("")}</details>`:"")}
+/* calendrier rangé par équipe, refait seulement quand il change */
+let IDX=null;function calIdx(){if(IDX&&IDX.c===CAL)return IDX.i;const i={};Object.keys((CAL||{}).jours||{}).forEach(d=>(CAL.jours[d]||[]).forEach(x=>[x.dom,x.ext].forEach(t=>(i[t]=i[t]||[]).push({d,x}))));IDX={c:CAL,i};return i}
+function parMatch(L,fav){if(!L.length&&NLU)return'<p class="empty"><b>Tu as tout lu ici</b>Désactive « Non lus » pour revoir la liste.</p>';if(!L.length||!CAL)return grouped(L,fav);
+  const idx=calIdx();
   const M=new Map(),rest=[];L.forEach(o=>{const g=matchDe(o,idx);if(!g){rest.push(o);return}const k=g.d+"|"+g.x.dom;if(!M.has(k))M.set(k,{g,A:[],jour:dkey(o.date)});M.get(k).A.push(o)});
   const days={},day=d=>days[d]||(days[d]={gf:[],m:[],r:[]});
   M.forEach(v=>day(v.jour).m.push(v));rest.forEach(o=>day(dkey(o.date))[isGrand(o)?"gf":"r"].push(o));
-  return Object.keys(days).sort().reverse().map(d=>{const D=days[d];return `<p class="day">${esc(dayLabel(d))}</p>`+D.gf.map(gfCard).join("")+D.m.map(v=>`<section class="mf">${matchHead(v.g)}${v.A.map(o=>mini(o,true)).join("")}</section>`).join("")+(D.r.length&&D.m.length?'<p class="mf-a">Autres infos</p>':"")+D.r.map(mini).join("")}).join("")}
+  return Object.keys(days).sort().reverse().map(d=>{const D=days[d];return `<p class="day">${esc(dayLabel(d))}</p>`+D.gf.map(gfCard).join("")+D.m.map(v=>`<section class="mf">${matchHead(v.g)}${groupeMatch(v.A)}</section>`).join("")+(D.r.length&&D.m.length?'<p class="mf-a">Autres infos</p>':"")+D.r.map(mini).join("")}).join("")}
 let LIM=30,LIMC="";
 document.addEventListener("click",e=>{if(e.target.closest("#plus")){LIM+=30;list()}});
 /* plusieurs articles sur un même dossier : le plus récent reste, les précédents se déplient */
@@ -25,8 +32,8 @@ function parDossier(L){const M=new Map(),out=[];L.forEach(o=>{const d=dosDe(o);i
 function deplie(html,M,L){L.forEach(o=>{const d=dosDe(o),A=d&&M.get(d);if(!A||!A.length)return;const debut=html.indexOf('data-o="'+esc(o.id)+'"');if(debut<0)return;const fin=html.indexOf("</button>",debut)+9;
   html=html.slice(0,fin)+`<button type="button" class="dos" data-dos="${esc(d)}" aria-expanded="${DOS.has(d)}">${DOS.has(d)?"Replier":A.length+(A.length>1?" articles précédents":" article précédent")+" sur ce dossier"}</button>`+(DOS.has(d)?`<div class="dos-l">${A.map(x=>mini(x)).join("")}</div>`:"")+html.slice(fin)});return html}
 document.addEventListener("click",e=>{const b=e.target.closest("[data-dos]");if(!b)return;const d=b.dataset.dos;DOS.has(d)?DOS.delete(d):DOS.add(d);const y=scrollY;list();scrollTo(0,y);const n=document.querySelector('[data-dos="'+CSS.escape(d)+'"]');if(n)n.focus({preventScroll:true})});
-function list(){chips();if(LIMC!==cat){LIMC=cat;LIM=30}const fav=cat=="fav";const L=(fav?items.concat(ARCH):items).filter(o=>fav?favs.has(o.id):cat=="tout"||catsOf(o).includes(cat)).sort(byDate),U=fav?L:seuls(L);
-  $("lT").textContent=fav?"Gardés":cat=="tout"?"Le fil":CL[cat];$("lP").textContent=U.length+" infos"+(fav?" gardées dans ce navigateur":"");$("list").innerHTML=(fav?parMatch(L.slice(0,LIM),fav):(({out,M})=>deplie(parMatch(out.slice(0,LIM),fav),M,out.slice(0,LIM)))(parDossier(U)))+((n=>n>LIM?`<button type="button" class="more" id="plus">Voir plus (${n-LIM} restantes)</button>`:"")(fav?L.length:parDossier(U).out.length));poserGardes();if(view=="list")dlSet()}
+function list(){chips();if(LIMC!==cat){LIMC=cat;LIM=30}const fav=cat=="fav";const L=(fav?items.concat(ARCH):items).filter(o=>(fav?favs.has(o.id):cat=="tout"||catsOf(o).includes(cat))&&(!NLU||!dejaLu(o))).sort(byDate),U=fav?L:seuls(L);
+  $("lT").textContent=fav?"Gardés":cat=="tout"?"Le fil":CL[cat];$("lP").textContent=U.length+(NLU?" non lue"+(U.length>1?"s":""):" info"+(U.length>1?"s":""))+(fav?" gardées dans ce navigateur":"");$("list").innerHTML=(fav?parMatch(L.slice(0,LIM),fav):(({out,M})=>deplie(parMatch(out.slice(0,LIM),fav),M,out.slice(0,LIM)))(parDossier(U)))+((n=>n>LIM?`<button type="button" class="more" id="plus">Voir plus (${n-LIM} restantes)</button>`:"")(fav?L.length:parDossier(U).out.length));poserGardes();if(view=="list")dlSet()}
 const GARDE='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16l-6-4-6 4z"/></svg>';
 const etatGarde=(b,id)=>{const g=favs.has(id);b.setAttribute("aria-pressed",g);b.setAttribute("aria-label",g?"Retirer des articles gardés":"Garder cet article")};
 function poserGardes(){const L=document.getElementById("list");if(nsOn()&&L.querySelector(".mini,.gf"))L.insertAdjacentHTML("afterbegin",'<p class="fr-sz">🔒 Safe Zone active : scores et résultats masqués</p>');document.querySelectorAll("#list .mini,#list .gf").forEach(m=>{const w=document.createElement("div"),b=document.createElement("button");w.className="fr"+(m.classList.contains("gf")?" fr-g":"");b.type="button";b.className="fr-g1";b.dataset.ffav=m.dataset.o;b.innerHTML=GARDE;etatGarde(b,m.dataset.o);m.replaceWith(w);w.append(m,b)})}

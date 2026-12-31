@@ -10,5 +10,5 @@ const monOn=()=>MON.teams.length||MON.players.length||MON.cats.length,
   monRank=o=>monRel(o)*10+(o.une?3:0)+(isGrand(o)?2:0)+(catsOf(o).some(c=>c=="mercato"||c=="blessures")?1:0),
   monItems=()=>items.filter(o=>monRel(o)>0),
   monNew=()=>{const pv=PG.refParis();return pv?seuls(monItems().filter(o=>(String(o.ajouteLe||o.date)>pv||PG.etat("a:"+o.id)=="maj")&&!PG.connuArticle(o,1)).sort(byDate)).sort((a,b)=>monRank(b)-monRank(a)||byDate(a,b)):[]},
-  fdate=x=>new Date(x.dateParis+"T12:00:00").toLocaleDateString("fr-FR",{weekday:"short",day:"numeric",month:"short"})+" · "+String(x.heure||"").replace(":","h");
+  fdate=x=>new Date(x.dateParis+"T12:00:00").toLocaleDateString("fr-FR",{weekday:"short",day:"numeric",month:"short"}).replace(J1,"1er ")+" · "+String(x.heure||"").replace(":","h");
 function monCard(){const b=$("monN");if(!b)return;const N=monOn()?monNew().length:0;b.textContent=N>99?"99+":N||""}

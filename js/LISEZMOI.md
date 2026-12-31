@@ -18,7 +18,7 @@ Règles : une rubrique n'est appelée par le socle qu'à travers `sur(...)` ; ri
 | `joueurs.js` | Joueurs : noms, recherche, statistiques d'une fiche |
 | `cartes.js` | Cartes d'article et regroupement par événement |
 | `nuit.js` | Résultats de la nuit et liste « À revoir ce matin » |
-| `programme.js` | Programme du soir |
+| `programme.js` | Programme du soir (cartes reprises dans l’avant-match de `match.js`) |
 | `accueil.js` | Accueil et vidéos |
 | `a-revoir.js` | À revoir |
 | `showtime.js` | NBA Showtime : sélection et carte vidéo (`stZone` place un emplacement dans une page) |

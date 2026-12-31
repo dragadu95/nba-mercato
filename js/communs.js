@@ -19,7 +19,7 @@ function etatNuit(){const vu=String((J.scores||{}).date||"");if(!CAL||!vu)return
 function prochainMatch(){const x=Object.values((CAL||{}).jours||{}).flat().filter(x=>x.heure&&x.dateParis&&etatMatch(x)=="avenir").sort((a,b)=>debutMatch(a)-debutMatch(b))[0];if(!x)return"";
   const jour=n=>new Date(maintenantParis()+n*864e5).toISOString().slice(0,10),q=x.dateParis==jour(0)?"aujourd'hui":x.dateParis==jour(1)?"demain":"le "+longDate(x.dateParis);
   return"Prochain match "+q+" à "+heureFr(x.heure)}
-const longDate=d=>new Date(d+"T12:00").toLocaleDateString("fr-FR",{day:"numeric",month:"long"});
+const longDate=d=>new Date(d+"T12:00").toLocaleDateString("fr-FR",{day:"numeric",month:"long"}).replace(J1,"1er ");
 const isGrand=o=>o.format=="grand"&&o.papier&&typeof o.papier=="object";
 const catsOf=o=>{const c=Array.isArray(o.categories)?o.categories.map(String):[String(o.categorie||"")];return isGrand(o)?["grands",...c]:c};
 const words=o=>{if(o._m)return o._m;const f=o.fiche||{},p=o.papier||{};return [o.resume,f.quoi,f.contexte,f.analyse,f.suite,p.chapo,...((p.sections||[]).map(s=>s&&s.texte))].join(" ").split(/\s+/).filter(Boolean).length};

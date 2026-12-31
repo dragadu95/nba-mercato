@@ -328,7 +328,7 @@ function corps(i,cache){const k=`<p class="cu-k">${NOMS[i.mod]}</p>`;
   return k+`<h2>Qui est ce joueur ?</h2><ol class="cum-ind">${indices.slice(0,vus).map(t=>`<li>${esc(t)}</li>`).join("")}</ol>${!r&&vus<indices.length?`<p><button type="button" class="cu-t" data-cum="indice" data-id="${esc(i.id)}">Un indice de plus</button></p>`:""}
     ${choix.map(n=>`<button type="button" class="cum-rep${r?n==p.n?" bon":n==r.choix?" faux":"":""}" data-cum="repond" data-id="${esc(i.id)}" data-v="${esc(n)}"${r?" disabled":""}>${esc(n)}</button>`).join("")}
     ${r?`<p class="cu-lead">${r.bon?"Bien vu !":"Raté."} C’était ${esc(p.n)}, des ${esc(shortT(p.eq))}.</p><p>${fiche(p.n)}</p>`:""}`}
-const jour=d=>new Date(d+"T12:00").toLocaleDateString("fr-FR",{day:"numeric",month:"short"});
+const jour=d=>new Date(d+"T12:00").toLocaleDateString("fr-FR",{day:"numeric",month:"short"}).replace(J1,"1er ");
 const VUS={};let EST=new Set();
 /* une carte passée avec « Vu, suivant » : la capsule est découverte, le résultat d'une prédiction est connu */
 function vu(i){const e=lire(),s=sujet(i);if(s){for(const k in e.sujets)if(nDaysM(i.nuit,e.sujets[k])>21)delete e.sujets[k];e.sujets[s]=i.nuit;ecrire(e)}if(i.mod=="iq"){const c=i.d.c.id;if(!e.iq[c]||e.iq[c].d!=i.nuit){e.iq[c]=Object.assign({},e.iq[c],{d:i.nuit});ecrire(e)}}else if(i.mod=="callr"){i.d.forEach(y=>{if(e.calls[y.k]&&!e.calls[y.k].vu)e.calls[y.k].vu=i.nuit});ecrire(e)}}

@@ -3171,7 +3171,83 @@ async def showtime(nav):
     return E
 
 
-GROUPES = {"showtime": showtime, "videos": videos_, "interactions": interactions, "daily": daily, "reco": reco, "progres": progres, "morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "calculs": calculs, "fiabilite": fiabilite, "liens": liens, "direct": en_direct, "p0": p0, "p1": p1, "emission": emission, "conducteur": conducteur}
+async def passerelles(nav):
+    """Avant-match, rebonds entre rubriques, non lus, dates et accords."""
+    E = []
+
+    def vu(cond, msg):
+        if not cond:
+            E.append(msg)
+
+    st = saison_fictive()
+    F = dict(fichiers(donnees(), st), **catalogue_fictif())
+    async with Site(nav, F, stockage={"nba:nospoil": "0"}) as s:
+        await s.va("", 2500)
+        # dates et accords
+        r = await s.pg.evaluate("[longDate('2027-01-01'),nightLabel('2026-12-31'),nightLabel('2027-01-01'),longDate('2027-01-21'),dayLabel('2025-02-01')]")
+        vu(r[0] == "1er janvier" and r[1] == "Nuit du 31 décembre au 1er janvier" and r[2] == "Nuit du 1er au 2 janvier" and r[3] == "21 janvier" and "1er février" in r[4], f"dates : {r}")
+        t = await s.pg.locator(".sb").evaluate_all("L=>L.map(b=>b.getAttribute('aria-label'))")
+        vu(not [x for x in t if " 1 écrans" in x], f"accord des stories : {t}")
+        # une donnée absente n'est pas un zéro
+        vu(await s.pg.evaluate("anMoy([{v:10},{v:null},{v:20}],'v')") == 15, "moyenne : une valeur absente compte pour zéro")
+        # une vidéo affichée sans être lancée n'est pas « commencée »
+        r = await s.pg.evaluate("""async()=>{const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/zzzzzzzzzzz';document.querySelector('#home').prepend(f);await new Promise(r=>setTimeout(r,2300));const e=PG.etat('v:zzzzzzzzzzz',null);f.remove();return e}""")
+        vu(r == "neuf", f"vidéo seulement affichée : {r}")
+        # avant-match
+        k = await s.pg.evaluate("()=>{const d=Object.keys(CAL.jours).sort().find(d=>CAL.jours[d].some(x=>etatMatch(x)=='avenir'));return d+'|'+CAL.jours[d].find(x=>etatMatch(x)=='avenir').dom}")
+        await s.pg.evaluate("k=>openFm(k)", k)
+        await s.pg.wait_for_timeout(1500)
+        t = (await s.pg.inner_text("#fmC")).lower()
+        vu("heure de paris" in t and "la forme" in t and "undefined" not in t and "nan" not in t.split(), f"avant-match : {t[:300]}")
+        vu("#/match/" in s.pg.url, f"avant-match sans adresse : {s.pg.url}")
+        await s.pg.evaluate("$('fmX').click()")
+        # Découvrir a son adresse, qui se rouvre
+        await s.pg.evaluate("go('daily')")
+        vu(s.pg.url.endswith("#/decouvrir") and "Découvrir" in await s.pg.title(), f"Découvrir : {s.pg.url}")
+        # non lus
+        await s.pg.evaluate("go('list')")
+        n = await s.pg.evaluate("()=>{const o=items.find(o=>!isGrand(o)&&!EV.get(o.id)&&document.querySelector('#list [data-o=\"'+o.id+'\"]'));PG.note('a:'+o.id,'f',3);return o.id}")
+        await s.pg.locator("[data-nlu]").click()
+        vu(await s.pg.locator(f'#list [data-o="{n}"]').count() == 0 and await s.pg.locator("#list [data-o]").count() > 0, "« Non lus » montre un article lu, ou plus rien")
+        await s.pg.locator("[data-nlu]").click()
+        vu(await s.pg.locator(f'#list [data-o="{n}"]').count() == 1, "la liste entière ne revient pas")
+        # nouvel utilisateur : Mon NBA utile sans favori
+        await s.pg.evaluate("go('mon')")
+        vu(await s.pg.locator("#vMon [data-mpick]").count() > 0 and await s.pg.locator("#vMon [data-o]").count() > 0, "Mon NBA vide pour un nouvel utilisateur")
+        await s.pg.locator("#vMon [data-mpick]").first.click()
+        vu(await s.pg.evaluate("MON.players.length") == 1, "suggestion non suivie")
+        vu(not s.erreurs, f"erreurs : {s.erreurs[:3]}")
+    # Safe Zone, aux deux niveaux : rien de neuf ne donne un résultat, ni le scénario en immersion totale
+    for szl, motif in (("1", RESULTAT), ("2", SCENARIO)):
+        async with Site(nav, F, stockage={"nba:nospoil": "1", "nba:szl": szl}) as s:
+            await s.va("", 2500)
+
+            async def propre(sel, nom):
+                t = await s.pg.inner_text(sel)
+                m = motif.search(t)
+                vu(not m, f"Safe Zone {szl}, {nom} : « {t[max(0, m.start() - 60):m.end() + 60] if m else ''} »")
+                return t
+            await s.pg.evaluate("k=>openFm(k)", k)
+            await s.pg.wait_for_timeout(1200)
+            t = await propre("#fmC", "avant-match")
+            vu("à surveiller" not in t.lower(), f"Safe Zone {szl} : statistiques visibles avant le match")
+            await s.pg.evaluate("$('fmX').click();go('list')")
+            await propre("#list", "fil compact")
+            await s.pg.evaluate("go('mon')")
+            await propre("#vMon", "Mon NBA sans favori")
+            for d in await s.pg.evaluate("items.filter(o=>o.fiche).map(o=>o.id)"):
+                await s.pg.evaluate("i=>openRd(i)", d)
+                await propre("#rdC", f"article {d}")
+                await s.pg.evaluate("hideRd()")
+            await s.pg.evaluate("go('radar')")
+            for d in await s.pg.locator("[data-rr-open]").evaluate_all("L=>[...new Set(L.map(b=>b.dataset.rrOpen))]"):
+                await s.pg.evaluate("i=>radarDossier(i)", d)
+                await propre("#rrC", f"dossier {d}")
+            vu(not s.erreurs, f"Safe Zone {szl}, erreurs : {s.erreurs[:3]}")
+    return E
+
+
+GROUPES = {"passerelles": passerelles, "showtime": showtime, "videos": videos_, "interactions": interactions, "daily": daily, "reco": reco, "progres": progres, "morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "calculs": calculs, "fiabilite": fiabilite, "liens": liens, "direct": en_direct, "p0": p0, "p1": p1, "emission": emission, "conducteur": conducteur}
 
 
 async def main():

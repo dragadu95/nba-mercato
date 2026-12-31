@@ -18,7 +18,7 @@ function top4(B){const C=J.classement||{},T=new Set();for(const c of["est","oues
   return t=>["est","ouest"].some(c=>T.has(t+"|"+c))}
 function absences(d,x){return(Array.isArray(J.absences)?J.absences:[]).filter(a=>a&&a.joueur&&dkey(a.date_match)==d&&(a.equipe==x.ext||a.equipe==x.dom)&&/^https:\/\//.test(a.url||""))}
 function francais(x,abs){const hors=new Set(abs.map(q=>nomCle(canon(q.joueur))));return[...new Set(FRA.map(canon))].filter(n=>{const t=EFF[nrm(n)];return!hors.has(nomCle(n))&&(t==x.ext||t==x.dom)})}
-function soirMatch(d,x,B,haut){const abs=absences(d,x),fr=francais(x,abs),sante=[...new Set(items.filter(o=>catsOf(o).includes("blessures")).flatMap(o=>o.joueurs||[]).map(canon))].filter(n=>[x.ext,x.dom].includes(teamOfPlayer(n))&&!abs.some(q=>nrm(q.joueur)==nrm(n))&&santeDe(n)).slice(0,3),R=[],a=B[x.ext],b=B[x.dom],tv=(J.diffuseurs||{})[d+"|"+x.dom]||"";
+function soirMatch(d,x,B,haut,enFeuille){const abs=absences(d,x),fr=francais(x,abs),sante=[...new Set(items.filter(o=>catsOf(o).includes("blessures")).flatMap(o=>o.joueurs||[]).map(canon))].filter(n=>[x.ext,x.dom].includes(teamOfPlayer(n))&&!abs.some(q=>nrm(q.joueur)==nrm(n))&&santeDe(n)).slice(0,3),R=[],a=B[x.ext],b=B[x.dom],tv=(J.diffuseurs||{})[d+"|"+x.dom]||"";
   const eqFav=[x.ext,x.dom].find(t=>MON.teams.includes(t)),jFav=MON.players.find(n=>[x.ext,x.dom].includes(teamOfPlayer(n))&&!abs.some(q=>nrm(q.joueur)==nrm(n)));
   if(a&&b&&a.v+a.d>=8&&b.v+b.d>=8&&haut(x.ext)&&haut(x.dom))R.push("Deux équipes du top 4 de leur conférence");
   if(!nsOn()&&a&&b&&a.s>=3&&b.s>=3)R.push("Deux équipes en forme : "+a.s+" et "+b.s+" victoires de suite");
@@ -27,7 +27,7 @@ function soirMatch(d,x,B,haut){const abs=absences(d,x),fr=francais(x,abs),sante=
   const bil=a&&b?shortT(x.ext)+" "+a.v+"-"+a.d+" · "+shortT(x.dom)+" "+b.v+"-"+b.d:"";
   return{fav:eqFav||jFav?1:0,poids:R.length,t:x.t,h:`<article class="sm${eqFav||jFav?" fav":""}"><div class="sm-k"><span>${eqFav?"<b>★ TON ÉQUIPE</b>":jFav?"<b>★ TON JOUEUR</b>":x.commence?"EN COURS":""}</span><span>${tv?esc(tv):"Diffuseur non confirmé"}</span></div>
     <div class="sm-m"><time>${esc(x.h)}</time><span><button type="button" data-team="${esc(x.ext)}">${esc(shortT(x.ext))}</button> – <button type="button" data-team="${esc(x.dom)}">${esc(shortT(x.dom))}</button></span></div>
-    ${x.commence&&window.liveOuvre&&enDirect(d+"|"+x.dom)?`<button type="button" class="lv-go" data-fm="${esc(d+"|"+x.dom)}"><i aria-hidden="true"></i>Suivre en direct</button>`:""}
+    ${x.commence&&window.liveOuvre&&enDirect(d+"|"+x.dom)?`<button type="button" class="lv-go" data-fm="${esc(d+"|"+x.dom)}"><i aria-hidden="true"></i>Suivre en direct</button>`:enFeuille?"":`<button type="button" class="sm-av" data-fm="${esc(d+"|"+x.dom)}">Avant-match ›</button>`}
     ${R.length?`<p>${esc(R.join(". "))}.</p>`:""}${bil?`<p class="sm-s">${nsOn()?"Bilans avant les soirées masquées : ":"Bilans : "}${esc(bil)}</p>`:""}
     ${abs.length?`<p class="sm-s">Absents annoncés : ${abs.map(q=>`${esc(q.joueur)} (<a href="${esc(q.url)}" target="_blank" rel="noopener">${esc(q.source||"source")}</a>)`).join(", ")}</p>`:""}${sante.length?`<p class="sm-s">Infos santé récentes : ${sante.map(n=>`<button type="button" class="plien" data-player="${esc(n)}">${esc(n)}</button>`).join(", ")}</p>`:""}</article>`}}
 function soir(){const el=$("soir");if(!el)return;

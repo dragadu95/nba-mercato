@@ -249,7 +249,7 @@ function rattrape(r){if(!night())return;const N=[...periodeRun(r)].sort();
     if(!E.length&&prog.filter(x=>r.done[x.id]=="ok").length<.6*prog.length)break;
     if(!S.vue||S.vue<d)S.vue=d}}
 const dateDe=i=>i.nuit||(i.o?dkey(i.o.date):"")||(i.x?String(i.x.k||"").split("|")[0]:"")||night();
-const quand=d=>new Date(d+"T12:00").toLocaleDateString("fr-FR",{weekday:"short",day:"numeric",month:"short"});
+const quand=d=>new Date(d+"T12:00").toLocaleDateString("fr-FR",{weekday:"short",day:"numeric",month:"short"}).replace(J1,"1er ");
 const dates=N=>!N.length?"":N.length==1?nightLabel(N[0]):N.length+" nuits, du "+quand(N[0])+" au "+quand(N[N.length-1]);
 const resumeAbs=()=>{const N=manquees(),k=items.filter(o=>!isGrand(o)&&!PG.connuArticle(o,1)&&utile(o)&&((o.equipes||[]).some(t=>MON.teams.includes(t))||(o.joueurs||[]).some(favP))&&dkey(o.date)>=N[0]).length;
   return{n:N.length,k,txt:"Tu as raté "+N.length+" nuits NBA"}};
@@ -505,7 +505,7 @@ const contenus=L=>{const n=new Map();L.forEach(i=>{const k=nomCarte(i);if(k)n.se
 /* le programme avant de le lancer : chapitres, durées et modules */
 function apercu(){const L=sur(build)||[],N=nuitsVoulues(),att=sur(()=>attendues(N))||[];
   if(!L.length)return`<p class="cu-apercu">Rien de nouveau sur cette période : elle reste à revoir.</p>`;
-  return`<div class="cu-apercu" role="status"><b>≈ ${dur(sum(L))} · ${L.length} écrans</b><ol class="cu-chs">${chapitres(L).map(c=>`<li><span><strong>${esc(c.t)}</strong><small>${esc(contenus(c.L))}</small></span><time>${dur(sum(c.L))}</time></li>`).join("")}</ol>${sum(L)<mnt(S.min)*60*(S.min==2?.6:.75)?`<p class="cu-s">Plus court que ${mnt(S.min)} min : on ne complète pas avec du secondaire.</p>`:""}${att.length?`<p class="cu-s">Encore attendu : ${att.map(a=>esc(quand(a.d)+" ("+a.txt+")")).join(", ")}.</p>`:""}</div>`}
+  return`<div class="cu-apercu" role="status"><b>≈ ${dur(sum(L))} · ${L.length} écrans</b><ol class="cu-chs">${chapitres(L).map(c=>`<li><span><strong>${esc(c.t)}</strong><small>${esc(contenus(c.L))}</small></span><time>${dur(sum(c.L))}</time></li>`).join("")}</ol>${sum(L)<mnt(S.min)*60*(S.min==2?.6:.9)?`<p class="cu-s">Plus court que ${mnt(S.min)} min : on ne complète pas avec du secondaire.</p>`:""}${att.length?`<p class="cu-s">Encore attendu : ${att.map(a=>esc(quand(a.d)+" ("+a.txt+")")).join(", ")}.</p>`:""}</div>`}
 function setup(){sur(voirVideos);
   return top()+`<div class="cu-sc"><h2 style="font-size:52px;font-style:italic">My Catch <span style="color:#ff5a1f">Up</span></h2><p><b>Ta nuit NBA, à ton rythme.</b></p>${note?`<p class="cu-warn" role="status">${esc(note)}</p>`:""}${avisNuit()}
   <h3 class="cu-h">Depuis quand ?</h3>${choixPeriode("cu-per")}<p class="cu-s">${(N=>{if(!N.length)return"";const e=essentiels(N).length;return dates(N)+(N.length>1?" · "+N.length+" nuits avec matchs":"")+" · "+(e?e+" incontournable"+(e>1?"s":""):"aucun incontournable identifié pour l’instant")})(nuits(per()))}</p>${(p=>p?`<p class="cu-s cu-prep">${esc(nightLabel(p.d))} : en préparation (${p.dispo}/${p.total} résultats). La dernière nuit prête reste affichée.</p>`:"")(enPreparation())}
@@ -797,7 +797,7 @@ box.addEventListener("touchend",e=>{if(screen!="play"||e.target.closest("iframe,
 if(history.state&&history.state.cu)try{history.replaceState(null,"")}catch(e){}
 /* le format choisi est un maximum : quand la matière manque, l'accueil le dit avant le lancement */
 /* jamais d'estimation avant les feuilles de match et les fiches : sans elles, plusieurs cartes manquent au calcul */
-const reel=()=>{if(!PRET||!FEUok||!DPD)return"";const L=sur(build)||[],t=sum(L);return L.length&&t<mnt(S.min)*60*(S.min==2?.6:.75)?`<span class="mcu-neuf">≈ ${dur(t)} de contenu réel pour l’instant</span>`:""};
+const reel=()=>{if(!PRET||!FEUok||!DPD)return"";const L=sur(build)||[],t=sum(L);return L.length&&t<mnt(S.min)*60*(S.min==2?.6:.9)?`<span class="mcu-neuf">≈ ${dur(t)} de contenu réel pour l’instant</span>`:""};
 let PRET=false;
 window.catchUpBanner=()=>{suivi();
   const L=((J.scores||{}).matchs)||[],teams=L.slice(0,3).flatMap(m=>[m.ext,m.dom]),n=night();

@@ -31,6 +31,8 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # une exécution mise en attente repart de la dernière version, jamais de celle de son déclenchement
       - name: Lire les flux des chaînes autorisées et contrôler chaque vidéo
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
@@ -45,6 +47,7 @@ jobs:
           git commit -m "Vidéos : résumés récents des chaînes officielles (flux YouTube)"
           for i in 1 2 3; do
             git pull --rebase origin main && git push origin main && exit 0
+            git rebase --abort 2>/dev/null || true
             sleep 5
           done
           exit 1

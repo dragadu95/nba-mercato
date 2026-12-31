@@ -97,7 +97,7 @@ function dpTirer(cat){const e=dpEtat(),d=scEdition();if(e.jours[d])return e.jour
   else dpMesure("daily_premiere");
   return e.jours[d]}
 const dpAge=n=>{const [a,m,j]=String(n).split("-").map(Number),[A,M,J2]=dpJour().split("-").map(Number);return A-a-(M<m||(M==m&&J2<j)?1:0)};
-const dpDate=d=>{const x=new Date(d+"T12:00");return isNaN(x)?"":x.toLocaleDateString("fr-FR",{day:"numeric",month:"long",year:"numeric"})};
+const dpDate=d=>{const x=new Date(d+"T12:00");return isNaN(x)?"":x.toLocaleDateString("fr-FR",{day:"numeric",month:"long",year:"numeric"}).replace(J1,"1er ")};
 const dpM=cm=>(cm/100).toFixed(2).replace(".",",")+" m";
 function dpVisuel(nom,equipe,num){const p=sur(()=>portraitOf(nom)),c=colOf(equipe?[equipe]:[]).s;
   return`<span class="dp-vis" style="${esc(c)}"><i aria-hidden="true">${esc(initials(nom))}${num!=null?`<u>${esc(num)}</u>`:""}</i>${p?`<img src="${esc(vign(p.url,500))}" data-full="${esc(p.url)}" alt="Portrait de ${esc(nom)}" loading="lazy" onerror="if(this.dataset.full){this.src=this.dataset.full;this.dataset.full=''}else this.parentNode.classList.add('sans'),this.remove()"><small>${esc([p.auteur,p.licence].filter(Boolean).join(" · ").slice(0,60))}</small>`:""}</span>`}

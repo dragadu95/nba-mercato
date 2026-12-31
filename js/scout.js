@@ -165,6 +165,9 @@ function scOrigine(n){const d=Object.entries(dpEtat().jours).sort().reverse().fi
   const v=scEtat().dec[n];if(v)return{src:"Sous les radars",cat:"",tag:v.tag,e:v.e,signal:v.signal};
   const t=((scEtat().trio||{}).L||[]).find(x=>x.n==n);if(t)return{src:"Sous les radars",cat:"",tag:t.tag,e:t.e,signal:t.signal};
   const o=scEtat().obs[n];return{src:o?o.src:"NBA Scout",cat:"",tag:"",e:o?o.e:(scFiche(n)||{}).equipe||""}}
+/* son temps de jeu récent face à celui d'avant : 5 matchs contre les 5 à 10 précédents */
+function scMinutes(n){if(!FEUok||scVoile())return"";const L=scMatchs(n),a=scMoy(L.slice(-5),"min"),b=scMoy(L.slice(0,-5).slice(-SCBASE),"min");if(L.length<10||a==null||b==null)return"";
+  return`<p>Temps de jeu : <b>${dpN(a)} min</b> sur ses 5 derniers matchs, contre ${dpN(b)} avant${a-b>=3?" : son rôle grandit":b-a>=3?" : son rôle diminue":""}.</p>`}
 function scReveler(){const n=SC.nom,o=scOrigine(n),f=scFiche(n),s=FEUok?scFort(n,scMetrique(o.cat,n)):null,k=s?s.k:"pts",sp=(o.cat=="defenseur"||o.cat=="contreur")&&f?dpSpec(f):"";
   let bloc;
   if(!FEUok)bloc=`<p class="fpn" role="status">Chargement des feuilles de match…</p>`;
@@ -173,7 +176,8 @@ function scReveler(){const n=SC.nom,o=scOrigine(n),f=scFiche(n),s=FEUok?scFort(n
   else bloc=`<div class="sc-cmp"><b>${dpN(s.v,0)} ${SCM[k][1]}</b><span><strong>${dpN(s.h)}</strong> d'habitude</span></div><p>${s.v>s.h?"Au-dessus de son habitude":"Pas de pic à son dernier match"} : match du ${esc(dpDate(s.d))}, comparé à sa moyenne sur les ${s.n} précédents.</p>`;
   return scRetour("choisir",o.src+(o.tag?" · "+o.tag:""))+`<h2 class="sc-h">Ta découverte</h2>
   <div class="sc-carte${DPanim?" go":""}">${dpVisuel(n,o.e,(f||{}).numero)}<div><b>${esc(n)}</b><em>${esc(o.tag||o.src)}</em>${sp?` <i class="sc-spec">${DPSPEC[sp][0]}</i>`:""}<small>${esc([f&&(f.postes||[])[0],o.e].filter(Boolean).join(" · "))}</small></div></div>
-  <section class="dp-bloc"><h3>Pourquoi lui aujourd'hui ?</h3>${bloc}${f&&o.cat?dpRaison(f,o.cat):""}</section>
+  <section class="dp-bloc"><h3>Pourquoi lui aujourd'hui ?</h3>${bloc}${f&&o.cat?dpRaison(f,o.cat):""}${scMinutes(n)}</section>
+  ${prochain(o.e||teamOfPlayer(n))}
   ${stZone("profil",{n,p:scProfilDe(n)})}<button type="button" class="dp-go" data-scnom="${esc(n)}" data-scfiche>Découvrir son profil →</button>`}
 function scCourbe(L,k){const C=L.map((x,i)=>({x,i,v:x[k]})).filter(p=>p.v!=null);if(C.length<2)return`<p class="fpn">Données insuffisantes : il faut au moins deux matchs renseignés.</p>`;
   const mx=Math.max(1,...C.map(p=>p.v)),X=i=>24+i*(312/(L.length-1)),Y=v=>104-v/mx*80,P=C.map(p=>X(p.i).toFixed(1)+","+Y(p.v).toFixed(1)).join(" ");
@@ -201,11 +205,17 @@ function scBloc(n){if(!scDecouvert(n))return"";
   ${pm?`<h3 class="msec">Prochain match</h3>${pm}`:""}</div>`}
 function scOuvrir(n){scDecouvrir(n);const o=scOrigine(n);SC.stat="";if(view!="player"){prevView=view;try{history.pushState({pl:1},"")}catch(x){}}
   SC.nom=n;curPlayer=n;FJ={onglet:"evolution",cat:o.src=="Daily Pick"?o.cat:"",n};go("player");scrollTo(0,0)}
+/* la direction, sur la première statistique suivie : au moins 3 matchs observés, 5 de référence, 10 minutes de jeu en moyenne */
+function scTendance(o){const L=o.matchs,k=(SCP[o.type]||SCP.souscote).ind[0],m=scMesures(L),b=scRef(o);if(L.length<3||!(o.base.n>=SCREF)||m[k]==null||!b[k]||!(m.min>=10))return null;
+  const r=m[k]/b[k];return{t:r>=1.1?"En progression":r<=.9?"En recul":"Stable",k,prov:L.length<o.duree}}
+/* sur la fiche d'un joueur observé : où en est l'observation */
+function scLien(n){const o=scEtat().obs[n];return o?`<button type="button" class="dp-ligne" data-scvue="coll" data-sconglet="observes"><span><b>NBA Scout · ${scVoile()&&o.matchs.length>=o.duree?"cycle terminé":esc(scStatut(o)[1].toLowerCase())}</b><small>${o.matchs.length} match${o.matchs.length>1?"s":""} sur ${o.duree}</small></span><span aria-hidden="true">›</span></button>`:""}
 function scCarte([n,o]){const[cl,st]=scStatut(o),fait=o.matchs.length,fini=fait>=o.duree,m=scMesures(o.matchs),b=scRef(o),P=SCP[o.type]||SCP.souscote,suivi=MON.players.includes(n),voile=scVoile(),
     chiffres=P.ind.map(k=>`${SCI_[k][0]} : ${SCI_[k][1](m[k])}${b[k]!=null?" (avant : "+SCI_[k][1](b[k])+")":""}`).join(" · "),
     concl=cl=="ok"?"Le signal tient":cl=="non"?"Le signal ne s'est pas confirmé":"Impossible de conclure de façon fiable";
   return`<div class="sc-ob ${fini?cl:""}"><button type="button" class="sc-tm" data-scnom="${esc(n)}" data-scfiche>${scVisuel(n,o.e,"petit")}<span><b>${esc(n)}</b><small>${esc([o.src,o.signal&&o.src!="Daily Pick"?"":o.signal].filter(Boolean).join(" · "))}${scAbsent(n)?" · absence annoncée":""}</small><em class="sc-st ${voile&&fini?"":cl}">${voile&&fini?"Cycle terminé":st}</em></span></button>
     ${scProg(o)}
+    ${(T=>T&&!voile?`<p class="sc-tend"><b>${T.t}</b> · ${esc(SCI_[T.k][0].toLowerCase())}${T.prov?" · tendance provisoire":""}</p>`:"")(scTendance(o))}${fait<o.duree?prochain(o.e||teamOfPlayer(n)):""}
     ${voile||!fait?"":fini?`<p class="sc-concl"><b>${concl}</b> après ${fait} matchs.</p><p class="fpn">${chiffres}</p>`:`<p class="fpn">${chiffres}</p>`}
     ${(o.cycles||[]).length&&!voile?`<p class="fpn">Cycles précédents : ${o.cycles.map(c=>`${c.n} matchs, ${esc(c.st.toLowerCase())}`).join(" ; ")}.</p>`:""}
     <div class="sc-act2">${fini?`<button type="button" class="mchip" data-scplus="${esc(n)}">Prolonger de 5 matchs</button>`:""}${fini||suivi?`<button type="button" class="mchip" data-follow="${esc(n)}" aria-pressed="${suivi}">${suivi?"★ Suivi dans Mon NBA":"☆ Suivre dans Mon NBA"}</button>`:""}<button type="button" class="mchip" data-scstop="${esc(n)}">Arrêter</button></div></div>`}
