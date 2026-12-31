@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Sonde temporaire : les adresses YouTube des sites officiels désignent-elles bien les chaînes retenues ? Lecture seule."""
+import json
 import re
 import videos as V
 
@@ -29,10 +30,13 @@ for nom, (chemin, attendu) in L.items():
     cid = m.group(1) if m else ""
     t = re.search(r'<meta property="og:title" content="([^"]*)"', p)
     ok = bool(cid) and (cid == attendu or not attendu)
-    hits = list(re.finditer("CHECK_CIRCLE_FILLED", p))
-    entete = [x for x in hits if re.search(r'"startIndex":%d\b' % len(nom), p[max(0, x.start() - 300):x.start() + 100])]
-    proche = [x for x in hits if cid and cid in p[max(0, x.start() - 600):x.start() + 600]]
-    print(f"RES {nom} | ok={ok} id={cid} titre={t.group(1) if t else None!r} hits={len(hits)} entete={len(entete)} proche={len(proche)}")
-    if not entete:
-        for x in hits[:4]:
-            print("RES   ctx", nom, p[max(0, x.start() - 300):x.start() + 40].replace("\n", " "))
+    badge = False; texte = ""
+    d = re.search(r"ytInitialData = (\{.*?\});</script>", p, re.S)
+    if d:
+        try:
+            h = json.loads(d.group(1))["header"]["pageHeaderRenderer"]["content"]["pageHeaderViewModel"]["title"]["dynamicTextViewModel"]["text"]
+            texte = h.get("content", "")
+            badge = "CHECK_CIRCLE_FILLED" in json.dumps(h)
+        except Exception as e:
+            texte = "ERREUR " + type(e).__name__
+    print(f"RES {nom} | ok={ok} id={cid} entete={texte!r} badge={badge}")
