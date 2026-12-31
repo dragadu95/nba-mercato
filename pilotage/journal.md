@@ -394,3 +394,15 @@ Agents (aucun échec, aucune relance ; liste lue sur 3 pages, rédacteur déduit
 Site : version 1798665864-67ed, « le 30 décembre à 22h00 » (à jour), 211 articles, 14 ajoutés le 30 dont 1 grand format (analyse Mavericks), 2 vidéos (Rockets-Lakers et Heat-Mavericks du 29, beIN), diffuseurs 64 entrées (30 décembre au 4 janvier couverts), 0 doublon, aucun champ interdit, 0 absence. data.json du dépôt identique à l'artifact. videos/recentes.json : maj 21h44 UTC, aucune erreur.
 Problèmes : chiffres attribués à Basket USA absents de ses pages (3 corrections) ; consigne ajoutée au vérificateur.
 Décisions : rien publié, aucune recherche web, aucune relance. Consignes mises à jour (31 au choix, 1er janvier au choix). Pas de nouvelle proposition.
+
+## 2026-12-31 23h50
+À décider par l'éditeur : rappel P8 (acceptée, à appliquer par l'éditeur : scripts/phototheque.py). Aucune proposition nouvelle ; aucun blocage nouveau (restent Porzingis, Rozier, Lillard).
+Agents (tous SUCCEEDED, aucune relance ; liste lue sur 4 pages) :
+- Veille : soir 21h20 (8 min), file.json maj 21h50, 31 pistes.
+- Rédacteur : soir 21h51 (9 min), données de 21h59 ; matin d'après les commits.
+- Vérificateur : 22h21 (8 min), 9 textes, corrections (Pistons-Pelicans, Edgecombe, Green, Podziemski, Thunder, Pacers), 0 retrait, 3 lectures refusées.
+- Juriste : 22h37 (2 min), 9 textes, 0 reprise, 0 blocage ; signale 3 points d'exactitude (balles perdues Pistons, Slater, attribution Green).
+- Designer : prochain passage le 1er janvier.
+Site : version 1798752541-aa3e, « le 31 décembre à 21h59 » (à jour), 210 articles, 16 ajoutés le 31 dont 1 grand format, 1 vidéo (Suns-Sixers du 30, beIN), diffuseurs 63 entrées (jusqu'au 10 janvier et au-delà), 0 doublon, aucun champ interdit, 0 absence. data.json du dépôt identique à l'artifact (sha256 2eeb94f6…). videos/recentes.json : maj 21h29 UTC, aucune erreur.
+Problèmes : 3 points d'exactitude à recompter par le vérificateur ; 0 absence publiée.
+Décisions : rien publié, aucune recherche web, aucune relance. Consignes mises à jour (1er janvier au choix, vérificateur : 3 points).
