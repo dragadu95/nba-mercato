@@ -3252,7 +3252,95 @@ async def passerelles(nav):
     return E
 
 
-GROUPES = {"passerelles": passerelles, "showtime": showtime, "videos": videos_, "interactions": interactions, "daily": daily, "reco": reco, "progres": progres, "morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "calculs": calculs, "fiabilite": fiabilite, "liens": liens, "direct": en_direct, "p0": p0, "p1": p1, "emission": emission, "conducteur": conducteur}
+async def emission(nav):
+    """My Catch Up : ni score ni atout répété, transitions justes, vidéo externe hors durée, reprise à l'identique."""
+    E = []
+
+    def vu(cond, msg):
+        if not cond:
+            E.append(msg)
+
+    st = saison_fictive()
+    F = dict(fichiers(donnees(), st), **catalogue_fictif())
+    lire = "()=>document.querySelector('#cu').innerText"
+    for m in (2, 5, 15, 30):
+        async with Site(nav, F, stockage={"nba:nospoil": "0", "nba:catchup": etat(min=m)}) as s:
+            await lance(s)
+            await clic(s, "start")
+            n = await s.pg.locator("#cu .cu-lien").count()
+            vu(n == (0 if m == 2 else 1), f"{m} min : {n} phrase d'ouverture")
+            T, liens = [], []
+            for _ in range(70):
+                T.append(await s.pg.evaluate(lire))
+                liens += await s.pg.locator("#cu .cu-lien").all_inner_texts()
+                d = await s.pg.locator("#cu .cu-duel > span.sc").count()
+                vu(d == 0 or await s.pg.locator("#cu .cu-card .cu-team").count() == 0, f"{m} min : score affiché deux fois")
+                A = [x for x in T[-1].split("\n") if x.startswith("Son atout face")]
+                vu(len(A) == len(set(A)), f"{m} min : même atout pour deux candidats : {A}")
+                if await s.pg.locator('#cu [data-cu="showfin"]').count():
+                    await clic(s, "showfin")
+                elif not await clic(s, "next"):
+                    break
+                await s.pg.wait_for_timeout(60)
+            vu(len(liens) == len(set(liens)), f"{m} min : transition répétée {liens}")
+            vu(not any("undefined" in x or "NaN" in x for x in T), f"{m} min : texte cassé")
+            vu(not s.erreurs, f"{m} min, erreurs : {s.erreurs[:3]}")
+    # transitions sans résultat, aux deux niveaux de Safe Zone
+    for szl, motif in (("1", RESULTAT), ("2", SCENARIO)):
+        async with Site(nav, F, stockage={"nba:nospoil": "1", "nba:szl": szl, "nba:catchup": etat(min=30)}) as s:
+            await lance(s)
+            await clic(s, "start")
+            for _ in range(70):
+                for t in await s.pg.locator("#cu .cu-lien").all_inner_texts():
+                    vu(not motif.search(t) and "bien mieux" not in t, f"Safe Zone {szl}, transition : {t}")
+                if await s.pg.locator('#cu [data-cu="showfin"]').count():
+                    await clic(s, "showfin")
+                elif not await clic(s, "next"):
+                    break
+            vu(not s.erreurs, f"Safe Zone {szl}, erreurs : {s.erreurs[:3]}")
+    # reprise : le même programme, avec les mêmes performances et les mêmes durées
+    async with Site(nav, F, stockage={"nba:nospoil": "0", "nba:catchup": etat(min=30)}) as s:
+        await lance(s)
+        await clic(s, "start")
+        clair = "()=>{const r=JSON.parse(localStorage.getItem('nba:catchup')).run;return JSON.stringify([r.ids,r.secs,(r.compo||{}).perfs||0])}"
+        a = await s.pg.evaluate(clair)
+        k = await s.pg.evaluate("()=>JSON.parse(localStorage.getItem('nba:catchup')).run.ids.indexOf('perfs')")
+        noms = "()=>[...document.querySelectorAll('#cu .cu-perf b')].map(b=>b.textContent).join('|')"
+        if k >= 0:
+            await clic(s, "plan")
+            await s.pg.click(f'#cu [data-cu="jump"][data-k="{k}"]')
+            avant = await s.pg.evaluate(noms)
+            faux = await s.pg.evaluate("""()=>[...document.querySelectorAll('#cu .cu-perf')].map(d=>{const n=(d.querySelector('[data-cu="fiche"]')||{dataset:{}}).dataset.v,
+                e=(d.querySelector('.ecu')||{getAttribute(){return''}}).getAttribute('aria-label')||'',f=Object.values(FEU).flatMap(m=>m.equipes||[]).filter(q=>(q.joueurs||[]).some(j=>canon(j.joueur)==n)).map(q=>shortT(q.equipe));
+                return n&&f.length&&!f.some(t=>e.includes(t))?n+' : '+e:''}).filter(Boolean)""")
+            vu(not faux, f"écusson d'une autre équipe : {faux}")
+            await s.pg.reload()
+            await s.pg.wait_for_timeout(2500)
+            await s.pg.locator(".mcu-go, .stw button:has-text('Reprendre')").last.click()
+            await s.pg.wait_for_timeout(1500)
+            vu(await s.pg.evaluate(clair) == a, "reprise : programme ou durées changés")
+            vu(await s.pg.evaluate(noms) == avant and avant, f"reprise : performances changées : {avant[:120]}")
+        else:
+            vu(False, "pas d'écran de performances à reprendre")
+    # une vidéo qui s'ouvre sur YouTube est proposée, sans compter dans la durée ni remplacer la fiche du match
+    L = dict(F)
+    async with Site(nav, L, stockage={"nba:nospoil": "0", "nba:catchup": etat(min=30)}) as s:
+        await lance(s)
+        r = await s.pg.evaluate("()=>JSON.parse(localStorage.getItem('nba:catchup')).run.ids.filter(i=>i.startsWith('v-'))")
+        base = json.loads(json.dumps(L["videos/archive.json"]))
+    for v in base["videos"]:
+        v["lecture"] = "lien"
+    L = dict(fichiers(donnees(videos=[]), st), **catalogue_fictif())
+    L["videos/archive.json"], L["videos/recentes.json"] = base, {"videos": []}
+    async with Site(nav, L, stockage={"nba:nospoil": "0", "nba:catchup": etat(min=30)}) as s:
+        await lance(s)
+        x = await s.pg.evaluate("()=>JSON.parse(localStorage.getItem('nba:catchup')).run.ids.filter(i=>i.startsWith('v-'))")
+        vu(not x, f"vidéo externe comptée dans la durée : {x} (avant : {r})")
+        vu(not s.erreurs, f"vidéo externe, erreurs : {s.erreurs[:3]}")
+    return E
+
+
+GROUPES = {"emission": emission, "passerelles": passerelles, "showtime": showtime, "videos": videos_, "interactions": interactions, "daily": daily, "reco": reco, "progres": progres, "morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "calculs": calculs, "fiabilite": fiabilite, "liens": liens, "direct": en_direct, "p0": p0, "p1": p1, "emission": emission, "conducteur": conducteur}
 
 
 async def main():

@@ -332,3 +332,6 @@ body{padding-bottom:calc(var(--tabh) + env(safe-area-inset-bottom) + 60px)}
 .fh-hr{font-size:36px!important;white-space:nowrap}.fm-in{padding:10px 14px 14px}.fm-av .sm{border:0;padding:0;margin:0;background:none}.fm-av .sm-m,.fm-av .sm-k:not(:has(b)){display:none}.fm-in .mini h3{font:700 18px/1.15 var(--cond);text-transform:none;border:0;padding:0;margin:0}.fm-in .dp-ligne{margin:6px 0}
 .dp-ligne{text-align:left}.dp-ligne small{font:500 13px/1.35 "Manrope",sans-serif}.fm-eq{font-weight:700;margin:10px 0 4px}.fm-card .mini{margin-bottom:8px}
 .sc-tend{margin:6px 0;font-size:14px}.stq{margin:10px 0 16px}.stq .mchip{min-height:44px}
+/* My Catch Up : score dans l'affiche, phrase de liaison */
+.cu-duel>span.sc{width:auto;height:auto;border-radius:12px;padding:8px 10px;font:800 22px/1 var(--cond);white-space:nowrap}
+.cu-lien{color:var(--mut);font-size:15px;line-height:1.45;margin:0 0 14px}

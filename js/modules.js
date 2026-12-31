@@ -75,7 +75,12 @@ function verdict(a,b){const A=parts(a),B=parts(b),D=A.map(([n,v],i)=>[n,v-B[i][1
   plus=D.filter(x=>x[1]>=1).sort((x,y)=>y[1]-x[1]).slice(0,2),moins=D.filter(x=>x[1]<=-1).sort((x,y)=>x[1]-y[1])[0];
   return`Face à ${b.n} : ${plus.length?"l’avantage vient de "+plus.map(dit).join(" et de "):"l’écart est très mince"}${moins?` ; ${b.n} garde le dessus sur ${dit(moins)}`:""}.`.replace(/de le /g,"du ")}
 /* l'argument de chaque candidat avant le vote : ce qu'il a fait de mieux que les deux autres, sans score ni préférence */
-function argument(p,D){const A=parts(p),R=D.filter(q=>q!=p).map(parts),b=A.map(([n,v],i)=>[n,v-R.reduce((a,q)=>a+q[i][1],0)/R.length]).sort((x,y)=>y[1]-x[1])[0];return b[1]>=1?"Son atout face aux deux autres : "+b[0]+".":"Son atout : un profil équilibré, au niveau des deux autres."}
+function argument(p,D){const ecarts=p=>{const A=parts(p),R=D.filter(q=>q!=p).map(parts);return A.map(([n,v],i)=>[n,v-R.reduce((a,q)=>a+q[i][1],0)/R.length]).sort((x,y)=>y[1]-x[1])};
+  /* deux candidats n'ont pas le même atout : il revient à celui qui y domine le plus, l'autre garde son suivant */
+  const E=new Map(D.map(q=>[q,ecarts(q)])),pris=new Map(),reste=new Set(D);
+  while(reste.size){let best=null;for(const q of reste){const e=E.get(q).find(x=>x[1]>=1&&![...pris.values()].some(y=>y&&y[0]==x[0]));if(e&&(!best||e[1]>best[1][1]))best=[q,e]}
+    if(!best){reste.forEach(q=>pris.set(q,null));break}pris.set(best[0],best[1]);reste.delete(best[0])}
+  const b=pris.get(p);return b?"Son atout face aux deux autres : "+b[0]+".":"Son atout : un profil équilibré, au niveau des deux autres."}
 const FORMULE="Score Pick & Scroll : points + 1,2 × rebonds + 1,5 × passes + 3 × (interceptions + contres) − balles perdues − 0,7 × tirs manqués − 0,4 × lancers manqués, + 5 en cas de victoire. Ce n’est pas une statistique officielle.";
 function performances(N){const P={};
   for(const d of N)for(const x of((INT&&INT.nuits&&INT.nuits[d])||[])){const f=FEU[feuilleKey(d,x)];if(!f||!f.equipes)continue;
