@@ -19,6 +19,7 @@ window.__leger=fetch("data-accueil.json?t="+Date.now(),{cache:"no-store"});windo
 <link rel="stylesheet" href="css/a-revoir.css?v=f537097b">
 <link rel="stylesheet" href="css/daily.css?v=ceca4b0d">
 <link rel="stylesheet" href="css/finitions.css?v=c43aff06">
+<link rel="stylesheet" href="css/maison.css?v=fb21fdd5">
 </head>
 <body class="boot">
 <header class="mast"><div class="wrap"><h1 class="logo"><button type="button" id="logoHome" aria-label="Pick &amp; Scroll : revenir à l'accueil">Pick <span>&amp; Scroll</span><small>La NBA ne dort jamais. Toi, si.</small></button></h1><div class="hsr-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input class="in" id="q" type="search" placeholder="Chercher…" aria-label="Rechercher"><button type="button" id="hsrX" aria-label="Effacer la recherche" hidden>✕</button></div></div></header>
@@ -34,22 +35,28 @@ window.__leger=fetch("data-accueil.json?t="+Date.now(),{cache:"no-store"});windo
   <span class="k"><span>My Catch <i>Up</i></span></span>
   <span class="h">Ta nuit NBA,<em>à ton rythme.</em></span>
   <span class="n" style="min-height:30px">Les infos de la nuit arrivent…</span>
-  <span class="q">Tu as combien de temps ?<span class="mcu-perso">⚙ Réglages</span></span>
+  <span class="q">Tu as combien de temps ?<span class="mcu-menu"><span class="mcu-sum">Dernière nuit ▾</span></span></span>
   <span class="m"><button type="button" disabled><b>2<u>min</u></b><small>Express</small></button><button type="button" disabled class="on"><b>5<u>min</u></b><small>Essentiel</small></button><button type="button" disabled><b>15<u>min</u></b><small>Highlights</small></button><button type="button" disabled><b>25<u>min</u></b><small>Immersion</small></button></span><button type="button" class="mcu-go" disabled><i>▶</i>Lancer mes 5 min</button></div></div></section>
+  <div class="mx" id="mx" data-on="nuit">
+  <div class="wrap"><div class="mx-t"><div class="mx-on" role="tablist" aria-label="Matchs"><button type="button" role="tab" id="mxN" data-mx="nuit" aria-selected="true">La nuit</button><button type="button" role="tab" id="mxS" data-mx="soir" aria-selected="false">Ce soir</button></div><button type="button" class="nsp" id="nsp" aria-pressed="true">Voir les scores</button><button type="button" class="szg" id="szG" aria-expanded="false" aria-controls="szCfg" aria-label="Réglages de la Safe Zone" hidden>⚙</button></div>
+    <div class="szcfg" id="szCfg" hidden><div class="szl" role="group" aria-label="Niveau de protection"><button type="button" data-szl="1">Sans score<small>Résultats masqués</small></button><button type="button" data-szl="2">Immersion totale<small>Ni scores, ni scénario</small></button></div><label>Protéger <select id="szP"><option value="1">la dernière nuit</option><option value="2">les 48 dernières heures</option><option value="n">un nombre de nuits…</option><option value="0">tout</option></select></label><label id="szNl" hidden><input id="szN" type="number" min="3" max="12" inputmode="numeric" aria-label="Nombre de nuits protégées, de 3 à 12"> nuits</label><details id="szM"><summary>Matchs concernés</summary><div id="szML"></div></details></div></div>
   <section class="soir" id="soir" aria-labelledby="soirH" hidden></section>
   <section class="night" aria-labelledby="nH"><div class="wrap">
-    <div class="sec-h"><h2 id="nH">La nuit</h2><span class="dlive" id="direct" hidden><i aria-hidden="true"></i>En direct</span><button type="button" class="nsp" id="nsp" aria-pressed="true">Voir les scores</button><button type="button" class="szg" id="szG" aria-expanded="false" aria-controls="szCfg" aria-label="Réglages de la Safe Zone" hidden>⚙</button></div>
-    <div class="szcfg" id="szCfg" hidden><div class="szl" role="group" aria-label="Niveau de protection"><button type="button" data-szl="1">Sans score<small>Résultats masqués</small></button><button type="button" data-szl="2">Immersion totale<small>Ni scores, ni scénario</small></button></div><label>Protéger <select id="szP"><option value="1">la dernière nuit</option><option value="2">les 48 dernières heures</option><option value="n">un nombre de nuits…</option><option value="0">tout</option></select></label><label id="szNl" hidden><input id="szN" type="number" min="3" max="12" inputmode="numeric" aria-label="Nombre de nuits protégées, de 3 à 12"> nuits</label><details id="szM"><summary>Matchs concernés</summary><div id="szML"></div></details></div>
+    <div class="sec-h"><h2 id="nH">La nuit</h2><span class="dlive" id="direct" hidden><i aria-hidden="true"></i>En direct</span></div>
     <p class="nmatch" id="nmatch" role="status" hidden></p>
     <div class="hs" id="nrow"><div class="dg" id="dG"></div><div class="dg" id="games"></div></div>
     <p class="clleg" id="dM" style="padding:0 16px" hidden></p>
     <div class="hs" id="rvRow" hidden></div>
     <div class="player" id="player" hidden></div>
   </div></section>
+  <div class="wrap"><button type="button" class="mx-plus" id="mxPlus" hidden></button></div>
+  </div>
   <div class="wrap"><button class="rr-ban rr2" id="rrBan" type="button" data-go="radar" hidden aria-label="Radar des rumeurs : ouvrir">
     <span class="rr2-top"><svg class="rr2-rad" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-opacity=".35"/><circle cx="20" cy="20" r="12" fill="none" stroke="currentColor" stroke-opacity=".35"/><circle cx="20" cy="20" r="6" fill="none" stroke="currentColor" stroke-opacity=".35"/><g class="rr2-sw"><path d="M20 20 L20 2 A18 18 0 0 1 36.6 13z" fill="var(--g4)" fill-opacity=".38"/><path d="M20 20 L20 2" stroke="var(--g4)" stroke-width="1.6" stroke-linecap="round"/></g><circle cx="29" cy="11" r="2.2" fill="var(--g4)"/><circle cx="12" cy="26" r="2" fill="var(--g3)"/><circle cx="26" cy="29" r="1.8" fill="var(--g2)"/></svg><span class="rr2-t"><b>Radar des rumeurs</b><small id="rrBanT"></small></span><span class="rr2-j"><b id="rrJ"></b><small>jours</small></span></span>
     <span class="rr2-dg" id="rrDg"></span></button></div>
+  <div class="wrap" id="uneH"></div>
   <div class="wrap"><div class="oa" id="oaHome" data-oa="accueil" hidden></div></div>
+  <div class="wrap" id="frH" hidden></div>
   <div class="wrap home" id="home"><p class="empty"><b>Chargement des infos…</b></p></div>
   <div class="wrap"><p class="ed" id="ed">Chargement…</p></div>
 </div></div>
@@ -146,8 +153,9 @@ window.__leger=fetch("data-accueil.json?t="+Date.now(),{cache:"no-store"});windo
 <script src="js/joueurs.js?v=ba1e4518"></script>
 <script src="js/cartes.js?v=9028ce8d"></script>
 <script src="js/nuit.js?v=ce138bf9"></script>
-<script src="js/programme.js?v=ad79f02c"></script>
-<script src="js/accueil.js?v=01e93cc5"></script>
+<script src="js/programme.js?v=7e189c93"></script>
+<script src="js/accueil.js?v=6aac40e9"></script>
+<script src="js/maison.js?v=ef9cd64e"></script>
 <script src="js/a-revoir.js?v=ec8fd164"></script>
 <script src="js/showtime.js?v=05b759d9"></script>
 <script src="js/onair.js?v=78cab2a4"></script>
@@ -174,7 +182,7 @@ window.__leger=fetch("data-accueil.json?t="+Date.now(),{cache:"no-store"});windo
 <script src="js/iq.js?v=b42d9224"></script>
 <script src="js/debat.js?v=c3e81f78"></script>
 <script src="js/modules.js?v=18ae7b7b"></script>
-<script src="js/catch-up.js?v=34a96e8f"></script>
+<script src="js/catch-up.js?v=6aa80fe8"></script>
 <script src="js/recherche.js?v=fcfcdd50"></script>
 <script src="js/demarrage.js?v=7fbff8fe"></script>
 <script>try{if("serviceWorker" in navigator&&location.protocol==="https:"&&!/claude|anthropic|usercontent/.test(location.hostname))addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))}catch(e){}</script>

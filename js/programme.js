@@ -30,16 +30,18 @@ function soirMatch(d,x,B,haut,enFeuille){const abs=absences(d,x),fr=francais(x,a
   else if(!nsOn())for(const[t,q]of[[x.ext,a],[x.dom,b]])if(q&&q.s>=5){R.push(shortT(t)+" : "+q.s+" victoires de suite");break}
   if(fr.length)R.push((fr.length>1?"Français dans les effectifs : ":"Français dans l'effectif : ")+fr.join(", "));
   const bil=a&&b?shortT(x.ext)+" "+a.v+"-"+a.d+" · "+shortT(x.dom)+" "+b.v+"-"+b.d:"";
-  return{x,R,fav:eqFav||jFav?1:0,poids:R.length,t:x.t,h:`<article class="sm${eqFav||jFav?" fav":""}"><div class="sm-k"><span>${eqFav?"<b>★ TON ÉQUIPE</b>":jFav?"<b>★ TON JOUEUR</b>":x.commence?"EN COURS":""}</span><span>${tv?esc(tv):"Diffuseur non confirmé"}</span></div>
+  return{x,R,fav:eqFav||jFav?1:0,poids:R.length,t:x.t,h:`<article class="sm${eqFav||jFav?" fav":""}"${fr.length?" data-fr":""}><div class="sm-k"><span>${eqFav?"<b>★ TON ÉQUIPE</b>":jFav?"<b>★ TON JOUEUR</b>":x.commence?"EN COURS":""}</span><span>${tv?esc(tv):"Diffuseur non confirmé"}</span></div>
     <div class="sm-m"><time>${esc(x.h)}</time><span><button type="button" data-team="${esc(x.ext)}">${esc(shortT(x.ext))}</button> – <button type="button" data-team="${esc(x.dom)}">${esc(shortT(x.dom))}</button></span></div>
     ${x.commence&&window.liveOuvre&&enDirect(d+"|"+x.dom)?`<button type="button" class="lv-go" data-fm="${esc(d+"|"+x.dom)}"><i aria-hidden="true"></i>Suivre en direct</button>`:enFeuille?"":`<button type="button" class="sm-av" data-fm="${esc(d+"|"+x.dom)}">Avant-match ›</button>`}
     ${R.length?`<p>${esc(R.join(". "))}.</p>`:""}${bil?`<p class="sm-s">${nsOn()?"Bilans avant les soirées masquées : ":"Bilans : "}${esc(bil)}</p>`:""}
     ${abs.length?`<p class="sm-s">Absents annoncés : ${abs.map(q=>`${esc(q.joueur)} (<a href="${esc(q.url)}" target="_blank" rel="noopener">${esc(q.source||"source")}</a>)`).join(", ")}</p>`:""}${sante.length?`<p class="sm-s">Infos santé récentes : ${sante.map(n=>`<button type="button" class="plien" data-player="${esc(n)}">${esc(n)}</button>`).join(", ")}</p>`:""}</article>`}}
-/* accueil : My Catch Up reste en haut à toute heure. Le matin, la nuit passe avant le programme ; ensuite le programme d'abord, et la nuit revient devant dès qu'un match est en direct. */
-function ordreAccueil(){const s=$("soir"),n=s&&s.parentNode.querySelector(".night");if(!n)return;const h=+new Date().toLocaleString("en-GB",{timeZone:"Europe/Paris",hour:"2-digit",hour12:false}),vif=$("direct")&&!$("direct").hidden&&$("direct").classList.contains("vif"),
-    nuitDevant=vif||h>=5&&h<13,avant=!!(n.compareDocumentPosition(s)&4);if(nuitDevant!=avant)nuitDevant?n.after(s):n.before(s)}
+/* accueil : My Catch Up reste en haut à toute heure. L'onglet des matchs suit l'heure : « La nuit » le matin ou pendant un direct, « Ce soir » ensuite ; un choix fait à la main est gardé. */
+let MXC="";
+function ordreAccueil(){const m=$("mx");if(!m)return;const s=$("soir"),h=+new Date().toLocaleString("en-GB",{timeZone:"Europe/Paris",hour:"2-digit",hour12:false}),vif=$("direct")&&!$("direct").hidden&&$("direct").classList.contains("vif");
+  $("mxS").hidden=!s||s.hidden;const on=$("mxS").hidden?"nuit":MXC||(vif||h>=5&&h<13?"nuit":"soir");if(m.dataset.on!=on)m.dataset.on=on;
+  for(const b of[$("mxN"),$("mxS")])b.setAttribute("aria-selected",b.dataset.mx==on)}
 function soir(){const el=$("soir");if(!el)return;
   if(!CAL){el.hidden=!CALKO;if(CALKO)el.innerHTML='<div class="wrap"><div class="sec-h"><h2 id="soirH">Au programme</h2></div><p class="fpn" role="status">Programme momentanément indisponible.</p></div>';return}
-  const S=soiree();if(!S){el.hidden=true;el.innerHTML="";return}
+  const S=soiree();if(!S){el.hidden=true;el.innerHTML="";ordreAccueil();return}
   const B=bilans(),haut=top4(B),M=S.L.map(x=>soirMatch(S.d,x,B,haut)).sort((a,b)=>b.fav-a.fav||b.poids-a.poids||a.t-b.t),V=M.slice().sort((a,b)=>b.fav-a.fav||a.t-b.t);
-  ordreAccueil();el.hidden=false;el.innerHTML=`<div class="wrap"><div class="sec-h"><h2 id="soirH">Au <span>programme</span></h2><small>${esc(nightLabel(S.d))} · heure de Paris</small></div><div class="hs" tabindex="0" aria-label="Les ${V.length} matchs, à faire défiler">${V.map(m=>m.h).join("")}</div></div>`}
+  el.hidden=false;el.innerHTML=`<div class="wrap"><div class="sec-h"><h2 id="soirH">Au <span>programme</span></h2><small>${esc(nightLabel(S.d))} · heure de Paris</small></div><div class="hs" tabindex="0" aria-label="Les ${V.length} matchs, à faire défiler">${V.map(m=>m.h).join("")}</div></div>`;ordreAccueil()}

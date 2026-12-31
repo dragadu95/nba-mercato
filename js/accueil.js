@@ -22,17 +22,23 @@ function home(){
   const s=isGrand(u)&&!(szProt(u.date)&&(u.genre=="recap"||u.genre=="portrait"||szSens(u)||szCorps(u)))?keyStat(u):null,M=media(u,"ph",""),ph=M.p;
   const une=`<button class="une${PG.etat("a:"+u.id)!="maj"&&LUS.has(u.id)?" lu":""}" data-o="${esc(u.id)}" data-ph type="button">${M.h}${ph&&ph.credit?`<span class="cr">${esc(ph.credit)}</span>`:""}<span class="k">${esc(isGrand(u)?(GENRES[u.genre]||"Grand format"):(CL[catsOf(u).filter(c=>c!="grands")[0]]||"NBA"))}${o_(u)}</span>${s?`<span class="stat"><b>${esc(s.n)}</b><span>${esc(s.t)}</span></span>`:""}<h2>${esc(u.titre)}</h2><p>${esc(u.resume)}</p><span class="m"><span>${esc(u.source)}${isGrand(u)?" · "+mins(u)+" min":""}</span><b>${isGrand(u)?"Lire l'article":u.fiche?"Lire la fiche":"Lire"}</b></span></button>`;
   /* à la une et grands formats réunis en une seule rangée ; seule la une reste en orange */
-  let h=`<section class="gfs full" aria-labelledby="gH"><div class="sec-h"><h2 id="gH">À la <span>une</span></h2>${G.length?`<button class="all" type="button" data-cat="grands">Grands formats →</button>`:""}</div><div class="hs">${une}${G.map(gfCard).join("")}</div></section><section class="wat full" id="wat" aria-labelledby="watH" hidden></section>`;
+  let h=`<section class="gfs full" aria-labelledby="gH"><div class="sec-h"><h2 id="gH">À la <span>une</span></h2>${G.length?`<button class="all" type="button" data-cat="grands">Grands formats →</button>`:""}</div><div class="hs">${une}${G.map(gfCard).join("")}</div></section>`;
+  $("uneH").innerHTML=h;h="";
   const vus=new Set();
-  h+=`<div class="shelves">${SHELVES.map(c=>{const S=seuls(L.filter(o=>o!==u&&!(EV.get(u.id)||[]).includes(o)&&!isGrand(o)&&catsOf(o).includes(c)));if(!S.length)return"";
+  const R=SHELVES.map(c=>{const S=seuls(L.filter(o=>o!==u&&!(EV.get(u.id)||[]).includes(o)&&!isGrand(o)&&catsOf(o).includes(c)));if(!S.length)return"";
     /* un article déjà montré dans une rubrique plus haut n'est pas répété ; « Tout voir » garde la liste complète */
     const T=S.filter(o=>!vus.has(o.id)).slice(0,3);if(!T.length)return"";T.forEach(o=>vus.add(o.id));
-    return `<section class="shelf" aria-labelledby="sh-${c}"><div class="sec-h"><h2 id="sh-${c}">${esc(CL[c])}</h2><em>${S.length}</em><button class="all" type="button" data-cat="${c}">Tout voir →</button></div>${T.map(mini).join("")}</section>`}).join("")}</div>`;
+    return{c,t:CL[c],n:S.length,h:T.map(mini).join("")}}).filter(Boolean);
+  /* équipes suivies : leur actu s'ouvre en premier */
+  if(MON.teams.length){const S=seuls(L.filter(o=>!isGrand(o)&&(o.equipes||[]).some(t=>MON.teams.includes(t))));
+    if(S.length)R.unshift({c:"mon",t:"★ "+(MON.teams.length>1?"Mes équipes":shortT(MON.teams[0])),n:S.length,h:S.slice(0,3).map(mini).join("")})}
+  h=filHTML(R);
   $("home").innerHTML=h;$("stw").innerHTML=rail();monCard();try{oaAccueil()}catch(e){console.error(e)}try{watchApercu()}catch(e){console.error(e)}
 }
 
 /* vidéos */
+const STA_ACC=["brief","essentiel","blessures"];
 function rail(){return sur(rail0)||""}
 function rail0(){if(!$("sv").hidden)return $("stw").innerHTML;ST=buildStories();if(!ST.length)return document.body.classList.contains("boot")?$("stw").innerHTML:"";const day=dkey((J.scores||{}).date||"");
   const n=ST.reduce((a,s)=>a+s.sl.length,0);
-  return `${window.catchUpBanner?catchUpBanner():""}<div class="sec-h st-h"><h2>En stories</h2></div><div class="strail" role="list" aria-label="Stories">${ST.map((s,i)=>`<div role="listitem"><button type="button" class="sb${SEENS.has(cleStory(s))||SEENS.has(day+s.id)?" seen":""}" data-st="${i}" aria-label="Story ${esc(s.t)}, ${s.sl.length} écran${s.sl.length>1?"s":""}"><span class="ring"><span class="in${s.ic.d?" duo":""}" style="${s.ic.s}">${s.ic.img?`<img src="${esc(vign(s.ic.img.url,250))}" loading="lazy" alt="" onerror="this.remove()">`:""}${esc(s.ic.ab||"")}</span></span>${esc(s.t)}</button></div>`).join("")}</div>`}
+  return `${window.catchUpBanner?catchUpBanner():""}<div class="sec-h st-h"><h2>En stories</h2></div><div class="strail" role="list" aria-label="Stories">${ST.map((s,i)=>ST.some(x=>STA_ACC.includes(x.id))&&!STA_ACC.includes(s.id)?"":`<div role="listitem"><button type="button" class="sb${SEENS.has(cleStory(s))||SEENS.has(day+s.id)?" seen":""}" data-st="${i}" aria-label="Story ${esc(s.t)}, ${s.sl.length} écran${s.sl.length>1?"s":""}"><span class="ring"><span class="in${s.ic.d?" duo":""}" style="${s.ic.s}">${s.ic.img?`<img src="${esc(vign(s.ic.img.url,250))}" loading="lazy" alt="" onerror="this.remove()">`:""}${esc(s.ic.ab||"")}</span></span>${esc(s.t)}</button></div>`).join("")}</div>`}

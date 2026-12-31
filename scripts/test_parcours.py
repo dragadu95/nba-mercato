@@ -162,6 +162,19 @@ class Site:
           return [document.title,document.body.innerText,...a].join('\\n')}""")
 
 
+# ---------- Accueil : les réglages sont dans le menu de My Catch Up, les matchs dans deux onglets (celui par défaut suit l'heure) ----------
+async def ouvrir_reglages(s):
+    await s.pg.locator(".mcu-sum").click()
+    await s.pg.locator(".mcu-perso").click()
+
+
+async def matchs(s, onglet, tous=True):
+    await s.pg.locator(f'[data-mx="{onglet}"]').click()
+    await s.pg.wait_for_timeout(200)
+    if tous and await s.pg.locator("#mxPlus").is_visible():
+        await s.pg.locator("#mxPlus").click()
+
+
 # ---------- Safe Zone ----------
 # indices que « Sans score » doit cacher (résultat) et que « Immersion totale » doit cacher en plus (scénario)
 RESULTAT = re.compile(r"\b8\d[- ](\d\b|victoires)|\b61,7\b|SPOIL[TRF][123]\b|SPOILF[478]|SPOILV\d|\b187\b|\b163\b")
@@ -608,10 +621,13 @@ async def programme(nav):
         async with Site(nav, fichiers(data, st), stockage={"nba:nospoil": ns, "nba:mon": mon}) as s:
             await s.va()
             bloc = s.pg.locator("#soir")
+            await matchs(s, "soir", tous=False)
             vu(await bloc.is_visible(), f"programme invisible (nospoil={ns})")
+            vu(await s.pg.evaluate("document.querySelectorAll('#soir .sm').length==4&&[...document.querySelectorAll('#soir .sm')].filter(e=>e.offsetHeight).length==3"), "programme replié : pas trois affiches visibles")
+            await s.pg.locator("#mxPlus").click()
             t = await bloc.inner_text()
             vu("TON ÉQUIPE" in t and t.find("Heat") < t.find("Magic") + 1 and "Heat" in t.split("EN COURS")[0][:200], "le favori n'est pas en tête")
-            vu(await s.pg.evaluate("""(()=>{const c=[...document.querySelectorAll('#soir .sm')],h=document.querySelector('#soir .hs');return c.length==4&&new Set(c.map(x=>x.offsetTop)).size==1&&h.scrollWidth>h.clientWidth})()"""), "programme : pas sur une seule ligne à faire défiler")
+            vu(await s.pg.evaluate("""(()=>{const c=[...document.querySelectorAll('#soir .sm')],h=document.querySelector('#soir .hs');return c.length==4&&new Set(c.map(x=>x.offsetTop)).size==4&&c.every(x=>x.offsetHeight)&&h.scrollWidth<=h.clientWidth+1})()"""), "programme déplié : pas une affiche par ligne")
             vu("Chaine Fictive" in t and "Diffuseur non confirmé" in t, "diffuseurs mal affichés")
             vu("Absent Test" in t and "Vieil Absent" not in t and "Sans Lien" not in t, "absences mal filtrées")
             vu("information indisponible" not in t and "Infos santé récentes" in t, "infos santé non reliées au programme")
@@ -629,6 +645,7 @@ async def programme(nav):
         vu(not await s.pg.locator("#soir").is_visible(), "section affichée sans match à venir")
     async with Site(nav, fichiers(donnees(), st), faute=lambda q: "503" if q == "stats/calendrier.json" else None) as s:
         await s.va("", 4000)
+        await matchs(s, "soir", tous=False)
         vu("indisponible" in (await s.pg.locator("#soir").inner_text()), "calendrier en panne : pas d'état indisponible")
     return E
 
@@ -733,6 +750,7 @@ async def sans_match(nav):
                 x.update(sExt=None, sDom=None, dateParis=J(1), heure="00h00")  # commencés, quelle que soit l'heure du test
         async with Site(nav, fichiers(donnees(), st)) as s:
             await s.va("#/", 2500)
+            await matchs(s, "nuit", tous=False)
             visible = await s.pg.is_visible("#nmatch")
             if attendu:
                 t = await s.pg.inner_text("#nmatch") if visible else ""
@@ -747,6 +765,7 @@ async def sans_match(nav):
     mon = {"teams": [dernier["dom"]], "players": [], "cats": []}
     async with Site(nav, fichiers(donnees(), st), stockage={"nba:mon": json.dumps(mon)}) as s:
         await s.va("#/", 2500)
+        await matchs(s, "nuit", tous=False)
         premiere = s.pg.locator("#rvRow .rc").first
         vu(await premiere.get_attribute("data-rk") == dernier["k"], "le match de l'équipe suivie n'est pas en premier")
         vu("TON ÉQUIPE" in (await premiere.inner_text()).upper(), "repère « Ton équipe » absent")
@@ -848,10 +867,7 @@ async def watch(nav):
         vu(await s.pg.evaluate("document.documentElement.scrollWidth<=innerWidth"), "débordement horizontal")
         await s.va("", 1500)
         vu((await etat())["trio"]["L"] == trio, "le trio change dans la journée")
-        await s.pg.locator("#wat").scroll_into_view_if_needed()
-        await s.pg.wait_for_timeout(1200)
-        vu("Test Montant" in await s.pg.inner_text("#wat"), "aperçu d'accueil absent")
-        vu(await s.pg.evaluate("""(()=>{const g=document.querySelector('#home .gfs'),w=document.querySelector('#wat'),b=[...w.querySelectorAll('.wap button')];return g.nextElementSibling==w&&new Set(b.map(x=>x.offsetTop)).size==1})()"""), "aperçu : pas sous À la une, ou pas sur une ligne")
+        vu(await s.pg.locator("#wat").count() == 0 and await s.pg.locator("#uneH .gfs").count() == 1, "accueil : l'aperçu NBA Scout devait quitter l'accueil")
         vu(not s.erreurs, f"erreurs : {s.erreurs}")
     # cinq matchs réellement joués après la découverte : progression, verdict, prolongation, persistance
     base = lambda pts: {"n": 10, "pts": pts, "trb": 4, "ast": 3, "stl": 0, "blk": 0, "fg3": 1, "min": 20}
@@ -887,7 +903,7 @@ async def watch(nav):
         vu(not s.erreurs, f"erreurs : {s.erreurs}")
     async with Site(nav, dict(fichiers(donnees(), st), **{"daily/joueurs.json": daily_fictif()}), stockage={"nba:nospoil": "1", "nba:scout": json.dumps(vieux)}) as s:
         await s.va("#/", 2000)
-        vu(await s.pg.locator("#wat").is_hidden(), "Safe Zone : aperçu visible sur l'accueil")
+        vu("Test Montant" not in await s.pg.inner_text("#hRest"), "Safe Zone : signal Scout visible sur l'accueil")
         await s.pg.click('.tab[data-go="daily"]')
         await s.pg.wait_for_timeout(2000)
         t = await s.pg.inner_text("#vDaily")
@@ -1120,7 +1136,7 @@ async def fiabilite(nav):
     # plusieurs nuits : reprise à l'identique, puis un essentiel arrivé après coup s'ajoute sans rien reconstruire
     async with Site(nav, fichiers(D, plein), stockage=dict(neutre, **{"nba:catchup": etat(min=5, per="3")})) as s:
         await s.va("", 1800)
-        await s.pg.locator(".mcu-perso").click()
+        await ouvrir_reglages(s)
         await s.pg.wait_for_timeout(600)
         t = await s.pg.inner_text("#cu")
         vu("3 nuits, du" in t and "≈" in t, f"période ou aperçu absents : {t[:400]}")
@@ -1929,7 +1945,7 @@ async def reco(nav):
             stock["nba:progres"] = json.dumps({"v": 1, "c": h, "actif": 0, "ref": 0})
         async with Site(nav, F, stockage=stock) as s:
             await s.va("", 2000)
-            await s.pg.locator(".mcu-perso").click()
+            await ouvrir_reglages(s)
             await s.pg.wait_for_timeout(1200)
             reglages = await s.pg.inner_text("#cu")
             await clic(s, "go")
@@ -2154,6 +2170,7 @@ async def p0(nav):
         st["effectifs"]["joueurs"][n] = {"equipe": "Boston Celtics", "date": J(1), "matchs": 1}
     async with Site(nav, fichiers(donnees(), st), stockage={"nba:nospoil": "0"}) as s:
         await s.va("", 2500)
+        await matchs(s, "soir")
         t = await s.pg.inner_text("#soir")
         vu(t.count("Sarr") == 1 and "Alexandre Sarr" in t, f"joueur en double au programme ({t.count('Sarr')})")
     return E
@@ -2611,7 +2628,7 @@ async def conducteur(nav):
     # l'aperçu annonce les chapitres et chaque module, puis le programme est exactement celui-là, même après rechargement
     async with Site(nav, riche(), stockage=dict(libre, **{"nba:catchup": etat(min=25)})) as s:
         await s.va("", 2500)
-        await s.pg.locator(".mcu-perso").click()
+        await ouvrir_reglages(s)
         await s.pg.wait_for_timeout(900)
         vu("recommandé" in (await s.pg.inner_text('#cu [data-cu="min"][data-v="5"]')).lower(), "nouveau lecteur : Essentiel non recommandé")
         vu("highlights" in (await s.pg.inner_text('#cu [data-cu="min"][data-v="15"]')).lower(), "vidéos disponibles : Highlights absent")
@@ -2636,7 +2653,7 @@ async def conducteur(nav):
     async with Site(nav, sans_video(riche([ech] + [x for x in A if x["id"] in ("b1", "g1")], videos=[])), stockage=dict(libre, **{"nba:catchup": etat(min=15)})) as s:
         await s.va("", 3500)
         vu("décryptage" in (await s.pg.inner_text(".mcu .m")).lower(), "sans vidéo : accueil sans Décryptage")
-        await s.pg.locator(".mcu-perso").click()
+        await ouvrir_reglages(s)
         await s.pg.wait_for_timeout(900)
         t = await s.pg.inner_text("#cu")
         vu("décryptage" in t.lower() and "highlights" not in t.lower(), f"sans vidéo : nom du format {t[:400]}")
@@ -2798,7 +2815,7 @@ async def interactions(nav):
         await s.pg.wait_for_timeout(1500)
         t = await s.pg.inner_text(".mcu")
         m_ = re.search(r"≈ (.+?) de contenu réel", t)
-        await s.pg.locator(".mcu-perso").click()
+        await ouvrir_reglages(s)
         await s.pg.wait_for_timeout(900)
         vrai = re.search(r"≈ (.+?) ·", await s.pg.inner_text("#cu .cu-apercu"))
         vu(m_ and vrai and m_.group(1) == vrai.group(1), f"accueil : {m_ and m_.group(1)} annoncé, {vrai and vrai.group(1)} réel")
