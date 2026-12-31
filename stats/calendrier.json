@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31T03:49",
+ "maj": "2026-12-31T07:04",
  "source": "BALLDONTLIE",
  "note": "Heures de début en heure de Paris. Diffuseurs en France : voir le programme du site.",
  "jours": {
@@ -18406,12 +18406,35 @@
     "dateParis": "2026-12-31",
     "ext": "Washington Wizards",
     "dom": "Toronto Raptors",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 100,
+    "sDom": 113,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": true,
+    "quarts": {
+     "periodes": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ],
+     "equipes": {
+      "Washington Wizards": [
+       26,
+       32,
+       16,
+       26
+      ],
+      "Toronto Raptors": [
+       36,
+       28,
+       24,
+       25
+      ]
+     }
+    },
+    "top": "Sarr 24 pts, Barrett 35 pts"
    },
    {
     "date": "2026-12-30",
@@ -18420,12 +18443,35 @@
     "dateParis": "2026-12-31",
     "ext": "Boston Celtics",
     "dom": "Chicago Bulls",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 115,
+    "sDom": 100,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": true,
+    "quarts": {
+     "periodes": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ],
+     "equipes": {
+      "Boston Celtics": [
+       28,
+       29,
+       38,
+       20
+      ],
+      "Chicago Bulls": [
+       26,
+       25,
+       32,
+       17
+      ]
+     }
+    },
+    "top": "Pritchard 27 pts, Powell 17 pts"
    },
    {
     "date": "2026-12-30",
@@ -18434,12 +18480,35 @@
     "dateParis": "2026-12-31",
     "ext": "Philadelphia 76ers",
     "dom": "Phoenix Suns",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 117,
+    "sDom": 123,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": true,
+    "quarts": {
+     "periodes": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ],
+     "equipes": {
+      "Philadelphia 76ers": [
+       33,
+       25,
+       32,
+       27
+      ],
+      "Phoenix Suns": [
+       26,
+       29,
+       35,
+       33
+      ]
+     }
+    },
+    "top": "Brown 36 pts, Booker 36 pts"
    },
    {
     "date": "2026-12-30",
@@ -18448,12 +18517,35 @@
     "dateParis": "2026-12-31",
     "ext": "New York Knicks",
     "dom": "Utah Jazz",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 115,
+    "sDom": 111,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": true,
+    "quarts": {
+     "periodes": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ],
+     "equipes": {
+      "New York Knicks": [
+       44,
+       23,
+       17,
+       31
+      ],
+      "Utah Jazz": [
+       29,
+       28,
+       32,
+       22
+      ]
+     }
+    },
+    "top": "Anunoby 25 pts, Markkanen 24 pts"
    },
    {
     "date": "2026-12-30",
@@ -18462,12 +18554,35 @@
     "dateParis": "2026-12-31",
     "ext": "Houston Rockets",
     "dom": "Golden State Warriors",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 105,
+    "sDom": 106,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": true,
+    "quarts": {
+     "periodes": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ],
+     "equipes": {
+      "Houston Rockets": [
+       30,
+       24,
+       30,
+       21
+      ],
+      "Golden State Warriors": [
+       30,
+       27,
+       26,
+       23
+      ]
+     }
+    },
+    "top": "Smith 28 pts, Podziemski 26 pts"
    }
   ],
   "2026-12-31": [

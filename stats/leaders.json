@@ -38,7 +38,7 @@
      "joueur": "Jayson Tatum",
      "code": "",
      "equipe": "Boston Celtics",
-     "val": 27.6
+     "val": 27.4
     }
    ]
   },
@@ -94,15 +94,15 @@
      "val": 9.1
     },
     {
-     "joueur": "Josh Giddey",
-     "code": "",
-     "equipe": "Chicago Bulls",
-     "val": 9.0
-    },
-    {
      "joueur": "Nikola Jokić",
      "code": "",
      "equipe": "Denver Nuggets",
+     "val": 8.9
+    },
+    {
+     "joueur": "Josh Giddey",
+     "code": "",
+     "equipe": "Chicago Bulls",
      "val": 8.9
     },
     {
