@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31T22:04",
+ "maj": "2026-12-31T22:33",
  "source": "BALLDONTLIE",
  "joueurs": {
   "Henri Veesaar": {
@@ -2155,7 +2155,7 @@
   "Immanuel Quickley": {
    "equipe": "Toronto Raptors",
    "etat": "incertain",
-   "statut": "Day-To-Day",
+   "statut": "Questionable",
    "retour": "2027-01-01",
    "historique": [
     {
@@ -2171,6 +2171,11 @@
     {
      "vu": "2026-12-31",
      "statut": "Day-To-Day",
+     "retour": "2027-01-01"
+    },
+    {
+     "vu": "2026-12-31",
+     "statut": "Questionable",
      "retour": "2027-01-01"
     }
    ],
@@ -2959,6 +2964,20 @@
      "vu": "2026-12-31",
      "statut": "Out",
      "retour": "2027-01-02"
+    }
+   ],
+   "depuis": "2026-12-31"
+  },
+  "Jakob Poeltl": {
+   "equipe": "Toronto Raptors",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-31",
+     "statut": "Questionable",
+     "retour": ""
     }
    ],
    "depuis": "2026-12-31"
