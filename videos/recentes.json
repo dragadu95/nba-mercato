@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31T09:37Z",
+ "maj": "2026-12-31T17:55Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -8,6 +8,32 @@
  "erreurs": [],
  "attente": [],
  "videos": [
+  {
+   "youtubeId": "XLlG9nxvMrI",
+   "titre": "🎆 Le 𝐁𝐄𝐒𝐓-𝐎𝐅 𝐏𝐫𝐢𝐦𝐞 2️⃣0️⃣2️⃣6️⃣🍿",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-31T17:01:51+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=XLlG9nxvMrI"
+  },
+  {
+   "youtubeId": "A8g0yTNKvvQ",
+   "titre": "L’ASVEL s’enfonce dans la crise, comment en sortir ? EuroLeague Extra #4",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-31T14:01:35+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=A8g0yTNKvvQ"
+  },
+  {
+   "youtubeId": "kTllosTJ6yw",
+   "titre": "REPLAY - NBA Extra (31/12) : CELTICS PARFAITS, BOOKER et BRIDGES BOUILLANTS !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2026-12-31T13:52:52+00:00",
+   "equipes": [
+    "Boston Celtics"
+   ],
+   "url": "https://www.youtube.com/watch?v=kTllosTJ6yw"
+  },
   {
    "youtubeId": "ps20LhrCM5s",
    "titre": "Résumé : SIXERS @ SUNS, BOOKER et BRIDGES face au duo MAXEY-BROWN !",
@@ -198,28 +224,6 @@
    "url": "https://www.youtube.com/watch?v=bCCYzCgQOUA"
   },
   {
-   "youtubeId": "mb8yEeUEuKs",
-   "titre": "Résumé : TIMBERWOLVES @ NUGGETS, GOBERT et JOKIC dans un duel de TITANS !",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-29T07:33:22+00:00",
-   "equipes": [
-    "Denver Nuggets",
-    "Minnesota Timberwolves"
-   ],
-   "url": "https://www.youtube.com/watch?v=mb8yEeUEuKs"
-  },
-  {
-   "youtubeId": "yBiQJdLJvrA",
-   "titre": "Résumé : CAVALIERS @ CELTICS, jamais 11 sans 12 pour BOSTON ?",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-29T07:20:38+00:00",
-   "equipes": [
-    "Boston Celtics",
-    "Cleveland Cavaliers"
-   ],
-   "url": "https://www.youtube.com/watch?v=yBiQJdLJvrA"
-  },
-  {
    "youtubeId": "M5LBWC8zo6k",
    "titre": "🔥 REVIVEZ LES 5 DES PLUS GROS DUNKS DE 2026 SUR PRIME VIDEO ! 🤯",
    "chaine": "Prime Video Sport France",
@@ -262,14 +266,6 @@
     "Golden State Warriors"
    ],
    "url": "https://www.youtube.com/watch?v=lp6knZ7c6rI"
-  },
-  {
-   "youtubeId": "EKbikqgnbBM",
-   "titre": "🤯🔥 SANS SGA, JDUB, CHET, IHART ET PLUSIEURS AUTRES CADRES, OKC FAIT TOMBER HOUSTON !",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-27T23:50:21+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=EKbikqgnbBM"
   }
  ]
 }
