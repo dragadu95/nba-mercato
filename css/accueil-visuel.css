@@ -135,3 +135,20 @@ body #vHome .mx .soir .sm .sm-k{text-align:center;align-items:center}
 body #vHome .mx .soir .sm{align-items:stretch;text-align:center}
 /* après minuit, le message « matchs en cours » a sa propre ligne, sous la source des scores */
 body #vHome .mx .night #nmatch{grid-row:3}body #vHome .mx .night #player{grid-row:4}
+/* Français du soir : les noms passent à la ligne sans recouvrir la suite */
+body #vHome .mx .soir .sm p.ap-f{display:block!important;-webkit-line-clamp:unset;line-clamp:unset;overflow:visible!important;flex:none;height:auto}
+/* direct au même format que les matchs terminés */
+body #vHome .mx .night #dG>.game[data-ap]>.row{display:none}
+body #vHome .mx .night #dG>.game[data-ap]{justify-content:flex-start;gap:6px;padding:11px 8px}
+body #vHome .mx .night #dG>.game[data-ap] .st{color:#ff7a45;font:800 12px/1.35 Manrope,sans-serif}
+body #vHome .mx .night #dG>.game[data-ap] .vs{display:flex;align-items:center;justify-content:center;gap:3px;width:100%;margin:0;font:800 17px var(--cond);white-space:nowrap}
+body #vHome .mx .night #dG>.game[data-ap] .vs svg{width:30px;height:30px;flex:none}
+body #vHome .mx .night #dG>.game[data-ap] .vs em{font:700 11px Manrope,sans-serif!important;color:var(--mut);margin:0 1px}
+body #vHome .mx .night #dG>.game[data-ap] .vs em::after{content:none}
+.ap-sc{margin:auto 0 0;font:800 26px/1.1 var(--cond);color:#ff7a45;white-space:nowrap}
+.ap-sc.ap-m{font:700 12.5px Manrope,sans-serif;color:var(--mut)}
+.ap-go{color:var(--mut);font:700 11.5px Manrope,sans-serif}
+@media(max-width:359px){body #vHome .mx .night #dG>.game[data-ap] .vs{font-size:14px;gap:1px}body #vHome .mx .night #dG>.game[data-ap] .vs svg{width:22px;height:22px}}
+/* encadré « matchs en cours » : de l'air autour du texte */
+body #vHome .mx .night #nmatch{padding:10px 14px!important;margin:0 0 4px}
+body #vHome .mx .night #dG>.game[data-ap],body #vHome .mx #rvRow .rc:not(.cls){align-self:stretch;height:auto}

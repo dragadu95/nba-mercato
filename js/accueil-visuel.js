@@ -25,9 +25,15 @@ const sig=svg=>(svg&&svg.textContent.trim())||"";
 function matchs(){
   qa("#rvRow .rc:not(.cls):not([data-ap])").forEach(c=>{const vs=q(".vs",c),e=vs&&qa("svg",vs);if(!e||e.length<2)return;c.dataset.ap="1";
     vs.innerHTML=`${e[0].outerHTML}<b>${esc(sig(e[0]))}</b><em>vs</em><b>${esc(sig(e[1]))}</b>${e[1].outerHTML}`});
+  /* match en direct : même dessin que les matchs terminés (écussons et sigles, puis le score) */
+  qa("#dG .game").forEach(c=>{const r=qa(".row",c);if(r.length<2)return;
+    /* Safe Zone : le score n'est jamais recopié quand le site le masque ; la carte est refaite dès que cet état change */
+    const cache=document.body.classList.contains("nospoil")&&!c.classList.contains("rev"),etat=cache?"m":"v";if(c.dataset.ap===etat)return;c.dataset.ap=etat;qa(":scope>.vs,:scope>.ap-sc,:scope>.ap-go",c).forEach(e=>e.remove());
+    const lu=x=>{const e=q("svg",x);return{ecu:e?e.outerHTML:"",ab:e?sig(e):(q(".ab",x)||{}).textContent||"",sc:((q(".sc",x)||{}).textContent||"").trim()}},[a,b]=r.map(lu),connu=!cache&&/^\d+$/.test(a.sc)&&/^\d+$/.test(b.sc);
+    c.insertAdjacentHTML("beforeend",`<p class="vs">${a.ecu}<b>${esc(a.ab)}</b><em>vs</em><b>${esc(b.ab)}</b>${b.ecu}</p><p class="ap-sc${connu?"":" ap-m"}">${connu?`${a.sc} – ${b.sc}`:"Score masqué"}</p><span class="ap-go">${c.classList.contains("live")?"Suivre en direct":"Feuille de match"} ›</span>`)});
   qa(".soir .sm:not([data-ap])").forEach(c=>{const t=qa(".sm-m [data-team]",c).map(b=>b.dataset.team);if(t.length<2)return;c.dataset.ap="1";
     const h=q(".sm-m time",c).textContent,fr=qa("p",c).map(p=>p.textContent).find(x=>/^Français/.test(x));
-    c.insertAdjacentHTML("afterbegin",`<p class="vs">${ecu(t[0],30)}<b>${esc(AB[t[0]]||"")}</b><em>vs</em><b>${esc(AB[t[1]]||"")}</b>${ecu(t[1],30)}</p><p class="ap-h">${esc(h)}${q(".lv-go",c)?" · En direct":""}</p>${fr?`<p class="ap-f">${esc((fr.match(/^Français[^:]*:\s*([^.]*)/)||[,""])[1])}</p>`:""}`);
+    c.insertAdjacentHTML("afterbegin",`<p class="vs">${ecu(t[0],30)}<b>${esc(AB[t[0]]||"")}</b><em>vs</em><b>${esc(AB[t[1]]||"")}</b>${ecu(t[1],30)}</p><p class="ap-h">${esc(h)}${q(".lv-go",c)&&!/EN COURS/.test((q(".sm-k",c)||{}).textContent||"")?" · En direct":""}</p>${fr?`<p class="ap-f">${esc((fr.match(/^Français[^:]*:\s*([^.]*)/)||[,""])[1])}</p>`:""}`);
     /* la phrase sur les Français est déjà en tête de carte : on ne la répète pas dans le détail */
     qa("p:not([class])",c).forEach(p=>{const reste=p.textContent.replace(/^Français[^:]*:[^.]*\.\s*/,"");if(reste!==p.textContent){p.textContent=reste;p.hidden=!reste}});
     if(qa("p",c).some(p=>!/^(vs|ap-h|ap-f)$/.test(p.className)&&!p.hidden))c.insertAdjacentHTML("beforeend",`<button type="button" class="ap-plus" aria-expanded="false">Infos ▾</button>`)});
