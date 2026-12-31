@@ -168,11 +168,9 @@ async def ouvrir_reglages(s):
     await s.pg.locator(".mcu-perso").click()
 
 
-async def matchs(s, onglet, tous=True):
+async def matchs(s, onglet):
     await s.pg.locator(f'[data-mx="{onglet}"]').click()
     await s.pg.wait_for_timeout(200)
-    if tous and await s.pg.locator("#mxPlus").is_visible():
-        await s.pg.locator("#mxPlus").click()
 
 
 # ---------- Safe Zone ----------
@@ -621,13 +619,11 @@ async def programme(nav):
         async with Site(nav, fichiers(data, st), stockage={"nba:nospoil": ns, "nba:mon": mon}) as s:
             await s.va()
             bloc = s.pg.locator("#soir")
-            await matchs(s, "soir", tous=False)
+            await matchs(s, "soir")
             vu(await bloc.is_visible(), f"programme invisible (nospoil={ns})")
-            vu(await s.pg.evaluate("document.querySelectorAll('#soir .sm').length==4&&[...document.querySelectorAll('#soir .sm')].filter(e=>e.offsetHeight).length==3"), "programme replié : pas trois affiches visibles")
-            await s.pg.locator("#mxPlus").click()
             t = await bloc.inner_text()
             vu("TON ÉQUIPE" in t and t.find("Heat") < t.find("Magic") + 1 and "Heat" in t.split("EN COURS")[0][:200], "le favori n'est pas en tête")
-            vu(await s.pg.evaluate("""(()=>{const c=[...document.querySelectorAll('#soir .sm')],h=document.querySelector('#soir .hs');return c.length==4&&new Set(c.map(x=>x.offsetTop)).size==4&&c.every(x=>x.offsetHeight)&&h.scrollWidth<=h.clientWidth+1})()"""), "programme déplié : pas une affiche par ligne")
+            vu(await s.pg.evaluate("""(()=>{const c=[...document.querySelectorAll('#soir .sm')],h=document.querySelector('#soir .hs');return c.length==4&&new Set(c.map(x=>x.offsetTop)).size==2&&c.every(x=>x.offsetHeight)&&h.scrollWidth>h.clientWidth})()"""), "programme : pas sur deux lignes à faire glisser")
             vu("Chaine Fictive" in t and "Diffuseur non confirmé" in t, "diffuseurs mal affichés")
             vu("Absent Test" in t and "Vieil Absent" not in t and "Sans Lien" not in t, "absences mal filtrées")
             vu("information indisponible" not in t and "Infos santé récentes" in t, "infos santé non reliées au programme")
@@ -645,7 +641,7 @@ async def programme(nav):
         vu(not await s.pg.locator("#soir").is_visible(), "section affichée sans match à venir")
     async with Site(nav, fichiers(donnees(), st), faute=lambda q: "503" if q == "stats/calendrier.json" else None) as s:
         await s.va("", 4000)
-        await matchs(s, "soir", tous=False)
+        await matchs(s, "soir")
         vu("indisponible" in (await s.pg.locator("#soir").inner_text()), "calendrier en panne : pas d'état indisponible")
     return E
 
@@ -750,7 +746,7 @@ async def sans_match(nav):
                 x.update(sExt=None, sDom=None, dateParis=J(1), heure="00h00")  # commencés, quelle que soit l'heure du test
         async with Site(nav, fichiers(donnees(), st)) as s:
             await s.va("#/", 2500)
-            await matchs(s, "nuit", tous=False)
+            await matchs(s, "nuit")
             visible = await s.pg.is_visible("#nmatch")
             if attendu:
                 t = await s.pg.inner_text("#nmatch") if visible else ""
@@ -765,7 +761,7 @@ async def sans_match(nav):
     mon = {"teams": [dernier["dom"]], "players": [], "cats": []}
     async with Site(nav, fichiers(donnees(), st), stockage={"nba:mon": json.dumps(mon)}) as s:
         await s.va("#/", 2500)
-        await matchs(s, "nuit", tous=False)
+        await matchs(s, "nuit")
         premiere = s.pg.locator("#rvRow .rc").first
         vu(await premiere.get_attribute("data-rk") == dernier["k"], "le match de l'équipe suivie n'est pas en premier")
         vu("TON ÉQUIPE" in (await premiere.inner_text()).upper(), "repère « Ton équipe » absent")

@@ -1,11 +1,8 @@
 /* Pick & Scroll · Accueil : onglets des matchs, Français du jour, Le fil en un bloc */
-(()=>{const m=$("mx");if(!m)return;let tout=false,prevu=false;
-/* trois matchs visibles, les autres à la demande : favoris d'abord, puis les affiches que le bloc des Français ne montre pas */
-function trier(){const nuit=[...document.querySelectorAll("#rvRow>.rc:not(.cls)")],soirs=[...document.querySelectorAll("#soir .sm")],on=m.dataset.on,L=on=="soir"?soirs:nuit;
-  const vus=new Set(on=="soir"?[...soirs.filter(e=>e.classList.contains("fav")),...soirs.filter(e=>!e.classList.contains("fav")&&!("fr"in e.dataset)),...soirs.filter(e=>"fr"in e.dataset)].slice(0,3):nuit.slice(0,3));
-  L.forEach(e=>e.classList.toggle("mx-reste",!vus.has(e)));
-  const b=$("mxPlus"),n=L.length;b.hidden=n<=3;b.textContent=tout?"Réduire ▴":"Voir les "+n+" matchs ▾";b.setAttribute("aria-expanded",tout);m.classList.toggle("tout",tout);
-  const g=nuit.length||document.querySelectorAll("#games article[data-k]").length;$("mxN").textContent="La nuit"+(g?" · "+g:"");$("mxS").textContent="Ce soir"+(soirs.length?" · "+soirs.length:"")}
+(()=>{const m=$("mx");if(!m)return;let prevu=false;
+/* le nombre de matchs sur chaque onglet */
+function compter(){const nuit=document.querySelectorAll("#rvRow>.rc:not(.cls)").length||document.querySelectorAll("#games article[data-k]").length,soirs=document.querySelectorAll("#soir .sm").length;
+  $("mxN").textContent="La nuit"+(nuit?" · "+nuit:"");$("mxS").textContent="Ce soir"+(soirs?" · "+soirs:"")}
 /* les Français : de la nuit (statistiques des feuilles, masquées par la Safe Zone) ou de la soirée (affiches) */
 function francaisDuJour(){const box=$("frH");if(!box)return;const soirOn=m.dataset.on=="soir",S=soirOn?soiree():null,d=soirOn?S&&S.d:dkey((J.scores||{}).date||""),L=soirOn?(S?S.L:[]):games;
   const C=[];for(const x of L||[]){const noms=francais(x,soirOn?absences(d,x):[]);if(!noms.length)continue;const k=d+"|"+x.dom,affiche=shortT(x.ext)+" – "+shortT(x.dom);
@@ -17,10 +14,10 @@ function francaisDuJour(){const box=$("frH");if(!box)return;const soirOn=m.datas
   box.hidden=!C.length;const h=C.length?`<section aria-labelledby="frT"><div class="sec-h"><h2 id="frT">Les <span>Français</span> ${soirOn?"ce soir":"cette nuit"}</h2><small>${C.length} affiche${C.length>1?"s":""}</small></div><div class="hs">${C.join("")}</div></section>`:"";
   if(box.dataset.h!=h){box.dataset.h=h;box.innerHTML=h}
   if(!soirOn&&C.length&&!(nsOn()&&szProt(d))&&!(games||[]).every(x=>FEU[d+"|"+x.dom])&&box.dataset.d!=d){box.dataset.d=d;ensureRec().then(prevoir)}}
-function prevoir(){if(prevu)return;prevu=true;queueMicrotask(()=>{prevu=false;try{ordreAccueil();trier();francaisDuJour()}catch(e){console.error(e)}})}
+function prevoir(){if(prevu)return;prevu=true;queueMicrotask(()=>{prevu=false;try{ordreAccueil();compter();francaisDuJour()}catch(e){console.error(e)}})}
 const obs=new MutationObserver(prevoir);for(const id of["soir","rvRow","games"])obs.observe($(id),{childList:true,subtree:id=="soir"});
-document.addEventListener("click",e=>{const t=e.target.closest&&e.target.closest("[data-mx],#mxPlus,[data-fil]");if(!t)return;
-  if(t.dataset.mx){MXC=t.dataset.mx;tout=false;prevoir()}else if(t.id=="mxPlus"){tout=!tout;trier()}else{FILC=t.dataset.fil;filChoix()}});
+document.addEventListener("click",e=>{const t=e.target.closest&&e.target.closest("[data-mx],[data-fil]");if(!t)return;
+  if(t.dataset.mx){MXC=t.dataset.mx;prevoir()}else{FILC=t.dataset.fil;filChoix()}});
 prevoir()})();
 /* Le fil : une rubrique à la fois, choisie par sa puce */
 var FILC="";
