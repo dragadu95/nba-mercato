@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31T19:44",
+ "maj": "2026-12-31T20:53",
  "source": "BALLDONTLIE",
  "joueurs": {
   "Henri Veesaar": {
@@ -73,7 +73,7 @@
    "equipe": "Dallas Mavericks",
    "etat": "absent",
    "statut": "Out",
-   "retour": "2027-01-01",
+   "retour": "2027-01-02",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -89,9 +89,14 @@
      "vu": "2026-12-28",
      "statut": "Out",
      "retour": "2027-01-01"
+    },
+    {
+     "vu": "2026-12-31",
+     "statut": "Out",
+     "retour": "2027-01-02"
     }
    ],
-   "depuis": "2026-12-28"
+   "depuis": "2026-12-31"
   },
   "Jimmy Butler": {
    "equipe": "Golden State Warriors",
@@ -1589,55 +1594,6 @@
    ],
    "depuis": "2026-12-29"
   },
-  "Darius Garland": {
-   "equipe": "LA Clippers",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "2026-12-31",
-   "historique": [
-    {
-     "vu": "2026-12-27",
-     "statut": "Day-To-Day",
-     "retour": ""
-    },
-    {
-     "vu": "2026-12-27",
-     "statut": "Out",
-     "retour": ""
-    },
-    {
-     "vu": "2026-12-27",
-     "statut": "Out",
-     "retour": "2026-12-29"
-    },
-    {
-     "vu": "2026-12-28",
-     "statut": "Day-To-Day",
-     "retour": "2026-12-29"
-    },
-    {
-     "vu": "2026-12-28",
-     "statut": "Questionable",
-     "retour": "2026-12-29"
-    },
-    {
-     "vu": "2026-12-29",
-     "statut": "Doubtful",
-     "retour": "2026-12-29"
-    },
-    {
-     "vu": "2026-12-30",
-     "statut": "Out",
-     "retour": "2026-12-31"
-    },
-    {
-     "vu": "2026-12-31",
-     "statut": "Questionable",
-     "retour": "2026-12-31"
-    }
-   ],
-   "depuis": "2026-12-31"
-  },
   "Nah'Shon Hyland": {
    "equipe": "Minnesota Timberwolves",
    "etat": "absent",
@@ -1915,50 +1871,6 @@
    ],
    "depuis": "2026-12-31"
   },
-  "Cameron Carr": {
-   "equipe": "Los Angeles Lakers",
-   "etat": "incertain",
-   "statut": "Probable",
-   "retour": "2026-12-31",
-   "historique": [
-    {
-     "vu": "2026-12-27",
-     "statut": "Questionable",
-     "retour": ""
-    },
-    {
-     "vu": "2026-12-27",
-     "statut": "Questionable",
-     "retour": "2026-12-27"
-    },
-    {
-     "vu": "2026-12-28",
-     "statut": "Out",
-     "retour": "2026-12-29"
-    },
-    {
-     "vu": "2026-12-28",
-     "statut": "Day-To-Day",
-     "retour": "2026-12-29"
-    },
-    {
-     "vu": "2026-12-29",
-     "statut": "Out",
-     "retour": "2026-12-31"
-    },
-    {
-     "vu": "2026-12-30",
-     "statut": "Day-To-Day",
-     "retour": "2026-12-31"
-    },
-    {
-     "vu": "2026-12-31",
-     "statut": "Probable",
-     "retour": "2026-12-31"
-    }
-   ],
-   "depuis": "2026-12-31"
-  },
   "John Collins": {
    "equipe": "Detroit Pistons",
    "etat": "absent",
@@ -2214,7 +2126,7 @@
   "Saddiq Bey": {
    "equipe": "New Orleans Pelicans",
    "etat": "incertain",
-   "statut": "Day-To-Day",
+   "statut": "Questionable",
    "retour": "2026-12-31",
    "historique": [
     {
@@ -2230,6 +2142,11 @@
     {
      "vu": "2026-12-31",
      "statut": "Day-To-Day",
+     "retour": "2026-12-31"
+    },
+    {
+     "vu": "2026-12-31",
+     "statut": "Questionable",
      "retour": "2026-12-31"
     }
    ],
@@ -2352,7 +2269,7 @@
   "Michael Porter Jr.": {
    "equipe": "New Orleans Pelicans",
    "etat": "incertain",
-   "statut": "Day-To-Day",
+   "statut": "Questionable",
    "retour": "2026-12-31",
    "historique": [
     {
@@ -2368,6 +2285,11 @@
     {
      "vu": "2026-12-31",
      "statut": "Day-To-Day",
+     "retour": "2026-12-31"
+    },
+    {
+     "vu": "2026-12-31",
+     "statut": "Questionable",
      "retour": "2026-12-31"
     }
    ],
@@ -2589,8 +2511,8 @@
   },
   "Baba Miller": {
    "equipe": "LA Clippers",
-   "etat": "incertain",
-   "statut": "Questionable",
+   "etat": "absent",
+   "statut": "Out",
    "retour": "2027-01-01",
    "historique": [
     {
@@ -2602,20 +2524,11 @@
      "vu": "2026-12-31",
      "statut": "Questionable",
      "retour": "2027-01-01"
-    }
-   ],
-   "depuis": "2026-12-31"
-  },
-  "Keaton Wagler": {
-   "equipe": "LA Clippers",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "2026-12-31",
-   "historique": [
+    },
     {
      "vu": "2026-12-31",
-     "statut": "Questionable",
-     "retour": "2026-12-31"
+     "statut": "Out",
+     "retour": "2027-01-01"
     }
    ],
    "depuis": "2026-12-31"
@@ -2658,67 +2571,6 @@
      "vu": "2026-12-31",
      "statut": "Out",
      "retour": ""
-    }
-   ],
-   "depuis": "2026-12-31"
-  },
-  "Rafael Castro": {
-   "equipe": "Atlanta Hawks",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-31",
-     "statut": "Questionable",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-31"
-  },
-  "RayJ Dennis": {
-   "equipe": "Atlanta Hawks",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-31",
-     "statut": "Questionable",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-31"
-  },
-  "Jalen Wilson": {
-   "equipe": "Atlanta Hawks",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-31",
-     "statut": "Questionable",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-31"
-  },
-  "T.J. McConnell": {
-   "equipe": "Indiana Pacers",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "2026-12-31",
-   "historique": [
-    {
-     "vu": "2026-12-31",
-     "statut": "Questionable",
-     "retour": ""
-    },
-    {
-     "vu": "2026-12-31",
-     "statut": "Questionable",
-     "retour": "2026-12-31"
     }
    ],
    "depuis": "2026-12-31"
@@ -2996,6 +2848,118 @@
   },
   "Tim Hardaway Jr.": {
    "equipe": "Miami Heat",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "2026-12-31",
+   "historique": [
+    {
+     "vu": "2026-12-31",
+     "statut": "Questionable",
+     "retour": "2026-12-31"
+    }
+   ],
+   "depuis": "2026-12-31"
+  },
+  "Jock Landale": {
+   "equipe": "Atlanta Hawks",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2027-01-02",
+   "historique": [
+    {
+     "vu": "2026-12-31",
+     "statut": "Out",
+     "retour": "2027-01-02"
+    }
+   ],
+   "depuis": "2026-12-31"
+  },
+  "Malik Dia": {
+   "equipe": "New Orleans Pelicans",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-31",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-31"
+  },
+  "AJ Johnson": {
+   "equipe": "New Orleans Pelicans",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-31",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-31"
+  },
+  "Herbert Jones": {
+   "equipe": "New Orleans Pelicans",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "2026-12-31",
+   "historique": [
+    {
+     "vu": "2026-12-31",
+     "statut": "Questionable",
+     "retour": "2026-12-31"
+    }
+   ],
+   "depuis": "2026-12-31"
+  },
+  "Jaron Pierre Jr.": {
+   "equipe": "New Orleans Pelicans",
+   "etat": "incertain",
+   "statut": "Probable",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-31",
+     "statut": "Probable",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-31"
+  },
+  "Julian Reese": {
+   "equipe": "New Orleans Pelicans",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-31",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-31"
+  },
+  "Zion Williamson": {
+   "equipe": "New Orleans Pelicans",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2027-01-02",
+   "historique": [
+    {
+     "vu": "2026-12-31",
+     "statut": "Out",
+     "retour": "2027-01-02"
+    }
+   ],
+   "depuis": "2026-12-31"
+  },
+  "Walker Kessler": {
+   "equipe": "Los Angeles Lakers",
    "etat": "incertain",
    "statut": "Questionable",
    "retour": "2026-12-31",
@@ -4295,66 +4259,6 @@
    "depuis": "2026-12-30",
    "sorti": "2026-12-31"
   },
-  "Malik Dia": {
-   "equipe": "New Orleans Pelicans",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-30",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-30",
-   "sorti": "2026-12-31"
-  },
-  "AJ Johnson": {
-   "equipe": "New Orleans Pelicans",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-30",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-30",
-   "sorti": "2026-12-31"
-  },
-  "Jaron Pierre Jr.": {
-   "equipe": "New Orleans Pelicans",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-30",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-30",
-   "sorti": "2026-12-31"
-  },
-  "Julian Reese": {
-   "equipe": "New Orleans Pelicans",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-30",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-30",
-   "sorti": "2026-12-31"
-  },
   "Alperen Şengün": {
    "equipe": "Houston Rockets",
    "etat": "incertain",
@@ -4500,6 +4404,181 @@
      "vu": "2026-12-31",
      "statut": "Out",
      "retour": ""
+    }
+   ],
+   "depuis": "2026-12-31",
+   "sorti": "2026-12-31"
+  },
+  "Darius Garland": {
+   "equipe": "LA Clippers",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "2026-12-31",
+   "historique": [
+    {
+     "vu": "2026-12-27",
+     "statut": "Day-To-Day",
+     "retour": ""
+    },
+    {
+     "vu": "2026-12-27",
+     "statut": "Out",
+     "retour": ""
+    },
+    {
+     "vu": "2026-12-27",
+     "statut": "Out",
+     "retour": "2026-12-29"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Day-To-Day",
+     "retour": "2026-12-29"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Questionable",
+     "retour": "2026-12-29"
+    },
+    {
+     "vu": "2026-12-29",
+     "statut": "Doubtful",
+     "retour": "2026-12-29"
+    },
+    {
+     "vu": "2026-12-30",
+     "statut": "Out",
+     "retour": "2026-12-31"
+    },
+    {
+     "vu": "2026-12-31",
+     "statut": "Questionable",
+     "retour": "2026-12-31"
+    }
+   ],
+   "depuis": "2026-12-31",
+   "sorti": "2026-12-31"
+  },
+  "Cameron Carr": {
+   "equipe": "Los Angeles Lakers",
+   "etat": "incertain",
+   "statut": "Probable",
+   "retour": "2026-12-31",
+   "historique": [
+    {
+     "vu": "2026-12-27",
+     "statut": "Questionable",
+     "retour": ""
+    },
+    {
+     "vu": "2026-12-27",
+     "statut": "Questionable",
+     "retour": "2026-12-27"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Out",
+     "retour": "2026-12-29"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Day-To-Day",
+     "retour": "2026-12-29"
+    },
+    {
+     "vu": "2026-12-29",
+     "statut": "Out",
+     "retour": "2026-12-31"
+    },
+    {
+     "vu": "2026-12-30",
+     "statut": "Day-To-Day",
+     "retour": "2026-12-31"
+    },
+    {
+     "vu": "2026-12-31",
+     "statut": "Probable",
+     "retour": "2026-12-31"
+    }
+   ],
+   "depuis": "2026-12-31",
+   "sorti": "2026-12-31"
+  },
+  "Keaton Wagler": {
+   "equipe": "LA Clippers",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "2026-12-31",
+   "historique": [
+    {
+     "vu": "2026-12-31",
+     "statut": "Questionable",
+     "retour": "2026-12-31"
+    }
+   ],
+   "depuis": "2026-12-31",
+   "sorti": "2026-12-31"
+  },
+  "Rafael Castro": {
+   "equipe": "Atlanta Hawks",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-31",
+     "statut": "Questionable",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-31",
+   "sorti": "2026-12-31"
+  },
+  "RayJ Dennis": {
+   "equipe": "Atlanta Hawks",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-31",
+     "statut": "Questionable",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-31",
+   "sorti": "2026-12-31"
+  },
+  "Jalen Wilson": {
+   "equipe": "Atlanta Hawks",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-31",
+     "statut": "Questionable",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-31",
+   "sorti": "2026-12-31"
+  },
+  "T.J. McConnell": {
+   "equipe": "Indiana Pacers",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "2026-12-31",
+   "historique": [
+    {
+     "vu": "2026-12-31",
+     "statut": "Questionable",
+     "retour": ""
+    },
+    {
+     "vu": "2026-12-31",
+     "statut": "Questionable",
+     "retour": "2026-12-31"
     }
    ],
    "depuis": "2026-12-31",
