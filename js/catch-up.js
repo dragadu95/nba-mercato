@@ -146,7 +146,7 @@ if(st=="nv"||st=="mq"&&!["match","journal","recapm"].includes(i.type))return;
   if(enSynthese(i))return; /* la synthèse vue, l'article reste à lire */
   if(i.o)PG.note("a:"+i.o.id,e,i.type=="grand"||m<15?1:m<25?2:3);
   else if(i.type=="match"){PG.note("mc:"+i.x.k,e,1);if(st=="ok"&&vu(i.x.k))PG.note("sc:"+i.x.k,"f",3)}
-  else if(i.type=="video"){const lue=vueVideo(i.rc.youtubeId),q=e=="f"&&!lue?"p":e;PG.note("v:"+i.rc.youtubeId,q,1,null);PG.note("vm:"+i.x.k,q,1,null)}
+  else if(i.type=="video"){PG.note("v:"+i.rc.youtubeId,e,3,null);PG.note("vm:"+i.x.k,e,3,null)} /* « J’ai regardé » : le lecteur le déclare ; « Suivant sans regarder » n'arrive pas ici */
   else if(i.type=="stats"){if(st!="ok"||vu(i.x.k))PG.note("fm:"+i.x.k,e,3)}}
 const SEUIL=RECO.REGLES.seuil,INC=RECO.incontournable;
 const pris=(L,x)=>L.some(y=>y.id==x.id),sansDoublon=(L,x)=>!L.some(y=>y.id==x.id||doublon(y,x));

@@ -34,19 +34,27 @@ SOURCES = [
 # essayés et écartés : leur lecteur officiel ne se charge pas (31 décembre 2026)
 ECARTES = [{"nom": "Le Basket Lab - Extraits", "apple": 1707698980}, {"nom": "HYPE x Basket USA", "apple": 1490396382}]
 
-JOURS, JOURS_LONGS, MAX_LONGS = 45, 400, 60
-HORS = re.compile(r"euro ?leagu?e|eurocup|betclic|\bpro b\b|\basvel\b|paris basket|\bmonaco\b|\bbarça\b|partizan|fenerbah|\bwnba\b|ligue f[ée]minine|\bbleues?\b|eurobasket|coupe du monde|foot(?:ball)?\b|ligue 1|\bnfl\b|\bnhl\b|\bmlb\b|rugby|cyclisme|formule 1|\bf1\b|tennis|\bufc\b|\bmma\b", re.I)
+JOURS, MAX_LONGS, DUREES = 45, 60, {"histoire": 400, "interview": 240, "scouting": 120}
+HORS = re.compile(r"\blnb\b|basket français|équipes? de france|euro ?leagu?e|eurocup|betclic|\bpro b\b|\basvel\b|paris basket|\bmonaco\b|\bbarça\b|partizan|fenerbah|\bwnba\b|ligue f[ée]minine|\bbleues?\b|eurobasket|coupe du monde|foot(?:ball)?\b|ligue 1|\bnfl\b|\bnhl\b|\bmlb\b|rugby|cyclisme|formule 1|\bf1\b|tennis|\bufc\b|\bmma\b", re.I)
 NBA = re.compile(r"\bnba\b|\bdraft\b|play-?offs?|all[- ]star|trade|free agen|\bmvp\b|conférence (?:est|ouest)|christmas", re.I)
 # mots courants qui sont aussi des noms de famille : jamais admis seuls dans un titre
 COURANTS = set("green white brown young black smart hart love rose day knight king kings holiday battle best block bridge bridges champion cook gray gay grant gordon hall harper hill house hunter jordan jones johnson james lee martin mitchell moore murray nance paul payton porter powell price reed reid robinson ross sharp smith strong thomas thompson turner vincent walker wallace ware warren washington watson west williams wilson wood wright miller moody banks carter clark claxton cole collins davis evans allen adams anderson bryant garland george duren dunn curry quinn suggs sims wells wolf ball bane bey bol buzz dick dort eason exum fears fox gill green horton huff konan long mann monk nix okoro ryan shannon traore white".split())
-# premier motif reconnu dans le titre ; la description ne sert qu'à défaut de titre parlant
-GENRES = [("histoire", r"histoire|légende|origines? de|souvenir|rétro|il y a \d+ ans|hoop culture|anecdote|hors[- ]s[ée]rie|all[- ]time|de l'histoire|dynastie"),
-          ("scouting", r"\bdraft\b|prospect|scouting|\brookies?\b|pépite|espoirs?|\bprofil\b|sophomore|progression"),
-          ("interview", r"interview|entretien|\binvité|se confie|raconte|rencontre avec|\bavec .{3,30} \(.*coach|en tête[- ]à[- ]tête"),
-          ("mercato", r"\btrades?\b|échang|transfert|mercato|free agen|deadline|\bsign(?:e|é|ature)\b|prolong|rachat|buyout|\bviré|coupé par|rumeur|\bpiste|débarque|\bforcer? son départ|\brecru"),
-          ("debrief", r"\bcqfr\b|debrief|débrief|\brécap|\bnuit\b|preview|avant[- ]match|\bgame \d|\bla semaine\b|\bhebdo\b|\blive\b|\bnews\b"),
-          ("debat", r"\?|\bdébat|faut-il|doit-il|doivent|peuvent|qui est|qui sera|\btop \d|meilleur|surcoté|sous-coté|classement|power ranking|\bvs\.?\b"),
-          ("analyse", r"analys|décrypt|bilan|tactique|pourquoi|comment|défense|attaque|stat")]
+# villes employées pour l'équipe dans les titres français
+VILLES = {"atlanta": "Atlanta Hawks", "boston": "Boston Celtics", "brooklyn": "Brooklyn Nets", "charlotte": "Charlotte Hornets", "chicago": "Chicago Bulls", "cleveland": "Cleveland Cavaliers",
+          "dallas": "Dallas Mavericks", "denver": "Denver Nuggets", "detroit": "Detroit Pistons", "golden state": "Golden State Warriors", "dubs": "Golden State Warriors", "houston": "Houston Rockets",
+          "indiana": "Indiana Pacers", "memphis": "Memphis Grizzlies", "miami": "Miami Heat", "milwaukee": "Milwaukee Bucks", "minnesota": "Minnesota Timberwolves", "new york": "New York Knicks",
+          "okc": "Oklahoma City Thunder", "oklahoma": "Oklahoma City Thunder", "orlando": "Orlando Magic", "philadelphie": "Philadelphia 76ers", "philly": "Philadelphia 76ers", "phoenix": "Phoenix Suns",
+          "portland": "Portland Trail Blazers", "sacramento": "Sacramento Kings", "san antonio": "San Antonio Spurs", "toronto": "Toronto Raptors", "utah": "Utah Jazz"}
+# prénoms de légendes : « Dwight Howard » n'est pas Jett Howard
+LEGENDES = set("dwight derrick john marc pau dirk tony tim michael magic larry shaquille allen kobe scottie dennis karl charles patrick david kemba khris roy jason paul carmelo tracy vince chris isiah".split())
+# le format de l'émission d'abord : un CQFR reste un débrief du jour, même s'il parle d'un transfert ou d'une légende
+FORMAT = re.compile(r"cqfr|libre antenne|\bhebdo\b|\bgame \d|preview|avant[- ]match|debrief|débrief|\brécap\b|\brecap\b(?! draft)|\bnews de\b", re.I)
+GENRES = [("histoire", r"\bhistoire\b|origines? de|parmi les légendes|souvenir|rétro|il y a \d+ ans|hoop culture|hors[- ]s[ée]rie|double team|\bdynastie"),
+          ("interview", r"interview|l.entretien|se confie|rencontre avec"),
+          ("scouting", r"\bdraft\b|prospect|scouting|\brookies?\b|pépite|\bespoirs?\b|\bprofil\b|sophomore"),
+          ("mercato", r"\btrades?\b|\btrad(?:é|er)\b|échang|transfert|mercato|free agen|deadline|\bsigne à\b|prolong|rachat|buyout|rumeur|débarque|sur le départ|\bfoncer sur\b"),
+          ("debat", r"\?|\bdébat|faut-il|doit-il|doivent|peuvent|qui sera|\btop \d|\bmeilleur|surcoté|sous-coté|\bclasse\b|classement|power ranking|tier list|mvp"),
+          ("analyse", r"")]
 RESULTAT = re.compile(r"\b(bat|battent|battu|gagne|gagnent|s'impose|remporte|victoires?|défaites?|perd|perdent|écrase|assomme|corrige|domine|qualifi|élimin|sacre|champion|série de|invaincu|chute|frappe|renvers|remontada|comeback|succès|revers|humili|claque|\d{2,3}[- ]\d{2,3}|\d+ points|triple[- ]double|record)\w*", re.I)
 PUB = re.compile(r"(Learn more about your ad choices|Hébergé par|Hosted (?:on|by)|Visitez|Pour nous soutenir|Retrouvez[- ]nous|Suivez[- ]nous|Nos réseaux|Abonnez).*", re.I | re.S)
 
@@ -70,41 +78,60 @@ def familles(noms):
     return F
 
 
-def joueurs(titre, desc, noms, F):
-    """(sujets, secondaires, mentions). Sujet = nommé dans le titre. Un nom de famille seul n'est admis que s'il est écrit avec une
-    majuscule et qu'un seul joueur le porte ; un homonyme ou un mot courant doit être confirmé par le nom complet dans la description."""
-    t, d = videos.plat(titre), videos.plat(desc)
-    complet = {n for k, n in noms.items() if k in d} | {noms[f" {c} "] for a, c in videos.VARIANTES.items() if f" {a} " in d and f" {c} " in noms}
+def equipes(t):
+    p = videos.plat(t)
+    return list(dict.fromkeys(videos.equipes(t) + [n for v, n in VILLES.items() if f" {v} " in p]))
+
+
+def nommes(titre, noms, F, complet, prenoms):
+    t = videos.plat(titre)
     L = [n for k, n in noms.items() if k in t]
     L += [noms[f" {c} "] for a, c in videos.VARIANTES.items() if f" {a} " in t and f" {c} " in noms]
     L += [n for s, n in videos.SURNOMS.items() if f" {s} " in t and n in noms.values()]
-    majuscules = {videos.plat(m).strip() for m in re.findall(r"\b[A-ZÀ-Ž][\w’'-]+(?: [A-ZÀ-Ž][\w’'-]+)?", titre)}
-    prenoms_poses = {k for n in L for k in videos.plat(n).split()}
+    poses = {k for n in L for k in videos.plat(n).split()}
     for f, C in F.items():
-        if not f or f" {f} " not in t or f not in majuscules and not any(f in m.split() for m in majuscules) or set(f.split()) <= prenoms_poses:
+        if not f or f" {f} " not in t or set(f.split()) <= poses:
+            continue
+        m = re.search(r"(?:([^\W\d_][\w’'-]*)\s+)?(?<![\w’'-])" + r"[\s-]+".join(re.escape(x) for x in f.split()) + r"(?![\w’'-])", videos.unicodedata.normalize("NFD", titre).encode("ascii", "ignore").decode(), re.I)
+        if not m or not m.group(0).split()[-1][0].isupper():  # un nom propre porte une majuscule
             continue
         sur = C & complet
         if len(sur) == 1:
             L += sur
         elif len(C) == 1 and len(f) > 3 and f not in COURANTS:
+            avant = (m.group(1) or "").lower()
+            if avant in LEGENDES or avant in prenoms and avant != videos.plat(next(iter(C))).split()[0]:
+                continue  # un autre prénom : c'est quelqu'un d'autre
             L += C
-    L = list(dict.fromkeys(L))
+    return list(dict.fromkeys(L))
+
+
+def joueurs(titre, desc, noms, F):
+    """(sujets, secondaires, mentions). Sujet = nommé dans le titre. Un nom de famille seul n'est admis que s'il porte une majuscule et
+    qu'un seul joueur le porte ; un homonyme ou un mot courant doit être confirmé par le nom complet dans la description."""
+    d = videos.plat(desc)
+    complet = {n for k, n in noms.items() if k in d} | {noms[f" {c} "] for a, c in videos.VARIANTES.items() if f" {a} " in d and f" {c} " in noms}
+    prenoms = {k.split()[0] for k in noms}
+    L = nommes(titre, noms, F, complet, prenoms)
+    invite = re.match(r"(?:interview\s*[-:|]\s*)?([^,:|]{4,40}?)\s*[,:|]\s*(?:l.entretien|interview)|interview\s*[-:|]\s*([^:|,]{4,40})", titre, re.I)
+    ecartes = []
+    if invite:  # dans un entretien, le sujet est l'invité ; ceux dont il parle sont secondaires
+        qui = nommes(next(g for g in invite.groups() if g), noms, F, complet, prenoms)
+        ecartes, L = [n for n in L if n not in qui], qui
     debut = videos.plat(desc[:320])
-    autres = [n for n in complet if n not in L]
-    second = [n for n in autres if videos.plat(re.sub(r"\b(Jr\.?|Sr\.?|II|III|IV)$", "", n)) in debut or d.count(videos.plat(n)) > 1]
+    autres = [n for n in complet if n not in L and n not in ecartes]
+    second = ecartes + [n for n in autres if videos.plat(re.sub(r"\b(Jr\.?|Sr\.?|II|III|IV)$", "", n)) in debut or d.count(videos.plat(n)) > 1]
     if len(L) > 3:  # une liste de noms n'est pas un épisode consacré à chacun
         second, L = L + second, []
     return L, second[:6], [n for n in autres if n not in second][:10]
 
 
-def genre(titre, desc):
-    for texte in (titre, desc[:300]):
-        for g, motif in GENRES:
-            if g == "debat" and texte is not titre:
-                continue
-            if re.search(motif, texte, re.I):
-                return g
-    return "analyse"
+def genre(titre):
+    """(genre, thèmes) d'après le titre seul : la description parle souvent d'autre chose. Le genre fixe la durée de validité, les thèmes servent aux filtres."""
+    themes = [g for g, motif in GENRES[:-1] if re.search(motif, titre, re.I)]
+    if FORMAT.search(titre):
+        return "debrief", themes
+    return (themes[0] if themes else "analyse"), themes
 
 
 def episode(x, s, noms, F):
@@ -118,14 +145,14 @@ def episode(x, s, noms, F):
         return None, "durée inconnue ou bande-annonce"
     if str(x.get("collectionId")) != str(s["apple"]):
         return None, "autre podcast"
-    E, (L, second, mention) = videos.equipes(titre), joueurs(titre, desc, noms, F)
+    E, (L, second, mention) = equipes(titre), joueurs(titre, desc, noms, F)
     if HORS.search(titre) and not E:
         return None, "hors NBA"
-    if not (E or L or NBA.search(titre) or videos.equipes(desc) or second or NBA.search(desc)):
+    if not (E or L or NBA.search(titre) or (equipes(desc) or second or NBA.search(desc)) and not re.search(r"hoop culture|faq|quiz", titre, re.I)):
         return None, "aucun sujet NBA reconnu"
-    ed = [q for q in videos.equipes(desc[:320]) if q not in E]
-    g = genre(titre, desc)
-    e = {"id": str(x["trackId"]), "p": s["cle"], "titre": titre, "publie": date, "duree": sec, "genre": g,
+    ed = [q for q in equipes(desc[:320]) if q not in E]
+    g, themes = genre(titre)
+    e = {"id": str(x["trackId"]), "p": s["cle"], "titre": titre, "publie": date, "duree": sec, "genre": g, "themes": themes,
          "joueurs": L, "second": second, "equipes": E if len(E) <= 3 else [], "equipes2": (ed if len(E) <= 3 else E)[:4]}
     if mention:
         e["mentions"] = mention
@@ -150,7 +177,7 @@ def garder(L, maintenant):
         if k in vus or a < 0:
             continue
         if a > JOURS:
-            if e["genre"] not in ("histoire", "scouting", "interview") or a > JOURS_LONGS or longs >= MAX_LONGS or not (e["joueurs"] or e["equipes"] or e["genre"] == "histoire"):
+            if a > DUREES.get(e["genre"], 0) or longs >= MAX_LONGS or not (e["joueurs"] or e["equipes"] or e["genre"] == "histoire"):
                 continue
             longs += 1
         vus.add(k)
@@ -178,7 +205,7 @@ def main(diagnostic=False, appel=lire, maintenant=None):
             print(f"{s['nom']} : aucune réponse exploitable, {len(reste)} épisodes conservés")
             continue
         tete = next((x for x in res if x not in eps), eps[0])
-        images[s["cle"]] = tete.get("artworkUrl160") or tete.get("artworkUrl600") or tete.get("artworkUrl100") or images.get(s["cle"], "")
+        images[s["cle"]] = re.sub(r"/\d+x\d+(bb)?\.", "/200x200bb.", tete.get("artworkUrl600") or tete.get("artworkUrl160") or tete.get("artworkUrl100") or "") or images.get(s["cle"], "")
         L = []
         for x in eps:
             e, motif = episode(x, s, noms, F)

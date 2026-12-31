@@ -25,9 +25,15 @@ def e(titre, desc="", **k):
 
 # sujet, homonyme, mot courant, mention
 r = e("Les Pistons doivent-ils foncer sur Siakam ?")[0]
-assert r["joueurs"] == ["Pascal Siakam"] and r["equipes"] == ["Detroit Pistons"] and r["genre"] == "debat", r
+assert r["joueurs"] == ["Pascal Siakam"] and r["equipes"] == ["Detroit Pistons"] and r["themes"] == ["mercato", "debat"], r
 r = e("Après Davis, qui sera le prochain trade ?", "Anthony Davis aux Warriors, on fait le point.")[0]
 assert r["joueurs"] == ["Anthony Davis"] and r["genre"] == "mercato", r
+assert e("Origines de Stars d'avant : Dwight Howard !")[0]["joueurs"] == [], "Dwight Howard pris pour un joueur actuel"
+r = e("RUDY GOBERT, L’ENTRETIEN : SA DÉFENSE SUR JOKIC")[0]
+assert r["joueurs"] == ["Rudy Gobert"] and r["second"] == ["Nikola Jokić"] and r["genre"] == "interview", r
+r = e("CQFR : Stephen Curry signe un retour de légende ! Un trade se prépare")[0]
+assert r["genre"] == "debrief" and "mercato" in r["themes"], r
+assert e("Boston est-elle la meilleure équipe de NBA ?")[0]["equipes"] == ["Boston Celtics"]
 assert e("Trade : Davis, et maintenant ?")[0]["joueurs"] == [], "homonyme deviné sans preuve"
 assert e("NBA : un Noël tout en Green et White")[0]["joueurs"] == [], "mot courant pris pour un joueur"
 r = e("Trade deadline : le grand point", "Le marché NBA bouge. " + "x " * 200 + "Stephen Curry est cité une fois.")[0]
