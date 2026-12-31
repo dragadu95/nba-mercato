@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31T16:20",
+ "maj": "2026-12-31T16:35",
  "source": "BALLDONTLIE",
  "joueurs": {
   "Henri Veesaar": {
@@ -2717,12 +2717,17 @@
    "equipe": "Indiana Pacers",
    "etat": "incertain",
    "statut": "Questionable",
-   "retour": "",
+   "retour": "2026-12-31",
    "historique": [
     {
      "vu": "2026-12-31",
      "statut": "Questionable",
      "retour": ""
+    },
+    {
+     "vu": "2026-12-31",
+     "statut": "Questionable",
+     "retour": "2026-12-31"
     }
    ],
    "depuis": "2026-12-31"
