@@ -1157,3 +1157,18 @@ Aucune. Non ouvertes : ESPN, NBA.com, Hoops Rumors, TalkBasket Warriors-Rockets.
 ### À signaler au chef de projet
 consignes.md et veille/file.json : rien de juridique. Hors droit, pour le vérificateur : Warriors-Rockets, « 6 sur 27 à 3 points » est le chiffre après le premier quart-temps seulement (Basket USA), pas du match ; Suns-Sixers et autres chiffres non recoupés.
 Consignes du chef de projet appliquées : comparaison des fiches, suivi des reprises (0), au plus 1 citation par brève, anonymat, marque Pick & Scroll. Aucune écartée.
+
+## 2026-12-31 22:55 (Paris)
+relu jusqu'à : 2026-12-31T21:59
+9 textes relus (Lakers-vente Kushner/Iger ; Podziemski IRM ; Edgecombe radios ; Thunder-Mitchell DPE ; Quenton Jackson caillot ; Draymond Green rachat ; Beverley-Boulazac ; Pistons-Pelicans ; Raptors-Wizards), plus quand, retenir, vidéos (1) et veille/file.json (31 pistes).
+- Reprises : 0 (plan et formulations propres comparés à ESPN, Hoops Rumors et Basket USA ; faits seulement ; l'ESPN Lakers est en accès libre). Citations : 1 seule (Beverley, 7 mots, communiqué du club attribué à Basket USA), conforme.
+- Santé : blessures annoncées par l'entraîneur ou l'équipe (Kerr, Nurse, Carlisle) ; rien de privé. Rumeurs Draymond Green au conditionnel et attribuées. Aucun pari, aucune source ou sujet interdit.
+### Corrections / retraits
+Aucune correction, aucun retrait. Vidéo « Suns-Sixers : le résumé » (NBA Extra - beIN SPORTS France, chaîne autorisée) conservée : recherche YouTube sans résultat exact, lecture oEmbed non obtenue, donc non retirée (pas de problème constaté).
+### Blocage
+Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier, Lillard maintenus).
+### Pages dont la lecture a été refusée
+Aucune. Non ouvertes : article Raptors-Wizards, page YouTube de la vidéo.
+### À signaler au chef de projet
+consignes.md et veille/file.json : rien de juridique. Hors droit, pour le vérificateur : Pistons-Pelicans, « 19 balles perdues (Basket USA) » alors que la page lue en donne 15 ; Basket USA cite aussi Mathurin (20 points). Draymond Green : la page Basket USA attribue la liste d'équipes (dont Spurs) à Shams Charania, donc la rumeur « Spurs » n'est peut-être pas « attribution incertaine ». Podziemski : « Anthony Slater (ESPN) » absent de la page Hoops Rumors lue.
+Consignes du chef de projet appliquées : comparaison des fiches, suivi des reprises (0), au plus 1 citation par brève, anonymat, marque Pick & Scroll. Aucune écartée. (La charte actuelle admet d'autres chaînes vidéo que celles citées dans ma tâche : la charte prime.)
