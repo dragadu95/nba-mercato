@@ -133,3 +133,5 @@ body #vHome .mx .soir .sm .vs{font-size:15px;gap:2px}body #vHome .mx .soir .sm .
 body #vHome .mx .soir .sm .vs em{margin:0 2px}
 body #vHome .mx .soir .sm .sm-k{text-align:center;align-items:center}
 body #vHome .mx .soir .sm{align-items:stretch;text-align:center}
+/* après minuit, le message « matchs en cours » a sa propre ligne, sous la source des scores */
+body #vHome .mx .night #nmatch{grid-row:3}body #vHome .mx .night #player{grid-row:4}
