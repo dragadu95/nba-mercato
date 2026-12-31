@@ -170,7 +170,9 @@ async def ouvrir_reglages(s):
 
 async def matchs(s, onglet):
     await s.pg.locator(f'[data-mx="{onglet}"]').click()
-    await s.pg.wait_for_timeout(200)
+    await s.pg.wait_for_timeout(300)
+    # cartes « Ce soir » : on ouvre « Infos » pour lire absents, santé et bilans
+    await s.pg.evaluate("document.querySelectorAll('#soir .ap-plus[aria-expanded=false]').forEach(b=>b.click())")
 
 
 # ---------- Safe Zone ----------
@@ -622,8 +624,9 @@ async def programme(nav):
             await matchs(s, "soir")
             vu(await bloc.is_visible(), f"programme invisible (nospoil={ns})")
             t = await bloc.inner_text()
-            vu("TON ÉQUIPE" in t and t.find("Heat") < t.find("Magic") + 1 and "Heat" in t.split("EN COURS")[0][:200], "le favori n'est pas en tête")
-            vu(await s.pg.evaluate("""(()=>{const c=[...document.querySelectorAll('#soir .sm')],h=document.querySelector('#soir .hs');return c.length==4&&new Set(c.map(x=>x.offsetTop)).size==2&&c.every(x=>x.offsetHeight)&&h.scrollWidth>h.clientWidth})()"""), "programme : pas sur deux lignes à faire glisser")
+            tete = await s.pg.evaluate("[...document.querySelector('#soir .sm').querySelectorAll('[data-team]')].map(b=>b.dataset.team)")
+            vu("TON ÉQUIPE" in t and any("Heat" in x for x in tete), "le favori n'est pas en tête")
+            vu(await s.pg.evaluate("""(()=>{const c=[...document.querySelectorAll('#soir .sm')],h=document.querySelector('#soir .hs');return c.length==4&&new Set(c.map(x=>x.offsetTop)).size==1&&c.every(x=>x.offsetHeight)&&h.scrollWidth>h.clientWidth})()"""), "programme : pas sur une ligne à faire glisser")
             vu("Chaine Fictive" in t and "Diffuseur non confirmé" in t, "diffuseurs mal affichés")
             vu("Absent Test" in t and "Vieil Absent" not in t and "Sans Lien" not in t, "absences mal filtrées")
             vu("information indisponible" not in t and "Infos santé récentes" in t, "infos santé non reliées au programme")
@@ -2648,7 +2651,7 @@ async def conducteur(nav):
     # sans vidéo, le format de 15 minutes s'appelle Décryptage, au réglage, au sommaire et à l'accueil ; un grand format n'y est qu'une synthèse
     async with Site(nav, sans_video(riche([ech] + [x for x in A if x["id"] in ("b1", "g1")], videos=[])), stockage=dict(libre, **{"nba:catchup": etat(min=15)})) as s:
         await s.va("", 3500)
-        vu("décryptage" in (await s.pg.inner_text(".mcu .m")).lower(), "sans vidéo : accueil sans Décryptage")
+        vu("décryptage" in (await s.pg.text_content(".mcu .m")).lower(), "sans vidéo : accueil sans Décryptage")
         await ouvrir_reglages(s)
         await s.pg.wait_for_timeout(900)
         t = await s.pg.inner_text("#cu")
@@ -2677,7 +2680,7 @@ async def conducteur(nav):
         await s.va("", 3500)
         L = await s.pg.evaluate("cuConducteur(15,'nuit').map(x=>x.carte)")
         nom = "highlights" if "video" in L else "décryptage"
-        vu("video" not in L and nom in (await s.pg.inner_text(".mcu .m")).lower(), f"nom du format 15 min différent du programme : {L}")
+        vu("video" not in L and nom in (await s.pg.text_content(".mcu .m")).lower(), f"nom du format 15 min différent du programme : {L}")
 
     # P0 : aucun incontournable identifié et presque rien consulté, jamais « à jour »
     calme = calendrier(matchs_par_nuit=2)

@@ -1,4 +1,4 @@
-/* Page d'essai de l'accueil : habillage seulement. Les données, la Safe Zone, le radar et les lecteurs sont ceux du site. */
+/* Accueil : habillage. Les données, la Safe Zone, le radar et les lecteurs viennent des autres modules. */
 (()=>{
 const q=(s,r=document)=>r.querySelector(s),qa=(s,r=document)=>[...r.querySelectorAll(s)];
 const photo=n=>{try{return n&&portraitOf(canon(n))}catch(e){return null}};
@@ -27,7 +27,10 @@ function matchs(){
     vs.innerHTML=`${e[0].outerHTML}<b>${esc(sig(e[0]))}</b><em>vs</em><b>${esc(sig(e[1]))}</b>${e[1].outerHTML}`});
   qa(".soir .sm:not([data-ap])").forEach(c=>{const t=qa(".sm-m [data-team]",c).map(b=>b.dataset.team);if(t.length<2)return;c.dataset.ap="1";
     const h=q(".sm-m time",c).textContent,fr=qa("p",c).map(p=>p.textContent).find(x=>/^Français/.test(x));
-    c.insertAdjacentHTML("afterbegin",`<p class="vs">${ecu(t[0],30)}<b>${esc(AB[t[0]]||"")}</b><em>vs</em><b>${esc(AB[t[1]]||"")}</b>${ecu(t[1],30)}</p><p class="ap-h">${esc(h)}${q(".lv-go",c)?" · En direct":""}</p>${fr?`<p class="ap-f">${esc(fr.replace(/^Français[^:]*:\s*/,"").replace(/\.$/,""))}</p>`:""}`)});
+    c.insertAdjacentHTML("afterbegin",`<p class="vs">${ecu(t[0],30)}<b>${esc(AB[t[0]]||"")}</b><em>vs</em><b>${esc(AB[t[1]]||"")}</b>${ecu(t[1],30)}</p><p class="ap-h">${esc(h)}${q(".lv-go",c)?" · En direct":""}</p>${fr?`<p class="ap-f">${esc((fr.match(/^Français[^:]*:\s*([^.]*)/)||[,""])[1])}</p>`:""}`);
+    /* la phrase sur les Français est déjà en tête de carte : on ne la répète pas dans le détail */
+    qa("p:not([class])",c).forEach(p=>{const reste=p.textContent.replace(/^Français[^:]*:[^.]*\.\s*/,"");if(reste!==p.textContent){p.textContent=reste;p.hidden=!reste}});
+    if(qa("p",c).some(p=>!/^(vs|ap-h|ap-f)$/.test(p.className)&&!p.hidden))c.insertAdjacentHTML("beforeend",`<button type="button" class="ap-plus" aria-expanded="false">Infos ▾</button>`)});
   const row=q("#rvRow"),box=q("#mx");if(!row||!box)return;
   const rang=q(".night>.wrap",box),nl=String(qa("#dG .game",box).length);if(rang&&rang.dataset.nl!==nl){rang.dataset.nl=nl;rang.scrollLeft=0;requestAnimationFrame(()=>rang.scrollLeft=0)}const stats=q('#vHome [data-go="stats"]',box);
   if(stats&&!q(".ap-cl",box))(q(".night",box)||box).insertAdjacentHTML("beforeend",`<button type="button" class="ap-cl" data-go="stats">Classement &amp; leaders <span>→</span></button>`);
@@ -48,12 +51,14 @@ document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest
   img.style.backgroundImage=`url(https://i.ytimg.com/vi/${encodeURIComponent(b.dataset.apmin)}/hqdefault.jpg)`;img.style.backgroundSize="cover";img.style.backgroundPosition="center";b.closest(".ap-mn").remove()});
 let stV=null;
 let stEnCours=false;
-async function showtime(){const rr=q("#frH");if(!rr||stEnCours)return;if(q("#apSh")){stV&&visuel(stV);return}stEnCours=true;
+async function showtime(){const rr=q("#frH");if(!rr||stEnCours||!q("#vHome").offsetParent||!items.length)return;const c=q("#apSh");if(c){if(c.dataset.p===String(!!(stV&&szProt(stV.publie)))){stV&&visuel(stV);return}c.remove()}stEnCours=true;
   try{await stPrep();const L=[...STA].filter(v=>ST_JEU.includes(stCat(v))&&!v.compil&&!VBAD[v.youtubeId]).sort((a,b)=>String(b.publie).localeCompare(String(a.publie)));
-    if(L.length&&!q("#apSh"))q("#oaHome").parentNode.insertAdjacentHTML("beforebegin",`<div class="wrap" id="apSh"><div class="sec-h"><h2>NBA <span>Showtime</span></h2><button class="all" type="button" data-apsh>Tout voir →</button></div><div class="st">${stCarte(L[0],true)}</div></div>`),stV=L[0],visuel(stV)}catch(e){console.error(e)}stEnCours=false}
+    if(L.length&&!q("#apSh"))q("#oaHome").parentNode.insertAdjacentHTML("beforebegin",`<div class="wrap" id="apSh"><div class="sec-h"><h2>NBA <span>Showtime</span></h2><button class="all" type="button" data-apsh>Tout voir →</button></div><div class="st">${stCarte(L[0],true)}</div></div>`),stV=L[0],q("#apSh").dataset.p=String(!!szProt(stV.publie)),visuel(stV)}catch(e){console.error(e)}stEnCours=false}
+document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest(".ap-plus");if(!b)return;const o=b.closest(".sm").classList.toggle("ap-o");b.setAttribute("aria-expanded",o);b.textContent=o?"Infos ▴":"Infos ▾"});
 document.addEventListener("click",e=>{if(e.target.closest&&e.target.closest("[data-apsh]")){go("videos");setTimeout(()=>{const b=q('[data-sto="st"]');b&&b.click()},200)}});
 let prevu=false;
 function passe(){prevu=false;for(const f of[matchs,stories,une,francaisListe,fil,showtime])try{f()}catch(e){console.error(f.name,e)}}
 const prevoir=()=>{if(!prevu){prevu=true;setTimeout(passe,60)}};
-new MutationObserver(prevoir).observe(q("#vHome"),{childList:true,subtree:true});[500,1500,4000,8000,14000].forEach(t=>setTimeout(passe,t));
+new MutationObserver(prevoir).observe(q("#vHome"),{childList:true,subtree:true});
+new MutationObserver(prevoir).observe(document.body,{attributes:true,attributeFilter:["class"]});document.addEventListener("click",prevoir);[500,1500,4000,8000,14000].forEach(t=>setTimeout(passe,t));
 })();

@@ -129,7 +129,7 @@ const ST_VUES={
     return`<div class="mchips">${[["nuit","Dernière nuit"],["semaine","Cette semaine"],["archives","Archives"]].map(([k,l])=>`<button type="button" class="mchip${periode==k?" on":""}" data-stp="${k}" aria-pressed="${periode==k}">${l}</button>`).join("")}</div>`+(html||'<p class="empty">Pas de vidéo sur cette période.</p>')}};
 async function stRemplir(el){const f=ST_VUES[el.dataset.shw];if(!f)return;let A=await stListe();if(!el.isConnected)return;
   /* jamais deux fois la même vidéo sur un même écran */
-  const ecran=el.closest("#cu,#fmd,#rd,.view")||document.body,pris=new Set([...ecran.querySelectorAll('[data-rpe],[data-cu="video"],a[href*="watch?v="],iframe[src*="/embed/"]')].filter(x=>!el.contains(x)&&!x.closest("#stPage")).map(x=>x.dataset.rpe||x.dataset.v||((x.getAttribute("href")||x.getAttribute("src")||"").match(/(?:v=|embed\/)([\w-]{11})/)||[])[1]));
+  const ecran=el.closest("#cu,#fmd,#rd,.view")||document.body,pris=new Set([...ecran.querySelectorAll('[data-rpe],[data-cu="video"],a[href*="watch?v="],iframe[src*="/embed/"]')].filter(x=>!el.contains(x)&&!x.closest("#stPage")&&!(x.closest("#apSh")&&!el.closest("#vHome"))).map(x=>x.dataset.rpe||x.dataset.v||((x.getAttribute("href")||x.getAttribute("src")||"").match(/(?:v=|embed\/)([\w-]{11})/)||[])[1]));
   A=A.filter(v=>!pris.has(v.youtubeId));const h=f(el,A);el.innerHTML=h;el.hidden=!h&&!el.closest("#stPage")}
 const stTout=()=>document.querySelectorAll("[data-shw]").forEach(stRemplir);
 new MutationObserver(M=>M.forEach(m=>m.addedNodes.forEach(n=>{if(n.nodeType!=1)return;(n.matches("[data-shw]")?[n]:[...n.querySelectorAll("[data-shw]")]).forEach(stRemplir)}))).observe(document.body,{childList:true,subtree:true});
