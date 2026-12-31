@@ -13,7 +13,7 @@ BASE = "https://pickandscroll.fr/"
 AUJ = dt.datetime.now(ZoneInfo("Europe/Paris")).date()
 J = lambda n: (AUJ - dt.timedelta(days=n)).isoformat()   # n jours avant aujourd'hui
 NUIT = J(1)
-MINUTES = {2: 2, 5: 5, 15: 15, 30: 25}   # durée promise par format (la clé d'Immersion reste 30)
+MINUTES = {2: 2, 5: 5, 15: 15, 25: 25}   # durée promise par format
 T = ["Denver Nuggets", "Los Angeles Lakers", "Boston Celtics", "Miami Heat", "New York Knicks", "Chicago Bulls",
      "Dallas Mavericks", "Phoenix Suns", "Utah Jazz", "Orlando Magic", "Detroit Pistons", "Toronto Raptors",
      "Atlanta Hawks", "Brooklyn Nets", "Charlotte Hornets", "Cleveland Cavaliers", "Golden State Warriors",
@@ -230,7 +230,7 @@ async def parcours_safezone(nav, niveau):
                 await s.pg.keyboard.press("ArrowRight")
         # My Catch Up : format 30 minutes, tous les écrans
         await s.va("", 1500)
-        b = s.pg.locator('[data-cu="quick"][data-v="30"], .mcu-f button:has-text("30")').first
+        b = s.pg.locator('[data-cu="quick"][data-v="25"], .mcu-f button:has-text("30")').first
         if await b.count():
             await b.click()
         go = s.pg.locator(".mcu-go").first
@@ -515,7 +515,7 @@ async def catchup(nav):
         vu(not s.erreurs, f"rattrapage : {s.erreurs[:2]}")
     # quinze matchs dans la nuit ; aucune rencontre la dernière nuit
     for nom, cal in (("15 matchs", calendrier(matchs_par_nuit=15, nuits=3)), ("nuit sans match", calendrier(sans_match=(1,)))):
-        async with Site(nav, fichiers(stats=cal), stockage={"nba:catchup": etat(min=30)}) as s:
+        async with Site(nav, fichiers(stats=cal), stockage={"nba:catchup": etat(min=25)}) as s:
             await lance(s)
             r = (await lit(s) or {}).get("run") or {}
             vu(r.get("ids") and not doublons(r), f"{nom} : programme vide ou en double")
@@ -1144,7 +1144,7 @@ async def fiabilite(nav):
     veille = art("veille", ["blessures"], "Rupture confirmée pour un ailier du Jazz", "Annonce du club.", [], ["Utah Jazz"], {}, une=True, date=NUIT, ajouteLe=NUIT + "T15:00")
     soiree_ = art("soiree", ["blessures"], "Opération du genou pour un intérieur des Hornets", "Annonce du club.", [], ["Charlotte Hornets"], {}, une=True, date=NUIT, ajouteLe=NUIT + "T21:00")
     arrive = art("arrive", ["blessures"], "Forfait pour la saison d'un arrière des Bulls", "Annonce du club.", [], ["Chicago Bulls"], {}, une=True, date=NUIT, ajouteLe=J(0) + "T08:00")
-    for m in (5, 30):
+    for m in (5, 25):
         async with Site(nav, fichiers(donnees(D["articles"] + [vieux, veille, arrive, soiree_]), plein), stockage=dict(neutre, **{"nba:catchup": etat(min=m)})) as s:
             await lance(s)
             ids = plat((await lit(s))["run"])
@@ -1160,7 +1160,7 @@ async def fiabilite(nav):
             vu("vieux" in ids and ids.index("vieux") > max(ids.index("arrive"), ids.index("off")) and "avant la période" in t, f"extension mal placée ou non signalée ({m} min) : {ids}")
             vu(not s.erreurs, f"fenêtre : {s.erreurs[:2]}")
     # complément : ce qui a été proposé un jour précédent ne revient pas
-    passe = json.loads(etat(min=30))
+    passe = json.loads(etat(min=25))
     passe["prop"] = {"veille": J(2)}
     async with Site(nav, fichiers(donnees(D["articles"] + [vieux, veille, arrive]), plein), stockage=dict(neutre, **{"nba:catchup": json.dumps(passe)})) as s:
         await lance(s)
@@ -1177,7 +1177,7 @@ async def fiabilite(nav):
         vu("reprendre" not in t and "lancer mes 5 min" in t, f"ancienne nuit proposée à la reprise : {t[-300:]}")
         vu(not s.erreurs, f"reprise ancienne : {s.erreurs[:2]}")
     # Daily Pick : on part tirer sa carte, puis on revient au programme au même endroit
-    async with Site(nav, fichiers(D, plein), stockage=dict(neutre, **{"nba:catchup": etat(min=30)})) as s:
+    async with Site(nav, fichiers(D, plein), stockage=dict(neutre, **{"nba:catchup": etat(min=25)})) as s:
         await lance(s)
         r = (await lit(s))["run"]
         k = next((n for n, i in enumerate(r["ids"]) if i.startswith("pick-")), None)
@@ -1560,7 +1560,7 @@ async def morning(nav):
 
     # arrivée progressive puis correction, sans recharger la page
     st = nuit_test(12, 3)
-    async with site(st, heure(22), stockage={"nba:catchup": etat(min=30), "nba:mon": json.dumps({"teams": [T[0]], "players": [], "cats": []})}) as s:
+    async with site(st, heure(22), stockage={"nba:catchup": etat(min=25), "nba:mon": json.dumps({"teams": [T[0]], "players": [], "cats": []})}) as s:
         await lance(s)
         await clic(s, "start")
         for _ in range(60):
@@ -1947,10 +1947,10 @@ async def reco(nav):
 
     # nouvel utilisateur : programme généraliste, quatre durées, sans doublon ni dépassement
     tailles = []
-    for m in (2, 5, 15, 30):
+    for m in (2, 5, 15, 25):
         r, texte, _, hab = await programme(m)
         ids, total = r["ids"], sum(r["secs"].values())
-        vu(len(r["ecrans"]) <= {2: 5, 5: 9, 15: 16, 30: 24}[m], f"{m} min : {len(r['ecrans'])} écrans")
+        vu(len(r["ecrans"]) <= {2: 5, 5: 9, 15: 16, 25: 24}[m], f"{m} min : {len(r['ecrans'])} écrans")
         tailles.append(len(ids))
         vu(hab == {}, f"nouvel utilisateur : habitudes inventées {hab}")
         vu(not re.search(r"Ton équipe|Tu suis", texte), f"{m} min : raison personnelle sans préférence")
@@ -2302,8 +2302,8 @@ async def emission(nav):
     fixes = {"ripple", "spotlight", "mvp", "call"}
     tous = fixes | {"debat", "anomaly", "pulse", "mystery", "iq", "stock", "story", "time"}
     ordre = {2: ["une", "matchs", "joueurs", "retenir", "suite"], 5: ["une", "matchs", "joueurs", "change", "mvp", "suite"], 15: ["une", "matchs", "joueurs", "mvp", "ligue", "debat", "pause", "suite"],
-             30: ["une", "matchs", "joueurs", "mvp", "ligue", "debat", "dossier", "cinq", "culture", "suite"]}
-    attendus = {2: {"chiffre", "ripple"}, 5: fixes, 15: None, 30: tous}
+             25: ["une", "matchs", "joueurs", "mvp", "ligue", "debat", "dossier", "cinq", "culture", "suite"]}
+    attendus = {2: {"chiffre", "ripple"}, 5: fixes, 15: None, 25: tous}
     for m, veut in attendus.items():
         s = await programme(m, libre)
         S_ = await lit(s)
@@ -2332,9 +2332,9 @@ async def emission(nav):
     vu(re.search(r"55\s*points", t) and "fiche joueur" in t.lower(), f"chiffre de la nuit : {t[:300]}")
     await s.__aexit__(None, None, None)
 
-    s = await programme(30, libre)
+    s = await programme(25, libre)
     # complémentaires : une équipe racontée par Ripple n'est reprise ni par Pulse ni par Storyline ; le dossier déjà au journal n'est pas dans Mercato Evolution
-    eq = await s.pg.evaluate("(()=>{const N=[J.scores.date],L=CUM.candidats(30,N,()=>false),d=m=>{const x=L.find(i=>i.mod==m);return x?x.d:[]};return{r:d('ripple').map(x=>x.t),p:d('pulse').map(x=>x.t),s:[d('story').t],m:d('mercato').map(e=>e.aid)}})()")
+    eq = await s.pg.evaluate("(()=>{const N=[J.scores.date],L=CUM.candidats(25,N,()=>false),d=m=>{const x=L.find(i=>i.mod==m);return x?x.d:[]};return{r:d('ripple').map(x=>x.t),p:d('pulse').map(x=>x.t),s:[d('story').t],m:d('mercato').map(e=>e.aid)}})()")
     vu(not set(eq["r"]) & (set(eq["p"]) | set(eq["s"])), f"même équipe dans Ripple et Pulse ou Storyline : {eq}")
     r0 = (await lit(s))["run"]
     vu(eq["m"] == ["mer"] and "mer" in plat(r0) and not any("mercato" in i for i in r0["ids"]), f"mercato : dossier répété {eq['m']} {r0['ids']}")
@@ -2410,7 +2410,7 @@ async def emission(nav):
     await s.__aexit__(None, None, None)
 
     # Safe Zone : rien avant la demande explicite, ni dans le sommaire ni sur la carte
-    s = await programme(30, {"nba:nospoil": "1"})
+    s = await programme(25, {"nba:nospoil": "1"})
     if await s.pg.locator('#cu [data-cu="plan"]').count():
         await clic(s, "plan")
     plan = await s.pg.inner_text("#cu")
@@ -2432,7 +2432,7 @@ async def emission(nav):
     vu("Afficher la carte" not in await s.pg.inner_text("#cu") and "Afficher la carte" not in (await va(s, "pulse") or ""), "safe zone : tout afficher ne révèle pas les autres cartes")
     vu(not s.erreurs, f"safe zone : {s.erreurs[:2]}")
     await s.__aexit__(None, None, None)
-    s = await programme(30, {"nba:nospoil": "1"})
+    s = await programme(25, {"nba:nospoil": "1"})
     await va(s, "ripple")
     await s.pg.locator('#cu [data-cu="sautevoiles"]').click()
     await s.pg.wait_for_timeout(300)
@@ -2443,7 +2443,7 @@ async def emission(nav):
     await s.__aexit__(None, None, None)
 
     # un sujet déjà raconté ne revient pas dans la semaine
-    s = await programme(30, dict(libre, **{"nba:modules": json.dumps({"sujets": {"time:LeBron James": J(3)}})}))
+    s = await programme(25, dict(libre, **{"nba:modules": json.dumps({"sujets": {"time:LeBron James": J(3)}})}))
     vu(await va(s, "time") is None, "Time Machine reprend un joueur raconté il y a deux jours")
     await va(s, "story")
     await clic(s, "next")
@@ -2488,7 +2488,7 @@ async def conducteur(nav):
         if not cond:
             E.append(msg)
 
-    PL = {2: 5, 5: 9, 15: 16, 30: 24}
+    PL = {2: 5, 5: 9, 15: 16, 25: 24}
     ech = art("ech", ["mercato"], "C'est officiel : Joueur Libre rejoint Orlando", "L'échange est validé par la ligue.", ["Joueur Libre"], ["Orlando Magic"], {},
               rumeur={"dossier": "jl", "degre": "officiel", "type": "transfert", "insider": "I", "media": "M", "joueurs": ["Joueur Libre"], "equipes": ["Orlando Magic"], "resume": "x"})
     ble = art("ble", ["matchs", "blessures"], "Rupture confirmée pour un meneur de Miami", "Le club l'annonce après le match.", ["Meneur Fictif"], ["Miami Heat"], {})
@@ -2530,7 +2530,7 @@ async def conducteur(nav):
                 ess = await s.pg.evaluate("p=>cuEssentiels(p)", per)
                 infos = [e["id"] for e in sorted((e for e in ess if e["type"] == "news"), key=lambda e: -e["p"])]
                 avant = 0
-                for m in (2, 5, 15, 30):
+                for m in (2, 5, 15, 25):
                     q = f"{nom}, {per}, {m} min"
                     L = await s.pg.evaluate("([m,p])=>cuConducteur(m,p)", [m, per])
                     vu(L, f"{q} : programme vide")
@@ -2555,12 +2555,12 @@ async def conducteur(nav):
                     if m == 15:
                         vu(len(mats) <= 4, f"{q} : {len(mats)} matchs")
                         vu(all(x["sec"] < 120 for x in L if x["carte"] == "grand"), f"{q} : grand format imposé")
-                    if m == 30:
+                    if m == 25:
                         vu(sum(x["carte"] == "grand" for x in L) <= 1, f"{q} : plusieurs dossiers")
                     if m == 5:
                         vu(not any(x["carte"] == "grand" for x in L), f"{q} : dossier imposé")
                     if m >= 15:
-                        vu(sum(x["carte"] in ("match", "video") for x in L) <= (6 if m == 30 else 4), f"{q} : trop de fiches de match")
+                        vu(sum(x["carte"] in ("match", "video") for x in L) <= (6 if m == 25 else 4), f"{q} : trop de fiches de match")
                         vu(not any(x["carte"] in ("stats", "turning") for x in L), f"{q} : comparatif ou Turning Point isolé")
                     if nom == "sans vidéo" and m == 15:
                         vu(sum(x["carte"] in ("match", "video") for x in L) <= 3 and (nom != "sans vidéo" or sum(x["role"] == "Interaction" for x in L) >= 3), f"{q} : vidéos remplacées par des fiches {[x['carte'] for x in L]}")
@@ -2580,7 +2580,7 @@ async def conducteur(nav):
         a = {c: v for c, v in a.items() if v is not None}
         longs.append(dict(a, resume=f"Sujet{k} " + para(40, f"r{k}x"), fiche=dict(a["fiche"], quoi=para(70, f"q{k}x"), contexte=para(50, f"c{k}x"), analyse=para(60, f"a{k}x"), suite=para(20, f"s{k}x"))))
     F_ = sans_video(riche(longs, videos=[]))
-    for m, plancher in ((2, .8), (5, .85), (15, .6), (30, .45)):
+    for m, plancher in ((2, .8), (5, .85), (15, .6), (25, .45)):
         async with Site(nav, F_, stockage=dict(libre, **{"nba:catchup": etat(min=m)})) as s:
             await lance(s)
             r = (await lit(s))["run"]
@@ -2609,13 +2609,13 @@ async def conducteur(nav):
                 break
 
     # l'aperçu annonce les chapitres et chaque module, puis le programme est exactement celui-là, même après rechargement
-    async with Site(nav, riche(), stockage=dict(libre, **{"nba:catchup": etat(min=30)})) as s:
+    async with Site(nav, riche(), stockage=dict(libre, **{"nba:catchup": etat(min=25)})) as s:
         await s.va("", 2500)
         await s.pg.locator(".mcu-perso").click()
         await s.pg.wait_for_timeout(900)
         vu("recommandé" in (await s.pg.inner_text('#cu [data-cu="min"][data-v="5"]')).lower(), "nouveau lecteur : Essentiel non recommandé")
         vu("highlights" in (await s.pg.inner_text('#cu [data-cu="min"][data-v="15"]')).lower(), "vidéos disponibles : Highlights absent")
-        vu("25" in await s.pg.inner_text('#cu [data-cu="min"][data-v="30"]'), "Immersion : durée de 25 min non affichée")
+        vu("25" in await s.pg.inner_text('#cu [data-cu="min"][data-v="25"]'), "Immersion : durée de 25 min non affichée")
         t = await s.pg.inner_text("#cu .cu-apercu")
         vu(all(x in t for x in ("Le journal NBA", "My MVP", "NBA Ripple", "NBA Pulse", "NBA Turning Point", "NBA Call", "Le dossier approfondi")) and "≈" in t, f"aperçu incomplet : {t}")
         vu(not re.search(r"Test|LeBron|187|140", t), f"aperçu : un nom ou un résultat est donné : {t}")
@@ -2709,7 +2709,7 @@ async def conducteur(nav):
         vu(not s.erreurs, f"protégé : {s.erreurs[:2]}")
     # MVP d'une semaine : échantillon indiqué, verdict seulement après le vote ; écrans étroits sans débordement
     for largeur in (320, 390):
-        async with Site(nav, riche(), stockage=dict(libre, **{"nba:catchup": etat(min=30, per="7")}), largeur=largeur) as s:
+        async with Site(nav, riche(), stockage=dict(libre, **{"nba:catchup": etat(min=25, per="7")}), largeur=largeur) as s:
             await lance(s)
             r = (await lit(s))["run"]
             for k, i in enumerate(r["ids"]):
@@ -2752,17 +2752,17 @@ async def interactions(nav):
     place = lambda s, n: s.pg.locator(f'#cu [data-cum="place"][data-v="{n}"]')
 
     # une saison où les données permettent un débat : ordre des chapitres, équilibre, vote unique, rien avant le vote
-    for m in (2, 5, 15, 30):
+    for m in (2, 5, 15, 25):
         async with Site(nav, F, stockage=dict(libre, **cu(m))) as s:
             await lance(s)
             run = (await lit(s))["run"]
             eu = [i.split("-")[1] for i in run["ids"] if i.startswith("mod-")]
             vu(("debat" in eu) == (m >= 15), f"{m} min : débat {eu}")
-            vu(("cinq" in eu) == (m == 30), f"{m} min : cinq {eu}")
+            vu(("cinq" in eu) == (m == 25), f"{m} min : cinq {eu}")
             chap = list(dict.fromkeys(run["plan"][i][0] for i in run["ids"]))
             if m == 15:
                 vu(chap == ["une", "matchs", "joueurs", "mvp", "ligue", "debat", "pause", "suite"], f"ordre Décryptage : {chap}")
-            if m == 30:
+            if m == 25:
                 vu([c for c in chap if c != "dossier"] == ["une", "matchs", "joueurs", "mvp", "ligue", "debat", "cinq", "culture", "suite"], f"ordre Immersion : {chap}")
             vu(sum(run["secs"].values()) <= 60 * MINUTES[m], f"{m} min : trop long")
             if m < 15:
@@ -2770,7 +2770,7 @@ async def interactions(nav):
             t = await va(s, "debat")
             vu(await s.pg.locator("#cu .cum-pos").count() == 2 and await s.pg.locator("#cu [data-cum=debat]").count() == 2, f"{m} min : deux positions attendues : {t[:300]}")
             n0, n1 = [await s.pg.locator(f"#cu .cum-pos.c{c} .cum-args li").count() for c in (0, 1)]
-            vu(n0 == n1 >= 2 and n0 <= (3 if m == 30 else 2), f"{m} min : arguments {n0}/{n1}")
+            vu(n0 == n1 >= 2 and n0 <= (3 if m == 25 else 2), f"{m} min : arguments {n0}/{n1}")
             vu(await s.pg.locator("#cu .cum-revele").count() == 0 and "pèse le plus" not in t and "arguments complémentaires" not in t.lower(), f"{m} min : analyse visible avant le vote")
             vu(not re.search(r"NaN|undefined|null|Infinity", t), f"{m} min : valeur absente affichée : {t[:500]}")
             await s.pg.locator("#cu [data-cum=debat]").last.click()
@@ -2794,7 +2794,7 @@ async def interactions(nav):
     # accueil d'un nouveau visiteur : la durée annoncée est celle du programme, jamais un calcul fait avant les statistiques
     async with Site(nav, F, stockage=dict(libre, **cu(5))) as s:
         await s.va("", 3500)
-        await s.pg.locator('.mcu [data-cu="pick"][data-min="30"]').click()
+        await s.pg.locator('.mcu [data-cu="pick"][data-min="25"]').click()
         await s.pg.wait_for_timeout(1500)
         t = await s.pg.inner_text(".mcu")
         m_ = re.search(r"≈ (.+?) de contenu réel", t)
@@ -2805,7 +2805,7 @@ async def interactions(nav):
         vu(not s.erreurs, f"accueil : {s.erreurs[:2]}")
 
     # composer, changer d'avis, valider, comparer
-    async with Site(nav, F, stockage=dict(libre, **cu(30))) as s:
+    async with Site(nav, F, stockage=dict(libre, **cu(25))) as s:
         await lance(s)
         t = await va(s, "cinq")
         vu("Pick & Scroll apparaît après" in t and "en commun" not in t and "Là où" not in t, f"cinq : résultat visible avant validation : {t[:400]}")
@@ -2858,7 +2858,7 @@ async def interactions(nav):
         vu(not s.erreurs, f"cinq : {s.erreurs[:2]}")
 
     # passer sans jouer ne bloque rien
-    async with Site(nav, F, stockage=dict(libre, **cu(30))) as s:
+    async with Site(nav, F, stockage=dict(libre, **cu(25))) as s:
         await lance(s)
         for mod in ("debat", "cinq"):
             await va(s, mod)
@@ -2868,7 +2868,7 @@ async def interactions(nav):
         vu(not s.erreurs, f"passer : {s.erreurs[:2]}")
 
     # Safe Zone : ni question, ni statistique, ni candidat avant la demande
-    async with Site(nav, F, stockage=dict({"nba:nospoil": "1"}, **cu(30))) as s:
+    async with Site(nav, F, stockage=dict({"nba:nospoil": "1"}, **cu(25))) as s:
         await lance(s)
         plan = await s.pg.inner_text("#cu")
         for mod in ("debat", "cinq"):
@@ -2882,7 +2882,7 @@ async def interactions(nav):
     # périodes : titre et échantillon adaptés ; écrans étroits et larges sans débordement, avant et après
     for per, mot in (("3", "3 nuits"), ("7", "semaine")):
         for largeur in (320, 1280):
-            async with Site(nav, F, stockage=dict(libre, **cu(30, per=per)), largeur=largeur) as s:
+            async with Site(nav, F, stockage=dict(libre, **cu(25, per=per)), largeur=largeur) as s:
                 await lance(s)
                 deborde = lambda: s.pg.evaluate("[...document.querySelectorAll('#cu .cu-sc')].some(e=>e.scrollWidth>e.clientWidth+1)")
                 t = await va(s, "cinq")
@@ -2903,7 +2903,7 @@ async def interactions(nav):
 
     # le moteur : jamais de sujet bancal, jamais deux fois le même en trois semaines, jamais une piste dépassée
     rum = lambda i, d, club, n: art(i, ["mercato"], f"Sujet {i}", "Une piste.", ["Joueur Test Suns"], [club], {}, rumeur={"dossier": f"{club.split()[-1].lower()}-test-suns", "degre": d, "type": "transfert", "insider": "I", "media": "M", "joueurs": ["Joueur Test Suns"], "equipes": [club], "resume": "Une piste relayée."})
-    MOTEUR = """fait=>{const N=[J.scores.date],out=[],suj={};for(let k=0;k<12;k++){localStorage.setItem('nba:modules',JSON.stringify({sujets:suj}));const i=CUM.candidats(30,N,()=>false).find(x=>x.mod=='debat');if(!i)break;
+    MOTEUR = """fait=>{const N=[J.scores.date],out=[],suj={};for(let k=0;k<12;k++){localStorage.setItem('nba:modules',JSON.stringify({sujets:suj}));const i=CUM.candidats(25,N,()=>false).find(x=>x.mod=='debat');if(!i)break;
         out.push({id:i.d.id,q:i.d.q,g:i.d.G.map(g=>g.length),txt:i.d.G.flat().map(a=>a.n+' '+a.t).join('|'),lies:i.d.lies.length});suj['debat:'+i.d.id]=new Date(Date.parse(N[0])-3*864e5).toISOString().slice(0,10)}localStorage.removeItem('nba:modules');return out}"""
     async with Site(nav, dict(fichiers(donnees([rum("a", "attendu", "Miami Heat", 1), rum("b", "pourrait", "Dallas Mavericks", 2)] + ARTICLES), saison_fictive()), **catalogue_cinq()), stockage=libre) as s:
         await s.va("", 2500)
@@ -2918,7 +2918,7 @@ async def interactions(nav):
     # données manquantes : ni débat ni cinq, et le programme reste complet
     st = saison_fictive()
     st["feuilles"] = st["feuilles-recentes"] = {"source": "fictif", "matchs": {}}
-    async with Site(nav, dict(fichiers(donnees(), st), **{"daily/joueurs.json": {"joueurs": []}}), stockage=dict(libre, **cu(30))) as s:
+    async with Site(nav, dict(fichiers(donnees(), st), **{"daily/joueurs.json": {"joueurs": []}}), stockage=dict(libre, **cu(25))) as s:
         await lance(s)
         run = (await lit(s))["run"]
         vu(run["ids"] and not any("mod-cinq" in i for i in run["ids"]), f"sans feuilles : {run['ids']}")
@@ -2989,7 +2989,7 @@ async def videos_(nav):
                 await s.pg.evaluate("$('fmd').hidden=true;document.body.style.overflow=''")
             vu(not s.erreurs, f"vidéos : {s.erreurs[:2]}")
     # My Catch Up : durée réelle comptée, vidéo trop longue écartée, source affichée
-    for m in (15, 30):
+    for m in (15, 25):
         async with Site(nav, F, stockage={"nba:nospoil": "0", "nba:catchup": etat(min=m)}) as s:
             await lance(s)
             r = (await lit(s))["run"]
@@ -3024,7 +3024,7 @@ async def showtime(nav):
     a = st["interet"]["nuits"][NUIT][0]
     base = lambda i, cat, joueurs=(), chaine="NBA", **k: dict({"youtubeId": i * 11, "titre": "TITREYT 187-163", "chaine": chaine, "publie": J(0) + "T06:00:00Z", "equipes": [],
                                                               "lecture": True, "verifie": "api", "duree": 200, "cat": cat, "joueurs": list(joueurs), "profils": [], "langue": "en"}, **k)
-    arch = [base("d", "dunks", ["Anthony Edwards"], profils=["dunker"]), base("r", "perf", ["Joueur Rookie"]), base("t", "top10"),
+    arch = [base("d", "dunks", ["Anthony Edwards"], profils=["dunker"]), base("r", "perf", ["Joueur Rookie"]), base("t", "top10", evenement=NUIT),
             base("i", "interview", ["Anthony Edwards"], "Prime Video Sport France", langue="fr"), base("b", "actions", ["Anthony Edwards"], "NBA Extra - beIN SPORTS France"),
             base("m", None, chaine="Prime Video Sport France", equipes=[a["ext"], a["dom"]], match=a["k"]), base("o", "actions", ["Vieux Joueur"], publie=J(20) + "T06:00:00Z")]
     F = dict(fichiers(donnees(videos=[]), st), **catalogue_fictif())
@@ -3135,7 +3135,7 @@ async def showtime(nav):
                 vu(not r["fonds"] and [t.lower() for t in neutre] in (["performance"], ["nba"]) and "Edwards" not in r["texte"], f"visuel neutre : {neutre} {r}")
     # My Catch Up : jamais plus de vidéos que le plafond, tous emplacements confondus, ni deux fois la même
     Q = dict(fichiers(donnees(), st), **catalogue_fictif())
-    for m, n in ((2, 0), (5, 1), (15, 3), (30, 5)):
+    for m, n in ((2, 0), (5, 1), (15, 3), (25, 5)):
         Q["videos/archive.json"] = {"maj": J(0), "videos": [base(i, c, chaine="NBA") for i, c in zip("cdefghjk", ("top10", "dunks", "actions", "interview", "debat", "perf", "tirs", "passes"))]}
         Q["videos/recentes.json"] = {"videos": []}
         async with Site(nav, Q, stockage={"nba:nospoil": "0", "nba:catchup": etat(min=m)}) as s:
@@ -3156,7 +3156,7 @@ async def showtime(nav):
     top = base("t", "top10", chaine="NBA")
     pleins = [base(i, "perf", [n], chaine="NBA") for i, n in zip("ABCDEFGH", ["Nikola Jokic", "LeBron James", "Jamal Murray", "Jayson Tatum", "Anthony Edwards", "Victor Wembanyama", "Stephen Curry", "Devin Booker"])]
     Q["videos/archive.json"] = {"maj": J(0), "videos": pleins + [top, base("z", "top10", compil=True)]}
-    for m in (15, 30):
+    for m in (15, 25):
         for cas, sz in (("normal", "0"), ("déjà regardé", "0"), ("tout passé", "0"), ("Safe Zone", "1")):
             async with Site(nav, Q, stockage={"nba:nospoil": sz, "nba:catchup": etat(min=m)}) as s:
                 if cas == "déjà regardé":
@@ -3179,7 +3179,7 @@ async def showtime(nav):
     H = dict(fichiers(donnees(), st), **catalogue_fictif())
     H["videos/archive.json"] = {"maj": J(0), "videos": [base(i, c, chaine="Prime Video Sport France" if i in "fg" else "NBA") for i, c in zip("cdefgh", ("top10", "dunks", "actions", "interview", "debat", "perf"))]}
     H["videos/recentes.json"] = {"videos": []}
-    for m, n in ((2, 0), (5, 1), (15, 3), (30, 5)):
+    for m, n in ((2, 0), (5, 1), (15, 3), (25, 5)):
         async with Site(nav, H, stockage={"nba:nospoil": "0", "nba:catchup": etat(min=m)}) as s:
             await lance(s)
             await clic(s, "start")
@@ -3289,7 +3289,7 @@ async def emission(nav):
     st = saison_fictive()
     F = dict(fichiers(donnees(), st), **catalogue_fictif())
     lire = "()=>document.querySelector('#cu').innerText"
-    for m in (2, 5, 15, 30):
+    for m in (2, 5, 15, 25):
         async with Site(nav, F, stockage={"nba:nospoil": "0", "nba:catchup": etat(min=m)}) as s:
             await lance(s)
             await clic(s, "start")
@@ -3313,7 +3313,7 @@ async def emission(nav):
             vu(not s.erreurs, f"{m} min, erreurs : {s.erreurs[:3]}")
     # transitions sans résultat, aux deux niveaux de Safe Zone
     for szl, motif in (("1", RESULTAT), ("2", SCENARIO)):
-        async with Site(nav, F, stockage={"nba:nospoil": "1", "nba:szl": szl, "nba:catchup": etat(min=30)}) as s:
+        async with Site(nav, F, stockage={"nba:nospoil": "1", "nba:szl": szl, "nba:catchup": etat(min=25)}) as s:
             await lance(s)
             await clic(s, "start")
             for _ in range(70):
@@ -3325,7 +3325,7 @@ async def emission(nav):
                     break
             vu(not s.erreurs, f"Safe Zone {szl}, erreurs : {s.erreurs[:3]}")
     # reprise : le même programme, avec les mêmes performances et les mêmes durées
-    async with Site(nav, F, stockage={"nba:nospoil": "0", "nba:catchup": etat(min=30)}) as s:
+    async with Site(nav, F, stockage={"nba:nospoil": "0", "nba:catchup": etat(min=25)}) as s:
         await lance(s)
         await clic(s, "start")
         clair = "()=>{const r=JSON.parse(localStorage.getItem('nba:catchup')).run;return JSON.stringify([r.ids,r.secs,(r.compo||{}).perfs||0])}"
@@ -3350,7 +3350,7 @@ async def emission(nav):
             vu(False, "pas d'écran de performances à reprendre")
     # une vidéo qui s'ouvre sur YouTube est proposée, sans compter dans la durée ni remplacer la fiche du match
     L = dict(F)
-    async with Site(nav, L, stockage={"nba:nospoil": "0", "nba:catchup": etat(min=30)}) as s:
+    async with Site(nav, L, stockage={"nba:nospoil": "0", "nba:catchup": etat(min=25)}) as s:
         await lance(s)
         r = await s.pg.evaluate("()=>JSON.parse(localStorage.getItem('nba:catchup')).run.ids.filter(i=>i.startsWith('v-'))")
         base = json.loads(json.dumps(L["videos/archive.json"]))
@@ -3358,7 +3358,7 @@ async def emission(nav):
         v["lecture"] = "lien"
     L = dict(fichiers(donnees(videos=[]), st), **catalogue_fictif())
     L["videos/archive.json"], L["videos/recentes.json"] = base, {"videos": []}
-    async with Site(nav, L, stockage={"nba:nospoil": "0", "nba:catchup": etat(min=30)}) as s:
+    async with Site(nav, L, stockage={"nba:nospoil": "0", "nba:catchup": etat(min=25)}) as s:
         await lance(s)
         x = await s.pg.evaluate("()=>JSON.parse(localStorage.getItem('nba:catchup')).run.ids.filter(i=>i.startsWith('v-'))")
         vu(not x, f"vidéo externe comptée dans la durée : {x} (avant : {r})")
@@ -3366,7 +3366,69 @@ async def emission(nav):
     return E
 
 
-GROUPES = {"emission": emission, "passerelles": passerelles, "showtime": showtime, "videos": videos_, "interactions": interactions, "daily": daily, "reco": reco, "progres": progres, "morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "calculs": calculs, "fiabilite": fiabilite, "liens": liens, "direct": en_direct, "p0": p0, "p1": p1, "emission": emission, "conducteur": conducteur}
+async def finalisation(nav):
+    """Finalisation du 31 décembre 2026 : hiérarchie des infos, passage de 30 à 25, Radar, événements, dates des vidéos, Français."""
+    E = []
+
+    def vu(cond, msg):
+        if not cond:
+            E.append(msg)
+
+    st = saison_fictive()
+    H = J(0)
+
+    def art(i, titre, cats, joueurs, jour=H, **k):
+        return dict({"id": i, "titre": titre, "resume": titre + ".", "format": "breve", "categories": cats, "equipes": [], "joueurs": joueurs, "source": "ESPN", "langue": "en",
+                     "url": "https://www.espn.com/" + i, "date": jour, "ajouteLe": jour + "T08:00:00", "fiche": {"quoi": titre + ".", "contexte": "", "analyse": "", "suite": "", "sources": []}}, **k)
+
+    rum = lambda deg, vers, typ="transfert", resume="", j="Grande Star": {"dossier": "star-" + vers.split()[-1].lower(), "degre": deg, "type": typ, "joueurs": [j], "equipes": [T[8], vers], "insider": "Shams Charania", "media": "ESPN", "resume": resume}
+    A = [art("accord", "Grande Star aux " + T[9] + " : l'accord serait trouvé", ["mercato"], ["Grande Star"], rumeur=rum("attendu", T[9], resume="Un accord serait trouvé pour Grande Star.")),
+         art("vieille", "Grande Star plairait aux " + T[10], ["mercato"], ["Grande Star"], J(4), rumeur=rum("pourrait", T[10])),
+         art("reaction", "Grande Star : son agent y pensait dès l'an dernier", ["mercato"], ["Grande Star"]),
+         art("bobo", "Petit Joueur absent deux à quatre semaines (entorse du genou)", ["blessures"], ["Petit Joueur"])]
+    A += [art(f"star{n}", f"Grande Star, épisode {n}", ["coulisses"], ["Grande Star"], J(12 + n)) for n in range(12)]
+    F = dict(fichiers(donnees(A, videos=[]), st), **catalogue_fictif())
+    F["daily/francais.json"] = {"joueurs": [f"Français {n}" for n in range(9)]}
+    async with Site(nav, F, stockage={"nba:nospoil": "0", "nba:catchup": etat(min=30)}) as s:
+        await s.va("", 2500)
+        # réglage de l'ancien format « 30 » repris sous 25
+        vu(await s.pg.locator('.mcu [data-min="25"].on').count() == 1 and await s.pg.locator('[data-min="30"]').count() == 0, "ancien réglage 30 minutes non repris en 25")
+        r = await s.pg.evaluate("()=>Object.fromEntries(items.map(o=>[o.id,RECO.importance(o)]))")
+        vu(r["accord"] >= 50 and r["accord"] > 2 * r["bobo"] and r["bobo"] < 30 and r["reaction"] == 0, f"hiérarchie : {r}")
+        r = await s.pg.evaluate("()=>[2,5,15,25].map(m=>cuConducteur(m,'nuit').length)")
+        vu(r == sorted(r), f"formats non croissants : {r}")
+        # Radar : un accord rapporté n'est ni une rumeur ordinaire ni une annonce ; les autres destinations sont dépassées, jamais effacées
+        await s.pg.evaluate("go('radar')")
+        await s.pg.wait_for_timeout(400)
+        t = await s.pg.inner_text("#rrCards")
+        vu("Accord rapporté" in t and "Confirmé" not in t, f"Radar, accord : {t[:300]}")
+        await s.pg.evaluate("radarDossier('grande-star')")
+        t = (await s.pg.inner_text("#rrC")).lower()
+        vu("pas encore officiel" in t and "piste dépassée" in t and "chronologie" in t, f"dossier : {t[:400]}")
+        await s.pg.evaluate("document.querySelector('#rrX').click()")
+        vu(await s.pg.evaluate("[radarDepasse('vieille'),radarDepasse('accord')].join()") == "accord,", "article dépassé mal désigné")
+        # Le fil : l'événement regroupé, l'info principale d'abord ; l'ancien article prévient
+        await s.pg.evaluate("go('list')")
+        await s.pg.wait_for_timeout(500)
+        r = await s.pg.locator("#list .mf-ev [data-o]").evaluate_all("L=>L.map(b=>b.dataset.o)")
+        vu(r[:2] == ["accord", "reaction"], f"événement : {r}")
+        vu(await s.pg.locator('#list [data-o="vieille"]').count() == 1, "article dépassé retiré du fil")
+        await s.pg.evaluate("openRd('vieille')")
+        vu("Info dépassée" in await s.pg.inner_text("#rdC"), "article dépassé sans avertissement")
+        await s.pg.evaluate("hideRd()")
+        # Français : le référentiel seul fait foi
+        vu(await s.pg.evaluate("FRA.length==9&&!FRA.includes('Mouhamed Gueye')"), "référentiel des Français non lu")
+        # Top 10 : « de la nuit » seulement si l'événement l'est, jamais d'après la mise en ligne
+        r = await s.pg.evaluate("""n=>{const v=(e,x)=>stDeLaNuit(Object.assign({cat:'top10',publie:new Date().toISOString(),evenement:e},x));const av=new Date(Date.parse(n)-864e5).toISOString().slice(0,10);return[v(n),v(av),v(undefined),v(n,{compil:true})]}""", NUIT)
+        vu(r == [True, False, False, False], f"Top 10 de la nuit : {r}")
+        # Safe Zone : l'affiche et la date, ni joueur ni performance
+        r = await s.pg.evaluate("""n=>{const b=document.body.classList.contains('nospoil');if(!b)$('nsp').click();const v={cat:'perf',publie:new Date().toISOString(),evenement:n,joueurs:['Grande Star'],equipe:'Utah Jazz',adversaire:'Boston Celtics',titre:'Grande Star 50 PTS'};const t=stTitre(v);if(!b)$('nsp').click();return t}""", NUIT)
+        vu("Celtics – Jazz" in r and "Star" not in r and "erformance" not in r, f"titre en Safe Zone : {r}")
+        vu(not s.erreurs, f"erreurs : {s.erreurs[:3]}")
+    return E
+
+
+GROUPES = {"finalisation": finalisation, "emission": emission, "passerelles": passerelles, "showtime": showtime, "videos": videos_, "interactions": interactions, "daily": daily, "reco": reco, "progres": progres, "morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "calculs": calculs, "fiabilite": fiabilite, "liens": liens, "direct": en_direct, "p0": p0, "p1": p1, "emission": emission, "conducteur": conducteur}
 
 
 async def main():

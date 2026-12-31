@@ -2,14 +2,14 @@
    Score = importance + favoris + fraîcheur + habitudes. Chaque score garde le détail de ses points (parts). */
 const RECO=(function(){
   const REGLES={
-    rubrique:{blessures:22,mercato:18,francais:18,draft:14,autre:12},
-    majeur:24,absenceLongue:10,performance:20,une:25,joueurEnVue:3,joueurEnVueMax:18,francais:12,
+    rubrique:{blessures:22,blessureSecondaire:8,mercato:18,francais:18,draft:14,autre:12},
+    majeur:24,importance:.6,suite:16,echo:-18,absenceLongue:10,performance:20,une:25,joueurEnVue:3,joueurEnVueMax:18,francais:12,
     rumeur:{officiel:20,attendu:8,pourrait:-10},source:8,parJourDAge:-12,favori:45,dejaPropose:-15,dejaProposeAvant:-70,
     match:{niveau:14,favori:45,perf45:20,perf38:10},
     /* habitudes : au moins 3 contenus terminés sur 2 jours différents, jamais une interaction isolée */
     habitude:{minimum:3,jours:2,max:18,part:36,delaisse:-8},
     /* en dessous, une actu n'entre pas, même s'il reste du temps (par format) */
-    seuil:{2:60,5:26,15:24,30:18},
+    seuil:{2:60,5:26,15:24,25:18,fait:24},
     /* à partir de tant d'infos personnalisées pour une générale, la suivante est générale */
     bulle:2};
   const MAJEUR=/transfert|échangé|échange officiel|coupé|licencié|limogé|suspend|saison terminée|forfait pour la saison|rupture|opéré|opération|retraite|record|expansion|prolong|signe |vote/i,
@@ -43,30 +43,44 @@ const RECO=(function(){
     SANCTION=/limogé|licencié|suspendu|suspension|retraite|démission|assigne|expansion/i,RECORDS=/record (NBA|de la NBA|de franchise|de la franchise|historique|absolu|all-time)|\bhistorique\b|inédit/i;
   const CONCLU=/accord|entendu|trouvé|s'apprête|va (rejoindre|signer|quitter)|d'un commun/i;
   const ESSENTIEL=30;
+  /* une réaction, une anecdote ou un avis sur un fait déjà connu n'est pas un fait : il passe derrière */
+  const ECHO=/y pensait|y croi(en)?t|réagi(t|ssent)|raconte|se confie|selon .{3,40} dirigeants|dirigeants sur|échos de|sans détour|revient sur/i;
+  const EXPLOIT=/\b4[0-4] points\b/i,SERIE=/\b(1\d|2\d|dixième|onzième|douzième|treizième|quatorzième|quinzième)e? (victoire|succès|défaite|revers)s? (de suite|d'affilée|consécuti)|\b(1\d|2\d) (victoires|succès|défaites|revers) (de suite|d'affilée|consécuti)/i;
   /* notoriété : le nombre d'articles du site où le joueur est cité */
   let NOTO=null,NOTOn=-1;
   const cite=p=>{if(!NOTO||NOTOn!=items.length){NOTO={};NOTOn=items.length;items.forEach(o=>new Set(o.joueurs||[]).forEach(j=>NOTO[j]=(NOTO[j]||0)+1))}return NOTO[p]||0};
-  function importance(o){if(isGrand(o))return 0;const c=catsOf(o),ti=o._t!==undefined?o._t:o.titre,t=texte(o),L=[].concat(o.rumeur||[]),d=L.map(r=>r.degre),match=c.includes("matchs"),seulMatch=match&&!c.some(k=>["blessures","mercato","coulisses"].includes(k));let n=0;
+  function importance(o){if(isGrand(o))return 0;const c=catsOf(o),ti=o._t!==undefined?o._t:o.titre,t=texte(o),L=[].concat(o.rumeur||[]),d=L.map(r=>r.degre),match=c.includes("matchs"),connu=Math.max(0,...(o.joueurs||[]).slice(0,3).map(cite)),premier=cite((o.joueurs||[])[0]),
+      /* la blessure d'un joueur rarement cité ne pèse pas comme celle d'une star */
+      gravite=premier>=12?1:premier>=6?.8:.5,seulMatch=match&&!c.some(k=>["blessures","mercato","coulisses"].includes(k));let n=0;
     if(o.une)n+=40;
     if(d.includes("officiel"))n+=MOUV.test(ti)&&!DEPART.test(ti)?36:22;else if(d.includes("attendu"))n+=CONCLU.test(t)?26:12;
-    if(!seulMatch){if(!L.length&&GRAVE.test(ti)&&!RETOUR.test(ti))n+=36;else if(c.includes("blessures")&&LONGUE.test(ti)&&!RETOUR.test(ti))n+=28;else if(c.includes("blessures")&&ALERTE.test(ti)&&!RETOUR.test(ti))n+=22;
+    /* un transfert conclu qui déplace un joueur majeur change la ligue : il passe devant tout le reste */
+    if(L.some(r=>r.type=="transfert"&&(r.degre=="officiel"||r.degre=="attendu"&&CONCLU.test(t)))&&connu>=6)n+=connu>=12?24:12;
+    if(!seulMatch){if(!L.length&&GRAVE.test(ti)&&!RETOUR.test(ti))n+=Math.round(36*gravite);else if(c.includes("blessures")&&LONGUE.test(ti)&&!RETOUR.test(ti))n+=Math.round(28*gravite);else if(c.includes("blessures")&&ALERTE.test(ti)&&!RETOUR.test(ti))n+=Math.round(22*gravite);
       if(!L.length&&SANCTION.test(ti))n+=30}
-    if(RECORDS.test(ti))n+=24;if(EXCEPT.test(ti))n+=14;
+    if(RECORDS.test(ti))n+=24;const tp=ti.replace(/(écras|domin|corrig|humili|balai|batt?|surclass)[^,:;]* de \d+ points/gi,"");if(EXCEPT.test(tp))n+=18;else if(EXPLOIT.test(tp))n+=14;if(SERIE.test(ti))n+=16;
     if(!n)return 0;
-    const v=Math.max(0,...(o.joueurs||[]).slice(0,3).map(cite));n+=v>=12?14:v>=6?8:0;
+    const v=premier<6&&c.includes("blessures")&&!match?0:connu;n+=v>=12?14:v>=6?8:0;
     const g=typeof EV!="undefined"&&EV.get(o.id);if(g&&g.length>=3)n+=6;
     return n}
   const essentiel=o=>importance(o)>=ESSENTIEL;
+  /* la suite d'un fait majeur : le joueur dont parle le titre est au centre d'un transfert ou d'une annonce essentielle depuis moins de quatre jours */
+  let SUI=null,SUIn=-1;
+  function suiteDe(o){if(SUIn!=items.length){SUIn=items.length;SUI=items.filter(x=>!isGrand(x)&&[].concat(x.rumeur||[]).some(r=>["officiel","attendu"].includes(r.degre))&&essentiel(x))}
+    const j=(o.joueurs||[])[0];return!!j&&catsOf(o).includes("mercato")&&SUI.some(x=>{const n=(Date.parse(dkey(o.date))-Date.parse(dkey(x.date)))/864e5;return x.id!=o.id&&n>=0&&n<=4&&[].concat(x.rumeur).some(r=>(r.joueurs||[]).includes(j))})}
   /* ---- Incontournable : passe devant les favoris et les habitudes ---- */
   function incontournable(x){if(x.type=="news")return essentiel(x.o);
     if(x.type=="match"||x.type=="video")return!imm()&&(x.pts>=45||x.x.niveau>=5);
     return false}
   function noterActu(o,{jour,fav,P,pop,propose}){const R=REGLES,c=catsOf(o),t=texte(o),age=Math.max(0,Math.round((Date.parse(jour)-Date.parse(dkey(o.date)))/864e5)),r=o.rumeur&&o.rumeur.degre,parts={};
     const plus=(k,v)=>{if(v)parts[k]=(parts[k]||0)+v};
-    plus("rubrique",R.rubrique[["blessures","mercato","francais","draft"].find(k=>c.includes(k))||"autre"]);
+    const secondaire=c.includes("blessures")&&!c.includes("matchs")&&cite((o.joueurs||[])[0])<6&&!(P&&P.blessures>0);
+    plus("rubrique",R.rubrique[secondaire?"blessureSecondaire":["blessures","mercato","francais","draft"].find(k=>c.includes(k))||"autre"]);
+    plus("importance",Math.round(importance(o)*R.importance));
+    if(suiteDe(o))plus("suite d'un fait majeur",R.suite);if(ECHO.test(o._t!==undefined?o._t:o.titre))plus("réaction",R.echo);
     /* rubrique cochée dans Mon NBA (seulement si la priorité aux favoris est active) */
     if(fav!==undefined&&typeof cuBoost=="function"&&cuBoost()&&(MON.cats||[]).some(k=>c.includes(k)))plus("préférence",8);
-    if(MAJEUR.test(t))plus("fait majeur",R.majeur);if(SEMAINES.test(t))plus("absence longue",R.absenceLongue);
+    if(MAJEUR.test(t))plus("fait majeur",R.majeur);if(SEMAINES.test(t)&&!secondaire)plus("absence longue",R.absenceLongue);
     if(!imm()&&EXCEPT.test(t))plus("performance",R.performance);
     if(o.une)plus("à la une",R.une);
     plus("joueurs en vue",Math.min(R.joueurEnVueMax,Math.max(0,...(o.joueurs||[]).map(p=>pop[p]||0))*R.joueurEnVue));
@@ -102,4 +116,4 @@ const RECO=(function(){
     if(o&&o.une)return"À la une";
     if(o&&catsOf(o).includes("francais"))return"Un Français concerné";
     return""}
-  return{importance,essentiel,ESSENTIEL,REGLES,THEMES,MAJEUR,EXCEPT,themesDe,habitudes,habitude,incontournable,noterActu,noterMatch,raison}})();
+  return{importance,essentiel,cite,echo:o=>ECHO.test(o._t!==undefined?o._t:o.titre),ESSENTIEL,REGLES,THEMES,MAJEUR,EXCEPT,themesDe,habitudes,habitude,incontournable,noterActu,noterMatch,raison}})();

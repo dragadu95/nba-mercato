@@ -2,12 +2,12 @@
 /* ---- My Catch Up ---- */
 (function(){
 const KEY="nba:catchup",box=$("cu"),VID=180; /* résumé : 3 min tant que la durée réelle n'est pas connue, pour que le programme ne repose pas sur une vidéo */
-/* minutes promises par format. Immersion s'appelait « 30 » : elle vise 25 minutes, sa clé reste 30 pour ne perdre ni réglage ni programme en cours. */
-const MINUTES={2:2,5:5,15:15,30:25},mnt=k=>MINUTES[k]||+k;
-const MODES={2:["Express","Tout ce qu’il faut savoir, rien d’autre"],5:["L’essentiel","De quoi parler NBA aujourd’hui"],15:["Highlights","Revivre les moments forts et les comprendre"],30:["Immersion","Une émission complète, en profondeur"]};
+/* minutes promises par format. Immersion s'est appelée « 30 » jusqu'au 31 décembre 2026 : réglage et programme en cours sont repris sous 25. */
+const mnt=k=>+k==30?25:+k;
+const MODES={2:["Express","Tout ce qu’il faut savoir, rien d’autre"],5:["L’essentiel","De quoi parler NBA aujourd’hui"],15:["Highlights","Revivre les moments forts et les comprendre"],25:["Immersion","Une émission complète, en profondeur"]};
 let S={min:5,boost:true,used:false,run:null,seen:{},stats:{},last:""};
 Object.assign(S,lsObj(KEY));
-if(!S.seen||typeof S.seen!="object")S.seen={};if(!S.stats||typeof S.stats!="object")S.stats={};if(![2,5,15,30].includes(S.min))S.min=5;
+if(!S.seen||typeof S.seen!="object")S.seen={};if(!S.stats||typeof S.stats!="object")S.stats={};if(S.min==30)S.min=25;if(S.run&&S.run.min==30)S.run.min=25;if(![2,5,15,25].includes(S.min))S.min=5;
 if(S.run&&!(Array.isArray(S.run.ids)&&S.run.done&&typeof S.run.done=="object"))S.run=null;
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 let VDISPO=null; /* des résumés vidéo existent-ils pour cette nuit ? (inconnu tant que le programme n'est pas ouvert) */
@@ -46,7 +46,7 @@ addEventListener("appinstalled",()=>cuPing("pwa-installee"));
 document.addEventListener("click",e=>{if(e.target.closest&&e.target.closest("#nsp,#szPill"))cuPing("safezone-bascule")});
 const sec=t=>Math.max(10,Math.round(String(t||"").split(/\s+/).filter(Boolean).length/200*60));
 /* Durées annoncées : ce que l'écran affiche, à 200 mots par minute. Aucune durée gonflée ni plafonnée. */
-const lectureActu=(o,m)=>{const f=o.fiche||{};return sec([o._t,o._r,m>=5?f.quoi:"",m>=15?f.contexte:"",m>=30?[].concat(f.chiffres||[]).filter(x=>typeof x=="string").slice(0,4).join(" "):"",m>=30?f.analyse:"",m>=30?f.suite:""].join(" "))};
+const lectureActu=(o,m)=>{const f=o.fiche||{};return sec([o._t,o._r,m>=5?f.quoi:"",m>=15?f.contexte:"",m>=25?[].concat(f.chiffres||[]).filter(x=>typeof x=="string").slice(0,4).join(" "):"",m>=25?f.analyse:"",m>=25?f.suite:""].join(" "))};
 const ECRAN={pick:20,match:15,stats:20,perfs:n=>8+5*n,radar:n=>6+5*n,avenir:n=>8+5*n,scout:n=>8+6*n};
 const dur=s=>s<60?s+" s":Math.floor(s/60)+" min"+(s%60?" "+String(s%60).padStart(2,"0"):"");
 const nDays=(a,b)=>Math.round((Date.parse(a)-Date.parse(b))/864e5);
@@ -79,8 +79,9 @@ function doublon(a,b){const x=a.o,y=b.o;if(EV.has(x.id)&&EV.get(x.id)===EV.get(y
 /* ce que la nouvelle apporte et que l'ancienne n'avait pas : annonce officielle, décision ou blessure grave */
 const evolution=(a,b)=>{const deg=o=>[].concat(o.rumeur||[]).map(r=>r.degre);return deg(b).includes("officiel")&&!deg(a).includes("officiel")||RECO.essentiel(b)&&!RECO.essentiel(a)};
 /* « Dernière nuit » : ce qui est daté d'après la nuit (heure de Paris), ou arrivé sur le site depuis la veille à 18 h : la soirée fait partie de la nuit.
+   Un compte rendu de match n'y entre jamais par sa date d'arrivée : il raconte la nuit précédente.
    Rien d'antérieur. Ce qui a déjà été lu est écarté ailleurs (connuCu), ce qui a déjà été proposé passe derrière (RECO). */
-const depuisNuit=(o,d)=>!!d&&(dkey(o.date)>d||String(o.ajouteLe||"")>=d+"T18:00");
+const depuisNuit=(o,d)=>!!d&&(dkey(o.date)>d||String(o.ajouteLe||"")>=d+"T18:00"&&!catsOf(o).includes("matchs"));
 /* un compte rendu qui ne dit rien d'autre que le match fait doublon avec la carte du match ; une blessure ou une annonce qu'il contient, non */
 const pureMatch=o=>catsOf(o).includes("matchs")&&!["blessures","mercato"].some(c=>catsOf(o).includes(c))&&!RECO.essentiel(o);
 /* d'une nuit à l'autre : une histoire déjà suivie n'est pas resservie sous un autre titre, sauf si elle a évolué */
@@ -116,7 +117,7 @@ const articlesDe=i=>i.type=="journal"?i.L:i.o?[i]:[],matchsDe=i=>i.type=="recapm
 const contient=(i,e)=>e.type=="match"?matchsDe(i).includes(e.x.k):articlesDe(i).some(y=>y.id==e.id);
 function connuCu(x,m){if(!x||REVOIR)return false;
   if(x.type=="mod")return!!(S.modVus||{})[x.id];
-  if(x.type=="news")return PG.connuArticle(x.o,m>=30?3:1);
+  if(x.type=="news")return PG.connuArticle(x.o,m>=25?3:1);
   if(x.type=="grand")return PG.connu("a:"+x.o.id,1);
   if(x.type=="match"){const k=x.x.k;return PG.etat("sc:"+k)!="maj"&&(sait("mc:"+k)||sait("sc:"+k)||sait("fm:"+k))}
   if(x.type=="video")return sait("v:"+x.rc.youtubeId)||sait("vm:"+x.x.k);
@@ -143,9 +144,9 @@ if(st=="nv"||st=="mq"&&!["match","journal","recapm"].includes(i.type))return;
   if(i.type=="recapm"){i.M.forEach(y=>{PG.note("mc:"+y.x.k,e,1);if(st!="skip"&&vu(y.x.k))PG.note("sc:"+y.x.k,"f",3)});return}
   if(st=="ok"&&i.prof&&i.x&&vu(i.x.k)&&lienRecit(i,i.x.k))PG.note("a:"+i.recits[i.x.k],"f",2);
   if(enSynthese(i))return; /* la synthèse vue, l'article reste à lire */
-  if(i.o)PG.note("a:"+i.o.id,e,i.type=="grand"||m<15?1:m<30?2:3);
+  if(i.o)PG.note("a:"+i.o.id,e,i.type=="grand"||m<15?1:m<25?2:3);
   else if(i.type=="match"){PG.note("mc:"+i.x.k,e,1);if(st=="ok"&&vu(i.x.k))PG.note("sc:"+i.x.k,"f",3)}
-  else if(i.type=="video"){PG.note("v:"+i.rc.youtubeId,e,3,null);PG.note("vm:"+i.x.k,e,3,null)}
+  else if(i.type=="video"){const lue=vueVideo(i.rc.youtubeId),q=e=="f"&&!lue?"p":e;PG.note("v:"+i.rc.youtubeId,q,1,null);PG.note("vm:"+i.x.k,q,1,null)}
   else if(i.type=="stats"){if(st!="ok"||vu(i.x.k))PG.note("fm:"+i.x.k,e,3)}}
 const SEUIL=RECO.REGLES.seuil,INC=RECO.incontournable;
 const pris=(L,x)=>L.some(y=>y.id==x.id),sansDoublon=(L,x)=>!L.some(y=>y.id==x.id||doublon(y,x));
@@ -174,7 +175,7 @@ function bassin(m,N,tout){
     M.push(Object.assign({},base,{id:"m-"+x.k,type:"match",sec:ECRAN.match}));
     const r=recapOf(d,x,AR);if(r&&r.lecture!==false&&!VBAD[r.youtubeId])V.push(Object.assign({},base,{id:"v-"+x.k,type:"video",rc:r,sec:VDUR[r.youtubeId]||r.duree||VID}))}));
   const P=habits();
-  const A=items.filter(o=>utile(o)&&(tout||!PG.connuArticle(o,m>=30?3:1)&&!redite(o))&&(dans(o,N)||N[N.length-1]==night()&&depuisNuit(o,N[0]))).map(o=>{
+  const A=items.filter(o=>utile(o)&&(tout||!PG.connuArticle(o,m>=25?3:1)&&!redite(o))&&(dans(o,N)||N[N.length-1]==night()&&depuisNuit(o,N[0]))).map(o=>{
     const p=(o.joueurs||[]).find(favP),t=(o.equipes||[]).find(favT),c=catsOf(o),maj=RECO.essentiel(o);
     const why=p?"Ton joueur : "+p:t?"Ton équipe : "+shortT(t):o.rumeur&&o.rumeur.degre=="officiel"?"Annonce officielle":maj?"Fait marquant":c.includes("francais")?"Un Français concerné":o.une?"À la une":"Actu récente";
     return{id:o.id,type:"news",o,fav:!!(p||t),cat:rub(o),why,maj,score:RECO.noterActu(o,{jour:night(),fav:!!(p||t),P,pop:POP,propose:REVOIR?null:S.seen[o.id]}).score+(p?20:0)+Math.max(0,nDays(night(),dkey(o.date)))*9,
@@ -260,10 +261,10 @@ const CH={
   2:[["une","Les faits incontournables",40],["matchs","Les matchs marquants",35],["joueurs","Le joueur ou le chiffre",25],["retenir","La conséquence majeure",20],["suite","Le prochain rendez-vous",0]],
   5:[["une","Le journal NBA",60],["matchs","Les matchs importants",60],["joueurs","La performance à retenir",35],["change","Ce que ça change",45],["mvp","My MVP",60],["suite","À surveiller",40]],
   15:[["une","Le journal NBA",110],["matchs","Les matchs à ne pas manquer",220],["joueurs","Les joueurs marquants",100],["mvp","My MVP",80],["ligue","Comprendre la ligue",120],["debat","NBA Debate",90],["pause","La pause interactive",110],["suite","La prochaine nuit",70]],
-  30:[["une","Le journal NBA",160],["matchs","Le débrief des matchs",260],["joueurs","Les joueurs qui ont marqué la période",140],["mvp","Le débat My MVP",110],["ligue","Les grandes dynamiques",190],["debat","NBA Debate",150],["dossier","Le dossier approfondi",220],["cinq","My Starting Five",150],["culture","Culture NBA et découverte",70],["suite","La suite du programme NBA",50]]};
+  25:[["une","Le journal NBA",160],["matchs","Le débrief des matchs",260],["joueurs","Les joueurs qui ont marqué la période",140],["mvp","Le débat My MVP",110],["ligue","Les grandes dynamiques",190],["debat","NBA Debate",150],["dossier","Le dossier approfondi",220],["cinq","My Starting Five",150],["culture","Culture NBA et découverte",70],["suite","La suite du programme NBA",50]]};
 /* nombre d'écrans visé, puis plafond ; nombre maximal de cartes par chapitre */
-const ECRANS={2:[4,5],5:[6,9],15:[10,16],30:[16,24]},
-  MAXI={2:{une:1,matchs:1,joueurs:1,retenir:1,suite:1},5:{une:1,matchs:1,joueurs:1,change:1,mvp:1,suite:3},15:{une:3,matchs:4,joueurs:4,mvp:1,ligue:4,debat:1,pause:2,suite:3},30:{une:4,matchs:5,joueurs:5,mvp:1,ligue:4,debat:1,dossier:1,cinq:1,culture:4,suite:3}};
+const ECRANS={2:[4,5],5:[6,9],15:[10,16],25:[16,24]},
+  MAXI={2:{une:1,matchs:1,joueurs:1,retenir:1,suite:1},5:{une:1,matchs:1,joueurs:1,change:1,mvp:1,suite:3},15:{une:3,matchs:4,joueurs:4,mvp:1,ligue:4,debat:1,pause:2,suite:3},25:{une:4,matchs:5,joueurs:5,mvp:1,ligue:4,debat:1,dossier:1,cinq:1,culture:4,suite:3}};
 const EXTRA=[["ext","Extension facultative"],["neuf","Nouveautés"],["moi","Mon actualité NBA"]],chapNom=(k,m)=>((CH[m]||[]).concat(EXTRA).find(c=>c[0]==k)||["","Au programme"])[1];
 /* le rôle d'une carte : ce qui part en premier quand le temps manque est à la fin */
 const ROLES={indispensable:"Indispensable",utile:"Complément",approfondi:"Approfondissement",jeu:"Interaction",facultatif:"Facultatif"},RANG_ROLE=Object.keys(ROLES);
@@ -277,10 +278,10 @@ const affiche=(M,fin,autres)=>M.length?{id:"mm-"+fin+"-"+cleListe(M.map(y=>y.x.k
 const nuitK=k=>String(k).split("|")[0];
 function renfort(i,m){if(m<15||!i.x)return{};const d=nuitK(i.x.k),f=FEU[feuilleKey(d,i.x)];
   return{t:window.CUM&&CAL?sur(()=>CUM.bascule(d,i.x))||null:null,f:f&&f.equipes&&f.equipes.length==2?f:null}}
-const secRenfort=(i,m)=>{const r=renfort(i,m);return(r.t?22:0)+(r.f?m>=30?14:11:0)};
+const secRenfort=(i,m)=>{const r=renfort(i,m);return(r.t?22:0)+(r.f?m>=25?14:11:0)};
 const enrichi=(i,m)=>i?Object.assign({},i,{sec:i.sec+secRenfort(i,m)}):i;
 function carteAvenir(m,N){const S0=sur(()=>soiree());if(!S0||!S0.L.length)return null;const favori=x=>[x.ext,x.dom].some(favT),B=sur(()=>bilans())||{},pc=t=>B[t]?B[t].v/(B[t].v+B[t].d):0;
-  const L=S0.L.slice().sort((a,b)=>favori(b)-favori(a)||pc(b.ext)+pc(b.dom)-pc(a.ext)-pc(a.dom)||a.t-b.t).slice(0,{2:1,5:2,15:3,30:4}[m]);
+  const L=S0.L.slice().sort((a,b)=>favori(b)-favori(a)||pc(b.ext)+pc(b.dom)-pc(a.ext)-pc(a.dom)||a.t-b.t).slice(0,{2:1,5:2,15:3,25:4}[m]);
   return{id:"avenir-"+S0.d,type:"avenir",d:S0.d,nuit:N[N.length-1],N,L,riche:m>=15,sec:ECRAN.avenir(L.length)+(m>=15?18:0)}}
 /* le match de NBA Call n'est pas annoncé une seconde fois */
 const sansAppel=(av,ca)=>{const L=av&&ca?av.L.filter(x=>x.ext!=ca.d.x.ext||x.dom!=ca.d.x.dom):av?av.L:[];return L.length?Object.assign({},av,{L,sec:ECRAN.avenir(L.length)}):null};
@@ -293,7 +294,7 @@ function cartePerfs(m,N,C,hors,max){let L=imm()?[]:vedettes(N,max+hors.size).fil
 const mots_=t=>String(t||"").split(/\s+/).filter(Boolean).length/200*60;
 const PARTIES=o=>{const f=o.fiche||{};return[["Ce qui s’est passé",f.quoi],["Le contexte",f.contexte],["Pourquoi c’est important",f.analyse],["Ce qu’il faut surveiller",f.suite]].filter(x=>x[1])};
 /* nombre de parties affichées d'office par une info seule, avant approfondissement */
-const PARTS_BASE={2:0,5:1,15:2,30:4};
+const PARTS_BASE={2:0,5:1,15:2,25:4};
 /* la partie qui éclaire une info du journal : l'analyse, sinon le contexte */
 const eclairage=o=>{const f=o.fiche||{};return f.analyse?["Pourquoi c’est important",f.analyse]:f.contexte?["Le contexte",f.contexte]:null};
 /* le compte rendu d'un match : l'article de cette nuit-là qui cite les deux équipes */
@@ -311,7 +312,7 @@ function secProf(i,m,p){if(!p)return 0;
   return 0}
 /* dans quel ordre on approfondit, format par format : d'abord ce qui informe le plus par seconde */
 const PROFONDEUR={2:["journal1","recapm1","recapm2","journal2"],5:["journal1","recapm1","journal2","news1","recapm2","journal3","news2"],
-  15:["journal1","match1","video1","news1","journal2","recapm1","match2","video2","news2","recapm2","journal3","match3","video3"],30:["journal1","match1","video1","match2","video2","recapm1","journal2","match3","video3","recapm2","journal3","match4","video4"]};
+  15:["journal1","match1","video1","news1","journal2","recapm1","match2","video2","news2","recapm2","journal3","match3","video3"],25:["journal1","match1","video1","match2","video2","recapm1","journal2","match3","video3","recapm2","journal3","match4","video4"]};
 function approfondir(L,m){const lus=new Set(L.flatMap(articlesDe).map(y=>y.id)),total=()=>sum(L);
   /* un compte rendu déjà au journal, ou déjà lu, n'est pas raconté une seconde fois dans la carte du match */
   L.forEach(i=>{if(!["match","video","recapm"].includes(i.type))return;const T={};matchsDe(i).forEach(k=>{const y=i.type=="recapm"?i.M.find(z=>z.x.k==k).x:i.x,o=recitDe(y);if(o&&!lus.has(o.id)&&(REVOIR||!PG.connuArticle(o,2))){T[k]=o.id;lus.add(o.id)}});if(Object.keys(T).length)i.recits=T});
@@ -328,8 +329,11 @@ function vivier(m,N){const fin=N[N.length-1],seul=N.length==1&&fin==night(),C=se
     perfs:hors=>cartePerfs(m,N,C,hors,nbPerfs(m)),scout:seul?C.scout:carteScout(N),avenir:carteAvenir(m,N),E:essentiels(N)}}
 /* les infos du journal : d'abord l'essentiel, puis les plus utiles. Une rubrique ne prend pas toute la place, une rumeur ne passe jamais devant un fait en express. */
 function infos(V,m,max){const out=[],libre=x=>sansDoublon(out,x),legere=x=>{const r=[].concat(x.o.rumeur||[])[0];return r&&!["officiel","attendu"].includes(r.degre)};
-  V.E.filter(e=>e.type=="news").sort((a,b)=>b.p-a.p).forEach(e=>{const x=V.news.find(n=>n.id==e.id);if(x&&out.length<max&&libre(x))out.push(x)});
-  while(out.length<max){let L=V.news.filter(x=>libre(x)&&(INC(x)||x.score>=SEUIL[m]||out.length<(m==2?3:4)&&x.score>=SEUIL[30]&&x.cat!="Actus")&&!(m==2&&legere(x)));
+  /* l'importance d'abord ; à importance proche, une autre rubrique plutôt que trois blessures d'affilée */
+  {const L=V.E.filter(e=>e.type=="news").map(e=>({p:e.p,x:V.news.find(n=>n.id==e.id)})).filter(z=>z.x);
+    while(L.length&&out.length<max){L.sort((a,b)=>note(b)-note(a));const x=L.shift().x;if(libre(x))out.push(x)}
+    function note(z){return z.p-8*out.filter(y=>y.cat==z.x.cat).length}}
+  while(out.length<max){let L=V.news.filter(x=>libre(x)&&(INC(x)||x.score>=SEUIL[m]||out.length<(m==2?3:4)&&x.score>=(m==2?SEUIL.fait:SEUIL[25])&&x.cat!="Actus")&&!(m==2&&legere(x)&&!(x.parts||{})["suite d'un fait majeur"]));
     /* pas de bulle : après deux infos personnalisées pour une générale, la suivante est générale */
     const p=out.filter(perso).length;if(p>=RECO.REGLES.bulle*(out.length-p+1)){const G=L.filter(x=>!perso(x));if(G.length)L=G}
     let best=null,bs=-1e9;for(const x of L){const s=x.score+(INC(x)?60:0)-13*out.filter(y=>y.cat==x.cat).length;if(s>bs){bs=s;best=x}}
@@ -357,7 +361,7 @@ function conducteur(m,N){
     if(!o.fin&&nb(k)&&(sum(out)+it.sec+reserve(k)>budget||!o.force&&sum(out)+it.sec>bornes[k]*1.08||out.length+places(k)>=ECRANS[m][1])){tard.push([k,it,role,just]);return false}
     out.push(Object.assign({},it,{chap:k,role,just,chapN:o.nom||"",grp:o.nom||chapNom(k,m)}));return true};
   /* 1. Le journal */
-  const appel=mod("callr"),I=infos(V,m,{2:3,5:4,15:6,30:8}[m]);
+  const appel=mod("callr"),I=infos(V,m,{2:3,5:4,15:6,25:8}[m]);
   if(m<15){let L=I;const max={2:46,5:80}[m];while(L.length>3&&journal(L,fin,m==2).sec>max)L=L.slice(0,-1);while(L.length>1&&journal(L,fin,m==2).sec>max*1.4)L=L.slice(0,-1);
     poser("une",journal(L,fin,m==2),"indispensable",L.map(pourquoi).join(" ; "),{force:true})}
   else{const nE=V.E.filter(e=>e.type=="news").length,seules=I.slice(0,m==15?Math.min(2,Math.max(1,nE)):Math.min(3,Math.max(2,nE)));
@@ -401,17 +405,17 @@ function conducteur(m,N){
     me=()=>mL.length?Object.assign({},me0,{d:mL,compo:mL.map(e=>e.aid),sec:Math.max(12,6+6*mL.length)}):null;
   const ri=mod("ripple");
   if(m==5)poser("change",ri,"utile","conséquences constatées");
-  if(m==15||m==30){poser("ligue",ri,"utile","conséquences constatées");poser("ligue",mod("pulse"),"utile","forme sur 10 matchs, autres équipes que Ripple");
+  if(m==15||m==25){poser("ligue",ri,"utile","conséquences constatées");poser("ligue",mod("pulse"),"utile","forme sur 10 matchs, autres équipes que Ripple");
     if(m==15){poser("ligue",me(),"utile","dossiers dont l’état a changé");const g=V.grands[0];if(g)poser("ligue",Object.assign({},g,{sec:secSynthese(g.o)}),"approfondi","synthèse du grand format, article complet en option")}
     else{poser("ligue",mod("stock"),"approfondi","5 derniers matchs contre les 10 précédents");poser("ligue",mod("story"),"approfondi","l’histoire d’une équipe qui a évolué")}}
   /* le débat, puis le cinq : une prise de position et une composition, jamais obligatoires */
   if(m>=15)poser("debat",mod("debat"),"jeu","sujet du moment, arguments chiffrés des deux côtés");
-  if(m==30)poser("cinq",mod("cinq"),"jeu","compose ton cinq avant de voir celui de Pick & Scroll");
+  if(m==25)poser("cinq",mod("cinq"),"jeu","compose ton cinq avant de voir celui de Pick & Scroll");
   /* 6. Le dossier, puis les jeux : un autre que la dernière fois */
-  if(m==30){V.grands.some(g=>poser("dossier",g,"approfondi","un seul sujet, lecture complète comptée"));poser("dossier",me(),"utile","dossiers dont l’état a changé")}
-  if(m>=15){const k=m==15?"pause":"culture",jour=sur(()=>scEdition()),pick=jour?{id:"pick-"+jour,type:"pick",jour,mod:"",sec:ECRAN.pick}:null,J_=["mystery","iq"].concat(m==30?["time"]:[],pick?["pick"]:[]);
+  if(m==25){V.grands.some(g=>poser("dossier",g,"approfondi","un seul sujet, lecture complète comptée"));poser("dossier",me(),"utile","dossiers dont l’état a changé")}
+  if(m>=15){const k=m==15?"pause":"culture",jour=sur(()=>scEdition()),pick=jour?{id:"pick-"+jour,type:"pick",jour,mod:"",sec:ECRAN.pick}:null,J_=["mystery","iq"].concat(m==25?["time"]:[],pick?["pick"]:[]);
     const dep=nDays(fin,"2026-01-01")%J_.length,tour=J_.slice(dep).concat(J_.slice(0,dep)).sort((a,b)=>REVOIR?0:(a==S.jeu)-(b==S.jeu));let n=0;
-    for(const j of tour){if(n>=(m==30?3:nb("debat")?1:2))break;if(poser(k,j=="pick"?pick:mod(j),j=="time"?"approfondi":"jeu","un jeu ou une découverte, en alternance"))n++}}
+    for(const j of tour){if(n>=(m==25?3:nb("debat")?1:2))break;if(poser(k,j=="pick"?pick:mod(j),j=="time"?"approfondi":"jeu","un jeu ou une découverte, en alternance"))n++}}
   /* 7. La suite : le résultat d'une prédiction, l'actualité personnelle si elle existe, puis le prochain match */
   const ca=mod("call"),av=V.avenir;
   if(m==2){poser("retenir",ri,"utile","la conséquence la plus forte",{force:true});poser("suite",av,"facultatif","prochain rendez-vous, s’il reste du temps",{fin:true})}
@@ -535,7 +539,7 @@ const EXPLIQUE=[["Adresse aux tirs",(p)=>p("fg","fga"),"%",5],["Adresse à 3 poi
 function blocRenfort(i){const m=R()?R().min:S.min,v=!nsOn()||shown.has(i.x.k);if(!v)return"";const{t,f}=renfort(i,m);let h="";
   if(t)h+=`<p class="cu-k">NBA Turning Point</p>${CUM.dessinBascule(t)}`;
   if(f){const E=f.equipes,best=e=>(e.joueurs||[]).filter(j=>!isNaN(NB(j.pts))).sort((a,b)=>b.pts-a.pts)[0],n=x=>isNaN(NB(x))?"–":x;
-    {const V=EXPLIQUE.map(([n,g,u,min])=>{const val=E.map(e=>{const tot=k=>{const L=(e.joueurs||[]).map(j=>NB(j[k])).filter(x=>!isNaN(x));return L.length?L.reduce((a,b)=>a+b,0):NaN};return g((a,b)=>tot(b)?Math.round(100*tot(a)/tot(b)):NaN,tot)});return{n,u,val,e:Math.abs(val[0]-val[1])/min}}).filter(x=>x.e>=1).sort((a,b)=>b.e-a.e).slice(0,m>=30?3:2);
+    {const V=EXPLIQUE.map(([n,g,u,min])=>{const val=E.map(e=>{const tot=k=>{const L=(e.joueurs||[]).map(j=>NB(j[k])).filter(x=>!isNaN(x));return L.length?L.reduce((a,b)=>a+b,0):NaN};return g((a,b)=>tot(b)?Math.round(100*tot(a)/tot(b)):NaN,tot)});return{n,u,val,e:Math.abs(val[0]-val[1])/min}}).filter(x=>x.e>=1).sort((a,b)=>b.e-a.e).slice(0,m>=25?3:2);
       if(V.length)h+=`<p class="cu-k">Les chiffres qui expliquent</p><div class="cu-card"><div class="cu-st cu-st0"><small>${esc(shortT(E[0].equipe))}</small><span></span><small>${esc(shortT(E[1].equipe))}</small></div>${V.map(x=>`<div class="cu-st"><b>${x.val[0]}${x.u}</b><span>${x.n}</span><b>${x.val[1]}${x.u}</b></div>`).join("")}</div>`}
     const P=E.map(e=>[e,best(e)]).filter(x=>x[1]);if(P.length)h+=`<p class="cu-k">Meilleurs marqueurs</p><ul>${P.map(([e,j])=>`<li><b>${esc(canon(j.joueur))}</b> (${esc(shortT(e.equipe))}) : ${esc(n(j.pts))} pts, ${esc(n(j.trb))} reb, ${esc(n(j.ast))} pd</li>`).join("")}</ul>`}
   return h}
@@ -587,7 +591,7 @@ function body(i){
   const t0=(o.equipes||[])[0];
   return`<div class="cu-news" style="--a:${t0?col(t0)[0]:"#ff5a1f"};--b:${t0?col(t0)[1]:"#3a1608"}" data-ab="${esc(t0?AB[t0]||"":"NBA")}">${ph?`<img class="cu-photo" src="${esc(vign(ph.url,500))}" alt="${esc(pj)}" loading="lazy" onerror="this.remove()">`:""}<span class="cu-k">${esc(rub(o))} · ${esc(quand(dkey(o.date)))}</span>${i.why||i.raison||i.fav?`<span class="cu-why">${esc(i.why||i.raison||"★ Favori")}</span>`:""}<h2>${esc(titre(o))}</h2></div>${ph&&ph.credit?`<p class="cu-cred"><a href="${esc(okUrl(ph.lien))}" target="_blank" rel="noopener">${esc(ph.credit)}</a></p>`:""}<p>${esc(enSynthese(i)&&!masked&&!hide((o.papier||{}).chapo||"")&&(o.papier||{}).chapo||o.resume)}</p>${enSynthese(i)&&!masked&&pointsDe(o).some(x=>!hide(x))?`<p class="cu-k">Dans l’article</p><ul>${pointsDe(o).filter(x=>!hide(x)).map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}${masked?`<button type="button" class="cu-rev" data-cu="reveal" data-v="${esc(o.id)}">Afficher ce texte (peut révéler un résultat)</button>`:""}
   ${i.type=="news"&&(R().min==5||R().min==15)&&!masked?par("Ce qui s’est passé",f.quoi)+(PARTIES(o).slice(1,PARTS_BASE[R().min]+(i.prof||0)).map(x=>par(x[0],x[1])).join("")):""}
-  ${i.type=="news"&&R().min==30&&!masked?par("Ce qui s’est passé",f.quoi)+(ch.length?`<ul>${ch.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:"")+par("Pourquoi c’est important",f.analyse)+etapes(o)+par("Le contexte",f.contexte)+par("Ce qu’il faut surveiller",f.suite):""}
+  ${i.type=="news"&&R().min==25&&!masked?par("Ce qui s’est passé",f.quoi)+(ch.length?`<ul>${ch.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:"")+par("Pourquoi c’est important",f.analyse)+etapes(o)+par("Le contexte",f.contexte)+par("Ce qu’il faut surveiller",f.suite):""}
   <p><button type="button" class="cu-gh" data-cu="read" data-v="${esc(o.id)}">${i.type=="grand"?"Lire le grand format ("+mins(o)+" min)":"Lire la fiche complète"}${nsOn()?" · résultats possibles":""} →</button></p><p class="cu-s">${esc(nbSources(o))}</p>`}
 /* une phrase au début de chaque chapitre, tirée du programme lui-même : ce qu'on quitte, ce qui vient. Aucun résultat, aucun nom sous Safe Zone. Rien en 2 minutes. */
 function liaison(i){const m=R().min,c=i.chap;if(m<5||!c||!enTete(i)||i.grp==DEJA)return"";const N=periodeRun(R()),pl=(n,un,des)=>n+" "+(n>1?des:un),de=k=>prog.filter(x=>x.chap==k),
@@ -824,7 +828,7 @@ const reel=()=>{if(!PRET||!FEUok||!DPD)return"";const L=sur(build)||[],t=sum(L);
 let PRET=false;
 window.catchUpBanner=()=>{suivi();
   const L=((J.scores||{}).matchs)||[],teams=L.slice(0,3).flatMap(m=>[m.ext,m.dom]),n=night();
-  const short={2:"Express",5:"Essentiel",15:PRET?(sur(voirVideos),modeNom(15)):"Highlights",30:"Immersion"};
+  const short={2:"Express",5:"Essentiel",15:PRET?(sur(voirVideos),modeNom(15)):"Highlights",25:"Immersion"};
   const e=matinee(),r=R(),meme=!r||!r.per||r.per==per(),fini=!!(r&&n&&r.night===n&&meme&&r.min==S.min&&r.ids.every(id=>r.done[id])),R2=fini&&!absent()?sur(rattrapable)||[]:[],plus=R2.length,duree=Math.max(1,Math.round(sum(R2)/60));
   const titreE=e&&(e.etat=="sans"?ETATS.sans[1]:e.etat=="retard"?ETATS.retard[1]+" · Dernières données fiables disponibles":ETATS[e.etat][1]+" · "+resultats(e));
   const detail=e&&[n?(e.d&&e.d!=n?nuitCourte(n).replace("Nuit du","Dernière nuit :"):nuitCourte(n)):"",heureMaj(e.maj),e.etat!="retard"&&e.prov?e.prov+" provisoire"+(e.prov>1?"s":""):"",e.etat!="retard"&&e.feuilles>0?e.feuilles+" feuille"+(e.feuilles>1?"s":"")+" à venir":"",e.reportes?e.reportes+" reporté"+(e.reportes>1?"s":""):""].filter(Boolean).join(" · ");
@@ -839,7 +843,7 @@ window.catchUpBanner=()=>{suivi();
   ${absent()?`<span class="mcu-abs"><b>${resumeAbs().txt}</b>${resumeAbs().k?`<small>${resumeAbs().k} info${resumeAbs().k>1?"s":""} sur tes joueurs et équipes</small>`:""}</span>`:""}
   ${n?choixPeriode("mcu-per"):""}
   <span class="q">Tu as combien de temps ?<button type="button" class="mcu-perso" data-cu="open" aria-label="Personnaliser : favoris et spoilers">⚙ Réglages</button></span>
-  <span class="m">${[2,5,15,30].map(k=>`<button type="button" data-cu="pick" data-min="${k}"${S.min==k?' class="on" aria-pressed="true"':' aria-pressed="false"'}><b>${mnt(k)}<u>min</u></b><small>${short[k]}</small></button>`).join("")}</span>`+
+  <span class="m">${[2,5,15,25].map(k=>`<button type="button" data-cu="pick" data-min="${k}"${S.min==k?' class="on" aria-pressed="true"':' aria-pressed="false"'}><b>${mnt(k)}<u>min</u></b><small>${short[k]}</small></button>`).join("")}</span>`+
   (plus?`<span class="mcu-neuf">${plus} nouveauté${plus>1?"s":""} depuis ton dernier passage</span><button type="button" class="mcu-go" data-cu="complement"><i>▶</i>Rattraper les nouveautés · ${duree} min</button>`:ajour?`<span class="mcu-neuf mcu-ok">${sit&&sit.code=="vide"?"✓ Programme terminé · aucun incontournable identifié pour l’instant":sur_?"✓ Tu es à jour":"✓ Programme terminé · la nuit n’est pas encore complète"}</span><button type="button" class="mcu-go" data-cu="revoir"><i>▶</i>${vu?"Revoir ma nuit":"Revoir mon programme"} depuis le début</button><button type="button" class="mcu-sec" data-cu="resume">Voir mon bilan</button>`:fini&&reste?`<span class="mcu-neuf">${sit.code=="protege"?`Programme terminé · ${reste} incontournable${reste>1?"s":""} protégé${reste>1?"s":""} par ta Safe Zone`:`${reste} incontournable${reste>1?"s":""} encore à voir`}</span><button type="button" class="mcu-go" data-cu="resume"><i>▶</i>Voir mon bilan</button>`:unfinished()&&R().min==S.min&&(!R().per||R().per==per())&&(per()!="nuit"||R().night==n)?`<button type="button" class="mcu-go" data-cu="resume"><i>▶</i>Reprendre mon programme${R().night!=n?" du "+esc(quand(R().night)):""}</button>`:reel()+`<button type="button" class="mcu-go" data-cu="quick"><i>▶</i>Lancer mes ${mnt(S.min)} min</button>`)+(!ajour&&r&&r.night===n&&Object.keys(r.done).length?`<button type="button" class="mcu-sec" data-cu="revoir">↺ Tout revoir depuis le début</button>`:"")+`</div>`};
 /* pour js/modules.js : retrouver une carte du programme et redessiner après un vote ou une réponse */
 window.cuCarte=id=>prog.find(x=>x.id==id);window.cuRedessine=()=>{if(!box.hidden)render()};

@@ -21,6 +21,7 @@ import unicodedata
 from collections import Counter
 from zoneinfo import ZoneInfo
 
+import identites
 import matin
 
 PARIS, ET = ZoneInfo("Europe/Paris"), ZoneInfo("America/New_York")
@@ -120,7 +121,7 @@ def leaders(J, equipes, francais, maj):
         lignes = []
         for c in top:
             ligne = {"joueur": c["nom"], "code": c["code"], "equipe": c["equipe"], "val": moyenne(c[k], c["g"])}
-            if c["nom"] in francais:
+            if identites.cle(c["nom"]) in francais:
                 ligne["fr"] = True
             lignes.append(ligne)
         if len(lignes) == 5:
@@ -227,13 +228,7 @@ def main(racine=None):
         matchs = reguliers(feu["matchs"], cal["jours"])
         maj = max(m["date"] for m in feu["matchs"].values())
         J, equipes = cumuls(matchs)
-        anciens = lire(p("stats/leaders.json"), {})
-        francais = {x["joueur"] for c in anciens.get("cats", []) for x in c["top"] if x.get("fr")}
-        try:
-            from saison import FRANCAIS
-            francais |= FRANCAIS
-        except Exception:
-            pass  # sans le lecteur HTML : les drapeaux déjà connus suffisent
+        francais = {identites.cle(n) for n in identites.francais()}  # le seul référentiel : un ancien drapeau n'est jamais repris
         M, L = moyennes(J, maj), leaders(J, equipes, francais, maj)
         source, depuis = feu.get("source") or SOURCE, feu.get("depuis")
         M["source"] = L["source"] = source

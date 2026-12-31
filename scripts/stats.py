@@ -260,9 +260,6 @@ def classement():
 
 
 # ---------- leaders : calculés par scripts/agregats.py à partir des feuilles ----------
-FRANCAIS = {"Victor Wembanyama", "Zaccharie Risacher", "Alexandre Sarr", "Bilal Coulibaly", "Joan Beringer", "Maxime Raynaud",
-            "Noah Penda", "Rudy Gobert", "Nolan Traoré", "Tidjane Salaün", "Guerschon Yabusele", "Moussa Diabaté",
-            "Ousmane Dieng", "Mouhamed Gueye", "Pacôme Dadiet", "Yanic Konan Niederhäuser", "Noa Essengue", "Nicolas Batum"}
 
 
 def main():

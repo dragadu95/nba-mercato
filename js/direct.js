@@ -13,7 +13,7 @@
     const nv=(Array.isArray(d&&d.videos)?d.videos:[]).filter(v=>v&&/^[A-Za-z0-9_-]{11}$/.test(String(v.youtubeId||""))&&Array.isArray(v.equipes));
     const neuf=nv.map(v=>v.youtubeId).join()!=DIRV.map(v=>v.youtubeId).join();DIRV=nv;if(neuf&&view=="videos")vlist();
     if(items.length&&promouvoir()){apply(J,true);return afficher(d)}
-    bloc.hidden=!L.length;bloc.lastChild.textContent=L.some(m=>!m.fini)?(retard?"Scores en retard":"En direct"):"Terminé";
+    bloc.hidden=!L.length;{const v=L.some(m=>!m.fini);if(bloc.classList.contains("vif")!=v){bloc.classList.toggle("vif",v);sur(ordreAccueil)}}bloc.lastChild.textContent=L.some(m=>!m.fini)?(retard?"Scores en retard":"En direct"):"Terminé";
     document.getElementById("dG").innerHTML=L.map(m=>`<article class="game cl${m.fini||retard?"":" live"}" data-k="${esc(m.date+"|"+m.dom)}" data-fm="${esc(m.date+"|"+m.dom)}" role="button" tabindex="0" aria-label="${m.fini?"Feuille":"Direct"} : ${esc(shortT(m.ext))} – ${esc(shortT(m.dom))}"><p class="st"><span>${esc(quart(m))}</span><span>${m.fini?"":retard?"En retard":"● En cours"}</span></p>${trow(m.ext,+m.sExt,m.fini&&+m.sExt>+m.sDom,m.fini)}${trow(m.dom,+m.sDom,m.fini&&+m.sDom>+m.sExt,m.fini)}</article>`).join("");
     document.getElementById("dM").hidden=!L.length;document.getElementById("dM").textContent=L.length?"Scores BALLDONTLIE (non officiels) · "+new Date(d.maj).toLocaleTimeString("fr-FR",{timeZone:"Europe/Paris",hour:"2-digit",minute:"2-digit"})+" Paris":"";
     dedoublonner();document.getElementById("nrow").scrollLeft=0;

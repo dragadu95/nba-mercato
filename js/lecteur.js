@@ -3,12 +3,12 @@
 let openId=null;
 /* fait confirmé ou rumeur : dit en toutes lettres avant la lecture */
 function rdStatut(o){const R=[].concat(o.rumeur||[]).filter(r=>r&&r.type!="sanction");if(!R.length||!catsOf(o).includes("mercato"))return"";const off=R.filter(r=>r.degre=="officiel").length;
-  return`<p class="rdst${off==R.length?" ok":""}">${off==R.length?"<b>Officiel</b> : le mouvement est annoncé.":off?"<b>Officiel et rumeurs</b> : seule une partie de cet article est confirmée.":catsOf(o).some(c=>c=="matchs"||c=="blessures")?"<b>Contient une rumeur</b> : la partie mercato est rapportée par la source, pas confirmée par une équipe.":"<b>Rumeur</b> : rapportée par la source, pas confirmée par une équipe."}</p>`}
+  return`<p class="rdst${off==R.length?" ok":""}">${off==R.length?"<b>Officiel</b> : le mouvement est annoncé.":off?"<b>Officiel et rumeurs</b> : seule une partie de cet article est confirmée.":catsOf(o).some(c=>c=="matchs"||c=="blessures")?"<b>Contient une rumeur</b> : la partie mercato est rapportée par la source, pas confirmée par une équipe.":window.radarAccord&&radarAccord(o)?"<b>Accord rapporté</b> : la presse l'annonce, les équipes ne l'ont pas encore confirmé.":"<b>Rumeur</b> : rapportée par la source, pas confirmée par une équipe."}</p>`}
 /* rebonds utiles : le match, le dossier du Radar, puis deux articles sur le même sujet. Rien si rien n'existe. */
 function rdPlus(o){const L=[],lg=(attr,t,s)=>`<button type="button" class="dp-ligne" ${attr}><span><b>${esc(t)}</b><small>${esc(s)}</small></span><span aria-hidden="true">›</span></button>`;
   const g=CAL&&matchDe(o,calIdx()),fk=g&&feuilleKey(g.d,g.x);if(fk)L.push(lg(`data-fm="${esc(fk)}"`,shortT(g.x.ext)+" – "+shortT(g.x.dom),"Feuille du match"));
-  const j=[].concat(o.rumeur||[]).filter(r=>r&&r.type!="sanction").flatMap(r=>r.joueurs||[])[0];if(j&&catsOf(o).includes("mercato"))L.push(lg(`data-dossier="${esc(slugD(j))}"`,j,"Son dossier au Radar des rumeurs"));
-  const s0=stNommes(o)[0]||(o.joueurs||[])[0],ev=EV.get(o.id)||[];
+  const j=[].concat(o.rumeur||[]).filter(r=>r&&r.type!="sanction").flatMap(r=>r.joueurs||[])[0];if(j&&catsOf(o).includes("mercato")&&!evenementDe(o))L.push(lg(`data-dossier="${esc(slugD(j))}"`,j,"Son dossier au Radar des rumeurs"));
+  const s0=stNommes(o)[0]||(o.joueurs||[])[0],ev=(EV.get(o.id)||[]).concat((evenementDe(o)||{L:[]}).L);
   if(s0)seuls(items.filter(x=>x.id!=o.id&&!ev.includes(x)&&stNommes(x).includes(s0)).sort(byDate)).slice(0,2).forEach(x=>L.push(lg(`data-o="${esc(x.id)}"`,x.titre,(isGrand(x)?"Grand format":x.source||"")+" · "+dayLabel(dkey(x.date)))));
   return L.length?`<section class="rdplus"><h3>Pour aller plus loin</h3>${L.join("")}</section>`:""}
 function openRd(id){const o=article(id);if(!o)return;openId=id;
@@ -27,7 +27,8 @@ function openRd(id){const o=article(id);if(!o)return;openId=id;
     srcs=(p.sources||[]).filter(x=>x&&okUrl(x.url));
   }else{const f=o.fiche&&typeof o.fiche=="object"?o.fiche:null;
     $("rdK").textContent=catsOf(o).map(c=>CL[c]).filter(Boolean).join(" · ")+(eq?" · "+eq:"");
-    h=rdStatut(o)+`<p class="rdlead">${esc(o.resume)}</p>`+fig;
+    {const n=remplaceePar(o);if(n)h+=`<button type="button" class="rdst rdnew" data-o="${esc(n.id)}"><b>Info dépassée</b> par une plus récente, du ${esc(jourC(n))} : ${esc(n.titre)} ›</button>`}
+    h+=rdStatut(o)+`<p class="rdlead">${esc(o.resume)}</p>`+fig;
     if(f){const ch=(f.chiffres||[]).filter(x=>typeof x=="string"&&x).slice(0,6);
       if(f.quoi)h+=`<h3>Ce qui s'est passé</h3>${par(f.quoi)}`;
       if(ch.length)h+=`<div class="kpi"><p class="rdmeta">Les chiffres clés</p><ul>${ch.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`;
@@ -35,7 +36,7 @@ function openRd(id){const o=article(id);if(!o)return;openId=id;
     else h+=`<p class="rdmeta" style="background:var(--card2);padding:12px;border-radius:12px">La fiche complète de cette info est en préparation : l'agent la rédige à son prochain passage.</p>`;
     srcs=(f&&Array.isArray(f.sources)?f.sources:[]).filter(x=>x&&okUrl(x.url));if(!srcs.find(x=>x.url==o.url)&&okUrl(o.url))srcs.unshift({nom:o.source,url:o.url});
     for(const x of EV.get(o.id)||[])if(okUrl(x.url)&&!srcs.find(y=>y.url==x.url))srcs.push({nom:x.source,url:x.url});
-    h+=evBloc(o)}
+    h+=evenementDe(o)?evMajeur(o):evBloc(o)}
   const ns=srcs.length;
   $("rdM").textContent=dayLabel(dkey(o.date))+" · rédigé par Claude à partir de "+(ns>1?ns+" sources":"la source citée")+(isGrand(o)?" · "+mins(o)+" min de lecture":"");
   {const J1=(o.joueurs||[]).filter(hasPlayer);if(J1.length)h+=`<p class="rdmeta">Les joueurs : photos et infos</p>${jChips(J1)}`;h+=eqChips(o.equipes)}

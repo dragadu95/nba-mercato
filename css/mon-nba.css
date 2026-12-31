@@ -109,3 +109,6 @@ button.plien{border:0;background:none;padding:0;margin:0;color:inherit;font:inhe
 .mon .mst .in{padding:0}
 .mntabs button[aria-selected=false]+button[aria-selected=false]{box-shadow:none;position:relative}
 .mntabs button[aria-selected=false]+button[aria-selected=false]::before{content:"";position:absolute;left:0;top:25%;height:50%;width:1px;background:var(--line)}
+
+.med-s{border-top:1px solid var(--line)}.med .med-s>summary{min-height:48px;display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer;font:700 15px/1.2 "Manrope",sans-serif;text-transform:none}.med-s>summary small{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--mut);font:500 13px/1.3 "Manrope",sans-serif}.med-s[open]{padding-bottom:14px}
+.mon-in .mchip{margin-top:10px}

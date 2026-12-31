@@ -113,6 +113,13 @@ try:
         if n["statut"]!="confirmee":W.append(f"soirée {n['statut']} : {d} ({', '.join(n['manque'])})")
 except Exception as e:E.append(f"contrôle des moyennes impossible : {e}")
 print("chiffres contrôlés :",nverif)
+# un accord rapporté doit finir officiel, ou être corrigé : rappel dès le lendemain tant que rien ne l'a confirmé
+_officiels={j for a in d["articles"] for r in ([a.get("rumeur")] if isinstance(a.get("rumeur"),dict) else a.get("rumeur") or []) if r.get("degre")=="officiel" for j in r.get("joueurs") or []}
+for a in d["articles"]:
+    for r in ([a.get("rumeur")] if isinstance(a.get("rumeur"),dict) else a.get("rumeur") or []):
+        if r.get("degre")=="attendu" and re.search(r"\baccord\b|entendu",str(r.get("resume") or "")+" "+a["titre"],re.I) and str(a["date"])[:10]<dt.date.today().isoformat():
+            for j in r.get("joueurs") or []:
+                if j not in _officiels:W.append(f"accord en attente d'officialisation, à vérifier sur le site de l'équipe ou de la ligue : {j} ({r.get('dossier')}, {a['date'][:10]})")
 for w in W:print("AVERTISSEMENT",w)
 for e in E:print("ERREUR",e)
 print(f"{len(E)} erreur(s), {len(W)} avertissement(s)");sys.exit(1 if E else 0)

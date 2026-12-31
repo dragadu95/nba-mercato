@@ -256,7 +256,7 @@ const calcul=()=>`<details class="cum-calc"><summary>Comment ce score est calcul
 
 /* ---- les cartes du programme ---- */
 /* tous les modules possibles sont calculés ; c'est le conducteur (js/catch-up.js) qui choisit, chapitre par chapitre */
-const FAITS={2:1,5:2,15:3,30:4};
+const FAITS={2:1,5:2,15:3,25:4};
 /* durée d'une carte : le texte réellement affiché à 200 mots par minute, plus le temps de regarder un graphique ou de répondre */
 const GESTE={mvp:20,mystery:20,iq:8,call:10,callr:2,turning:10,spotlight:14,cinq:0,time:8,pulse:4,stock:4,story:4,ripple:5,anomaly:6,chiffre:5,mercato:2};
 const mesure=i=>{if(i.mod=="debat")return DEBAT.duree(i.d);if(i.mod=="cinq")return 45+7*new Set(Object.values(i.d.G).flat().map(p=>p.n)).size; /* lire les candidats, composer, comparer */
@@ -271,13 +271,13 @@ function candidats(m,N,favT){if(!N.length||!CAL)return[];const fin=N[N.length-1]
   const mv=sur(()=>candidatsMVP(N)),hors=new Set(m<5?[]:(mv||[]).map(p=>p.n)),sp=sur(()=>spotlight(N,hors));if(sp){carte("spotlight",sp,sp.gain);hors.add(sp.n)}
   if(mv)carte("mvp",mv,90);
   const an=sur(()=>anomalie(N,hors));if(an){carte("anomaly",an,an.z);hors.add(an.n)}
-  if(m>=30){const c5=sur(()=>cinq(N));if(c5)sur(()=>carte("cinq",c5,60))}
+  if(m>=25){const c5=sur(()=>cinq(N));if(c5)sur(()=>carte("cinq",c5,60))}
   if(m>=15&&window.DEBAT){const de=sur(()=>DEBAT.choisir(OUTILS,N,m,favT));if(de)sur(()=>carte("debat",de,de.p))}
   const cl=sur(()=>appel(N,favT));if(cl)carte("call",cl,80);
   const tp=sur(()=>tournant(N));if(tp)carte("turning",tp,tp.p);
   const me=sur(()=>window.radarEvolution?radarEvolution(N[0]):[])||[];if(me.length){const L=me.slice(0,m<15?2:m==15?3:5);carte("mercato",L,L[0].p)}
   /* une équipe déjà racontée par Ripple n'est pas reprise par Pulse ni par Storyline */
-  const P=sur(()=>pulse(N,deja))||[];if(P.length>=2)carte("pulse",P.slice(0,m<30?3:5),50);
+  const P=sur(()=>pulse(N,deja))||[];if(P.length>=2)carte("pulse",P.slice(0,m<25?3:5),50);
   const y=sur(()=>mystere(fin));if(y)carte("mystery",y,50);
   const iq=sur(()=>capsule(N));if(iq)carte("iq",iq,iq.o?62:50);
   if(m>=15){const b=sur(()=>bourse(N,hors));if(b)carte("stock",b,40);const h=sur(()=>recit(N,favT,deja));if(h)carte("story",h,45);const t=sur(()=>machine(N));if(t)carte("time",t,42)}

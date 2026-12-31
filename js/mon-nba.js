@@ -24,8 +24,8 @@ const ligne=(k,o)=>`<button type="button" class="mdv-l" data-o="${esc(o.id)}"><b
 /* résumés des équipes suivies arrivés depuis le dernier passage et pas encore vus */
 function monVideosNeuves(){const r=PG.ref();return r?vids.map((v,i)=>[v,i]).filter(([v])=>MON.teams.some(t=>String(v.match||"").includes(t))&&Date.parse(v.publie||v.date)>r&&!vueVideo(v.youtubeId)):[]}
 const compte=(n,mot)=>n?n+" "+mot+(n>1?"s":""):"";
-/* l'important d'abord : blessures, annonces officielles, puis le reste dans l'ordre reçu */
-const monRang=o=>{const t=typeNouv(o);return t=="Blessure"?0:t=="Officiel"?1:t=="Rumeur"?2:3};
+/* l'important d'abord : ce que le site juge majeur, puis blessures, annonces officielles, rumeurs, et le reste dans l'ordre reçu */
+const monRang=o=>{const t=typeNouv(o);if(RECO.essentiel(o))return-1;return t=="Blessure"?0:t=="Officiel"?1:t=="Rumeur"?2:3};
 /* ---- interface en quatre onglets : Résumé, Joueurs, Équipes, Actus. Un seul onglet est dessiné à la fois. ---- */
 let monTab="resume",monQui="tout",monCat="",monQ="",monPlus=0;
 const ICO={cadenas:'<svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path d="M6 11V8a6 6 0 0 1 12 0v3h1v10H5V11Zm2 0h8V8a4 4 0 0 0-8 0Z" fill="currentColor"/></svg>',
@@ -86,12 +86,20 @@ const monNom=s=>s.id.startsWith("p:")?SURNOM[s.id.slice(2)]||s.t:s.t;
 /* portrait en hauteur : le recadrage prévu pour les ronds coupe le front ; ici on agrandit autour du visage, sans jamais rogner le haut */
 function monPortrait(n,t,p){const h=avatar(n,t,110),c=p&&p.cadre;return c?h.replace(/style="transform:[^"]*"/,`style="object-position:${+c.x}% 0;transform-origin:${+c.x}% ${+c.y}%;transform:scale(${Math.min(+c.zoom,1.5)})"`):h}
 function monProchain(t){if(!CAL||!t)return"<span></span>";for(const d of Object.keys(CAL.jours).sort())for(const x of CAL.jours[d])if((x.ext==t||x.dom==t)&&aSuivre(x))return`<span>${etatMatch(x)=="encours"?"Match en cours":"Prochain match"} · <b>${esc(heureC(x))}</b> · vs ${esc(shortT(x.ext==t?x.dom:x.ext))}</span>`;return"<span></span>"}
-function monResume(G,N){let h="";if(PG.ref())h+=monDepuis(G,N);else monVus=new Set();
-  const L=seuls(items.filter(o=>!isGrand(o)&&!monVus.has(o.id)&&monAutour(o)).sort(byDate)).sort((a,b)=>monSujet(b)-monSujet(a)).slice(0,3);
-  h+=monBloc("Mes actualités",L,"Rien de neuf autour de tes favoris.",tout("actus"));
+/* aujourd'hui : les matchs de mes équipes et de mes joueurs jusqu'à demain midi, avant tout le reste */
+const monMatch=({x,d})=>`<button type="button" class="mnm" data-fm="${esc(d+"|"+x.dom)}" aria-label="Avant-match : ${esc(shortT(x.ext))} – ${esc(shortT(x.dom))}">${ecu(x.ext,52)}<span><b>${etatMatch(x)=="encours"?"En cours":esc(heureC(x))}</b><small>${esc(fdate(x).split(" · ")[0])} · ${esc(shortT(x.ext))} – ${esc(shortT(x.dom))}</small></span>${ecu(x.dom,52)}</button>`;
+function monResume(G,N){let h="";
   const vus=new Set(),P=[];for(const t of monEquipes())for(const d of Object.keys((CAL||{}).jours||{}).sort()){const x=CAL.jours[d].find(x=>(x.ext==t||x.dom==t)&&aSuivre(x));if(x){const k=d+x.dom;if(!vus.has(k)){vus.add(k);P.push({t,x,d})}break}}
   P.sort((a,b)=>MON.teams.includes(b.t)-MON.teams.includes(a.t)||String(a.x.dateParis+a.x.heure).localeCompare(String(b.x.dateParis+b.x.heure)));
-  if(P.length)h+=`<h3 class="msec">Prochains matchs</h3>${P.slice(0,3).map(({t,x,d})=>`<button type="button" class="mnm" data-fm="${esc(d+"|"+x.dom)}" aria-label="Avant-match : ${esc(shortT(x.ext))} – ${esc(shortT(x.dom))}">${ecu(x.ext,52)}<span><b>${etatMatch(x)=="encours"?"En cours":esc(heureC(x))}</b><small>${esc(fdate(x).split(" · ")[0])} · ${esc(shortT(x.ext))} – ${esc(shortT(x.dom))}</small></span>${ecu(x.dom,52)}</button>`).join("")}`;
+  const auj=ilya(0),dem=ilya(-1),ici=P.filter(p=>p.x.dateParis<=auj||p.x.dateParis==dem&&String(p.x.heure||"")<"12").slice(0,3);
+  if(ici.length)h+=`<h3 class="msec">Aujourd'hui pour toi</h3>${ici.map(monMatch).join("")}`;
+  if(PG.ref())h+=monDepuis(G,N);else monVus=new Set();
+  /* un fait majeur de ces trois jours passe devant un article plus récent mais secondaire */
+  const gros=o=>dkey(o.date)>=ilya(3)&&RECO.essentiel(o);
+  const L=seuls(items.filter(o=>!isGrand(o)&&!monVus.has(o.id)&&monAutour(o)).sort(byDate)).sort((a,b)=>gros(b)-gros(a)||monSujet(b)-monSujet(a)).slice(0,3);
+  h+=monBloc("Mes actualités",L,"Rien de neuf autour de tes favoris.",tout("actus"));
+  const S=P.filter(p=>!ici.includes(p));
+  if(S.length)h+=`<h3 class="msec">Prochains matchs</h3>${S.slice(0,3).map(monMatch).join("")}`;
   h+=radarLignes(MON.players,MON.teams,"Mes dossiers Radar",tout0);
   return h}
 /* dossiers du Radar liés à des joueurs ou équipes : même présentation dans Mon NBA et les pages équipe */
@@ -132,27 +140,32 @@ function monActus(){const qui=[["tout","Tout"],["joueurs","Joueurs"],["equipes",
   if(!monCat||monCat=="matchs"){const V=vids.map((v,i)=>[v,i]).filter(([v])=>MON.teams.some(t=>String(v.match||"").includes(t))).slice(0,2);
     if(V.length&&monQui!="joueurs")h+=`<h3 class="msec">Vidéos de mes équipes</h3><div class="mnvids">${V.map(([v,i])=>`<div class="vc"><button class="vplay" type="button" data-vp="${i}" aria-label="Lire la vidéo : ${vt(v)}" ${vth(v)}></button><p>${vt(v)}</p><small>${vm(v)}</small></div>`).join("")}</div>`}
   return h}
+const monSec={j:true,e:false,s:false};
+document.addEventListener("toggle",e=>{const k=e.target&&e.target.dataset&&e.target.dataset.meds;if(k)monSec[k]=e.target.open},true);
 function monPage(){const el=$("vMon");if(!el)return;monVus=new Set();const G=monGames(),N=monNew(),MS=monStories(),on=monOn(),
     cats=[["mercato","Mercato"],["blessures","Blessures"],["francais","Français"],["draft","Rookies"]],teams=Object.keys(COL).sort((a,b)=>shortT(a).localeCompare(shortT(b),"fr"));
   const suivis=[compte(MON.teams.length,"équipe"),compte(MON.players.length,"joueur")].filter(Boolean).join(" · ");
   let h=`<div class="wrap mon"><div class="monh"><div><h2>Mon <span>NBA</span></h2><p>${suivis?suivis+" suivi"+(MON.players.length?"":"e")+(MON.teams.length+MON.players.length>1?"s":""):"Ton NBA, à ta façon."}</p></div>${on?`<button type="button" class="mnico" data-medit aria-label="Modifier mes favoris">${ICO.roue}</button>`:""}<button type="button" class="mnadd" data-madd>+ Suivre</button></div>`;
-  if(!on)h+=`<div class="mon-in"><b>Choisis tes équipes et tes joueurs</b><p>Tu retrouves ici leurs stories, leurs prochains matchs, leurs infos et ce qui s'est passé pendant ton absence. Rien n'est envoyé : tout reste sur ton appareil.</p></div>`+monDepart();
+  if(!on)h+=`<div class="mon-in"><b>Choisis tes équipes et tes joueurs</b><p>Tu retrouves ici leurs stories, leurs prochains matchs, leurs infos et ce qui s'est passé pendant ton absence. Rien n'est envoyé : tout reste sur ton appareil.</p><button type="button" class="mchip on" data-madd>Choisir mes favoris</button></div>`+monDepart();
   if(MS.length)h+=`<div class="strail mst" role="list" aria-label="Stories de mes favoris">${MS.map((s,i)=>{const t=s.id.startsWith("t:")?s.id.slice(2):"";return`<div role="listitem"><button type="button" class="sb${monStVu.has(s.id)?" seen":""}" data-mst="${i}" aria-label="Story ${esc(s.t)}, ${s.sl.length} écran${s.sl.length>1?"s":""}"><span class="ring"><span class="in${t?" eqp":""}" style="${t?"":s.ic.s}">${t?ecu(t,40):`${esc(s.ic.ab||"")}${s.ic.img?`<img src="${esc(vign(s.ic.img.url,250))}" loading="lazy" alt="" onerror="this.remove()">`:""}`}</span></span>${esc(monNom(s))}</button></div>`}).join("")}</div>`;
   if(on){h+=`<div class="mntabs" role="tablist" aria-label="Mon NBA">${[["resume","Résumé"],["joueurs","Joueurs"],["equipes","Équipes"],["actus","Actus"]].map(([k,l])=>`<button type="button" role="tab" data-mtab="${k}" aria-selected="${monTab==k}">${l}</button>`).join("")}</div>`;
     const d=CAL&&Object.keys(CAL.jours).sort().find(d=>CAL.jours[d].some(x=>x.sExt!=null)&&enCoulisses(d));
     if(d)h+=`<p class="fpn" role="status">${esc(nightLabel(d))} en cours : ses résultats s'afficheront quand tous les matchs seront complets.</p>`;
     h+=`<div class="mnpan" role="tabpanel" data-t="${monTab}">${monTab=="joueurs"?monJoueurs():monTab=="equipes"?monTeams(G):monTab=="actus"?monActus():monResume(G,N)}${monTab=="resume"?stZone("liste",{n:MON.players,e:MON.teams,max:3,neuf:1}):""}</div>`}
-  h+=`<details class="med" id="monEd"${on?"":" open"}><summary>Modifier mes favoris</summary><h3 class="msec">Mes équipes</h3><p class="mon-s">Coche les équipes que tu veux suivre.</p><div class="eqg" role="group" aria-label="Mes équipes">${teams.map(t=>`<label class="eqc"><input type="checkbox" data-mtc="${esc(t)}"${MON.teams.includes(t)?" checked":""} aria-label="${esc(t)}">${ecu(t,34)}<span>${esc(shortT(t))}</span></label>`).join("")}</div>
-  <h3 class="msec">Mes joueurs</h3><div class="mpl"><input class="in" id="monIn" type="search" autocomplete="off" placeholder="Joueur : steph, wemby…" aria-label="Ajouter un joueur"><button type="button" class="mchip" data-mpa>Ajouter</button></div><p class="merr" id="monErr" hidden></p><div id="monSug"></div>
-  <div class="mchips">${MON.players.map(n=>`<button type="button" class="mchip on" data-mpr="${esc(n)}" aria-label="Retirer ${esc(n)}">${esc(n)} ✕</button>`).join("")}</div>
-  <h3 class="msec">Ce qui m'intéresse</h3><div class="mchips">${cats.map(([c,t])=>`<button type="button" class="mchip${MON.cats.includes(c)?" on":""}" data-mc="${c}" aria-pressed="${MON.cats.includes(c)}">${t}</button>`).join("")}</div>
+  /* favoris : fermés par défaut, chaque partie se déplie à part ; le résumé dit déjà ce qui est suivi */
+  const sect=(k,t,n,c)=>`<details class="med-s" data-meds="${k}"${monSec[k]?" open":""}><summary><span>${t}</span><small>${esc(n)}</small></summary>${c}</details>`,liste=(L,f)=>L.length>3?L.slice(0,3).map(f).join(", ")+" +"+(L.length-3):L.map(f).join(", ")||"aucun";
+  h+=`<details class="med" id="monEd"><summary>${on?"Modifier mes favoris":"Choisir mes favoris"}</summary>
+  ${sect("j","Mes joueurs",liste(MON.players,n=>n),`<div class="mpl"><input class="in" id="monIn" type="search" autocomplete="off" placeholder="Joueur : steph, wemby…" aria-label="Ajouter un joueur"><button type="button" class="mchip" data-mpa>Ajouter</button></div><p class="merr" id="monErr" hidden></p><div id="monSug"></div>
+  <div class="mchips">${MON.players.map(n=>`<button type="button" class="mchip on" data-mpr="${esc(n)}" aria-label="Retirer ${esc(n)}">${esc(n)} ✕</button>`).join("")}</div>`)}
+  ${sect("e","Mes équipes",liste(MON.teams,shortT).replace("aucun","aucune"),`<div class="eqg" role="group" aria-label="Mes équipes">${teams.map(t=>`<label class="eqc"><input type="checkbox" data-mtc="${esc(t)}"${MON.teams.includes(t)?" checked":""} aria-label="${esc(t)}">${ecu(t,34)}<span>${esc(shortT(t))}</span></label>`).join("")}</div>`)}
+  ${sect("s","Mes sujets",liste(cats.filter(([c])=>MON.cats.includes(c)),x=>x[1]),`<div class="mchips">${cats.map(([c,t])=>`<button type="button" class="mchip${MON.cats.includes(c)?" on":""}" data-mc="${c}" aria-pressed="${MON.cats.includes(c)}">${t}</button>`).join("")}</div>`)}
   ${on?'<button type="button" class="mrst" data-mreset>Tout effacer</button>':""}</details>`;
   h+='<div class="pg-raz"><p>Le site se souvient, sur cet appareil seulement, de ce que tu as consulté.</p><button type="button" class="mrst" data-pgraz>Effacer mon historique de consultation</button></div></div>';
   el.innerHTML=h;monFiltre();if(window.CUM)el.insertAdjacentHTML("beforeend",CUM.historique());
   {const n=Object.keys(scEtat().obs).length;if(n){if(FEUok)scSuivre();const ev=scVoile()?[]:scEvolutions().slice(0,3);(on&&monTab=="resume"&&el.querySelector(".mnpan")||el).insertAdjacentHTML("beforeend",`<div class="${on&&monTab=="resume"?"":"wrap "}sc"><button type="button" class="dp-ligne" data-scvue="coll" data-sconglet="observes"><span><b>NBA Scout</b><small>${n} joueur${n>1?"s":""} sous observation</small></span><span aria-hidden="true">›</span></button>${ev.length?scListeEv(ev):""}</div>`)}}}
 function monFiltre(){const q=nrm(monQ||"");document.querySelectorAll("#vMon [data-mnom]").forEach(e=>e.hidden=!!q&&!e.dataset.mnom.includes(q))}
 function monOnglet(t){monTab=t;monPlus=0;monKeep();const b=document.querySelector("#vMon .mntabs");if(b){const p=document.querySelector("#vMon .mnpan"),haut=b.offsetHeight+($("vMon").ownerDocument.querySelector(".mast")||{}).offsetHeight;if(p&&p.getBoundingClientRect().top<haut-4)scrollBy(0,p.getBoundingClientRect().top-haut)}}
-function monEditer(focus){const d=$("monEd");if(!d)return;d.open=focus||!monOn()?true:!d.open;if(d.open){d.scrollIntoView({behavior:"smooth",block:"start"});if(focus)$("monIn").focus({preventScroll:true})}}
+function monEditer(focus){const d=$("monEd");if(!d)return;d.open=focus||!d.open;if(d.open){if(focus)d.querySelector('[data-meds="j"]').open=true;d.scrollIntoView({behavior:"smooth",block:"start"});if(focus)$("monIn").focus({preventScroll:true})}}
 function monToggle(k,v){const a=MON[k],i=a.indexOf(v);i<0?a.push(v):a.splice(i,1);monSave();monKeep();monCard()}
 function monKeep(){const y=scrollY,o=$("monEd")&&$("monEd").open;monPage();if(o&&$("monEd"))$("monEd").open=true;scrollTo(0,y)}
 document.addEventListener("click",e=>{const g=t=>e.target.closest(t);let b;

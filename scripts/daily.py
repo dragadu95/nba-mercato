@@ -180,12 +180,12 @@ def effectif():
 
 def details(ids):
     v = "VALUES ?p { %s }" % " ".join("wd:" + i for i in ids)
-    base = sparql("""SELECT ?p ?paysLabel ?taille ?poids ?posteLabel WHERE { %s
+    base = sparql("""SELECT ?p ?paysLabel ?spLabel ?natLabel ?taille ?poids ?posteLabel WHERE { %s
       OPTIONAL { ?p wdt:P1532 ?sp } OPTIONAL { ?p wdt:P27 ?nat } BIND(COALESCE(?sp, ?nat) AS ?pays)
       OPTIONAL { ?p p:P2048/psn:P2048/wikibase:quantityAmount ?taille }
       OPTIONAL { ?p p:P2067/psn:P2067/wikibase:quantityAmount ?poids }
       OPTIONAL { ?p wdt:P413 ?poste . ?poste rdfs:label ?posteLabel FILTER(LANG(?posteLabel)="en") }
-      SERVICE wikibase:label { bd:serviceParam wikibase:language "fr,en". ?pays rdfs:label ?paysLabel. } }""" % v)
+      SERVICE wikibase:label { bd:serviceParam wikibase:language "fr,en". ?pays rdfs:label ?paysLabel. ?sp rdfs:label ?spLabel. ?nat rdfs:label ?natLabel. } }""" % v)
     clubs = sparql("""SELECT ?p ?clubLabel ?de ?a WHERE { %s ?p p:P54 ?s . ?s ps:P54 ?club .
       OPTIONAL { ?s pq:P580 ?de } OPTIONAL { ?s pq:P582 ?a } %s }""" % (v, LAB % "en"))
     prix = sparql("""SELECT ?p ?prixLabel ?q WHERE { %s ?p p:P166 ?s . ?s ps:P166 ?prix .
@@ -208,6 +208,9 @@ def assemble(lignes, base, clubs, prix, draft, selection, aujourdhui):
             continue
         if x.get("paysLabel") and not re.fullmatch(r"Q\d+", x["paysLabel"]):
             f.setdefault("pays", x["paysLabel"])
+        for cle, dst in (("spLabel", "sport"), ("natLabel", "nationalites")):  # toutes les nationalités, pas seulement la première
+            if x.get(cle) and not re.fullmatch(r"Q\d+", x[cle]) and x[cle] not in f.setdefault(dst, []):
+                f[dst].append(x[cle])
         for cle, dst, bas, haut, mul in (("taille", "taille_cm", 160, 240, 100), ("poids", "poids_kg", 60, 180, 1)):
             try:
                 v = round(float(x[cle]) * mul)
@@ -276,6 +279,19 @@ def assemble(lignes, base, clubs, prix, draft, selection, aujourdhui):
     return out, absents
 
 
+def est_francais(f):
+    """Français = nationalité sportive française ; à défaut de nationalité sportive connue, citoyenneté française.
+    Un binational qui représente un autre pays (Joel Embiid, États-Unis) n'est donc pas compté."""
+    sport, nats = f.get("sport") or [], f.get("nationalites") or [f.get("pays")]
+    return "France" in (sport or nats)
+
+
+def francais(joueurs, jour):
+    noms = sorted(f["nom"] for f in joueurs if est_francais(f))
+    doubles = {f["nom"]: f["nationalites"] for f in joueurs if len(f.get("nationalites") or []) > 1 and "France" in f["nationalites"]}
+    return {"maj": jour, "source": "Wikidata (CC0)", "regle": "nationalité sportive, sinon citoyenneté", "joueurs": noms, "binationaux": doubles}
+
+
 def main():
     selection = json.loads(SEL.read_text(encoding="utf-8"))
     lignes = effectif()
@@ -305,6 +321,9 @@ def main():
     tmp.write_text(json.dumps({"maj": aujourdhui.isoformat(), "source": "Wikipedia (CC BY-SA 4.0) et Wikidata (CC0)", "joueurs": joueurs},
                               ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     tmp.replace(OUT)
+    fr = francais(joueurs, aujourdhui.isoformat())
+    if len(fr["joueurs"]) >= 8:  # une réponse incomplète de Wikidata ne vide pas la liste
+        (OUT.parent / "francais.json").write_text(json.dumps(fr, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
 
 if __name__ == "__main__":

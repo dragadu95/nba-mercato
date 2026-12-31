@@ -16,18 +16,24 @@ function matchHead(g){const x=g.x,fk=feuilleKey(g.d,x),masque=nsOn(),sc=!masque&
 /* un match : l'article principal en entier, les autres en lignes compactes ; au-delà de trois, le reste se déplie */
 function groupeMatch(A){const cp=(o,i)=>mini(o,true).replace('class="mini ','class="mini cp ').replace("<h3>Résumé du match (masqué)</h3>","<h3>Autre récit du match (masqué)</h3>");
   return mini(A[0],true)+A.slice(1,3).map(cp).join("")+(A.length>3?`<details class="mf-p"><summary>${A.length>4?`${A.length-3} autres articles`:"1 autre article"} sur ce match</summary>${A.slice(3).map(cp).join("")}</details>`:"")}
+function groupeEv(e,A){const T=[...new Set([].concat(e.tete.rumeur||[]).flatMap(r=>r.equipes||[]).concat(e.tete.equipes||[]))].slice(0,2),L=[e.tete,...A.filter(o=>o!=e.tete).sort(byDate)],n=sourcesDe(L).length,
+    cp=o=>mini(o).replace('class="mini ','class="mini cp ').replace('<span class="s">',`<span class="s"><b class="evr">${esc(evRole(e,o))}</b>`).replace(/<span class="evl">.*?<\/span>/,"");
+  return`<section class="mf mf-ev"><header class="mf-h"><div class="mf-ec">${T.map(t=>`<button type="button" class="mf-e" data-team="${esc(t)}" aria-label="${esc(shortT(t))}">${ecu(t,34)}</button>`).join("")}</div><div class="mf-c"><div class="mf-r"><b class="mf-ti">${catsOf(e.tete).includes("blessures")&&!catsOf(e.tete).includes("mercato")?"Blessure":"Événement"} · ${esc(e.P.slice(0,2).join(", "))}</b></div><p class="mf-d"><span>${L.length} articles · ${n} source${n>1?"s":""}</span></p></div></header>${mini(L[0]).replace(/<span class="evl">.*?<\/span>/,"")}${L.slice(1,3).map(cp).join("")}${L.length>3?`<details class="mf-p"><summary>${L.length>4?`${L.length-3} autres articles`:"1 autre article"} sur cet événement</summary>${L.slice(3).map(cp).join("")}</details>`:""}</section>`}
 /* calendrier rangé par équipe, refait seulement quand il change */
 let IDX=null;function calIdx(){if(IDX&&IDX.c===CAL)return IDX.i;const i={};Object.keys((CAL||{}).jours||{}).forEach(d=>(CAL.jours[d]||[]).forEach(x=>[x.dom,x.ext].forEach(t=>(i[t]=i[t]||[]).push({d,x}))));IDX={c:CAL,i};return i}
 function parMatch(L,fav){if(!L.length&&NLU)return'<p class="empty"><b>Tu as tout lu ici</b>Désactive « Non lus » pour revoir la liste.</p>';if(!L.length||!CAL)return grouped(L,fav);
   const idx=calIdx();
-  const M=new Map(),rest=[];L.forEach(o=>{const g=matchDe(o,idx);if(!g){rest.push(o);return}const k=g.d+"|"+g.x.dom;if(!M.has(k))M.set(k,{g,A:[],jour:dkey(o.date)});M.get(k).A.push(o)});
+  const M=new Map(),rest=[],ids=new Set(L.map(o=>o.id));L.forEach(o=>{const g=matchDe(o,idx);
+    /* un événement majeur se lit d'un bloc, comme un match : l'info principale, puis ce qui a suivi */
+    const e=!g&&evenementDe(o);if(e&&ids.has(e.tete.id)&&e.L.filter(x=>ids.has(x.id)).length>1){const k="ev|"+e.tete.id;if(!M.has(k))M.set(k,{e,A:[],jour:dkey(o.date)});M.get(k).A.push(o);return}
+    if(!g){rest.push(o);return}const k=g.d+"|"+g.x.dom;if(!M.has(k))M.set(k,{g,A:[],jour:dkey(o.date)});M.get(k).A.push(o)});
   const days={},day=d=>days[d]||(days[d]={gf:[],m:[],r:[]});
   M.forEach(v=>day(v.jour).m.push(v));rest.forEach(o=>day(dkey(o.date))[isGrand(o)?"gf":"r"].push(o));
-  return Object.keys(days).sort().reverse().map(d=>{const D=days[d];return `<p class="day">${esc(dayLabel(d))}</p>`+D.gf.map(gfCard).join("")+D.m.map(v=>`<section class="mf">${matchHead(v.g)}${groupeMatch(v.A)}</section>`).join("")+(D.r.length&&D.m.length?'<p class="mf-a">Autres infos</p>':"")+D.r.map(mini).join("")}).join("")}
+  return Object.keys(days).sort().reverse().map(d=>{const D=days[d];return `<p class="day">${esc(dayLabel(d))}</p>`+D.gf.map(gfCard).join("")+D.m.map(v=>v.e?groupeEv(v.e,v.A):`<section class="mf">${matchHead(v.g)}${groupeMatch(v.A)}</section>`).join("")+(D.r.length&&D.m.length?'<p class="mf-a">Autres infos</p>':"")+D.r.map(mini).join("")}).join("")}
 let LIM=30,LIMC="";
 document.addEventListener("click",e=>{if(e.target.closest("#plus")){LIM+=30;list()}});
 /* plusieurs articles sur un même dossier : le plus récent reste, les précédents se déplient */
-const DOS=new Set(),dosDe=o=>{const r=[].concat(o.rumeur||[])[0];return r&&r.dossier&&!isGrand(o)&&!catsOf(o).includes("matchs")?r.dossier:""};
+const DOS=new Set(),dosDe=o=>{const r=[].concat(o.rumeur||[])[0];return r&&r.dossier&&!evenementDe(o)&&!isGrand(o)&&!catsOf(o).includes("matchs")?r.dossier:""};
 function parDossier(L){const M=new Map(),out=[];L.forEach(o=>{const d=dosDe(o);if(d&&M.has(d))M.get(d).push(o);else{if(d)M.set(d,[]);out.push(o)}});return{out,M}}
 function deplie(html,M,L){L.forEach(o=>{const d=dosDe(o),A=d&&M.get(d);if(!A||!A.length)return;const debut=html.indexOf('data-o="'+esc(o.id)+'"');if(debut<0)return;const fin=html.indexOf("</button>",debut)+9;
   html=html.slice(0,fin)+`<button type="button" class="dos" data-dos="${esc(d)}" aria-expanded="${DOS.has(d)}">${DOS.has(d)?"Replier":A.length+(A.length>1?" articles précédents":" article précédent")+" sur ce dossier"}</button>`+(DOS.has(d)?`<div class="dos-l">${A.map(x=>mini(x)).join("")}</div>`:"")+html.slice(fin)});return html}

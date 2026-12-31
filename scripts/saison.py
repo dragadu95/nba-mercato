@@ -28,9 +28,7 @@ SAISON = 2026
 DOSSIER = "stats"
 BDL, APINBA = "BALLDONTLIE", "API-NBA (API-Sports)"
 DEPUIS = "2026-12-25"  # première soirée pour laquelle nous avons les feuilles de match
-FRANCAIS = {"Victor Wembanyama", "Zaccharie Risacher", "Alexandre Sarr", "Bilal Coulibaly", "Joan Beringer", "Maxime Raynaud",
-            "Noah Penda", "Rudy Gobert", "Nolan Traoré", "Tidjane Salaün", "Guerschon Yabusele", "Moussa Diabaté",
-            "Ousmane Dieng", "Mouhamed Gueye", "Pacôme Dadiet", "Yanic Konan Niederhäuser", "Noa Essengue", "Nicolas Batum"}
+FRANCAIS = identites.francais()  # daily/francais.json, construit par scripts/daily.py : aucune liste écrite à la main
 NOMS = {"Los Angeles Clippers": "LA Clippers", "LA Lakers": "Los Angeles Lakers"}
 
 

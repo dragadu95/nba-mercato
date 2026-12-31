@@ -37,6 +37,18 @@ def alias():
     return {cle(a): b for a, b in re.findall(r'"([^"]+)":"([^"]+)"', bloc.group(1) if bloc else "")}
 
 
+def francais():
+    """Les joueurs français, sous leur nom de référence : daily/francais.json, construit par scripts/daily.py.
+    Fichier absent ou illisible : aucun drapeau, plutôt qu'un drapeau faux."""
+    try:
+        with open(os.path.join(RACINE, "daily", "francais.json"), encoding="utf-8") as f:
+            noms = json.load(f)["joueurs"]
+    except (OSError, ValueError, KeyError):
+        return set()
+    surnoms = alias()
+    return {surnoms.get(cle(n), n) for n in noms}
+
+
 class Referentiel:
     def __init__(self):
         self.alias = alias()

@@ -15,7 +15,7 @@ const stDuMatch=(v,k)=>!!k&&(v.match==k||v.rencontre==k);
 async function stListe(){const A=await loadARC(),vu=new Set();return A.filter(v=>{if(!v||!(v.cat||v.match)||v.lecture!==true||VBAD[v.youtubeId]||!SOURCES.includes(v.chaine)||SANS_LECTEUR.includes(v.chaine)||vu.has(v.youtubeId))return false;vu.add(v.youtubeId);return true})}
 const stPrep=()=>stListe().then(L=>{STA=L}).catch(()=>{});
 /* My Catch Up : au plus 1 vidéo en 5 min, 3 en 15 min, 5 en 25 min, aucune en 2 min ; tous emplacements confondus */
-const stMax=m=>m>=30?5:m>=15?3:m>=5?1:0;
+const stMax=m=>m>=25?5:m>=15?3:m>=5?1:0;
 const stRun=()=>{const r=typeof R=="function"&&R();return r?(r.stv||(r.stv={}),r):null};
 /* déjà dans le programme (ailleurs que dans cet emplacement), comme étape vidéo, ou déjà regardée */
 const stPris=(run,v,ici)=>stVue(v.youtubeId)||!!run&&(run.stv[v.youtubeId]!=null&&run.stv[v.youtubeId]!==ici||typeof prog!="undefined"&&prog.some(i=>i.rc&&i.rc.youtubeId==v.youtubeId));
@@ -24,10 +24,14 @@ const stTop=A=>(A||STA).filter(v=>v.cat=="top10"&&!v.compil&&!v.ancien&&!VBAD[v.
 function stSelection(m,noms){const top=m>=15?stTop():null,L=stComplement(m,noms,top);return top?[top,...L]:L}
 function stComplement(m,noms,top){const run=stRun(),max=(top?-1:0)+stMax(m)-(run?Object.values(run.stv).filter(c=>c!="ecran").length:0);if(max<=0)return[];
   if(run&&run.stsel)return run.stsel.map(id=>STA.find(v=>v.youtubeId==id)).filter(v=>v&&v!=top&&!VBAD[v.youtubeId]).slice(0,max);
-  const L=STA.filter(v=>(v.cat||v.match)&&!v.ancien&&!v.compil&&!VBAD[v.youtubeId]&&stAge(v)<=4&&v!=top&&!stPris(run,v,"ecran")&&(m>=30||ST_JEU.includes(stCat(v))));
+  const L=STA.filter(v=>(v.cat||v.match)&&!v.ancien&&!v.compil&&!VBAD[v.youtubeId]&&stAge(v)<=4&&v!=top&&!stPris(run,v,"ecran")&&(m>=25||ST_JEU.includes(stCat(v))));
   return stDiverse(L,max,{joueurs:noms||[]})}
 function stEcran(m,noms){const L=stSelection(m,noms),run=stRun();if(run&&!run.stsel){run.stsel=L.map(v=>v.youtubeId);L.forEach(v=>run.stv[v.youtubeId]="ecran")}
-  return`<h2>NBA Showtime</h2><p class="cu-s">En option, hors durée du programme.</p>${L.map((v,n)=>stCarte(v,!n)).join("")}`}
+  return`<h2>NBA Showtime</h2><p class="cu-s">En option, hors durée du programme.${L[0]&&L[0].cat=="top10"&&L[0].evenement&&!stDeLaNuit(L[0])?" Le Top 10 de la dernière nuit n'est pas encore publié : voici le précédent.":""}</p>${L.map((v,n)=>stCarte(v,!n)).join("")}`}
+/* la nuit de référence : la dernière nuit publiée par le site ; une vidéo n'est « de la nuit » que si l'événement l'est, jamais d'après sa seule date de mise en ligne */
+const stNuit=()=>typeof J=="object"&&J.scores&&J.scores.date?dkey(J.scores.date):"";
+const stDeLaNuit=v=>{const n=stNuit();if(v.compil||v.ancien)return false;if(!n)return stAge(v)<=1.6;if(v.evenement)return v.evenement>=n;const q=parisOf(v.publie).slice(0,10);return v.cat!="top10"&&q>n};
+const stNuitTxt=d=>"nuit du "+longDate(d);
 const stAge=v=>(Date.now()-new Date(v.evenement?v.evenement+"T23:00:00Z":v.publie).getTime())/864e5;
 const stA=(v,n)=>(v.joueurs||[]).some(j=>kn(j)==kn(n));
 function stScore(v,c){let s=ST_POIDS[stCat(v)]||0;
@@ -37,7 +41,7 @@ function stScore(v,c){let s=ST_POIDS[stCat(v)]||0;
   if(c.profil&&(v.profils||[]).includes(c.profil))s+=25;
   if((c.prefs||[]).includes(stCat(v)))s+=15;
   if(typeof MON!="undefined"&&((v.joueurs||[]).some(n=>MON.players.includes(n))||stSujet(v).some(t=>MON.teams.includes(t))))s+=8;
-  return s+(v.langue=="fr"?3:0)+Math.max(0,20-stAge(v)*3)}
+  return s+(v.langue=="fr"?9:0)+Math.max(0,20-stAge(v)*3)}
 const stTri=(L,c)=>[...L].sort((a,b)=>stScore(b,c)-stScore(a,c)||String(b.publie).localeCompare(String(a.publie)));
 /* à pertinence proche, on change de joueur, de franchise, de type et de source */
 function stDiverse(L,n,c){const reste=[...L],pris=[];
@@ -45,7 +49,9 @@ function stDiverse(L,n,c){const reste=[...L],pris=[];
   while(reste.length&&pris.length<n){let k=0,m=-1e9;reste.forEach((v,i)=>{const s=note(v);if(s>m){m=s;k=i}});pris.push(reste.splice(k,1)[0])}
   return pris}
 /* titre écrit par le site, jamais celui de YouTube (il peut donner le résultat). Sous Safe Zone : ni joueur, ni équipe. */
-function stTitre(v){const c=stCat(v);if(szProt(v.publie))return imm()?"Vidéo NBA":c=="resume"?"Résumé d'un match":c=="top10"?"Le Top 10 NBA":ST_LIB[c]+" NBA";
+function stTitre(v){const c=stCat(v);if(szProt(v.publie)){if(imm())return"Vidéo NBA";const q=v.evenement||v.rencontre&&v.rencontre.split("|")[0]||"",le=q?" · "+jourC({date:q}):"",E=v.equipe&&v.adversaire?[v.equipe,v.adversaire]:(v.equipes||[]).length==2?v.equipes:[],aff=E.length==2?[...E].sort().map(shortT).join(" – "):"";
+    /* l'affiche et la date situent la vidéo ; ni joueur, ni vainqueur, ni performance. Un match cité dans un entretien d'après-match resterait muet : on ne donne que la date. */
+    return c=="resume"?(aff?"Résumé : "+aff:"Résumé d'un match")+le:c=="top10"?"Le Top 10 des actions"+le:c=="interview"?"Interview NBA"+le:ST_JEU.includes(c)?"Actions choisies"+(aff?" : "+aff:"")+le:ST_LIB[c]+" NBA"+le}
   const j=(v.joueurs||[]).slice(0,2).join(" et "),de=j&&(/^[aeiouyéè]/i.test(j)?"d'":"de ")+j,m=(v.equipes||[]).length==2?v.equipes.map(shortT).join(" – "):"",d=v.evenement?" du "+longDate(v.evenement):"",
     face=v.adversaire&&v.equipe?" ("+shortT(v.equipe)+" – "+shortT(v.adversaire)+")":"",th=(v.profils||[]).includes("dunker")?" des dunks":(v.profils||[]).includes("dribbleur")?" des dribbles":(v.profils||[]).includes("defenseur")?" des actions défensives":" des actions";
   if(c=="top10")return"Le Top 10"+(j?" "+de:th)+(v.compil?" de la saison ou de l'année":d);
@@ -85,17 +91,19 @@ const ST_VUES={
     const run=el.closest("#cu")?stRun():null,ici=run?String((run.ids||[])[run.idx]):"",garde=m>=15?stTop(A):null; /* la place du Top 10 est réservée */
     if(run&&!Object.values(run.stv).includes(ici)&&Object.keys(run.stv).length>=stMax(m)-(garde&&!run.stv[garde.youtubeId]?1:0))return"";
     const jeu=v=>ST_JEU.includes(stCat(v)),libre=A.filter(v=>stAge(v)<=4&&!v.ancien&&!v.compil&&v!=garde&&!stPris(run,v,ici));
-    let L=libre.filter(v=>(m>=30||jeu(v)||m>=15&&P.includes(stCat(v)))&&(stDuMatch(v,k)||J.some(n=>stA(v,n)))),top=false;
-    if(!L.length&&el.dataset.top=="1"){L=libre.filter(v=>v.cat=="top10"&&stAge(v)<=2);top=true}
+    let L=libre.filter(v=>(m>=25||jeu(v)||m>=15&&P.includes(stCat(v)))&&(stDuMatch(v,k)||J.some(n=>stA(v,n)))),top=false;
+    if(!L.length&&el.dataset.top=="1"){L=libre.filter(v=>v.cat=="top10"&&stDeLaNuit(v));top=true}
     L=stTri(L,{joueurs:J,match:k,prefs:P});if(!L.length)return"";
     if(run){for(const id in run.stv)if(run.stv[id]===ici)delete run.stv[id];run.stv[L[0].youtubeId]=ici}
     return`<h3 class="st-h">NBA Showtime · en option, hors durée</h3>`+stCarte(L[0],true,top?"L'incontournable de la nuit":stDuMatch(L[0],k)?"Le match que tu viens de voir":"En lien avec cette info")},
   page(el,A){const periode=SHW.periode,frais=A.filter(v=>!v.compil&&!v.ancien),recent=frais.length?Math.min(...frais.map(stAge)):0,
-      P=periode=="archives"?A.filter(v=>v.compil||v.ancien||stAge(v)>7):periode=="semaine"?A.filter(v=>stAge(v)<=7):frais.filter(v=>stAge(v)<=Math.max(1.6,recent+1)),
+      P=periode=="archives"?A.filter(v=>v.compil||v.ancien||stAge(v)>7):periode=="semaine"?A.filter(v=>stAge(v)<=7):(L=>L.length?L:frais.filter(v=>v.cat!="top10"&&stAge(v)<=recent+.8))(frais.filter(stDeLaNuit)),
       actuel=P.filter(v=>periode=="archives"||!v.compil&&!v.ancien),vu=new Set(),S={};
     const prendre=(cle,L,n,c)=>{const libres=L.filter(v=>!vu.has(v.youtubeId)),choix=stDiverse(libres,SHW.plus[cle]?libres.length:n,c||{});choix.forEach(v=>vu.add(v.youtubeId));S[cle]={L:choix,reste:libres.length-choix.length}};
     const cat=(...C)=>actuel.filter(v=>C.includes(stCat(v))),monJ=typeof MON!="undefined"?MON.players:[],monE=typeof MON!="undefined"?MON.teams:[];
     prendre("top",cat("top10"),periode=="nuit"?1:2);
+    /* pas encore de Top 10 pour cette nuit : le précédent reste proposé, sous son vrai nom et sa vraie date */
+    const vieuxTop=periode=="nuit"&&!S.top.L.length?stTop(A):null;if(vieuxTop){S.top={L:[vieuxTop],reste:0};vu.add(vieuxTop.youtubeId)}
     prendre("fav",actuel.filter(v=>monJ.some(n=>stA(v,n))||stSujet(v).some(t=>monE.includes(t))),3,{joueurs:monJ,equipes:monE});
     prendre("fr",actuel.filter(v=>(v.joueurs||[]).some(n=>FRA.some(f=>kn(f)==kn(n)))),3);
     prendre("perf",cat("perf"),4);
@@ -103,7 +111,7 @@ const ST_VUES={
     prendre("parole",cat(...ST_PAROLE),3);
     prendre("arch",periode=="nuit"?[]:P.filter(v=>v.compil||v.ancien),3);
     const sec=([cle,t],n)=>S[cle].L.length?`<h3 class="tsec">${t}</h3>`+S[cle].L.map((v,i)=>stCarte(v,!n&&!i)).join("")+(S[cle].reste?`<button type="button" class="tmore" data-stm="${cle}">Voir ${S[cle].reste} de plus</button>`:""):"";
-    const html=[["top",periode=="nuit"?"Le Top 10 de la nuit":"Les Top 10"],["perf","Les performances incontournables"],["actions","Les meilleures actions"],["fr","Le coin des Français"],["parole","Analyses et interviews"],["fav","Mes joueurs et équipes"],["arch","Compilations et archives"]].filter(x=>S[x[0]].L.length).map(sec).join("");
+    const html=[["top",periode!="nuit"?"Les Top 10":vieuxTop?"Le dernier Top 10 publié"+(vieuxTop.evenement?" · "+stNuitTxt(vieuxTop.evenement):""):"Le Top 10 de la nuit"],["perf","Les performances incontournables"],["actions","Les meilleures actions"],["fr","Le coin des Français"],["parole","Analyses et interviews"],["fav","Mes joueurs et équipes"],["arch","Compilations et archives"]].filter(x=>S[x[0]].L.length).map(sec).join("");
     return`<div class="mchips">${[["nuit","Dernière nuit"],["semaine","Cette semaine"],["archives","Archives"]].map(([k,l])=>`<button type="button" class="mchip${periode==k?" on":""}" data-stp="${k}" aria-pressed="${periode==k}">${l}</button>`).join("")}</div>`+(html||'<p class="empty">Pas de vidéo sur cette période.</p>')}};
 async function stRemplir(el){const f=ST_VUES[el.dataset.shw];if(!f)return;let A=await stListe();if(!el.isConnected)return;
   /* jamais deux fois la même vidéo sur un même écran */

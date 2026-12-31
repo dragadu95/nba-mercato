@@ -335,3 +335,11 @@ body{padding-bottom:calc(var(--tabh) + env(safe-area-inset-bottom) + 60px)}
 /* My Catch Up : score dans l'affiche, phrase de liaison */
 .cu-duel>span.sc{width:auto;height:auto;border-radius:12px;padding:8px 10px;font:800 22px/1 var(--cond);white-space:nowrap}
 .cu-lien{color:var(--mut);font-size:15px;line-height:1.45;margin:0 0 14px}
+
+/* Le fil : événement majeur regroupé, info dépassée */
+.mf-ti{font:800 17px/1.15 var(--cond);text-transform:uppercase}.evr{color:var(--otxt);font-weight:800}
+button.rdst{display:block;width:100%;border-top:0;border-right:0;border-bottom:0;color:inherit;font:500 14px/1.45 "Manrope",sans-serif;text-align:left;cursor:pointer;min-height:44px}
+/* À revoir : regarder ici, regarder ailleurs, ou lire : trois boutons distincts */
+.rpr .rpf a.bt{background:transparent;border:1.5px solid var(--o);color:var(--otxt)}
+.rpr .rpf .bt.rplire{order:1;flex:1 1 100%;min-height:44px;font-size:14px;background:var(--card2)}.rpr .rpf .rpx{order:1;flex:1 1 100%}
+.sc-nat{font-style:normal;opacity:.85}

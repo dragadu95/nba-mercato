@@ -117,7 +117,7 @@ function tableau(d){const R=[["Points","pts"],["Rebonds","trb"],["Passes","ast"]
 
 /* ---- le choix : intérêt, actualité de la période, favoris un peu, variété des sujets ---- */
 function choisir(o,N,m,favT){O=o;FIN=N[N.length-1];const e=O.lire(),k=[N.join(),m,items.length,Object.keys(FEU||{}).length,!!DPD,JSON.stringify(e.debats).length,JSON.stringify(e.sujets),MON.teams.join(),!!(window.cuBoost&&cuBoost())].join("|");
-  const C0=CACHE.get(k);if(C0&&C0.feu==FEU&&C0.cal==CAL)return C0.v;T=O.saison(FIN);const nArg=m>=30?3:2,rec=items.filter(a=>dkey(a.date)>=N[0]&&O.nDaysM(FIN,dkey(a.date))>=-1),jo=new Set(((INT&&INT.nuits)?N.flatMap(d=>INT.nuits[d]||[]):[]).flatMap(x=>[x.ext,x.dom]));
+  const C0=CACHE.get(k);if(C0&&C0.feu==FEU&&C0.cal==CAL)return C0.v;T=O.saison(FIN);const nArg=m>=25?3:2,rec=items.filter(a=>dkey(a.date)>=N[0]&&O.nDaysM(FIN,dkey(a.date))>=-1),jo=new Set(((INT&&INT.nuits)?N.flatMap(d=>INT.nuits[d]||[]):[]).flatMap(x=>[x.ext,x.dom]));
   const L=[];for(const f of[ambitions,recompenses,performances,()=>mercato(N),strategies])L.push(...(sur(f)||[]));
   const dernier=Object.entries(e.debats).filter(([c,v])=>v&&v.type&&c.split("|")[0].split("_")[1]<FIN).sort().pop();
   const C=L.filter(x=>{const n=c=>x.F.filter(y=>y.c==c).length;return n(0)>=2&&n(1)>=2}).map(x=>{
@@ -125,8 +125,8 @@ function choisir(o,N,m,favT){O=o;FIN=N[N.length-1];const e=O.lire(),k=[N.join(),
     const vu=e.sujets["debat:"+x.id],j=vu?O.nDaysM(FIN,vu):null,G=[0,1].map(c=>x.F.filter(y=>y.c==c).sort((a,b)=>b.w-a.w));
     /* un sujet sans aucun lien avec la période n'est pas proposé ; déjà débattu, il attend trois semaines */
     if(!lies.length&&!x.eq.some(t=>jo.has(t))||j!=null&&j>0&&j<21)return null;
-    return Object.assign(x,{lies,G,nArg:Math.min(nArg,G[0].length,G[1].length),long:m>=30,p:x.p+Math.min(5,lies.length?1.5+RECO.importance(lies[0])/12:0)+(x.eq.some(favT)?1:0)-(dernier&&dernier[1].type==x.type?4:0)-Math.min(2,Math.abs(G[0].length-G[1].length)*.4)+(j===0?100:0)})}).filter(Boolean).sort((a,b)=>b.p-a.p||a.id.localeCompare(b.id));
-  const d=C[0]||null,v=d?Object.assign(d,{camps:d.camps.map(([t,court])=>({t,court}))}):null;if(v&&m>=30)v.tab=sur(()=>tableau(v))||null;if(CACHE.size>7)CACHE.clear();CACHE.set(k,{feu:FEU,cal:CAL,v});return v}
+    return Object.assign(x,{lies,G,nArg:Math.min(nArg,G[0].length,G[1].length),long:m>=25,p:x.p+Math.min(5,lies.length?1.5+RECO.importance(lies[0])/12:0)+(x.eq.some(favT)?1:0)-(dernier&&dernier[1].type==x.type?4:0)-Math.min(2,Math.abs(G[0].length-G[1].length)*.4)+(j===0?100:0)})}).filter(Boolean).sort((a,b)=>b.p-a.p||a.id.localeCompare(b.id));
+  const d=C[0]||null,v=d?Object.assign(d,{camps:d.camps.map(([t,court])=>({t,court}))}):null;if(v&&m>=25)v.tab=sur(()=>tableau(v))||null;if(CACHE.size>7)CACHE.clear();CACHE.set(k,{feu:FEU,cal:CAL,v});return v}
 
 /* ---- l'affichage ---- */
 const ins=t=>esc(t).replace(/ ([:;?!»%])/g,"\u00a0$1").replace(/« /g,"«\u00a0");
