@@ -5,6 +5,9 @@ function dedoublonner(){
   [...L,...R].forEach(e=>e.hidden=false);
   L.forEach(d=>{const r=R.find(x=>x.dataset.k==d.dataset.k);if(!r)return;
     if(r.classList.contains("soon"))r.hidden=true;else if(!d.classList.contains("live"))d.hidden=true;else r.hidden=true});
+  /* match terminé : il reste ici, avec score et feuille, tant que sa nuit n'est pas celle affichée à côté */
+  const nuit=String((J.scores||{}).date||"");
+  L.forEach(d=>{if(d.classList.contains("fini")&&d.dataset.k.split("|")[0]<=nuit)d.hidden=true});
   const vu=L.some(d=>!d.hidden);$("direct").hidden=!vu;$("dM").hidden=!vu;
   if(!vu&&nuitProv()){$("dM").hidden=false;$("dM").textContent="Scores BALLDONTLIE non officiels · stats à venir"}
 }

@@ -1382,6 +1382,47 @@ async def en_direct(nav):
         await pg.wait_for_timeout(32000)
         vu(etat["appels"] - n <= 1, "l'actualisation de la feuille continue après la fin et la fermeture")
         E.extend(s.erreurs)
+
+    # match joué mais pas encore actualisé : il reste à l'accueil avec son score final et sa feuille
+    async with Site(nav) as s:
+        pg = s.pg
+        etat = {}
+
+        async def relais2(route):
+            m = etat.get("m")
+            if not m:
+                return await route.fulfill(body='{"matchs":[]}', content_type="application/json", headers={"access-control-allow-origin": "*"})
+            corps = m[1] if "/match" in route.request.url else {"maj": m[1]["maj"], "matchs": [m[0]]}
+            await route.fulfill(body=json.dumps(corps), content_type="application/json", headers={"access-control-allow-origin": "*"})
+
+        await s.ctx.route("https://nba-mercato-direct.dragadu95.workers.dev/**", relais2)
+        await s.va("", 3000)
+        x = await pg.evaluate("""()=>{const n=String(J.scores.date),d=Object.keys(CAL.jours).sort().find(d=>d>n&&CAL.jours[d].some(x=>x.sExt==null));
+            const m=d&&CAL.jours[d].find(x=>x.sExt==null);return m&&{date:d,ext:m.ext,dom:m.dom}}""")
+        if x:
+            base, feuille = match_direct(120, fini=True)
+            for o in (base, feuille):
+                o.update(x)
+            for e, nom in zip(feuille.get("equipes", []), (x["ext"], x["dom"])):
+                e["equipe"] = nom
+            etat["m"] = (base, feuille)
+            await pg.reload()
+            await pg.wait_for_timeout(4000)
+            await pg.locator('[data-mx="nuit"]').first.click()
+            await pg.wait_for_timeout(600)
+            carte = pg.locator(f'#dG article[data-fm="{x["date"]}|{x["dom"]}"]')
+            vu(await carte.is_visible(), "match terminé non actualisé : absent de l'accueil")
+            t = await carte.inner_text()
+            vu("terminé" in t.lower() and "Score masqué" in t and "120" not in t, f"match terminé non actualisé, Safe Zone : {t!r}")
+            await carte.click()
+            await pg.wait_for_timeout(1000)
+            await pg.locator("#fmC [data-sz]").click()
+            await pg.wait_for_timeout(1500)
+            vu("Fin du match" in await pg.inner_text("#fmC") and "120" in await pg.inner_text("#fmC .fh-sc"), "match terminé non actualisé : fiche ou score final absents")
+            await pg.locator("#fmX").click()
+            await pg.wait_for_timeout(1000)
+            vu("120" in await carte.inner_text(), "match terminé non actualisé : score absent de la carte après révélation")
+        E.extend(s.erreurs)
     return E
 
 
