@@ -18,7 +18,8 @@ FLOU = re.compile(r"moyenne|par match|tourne|quart|mi-temps|période|prolongatio
                   r"veille|avant-veille|contre [A-ZÀ-Þ]|face à|chacun|à eux|cumul|combiné|d['’]avance|de retard|de suite|"
                   r"consécuti|avait|il y a|depuis|lors |objectif|palier|au moins|plus de|moins de|environ|presque|"
                   r"lundi|mardi|mercredi|jeudi|vendredi|samedi dernier", re.I)
-SUITE_LIBRE = re.compile(r"à 3 points|à trois points")
+# « à 3 points », « un 3 points de X » : un tir, pas un total
+SUITE_LIBRE = re.compile(r"à 3 points|à trois points|\b(?:[Uu]n|[Ll]e|[Ss]on|[Cc]e) 3 points\b")
 
 
 def nom_cle(t):

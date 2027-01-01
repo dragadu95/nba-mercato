@@ -7,6 +7,7 @@ on:
       - data.json
       - scripts/purge.py
       - scripts/radar_journal.py
+      - quarantaine.json
       - .github/workflows/purge.yml
   schedule:
     - cron: "17 3 * * *"   # 4h17 Paris en hiver
