@@ -1780,6 +1780,17 @@ async def radar_evolution(nav):
         await pg.wait_for_timeout(600)
         vu(await pg.locator("#rrOv").is_visible(), "retour d'un article : dossier perdu")
         vu(not s.erreurs, f"finitions : {s.erreurs}")
+    # échange passé connu du journal, et chaque publication gardée dans la chronologie
+    F = fichiers(donnees([r("g1", 3, "Passé Connu", "LA Clippers", "", "pourrait", "Insider A"), r("g2", 2, "Passé Connu", "LA Clippers", "", "pourrait", "Insider B")]))
+    F["radar-journal.json"] = {"rumeurs": [{"id": "x", "article": "", "date": J(20), "joueurs": ["Passé Connu"], "equipes": ["Denver Nuggets", "LA Clippers"], "degre": "officiel", "type": "transfert", "media": "ESPN", "url": "https://example.org/x"}]}
+    async with Site(nav, F, stockage={"nba:nospoil": "0"}) as s:
+        await s.va("#/radar", 2000)
+        await s.pg.evaluate("radarDossier('passe-connu')")
+        await s.pg.wait_for_timeout(700)
+        t = await s.pg.inner_text("#rrC")
+        vu("arrivé des Nuggets le" in t and "Échange officiel : des Nuggets aux Clippers" in t, f"échange passé absent : {t[:600]}")
+        vu(await s.pg.locator("#rrC .rr-faits li").count() == 3, "chronologie : une publication manque")
+        vu(not s.erreurs, f"passé : {s.erreurs}")
     # deux écritures d'un même nom : un seul joueur, un seul échange, même quand l'effectif arrive après
     W, G = "Washington Wizards", "Golden State Warriors"
     x = r("p1", 2, "Anthony Davis", W, G, "officiel", "")
