@@ -1496,6 +1496,49 @@ async def coherence(nav):
 
 
 # ---------- Une rubrique en panne n'arrête pas les autres ----------
+# ---------- Centre de match ----------
+async def centre_match(nav):
+    E = []
+
+    def vu(cond, msg):
+        if not cond:
+            E.append(msg)
+
+    async with Site(nav) as s:
+        pg = s.pg
+        await s.va("", 3000)
+        k = await pg.evaluate("""()=>{const D=Object.keys(CAL.jours).sort();
+            const f=D.filter(d=>CAL.jours[d].some(x=>x.feuille&&x.quarts)).pop(),a=D.find(d=>CAL.jours[d].some(x=>x.sExt==null&&aSuivre(x)));
+            return [f&&f+"|"+CAL.jours[f].find(x=>x.feuille&&x.quarts).dom, a&&a+"|"+CAL.jours[a].find(x=>x.sExt==null&&aSuivre(x)).dom]}""")
+        fin, avant = k
+        if fin:
+            await pg.evaluate("k=>openFm(k)", fin)
+            await pg.wait_for_timeout(3000)
+            if await pg.locator("#fmC .szbox").count():
+                vu(await pg.locator("#fmC .cm-int, #fmC .cm-sc, #fmC .cm-ev").count() == 0, "Safe Zone : intérêt ou scénario visibles avant accord")
+                vu(await pg.locator("#fmC [data-mg]").count() == 1, "fiche masquée : impossible de garder le match")
+                await pg.locator("#fmC [data-sz]").first.click()
+                await pg.wait_for_timeout(2500)
+            vu(await pg.locator("#fmC .cm-pg li").count() >= 2, "fiche terminée : progression absente")
+            await pg.locator("#fmC [data-mg]").click()
+            vu(await pg.evaluate("k=>MG.a(k)", fin), "match gardé : non enregistré")
+            await pg.locator('#fmC [data-fmt="b"]').click()
+            await pg.wait_for_timeout(500)
+            vu(await pg.locator('#fmC [data-mg][aria-pressed="true"]').count() == 1, "match gardé : état perdu en changeant d'onglet")
+            await pg.locator("#fmX").click()
+            await pg.reload()
+            await pg.wait_for_timeout(2500)
+            vu(await pg.evaluate("k=>MG.a(k)", fin), "match gardé : perdu au rechargement")
+        if avant:
+            await pg.evaluate("k=>openFm(k)", avant)
+            await pg.wait_for_timeout(2000)
+            vu(await pg.locator("#fmC [data-mg]").count() == 1 and await pg.locator("#fmC .cm-pg").count() == 0, "avant-match : bouton absent ou progression prématurée")
+        r = await pg.evaluate("""()=>[cmScenario("Denver Nuggets","Utah Jazz",[20,25,30,35],[35,25,20,20]),cmScenario("Denver Nuggets","Utah Jazz",[20,null],[10,3]),cmScenario("Denver Nuggets","Utah Jazz",[25],[20])]""")
+        vu(any("15 points de retard" in x for x in r[0]) and r[1] == [] and r[2] == [], f"scénario : faits faux ou inventés {r!r}")
+        E.extend(s.erreurs)
+    return E
+
+
 RUBRIQUES = ["programme", "a-revoir", "fil", "stats", "watch", "equipe", "stories", "mon-nba", "audio", "match", "live", "direct", "radar", "catch-up", "recherche"]
 
 
@@ -3675,7 +3718,7 @@ async def onair(nav):
     return E
 
 
-GROUPES = {"onair": onair, "finalisation": finalisation, "emission": emission, "passerelles": passerelles, "showtime": showtime, "videos": videos_, "interactions": interactions, "daily": daily, "reco": reco, "progres": progres, "morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "calculs": calculs, "fiabilite": fiabilite, "liens": liens, "direct": en_direct, "p0": p0, "p1": p1, "emission": emission, "conducteur": conducteur}
+GROUPES = {"centre": centre_match, "onair": onair, "finalisation": finalisation, "emission": emission, "passerelles": passerelles, "showtime": showtime, "videos": videos_, "interactions": interactions, "daily": daily, "reco": reco, "progres": progres, "morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "calculs": calculs, "fiabilite": fiabilite, "liens": liens, "direct": en_direct, "p0": p0, "p1": p1, "emission": emission, "conducteur": conducteur}
 
 
 async def main():

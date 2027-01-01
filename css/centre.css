@@ -1,0 +1,11 @@
+/* Centre de match */
+.cm-bar{display:flex;justify-content:center;padding:10px 12px 0}
+.cm-g{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line,#33343a);background:transparent;color:inherit;font:700 14px Manrope,sans-serif;cursor:pointer}
+.cm-g[aria-pressed="true"]{border-color:#ff7a45;color:#ff7a45}
+.cm-int .cm-n{display:flex;justify-content:space-between;gap:8px;align-items:center;font-size:16px}
+.cm-sc ul{margin:0;padding-left:18px;display:grid;gap:6px;line-height:1.4}
+.cm-pg ul{list-style:none;margin:0;padding:12px;display:flex;flex-wrap:wrap;gap:8px}
+.cm-pg li{display:flex;gap:6px;align-items:center;border:1px solid var(--line,#33343a);border-radius:999px;padding:6px 12px;font-size:13px;color:var(--mut)}
+.cm-pg li.ok{color:inherit;border-color:#3fae72}
+.cm-pg li i{font-style:normal}
+.cm-pg .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}

@@ -22,7 +22,7 @@ function avantMatch(k){const[d,dom]=k.split("|"),x0=CAL&&(CAL.jours[d]||[]).find
   if(BLES&&!anPerime()){const O=E.map(q=>[q,Object.entries(BLES.joueurs).filter(([n,b])=>b&&b.etat=="absent"&&teamOfPlayer(n)==q).map(([n])=>n).sort((a,b)=>RECO.cite(b)-RECO.cite(a))]).filter(y=>y[1].length);
     if(O.length)h+=`<section class="fm-card"><h3>Absents</h3><div class="fm-in">${O.map(([q,L])=>`<p class="fm-eq">${esc(shortT(q))}</p><p class="sm-s">${L.slice(0,6).map(n=>`<button type="button" class="plien" data-player="${esc(n)}">${esc(n)}</button>`).join(", ")}${L.length>6?` et ${L.length-6} autre${L.length>7?"s":""}`:""}</p>`).join("")}<p class="fpn">Joueurs donnés absents par BALLDONTLIE, liste du ${esc(anJour(BLES.maj))}. Une décision peut encore changer avant le match.</p></div></section>`}
   const A=fmArts(E,true).slice(0,4);if(A.length)h+=`<section class="fm-card"><h3>À lire avant le match</h3><div class="fm-in">${A.map(o=>mini(o)).join("")}</div></section>`;
-  $("fmC").innerHTML=h+"</div>";$("fmd").hidden=false;$("fmd").scrollTop=0;document.body.style.overflow="hidden";$("fmT").focus();setTimeout(dlSet);return true}
+  $("fmC").innerHTML=h+"</div>";sur(()=>centre(k,"avant"));$("fmd").hidden=false;$("fmd").scrollTop=0;document.body.style.overflow="hidden";$("fmT").focus();setTimeout(dlSet);return true}
 async function openFm(k){if(window.liveOuvre&&liveOuvre(k))return;fmKey=k;setTimeout(dlSet);if(!FEU[k]){FM=null;$("fmT").textContent="Feuille de match";$("fmC").innerHTML='<p class="empty"><b>Chargement de la feuille de match…</b></p>';$("fmd").hidden=false;document.body.style.overflow="hidden";await ensureFeu(true)}
   if(!FEU[k]&&CAL){const [d0,h0]=k.split("|"),x=((CAL.jours||{})[d0]||[]).find(y=>y&&y.dom==h0);if(x&&x.quarts&&x.sExt!=null)FEU[k]={date:d0,ext:x.ext,dom:x.dom,sExt:x.sExt,sDom:x.sDom,note:x.note||"",prolongation:x.prolongation||"",quarts:x.quarts,source:x.sourceScore||"",partiel:true,equipes:[{equipe:x.ext,joueurs:[],total:{}},{equipe:x.dom,joueurs:[],total:{}}]}}
   if(!FEU[k]&&avantMatch(k))return;
@@ -33,7 +33,7 @@ function renderFm(){const m=FM;if(!m)return;
   const T=[ext,dom],S=[m.sExt,m.sDom],w=m.sExt>m.sDom?0:1,c0=tcol(m.ext),c1=tcol(m.dom);
   const ot=m.prolongation?" · "+(/^\d/.test(m.prolongation)?m.prolongation.replace(/OT$/," prolongations"):"prolongation"):"";
   /* période protégée : la feuille montre tout le match, elle ne s'ouvre qu'après un choix explicite */
-  if(szProt(m.date)&&!RV.has(fmKey)){$("fmT").textContent=shortT(m.ext)+" – "+shortT(m.dom);$("fmC").innerHTML=szBox(fmKey,"","Les statistiques du match");return}
+  if(szProt(m.date)&&!RV.has(fmKey)){$("fmT").textContent=shortT(m.ext)+" – "+shortT(m.dom);$("fmC").innerHTML=szBox(fmKey,"","Les statistiques du match");sur(()=>centre(fmKey,"masque"));return}
   $("fmT").textContent=shortT(m.ext)+" – "+shortT(m.dom)+", "+S[0]+" à "+S[1];
   const side=(e,i)=>{const c=COL[e.equipe]||["#3a3b40","#8d9096"],r=recOf(e.equipe);
     return `<div class="fh-t ${i==w?"w":"l"}">${COL[e.equipe]?ecu(e.equipe,60):`<span class="fh-b" style="--t1:${c[0]};--t2:${c[1]}" aria-hidden="true">${esc(AB[e.equipe]||e.code||"")}</span>`}<button type="button" class="fh-n" data-team="${esc(e.equipe)}">${esc(e.equipe)}</button><small>${r?esc(r)+" · ":""}${i?"domicile":"extérieur"}</small></div>`};
@@ -70,7 +70,7 @@ function renderFm(){const m=FM;if(!m)return;
       return `<div class="cmp"><div class="cmp-v"><b class="${best==0?"w":""}">${fmtN(a)}${u||""}${d?`<small>${esc(d(A))}</small>`:""}</b><span>${l}</span><b class="${best==1?"w":""}">${fmtN(b)}${u||""}${d?`<small>${esc(d(B))}</small>`:""}</b></div><div class="cmp-b" aria-hidden="true"><i style="flex:${a/s};background:${c0}"></i><i style="flex:${b/s};background:${c1}"></i></div></div>`}).join("")}</section>`;
   }
   h+=`<p class="fmsrc">Source : <a href="${esc(okUrl(m.lien)||"https://www.balldontlie.io/")}" target="_blank" rel="noopener">${esc(m.source||(CAL&&CAL.source)||"BALLDONTLIE")}</a>. Données factuelles reprises telles quelles, sans traitement par une IA. Bilan : victoires-défaites à ce jour.</p></div>`;
-  $("fmC").innerHTML=h}
+  $("fmC").innerHTML=h;sur(()=>centre(fmKey,"apres"))}
 $("fmC").addEventListener("click",e=>{const b=e.target.closest("[data-fmt],[data-fml],[data-fms]");if(!b)return;
   if(b.dataset.fmt){fmTab=b.dataset.fmt;renderFm();const t=$("fmC").querySelector(".fm-tabs");if(t&&$("fmd").scrollTop>t.offsetTop)$("fmd").scrollTop=t.offsetTop}
   else if(b.dataset.fml){fmLd=b.dataset.fml;renderFm()}

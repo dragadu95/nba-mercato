@@ -62,7 +62,7 @@ function lvCourbe(m,c0,c1){const Q=m.quarts;if(!Q)return"";
   return`<section class="fm-card lv-graph"><h3>Évolution du score</h3><svg viewBox="0 0 360 126" role="img" aria-label="Score cumulé à la fin de chaque période : ${esc(shortT(m.ext))} ${A.slice(1).join(", ")} ; ${esc(shortT(m.dom))} ${B.slice(1).join(", ")}"><path d="M24 104H336" stroke="var(--line)"/><polyline points="${pts(A)}" fill="none" stroke="${c0}" stroke-width="3"/><polyline points="${pts(B)}" fill="none" stroke="${c1}" stroke-width="3"/>${A.slice(1).map((v,i)=>`<text x="${X(i+1)}" y="120">${lvPeriode(i)}</text>`).join("")}</svg></section>`}
 function lvRender(){const L=LV;if(!L)return;const m=L.d||L.m;
   $("fmT").textContent=shortT(m.ext)+" – "+shortT(m.dom);
-  if(lvMasque()){$("fmC").innerHTML=szBox(L.k,"","Les scores en direct");return}
+  if(lvMasque()){$("fmC").innerHTML=szBox(L.k,"",m.fini?"Le résultat du match":"Les scores en direct");sur(()=>centre(L.k,"masque"));return}
   $("fmT").textContent+=", "+m.sExt+" à "+m.sDom;
   const [c0,c1]=lvCouleurs(m),w=+m.sExt>+m.sDom?0:+m.sDom>+m.sExt?1:-1;
   const cote=(t,i)=>`<div class="fh-t ${!m.fini||i==w?"w":"l"}">${COL[t]?ecu(t,60):`<span class="fh-b" aria-hidden="true">${esc(AB[t]||"")}</span>`}<button type="button" class="fh-n" data-team="${esc(t)}">${esc(t)}</button><small>${i?"domicile":"extérieur"}</small></div>`;
@@ -100,7 +100,7 @@ function lvRender(){const L=LV;if(!L)return;const m=L.d||L.m;
   }
   h+=`<p class="fmsrc">Source : <a href="https://www.balldontlie.io/" target="_blank" rel="noopener">BALLDONTLIE</a> (non officiel). Données reprises telles quelles, sans traitement par une IA.</p></div>`;
   const sc=$("fmC").querySelector(".fmwrap"),x=sc?sc.scrollLeft:0;
-  $("fmC").innerHTML=h;const s2=$("fmC").querySelector(".fmwrap");if(s2)s2.scrollLeft=x}
+  $("fmC").innerHTML=h;sur(()=>centre(L.k,"direct"));const s2=$("fmC").querySelector(".fmwrap");if(s2)s2.scrollLeft=x}
 $("fmC").addEventListener("click",e=>{const b=e.target.closest("[data-lvt],[data-lvl],[data-lvs]");if(!b||!LV)return;
   if(b.dataset.lvt)LV.tab=b.dataset.lvt;else if(b.dataset.lvl)LV.ld=b.dataset.lvl;else LV.side=+b.dataset.lvs;lvRender()});
 $("fmX").addEventListener("click",lvStop);
