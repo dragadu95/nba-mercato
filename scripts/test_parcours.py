@@ -4088,6 +4088,9 @@ GROUPES = {"maturation": maturation, "evolution": radar_evolution, "cercle": rad
 
 async def main():
     voulus = sys.argv[1:] or list(GROUPES)
+    if voulus[0].startswith("--lot="):  # « --lot=2/6 » : la CI répartit les groupes sur plusieurs machines
+        i, n = map(int, voulus[0][6:].split("/"))
+        voulus = list(GROUPES)[i - 1::n]
     total = 0
     async with async_playwright() as p:
         nav = await p.chromium.launch()

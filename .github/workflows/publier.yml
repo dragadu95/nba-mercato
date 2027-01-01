@@ -14,9 +14,10 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+# une mise en ligne commencée va au bout ; GitHub ne garde en attente que le passage le plus récent
 concurrency:
   group: publier
-  cancel-in-progress: true
+  cancel-in-progress: false
 jobs:
   controle:
     name: Contrôles avant publication
@@ -27,9 +28,13 @@ jobs:
       pages: read
     outputs:
       mode: ${{ steps.source.outputs.mode }}
+      commit: ${{ steps.commit.outputs.commit }}
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }
+      # le commit contrôlé ici est celui qui est emballé puis vérifié en ligne
+      - id: commit
+        run: echo "commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
       - id: source
         env:
           GH_TOKEN: ${{ github.token }}
@@ -52,7 +57,7 @@ jobs:
           node scripts/test_safezone.js
           node scripts/test_radar.js
           node scripts/test_relais.mjs
-          cd scripts && python3 test_quotas.py && python3 test_radar_journal.py && python3 test_fumee.py
+          cd scripts && python3 test_quotas.py && python3 test_radar_journal.py && python3 test_fumee.py && python3 test_contrats.py
       - name: Construire le site à publier
         run: python3 -I scripts/publier.py
       - uses: actions/upload-pages-artifact@v3
@@ -70,3 +75,13 @@ jobs:
     environment: github-pages
     steps:
       - uses: actions/deploy-pages@v4
+  verification:
+    name: Contrôle après mise en ligne
+    needs: [controle, publier]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: "${{ needs.controle.outputs.commit }}" }
+      # sans navigateur et sans appel aux sources à quota ; les écrans sont chargés par « Santé du site » quand le code change
+      - run: python3 scripts/fumee.py --commit "${{ needs.controle.outputs.commit }}"
