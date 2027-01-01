@@ -406,3 +406,15 @@ Agents (tous SUCCEEDED, aucune relance ; liste lue sur 4 pages) :
 Site : version 1798752541-aa3e, « le 31 décembre à 21h59 » (à jour), 210 articles, 16 ajoutés le 31 dont 1 grand format, 1 vidéo (Suns-Sixers du 30, beIN), diffuseurs 63 entrées (jusqu'au 10 janvier et au-delà), 0 doublon, aucun champ interdit, 0 absence. data.json du dépôt identique à l'artifact (sha256 2eeb94f6…). videos/recentes.json : maj 21h29 UTC, aucune erreur.
 Problèmes : 3 points d'exactitude à recompter par le vérificateur ; 0 absence publiée.
 Décisions : rien publié, aucune recherche web, aucune relance. Consignes mises à jour (1er janvier au choix, vérificateur : 3 points).
+
+## 2027-01-01 23h50
+À décider par l'éditeur : rappel P8 (acceptée, à appliquer par l'éditeur : scripts/phototheque.py). Aucune proposition nouvelle ; aucun blocage nouveau (restent Porzingis, Rozier, Lillard).
+Agents (tous SUCCEEDED, aucune relance ; 6 tâches lues sur 4 pages) :
+- Veille : soir 21h20 (2 min), file.json maj 21h45, 34 pistes.
+- Rédacteur : soir 21h51 (11 min), données de 22h05 ; matin d'après les commits.
+- Vérificateur : 22h21 (3 min), 7 textes, 2 corrections (apron dans Heat-Spoelstra et Knicks-Brooks), 0 retrait, 0 lecture refusée.
+- Juriste : 22h37 (1 min), 7 textes, 0 reprise, 0 correction, 0 blocage ; 1 lecture YouTube refusée ; 3 points d'exactitude signalés pour le vérificateur.
+- Designer : passage du 1er janvier à 9h47 (SUCCEEDED, 14 min).
+Site : « le 1er janvier à 22h05 » (à jour), 210 articles, 17 ajoutés le 1er dont 1 grand format (portrait Castle), 2 vidéos (Spurs-Hornets et Nuggets-Timberwolves du 31, Prime Video), diffuseurs 63 entrées (31 décembre au 7 janvier couverts), 0 doublon, aucun champ interdit, 0 absence, 10 brèves du jour sans analyse (fiches courtes). data.json du dépôt identique à l'artifact. videos/recentes.json : maj 21h24, aucune erreur.
+Problèmes : aucun bloquant ; 0 absence publiée malgré la consigne (aucun forfait confirmé trouvé ?) ; 3 points d'exactitude reportés au vérificateur.
+Décisions : rien publié, aucune recherche web, aucune relance. Consignes mises à jour (2 janvier au choix, vérificateur : apron et 3 points). Pull --ff-only échoué de nouveau (main réécrit) : reset sur origin/main. Pas de nouvelle proposition.
