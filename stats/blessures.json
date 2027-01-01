@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01T16:52",
+ "maj": "2027-01-01T17:15",
  "source": "BALLDONTLIE",
  "joueurs": {
   "Henri Veesaar": {
@@ -3037,6 +3037,20 @@
     }
    ],
    "depuis": "2027-01-01"
+  },
+  "Ernest Udeh, Jr.": {
+   "equipe": "Cleveland Cavaliers",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
+   "retour": "2027-01-02",
+   "historique": [
+    {
+     "vu": "2027-01-01",
+     "statut": "Day-To-Day",
+     "retour": "2027-01-02"
+    }
+   ],
+   "depuis": "2027-01-01"
   }
  },
  "sortis": {
@@ -4831,21 +4845,6 @@
    "sorti": "2027-01-01"
   },
   "Norchad Omier": {
-   "equipe": "Cleveland Cavaliers",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-31",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-31",
-   "sorti": "2027-01-01"
-  },
-  "Ernest Udeh, Jr.": {
    "equipe": "Cleveland Cavaliers",
    "etat": "absent",
    "statut": "Out",
