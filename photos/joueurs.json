@@ -1597,6 +1597,50 @@
    "pv": 3,
    "ne": "2004-07-26"
   },
+  "Bobby Portis": {
+   "joueur": "Bobby Portis",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bobby_Portis_2021.jpg/1280px-Bobby_Portis_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lien": "https://commons.wikimedia.org/wiki/File:Bobby_Portis_2021.jpg",
+   "auteur": "All-Pro Reels",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2021-11-07",
+   "titre": "File:Bobby Portis 2021.jpg",
+   "alt": "Bobby Portis en match",
+   "credit": "Photo : All-Pro Reels, CC BY-SA 2.0, via Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "verifie": "2027-01-01",
+   "autres": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Bobby_Portis_2021_%28cropped%29.jpg/1280px-Bobby_Portis_2021_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "lien": "https://commons.wikimedia.org/wiki/File:Bobby_Portis_2021_(cropped).jpg",
+     "auteur": "All-Pro Reels",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "date": "2021-11-07",
+     "titre": "File:Bobby Portis 2021 (cropped).jpg",
+     "alt": "Bobby Portis en match",
+     "credit": "Photo : All-Pro Reels, CC BY-SA 2.0, via Wikimedia Commons",
+     "source": "Wikimedia Commons"
+    }
+   ],
+   "av": 3,
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Bobby_Portis_Arkansas.jpg/500px-Bobby_Portis_Arkansas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Bobby_Portis_Arkansas.jpg",
+    "auteur": "Dennis Adair",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "titre": "File:Bobby Portis Arkansas.jpg",
+    "wikidata": "Q19667582",
+    "v": 2,
+    "alt": "Portrait de Bobby Portis",
+    "credit": "Photo : Dennis Adair, CC BY-SA 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3,
+   "ne": "1995-02-10"
+  },
   "Bogdan Bogdanovic": {
    "aucune": true,
    "verifie": "2026-12-28",
@@ -7594,9 +7638,10 @@
   },
   "James Wiseman": {
    "aucune": true,
-   "verifie": "2026-12-23",
+   "verifie": "2027-01-01",
    "portrait": null,
-   "pv": 3
+   "pv": 3,
+   "ne": "2001-03-31"
   },
   "Jamison Battle": {
    "aucune": true,
@@ -12136,6 +12181,12 @@
    },
    "pv": 3,
    "ne": "1996-03-24"
+  },
+  "Myron Gardner": {
+   "aucune": true,
+   "verifie": "2027-01-01",
+   "portrait": null,
+   "pv": 3
   },
   "Naji Marshall": {
    "aucune": true,
