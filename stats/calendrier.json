@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01T02:07",
+ "maj": "2027-01-01T02:55",
  "source": "BALLDONTLIE",
  "note": "Heures de début en heure de Paris. Diffuseurs en France : voir le programme du site.",
  "jours": {
@@ -18778,12 +18778,35 @@
     "dateParis": "2027-01-01",
     "ext": "Brooklyn Nets",
     "dom": "Sacramento Kings",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 129,
+    "sDom": 105,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": true,
+    "quarts": {
+     "periodes": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ],
+     "equipes": {
+      "Brooklyn Nets": [
+       25,
+       41,
+       31,
+       32
+      ],
+      "Sacramento Kings": [
+       31,
+       21,
+       24,
+       29
+      ]
+     }
+    },
+    "top": "Murphy 23 pts, LaVine 29 pts"
    },
    {
     "date": "2026-12-31",

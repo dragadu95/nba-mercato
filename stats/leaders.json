@@ -55,17 +55,17 @@
      "val": 13.4
     },
     {
-     "joueur": "Domantas Sabonis",
-     "code": "",
-     "equipe": "Sacramento Kings",
-     "val": 12.6
-    },
-    {
      "joueur": "Victor Wembanyama",
      "code": "",
      "equipe": "San Antonio Spurs",
      "val": 12.5,
      "fr": true
+    },
+    {
+     "joueur": "Domantas Sabonis",
+     "code": "",
+     "equipe": "Sacramento Kings",
+     "val": 12.5
     },
     {
      "joueur": "Giannis Antetokounmpo",

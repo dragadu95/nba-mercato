@@ -1,16 +1,16 @@
 {
- "genere": "2027-01-01T02:08",
+ "genere": "2027-01-01T02:56",
  "jeux": {
   "articles": {
    "maj": "2026-12-31T21:59",
    "statut": "a_jour"
   },
   "calendrier": {
-   "maj": "2027-01-01T02:07",
+   "maj": "2027-01-01T02:55",
    "statut": "a_jour"
   },
   "feuilles": {
-   "maj": "2027-01-01T02:07",
+   "maj": "2027-01-01T02:55",
    "statut": "a_jour"
   },
   "classement": {
@@ -29,10 +29,10 @@
  "matin": {
   "programmes": 9,
   "matchs": 9,
-  "scores": 5,
+  "scores": 6,
   "annules": 0,
   "reportes": 0,
-  "confirmes": 5,
+  "confirmes": 6,
   "provisoires": [],
   "conflits": [],
   "complets": [
@@ -40,9 +40,10 @@
    "Atlanta Hawks",
    "Cleveland Cavaliers",
    "Indiana Pacers",
-   "Minnesota Timberwolves"
+   "Minnesota Timberwolves",
+   "Sacramento Kings"
   ],
-  "recommandations": 5,
+  "recommandations": 6,
   "videos": 2,
   "doublons": [],
   "date": "2026-12-31",
@@ -295,10 +296,9 @@
   "2026-12-31": {
    "statut": "indisponible",
    "matchs": 9,
-   "scores": 5,
-   "feuilles": 5,
+   "scores": 6,
+   "feuilles": 6,
    "manque": [
-    "Brooklyn Nets @ Sacramento Kings",
     "Los Angeles Lakers @ New Orleans Pelicans",
     "Miami Heat @ Oklahoma City Thunder",
     "New York Knicks @ Phoenix Suns"
@@ -306,7 +306,7 @@
    "programmes": 9,
    "annules": 0,
    "reportes": 0,
-   "confirmes": 5,
+   "confirmes": 6,
    "provisoires": [],
    "conflits": [],
    "complets": [
@@ -314,15 +314,16 @@
     "Atlanta Hawks",
     "Cleveland Cavaliers",
     "Indiana Pacers",
-    "Minnesota Timberwolves"
+    "Minnesota Timberwolves",
+    "Sacramento Kings"
    ],
-   "recommandations": 5,
+   "recommandations": 6,
    "videos": 2,
    "doublons": [],
    "etat": "encours"
   }
  },
  "anomalies": [
-  "soirée du 2026-12-31 indisponible : Brooklyn Nets @ Sacramento Kings, Los Angeles Lakers @ New Orleans Pelicans, Miami Heat @ Oklahoma City Thunder, New York Knicks @ Phoenix Suns"
+  "soirée du 2026-12-31 indisponible : Los Angeles Lakers @ New Orleans Pelicans, Miami Heat @ Oklahoma City Thunder, New York Knicks @ Phoenix Suns"
  ]
 }
