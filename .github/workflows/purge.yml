@@ -6,6 +6,7 @@ on:
     paths:
       - data.json
       - scripts/purge.py
+      - scripts/radar_journal.py
       - .github/workflows/purge.yml
   schedule:
     - cron: "17 3 * * *"   # 4h17 Paris en hiver
@@ -24,13 +25,15 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+      # les faits de chaque rumeur sont conservés avant que l'article parte
+      - run: python3 scripts/radar_journal.py
       - run: python3 scripts/purge.py
       - name: Enregistrer
         run: |
-          if [ -z "$(git status --porcelain data.json)" ]; then exit 0; fi
+          if [ -z "$(git status --porcelain data.json radar-journal.json)" ]; then exit 0; fi
           git config user.name "Purge Pick & Scroll"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # l'accueil lit data-accueil.json en premier : il est reconstruit avec la purge, sinon les articles retirés réapparaissent quelques secondes
-          enregistrer() { python3 -I scripts/accueil_leger.py && git commit -m "Purge : articles de plus de 12 jours" data.json data-accueil.json; }
+          enregistrer() { python3 -I scripts/accueil_leger.py && git add radar-journal.json && git commit -m "Purge : articles de plus de 12 jours" data.json data-accueil.json radar-journal.json; }
           enregistrer
-          git push origin main || { git fetch origin main && git reset --hard origin/main && python3 scripts/purge.py && enregistrer && git push origin main; }
+          git push origin main || { git fetch origin main && git reset --hard origin/main && python3 scripts/radar_journal.py && python3 scripts/purge.py && enregistrer && git push origin main; }

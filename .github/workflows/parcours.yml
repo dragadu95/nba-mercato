@@ -23,4 +23,6 @@ jobs:
         env:
           PW: "1.63.0"
       - run: node scripts/test_safezone.js
+      - run: node scripts/test_radar.js
+      - run: cd scripts && python3 test_radar_journal.py
       - run: python3 scripts/test_parcours.py

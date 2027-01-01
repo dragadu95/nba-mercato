@@ -1644,17 +1644,125 @@ async def radar_cercle(nav):
     async with Site(nav, fichiers(d), stockage={"nba:nospoil": "0"}) as s:
         pg = s.pg
         await s.va("#/radar", 2500)
-        await pg.click('[data-rr-vue="radar"]')
-        await pg.wait_for_timeout(800)
+        vu(await pg.locator("#rrRad").count() == 1, "le cercle n'est pas la vue principale")
         # chaque rond et chaque nom reçoivent bien le toucher, et chaque dossier dessiné reste atteignable
         r = await pg.evaluate("""async()=>{const vus=new Set(),caches=[];
-          const n=document.querySelectorAll('#rrRad .rr-dot').length;
-          for(let i=0;i<n;i++){const b=document.querySelectorAll('#rrRad .rr-dot')[i];b.scrollIntoView({block:'center'});const R=b.getBoundingClientRect(),h=document.elementFromPoint(R.x+R.width/2,R.y+R.height/2);
+          const sel='#rrRad .rr-dot,#rrRad .rr-gr',n=document.querySelectorAll(sel).length;
+          for(let i=0;i<n;i++){const b=document.querySelectorAll(sel)[i];b.scrollIntoView({block:'center'});const R=b.getBoundingClientRect(),h=document.elementFromPoint(R.x+R.width/2,R.y+R.height/2);
             if(!h||!h.closest('[data-rr-sel]'))caches.push(b.getAttribute('aria-label'));b.click();document.querySelectorAll('#rrPrev [data-rr-open]').forEach(x=>vus.add(x.dataset.rrOpen))}
           return{caches,vus:[...vus]}}""")
         vu(not r["caches"], f"ronds recouverts : {r['caches']}")
         vu({"joueur-un", "joueur-deux", "joueur-trois"} <= set(r["vus"]), f"officiels inaccessibles au centre : {r['vus']}")
         vu(not s.erreurs, f"erreurs : {s.erreurs}")
+    return E
+
+
+# ---------- Radar : évolution, radar par joueur, analyse ----------
+async def radar_evolution(nav):
+    E = []
+
+    def vu(cond, msg):
+        if not cond:
+            E.append(msg)
+
+    def r(i, jour, joueur, de, vers, degre, insider="Insider A", statut="", heure="08:00"):
+        x = {"dossier": joueur, "degre": degre, "type": "transfert", "joueurs": [joueur], "equipes": [de] + ([vers] if vers else []), "insider": insider, "media": "Média", "resume": f"{joueur} : {degre} {vers}."}
+        if statut:
+            x["statut"] = statut
+        return art(i, ["mercato"], f"{joueur} {i}", "Résumé.", [joueur], [de], {}, rumeur=x, date=J(jour), ajouteLe=J(jour) + "T" + heure)
+
+    U, H, M, K, C, B = "Utah Jazz", "Miami Heat", "Denver Nuggets", "New York Knicks", "Chicago Bulls", "Boston Celtics"
+    A = [r("m1", 5, "Monte Haut", U, H, "pourrait"), r("m2", 2, "Monte Haut", U, H, "attendu", "Insider B"),
+         r("d1", 5, "Recul Net", U, K, "attendu"), r("d2", 2, "Recul Net", U, K, "intéressé", "Insider B"),
+         r("s1", 5, "Reste Là", U, C, "intéressé"), r("s2", 2, "Reste Là", U, C, "intéressé"),
+         r("n1", 2, "Info Neuve", U, H, "intéressé"), r("n0", 10, "Info Neuve", U, H, "intéressé", "Insider B"),
+         r("c1", 4, "Dément Fort", U, B, "intéressé"), r("c2", 1, "Dément Fort", U, B, "intéressé", statut="contredite"),
+         r("g1", 6, "Grand Joueur", M, H, "intéressé"), r("g2", 3, "Grand Joueur", M, K, "pourrait"), r("g3", 2, "Grand Joueur", M, C, "attendu", "Insider B"),
+         ]
+    for i, jour, degre in (("e1", 5, "attendu"), ("e2", 2, "officiel")):
+        a_ = r(i, jour, "Échange Un", U, M, degre, "")
+        a_["rumeur"] = [a_["rumeur"], r(i, jour, "Échange Deux", M, U, degre, "")["rumeur"]]
+        a_["joueurs"] = ["Échange Un", "Échange Deux"]
+        A.append(a_)
+    A += [r(f"f{i}", 1, f"Foule Numéro{i}", U, [H, K, C, B][i % 4], "pourrait") for i in range(12)]
+    async with Site(nav, fichiers(donnees(A)), stockage={"nba:nospoil": "0"}) as s:
+        pg = s.pg
+        await s.va("#/radar", 2500)
+        som = await pg.inner_text("#rrSom")
+        vu("2 progressions" in som and "2 reculs" in som and "1 officiel" in som, f"résumé 7 jours : {som!r}")
+        vu(await pg.locator('.rr-traj.progression[data-cle="monte-haut"]').count() == 1, "progression sans trajectoire")
+        vu(await pg.locator('.rr-traj.recul[data-cle="recul-net"]').count() == 1, "recul documenté sans trajectoire")
+        vu(await pg.locator('.rr-traj[data-cle="reste-la"], .rr-traj[data-cle="info-neuve"]').count() == 0, "mouvement inventé sur un niveau inchangé")
+        vu("1 échange officiel" in await pg.inner_text("#rrRad"), "un échange à deux joueurs doit compter pour une opération")
+        await pg.click('[data-rr-per="1"]')
+        som = await pg.inner_text("#rrSom")
+        vu("0 progression" in som and "0 officiel" in som, f"résumé 24 h : {som!r}")
+        vu(await pg.locator(".rr-traj.progression").count() == 0, "trajectoire hors période")
+        await pg.click('[data-rr-per="3"]')
+        vu("2 progressions" in await pg.inner_text("#rrSom"), "résumé 3 jours")
+        # aucun dossier perdu dans la foule, disposition identique après actualisation
+        vu(await pg.locator("#rrRad .rr-gr").count() >= 1, "pas de regroupement quand c'est dense")
+        pos = "()=>JSON.stringify([...document.querySelectorAll('#rrRad .rr-dot')].map(b=>[b.dataset.rrSel,b.style.left,b.style.top]).sort())"
+        avant = await pg.evaluate(pos)
+        await s.va("#/radar", 2500)
+        await pg.click('[data-rr-per="3"]')
+        vu(await pg.evaluate(pos) == avant, "la disposition change à l'actualisation")
+        # radar d'un joueur, filtres et période conservés au retour
+        await pg.select_option("#rrEq", U)
+        await pg.evaluate("document.querySelector('#rrRad [data-rr-sel=\"grand-joueur\"]')?.click()")
+        await pg.select_option("#rrEq", "all")
+        await pg.select_option("#rrEq", M)
+        await pg.click('#rrRad .rr-dot[data-rr-sel="grand-joueur"]')
+        await pg.click('#rrTit [data-rr-focus]')
+        t = await pg.inner_text("#rrTit")
+        vu("PISTES DE" in t.upper() and await pg.locator("#rrRad .rr-dot").count() == 3, f"radar par joueur : {t}")
+        await pg.click('#rrRad .rr-dot[data-rr-sel="grand-joueur|New York Knicks"]')
+        vu("New York Knicks" in await pg.inner_text("#rrPrev"), "franchise touchée sans justification")
+        await pg.click('#rrTit [data-rr-focus]')
+        vu(await pg.evaluate("document.querySelector('#rrEq').value") == M and await pg.get_attribute('[data-rr-per="3"]', "aria-pressed") == "true", "retour : filtre ou période perdus")
+        vu("MARCHÉ NBA" in (await pg.inner_text("#rrTit")).upper(), "retour au radar global")
+        await pg.select_option("#rrEq", "all")
+        # analyse du dossier
+        await pg.evaluate("radarDossier('monte-haut')")
+        t = await pg.inner_text("#rrC")
+        vu("ÉVOLUTION DU DOSSIER" in t.upper() and "DESTINATIONS ÉVOQUÉES" in t.upper() and "de « Pourrait » à « Attendu »" in t, f"analyse : {t[:500]}")
+        vu(await pg.locator("#rrC .rr-gr7 path").count() == 1 and "rien n'est tracé avant" in t, "graphique des paliers")
+        vu(await pg.evaluate("document.querySelector('#rrC .rr-pq dd').textContent") == "2", "sources indépendantes")
+        await pg.click("#rrC .rr-cmp")
+        await pg.wait_for_timeout(400)
+        vu(not await pg.locator("#rrOv").is_visible() and "PISTES DE HAUT" in (await pg.inner_text("#rrTit")).upper(), "comparer sur le radar")
+        # la même largeur de barre pour le même niveau
+        await pg.evaluate("radarDossier('grand-joueur')")
+        r_ = await pg.evaluate("[...document.querySelectorAll('#rrC .rr-dest li')].map(l=>l.querySelectorAll('i.on').length)")
+        vu(sorted(r_) == [1, 2, 3], f"barres de niveau : {r_}")
+        vu(not s.erreurs, f"erreurs : {s.erreurs}")
+    # petit écran : rien ne se recouvre, rien ne déborde
+    for L in (320, 390):
+        async with Site(nav, fichiers(donnees(A)), stockage={"nba:nospoil": "0"}, largeur=L) as s:
+            await s.va("#/radar", 2500)
+            x = await s.pg.evaluate("""()=>{const R=[...document.querySelectorAll('#rrRad .rr-dot,#rrRad .rr-gr,#rrRad .rr-lb:not(.rr-lc)')].map(b=>[b.textContent+b.dataset.rrSel,b.getBoundingClientRect(),b.dataset.rrSel,b.classList.contains('rr-lb')]),o=[];
+              R.forEach((a,i)=>R.slice(i+1).forEach(b=>{if(a[2]==b[2]&&a[3]!=b[3])return;const A=a[1],B=b[1],w=Math.min(A.right,B.right)-Math.max(A.left,B.left),h=Math.min(A.bottom,B.bottom)-Math.max(A.top,B.top);if(w>8&&h>8)o.push(a[0]+' / '+b[0])}));
+              return{o,l:document.documentElement.scrollWidth}}""")
+            vu(not x["o"], f"recouvrements à {L} px : {x['o'][:4]}")
+            vu(x["l"] <= L, f"débordement à {L} px : {x['l']}")
+    # sans donnée : dit clairement, rien d'inventé
+    async with Site(nav, fichiers(donnees([ARTICLES[0]])), stockage={"nba:nospoil": "0"}) as s:
+        await s.va("#/radar", 2000)
+        vu("Pas de rumeur classée" in await s.pg.inner_text("#vRadar"), "radar vide non expliqué")
+        vu(not s.erreurs, f"radar vide : {s.erreurs}")
+    # données anciennes : plus rien d'actif, et l'historique conservé reste consultable
+    vieux = [r("v1", 11, "Vieux Dossier", U, H, "intéressé")]
+    F = fichiers(donnees(vieux))
+    F["radar-journal.json"] = {"rumeurs": [{"id": "z#0", "article": "z", "date": J(30), "joueurs": ["Vieux Dossier"], "equipes": [U, K], "degre": "pourrait", "insider": "Ancien", "url": "https://example.org/z"}]}
+    async with Site(nav, F, stockage={"nba:nospoil": "0"}) as s:
+        await s.va("#/radar", 2000)
+        vu(await s.pg.locator("#rrRad .rr-dot").count() == 0 and "Aucun dossier actif" in await s.pg.inner_text("#rrPrev"), "vieille rumeur montrée comme active")
+        await s.pg.evaluate("radarDossier('vieux-dossier')")
+        await s.pg.wait_for_timeout(600)
+        await s.pg.evaluate("document.querySelectorAll('#rrC details').forEach(d=>d.open=true)")
+        t = await s.pg.inner_text("#rrC")
+        vu("Plus anciennement (1)" in t and "Ancien" in t, f"journal non relu : {t[-300:]}")
+        vu(not s.erreurs, f"journal : {s.erreurs}")
     return E
 
 
@@ -1995,18 +2103,21 @@ async def progres(nav):
     # dossier du Radar : consulté, puis actualisé par une nouvelle information
     async with Site(nav, stockage=ouvert) as s:
         await s.va("#/radar", 2000)
+        await s.pg.click('[data-rr-vue="liste"]')
         await s.pg.locator("#rrCards [data-rr-open]").first.click()
         await s.pg.wait_for_timeout(7000)
         v = await s.pg.evaluate("[PG.etat('a:mer'),window.radarCle]")
         vu(v[0] == "partiel", f"radar : l'article source devrait être connu ({v})")
         await s.pg.evaluate("document.getElementById('rrX').click()")
         await s.va("#/radar", 2000)
+        await s.pg.click('[data-rr-vue="liste"]')
         vu("Consulté" in await s.pg.inner_text("#rrCards"), "radar : dossier consulté non repéré")
         suite = art("mer2", ["mercato"], "Le Magic relance son ailier", "Nouvel élément.", ["Joueur Libre"], ["Orlando Magic"], {},
                     rumeur={"dossier": "joueur-libre", "degre": "attendu", "type": "interet", "insider": "Autre insider",
                             "media": "Média fictif", "joueurs": ["Joueur Libre"], "equipes": ["Orlando Magic"], "resume": "SUITE"})
         s.F.update(fichiers(donnees(ARTICLES + [suite])))
         await s.va("#/radar", 2000)
+        await s.pg.click('[data-rr-vue="liste"]')
         vu("Actualisé" in await s.pg.inner_text("#rrCards"), "radar : dossier actualisé non signalé")
 
     # reprise d'un programme interrompu, même après consultation ailleurs ; « Passer » = ignoré
@@ -2353,6 +2464,7 @@ async def p0(nav):
             vu(await pg.evaluate("()=>{const o=items.find(x=>x.id=='pet');return !media(o,'m').p&&!thumb(o)}"), "photo : un autre joueur illustre l'article sur Peterson")
             vu(await pg.evaluate("()=>photosOf('Josh Green').every(x=>!x.credit.includes('DUO'))&&!photosOf('Desmond Bane').length"), "photo à deux joueurs encore utilisée")
             await s.va("#/radar", 2000)
+            await pg.click('[data-rr-vue="liste"]')
             await pg.locator('#vRadar [data-rr-open="anthony-davis"]').first.click()
             await pg.wait_for_timeout(600)
             await pg.evaluate("document.querySelectorAll('#rrC details').forEach(d=>d.open=true)")
@@ -3491,6 +3603,8 @@ async def passerelles(nav):
                 await propre("#rdC", f"article {d}")
                 await s.pg.evaluate("hideRd()")
             await s.pg.evaluate("go('radar')")
+            await propre("#vRadar", "radar en cercle")
+            await s.pg.click('[data-rr-vue="liste"]')
             for d in await s.pg.locator("[data-rr-open]").evaluate_all("L=>[...new Set(L.map(b=>b.dataset.rrOpen))]"):
                 await s.pg.evaluate("i=>radarDossier(i)", d)
                 await s.pg.evaluate("document.querySelectorAll('#rrC details').forEach(d=>d.open=true)")
@@ -3620,6 +3734,7 @@ async def finalisation(nav):
         vu(r == sorted(r), f"formats non croissants : {r}")
         # Radar : un accord rapporté n'est ni une rumeur ordinaire ni une annonce ; les autres destinations sont dépassées, jamais effacées
         await s.pg.evaluate("go('radar')")
+        await s.pg.click('[data-rr-vue="liste"]')
         await s.pg.wait_for_timeout(400)
         t = await s.pg.inner_text("#rrCards")
         vu("Accord rapporté" in t and "Confirmé" not in t, f"Radar, accord : {t[:300]}")
@@ -3840,7 +3955,7 @@ async def onair(nav):
     return E
 
 
-GROUPES = {"cercle": radar_cercle, "operations": radar_operations, "pulse": nba_pulse, "centre": centre_match, "onair": onair, "finalisation": finalisation, "emission": emission, "passerelles": passerelles, "showtime": showtime, "videos": videos_, "interactions": interactions, "daily": daily, "reco": reco, "progres": progres, "morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "calculs": calculs, "fiabilite": fiabilite, "liens": liens, "direct": en_direct, "p0": p0, "p1": p1, "emission": emission, "conducteur": conducteur}
+GROUPES = {"evolution": radar_evolution, "cercle": radar_cercle, "operations": radar_operations, "pulse": nba_pulse, "centre": centre_match, "onair": onair, "finalisation": finalisation, "emission": emission, "passerelles": passerelles, "showtime": showtime, "videos": videos_, "interactions": interactions, "daily": daily, "reco": reco, "progres": progres, "morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "calculs": calculs, "fiabilite": fiabilite, "liens": liens, "direct": en_direct, "p0": p0, "p1": p1, "emission": emission, "conducteur": conducteur}
 
 
 async def main():
