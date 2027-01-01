@@ -4,7 +4,7 @@ let PU=null,puCharge=null;
 const PUN={progression:["En hausse","h"],revelation:["Révélation","h"],souscote:["Sous-coté","h"],role:["Rôle","n"],serie:["Série","h"],inhabituel:["Perf inhabituelle","n"],baisse:["En retrait","b"],
   forme:["En forme","h"],difficulte:["En difficulté","b"],attaque_hausse:["Attaque en hausse","h"],attaque_baisse:["Attaque en baisse","b"],defense_hausse:["Défense en hausse","h"],defense_baisse:["Défense en baisse","b"]};
 const pulseZone=o=>`<section class="pu" data-pu="${esc(JSON.stringify(o||{}))}"></section>`;
-const puDonnees=()=>puCharge||(puCharge=fetch("stats/pulse.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{PU=j&&Array.isArray(j.joueurs)&&Array.isArray(j.equipes)?j:{joueurs:[],equipes:[]}}).catch(()=>{puCharge=null}));
+const puDonnees=()=>puCharge||(puCharge=fetch("stats/pulse.json",{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(j=>{PU=j&&Array.isArray(j.joueurs)&&Array.isArray(j.equipes)?j:{joueurs:[],equipes:[]}}).catch(()=>{puCharge=null}));
 const puVoile=()=>nsOn()&&!RV.has("pulse");
 /* un seul signal par joueur ou équipe dans une même liste, le plus fort d'abord */
 function puChoisir(o){if(!PU)return[];const N=o.n&&new Set(o.n.map(canon)),E=o.e&&new Set(o.e),filtre=N||E,

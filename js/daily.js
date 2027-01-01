@@ -32,8 +32,8 @@ function dpCollection(){const vus=new Map(),ajoute=(x,d,cat)=>{const c=vus.get(x
   const e=scEtat();[...Object.entries(e.dec),...Object.entries(e.obs).filter(([n])=>!e.dec[n]).map(([n,o])=>[n,{date:o.le,e:o.e}])].forEach(([n,x])=>{if(vus.has(n))return;const f=DPD&&DPD.joueurs.find(y=>y.nom==n)||{};
     ajoute({id:f.id||"n:"+n,nom:n,equipe:x.e||f.equipe||"",poste:(f.postes||[])[0]||"",pays:f.pays||"",revele:true},x.date,"radar")});
   return[...vus.values()]}
-async function dpPlus(){const lis=async f=>{try{const r=await fetch("daily/"+f+"?t="+Date.now(),{cache:"no-store"});return r.ok?await r.json():null}catch(e){return null}};
-  const [a,b,c,n]=await Promise.all([lis("saisons.json"),lis("portraits.json"),lis("palmares.json"),fetch("stats/daily-courante.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).catch(()=>null)]);
+async function dpPlus(){const lis=async f=>{try{const r=await fetch("daily/"+f,{cache:"no-cache"});return r.ok?await r.json():null}catch(e){return null}};
+  const [a,b,c,n]=await Promise.all([lis("saisons.json"),lis("portraits.json"),lis("palmares.json"),fetch("stats/daily-courante.json",{cache:"no-cache"}).then(r=>r.ok?r.json():null).catch(()=>null)]);
   /* la saison en cours vient des feuilles de match, mises à jour chaque jour : elle remplace la ligne téléchargée une fois */
   if(a&&a.joueurs&&n&&n.joueurs)for(const [id,l] of Object.entries(n.joueurs))a.joueurs[id]=[...(a.joueurs[id]||[]).filter(x=>x[0]!=l[0]),l];if(c&&c.joueurs)DPL=c.joueurs;if(a&&a.joueurs)DPS26={c:a.champs,j:a.joueurs};if(b&&b.joueurs)DPW=b.joueurs;if(view=="daily")dailyPage();if(view=="player")playerPage()}
 /* saisons d'un joueur (moyennes BALLDONTLIE) : la référence est la dernière d'au moins 10 matchs */
@@ -54,7 +54,7 @@ function dpEvolution(f,cat,S){const km=dpMetrique(cat,f);if(!S.length)return`<p 
 /* classements de la ligue sur la saison de référence, seulement quand ils veulent dire quelque chose (top 50) */
 const dpForts=x=>x?[["r_pts","au scoring","pts","pts"],["r_reb","au rebond","reb","reb"],["r_ast","à la passe","ast","pd"],["r_blk","au contre","blk","ctr"],["r_stl","aux interceptions","stl","int"]].filter(([r])=>x[r]&&x[r]<=50&&x.gp>=10).sort((a,b)=>x[a[0]]-x[b[0]]):[];
 const dpRang=r=>r+(r==1?"er":"e");
-async function dpCharger(){if(DPD||DPetat=="cours")return;DPetat="cours";try{const r=await fetch("daily/joueurs.json?t="+Date.now(),{cache:"no-store"});const j=await r.json();if(!r.ok||!Array.isArray(j.joueurs)||!j.joueurs.length)throw 0;DPD={maj:String(j.maj||""),joueurs:j.joueurs.filter(f=>f&&/^Q\d+$/.test(f.id)&&f.nom&&f.categories)};nomsNoter("cat",DPD.joueurs.map(f=>f.nom));DPD.joueurs.forEach(f=>f.nom=canon(f.nom));nomsUnifier();DPetat="";DPplusP=dpPlus()}catch(x){DPetat="ko"}if(view=="daily")dailyPage();if(view=="player")playerPage()}
+async function dpCharger(){if(DPD||DPetat=="cours")return;DPetat="cours";try{const r=await fetch("daily/joueurs.json",{cache:"no-cache"});const j=await r.json();if(!r.ok||!Array.isArray(j.joueurs)||!j.joueurs.length)throw 0;DPD={maj:String(j.maj||""),joueurs:j.joueurs.filter(f=>f&&/^Q\d+$/.test(f.id)&&f.nom&&f.categories)};nomsNoter("cat",DPD.joueurs.map(f=>f.nom));DPD.joueurs.forEach(f=>f.nom=canon(f.nom));nomsUnifier();DPetat="";DPplusP=dpPlus()}catch(x){DPetat="ko"}if(view=="daily")dailyPage();if(view=="player")playerPage()}
 /* catalogue et saisons passées, quand un écran a besoin des deux */
 const dpTout=async()=>{await dpCharger();if(DPplusP)await DPplusP};
 const dpJoueur=id=>DPD&&DPD.joueurs.find(f=>f.id==id);

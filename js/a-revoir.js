@@ -1,7 +1,7 @@
 /* Pick & Scroll · À revoir */
 /* ---- Smart Replay : les matchs des derniers soirs classés par intérêt, sans le score tant qu'on ne le demande pas ---- */
 let RPF="vid",ARC=null;
-async function loadARC(){if(ARC)return avecDirect();try{const r=await fetch("videos/archive.json?t="+Date.now(),{cache:"no-store"});if(r.ok){const j=await r.json();ARC=(j&&Array.isArray(j.videos)?j.videos:[]).filter(v=>v&&/^[A-Za-z0-9_-]{11}$/.test(String(v.youtubeId||"")))}}catch(e){}return avecDirect()}
+async function loadARC(){if(ARC)return avecDirect();try{const r=await fetch("videos/archive.json",{cache:"no-cache"});if(r.ok){const j=await r.json();ARC=(j&&Array.isArray(j.videos)?j.videos:[]).filter(v=>v&&/^[A-Za-z0-9_-]{11}$/.test(String(v.youtubeId||"")))}}catch(e){}return avecDirect()}
 /* résumés publiés depuis la dernière mise à jour : ceux que le relais lit sur les flux des chaînes */
 function avecDirect(){const A=ARC||[],vu=new Set(A.map(v=>v.youtubeId));return A.concat(DIRV.filter(v=>!vu.has(v.youtubeId))).map(v=>SANS_LECTEUR.includes(v.chaine)?Object.assign({},v,{lecture:"lien"}):v)}
 /* ces chaînes bloquent la lecture hors de YouTube (constaté le 30 décembre 2026) : un lien, jamais de lecteur */
@@ -26,7 +26,7 @@ function recapOf(d,x,A){const t0=new Date(d+"T00:00:00Z").getTime();let best=nul
 function decryptage(d,x){const j=new Date(Date.parse(d)+864e5).toISOString().slice(0,10);return items.filter(o=>!isGrand(o)&&catsOf(o).includes("matchs")&&(o.equipes||[]).length==2&&o.equipes.includes(x.ext)&&o.equipes.includes(x.dom)&&[d,j].includes(dkey(o.date))&&(o.fiche||o.resume)).sort((a,b)=>dkey(b.date).localeCompare(dkey(a.date))||words(b)-words(a))[0]||null}
 /* sous chaque vidéo : la chaîne et l'original. Le titre YouTube n'est jamais repris, il peut donner le résultat. */
 const sourceVideo=v=>v?`<small class="pg-l">Source : ${esc(v.chaine||"YouTube")} · <a href="https://www.youtube.com/watch?v=${esc(v.youtubeId)}" target="_blank" rel="noopener noreferrer">ouvrir sur YouTube ↗</a></small>`:"";
-async function loadINT(){if(INT)return INT;try{const r=await fetch("stats/interet.json?t="+Date.now(),{cache:"no-store"});if(r.ok)INT=await r.json()}catch(e){}intProv();return INT}
+async function loadINT(){if(INT)return INT;try{const r=await fetch("stats/interet.json",{cache:"no-cache"});if(r.ok)INT=await r.json()}catch(e){}intProv();return INT}
 /* vidéo et feuille sont suivies séparément : le score connu ne vaut ni l'une ni l'autre */
 const vueVideo=id=>PG.etat("v:"+id)=="fini";
 function vuMatch(x,vi){const id=vi>=0?vids[vi].youtubeId:x.rc&&x.rc.youtubeId,f=PG.etat("fm:"+x.k);

@@ -46,13 +46,13 @@ function etatSoiree(d){const c=couverture(d),T=c.A.length,n=c.S.length;if(!T)ret
   return["ok","Résultats confirmés"]}
 const feuilleKey=(d,m)=>{if(!d||!m)return"";const k=d+"|"+m.dom;if(FEU[k])return k;const L=CAL&&CAL.jours&&CAL.jours[d];return L&&L.some(x=>x&&x.dom==m.dom&&(x.feuille||x.quarts))?k:""};
 let RECp=null;
-function ensureRec(){if(FEUok)return Promise.resolve();return RECp||(RECp=fetch("stats/feuilles-recentes.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(f=>{if(f&&f.matchs&&!FEUok)FEU=Object.assign({},f.matchs,FEU)}).catch(()=>{}).finally(()=>{RECp=null}))}
+function ensureRec(){if(FEUok)return Promise.resolve();return RECp||(RECp=fetch("stats/feuilles-recentes.json",{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(f=>{if(f&&f.matchs&&!FEUok)FEU=Object.assign({},f.matchs,FEU)}).catch(()=>{}).finally(()=>{RECp=null}))}
 /* feuilles de match de toute la saison : fichier lourd, chargé seulement à l'ouverture d'une feuille */
 let FEUok=false,FEUp=null;
 function ensureFeu(force){if(FEUok&&!force)return Promise.resolve();if(FEUp)return FEUp;
-  FEUp=fetch("stats/feuilles.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(f=>{if(f&&f.matchs&&typeof f.matchs=="object"){FEU=f.matchs;FEUok=true}}).catch(()=>{}).finally(()=>{FEUp=null});return FEUp}
+  FEUp=fetch("stats/feuilles.json",{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(f=>{if(f&&f.matchs&&typeof f.matchs=="object"){FEU=f.matchs;FEUok=true}}).catch(()=>{}).finally(()=>{FEUp=null});return FEUp}
 async function loadStats(){
-  const get=async f=>{try{const r=await fetch("stats/"+f+"?t="+Date.now(),{cache:"no-store"});return r.ok?await r.json():null}catch(e){return null}};
+  const get=async f=>{try{const r=await fetch("stats/"+f,{cache:"no-cache"});return r.ok?await r.json():null}catch(e){return null}};
   const avant=CAL&&CAL.maj;
   const [c,cl,ld,ef,q]=await Promise.all([get("calendrier.json"),get("classement.json"),get("leaders.json"),get("effectifs.json"),get("qualite.json")]);
   if(q&&q.jeux)QUAL=q;
@@ -124,10 +124,10 @@ function renderCal(){if(!CAL)return;
   const all=Object.keys(CAL.jours).filter(d=>CAL.jours[d].length).sort();if(!all.length)return;
   if(!all.includes(calDay)){const s0=J.scores&&J.scores.date;calDay=all.includes(s0)?s0:(all.find(d=>CAL.jours[d].some(x=>x.sExt==null))||all[all.length-1])}
   const block=d=>{const L=CAL.jours[d];if(!L.length)return"";
-    const veil=szProt(d)&&!RV.has("cal|"+d)&&L.some(x=>x.sExt!=null);
-    return `${veil?szBox("cal|"+d,"","Les scores de cette soirée sont"):""}<h3 class="cday">${esc(nightLabel(d))}<small>${esc(new Date(d+"T12:00").toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long"}).replace(J1,"1er "))} aux États-Unis · ${L.length} match${L.length>1?"s":""}</small></h3>${(e=>e?`<p class="etat ${e[0]}">${e[1]}</p>`:"")(etatSoiree(d))}`+L.map(x=>{const fin=x.sExt!=null&&x.sDom!=null,vu=!veil||RV.has(d+"|"+x.dom),k=fin&&vu?feuilleKey(d,x):"",lv=!fin&&window.liveOuvre&&enDirect(d+"|"+x.dom)?d+"|"+x.dom:"";
+    const veil=L.some(x=>x.sExt!=null&&matchMasque(cleMatch(d,x.dom)));
+    return `${veil?szBox("cal|"+d,"","Les scores de cette soirée sont"):""}<h3 class="cday">${esc(nightLabel(d))}<small>${esc(new Date(d+"T12:00").toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long"}).replace(J1,"1er "))} aux États-Unis · ${L.length} match${L.length>1?"s":""}</small></h3>${(e=>e?`<p class="etat ${e[0]}">${e[1]}</p>`:"")(etatSoiree(d))}`+L.map(x=>{const fin=x.sExt!=null&&x.sDom!=null,vu=!matchMasque(cleMatch(d,x.dom)),k=fin&&vu?feuilleKey(d,x):"",lv=!fin&&window.liveOuvre&&enDirect(d+"|"+x.dom)?d+"|"+x.dom:"";
       const dv=(J.diffuseurs||{})[d+"|"+x.dom]||((J.soir||{}).date==d?(((J.soir.matchs||[]).find(m=>m.dom==x.dom)||{}).diffuseur||""):"");
-      const inner=`<span class="h">${fin?"FIN":lv?"LIVE":esc(heureFr(x.heure))}</span><span class="tm2">${ecu(x.ext,16)} ${esc(shortT(x.ext))} <span style="color:var(--mut)">@</span> ${ecu(x.dom,16)} ${esc(shortT(x.dom))}${repereSuivi([x.ext,x.dom])}<small>${esc([x.note,x.prolongation?"Prolongation":"",fin&&vu&&x.top?x.top:"",!fin&&x.dateParis&&x.dateParis!=d?"le "+new Date(x.dateParis+"T12:00").toLocaleDateString("fr-FR",{weekday:"short",day:"numeric"})+" (Paris)":"",!fin?(dv||"NBA League Pass"):""].filter(Boolean).join(" · "))}</small></span><span class="r">${fin?!vu?`••<small>Voir</small>`:`${x.sExt}-${x.sDom}${k?"<small>Feuille de match →</small>":""}`:""}</span>`;
+      const inner=`<span class="h">${fin?"FIN":lv?"LIVE":esc(heureFr(x.heure))}</span><span class="tm2">${ecu(x.ext,16)} ${esc(shortT(x.ext))} <span style="color:var(--mut)">@</span> ${ecu(x.dom,16)} ${esc(shortT(x.dom))}${repereSuivi([x.ext,x.dom])}<small>${esc([x.note,x.prolongation?"Prolongation":"",fin&&vu&&x.top?x.top:"",!fin&&x.dateParis&&x.dateParis!=d?"le "+new Date(x.dateParis+"T12:00").toLocaleDateString("fr-FR",{weekday:"short",day:"numeric"})+" (Paris)":"",!fin?(dv||"Diffuseur non confirmé"):""].filter(Boolean).join(" · "))}</small></span><span class="r">${fin?!vu?`••<small>Voir</small>`:`${x.sExt}-${x.sDom}${k?"<small>Feuille de match →</small>":""}`:""}</span>`;
       return fin&&!vu?`<button class="cgame" type="button" data-sz="${esc(d+"|"+x.dom)}" aria-label="Révéler le score : ${esc(shortT(x.ext))} – ${esc(shortT(x.dom))}">${inner}</button>`:k||lv||!fin&&aSuivre(x)?`<button class="cgame" type="button" data-fm="${esc(k||lv||d+"|"+x.dom)}">${inner}</button>`:`<div class="cgame">${inner}</div>`}).join("")};
   const i=all.indexOf(calDay),s1=Math.max(0,Math.min(i-3,all.length-7)),st=all.slice(s1,s1+7);
   const wd=d=>new Date(d+"T12:00").toLocaleDateString("fr-FR",{weekday:"short"}).replace(".","");

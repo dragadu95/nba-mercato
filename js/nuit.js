@@ -11,7 +11,7 @@ let INT=null,INTKO=false;
 const NIV={0:"Match",5:"Incontournable",4:"Excellent match",3:"Bon match",2:"Résumé suffisant",1:"Peut attendre"};
 async function revoir(){
   const R=$("rvRow");
-  try{if(!INT){const r=await fetch("stats/interet.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw 0;INT=await r.json();try{if($("sv").hidden)$("stw").innerHTML=rail()}catch(e){}}INTKO=false}catch(e){INTKO=true;R.hidden=true;document.body.classList.add("norev");return}
+  try{if(!INT){const r=await fetch("stats/interet.json",{cache:"no-cache"});if(!r.ok)throw 0;INT=await r.json();try{if($("sv").hidden)$("stw").innerHTML=rail()}catch(e){}}INTKO=false}catch(e){INTKO=true;R.hidden=true;document.body.classList.add("norev");return}
   intProv();
   /* notes de la nuit affichée seulement ; sinon on garde les pastilles de résultats d'avant */
   const L=((INT&&INT.nuits)||{})[J.scores&&J.scores.date]||[];
@@ -46,6 +46,9 @@ function renderGames(){
   sur(bandeauNuit);
   try{soir()}catch(e){console.error(e)}
   try{watchApercu()}catch(e){console.error(e)}
+  /* tant que le calendrier n'est pas arrivé, la liste de secours de data.json peut être partielle : on n'affiche
+     ni nombre ni match provisoire. Si le calendrier est en panne (CALKO), le secours est montré comme avant. */
+  if(!CAL&&!CALKO){$("games").innerHTML=`<p class="nogame nattend" role="status">Chargement des matchs de la nuit…</p>`;return}
   const s=J.scores||{};games=Array.isArray(s.matchs)?s.matchs.filter(x=>x&&x.dom&&x.ext):[];
   const num=v=>v!==""&&v!=null&&Number.isFinite(+v)?+v:null;
   $("nH").innerHTML=games.length?`La nuit`:`Les <span>résultats</span>`;

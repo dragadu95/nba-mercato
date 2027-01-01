@@ -32,7 +32,7 @@ let curPlayer="",prevView="home",FJ={onglet:"actu",cat:"",n:""};
 const FPMIN={g:8,mn:15};
 const FPM=[["pts","Points","pts/m",1],["trb","Rebonds","reb/m",1],["ast","Passes","pd/m",1],["stl","Interceptions","int/m",1],["blk","Contres","ct/m",1],["t3","Adresse à 3 points","%",0],["t2","Adresse à 2 points","%",0]];
 let MOY=null,MOYp=null;
-function ensureMoy(){if(MOY)return Promise.resolve();if(!MOYp)MOYp=fetch("stats/moyennes.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.joueurs)MOY=j}).catch(()=>{}).finally(()=>{MOYp=null});return MOYp}
+function ensureMoy(){if(MOY)return Promise.resolve();if(!MOYp)MOYp=fetch("stats/moyennes.json",{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.joueurs)MOY=j}).catch(()=>{}).finally(()=>{MOYp=null});return MOYp}
 async function fpRender(n){const box=$("fpr");if(!box)return;await ensureMoy();if(curPlayer!=n||!$("fpr"))return;
   if(!MOY){box.innerHTML='<p class="fpn">Statistiques indisponibles pour le moment.</p>';return}
   if(nsOn()&&!RV.has("player|"+n)){box.innerHTML=szBox("player|"+n,"","Les statistiques sont");box.hidden=false;return}

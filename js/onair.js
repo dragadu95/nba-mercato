@@ -5,7 +5,7 @@ const OA_G={debrief:"Débrief",mercato:"Mercato",debat:"Débat",analyse:"Analyse
   OA_VIE={debrief:48,mercato:14*24,debat:21*24,analyse:30*24,scouting:120*24,interview:240*24,histoire:1e6},
   OA_SEUIL=65,OAK="nba:onair";
 let OAR=false,OA=null,OAP=null,OAF={q:"tout",duree:"",pod:"",theme:"",eq:"",j:"",ouvert:false,n:6},OAJ=null,OAC="";
-function oaCharger(){if(OA)return Promise.resolve(OA);if(!OAP)OAP=fetch("podcasts/catalogue.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{
+function oaCharger(){if(OA)return Promise.resolve(OA);if(!OAP)OAP=fetch("podcasts/catalogue.json",{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(j=>{
     const P={};((j&&j.podcasts)||[]).forEach(p=>{if(p&&p.cle&&/^\d+$/.test(p.apple))P[p.cle]=p});
     const L=((j&&j.episodes)||[]).filter(e=>e&&/^\d+$/.test(e.id)&&P[e.p]&&e.titre&&!isNaN(Date.parse(e.publie))).map(e=>Object.assign({joueurs:[],second:[],equipes:[],equipes2:[],themes:[]},e));
     if(!L.length)throw 0;return OA={P,L,maj:j.maj}}).catch(()=>{OAP=null;return null});return OAP}

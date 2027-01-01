@@ -89,6 +89,8 @@ a{color:inherit}
 .player p{font-size:13px;color:#b8bbc1;margin-top:6px}
 .player p a{color:#f1f0ec}
 .nogame{color:#a0a3a9;font-size:14px;padding:6px 0}
+/* place gardée pour les cartes de la nuit, le temps que le calendrier arrive */
+.nogame.nattend{min-height:150px;box-sizing:border-box}
 /* appli installée sur l'écran d'accueil (iPhone) : rien sous la barre d'état ni sous l'encoche */
 .mast{padding-top:env(safe-area-inset-top)}
 .rd .rdbar,.rr-rd .rr-rdbar{padding-top:calc(6px + env(safe-area-inset-top))}

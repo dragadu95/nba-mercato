@@ -28,7 +28,7 @@ function matchs(){
   /* match en direct : même dessin que les matchs terminés (écussons et sigles, puis le score) */
   qa("#dG .game").forEach(c=>{const r=qa(".row",c);if(r.length<2)return;
     /* Safe Zone : le score n'est jamais recopié quand le site le masque ; la carte est refaite dès que cet état change */
-    const cache=document.body.classList.contains("nospoil")&&!c.classList.contains("rev")&&!RV.has(c.dataset.k),etat=cache?"m":"v";if(c.dataset.ap===etat)return;c.dataset.ap=etat;qa(":scope>.vs,:scope>.ap-sc,:scope>.ap-go",c).forEach(e=>e.remove());
+    const cache=document.body.classList.contains("nospoil")&&!c.classList.contains("rev")&&!matchVu(c.dataset.k),etat=cache?"m":"v";if(c.dataset.ap===etat)return;c.dataset.ap=etat;qa(":scope>.vs,:scope>.ap-sc,:scope>.ap-go",c).forEach(e=>e.remove());
     const lu=x=>{const e=q("svg",x);return{ecu:e?e.outerHTML:"",ab:e?sig(e):(q(".ab",x)||{}).textContent||"",sc:((q(".sc",x)||{}).textContent||"").trim()}},[a,b]=r.map(lu),connu=!cache&&/^\d+$/.test(a.sc)&&/^\d+$/.test(b.sc);
     c.insertAdjacentHTML("beforeend",`<p class="vs">${a.ecu}<b>${esc(a.ab)}</b><em>vs</em><b>${esc(b.ab)}</b>${b.ecu}</p><p class="ap-sc${connu?"":" ap-m"}">${connu?`${a.sc} – ${b.sc}`:"Score masqué"}</p><span class="ap-go">${c.classList.contains("live")?"Suivre en direct":cache?"Voir le score":"Feuille de match"} ›</span>`)});
   qa(".soir .sm:not([data-ap])").forEach(c=>{const t=qa(".sm-m [data-team]",c).map(b=>b.dataset.team);if(t.length<2)return;c.dataset.ap="1";
@@ -65,6 +65,9 @@ document.addEventListener("click",e=>{if(e.target.closest&&e.target.closest("[da
 let prevu=false;
 function passe(){prevu=false;for(const f of[matchs,stories,une,francaisListe,fil,showtime])try{f()}catch(e){console.error(f.name,e)}}
 const prevoir=()=>{if(!prevu){prevu=true;setTimeout(passe,60)}};
-new MutationObserver(prevoir).observe(q("#vHome"),{childList:true,subtree:true});
+/* ce qui change la hauteur (stories, cartes de match) est habillé avant que l'écran soit peint : rien ne saute.
+   Les deux fonctions ne refont jamais ce qui est déjà habillé. */
+const avantPeinture=()=>{for(const f of[stories,matchs])try{f()}catch(e){console.error(f.name,e)}prevoir()};
+new MutationObserver(avantPeinture).observe(q("#vHome"),{childList:true,subtree:true});
 new MutationObserver(prevoir).observe(document.body,{attributes:true,attributeFilter:["class"]});document.addEventListener("click",prevoir);[500,1500,4000,8000,14000].forEach(t=>setTimeout(passe,t));
 })();

@@ -28,7 +28,8 @@ function liveOuvre(k){
   lvRender();lvTour();$("fmT").focus();return true}
 function lvStop(){clearTimeout(lvMin);LV=null}
 const lvVisible=()=>LV&&!$("fmd").hidden&&fmKey==LV.k;
-const lvMasque=()=>nsOn()&&!RV.has(LV.k);
+/* un direct est toujours récent : masqué dès que la Safe Zone est active, quelle que soit la période */
+const lvMasque=()=>nsOn()&&!matchVu(LV.k);
 async function lvTour(){
   clearTimeout(lvMin);const L=LV;if(!lvVisible()||lvMasque()||document.hidden)return;
   if(lvFinale(L.k)){lvStop();openFm(fmKey);return}

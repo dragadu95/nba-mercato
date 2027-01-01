@@ -1727,7 +1727,7 @@ async def radar_evolution(nav):
         t = await pg.inner_text("#rrC")
         vu("ÉVOLUTION DU DOSSIER" in t.upper() and "DESTINATIONS ÉVOQUÉES" in t.upper() and "de « Pourrait » à « Attendu »" in t, f"analyse : {t[:500]}")
         vu(await pg.locator("#rrC .rr-gr7 path").count() == 1 and "rien n'est tracé avant" in t, "graphique des paliers")
-        vu(await pg.evaluate("document.querySelector('#rrC .rr-pq dd').textContent") == "2", "sources indépendantes")
+        vu(await pg.evaluate("document.querySelector('#rrC .rr-pq dd').textContent") == "2", "insiders cités")
         await pg.click("#rrC .rr-cmp")
         await pg.wait_for_timeout(400)
         vu(not await pg.locator("#rrOv").is_visible() and "PISTES DE HAUT" in (await pg.inner_text("#rrTit")).upper(), "comparer sur le radar")
@@ -1837,6 +1837,46 @@ async def radar_evolution(nav):
         t = await s.pg.inner_text("#rrC")
         vu("Plus anciennement (1)" in t and "Ancien" in t, f"journal non relu : {t[-300:]}")
         vu(not s.erreurs, f"journal : {s.erreurs}")
+    return E
+
+
+# ---------- Maturation : un score révélé l'est partout, aucun match provisoire pendant le chargement ----------
+async def maturation(nav):
+    E = []
+
+    def vu(cond, msg):
+        if not cond:
+            E.append(msg)
+
+    st = {"nba:nospoil": "1", "nba:szl": "1"}
+    async with Site(nav, stockage=st) as s:
+        await s.va("#/fil")
+        lire = "()=>[...document.querySelectorAll('#list .mf-h')].map(e=>e.innerText)"
+        avant = await s.pg.evaluate(lire)
+        vu(avant and "187" not in " ".join(avant), f"Le fil : score masqué au départ : {avant}")
+        cle = await s.pg.evaluate("document.querySelector('#list .mf-f').dataset.fm")
+        await s.pg.evaluate("k=>openFm(k)", cle)
+        await s.pg.wait_for_timeout(500)
+        await s.pg.locator("#fmC [data-sz]").first.click()
+        await s.pg.wait_for_timeout(800)
+        apres = " ".join(await s.pg.evaluate(lire))
+        vu("187" in apres, f"Le fil : score révélé dans la feuille, encore masqué : {apres}")
+        vu(await s.pg.evaluate("k=>matchVu(k)&&!matchMasque(k)", cle), "règle commune")
+        autres = await s.pg.evaluate("k=>Object.entries(CAL.jours).flatMap(([d,L])=>L.map(x=>d+'|'+x.dom)).filter(c=>c.slice(0,10)==k.slice(0,10)&&c!=k&&!matchMasque(c))", cle)
+        vu(not autres, f"un match révélé en dévoile d'autres : {autres}")
+        texte = await s.pg.evaluate("document.querySelector('#list').innerText")
+        vu(not re.search(r"SPOIL[TR][123]\b", texte), "révéler un score ne révèle pas les articles")
+        vu(await s.pg.evaluate("d=>{RV.add('cal|'+d);return Object.values(CAL.jours[d]).every(x=>!matchMasque(d+'|'+x.dom))}", cle[:10]), "soirée révélée depuis le calendrier : partout")
+        vu(not s.erreurs, f"erreurs : {s.erreurs}")
+    # calendrier qui tarde : un état de chargement, jamais la liste partielle de secours
+    secours = {"date": NUIT, "matchs": [{"ext": EQ[0], "dom": EQ[1], "sExt": 101, "sDom": 99}]}
+    async with Site(nav, fichiers(donnees(scores=secours)), faute=lambda q: "muet" if q == "stats/calendrier.json" else None) as s:
+        await s.va()
+        n = await s.pg.evaluate("[document.querySelectorAll('#games article[data-k]').length,(document.querySelector('#games .nattend')||{}).textContent||'']")
+        vu(n[0] == 0 and "Chargement" in n[1], f"match provisoire affiché avant le calendrier : {n}")
+    async with Site(nav, fichiers(donnees(scores=secours)), faute=lambda q: "503" if q == "stats/calendrier.json" else None) as s:
+        await s.va()
+        vu(await s.pg.evaluate("document.querySelectorAll('#games article[data-k]').length") == 1, "calendrier en panne : le secours reste affiché")
     return E
 
 
@@ -4029,7 +4069,7 @@ async def onair(nav):
     return E
 
 
-GROUPES = {"evolution": radar_evolution, "cercle": radar_cercle, "operations": radar_operations, "pulse": nba_pulse, "centre": centre_match, "onair": onair, "finalisation": finalisation, "emission": emission, "passerelles": passerelles, "showtime": showtime, "videos": videos_, "interactions": interactions, "daily": daily, "reco": reco, "progres": progres, "morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "calculs": calculs, "fiabilite": fiabilite, "liens": liens, "direct": en_direct, "p0": p0, "p1": p1, "emission": emission, "conducteur": conducteur}
+GROUPES = {"maturation": maturation, "evolution": radar_evolution, "cercle": radar_cercle, "operations": radar_operations, "pulse": nba_pulse, "centre": centre_match, "onair": onair, "finalisation": finalisation, "emission": emission, "passerelles": passerelles, "showtime": showtime, "videos": videos_, "interactions": interactions, "daily": daily, "reco": reco, "progres": progres, "morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "calculs": calculs, "fiabilite": fiabilite, "liens": liens, "direct": en_direct, "p0": p0, "p1": p1, "emission": emission, "conducteur": conducteur}
 
 
 async def main():

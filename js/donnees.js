@@ -14,7 +14,7 @@ function gardes(){for(const id of favs){const b=BRUT.get(id);if(b)GARDES[id]=JSO
 const article=id=>items.find(x=>x.id==id)||ARCH.find(x=>x.id==id);
 let CALKO=false;
 /* Quarantaine : articles écartés par le contrôle automatique (quarantaine.json), ou inutilisables tels quels */
-let QZ=new Set(),ATQ={};const lireQZ=()=>Promise.race([fetch("quarantaine.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(q=>{if(q&&q.articles)QZ=new Set(Object.keys(q.articles));ATQ=q&&q.attributions||{}}).catch(()=>{}),new Promise(f=>setTimeout(f,1500))]);
+let QZ=new Set(),ATQ={};const lireQZ=()=>Promise.race([fetch("quarantaine.json",{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(q=>{if(q&&q.articles)QZ=new Set(Object.keys(q.articles));ATQ=q&&q.attributions||{}}).catch(()=>{}),new Promise(f=>setTimeout(f,1500))]);
 function sains(L){const vus=new Set(),demain=new Date(Date.now()+864e5).toLocaleDateString("en-CA",{timeZone:"Europe/Paris"});
   return (Array.isArray(L)?L:[]).filter(a=>a&&typeof a=="object"&&a.id&&a.titre&&/^\d{4}-\d\d-\d\d/.test(a.date)&&String(a.date).slice(0,10)<=demain&&!QZ.has(a.id)&&!vus.has(a.id)&&vus.add(a.id))}
 function apply(j,keep){J=j||{};
@@ -42,4 +42,4 @@ function normPT(){for(const n in PT){const v=PT[n];if(!v||v.aucune||!v.url)conti
   const L=[main,...A].filter(x=>x&&x.url);
   L.forEach(x=>{const y=anPh(x);if(y&&x.credit&&!x._y){x.credit=x.credit.replace(/^Photo : /,"Photo "+y+" : ");x._y=1}});
   L.sort((a,b)=>anPh(b)-anPh(a));const[h,...r]=L;Object.assign(v,h);v.autres=r}}
-async function loadPT(){try{await loadFRA();const c=await fetch("photos/choisis.json").then(r=>r.ok?r.json():null).catch(()=>null);if(c&&c.joueurs)CHOIX=c.joueurs;if(c&&c.cadrages)CADRES=c.cadrages;const r=await fetch("photos/joueurs.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)return;const j=await r.json();if(j&&j.joueurs&&typeof j.joueurs=="object"){PT=j.joueurs;normPT();nomsUnifier();SAL=j.salles&&j.salles.equipes&&typeof j.salles.equipes=="object"?j.salles.equipes:{};if(items.length){renderGames();home();if(view=="team")teamPage();if(view=="list")list();if(view=="stats")stats();if(view=="player")playerPage();if(view=="search")search()}if(view=="daily")dailyPage()}}catch(e){}}
+async function loadPT(){try{await loadFRA();const c=await fetch("photos/choisis.json").then(r=>r.ok?r.json():null).catch(()=>null);if(c&&c.joueurs)CHOIX=c.joueurs;if(c&&c.cadrages)CADRES=c.cadrages;const r=await fetch("photos/joueurs.json",{cache:"no-cache"});if(!r.ok)return;const j=await r.json();if(j&&j.joueurs&&typeof j.joueurs=="object"){PT=j.joueurs;normPT();nomsUnifier();SAL=j.salles&&j.salles.equipes&&typeof j.salles.equipes=="object"?j.salles.equipes:{};if(items.length){renderGames();home();if(view=="team")teamPage();if(view=="list")list();if(view=="stats")stats();if(view=="player")playerPage();if(view=="search")search()}if(view=="daily")dailyPage()}}catch(e){}}

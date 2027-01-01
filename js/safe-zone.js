@@ -19,6 +19,9 @@ function szLimite(){const n=dkey(J.szRef||(J.scores||{}).date||"");if(!SZP||n.le
 let SZCU="";
 const szDans=d=>{let l=szLimite();if(l&&SZCU&&SZCU<l)l=SZCU;return!l||!d||dkey(d)>=l};
 const szProt=d=>nsOn()&&szDans(d);
+/* une seule règle pour tous les écrans. k = « date américaine|équipe à domicile ». Un match révélé (ou toute sa soirée
+   depuis le calendrier) l'est partout ; les articles, eux, se révèlent un par un. */
+const matchVu=k=>RV.has(k)||RV.has("cal|"+String(k).slice(0,10)),matchMasque=k=>szProt(String(k).slice(0,10))&&!matchVu(k);
 const szRaw=f=>{SZRAW++;try{return f()}finally{SZRAW--}};
 const szSens=o=>szRaw(()=>szText(o,o.titre,imm())||szText(o,o.resume,imm()));
 /* un titre neutre peut cacher un résultat dans le texte : la fiche et le grand format sont examinés eux aussi */
@@ -45,6 +48,7 @@ document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest
   if(confirm("Safe Zone : le lecteur YouTube ne peut pas être masqué. Son titre, sa miniature ou ses commentaires peuvent révéler le résultat. Ouvrir la vidéo ?"))SZOK.add(k);else{e.preventDefault();e.stopImmediatePropagation()}},true);
 document.addEventListener("click",e=>{if(e.target.closest&&e.target.closest("[data-szoff]")){e.stopPropagation();$("nsp").click();return}},true);
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-sz]");if(!b)return;e.stopPropagation();RV.add(b.dataset.sz);
+  sur(()=>{if(view=="list")list()}); /* Le fil, derrière la feuille ouverte, suit aussi */
   if(!$("fmd").hidden&&sur(()=>LV)){lvRender();lvTour();return}
   if(!$("fmd").hidden&&sur(()=>FM)){renderFm();return}
   if(!$("fmd").hidden&&fmKey&&sur(()=>avantMatch(fmKey)))return;

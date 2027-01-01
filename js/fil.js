@@ -9,7 +9,7 @@ function matchDe(o,idx){if(isGrand(o)||o.rumeur)return null;const c=catsOf(o),e=
   if(c.includes("mercato")||!(e.length==2||(e.length==1&&c.includes("matchs"))))return null;
   const t=Date.parse(dkey(o.date));let best=null,bd=2;
   (idx[e[0]]||[]).forEach(g=>{if(e[1]&&g.x.dom!=e[1]&&g.x.ext!=e[1])return;const d=Math.abs(t-Date.parse(g.x.dateParis))/864e5;if(d<bd){bd=d;best=g}});return best}
-function matchHead(g){const x=g.x,fk=feuilleKey(g.d,x),masque=nsOn(),sc=!masque&&x.sExt!=null&&x.sDom!=null;
+function matchHead(g){const x=g.x,fk=feuilleKey(g.d,x),masque=matchMasque(cleMatch(g.d,x.dom)),sc=!masque&&x.sExt!=null&&x.sDom!=null;
   const eq=(t,v)=>`<button type="button" class="mf-t" data-team="${esc(t)}">${esc(shortT(t))}${sc?` <b>${v}</b>`:""}</button>`,
     ec=t=>`<button type="button" class="mf-e" data-team="${esc(t)}" aria-label="${esc(shortT(t))}">${ecu(t,34)}</button>`;
   return `<header class="mf-h"><div class="mf-ec">${ec(x.ext)}${ec(x.dom)}</div><div class="mf-c"><div class="mf-r">${eq(x.ext,x.sExt)}<em>–</em>${eq(x.dom,x.sDom)}</div><p class="mf-d">${fk?`<button type="button" class="mf-f" data-fm="${esc(fk)}">Feuille de match ›</button>`:""}<span>${esc(nightLabel(g.d).replace(/janvier|février|septembre|octobre|novembre|décembre/,m=>({janvier:"janv.",février:"févr.",septembre:"sept.",octobre:"oct.",novembre:"nov.",décembre:"déc."})[m]))}</span></p></div>${masque&&x.sExt!=null?'<span class="mf-m">🔒 Score masqué</span>':""}</header>`}

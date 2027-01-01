@@ -2,7 +2,7 @@
 /* ---- Programme du soir : prochains matchs, heure de Paris, raisons tirées des faits (aucun pronostic) ---- */
 /* joueurs français : référentiel daily/francais.json (nationalité sportive, Wikidata), relu à chaque ouverture ; cette copie ne sert que s'il est injoignable */
 let FRA=["Victor Wembanyama","Zaccharie Risacher","Alexandre Sarr","Bilal Coulibaly","Joan Beringer","Maxime Raynaud","Noah Penda","Rudy Gobert","Nolan Traoré","Tidjane Salaün","Moussa Diabaté","Ousmane Dieng","Pacôme Dadiet","Noa Essengue","Mohamed Diawara","Rayan Rupert","Sidy Cissoko"];
-async function loadFRA(){try{const j=await fetch("daily/francais.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null);if(j&&Array.isArray(j.joueurs)&&j.joueurs.length>=8)FRA=j.joueurs.filter(x=>typeof x=="string")}catch(e){}}
+async function loadFRA(){try{const j=await fetch("daily/francais.json",{cache:"no-cache"}).then(r=>r.ok?r.json():null);if(j&&Array.isArray(j.joueurs)&&j.joueurs.length>=8)FRA=j.joueurs.filter(x=>typeof x=="string")}catch(e){}}
 /* la prochaine soirée : la première date du calendrier avec un match pas encore joué et commencé depuis moins de 2 h 30 */
 function soiree(){if(!CAL)return null;const now=Date.parse(new Date().toLocaleString("sv-SE",{timeZone:"Europe/Paris"}).replace(" ","T")+"Z");
   for(const d of Object.keys(CAL.jours).sort()){const L=[];for(const x of CAL.jours[d]){if(x.sExt!=null)continue;const h=String(x.heure||"").replace("h",":"),t=Date.parse(x.dateParis+"T"+h.padStart(5,"0")+":00Z");

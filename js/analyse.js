@@ -72,7 +72,7 @@ document.addEventListener("click",e=>{const g=s=>e.target.closest&&e.target.clos
 
 /* ---- Indisponibilités (liste officielle) : rien n'est ajouté à ce que la source donne ---- */
 let BLES=null,BLESp=null;
-function anBles(suite){if(BLES)return true;if(!BLESp)BLESp=fetch("stats/blessures.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{BLES=j&&j.joueurs?j:{joueurs:{},absent:true}}).catch(()=>{BLES={joueurs:{},absent:true}});BLESp.then(suite);return false}
+function anBles(suite){if(BLES)return true;if(!BLESp)BLESp=fetch("stats/blessures.json",{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(j=>{BLES=j&&j.joueurs?j:{joueurs:{},absent:true}}).catch(()=>{BLES={joueurs:{},absent:true}});BLESp.then(suite);return false}
 /* au-delà de deux jours sans actualisation, la liste n'est plus présentée comme actuelle */
 const anPerime=()=>!BLES||BLES.absent||!(Date.now()-Date.parse(BLES.maj)<2*864e5);
 const anJour=d=>/^\d{4}-\d\d-\d\d/.test(d||"")?longDate(d.slice(0,10)):"";
