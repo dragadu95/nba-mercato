@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01T09:56Z",
+ "maj": "2027-01-01T16:12Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -8,6 +8,30 @@
  "erreurs": [],
  "attente": [],
  "videos": [
+  {
+   "youtubeId": "usBlP5KdF-c",
+   "titre": "🔊 Écoutez bien la réaction du public au moment où Rudy Gobert s'apprête à dégainer ! 😁",
+   "chaine": "Prime Video Sport France",
+   "publie": "2027-01-01T12:57:34+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=usBlP5KdF-c"
+  },
+  {
+   "youtubeId": "zlrynZ4ndmU",
+   "titre": "Des images dignes d’un jeu vidéo ! 🎮🤯",
+   "chaine": "Prime Video Sport France",
+   "publie": "2027-01-01T12:15:27+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=zlrynZ4ndmU"
+  },
+  {
+   "youtubeId": "u4HqaWvyKio",
+   "titre": "Rudy Gobert qui commet une faute à minuit pile pour fêter la nouvelle année ! 😅",
+   "chaine": "Prime Video Sport France",
+   "publie": "2027-01-01T11:46:06+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=u4HqaWvyKio"
+  },
   {
    "youtubeId": "geUcGFq7F18",
    "titre": "WEMBY SUR SON 31 : Un RECORD historique des SPURS pour terminer 2026 en beauté !",
@@ -174,38 +198,12 @@
    "url": "https://www.youtube.com/watch?v=qypYlVrGzK4"
   },
   {
-   "youtubeId": "W26im5oCDN8",
-   "titre": "Un moment totalement lunaire devenu culte en NBA avec LeBron James et LANCE STEPHENSON ! 💨",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-30T18:05:31+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=W26im5oCDN8"
-  },
-  {
    "youtubeId": "1EEvlZhxd4k",
    "titre": "Après Anthony Davis, qui sera le prochain ?",
    "chaine": "NBA Extra - beIN SPORTS France",
    "publie": "2026-12-30T17:13:15+00:00",
    "equipes": [],
    "url": "https://www.youtube.com/watch?v=1EEvlZhxd4k"
-  },
-  {
-   "youtubeId": "Kg5lZX2tLXA",
-   "titre": "🥹👑 QUELLES ÉMOTIONS QUAND ON SE REMÉMORE TOUTE LA CARRIÈRE DE LEBRON JAMES…",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-30T15:26:37+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=Kg5lZX2tLXA"
-  },
-  {
-   "youtubeId": "4atvGjEFVEE",
-   "titre": "👽 Victor Wembanyama égale un record historique des San Antonio Spurs ! 🇫🇷🔥",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-30T13:57:38+00:00",
-   "equipes": [
-    "San Antonio Spurs"
-   ],
-   "url": "https://www.youtube.com/watch?v=4atvGjEFVEE"
   },
   {
    "youtubeId": "lhawlLKgtg4",
