@@ -1335,3 +1335,21 @@ Détails attribués à des pages non ouvertes (Oklahoman, site du Heat, registre
 
 ### Lectures refusées
 - Aucune refusée ce passage (une première lecture Field Level Media a été refusée puis relue avec succès).
+
+## 2027-01-01 22:30
+vérifié jusqu'à : 2027-01-01T21:56
+
+7 textes examinés (Wizards-Porzingis-Green, Heat-Spoelstra, Suns-Booker, Knicks-Dadiet, Knicks-Brooks, Nets-Sabonis, Bulls-Wilson), environ 90 faits. Retenir : 4 lignes conformes. Vidéos et diffuseurs : aucune entrée nouvelle. Absences : liste vide. Consignes du chef de projet : appliquées ; aucune écartée.
+
+### Corrections
+- Heat-Spoelstra : « premier seuil de la taxe » -> « premier apron » (Hoops Rumors).
+- Knicks-Brooks : « au-dessus du premier seuil de la taxe, ne pourraient pas signer Green s'il était libéré » -> « au-dessus du premier apron, ... s'il était racheté par les Wizards » (Hoops Rumors).
+
+### Retraits
+- Aucun texte retiré.
+
+### Confirmés
+Porzingis (presque 20 M$, 40 M$ sur deux ans, garantie de 3 M$, Green à l'écart, premier tour 2032 : ESPN, Hoops Rumors), Booker (460 pts, 30,7, 11 matchs, 14-2/4-14, 18-16 : Basket USA ; flagrante 2, Edgecombe, Murray : Hoops Rumors), Dadiet (10 pts en 4 min, 121-102, 18 rebonds offensifs, Brunson 8/23 : Hoops Rumors), Brooks (Bondy, aucune discussion), Sabonis (48,6 M$, 129-105, Brown Jr. 19, Acuff 25), Bulls (7/30, 2/15, 13-20, Giddey 8,9).
+
+### Lectures refusées
+- Aucune. Le recap ESPN 401910234 lu n'était qu'une capture à la mi-temps : score final confirmé par Hoops Rumors seulement pour ce texte (lien laissé).
