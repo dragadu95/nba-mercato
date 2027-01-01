@@ -192,6 +192,29 @@
           "retour": "Demandée par l'éditeur"
         }
       ]
+    },
+    {
+      "date": "2027-01-01",
+      "propositions": [
+        {
+          "id": "p1-safe-zone-phrase",
+          "titre": "Safe Zone phrase par phrase",
+          "statut": "proposée",
+          "retour": ""
+        },
+        {
+          "id": "p2-mode-jour",
+          "titre": "Mode jour et confort de lecture",
+          "statut": "proposée",
+          "retour": ""
+        },
+        {
+          "id": "p3-le-mag",
+          "titre": "Le Mag : une vitrine et un lecteur pour les grands formats",
+          "statut": "proposée",
+          "retour": ""
+        }
+      ]
     }
   ]
 }
