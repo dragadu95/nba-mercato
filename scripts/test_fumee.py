@@ -14,8 +14,11 @@ def site(**pannes):
         if champ:
             d[champ] = "2027-01-01T17:00"
         F[f] = json.dumps(d).encode()
+    version = pannes.pop("relais", fumee.version_relais())
     F.update({k.replace("__", "/").replace("_", "."): v for k, v in pannes.items()})
     def lire(url):
+        if "version=1" in url:
+            return 200, json.dumps({"version": version}).encode(), url
         if "/match?" in url:
             return 400, b"{}", url
         v = F.get(url.split("exemple.fr/")[1])
@@ -32,5 +35,9 @@ verifie(site(data_json=b"{")[0], "JSON invalide : rouge")
 verifie(site(sw_js=None)[0], "adresse manquante : rouge")
 R, O, _ = site(videos__recentes_json=json.dumps({"maj": "2026-12-28T10:00"}).encode())
 verifie(not R and any("videos" in x for x in O), "donnée en retard : orange")
+R, O, _ = site(relais="ancienne")
+verifie(not R and any("recopier" in x for x in O), "relais ancien : orange")
 verifie(fumee.verifier("https://exemple.fr", lambda u: (503, b"", u), T)[0], "site indisponible : rouge")
-print("test_fumee : 5 vérifications ok")
+fumee.lire = lambda u: (200, b'{"commit": "abc"}', u)
+verifie(fumee.attendre_publication("https://exemple.fr", "abc", 0) and not fumee.attendre_publication("https://exemple.fr", "def", 0), "version publiée reconnue")
+print("test_fumee : 7 vérifications ok")

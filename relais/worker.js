@@ -3,6 +3,8 @@
 // quel que soit le nombre de lecteurs. Secret à créer : BALLDONTLIE_KEY.
 const SITES = ["https://dragadu95.github.io", "https://pickandscroll.fr", "https://www.pickandscroll.fr"];
 const DUREE = 30; // secondes
+// empreinte du code, écrite par scripts/versions.py : « /match?version » dit quelle version tourne réellement
+const VERSION = "0cde5bc6";
 const NOMS = { "Los Angeles Clippers": "LA Clippers", "LA Lakers": "Los Angeles Lakers" };
 let memoire = { quand: 0, corps: null };
 let memMatchs = { quand: 0, liste: null }; // réponse brute de la source, partagée entre le score et les feuilles
@@ -63,9 +65,16 @@ async function direct(env, date, dom) {
   const g = (await matchsBruts(env)).find((x) => String(x.date).slice(0, 10) === date && nom(x.home_team) === dom);
   if (!g || !convertir(g)) return null;
   const c = memFeuilles.get(g.id);
-  if (c && Date.now() - c.quand < (convertir(g).fini && c.fini ? 300 : DUREE) * 1000) return c.corps;
+  if (c && Date.now() - c.quand < (convertir(g).fini && c.fini ? 300 : DUREE) * 1000) return c.attente;
   const place = { quand: Date.now(), corps: c ? c.corps : null, fini: c ? c.fini : false };
   memFeuilles.set(g.id, place);
+  // tous ceux qui arrivent pendant la récupération attendent son résultat (ou son échec), sans nouvel appel
+  place.attente = lireFeuille(env, g, place);
+  if (memFeuilles.size > 40) memFeuilles.delete(memFeuilles.keys().next().value);
+  return place.attente;
+}
+
+async function lireFeuille(env, g, place) {
   try {
     let lignes = [], curseur = null;
     for (let i = 0; i < 3; i++) {
@@ -80,7 +89,6 @@ async function direct(env, date, dom) {
     console.log(String(e));
     if (!place.corps) throw e;
   }
-  if (memFeuilles.size > 40) memFeuilles.delete(memFeuilles.keys().next().value);
   return place.corps;
 }
 
@@ -95,13 +103,20 @@ const EQUIPES = { "Atlanta Hawks": "hawks", "Boston Celtics": "celtics", "Brookl
   "Phoenix Suns": "suns", "Portland Trail Blazers": "blazers|trail blazers", "Sacramento Kings": "kings",
   "San Antonio Spurs": "spurs", "Toronto Raptors": "raptors", "Utah Jazz": "jazz", "Washington Wizards": "wizards" };
 let memVideos = { quand: 0, liste: [] };
+let videosEnCours = null;
 const controle = new Map(); // youtubeId -> lecture possible dans la page (oEmbed)
 
 const texte = (s) => String(s || "").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, "&").trim();
 
-async function videos() {
-  if (Date.now() - memVideos.quand < 300 * 1000) return memVideos.liste;
+function videos() {
+  if (videosEnCours) return videosEnCours;
+  if (Date.now() - memVideos.quand < 300 * 1000) return Promise.resolve(memVideos.liste);
   memVideos.quand = Date.now();
+  videosEnCours = lireVideos().finally(() => { videosEnCours = null; });
+  return videosEnCours;
+}
+
+async function lireVideos() {
   const limite = Date.now() - 3 * 864e5, liste = [];
   for (const [chaine, id] of Object.entries(CHAINES)) {
     try {
@@ -166,30 +181,43 @@ function reponse(corps, statut = 200, origine = "") {
   });
 }
 
+let scoresEnCours = null;
+async function scores(env) {
+  try {
+    const matchs = (await matchsBruts(env)).map(convertir).filter(Boolean);
+    memoire.corps = JSON.stringify({ maj: new Date().toISOString(), matchs, videos: await videos() });
+  } catch (e) {
+    console.log(String(e));
+  }
+  return memoire.corps; // en cas de panne : derniers scores connus, datés par « maj »
+}
+
 export default {
-  async fetch(requete, env) {
+  async fetch(requete, env, ctx) {
+    /* si le premier lecteur s'en va, la récupération continue pour ceux qui l'attendent */
+    const tenir = (p) => { ctx?.waitUntil?.(p.catch(() => {})); return p; };
     if (requete.method !== "GET") return reponse('{"erreur":"GET seulement"}', 405, requete.headers.get("origin") || "");
     const url = new URL(requete.url), origine = requete.headers.get("origin") || "";
     if (url.pathname === "/match") {
+      if (url.searchParams.has("version")) return reponse(JSON.stringify({ version: VERSION }), 200, origine);
       const date = url.searchParams.get("d") || "", dom = url.searchParams.get("dom") || "";
       if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || !Object.hasOwn(EQUIPES, dom)) return reponse('{"erreur":"demande invalide"}', 400, origine);
       try {
-        const corps = await direct(env, date, dom);
+        const corps = await tenir(direct(env, date, dom));
         return corps ? reponse(corps, 200, origine) : reponse('{"erreur":"match hors direct"}', 404, origine);
       } catch (e) {
         console.log(String(e));
         return reponse('{"erreur":"source indisponible"}', 502, origine);
       }
     }
-    if (memoire.corps && Date.now() - memoire.quand < DUREE * 1000) return reponse(memoire.corps, 200, requete.headers.get("origin") || "");
-    memoire.quand = Date.now(); // réservé tout de suite : pas deux appels simultanés à la source
-    try {
-      const matchs = (await matchsBruts(env)).map(convertir).filter(Boolean);
-      memoire.corps = JSON.stringify({ maj: new Date().toISOString(), matchs, videos: await videos() });
-    } catch (e) {
-      console.log(String(e));
-      if (!memoire.corps) return reponse('{"erreur":"source indisponible","matchs":[]}', 502, requete.headers.get("origin") || "");
+    // celui qui lance la récupération l'attend ; les autres reçoivent la donnée précédente, ou attendent s'il n'y en a pas
+    let attente = memoire.corps ? null : scoresEnCours;
+    if (!scoresEnCours && (!memoire.quand || Date.now() - memoire.quand >= DUREE * 1000)) {
+      memoire.quand = Date.now();
+      attente = scoresEnCours = tenir(scores(env).finally(() => { scoresEnCours = null; }));
     }
-    return reponse(memoire.corps, 200, requete.headers.get("origin") || ""); // en cas de panne : derniers scores connus, datés par « maj »
+    const corps = attente ? await attente : memoire.corps;
+    if (!corps) return reponse('{"erreur":"source indisponible","matchs":[]}', 502, origine);
+    return reponse(corps, 200, origine);
   },
 };

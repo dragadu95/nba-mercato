@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Construit _site/ à partir d'une liste d'autorisation : rien d'autre n'est publié."""
-import pathlib, shutil, sys
+import datetime as dt, json, pathlib, shutil, subprocess, sys
 R = pathlib.Path.cwd(); S = R / "_site"
 AUTORISE = ["index.html", "404.html", "lecteur.html", "CNAME", ".nojekyll", "manifest.webmanifest", "sw.js", "robots.txt", "sitemap.xml",
             "icon-180.png", "icon-192.png", "icon-512.png", "icon-512-m.png", "og.png", "data.json", "data-accueil.json", "quarantaine.json",
@@ -15,4 +15,7 @@ for motif in AUTORISE:
         d = S / p.relative_to(R); d.parent.mkdir(parents=True, exist_ok=True); shutil.copy2(p, d); n += 1
 if not (S / "index.html").exists() or not (S / "data.json").exists():
     sys.exit("publication annulée : fichiers essentiels absents")
-print(n, "fichiers publiés")
+# identifiant de la publication : le contrôle d'après mise en ligne vérifie que c'est bien elle qui est servie
+commit = subprocess.run(["git", "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
+(S / "version.json").write_text(json.dumps({"commit": commit, "le": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")}), encoding="utf-8")
+print(n, "fichiers publiés, version", commit[:8])

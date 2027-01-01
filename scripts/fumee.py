@@ -4,7 +4,7 @@
 Rouge : le site ne rend pas son service (indisponible, fichier manquant, donnée illisible, erreur de code) : échec.
 Orange : exploitable mais dégradé (donnée en retard, relais muet) : signalé, sans échec.
 Aucun appel aux sources payantes : le relais n'est interrogé qu'avec une demande qu'il refuse sans appeler la source.
-Usage : python3 scripts/fumee.py [adresse] [--navigateur] [--attendre SECONDES]
+Usage : python3 scripts/fumee.py [adresse] [--navigateur] [--attendre SECONDES] [--commit IDENTIFIANT]
 """
 import datetime as dt
 import json
@@ -55,6 +55,11 @@ def age_heures(texte, maintenant):
     return (maintenant - t).total_seconds() / 3600
 
 
+def version_relais():
+    m = re.search(r'^const VERSION = "([^"]*)";', (RACINE / "relais/worker.js").read_text(encoding="utf-8"), re.M)
+    return m.group(1) if m else "?"
+
+
 def verifier(site, lire=lire, maintenant=None, relais=RELAIS):
     """Renvoie (rouges, oranges, mesures)."""
     from zoneinfo import ZoneInfo
@@ -101,9 +106,19 @@ def verifier(site, lire=lire, maintenant=None, relais=RELAIS):
         "lignes du journal Radar": len((lus.get("radar-journal.json") or {}).get("rumeurs") or []),
     })
     if relais:
+        # aucune de ces deux demandes n'appelle la source : l'ancien relais refuse la seconde, sans appel non plus
         s, c, _ = lire(relais.rstrip("/") + "/match?d=controle")
         if s != 400:
             oranges.append(f"relais des scores en direct : réponse inattendue ({s})")
+        s, c, _ = lire(relais.rstrip("/") + "/match?version=1")
+        try:
+            en_ligne = json.loads(c).get("version") if s == 200 else None
+        except (ValueError, AttributeError):
+            en_ligne = None
+        attendue = version_relais()
+        mesures["version du relais (en ligne / dépôt)"] = f"{en_ligne or 'non annoncée'} / {attendue}"
+        if en_ligne != attendue:
+            oranges.append("relais : la version en ligne n'est pas celle du dépôt (recopier relais/worker.js dans Cloudflare)")
     return rouges, oranges, mesures
 
 
@@ -142,14 +157,34 @@ def attendre_version(site, secondes):
     return False
 
 
+def attendre_publication(site, commit, secondes):
+    """Après une mise en ligne : la version servie doit être celle qui vient d'être contrôlée."""
+    fin = time.time() + secondes
+    while True:
+        s, c, _ = lire(site.rstrip("/") + "/version.json?t=%d" % time.time())
+        try:
+            if s == 200 and json.loads(c).get("commit") == commit:
+                return True
+        except (ValueError, AttributeError):
+            pass
+        if time.time() >= fin:
+            return False
+        time.sleep(15)
+
+
 def main():
     A = sys.argv[1:]
     site = next((a for a in A if a.startswith("http")), SITE)
     retard = []
     if "--attendre" in A and not attendre_version(site, int(A[A.index("--attendre") + 1])):
         retard = ["la version en ligne n'est pas encore celle du dépôt"]
+    absente = []
+    if "--commit" in A:
+        commit = A[A.index("--commit") + 1]
+        if not attendre_publication(site, commit, 300):
+            absente = [f"la version publiée ({commit[:8]}) n'est pas celle servie par le site"]
     rouges, oranges, mesures = verifier(site)
-    oranges = retard + oranges
+    rouges, oranges = absente + rouges, retard + oranges
     if "--navigateur" in A and not rouges:
         try:
             rouges += navigateur(site)

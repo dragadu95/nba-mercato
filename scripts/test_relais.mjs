@@ -64,4 +64,26 @@ a = await relais(() => json({ data: [match()] }));
 for (const q of ["/match?d=x&dom=Miami%20Heat", "/match?d=2026-12-31&dom=constructor", "/match?d=2026-12-31&dom=https://exemple.com"])
   verifie((await a.demander(q)).statut === 400, "demande refusée : " + q);
 verifie(a.appels.length === 0, "aucun appel pour une demande refusée");
+// lecteurs simultanés : personne ne reçoit une réponse vide pendant la récupération
+const lent = async (url) => { await new Promise((r) => setTimeout(r, 20));
+  return url.includes("/stats") ? json({ data: [], meta: {} }) : json({ data: [match()] }); };
+a = await relais(lent);
+const feuilles = await Promise.all(Array.from({ length: 50 }, () => a.demander("/match?d=2026-12-31&dom=Miami%20Heat")));
+verifie(feuilles.every((r) => r.statut === 200 && r.corps.equipes), "50 lecteurs d'une feuille : tous servis");
+verifie(a.appels.filter((u) => u.includes("/stats")).length === 1, "une seule lecture de la feuille");
+a = await relais(lent);
+const tous = await Promise.all(Array.from({ length: 200 }, () => a.demander()));
+verifie(tous.every((r) => r.statut === 200 && r.corps.matchs.length === 1) && a.appels.length === 1, "200 premiers lecteurs : tous servis, un appel");
+// échec de la feuille : les suivants reçoivent la même erreur (pas « match hors direct »), sans nouvel appel
+a = await relais((url) => (url.includes("/stats") ? json({}, 500) : json({ data: [match()] })));
+const e1 = await a.demander("/match?d=2026-12-31&dom=Miami%20Heat"), e2 = await a.demander("/match?d=2026-12-31&dom=Miami%20Heat");
+verifie(e1.statut === 502 && e2.statut === 502 && a.appels.filter((u) => u.includes("/stats")).length === 1, "feuille en panne : 502 partagé");
+// montée en charge simulée : dix minutes, 100 lecteurs toutes les 5 s, scores et une feuille
+a = await relais((url) => (url.includes("/stats") ? json({ data: [], meta: {} }) : json({ data: [match()] })));
+for (let t = 0; t < 120; t++, maintenant += 5000)
+  await Promise.all(Array.from({ length: 100 }, (_, i) => a.demander(i % 2 ? "/" : "/match?d=2026-12-31&dom=Miami%20Heat")));
+verifie(a.appels.filter((u) => u.includes("/games")).length <= 20 && a.appels.filter((u) => u.includes("/stats")).length <= 20,
+  "12 000 demandes en 10 min : au plus 2 appels de chaque sorte par minute (" + a.appels.length + ")");
+const v = await a.demander("/match?version=1");
+verifie(v.statut === 200 && /^[0-9a-f]{8}$/.test(v.corps.version), "version annoncée, sans autre donnée");
 console.log("test_relais :", ok, "vérifications ok");

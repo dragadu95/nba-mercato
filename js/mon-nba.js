@@ -68,7 +68,7 @@ function monForme(t){if(!CAL)return"";const sz=nsOn()&&!RV.has("team|"+t),R=[];
 function monNouvelles(t){const L=items.filter(o=>!isGrand(o)&&(o.equipes||[]).includes(t)&&dkey(o.date)>=ilya(7)).sort(byDate),b=L.find(o=>catsOf(o).includes("blessures")),r=L.find(o=>o!==b&&o.rumeur&&catsOf(o).includes("mercato"));
   return(b?ligne("Blessure",b):"")+(r?ligne(typeNouv(r),r):"")}
 function monStatut(n){const a=(Array.isArray(J.absences)?J.absences:[]).filter(q=>q&&nrm(q.joueur)==nrm(n)&&dkey(q.date_match)>=ilya(1)&&/^https:\/\//.test(q.url||"")).sort((x,y)=>String(x.date_match).localeCompare(String(y.date_match)))[0];
-  if(a)return`<p class="mst-d off">Forfait annoncé · <a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.source||"source")}</a></p>`;
+  if(a)return`<p class="mst-d off">Forfait annoncé · <a href="${esc(okUrl(a.url))}" target="_blank" rel="noopener">${esc(a.source||"source")}</a></p>`;
   /* liste officielle, puis à défaut l'actu santé */
   const x=anBles(()=>{if(view=="mon")monKeep()})&&!anPerime()&&BLES.joueurs[canon(n)];
   if(x)return`<p class="mst-d off">${anStatut(x)}${x.retour?` · retour annoncé le ${esc(anJour(x.retour))}`:""} <small>(BALLDONTLIE, ${esc(anJour(x.depuis))})</small></p>`;
