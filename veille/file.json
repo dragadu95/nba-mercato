@@ -1,90 +1,246 @@
 {
- "maj": "2027-01-01T07:35",
+ "maj": "2027-01-01T21:45",
  "pistes": [
   {
-   "id": "2026-12-31-spurs-hornets-115-93-wembanyama-castle",
+   "id": "2027-01-01-wizards-rachat-porzingis",
    "type": "actu",
-   "titre": "Spurs-Hornets 115-93 : Wembanyama à 31 points, Castle à 14 passes",
-   "resume": "San Antonio gagne à Charlotte pour la septième fois de suite et Wembanyama prolonge sa série de matchs à 25 points ou plus. Les Hornets voient leur série de cinq victoires s'arrêter.",
+   "titre": "Wizards : le rachat de Porzingis devrait être finalisé sous quelques jours",
+   "resume": "Washington prévoit de racheter le contrat de Kristaps Porzingis, arrivé via l'échange Davis. Draymond Green est autorisé à rester à l'écart pendant la recherche d'un échange.",
    "importance": 4,
    "categories": [
-    "matchs",
-    "francais"
+    "mercato",
+    "coulisses"
    ],
    "equipes": [
-    "San Antonio Spurs",
-    "Charlotte Hornets"
+    "Washington Wizards",
+    "Golden State Warriors"
    ],
    "joueurs": [
-    "Victor Wembanyama",
-    "Stephon Castle",
-    "Grayson Allen",
-    "Naz Reid"
+    "Kristaps Porzingis",
+    "Draymond Green"
    ],
    "faits": [
-    "Score final Spurs 115, Hornets 93 au Spectrum Center, le 31 décembre (ESPN)",
-    "Wembanyama : 31 points (12/22 aux tirs), 13 rebonds, 4 contres (ESPN)",
-    "Castle : 28 points et 14 passes, égalant son record en carrière (ESPN)",
-    "Septième victoire de suite des Spurs, neuvième de suite à l'extérieur (NBA.com/Hornets)",
-    "Wembanyama en est à 19 matchs de suite à 25 points ou plus, record de la franchise devant les 18 de George Gervin (NBA.com/Hornets)",
-    "Côté Charlotte : Grayson Allen 18 points, Naz Reid 15 points (ESPN)",
-    "Les Hornets recevront Cleveland le 2 janvier (ESPN)"
+    "Les Wizards finaliseraient le rachat dans les prochains jours (Shams Charania, ESPN, relayé par Hoops Rumors)",
+    "Porzingis rendrait presque tout son salaire 2026/27 de 20 M$ (Charania, ESPN)",
+    "Green, 36 ans, a l'autorisation de rester loin de l'équipe ; son contrat expirant est de 27,7 M$ (Hoops Rumors)",
+    "Washington a obtenu un premier tour 2032 non protégé des Warriors (Hoops Rumors)"
    ],
    "sources": [
     {
-     "nom": "ESPN",
-     "url": "https://www.espn.com/nba/game/_/gameId/401910226/spurs-hornets",
-     "langue": "en"
-    },
-    {
-     "nom": "NBA.com (site des Hornets)",
-     "url": "https://www.nba.com/hornets/news/hornets-drop-new-years-eve-showdown-with-spurs-to-close-out-2026",
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/wizards-to-buy-out-porzingis-green-away-from-team.html",
      "langue": "en"
     }
    ],
    "payant": false,
-   "date": "2026-12-31",
-   "vuLe": "2027-01-01T07:30"
+   "date": "2027-01-01",
+   "vuLe": "2027-01-01T21:45"
   },
   {
-   "id": "2026-12-31-analyse-wembanyama-19-matchs-25-points",
-   "type": "analyse",
-   "titre": "Wembanyama : 19 matchs de suite à 25 points, ce que dit la série",
-   "resume": "Le pivot français a pris le record de franchise des matchs consécutifs à 25 points ou plus, au milieu de la série de sept victoires des Spurs.",
-   "angle": "Relier la série de Wembanyama au rôle de Castle (14 passes) et à la montée de San Antonio : un record individuel qui raconte aussi le collectif.",
-   "importance": 4,
+   "id": "2027-01-01-heat-cinq-majeur-remanie",
+   "type": "actu",
+   "titre": "Heat : Spoelstra change son cinq de départ après cinq défaites de suite",
+   "resume": "Myron Gardner entre dans le cinq à la place de Pelle Larsson ; Portis et Wiggins n'ont pas joué, pour la première fois sur le banc cette saison.",
+   "importance": 3,
    "categories": [
     "matchs",
-    "francais"
+    "coulisses"
    ],
    "equipes": [
-    "San Antonio Spurs"
+    "Miami Heat"
    ],
    "joueurs": [
-    "Victor Wembanyama",
-    "Stephon Castle"
+    "Myron Gardner",
+    "Bobby Portis",
+    "Andrew Wiggins"
    ],
    "faits": [
-    "19 matchs de suite à 25 points ou plus, record de franchise devant George Gervin (18) (NBA.com/Hornets)",
-    "31 points, 13 rebonds, 4 contres à Charlotte le 31 décembre (ESPN)",
-    "Spurs : septième victoire de suite, neuvième de suite à l'extérieur (NBA.com/Hornets)",
-    "Castle : 28 points, 14 passes, égalité avec son record en carrière (ESPN)"
+    "Défaite 114-109 face à Oklahoma City, cinquième de suite (Hoops Rumors)",
+    "Cinq : Davion Mitchell, Klay Thompson, Gardner, Giannis Antetokounmpo, Bam Adebayo (Anthony Chiang, Miami Herald)",
+    "Portis et Wiggins, sur le banc pour la première fois cette saison, n'ont pas joué (Chiang, Miami Herald)",
+    "Salaire de Gardner (2,2 M$) entièrement garanti le 10 janvier ; une coupe est jugée très improbable (Chiang)"
    ],
    "sources": [
     {
-     "nom": "NBA.com (site des Hornets)",
-     "url": "https://www.nba.com/hornets/news/hornets-drop-new-years-eve-showdown-with-spurs-to-close-out-2026",
-     "langue": "en"
-    },
-    {
-     "nom": "ESPN",
-     "url": "https://www.espn.com/nba/game/_/gameId/401910226/spurs-hornets",
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2027/01/southeast-notes-heat-rotation-gardner-caporn-miller.html",
      "langue": "en"
     }
    ],
    "payant": false,
-   "date": "2026-12-31",
-   "vuLe": "2027-01-01T07:30"
+   "date": "2027-01-01",
+   "vuLe": "2027-01-01T21:45"
+  },
+  {
+   "id": "2027-01-01-nets-sabonis-pas-brooklyn",
+   "type": "actu",
+   "titre": "Nets : Sabonis ne devrait pas venir, aucun contact avec Sacramento",
+   "resume": "Selon le New York Post, Brooklyn n'envisage pas Domantas Sabonis, malgré les rumeurs d'échange avec Julius Randle.",
+   "importance": 3,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Brooklyn Nets",
+    "Sacramento Kings"
+   ],
+   "joueurs": [
+    "Domantas Sabonis",
+    "Julius Randle"
+   ],
+   "faits": [
+    "Les Nets ne devraient pas viser Sabonis, aucun échange avec Sacramento (Brian Lewis, New York Post)",
+    "Sabonis reste bon rebondeur mais ne réglerait pas la protection du cercle (Lewis)",
+    "Il lui reste une saison à 48,6 M$ (Hoops Rumors)",
+    "Brooklyn a gagné 129-105 à Sacramento (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2027/01/nets-notes-sabonis-brown-jr-poole-nelson.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2027-01-01",
+   "vuLe": "2027-01-01T21:45"
+  },
+  {
+   "id": "2027-01-01-suns-booker-flagrant-2-edgecombe",
+   "type": "actu",
+   "titre": "Booker : sa faute sur Edgecombe relevée en flagrante 2",
+   "resume": "La ligue a durci la sanction de la faute de Devin Booker sur VJ Edgecombe.",
+   "importance": 3,
+   "categories": [
+    "matchs",
+    "coulisses"
+   ],
+   "equipes": [
+    "Phoenix Suns",
+    "Philadelphia 76ers"
+   ],
+   "joueurs": [
+    "Devin Booker",
+    "VJ Edgecombe"
+   ],
+   "faits": [
+    "Faute flagrante 1 relevée en flagrante 2 (Duane Rankin, Arizona Republic, via Hoops Rumors)",
+    "Booker dit avoir contacté Edgecombe, qui va bien (Hoops Rumors)",
+    "Edgecombe est incertain pour le déplacement à Milwaukee (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2027/01/suns-notes-booker-bouyea-flagrant-foul-murray.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2027-01-01",
+   "vuLe": "2027-01-01T21:45"
+  },
+  {
+   "id": "2027-01-01-suns-booker-joueur-du-mois-murray",
+   "type": "actu",
+   "titre": "Suns : Booker candidat au titre de joueur du mois, Murray en difficulté",
+   "resume": "Booker a tourné à 30,7 points en décembre ; Dejounte Murray peine à s'intégrer depuis son arrivée.",
+   "importance": 3,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Phoenix Suns"
+   ],
+   "joueurs": [
+    "Devin Booker",
+    "Dejounte Murray",
+    "Jamaree Bouyea"
+   ],
+   "faits": [
+    "Booker : 30,7 points en décembre, 27,4 sur la saison en 34 matchs (Arizona Republic, via Hoops Rumors)",
+    "Suns : 8 victoires sur les 10 derniers matchs (Duane Rankin, Arizona Republic)",
+    "Bouyea : 16 points en 19 minutes contre les Knicks (Rankin)",
+    "Murray : 40,7 % aux tirs, 28,9 % à 3 points sur 11 matchs à Phoenix (Kellan Olson, Arizona Sports)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2027/01/suns-notes-booker-bouyea-flagrant-foul-murray.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2027-01-01",
+   "vuLe": "2027-01-01T21:45"
+  },
+  {
+   "id": "2027-01-01-knicks-cinq-dadiet-double-pivot",
+   "type": "actu",
+   "titre": "Knicks : Dadiet titularisé, essai d'un double pivot Towns-Wiseman",
+   "resume": "Mike Brown a bousculé son cinq à Phoenix ; les Knicks reviennent à .500.",
+   "importance": 3,
+   "categories": [
+    "matchs",
+    "coulisses"
+   ],
+   "equipes": [
+    "New York Knicks"
+   ],
+   "joueurs": [
+    "Pacôme Dadiet",
+    "Karl-Anthony Towns",
+    "James Wiseman",
+    "Jalen Brunson"
+   ],
+   "faits": [
+    "Dadiet a démarré pour la première fois en carrière, puis a été sorti tôt en seconde période (Stefan Bondy, New York Post)",
+    "OG Anunoby absent (orteil) (Hoops Rumors)",
+    "Brunson : 24 points à 8/23 (Bondy)",
+    "New York a concédé 18 rebonds offensifs (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2027/01/knicks-notes-500-mark-dadiet-brunson-center-options-derozan-brooks.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2027-01-01",
+   "vuLe": "2027-01-01T21:45"
+  },
+  {
+   "id": "2027-01-01-knicks-brooks-confirme-bondy",
+   "type": "actu",
+   "titre": "Knicks-Dillon Brooks : intérêt confirmé, pas de discussion pour l'instant",
+   "resume": "Le New York Post recoupe le rapport de Chris Haynes sur l'intérêt des Knicks.",
+   "importance": 3,
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "New York Knicks",
+    "Phoenix Suns"
+   ],
+   "joueurs": [
+    "Dillon Brooks"
+   ],
+   "faits": [
+    "Intérêt confirmé par des sources de la ligue (Stefan Bondy, New York Post)",
+    "Aucune discussion encore (Bondy)",
+    "DeRozan peu probable aux Knicks (Bondy)",
+    "Fred Katz (The Athletic) cite Missi, Diabate, Sharpe et Jalen Smith comme pistes pour le poste de pivot"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2027/01/knicks-notes-500-mark-dadiet-brunson-center-options-derozan-brooks.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2027-01-01",
+   "vuLe": "2027-01-01T21:45"
   },
   {
    "id": "2026-12-31-analyse-classement-entree-2027",
@@ -129,89 +285,6 @@
    "payant": false,
    "date": "2026-12-31",
    "vuLe": "2026-12-31T21:50"
-  },
-  {
-   "id": "2026-12-31-lakers-pelicans-116-111",
-   "type": "actu",
-   "titre": "Lakers-Pelicans : Los Angeles s'impose 116-111 à La Nouvelle-Orléans",
-   "resume": "Les Lakers concluent 2026 par une victoire chez des Pelicans en pleine chute.",
-   "importance": 3,
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Los Angeles Lakers",
-    "New Orleans Pelicans"
-   ],
-   "joueurs": [
-    "Luka Doncic",
-    "Zion Williamson"
-   ],
-   "faits": [
-    "Score final Lakers 116, Pelicans 111 le 31 décembre (NBA.com)",
-    "Avant le match, Lakers 25-8 et Pelicans 8-27 (ESPN)",
-    "Pelicans battus la veille par Detroit pour une neuvième défaite de suite (Hoops Rumors)",
-    "Détail des statistiques non lu : à compléter"
-   ],
-   "sources": [
-    {
-     "nom": "NBA.com",
-     "url": "https://www.nba.com/watch/video/game-recap-lakers-116-pelicans-111-dec-31",
-     "langue": "en"
-    },
-    {
-     "nom": "ESPN",
-     "url": "https://www.espn.com/nba/game/_/gameId/401910232",
-     "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/pelicans-notes-watford-starting-lineup-zion-benson.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-31",
-   "vuLe": "2027-01-01T07:30"
-  },
-  {
-   "id": "2026-12-31-thunder-heat-114-109",
-   "type": "actu",
-   "titre": "Thunder-Heat : OKC l'emporte 114-109 et enfonce Miami",
-   "resume": "Oklahoma City gagne sa cinquième de suite ; Miami arrivait avec quatre défaites d'affilée.",
-   "importance": 3,
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Oklahoma City Thunder",
-    "Miami Heat"
-   ],
-   "joueurs": [
-    "Shai Gilgeous-Alexander",
-    "Giannis Antetokounmpo"
-   ],
-   "faits": [
-    "Score final Thunder 114, Heat 109 le 31 décembre (NBA.com)",
-    "Avant le match, Heat 20-13 sur quatre défaites de suite, Thunder 19-14 sur quatre victoires de suite (ESPN)",
-    "Thunder sans Holmgren, Jalen Williams et Cason Wallace ; Ajay Mitchell absent pour la saison (ESPN)",
-    "Détail des statistiques non lu : à compléter"
-   ],
-   "sources": [
-    {
-     "nom": "NBA.com",
-     "url": "https://www.nba.com/watch/video/game-recap-thunder-114-heat-109-dec-31",
-     "langue": "en"
-    },
-    {
-     "nom": "ESPN",
-     "url": "https://www.espn.com/nba/game/_/gameId/401910233/heat-thunder",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-31",
-   "vuLe": "2027-01-01T07:30"
   },
   {
    "id": "2027-01-01-bilan-celtics-mois-parfait-comparaison-1959",
@@ -767,91 +840,141 @@
    "vuLe": "2027-01-01T07:30"
   },
   {
-   "id": "2026-12-31-hornets-serie-stoppee-spurs",
+   "id": "2027-01-01-nets-kings-brown-acuff",
    "type": "actu",
-   "titre": "Hornets : la série de cinq victoires s'arrête face aux Spurs",
-   "resume": "Charlotte a lâché le troisième quart-temps à domicile ; Anderson Jr. et Salaün ont eu du temps de jeu.",
+   "titre": "Nets-Kings 129-105 : Mikel Brown Jr. l'emporte sur Darius Acuff Jr.",
+   "resume": "Duel de rookies à Sacramento ; Brooklyn s'impose largement, aidé par un run de 20-0 en première période.",
    "importance": 2,
    "categories": [
     "matchs"
+   ],
+   "equipes": [
+    "Brooklyn Nets",
+    "Sacramento Kings"
+   ],
+   "joueurs": [
+    "Mikel Brown Jr.",
+    "Darius Acuff Jr.",
+    "Jordan Poole"
+   ],
+   "faits": [
+    "Brown Jr. : 19 points (7/13), 4 passes, 2 interceptions (Brian Lewis, New York Post)",
+    "Acuff Jr. : 25 points, 5 passes, 4 pertes de balle (Lewis)",
+    "Poole : 8 points à 2/8 en 15 minutes, après 17 points la veille à Portland (Lewis)",
+    "Run de 20-0 : Kings à 8 tirs manqués et 3 pertes (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2027/01/nets-notes-sabonis-brown-jr-poole-nelson.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2027-01-01",
+   "vuLe": "2027-01-01T21:45"
+  },
+  {
+   "id": "2027-01-01-bulls-wilson-giddey-echeance",
+   "type": "actu",
+   "titre": "Bulls : Caleb Wilson à la peine au retour, l'échéance des échanges approche",
+   "resume": "Chicago (13-20) vise le play-in ; Giddey reste titulaire malgré 8 pertes de balle.",
+   "importance": 2,
+   "categories": [
+    "matchs",
+    "mercato"
+   ],
+   "equipes": [
+    "Chicago Bulls"
+   ],
+   "joueurs": [
+    "Caleb Wilson",
+    "Josh Giddey",
+    "Jalen Smith"
+   ],
+   "faits": [
+    "Wilson : 7/30 aux tirs, 2/15 à 3 points sur trois matchs de retour (Joel Lorenzi, The Athletic)",
+    "Giddey : 8,9 passes de moyenne, 2e de la ligue (Jeff Agrest, Chicago Sun-Times)",
+    "Jalen Smith manque son 6e match (Julia Poe, Chicago Tribune)",
+    "L'échange Davis sert de modèle au dirigeant Bryson Graham (Joe Cowley, Chicago Sun-Times)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2027/01/bulls-notes-wilson-smith-giddey-trade-deadline.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2027-01-01",
+   "vuLe": "2027-01-01T21:45"
+  },
+  {
+   "id": "2027-01-01-wizards-caporn-australie",
+   "type": "actu",
+   "titre": "Wizards : Adam Caporn cumule banc intérimaire et sélection australienne",
+   "resume": "Le coach par intérim entend gérer les deux fonctions au printemps avant la Coupe du monde FIBA 2027.",
+   "importance": 2,
+   "categories": [
+    "coulisses"
+   ],
+   "equipes": [
+    "Washington Wizards"
+   ],
+   "joueurs": [
+    "Adam Caporn"
+   ],
+   "faits": [
+    "Caporn dirige Washington et l'Australie, déjà qualifiée (Dave Sheinin, Washington Sun)",
+    "La Coupe du monde FIBA est dans neuf mois (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2027/01/southeast-notes-heat-rotation-gardner-caporn-miller.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2027-01-01",
+   "vuLe": "2027-01-01T21:45"
+  },
+  {
+   "id": "2027-01-01-portrait-brandon-miller-leader",
+   "type": "portrait",
+   "titre": "Brandon Miller, leader des Hornets après le départ de LaMelo Ball",
+   "resume": "Prolongé cinq ans à 209 M$, l'ailier dit assumer un nouveau rôle.",
+   "angle": "Comment Brandon Miller endosse le rôle de leader après le départ de Ball.",
+   "importance": 2,
+   "categories": [
+    "coulisses"
    ],
    "equipes": [
     "Charlotte Hornets"
    ],
    "joueurs": [
-    "Grayson Allen",
-    "Naz Reid",
-    "Christian Anderson Jr.",
-    "Tidjane Salaün"
+    "Brandon Miller"
    ],
    "faits": [
-    "Les Hornets n'ont marqué que 14 points au troisième quart-temps, 93 au total (ESPN)",
-    "Christian Anderson Jr. : 14 points et 4 passes en 26 minutes (NBA.com/Hornets)",
-    "Tidjane Salaün : 6 rebonds, 2/3 à trois points en 17 minutes (NBA.com/Hornets)",
-    "Fin d'une série de cinq victoires (NBA.com/Hornets)"
+    "Prolongation en octobre : cinq ans, 209 M$ (Hoops Rumors)",
+    "Miller dit assumer un rôle de leader (Marc Spears, Andscape)",
+    "Charlotte a perdu 115-93 contre San Antonio le 31 décembre (Basket USA)"
    ],
    "sources": [
     {
-     "nom": "NBA.com (site des Hornets)",
-     "url": "https://www.nba.com/hornets/news/hornets-drop-new-years-eve-showdown-with-spurs-to-close-out-2026",
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2027/01/southeast-notes-heat-rotation-gardner-caporn-miller.html",
      "langue": "en"
     },
     {
-     "nom": "ESPN",
-     "url": "https://www.espn.com/nba/game/_/gameId/401910226/spurs-hornets",
-     "langue": "en"
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/category/news/resumes/",
+     "langue": "fr"
     }
    ],
    "payant": false,
-   "date": "2026-12-31",
-   "vuLe": "2027-01-01T07:30"
-  },
-  {
-   "id": "2026-12-31-resultats-hawks-bucks-magic-pacers-nets-kings",
-   "type": "actu",
-   "titre": "Autres résultats du 31 : Hawks, Magic et Nets l'emportent largement",
-   "resume": "Trois victoires nettes pour finir 2026 : Atlanta chez Milwaukee, Orlando face à Indiana et Brooklyn face à Sacramento.",
-   "importance": 2,
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Atlanta Hawks",
-    "Milwaukee Bucks",
-    "Orlando Magic",
-    "Indiana Pacers",
-    "Brooklyn Nets",
-    "Sacramento Kings"
-   ],
-   "joueurs": [
-    "Desmond Bane"
-   ],
-   "faits": [
-    "Hawks 128, Bucks 111 (NBA.com)",
-    "Magic 135, Pacers 110 (NBA.com)",
-    "Nets 129, Kings 105 (NBA.com)",
-    "Scores lus sur les pages de résumé de NBA.com ; pas de statistiques individuelles lues"
-   ],
-   "sources": [
-    {
-     "nom": "NBA.com",
-     "url": "https://www.nba.com/watch/video/game-recap-hawks-128-bucks-111-dec-31",
-     "langue": "en"
-    },
-    {
-     "nom": "NBA.com",
-     "url": "https://www.nba.com/watch/video/game-recap-magic-135-pacers-110-dec-31",
-     "langue": "en"
-    },
-    {
-     "nom": "NBA.com",
-     "url": "https://www.nba.com/watch/video/game-recap-nets-129-kings-105-dec-31",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-31",
-   "vuLe": "2027-01-01T07:30"
+   "date": "2027-01-01",
+   "vuLe": "2027-01-01T21:45"
   },
   {
    "id": "2026-12-30-analyse-heat-quatre-defaites-defense",
