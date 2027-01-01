@@ -1508,9 +1508,11 @@ async def centre_match(nav):
         pg = s.pg
         await s.va("", 3000)
         k = await pg.evaluate("""()=>{const D=Object.keys(CAL.jours).sort();
-            const f=D.filter(d=>CAL.jours[d].some(x=>x.feuille&&x.quarts)).pop(),a=D.find(d=>CAL.jours[d].some(x=>x.sExt==null&&aSuivre(x)));
-            return [f&&f+"|"+CAL.jours[f].find(x=>x.feuille&&x.quarts).dom, a&&a+"|"+CAL.jours[a].find(x=>x.sExt==null&&aSuivre(x)).dom]}""")
+            const f=D.filter(d=>CAL.jours[d].some(x=>x.feuille)).pop(),a=D.find(d=>CAL.jours[d].some(x=>x.sExt==null&&aSuivre(x)));
+            return [f&&f+"|"+CAL.jours[f].find(x=>x.feuille).dom, a&&a+"|"+CAL.jours[a].find(x=>x.sExt==null&&aSuivre(x)).dom]}""")
         fin, avant = k
+        vu(bool(fin), "centre : aucun match terminé avec feuille à tester")
+        vu(bool(avant), "centre : aucun match à venir à tester")
         if fin:
             await pg.evaluate("k=>openFm(k)", fin)
             await pg.wait_for_timeout(3000)
@@ -1533,6 +1535,15 @@ async def centre_match(nav):
             await pg.evaluate("k=>openFm(k)", avant)
             await pg.wait_for_timeout(2000)
             vu(await pg.locator("#fmC [data-mg]").count() == 1 and await pg.locator("#fmC .cm-pg").count() == 0, "avant-match : bouton absent ou progression prématurée")
+        if fin:
+            await pg.evaluate("()=>{localStorage.removeItem('nba:progres');localStorage.setItem('nba:mon',JSON.stringify({teams:['Denver Nuggets'],players:[],cats:[]}))}")
+            await pg.reload()
+            await pg.wait_for_timeout(2500)
+            await pg.evaluate("location.hash='#/mon-nba'")
+            await pg.wait_for_timeout(2000)
+            carte = pg.locator(f'#vMon [data-fm="{fin}"]').first
+            vu(await carte.count() == 1 and "à consulter" in await carte.inner_text(), "Mon NBA : le match gardé n'est pas à consulter")
+            vu("Matchs gardés" in await pg.inner_text("#vMon"), "Mon NBA : Mon espace sans les matchs gardés")
         r = await pg.evaluate("""()=>[cmScenario("Denver Nuggets","Utah Jazz",[20,25,30,35],[35,25,20,20]),cmScenario("Denver Nuggets","Utah Jazz",[20,null],[10,3]),cmScenario("Denver Nuggets","Utah Jazz",[25],[20])]""")
         vu(any("15 points de retard" in x for x in r[0]) and r[1] == [] and r[2] == [], f"scénario : faits faux ou inventés {r!r}")
         E.extend(s.erreurs)

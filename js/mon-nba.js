@@ -91,9 +91,18 @@ const monMatch=({x,d})=>`<button type="button" class="mnm" data-fm="${esc(d+"|"+
 /* hors favoris : les affiches de la prochaine soirée qui ont au moins une raison de se regarder, tirée des bilans */
 function monAffiches(max){const S=soiree();if(!S)return"";const B=bilans(),haut=top4(B),L=S.L.map(x=>soirMatch(S.d,x,B,haut)).map(m=>({m,q:m.R.filter(r=>!/^Français/.test(r)&&!/^[^:]+ : \d+ victoires/.test(r))})).filter(z=>!z.m.fav&&z.q.length).sort((a,b)=>b.q.length-a.q.length||a.m.t-b.m.t).slice(0,max);
   return L.length?`<h3 class="msec">Les affiches de la soirée</h3>${L.map(z=>monMatch({x:z.m.x,d:S.d})+`<p class="mon-s mnr">${esc(z.q[0])}.</p>`).join("")}`:""}
+/* matchs gardés depuis leur fiche : ceux qui restent à lire d'abord ; aucun score ici */
+const monGardeMatch=g=>{const [d]=g.k.split("|"),vu=PG.etat("fm:"+g.k)=="fini";return`<button type="button" class="dp-ligne" data-fm="${esc(g.k)}">${duo(g.ext,g.dom)}<span><b>${esc(shortT(g.ext))} – ${esc(shortT(g.dom))}</b><small>${esc(nightLabel(d))} · ${vu?"feuille consultée":"à consulter"}</small></span><span aria-hidden="true">›</span></button>`};
+const monArticlesAlire=L=>L.filter(o=>PG.etat("a:"+o.id)!="fini");
+function monAConsulter(){const M=typeof MG!="undefined"?MG.liste().filter(g=>g.ext&&g.dom):[],A=M.filter(g=>PG.etat("fm:"+g.k)!="fini");
+  return A.length?`<h3 class="msec">À consulter<small>${compte(A.length,"match")}</small></h3>${A.slice(0,3).map(monGardeMatch).join("")}`:""}
+/* joueurs placés sous observation dans NBA Scout : suivis ici sans devenir des favoris */
+function monObserves(){if(typeof scEtat=="undefined")return"";const O=Object.entries(scEtat().obs).filter(([n])=>!MON.players.includes(n)).sort((a,b)=>String(b[1].le).localeCompare(String(a[1].le)));if(!O.length)return"";
+  const ev=!scVoile()&&FEUok?scEvolutions():[];
+  return`<h3 class="msec">Tes joueurs observés<small>NBA Scout</small></h3>`+O.slice(0,3).map(([n,o])=>{const t=teamOfPlayer(n),e=ev.find(x=>x.n==n);return`<button type="button" class="dp-ligne" data-player="${esc(n)}">${avatar(n,t,44)}<span><b>${esc(n)}</b><small>${scVoile()?"Sous observation":esc(scStatut(o)[1])} · ${o.matchs.length}/${o.duree} matchs</small>${e?`<small>${esc(e.t)}</small>`:""}<small>${monProchain(t).replace(/<\/?(span|b)>/g,"")}</small></span><span aria-hidden="true">›</span></button>`}).join("")}
 /* tout ce que le lecteur a gardé, voté ou joué, au même endroit ; rien ne s'affiche tant qu'il n'y a rien */
-function monEspace(){const F=items.concat(ARCH).filter((o,i,L)=>favs.has(o.id)&&L.findIndex(x=>x.id==o.id)==i).sort(byDate),J_=window.CUM?CUM.historique():"",V=window.cuGardesN?cuGardesN():0;if(!F.length&&!J_&&!V)return"";
-  return`<h3 class="msec">Mon espace</h3>`+(F.length?`<details class="med-s mesp"><summary><span>Articles gardés</span><small>${F.length}</small></summary><div class="mnl">${F.slice(0,5).map(monArt).join("")}</div>${F.length>5?'<button type="button" class="mnplus" data-cat="fav">Tout voir ›</button>':""}</details>`:"")
+function monEspace(){const F=items.concat(ARCH).filter((o,i,L)=>favs.has(o.id)&&L.findIndex(x=>x.id==o.id)==i).sort(byDate),J_=window.CUM?CUM.historique():"",V=window.cuGardesN?cuGardesN():0,G=typeof MG!="undefined"?MG.liste().filter(g=>g.ext&&g.dom):[],R=monArticlesAlire(F).length;if(!F.length&&!J_&&!V&&!G.length)return"";
+  return`<h3 class="msec">Mon espace</h3>`+(G.length?`<details class="med-s mesp"><summary><span>Matchs gardés</span><small>${G.length}</small></summary><div>${G.slice(0,10).map(monGardeMatch).join("")}</div></details>`:"")+(F.length?`<details class="med-s mesp"><summary><span>Articles gardés</span><small>${F.length}${R?` · ${R} à lire`:""}</small></summary><div class="mnl">${F.slice(0,5).map(monArt).join("")}</div>${F.length>5?'<button type="button" class="mnplus" data-cat="fav">Tout voir ›</button>':""}</details>`:"")
     +(V?`<button type="button" class="dp-ligne" data-go="videos"><span><b>Gardés depuis My Catch Up</b><small>${compte(V,"contenu")}, dans À revoir</small></span><span aria-hidden="true">›</span></button>`:"")
     +(J_?`<details class="med-s mesp"><summary><span>Mes votes MVP et mes jeux</span><small>résultats</small></summary>${J_.replace(/class="wrap cum-hist"/g,'class="cum-hist"')}</details>`:"")}
 function monResume(G,N){let h="";
@@ -101,6 +110,7 @@ function monResume(G,N){let h="";
   P.sort((a,b)=>MON.teams.includes(b.t)-MON.teams.includes(a.t)||String(a.x.dateParis+a.x.heure).localeCompare(String(b.x.dateParis+b.x.heure)));
   const auj=ilya(0),dem=ilya(-1),ici=P.filter(p=>p.x.dateParis<=auj||p.x.dateParis==dem&&String(p.x.heure||"")<"12").slice(0,3);
   if(ici.length)h+=`<h3 class="msec">Aujourd'hui pour toi</h3>${ici.map(monMatch).join("")}`;
+  h+=monAConsulter();
   if(PG.ref())h+=monDepuis(G,N);else monVus=new Set();
   /* un fait majeur de ces trois jours passe devant un article plus récent mais secondaire */
   const gros=o=>dkey(o.date)>=ilya(3)&&RECO.essentiel(o);
@@ -108,6 +118,7 @@ function monResume(G,N){let h="";
   h+=monBloc("Mes actualités",L,"Rien de neuf autour de tes favoris.",tout("actus"));
   const S=P.filter(p=>!ici.includes(p));
   if(S.length)h+=`<h3 class="msec">Prochains matchs</h3>${S.slice(0,3).map(monMatch).join("")}`;
+  h+=monObserves();
   h+=monAffiches(ici.length?1:2);
   h+=radarLignes(MON.players,MON.teams,"Mes dossiers Radar",tout0);
   return h}
@@ -118,7 +129,7 @@ function radarLignes(P,T,titre,plus,complet){const L=window.radarSuivis?radarSui
 /* sans favori : de quoi lire tout de suite, et des suggestions tirées de l'actu (aucun compte, rien d'obligatoire) */
 function monDepart(){const lim=ilya(7),n={};items.filter(o=>dkey(o.date)>=lim).forEach(o=>(o.joueurs||[]).slice(0,1).forEach(j=>{if(hasPlayer(j)&&!NONJ.has(nrm(j)))n[j]=(n[j]||0)+1}));
   const S=Object.keys(n).sort((a,b)=>n[b]-n[a]||a.localeCompare(b)).slice(0,6),L=seuls(items.filter(o=>!isGrand(o)&&(o._t===undefined||o.titre===o._t)).sort((a,b)=>!!b.une-!!a.une||byDate(a,b))).slice(0,3),p=prochainMatch();
-  return(S.length?`<h3 class="msec">Les plus cités cette semaine</h3><p class="mon-s">Touche un nom pour le suivre.</p><div class="mchips">${S.map(j=>`<button type="button" class="mchip" data-mpick="${esc(j)}">+ ${esc(j)}</button>`).join("")}</div>`:"")
+  return monAConsulter()+monObserves()+(S.length?`<h3 class="msec">Les plus cités cette semaine</h3><p class="mon-s">Touche un nom pour le suivre.</p><div class="mchips">${S.map(j=>`<button type="button" class="mchip" data-mpick="${esc(j)}">+ ${esc(j)}</button>`).join("")}</div>`:"")
     +(L.length?monBloc("À lire maintenant",L,""):"")+(monAffiches(2)||(p?`<p class="fpn">${esc(p)}.</p>`:""))}
 function monJoueurs(){if(!MON.players.length)return`<p class="empty">Tu ne suis pas encore de joueur.</p><button type="button" class="mchip on" data-madd>+ Suivre un joueur</button>`;
   let h=`<h3 class="msec">Mes joueurs</h3>`+(MON.players.length>3?`<input class="in" id="monQ" type="search" autocomplete="off" placeholder="Rechercher mes joueurs" aria-label="Rechercher mes joueurs" value="${esc(monQ)}">`:"");
