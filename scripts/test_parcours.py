@@ -2326,6 +2326,7 @@ async def p0(nav):
             await s.va("#/radar", 2000)
             await pg.locator('#vRadar [data-rr-open="anthony-davis"]').first.click()
             await pg.wait_for_timeout(600)
+            await pg.evaluate("document.querySelectorAll('#rrC details').forEach(d=>d.open=true)")
             t = await pg.inner_text("#rrC")
             vu("Mannix" not in t and "source non précisée" in t.lower(), "radar : attribution non justifiée affichée")
             for sz in ("0", "1"):
@@ -3463,6 +3464,7 @@ async def passerelles(nav):
             await s.pg.evaluate("go('radar')")
             for d in await s.pg.locator("[data-rr-open]").evaluate_all("L=>[...new Set(L.map(b=>b.dataset.rrOpen))]"):
                 await s.pg.evaluate("i=>radarDossier(i)", d)
+                await s.pg.evaluate("document.querySelectorAll('#rrC details').forEach(d=>d.open=true)")
                 await propre("#rrC", f"dossier {d}")
             vu(not s.erreurs, f"Safe Zone {szl}, erreurs : {s.erreurs[:3]}")
     return E
@@ -3593,6 +3595,7 @@ async def finalisation(nav):
         t = await s.pg.inner_text("#rrCards")
         vu("Accord rapporté" in t and "Confirmé" not in t, f"Radar, accord : {t[:300]}")
         await s.pg.evaluate("radarDossier('grande-star')")
+        await s.pg.evaluate("document.querySelectorAll('#rrC details').forEach(d=>d.open=true)")
         t = (await s.pg.inner_text("#rrC")).lower()
         vu("pas encore officiel" in t and "piste dépassée" in t and "chronologie" in t, f"dossier : {t[:400]}")
         await s.pg.evaluate("document.querySelector('#rrX').click()")

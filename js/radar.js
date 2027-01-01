@@ -7,7 +7,8 @@ const q=id=>document.getElementById(id);
 const LV={"pourrait":{n:1,l:"Pourrait",d:"Hypothèse"},"intéressé":{n:2,l:"Intéressé",d:"Intérêt rapporté"},"attendu":{n:3,l:"Attendu",d:"Présenté comme probable par un insider"},"officiel":{n:4,l:"Officiel",d:"Annoncé par l'équipe"}};
 const ORDER=["pourrait","intéressé","attendu","officiel"];
 const BAND={"pourrait":[40,50,45],"intéressé":[26,40,33],"attendu":[9.5,26,18.5],"officiel":[0,9.5,0]};
-let DATA=[],fd="all",ft="all",sel=null,sort="deg",open=false;
+let DATA=[],fd="all",ft="all",sel=null,vue="liste";
+const PLUS=new Set();
 /* --- données : une fiche par joueur, une piste par mouvement et destination --- */
 const TY={transfert:"Transfert",prolongation:"Prolongation",signature:"Signature",agent_libre:"Agent libre",rachat:"Rachat de contrat",interet:"Intérêt d'une franchise",autre:"Mouvement non précisé"};
 /* Sans type écrit par la rédaction, on lit les phrases qui parlent du joueur ; rien de sûr = « non précisé », jamais « transfert » par défaut. */
@@ -37,6 +38,7 @@ function resumeDe(p,joueur,type){const a=p.a,r=p.r,origine=shortT((r.equipes||[]
   if(joueur){const nom=nomF(joueur),autres=(Array.isArray(a.joueurs)?a.joueurs:[]).filter(x=>x!=joueur).map(nomF),f=a.fiche||{};
     const P=[a._r||a.resume,f.quoi,f.contexte].filter(Boolean).join(" ").split(/(?<=[.!?])\s+(?=[A-ZÉÀ«])/).filter(x=>x.includes(nom)&&!autres.some(n=>x.includes(n)));
     const mieux=P.find(x=>dest.some(d=>x.includes(d)))||(dest.length?null:P[0]);if(mieux)return mieux}
+  if(r.degre=="officiel"&&joueur)return joueur+(type=="prolongation"?" : prolongation officielle avec "+leT(origine)+".":dest.length?" : arrivée officielle chez "+et(dest.map(leT))+".":" : mouvement officiel, annoncé par l'équipe.");
   if(type=="interet")return origine+" : intérêt général sur le marché, sans joueur nommé.";
   if(type=="prolongation")return joueur+" : une prolongation avec "+origine+" est évoquée.";
   if(arrivee(type))return joueur+" : une signature chez "+et((dest.length?dest:[origine]).map(leT))+" est évoquée.";
@@ -85,19 +87,22 @@ const names=r=>r.joueurs.length?r.joueurs.join(" · "):shortT(r.origine)+" : jou
 const lastN=r=>{if(!r.joueurs.length)return shortT(r.origine);const n=(r.joueurs[0]||"").replace(/\s+(Jr\.|Sr\.|II|III|IV)$/,"").split(" ");return n[n.length-1]+(r.joueurs.length>1?" +"+(r.joueurs.length-1):"")};
 function gauge(deg,w){const n=LV[deg].n,H=[9,14,19,25],s=w||46,k=s/46;let o=`<svg class="rr-gauge rr-d${n}" width="${s}" height="${Math.round(27*k)}" viewBox="0 0 46 27" aria-hidden="true">`;
   for(let i=0;i<4;i++)o+=`<rect x="${1+i*11.5}" y="${26-H[i]}" width="8.5" height="${H[i]-0.5}" rx="2.2" ${i<n?'fill="var(--dg)" stroke="var(--dg)"':'fill="none" stroke="var(--mut)" stroke-dasharray="2.5 2"'}/>`;return o+"</svg>"}
+/* « agent libre » avec une seule équipe : si le texte parle d'une libération, c'est l'équipe quittée, pas une destination */
+const libere=p=>p.type=="agent_libre"&&p.visees.length<=1&&/lib[ée]r|waivers|\bcoup[ée]\b/i.test(p.texte||"");
+const leQ=t=>leT(shortT(t||"")),maj1=x=>x.charAt(0).toUpperCase()+x.slice(1),plur=t=>!/^(Heat|Magic|Thunder|Jazz)$/.test(shortT(t||""));
+const de=t=>plur(t)?"des "+shortT(t):"du "+shortT(t),parT=t=>"par "+leQ(t),chez=t=>(plur(t)?"aux ":"au ")+shortT(t);
 function teamLine(r){const tt=t=>`<span class="rr-tt">${ecu(t,24)}${esc(shortT(t))}</span>`;
+  if(libere(r))return tt(r.club||r.visees[0])+`<span class="rr-nov">libération</span>`;
   if(r.type=="prolongation"||r.type=="interet")return tt(r.club||r.origine)+`<span class="rr-nov">${r.type=="prolongation"?"prolongation":"sur le marché"}</span>`;
   if(r.type=="autre"&&!r.visees.length)return tt(r.club||r.origine)+`<span class="rr-nov">à préciser</span>`;
   if(arrivee(r.type))return`<span class="rr-ar" aria-hidden="true">→</span>`+r.visees.map(tt).join("");
   return tt(r.club||r.origine)+(r.visees.length?`<span class="rr-ar" aria-label="vers">→</span>`+r.visees.map(tt).join(""):`<span class="rr-ar" aria-hidden="true">→</span><span class="rr-nov">destination non citée</span>`)}
 const piste=p=>`<li class="rr-pi rr-d${LV[p.degre].n}"><span class="rr-ty">${esc(TY[p.type])}</span><span class="rr-rt">${teamLine(p)}</span><span class="rr-st">${esc(p.vieux?"piste "+p.vieux:p.degre)}</span></li>`;
-function histo(r){if(r.histo.length<2)return"";return `<span class="rr-rh"><span>Évolution :</span>`+r.histo.map((s,i)=>`<span class="rr-sg">${i?'<span aria-hidden="true">→ </span>':""}<span class="rr-st rr-d${LV[s.degre].n}">${esc(fmtD(s.d))} · ${esc(s.degre)}</span></span>`).join("")+`</span>`}
 /* fraîcheur : âge de la dernière information du dossier ; ce n'est ni un degré ni une probabilité */
 const age=r=>Math.max(0,-jours(...String(r.maj).slice(0,10).split("-").map(Number)));
 const fraicheur=r=>{const n=age(r);return n>7?"Sans nouvelle depuis "+n+" jours":"Dernière info "+(n==0?"aujourd’hui":n==1?"hier":"il y a "+n+" jours")};
 /* où en est le dossier : lu dans son statut écrit, son degré et son âge ; aucune probabilité */
 const statutD=r=>r.vieux=="contredite"?["Démenti","ko"]:r.vieux=="abandonnée"?["Abandonné","ko"]:r.degre=="officiel"?age(r)>7?["Terminé","ok"]:["Confirmé","ok"]:r.vieux?["Obsolète","ko"]:r.accord?["Accord rapporté","ok"]:age(r)>7?["Sans nouvelle","att"]:["Actif","act"];
-const ACC='<p class="rdst"><b>Accord rapporté, pas encore officiel</b> : la presse annonce un accord, aucune des équipes ne l\'a encore confirmé.</p>';
 const puceD=r=>{const[t,c]=statutD(r);return`<span class="rr-sd ${c}">${t}</span>`};
 /* ce qui est arrivé depuis la dernière consultation de ce dossier */
 function depuisD(r){const x=PG.historique()["r:"+r.id];if(!x||!x.t)return"";const q=parisOf(new Date(x.t).toISOString()),N=[...new Set(r.pistes.flatMap(p=>p.src.flatMap(s=>[s.aid,...s.plus])))].map(i=>items.find(o=>o.id==i)).filter(o=>o&&String(o.ajouteLe||o.date)>q);
@@ -105,8 +110,6 @@ function depuisD(r){const x=PG.historique()["r:"+r.id];if(!x||!x.t)return"";cons
 /* ce que la dernière information laisse attendre : la partie « La suite » de l'article, seulement si elle nomme le joueur */
 function suiteD(r){const o=items.find(x=>x.id==r.pistes[0].src[0].aid),t=o&&o.fiche&&o.fiche.suite;if(!t||!r.joueurs.length||!t.includes(nomF(r.joueurs[0]))||szProt(o.date)&&(szSens(o)||szCorps(o)))return"";
   return`<div class="rr-box"><h3>Ce qui peut suivre</h3><p class="rr-t">${esc(t)}</p><p class="rr-foot">D'après ${esc(o.source||"l'article cité")}.</p></div>`}
-function card(r){const L=LV[r.degre],n=r.pistes.length,plus=n>1?r.pistes.slice(0,4):[];
-  return `<article class="rr-rc rr-d${L.n}"><button class="rr-rcb" type="button" data-rr-open="${esc(r.id)}" aria-label="Ouvrir le dossier : ${esc(names(r))}, ${n} piste${n>1?"s":""}, ${L.l}, ${L.n} sur 4"><span class="rr-ty">${esc(TY[r.type])}${n>1?` · ${n} pistes`:""}${r.vieux?` · piste ${r.vieux}`:""}</span><span class="rr-rn">${esc(names(r))}</span>${puceD(r)}${PG.etat("r:"+r.id,empR(r))=="fini"?'<b class="pg">✓ Consulté</b>':PG.etiquette("r:"+r.id,empR(r))}${repereSuivi([r.origine,...r.visees],r.joueurs)}${n>1?"":`<span class="rr-rt">${teamLine(r.pistes[0])}</span>`}<span class="rr-rx">${esc(r.texte)}</span><span class="rr-fr${age(r)>7?" vx":""}">${fraicheur(r)}</span><span class="rr-rg">${gauge(r.degre)}<span class="rr-dl">${L.l}<i>${n>1?"niveau du dossier · ":""}${L.n}/4</i></span></span>${plus.length?`<ul class="rr-pis">${plus.map(piste).join("")}${n>4?`<li class="rr-pi">+ ${n-4} autre${n>5?"s":""}</li>`:""}</ul>`:""}${histo(r)}<span class="rr-rm"><span><b>${esc(r.insider)}</b> · ${esc(r.media)}</span><span>${esc(rel(r.maj))}</span></span></button></article>`}
 /* Opérations à plusieurs joueurs : un même article rapporte des départs croisés entre les deux mêmes franchises, à un degré ferme.
    Des pistes ou des cibles alternatives ne sont jamais réunies, et aucun joueur ni choix de draft n'est ajouté à ce que l'article rapporte. */
 const CHOIX=/\b(?:(?:un|deux|trois|des) )?(?:premiers?|seconds?|deuxièmes?) tours?(?: de (?:la )?draft)? (?:de )?20\d\d(?: non protégés?| protégés?)?/gi;
@@ -125,33 +128,55 @@ function operations(){if(OPL===items)return OPC;const G=[],q=a=>String(a.date)+S
 /* confirmée seulement quand chaque joueur de l'opération a son annonce officielle */
 const statutOp=o=>o.abandon?["Abandonnée","ko"]:[...o.joueurs].every(j=>o.officiels.has(j))?["Confirmée","ok"]:["Rapportée, pas officielle","att"];
 const nomOp=o=>o.k.split("|").map(shortT).join(" – ");
-function opBloc(o){const[t,c]=statutOp(o),vu=new Set(),A=o.arts.filter(a=>!vu.has(a.id)&&vu.add(a.id)).reverse();
-  return`<div class="rr-box rr-op"><p class="rr-ty">Échange ${esc(nomOp(o))} · ${o.joueurs.size} joueurs</p><p><span class="rr-sd ${c}">${t}</span></p>${Object.entries(o.vers).map(([e,J])=>`<div class="rr-opv"><p>${ecu(e,28)}<b>Vers les ${esc(shortT(e))}</b></p><ul>${[...J].map(j=>`<li><button type="button" data-rr-open="${esc(slugD(j))}">${esc(j)}</button></li>`).join("")}${[...o.choix[e]||[]].map(x=>`<li class="rr-opc">Choix de draft cité : ${esc(x)}</li>`).join("")}</ul></div>`).join("")}
-  <ul class="rr-oph">${A.slice(0,4).map(a=>`<li><button type="button" data-rr-art="${esc(a.id)}">${esc(fmtD(String(a.date).slice(0,10)))} · ${esc(a.source||"Source citée")} ›</button></li>`).join("")}</ul></div>`}
+function opBloc(o){const[,c]=statutOp(o);
+  return`<div class="rr-op ${c}"><p class="rr-opt">${c=="ko"?"Échange abandonné":c=="ok"?"Échange officiel":"Échange annoncé, pas encore officiel"}</p>${Object.entries(o.vers).filter(([,J])=>J.size).map(([e,J])=>`<div class="rr-opv">${ecu(e,34)}<div><small>${esc(maj1(leQ(e)))} ${plur(e)?"reçoivent":"reçoit"}</small><ul>${[...J].map(j=>`<li><button type="button" data-rr-open="${esc(slugD(j))}">${esc(j)}</button></li>`).join("")}</ul>${[...o.choix[e]||[]].map(x=>`<small>+ ${esc(x)}</small>`).join("")}</div></div>`).join("")}</div>`}
 window.radarOperations=()=>operations().map(o=>({nom:nomOp(o),statut:statutOp(o)[0],joueurs:[...o.joueurs],choix:Object.values(o.choix).flatMap(x=>[...x])}));
-const match=r=>(fd=="all"||r.degre==fd)&&(ft=="all"||r.origine==ft||r.pistes.some(p=>p.club==ft||p.visees.includes(ft)));
-function teamsList(){const m={};DATA.forEach(r=>[...new Set([r.origine,...r.visees])].forEach(t=>{if(t)m[t]=(m[t]||0)+1}));return Object.keys(m).sort((a,b)=>m[b]-m[a]||a.localeCompare(b)).map(t=>[t,m[t]])}
-/* --- écran --- */
-function shell(){q("vRadar").innerHTML=`<section class="rr-hero"><div class="rr-wrap"><h1>Radar des <span>rumeurs</span></h1><p class="rr-sub">Qui pourrait bouger avant la date limite, et avec quel degré de certitude.</p>
-  <div class="rr-cd"><div class="rr-cdb" id="rrA"></div><div class="rr-cdb rr-s" id="rrB"></div></div>
-  <p class="rr-truth"><b>Des rumeurs, pas des faits</b>, tant que l'équipe n'a rien annoncé. Chacune est attribuée à l'insider qui l'a rapportée, ou marquée « source non précisée » quand la page lue ne le dit pas. Le degré (pourrait, intéressé, attendu, officiel) est attribué par Claude, une IA, d'après la formulation de la source ; les textes sont rédigés par Claude à partir des sources citées.</p></div></section>
-  <div class="rr-wrap" id="rrMain"></div>`;
-  const a=jours(2027,2,11),b=jours(2026,12,15);
-  q("rrA").innerHTML=a>0?`<b>${a}<small>jours</small></b><span>avant la date limite des échanges, le 11 février 2027</span>`:`<b>0<small>jour</small></b><span>La date limite des échanges (11 février 2027) est passée.</span>`;
-  q("rrB").innerHTML=b>0?`<b>${b}<small>jours</small></b><span>avant le 15 décembre : joueurs signés l'été dernier échangeables dès cette date</span>`:`<b>Ouvert</b><span>Les joueurs signés l'été dernier sont échangeables depuis le 15 décembre</span>`}
-function body(){const M=q("rrMain");if(!DATA.length){M.innerHTML=`<p class="rr-empty"><b>Pas de rumeur classée pour le moment.</b>Le radar se remplit dès que les rumeurs mercato reçoivent leur degré de certitude.</p>`;return}
-  const mv=DATA.filter(r=>r.histo.length>1),ops=operations().slice(0,3);
-  M.innerHTML=(ops.length?`<h2 class="rr-legt">Opérations à plusieurs joueurs</h2>${ops.map(opBloc).join("")}`:"")+(mv.length?`<h2 class="rr-legt">Ce qui a bougé</h2><div class="rr-mv">${mv.map(r=>{const p=r.histo[r.histo.length-2],c=LV[r.degre];return `<button class="rr-mvc rr-d${c.n}" type="button" data-rr-open="${esc(r.id)}" aria-label="Ouvrir : ${esc(names(r))}, de ${esc(p.degre)} à ${esc(r.degre)}"><b>${esc(names(r))}</b><span class="rr-mm"><span class="rr-st rr-d${LV[p.degre].n}">${esc(p.degre)}</span><span aria-hidden="true">→</span><span class="rr-st rr-d${c.n}">${esc(r.degre)}</span></span><small>${esc(r.insider)} · ${esc(rel(r.maj))}</small></button>`}).join("")}</div>`:"")+
-  `<div class="rr-filt"><div class="rr-seg" id="rrFd" role="group" aria-label="Filtrer par degré"></div><div class="rr-rowx" id="rrFt" role="group" aria-label="Filtrer par équipe" style="margin-top:8px"></div></div>
-  <h2 class="rr-legt">Le radar</h2><p class="rr-hint">Plus un joueur est près du centre, plus l'info est ferme. Les flèches montrent le chemin parcouru.</p>
-  <div class="rr-radc" id="rrRad" role="group" aria-label="Radar : chaque rond est un dossier, placé selon son niveau"></div><div class="rr-prev" id="rrPrev" aria-live="polite"></div>
-  <h2 class="rr-legt">Le détail</h2><div class="rr-tg" role="group" aria-label="Trier la liste"><button type="button" data-rr-sort="deg" aria-pressed="${sort=="deg"}">Par degré</button><button type="button" data-rr-sort="rec" aria-pressed="${sort=="rec"}">Plus récentes</button></div>
-  <div class="rr-cards" id="rrCards"></div><p class="rr-foot">Le radar ne montre ni cote ni pari. Un degré peut monter ou baisser : la carte garde alors son historique.</p>`;
-  if(!sel||!DATA.some(r=>r.id==sel))sel=DATA[0].id;render()}
-function filters(){q("rrFd").innerHTML=`<button class="rr-sg4" type="button" data-rr-d="all" aria-pressed="${fd=="all"}"><b>${DATA.length}</b>Tout</button>`+ORDER.slice().reverse().map(d=>{const n=DATA.filter(r=>r.degre==d).length;return `<button class="rr-sg4 rr-d${LV[d].n}" type="button" data-rr-d="${d}" aria-pressed="${fd==d}">${gauge(d,32)}<b>${n}</b>${LV[d].l}</button>`}).join("");
-  q("rrFt").innerHTML=`<button class="rr-chip" type="button" data-rr-t="all" aria-pressed="${ft=="all"}">Toutes les équipes</button>`+teamsList().map(([t,n])=>`<button class="rr-chip rr-tm" type="button" data-rr-t="${esc(t)}" aria-pressed="${ft==t}">${ecu(t,26)}${esc(shortT(t))}<span class="rr-cn">${n}</span></button>`).join("")}
+/* --- une réponse simple par dossier --- */
+const touche=r=>ft=="all"||r.origine==ft||r.pistes.some(p=>p.club==ft||p.visees.includes(ft));
+const equipeDe=r=>{const p=r.pistes[0];return p.visees.length==1?p.visees[0]:p.club||p.origine||r.origine||p.visees[0]};
+/* la ligne de la liste : qui, d'où, vers où ; le degré est donné par le titre du groupe */
+function phrase(r){const p=r.pistes[0],o=p.club||r.origine,V=p.visees;
+  if(libere(p))return(p.degre=="officiel"?"Libéré ":"Libération évoquée ")+parT(o||V[0]);
+  if(p.type=="prolongation")return"Prolongation avec "+leQ(o);
+  if(p.type=="interet")return"Cherche"+(plur(o)?"nt":"")+" un renfort";
+  if(arrivee(p.type))return V.length==1?"Libre → "+shortT(V[0]):V.length?"Libre · "+V.length+" clubs cités":"Signature évoquée";
+  if(p.type=="rachat")return V.length==1?"Rachat évoqué → "+shortT(V[0]):"Rachat de contrat évoqué";
+  if(p.type=="autre"&&!V.length)return"Son nom circule ("+shortT(o)+")";
+  if(V.length)return shortT(o)+" → "+(V.length>2?V.length+" clubs cités":V.map(shortT).join(" ou "));
+  return(p.degre=="officiel"?"Quitte ":"Pourrait quitter ")+leQ(o)}
+/* la réponse en tête du dossier, et l'étape atteinte : 1 bruits, 2 ça se précise, 3 officiel */
+function reponse(r){const p=r.pistes[0],o=p.club||r.origine,V=p.visees,un=V.length==1?V[0]:"",pas=r.degre=="officiel"?3:r.degre=="attendu"?2:1;
+  if(statutD(r)[1]=="ko")return{t:r.vieux=="contredite"?"Rumeur démentie":r.vieux=="abandonnée"?"Piste abandonnée":"Information dépassée",pas:0};
+  let t;
+  if(libere(p))t=(pas==3?"Libéré ":"Libération évoquée ")+parT(o||un);
+  else if(p.type=="prolongation")t=(pas==3?"Il prolonge avec ":pas==2?"Prolongation probable avec ":"Prolongation évoquée avec ")+leQ(o);
+  else if(p.type=="interet")t=pas==1?"Un renfort est recherché":"Un renfort est activement recherché";
+  else if(pas==3)t=un?"Il rejoint "+leQ(un):"Son départ est officiel";
+  else if(r.accord)t=un?"Accord annoncé : direction "+leQ(un):"Accord annoncé";
+  else if(pas==2)t=un?"Départ probable vers "+leQ(un):"Un mouvement est jugé probable";
+  else if(r.degre=="intéressé")t=un?maj1(leQ(un))+(plur(un)?" sont intéressés":" est intéressé"):V.length?V.length+" clubs intéressés":"Des clubs sont attentifs";
+  else t="Rien de concret pour l'instant";
+  return{t,pas}}
+function ligneD(r){const p=r.pistes[0],eq=equipeDe(r),[st,c]=statutD(r),nom=r.joueurs.length?names(r):maj1(leQ(r.origine));
+  return`<button type="button" class="rr-l${c=="ko"?" off":""}" data-rr-open="${esc(r.id)}">${ecu(eq,34)}<span><b>${esc(nom)}</b><small>${esc(phrase(r))}</small><span class="rr-tags">${r.accord&&r.degre!="officiel"&&c!="ko"?'<em class="rr-sd ok">Accord rapporté</em>':""}${c=="ko"?`<em class="rr-sd ko">${st}</em>`:""}${PG.etat("r:"+r.id,empR(r))=="fini"?'<b class="pg">✓ Consulté</b>':PG.etiquette("r:"+r.id,empR(r))}${repereSuivi([r.origine,...r.visees],r.joueurs)}</span></span><i aria-hidden="true">›</i></button>`}
+const GRP=[["off","C'est officiel","annoncé par l'équipe",r=>r.degre=="officiel"],["att","Ça se précise","jugé probable",r=>r.degre=="attendu"],["bru","Simples bruits","rien de concret",()=>true]];
+function teamsList(L){return[...new Set(L.flatMap(r=>[r.origine,...r.visees]))].filter(Boolean).sort((a,b)=>shortT(a).localeCompare(shortT(b)))}
+/* --- écran : la liste d'abord, le radar en second onglet --- */
+let TOUS=[];
+function shell(){const a=jours(2027,2,11);
+  q("vRadar").innerHTML=`<div class="rr-wrap rr-tete"><h1>Radar des <span>rumeurs</span></h1>
+  <p class="rr-sub">${a>0?`<b>${a} jour${a>1?"s":""}</b> avant la fin des échanges (11 février).`:"La date limite des échanges (11 février 2027) est passée."} Rien n'est fait tant que ce n'est pas officiel.</p>
+  <details class="rr-aide"><summary>Comment lire ce radar</summary><p>Chaque rumeur est attribuée à l'insider qui l'a rapportée, ou marquée « source non précisée » quand la page lue ne le dit pas. Le degré (pourrait, intéressé, attendu, officiel) est attribué par Claude, une IA, d'après la formulation de la source ; les textes sont rédigés par Claude à partir des sources citées. « Simples bruits » réunit « pourrait » et « intéressé », « Ça se précise » correspond à « attendu ». Le radar ne montre ni cote ni pari.</p></details></div>
+  <div class="rr-wrap" id="rrMain"></div>`}
+function body(){const M=q("rrMain");TOUS=build(items,999);
+  if(!TOUS.length){M.innerHTML=`<p class="rr-empty"><b>Pas de rumeur classée pour le moment.</b>Le radar se remplit dès que les rumeurs mercato reçoivent leur degré de certitude.</p>`;return}
+  const T=teamsList(TOUS);if(ft!="all"&&!T.includes(ft))ft="all";
+  M.innerHTML=`<div class="rr-vues"><button type="button" data-rr-vue="liste" aria-pressed="${vue=="liste"}">Liste</button><button type="button" data-rr-vue="radar" aria-pressed="${vue=="radar"}">Radar</button><select id="rrEq" aria-label="Filtrer par équipe"><option value="all">Équipes</option>${T.map(t=>`<option value="${esc(t)}"${ft==t?" selected":""}>${esc(shortT(t))}</option>`).join("")}</select></div>
+  ${vue=="liste"?'<div id="rrCards"></div>':`<p class="rr-hint">Plus un joueur est près du centre, plus l'info est ferme. Touche un rond.</p><div class="rr-radc" id="rrRad" role="group" aria-label="Radar : chaque rond est un dossier, placé selon son niveau"></div><div class="rr-prev" id="rrPrev" aria-live="polite"></div>`}`;
+  render()}
 const posC=(deg,ang)=>{const r=BAND[deg][2],a=ang*Math.PI/180;return [50+r*Math.sin(a),50-r*Math.cos(a)]};
-function radar(){const el=q("rrRad");if(!el)return;const W=el.clientWidth||358,H=W;
+const match=r=>(fd=="all"||r.degre==fd)&&touche(r);
+function radar(){const el=q("rrRad");if(!el)return;if(!DATA.some(r=>r.id==sel&&match(r)))sel=(DATA.find(match)||{}).id;const W=el.clientWidth||358,H=W;
   const col={"pourrait":"var(--g1)","intéressé":"var(--g2)","attendu":"var(--g3)","officiel":"var(--g4)"};
   let h=`<svg class="rr-bg" viewBox="0 0 100 100" aria-hidden="true"><defs><marker id="rrar" viewBox="0 0 6 6" refX="4.6" refY="3" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0 6 3 0 6z" fill="var(--ink)"/></marker></defs>`;
   [["pourrait",50,12],["intéressé",40,16],["attendu",26,20],["officiel",9.5,30]].forEach(([d,r,o])=>{h+=`<circle cx="50" cy="50" r="${r}" fill="color-mix(in srgb,${col[d]} ${o}%,var(--bg))" stroke="${col[d]}" stroke-width=".45"/>`});
@@ -170,33 +195,47 @@ function radar(){const el=q("rrRad");if(!el)return;const W=el.clientWidth||358,H
     c.forEach(([cx,cy])=>{const b=[cx-w/2,cy-hh/2,w,hh];let s=0;if(b[0]<-6||b[0]+w>W+6||b[1]<0||b[1]+hh>H)s+=100;
       boxes.forEach(o=>{if(ov(b,o))s+=10});circ.forEach(([x,y,r],i)=>{if(i!=dots.indexOf(d)&&!(b[0]+w<x-r||x+r<b[0]||b[1]+hh<y-r||y+r<b[1]))s+=10});if(s<bs){bs=s;best=[cx,cy,b]}});
     boxes.push(best[2]);h+=`<span class="rr-lb${match(d.r)?"":" rr-off"}" style="left:${best[0]}px;top:${best[1]}px">${esc(t)}</span>`});
-  el.innerHTML=h;const r=DATA.find(x=>x.id==sel);q("rrPrev").innerHTML=r&&match(r)?card(r):`<p class="rr-empty">Touche un rond pour voir son dossier.</p>`}
-function list(){const L=DATA.filter(match),C=q("rrCards");
-  if(!L.length){C.innerHTML=`<p class="rr-empty"><b>Aucun dossier pour ce filtre.</b>Essaie un autre degré ou une autre équipe.</p>`;return}
-  C.innerHTML=sort=="rec"?L.map(card).join(""):ORDER.slice().reverse().map(d=>{const G=L.filter(r=>r.degre==d);return G.length?`<h3 class="rr-gh3 rr-d${LV[d].n}">${gauge(d,34)}${LV[d].l}<i>${LV[d].d} · ${G.length}</i></h3>`+G.map(card).join(""):""}).join("")}
-function render(){filters();list();radar()}
+  el.innerHTML=h;const r=DATA.find(x=>x.id==sel);q("rrPrev").innerHTML=r&&match(r)?ligneD(r):""}
+function list(){const C=q("rrCards");if(!C)return;
+  /* un échange récent à plusieurs joueurs se lit d'un bloc ; ses joueurs ne sont pas répétés en dessous */
+  const ops=operations().filter(o=>(ft=="all"||o.k.includes(ft))&&o.arts.some(a=>Date.now()-Date.parse(String(a.date).slice(0,10))<8*864e5)).slice(0,2);
+  const dansOp=r=>r.joueurs.some(j=>ops.some(o=>o.joueurs.has(j)&&[r.pistes[0].club,...r.pistes[0].visees].filter(Boolean).every(t=>o.k.includes(t))));
+  const L=TOUS.filter(r=>touche(r)&&!dansOp(r)),actif=r=>statutD(r)[1]!="ko"&&age(r)<=7;
+  const bloc=(k,titre,sous,X)=>{if(!X.length)return"";const tout=PLUS.has(k);return`<h2 class="rr-grp ${k}">${titre}<small>${sous}</small></h2>${(tout?X:X.slice(0,5)).map(ligneD).join("")}${!tout&&X.length>5?`<button type="button" class="rr-voir" data-rr-plus="${k}">Voir les ${X.length-5} autres</button>`:""}`};
+  let reste=L.filter(actif);
+  const h=GRP.map(([k,titre,sous,f])=>{const X=reste.filter(f);reste=reste.filter(r=>!f(r));return bloc(k,titre,sous,X)}).join("");
+  const vieux=L.filter(r=>!actif(r));
+  C.innerHTML=ops.map(opBloc).join("")+h+(vieux.length?`<details class="rr-vieux"><summary>Plus d'actualité (${vieux.length})</summary>${vieux.slice(0,30).map(ligneD).join("")}</details>`:"")||`<p class="rr-empty"><b>Aucun dossier pour cette équipe.</b></p>`}
+function render(){list();radar()}
 /* --- fiche de la brève (avec encadré rumeur) --- */
 function ensureOv(){if(q("rrOv"))return;const d=document.createElement("div");d.id="rrOv";d.className="rr-rd";d.hidden=true;d.setAttribute("role","dialog");d.setAttribute("aria-modal","true");d.setAttribute("aria-labelledby","rrT");
   d.innerHTML=`<div class="rr-rdbar"><button id="rrX" type="button">← Retour au radar</button></div><article class="rr-rdbody" id="rrC"></article>`;document.body.appendChild(d)}
 function fiche(id){const r=typeof id=="object"?id:DATA.find(x=>x.id==id)||build(items,999).find(x=>x.id==id);if(!r)return;ensureOv();const n=r.pistes.length;
   const bloc=p=>{const L=LV[p.degre];return`<div class="rr-box rr-d${L.n}"><p class="rr-ty">${esc(TY[p.type])}${p.vieux?` · piste ${p.vieux}`:""}</p><div class="rr-rt">${teamLine(p)}</div><div class="rr-rg">${gauge(p.degre,56)}<span class="rr-dl">${L.l}<i>${L.n}/4 · ${esc(L.d)}</i></span></div><p class="rr-t">${esc(p.texte)}</p>${p.vieux=="dépassée"?`<p class="fpn">Piste dépassée depuis : <button type="button" class="plien" data-rr-art="${esc(p.par)}">voir l'info qui l'a remplacée</button></p>`:""}
     <h3>${(k=>k>1?k+" insiders différents":k?"Un seul insider":"Source non précisée")(p.src.filter(x=>x.insider!="Source non précisée").length)}</h3><ul class="rr-srcs">${p.src.map(x=>`<li><button type="button" data-rr-art="${esc(x.aid)}"><b>${esc(x.insider)}</b> (${esc(x.media.replace(/^non précisé \((relayé par [^)]*)\)$/,"$1"))}) · publié le ${esc(fmtD(x.date))}${x.fait&&x.fait!=String(x.date).slice(0,10)?` · fait du ${esc(fmtD(x.fait))}`:""}${x.plus.length?` · repris dans ${x.plus.length} autre${x.plus.length>1?"s":""} article${x.plus.length>1?"s":""}`:""}<span>${esc(x.titre)}</span></button>${okUrl(x.lu.url)?`<a class="rr-lu" href="${esc(okUrl(x.lu.url))}" target="_blank" rel="noopener">${x.lu.via?`Repris par ${esc(x.lu.via)}`:`Lire chez ${esc(x.media)}`} ↗</a>`:""}</li>`).join("")}</ul></div>`};
-  const vu=new Set(),ch=r.pistes.flatMap(p=>p.etapes.map(e=>({d:e.d,degre:e.degre,note:e.note,type:p.type,par:e.par,media:e.media,vieux:p.vieux}))).sort((a,b)=>String(b.d).localeCompare(String(a.d))).filter(e=>{const k=e.d+"|"+e.note;return!vu.has(k)&&vu.add(k)});
-  const chrono=ch.length>1?`<div class="rr-box"><h3>Chronologie du dossier</h3><ul class="rr-tl">${ch.map(e=>`<li class="rr-d${LV[e.degre].n}"><span class="rr-st">${esc(fmtD(e.d))} · <b>${esc(e.degre)}</b></span><span>${esc(e.note)}</span>${e.par||e.vieux?`<small>${e.vieux?`<b>Piste ${e.vieux}</b>${e.par?" · ":""}`:""}${e.par?`Rapporté par ${esc(e.par)}${e.media?` (${esc(e.media)})`:""}`:""}</small>`:""}</li>`).join("")}</ul></div>`:"";
+  const vu=new Set(),ch=r.pistes.flatMap(p=>p.etapes.map(e=>({d:e.d,degre:e.degre,note:e.note,par:e.par,vieux:p.vieux}))).sort((a,b)=>String(b.d).localeCompare(String(a.d))).filter(e=>{const k=e.d+"|"+e.note;return!vu.has(k)&&vu.add(k)});
+  const fait=e=>`<li><span>${esc(fmtD(e.d))}</span><div>${esc(e.note)}${e.par&&e.degre!="officiel"&&!e.note.includes(nomF(e.par))?` <small>(${esc(e.par)})</small>`:""}${e.vieux?` <small class="rr-vx">Piste ${e.vieux}</small>`:""}</div></li>`;
+  const chrono=`<section class="rr-faits"><h3>Chronologie</h3><ul>${ch.slice(0,3).map(fait).join("")}</ul>${ch.length>3?`<details><summary>Voir toute l'histoire (${ch.length})</summary><ul>${ch.slice(3).map(fait).join("")}</ul></details>`:""}</section>`;
+  const R=reponse(r),eq=equipeDe(r),p0=r.pistes[0],club=p0.club||r.origine;
+  const situ=[R.pas==3?"Officiel":"Pas encore officiel",club&&club!=eq?(p0.type=="transfert"?"depuis "+leQ(club):"club actuel : "+leQ(club)):"",fraicheur(r).toLowerCase()].filter(Boolean).join(" · ");
+  const rep=`<div class="rr-rep p${R.pas}"><div>${ecu(eq,48)}<span><b>${esc(R.t)}</b><small>${esc(situ)}</small></span></div><ol aria-label="Étape du dossier">${["Bruits","Ça se précise","Officiel"].map((e,i)=>`<li class="${i<R.pas?"on":""}${i==R.pas-1?" ici":""}"${i==R.pas-1?' aria-current="step"':""}>${e}</li>`).join("")}</ol></div>`;
   const regle=n>1?`<p class="rr-rdmeta">Niveau du dossier : <b>${esc(r.degre)}</b>, le plus ferme des pistes mises à jour ces 7 derniers jours. Chaque piste garde son propre degré.</p>`:"";
-  q("rrC").innerHTML=`<p class="rr-rdk">${r.joueurs.length?"Dossier joueur":"Dossier franchise"} · ${n} piste${n>1?"s":""}</p><h2 id="rrT" tabindex="-1">${esc(names(r))}</h2>${r.accord?ACC:""}${depuisD(r)}<p class="rr-rdmeta">${puceD(r)} ${fraicheur(r)} · dernier article publié ${esc(rel(r.maj))}</p>${r.joueurs.length?jChips(r.joueurs.slice(0,4)):""}${eqChips(r.pistes.flatMap(p=>p.equipes||[]))}${regle}<p><button type="button" class="shb" data-share="dossier" data-url="radar/${esc(r.id)}/" data-titre="${esc(names(r))} · Radar Pick & Scroll">↗ Partager ce dossier</button></p>${r.pistes.map(bloc).join("")}
-  ${operations().filter(o=>r.joueurs.some(j=>o.joueurs.has(j))).slice(0,1).map(opBloc).join("")}${chrono}${suiteD(r)}${r.joueurs.length?stZone("liste",{n:r.joueurs.slice(0,3),c:"interview|debat",max:1})+oaZone("radar",{n:r.joueurs[0]}):""}<p class="rr-foot">Rumeurs attribuées, pas des faits tant que l'équipe n'a rien annoncé. Degrés et résumés établis par Claude, une IA, à partir des sources citées. Le degré décrit la fermeté de la formulation, pas une probabilité : plusieurs reprises d'un même insider ne sont pas des confirmations.</p>`;
+  q("rrC").innerHTML=`<p class="rr-rdk">${r.joueurs.length?"Dossier joueur":"Dossier franchise"}</p><h2 id="rrT" tabindex="-1">${esc(names(r))}</h2>${rep}<p class="rr-res">${esc(r.texte)}</p>${depuisD(r)}
+  ${operations().filter(o=>r.joueurs.some(j=>o.joueurs.has(j))).slice(0,1).map(opBloc).join("")}${chrono}
+  <details class="rr-pli"><summary>${n>1?n+" pistes et leurs sources":"Les sources"}</summary>${regle}${r.pistes.map(bloc).join("")}</details>
+  ${r.joueurs.length?jChips(r.joueurs.slice(0,4)):""}${eqChips(r.pistes.flatMap(p=>p.equipes||[]))}<p><button type="button" class="shb" data-share="dossier" data-url="radar/${esc(r.id)}/" data-titre="${esc(names(r))} · Radar Pick & Scroll">↗ Partager ce dossier</button></p>${suiteD(r)}${r.joueurs.length?stZone("liste",{n:r.joueurs.slice(0,3),c:"interview|debat",max:1})+oaZone("radar",{n:r.joueurs[0]}):""}<p class="rr-foot">Rumeurs attribuées, pas des faits tant que l'équipe n'a rien annoncé. Degrés et résumés établis par Claude, une IA, à partir des sources citées. Le degré décrit la fermeté de la formulation, pas une probabilité : plusieurs reprises d'un même insider ne sont pas des confirmations.</p>`;
   q("rrOv").hidden=false;q("rrOv").scrollTop=0;document.body.style.overflow="hidden";q("rrT").focus({preventScroll:true});try{history.pushState({rr:1},"")}catch(e){}window.radarCle=r.id;dlSet()}
 function hide(){const o=q("rrOv");if(o&&!o.hidden){o.hidden=true;document.body.style.overflow="";dlSet()}}
 document.addEventListener("click",e=>{const v=q("vRadar");
   if(e.target.closest("#rrX")){hide();return}
   const art=e.target.closest("[data-rr-art]");if(art){hide();openRd(art.dataset.rrArt);return}
   if(!v||v.hidden)return;
-  const d=e.target.closest("[data-rr-d]");if(d){fd=d.dataset.rrD;render();return}
-  const t=e.target.closest("[data-rr-t]");if(t){ft=t.dataset.rrT;render();return}
+  const d=e.target.closest("[data-rr-d]");if(d){fd=fd==d.dataset.rrD?"all":d.dataset.rrD;radar();return}
+  const vb=e.target.closest("[data-rr-vue]");if(vb){vue=vb.dataset.rrVue;fd="all";body();return}
+  const pl=e.target.closest("[data-rr-plus]");if(pl){PLUS.add(pl.dataset.rrPlus);list();return}
   const s=e.target.closest("[data-rr-sel]");if(s){sel=s.dataset.rrSel;radar();return}
-  const o=e.target.closest("[data-rr-open]");if(o){fiche(o.dataset.rrOpen);return}
-  const so=e.target.closest("[data-rr-sort]");if(so){sort=so.dataset.rrSort;document.querySelectorAll("[data-rr-sort]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.rrSort==sort));list()}});
+  const o=e.target.closest("[data-rr-open]");if(o){fiche(o.dataset.rrOpen)}});
+document.addEventListener("change",e=>{if(e.target.id=="rrEq"){ft=e.target.value;PLUS.clear();render()}});
 addEventListener("popstate",hide);
 document.addEventListener("keydown",e=>{if(e.key=="Escape")hide()});
 let rz;addEventListener("resize",()=>{clearTimeout(rz);rz=setTimeout(()=>{if(q("vRadar")&&!q("vRadar").hidden&&q("rrRad"))radar()},120)});
