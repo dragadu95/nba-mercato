@@ -260,4 +260,15 @@
 .rr-dest li span{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.rr-dest li i{height:7px;border-radius:7px;background:var(--line)}.rr-dest li i.on{background:var(--o)}.rr-dest li.froid{opacity:.6}
 .rr-dest details{margin-top:10px}.rr-dest summary{min-height:44px;display:flex;align-items:center;color:var(--otxt);font-weight:800}.rr-dest .rr-cmp{width:100%;margin-top:12px}
 .rr-pq p{margin:0 0 8px;line-height:1.45}.rr-pq dl{display:grid;grid-template-columns:1fr auto;gap:6px;margin:0;font-size:14px}.rr-pq dt{color:var(--mut)}.rr-pq dd{margin:0;font-weight:800;text-align:right}
+.rr-dates{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:6px 0 0}.rr-dates div{background:var(--bg);border-radius:8px;padding:6px 8px}.rr-dates dt{font-size:11px;color:var(--mut)}.rr-dates dd{margin:0;font:800 12px Manrope,sans-serif}
+.rr-som .rr-fd{margin-left:auto;color:var(--otxt)}.rr-radc .rr-bn[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.rr-radc .rr-gr.rr-off{opacity:.3}
+.rr-conc{display:grid;gap:8px;margin:0 0 12px}.rr-conc h3{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin:0;font:800 18px var(--cond);text-transform:uppercase}.rr-conc h3 small{font:600 12px Manrope,sans-serif;text-transform:none;color:var(--mut)}
+.rr-conc button{display:grid;grid-template-columns:32px 1fr;gap:2px 10px;align-items:center;text-align:left;width:100%;min-height:56px;padding:10px 12px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.rr-conc button[aria-pressed=true]{border-color:var(--o)}.rr-conc button>svg{grid-row:span 2}.rr-conc b{font:800 15px Manrope,sans-serif}.rr-conc em{font-style:normal}.rr-conc em.p{color:var(--g4)}.rr-conc em.r{color:#6cc4ff}.rr-conc em.n{color:var(--otxt)}
+.rr-conc small{grid-column:2;color:var(--mut);font-size:12px}.rr-conc button>span{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin-top:4px}.rr-conc button>span i{height:6px;border-radius:6px;background:var(--line)}.rr-conc button>span i.on{background:var(--o)}.rr-conc .froid{opacity:.6}
 .rr-anc{list-style:none;padding:0 4px;font-size:13px;display:grid;gap:8px}.rr-anc span{color:var(--mut)}
+/* piste refroidie d'un joueur : en retrait, mais toujours lisible */
+.rr-radc .rr-dot.rr-froid,.rr-radc .rr-lb.rr-froid{opacity:.65}
+/* petit écran : noms un peu plus serrés, cercle inchangé */
+.rr-radc.rr-petit .rr-lb{font-size:11px;padding:1px 4px;min-height:0;line-height:15px}

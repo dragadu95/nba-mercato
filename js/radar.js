@@ -107,8 +107,8 @@ function suiteD(r){const o=items.find(x=>x.id==r.pistes[0].src[0].aid),t=o&&o.fi
 /* Opérations à plusieurs joueurs : un même article rapporte des départs croisés entre les deux mêmes franchises, à un degré ferme.
    Des pistes ou des cibles alternatives ne sont jamais réunies, et aucun joueur ni choix de draft n'est ajouté à ce que l'article rapporte. */
 const CHOIX=/\b(?:(?:un|deux|trois|des) )?(?:premiers?|seconds?|deuxièmes?) tours?(?: de (?:la )?draft)? (?:de )?20\d\d(?: non protégés?| protégés?)?/gi;
-let OPL=null,OPC=[];
-function operations(){if(OPL===items)return OPC;const G=[],q=a=>String(a.date)+String(a.ajouteLe||"");
+let OPL=null,OPC=[],OPV=0;
+function operations(){if(OPL===items&&OPV===NOMS_V)return OPC;const G=[],q=a=>String(a.date)+String(a.ajouteLe||"");
   for(const a of [...items].sort((x,y)=>q(x).localeCompare(q(y)))){const par={};
     for(const r of [].concat(a.rumeur||[])){if(!r||!LV[r.degre]||r.type&&r.type!="transfert"||(r.equipes||[]).length!=2||!(r.joueurs||[]).length)continue;(par[[...r.equipes].sort().join("|")]=par[[...r.equipes].sort().join("|")]||[]).push(r)}
     for(const [k,R] of Object.entries(par)){const J=R.flatMap(r=>r.joueurs),faux=R.some(r=>r.statut=="abandonnee"||r.statut=="contredite");let o=G.find(o=>o.k==k&&J.some(j=>o.joueurs.has(j)));
@@ -118,7 +118,7 @@ function operations(){if(OPL===items)return OPC;const G=[],q=a=>String(a.date)+S
       for(const r of ferme_){const d=r.equipes[1];for(const j of r.joueurs){for(const t in o.vers)if(t!=d)o.vers[t].delete(j);(o.vers[d]=o.vers[d]||new Set()).add(j);o.joueurs.add(j);if(r.degre=="officiel")o.officiels.add(j)}
         for(const c of String(r.resume||"").match(CHOIX)||[])(o.choix[d]=o.choix[d]||new Set()).add(c.toLowerCase())}
       o.arts.push(a);o.abandon=false}}
-  OPL=items;return OPC=G.reverse()}
+  OPL=items;OPV=NOMS_V;return OPC=G.reverse()}
 /* confirmée seulement quand chaque joueur de l'opération a son annonce officielle */
 const statutOp=o=>o.abandon?["Abandonnée","ko"]:[...o.joueurs].every(j=>o.officiels.has(j))?["Confirmée","ok"]:["Rapportée, pas officielle","att"];
 const nomOp=o=>o.k.split("|").map(shortT).join(" – ");
@@ -176,7 +176,7 @@ function body(){const M=q("rrMain");TOUS=build(items,999);
 const quandA=o=>String(o.ajouteLe||String(o.date).slice(0,10)+"T12:00").slice(0,16);
 const ilya=j=>parisOf(new Date(Date.now()-j*864e5).toISOString()).slice(0,16);
 let MEM={L:null,m:new Map()};
-function etatA(t){if(MEM.L!==items)MEM={L:items,m:new Map()};const A=t?items.filter(o=>quandA(o)<=t):items,k=A.length+"|"+(t||"");
+function etatA(t){if(MEM.L!==items||MEM.v!==NOMS_V)MEM={L:items,v:NOMS_V,m:new Map()};const A=t?items.filter(o=>quandA(o)<=t):items,k=A.length+"|"+(t||"");
   if(!MEM.m.has(k))MEM.m.set(k,new Map(build(A,999).map(r=>[r.id,r])));return MEM.m.get(k)}
 const cleR=(r,a,j)=>j?slugD(j):(r.dossier||codeA(a.id));
 /* les rumeurs d'un dossier publiées après une date */
@@ -201,9 +201,12 @@ function paliers(id){const T=[...new Set(items.filter(a=>[].concat(a.rumeur||[])
   return{L:out,premier:T[0]||""}}
 const dernierPas=id=>{const L=paliers(id).L;return L.length?L[L.length-1].t.slice(0,10):""};
 const quandDit=d=>{if(!d)return"date inconnue";const n=Math.max(0,-jours(...d.split("-").map(Number)));return n==0?"aujourd’hui":n==1?"hier":"le "+fmtD(d)};
+/* trois dates distinctes : le niveau a changé, une information est arrivée, sa source a été publiée */
+const derniere=r=>r.pistes.reduce((a,p)=>p.maj>a.maj?p:a);
+const datesL=(evo,p)=>`<dl class="rr-dates"><div><dt>Évolution</dt><dd>${esc(quandDit(String(evo||"").slice(0,10)))}</dd></div><div><dt>Dernière info</dt><dd>${esc(quandDit(p.maj.slice(0,10)))}</dd></div><div><dt>Source publiée</dt><dd>${esc(quandDit(String(p.src[0].date||"").slice(0,10)))}</dd></div></dl>`;
 /* officialisations : une opération compte une fois, quel que soit son nombre de joueurs */
-const opOff=r=>operations().find(o=>statutOp(o)[1]=="ok"&&r.joueurs.some(j=>o.officiels.has(j)));
-function unites(L){const ops=new Set(),seuls_=[];L.forEach(r=>{const o=opOff(r);o?ops.add(o):seuls_.push(r)});return{ops:[...ops],seuls:seuls_,n:ops.size+seuls_.length}}
+const opDe=r=>operations().find(o=>r.joueurs.some(j=>Object.entries(o.vers).some(([t,J])=>J.has(j)&&r.pistes[0].visees.includes(t))));
+function unites(L){const ops=new Set(),seuls_=[];L.forEach(r=>{const o=opDe(r);o?ops.add(o):seuls_.push(r)});return{ops:[...ops],seuls:seuls_,n:ops.size+seuls_.length}}
 const vivant=r=>statutD(r)[1]!="ko"&&age(r)<=7;
 function lire(){try{return JSON.parse(localStorage.getItem("nba:radar:angles"))||{}}catch(e){return{}}}
 const ecrire=m=>{try{localStorage.setItem("nba:radar:angles",JSON.stringify(m))}catch(e){}};
@@ -225,14 +228,17 @@ function radar(){const el=q("rrRad");if(!el)return;const W=el.clientWidth||358,F
     N=V.filter(r=>r.degre!="officiel").sort((a,b)=>(b._m!="stable")-(a._m!="stable")||b.maj.localeCompare(a.maj)||a.id.localeCompare(b.id)).map(r=>({cle:r.id,degre:r.degre,e:r,m:r._m,P:r._P,nom:lastN(r),r,equipe:r.origine}))}
   const memo=lire(),bulles=Object.entries(BULLE).map(([d,r])=>{const [x,y]=EVO.xy(r,180);return{d,x,y}}),
     P=EVO.placer(N.filter(x=>x.degre!="officiel"),W,memo,F?{}:MAXI,bulles);ecrire(memo);reste=P.reste;
-  const nOff=F?officiels.length:unites(officiels).n,nMov=F?som.officiel.length:unites(som.officiel).n;
+  /* filtre de niveau : les compteurs ne portent que sur le niveau choisi */
+  if(fd!="all"&&!F)for(const k in som)som[k]=som[k].filter(r=>r.degre==fd);
+  const compte=k=>F?som[k].length:unites(som[k]).n,nOff=F?officiels.length:unites(officiels).n;
   VU={N,officiels,reste,som,F};
   /* résumé de la période */
-  const s=(k,c,ic,un,des)=>{const n=k=="officiel"?nMov:som[k].length;return`<button type="button" class="${c}" data-rr-sel="#${k}"${n?"":" disabled"}>${ic} ${n} ${n>1?des:un}</button>`};
-  q("rrSom").innerHTML=s("progression","p","↗","progression","progressions")+s("recul","r","↘","recul","reculs")+s("officiel","o","✓","officiel","officiels");
+  const s=(k,c,ic,un,des)=>{const n=compte(k);return`<button type="button" class="${c}" data-rr-sel="#${k}"${n?"":" disabled"}>${ic} ${n} ${n>1?des:un}</button>`};
+  q("rrSom").innerHTML=s("progression","p","↗","progression","progressions")+s("recul","r","↘","recul","reculs")+s("officiel","o","✓","officiel","officiels")+(fd!="all"?`<button type="button" class="rr-fd" data-rr-d="${fd}" aria-label="Retirer le filtre ${LV[fd].l}">${LV[fd].l} ✕</button>`:"");
   /* sélection par défaut : ce qui a bougé, sinon le dossier le plus avancé */
-  const existe=sel&&(sel[0]=="#"||N.some(x=>x.cle==sel));
-  if(!existe){const b=[...P.pos].sort((a,b)=>(b.d.m=="progression")-(a.d.m=="progression")||LV[b.d.degre].n-LV[a.d.degre].n)[0];sel=b?b.d.cle:officiels.length?"#centre":""}
+  const groupe=k=>k=="centre"?officiels.length:((reste[k]||som[k]||[]).length),voulu=x=>fd=="all"||x.degre==fd,
+    existe=sel&&(sel[0]=="#"?groupe(sel.slice(1))&&(fd=="all"||sel.slice(1)==fd||!LV[sel.slice(1)]):N.some(x=>x.cle==sel&&voulu(x)));
+  if(!existe){const b=F&&officiels.length&&fd=="all"?{d:officiels[0]}:P.pos.filter(p=>voulu(p.d)).sort((a,b)=>(b.d.m=="progression")-(a.d.m=="progression")||LV[b.d.degre].n-LV[a.d.degre].n)[0];sel=b?b.d.cle:fd!="all"&&(reste[fd]||[]).length?"#"+fd:fd=="all"&&officiels.length?"#centre":""}
   const choisi=N.find(x=>x.cle==sel);
   q("rrTit").innerHTML=F?`<h2>Pistes de ${esc(lastN(F))}</h2><button type="button" data-rr-focus="">← Marché NBA</button>`
     :`<h2>Marché NBA</h2>${choisi&&choisi.r.joueurs.length&&choisi.r.pistes.some(p=>p.visees.length)?`<button type="button" data-rr-focus="${esc(choisi.r.id)}">Pistes de ${esc(lastN(choisi.r))} ›</button>`:""}`;
@@ -248,35 +254,42 @@ function radar(){const el=q("rrRad");if(!el)return;const W=el.clientWidth||358,F
   P.pos.forEach(p=>trace(p.d,p.x,p.y,p.a,6.6));
   officiels.filter(x=>F?true:x._m=="officiel").slice(0,3).forEach((x,i)=>{const o=F?x:{cle:x.id,m:x._m,P:x._P,degre:"officiel"};trace(o,50,50,[45,315,270][i],9.8)});
   h+="</svg>";
-  ["pourrait","intéressé","attendu"].forEach(d=>{h+=`<button class="rr-bn rr-d${LV[d].n}" type="button" data-rr-d="${d}" style="top:${50-(BAND[d][1]-2)}%" aria-label="Filtrer : ${LV[d].l}">${LV[d].l}</button>`});
+  ["pourrait","intéressé","attendu"].forEach(d=>{h+=`<button class="rr-bn rr-d${LV[d].n}" type="button" data-rr-d="${d}" aria-pressed="${fd==d}" style="top:${50-(BAND[d][1]-2)}%" aria-label="Filtrer : ${LV[d].l}">${LV[d].l}</button>`});
   const pale=x=>x.dim||fd!="all"&&x.degre!=fd;
   P.pos.forEach(p=>{const x=p.d,ko=F&&EVO.ferme(x.e.vieux);
-    h+=`<button class="rr-dot rr-d${LV[x.degre].n}${pale(x)?" rr-off":""}" type="button" data-rr-sel="${esc(x.cle)}" aria-pressed="${x.cle==sel}" aria-label="${esc(F?x.equipe:names(x.r))}, ${LV[x.degre].l}, ${LV[x.degre].n} sur 4, ${ko?"piste "+x.e.vieux:x.dim?"piste refroidie":DYN[x.m][0].replace(/^\S /,"")}" style="left:${p.x}%;top:${p.y}%"><span>${ecu(x.equipe,24)}</span>${x.m=="info"||x.m=="nouveau"&&per==1?'<i class="rr-neuf" aria-hidden="true"></i>':""}${ko?'<b class="rr-x" aria-hidden="true">✕</b>':""}</button>`});
+    h+=`<button class="rr-dot rr-d${LV[x.degre].n}${pale(x)?F&&fd=="all"?" rr-froid":" rr-off":""}" type="button" data-rr-sel="${esc(x.cle)}" aria-pressed="${x.cle==sel}" aria-label="${esc(F?x.equipe:names(x.r))}, ${LV[x.degre].l}, ${LV[x.degre].n} sur 4, ${ko?"piste "+x.e.vieux:x.dim?"piste refroidie":DYN[x.m][0].replace(/^\S /,"")}" style="left:${p.x}%;top:${p.y}%"><span>${ecu(x.equipe,24)}</span>${x.m=="info"||x.m=="nouveau"&&per==1?'<i class="rr-neuf" aria-hidden="true"></i>':""}${ko?'<b class="rr-x" aria-hidden="true">✕</b>':""}</button>`});
   /* ce qui ne tient pas reste à un toucher */
-  bulles.forEach(b=>{const R=reste[b.d];if(R&&R.length)h+=`<button class="rr-gr rr-d${LV[b.d].n}" type="button" data-rr-sel="#${b.d}" aria-pressed="${sel=="#"+b.d}" aria-label="${R.length} autres dossiers au niveau ${LV[b.d].l}" style="left:${b.x}%;top:${b.y}%">+${R.length}</button>`});
+  bulles.forEach(b=>{const R=reste[b.d];if(R&&R.length)h+=`<button class="rr-gr rr-d${LV[b.d].n}${fd!="all"&&fd!=b.d?" rr-off":""}" type="button" data-rr-sel="#${b.d}" aria-pressed="${sel=="#"+b.d}" aria-label="${R.length} autres dossiers au niveau ${LV[b.d].l}" style="left:${b.x}%;top:${b.y}%">+${R.length}</button>`});
   if(officiels.length){const U=F?null:unites(officiels),t=F?officiels.map(x=>x.nom).join(", "):U.ops.length&&!U.seuls.length?U.n+" échange"+(U.n>1?"s":"")+" officiel"+(U.n>1?"s":""):nOff+" officialisation"+(nOff>1?"s":"");
-    h+=`<button class="rr-dot rr-d4 rr-centre" type="button" data-rr-sel="${F?esc(officiels[0].cle):"#centre"}" aria-pressed="${F?officiels.some(x=>x.cle==sel):sel=="#centre"}" aria-label="${esc(t)}" style="left:50%;top:50%"><span>${F?ecu(officiels[0].equipe,24):"✓"}</span></button><button type="button" class="rr-lb rr-lc" data-rr-sel="${F?esc(officiels[0].cle):"#centre"}" tabindex="-1" aria-hidden="true" style="left:50%;top:calc(50% + 32px)">${esc(t)}</button>`}
+    const tc=t+(!F&&per!=7?" · 7 j":"");
+    h+=`<button class="rr-dot rr-d4 rr-centre${fd!="all"?" rr-off":""}" type="button" data-rr-sel="${F?esc(officiels[0].cle):"#centre"}" aria-pressed="${F?officiels.some(x=>x.cle==sel):sel=="#centre"}" aria-label="${esc(t)}" style="left:50%;top:50%"><span>${F?ecu(officiels[0].equipe,24):"✓"}</span></button><button type="button" class="rr-lb rr-lc" data-rr-sel="${F?esc(officiels[0].cle):"#centre"}" tabindex="-1" aria-hidden="true" style="left:50%;top:calc(50% + 32px)">${esc(tc)}</button>`}
   else h+=`<span class="rr-vide"><b>Officiel</b>${F?"aucune piste":"aucun"}</span>`;
   /* les noms : placés là où ils ne recouvrent rien ; sans place libre, le rond et sa fiche suffisent */
   const boxes=[],ronds=P.pos.map(p=>[p.x*W/100,p.y*W/100,23]).concat(bulles.filter(b=>reste[b.d]).map(b=>[b.x*W/100,b.y*W/100,17]),[[W/2,W/2,officiels.length?26:24]]);
   ["pourrait","intéressé","attendu"].forEach(d=>{const w=LV[d].l.length*8+20,y=(50-(BAND[d][1]-2))/100*W;boxes.push([W/2-w/2,y-12,w,24])});
   if(officiels.length)boxes.push([W/2-75,W/2+21,150,22]);
+  vieux.forEach(v=>boxes.push([v.x-7,v.y-7,14,14]));
+  const fois={};P.pos.forEach(p=>fois[p.d.nom]=(fois[p.d.nom]||0)+1);
+  const court=x=>fois[x.nom]>1&&x.r&&x.r.joueurs.length?x.r.joueurs[0].charAt(0)+". "+x.nom:x.nom;
   const ov=(a,b)=>!(a[0]+a[2]<=b[0]||b[0]+b[2]<=a[0]||a[1]+a[3]<=b[1]||b[1]+b[3]<=a[1]);
-  [...P.pos].sort((a,b)=>(b.d.cle==sel)-(a.d.cle==sel)||(b.d.m!="stable")-(a.d.m!="stable")).forEach(p=>{const x=p.d,fl=x.m=="progression"?" ↗":x.m=="recul"?" ↘":"",t=x.nom+fl,w=t.length*7.6+16,hh=22,X=p.x*W/100,Y=p.y*W/100;
-    const c=[[X,Y+33],[X,Y-33],[X+25+w/2,Y],[X-25-w/2,Y],[X+w/2+4,Y+29],[X-w/2-4,Y+29],[X+w/2+4,Y-29],[X-w/2-4,Y-29]];
+  [...P.pos].sort((a,b)=>(b.d.cle==sel)-(a.d.cle==sel)||(b.d.m!="stable")-(a.d.m!="stable")).forEach(p=>{const x=p.d,fl=x.m=="progression"?" ↗":x.m=="recul"?" ↘":"",nom=court(x),t=nom+fl,petit=W<340,w=t.length*(petit?6.3:7.4)+(petit?10:16),hh=petit?19:22,X=p.x*W/100,Y=p.y*W/100;
+    const c=[[X,Y+33],[X,Y-33],[X,Y+31],[X,Y-31],[X+25+w/2,Y],[X-25-w/2,Y],[X+w/2+4,Y+29],[X-w/2-4,Y+29],[X+w/2+4,Y-29],[X-w/2-4,Y-29],[X+w/3,Y+34],[X-w/3,Y+34],[X+w/3,Y-34],[X-w/3,Y-34],[X+23+w/2,Y+14],[X-23-w/2,Y+14],[X+23+w/2,Y-14],[X-23-w/2,Y-14]];
     const ok=c.map(([cx,cy])=>[cx,cy,[cx-w/2,cy-hh/2,w,hh]]).find(([,,b])=>b[0]>=0&&b[0]+w<=W&&b[1]>=0&&b[1]+hh<=W&&!boxes.some(o=>ov(b,o))&&!ronds.some(([rx,ry,rr])=>rx!=X&&ov(b,[rx-rr+3,ry-rr+3,2*rr-6,2*rr-6])));
     if(!ok)return;boxes.push(ok[2]);
-    h+=`<button type="button" class="rr-lb${pale(x)?" rr-off":""}${x.cle==sel?" sel":""}" data-rr-sel="${esc(x.cle)}" tabindex="-1" aria-hidden="true" style="left:${ok[0]}px;top:${ok[1]}px">${esc(x.nom)}${fl?`<i class="${x.m=="recul"?"r":"p"}">${fl}</i>`:""}</button>`});
-  el.innerHTML=h;apercu()}
+    h+=`<button type="button" class="rr-lb${pale(x)?F&&fd=="all"?" rr-froid":" rr-off":""}${x.cle==sel?" sel":""}" data-rr-sel="${esc(x.cle)}" tabindex="-1" aria-hidden="true" style="left:${ok[0]}px;top:${ok[1]}px">${esc(nom)}${fl?`<i class="${x.m=="recul"?"r":"p"}">${fl}</i>`:""}</button>`});
+  el.innerHTML=h;el.classList.toggle("rr-petit",W<340);apercu()}
 /* sous le cercle : le dossier, la franchise ou le groupe touché */
 function apercu(){const P=q("rrPrev"),{N,officiels,reste,som,F}=VU,x=N.find(x=>x.cle==sel),titre=t=>`<p class="rr-hint">${t}</p>`;
-  const franchise=x=>titre("Piste de "+esc(names(F)))+`<div class="rr-fc">${ecu(x.equipe,48)}<div><b>${esc(x.equipe)}</b>${puces(x.e,x.m)}<small>${nbSrc(x.e.sources)} · dernière information ${quandDit(x.e.p.maj.slice(0,10))}</small></div><p>${esc(x.e.p.texte)}</p><button type="button" data-rr-open="${esc(F.id)}">Consulter l’analyse du dossier</button></div>`;
+  const franchise=x=>titre("Piste de "+esc(names(F)))+`<div class="rr-fc">${ecu(x.equipe,48)}<div><b>${esc(x.equipe)}</b>${puces(x.e,x.m)}<small>${nbSrc(x.e.sources)}</small></div>${datesL(x.e.p.etapes.length?x.e.p.etapes[x.e.p.etapes.length-1].d:"",x.e.p)}<p>${esc(x.e.p.texte)}</p><button type="button" data-rr-open="${esc(F.id)}">Consulter l’analyse du dossier</button></div>`;
+  const concurrence=()=>{if(N.length<2)return"";const actives=N.filter(y=>!y.dim&&!EVO.ferme(y.e.vieux)).length;
+    return`<section class="rr-conc"><h3>${actives>1?actives+" pistes en concurrence":actives?"Une piste active":"Aucune piste active"}<small>${N.length} destinations citées</small></h3>${N.map(y=>{const ko=!!y.e.vieux,n=LV[y.e.degre].n,m=y.m=="progression"?"↗":y.m=="recul"?"↘":y.m=="info"?"●":"";
+      return`<button type="button" data-rr-sel="${esc(y.cle)}" aria-pressed="${y.cle==sel}" class="${y.e.vieux||y.dim?"froid":""}">${ecu(y.equipe,28)}<b>${esc(shortT(y.equipe))}${m?` <em class="${y.m=="recul"?"r":y.m=="info"?"n":"p"}">${m}</em>`:""}</b><small>${y.e.vieux?"Piste "+y.e.vieux:NIV_D[y.e.degre]+(y.dim?" · refroidie":"")} · ${quandDit(y.e.p.maj.slice(0,10))}</small><span role="img" aria-label="${n} sur 4">${[1,2,3,4].map(i=>`<i${i<=n?' class="on"':""}></i>`).join("")}</span></button>`}).join("")}</section>`};
   const sans=F?F.pistes.filter(p=>!p.visees.length).length:0,note=F&&sans?titre(sans+(sans>1?" pistes sans destination citée":" piste sans destination citée")+" : visible"+(sans>1?"s":"")+" dans l’analyse."):"";
-  if(x){const r=x.r;P.innerHTML=(F?franchise(x):`<div class="rr-fc">${r.joueurs.length?avatar(r.joueurs[0],equipeClub(r),48):ecu(equipeClub(r),48)}<div><b>${esc(names(r))}</b><small>${esc(equipeClub(r)||"")}</small>${puces(r,x.m)}<small>${nbSrc(insiders(r.pistes))} · dernière évolution ${quandDit(dernierPas(r.id))}</small></div><button type="button" data-rr-open="${esc(r.id)}">Consulter l’analyse du dossier</button>${PG.etat("r:"+r.id,empR(r))=="fini"?'<b class="pg">✓ Consulté</b>':PG.etiquette("r:"+r.id,empR(r))}</div>`)+note;return}
+  if(x){const r=x.r;P.innerHTML=(F?concurrence()+franchise(x):`<div class="rr-fc">${r.joueurs.length?avatar(r.joueurs[0],equipeClub(r),48):ecu(equipeClub(r),48)}<div><b>${esc(names(r))}</b><small>${esc(equipeClub(r)||"")}</small>${puces(r,x.m)}<small>${nbSrc(insiders(r.pistes))}</small></div>${datesL(dernierPas(r.id),derniere(r))}<button type="button" data-rr-open="${esc(r.id)}">Consulter l’analyse du dossier</button>${PG.etat("r:"+r.id,empR(r))=="fini"?'<b class="pg">✓ Consulté</b>':PG.etiquette("r:"+r.id,empR(r))}</div>`)+note;return}
   if(!F&&sel=="#centre"&&officiels.length){const U=unites(officiels);P.innerHTML=titre("Officialisations des 7 derniers jours")+U.ops.map(opBloc).join("")+U.seuls.map(ligneD).join("");return}
-  if(!F&&sel=="#officiel"){const U=unites(som.officiel);P.innerHTML=titre("Devenus officiels sur la période")+U.ops.map(opBloc).join("")+U.seuls.map(ligneD).join("");return}
   const k=sel.slice(1),L=reste[k]||som[k]||[];
-  if(sel[0]=="#"&&L.length){P.innerHTML=titre(k=="progression"?"En progression sur la période":k=="recul"?"En recul sur la période":"Aussi au niveau « "+LV[k].l+" »")+L.map(y=>y.cle?franchise(y.cle?y:null):y.pistes?ligneD(y):ligneD(y.r)).join("");return}
+  if(!F&&sel[0]=="#"&&som[k]&&L.length){const U=unites(L);P.innerHTML=titre(k=="progression"?"En progression sur la période":k=="recul"?"En recul sur la période":"Devenus officiels sur la période")+U.ops.map(opBloc).join("")+U.seuls.map(ligneD).join("");return}
+  if(sel[0]=="#"&&L.length){P.innerHTML=titre(k=="progression"?"En progression sur la période":k=="recul"?"En recul sur la période":"Aussi au niveau « "+LV[k].l+" »")+L.map(y=>F?franchise(y):ligneD(y.pistes?y:y.r)).join("");return}
   P.innerHTML=(N.length||officiels.length?"":titre(F?"Aucune franchise citée pour ce joueur.":"Aucun dossier actif pour ce filtre."))+note}
 function list(){const C=q("rrCards");if(!C)return;
   /* un échange récent à plusieurs joueurs se lit d'un bloc ; ses joueurs ne sont pas répétés en dessous */
@@ -304,7 +317,7 @@ function destinations(r){const T=[...new Set(r.pistes.flatMap(p=>p.visees))].fil
   return`<section class="rr-dest"><h3>Destinations évoquées</h3><ul>${L.slice(0,4).map(ligne).join("")}</ul>${L.length>4?`<details><summary>${L.length-4} autres destinations</summary><ul>${L.slice(4).map(ligne).join("")}</ul></details>`:""}<button type="button" class="rr-cmp" data-rr-focus="${esc(r.id)}">Comparer les destinations sur le radar ›</button></section>`}
 function pourquoi(r){const L=paliers(r.id).L,f=L[L.length-1],a=L[L.length-2],t=f&&f.t.slice(0,10);
   const txt=a?`Le ${fmtD(t)}, le dossier est passé de « ${LV[a.degre].l} » à « ${LV[f.degre].l} »${EVO.ferme(f.vieux)?" (piste "+f.vieux+")":""}. ${f.note}`:`Niveau « ${LV[r.degre].l} » depuis ${t?"le "+fmtD(t):"sa première information"}. ${r.texte}`;
-  return`<section class="rr-pq"><h3>Pourquoi ce niveau</h3><p>${esc(txt)}</p><dl><dt>Sources indépendantes</dt><dd>${EVO.sources(insiders(r.pistes))||"non précisées"}</dd><dt>Dernière évolution</dt><dd>${esc(quandDit(t))}</dd></dl></section>`}
+  return`<section class="rr-pq"><h3>Pourquoi ce niveau</h3><p>${esc(txt)}</p><dl><dt>Sources indépendantes</dt><dd>${EVO.sources(insiders(r.pistes))||"non précisées"}</dd><dt>Dernière évolution du dossier</dt><dd>${esc(quandDit(t))}</dd><dt>Dernière information reçue</dt><dd>${esc(quandDit(derniere(r).maj.slice(0,10)))}</dd><dt>Publication de sa source</dt><dd>${esc(quandDit(String(derniere(r).src[0].date||"").slice(0,10)))}</dd></dl></section>`}
 /* les rumeurs dont l'article a été retiré du site restent dans le journal : faits seuls, sans texte */
 let JRN=null;function journal(r){const pose=()=>{const h=q("rrAv");if(!h||!JRN)return;const ici=new Set(items.map(a=>a.id)),L=JRN.filter(e=>!ici.has(e.article)&&(e.joueurs||[]).some(j=>r.joueurs.includes(canon(j)))&&LV[e.degre]).reverse().slice(0,20);
     h.innerHTML=L.length?`<details class="rr-pli"><summary>Plus anciennement (${L.length})</summary><ul class="rr-anc">${L.map(e=>`<li><span>${esc(fmtD(e.date))}</span> ${esc(LV[e.degre].l)}${e.equipes.length?" · "+esc(e.equipes.map(shortT).join(" → ")):""}${e.insider?" · "+esc(e.insider):""}${okUrl(e.url)?` · <a href="${esc(okUrl(e.url))}" target="_blank" rel="noopener">source ↗</a>`:""}</li>`).join("")}</ul></details>`:""};
@@ -323,10 +336,10 @@ function fiche(id){const r=typeof id=="object"?id:DATA.find(x=>x.id==id)||build(
   ${operations().filter(o=>r.joueurs.some(j=>o.joueurs.has(j))).slice(0,1).map(opBloc).join("")}${chrono}
   <div id="rrAv"></div><details class="rr-pli"><summary>${n>1?n+" pistes et leurs sources":"Les sources"}</summary>${regle}${r.pistes.map(bloc).join("")}</details>
   ${r.joueurs.length?jChips(r.joueurs.slice(0,4)):""}${eqChips(r.pistes.flatMap(p=>p.equipes||[]))}<p><button type="button" class="shb" data-share="dossier" data-url="radar/${esc(r.id)}/" data-titre="${esc(names(r))} · Radar Pick & Scroll">↗ Partager ce dossier</button></p>${suiteD(r)}${r.joueurs.length?stZone("liste",{n:r.joueurs.slice(0,3),c:"interview|debat",max:1})+oaZone("radar",{n:r.joueurs[0]}):""}<p class="rr-foot">Rumeurs attribuées, pas des faits tant que l'équipe n'a rien annoncé. Degrés et résumés établis par Claude, une IA, à partir des sources citées. Le degré décrit la fermeté de la formulation, pas une probabilité : plusieurs reprises d'un même insider ne sont pas des confirmations.</p>`;
-  q("rrOv").hidden=false;q("rrOv").scrollTop=0;document.body.style.overflow="hidden";q("rrT").focus({preventScroll:true});try{history.pushState({rr:1},"")}catch(e){}window.radarCle=r.id;dlSet();if(r.joueurs.length)journal(r)}
+  q("rrOv").hidden=false;q("rrOv").scrollTop=0;document.body.style.overflow="hidden";q("rrT").focus({preventScroll:true});if(!(history.state&&history.state.rr))try{history.pushState({rr:1},"")}catch(e){}window.radarCle=r.id;dlSet();if(r.joueurs.length)journal(r)}
 function hide(){const o=q("rrOv");if(o&&!o.hidden){o.hidden=true;document.body.style.overflow="";dlSet()}}
 document.addEventListener("click",e=>{const v=q("vRadar");
-  if(e.target.closest("#rrX")){hide();return}
+  if(e.target.closest("#rrX")){if(history.state&&history.state.rr)history.back();else hide();return}
   const art=e.target.closest("[data-rr-art]");if(art){hide();openRd(art.dataset.rrArt);return}
   if(!v||v.hidden)return;
   const d=e.target.closest("[data-rr-d]");if(d){fd=fd==d.dataset.rrD?"all":d.dataset.rrD;radar();return}
@@ -336,30 +349,38 @@ document.addEventListener("click",e=>{const v=q("vRadar");
   const s=e.target.closest("[data-rr-sel]");if(s){choisir(s.dataset.rrSel);return}
   const o=e.target.closest("[data-rr-open]");if(o){fiche(o.dataset.rrOpen)}});
 /* ouvrir les pistes d'un joueur, depuis le cercle comme depuis son dossier ; filtres et période sont conservés */
-document.addEventListener("click",e=>{const b=e.target.closest("[data-rr-focus]");if(!b)return;const id=b.dataset.rrFocus,depuis=focus;focus=id;vue="radar";sel=id?"":depuis;fd="all";
+document.addEventListener("click",e=>{const b=e.target.closest("[data-rr-focus]");if(!b)return;const id=b.dataset.rrFocus,depuis=focus;
+  if(!id&&history.state&&history.state.rrf){history.back();return}
+  focus=id;vue="radar";sel=id?"":depuis;fd="all";
+  if(id)try{if(b.closest("#rrOv"))history.replaceState({rrf:1},"");else if(!depuis)history.pushState({rrf:1},"")}catch(x){}
   if(b.closest("#rrOv")){hide();if(!q("vRadar")||q("vRadar").hidden){go("radar");return}}
   body();const t=q("rrTit");if(t)t.scrollIntoView({block:"nearest"})});
-document.addEventListener("change",e=>{if(e.target.id=="rrEq"){ft=e.target.value;PLUS.clear();render()}});
-addEventListener("popstate",hide);
+document.addEventListener("change",e=>{if(e.target.id=="rrEq"){ft=e.target.value;PLUS.clear();if(focus){focus="";sel=null;body()}else render()}});
+/* retour : ferme le dossier, revient au dossier après un article, puis du radar d'un joueur au marché */
+addEventListener("popstate",e=>{const s=e.state||{},o=q("rrOv");
+  if(o&&!o.hidden&&!s.rr){hide();if(s.rrf||!focus)return}
+  if(s.rr&&(!o||o.hidden)&&window.radarCle&&$("rd").hidden){window.radarDossier(window.radarCle);return}
+  if(focus&&!s.rrf&&!s.rr&&!s.rd){const a=focus;focus="";sel=a;const v=q("vRadar");if(v&&!v.hidden&&q("rrMain"))body()}});
 document.addEventListener("keydown",e=>{if(e.key=="Escape")hide()});
 let rz;addEventListener("resize",()=>{clearTimeout(rz);rz=setTimeout(()=>{if(q("vRadar")&&!q("vRadar").hidden&&q("rrRad"))radar()},120)});
 /* points d'entrée appelés par le site */
 const empR=r=>r.degre+"|"+r.pistes.flatMap(p=>p.src.flatMap(s=>[s.aid,...s.plus])).sort().join();
 window.radarInfo=id=>{const r=DATA.find(x=>x.id==id);return r?{sig:empR(r),arts:r.pistes.flatMap(p=>p.src.map(s=>s.aid))}:null};
 window.radarRefresh=function(){DATA=build(typeof items!="undefined"?items:[],12);
-  const b=q("rrBan");if(b){b.hidden=!DATA.length;if(DATA.length){const c=d=>DATA.filter(r=>r.degre==d).length,n=c("attendu")+c("officiel");q("rrBanT").textContent=`${DATA.length} dossier${DATA.length>1?"s":""} suivi${DATA.length>1?"s":""}`;q("rrJ").textContent=jours(2027,2,11);
+  const V=typeof items!="undefined"?build(items,999).filter(vivant):[],parN={};for(const d of ORDER)parN[d]=unites(V.filter(r=>r.degre==d)).n;
+  const b=q("rrBan");if(b){b.hidden=!V.length;if(V.length){const c=d=>parN[d],n=c("attendu")+c("officiel"),tot=unites(V).n;q("rrBanT").textContent=`${tot} dossier${tot>1?"s":""} suivi${tot>1?"s":""}`;q("rrJ").textContent=jours(2027,2,11);
     q("rrDg").innerHTML=ORDER.slice().reverse().map(d=>{const L=LV[d];return `<span class="rr2-c rr-d${L.n}"><i class="rr2-g" aria-hidden="true">${[1,2,3,4].map(k=>`<s${k<=L.n?' class="on"':""}></s>`).join("")}</i><b>${c(d)}</b><em>${L.l}</em></span>`}).join("");
     const tb=document.querySelector('.tab[data-go="radar"]');if(tb&&!tb.querySelector("em")){const em=document.createElement("em");tb.appendChild(em)}if(tb)tb.querySelector("em").textContent=n||""}}
   if(q("vRadar")&&!q("vRadar").hidden)window.radarPage()};
 /* dossiers qui concernent ces joueurs ou ces équipes, le plus récent d'abord */
-window.radarSuivis=function(P,T,tout){const dits=new Set(),opDe=r=>operations().find(o=>r.joueurs.some(j=>o.joueurs.has(j))&&(r.club||r.origine)&&o.k.includes(r.club||r.origine));
-  return(tout?build(items,999):DATA).filter(r=>tout||!["ko"].includes(statutD(r)[1])).filter(r=>(r.joueurs.some(j=>P.includes(canon(j)))||[r.origine,...r.visees].some(t=>T.includes(t)))).map(r=>{const o=!tout&&opDe(r);if(o){if(dits.has(o.id))return null;dits.add(o.id)}
+window.radarSuivis=function(P,T,tout){P=P.map(canon);const dits=new Set(),opDuClub=r=>operations().find(o=>r.joueurs.some(j=>o.joueurs.has(j))&&(r.club||r.origine)&&o.k.includes(r.club||r.origine));
+  return(tout?build(items,999):DATA).filter(r=>tout||!["ko"].includes(statutD(r)[1])).filter(r=>(r.joueurs.some(j=>P.includes(canon(j)))||[r.origine,...r.visees].some(t=>T.includes(t)))).map(r=>{const o=opDuClub(r);if(o){if(dits.has(o.id))return null;dits.add(o.id)}
     return{id:r.id,nom:o?"Échange "+nomOp(o)+" : "+[...o.joueurs].map(nomF).join(", "):names(r),st:statutD(r)[0],degre:LV[r.degre].l,quand:fraicheur(r),neuf:PG.etat("r:"+r.id,empR(r))=="maj"}}).filter(Boolean)};
 /* Le statut d'un article mercato, le même dans toutes les rubriques : rumeur, accord rapporté, officiel, devenue officielle ou dépassée.
    Les deux derniers renvoient vers l'article qui a fait évoluer l'info. L'archive reste, elle est seulement datée. */
-let STN=null,STM={};
+let STN=null,STV=0,STM={};
 window.radarStatut=function(id){if(typeof items=="undefined")return null;
-  if(STN!==items){STN=items;STM={};const v={};build(items,999).forEach(r=>r.pistes.forEach(p=>{const off=p.arts.filter(x=>x[1]=="officiel")[0];
+  if(STN!==items||STV!==NOMS_V){STN=items;STV=NOMS_V;STM={};const v={};build(items,999).forEach(r=>r.pistes.forEach(p=>{const off=p.arts.filter(x=>x[1]=="officiel")[0];
       p.arts.forEach(([a,dg])=>(v[a]=v[a]||[]).push(dg=="officiel"?{k:"officiel"}:off&&off[0]!=a?{k:"devenue",par:off[0]}:p.vieux=="dépassée"&&p.par!=a?{k:"depassee",par:p.par}:{k:p.accord&&dg=="attendu"?"accord":"rumeur"}))}));
     for(const a in v){const L=v[a],K=L.map(x=>x.k),fin=L.find(x=>x.par);
       STM[a]=K.every(k=>k=="officiel")?{k:"officiel"}:K.every(k=>k=="depassee")?fin:K.every(k=>k=="depassee"||k=="devenue")?L.find(x=>x.k=="devenue"):{k:K.includes("accord")?"accord":"rumeur"}}}
@@ -382,7 +403,10 @@ window.radarEvolution=function(depuis){const g={};
       if(h)met(14,"Se précise","Passe de « "+dit(der)+" » à « "+dit(h)+" »",h);
       else if(x)met(12,"Nouvelle équipe",x.t.map(shortT).join(", ")+(x.t.length>1?" entrent":" entre")+" dans le dossier",x.p);
       else if(LV[d.r.degre].n<LV[der.r.degre].n)met(8,"Recule","Passe de « "+dit(der)+" » à « "+dit(d)+" »")}}
-  return out.sort((x,y)=>y.p-x.p||x.joueur.localeCompare(y.joueur))};
+  /* un échange à plusieurs joueurs ne fait qu'une entrée */
+  const vues=new Map();
+  return out.sort((x,y)=>y.p-x.p||x.joueur.localeCompare(y.joueur)).filter(e=>{const o=operations().find(o=>o.joueurs.has(e.joueur)&&o.arts.some(a=>a.id==e.aid));if(!o)return true;
+    const k=o.id+"|"+e.type,d=vues.get(k);if(d){d.avec.push(nomF(e.joueur));return false}e.avec=[];vues.set(k,e);return true}).map(e=>{if(e.avec&&e.avec.length)e.txt+=" · même échange : "+e.avec.join(", ");return e})};
 /* lien partagé : le dossier s'ouvre même s'il n'est plus parmi les 12 suivis */
 window.radarDossier=function(id){const r=DATA.find(x=>x.id==id)||build(items,999).find(x=>x.id==id);if(!r)return false;fiche(r);return true};
 if(typeof items!="undefined"&&items.length)window.radarRefresh();

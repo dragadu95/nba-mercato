@@ -1736,6 +1736,69 @@ async def radar_evolution(nav):
         r_ = await pg.evaluate("[...document.querySelectorAll('#rrC .rr-dest li')].map(l=>l.querySelectorAll('i.on').length)")
         vu(sorted(r_) == [1, 2, 3], f"barres de niveau : {r_}")
         vu(not s.erreurs, f"erreurs : {s.erreurs}")
+    # finitions : bulles, filtres, retour arrière, comparaison, dates
+    async with Site(nav, fichiers(donnees(A)), stockage={"nba:nospoil": "0"}) as s:
+        pg = s.pg
+        await s.va("#/radar", 2500)
+        await pg.click("#rrRad .rr-gr")
+        vu(await pg.locator("#rrPrev [data-rr-open]").count() >= 1 and not s.erreurs, f"bulle de regroupement muette : {s.erreurs}")
+        await pg.click('#rrSom [data-rr-sel="#officiel"]')
+        vu(await pg.locator("#rrPrev .rr-op").count() == 1 and await pg.locator("#rrPrev .rr-l").count() == 0, "officiels : l'échange n'est pas réuni")
+        await pg.click('[data-rr-d="attendu"]')
+        som = await pg.inner_text("#rrSom")
+        vu("0 officiel" in som and "0 recul" in som and "Attendu ✕" in som, f"compteurs non filtrés : {som!r}")
+        vu(await pg.locator('#rrRad .rr-dot:not(.rr-off)[aria-pressed="true"]').count() == 1, "sélection hors du niveau filtré")
+        await pg.click("#rrSom .rr-fd")
+        vu("1 officiel" in await pg.inner_text("#rrSom"), "filtre non retiré")
+        await pg.click('#rrRad .rr-dot[data-rr-sel="grand-joueur"]')
+        t = await pg.inner_text("#rrPrev")
+        vu(all(x in t for x in ("Évolution", "Dernière info", "Source publiée")), f"dates de la carte : {t!r}")
+        await pg.click("#rrTit [data-rr-focus]")
+        vu(await pg.locator(".rr-conc button").count() == 3 and "3 PISTES EN CONCURRENCE" in (await pg.inner_text(".rr-conc")).upper(), "comparaison des destinations")
+        await pg.click(".rr-conc button >> nth=1")
+        vu(await pg.locator('.rr-conc button[aria-pressed="true"]').count() == 1, "destination comparée non sélectionnée")
+        # dossier, retour du navigateur, puis retour au marché
+        await pg.click("#rrPrev .rr-fc [data-rr-open]")
+        t = await pg.inner_text("#rrC")
+        vu("Publication de sa source" in t and "Dernière information reçue" in t, "dates de l'analyse")
+        await pg.evaluate("history.back()")
+        await pg.wait_for_timeout(500)
+        vu(not await pg.locator("#rrOv").is_visible() and "PISTES DE" in (await pg.inner_text("#rrTit")).upper(), "retour : le radar du joueur est perdu")
+        await pg.click("#rrPrev .rr-fc [data-rr-open]")
+        await pg.click("#rrX")
+        await pg.wait_for_timeout(500)
+        vu("PISTES DE" in (await pg.inner_text("#rrTit")).upper(), "croix : le radar du joueur est perdu")
+        await pg.evaluate("history.back()")
+        await pg.wait_for_timeout(500)
+        vu("MARCHÉ NBA" in (await pg.inner_text("#rrTit")).upper() and await pg.evaluate("location.hash") == "#/radar", "retour au marché")
+        # retour depuis l'article source : le dossier revient
+        await pg.evaluate("radarDossier('monte-haut')")
+        await pg.evaluate("document.querySelectorAll('#rrC details').forEach(d=>d.open=true)")
+        await pg.click("#rrC [data-rr-art]")
+        await pg.wait_for_timeout(500)
+        await pg.evaluate("history.back()")
+        await pg.wait_for_timeout(600)
+        vu(await pg.locator("#rrOv").is_visible(), "retour d'un article : dossier perdu")
+        vu(not s.erreurs, f"finitions : {s.erreurs}")
+    # deux écritures d'un même nom : un seul joueur, un seul échange, même quand l'effectif arrive après
+    W, G = "Washington Wizards", "Golden State Warriors"
+    x = r("p1", 2, "Anthony Davis", W, G, "officiel", "")
+    x["rumeur"] = [x["rumeur"], r("p1", 2, "Kristaps Porzingis", G, W, "officiel", "")["rumeur"]]
+    x["joueurs"] = ["Anthony Davis", "Kristaps Porzingis"]
+    B_ = [x, r("p2", 3, "Kristaps Porziņģis", G, W, "attendu")]
+    async with Site(nav, fichiers(donnees(B_)), stockage={"nba:nospoil": "0"}) as s:
+        pg = s.pg
+        await s.va("#/radar", 2500)
+        for essai in ("sans effectif", "effectif arrivé"):
+            await pg.click('#rrRad .rr-centre')
+            vu("1 échange officiel" in await pg.inner_text("#rrRad") and "1 officiel" in await pg.inner_text("#rrSom"), f"{essai} : échange compté deux fois")
+            noms = await pg.locator("#rrPrev .rr-op li").all_inner_texts()
+            vu(len(noms) == 2 and await pg.locator("#rrPrev .rr-l").count() == 0, f"{essai} : doublon {noms}")
+            await pg.evaluate("()=>{NOM_SRC.eff.set('kristaps porzingis','Kristaps Porziņģis');nomsUnifier()}")
+            await pg.wait_for_timeout(500)
+        vu(await pg.evaluate("radarSuivis(['Kristaps Porzingis'],[],true).length") == 1, "Mon NBA : dossier en double")
+        vu(await pg.evaluate("radarEvolution('2000-01-01').length") == 1, "My Catch Up : l'échange en plusieurs entrées")
+        vu(not s.erreurs, f"noms : {s.erreurs}")
     # petit écran : rien ne se recouvre, rien ne déborde
     for L in (320, 390):
         async with Site(nav, fichiers(donnees(A)), stockage={"nba:nospoil": "0"}, largeur=L) as s:
