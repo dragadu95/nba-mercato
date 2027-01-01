@@ -1,10 +1,10 @@
 {
- "quand": "le 1er janvier à 8h04",
+ "quand": "le 1er janvier à 22h05",
  "retenir": [
-  "C'est officiel : Anthony Davis rejoint Golden State, Draymond Green, Moses Moody et Kristaps Porzingis partent à Washington.",
-  "Victor Wembanyama signe un 19e match de suite à 25 points, record des Spurs, qui gagnent 115-93 à Charlotte.",
-  "Shai Gilgeous-Alexander (40 points) et Donovan Mitchell (42) ont fini 2026 en feu ; Miami perd une cinquième fois de suite.",
-  "Selon Chris Haynes, les Knicks s'intéresseraient à Dillon Brooks."
+  "Selon Shams Charania d'ESPN, Washington serait près de racheter le contrat de Kristaps Porzingis ; Draymond Green reste à l'écart en attendant un échange.",
+  "Devin Booker finit décembre à 30,7 points de moyenne, mais sa faute sur VJ Edgecombe a été requalifiée en flagrante 2.",
+  "Première titularisation pour Pacôme Dadiet chez les Knicks : 10 points en quatre minutes à Phoenix.",
+  "Cette nuit, Spurs et Celtics visent de nouvelles victoires de suite ; Spurs à Washington et Mavericks à Houston sur beIN SPORTS 1."
  ],
  "scores": {
   "date": "2026-12-05",
@@ -34,6 +34,13 @@
    "youtubeId": "71tMPTq9ZMg",
    "chaine": "Prime Video Sport France",
    "match": "San Antonio Spurs - Charlotte Hornets, 115-93",
+   "date": "2026-12-31"
+  },
+  {
+   "titre": "Timberwolves-Nuggets : le résumé",
+   "youtubeId": "SGbpbQuk5B8",
+   "chaine": "Prime Video Sport France",
+   "match": "Denver Nuggets - Minnesota Timberwolves, 123-114",
    "date": "2026-12-31"
   }
  ],
@@ -89,6 +96,322 @@
  ],
  "articles": [
   {
+   "id": "2027-01-01-wizards-rachat-porzingis-green-reste-a-l-ecart",
+   "titre": "Washington s'apprêterait à libérer Porzingis, Draymond Green attend loin du groupe",
+   "resume": "Selon Shams Charania d'ESPN, les Wizards seraient près de finaliser le rachat du contrat de Kristaps Porzingis, qui renoncerait à presque tout son salaire de 20 M$. Draymond Green, lui, a reçu l'autorisation de rester à l'écart pendant que Washington cherche un échange.",
+   "fiche": {
+    "quoi": "Juste après l'officialisation de l'échange d'Anthony Davis à Golden State, les Wizards préparent la suite. Selon Shams Charania d'ESPN, Washington serait proche de finaliser le rachat du contrat de Kristaps Porzingis, une étape attendue dans les prochains jours d'après le résumé de Hoops Rumors.\nLe pivot letton renoncerait à presque la totalité de ses 20 M$ de salaire pour 2026-27. Les deux parties chercheraient encore à régler la garantie partielle de 3 M$ prévue sur la saison suivante.\nDraymond Green, arrivé dans le même échange, a reçu de la franchise la permission de rester loin de l'équipe et de la rejoindre plus tard, le temps d'explorer les pistes d'échange autour de son contrat qui expire en fin de saison. ESPN juge même fortement possible qu'il ne porte jamais le maillot des Wizards.",
+    "chiffres": [
+     "20 M$ : salaire 2026-27 de Porzingis, auquel il renoncerait presque entièrement",
+     "40 M$ sur deux ans : le contrat signé par Porzingis l'été dernier",
+     "3 M$ : garantie partielle de la saison suivante, encore à régler",
+     "2032 : le premier tour non protégé obtenu de Golden State dans l'échange Davis"
+    ],
+    "contexte": "Washington a envoyé Anthony Davis aux Warriors contre Draymond Green, Kristaps Porzingis, Moses Moody et un premier tour de draft 2032 non protégé. Les Wizards ont aussi coupé Anthony Gill et Tristan Vukcevic, selon ESPN. Le contrat de Porzingis, deux saisons pour 40 M$, avait été signé l'été dernier ; celui de Green arrive à échéance en fin de saison.",
+    "analyse": "Pour Washington, la pièce maîtresse de l'échange reste le choix de draft 2032 non protégé. Un rachat où le joueur rend presque tout son salaire de la saison coûte peu à la franchise et libère une place dans l'effectif.\nLe cas Green est plus délicat : son contrat expirant reste un outil d'échange, et le laisser à l'écart préserve cette option sans l'intégrer à un groupe qu'il ne devrait peut-être jamais rejoindre. Quant à Porzingis, un rachat signé lui ouvrirait le marché des agents libres en pleine saison.",
+    "suite": "La signature du rachat de Porzingis est attendue dans les prochains jours. Pour Green, tout dépend d'un échange d'ici la date limite du 11 février ; faute d'accord, il rejoindrait les Wizards plus tard, selon Charania.",
+    "sources": [
+     {
+      "nom": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50933215/kristaps-porzingis-forgo-nearly-20m-buyout-wizards"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/wizards-to-buy-out-porzingis-green-away-from-team.html"
+     }
+    ]
+   },
+   "categories": [
+    "mercato",
+    "coulisses"
+   ],
+   "equipes": [
+    "Washington Wizards",
+    "Golden State Warriors"
+   ],
+   "joueurs": [
+    "Kristaps Porzingis",
+    "Draymond Green"
+   ],
+   "source": "ESPN",
+   "langue": "en",
+   "url": "https://www.espn.com/nba/story/_/id/50933215/kristaps-porzingis-forgo-nearly-20m-buyout-wizards",
+   "date": "2027-01-01",
+   "une": true,
+   "rumeur": {
+    "degre": "attendu",
+    "type": "rachat",
+    "insider": "Shams Charania",
+    "media": "ESPN",
+    "equipes": [
+     "Washington Wizards"
+    ],
+    "joueurs": [
+     "Kristaps Porzingis"
+    ],
+    "dossier": "wizards-kristaps-porzingis",
+    "resume": "Selon Shams Charania, les Wizards seraient proches de finaliser le rachat de Kristaps Porzingis, qui renoncerait à presque tout son salaire de 20 M$."
+   },
+   "ajouteLe": "2027-01-01T21:56"
+  },
+  {
+   "id": "2027-01-01-heat-spoelstra-cinq-gardner-portis-wiggins-banc",
+   "titre": "Cinq défaites de suite : Spoelstra lance Myron Gardner et sort Portis et Wiggins de la rotation",
+   "resume": "Contre Oklahoma City, Erik Spoelstra a titularisé Myron Gardner et laissé Bobby Portis et Andrew Wiggins sans jouer. Le Heat a tout de même perdu 114-109, sa cinquième défaite de rang.",
+   "fiche": {
+    "quoi": "Erik Spoelstra a bousculé sa rotation pour le match contre Oklahoma City, selon Anthony Chiang du Miami Herald, cité par Hoops Rumors. Myron Gardner a pris la place de Pelle Larsson dans le cinq, aux côtés de Davion Mitchell, Klay Thompson, Giannis Antetokounmpo et Bam Adebayo.\nBobby Portis et Andrew Wiggins n'ont pas joué : c'est la première fois de la saison qu'ils restent sur le banc. Le changement n'a pas suffi, Miami s'inclinant 114-109, cinquième revers consécutif. Spoelstra a expliqué avoir voulu changer l'énergie de son équipe, rapporte Hoops Rumors.",
+    "chiffres": [
+     "5 défaites de suite pour Miami"
+    ],
+    "contexte": "Gardner n'avait que 500 000 $ garantis sur ses 2,2 M$ ; tout devient garanti le 10 janvier. Selon Hoops Rumors, le couper pour gagner de la marge sous le premier seuil de la taxe est désormais très improbable.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors (Miami Herald)",
+      "url": "https://www.hoopsrumors.com/2027/01/southeast-notes-heat-rotation-gardner-caporn-miller.html"
+     }
+    ]
+   },
+   "categories": [
+    "matchs",
+    "coulisses"
+   ],
+   "equipes": [
+    "Miami Heat",
+    "Oklahoma City Thunder"
+   ],
+   "joueurs": [
+    "Myron Gardner",
+    "Bobby Portis",
+    "Andrew Wiggins"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2027/01/southeast-notes-heat-rotation-gardner-caporn-miller.html",
+   "date": "2027-01-01",
+   "ajouteLe": "2027-01-01T21:56"
+  },
+  {
+   "id": "2027-01-01-suns-booker-decembre-30-points-flagrante-2-edgecombe",
+   "titre": "Booker finit décembre à 30,7 points, mais sa faute sur Edgecombe passe en flagrante 2",
+   "resume": "Devin Booker a signé en décembre onze matchs à 30 points ou plus, une première dans l'histoire des Suns selon Basket USA. La ligue a en revanche relevé en flagrante 2 sa faute sur VJ Edgecombe.",
+   "fiche": {
+    "quoi": "Devin Booker a bouclé décembre avec 460 points, soit 30,7 de moyenne, le plus gros total de la ligue sur le mois selon Basket USA. Il a dépassé les 30 points à onze reprises, ce qu'aucun joueur des Suns n'avait fait en un mois, et termine l'année sur une soirée à 37 points et 9 passes contre les Knicks.\nRevers de la médaille : la faute flagrante 1 sifflée mercredi contre Philadelphie, sur une action avec VJ Edgecombe, a été requalifiée en flagrante 2, selon Duane Rankin de l'Arizona Republic, cité par Hoops Rumors. Booker a dit avoir contacté le jeune arrière des Sixers, qui lui a répondu que tout allait bien. Edgecombe est incertain pour le déplacement de Philadelphie à Milwaukee vendredi, avec une contusion lombaire.",
+    "chiffres": [
+     "30,7 points de moyenne en décembre (460 points)",
+     "11 matchs à 30 points ou plus dans le mois",
+     "27,4 points de moyenne sur la saison, en 34 matchs",
+     "14-2 quand il prend au moins 20 tirs, 4-14 sinon",
+     "18-16 : bilan des Suns, 8 victoires sur les 10 derniers matchs"
+    ],
+    "contexte": "Phoenix était à 10-14 au 14 décembre ; le bilan est remonté à 18-16, porté par son arrière. Sur les dix matchs joués depuis, Booker tourne à 34,4 points avec 42,5 % à 3 points, selon Basket USA, qui le voit en candidat au titre de joueur du mois : ce serait le quatrième de sa carrière. À côté de lui, Dejounte Murray, arrivé de La Nouvelle-Orléans le mois dernier, peine encore : 40,7 % aux tirs et 28,9 % à 3 points sur ses onze premiers matchs à Phoenix, selon Kellan Olson d'Arizona Sports.",
+    "analyse": "Le tableau de Basket USA dit l'essentiel : Phoenix gagne quand Booker prend beaucoup de tirs, et perd quand il en prend moins. C'est un atout tant qu'il garde cette adresse, mais aussi une forte dépendance pour une équipe dont la deuxième arme, Dejounte Murray, ne s'est pas encore réglée sur ce système.\nLa requalification de la faute sur Edgecombe ne change rien au résultat, mais elle rappelle que l'agressivité de Booker a un coût disciplinaire. Dans une série où les Suns enchaînent les victoires, ils ne peuvent guère se passer de leur meneur de jeu offensif.",
+    "suite": "Reste à savoir si la ligue désignera Booker joueur du mois de décembre. Murray a, lui, un peu plus d'un mois avant la date limite des échanges du 11 février pour trouver sa place.",
+    "sources": [
+     {
+      "nom": "Basket USA",
+      "url": "https://www.basketusa.com/news/983747/plus-devin-booker-shoote-plus-les-suns-gagnent/"
+     },
+     {
+      "nom": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2027/01/suns-notes-booker-bouyea-flagrant-foul-murray.html"
+     }
+    ]
+   },
+   "categories": [
+    "matchs",
+    "coulisses"
+   ],
+   "equipes": [
+    "Phoenix Suns",
+    "Philadelphia 76ers"
+   ],
+   "joueurs": [
+    "Devin Booker",
+    "VJ Edgecombe",
+    "Dejounte Murray"
+   ],
+   "source": "Basket USA",
+   "langue": "fr",
+   "url": "https://www.basketusa.com/news/983747/plus-devin-booker-shoote-plus-les-suns-gagnent/",
+   "date": "2027-01-01",
+   "ajouteLe": "2027-01-01T21:56"
+  },
+  {
+   "id": "2027-01-01-knicks-dadiet-premiere-titularisation-10-points-quatre-minutes",
+   "titre": "Pacôme Dadiet, première titularisation : 10 points en quatre minutes, puis le banc",
+   "resume": "Titulaire pour la première fois de sa carrière à Phoenix, en l'absence d'OG Anunoby, le Français a marqué 10 points en quatre minutes avant de s'éteindre. Mike Brown l'a laissé sur le banc au retour des vestiaires.",
+   "fiche": {
+    "quoi": "Avec OG Anunoby absent pour une entorse d'un orteil, Mike Brown a lancé Pacôme Dadiet dans le cinq pour la première fois de sa carrière, jeudi à Phoenix, selon Stefan Bondy du New York Post, cité par Hoops Rumors. Le Français a réussi ses quatre premiers tirs pour 10 points dans les quatre premières minutes.\nIl s'est ensuite refroidi, et Brown ne l'a pas relancé au début de la seconde période. L'entraîneur a aussi essayé une association de deux pivots, Karl-Anthony Towns et James Wiseman. New York a perdu 121-102.",
+    "chiffres": [
+     "10 points à 4 sur 4 dans les quatre premières minutes",
+     "18 rebonds offensifs concédés"
+    ],
+    "contexte": "Cette défaite ramène les Knicks à 50 % de victoires. New York a laissé 18 rebonds offensifs aux Suns, et Jalen Brunson n'a réussi que 8 de ses 23 tirs pour 24 points.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors (New York Post)",
+      "url": "https://www.hoopsrumors.com/2027/01/knicks-notes-500-mark-dadiet-brunson-center-options-derozan-brooks.html"
+     },
+     {
+      "nom": "ESPN (AP)",
+      "url": "https://www.espn.com/nba/recap?gameId=401910234"
+     }
+    ]
+   },
+   "categories": [
+    "francais",
+    "matchs"
+   ],
+   "equipes": [
+    "New York Knicks",
+    "Phoenix Suns"
+   ],
+   "joueurs": [
+    "Pacôme Dadiet",
+    "Karl-Anthony Towns",
+    "James Wiseman",
+    "Jalen Brunson"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2027/01/knicks-notes-500-mark-dadiet-brunson-center-options-derozan-brooks.html",
+   "date": "2027-01-01",
+   "ajouteLe": "2027-01-01T21:56"
+  },
+  {
+   "id": "2027-01-01-knicks-dillon-brooks-interet-confirme-bondy",
+   "titre": "Knicks : l'intérêt pour Dillon Brooks serait confirmé, sans discussion avec Phoenix",
+   "resume": "Selon Stefan Bondy du New York Post, des sources de la ligue confirment l'intérêt des Knicks pour Dillon Brooks, rapporté par Chris Haynes. Aucune discussion d'échange n'aurait encore eu lieu.",
+   "fiche": {
+    "quoi": "Stefan Bondy du New York Post, s'appuyant sur des sources de la ligue, confirme l'information de Chris Haynes : les Knicks s'intéresseraient à Dillon Brooks, l'ailier des Suns. Selon le résumé de Hoops Rumors, les deux équipes n'auraient pas encore parlé d'un échange, et la piste resterait une réflexion interne à New York.\nLe même journaliste juge peu probable une arrivée de DeMar DeRozan, libéré par Denver cette semaine, en raison de son passé avec Mike Brown à Sacramento. Hoops Rumors rappelle enfin que les Knicks, au-dessus du premier seuil de la taxe, ne pourraient pas signer Draymond Green s'il était libéré.",
+    "contexte": "New York est retombé à 50 % de victoires après sa défaite à Phoenix. Chris Haynes avait été le premier à évoquer cet intérêt ; la confirmation de Bondy ne fait pas monter la piste d'un cran, faute de discussion engagée.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors (New York Post)",
+      "url": "https://www.hoopsrumors.com/2027/01/knicks-notes-500-mark-dadiet-brunson-center-options-derozan-brooks.html"
+     }
+    ]
+   },
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "New York Knicks",
+    "Phoenix Suns"
+   ],
+   "joueurs": [
+    "Dillon Brooks"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2027/01/knicks-notes-500-mark-dadiet-brunson-center-options-derozan-brooks.html",
+   "date": "2027-01-01",
+   "fait": {
+    "id": "knicks-interet-brooks",
+    "apport": "confirmation"
+   },
+   "rumeur": {
+    "degre": "intéressé",
+    "type": "transfert",
+    "insider": "Stefan Bondy",
+    "media": "New York Post",
+    "equipes": [
+     "Phoenix Suns",
+     "New York Knicks"
+    ],
+    "joueurs": [
+     "Dillon Brooks"
+    ],
+    "dossier": "knicks-dillon-brooks",
+    "resume": "Selon Stefan Bondy, des sources de la ligue confirment l'intérêt des Knicks pour Dillon Brooks, sans discussion d'échange à ce stade."
+   },
+   "ajouteLe": "2027-01-01T21:56"
+  },
+  {
+   "id": "2027-01-01-nets-sabonis-pas-de-contact-kings-lewis",
+   "titre": "Brooklyn ne viserait pas Domantas Sabonis, selon le New York Post",
+   "resume": "D'après Brian Lewis du New York Post, les Nets n'auraient eu aucun échange avec Sacramento au sujet de Domantas Sabonis, et il ne faudrait pas s'attendre à le voir à Brooklyn.",
+   "fiche": {
+    "quoi": "Brian Lewis, du New York Post, refroidit une piste évoquée ces dernières semaines : selon lui, Brooklyn n'aurait eu aucune discussion avec Sacramento au sujet de Domantas Sabonis, et il ne faudrait pas l'imaginer aux Nets. Le journaliste estime aussi que le pivot lituanien ne réglerait pas le manque de protection du cercle de l'équipe, d'après le résumé de Hoops Rumors.",
+    "contexte": "Il reste à Sabonis une saison de contrat supplémentaire, à 48,6 M$, selon Hoops Rumors. Les Nets viennent de gagner 129-105 à Sacramento, avec 19 points de la recrue Mikel Brown Jr., face aux 25 points de Darius Acuff Jr. côté Kings.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors (New York Post)",
+      "url": "https://www.hoopsrumors.com/2027/01/nets-notes-sabonis-brown-jr-poole-nelson.html"
+     }
+    ]
+   },
+   "categories": [
+    "mercato"
+   ],
+   "equipes": [
+    "Brooklyn Nets",
+    "Sacramento Kings"
+   ],
+   "joueurs": [
+    "Domantas Sabonis",
+    "Mikel Brown Jr.",
+    "Darius Acuff Jr."
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2027/01/nets-notes-sabonis-brown-jr-poole-nelson.html",
+   "date": "2027-01-01",
+   "rumeur": {
+    "degre": "pourrait",
+    "type": "transfert",
+    "insider": "Brian Lewis",
+    "media": "New York Post",
+    "equipes": [
+     "Sacramento Kings",
+     "Brooklyn Nets"
+    ],
+    "joueurs": [
+     "Domantas Sabonis"
+    ],
+    "dossier": "kings-sabonis",
+    "statut": "contredite",
+    "resume": "Selon Brian Lewis, les Nets n'auraient eu aucune discussion avec Sacramento et Domantas Sabonis ne devrait pas rejoindre Brooklyn."
+   },
+   "ajouteLe": "2027-01-01T21:56"
+  },
+  {
+   "id": "2027-01-01-bulls-caleb-wilson-retour-difficile-jalen-smith-mollet",
+   "titre": "Bulls : Caleb Wilson à 7 sur 30 depuis son retour, Jalen Smith toujours absent",
+   "resume": "Revenu d'une fracture de la main droite, Caleb Wilson n'a réussi que 7 de ses 30 tirs en trois matchs. Jalen Smith, touché au mollet gauche, a manqué un sixième match de suite.",
+   "fiche": {
+    "quoi": "Absent plus de six semaines avec une fracture de la main droite, Caleb Wilson n'a pas retrouvé son niveau, écrit Joel Lorenzi de The Athletic, cité par Hoops Rumors : 7 sur 30 aux tirs et 2 sur 15 à 3 points sur ses trois premiers matchs. Il sort du banc par séquences de quatre à cinq minutes et a joué 22 minutes mercredi lors de la défaite contre Boston.\nJalen Smith a manqué mercredi un sixième match d'affilée, avec une élongation au mollet gauche, et pourrait ne pas être prêt samedi contre Detroit, selon Julia Poe du Chicago Tribune.",
+    "chiffres": [
+     "7 sur 30 aux tirs et 2 sur 15 à 3 points pour Wilson",
+     "13-20 : bilan des Bulls"
+    ],
+    "contexte": "À 13-20, Chicago reste dans la course au play-in. Josh Giddey, deuxième passeur de la ligue avec 8,9 passes, a perdu 8 ballons mardi contre Atlanta.",
+    "sources": [
+     {
+      "nom": "Hoops Rumors (The Athletic, Chicago Tribune)",
+      "url": "https://www.hoopsrumors.com/2027/01/bulls-notes-wilson-smith-giddey-trade-deadline.html"
+     }
+    ]
+   },
+   "categories": [
+    "blessures",
+    "matchs"
+   ],
+   "equipes": [
+    "Chicago Bulls"
+   ],
+   "joueurs": [
+    "Caleb Wilson",
+    "Jalen Smith",
+    "Josh Giddey"
+   ],
+   "source": "Hoops Rumors",
+   "langue": "en",
+   "url": "https://www.hoopsrumors.com/2027/01/bulls-notes-wilson-smith-giddey-trade-deadline.html",
+   "date": "2027-01-01",
+   "ajouteLe": "2027-01-01T21:56"
+  },
+  {
    "id": "2027-01-01-portrait-stephon-castle-chef-orchestre-spurs",
    "titre": "Stephon Castle, le chef d'orchestre qui fait tourner la machine Wembanyama",
    "resume": "Pendant que Victor Wembanyama aligne les records, c'est Stephon Castle qui distribue le jeu des Spurs, premiers de la NBA à 30-6. Portrait d'un arrière de troisième année devenu meneur par nécessité, puis par talent.",
@@ -111,7 +434,6 @@
    "langue": "fr",
    "url": "https://www.nba.com/hornets/news/hornets-drop-new-years-eve-showdown-with-spurs-to-close-out-2026",
    "date": "2027-01-01",
-   "une": true,
    "ajouteLe": "2027-01-01T08:04",
    "papier": {
     "chapo": "Le record appartient à Victor Wembanyama : 19 matchs de suite à 25 points ou plus, un de mieux que George Gervin. Mais le soir du 31 décembre à Charlotte, l'autre ligne de la feuille de match racontait la saison des Spurs aussi bien que la sienne : 28 points et 14 passes pour Stephon Castle. Comment un arrière que l'on disait incapable de shooter est-il devenu la pièce qui fait tourner la meilleure équipe de la ligue ?",
@@ -529,6 +851,10 @@
       "url": "https://www.hoopsrumors.com/2026/12/knicks-eyeing-suns-dillon-brooks.html"
      }
     ]
+   },
+   "fait": {
+    "id": "knicks-interet-brooks",
+    "apport": "nouveau"
    }
   },
   {
@@ -10980,7 +11306,8 @@
   "2027-04-08|Miami Heat": "Prime Video",
   "2027-04-08|Oklahoma City Thunder": "Prime Video",
   "2027-04-09|New York Knicks": "Prime Video",
-  "2027-04-09|San Antonio Spurs": "Prime Video"
+  "2027-04-09|San Antonio Spurs": "Prime Video",
+  "2027-01-01|Washington Wizards": "beIN SPORTS 1"
  },
  "absences": []
 }
