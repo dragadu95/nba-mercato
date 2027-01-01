@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01T18:47",
+ "maj": "2027-01-01T19:53",
  "source": "BALLDONTLIE",
  "joueurs": {
   "Henri Veesaar": {
@@ -2430,9 +2430,9 @@
   },
   "Baba Miller": {
    "equipe": "LA Clippers",
-   "etat": "incertain",
-   "statut": "Day-To-Day",
-   "retour": "2027-01-01",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2027-01-03",
    "historique": [
     {
      "vu": "2026-12-31",
@@ -2453,6 +2453,11 @@
      "vu": "2027-01-01",
      "statut": "Day-To-Day",
      "retour": "2027-01-01"
+    },
+    {
+     "vu": "2027-01-01",
+     "statut": "Out",
+     "retour": "2027-01-03"
     }
    ],
    "depuis": "2027-01-01"
@@ -2553,25 +2558,6 @@
    "depuis": "2026-12-31"
   },
   "Harrison Ingram": {
-   "equipe": "Utah Jazz",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "2027-01-02",
-   "historique": [
-    {
-     "vu": "2026-12-31",
-     "statut": "Day-To-Day",
-     "retour": "2027-01-02"
-    },
-    {
-     "vu": "2027-01-01",
-     "statut": "Questionable",
-     "retour": "2027-01-02"
-    }
-   ],
-   "depuis": "2027-01-01"
-  },
-  "Chucky Hepburn": {
    "equipe": "Utah Jazz",
    "etat": "incertain",
    "statut": "Questionable",
@@ -2754,13 +2740,18 @@
   },
   "Elijah Harkless": {
    "equipe": "Detroit Pistons",
-   "etat": "incertain",
-   "statut": "Questionable",
+   "etat": "absent",
+   "statut": "Out",
    "retour": "",
    "historique": [
     {
      "vu": "2027-01-01",
      "statut": "Questionable",
+     "retour": ""
+    },
+    {
+     "vu": "2027-01-01",
+     "statut": "Out",
      "retour": ""
     }
    ],
@@ -2818,20 +2809,6 @@
      "vu": "2027-01-01",
      "statut": "Questionable",
      "retour": "2027-01-01"
-    }
-   ],
-   "depuis": "2027-01-01"
-  },
-  "Jonas Aidoo": {
-   "equipe": "Utah Jazz",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2027-01-01",
-     "statut": "Questionable",
-     "retour": ""
     }
    ],
    "depuis": "2027-01-01"
@@ -3060,11 +3037,58 @@
    "equipe": "Houston Rockets",
    "etat": "incertain",
    "statut": "Questionable",
-   "retour": "",
+   "retour": "2027-01-01",
    "historique": [
     {
      "vu": "2027-01-01",
      "statut": "Questionable",
+     "retour": ""
+    },
+    {
+     "vu": "2027-01-01",
+     "statut": "Questionable",
+     "retour": "2027-01-01"
+    }
+   ],
+   "depuis": "2027-01-01"
+  },
+  "Tyreke Key": {
+   "equipe": "Toronto Raptors",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2027-01-01",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2027-01-01"
+  },
+  "Darius Garland": {
+   "equipe": "LA Clippers",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2027-01-03",
+   "historique": [
+    {
+     "vu": "2027-01-01",
+     "statut": "Out",
+     "retour": "2027-01-03"
+    }
+   ],
+   "depuis": "2027-01-01"
+  },
+  "Nick Martinelli": {
+   "equipe": "LA Clippers",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2027-01-01",
+     "statut": "Out",
      "retour": ""
     }
    ],
@@ -4097,21 +4121,6 @@
    "depuis": "2026-12-30",
    "sorti": "2026-12-30"
   },
-  "Tyreke Key": {
-   "equipe": "Toronto Raptors",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-30",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-30",
-   "sorti": "2026-12-30"
-  },
   "Malachi Smith": {
    "equipe": "Toronto Raptors",
    "etat": "absent",
@@ -4442,56 +4451,6 @@
    "depuis": "2026-12-31",
    "sorti": "2026-12-31"
   },
-  "Darius Garland": {
-   "equipe": "LA Clippers",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "2026-12-31",
-   "historique": [
-    {
-     "vu": "2026-12-27",
-     "statut": "Day-To-Day",
-     "retour": ""
-    },
-    {
-     "vu": "2026-12-27",
-     "statut": "Out",
-     "retour": ""
-    },
-    {
-     "vu": "2026-12-27",
-     "statut": "Out",
-     "retour": "2026-12-29"
-    },
-    {
-     "vu": "2026-12-28",
-     "statut": "Day-To-Day",
-     "retour": "2026-12-29"
-    },
-    {
-     "vu": "2026-12-28",
-     "statut": "Questionable",
-     "retour": "2026-12-29"
-    },
-    {
-     "vu": "2026-12-29",
-     "statut": "Doubtful",
-     "retour": "2026-12-29"
-    },
-    {
-     "vu": "2026-12-30",
-     "statut": "Out",
-     "retour": "2026-12-31"
-    },
-    {
-     "vu": "2026-12-31",
-     "statut": "Questionable",
-     "retour": "2026-12-31"
-    }
-   ],
-   "depuis": "2026-12-31",
-   "sorti": "2026-12-31"
-  },
   "Cameron Carr": {
    "equipe": "Los Angeles Lakers",
    "etat": "incertain",
@@ -4797,21 +4756,6 @@
    "depuis": "2026-12-31",
    "sorti": "2027-01-01"
   },
-  "Nick Martinelli": {
-   "equipe": "LA Clippers",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-31",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-31",
-   "sorti": "2027-01-01"
-  },
   "Zack Austin": {
    "equipe": "Cleveland Cavaliers",
    "etat": "absent",
@@ -5027,6 +4971,41 @@
      "vu": "2027-01-01",
      "statut": "Day-To-Day",
      "retour": "2027-01-03"
+    }
+   ],
+   "depuis": "2027-01-01",
+   "sorti": "2027-01-01"
+  },
+  "Chucky Hepburn": {
+   "equipe": "Utah Jazz",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "2027-01-02",
+   "historique": [
+    {
+     "vu": "2026-12-31",
+     "statut": "Day-To-Day",
+     "retour": "2027-01-02"
+    },
+    {
+     "vu": "2027-01-01",
+     "statut": "Questionable",
+     "retour": "2027-01-02"
+    }
+   ],
+   "depuis": "2027-01-01",
+   "sorti": "2027-01-01"
+  },
+  "Jonas Aidoo": {
+   "equipe": "Utah Jazz",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2027-01-01",
+     "statut": "Questionable",
+     "retour": ""
     }
    ],
    "depuis": "2027-01-01",
