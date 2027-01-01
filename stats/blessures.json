@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01T22:06",
+ "maj": "2027-01-01T22:28",
  "source": "BALLDONTLIE",
  "joueurs": {
   "Henri Veesaar": {
@@ -1934,7 +1934,7 @@
    "equipe": "Washington Wizards",
    "etat": "absent",
    "statut": "Out",
-   "retour": "2027-01-01",
+   "retour": "2027-01-03",
    "historique": [
     {
      "vu": "2026-12-28",
@@ -1965,6 +1965,11 @@
      "vu": "2027-01-01",
      "statut": "Out",
      "retour": "2027-01-01"
+    },
+    {
+     "vu": "2027-01-01",
+     "statut": "Out",
+     "retour": "2027-01-03"
     }
    ],
    "depuis": "2027-01-01"
@@ -2570,17 +2575,22 @@
   },
   "Tobe Awaka": {
    "equipe": "Chicago Bulls",
-   "etat": "incertain",
-   "statut": "Day-To-Day",
+   "etat": "absent",
+   "statut": "Out",
    "retour": "2027-01-01",
    "historique": [
     {
      "vu": "2026-12-31",
      "statut": "Day-To-Day",
      "retour": "2027-01-01"
+    },
+    {
+     "vu": "2027-01-01",
+     "statut": "Out",
+     "retour": "2027-01-01"
     }
    ],
-   "depuis": "2026-12-31"
+   "depuis": "2027-01-01"
   },
   "Harrison Ingram": {
    "equipe": "Utah Jazz",
@@ -3117,6 +3127,48 @@
   },
   "Kam Jones": {
    "equipe": "Milwaukee Bucks",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2027-01-01",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2027-01-01"
+  },
+  "Josh Giddey": {
+   "equipe": "Chicago Bulls",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2027-01-01",
+     "statut": "Questionable",
+     "retour": ""
+    }
+   ],
+   "depuis": "2027-01-01"
+  },
+  "Jaylin Sellers": {
+   "equipe": "Chicago Bulls",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2027-01-01",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2027-01-01"
+  },
+  "Dailyn Swain": {
+   "equipe": "Chicago Bulls",
    "etat": "absent",
    "statut": "Out",
    "retour": "",
@@ -4369,36 +4421,6 @@
     }
    ],
    "depuis": "2026-12-31",
-   "sorti": "2026-12-31"
-  },
-  "Jaylin Sellers": {
-   "equipe": "Chicago Bulls",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-30",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-30",
-   "sorti": "2026-12-31"
-  },
-  "Dailyn Swain": {
-   "equipe": "Chicago Bulls",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-30",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-30",
    "sorti": "2026-12-31"
   },
   "Duop Reath": {
