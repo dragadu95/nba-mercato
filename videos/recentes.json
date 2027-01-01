@@ -1,41 +1,50 @@
 {
- "maj": "2027-01-01T06:08Z",
+ "maj": "2027-01-01T09:56Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
   "NBA Extra - beIN SPORTS France": "UCcMGbm0EYWh1SZZ8MsM75tw"
  },
- "erreurs": [
-  "flux illisible pour Prime Video Sport France",
-  "flux illisible pour NBA Extra - beIN SPORTS France",
-  "flux illisible pour beIN SPORTS France",
-  "flux illisible pour NBA Europe",
-  "flux illisible pour NBA",
-  "flux illisible pour Phoenix Suns",
-  "flux illisible pour Milwaukee Bucks",
-  "flux illisible pour Portland Trail Blazers",
-  "flux illisible pour Washington Wizards",
-  "flux illisible pour Memphis Grizzlies",
-  "flux illisible pour LA Clippers",
-  "flux illisible pour Brooklyn Nets",
-  "flux illisible pour Charlotte Hornets",
-  "flux illisible pour Cleveland Cavaliers",
-  "flux illisible pour Golden State Warriors",
-  "flux illisible pour New Orleans Pelicans",
-  "flux illisible pour Philadelphia 76ers",
-  "flux illisible pour Utah Jazz",
-  "flux illisible pour Minnesota Timberwolves",
-  "flux illisible pour Orlando Magic",
-  "flux illisible pour San Antonio Spurs",
-  "flux illisible pour Toronto Raptors",
-  "flux illisible pour Boston Celtics",
-  "flux illisible pour Los Angeles Lakers",
-  "flux illisible pour Dallas Mavericks",
-  "flux illisible pour Houston Rockets",
-  "flux illisible pour Sacramento Kings"
- ],
+ "erreurs": [],
  "attente": [],
  "videos": [
+  {
+   "youtubeId": "geUcGFq7F18",
+   "titre": "WEMBY SUR SON 31 : Un RECORD historique des SPURS pour terminer 2026 en beauté !",
+   "chaine": "NBA Extra - beIN SPORTS France",
+   "publie": "2027-01-01T08:33:30+00:00",
+   "equipes": [
+    "San Antonio Spurs"
+   ],
+   "url": "https://www.youtube.com/watch?v=geUcGFq7F18"
+  },
+  {
+   "youtubeId": "m2H7xE5Et9s",
+   "titre": "😂💥 POURQUOI MARQUER UN LANCER FRANC QUAND ON PEUT PLACER UN GROS DUNK ?",
+   "chaine": "Prime Video Sport France",
+   "publie": "2027-01-01T08:00:33+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=m2H7xE5Et9s"
+  },
+  {
+   "youtubeId": "SGbpbQuk5B8",
+   "titre": "🏀 TIMBERWOLVES vs NUGGETS | LE RÉSUMÉ COMPLET DU MATCH ⎜ Le 31 décembre 2026",
+   "chaine": "Prime Video Sport France",
+   "publie": "2027-01-01T00:00:59+00:00",
+   "equipes": [
+    "Denver Nuggets",
+    "Minnesota Timberwolves"
+   ],
+   "url": "https://www.youtube.com/watch?v=SGbpbQuk5B8"
+  },
+  {
+   "youtubeId": "HbFV3u1clR0",
+   "titre": "🤯😂 JAMAL MURRAY A TROUVÉ UN NOUVEAU MOYEN DE FAIRE UNE PASSE DÉCISIVE !",
+   "chaine": "Prime Video Sport France",
+   "publie": "2026-12-31T23:59:15+00:00",
+   "equipes": [],
+   "url": "https://www.youtube.com/watch?v=HbFV3u1clR0"
+  },
   {
    "youtubeId": "OsK3Ysn7Ch8",
    "titre": "😳🥊 LA GIFLE DE KRIS DUNN SUR RUDY GOBERT : ÇA CHAUFFE ENTRE LES DEUX !",
@@ -215,30 +224,6 @@
    "url": "https://www.youtube.com/watch?v=E4JyN4D3EuU"
   },
   {
-   "youtubeId": "CTvsaOd_TM0",
-   "titre": "🇫🇷🏀 FRENCHIES NIGHT : les Français à l’honneur en NBA ⎜ Le 30 décembre 2026",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-30T12:06:09+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=CTvsaOd_TM0"
-  },
-  {
-   "youtubeId": "r6o05UAvOd4",
-   "titre": "🎂👑 LEBRON JAMES S’EST OFFERT UN BEAU CADEAU POUR SES 42 ANS !",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-30T11:07:09+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=r6o05UAvOd4"
-  },
-  {
-   "youtubeId": "pGwDElU6Zas",
-   "titre": "🤯🏀 LES 5 DERNIÈRES MINUTES LES PLUS FOLLES DE 2026 !",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-30T10:20:23+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=pGwDElU6Zas"
-  },
-  {
    "youtubeId": "drG7MQscNBE",
    "titre": "Résumé : ROCKETS @ LAKERS, DONCIC fait un retour FRACASSANT !",
    "chaine": "NBA Extra - beIN SPORTS France",
@@ -283,14 +268,6 @@
    "publie": "2026-12-29T12:51:48+00:00",
    "equipes": [],
    "url": "https://www.youtube.com/watch?v=OmkWbjgXZyw"
-  },
-  {
-   "youtubeId": "bCCYzCgQOUA",
-   "titre": "🤏 Rudy Gobert passe à 2 centimètres du premier 3-points de sa carrière !!!",
-   "chaine": "NBA Extra - beIN SPORTS France",
-   "publie": "2026-12-29T08:14:18+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=bCCYzCgQOUA"
   }
  ]
 }
