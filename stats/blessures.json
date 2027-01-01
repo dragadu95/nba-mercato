@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01T17:15",
+ "maj": "2027-01-01T18:47",
  "source": "BALLDONTLIE",
  "joueurs": {
   "Henri Veesaar": {
@@ -2500,20 +2500,6 @@
    ],
    "depuis": "2027-01-01"
   },
-  "Anthony Davis": {
-   "equipe": "Golden State Warriors",
-   "etat": "incertain",
-   "statut": "Day-To-Day",
-   "retour": "2027-01-02",
-   "historique": [
-    {
-     "vu": "2026-12-31",
-     "statut": "Day-To-Day",
-     "retour": "2027-01-02"
-    }
-   ],
-   "depuis": "2026-12-31"
-  },
   "Brandin Podziemski": {
    "equipe": "Golden State Warriors",
    "etat": "absent",
@@ -2600,30 +2586,6 @@
      "vu": "2027-01-01",
      "statut": "Questionable",
      "retour": "2027-01-02"
-    }
-   ],
-   "depuis": "2027-01-01"
-  },
-  "Maliq Brown": {
-   "equipe": "San Antonio Spurs",
-   "etat": "incertain",
-   "statut": "Day-To-Day",
-   "retour": "2027-01-03",
-   "historique": [
-    {
-     "vu": "2026-12-31",
-     "statut": "Out",
-     "retour": "2026-12-31"
-    },
-    {
-     "vu": "2026-12-31",
-     "statut": "Day-To-Day",
-     "retour": "2026-12-31"
-    },
-    {
-     "vu": "2027-01-01",
-     "statut": "Day-To-Day",
-     "retour": "2027-01-03"
     }
    ],
    "depuis": "2027-01-01"
@@ -3051,6 +3013,62 @@
     }
    ],
    "depuis": "2027-01-01"
+  },
+  "Stephon Castle": {
+   "equipe": "San Antonio Spurs",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2027-01-03",
+   "historique": [
+    {
+     "vu": "2027-01-01",
+     "statut": "Out",
+     "retour": "2027-01-03"
+    }
+   ],
+   "depuis": "2027-01-01"
+  },
+  "Julian Champagnie": {
+   "equipe": "San Antonio Spurs",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2027-01-03",
+   "historique": [
+    {
+     "vu": "2027-01-01",
+     "statut": "Out",
+     "retour": "2027-01-03"
+    }
+   ],
+   "depuis": "2027-01-01"
+  },
+  "Quadir Copeland": {
+   "equipe": "Houston Rockets",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2027-01-01",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2027-01-01"
+  },
+  "Marcus Smart": {
+   "equipe": "Houston Rockets",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2027-01-01",
+     "statut": "Questionable",
+     "retour": ""
+    }
+   ],
+   "depuis": "2027-01-01"
   }
  },
  "sortis": {
@@ -3149,26 +3167,6 @@
      "vu": "2026-12-27",
      "statut": "Questionable",
      "retour": ""
-    }
-   ],
-   "depuis": "2026-12-27",
-   "sorti": "2026-12-28"
-  },
-  "Stephon Castle": {
-   "equipe": "San Antonio Spurs",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "2026-12-27",
-   "historique": [
-    {
-     "vu": "2026-12-27",
-     "statut": "Questionable",
-     "retour": ""
-    },
-    {
-     "vu": "2026-12-27",
-     "statut": "Questionable",
-     "retour": "2026-12-27"
     }
    ],
    "depuis": "2026-12-27",
@@ -4047,21 +4045,6 @@
     }
    ],
    "depuis": "2026-12-30",
-   "sorti": "2026-12-30"
-  },
-  "Quadir Copeland": {
-   "equipe": "Houston Rockets",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-29",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-29",
    "sorti": "2026-12-30"
   },
   "Bruce Thornton": {
@@ -5007,6 +4990,46 @@
     }
    ],
    "depuis": "2026-12-31",
+   "sorti": "2027-01-01"
+  },
+  "Anthony Davis": {
+   "equipe": "Golden State Warriors",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
+   "retour": "2027-01-02",
+   "historique": [
+    {
+     "vu": "2026-12-31",
+     "statut": "Day-To-Day",
+     "retour": "2027-01-02"
+    }
+   ],
+   "depuis": "2026-12-31",
+   "sorti": "2027-01-01"
+  },
+  "Maliq Brown": {
+   "equipe": "San Antonio Spurs",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
+   "retour": "2027-01-03",
+   "historique": [
+    {
+     "vu": "2026-12-31",
+     "statut": "Out",
+     "retour": "2026-12-31"
+    },
+    {
+     "vu": "2026-12-31",
+     "statut": "Day-To-Day",
+     "retour": "2026-12-31"
+    },
+    {
+     "vu": "2027-01-01",
+     "statut": "Day-To-Day",
+     "retour": "2027-01-03"
+    }
+   ],
+   "depuis": "2027-01-01",
    "sorti": "2027-01-01"
   }
  }
