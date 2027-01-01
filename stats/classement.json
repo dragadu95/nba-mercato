@@ -11,11 +11,6 @@
    "d": 12
   },
   {
-   "equipe": "Miami Heat",
-   "v": 20,
-   "d": 13
-  },
-  {
    "equipe": "Atlanta Hawks",
    "v": 20,
    "d": 13
@@ -26,6 +21,11 @@
    "d": 13
   },
   {
+   "equipe": "Miami Heat",
+   "v": 20,
+   "d": 14
+  },
+  {
    "equipe": "Orlando Magic",
    "v": 18,
    "d": 15
@@ -33,7 +33,7 @@
   {
    "equipe": "New York Knicks",
    "v": 17,
-   "d": 16
+   "d": 17
   },
   {
    "equipe": "Cleveland Cavaliers",
@@ -84,7 +84,7 @@
   },
   {
    "equipe": "Los Angeles Lakers",
-   "v": 25,
+   "v": 26,
    "d": 8
   },
   {
@@ -114,7 +114,7 @@
   },
   {
    "equipe": "Oklahoma City Thunder",
-   "v": 19,
+   "v": 20,
    "d": 14
   },
   {
@@ -124,7 +124,7 @@
   },
   {
    "equipe": "Phoenix Suns",
-   "v": 17,
+   "v": 18,
    "d": 16
   },
   {
@@ -140,7 +140,7 @@
   {
    "equipe": "New Orleans Pelicans",
    "v": 8,
-   "d": 27
+   "d": 28
   },
   {
    "equipe": "LA Clippers",

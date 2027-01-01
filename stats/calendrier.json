@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01T03:49",
+ "maj": "2027-01-01T07:11",
  "source": "BALLDONTLIE",
  "note": "Heures de début en heure de Paris. Diffuseurs en France : voir le programme du site.",
  "jours": {
@@ -18815,12 +18815,35 @@
     "dateParis": "2027-01-01",
     "ext": "Los Angeles Lakers",
     "dom": "New Orleans Pelicans",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 116,
+    "sDom": 111,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": true,
+    "quarts": {
+     "periodes": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ],
+     "equipes": {
+      "Los Angeles Lakers": [
+       32,
+       37,
+       21,
+       26
+      ],
+      "New Orleans Pelicans": [
+       28,
+       31,
+       19,
+       33
+      ]
+     }
+    },
+    "top": "Dončić 36 pts, Fears 27 pts"
    },
    {
     "date": "2026-12-31",
@@ -18829,12 +18852,35 @@
     "dateParis": "2027-01-01",
     "ext": "Miami Heat",
     "dom": "Oklahoma City Thunder",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 109,
+    "sDom": 114,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": true,
+    "quarts": {
+     "periodes": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ],
+     "equipes": {
+      "Miami Heat": [
+       24,
+       30,
+       33,
+       22
+      ],
+      "Oklahoma City Thunder": [
+       23,
+       33,
+       30,
+       28
+      ]
+     }
+    },
+    "top": "Antetokounmpo 27 pts, Gilgeous-Alexander 40 pts"
    },
    {
     "date": "2026-12-31",
@@ -18843,12 +18889,35 @@
     "dateParis": "2027-01-01",
     "ext": "New York Knicks",
     "dom": "Phoenix Suns",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 102,
+    "sDom": 121,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": true,
+    "quarts": {
+     "periodes": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ],
+     "equipes": {
+      "New York Knicks": [
+       25,
+       27,
+       29,
+       21
+      ],
+      "Phoenix Suns": [
+       33,
+       38,
+       23,
+       27
+      ]
+     }
+    },
+    "top": "Brunson 24 pts, Booker 37 pts"
    }
   ],
   "2027-01-01": [

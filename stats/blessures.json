@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01T03:50",
+ "maj": "2027-01-01T07:12",
  "source": "BALLDONTLIE",
  "joueurs": {
   "Henri Veesaar": {
@@ -2029,8 +2029,8 @@
   },
   "Derrick Jones Jr.": {
    "equipe": "Denver Nuggets",
-   "etat": "absent",
-   "statut": "Out",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
    "retour": "2027-01-02",
    "historique": [
     {
@@ -2052,9 +2052,14 @@
      "vu": "2026-12-30",
      "statut": "Out",
      "retour": "2027-01-02"
+    },
+    {
+     "vu": "2027-01-01",
+     "statut": "Day-To-Day",
+     "retour": "2027-01-02"
     }
    ],
-   "depuis": "2026-12-30"
+   "depuis": "2027-01-01"
   },
   "Ryan Rollins": {
    "equipe": "Milwaukee Bucks",
@@ -2294,8 +2299,8 @@
   },
   "Michael Porter Jr.": {
    "equipe": "New Orleans Pelicans",
-   "etat": "absent",
-   "statut": "Out",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
    "retour": "2027-01-02",
    "historique": [
     {
@@ -2321,6 +2326,11 @@
     {
      "vu": "2027-01-01",
      "statut": "Out",
+     "retour": "2027-01-02"
+    },
+    {
+     "vu": "2027-01-01",
+     "statut": "Day-To-Day",
      "retour": "2027-01-02"
     }
    ],
@@ -2437,38 +2447,10 @@
    ],
    "depuis": "2027-01-01"
   },
-  "Tre Donaldson": {
-   "equipe": "Miami Heat",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-31",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-31"
-  },
-  "Vladislav Goldin": {
-   "equipe": "Miami Heat",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-31",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-31"
-  },
   "De'Andre Hunter": {
    "equipe": "Sacramento Kings",
-   "etat": "absent",
-   "statut": "Out",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
    "retour": "2027-01-02",
    "historique": [
     {
@@ -2480,9 +2462,14 @@
      "vu": "2026-12-31",
      "statut": "Out",
      "retour": "2027-01-02"
+    },
+    {
+     "vu": "2027-01-01",
+     "statut": "Day-To-Day",
+     "retour": "2027-01-02"
     }
    ],
-   "depuis": "2026-12-31"
+   "depuis": "2027-01-01"
   },
   "VJ Edgecombe": {
    "equipe": "Philadelphia 76ers",
@@ -2628,8 +2615,8 @@
   },
   "Tim Hardaway Jr.": {
    "equipe": "Miami Heat",
-   "etat": "absent",
-   "statut": "Out",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
    "retour": "2027-01-02",
    "historique": [
     {
@@ -2640,6 +2627,11 @@
     {
      "vu": "2027-01-01",
      "statut": "Out",
+     "retour": "2027-01-02"
+    },
+    {
+     "vu": "2027-01-01",
+     "statut": "Day-To-Day",
      "retour": "2027-01-02"
     }
    ],
@@ -2664,38 +2656,10 @@
    ],
    "depuis": "2027-01-01"
   },
-  "Malik Dia": {
-   "equipe": "New Orleans Pelicans",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-31",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-31"
-  },
-  "AJ Johnson": {
-   "equipe": "New Orleans Pelicans",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-31",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-31"
-  },
   "Herbert Jones": {
    "equipe": "New Orleans Pelicans",
-   "etat": "absent",
-   "statut": "Out",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
    "retour": "2027-01-02",
    "historique": [
     {
@@ -2707,37 +2671,33 @@
      "vu": "2027-01-01",
      "statut": "Out",
      "retour": "2027-01-02"
+    },
+    {
+     "vu": "2027-01-01",
+     "statut": "Day-To-Day",
+     "retour": "2027-01-02"
     }
    ],
    "depuis": "2027-01-01"
   },
-  "Julian Reese": {
-   "equipe": "New Orleans Pelicans",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-31",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-31"
-  },
   "Zion Williamson": {
    "equipe": "New Orleans Pelicans",
-   "etat": "absent",
-   "statut": "Out",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
    "retour": "2027-01-02",
    "historique": [
     {
      "vu": "2026-12-31",
      "statut": "Out",
      "retour": "2027-01-02"
+    },
+    {
+     "vu": "2027-01-01",
+     "statut": "Day-To-Day",
+     "retour": "2027-01-02"
     }
    ],
-   "depuis": "2026-12-31"
+   "depuis": "2027-01-01"
   },
   "Walker Kessler": {
    "equipe": "Los Angeles Lakers",
@@ -2760,31 +2720,41 @@
   },
   "OG Anunoby": {
    "equipe": "New York Knicks",
-   "etat": "absent",
-   "statut": "Out",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
    "retour": "2027-01-02",
    "historique": [
     {
      "vu": "2026-12-31",
      "statut": "Out",
      "retour": "2027-01-02"
+    },
+    {
+     "vu": "2027-01-01",
+     "statut": "Day-To-Day",
+     "retour": "2027-01-02"
     }
    ],
-   "depuis": "2026-12-31"
+   "depuis": "2027-01-01"
   },
   "Landry Shamet": {
    "equipe": "New York Knicks",
-   "etat": "absent",
-   "statut": "Out",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
    "retour": "2027-01-02",
    "historique": [
     {
      "vu": "2026-12-31",
      "statut": "Out",
      "retour": "2027-01-02"
+    },
+    {
+     "vu": "2027-01-01",
+     "statut": "Day-To-Day",
+     "retour": "2027-01-02"
     }
    ],
-   "depuis": "2026-12-31"
+   "depuis": "2027-01-01"
   },
   "Jakob Poeltl": {
    "equipe": "Toronto Raptors",
@@ -2905,8 +2875,8 @@
   },
   "Dejounte Murray": {
    "equipe": "Phoenix Suns",
-   "etat": "absent",
-   "statut": "Out",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
    "retour": "2027-01-02",
    "historique": [
     {
@@ -2917,6 +2887,11 @@
     {
      "vu": "2027-01-01",
      "statut": "Out",
+     "retour": "2027-01-02"
+    },
+    {
+     "vu": "2027-01-01",
+     "statut": "Day-To-Day",
      "retour": "2027-01-02"
     }
    ],
@@ -2945,6 +2920,48 @@
     {
      "vu": "2027-01-01",
      "statut": "Questionable",
+     "retour": "2027-01-01"
+    }
+   ],
+   "depuis": "2027-01-01"
+  },
+  "Chris Mañon": {
+   "equipe": "Los Angeles Lakers",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
+   "retour": "2027-01-03",
+   "historique": [
+    {
+     "vu": "2027-01-01",
+     "statut": "Day-To-Day",
+     "retour": "2027-01-03"
+    }
+   ],
+   "depuis": "2027-01-01"
+  },
+  "Jordan Clarkson": {
+   "equipe": "New York Knicks",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
+   "retour": "2027-01-02",
+   "historique": [
+    {
+     "vu": "2027-01-01",
+     "statut": "Day-To-Day",
+     "retour": "2027-01-02"
+    }
+   ],
+   "depuis": "2027-01-01"
+  },
+  "Tyler Nickel": {
+   "equipe": "New York Knicks",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
+   "retour": "2027-01-01",
+   "historique": [
+    {
+     "vu": "2027-01-01",
+     "statut": "Day-To-Day",
      "retour": "2027-01-01"
     }
    ],
@@ -4562,21 +4579,6 @@
    "depuis": "2026-12-31",
    "sorti": "2026-12-31"
   },
-  "Tyler Nickel": {
-   "equipe": "New York Knicks",
-   "etat": "incertain",
-   "statut": "Day-To-Day",
-   "retour": "2027-01-01",
-   "historique": [
-    {
-     "vu": "2026-12-31",
-     "statut": "Day-To-Day",
-     "retour": "2027-01-01"
-    }
-   ],
-   "depuis": "2026-12-31",
-   "sorti": "2026-12-31"
-  },
   "David Jones": {
    "equipe": "San Antonio Spurs",
    "etat": "absent",
@@ -4894,6 +4896,81 @@
   },
   "Ben Saraf": {
    "equipe": "Brooklyn Nets",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-31",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-31",
+   "sorti": "2027-01-01"
+  },
+  "Tre Donaldson": {
+   "equipe": "Miami Heat",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-31",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-31",
+   "sorti": "2027-01-01"
+  },
+  "Vladislav Goldin": {
+   "equipe": "Miami Heat",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-31",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-31",
+   "sorti": "2027-01-01"
+  },
+  "Malik Dia": {
+   "equipe": "New Orleans Pelicans",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-31",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-31",
+   "sorti": "2027-01-01"
+  },
+  "AJ Johnson": {
+   "equipe": "New Orleans Pelicans",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2026-12-31",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2026-12-31",
+   "sorti": "2027-01-01"
+  },
+  "Julian Reese": {
+   "equipe": "New Orleans Pelicans",
    "etat": "absent",
    "statut": "Out",
    "retour": "",

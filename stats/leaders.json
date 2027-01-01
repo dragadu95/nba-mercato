@@ -13,7 +13,7 @@
      "joueur": "Luka Dončić",
      "code": "",
      "equipe": "Los Angeles Lakers",
-     "val": 36.2
+     "val": 36.1
     },
     {
      "joueur": "Victor Wembanyama",
@@ -26,7 +26,7 @@
      "joueur": "Shai Gilgeous-Alexander",
      "code": "",
      "equipe": "Oklahoma City Thunder",
-     "val": 31.0
+     "val": 31.3
     },
     {
      "joueur": "Cooper Flagg",
@@ -52,7 +52,7 @@
      "joueur": "Karl-Anthony Towns",
      "code": "",
      "equipe": "New York Knicks",
-     "val": 13.4
+     "val": 13.6
     },
     {
      "joueur": "Victor Wembanyama",
@@ -109,7 +109,7 @@
      "joueur": "Davion Mitchell",
      "code": "",
      "equipe": "Miami Heat",
-     "val": 8.6
+     "val": 8.5
     },
     {
      "joueur": "Cooper Flagg",
@@ -148,7 +148,7 @@
      "joueur": "Aday Mara",
      "code": "",
      "equipe": "Oklahoma City Thunder",
-     "val": 1.8
+     "val": 1.7
     },
     {
      "joueur": "Alexandre Sarr",
@@ -175,7 +175,7 @@
      "joueur": "Matisse Thybulle",
      "code": "",
      "equipe": "Los Angeles Lakers",
-     "val": 2.3
+     "val": 2.4
     },
     {
      "joueur": "Cooper Flagg",
