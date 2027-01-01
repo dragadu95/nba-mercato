@@ -1,35 +1,35 @@
 {
- "maj": "2027-01-01T18:16Z",
- "collectees": 583,
- "retenues": 190,
- "classees": 170,
- "exclues": 393,
+ "maj": "2027-01-01T20:50Z",
+ "collectees": 585,
+ "retenues": 194,
+ "classees": 174,
+ "exclues": 391,
  "motifs": {
-  "franchise : aucun joueur nommé, type non reconnu ou hommage": 334,
+  "franchise : aucun joueur nommé, type non reconnu ou hommage": 332,
   "ni résumé d'un match identifié, ni contenu NBA Showtime reconnu": 34,
   "durée inattendue": 19,
   "bloquée en France": 4,
   "doublon": 2
  },
- "joueurs_couverts": 99,
+ "joueurs_couverts": 100,
  "franchises_couvertes": 25,
  "categories": {
-  "interview": 60,
+  "interview": 63,
   "perf": 59,
   "actions": 27,
   "resume": 13,
-  "top10": 6,
+  "top10": 7,
   "docu": 2,
   "debat": 1,
   "dunks": 1,
   "emission": 1
  },
  "langues": {
-  "en": 145,
+  "en": 149,
   "fr": 25
  },
- "associees_a_un_match": 93,
- "taux_association": 0.55,
+ "associees_a_un_match": 94,
+ "taux_association": 0.54,
  "doublons": 2,
  "joueurs_par_profil": {
   "dunker": 0,
