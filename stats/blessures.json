@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01T16:13",
+ "maj": "2027-01-01T16:52",
  "source": "BALLDONTLIE",
  "joueurs": {
   "Henri Veesaar": {
@@ -2143,7 +2143,7 @@
    "equipe": "Detroit Pistons",
    "etat": "absent",
    "statut": "Out",
-   "retour": "2026-12-31",
+   "retour": "2027-01-02",
    "historique": [
     {
      "vu": "2026-12-29",
@@ -2164,6 +2164,11 @@
      "vu": "2027-01-01",
      "statut": "Out",
      "retour": "2026-12-31"
+    },
+    {
+     "vu": "2027-01-01",
+     "statut": "Out",
+     "retour": "2027-01-02"
     }
    ],
    "depuis": "2027-01-01"
@@ -2287,15 +2292,20 @@
    "equipe": "Portland Trail Blazers",
    "etat": "incertain",
    "statut": "Day-To-Day",
-   "retour": "2026-12-31",
+   "retour": "2027-01-06",
    "historique": [
     {
      "vu": "2026-12-30",
      "statut": "Day-To-Day",
      "retour": "2026-12-31"
+    },
+    {
+     "vu": "2027-01-01",
+     "statut": "Day-To-Day",
+     "retour": "2027-01-06"
     }
    ],
-   "depuis": "2026-12-30"
+   "depuis": "2027-01-01"
   },
   "Michael Porter Jr.": {
    "equipe": "New Orleans Pelicans",
@@ -2598,7 +2608,7 @@
    "equipe": "San Antonio Spurs",
    "etat": "incertain",
    "statut": "Day-To-Day",
-   "retour": "2026-12-31",
+   "retour": "2027-01-03",
    "historique": [
     {
      "vu": "2026-12-31",
@@ -2609,9 +2619,14 @@
      "vu": "2026-12-31",
      "statut": "Day-To-Day",
      "retour": "2026-12-31"
+    },
+    {
+     "vu": "2027-01-01",
+     "statut": "Day-To-Day",
+     "retour": "2027-01-03"
     }
    ],
-   "depuis": "2026-12-31"
+   "depuis": "2027-01-01"
   },
   "Tim Hardaway Jr.": {
    "equipe": "Miami Heat",
