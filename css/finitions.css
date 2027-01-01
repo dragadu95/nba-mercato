@@ -362,3 +362,17 @@ body.oa-on .tabs{bottom:var(--oah);padding-bottom:0}body.oa-on .cu,body.oa-on .r
 .oa-b button{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:40px;min-width:40px}
 .oa-red .oa-lec{height:0;overflow:hidden}.oa-red .oa-b{padding:0}.oa-b .oa-ro{flex:1;min-width:0;min-height:48px;padding:0 6px 0 0;border:0;border-radius:10px;gap:10px;justify-content:flex-start;text-align:left}.oa-ro .oa-img{flex:none;width:44px;height:44px;border-radius:8px}.oa-ro>span:not(.oa-img){flex:1;min-width:0;display:grid;gap:3px;text-transform:none}.oa-ro small{font:600 11px/1.2 "Manrope",sans-serif;color:#a9adb5}.oa-ro b{font:700 14px/1.25 "Manrope",sans-serif;color:#f1f0ec;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .st-v .st-img i{display:grid;place-items:center;padding:0;line-height:0;text-indent:0}.st-img i svg{display:block;width:44%;height:44%;transform:translateX(6%)}.cu-loin:not(:has(.cu-row,.oa-c,.st-c)){display:none}
+/* appli : invitation à installer, hors connexion, nouvelle version */
+.pwa-c{margin:14px 0;padding:16px;border:1px solid var(--line,#33363c);border-radius:16px;background:var(--card)}
+.pwa-c h2{margin:0 0 4px;font-size:18px;line-height:1.25}
+.pwa-c p{margin:4px 0}.pwa-c ol{margin:8px 0;padding-left:20px}
+.pwa-c .pwa-n{font-size:13px;opacity:.8}
+.pwa-c div{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.pwa-c button,.pwa-v button{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid currentColor;background:none;color:inherit;font:700 14px/1 Manrope,system-ui,sans-serif;cursor:pointer}
+.pwa-c #pwaOui,.pwa-v #pwaMaj{background:#ff6b1f;border-color:#ff6b1f;color:#111214}
+.pwa-h,.pwa-v{position:fixed;left:0;right:0;bottom:calc(var(--tabh) + env(safe-area-inset-bottom));z-index:26;background:#131417;color:#f1f0ec;border-top:1px solid #33363c}
+.pwa-h{padding:8px 12px;text-align:center;font-size:13px}
+.pwa-v{display:flex;align-items:center;justify-content:center;gap:8px;padding:6px 12px;font-size:14px}
+.pwa-h[hidden],.pwa-v[hidden]{display:none}
+body.horsligne .szpill{margin-bottom:38px}
+body.horsligne .pwa-v{margin-bottom:37px}

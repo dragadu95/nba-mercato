@@ -4100,7 +4100,53 @@ async def onair(nav):
     return E
 
 
-GROUPES = {"maturation": maturation, "evolution": radar_evolution, "cercle": radar_cercle, "operations": radar_operations, "pulse": nba_pulse, "centre": centre_match, "onair": onair, "finalisation": finalisation, "emission": emission, "passerelles": passerelles, "showtime": showtime, "videos": videos_, "interactions": interactions, "daily": daily, "reco": reco, "progres": progres, "morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "calculs": calculs, "fiabilite": fiabilite, "liens": liens, "direct": en_direct, "p0": p0, "p1": p1, "emission": emission, "conducteur": conducteur}
+async def appli(nav):
+    """Installation, hors connexion, nouvelle version."""
+    E = []
+    def vu(c, m):
+        if not c:
+            E.append(m)
+    visible = "id=>{const e=document.getElementById(id);return !!e&&!e.hidden&&e.offsetParent!==null||!!e&&!e.hidden&&getComputedStyle(e).position=='fixed'}"
+    iphone = "Object.defineProperty(navigator,'userAgent',{get:()=>'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X)'})"
+    async with Site(nav) as s:
+        await s.va("", 1500)
+        vu(not await s.pg.evaluate(visible, "pwaI") and not await s.pg.evaluate(visible, "pwaH"), "rien à la première visite sur ordinateur")
+        await s.ctx.set_offline(True)
+        await s.pg.wait_for_timeout(300)
+        t = await s.pg.evaluate("document.getElementById('pwaH').textContent")
+        vu(await s.pg.evaluate(visible, "pwaH") and t.startswith("Hors connexion"), "bandeau hors connexion : " + t)
+        await s.ctx.set_offline(False)
+        await s.pg.wait_for_timeout(300)
+        vu(not await s.pg.evaluate(visible, "pwaH"), "bandeau retiré au retour du réseau")
+        # Android / ordinateur : invitation native, jamais à la première visite, mais le lien en bas de page est là
+        await s.pg.evaluate("""()=>{const e=new Event('beforeinstallprompt',{cancelable:true});e.prompt=()=>{window.demande=1};e.userChoice=Promise.resolve({});dispatchEvent(e)}""")
+        vu(not await s.pg.evaluate(visible, "pwaI") and await s.pg.evaluate(visible, "pwaPied"), "première visite : lien seul")
+        await s.pg.click("#pwaPied")
+        await s.pg.click("#pwaOui")
+        vu(await s.pg.evaluate("window.demande===1"), "la demande d'installation du navigateur est lancée")
+        vu(not s.erreurs, "erreurs : %s" % s.erreurs)
+    async with Site(nav, stockage={"nba:visite": json.dumps({"premier": "2000-01-01", "dernier": "2000-01-01"})}) as s:
+        await s.pg.add_init_script(iphone)
+        await s.va("", 1500)
+        t = await s.pg.evaluate("document.getElementById('pwaI').textContent")
+        vu(await s.pg.evaluate(visible, "pwaI") and "Sur l’écran d’accueil" in t and "repart à zéro" in t, "mode d'emploi iPhone : " + t[:80])
+        await s.pg.click("#pwaNon")
+        await s.va("", 1200)
+        vu(not await s.pg.evaluate(visible, "pwaI"), "refus retenu")
+        # nouvelle version : la page en ligne appelle un autre fichier
+        vu(not await s.pg.evaluate(visible, "pwaN"), "pas de faux avis de mise à jour")
+        page = (R / "index.html").read_text(encoding="utf-8").replace("js/socle.js?v=", "js/socle.js?v=neuf")
+        await s.ctx.route(BASE + "index.html", lambda r: r.fulfill(body=page, content_type="text/html"))
+        await s.pg.evaluate("()=>{const n=Date.now;Date.now=()=>n()+4e5;document.dispatchEvent(new Event('visibilitychange'))}")
+        await s.pg.wait_for_timeout(800)
+        vu(await s.pg.evaluate(visible, "pwaN"), "avis de nouvelle version")
+        await s.pg.click("#pwaTard")
+        vu(not await s.pg.evaluate(visible, "pwaN"), "avis refermé")
+        vu(not s.erreurs, "erreurs : %s" % s.erreurs)
+    return E
+
+
+GROUPES = {"appli": appli, "maturation": maturation, "evolution": radar_evolution, "cercle": radar_cercle, "operations": radar_operations, "pulse": nba_pulse, "centre": centre_match, "onair": onair, "finalisation": finalisation, "emission": emission, "passerelles": passerelles, "showtime": showtime, "videos": videos_, "interactions": interactions, "daily": daily, "reco": reco, "progres": progres, "morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "calculs": calculs, "fiabilite": fiabilite, "liens": liens, "direct": en_direct, "p0": p0, "p1": p1, "emission": emission, "conducteur": conducteur}
 
 
 async def main():

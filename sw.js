@@ -3,7 +3,9 @@ const C="pns-v6",BASE=["./","./index.html","./manifest.webmanifest","./icon-192.
 /* les styles et le code appelés par la page sont gardés avec elle, pour le mode hors connexion */
 self.addEventListener("install",e=>{e.waitUntil(caches.open(C).then(async c=>{await c.addAll(BASE);const p=await(await c.match("./index.html")).text();
  /* sans doublon : la page précharge aussi ses scripts, et addAll refuse deux fois la même adresse */
- await c.addAll([...new Set([...p.matchAll(/(?:href|src)="((?:css|js)\/[^"]+)"/g)].map(m=>"./"+m[1]))])}).then(()=>self.skipWaiting()))});
+ await c.addAll([...new Set([...p.matchAll(/(?:href|src)="((?:css|js)\/[^"]+)"/g)].map(m=>"./"+m[1]))]);
+ /* les infos dès la première visite : sans elles, le hors connexion n'aurait que la coquille. Un fichier absent ne bloque rien. */
+ await Promise.all(["data-accueil.json","data.json","quarantaine.json","daily/francais.json","stats/calendrier.json","stats/classement.json","stats/leaders.json","stats/effectifs.json"].map(u=>c.add("./"+u).catch(()=>{})))}).then(()=>self.skipWaiting()))});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});
 self.addEventListener("fetch",e=>{const r=e.request,u=new URL(r.url);
  if(r.method!=="GET"||u.origin!==location.origin)return;
