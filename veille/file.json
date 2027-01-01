@@ -1,76 +1,90 @@
 {
- "maj": "2026-12-31T21:50",
+ "maj": "2027-01-01T07:35",
  "pistes": [
   {
-   "id": "2026-12-31-lakers-vente-kushner-iger-accord-definitif",
+   "id": "2026-12-31-spurs-hornets-115-93-wembanyama-castle",
    "type": "actu",
-   "titre": "Lakers : Kushner et Iger signent l'accord d'achat définitif à 12,5 milliards de dollars",
-   "resume": "Le groupe mené par Josh Kushner et Bob Iger a signé l'accord ferme de rachat des Lakers avec Mark Walter. Il reste le vote des gouverneurs de la NBA, attendu début 2027.",
-   "angle": "",
-   "importance": 5,
+   "titre": "Spurs-Hornets 115-93 : Wembanyama à 31 points, Castle à 14 passes",
+   "resume": "San Antonio gagne à Charlotte pour la septième fois de suite et Wembanyama prolonge sa série de matchs à 25 points ou plus. Les Hornets voient leur série de cinq victoires s'arrêter.",
+   "importance": 4,
    "categories": [
-    "coulisses"
+    "matchs",
+    "francais"
    ],
    "equipes": [
-    "Los Angeles Lakers"
+    "San Antonio Spurs",
+    "Charlotte Hornets"
    ],
-   "joueurs": [],
+   "joueurs": [
+    "Victor Wembanyama",
+    "Stephon Castle",
+    "Grayson Allen",
+    "Naz Reid"
+   ],
    "faits": [
-    "Accord d'achat définitif signé pour 12,5 milliards de dollars, le montant convenu à l'oral en août (ESPN, Ramona Shelburne)",
-    "Kushner serait le gouverneur de la franchise, Iger gouverneur suppléant en charge des opérations quotidiennes (ESPN)",
-    "Jeanie Buss rachèterait une participation minoritaire ; la fiducie de la famille Buss vend le reste de ses parts (ESPN)",
-    "Le vote du conseil des gouverneurs de la NBA est attendu début 2027 (ESPN, Hoops Rumors)",
-    "Selon Dan Woike (The Athletic, via Hoops Rumors), le prix serait plutôt d'environ 12,2 milliards : les deux médias divergent",
-    "Le litige avec Spectrum SportsNet (droits TV d'environ 200 M$ par an) n'empêche pas la vente, selon ESPN"
+    "Score final Spurs 115, Hornets 93 au Spectrum Center, le 31 décembre (ESPN)",
+    "Wembanyama : 31 points (12/22 aux tirs), 13 rebonds, 4 contres (ESPN)",
+    "Castle : 28 points et 14 passes, égalant son record en carrière (ESPN)",
+    "Septième victoire de suite des Spurs, neuvième de suite à l'extérieur (NBA.com/Hornets)",
+    "Wembanyama en est à 19 matchs de suite à 25 points ou plus, record de la franchise devant les 18 de George Gervin (NBA.com/Hornets)",
+    "Côté Charlotte : Grayson Allen 18 points, Naz Reid 15 points (ESPN)",
+    "Les Hornets recevront Cleveland le 2 janvier (ESPN)"
    ],
    "sources": [
     {
      "nom": "ESPN",
-     "url": "https://www.espn.com/nba/story/_/id/50930925/kushner-iger-sign-purchase-agreement-lakers",
+     "url": "https://www.espn.com/nba/game/_/gameId/401910226/spurs-hornets",
      "langue": "en"
     },
     {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/kushner-iger-sign-purchase-agreement-to-buy-lakers.html",
+     "nom": "NBA.com (site des Hornets)",
+     "url": "https://www.nba.com/hornets/news/hornets-drop-new-years-eve-showdown-with-spurs-to-close-out-2026",
      "langue": "en"
     }
    ],
    "payant": false,
    "date": "2026-12-31",
-   "vuLe": "2026-12-31T21:50"
+   "vuLe": "2027-01-01T07:30"
   },
   {
-   "id": "2026-12-31-warriors-podziemski-irm-hanche",
-   "type": "actu",
-   "titre": "Warriors : Brandin Podziemski passe une IRM à la hanche",
-   "resume": "Sorti dans le dernier quart du succès contre Houston, l'arrière doit passer une IRM de la hanche gauche pour connaître l'ampleur de la blessure.",
-   "angle": "",
-   "importance": 3,
+   "id": "2026-12-31-analyse-wembanyama-19-matchs-25-points",
+   "type": "analyse",
+   "titre": "Wembanyama : 19 matchs de suite à 25 points, ce que dit la série",
+   "resume": "Le pivot français a pris le record de franchise des matchs consécutifs à 25 points ou plus, au milieu de la série de sept victoires des Spurs.",
+   "angle": "Relier la série de Wembanyama au rôle de Castle (14 passes) et à la montée de San Antonio : un record individuel qui raconte aussi le collectif.",
+   "importance": 4,
    "categories": [
-    "blessures"
+    "matchs",
+    "francais"
    ],
    "equipes": [
-    "Golden State Warriors"
+    "San Antonio Spurs"
    ],
    "joueurs": [
-    "Brandin Podziemski"
+    "Victor Wembanyama",
+    "Stephon Castle"
    ],
    "faits": [
-    "Blessure à la hanche gauche dans le 4e quart du 106-105 contre Houston, après un contact avec Amen Thompson (Hoops Rumors, d'après Anthony Slater d'ESPN)",
-    "Il avait inscrit 26 points avant de sortir à 3:57 de la fin (Hoops Rumors)",
-    "Steve Kerr a annoncé une IRM, sans diagnostic à ce stade (Hoops Rumors, d'après ESPN)",
-    "Stephen Curry (contusion osseuse au genou droit) serait proche d'un retour (Hoops Rumors)"
+    "19 matchs de suite à 25 points ou plus, record de franchise devant George Gervin (18) (NBA.com/Hornets)",
+    "31 points, 13 rebonds, 4 contres à Charlotte le 31 décembre (ESPN)",
+    "Spurs : septième victoire de suite, neuvième de suite à l'extérieur (NBA.com/Hornets)",
+    "Castle : 28 points, 14 passes, égalité avec son record en carrière (ESPN)"
    ],
    "sources": [
     {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/brandin-podziemski-to-undergo-mri-on-hip.html",
+     "nom": "NBA.com (site des Hornets)",
+     "url": "https://www.nba.com/hornets/news/hornets-drop-new-years-eve-showdown-with-spurs-to-close-out-2026",
+     "langue": "en"
+    },
+    {
+     "nom": "ESPN",
+     "url": "https://www.espn.com/nba/game/_/gameId/401910226/spurs-hornets",
      "langue": "en"
     }
    ],
    "payant": false,
    "date": "2026-12-31",
-   "vuLe": "2026-12-31T21:50"
+   "vuLe": "2027-01-01T07:30"
   },
   {
    "id": "2026-12-31-analyse-classement-entree-2027",
@@ -115,6 +129,130 @@
    "payant": false,
    "date": "2026-12-31",
    "vuLe": "2026-12-31T21:50"
+  },
+  {
+   "id": "2026-12-31-lakers-pelicans-116-111",
+   "type": "actu",
+   "titre": "Lakers-Pelicans : Los Angeles s'impose 116-111 à La Nouvelle-Orléans",
+   "resume": "Les Lakers concluent 2026 par une victoire chez des Pelicans en pleine chute.",
+   "importance": 3,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Los Angeles Lakers",
+    "New Orleans Pelicans"
+   ],
+   "joueurs": [
+    "Luka Doncic",
+    "Zion Williamson"
+   ],
+   "faits": [
+    "Score final Lakers 116, Pelicans 111 le 31 décembre (NBA.com)",
+    "Avant le match, Lakers 25-8 et Pelicans 8-27 (ESPN)",
+    "Pelicans battus la veille par Detroit pour une neuvième défaite de suite (Hoops Rumors)",
+    "Détail des statistiques non lu : à compléter"
+   ],
+   "sources": [
+    {
+     "nom": "NBA.com",
+     "url": "https://www.nba.com/watch/video/game-recap-lakers-116-pelicans-111-dec-31",
+     "langue": "en"
+    },
+    {
+     "nom": "ESPN",
+     "url": "https://www.espn.com/nba/game/_/gameId/401910232",
+     "langue": "en"
+    },
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/pelicans-notes-watford-starting-lineup-zion-benson.html",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-31",
+   "vuLe": "2027-01-01T07:30"
+  },
+  {
+   "id": "2026-12-31-thunder-heat-114-109",
+   "type": "actu",
+   "titre": "Thunder-Heat : OKC l'emporte 114-109 et enfonce Miami",
+   "resume": "Oklahoma City gagne sa cinquième de suite ; Miami arrivait avec quatre défaites d'affilée.",
+   "importance": 3,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Oklahoma City Thunder",
+    "Miami Heat"
+   ],
+   "joueurs": [
+    "Shai Gilgeous-Alexander",
+    "Giannis Antetokounmpo"
+   ],
+   "faits": [
+    "Score final Thunder 114, Heat 109 le 31 décembre (NBA.com)",
+    "Avant le match, Heat 20-13 sur quatre défaites de suite, Thunder 19-14 sur quatre victoires de suite (ESPN)",
+    "Thunder sans Holmgren, Jalen Williams et Cason Wallace ; Ajay Mitchell absent pour la saison (ESPN)",
+    "Détail des statistiques non lu : à compléter"
+   ],
+   "sources": [
+    {
+     "nom": "NBA.com",
+     "url": "https://www.nba.com/watch/video/game-recap-thunder-114-heat-109-dec-31",
+     "langue": "en"
+    },
+    {
+     "nom": "ESPN",
+     "url": "https://www.espn.com/nba/game/_/gameId/401910233/heat-thunder",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-31",
+   "vuLe": "2027-01-01T07:30"
+  },
+  {
+   "id": "2027-01-01-bilan-celtics-mois-parfait-comparaison-1959",
+   "type": "dossier",
+   "titre": "Bilan 2026 : Boston et les mois parfaits, de 1959 à aujourd'hui",
+   "resume": "Les Celtics ont bouclé décembre sans défaite, une première depuis 1959 à Boston.",
+   "angle": "Replacer le 12-0 de décembre dans l'histoire des mois parfaits et dans la remontée après une fin de novembre très difficile.",
+   "importance": 3,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Boston Celtics"
+   ],
+   "joueurs": [
+    "Jayson Tatum",
+    "Paul George",
+    "Payton Pritchard"
+   ],
+   "faits": [
+    "12 victoires en 12 matchs en décembre 2026, 25-8 au total (Basket USA)",
+    "Précédent à Boston : 15-0 en décembre 1959 (Basket USA)",
+    "Attaque la meilleure de la ligue sur la série, 122,5 points pour 100 possessions (Basket USA)",
+    "Fin novembre : six défaites en sept matchs (Basket USA)",
+    "Victoire 115-100 à Chicago, 13e de suite, Tatum 24 points et 10 passes (Basket USA)"
+   ],
+   "sources": [
+    {
+     "nom": "Basket USA",
+     "url": "https://basketusa.com/news/983337/un-mois-parfait-pour-les-celtics-une-premiere-depuis-1959",
+     "langue": "fr"
+    },
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/983273/invaincus-en-decembre-les-celtics-enchainent-une-13e-victoire-daffilee-a-chicago/",
+     "langue": "fr"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-31",
+   "vuLe": "2027-01-01T07:30"
   },
   {
    "id": "2026-12-30-analyse-bpi-janvier-hawks-heat-grizzlies",
@@ -311,45 +449,6 @@
    "payant": false,
    "date": "2026-12-28",
    "vuLe": "2026-12-28T21:30"
-  },
-  {
-   "id": "2026-12-27-cunningham-absent-deux-semaines",
-   "type": "actu",
-   "titre": "Pistons : Cade Cunningham absent au moins deux semaines de plus",
-   "resume": "Detroit annonce une prolongation de l'absence de son meneur, déjà privé de la majorité de la saison. Il ne pourra pas atteindre le seuil de 65 matchs pour les trophées individuels.",
-   "importance": 3,
-   "categories": [
-    "blessures"
-   ],
-   "equipes": [
-    "Detroit Pistons"
-   ],
-   "joueurs": [
-    "Cade Cunningham",
-    "Jalen Duren"
-   ],
-   "faits": [
-    "Absence d'au moins deux semaines supplémentaires annoncée par l'équipe (Basket USA)",
-    "Cunningham a disputé 15 matchs cette saison, pour 24,2 points et 8,3 passes de moyenne (Basket USA)",
-    "Il a repris les tirs sur le parquet avant Pistons-Bulls du 26 décembre mais n'a pas rejoué (Basket USA)",
-    "Le coach J.B. Bickerstaff parle d'une bonne progression (Basket USA, d'après ESPN)",
-    "Jalen Duren, qui n'a joué que 3 matchs, est classé day-to-day et absent dimanche contre Portland (Hoops Rumors, d'après ESPN)"
-   ],
-   "sources": [
-    {
-     "nom": "Basket USA",
-     "url": "https://basketusa.com/news/982397/bloque-a-linfirmerie-cade-cunningham-hors-jeu-pour-les-trophees-individuels",
-     "langue": "fr"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/pistons-notes-trade-targets-thompson-collins-duren.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-27",
-   "vuLe": "2026-12-27T21:30"
   },
   {
    "id": "2026-12-26-analyse-knicks-adresse-defaite-spurs",
@@ -621,168 +720,138 @@
    "vuLe": "2026-12-22T21:58"
   },
   {
-   "id": "2026-12-25-analyse-trades-aprons-loterie",
-   "type": "analyse",
-   "titre": "Pourquoi les échanges arrivent plus tôt cette saison",
-   "resume": "Aprons fiscaux et nouvelle loterie poussent les équipes à bouger avant la mi-saison.",
-   "angle": "Les règles du plafond et de la loterie changent le calendrier des échanges : quels clubs en profitent le plus ?",
-   "importance": 3,
-   "categories": [
-    "mercato",
-    "coulisses"
-   ],
-   "equipes": [],
-   "joueurs": [],
-   "faits": [
-    "Selon Windhorst et MacMahon (ESPN), les aprons fiscaux et le nouveau format de la loterie de la draft encouragent les échanges (Hoops Rumors).",
-    "Quatre échanges avaient eu lieu en début de saison, dont trois en décembre (Hoops Rumors, citant ESPN).",
-    "Un dirigeant de l'Est évoque « trois gros deals avant Noël » (Hoops Rumors)."
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/and-ones-early-trades-warren-butler-scariolo-perry.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-21",
-   "vuLe": "2026-12-25T10:05"
-  },
-  {
-   "id": "2026-12-31-sixers-edgecombe-radios-dos",
+   "id": "2027-01-01-programme-celtics-jazz-raptors-clippers-suns-knicks",
    "type": "actu",
-   "titre": "Sixers : radios négatives pour VJ Edgecombe après sa chute à Phoenix",
-   "resume": "Le jeune arrière est tombé lourdement sur une faute flagrante de Devin Booker ; les radios du dos sont négatives, nouvel examen jeudi.",
-   "angle": "",
-   "importance": 2,
-   "categories": [
-    "blessures"
-   ],
-   "equipes": [
-    "Philadelphia 76ers"
-   ],
-   "joueurs": [
-    "VJ Edgecombe"
-   ],
-   "faits": [
-    "Chute au milieu du 4e quart de la défaite à Phoenix, faute flagrante de type 1 sur Devin Booker (Hoops Rumors)",
-    "Nick Nurse indique des radios du dos négatives et une réévaluation jeudi (Hoops Rumors, d'après ESPN et The Athletic)",
-    "Booker s'est excusé après l'action (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/x-rays-negative-on-vj-edgecombes-back.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-31",
-   "vuLe": "2026-12-31T21:50"
-  },
-  {
-   "id": "2026-12-31-thunder-dpe-ajay-mitchell",
-   "type": "actu",
-   "titre": "Thunder : une exception pour joueur blessé demandée pour Ajay Mitchell",
-   "resume": "OKC a demandé à la ligue une disabled player exception pour Mitchell, blessé au genou gauche pour le reste de la saison, ce qui donnerait une marge de manœuvre au mercato.",
-   "angle": "",
-   "importance": 2,
-   "categories": [
-    "mercato",
-    "blessures"
-   ],
-   "equipes": [
-    "Oklahoma City Thunder"
-   ],
-   "joueurs": [
-    "Ajay Mitchell"
-   ],
-   "faits": [
-    "Demande de DPE déposée, selon Jake Fischer (The Stein Line / Bleacher Report, via Hoops Rumors)",
-    "Montant possible : 1 425 000 $, la moitié du salaire de 2 850 000 $ ; elle expire le 10 mars (Hoops Rumors)",
-    "Pas encore accordée : la ligue doit valider l'avis médical (Hoops Rumors)",
-    "Aucune demande pour Jalen Williams ni Cason Wallace (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/thunder-apply-for-dpe-for-ajay-mitchell.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-31",
-   "vuLe": "2026-12-31T21:50"
-  },
-  {
-   "id": "2026-12-31-pelicans-neuf-defaites-quintette",
-   "type": "actu",
-   "titre": "Pelicans : neuvième défaite de suite et un cinq majeur au bilan catastrophique",
-   "resume": "Battus par les Pistons, les Pelicans enchaînent un neuvième revers, avec un quatuor Williamson-Fears-Green-Jordan à -65,5 de net rating.",
-   "angle": "",
+   "titre": "1er janvier : Celtics à Utah, Raptors-Clippers, Suns-Knicks",
+   "resume": "Premier jour de 2027 : Boston vise une quatorzième victoire de suite, Phoenix enchaîne un back-to-back.",
    "importance": 2,
    "categories": [
     "matchs"
    ],
    "equipes": [
-    "New Orleans Pelicans",
-    "Detroit Pistons"
+    "Boston Celtics",
+    "Utah Jazz",
+    "Toronto Raptors",
+    "Los Angeles Clippers",
+    "Phoenix Suns",
+    "New York Knicks"
    ],
    "joueurs": [
-    "Zion Williamson",
-    "Jeremiah Fears",
-    "Jalen Green",
-    "DeAndre Jordan"
+    "Jayson Tatum"
    ],
    "faits": [
-    "Défaite contre les Pistons mercredi, la 9e de suite (Hoops Rumors)",
-    "DeAndre Jordan titularisé trois matchs de suite avec Williamson, Fears et Green (Hoops Rumors)",
-    "Ce quatuor affiche -65,5 de net rating, le pire de 1 251 quatuors ayant joué 40 minutes au moins (Hoops Rumors)",
-    "Trendon Watford a passé la date de garantie : 2 845 883 $ garantis pour la saison (Hoops Rumors)"
+    "Celtics à Salt Lake City vendredi, début d'une série de six matchs à l'extérieur (Basket USA)",
+    "Celtics invaincus en décembre (12-0), bilan de 25-8 (Basket USA)",
+    "Raptors reçoivent les Clippers le 1er janvier (Basket USA)",
+    "Suns jouent le lendemain contre les Knicks, en back-to-back (Basket USA)"
    ],
    "sources": [
     {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/pelicans-notes-watford-starting-lineup-zion-benson.html",
-     "langue": "en"
+     "nom": "Basket USA",
+     "url": "https://basketusa.com/news/983337/un-mois-parfait-pour-les-celtics-une-premiere-depuis-1959",
+     "langue": "fr"
+    },
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/983275/rj-barrett-et-les-raptors-enfoncent-les-wizards/",
+     "langue": "fr"
+    },
+    {
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/983301/le-mvp-de-la-nuit-miles-bridges-finit-lannee-en-beaute/",
+     "langue": "fr"
     }
    ],
    "payant": false,
-   "date": "2026-12-31",
-   "vuLe": "2026-12-31T21:50"
+   "date": "2027-01-01",
+   "vuLe": "2027-01-01T07:30"
   },
   {
-   "id": "2026-12-31-yurtseven-paok-beverley-boulazac",
+   "id": "2026-12-31-hornets-serie-stoppee-spurs",
    "type": "actu",
-   "titre": "Yurtseven signe au PAOK, Beverley quitte Boulazac",
-   "resume": "Omer Yurtseven quitte la G League pour la Grèce ; en France, Boulazac se sépare de Patrick Beverley.",
-   "angle": "",
+   "titre": "Hornets : la série de cinq victoires s'arrête face aux Spurs",
+   "resume": "Charlotte a lâché le troisième quart-temps à domicile ; Anderson Jr. et Salaün ont eu du temps de jeu.",
    "importance": 2,
    "categories": [
-    "francais",
-    "mercato"
+    "matchs"
    ],
-   "equipes": [],
+   "equipes": [
+    "Charlotte Hornets"
+   ],
    "joueurs": [
-    "Omer Yurtseven",
-    "Patrick Beverley"
+    "Grayson Allen",
+    "Naz Reid",
+    "Christian Anderson Jr.",
+    "Tidjane Salaün"
    ],
    "faits": [
-    "Yurtseven (28 ans) signe au PAOK jusqu'en 2028/29, annonce du club jeudi (Hoops Rumors)",
-    "Il tournait à 24,1 points et 10,3 rebonds en 16 matchs de G League avec Rio Grande Valley (Hoops Rumors)",
-    "Boulazac Basket Dordogne s'est séparé de Beverley jeudi, sans motif officiel, selon Alessandro Maggi de Sportando (Hoops Rumors)"
+    "Les Hornets n'ont marqué que 14 points au troisième quart-temps, 93 au total (ESPN)",
+    "Christian Anderson Jr. : 14 points et 4 passes en 26 minutes (NBA.com/Hornets)",
+    "Tidjane Salaün : 6 rebonds, 2/3 à trois points en 17 minutes (NBA.com/Hornets)",
+    "Fin d'une série de cinq victoires (NBA.com/Hornets)"
    ],
    "sources": [
     {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/and-ones-yurtseven-beverley-beasley-d-jones.html",
+     "nom": "NBA.com (site des Hornets)",
+     "url": "https://www.nba.com/hornets/news/hornets-drop-new-years-eve-showdown-with-spurs-to-close-out-2026",
+     "langue": "en"
+    },
+    {
+     "nom": "ESPN",
+     "url": "https://www.espn.com/nba/game/_/gameId/401910226/spurs-hornets",
      "langue": "en"
     }
    ],
    "payant": false,
    "date": "2026-12-31",
-   "vuLe": "2026-12-31T21:50"
+   "vuLe": "2027-01-01T07:30"
+  },
+  {
+   "id": "2026-12-31-resultats-hawks-bucks-magic-pacers-nets-kings",
+   "type": "actu",
+   "titre": "Autres résultats du 31 : Hawks, Magic et Nets l'emportent largement",
+   "resume": "Trois victoires nettes pour finir 2026 : Atlanta chez Milwaukee, Orlando face à Indiana et Brooklyn face à Sacramento.",
+   "importance": 2,
+   "categories": [
+    "matchs"
+   ],
+   "equipes": [
+    "Atlanta Hawks",
+    "Milwaukee Bucks",
+    "Orlando Magic",
+    "Indiana Pacers",
+    "Brooklyn Nets",
+    "Sacramento Kings"
+   ],
+   "joueurs": [
+    "Desmond Bane"
+   ],
+   "faits": [
+    "Hawks 128, Bucks 111 (NBA.com)",
+    "Magic 135, Pacers 110 (NBA.com)",
+    "Nets 129, Kings 105 (NBA.com)",
+    "Scores lus sur les pages de résumé de NBA.com ; pas de statistiques individuelles lues"
+   ],
+   "sources": [
+    {
+     "nom": "NBA.com",
+     "url": "https://www.nba.com/watch/video/game-recap-hawks-128-bucks-111-dec-31",
+     "langue": "en"
+    },
+    {
+     "nom": "NBA.com",
+     "url": "https://www.nba.com/watch/video/game-recap-magic-135-pacers-110-dec-31",
+     "langue": "en"
+    },
+    {
+     "nom": "NBA.com",
+     "url": "https://www.nba.com/watch/video/game-recap-nets-129-kings-105-dec-31",
+     "langue": "en"
+    }
+   ],
+   "payant": false,
+   "date": "2026-12-31",
+   "vuLe": "2027-01-01T07:30"
   },
   {
    "id": "2026-12-30-analyse-heat-quatre-defaites-defense",
@@ -848,45 +917,6 @@
     {
      "nom": "Hoops Rumors",
      "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-spoelstra-thompson-daniels-wizards-injuries.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-30",
-   "vuLe": "2026-12-31T07:25"
-  },
-  {
-   "id": "2026-12-30-wizards-toronto-george-riley-absents",
-   "type": "actu",
-   "titre": "Wizards : Kyshawn George et Will Riley absents à Toronto",
-   "resume": "Washington se déplace chez les Raptors sans deux de ses joueurs ; les Raptors s'imposent 113-100 selon NBA.com.",
-   "importance": 2,
-   "categories": [
-    "blessures",
-    "matchs"
-   ],
-   "equipes": [
-    "Washington Wizards",
-    "Toronto Raptors"
-   ],
-   "joueurs": [
-    "Kyshawn George",
-    "Will Riley"
-   ],
-   "faits": [
-    "Kyshawn George (aine) manque un troisième match de suite, Will Riley (migraine) est absent aussi (Greg Finberg, Wizards Central via Hoops Rumors)",
-    "Cinq majeur annoncé : Tre Johnson, Bilal Coulibaly, Trae Young, AJ Dybantsa, Alex Sarr (Hoops Rumors)",
-    "Résumé NBA.com : Raptors 113, Wizards 100 le 30 décembre (NBA.com)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-spoelstra-thompson-daniels-wizards-injuries.html",
-     "langue": "en"
-    },
-    {
-     "nom": "NBA.com",
-     "url": "https://www.nba.com/watch/video/game-recap-raptors-113-wizards-100-dec-30?plsrc=nba&collection=2026-27-game-recaps",
      "langue": "en"
     }
    ],
@@ -1103,37 +1133,6 @@
    "payant": false,
    "date": "2026-12-28",
    "vuLe": "2026-12-30T21:50"
-  },
-  {
-   "id": "2026-12-27-steinbach-hornets-g-league",
-   "type": "actu",
-   "titre": "Hornets : Hannes Steinbach brille en G League mais joue peu en NBA",
-   "resume": "Le rookie allemand cartonne à Greensboro alors que la rotation de pivots de Charlotte est dense.",
-   "importance": 2,
-   "categories": [
-    "draft"
-   ],
-   "equipes": [
-    "Charlotte Hornets"
-   ],
-   "joueurs": [
-    "Hannes Steinbach"
-   ],
-   "faits": [
-    "Très bons chiffres en G League à Greensboro (Hoops Rumors, d'après SI)",
-    "Charles Lee se dit satisfait de ses progrès (Hoops Rumors)",
-    "Les pivots Moussa Diabate et Ryan Kalkbrenner passent devant (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-lavine-heat-ukomadu-steinbach-kpj.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-27",
-   "vuLe": "2026-12-27T21:30"
   },
   {
    "id": "2026-12-27-portrait-ausar-thompson",
