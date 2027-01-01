@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01T21:53",
+ "maj": "2027-01-01T22:06",
  "source": "BALLDONTLIE",
  "joueurs": {
   "Henri Veesaar": {
@@ -1932,8 +1932,8 @@
   },
   "Will Riley": {
    "equipe": "Washington Wizards",
-   "etat": "incertain",
-   "statut": "Questionable",
+   "etat": "absent",
+   "statut": "Out",
    "retour": "2027-01-01",
    "historique": [
     {
@@ -1959,6 +1959,11 @@
     {
      "vu": "2027-01-01",
      "statut": "Questionable",
+     "retour": "2027-01-01"
+    },
+    {
+     "vu": "2027-01-01",
+     "statut": "Out",
      "retour": "2027-01-01"
     }
    ],
@@ -2773,20 +2778,6 @@
      "vu": "2027-01-01",
      "statut": "Out",
      "retour": ""
-    }
-   ],
-   "depuis": "2027-01-01"
-  },
-  "Alexandre Sarr": {
-   "equipe": "Washington Wizards",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "2027-01-01",
-   "historique": [
-    {
-     "vu": "2027-01-01",
-     "statut": "Questionable",
-     "retour": "2027-01-01"
     }
    ],
    "depuis": "2027-01-01"
@@ -5035,6 +5026,21 @@
      "vu": "2027-01-01",
      "statut": "Questionable",
      "retour": ""
+    }
+   ],
+   "depuis": "2027-01-01",
+   "sorti": "2027-01-01"
+  },
+  "Alexandre Sarr": {
+   "equipe": "Washington Wizards",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "2027-01-01",
+   "historique": [
+    {
+     "vu": "2027-01-01",
+     "statut": "Questionable",
+     "retour": "2027-01-01"
     }
    ],
    "depuis": "2027-01-01",
