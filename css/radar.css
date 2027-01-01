@@ -183,3 +183,10 @@
 .rr2-g{display:inline-flex;align-items:flex-end;gap:1.5px;height:12px;flex:none}.rr2-g s{width:3px;background:var(--line);border-radius:1px}
 .rr2-g s:nth-child(1){height:4px}.rr2-g s:nth-child(2){height:7px}.rr2-g s:nth-child(3){height:10px}.rr2-g s:nth-child(4){height:12px}.rr2-g s.on{background:var(--dg)}
 .rr-srcs .rr-lu{display:inline-block;font-size:12px;padding:0 0 10px;color:inherit;text-decoration:underline}
+/* opérations à plusieurs joueurs */
+.rr-op{display:grid;gap:8px;margin-bottom:10px}
+.rr-op p{margin:0}
+.rr-opv p{display:flex;align-items:center;gap:8px}
+.rr-op ul{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.rr-op li button{min-height:40px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);font-weight:700}
+.rr-op .rr-opc{flex:1 0 100%;font-size:13px;color:var(--mut)}

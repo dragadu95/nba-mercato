@@ -1596,6 +1596,39 @@ async def nba_pulse(nav):
     return E
 
 
+# ---------- Radar : opérations à plusieurs joueurs ----------
+async def radar_operations(nav):
+    E = []
+
+    def vu(cond, msg):
+        if not cond:
+            E.append(msg)
+
+    async with Site(nav) as s:
+        pg = s.pg
+        await s.va("", 2500)
+        r = await pg.evaluate("""()=>{const r=(degre,de,vers,joueurs,resume,statut)=>({degre,type:"transfert",equipes:[de,vers],joueurs,resume,insider:"Essai",media:"Essai",dossier:joueurs.join(),...(statut?{statut}:{})});
+          const a=(id,date,rumeur)=>({id,date,source:"Essai",titre:id,resume:id,url:"https://example.org/"+id,categories:["mercato"],equipes:[],joueurs:[],rumeur});
+          const W="Washington Wizards",G="Golden State Warriors",garde=items;
+          const essai=L=>{items=L;return radarOperations()};
+          const accord=[a("a1","2026-12-29",[r("attendu",W,G,["Anthony Davis"],"Accord."),r("attendu",G,W,["Draymond Green","Moses Moody"],"Avec un premier tour 2032.")])];
+          const out={accord:essai(accord),
+            confirme:essai(accord.concat(a("a2","2026-12-30",[r("officiel",W,G,["Anthony Davis"],"Officiel."),r("officiel",G,W,["Draymond Green","Moses Moody"],"Officiel.")]))),
+            partiel:essai(accord.concat(a("a2","2026-12-30",[r("officiel",W,G,["Anthony Davis"],"Officiel.")]))),
+            abandon:essai(accord.concat(a("a3","2026-12-30",[r("attendu",W,G,["Anthony Davis"],"Rompu.","abandonnee")]))),
+            hypotheses:essai([a("h","2026-12-29",[r("pourrait",W,G,["Anthony Davis"],"Peut-être."),r("pourrait",G,W,["Draymond Green"],"Peut-être.")])]),
+            cibles:essai([a("c","2026-12-29",[r("attendu",W,G,["Anthony Davis","Moses Moody"],"Cibles.")])])};
+          items=garde;return out}""")
+        vu(len(r["accord"]) == 1 and len(r["accord"][0]["joueurs"]) == 3 and r["accord"][0]["statut"] == "Rapportée, pas officielle", "échange croisé non réuni")
+        vu(r["accord"] and r["accord"][0]["choix"] == ["un premier tour 2032"], "choix de draft cité non repris")
+        vu(len(r["confirme"]) == 1 and r["confirme"][0]["statut"] == "Confirmée", "opération confirmée : doublon ou statut faux")
+        vu(len(r["partiel"]) == 1 and r["partiel"][0]["statut"] != "Confirmée", "confirmation partielle présentée comme complète")
+        vu(len(r["abandon"]) == 1 and r["abandon"][0]["statut"] == "Abandonnée", "abandon non signalé")
+        vu(r["hypotheses"] == [] and r["cibles"] == [], "hypothèses ou cibles alternatives réunies en opération")
+        E.extend(s.erreurs)
+    return E
+
+
 RUBRIQUES = ["programme", "a-revoir", "fil", "stats", "watch", "equipe", "stories", "mon-nba", "audio", "match", "live", "direct", "radar", "catch-up", "recherche"]
 
 
@@ -3775,7 +3808,7 @@ async def onair(nav):
     return E
 
 
-GROUPES = {"pulse": nba_pulse, "centre": centre_match, "onair": onair, "finalisation": finalisation, "emission": emission, "passerelles": passerelles, "showtime": showtime, "videos": videos_, "interactions": interactions, "daily": daily, "reco": reco, "progres": progres, "morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "calculs": calculs, "fiabilite": fiabilite, "liens": liens, "direct": en_direct, "p0": p0, "p1": p1, "emission": emission, "conducteur": conducteur}
+GROUPES = {"operations": radar_operations, "pulse": nba_pulse, "centre": centre_match, "onair": onair, "finalisation": finalisation, "emission": emission, "passerelles": passerelles, "showtime": showtime, "videos": videos_, "interactions": interactions, "daily": daily, "reco": reco, "progres": progres, "morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "calculs": calculs, "fiabilite": fiabilite, "liens": liens, "direct": en_direct, "p0": p0, "p1": p1, "emission": emission, "conducteur": conducteur}
 
 
 async def main():
