@@ -319,8 +319,8 @@ function approfondir(L,m){const lus=new Set(L.flatMap(articlesDe).map(y=>y.id)),
   L.forEach(i=>{if(!["match","video","recapm"].includes(i.type))return;const T={};matchsDe(i).forEach(k=>{const y=i.type=="recapm"?i.M.find(z=>z.x.k==k).x:i.x,o=recitDe(y);if(o&&!lus.has(o.id)&&(REVOIR||!PG.connuArticle(o,2))){T[k]=o.id;lus.add(o.id)}});if(Object.keys(T).length)i.recits=T});
   /* d'abord dans la durée de chaque chapitre ; ensuite, s'il reste du temps, un peu au-delà */
   const duree=Object.fromEntries(CH[m].map(c=>[c[0],c[2]])),occupe=i=>sum(L.filter(y=>y.chap==i.chap));
-  for(const marge of[1.1,1.5,2.2])for(const pas of PROFONDEUR[m]){const t=pas.slice(0,-1),p=+pas.slice(-1);for(const i of L){if(i.type!=t||(i.prof||0)!=p-1)continue;const plus=secProf(i,m,p)-secProf(i,m,p-1);
-      if(t=="journal"&&p==1&&!i.court||!plus){i.prof=p;continue}if(total()+plus>mnt(m)*60||occupe(i)+plus>duree[i.chap]*marge)continue;i.prof=p;i.sec+=plus}}
+  for(const marge of[1.1,1.5,2.2,4]){/* dernier passage seulement si le programme reste nettement sous la durée choisie */if(marge==4&&(m==2||total()>=mnt(m)*60*.8))break;for(const pas of PROFONDEUR[m]){const t=pas.slice(0,-1),p=+pas.slice(-1);for(const i of L){if(i.type!=t||(i.prof||0)!=p-1)continue;const plus=secProf(i,m,p)-secProf(i,m,p-1);
+      if(t=="journal"&&p==1&&!i.court||!plus){i.prof=p;continue}if(total()+plus>mnt(m)*60||occupe(i)+plus>duree[i.chap]*marge)continue;i.prof=p;i.sec+=plus}}}
   return L}
 /* ---- Les faits que les chiffres établissent, même sans article : performance hors norme, longue série. Lus dans les feuilles et le calendrier, jamais estimés.
    Rien en Safe Zone (ils disent le résultat), rien si un article du même programme en parle déjà. ---- */

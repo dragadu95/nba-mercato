@@ -40,6 +40,8 @@ const RECO=(function(){
     GRAVE=/saison (est )?terminée|fin de saison|forfait (pour|jusqu'à) la (fin de )?(la )?saison|\brupture\b|opérée?\b|opération|fracture/i,
     LONGUE=/(plusieurs|deux|trois|quatre|cinq|six|sept|huit|dix|\d+)( ou | à |-)?(trois|quatre|cinq|six|sept|huit|dix|\d+)? (semaines|mois)\b|durée indéterminée/i,
     ALERTE=/touchée? (à|au|aux)\b|se blesse|s'est blessé|blessée? (à|au)\b|sort(i)? (sur blessure|blessé|touché)|\bIRM\b|béquilles/i,RETOUR=/retour|reven|rejou|avance|repris|reprend|autorisé/i,
+    /* la propriété d’une franchise : un fait majeur hors terrain (« rachat » seul désigne aussi une rupture de contrat) */
+    PROPRIETE=/\bmilliards?\b|nouveaux? propriétaires?|vente de (la )?franchise|rachat de la franchise/i,
     SANCTION=/limogé|licencié|suspendu|suspension|retraite|démission|assigne|expansion/i,RECORDS=/record (NBA|de la NBA|de franchise|de la franchise|historique|absolu|all-time)|\bhistorique\b|inédit/i;
   const CONCLU=/accord|entendu|trouvé|s'apprête|va (rejoindre|signer|quitter)|d'un commun/i;
   const ESSENTIEL=30;
@@ -58,6 +60,7 @@ const RECO=(function(){
     if(L.some(r=>r.type=="transfert"&&(r.degre=="officiel"||r.degre=="attendu"&&CONCLU.test(t)))&&connu>=6)n+=connu>=12?24:12;
     if(!seulMatch){if(!L.length&&GRAVE.test(ti)&&!RETOUR.test(ti))n+=Math.round(36*gravite);else if(c.includes("blessures")&&LONGUE.test(ti)&&!RETOUR.test(ti))n+=Math.round(28*gravite);else if(c.includes("blessures")&&ALERTE.test(ti)&&!RETOUR.test(ti))n+=Math.round(22*gravite);
       if(!L.length&&SANCTION.test(ti))n+=30}
+    if(c.includes("coulisses")&&PROPRIETE.test(ti))n+=34;
     if(RECORDS.test(ti))n+=24;const tp=ti.replace(/(écras|domin|corrig|humili|balai|batt?|surclass)[^,:;]* de \d+ points/gi,"");if(EXCEPT.test(tp))n+=18;else if(EXPLOIT.test(tp))n+=14;if(SERIE.test(ti))n+=16;
     if(!n)return 0;
     const v=premier<6&&c.includes("blessures")&&!match?0:connu;n+=v>=12?14:v>=6?8:0;

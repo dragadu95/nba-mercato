@@ -1885,6 +1885,12 @@ async def maturation(nav):
         await s.pg.wait_for_timeout(500)
         n = await s.pg.evaluate("[document.querySelectorAll('#games article[data-k]:not(.soon)').length,$('mxN').textContent]")
         vu(n[0] > 0 and n[1].split()[-1] == str(n[0]), f"onglet « La nuit » : nombre de matchs faux : {n}")
+    # la vente d'une franchise est un fait majeur ; un « rachat » de contrat n'en est pas un
+    async with Site(nav) as s:
+        await s.va("", 2500)
+        n = await s.pg.evaluate("""()=>{const n=(titre,c)=>RECO.importance({id:'x'+titre,titre,resume:'',categories:[c],joueurs:[],equipes:[]});
+            return[n('Lakers : un repreneur signe pour 12,5 milliards','coulisses'),n('Un vétéran se positionne en cas de rachat','mercato'),n('Le club en cas de rachat','coulisses'),RECO.ESSENTIEL]}""")
+        vu(n[0] >= n[3] and n[1] < n[3] and n[2] < n[3], f"importance des faits hors terrain : {n}")
     return E
 
 
