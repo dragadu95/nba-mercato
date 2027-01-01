@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01T16:12Z",
+ "maj": "2027-01-01T18:16Z",
  "source": "Flux RSS officiels YouTube des chaînes Prime Video Sport France et NBA Extra - beIN SPORTS France",
  "chaines": {
   "Prime Video Sport France": "UCAbK-X3uoh2v9ytK4K0J3_Q",
@@ -8,6 +8,16 @@
  "erreurs": [],
  "attente": [],
  "videos": [
+  {
+   "youtubeId": "k_5flSrqlF4",
+   "titre": "Une journée classique au taff pour Wemby 😂  Via Spurs 🎥",
+   "chaine": "Prime Video Sport France",
+   "publie": "2027-01-01T16:07:58+00:00",
+   "equipes": [
+    "San Antonio Spurs"
+   ],
+   "url": "https://www.youtube.com/watch?v=k_5flSrqlF4"
+  },
   {
    "youtubeId": "usBlP5KdF-c",
    "titre": "🔊 Écoutez bien la réaction du public au moment où Rudy Gobert s'apprête à dégainer ! 😁",
@@ -135,14 +145,6 @@
    "publie": "2026-12-31T19:04:01+00:00",
    "equipes": [],
    "url": "https://www.youtube.com/watch?v=d0TX6toxLpY"
-  },
-  {
-   "youtubeId": "XLlG9nxvMrI",
-   "titre": "🎆 Le 𝐁𝐄𝐒𝐓-𝐎𝐅 𝐏𝐫𝐢𝐦𝐞 2️⃣0️⃣2️⃣6️⃣🍿",
-   "chaine": "Prime Video Sport France",
-   "publie": "2026-12-31T17:01:51+00:00",
-   "equipes": [],
-   "url": "https://www.youtube.com/watch?v=XLlG9nxvMrI"
   },
   {
    "youtubeId": "A8g0yTNKvvQ",

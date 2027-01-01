@@ -1,14 +1,14 @@
 {
- "maj": "2027-01-01T16:12Z",
- "collectees": 580,
+ "maj": "2027-01-01T18:16Z",
+ "collectees": 583,
  "retenues": 190,
  "classees": 170,
- "exclues": 390,
+ "exclues": 393,
  "motifs": {
-  "franchise : aucun joueur nommé, type non reconnu ou hommage": 332,
-  "ni résumé d'un match identifié, ni contenu NBA Showtime reconnu": 33,
-  "durée inattendue": 18,
-  "bloquée en France": 5,
+  "franchise : aucun joueur nommé, type non reconnu ou hommage": 334,
+  "ni résumé d'un match identifié, ni contenu NBA Showtime reconnu": 34,
+  "durée inattendue": 19,
+  "bloquée en France": 4,
   "doublon": 2
  },
  "joueurs_couverts": 99,
