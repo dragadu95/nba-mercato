@@ -33,24 +33,70 @@ def entrees(articles, douteuses=None):
             yield e
 
 
+def _cle(e):
+    return (e.get("dossier"), tuple(sorted(e.get("joueurs") or [])), tuple(sorted(e.get("equipes") or [])))
+
+
+def _commun(a, b):
+    return len(set(a.get("joueurs") or []) & set(b.get("joueurs") or [])) + len(set(a.get("equipes") or []) & set(b.get("equipes") or []))
+
+
+def apparier(anciennes, nouvelles):
+    """Rattache chaque rumeur d'un article à sa ligne du journal par son contenu, pas par sa place dans l'article :
+    même dossier, joueurs et équipes ; sinon même dossier ; sinon mêmes joueurs et équipes (dossier corrigé)."""
+    paires, libres = {}, list(anciennes)
+    for regle in (lambda a, n: _cle(a) == _cle(n),
+                  lambda a, n: a.get("dossier") == n["dossier"] and _commun(a, n),
+                  lambda a, n: a.get("dossier") == n["dossier"],
+                  lambda a, n: _cle(a)[1:] == _cle(n)[1:]):
+        for k, n in enumerate(nouvelles):
+            if k in paires:
+                continue
+            trouve = [a for a in libres if regle(a, n)]
+            if trouve:
+                paires[k] = max(trouve, key=lambda a: (_commun(a, n), a["id"] == n["id"]))
+                libres.remove(paires[k])
+    return paires, libres
+
+
 def fusionner(journal, articles, quarantaine=None, jour=None):
     """Ajoute ou corrige ; ne supprime jamais une ligne (un retrait est écrit)."""
     J = {e["id"]: e for e in journal}
     q = quarantaine or {}
-    ecartes = q.get("articles") or {}
+    ecartes, douteuses = q.get("articles") or {}, q.get("attributions") or {}
     jour = jour or dt.date.today().isoformat()
-    for e in entrees(articles, q.get("attributions")):
-        avant = J.get(e["id"])
-        if avant and not avant.get("retire"):
-            h = list(avant.get("historique") or [])
-            if avant.get("degre") != e["degre"]:
-                h.append({"le": jour, "degre": avant.get("degre")})
-            if h:
-                e["historique"] = h
-        J[e["id"]] = e
+    retrait = lambda e: {"id": e["id"], "article": e["article"], "date": e["date"], "dossier": e.get("dossier", ""), "retire": jour}
+    for a in articles:
+        art, nouvelles = a.get("id"), list(entrees([a], douteuses))
+        paires, restes = apparier([e for e in J.values() if e.get("article") == art], nouvelles)
+        for k, e in enumerate(nouvelles):
+            avant = paires.get(k)
+            if avant:
+                e["id"] = avant["id"]
+                if not avant.get("retire"):
+                    h = list(avant.get("historique") or [])
+                    if avant.get("degre") != e["degre"]:
+                        h.append({"le": jour, "degre": avant.get("degre")})
+                    if h:
+                        e["historique"] = h
+            else:  # rumeur nouvelle : un numéro jamais utilisé dans cet article
+                n = 0
+                while f"{art}#{n}" in J:
+                    n += 1
+                e["id"] = f"{art}#{n}"
+            J[e["id"]] = e
+        # une rumeur retirée d'un article encore en ligne est une correction : sa ligne ne doit plus être montrée
+        for e in restes:
+            if not e.get("retire"):
+                J[e["id"]] = retrait(e)
+    # articles déjà purgés : un retrait ou une attribution corrigée s'applique aussi à leurs lignes
     for i, e in list(J.items()):
-        if e.get("article") in ecartes and not e.get("retire"):
-            J[i] = {"id": i, "article": e["article"], "date": e["date"], "dossier": e.get("dossier", ""), "retire": jour}
+        if e.get("retire"):
+            continue
+        if e.get("article") in ecartes:
+            J[i] = retrait(e)
+        elif e.get("insider") and e["insider"] in douteuses.get(e.get("article"), {}):
+            J[i] = dict(e, insider="", attribution="incertaine")
     return sorted(J.values(), key=lambda e: (e["date"], e["id"]))
 
 
