@@ -22,6 +22,10 @@ FLOU = re.compile(r"moyenne|par match|tourne|quart|mi-temps|période|prolongatio
 SUITE_LIBRE = re.compile(r"à 3 points|à trois points|\b(?:[Uu]n|[Ll]e|[Ss]on|[Cc]e) 3 points\b")
 
 
+# au-delà, le nombre est un total d'équipe dans la même phrase (« 36 passes décisives et 20 rebonds pour Gobert »)
+PLAFOND = {"ast": 25, "trb": 32}
+
+
 def nom_cle(t):
     t = unicodedata.normalize("NFD", str(t)).encode("ascii", "ignore").decode().lower()
     return " ".join(w for w in re.sub(r"[^a-z ]", " ", t.replace("'", "").replace(".", "")).split()
@@ -68,7 +72,7 @@ def releve(texte, box):
                 pris.append((d, f))
                 for s in re.finditer(r"(\d{1,2}) (point|rebond|passe|interception|contre)", m["liste"]):
                     k = CLES[s[2]]
-                    if j.get(k) is not None:
+                    if j.get(k) is not None and not (int(s[1]) > PLAFOND.get(k, 999) and int(s[1]) != j[k]):
                         R.append((m[0], j["joueur"], k, int(s[1]), j[k]))
     return R
 
