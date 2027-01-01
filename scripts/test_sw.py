@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Service Worker actif, sur une copie du site servie en local avec des fichiers fictifs :
-mise à jour après une mise en ligne, mode hors connexion, reconnexion, anciens fichiers retirés du cache."""
+mise à jour après une mise en ligne, mode hors connexion, reconnexion, anciens fichiers retirés du cache.
+Comme la vraie page, celle-ci précharge son script : la même adresse y figure deux fois."""
 import functools, http.server, pathlib, shutil, sys, tempfile, threading
 from playwright.sync_api import sync_playwright
 
@@ -15,7 +16,7 @@ def publier(version):
     (D / "js/a.js").write_text(f"window.CODE={version};", encoding="utf-8")
     (D / "data.json").write_text('{"v":%d}' % version, encoding="utf-8")
     (D / "index.html").write_text(
-        f'<!doctype html><script src="js/a.js?v={version}"></script>'
+        f'<!doctype html><link rel="preload" href="js/a.js?v={version}" as="script"><script src="js/a.js?v={version}"></script>'
         '<script>navigator.serviceWorker.register("sw.js");window.lire=()=>fetch("data.json",{cache:"no-cache"}).then(r=>r.json()).then(j=>j.v)</script>',
         encoding="utf-8")
 
@@ -35,7 +36,7 @@ with sync_playwright() as p:
     c = b.new_context()
     pg = c.new_page()
     pg.goto(url)
-    pg.evaluate("navigator.serviceWorker.ready.then(()=>true)")
+    verifie(pg.evaluate("Promise.race([navigator.serviceWorker.ready.then(()=>true),new Promise(f=>setTimeout(f,15000,false))])"), "installation du Service Worker")
     pg.reload()
     verifie(pg.evaluate("[window.CODE, !!navigator.serviceWorker.controller]") == [1, True], "page servie par le Service Worker")
     verifie(pg.evaluate("lire()") == 1, "donnée lue")
@@ -57,4 +58,4 @@ with sync_playwright() as p:
     verifie(pg.evaluate("window.CODE") == 3, "reconnexion : version à jour")
     b.close()
 s.shutdown(); shutil.rmtree(D)
-print("test_sw : 5 vérifications ok")
+print("test_sw : 6 vérifications ok")
