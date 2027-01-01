@@ -22,6 +22,7 @@ from collections import Counter
 from zoneinfo import ZoneInfo
 
 import identites
+import quotas
 
 ET, PARIS = ZoneInfo("America/New_York"), ZoneInfo("Europe/Paris")
 SAISON = 2026
@@ -49,27 +50,19 @@ def num(v):
         return None
 
 
-PAS = 4  # secondes entre deux appels : 15 par minute au plus, le reste du quota va au direct (même clé)
-_dernier = [0.0]
+# rythme et reprises : scripts/quotas.py (suit le quota annoncé, laisse une place au direct qui utilise la même clé)
+RYTHME = quotas.Rythme("BALLDONTLIE")
 
 
 def appel_bdl(cle_api, chemin, p):
     req = urllib.request.Request("https://api.balldontlie.io/v1/%s?%s" % (chemin, urllib.parse.urlencode(p, doseq=True)),
                                  headers={"Authorization": cle_api, "User-Agent": "PickAndScroll/1.0"})
-    for essai in range(3):
-        time.sleep(max(0.0, _dernier[0] + PAS - time.monotonic()))
-        _dernier[0] = time.monotonic()
-        try:
-            with urllib.request.urlopen(req, timeout=40) as r:
-                return json.load(r)
-        except Exception as e:
-            # trace de la cause (429 = quota dépassé) et du quota annoncé par la source, sans la clé
-            h = getattr(e, "headers", None)
-            print("BILAN appel %s : échec %d (%s %s, quota/min %s)" % (chemin, essai + 1, type(e).__name__,
-                  getattr(e, "code", ""), h.get("x-ratelimit-limit") if h else None), flush=True)
-            if essai == 2:
-                raise
-            time.sleep(61)
+    RYTHME.nom = chemin  # trace de la cause par type d'appel, sans la clé
+
+    def ouvrir():
+        with urllib.request.urlopen(req, timeout=40) as r:
+            return json.load(r), r.headers
+    return RYTHME.lire(ouvrir)
 
 
 def lire_balldontlie(cle_api):
@@ -391,6 +384,7 @@ def main():
     dernier = max(x["date"] for x in matchs if x["sExt"] is not None)
     ecrire("classement.json", dict(c, maj=dernier, source=BDL))
     finis = sum(1 for x in matchs if x["sExt"] is not None)
+    print(RYTHME.bilan())
     print("BILAN matchs %d ; terminés %d ; finale de Cup repérée %s ; avec quarts %d" % (
         len(matchs), finis, cup, sum(1 for x in matchs if x.get("quarts"))))
     print("BILAN feuilles %d sur %d matchs terminés ; partiel %s ; sources %s" % (len(feuilles), finis, partiel, sources))

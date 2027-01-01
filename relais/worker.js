@@ -8,19 +8,34 @@ let memoire = { quand: 0, corps: null };
 let memMatchs = { quand: 0, liste: null }; // réponse brute de la source, partagée entre le score et les feuilles
 const memFeuilles = new Map(); // id du match -> { quand, corps }
 
+const DELAI = 8000; // au-delà, la source est considérée en panne : on sert la dernière donnée connue
+let pause = 0; // après un refus 429, plus aucun appel avant cette heure
+
+const lire = (url, options) => fetch(url, { ...options, signal: AbortSignal.timeout(DELAI) });
+
 async function source(env, chemin, params) {
-  const r = await fetch("https://api.balldontlie.io/v1/" + chemin + "?" + new URLSearchParams(params), {
+  if (Date.now() < pause) throw new Error("source en pause (quota)");
+  const r = await lire("https://api.balldontlie.io/v1/" + chemin + "?" + new URLSearchParams(params), {
     headers: { Authorization: env.BALLDONTLIE_KEY },
   });
+  if (r.status === 429) {
+    const s = Number(r.headers.get("retry-after"));
+    pause = Date.now() + Math.min(300, s > 0 ? s : 60) * 1000;
+  }
   if (!r.ok) throw new Error("source " + r.status);
-  return r.json();
+  const j = await r.json();
+  if (!j || !Array.isArray(j.data)) throw new Error("réponse illisible");
+  return j;
 }
+
+let enCours = null; // demandes simultanées : un seul appel à la source, partagé
 
 async function matchsBruts(env) {
   if (memMatchs.liste && Date.now() - memMatchs.quand < DUREE * 1000) return memMatchs.liste;
-  const liste = (await source(env, "games", [["dates[]", jourET(-1)], ["dates[]", jourET(0)], ["per_page", "100"]])).data;
-  memMatchs = { quand: Date.now(), liste };
-  return liste;
+  enCours = enCours || source(env, "games", [["dates[]", jourET(-1)], ["dates[]", jourET(0)], ["per_page", "100"]])
+    .then((r) => { memMatchs = { quand: Date.now(), liste: r.data }; return r.data; })
+    .finally(() => { enCours = null; });
+  return enCours;
 }
 
 const CHAMPS = { pts: "pts", trb: "reb", ast: "ast", stl: "stl", blk: "blk", tov: "turnover", pf: "pf", fg: "fgm", fga: "fga",
@@ -90,7 +105,7 @@ async function videos() {
   const limite = Date.now() - 3 * 864e5, liste = [];
   for (const [chaine, id] of Object.entries(CHAINES)) {
     try {
-      const r = await fetch("https://www.youtube.com/feeds/videos.xml?channel_id=" + id);
+      const r = await lire("https://www.youtube.com/feeds/videos.xml?channel_id=" + id);
       if (!r.ok) throw new Error("flux " + r.status);
       for (const e of (await r.text()).split("<entry>").slice(1)) {
         const vid = (/<yt:videoId>([\w-]{11})<\/yt:videoId>/.exec(e) || [])[1];
@@ -108,7 +123,7 @@ async function videos() {
     if (controle.has(v.youtubeId) || appels >= 20) continue;
     appels++;
     try {
-      const r = await fetch("https://www.youtube.com/oembed?format=json&url=" + encodeURIComponent("https://www.youtube.com/watch?v=" + v.youtubeId));
+      const r = await lire("https://www.youtube.com/oembed?format=json&url=" + encodeURIComponent("https://www.youtube.com/watch?v=" + v.youtubeId));
       if (r.ok) controle.set(v.youtubeId, (await r.json()).author_name === v.chaine);
       else if ([401, 403, 404].includes(r.status)) controle.set(v.youtubeId, false);
     } catch (e) { console.log(String(e)); }
@@ -144,7 +159,9 @@ function reponse(corps, statut = 200, origine = "") {
     headers: {
       "content-type": "application/json; charset=utf-8",
       "access-control-allow-origin": (SITES.includes(origine) ? origine : SITES[0]),
-      "cache-control": `public, max-age=${DUREE}`,
+      "cache-control": statut === 200 ? `public, max-age=${DUREE}` : "no-store",
+      "x-content-type-options": "nosniff",
+      vary: "origin",
     },
   });
 }
@@ -155,7 +172,7 @@ export default {
     const url = new URL(requete.url), origine = requete.headers.get("origin") || "";
     if (url.pathname === "/match") {
       const date = url.searchParams.get("d") || "", dom = url.searchParams.get("dom") || "";
-      if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || !EQUIPES[dom]) return reponse('{"erreur":"demande invalide"}', 400, origine);
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || !Object.hasOwn(EQUIPES, dom)) return reponse('{"erreur":"demande invalide"}', 400, origine);
       try {
         const corps = await direct(env, date, dom);
         return corps ? reponse(corps, 200, origine) : reponse('{"erreur":"match hors direct"}', 404, origine);
