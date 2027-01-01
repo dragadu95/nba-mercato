@@ -21,7 +21,7 @@ function openRd(id){const o=article(id);if(!o)return;openId=id;
   $("rdT").textContent=o.titre||"";
   {const r=remplaceePar(o);if(r)h+=`<button type="button" class="rdst rdnew${r.k=="devenue"?" ok":""}" data-o="${esc(r.n.id)}"><b>${{devenue:"Officialisé depuis",depassee:"Info dépassée",suite:"Une info plus récente existe",avant:"Publié avant cette annonce"}[r.k]}</b> · ${esc(jourC(r.n))} : ${esc(r.n.titre)} ›</button>`}
   if(isGrand(o)){const p=o.papier,secs=(p.sections||[]).filter(s=>s&&s.texte);
-    $("rdK").textContent=(GENRES[o.genre]||"Grand format")+(eq?" · "+eq:"");
+    $("rdK").textContent=(GENRES[o.genre]||"Grand format")+(eq?" · "+eq:"")+avantOfficiel(o);
     h+=fig+`<p class="rdlead chapo">${esc(p.chapo||o.resume)}</p>`;
     secs.forEach((s,i)=>{if(s.intertitre)h+=`<h3>${esc(s.intertitre)}</h3>`;h+=par(s.texte);
       if(i==0&&p.encadre&&Array.isArray(p.encadre.lignes))h+=`<div class="kpi"><p class="rdmeta">${esc(p.encadre.titre||"Les chiffres clés")}</p><ul>${p.encadre.lignes.filter(x=>typeof x=="string"&&x).slice(0,8).map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`});

@@ -1891,6 +1891,13 @@ async def maturation(nav):
         n = await s.pg.evaluate("""()=>{const n=(titre,c)=>RECO.importance({id:'x'+titre,titre,resume:'',categories:[c],joueurs:[],equipes:[]});
             return[n('Lakers : un repreneur signe pour 12,5 milliards','coulisses'),n('Un vétéran se positionne en cas de rachat','mercato'),n('Le club en cas de rachat','coulisses'),RECO.ESSENTIEL]}""")
         vu(n[0] >= n[3] and n[1] < n[3] and n[2] < n[3], f"importance des faits hors terrain : {n}")
+    # un dossier mercato antérieur à l'officialisation d'un transfert de son titre le dit
+    async with Site(nav, stockage={"nba:nospoil": "0"}) as s:
+        await s.va("", 1500)
+        r = await s.pg.evaluate("""()=>{const d={genre:"dossier",date:"2026-12-29",titre:"Tant que Zed Test n'a pas bougé",joueurs:["Zed Test","Autre Nom"]},
+          deal=(date,j)=>({date,rumeur:[{degre:"officiel",type:"transfert",joueurs:[j]}]});const out=[];
+          for(const a of [deal("2026-12-31","Zed Test"),deal("2026-12-20","Zed Test"),deal("2026-12-31","Autre Nom")]){items.push(a);out.push(avantOfficiel(d)!="");items.pop()}return out}""")
+        vu(r == [True, False, False], "dossier antérieur à l'officialisation : %s" % r)
     return E
 
 

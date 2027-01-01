@@ -10,5 +10,9 @@ const $=id=>document.getElementById(id);
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const okUrl=u=>/^https:\/\//.test(u||"")?u:"";
 const GEN=/\/category\/|\/page\/\d|live-updates|buzz-latest|\/tag\//,srcLink=u=>okUrl(u)&&!GEN.test(u)?u:"";
+/* un dossier mercato écrit avant qu'un transfert de son titre soit officialisé le dit, sans que son texte soit touché */
+function depasse(o){if(!o||o.genre!="dossier")return null;const t=String(o.titre_source||o.papier&&o.papier.titre||Object.getOwnPropertyDescriptor(o,"titre")?.value||o.titre||"");
+  return items.find(a=>String(a.date)>String(o.date)&&[].concat(a.rumeur||[]).some(r=>r.degre=="officiel"&&r.type=="transfert"&&(r.joueurs||[]).some(j=>(o.joueurs||[]).includes(j)&&t.includes(j))))||null}
+const avantOfficiel=o=>depasse(o)?" · écrit avant l’officialisation":"";
 /* une rubrique en panne est signalée dans la console et n'arrête pas les autres */
 const sur=f=>{try{return f()}catch(e){console.error(e)}};
