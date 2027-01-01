@@ -1308,3 +1308,30 @@ Lakers (12,5 Md$, 12,2 Woike, 17,8 %, Spectrum 200 M$, Charter, vote début 2027
 
 ### Lectures refusées
 - ESPN 50927071 (Davis/Warriors), ESPN recap 401910220, Basket USA 983244 : validation non obtenue. Recoupé par d'autres pages quand possible.
+
+## 2027-01-01 08:30
+vérifié jusqu'à : 2027-01-01T08:04
+
+10 textes examinés (portrait Castle, Davis-Warriors officiel, Spurs-Hornets, Thunder-Heat, Lakers-Pelicans, Cavaliers-Clippers, Suns-Knicks, Knicks-Brooks, Nuggets-Wolves, autres résultats), environ 150 faits. Vidéo 71tMPTq9ZMg : déjà dans videos/recentes.json, inchangée. Diffuseurs : aucune entrée nouvelle ni changée. Absences : liste vide. Retenir : 4 lignes conformes. Consignes du chef de projet : appliquées (les trois points du 31 au soir avaient déjà été corrigés dans le passage de 22h30) ; aucune écartée.
+
+### Corrections
+- Davis-Warriors : « renfort intérieur qui manquait depuis plusieurs saisons » (Dunleavy) -> « nécessaire pour relever le plafond » (NBA.com) ; citation de Kerr « another coach on the floor » absente de la page -> « Words cannot express what Draymond Green meant to our team and our franchise » (NBA.com) ; « registre des échanges de NBA.com » (non ouvert) retiré ; Davis samedi contre les Nets attribué à CBS Sports (possibilité, pas certitude) au lieu du San Francisco Chronicle non ouvert ; « numéro promis au plafond » -> « numéro à retirer ».
+- Thunder-Heat : « 7 passes » de Gilgeous-Alexander, absences de Holmgren, Williams et Wallace (The Oklahoman), remarque du site du Heat, « gagner sans son meilleur soutien » et la suite (Utah, La Nouvelle-Orléans) retirés (absents des pages lues).
+- Lakers-Pelicans : « huitième victoire sur dix matchs, selon NBA.com » retiré (vidéo non ouverte) ; source remplacée par ESPN 401910232 et GMA 1014289 (lues).
+- Nuggets-Wolves : « 8 passes » de Murray retiré (absent de la page AP/ESPN).
+- Suns-Knicks : « suite » (matchs de samedi) retirée, non vérifiée.
+- Knicks-Brooks : « groupe d'équipes prétendantes » non dit par Haynes -> « un nom sur la liste des Knicks, premières étapes, aucune discussion » (Hoops Rumors).
+- Castle : phrase sur Doncic limité le 27 novembre (page Basket USA 964968 non ouverte) retirée, lien retiré.
+- Sources non ouvertes retirées de plusieurs fiches : GMA 1014294, trade tracker NBA.com, Yahoo/SF Chronicle, Yahoo/Oklahoman, NBA.com Heat, vidéos NBA.com Hawks et Nets.
+
+### Retraits
+- Aucun texte retiré.
+
+### Confirmés
+Spurs-Hornets (115-93, 31 pts de Wembanyama, 19e match à 25 points, Gervin 18, Castle 28 pts 14 passes, 27-14 au 3e quart, 10 premiers points, bilans 30-6 et 14-19, Salaün), Castle (tous les chiffres des pages SNA, Roundtable, Air Alamo, LWOS, Basket USA 957355), Thunder-Heat (114-109, 40 pts, 14/16, séquence finale), Suns-Knicks (tous chiffres, AP), Cavaliers-Clippers, Nuggets-Wolves (AP), résultats Hawks-Bucks, Magic-Pacers, Nets-Kings (Field Level Media), Brooks (contrat, 8 février, 809 000 $).
+
+### À signaler au rédacteur
+Détails attribués à des pages non ouvertes (Oklahoman, site du Heat, registre NBA.com, vidéos NBA.com) et prochains matchs non sourcés : encore retirés ce matin.
+
+### Lectures refusées
+- Aucune refusée ce passage (une première lecture Field Level Media a été refusée puis relue avec succès).
