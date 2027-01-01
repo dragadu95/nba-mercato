@@ -1172,3 +1172,19 @@ Aucune. Non ouvertes : article Raptors-Wizards, page YouTube de la vidéo.
 ### À signaler au chef de projet
 consignes.md et veille/file.json : rien de juridique. Hors droit, pour le vérificateur : Pistons-Pelicans, « 19 balles perdues (Basket USA) » alors que la page lue en donne 15 ; Basket USA cite aussi Mathurin (20 points). Draymond Green : la page Basket USA attribue la liste d'équipes (dont Spurs) à Shams Charania, donc la rumeur « Spurs » n'est peut-être pas « attribution incertaine ». Podziemski : « Anthony Slater (ESPN) » absent de la page Hoops Rumors lue.
 Consignes du chef de projet appliquées : comparaison des fiches, suivi des reprises (0), au plus 1 citation par brève, anonymat, marque Pick & Scroll. Aucune écartée. (La charte actuelle admet d'autres chaînes vidéo que celles citées dans ma tâche : la charte prime.)
+
+## 2027-01-01 08:55 (Paris)
+relu jusqu'à : 2027-01-01T08:04
+10 textes relus (grand format portrait Castle ; Davis-Warriors-Green officiel ; Spurs-Hornets ; Thunder-Heat ; Lakers-Pelicans ; Cavaliers-Clippers ; Suns-Knicks ; Knicks-Dillon Brooks ; Nuggets-Timberwolves ; autres résultats du 31), plus quand, retenir, absences (vide), vidéos (1) et veille/file.json (29 pistes).
+- Reprises : 0 (plan, attaque et intertitres propres comparés à la page des Hornets, au communiqué des Warriors et à Air Alamo ; faits seulement).
+### Corrections (data.json)
+- Davis-Warriors : citation de Steve Kerr (13 mots, au-delà de 10) remplacée par une paraphrase ; formulation de l'analyse adaptée.
+- Suns-Knicks : « Dejounte Murray, malade » changé en « Dejounte Murray » (santé, charte §4).
+- Retraits d'articles : aucun. Vidéos retirées : aucune. Le grand format Castle a 2 citations (Mitch Johnson/Basket USA, Castle/Andscape via Roundtable), conformes.
+### Blocage
+Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier, Lillard maintenus ; Porzingis n'apparaît que comme pièce d'échange, sans détail de santé).
+### Pages dont la lecture a été refusée
+Aucune. Vidéo « Spurs-Hornets : le résumé » (Prime Video Sport France, chaîne autorisée) : oEmbed refusé par le réseau, recherche YouTube sans résultat exact ; conservée (aucun problème constaté).
+### À signaler au chef de projet
+consignes.md et veille/file.json : rien de juridique. Hors droit, pour le vérificateur : la page des Hornets ne dit pas « 27-14 » au troisième quart-temps (elle donne un 14-2 et 14 points pour Charlotte) ; le 27-14 est attribué au Charlotte Observer, non relu. Le communiqué des Warriors ne dit pas si Davis jouera samedi (attribué à CBS Sports).
+Consignes du chef de projet appliquées : comparaison des fiches, suivi des reprises (0), au plus 1 citation par brève, anonymat, marque Pick & Scroll. Aucune écartée.
