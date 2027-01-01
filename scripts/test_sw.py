@@ -37,6 +37,7 @@ with sync_playwright() as p:
     pg = c.new_page()
     pg.goto(url)
     verifie(pg.evaluate("Promise.race([navigator.serviceWorker.ready.then(()=>true),new Promise(f=>setTimeout(f,15000,false))])"), "installation du Service Worker")
+    verifie(pg.evaluate("caches.match(new URL('data.json',location.href).href).then(x=>!!x)"), "infos gardées dès la première visite")
     pg.reload()
     verifie(pg.evaluate("[window.CODE, !!navigator.serviceWorker.controller]") == [1, True], "page servie par le Service Worker")
     verifie(pg.evaluate("lire()") == 1, "donnée lue")
@@ -58,4 +59,4 @@ with sync_playwright() as p:
     verifie(pg.evaluate("window.CODE") == 3, "reconnexion : version à jour")
     b.close()
 s.shutdown(); shutil.rmtree(D)
-print("test_sw : 6 vérifications ok")
+print("test_sw : 7 vérifications ok")

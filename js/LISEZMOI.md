@@ -45,3 +45,5 @@ Règles : une rubrique n'est appelée par le socle qu'à travers `sur(...)` ; ri
 | `demarrage.js` | Démarrage : chargé en dernier, une fois toutes les rubriques en place |
 
 Styles : `css/base.css`, `css/accueil.css`, `css/stats-equipes.css`, `css/lecteur-match.css`, `css/stories-equipes.css`, `css/radar.css`, `css/mon-nba.css`, `css/a-revoir.css`, `css/finitions.css`.
+
+- `pwa.js` : invitation à installer (2e jour de visite, 60 jours de silence après refus), bandeau hors connexion, avis de nouvelle version (rechargement seulement sur un geste).
