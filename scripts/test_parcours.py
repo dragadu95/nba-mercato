@@ -1877,6 +1877,14 @@ async def maturation(nav):
     async with Site(nav, fichiers(donnees(scores=secours)), faute=lambda q: "503" if q == "stats/calendrier.json" else None) as s:
         await s.va()
         vu(await s.pg.evaluate("document.querySelectorAll('#games article[data-k]').length") == 1, "calendrier en panne : le secours reste affiché")
+    # onglet « La nuit » : les affiches à venir ne s'ajoutent jamais au nombre de matchs de la nuit
+    async with Site(nav) as s:
+        await s.va("", 2500)
+        await s.pg.evaluate("""()=>{document.querySelectorAll('#rvRow>.rc').forEach(e=>e.remove());
+            const g=$('games');g.insertAdjacentHTML('beforeend','<article class="game soon" data-k="x|y"></article>'.repeat(3))}""")
+        await s.pg.wait_for_timeout(500)
+        n = await s.pg.evaluate("[document.querySelectorAll('#games article[data-k]:not(.soon)').length,$('mxN').textContent]")
+        vu(n[0] > 0 and n[1].split()[-1] == str(n[0]), f"onglet « La nuit » : nombre de matchs faux : {n}")
     return E
 
 

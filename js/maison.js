@@ -1,7 +1,7 @@
 /* Pick & Scroll · Accueil : onglets des matchs, Français du jour, Le fil en un bloc */
 (()=>{const m=$("mx");if(!m)return;let prevu=false;
-/* le nombre de matchs sur chaque onglet */
-function compter(){const nuit=document.querySelectorAll("#rvRow>.rc:not(.cls)").length||document.querySelectorAll("#games article[data-k]").length,soirs=document.querySelectorAll("#soir .sm").length;
+/* le nombre de matchs sur chaque onglet ; les affiches « à venir » ajoutées dans #games ne comptent que s’il n’y a aucun match de la nuit */
+function compter(){const nuit=document.querySelectorAll("#rvRow>.rc:not(.cls)").length||document.querySelectorAll("#games article[data-k]:not(.soon)").length||document.querySelectorAll("#games article.soon").length,soirs=document.querySelectorAll("#soir .sm").length;
   $("mxN").textContent="La nuit"+(nuit?" · "+nuit:"");$("mxS").textContent="Ce soir"+(soirs?" · "+soirs:"")}
 /* les Français : de la nuit (statistiques des feuilles, masquées par la Safe Zone) ou de la soirée (affiches) */
 function francaisDuJour(){const box=$("frH");if(!box)return;const soirOn=m.dataset.on=="soir",S=soirOn?soiree():null,d=soirOn?S&&S.d:dkey((J.scores||{}).date||""),L=soirOn?(S?S.L:[]):games;
