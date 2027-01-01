@@ -40,3 +40,14 @@ jobs:
           python-version: "3.12"
       - run: pip install playwright==1.63.0 beautifulsoup4 && python3 -m playwright install --with-deps chromium
       - run: python3 scripts/test_parcours.py --lot=${{ matrix.lot }}/6
+  # les mêmes écrans dans les moteurs de Chrome, Firefox et Safari (ce dernier n'est pas un iPhone réel)
+  navigateurs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install playwright==1.63.0 && python3 -m playwright install --with-deps chromium firefox webkit
+      - run: python3 -I scripts/test_navigateurs.py
