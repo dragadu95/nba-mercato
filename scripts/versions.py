@@ -11,7 +11,16 @@ presents = sorted(p.relative_to(R).as_posix() for d in ("css", "js") for p in (R
 erreurs += [f"fichier présent mais jamais appelé : {f}" for f in presents if f not in refs]
 if erreurs:
     sys.exit("\n".join(erreurs))
-neuve = REF.sub(lambda m: m.group(1) + m.group(2) + "?v=" + hashlib.sha1((R / m.group(2)).read_bytes()).hexdigest()[:8] + m.group(3), page)
+# préchargement : sans lui, le navigateur télécharge les scripts de fin de page presque un par un (environ 3 fois plus lent).
+# La liste suit les balises <script> : rien à tenir à la main.
+PRE = re.compile(r"<!--prechargement-->.*?<!--/prechargement-->", re.S)
+scripts = re.findall(r'<script src="(js/[^"]+)"></script>', page)
+bloc = "<!--prechargement-->" + "".join(f'<link rel="preload" href="{u}" as="script">' for u in scripts) + "<!--/prechargement-->"
+if PRE.search(page):
+    page_pre = PRE.sub(lambda m: bloc, page)
+else:
+    sys.exit("index.html : repère <!--prechargement--> absent")
+neuve = REF.sub(lambda m: m.group(1) + m.group(2) + "?v=" + hashlib.sha1((R / m.group(2)).read_bytes()).hexdigest()[:8] + m.group(3), page_pre)
 if "--verifier" in sys.argv:
     if neuve != page:
         sys.exit("versions à mettre à jour : python3 scripts/versions.py")
