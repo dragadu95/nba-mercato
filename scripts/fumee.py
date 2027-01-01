@@ -118,7 +118,8 @@ def navigateur(site):
         pg.on("pageerror", lambda e: erreurs.append(f"erreur de code : {str(e)[:160]}"))
         pg.goto(site, wait_until="load", timeout=60000)
         pg.wait_for_selector("body:not(.boot)", state="attached", timeout=60000)
-        pg.wait_for_selector("#games .game, #games .nogame:not(.nattend)", timeout=60000)
+        # « attached » : l’après-midi, l’onglet « Ce soir » est ouvert et les matchs de la nuit sont masqués
+        pg.wait_for_selector("#games .game, #games .nogame:not(.nattend)", timeout=60000, state="attached")
         for ecran in ("list", "videos", "stats", "mon", "home"):
             pg.evaluate("e=>go(e)", ecran)
             pg.wait_for_timeout(800)
