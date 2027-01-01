@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31",
+ "maj": "2027-01-01",
  "source": "Wikimedia Commons (photos d'action) et photo principale des fiches Wikidata (portraits), licences CC0, domaine public, CC BY et CC BY-SA uniquement",
  "joueurs": {
   "AJ Dybantsa": {
@@ -1524,7 +1524,7 @@
   },
   "Ben Sheppard": {
    "aucune": true,
-   "verifie": "2026-12-25",
+   "verifie": "2027-01-01",
    "portrait": null,
    "pv": 3
   },
@@ -1815,7 +1815,7 @@
   },
   "Brandin Podziemski": {
    "aucune": true,
-   "verifie": "2026-12-25",
+   "verifie": "2027-01-01",
    "portrait": null,
    "pv": 3
   },
@@ -6685,7 +6685,7 @@
   },
   "Jabari Smith Jr.": {
    "aucune": true,
-   "verifie": "2026-12-25",
+   "verifie": "2027-01-01",
    "ne": "2003-05-13",
    "portrait": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Jabari_Smith_Jr.jpg/500px-Jabari_Smith_Jr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -7528,6 +7528,25 @@
    },
    "pv": 3,
    "ne": "2002-07-24"
+  },
+  "Jamaree Bouyea": {
+   "aucune": true,
+   "verifie": "2027-01-01",
+   "portrait": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Jamaree_Bouyea_%28cropped%29.jpg/500px-Jamaree_Bouyea_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "lien": "https://commons.wikimedia.org/wiki/File:Jamaree_Bouyea_(cropped).jpg",
+    "auteur": "donsathletics",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "titre": "File:Jamaree Bouyea (cropped).jpg",
+    "wikidata": "Q100756612",
+    "v": 2,
+    "alt": "Portrait de Jamaree Bouyea",
+    "credit": "Photo : donsathletics, CC BY-SA 2.0, via Wikimedia Commons",
+    "source": "Wikimedia Commons (photo principale de la fiche Wikidata)"
+   },
+   "pv": 3,
+   "ne": "1999-06-27"
   },
   "James Harden": {
    "joueur": "James Harden",
@@ -9533,7 +9552,7 @@
   },
   "Kel'el Ware": {
    "aucune": true,
-   "verifie": "2026-12-14",
+   "verifie": "2027-01-01",
    "portrait": null,
    "pv": 3
   },
@@ -16468,7 +16487,7 @@
   },
   "Yanic Konan Niederhauser": {
    "aucune": true,
-   "verifie": "2026-12-17",
+   "verifie": "2027-01-01",
    "portrait": null,
    "pv": 3
   },
