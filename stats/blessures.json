@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01T15:59",
+ "maj": "2027-01-01T16:13",
  "source": "BALLDONTLIE",
  "joueurs": {
   "Henri Veesaar": {
@@ -2966,6 +2966,62 @@
     }
    ],
    "depuis": "2027-01-01"
+  },
+  "Anthony Gill": {
+   "equipe": "Washington Wizards",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2027-01-01",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2027-01-01"
+  },
+  "Draymond Green": {
+   "equipe": "Washington Wizards",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2027-01-05",
+   "historique": [
+    {
+     "vu": "2027-01-01",
+     "statut": "Out",
+     "retour": "2027-01-05"
+    }
+   ],
+   "depuis": "2027-01-01"
+  },
+  "Moses Moody": {
+   "equipe": "Washington Wizards",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2027-01-15",
+   "historique": [
+    {
+     "vu": "2027-01-01",
+     "statut": "Out",
+     "retour": "2027-01-15"
+    }
+   ],
+   "depuis": "2027-01-01"
+  },
+  "Kristaps Porzingis": {
+   "equipe": "Washington Wizards",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2027-01-15",
+   "historique": [
+    {
+     "vu": "2027-01-01",
+     "statut": "Out",
+     "retour": "2027-01-15"
+    }
+   ],
+   "depuis": "2027-01-01"
   }
  },
  "sortis": {
@@ -4784,51 +4840,6 @@
      "vu": "2026-12-31",
      "statut": "Out",
      "retour": ""
-    }
-   ],
-   "depuis": "2026-12-31",
-   "sorti": "2027-01-01"
-  },
-  "Draymond Green": {
-   "equipe": "Washington Wizards",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "2027-01-05",
-   "historique": [
-    {
-     "vu": "2026-12-31",
-     "statut": "Out",
-     "retour": "2027-01-05"
-    }
-   ],
-   "depuis": "2026-12-31",
-   "sorti": "2027-01-01"
-  },
-  "Kristaps Porzingis": {
-   "equipe": "Washington Wizards",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "2027-01-15",
-   "historique": [
-    {
-     "vu": "2026-12-31",
-     "statut": "Out",
-     "retour": "2027-01-15"
-    }
-   ],
-   "depuis": "2026-12-31",
-   "sorti": "2027-01-01"
-  },
-  "Moses Moody": {
-   "equipe": "Washington Wizards",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "2027-01-15",
-   "historique": [
-    {
-     "vu": "2026-12-31",
-     "statut": "Out",
-     "retour": "2027-01-15"
     }
    ],
    "depuis": "2026-12-31",
