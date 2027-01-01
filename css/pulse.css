@@ -1,0 +1,20 @@
+/* NBA Pulse */
+.pu{display:grid;gap:10px}
+.pu:empty{display:none}
+#vStats>.wrap>.pu{margin-top:20px}
+.pu-c{background:#1a1b1f;color:#f1f0ec;border:1px solid #2a2b30;border-radius:16px;padding:12px;display:grid;gap:10px}
+.pu-c header{display:flex;align-items:center;gap:10px}
+.pu-c header button{all:unset;cursor:pointer;flex:1;min-width:0;display:grid}
+.pu-c header button:focus-visible{outline:2px solid #ff7a45}
+.pu-c header small,.pu-c footer small{color:#a0a3a9;font-size:12px}
+.pu-t{font:800 11px Manrope,sans-serif;text-transform:uppercase;letter-spacing:.04em;border-radius:999px;padding:5px 10px;border:1px solid #55575e;text-align:center}
+.pu-c.h .pu-t{border-color:#ff7a45;color:#ff7a45}
+.pu-c.b .pu-t{color:#a0a3a9}
+.pu-c p{margin:0;line-height:1.4;font-size:14px}
+.pu-c table{width:100%;border-collapse:collapse;font-size:13px}
+.pu-c th,.pu-c td{padding:4px 2px;text-align:right;border-top:1px solid #2a2b30;font-weight:600}
+.pu-c thead th{border:0;color:#a0a3a9;font-size:11px}
+.pu-c tbody th{text-align:left;color:#a0a3a9}
+.pu-c footer{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.pu-c .pu-o{color:#3fae72}
+.pu .msec{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:0}

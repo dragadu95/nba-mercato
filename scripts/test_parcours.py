@@ -1550,6 +1550,52 @@ async def centre_match(nav):
     return E
 
 
+# ---------- NBA Pulse ----------
+async def nba_pulse(nav):
+    E = []
+
+    def vu(cond, msg):
+        if not cond:
+            E.append(msg)
+
+    sig = lambda n, e, t, f, j=False: {"joueur": n, "equipe": e, "type": t, "texte": "Texte d'essai.", "force": f, "jeune": j, "saison": 20,
+                                       "recent": {"du": "2026-12-01", "au": "2026-12-20", "n": 5}, "chiffres": [["Points", 22.0, 12.0, 11.0]]}
+    donnees = {"au": "2026-12-20", "joueurs": [sig("Nikola Jokic", "Denver Nuggets", "progression", 3), sig("Victor Wembanyama", "San Antonio Spurs", "serie", 2, True)],
+               "equipes": [{"equipe": "Utah Jazz", "type": "difficulte", "texte": "En difficulté.", "force": 1, "saison": 20,
+                            "recent": {"du": "2026-12-01", "au": "2026-12-20", "n": 10}, "chiffres": [["Victoires", 2, 5, None]]}]}
+    async with Site(nav) as s:
+        pg = s.pg
+        await s.ctx.route("**/stats/pulse.json*", lambda r: r.fulfill(body=json.dumps(donnees), content_type="application/json"))
+        await s.va("", 2500)
+        await pg.evaluate("location.hash='#/stats'")
+        await pg.wait_for_timeout(2000)
+        zone = pg.locator("#vStats section[data-pu]")
+        vu(await zone.locator(".pu-c").count() == 0 and await zone.locator('[data-sz="pulse"]').count() == 1, "Safe Zone : tendances visibles sans accord")
+        await zone.locator('[data-sz="pulse"]').click()
+        await pg.wait_for_timeout(1000)
+        vu(await zone.locator(".pu-c").count() == 3, "tendances absentes après accord")
+        await zone.locator('[data-puvoir="equipes"]').click()
+        await pg.wait_for_timeout(600)
+        vu(await zone.locator(".pu-c").count() == 1 and "Jazz" in await zone.inner_text(), "filtre Équipes")
+        await zone.locator('[data-puvoir="jeunes"]').click()
+        await pg.wait_for_timeout(600)
+        vu(await zone.locator(".pu-c").count() == 1 and "Wembanyama" in await zone.inner_text(), "filtre Jeunes")
+        await zone.locator("[data-pobs]").click()
+        await pg.wait_for_timeout(2500)
+        vu(await pg.evaluate("()=>!!scEtat().obs['Victor Wembanyama']") and "Sous observation" in await zone.inner_text(), "Observer depuis Pulse : non relié à NBA Scout")
+        await pg.evaluate("()=>localStorage.setItem('nba:mon',JSON.stringify({teams:[],players:['Nikola Jokic'],cats:[]}))")
+        await pg.evaluate("()=>localStorage.setItem('nba:nospoil','0')")
+        await pg.reload()
+        await pg.wait_for_timeout(2500)
+        await pg.evaluate("location.hash='#/mon-nba'")
+        await pg.wait_for_timeout(2000)
+        t = await pg.inner_text("#vMon")
+        vu(await pg.locator("#vMon .pu-c").count() == 1 and "Texte d'essai" in t, "Mon NBA : tendances des favoris absentes ou non filtrées")
+        vu("tes joueurs observés" in t.lower(), "Mon NBA : joueur observé non relié")
+        E.extend(s.erreurs)
+    return E
+
+
 RUBRIQUES = ["programme", "a-revoir", "fil", "stats", "watch", "equipe", "stories", "mon-nba", "audio", "match", "live", "direct", "radar", "catch-up", "recherche"]
 
 
@@ -3729,7 +3775,7 @@ async def onair(nav):
     return E
 
 
-GROUPES = {"centre": centre_match, "onair": onair, "finalisation": finalisation, "emission": emission, "passerelles": passerelles, "showtime": showtime, "videos": videos_, "interactions": interactions, "daily": daily, "reco": reco, "progres": progres, "morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "calculs": calculs, "fiabilite": fiabilite, "liens": liens, "direct": en_direct, "p0": p0, "p1": p1, "emission": emission, "conducteur": conducteur}
+GROUPES = {"pulse": nba_pulse, "centre": centre_match, "onair": onair, "finalisation": finalisation, "emission": emission, "passerelles": passerelles, "showtime": showtime, "videos": videos_, "interactions": interactions, "daily": daily, "reco": reco, "progres": progres, "morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "calculs": calculs, "fiabilite": fiabilite, "liens": liens, "direct": en_direct, "p0": p0, "p1": p1, "emission": emission, "conducteur": conducteur}
 
 
 async def main():

@@ -168,6 +168,7 @@ function scChoisir(){const e=dpEtat(),jour=scEdition(),x=e.jours[jour],E=scEtat(
   return`<div class="sc-ban">${SCHERO}<div><i>Pick &amp; Scroll</i><h2>Découvrir<br><b>NBA Scout</b></h2><span>Découvre-les avant tout le monde.</span></div></div>
   ${suivis}<h3 class="msec">Daily Pick</h3>${pick}
   <h3 class="msec">Sous les radars</h3><p class="sc-sous">${T&&T.length?`${T.length} talent${T.length>1?"s":""}${T.length<3?" aujourd'hui : pas d'autre signal assez solide":""} · `:""}consulte${T&&T.length==1?"-le":"-les"}, puis choisis celui à observer</p>${radars}
+  ${pulseZone({voir:"jeunes",max:3})}
   <button type="button" class="dp-ligne" data-scvue="coll"><span><b>Ma collection</b><small>${dpCollection().length} découvert${dpCollection().length>1?"s":""} · ${n} observé${n>1?"s":""}</small></span><span aria-hidden="true">›</span></button>`}
 /* origine d'une découverte : le tirage du jour, ou l'un des trois « sous les radars » */
 function scOrigine(n){const d=Object.entries(dpEtat().jours).sort().reverse().find(([,x])=>x.nom==n);if(d)return{src:"Daily Pick",cat:d[1].cat,tag:DPN[d[1].cat],e:d[1].equipe};

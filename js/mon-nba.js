@@ -119,6 +119,7 @@ function monResume(G,N){let h="";
   const S=P.filter(p=>!ici.includes(p));
   if(S.length)h+=`<h3 class="msec">Prochains matchs</h3>${S.slice(0,3).map(monMatch).join("")}`;
   h+=monObserves();
+  if(MON.players.length||MON.teams.length)h+=pulseZone({n:MON.players,e:MON.teams,max:3});
   h+=monAffiches(ici.length?1:2);
   h+=radarLignes(MON.players,MON.teams,"Mes dossiers Radar",tout0);
   return h}

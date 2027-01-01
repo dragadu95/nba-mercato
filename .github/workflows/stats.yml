@@ -12,6 +12,7 @@ on:
       - scripts/interet.py
       - scripts/effectifs.py
       - scripts/agregats.py
+      - scripts/pulse.py
       - scripts/matin.py
       - .github/workflows/stats.yml
   schedule:
@@ -63,6 +64,11 @@ jobs:
         run: python3 scripts/agregats.py
       - name: "Découvrir : saison en cours des joueurs (depuis les feuilles, aucun appel externe)"
         run: python3 scripts/daily_courante.py
+      - name: "NBA Pulse : tendances (règles fixes, depuis les feuilles)"
+        if: always()
+        run: |
+          python3 scripts/test_pulse.py
+          python3 scripts/pulse.py || echo "::warning::tendances non actualisées"
       - name: Enregistrer
         run: |
           if [ -z "$(git status --porcelain stats)" ]; then echo "Rien de nouveau"; exit 0; fi
