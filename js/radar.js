@@ -185,17 +185,21 @@ function radar(){const el=q("rrRad");if(!el)return;if(!DATA.some(r=>r.id==sel&&m
   ORDER.slice(0,3).forEach(d=>{h+=`<button class="rr-bn rr-d${LV[d].n}" type="button" data-rr-d="${d}" style="top:${50-(BAND[d][1]-2)}%" aria-label="Filtrer : ${LV[d].l}">${LV[d].l}</button>`});
   const dots=[];
   DATA.forEach(r=>{r.histo.slice(0,-1).forEach(s=>{if(s.degre==r.degre)return;const [x,y]=posC(s.degre,r.ang);h+=`<span class="rr-gh rr-d${LV[s.degre].n}" style="left:${x}%;top:${y}%;opacity:${match(r)?1:.2}"></span>`});
-    const [x,y]=posC(r.degre,r.ang);dots.push({r,x:x/100*W,y:y/100*H});
-    h+=`<button class="rr-dot rr-d${LV[r.degre].n}${match(r)?"":" rr-off"}${r.degre=="officiel"?" rr-pulse":""}" type="button" data-rr-sel="${esc(r.id)}" aria-pressed="${r.id==sel}" aria-label="${esc(names(r))}, ${LV[r.degre].l}, ${LV[r.degre].n} sur 4" style="left:${x}%;top:${y}%"><span>${ecu(r.origine,24)}</span></button>`});
-  const boxes=[],circ=dots.map(d=>[d.x,d.y,25]);
+    const [x,y]=posC(r.degre,r.ang);dots.push({r,x:x/100*W,y:y/100*H,px:x,py:y})});
+  /* des ronds qui se recouvriraient n'en font qu'un : il porte leur nombre et ouvre la liste de tous ses dossiers */
+  const G=[];dots.forEach(d=>{const g=G.find(g=>Math.hypot(g.x-d.x,g.y-d.y)<42);g?g.L.push(d.r):G.push({...d,L:[d.r]})});
+  G.forEach(g=>{const r=g.r,n=g.L.length,ici=g.L.some(x=>x.id==sel),vu=g.L.some(match);
+    h+=`<button class="rr-dot rr-d${LV[r.degre].n}${vu?"":" rr-off"}${g.L.some(x=>x.degre=="officiel")?" rr-pulse":""}" type="button" data-rr-sel="${esc(r.id)}" aria-pressed="${ici}" aria-label="${n>1?n+" dossiers : "+esc(g.L.map(names).join(", ")):`${esc(names(r))}, ${LV[r.degre].l}, ${LV[r.degre].n} sur 4`}" style="left:${g.px}%;top:${g.py}%"><span>${ecu(r.origine,24)}</span>${n>1?`<b class="rr-nb" aria-hidden="true">${n}</b>`:""}</button>`});
+  const boxes=[],circ=G.map(d=>[d.x,d.y,25]);
   ORDER.slice(0,3).forEach(d=>{const w=LV[d].l.length*7+22,y=(50-(BAND[d][1]-2))/100*H;boxes.push([W/2-w/2,y-12,w,24])});
   const ov=(a,b)=>!(a[0]+a[2]<b[0]||b[0]+b[2]<a[0]||a[1]+a[3]<b[1]||b[1]+b[3]<a[1]);
-  dots.slice().sort((a,b)=>a.r.degre=="officiel"?-1:0).forEach(d=>{const t=lastN(d.r),w=t.length*7.4+18,hh=22;
+  G.slice().sort((a,b)=>a.r.degre=="officiel"?-1:0).forEach(d=>{const n=d.L.length,t=n==1?lastN(d.r):d.L.every(x=>x.degre=="officiel")?n+" officiels":lastN(d.r)+" +"+(n-1),w=t.length*7.4+18,hh=22;
     const c=[[d.x,d.y+32],[d.x,d.y-32],[d.x+27+w/2,d.y],[d.x-27-w/2,d.y],[d.x+w/2+8,d.y+30],[d.x-w/2-8,d.y+30],[d.x+w/2+8,d.y-30],[d.x-w/2-8,d.y-30]];let best=null,bs=1e9;
     c.forEach(([cx,cy])=>{const b=[cx-w/2,cy-hh/2,w,hh];let s=0;if(b[0]<-6||b[0]+w>W+6||b[1]<0||b[1]+hh>H)s+=100;
-      boxes.forEach(o=>{if(ov(b,o))s+=10});circ.forEach(([x,y,r],i)=>{if(i!=dots.indexOf(d)&&!(b[0]+w<x-r||x+r<b[0]||b[1]+hh<y-r||y+r<b[1]))s+=10});if(s<bs){bs=s;best=[cx,cy,b]}});
-    boxes.push(best[2]);h+=`<span class="rr-lb${match(d.r)?"":" rr-off"}" style="left:${best[0]}px;top:${best[1]}px">${esc(t)}</span>`});
-  el.innerHTML=h;const r=DATA.find(x=>x.id==sel);q("rrPrev").innerHTML=r&&match(r)?ligneD(r):""}
+      boxes.forEach(o=>{if(ov(b,o))s+=10});circ.forEach(([x,y,r],i)=>{if(i!=G.indexOf(d)&&!(b[0]+w<x-r||x+r<b[0]||b[1]+hh<y-r||y+r<b[1]))s+=10});if(s<bs){bs=s;best=[cx,cy,b]}});
+    boxes.push(best[2]);h+=`<button type="button" class="rr-lb${d.L.some(match)?"":" rr-off"}" data-rr-sel="${esc(d.r.id)}" tabindex="-1" aria-hidden="true" style="left:${best[0]}px;top:${best[1]}px">${esc(t)}</button>`});
+  el.innerHTML=h;const g=G.find(g=>g.L.some(x=>x.id==sel)),L=g?g.L.filter(match):[];
+  q("rrPrev").innerHTML=(L.length>1?`<p class="rr-hint">${L.length} dossiers à cet endroit</p>`:"")+L.map(ligneD).join("")}
 function list(){const C=q("rrCards");if(!C)return;
   /* un échange récent à plusieurs joueurs se lit d'un bloc ; ses joueurs ne sont pas répétés en dessous */
   const ops=operations().filter(o=>(ft=="all"||o.k.includes(ft))&&o.arts.some(a=>Date.now()-Date.parse(String(a.date).slice(0,10))<8*864e5)).slice(0,2);
@@ -233,7 +237,7 @@ document.addEventListener("click",e=>{const v=q("vRadar");
   const d=e.target.closest("[data-rr-d]");if(d){fd=fd==d.dataset.rrD?"all":d.dataset.rrD;radar();return}
   const vb=e.target.closest("[data-rr-vue]");if(vb){vue=vb.dataset.rrVue;fd="all";body();return}
   const pl=e.target.closest("[data-rr-plus]");if(pl){PLUS.add(pl.dataset.rrPlus);list();return}
-  const s=e.target.closest("[data-rr-sel]");if(s){sel=s.dataset.rrSel;radar();return}
+  const s=e.target.closest("[data-rr-sel]");if(s){sel=s.dataset.rrSel;radar();const p=q("rrPrev");if(p.firstElementChild)p.scrollIntoView({block:"nearest",behavior:"smooth"});return}
   const o=e.target.closest("[data-rr-open]");if(o){fiche(o.dataset.rrOpen)}});
 document.addEventListener("change",e=>{if(e.target.id=="rrEq"){ft=e.target.value;PLUS.clear();render()}});
 addEventListener("popstate",hide);

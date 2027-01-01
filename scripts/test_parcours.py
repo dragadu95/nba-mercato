@@ -1629,6 +1629,35 @@ async def radar_operations(nav):
     return E
 
 
+# ---------- Radar en cercle : aucun dossier caché sous un autre ----------
+async def radar_cercle(nav):
+    E = []
+
+    def vu(cond, msg):
+        if not cond:
+            E.append(msg)
+
+    d = donnees()
+    d["articles"] = d["articles"] + [art(f"o{i}", ["mercato"], f"Officiel {i}", "Annonce.", [n], [t], {},
+                                         rumeur={"type": "transfert", "degre": "officiel", "joueurs": [n], "equipes": [u, t], "dossier": f"o{i}"})
+                                     for i, (n, u, t) in enumerate((("Joueur Un", "Utah Jazz", "Miami Heat"), ("Joueur Deux", "Denver Nuggets", "Chicago Bulls"), ("Joueur Trois", "Phoenix Suns", "Orlando Magic")))]
+    async with Site(nav, fichiers(d), stockage={"nba:nospoil": "0"}) as s:
+        pg = s.pg
+        await s.va("#/radar", 2500)
+        await pg.click('[data-rr-vue="radar"]')
+        await pg.wait_for_timeout(800)
+        # chaque rond et chaque nom reçoivent bien le toucher, et chaque dossier dessiné reste atteignable
+        r = await pg.evaluate("""async()=>{const vus=new Set(),caches=[];
+          const n=document.querySelectorAll('#rrRad .rr-dot').length;
+          for(let i=0;i<n;i++){const b=document.querySelectorAll('#rrRad .rr-dot')[i];b.scrollIntoView({block:'center'});const R=b.getBoundingClientRect(),h=document.elementFromPoint(R.x+R.width/2,R.y+R.height/2);
+            if(!h||!h.closest('[data-rr-sel]'))caches.push(b.getAttribute('aria-label'));b.click();document.querySelectorAll('#rrPrev [data-rr-open]').forEach(x=>vus.add(x.dataset.rrOpen))}
+          return{caches,vus:[...vus]}}""")
+        vu(not r["caches"], f"ronds recouverts : {r['caches']}")
+        vu({"joueur-un", "joueur-deux", "joueur-trois"} <= set(r["vus"]), f"officiels inaccessibles au centre : {r['vus']}")
+        vu(not s.erreurs, f"erreurs : {s.erreurs}")
+    return E
+
+
 RUBRIQUES = ["programme", "a-revoir", "fil", "stats", "watch", "equipe", "stories", "mon-nba", "audio", "match", "live", "direct", "radar", "catch-up", "recherche"]
 
 
@@ -3811,7 +3840,7 @@ async def onair(nav):
     return E
 
 
-GROUPES = {"operations": radar_operations, "pulse": nba_pulse, "centre": centre_match, "onair": onair, "finalisation": finalisation, "emission": emission, "passerelles": passerelles, "showtime": showtime, "videos": videos_, "interactions": interactions, "daily": daily, "reco": reco, "progres": progres, "morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "calculs": calculs, "fiabilite": fiabilite, "liens": liens, "direct": en_direct, "p0": p0, "p1": p1, "emission": emission, "conducteur": conducteur}
+GROUPES = {"cercle": radar_cercle, "operations": radar_operations, "pulse": nba_pulse, "centre": centre_match, "onair": onair, "finalisation": finalisation, "emission": emission, "passerelles": passerelles, "showtime": showtime, "videos": videos_, "interactions": interactions, "daily": daily, "reco": reco, "progres": progres, "morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "calculs": calculs, "fiabilite": fiabilite, "liens": liens, "direct": en_direct, "p0": p0, "p1": p1, "emission": emission, "conducteur": conducteur}
 
 
 async def main():

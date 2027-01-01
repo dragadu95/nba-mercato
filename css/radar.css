@@ -220,3 +220,6 @@
 .rr-faits ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
 .rr-faits li{display:grid;grid-template-columns:62px 1fr;gap:8px;line-height:1.4}.rr-faits li>span,.rr-faits small{color:var(--mut);font-size:13px}
 .rr-faits summary{min-height:44px;display:flex;align-items:center;color:var(--otxt);font-weight:800;cursor:pointer}
+.rr-radc .rr-nb{position:absolute;right:-4px;top:-4px;min-width:20px;height:20px;padding:0 5px;border-radius:10px;background:var(--o);color:#111;font:800 12px/20px Manrope,sans-serif;z-index:1}
+.rr-radc button.rr-lb{pointer-events:auto;min-height:0;cursor:pointer}
+.rr-prev{display:grid;gap:8px;scroll-margin-bottom:90px}
