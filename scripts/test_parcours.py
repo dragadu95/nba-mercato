@@ -1898,6 +1898,16 @@ async def maturation(nav):
           deal=(date,j)=>({date,rumeur:[{degre:"officiel",type:"transfert",joueurs:[j]}]});const out=[];
           for(const a of [deal("2026-12-31","Zed Test"),deal("2026-12-20","Zed Test"),deal("2026-12-31","Autre Nom")]){items.push(a);out.push(avantOfficiel(d)!="");items.pop()}return out}""")
         vu(r == [True, False, False], "dossier antérieur à l'officialisation : %s" % r)
+    # pendant un direct, « Les Français cette nuit » montre la soirée en cours et non les matchs de la veille
+    async with Site(nav, stockage={"nba:nospoil": "1"}) as s:
+        await s.va("", 2000)
+        await s.pg.evaluate("""()=>{const p=new Date(Date.now()-6e5).toLocaleString("sv-SE",{timeZone:"Europe/Paris"}),d="2099-01-01";
+          CAL={jours:{[d]:[{ext:"San Antonio Spurs",dom:"Washington Wizards",heure:p.slice(11,16).replace(":","h"),dateParis:p.slice(0,10),sExt:null,sDom:null}]}};
+          EFF[nrm("Victor Wembanyama")]="San Antonio Spurs";J.scores={date:"2000-01-01",matchs:[]};
+          document.getElementById("mx").dataset.on="nuit";document.getElementById("games").appendChild(document.createElement("i"))}""")
+        await s.pg.wait_for_timeout(500)
+        t = await s.pg.evaluate("(document.getElementById('frH')||{}).textContent||''")
+        vu("cette nuit" in t and "Wembanyama" in t and "Spurs – Wizards" in t, "Français pendant un direct : %s" % t[:160])
     return E
 
 

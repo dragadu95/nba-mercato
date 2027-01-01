@@ -4,14 +4,15 @@
 function compter(){const nuit=document.querySelectorAll("#rvRow>.rc:not(.cls)").length||document.querySelectorAll("#games article[data-k]:not(.soon)").length||document.querySelectorAll("#games article.soon").length,soirs=document.querySelectorAll("#soir .sm").length;
   $("mxN").textContent="La nuit"+(nuit?" · "+nuit:"");$("mxS").textContent="Ce soir"+(soirs?" · "+soirs:"")}
 /* les Français : de la nuit (statistiques des feuilles, masquées par la Safe Zone) ou de la soirée (affiches) */
-function francaisDuJour(){const box=$("frH");if(!box)return;const soirOn=m.dataset.on=="soir",S=soirOn?soiree():null,d=soirOn?S&&S.d:dkey((J.scores||{}).date||""),L=soirOn?(S?S.L:[]):games;
+function francaisDuJour(){const box=$("frH");if(!box)return;const proch=soiree(),/* un match de la soirée a commencé : « cette nuit », c’est elle, plus la précédente */
+    enCours=!!proch&&proch.L.some(x=>x.commence)&&proch.d>dkey((J.scores||{}).date||""),soirOn=m.dataset.on=="soir"||enCours,S=soirOn?proch:null,d=soirOn?S&&S.d:dkey((J.scores||{}).date||""),L=soirOn?(S?S.L:[]):games;
   const C=[];for(const x of L||[]){const noms=francais(x,soirOn?absences(d,x):[]);if(!noms.length)continue;const k=d+"|"+x.dom,affiche=shortT(x.ext)+" – "+shortT(x.dom);
     let haut=soirOn?x.h:"Cette nuit",qui=noms.map(n=>n.split(" ").slice(1).join(" ")||n).join(", ");
     if(!soirOn){const f=FEU[k];if(f&&f.equipes&&!(nsOn()&&szProt(d))){const J_=f.equipes.flatMap(e=>e.joueurs||[]).filter(j=>noms.includes(canon(j.joueur))&&j.mp&&j.mp!="0:00"&&j.pts!=null);
         if(!J_.length)continue;qui=J_.map(j=>(canon(j.joueur).split(" ").slice(1).join(" ")||j.joueur)+" "+j.pts+" pts").join(", ");haut=J_.length==1?(J_[0].trb??"–")+" reb · "+(J_[0].ast??"–")+" pd":"Cette nuit"}
       else if(nsOn()&&szProt(d))haut="Stats masquées"}
     C.push(`<button type="button" class="fr-c" data-fm="${esc(k)}"><b>${esc(haut)}</b><span>${esc(qui)}</span><small>${esc(affiche)}</small></button>`)}
-  box.hidden=!C.length;const h=C.length?`<section aria-labelledby="frT"><div class="sec-h"><h2 id="frT">Les <span>Français</span> ${soirOn?"ce soir":"cette nuit"}</h2><small>${C.length} affiche${C.length>1?"s":""}</small></div><div class="hs">${C.join("")}</div></section>`:"";
+  box.hidden=!C.length;const h=C.length?`<section aria-labelledby="frT"><div class="sec-h"><h2 id="frT">Les <span>Français</span> ${soirOn&&!enCours?"ce soir":"cette nuit"}</h2><small>${C.length} affiche${C.length>1?"s":""}</small></div><div class="hs">${C.join("")}</div></section>`:"";
   if(box.dataset.h!=h){box.dataset.h=h;box.innerHTML=h}
   if(!soirOn&&C.length&&!(nsOn()&&szProt(d))&&!(games||[]).every(x=>FEU[d+"|"+x.dom])&&box.dataset.d!=d){box.dataset.d=d;ensureRec().then(prevoir)}}
 function prevoir(){if(prevu)return;prevu=true;queueMicrotask(()=>{prevu=false;try{ordreAccueil();compter();francaisDuJour()}catch(e){console.error(e)}})}
