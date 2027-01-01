@@ -1188,3 +1188,18 @@ Aucune. Vidéo « Spurs-Hornets : le résumé » (Prime Video Sport France, cha�
 ### À signaler au chef de projet
 consignes.md et veille/file.json : rien de juridique. Hors droit, pour le vérificateur : la page des Hornets ne dit pas « 27-14 » au troisième quart-temps (elle donne un 14-2 et 14 points pour Charlotte) ; le 27-14 est attribué au Charlotte Observer, non relu. Le communiqué des Warriors ne dit pas si Davis jouera samedi (attribué à CBS Sports).
 Consignes du chef de projet appliquées : comparaison des fiches, suivi des reprises (0), au plus 1 citation par brève, anonymat, marque Pick & Scroll. Aucune écartée.
+
+## 2027-01-01 22:50 (Paris)
+relu jusqu'à : 2027-01-01T21:56
+7 textes relus (Wizards-rachat Porzingis/Green ; Heat-Spoelstra ; Suns-Booker décembre ; Knicks-Dadiet ; Knicks-Dillon Brooks ; Nets-Sabonis ; Bulls-Caleb Wilson), plus quand, retenir, absences (vide), vidéos (2) et veille/file.json.
+- Reprises : 0. Comparé à la page ESPN (Wizards : attaque, plan et formulations propres, article en accès libre) et à Basket USA (Booker : plan, intertitres et phrases propres, chiffres seulement). Citations : aucune dans les 7 textes.
+- Porzingis : rachat de contrat et salaire sportif seulement, aucun détail de santé (sujet interdit respecté). Rumeurs attribuées et au conditionnel. Santé : blessures annoncées (orteil, mollet, contusion), vocabulaire sportif. Aucun pari, aucune source ou sujet interdit.
+### Corrections / retraits
+Aucune correction, aucun retrait, aucune vidéo retirée, pas de republication. Vidéos Spurs-Hornets et Timberwolves-Nuggets (Prime Video Sport France, chaîne autorisée) conservées : lecture YouTube refusée (anti-robot), donc aucun problème constaté.
+### Blocage
+Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier, Lillard maintenus).
+### Pages dont la lecture a été refusée
+YouTube 71tMPTq9ZMg (anti-robot). Non ouvertes : pages Hoops Rumors des 5 brèves.
+### À signaler au chef de projet
+consignes.md et veille/file.json : rien de juridique. Hors droit, pour le vérificateur : Suns-Booker, les chiffres de Dejounte Murray (40,7 % et 28,9 %) attribués à Kellan Olson (Arizona Sports) sont absents de la page Basket USA lue ; à recouper avec la page Hoops Rumors citée.
+Consignes du chef de projet appliquées : comparaison des fiches, suivi des reprises (0), au plus 1 citation par brève, anonymat, marque Pick & Scroll. Aucune écartée.
