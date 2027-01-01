@@ -1,0 +1,26 @@
+# Contrôle du site en ligne après une mise en ligne et quatre fois par jour, avec rapport de santé (résumé de l'exécution).
+# Lecture seule : aucun secret, aucune écriture, aucun appel aux sources à quota.
+name: Santé du site en ligne
+on:
+  push:
+    branches: [main]
+    paths: [index.html, css/**, js/**, sw.js, lecteur.html, scripts/fumee.py, .github/workflows/production.yml]
+  schedule:
+    - cron: "33 7,11,16,22 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: production
+  cancel-in-progress: true
+jobs:
+  production:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install playwright==1.63.0 && python3 -m playwright install --with-deps chromium
+      - run: python3 scripts/fumee.py --navigateur ${{ github.event_name == 'push' && '--attendre 600' || '' }}

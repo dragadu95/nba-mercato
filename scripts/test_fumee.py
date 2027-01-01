@@ -1,0 +1,36 @@
+#!/usr/bin/env python3
+"""Le contrôle du site en ligne, face à un site simulé. Aucun appel réseau."""
+import datetime as dt, json, sys
+import fumee
+
+T = dt.datetime(2027, 1, 1, 18, 0)
+PAGE = b'<link href="css/base.css?v=1"><script src="js/a.js?v=2"></script>'
+def site(**pannes):
+    F = {"": PAGE, "css/base.css?v=1": b"x", "js/a.js?v=2": b"x"}
+    for r in fumee.ROUTES:
+        F[r] = b"x"
+    for f, (cle, champ, _) in fumee.JSONS.items():
+        d = {cle or "k": []}
+        if champ:
+            d[champ] = "2027-01-01T17:00"
+        F[f] = json.dumps(d).encode()
+    F.update({k.replace("__", "/").replace("_", "."): v for k, v in pannes.items()})
+    def lire(url):
+        if "/match?" in url:
+            return 400, b"{}", url
+        v = F.get(url.split("exemple.fr/")[1])
+        return (404, b"", url) if v is None else (200, v, url)
+    return fumee.verifier("https://exemple.fr", lire, T, "https://relais")
+
+def verifie(c, quoi):
+    if not c:
+        sys.exit("ÉCHEC : " + quoi)
+
+R, O, M = site()
+verifie(not R and not O, "site sain : vert (%s %s)" % (R, O))
+verifie(site(data_json=b"{")[0], "JSON invalide : rouge")
+verifie(site(sw_js=None)[0], "adresse manquante : rouge")
+R, O, _ = site(videos__recentes_json=json.dumps({"maj": "2026-12-28T10:00"}).encode())
+verifie(not R and any("videos" in x for x in O), "donnée en retard : orange")
+verifie(fumee.verifier("https://exemple.fr", lambda u: (503, b"", u), T)[0], "site indisponible : rouge")
+print("test_fumee : 5 vérifications ok")

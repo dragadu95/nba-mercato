@@ -1,28 +1,35 @@
-# Publie seulement la liste d'autorisation de scripts/publier.py.
-# Ne fait rien tant que Settings → Pages → Source n'est pas « GitHub Actions ».
+# Contrôle le dépôt, puis publie seulement la liste d'autorisation de scripts/publier.py.
+# Tant que Settings → Pages → Source n'est pas « GitHub Actions », GitHub publie lui-même toute la branche main :
+# les contrôles tournent quand même, et la publication apparaît « ignorée » (jamais comme réussie).
 name: Publier le site
 on:
   push:
     branches: [main]
   # les commits des robots (GITHUB_TOKEN) ne déclenchent pas « push » : on suit leurs passages
   workflow_run:
-    workflows: ["Stats (calendrier, feuilles de match, classement, leaders)", "Vidéos (chaînes YouTube officielles)", "Photothèque (Wikimedia Commons)", "Pages pour Google (articles, joueurs, équipes)", "Purge des articles de plus de 12 jours"]
+    workflows: ["Stats (calendrier, feuilles de match, classement, leaders)", "Vidéos (chaînes YouTube officielles)", "Photothèque (Wikimedia Commons)", "Pages pour Google (articles, joueurs, équipes)", "Purge des articles de plus de 12 jours", "Podcasts (NBA On Air)", "Daily Pick (Wikidata)"]
     types: [completed]
   schedule:
     - cron: "*/30 * * * *"
   workflow_dispatch:
 permissions:
   contents: read
-  pages: write
-  id-token: write
 concurrency:
   group: publier
   cancel-in-progress: true
 jobs:
-  publier:
+  controle:
+    name: Contrôles avant publication
     runs-on: ubuntu-latest
-    environment: github-pages
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: read
+    outputs:
+      mode: ${{ steps.source.outputs.mode }}
     steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
       - id: source
         env:
           GH_TOKEN: ${{ github.token }}
@@ -30,18 +37,36 @@ jobs:
           mode=$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq .build_type)
           echo "Source Pages : $mode"
           echo "mode=$mode" >> "$GITHUB_OUTPUT"
-      - uses: actions/checkout@v4
-        if: steps.source.outputs.mode == 'workflow'
-        with: { ref: main }
-      - if: steps.source.outputs.mode == 'workflow'
+          if [ "$mode" != "workflow" ]; then
+            echo "::warning title=Rien n'est publié par ce passage::Pages publie toute la branche main sans attendre ces contrôles (Settings → Pages → Source)."
+            echo "**Ce passage ne publie rien** : GitHub publie la branche main lui-même." >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Secrets et coordonnées
         run: python3 -I scripts/garde_secrets.py
-      - if: steps.source.outputs.mode == 'workflow'
-        run: python3 -I scripts/publier.py
-      # données inutilisables : on ne publie pas, la dernière version en ligne reste en place
-      - if: steps.source.outputs.mode == 'workflow'
+        env:
+          TERMES_PRIVES: ${{ secrets.TERMES_PRIVES }}
+      - name: Données utilisables
         run: python3 -I scripts/controle_bloquant.py
-      - if: steps.source.outputs.mode == 'workflow'
-        uses: actions/upload-pages-artifact@v3
+      - name: Règles (Safe Zone, Radar, quotas, relais)
+        run: |
+          node scripts/test_safezone.js
+          node scripts/test_radar.js
+          node scripts/test_relais.mjs
+          cd scripts && python3 test_quotas.py && python3 test_radar_journal.py && python3 test_fumee.py
+      - name: Construire le site à publier
+        run: python3 -I scripts/publier.py
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.source.outputs.mode == 'workflow'
         with: { path: _site }
-      - if: steps.source.outputs.mode == 'workflow'
-        uses: actions/deploy-pages@v4
+  publier:
+    name: Mise en ligne
+    needs: controle
+    if: needs.controle.outputs.mode == 'workflow'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment: github-pages
+    steps:
+      - uses: actions/deploy-pages@v4

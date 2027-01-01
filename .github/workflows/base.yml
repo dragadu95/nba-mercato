@@ -29,4 +29,11 @@ jobs:
           git config user.name "nba-mercato-bot"
           git config user.email "actions@users.noreply.github.com"
           git add base/historique.sql
-          if git diff --cached --quiet; then echo "rien de nouveau"; else git commit -m "Base : historique du jour" && git pull --rebase origin main && git push; fi
+          if git diff --cached --quiet; then echo "rien de nouveau"; exit 0; fi
+          git commit -m "Base : historique du jour"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep 5
+          done
+          exit 1
