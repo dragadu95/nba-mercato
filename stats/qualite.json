@@ -1,16 +1,16 @@
 {
- "genere": "2026-12-31T22:33",
+ "genere": "2027-01-01T02:08",
  "jeux": {
   "articles": {
    "maj": "2026-12-31T21:59",
    "statut": "a_jour"
   },
   "calendrier": {
-   "maj": "2026-12-31T22:32",
+   "maj": "2027-01-01T02:07",
    "statut": "a_jour"
   },
   "feuilles": {
-   "maj": "2026-12-31T22:32",
+   "maj": "2027-01-01T02:07",
    "statut": "a_jour"
   },
   "classement": {
@@ -18,7 +18,7 @@
    "statut": "a_jour"
   },
   "videos": {
-   "maj": "2026-12-31T21:00Z",
+   "maj": "2026-12-31T23:39Z",
    "statut": "a_jour"
   },
   "photos": {
@@ -29,17 +29,21 @@
  "matin": {
   "programmes": 9,
   "matchs": 9,
-  "scores": 1,
+  "scores": 5,
   "annules": 0,
   "reportes": 0,
-  "confirmes": 1,
+  "confirmes": 5,
   "provisoires": [],
   "conflits": [],
   "complets": [
-   "Charlotte Hornets"
+   "Charlotte Hornets",
+   "Atlanta Hawks",
+   "Cleveland Cavaliers",
+   "Indiana Pacers",
+   "Minnesota Timberwolves"
   ],
-  "recommandations": 1,
-  "videos": 1,
+  "recommandations": 5,
+  "videos": 2,
   "doublons": [],
   "date": "2026-12-31",
   "etat": "encours"
@@ -291,13 +295,9 @@
   "2026-12-31": {
    "statut": "indisponible",
    "matchs": 9,
-   "scores": 1,
-   "feuilles": 1,
+   "scores": 5,
+   "feuilles": 5,
    "manque": [
-    "Milwaukee Bucks @ Atlanta Hawks",
-    "LA Clippers @ Cleveland Cavaliers",
-    "Orlando Magic @ Indiana Pacers",
-    "Denver Nuggets @ Minnesota Timberwolves",
     "Brooklyn Nets @ Sacramento Kings",
     "Los Angeles Lakers @ New Orleans Pelicans",
     "Miami Heat @ Oklahoma City Thunder",
@@ -306,19 +306,23 @@
    "programmes": 9,
    "annules": 0,
    "reportes": 0,
-   "confirmes": 1,
+   "confirmes": 5,
    "provisoires": [],
    "conflits": [],
    "complets": [
-    "Charlotte Hornets"
+    "Charlotte Hornets",
+    "Atlanta Hawks",
+    "Cleveland Cavaliers",
+    "Indiana Pacers",
+    "Minnesota Timberwolves"
    ],
-   "recommandations": 1,
-   "videos": 1,
+   "recommandations": 5,
+   "videos": 2,
    "doublons": [],
    "etat": "encours"
   }
  },
  "anomalies": [
-  "soirée du 2026-12-31 indisponible : Milwaukee Bucks @ Atlanta Hawks, LA Clippers @ Cleveland Cavaliers, Orlando Magic @ Indiana Pacers, Denver Nuggets @ Minnesota Timberwolves, Brooklyn Nets @ Sacramento Kings, Los Angeles Lakers @ New Orleans Pelicans, Miami Heat @ Oklahoma City Thunder, New York Knicks @ Phoenix Suns"
+  "soirée du 2026-12-31 indisponible : Brooklyn Nets @ Sacramento Kings, Los Angeles Lakers @ New Orleans Pelicans, Miami Heat @ Oklahoma City Thunder, New York Knicks @ Phoenix Suns"
  ]
 }

@@ -16,18 +16,18 @@
    "d": 13
   },
   {
+   "equipe": "Atlanta Hawks",
+   "v": 20,
+   "d": 13
+  },
+  {
    "equipe": "Detroit Pistons",
    "v": 20,
    "d": 13
   },
   {
-   "equipe": "Atlanta Hawks",
-   "v": 19,
-   "d": 13
-  },
-  {
    "equipe": "Orlando Magic",
-   "v": 17,
+   "v": 18,
    "d": 15
   },
   {
@@ -37,13 +37,13 @@
   },
   {
    "equipe": "Cleveland Cavaliers",
-   "v": 15,
+   "v": 16,
    "d": 18
   },
   {
    "equipe": "Indiana Pacers",
    "v": 15,
-   "d": 18
+   "d": 19
   },
   {
    "equipe": "Charlotte Hornets",
@@ -73,7 +73,7 @@
   {
    "equipe": "Milwaukee Bucks",
    "v": 5,
-   "d": 29
+   "d": 30
   }
  ],
  "ouest": [
@@ -93,14 +93,14 @@
    "d": 11
   },
   {
-   "equipe": "Minnesota Timberwolves",
-   "v": 22,
-   "d": 12
-  },
-  {
    "equipe": "Dallas Mavericks",
    "v": 20,
    "d": 11
+  },
+  {
+   "equipe": "Minnesota Timberwolves",
+   "v": 22,
+   "d": 13
   },
   {
    "equipe": "Memphis Grizzlies",
@@ -109,7 +109,7 @@
   },
   {
    "equipe": "Denver Nuggets",
-   "v": 18,
+   "v": 19,
    "d": 13
   },
   {
@@ -145,7 +145,7 @@
   {
    "equipe": "LA Clippers",
    "v": 6,
-   "d": 26
+   "d": 27
   },
   {
    "equipe": "Sacramento Kings",

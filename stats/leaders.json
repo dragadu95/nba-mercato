@@ -94,16 +94,16 @@
      "val": 9.1
     },
     {
-     "joueur": "Nikola Jokić",
-     "code": "",
-     "equipe": "Denver Nuggets",
-     "val": 8.9
-    },
-    {
      "joueur": "Josh Giddey",
      "code": "",
      "equipe": "Chicago Bulls",
      "val": 8.9
+    },
+    {
+     "joueur": "Nikola Jokić",
+     "code": "",
+     "equipe": "Denver Nuggets",
+     "val": 8.8
     },
     {
      "joueur": "Davion Mitchell",
@@ -169,7 +169,7 @@
      "joueur": "Dyson Daniels",
      "code": "",
      "equipe": "Atlanta Hawks",
-     "val": 3.0
+     "val": 3.1
     },
     {
      "joueur": "Matisse Thybulle",
@@ -184,15 +184,15 @@
      "val": 2.1
     },
     {
-     "joueur": "Paul George",
-     "code": "",
-     "equipe": "Boston Celtics",
-     "val": 2.0
-    },
-    {
      "joueur": "Kris Dunn",
      "code": "",
      "equipe": "Denver Nuggets",
+     "val": 2.0
+    },
+    {
+     "joueur": "Paul George",
+     "code": "",
+     "equipe": "Boston Celtics",
      "val": 2.0
     }
    ]
@@ -213,7 +213,7 @@
      "joueur": "Desmond Bane",
      "code": "",
      "equipe": "Orlando Magic",
-     "val": 4.1
+     "val": 4.0
     },
     {
      "joueur": "Klay Thompson",

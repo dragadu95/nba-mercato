@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31T22:32",
+ "maj": "2027-01-01T02:07",
  "source": "BALLDONTLIE",
  "note": "Heures de début en heure de Paris. Diffuseurs en France : voir le programme du site.",
  "jours": {
@@ -18630,12 +18630,35 @@
     "dateParis": "2026-12-31",
     "ext": "Milwaukee Bucks",
     "dom": "Atlanta Hawks",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 111,
+    "sDom": 128,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": true,
+    "quarts": {
+     "periodes": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ],
+     "equipes": {
+      "Milwaukee Bucks": [
+       26,
+       20,
+       34,
+       31
+      ],
+      "Atlanta Hawks": [
+       31,
+       25,
+       37,
+       35
+      ]
+     }
+    },
+    "top": "Ware 29 pts, Alexander-Walker 32 pts"
    },
    {
     "date": "2026-12-31",
@@ -18644,12 +18667,35 @@
     "dateParis": "2026-12-31",
     "ext": "LA Clippers",
     "dom": "Cleveland Cavaliers",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 123,
+    "sDom": 135,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": true,
+    "quarts": {
+     "periodes": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ],
+     "equipes": {
+      "LA Clippers": [
+       24,
+       39,
+       22,
+       38
+      ],
+      "Cleveland Cavaliers": [
+       35,
+       30,
+       36,
+       34
+      ]
+     }
+    },
+    "top": "Garland 23 pts, Mitchell 42 pts"
    },
    {
     "date": "2026-12-31",
@@ -18658,12 +18704,35 @@
     "dateParis": "2026-12-31",
     "ext": "Orlando Magic",
     "dom": "Indiana Pacers",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 135,
+    "sDom": 110,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": true,
+    "quarts": {
+     "periodes": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ],
+     "equipes": {
+      "Orlando Magic": [
+       32,
+       29,
+       36,
+       38
+      ],
+      "Indiana Pacers": [
+       19,
+       27,
+       26,
+       38
+      ]
+     }
+    },
+    "top": "Bane 22 pts, Nesmith 20 pts"
    },
    {
     "date": "2026-12-31",
@@ -18672,12 +18741,35 @@
     "dateParis": "2026-12-31",
     "ext": "Denver Nuggets",
     "dom": "Minnesota Timberwolves",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 123,
+    "sDom": 114,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": true,
+    "quarts": {
+     "periodes": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ],
+     "equipes": {
+      "Denver Nuggets": [
+       32,
+       21,
+       38,
+       32
+      ],
+      "Minnesota Timberwolves": [
+       25,
+       28,
+       30,
+       31
+      ]
+     }
+    },
+    "top": "Murray 32 pts, Ball 23 pts"
    },
    {
     "date": "2026-12-31",
