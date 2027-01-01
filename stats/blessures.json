@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01T19:53",
+ "maj": "2027-01-01T20:54",
  "source": "BALLDONTLIE",
  "joueurs": {
   "Henri Veesaar": {
@@ -589,7 +589,7 @@
    "equipe": "Memphis Grizzlies",
    "etat": "absent",
    "statut": "Out",
-   "retour": "2027-01-18",
+   "retour": "2027-01-02",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -600,9 +600,14 @@
      "vu": "2026-12-27",
      "statut": "Out",
      "retour": "2027-01-18"
+    },
+    {
+     "vu": "2027-01-01",
+     "statut": "Out",
+     "retour": "2027-01-02"
     }
    ],
-   "depuis": "2026-12-27"
+   "depuis": "2027-01-01"
   },
   "Nae'Qwan Tomlin": {
    "equipe": "Cleveland Cavaliers",
@@ -1856,7 +1861,7 @@
    "equipe": "Milwaukee Bucks",
    "etat": "absent",
    "statut": "Out",
-   "retour": "2027-01-01",
+   "retour": "2027-01-03",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -1887,9 +1892,14 @@
      "vu": "2026-12-31",
      "statut": "Out",
      "retour": "2027-01-01"
+    },
+    {
+     "vu": "2027-01-01",
+     "statut": "Out",
+     "retour": "2027-01-03"
     }
    ],
-   "depuis": "2026-12-31"
+   "depuis": "2027-01-01"
   },
   "John Collins": {
    "equipe": "Detroit Pistons",
@@ -2064,7 +2074,7 @@
   "Ryan Rollins": {
    "equipe": "Milwaukee Bucks",
    "etat": "incertain",
-   "statut": "Day-To-Day",
+   "statut": "Questionable",
    "retour": "2027-01-01",
    "historique": [
     {
@@ -2085,6 +2095,11 @@
     {
      "vu": "2027-01-01",
      "statut": "Day-To-Day",
+     "retour": "2027-01-01"
+    },
+    {
+     "vu": "2027-01-01",
+     "statut": "Questionable",
      "retour": "2027-01-01"
     }
    ],
@@ -2204,9 +2219,9 @@
   },
   "Devin Carter": {
    "equipe": "Boston Celtics",
-   "etat": "incertain",
-   "statut": "Doubtful",
-   "retour": "2027-01-01",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2027-01-02",
    "historique": [
     {
      "vu": "2026-12-30",
@@ -2227,6 +2242,11 @@
      "vu": "2027-01-01",
      "statut": "Doubtful",
      "retour": "2027-01-01"
+    },
+    {
+     "vu": "2027-01-01",
+     "statut": "Out",
+     "retour": "2027-01-02"
     }
    ],
    "depuis": "2027-01-01"
@@ -2853,28 +2873,38 @@
   },
   "Mitchell Robinson": {
    "equipe": "Boston Celtics",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "2027-01-01",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2027-01-02",
    "historique": [
     {
      "vu": "2027-01-01",
      "statut": "Questionable",
      "retour": "2027-01-01"
+    },
+    {
+     "vu": "2027-01-01",
+     "statut": "Out",
+     "retour": "2027-01-02"
     }
    ],
    "depuis": "2027-01-01"
   },
   "Jayson Tatum": {
    "equipe": "Boston Celtics",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "2027-01-01",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2027-01-02",
    "historique": [
     {
      "vu": "2027-01-01",
      "statut": "Questionable",
      "retour": "2027-01-01"
+    },
+    {
+     "vu": "2027-01-01",
+     "statut": "Out",
+     "retour": "2027-01-02"
     }
    ],
    "depuis": "2027-01-01"
@@ -3082,6 +3112,20 @@
   },
   "Nick Martinelli": {
    "equipe": "LA Clippers",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2027-01-01",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2027-01-01"
+  },
+  "Kam Jones": {
+   "equipe": "Milwaukee Bucks",
    "etat": "absent",
    "statut": "Out",
    "retour": "",
@@ -4736,21 +4780,6 @@
      "vu": "2026-12-31",
      "statut": "Day-To-Day",
      "retour": "2027-01-01"
-    }
-   ],
-   "depuis": "2026-12-31",
-   "sorti": "2027-01-01"
-  },
-  "Kam Jones": {
-   "equipe": "Milwaukee Bucks",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-31",
-     "statut": "Out",
-     "retour": ""
     }
    ],
    "depuis": "2026-12-31",
