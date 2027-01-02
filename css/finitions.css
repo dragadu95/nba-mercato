@@ -385,6 +385,5 @@ body.horsligne .pwa-v{margin-bottom:37px}
 .mcu .mcu-go:disabled{opacity:.55;cursor:default}
 
 /* zone tactile élargie sans déplacer la mise en page */
-.mf-t,.mf-f,.ecu-t,#rrRad .rr-lb{position:relative}
-#rrRad .rr-lb{position:absolute}
-.mf-t::after,.mf-f::after,.ecu-t::after,#rrRad .rr-lb::after{content:"";position:absolute;left:-4px;right:-4px;top:50%;height:44px;transform:translateY(-50%)}
+.mf-t,.mf-f,.ecu-t{position:relative}
+.mf-t::after,.mf-f::after,.ecu-t::after{content:"";position:absolute;left:-4px;right:-4px;top:50%;height:36px;transform:translateY(-50%)}
