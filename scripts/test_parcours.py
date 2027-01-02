@@ -1590,6 +1590,10 @@ async def centre_match(nav):
             await pg.click('#vMon .mntabs [data-mtab="espace"]')
             await pg.evaluate("document.querySelectorAll('#vMon details[data-mpli]').forEach(d=>d.open=true)")
             carte = pg.locator(f'#vMon [data-fm="{fin}"]').first
+            try:
+                await pg.wait_for_function("k=>[...document.querySelectorAll('#vMon [data-fm]')].some(e=>e.dataset.fm==k&&e.innerText.includes('à consulter'))", arg=fin, timeout=8000)
+            except Exception:
+                pass
             vu(await carte.count() == 1 and "à consulter" in await carte.inner_text(), "Mon NBA : le match gardé n'est pas à consulter")
             vu("Mes matchs à regarder" in await pg.inner_text("#vMon"), "Mon NBA : Mon espace sans les matchs gardés")
         r = await pg.evaluate("""()=>[cmScenario("Denver Nuggets","Utah Jazz",[20,25,30,35],[35,25,20,20]),cmScenario("Denver Nuggets","Utah Jazz",[20,null],[10,3]),cmScenario("Denver Nuggets","Utah Jazz",[25],[20])]""")
@@ -2713,8 +2717,12 @@ async def p1(nav):
                 await pg.click('#vMon .mntabs [data-mtab="favoris"]')
                 await pg.evaluate("document.querySelectorAll('#vMon details[data-mpli]').forEach(d=>d.open=true)")
                 await pg.wait_for_timeout(500)
+                try:  # les indisponibilités et les feuilles arrivent après l'écran : on attend qu'elles soient dessinées
+                    await pg.wait_for_function("()=>{const d=document.querySelector('#vMon .mjou');if(d)d.open=true;return !!d&&d.innerText.includes('Incertain')}", timeout=8000)
+                except Exception:
+                    pass
                 t = await pg.inner_text("#vMon .mjou")
-                vu("Incertain" in t and "découvrir" not in t.lower(), f"{largeur}/{ns} : Mon NBA")
+                vu("Incertain" in t and "découvrir" not in t.lower(), f"{largeur}/{ns} : Mon NBA : " + t[:300].replace("\n", " ¦ "))
                 await pg.evaluate("openRd('gf')")
                 await pg.wait_for_timeout(1800)
                 vu(await pg.locator("#rdC .angraphes").count() == (1 if ns == "0" else 0), f"{largeur}/{ns} : graphiques du grand format")
