@@ -68,7 +68,7 @@
   {
    "equipe": "Washington Wizards",
    "v": 12,
-   "d": 22
+   "d": 23
   },
   {
    "equipe": "Milwaukee Bucks",
@@ -79,7 +79,7 @@
  "ouest": [
   {
    "equipe": "San Antonio Spurs",
-   "v": 30,
+   "v": 31,
    "d": 6
   },
   {
@@ -153,6 +153,6 @@
    "d": 28
   }
  ],
- "maj": "2026-12-31",
+ "maj": "2027-01-01",
  "source": "BALLDONTLIE"
 }

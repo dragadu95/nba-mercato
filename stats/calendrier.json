@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01T22:27",
+ "maj": "2027-01-02T02:59",
  "source": "BALLDONTLIE",
  "note": "Heures de début en heure de Paris. Diffuseurs en France : voir le programme du site.",
  "jours": {
@@ -18928,12 +18928,35 @@
     "dateParis": "2027-01-01",
     "ext": "San Antonio Spurs",
     "dom": "Washington Wizards",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 120,
+    "sDom": 101,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": true,
+    "quarts": {
+     "periodes": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ],
+     "equipes": {
+      "San Antonio Spurs": [
+       38,
+       24,
+       37,
+       21
+      ],
+      "Washington Wizards": [
+       31,
+       22,
+       20,
+       28
+      ]
+     }
+    },
+    "top": "Wembanyama 24 pts, Dybantsa 23 pts"
    },
    {
     "date": "2027-01-01",

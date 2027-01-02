@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01T22:28",
+ "maj": "2027-01-02T03:00",
  "source": "BALLDONTLIE",
  "joueurs": {
   "Henri Veesaar": {
@@ -1035,7 +1035,7 @@
    "equipe": "Memphis Grizzlies",
    "etat": "absent",
    "statut": "Out",
-   "retour": "2027-01-05",
+   "retour": "",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -1056,9 +1056,14 @@
      "vu": "2026-12-29",
      "statut": "Out",
      "retour": "2027-01-05"
+    },
+    {
+     "vu": "2027-01-02",
+     "statut": "Out",
+     "retour": ""
     }
    ],
-   "depuis": "2026-12-29"
+   "depuis": "2027-01-02"
   },
   "Jaime Jaquez Jr.": {
    "equipe": "Milwaukee Bucks",
@@ -1237,7 +1242,7 @@
    "equipe": "Golden State Warriors",
    "etat": "absent",
    "statut": "Out",
-   "retour": "2027-01-02",
+   "retour": "2027-01-06",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -1258,9 +1263,14 @@
      "vu": "2026-12-30",
      "statut": "Out",
      "retour": "2027-01-02"
+    },
+    {
+     "vu": "2027-01-02",
+     "statut": "Out",
+     "retour": "2027-01-06"
     }
    ],
-   "depuis": "2026-12-30"
+   "depuis": "2027-01-02"
   },
   "Kyrie Irving": {
    "equipe": "Dallas Mavericks",
@@ -1338,30 +1348,6 @@
     }
    ],
    "depuis": "2026-12-29"
-  },
-  "Trevon Brazile": {
-   "equipe": "Denver Nuggets",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "2027-01-05",
-   "historique": [
-    {
-     "vu": "2026-12-27",
-     "statut": "Out",
-     "retour": ""
-    },
-    {
-     "vu": "2026-12-27",
-     "statut": "Out",
-     "retour": "2026-12-28"
-    },
-    {
-     "vu": "2026-12-28",
-     "statut": "Out",
-     "retour": "2027-01-05"
-    }
-   ],
-   "depuis": "2026-12-28"
   },
   "Ajay Mitchell": {
    "equipe": "Oklahoma City Thunder",
@@ -1451,9 +1437,9 @@
   },
   "Jaylon Tyson": {
    "equipe": "Cleveland Cavaliers",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "2027-01-07",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "2027-01-02",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -1474,15 +1460,20 @@
      "vu": "2026-12-31",
      "statut": "Out",
      "retour": "2027-01-07"
+    },
+    {
+     "vu": "2027-01-02",
+     "statut": "Questionable",
+     "retour": "2027-01-02"
     }
    ],
-   "depuis": "2026-12-31"
+   "depuis": "2027-01-02"
   },
   "Terrence Shannon Jr.": {
    "equipe": "Minnesota Timberwolves",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "2027-01-05",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "2027-01-02",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -1503,9 +1494,14 @@
      "vu": "2026-12-29",
      "statut": "Out",
      "retour": "2027-01-05"
+    },
+    {
+     "vu": "2027-01-02",
+     "statut": "Questionable",
+     "retour": "2027-01-02"
     }
    ],
-   "depuis": "2026-12-29"
+   "depuis": "2027-01-02"
   },
   "Leaky Black": {
    "equipe": "Sacramento Kings",
@@ -1613,7 +1609,7 @@
    "equipe": "Minnesota Timberwolves",
    "etat": "absent",
    "statut": "Out",
-   "retour": "2027-01-02",
+   "retour": "2027-01-05",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -1639,9 +1635,14 @@
      "vu": "2026-12-31",
      "statut": "Out",
      "retour": "2027-01-02"
+    },
+    {
+     "vu": "2027-01-02",
+     "statut": "Out",
+     "retour": "2027-01-05"
     }
    ],
-   "depuis": "2026-12-31"
+   "depuis": "2027-01-02"
   },
   "Jonathan Kuminga": {
    "equipe": "Minnesota Timberwolves",
@@ -1700,7 +1701,7 @@
    "equipe": "Denver Nuggets",
    "etat": "absent",
    "statut": "Out",
-   "retour": "2027-01-02",
+   "retour": "2027-01-03",
    "historique": [
     {
      "vu": "2026-12-27",
@@ -1736,9 +1737,14 @@
      "vu": "2026-12-30",
      "statut": "Out",
      "retour": "2027-01-02"
+    },
+    {
+     "vu": "2027-01-02",
+     "statut": "Out",
+     "retour": "2027-01-03"
     }
    ],
-   "depuis": "2026-12-30"
+   "depuis": "2027-01-02"
   },
   "Kyshawn George": {
    "equipe": "Washington Wizards",
@@ -2021,7 +2027,7 @@
   "Stephen Curry": {
    "equipe": "Golden State Warriors",
    "etat": "incertain",
-   "statut": "Day-To-Day",
+   "statut": "Probable",
    "retour": "2027-01-02",
    "historique": [
     {
@@ -2043,15 +2049,20 @@
      "vu": "2026-12-31",
      "statut": "Day-To-Day",
      "retour": "2027-01-02"
+    },
+    {
+     "vu": "2027-01-02",
+     "statut": "Probable",
+     "retour": "2027-01-02"
     }
    ],
-   "depuis": "2026-12-31"
+   "depuis": "2027-01-02"
   },
   "Derrick Jones Jr.": {
    "equipe": "Denver Nuggets",
-   "etat": "incertain",
-   "statut": "Day-To-Day",
-   "retour": "2027-01-02",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2027-01-03",
    "historique": [
     {
      "vu": "2026-12-29",
@@ -2077,15 +2088,20 @@
      "vu": "2027-01-01",
      "statut": "Day-To-Day",
      "retour": "2027-01-02"
+    },
+    {
+     "vu": "2027-01-02",
+     "statut": "Out",
+     "retour": "2027-01-03"
     }
    ],
-   "depuis": "2027-01-01"
+   "depuis": "2027-01-02"
   },
   "Ryan Rollins": {
    "equipe": "Milwaukee Bucks",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "2027-01-01",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2027-01-03",
    "historique": [
     {
      "vu": "2026-12-29",
@@ -2111,58 +2127,14 @@
      "vu": "2027-01-01",
      "statut": "Questionable",
      "retour": "2027-01-01"
+    },
+    {
+     "vu": "2027-01-02",
+     "statut": "Out",
+     "retour": "2027-01-03"
     }
    ],
-   "depuis": "2027-01-01"
-  },
-  "Tari Eason": {
-   "equipe": "Houston Rockets",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "2027-01-01",
-   "historique": [
-    {
-     "vu": "2026-12-29",
-     "statut": "Questionable",
-     "retour": "2026-12-29"
-    },
-    {
-     "vu": "2026-12-30",
-     "statut": "Questionable",
-     "retour": "2026-12-30"
-    },
-    {
-     "vu": "2026-12-30",
-     "statut": "Out",
-     "retour": "2026-12-30"
-    },
-    {
-     "vu": "2026-12-30",
-     "statut": "Day-To-Day",
-     "retour": "2026-12-30"
-    },
-    {
-     "vu": "2026-12-30",
-     "statut": "Questionable",
-     "retour": "2026-12-30"
-    },
-    {
-     "vu": "2026-12-31",
-     "statut": "Out",
-     "retour": "2027-01-01"
-    },
-    {
-     "vu": "2026-12-31",
-     "statut": "Day-To-Day",
-     "retour": "2027-01-01"
-    },
-    {
-     "vu": "2027-01-01",
-     "statut": "Questionable",
-     "retour": "2027-01-01"
-    }
-   ],
-   "depuis": "2027-01-01"
+   "depuis": "2027-01-02"
   },
   "Ugonna Onyenso": {
    "equipe": "Detroit Pistons",
@@ -2197,35 +2169,6 @@
     }
    ],
    "depuis": "2027-01-01"
-  },
-  "Immanuel Quickley": {
-   "equipe": "Toronto Raptors",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "2027-01-01",
-   "historique": [
-    {
-     "vu": "2026-12-30",
-     "statut": "Questionable",
-     "retour": "2026-12-30"
-    },
-    {
-     "vu": "2026-12-31",
-     "statut": "Out",
-     "retour": "2027-01-01"
-    },
-    {
-     "vu": "2026-12-31",
-     "statut": "Day-To-Day",
-     "retour": "2027-01-01"
-    },
-    {
-     "vu": "2026-12-31",
-     "statut": "Questionable",
-     "retour": "2027-01-01"
-    }
-   ],
-   "depuis": "2026-12-31"
   },
   "Devin Carter": {
    "equipe": "Boston Celtics",
@@ -2301,9 +2244,9 @@
   },
   "Cooper Flagg": {
    "equipe": "Dallas Mavericks",
-   "etat": "incertain",
-   "statut": "Doubtful",
-   "retour": "2027-01-01",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2027-01-02",
    "historique": [
     {
      "vu": "2026-12-30",
@@ -2314,14 +2257,19 @@
      "vu": "2027-01-01",
      "statut": "Doubtful",
      "retour": "2027-01-01"
+    },
+    {
+     "vu": "2027-01-02",
+     "statut": "Out",
+     "retour": "2027-01-02"
     }
    ],
-   "depuis": "2027-01-01"
+   "depuis": "2027-01-02"
   },
   "Chris Youngblood": {
    "equipe": "Portland Trail Blazers",
-   "etat": "incertain",
-   "statut": "Day-To-Day",
+   "etat": "absent",
+   "statut": "Out",
    "retour": "2027-01-06",
    "historique": [
     {
@@ -2333,14 +2281,19 @@
      "vu": "2027-01-01",
      "statut": "Day-To-Day",
      "retour": "2027-01-06"
+    },
+    {
+     "vu": "2027-01-02",
+     "statut": "Out",
+     "retour": "2027-01-06"
     }
    ],
-   "depuis": "2027-01-01"
+   "depuis": "2027-01-02"
   },
   "Michael Porter Jr.": {
    "equipe": "New Orleans Pelicans",
    "etat": "incertain",
-   "statut": "Day-To-Day",
+   "statut": "Questionable",
    "retour": "2027-01-02",
    "historique": [
     {
@@ -2372,9 +2325,14 @@
      "vu": "2027-01-01",
      "statut": "Day-To-Day",
      "retour": "2027-01-02"
+    },
+    {
+     "vu": "2027-01-02",
+     "statut": "Questionable",
+     "retour": "2027-01-02"
     }
    ],
-   "depuis": "2027-01-01"
+   "depuis": "2027-01-02"
   },
   "Julian Phillips": {
    "equipe": "Houston Rockets",
@@ -2436,9 +2394,9 @@
   },
   "Gary Payton II": {
    "equipe": "Golden State Warriors",
-   "etat": "incertain",
-   "statut": "Day-To-Day",
-   "retour": "2027-01-02",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2027-01-06",
    "historique": [
     {
      "vu": "2026-12-30",
@@ -2454,9 +2412,14 @@
      "vu": "2026-12-31",
      "statut": "Day-To-Day",
      "retour": "2027-01-02"
+    },
+    {
+     "vu": "2027-01-02",
+     "statut": "Out",
+     "retour": "2027-01-06"
     }
    ],
-   "depuis": "2026-12-31"
+   "depuis": "2027-01-02"
   },
   "Baba Miller": {
    "equipe": "LA Clippers",
@@ -2495,7 +2458,7 @@
   "De'Andre Hunter": {
    "equipe": "Sacramento Kings",
    "etat": "incertain",
-   "statut": "Day-To-Day",
+   "statut": "Questionable",
    "retour": "2027-01-02",
    "historique": [
     {
@@ -2512,15 +2475,20 @@
      "vu": "2027-01-01",
      "statut": "Day-To-Day",
      "retour": "2027-01-02"
+    },
+    {
+     "vu": "2027-01-02",
+     "statut": "Questionable",
+     "retour": "2027-01-02"
     }
    ],
-   "depuis": "2027-01-01"
+   "depuis": "2027-01-02"
   },
   "VJ Edgecombe": {
    "equipe": "Philadelphia 76ers",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "2027-01-01",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2027-01-04",
    "historique": [
     {
      "vu": "2026-12-31",
@@ -2531,9 +2499,14 @@
      "vu": "2027-01-01",
      "statut": "Questionable",
      "retour": "2027-01-01"
+    },
+    {
+     "vu": "2027-01-02",
+     "statut": "Out",
+     "retour": "2027-01-04"
     }
    ],
-   "depuis": "2027-01-01"
+   "depuis": "2027-01-02"
   },
   "Brandin Podziemski": {
    "equipe": "Golden State Warriors",
@@ -2550,25 +2523,6 @@
      "vu": "2027-01-01",
      "statut": "Out",
      "retour": "2027-01-15"
-    }
-   ],
-   "depuis": "2027-01-01"
-  },
-  "Grant Williams": {
-   "equipe": "Charlotte Hornets",
-   "etat": "incertain",
-   "statut": "Day-To-Day",
-   "retour": "2027-01-02",
-   "historique": [
-    {
-     "vu": "2026-12-31",
-     "statut": "Out",
-     "retour": "2027-01-02"
-    },
-    {
-     "vu": "2027-01-01",
-     "statut": "Day-To-Day",
-     "retour": "2027-01-02"
     }
    ],
    "depuis": "2027-01-01"
@@ -2592,29 +2546,10 @@
    ],
    "depuis": "2027-01-01"
   },
-  "Harrison Ingram": {
-   "equipe": "Utah Jazz",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "2027-01-02",
-   "historique": [
-    {
-     "vu": "2026-12-31",
-     "statut": "Day-To-Day",
-     "retour": "2027-01-02"
-    },
-    {
-     "vu": "2027-01-01",
-     "statut": "Questionable",
-     "retour": "2027-01-02"
-    }
-   ],
-   "depuis": "2027-01-01"
-  },
   "Tim Hardaway Jr.": {
    "equipe": "Miami Heat",
    "etat": "incertain",
-   "statut": "Day-To-Day",
+   "statut": "Questionable",
    "retour": "2027-01-02",
    "historique": [
     {
@@ -2631,15 +2566,20 @@
      "vu": "2027-01-01",
      "statut": "Day-To-Day",
      "retour": "2027-01-02"
+    },
+    {
+     "vu": "2027-01-02",
+     "statut": "Questionable",
+     "retour": "2027-01-02"
     }
    ],
-   "depuis": "2027-01-01"
+   "depuis": "2027-01-02"
   },
   "Jock Landale": {
    "equipe": "Atlanta Hawks",
-   "etat": "incertain",
-   "statut": "Day-To-Day",
-   "retour": "2027-01-02",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2027-01-04",
    "historique": [
     {
      "vu": "2026-12-31",
@@ -2650,14 +2590,19 @@
      "vu": "2027-01-01",
      "statut": "Day-To-Day",
      "retour": "2027-01-02"
+    },
+    {
+     "vu": "2027-01-02",
+     "statut": "Out",
+     "retour": "2027-01-04"
     }
    ],
-   "depuis": "2027-01-01"
+   "depuis": "2027-01-02"
   },
   "Herbert Jones": {
    "equipe": "New Orleans Pelicans",
    "etat": "incertain",
-   "statut": "Day-To-Day",
+   "statut": "Questionable",
    "retour": "2027-01-02",
    "historique": [
     {
@@ -2674,14 +2619,19 @@
      "vu": "2027-01-01",
      "statut": "Day-To-Day",
      "retour": "2027-01-02"
+    },
+    {
+     "vu": "2027-01-02",
+     "statut": "Questionable",
+     "retour": "2027-01-02"
     }
    ],
-   "depuis": "2027-01-01"
+   "depuis": "2027-01-02"
   },
   "Zion Williamson": {
    "equipe": "New Orleans Pelicans",
    "etat": "incertain",
-   "statut": "Day-To-Day",
+   "statut": "Probable",
    "retour": "2027-01-02",
    "historique": [
     {
@@ -2693,14 +2643,19 @@
      "vu": "2027-01-01",
      "statut": "Day-To-Day",
      "retour": "2027-01-02"
+    },
+    {
+     "vu": "2027-01-02",
+     "statut": "Probable",
+     "retour": "2027-01-02"
     }
    ],
-   "depuis": "2027-01-01"
+   "depuis": "2027-01-02"
   },
   "Walker Kessler": {
    "equipe": "Los Angeles Lakers",
-   "etat": "absent",
-   "statut": "Out",
+   "etat": "incertain",
+   "statut": "Questionable",
    "retour": "2027-01-02",
    "historique": [
     {
@@ -2712,14 +2667,19 @@
      "vu": "2027-01-01",
      "statut": "Out",
      "retour": "2027-01-02"
+    },
+    {
+     "vu": "2027-01-02",
+     "statut": "Questionable",
+     "retour": "2027-01-02"
     }
    ],
-   "depuis": "2027-01-01"
+   "depuis": "2027-01-02"
   },
   "OG Anunoby": {
    "equipe": "New York Knicks",
    "etat": "incertain",
-   "statut": "Day-To-Day",
+   "statut": "Questionable",
    "retour": "2027-01-02",
    "historique": [
     {
@@ -2731,14 +2691,19 @@
      "vu": "2027-01-01",
      "statut": "Day-To-Day",
      "retour": "2027-01-02"
+    },
+    {
+     "vu": "2027-01-02",
+     "statut": "Questionable",
+     "retour": "2027-01-02"
     }
    ],
-   "depuis": "2027-01-01"
+   "depuis": "2027-01-02"
   },
   "Landry Shamet": {
    "equipe": "New York Knicks",
    "etat": "incertain",
-   "statut": "Day-To-Day",
+   "statut": "Doubtful",
    "retour": "2027-01-02",
    "historique": [
     {
@@ -2750,15 +2715,20 @@
      "vu": "2027-01-01",
      "statut": "Day-To-Day",
      "retour": "2027-01-02"
+    },
+    {
+     "vu": "2027-01-02",
+     "statut": "Doubtful",
+     "retour": "2027-01-02"
     }
    ],
-   "depuis": "2027-01-01"
+   "depuis": "2027-01-02"
   },
   "Jakob Poeltl": {
    "equipe": "Toronto Raptors",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "2027-01-01",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2027-01-03",
    "historique": [
     {
      "vu": "2026-12-31",
@@ -2769,9 +2739,14 @@
      "vu": "2027-01-01",
      "statut": "Questionable",
      "retour": "2027-01-01"
+    },
+    {
+     "vu": "2027-01-02",
+     "statut": "Out",
+     "retour": "2027-01-03"
     }
    ],
-   "depuis": "2027-01-01"
+   "depuis": "2027-01-02"
   },
   "Elijah Harkless": {
    "equipe": "Detroit Pistons",
@@ -2794,45 +2769,60 @@
   },
   "Daniel Gafford": {
    "equipe": "Dallas Mavericks",
-   "etat": "incertain",
-   "statut": "Doubtful",
-   "retour": "2027-01-01",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2027-01-02",
    "historique": [
     {
      "vu": "2027-01-01",
      "statut": "Doubtful",
      "retour": "2027-01-01"
+    },
+    {
+     "vu": "2027-01-02",
+     "statut": "Out",
+     "retour": "2027-01-02"
     }
    ],
-   "depuis": "2027-01-01"
+   "depuis": "2027-01-02"
   },
   "Caleb Martin": {
    "equipe": "Dallas Mavericks",
-   "etat": "incertain",
-   "statut": "Doubtful",
-   "retour": "2027-01-01",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2027-01-02",
    "historique": [
     {
      "vu": "2027-01-01",
      "statut": "Doubtful",
      "retour": "2027-01-01"
+    },
+    {
+     "vu": "2027-01-02",
+     "statut": "Out",
+     "retour": "2027-01-02"
     }
    ],
-   "depuis": "2027-01-01"
+   "depuis": "2027-01-02"
   },
   "Kentavious Caldwell-Pope": {
    "equipe": "Philadelphia 76ers",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "2027-01-01",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2027-01-04",
    "historique": [
     {
      "vu": "2027-01-01",
      "statut": "Questionable",
      "retour": "2027-01-01"
+    },
+    {
+     "vu": "2027-01-02",
+     "statut": "Out",
+     "retour": "2027-01-04"
     }
    ],
-   "depuis": "2027-01-01"
+   "depuis": "2027-01-02"
   },
   "Airious Bailey": {
    "equipe": "Utah Jazz",
@@ -2843,30 +2833,6 @@
     {
      "vu": "2027-01-01",
      "statut": "Out",
-     "retour": "2027-01-02"
-    }
-   ],
-   "depuis": "2027-01-01"
-  },
-  "Dejounte Murray": {
-   "equipe": "Phoenix Suns",
-   "etat": "incertain",
-   "statut": "Day-To-Day",
-   "retour": "2027-01-02",
-   "historique": [
-    {
-     "vu": "2027-01-01",
-     "statut": "Questionable",
-     "retour": "2026-12-31"
-    },
-    {
-     "vu": "2027-01-01",
-     "statut": "Out",
-     "retour": "2027-01-02"
-    },
-    {
-     "vu": "2027-01-01",
-     "statut": "Day-To-Day",
      "retour": "2027-01-02"
     }
    ],
@@ -2910,61 +2876,24 @@
    ],
    "depuis": "2027-01-01"
   },
-  "Chris Mañon": {
-   "equipe": "Los Angeles Lakers",
-   "etat": "incertain",
-   "statut": "Day-To-Day",
-   "retour": "2027-01-03",
-   "historique": [
-    {
-     "vu": "2027-01-01",
-     "statut": "Day-To-Day",
-     "retour": "2027-01-03"
-    }
-   ],
-   "depuis": "2027-01-01"
-  },
   "Jordan Clarkson": {
    "equipe": "New York Knicks",
-   "etat": "incertain",
-   "statut": "Day-To-Day",
-   "retour": "2027-01-02",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2027-01-04",
    "historique": [
     {
      "vu": "2027-01-01",
      "statut": "Day-To-Day",
      "retour": "2027-01-02"
-    }
-   ],
-   "depuis": "2027-01-01"
-  },
-  "Tyler Nickel": {
-   "equipe": "New York Knicks",
-   "etat": "incertain",
-   "statut": "Day-To-Day",
-   "retour": "2027-01-01",
-   "historique": [
+    },
     {
-     "vu": "2027-01-01",
-     "statut": "Day-To-Day",
-     "retour": "2027-01-01"
-    }
-   ],
-   "depuis": "2027-01-01"
-  },
-  "Anthony Gill": {
-   "equipe": "Washington Wizards",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2027-01-01",
+     "vu": "2027-01-02",
      "statut": "Out",
-     "retour": ""
+     "retour": "2027-01-04"
     }
    ],
-   "depuis": "2027-01-01"
+   "depuis": "2027-01-02"
   },
   "Draymond Green": {
    "equipe": "Washington Wizards",
@@ -3010,17 +2939,22 @@
   },
   "Ernest Udeh, Jr.": {
    "equipe": "Cleveland Cavaliers",
-   "etat": "incertain",
-   "statut": "Day-To-Day",
+   "etat": "absent",
+   "statut": "Out",
    "retour": "2027-01-02",
    "historique": [
     {
      "vu": "2027-01-01",
      "statut": "Day-To-Day",
      "retour": "2027-01-02"
+    },
+    {
+     "vu": "2027-01-02",
+     "statut": "Out",
+     "retour": "2027-01-02"
     }
    ],
-   "depuis": "2027-01-01"
+   "depuis": "2027-01-02"
   },
   "Stephon Castle": {
    "equipe": "San Antonio Spurs",
@@ -3066,9 +3000,9 @@
   },
   "Marcus Smart": {
    "equipe": "Houston Rockets",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "2027-01-01",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2027-01-03",
    "historique": [
     {
      "vu": "2027-01-01",
@@ -3079,9 +3013,14 @@
      "vu": "2027-01-01",
      "statut": "Questionable",
      "retour": "2027-01-01"
+    },
+    {
+     "vu": "2027-01-02",
+     "statut": "Out",
+     "retour": "2027-01-03"
     }
    ],
-   "depuis": "2027-01-01"
+   "depuis": "2027-01-02"
   },
   "Tyreke Key": {
    "equipe": "Toronto Raptors",
@@ -3143,15 +3082,20 @@
    "equipe": "Chicago Bulls",
    "etat": "incertain",
    "statut": "Questionable",
-   "retour": "",
+   "retour": "2027-01-02",
    "historique": [
     {
      "vu": "2027-01-01",
      "statut": "Questionable",
      "retour": ""
+    },
+    {
+     "vu": "2027-01-02",
+     "statut": "Questionable",
+     "retour": "2027-01-02"
     }
    ],
-   "depuis": "2027-01-01"
+   "depuis": "2027-01-02"
   },
   "Jaylin Sellers": {
    "equipe": "Chicago Bulls",
@@ -3180,6 +3124,356 @@
     }
    ],
    "depuis": "2027-01-01"
+  },
+  "Jarrett Allen": {
+   "equipe": "Cleveland Cavaliers",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "2027-01-02",
+   "historique": [
+    {
+     "vu": "2027-01-02",
+     "statut": "Questionable",
+     "retour": "2027-01-02"
+    }
+   ],
+   "depuis": "2027-01-02"
+  },
+  "Zack Austin": {
+   "equipe": "Cleveland Cavaliers",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2027-01-02",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2027-01-02"
+  },
+  "Norchad Omier": {
+   "equipe": "Cleveland Cavaliers",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2027-01-02",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2027-01-02"
+  },
+  "Michael Ajayi": {
+   "equipe": "Charlotte Hornets",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2027-01-02",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2027-01-02"
+  },
+  "PJ Hall": {
+   "equipe": "Charlotte Hornets",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2027-01-02",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2027-01-02"
+  },
+  "Rafael Castro": {
+   "equipe": "Atlanta Hawks",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2027-01-02",
+     "statut": "Questionable",
+     "retour": ""
+    }
+   ],
+   "depuis": "2027-01-02"
+  },
+  "RayJ Dennis": {
+   "equipe": "Atlanta Hawks",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2027-01-02",
+     "statut": "Questionable",
+     "retour": ""
+    }
+   ],
+   "depuis": "2027-01-02"
+  },
+  "Jalen Wilson": {
+   "equipe": "Atlanta Hawks",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2027-01-02",
+     "statut": "Questionable",
+     "retour": ""
+    }
+   ],
+   "depuis": "2027-01-02"
+  },
+  "Saddiq Bey": {
+   "equipe": "New Orleans Pelicans",
+   "etat": "incertain",
+   "statut": "Probable",
+   "retour": "2027-01-02",
+   "historique": [
+    {
+     "vu": "2027-01-02",
+     "statut": "Probable",
+     "retour": "2027-01-02"
+    }
+   ],
+   "depuis": "2027-01-02"
+  },
+  "Malik Dia": {
+   "equipe": "New Orleans Pelicans",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2027-01-02",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2027-01-02"
+  },
+  "AJ Johnson": {
+   "equipe": "New Orleans Pelicans",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2027-01-02",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2027-01-02"
+  },
+  "Jaron Pierre Jr.": {
+   "equipe": "New Orleans Pelicans",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2027-01-02",
+     "statut": "Questionable",
+     "retour": ""
+    }
+   ],
+   "depuis": "2027-01-02"
+  },
+  "Julian Reese": {
+   "equipe": "New Orleans Pelicans",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2027-01-02",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2027-01-02"
+  },
+  "Tre Donaldson": {
+   "equipe": "Miami Heat",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2027-01-02",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2027-01-02"
+  },
+  "Vladislav Goldin": {
+   "equipe": "Miami Heat",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2027-01-02",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2027-01-02"
+  },
+  "Pelle Larsson": {
+   "equipe": "Miami Heat",
+   "etat": "incertain",
+   "statut": "Probable",
+   "retour": "2027-01-02",
+   "historique": [
+    {
+     "vu": "2027-01-02",
+     "statut": "Probable",
+     "retour": "2027-01-02"
+    }
+   ],
+   "depuis": "2027-01-02"
+  },
+  "Maliq Brown": {
+   "equipe": "San Antonio Spurs",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
+   "retour": "2027-01-03",
+   "historique": [
+    {
+     "vu": "2027-01-02",
+     "statut": "Day-To-Day",
+     "retour": "2027-01-03"
+    }
+   ],
+   "depuis": "2027-01-02"
+  },
+  "Chaney Johnson": {
+   "equipe": "Brooklyn Nets",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2027-01-02",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2027-01-02"
+  },
+  "Drake Powell": {
+   "equipe": "Brooklyn Nets",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2027-01-02",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2027-01-02"
+  },
+  "Ben Saraf": {
+   "equipe": "Brooklyn Nets",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2027-01-02",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2027-01-02"
+  },
+  "Branden Carlson": {
+   "equipe": "Portland Trail Blazers",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2027-01-02",
+     "statut": "Questionable",
+     "retour": ""
+    }
+   ],
+   "depuis": "2027-01-02"
+  },
+  "Jayson Kent": {
+   "equipe": "Portland Trail Blazers",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2027-01-02",
+     "statut": "Questionable",
+     "retour": ""
+    }
+   ],
+   "depuis": "2027-01-02"
+  },
+  "Ja Morant": {
+   "equipe": "Portland Trail Blazers",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "2027-01-02",
+   "historique": [
+    {
+     "vu": "2027-01-02",
+     "statut": "Questionable",
+     "retour": "2027-01-02"
+    }
+   ],
+   "depuis": "2027-01-02"
+  },
+  "John Tonje": {
+   "equipe": "Portland Trail Blazers",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2027-01-02",
+     "statut": "Questionable",
+     "retour": ""
+    }
+   ],
+   "depuis": "2027-01-02"
+  },
+  "Hansen Yang": {
+   "equipe": "Portland Trail Blazers",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2027-01-02",
+     "statut": "Questionable",
+     "retour": ""
+    }
+   ],
+   "depuis": "2027-01-02"
   }
  },
  "sortis": {
@@ -4068,36 +4362,6 @@
    "depuis": "2026-12-29",
    "sorti": "2026-12-30"
   },
-  "Hansen Yang": {
-   "equipe": "Portland Trail Blazers",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-29",
-     "statut": "Questionable",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-29",
-   "sorti": "2026-12-30"
-  },
-  "Branden Carlson": {
-   "equipe": "Portland Trail Blazers",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-29",
-     "statut": "Questionable",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-29",
-   "sorti": "2026-12-30"
-  },
   "Luka Dončić": {
    "equipe": "Los Angeles Lakers",
    "etat": "incertain",
@@ -4138,26 +4402,6 @@
    "depuis": "2026-12-30",
    "sorti": "2026-12-30"
   },
-  "John Tonje": {
-   "equipe": "Portland Trail Blazers",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-29",
-     "statut": "Questionable",
-     "retour": ""
-    },
-    {
-     "vu": "2026-12-30",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-30",
-   "sorti": "2026-12-30"
-  },
   "Bruce Thornton": {
    "equipe": "Houston Rockets",
    "etat": "absent",
@@ -4171,26 +4415,6 @@
     }
    ],
    "depuis": "2026-12-29",
-   "sorti": "2026-12-30"
-  },
-  "Jayson Kent": {
-   "equipe": "Portland Trail Blazers",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-29",
-     "statut": "Questionable",
-     "retour": ""
-    },
-    {
-     "vu": "2026-12-30",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-30",
    "sorti": "2026-12-30"
   },
   "Jahmai Mashack": {
@@ -4568,51 +4792,6 @@
    "depuis": "2026-12-31",
    "sorti": "2026-12-31"
   },
-  "Rafael Castro": {
-   "equipe": "Atlanta Hawks",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-31",
-     "statut": "Questionable",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-31",
-   "sorti": "2026-12-31"
-  },
-  "RayJ Dennis": {
-   "equipe": "Atlanta Hawks",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-31",
-     "statut": "Questionable",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-31",
-   "sorti": "2026-12-31"
-  },
-  "Jalen Wilson": {
-   "equipe": "Atlanta Hawks",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-31",
-     "statut": "Questionable",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-31",
-   "sorti": "2026-12-31"
-  },
   "T.J. McConnell": {
    "equipe": "Indiana Pacers",
    "etat": "incertain",
@@ -4633,36 +4812,6 @@
    "depuis": "2026-12-31",
    "sorti": "2026-12-31"
   },
-  "Michael Ajayi": {
-   "equipe": "Charlotte Hornets",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-31",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-31",
-   "sorti": "2026-12-31"
-  },
-  "PJ Hall": {
-   "equipe": "Charlotte Hornets",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-31",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-31",
-   "sorti": "2026-12-31"
-  },
   "David Jones": {
    "equipe": "San Antonio Spurs",
    "etat": "absent",
@@ -4677,36 +4826,6 @@
    ],
    "depuis": "2026-12-31",
    "sorti": "2026-12-31"
-  },
-  "Saddiq Bey": {
-   "equipe": "New Orleans Pelicans",
-   "etat": "incertain",
-   "statut": "Questionable",
-   "retour": "2026-12-31",
-   "historique": [
-    {
-     "vu": "2026-12-30",
-     "statut": "Questionable",
-     "retour": "2026-12-30"
-    },
-    {
-     "vu": "2026-12-30",
-     "statut": "Out",
-     "retour": "2026-12-31"
-    },
-    {
-     "vu": "2026-12-31",
-     "statut": "Day-To-Day",
-     "retour": "2026-12-31"
-    },
-    {
-     "vu": "2026-12-31",
-     "statut": "Questionable",
-     "retour": "2026-12-31"
-    }
-   ],
-   "depuis": "2026-12-31",
-   "sorti": "2027-01-01"
   },
   "Joel Embiid": {
    "equipe": "Philadelphia 76ers",
@@ -4798,51 +4917,6 @@
    "depuis": "2026-12-31",
    "sorti": "2027-01-01"
   },
-  "Zack Austin": {
-   "equipe": "Cleveland Cavaliers",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-31",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-31",
-   "sorti": "2027-01-01"
-  },
-  "Norchad Omier": {
-   "equipe": "Cleveland Cavaliers",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-31",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-31",
-   "sorti": "2027-01-01"
-  },
-  "Jaron Pierre Jr.": {
-   "equipe": "New Orleans Pelicans",
-   "etat": "incertain",
-   "statut": "Probable",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-31",
-     "statut": "Probable",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-31",
-   "sorti": "2027-01-01"
-  },
   "Jalen Brunson": {
    "equipe": "New York Knicks",
    "etat": "incertain",
@@ -4853,126 +4927,6 @@
      "vu": "2026-12-31",
      "statut": "Questionable",
      "retour": "2026-12-31"
-    }
-   ],
-   "depuis": "2026-12-31",
-   "sorti": "2027-01-01"
-  },
-  "Chaney Johnson": {
-   "equipe": "Brooklyn Nets",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-31",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-31",
-   "sorti": "2027-01-01"
-  },
-  "Drake Powell": {
-   "equipe": "Brooklyn Nets",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-31",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-31",
-   "sorti": "2027-01-01"
-  },
-  "Ben Saraf": {
-   "equipe": "Brooklyn Nets",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-31",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-31",
-   "sorti": "2027-01-01"
-  },
-  "Tre Donaldson": {
-   "equipe": "Miami Heat",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-31",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-31",
-   "sorti": "2027-01-01"
-  },
-  "Vladislav Goldin": {
-   "equipe": "Miami Heat",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-31",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-31",
-   "sorti": "2027-01-01"
-  },
-  "Malik Dia": {
-   "equipe": "New Orleans Pelicans",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-31",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-31",
-   "sorti": "2027-01-01"
-  },
-  "AJ Johnson": {
-   "equipe": "New Orleans Pelicans",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-31",
-     "statut": "Out",
-     "retour": ""
-    }
-   ],
-   "depuis": "2026-12-31",
-   "sorti": "2027-01-01"
-  },
-  "Julian Reese": {
-   "equipe": "New Orleans Pelicans",
-   "etat": "absent",
-   "statut": "Out",
-   "retour": "",
-   "historique": [
-    {
-     "vu": "2026-12-31",
-     "statut": "Out",
-     "retour": ""
     }
    ],
    "depuis": "2026-12-31",
@@ -4991,31 +4945,6 @@
     }
    ],
    "depuis": "2026-12-31",
-   "sorti": "2027-01-01"
-  },
-  "Maliq Brown": {
-   "equipe": "San Antonio Spurs",
-   "etat": "incertain",
-   "statut": "Day-To-Day",
-   "retour": "2027-01-03",
-   "historique": [
-    {
-     "vu": "2026-12-31",
-     "statut": "Out",
-     "retour": "2026-12-31"
-    },
-    {
-     "vu": "2026-12-31",
-     "statut": "Day-To-Day",
-     "retour": "2026-12-31"
-    },
-    {
-     "vu": "2027-01-01",
-     "statut": "Day-To-Day",
-     "retour": "2027-01-03"
-    }
-   ],
-   "depuis": "2027-01-01",
    "sorti": "2027-01-01"
   },
   "Chucky Hepburn": {
@@ -5067,6 +4996,221 @@
    ],
    "depuis": "2027-01-01",
    "sorti": "2027-01-01"
+  },
+  "Trevon Brazile": {
+   "equipe": "Denver Nuggets",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "2027-01-05",
+   "historique": [
+    {
+     "vu": "2026-12-27",
+     "statut": "Out",
+     "retour": ""
+    },
+    {
+     "vu": "2026-12-27",
+     "statut": "Out",
+     "retour": "2026-12-28"
+    },
+    {
+     "vu": "2026-12-28",
+     "statut": "Out",
+     "retour": "2027-01-05"
+    }
+   ],
+   "depuis": "2026-12-28",
+   "sorti": "2027-01-02"
+  },
+  "Tari Eason": {
+   "equipe": "Houston Rockets",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "2027-01-01",
+   "historique": [
+    {
+     "vu": "2026-12-29",
+     "statut": "Questionable",
+     "retour": "2026-12-29"
+    },
+    {
+     "vu": "2026-12-30",
+     "statut": "Questionable",
+     "retour": "2026-12-30"
+    },
+    {
+     "vu": "2026-12-30",
+     "statut": "Out",
+     "retour": "2026-12-30"
+    },
+    {
+     "vu": "2026-12-30",
+     "statut": "Day-To-Day",
+     "retour": "2026-12-30"
+    },
+    {
+     "vu": "2026-12-30",
+     "statut": "Questionable",
+     "retour": "2026-12-30"
+    },
+    {
+     "vu": "2026-12-31",
+     "statut": "Out",
+     "retour": "2027-01-01"
+    },
+    {
+     "vu": "2026-12-31",
+     "statut": "Day-To-Day",
+     "retour": "2027-01-01"
+    },
+    {
+     "vu": "2027-01-01",
+     "statut": "Questionable",
+     "retour": "2027-01-01"
+    }
+   ],
+   "depuis": "2027-01-01",
+   "sorti": "2027-01-02"
+  },
+  "Immanuel Quickley": {
+   "equipe": "Toronto Raptors",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "2027-01-01",
+   "historique": [
+    {
+     "vu": "2026-12-30",
+     "statut": "Questionable",
+     "retour": "2026-12-30"
+    },
+    {
+     "vu": "2026-12-31",
+     "statut": "Out",
+     "retour": "2027-01-01"
+    },
+    {
+     "vu": "2026-12-31",
+     "statut": "Day-To-Day",
+     "retour": "2027-01-01"
+    },
+    {
+     "vu": "2026-12-31",
+     "statut": "Questionable",
+     "retour": "2027-01-01"
+    }
+   ],
+   "depuis": "2026-12-31",
+   "sorti": "2027-01-02"
+  },
+  "Grant Williams": {
+   "equipe": "Charlotte Hornets",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
+   "retour": "2027-01-02",
+   "historique": [
+    {
+     "vu": "2026-12-31",
+     "statut": "Out",
+     "retour": "2027-01-02"
+    },
+    {
+     "vu": "2027-01-01",
+     "statut": "Day-To-Day",
+     "retour": "2027-01-02"
+    }
+   ],
+   "depuis": "2027-01-01",
+   "sorti": "2027-01-02"
+  },
+  "Harrison Ingram": {
+   "equipe": "Utah Jazz",
+   "etat": "incertain",
+   "statut": "Questionable",
+   "retour": "2027-01-02",
+   "historique": [
+    {
+     "vu": "2026-12-31",
+     "statut": "Day-To-Day",
+     "retour": "2027-01-02"
+    },
+    {
+     "vu": "2027-01-01",
+     "statut": "Questionable",
+     "retour": "2027-01-02"
+    }
+   ],
+   "depuis": "2027-01-01",
+   "sorti": "2027-01-02"
+  },
+  "Dejounte Murray": {
+   "equipe": "Phoenix Suns",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
+   "retour": "2027-01-02",
+   "historique": [
+    {
+     "vu": "2027-01-01",
+     "statut": "Questionable",
+     "retour": "2026-12-31"
+    },
+    {
+     "vu": "2027-01-01",
+     "statut": "Out",
+     "retour": "2027-01-02"
+    },
+    {
+     "vu": "2027-01-01",
+     "statut": "Day-To-Day",
+     "retour": "2027-01-02"
+    }
+   ],
+   "depuis": "2027-01-01",
+   "sorti": "2027-01-02"
+  },
+  "Chris Mañon": {
+   "equipe": "Los Angeles Lakers",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
+   "retour": "2027-01-03",
+   "historique": [
+    {
+     "vu": "2027-01-01",
+     "statut": "Day-To-Day",
+     "retour": "2027-01-03"
+    }
+   ],
+   "depuis": "2027-01-01",
+   "sorti": "2027-01-02"
+  },
+  "Tyler Nickel": {
+   "equipe": "New York Knicks",
+   "etat": "incertain",
+   "statut": "Day-To-Day",
+   "retour": "2027-01-01",
+   "historique": [
+    {
+     "vu": "2027-01-01",
+     "statut": "Day-To-Day",
+     "retour": "2027-01-01"
+    }
+   ],
+   "depuis": "2027-01-01",
+   "sorti": "2027-01-02"
+  },
+  "Anthony Gill": {
+   "equipe": "Washington Wizards",
+   "etat": "absent",
+   "statut": "Out",
+   "retour": "",
+   "historique": [
+    {
+     "vu": "2027-01-01",
+     "statut": "Out",
+     "retour": ""
+    }
+   ],
+   "depuis": "2027-01-01",
+   "sorti": "2027-01-02"
   }
  }
 }

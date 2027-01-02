@@ -1,24 +1,24 @@
 {
- "genere": "2027-01-01T22:28",
+ "genere": "2027-01-02T03:00",
  "jeux": {
   "articles": {
    "maj": "2027-01-01T21:56",
    "statut": "a_jour"
   },
   "calendrier": {
-   "maj": "2027-01-01T22:27",
+   "maj": "2027-01-02T02:59",
    "statut": "a_jour"
   },
   "feuilles": {
-   "maj": "2027-01-01T22:27",
+   "maj": "2027-01-02T02:59",
    "statut": "a_jour"
   },
   "classement": {
-   "maj": "2026-12-31",
+   "maj": "2027-01-01",
    "statut": "a_jour"
   },
   "videos": {
-   "maj": "2027-01-01T21:02Z",
+   "maj": "2027-01-01T23:48Z",
    "statut": "a_jour"
   },
   "photos": {
@@ -27,61 +27,24 @@
   }
  },
  "matin": {
-  "programmes": 9,
-  "matchs": 9,
-  "scores": 9,
+  "programmes": 6,
+  "matchs": 6,
+  "scores": 1,
   "annules": 0,
   "reportes": 0,
-  "confirmes": 9,
+  "confirmes": 1,
   "provisoires": [],
   "conflits": [],
   "complets": [
-   "Charlotte Hornets",
-   "Atlanta Hawks",
-   "Cleveland Cavaliers",
-   "Indiana Pacers",
-   "Minnesota Timberwolves",
-   "Sacramento Kings",
-   "New Orleans Pelicans",
-   "Oklahoma City Thunder",
-   "Phoenix Suns"
+   "Washington Wizards"
   ],
-  "recommandations": 9,
-  "videos": 4,
+  "recommandations": 1,
+  "videos": 0,
   "doublons": [],
-  "date": "2026-12-31",
-  "etat": "prete"
+  "date": "2027-01-01",
+  "etat": "encours"
  },
  "soirees": {
-  "2026-12-21": {
-   "statut": "confirmee",
-   "matchs": 10,
-   "scores": 10,
-   "feuilles": 10,
-   "manque": [],
-   "programmes": 10,
-   "annules": 0,
-   "reportes": 0,
-   "confirmes": 10,
-   "provisoires": [],
-   "conflits": [],
-   "complets": [
-    "Charlotte Hornets",
-    "Cleveland Cavaliers",
-    "Orlando Magic",
-    "Brooklyn Nets",
-    "Miami Heat",
-    "Minnesota Timberwolves",
-    "New Orleans Pelicans",
-    "San Antonio Spurs",
-    "Los Angeles Lakers",
-    "LA Clippers"
-   ],
-   "recommandations": 10,
-   "videos": 0,
-   "doublons": [],
-   "etat": "prete"
-  },
   "2026-12-22": {
    "statut": "confirmee",
    "matchs": 3,
@@ -323,7 +286,35 @@
    "videos": 4,
    "doublons": [],
    "etat": "prete"
+  },
+  "2027-01-01": {
+   "statut": "indisponible",
+   "matchs": 6,
+   "scores": 1,
+   "feuilles": 1,
+   "manque": [
+    "Orlando Magic @ Detroit Pistons",
+    "LA Clippers @ Toronto Raptors",
+    "Philadelphia 76ers @ Milwaukee Bucks",
+    "Dallas Mavericks @ Houston Rockets",
+    "Boston Celtics @ Utah Jazz"
+   ],
+   "programmes": 6,
+   "annules": 0,
+   "reportes": 0,
+   "confirmes": 1,
+   "provisoires": [],
+   "conflits": [],
+   "complets": [
+    "Washington Wizards"
+   ],
+   "recommandations": 1,
+   "videos": 0,
+   "doublons": [],
+   "etat": "encours"
   }
  },
- "anomalies": []
+ "anomalies": [
+  "soirée du 2027-01-01 indisponible : Orlando Magic @ Detroit Pistons, LA Clippers @ Toronto Raptors, Philadelphia 76ers @ Milwaukee Bucks, Dallas Mavericks @ Houston Rockets, Boston Celtics @ Utah Jazz"
+ ]
 }

@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31",
+ "maj": "2027-01-01",
  "source": "BALLDONTLIE et API-NBA (API-Sports)",
  "note": "moyenne par match, saison régulière",
  "cats": [
@@ -19,7 +19,7 @@
      "joueur": "Victor Wembanyama",
      "code": "",
      "equipe": "San Antonio Spurs",
-     "val": 31.7,
+     "val": 31.5,
      "fr": true
     },
     {
@@ -91,7 +91,7 @@
      "joueur": "Trae Young",
      "code": "",
      "equipe": "Washington Wizards",
-     "val": 9.1
+     "val": 9.0
     },
     {
      "joueur": "Josh Giddey",
@@ -129,7 +129,7 @@
      "joueur": "Victor Wembanyama",
      "code": "",
      "equipe": "San Antonio Spurs",
-     "val": 3.8,
+     "val": 3.7,
      "fr": true
     },
     {
