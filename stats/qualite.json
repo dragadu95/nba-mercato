@@ -1,16 +1,16 @@
 {
- "genere": "2027-01-02T08:43",
+ "genere": "2027-01-02T12:48",
  "jeux": {
   "articles": {
    "maj": "2027-01-02T08:08",
    "statut": "a_jour"
   },
   "calendrier": {
-   "maj": "2027-01-02T08:42",
+   "maj": "2027-01-02T12:48",
    "statut": "a_jour"
   },
   "feuilles": {
-   "maj": "2027-01-02T08:42",
+   "maj": "2027-01-02T12:48",
    "statut": "a_jour"
   },
   "classement": {
@@ -18,7 +18,7 @@
    "statut": "a_jour"
   },
   "videos": {
-   "maj": "2027-01-02T07:09Z",
+   "maj": "2027-01-02T09:22Z",
    "statut": "a_jour"
   },
   "photos": {
@@ -44,7 +44,7 @@
    "Utah Jazz"
   ],
   "recommandations": 6,
-  "videos": 0,
+  "videos": 1,
   "doublons": [],
   "date": "2027-01-01",
   "etat": "prete"
@@ -313,7 +313,7 @@
     "Utah Jazz"
    ],
    "recommandations": 6,
-   "videos": 0,
+   "videos": 1,
    "doublons": [],
    "etat": "prete"
   }
