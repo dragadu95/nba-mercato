@@ -29,13 +29,17 @@ const stPris=(run,v,ici)=>stVue(v.youtubeId)||!!run&&(run.stv[v.youtubeId]!=null
 const stTop=A=>(A||STA).filter(v=>v.cat=="top10"&&!v.compil&&!v.ancien&&!VBAD[v.youtubeId]&&stAge(v)<=3.5).sort((a,b)=>String(b.evenement||b.publie).localeCompare(String(a.evenement||a.publie)))[0]||null;
 function stSelection(m,noms){const top=m>=15?stTop():null,L=stComplement(m,noms,top);return top?[top,...L]:L}
 function stComplement(m,noms,top){const run=stRun(),max=(top?-1:0)+stMax(m)-(run?Object.values(run.stv).filter(c=>c!="ecran").length:0);if(max<=0)return[];
-  if(run&&run.stsel)return run.stsel.map(id=>STA.find(v=>v.youtubeId==id)).filter(v=>v&&v!=top&&!VBAD[v.youtubeId]).slice(0,max);
-  const L=STA.filter(v=>(v.cat||v.match)&&!v.ancien&&!v.compil&&!VBAD[v.youtubeId]&&stAge(v)<=4&&v!=top&&!stPris(run,v,"ecran")&&(m>=25||ST_JEU.includes(stCat(v))));
+  if(run&&run.stsel)return run.stsel.map(id=>STA.find(v=>v.youtubeId==id)).filter(v=>v&&v!=top&&!VBAD[v.youtubeId]&&stDansPeriode(v)).slice(0,max);
+  const L=STA.filter(v=>(v.cat||v.match)&&!v.ancien&&!v.compil&&!VBAD[v.youtubeId]&&stDansPeriode(v)&&v!=top&&!stPris(run,v,"ecran")&&(m>=25||ST_JEU.includes(stCat(v))));
   return stDiverse(L,max,{joueurs:noms||[]})}
 function stEcran(m,noms){const L=stSelection(m,noms),run=stRun();if(run&&!run.stsel){run.stsel=L.map(v=>v.youtubeId);L.forEach(v=>run.stv[v.youtubeId]="ecran")}
   return`<h2>NBA Showtime</h2><p class="cu-s">En option, hors durée du programme.${L[0]&&L[0].cat=="top10"&&L[0].evenement&&!stDeLaNuit(L[0])?" Le Top 10 de la dernière nuit n'est pas encore publié : voici le précédent.":""}</p>${L.map((v,n)=>stCarte(v,!n)).join("")}`}
 /* la nuit de référence : la dernière nuit publiée par le site ; une vidéo n'est « de la nuit » que si l'événement l'est, jamais d'après sa seule date de mise en ligne */
 const stNuit=()=>typeof J=="object"&&J.scores&&J.scores.date?dkey(J.scores.date):"";
+/* la soirée dont parle une vidéo : l'événement quand il est connu, sinon la veille de sa mise en ligne (les images d'une nuit NBA paraissent le lendemain à Paris) */
+const stSoiree=v=>v.evenement||String(v.match||v.rencontre||"").split("|")[0]||new Date(Date.parse(parisOf(v.publie).slice(0,10))-864e5).toISOString().slice(0,10);
+/* My Catch Up ne propose que les images des nuits que l'on rattrape ; seul le dernier Top 10 publié fait exception, annoncé comme tel */
+const stDansPeriode=v=>{const n=(window.cuNuits?cuNuits():[])[0]||stNuit();return!n||!v.compil&&!v.ancien&&stSoiree(v)>=n};
 const stDeLaNuit=v=>{const n=stNuit();if(v.compil||v.ancien)return false;if(!n)return stAge(v)<=1.6;if(v.evenement)return v.evenement>=n;const q=parisOf(v.publie).slice(0,10);return v.cat!="top10"&&q>n};
 const stNuitTxt=d=>"nuit du "+longDate(d);
 const stAge=v=>(Date.now()-new Date(v.evenement?v.evenement+"T23:00:00Z":v.publie).getTime())/864e5;
@@ -130,7 +134,8 @@ const ST_VUES={
 async function stRemplir(el){const f=ST_VUES[el.dataset.shw];if(!f)return;let A=await stListe();if(!el.isConnected)return;
   /* jamais deux fois la même vidéo sur un même écran */
   const ecran=el.closest("#cu,#fmd,#rd,.view")||document.body,pris=new Set([...ecran.querySelectorAll('[data-rpe],[data-cu="video"],a[href*="watch?v="],iframe[src*="/embed/"]')].filter(x=>!el.contains(x)&&!x.closest("#stPage")&&!(x.closest("#apSh")&&!el.closest("#vHome"))).map(x=>x.dataset.rpe||x.dataset.v||((x.getAttribute("href")||x.getAttribute("src")||"").match(/(?:v=|embed\/)([\w-]{11})/)||[])[1]));
-  A=A.filter(v=>!pris.has(v.youtubeId));const h=f(el,A);el.innerHTML=h;el.hidden=!h&&!el.closest("#stPage")}
+  const top=el.closest("#cu")?stTop(A):null;
+  A=A.filter(v=>!pris.has(v.youtubeId)&&(!el.closest("#cu")||v===top||stDansPeriode(v)));const h=f(el,A);el.innerHTML=h;el.hidden=!h&&!el.closest("#stPage")}
 const stTout=()=>document.querySelectorAll("[data-shw]").forEach(stRemplir);
 new MutationObserver(M=>M.forEach(m=>m.addedNodes.forEach(n=>{if(n.nodeType!=1)return;(n.matches("[data-shw]")?[n]:[...n.querySelectorAll("[data-shw]")]).forEach(stRemplir)}))).observe(document.body,{childList:true,subtree:true});
 /* emplacement vide à glisser dans une page */

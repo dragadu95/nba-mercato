@@ -4409,6 +4409,17 @@ async def dossiers_suivis(nav):
           delete VBAD.AAAAAAAAAAA;delete VBAD.BBBBBBBBBBB;return[un&&un.youtubeId,deux&&deux.youtubeId,trois&&trois.youtubeId]}""")
         vu(z == ["AAAAAAAAAAA", "BBBBBBBBBBB", None], f"vidéo de secours : {z}")
 
+    # My Catch Up : pas d'images d'avant les nuits rattrapées, même récentes
+    async with Site(nav, stockage={"nba:nospoil": "0"}) as s:
+        await s.va("", 4000)
+        z = await s.pg.evaluate("""()=>{const n=dkey(J.scores.date),j=k=>new Date(Date.parse(n)+k*864e5).toISOString().slice(0,10);
+          const v=(x)=>Object.assign({youtubeId:'AAAAAAAAAAA',publie:j(1)+'T06:00:00+00:00'},x);
+          window.cuNuits=()=>[n];
+          const une=[v({}),v({publie:j(-2)+'T13:57:00+00:00'}),v({evenement:j(-2)}),v({match:j(-1)+'|Miami Heat'}),v({evenement:n}),v({ancien:true})].map(stDansPeriode);
+          window.cuNuits=()=>[j(-2),j(-1),n];
+          return[une,[v({publie:j(-1)+'T13:57:00+00:00'}),v({evenement:j(-3)})].map(stDansPeriode)]}""")
+        vu(z == [[True, False, False, False, True, False], [True, False]], f"vidéos hors période : {z}")
+
     return E
 
 
