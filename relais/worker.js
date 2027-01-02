@@ -4,7 +4,7 @@
 const SITES = ["https://dragadu95.github.io", "https://pickandscroll.fr", "https://www.pickandscroll.fr"];
 const DUREE = 30; // secondes
 // empreinte du code, écrite par scripts/versions.py : « /match?version » dit quelle version tourne réellement
-const VERSION = "ad5b180d";
+const VERSION = "89b8e4e1";
 const NOMS = { "Los Angeles Clippers": "LA Clippers", "LA Lakers": "Los Angeles Lakers" };
 let memoire = { quand: 0, corps: null };
 let memMatchs = { quand: 0, liste: null }; // réponse brute de la source, partagée entre le score et les feuilles
@@ -209,6 +209,8 @@ const EC = { name: "ECDH", namedCurve: "P-256" };
 async function cles(env) {
   let c = await env.ABOS.get("vapid", "json");
   if (!c) {
+    // une paire neuve rendrait muets tous les abonnements existants : on ne la recrée jamais par-dessus eux
+    if ((await env.ABOS.list({ prefix: "a:", limit: 1 })).keys.length) throw new Error("clé d'envoi introuvable alors que des abonnements existent");
     const p = await crypto.subtle.generateKey({ name: "ECDSA", namedCurve: "P-256" }, true, ["sign", "verify"]);
     c = { privee: await crypto.subtle.exportKey("jwk", p.privateKey), publique: b64(await crypto.subtle.exportKey("raw", p.publicKey)) };
     await env.ABOS.put("vapid", JSON.stringify(c));
@@ -226,21 +228,59 @@ function fiche(d) {
   return { e, p, a, t, eq: t.moi ? noms(d.equipes, 30) : [], j: t.moi ? noms(d.joueurs, 40) : [], m: t.fin ? noms(d.matchs, 30) : [] };
 }
 
+/* contre les abus : adresse d'un vrai service d'envoi, clés valides, cadence par visiteur, plafonds par jour et au total.
+   Modifier ou supprimer un abonnement demande sa clé secrète « auth », que seul le navigateur abonné connaît. */
+const GARDE = 180 * 86400; // secondes : un abonnement jamais revu pendant six mois s'efface tout seul
+const NEUFS_PAR_JOUR = 50, ABONNES_MAX = 1000, CADENCE = 20, FENETRE = 10 * 60e3;
+const passages = new Map(); // adresse IP -> instants ; en mémoire de l'instance seulement, jamais enregistrée
+function tropVite(ip) {
+  if (!ip) return false;
+  const t = Date.now(), L = (passages.get(ip) || []).filter((x) => t - x < FENETRE);
+  L.push(t);
+  passages.set(ip, L.slice(-CADENCE - 1));
+  if (passages.size > 2000) passages.delete(passages.keys().next().value);
+  return L.length > CADENCE;
+}
+
 async function abonnement(requete, env, chemin, origine) {
   if (!SITES.includes(origine)) return reponse('{"erreur":"origine refusée"}', 403, origine);
+  if (tropVite(requete.headers.get("cf-connecting-ip"))) return reponse('{"erreur":"trop de demandes"}', 429, origine);
   let d = {};
   try { const t = await requete.text(); if (t.length < 6000) d = JSON.parse(t) || {}; } catch {}
   const adresse = String(d.endpoint || "");
   if (adresse.length > 600 || !POUSSE.test(adresse)) return reponse('{"erreur":"demande invalide"}', 400, origine);
-  const k = await empreinte(adresse);
-  if (chemin === "/push/desabonner") await env.ABOS.delete(k);
-  else {
-    const f = fiche(d);
-    if (!f) return reponse('{"erreur":"demande invalide"}', 400, origine);
-    const texte = JSON.stringify(f);
-    if ((await env.ABOS.get(k)) !== texte) await env.ABOS.put(k, texte); // rien de neuf : aucune écriture
+  const k = await empreinte(adresse), ancien = await env.ABOS.get(k, "json");
+  if (ancien && ancien.a !== String((d.keys || {}).auth || "")) return reponse('{"erreur":"modification refusée"}', 403, origine);
+  if (chemin === "/push/desabonner") {
+    if (ancien) await env.ABOS.delete(k);
+    return reponse('{"ok":true}', 200, origine);
   }
+  const f = fiche(d);
+  if (!f) return reponse('{"erreur":"demande invalide"}', 400, origine);
+  if (!ancien) {
+    try { await crypto.subtle.importKey("raw", deb64(f.p), EC, false, []); } catch { return reponse('{"erreur":"demande invalide"}', 400, origine); }
+    const jour = jourET(0), q = (await env.ABOS.get("quota", "json")) || {}, n = q.jour === jour ? q.n : 0;
+    if (n >= NEUFS_PAR_JOUR || !(await env.ABOS.list({ prefix: "a:", limit: ABONNES_MAX })).list_complete)
+      return reponse('{"erreur":"inscriptions momentanément fermées"}', 429, origine);
+    await env.ABOS.put("quota", JSON.stringify({ jour, n: n + 1 }));
+  }
+  const { le, ...avant } = ancien || {};
+  // rien de neuf : aucune écriture, sauf une fois par mois pour repousser l'effacement automatique
+  if (JSON.stringify(avant) !== JSON.stringify(f) || !(Date.now() - le < 30 * 864e5))
+    await env.ABOS.put(k, JSON.stringify({ ...f, le: Date.now() }), { expirationTtl: GARDE });
   return reponse('{"ok":true}', 200, origine);
+}
+
+/* suivi des envois, sans aucune adresse : date, genre, nombres. Lu par « /push/etat » et par le contrôle du site. */
+async function noter(env, envoi, n) {
+  if (!n.ok && !n.refus && !n.retires) return;
+  try {
+    const L = (await env.ABOS.get("suivi", "json")) || [];
+    let x = L.find((e) => e.id === envoi.id);
+    if (!x) L.push((x = { id: envoi.id, le: new Date(Date.now()).toISOString(), genre: envoi.genre, ok: 0, refus: 0, retires: 0 }));
+    x.ok += n.ok; x.refus += n.refus; x.retires += n.retires;
+    await env.ABOS.put("suivi", JSON.stringify(L.slice(-30)));
+  } catch (e) { console.log("suivi : " + e); }
 }
 
 async function signature(c, cible) {
@@ -270,7 +310,7 @@ const simple = (t) => String(t).normalize("NFD").replace(/[\u0300-\u036f]/g, "")
 
 /* ce que reçoit un abonné pour un envoi donné, ou rien si cela ne le concerne pas */
 function message(f, envoi) {
-  if (envoi.genre === "nuit") return f.t.nuit ? { titre: "Pick & Scroll", corps: "Ta nuit NBA est prête. Aucun score ici.", url: "./", tag: "nuit" } : null;
+  if (envoi.genre === "nuit") return f.t.nuit ? { titre: "Pick & Scroll", corps: (envoi.complete === false ? "Ta nuit NBA est disponible, encore incomplète." : "Ta nuit NBA est prête.") + " Aucun score ici.", url: "./", tag: "nuit" } : null;
   if (envoi.genre === "fin") {
     if (!f.t.fin) return null;
     const L = envoi.liste.filter(([ext, dom]) => f.m.includes(ext) || f.m.includes(dom));
@@ -289,15 +329,22 @@ function message(f, envoi) {
 
 const heureParis = () => +new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Paris", hour: "2-digit", hourCycle: "h23" }).format(new Date(Date.now()));
 
+const hhmmParis = () => new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Paris", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).format(new Date(Date.now()));
+
 /* y a-t-il quelque chose à annoncer ? Dans l’ordre : la nuit, les matchs terminés, les articles. */
 async function nouveaute(env, etat) {
   const h = heureParis(), nuit = jourET(-1), jour = jourET(0);
   let pub = null;
   try { const r = await lire(SITES[1] + "/nuit.json?n=" + Date.now()); if (r.ok) pub = await r.json(); } catch (e) { console.log(String(e)); }
   if (pub && h < 13 && etat.nuit !== nuit) {
-    // avant 10 h on attend tous les résultats, ensuite un seul suffit
-    const [total, finis] = (pub.jours || {})[nuit] || [0, 0];
-    if (finis && (finis >= total || h >= 10)) { etat.nuit = nuit; return { genre: "nuit" }; }
+    const n = pub.nuit;
+    if (n) {
+      // même règle que l'accueil : nuit complète, ou à partir de 10 h 30 avec au moins un résultat (et le message le dit)
+      if (n.d === nuit && n.resultats > 0 && (n.prete || hhmmParis() >= "10:30")) { etat.nuit = nuit; return { genre: "nuit", complete: !!n.prete }; }
+    } else {
+      const [total, finis] = (pub.jours || {})[nuit] || [0, 0];
+      if (finis && (finis >= total || h >= 10)) { etat.nuit = nuit; return { genre: "nuit" }; }
+    }
   }
   try {
     const finis = (await matchsBruts(env)).map(convertir).filter((m) => m && m.fini).map((m) => [m.ext, m.dom, m.date + "|" + m.dom]);
@@ -321,6 +368,8 @@ async function alertes(env) {
   if (!env.ABOS || heureParis() < 7 || heureParis() >= 23) return;
   const avant = (await env.ABOS.get("envoi")) || "{}", etat = JSON.parse(avant);
   const envoi = etat.encours || (await nouveaute(env, etat));
+  if (envoi && !envoi.id) envoi.id = Date.now();
+  etat.passage = new Date(Date.now()).toISOString().slice(0, 13); // preuve de vie, une écriture par heure au plus
   let page = null;
   if (envoi) {
     page = await env.ABOS.list({ prefix: "a:", limit: PAR_PASSAGE, cursor: envoi.curseur });
@@ -331,6 +380,7 @@ async function alertes(env) {
   if (apres !== avant) await env.ABOS.put("envoi", apres);
   if (!page || !page.keys.length) return;
   const c = await cles(env), jetons = new Map();
+  const n = { ok: 0, refus: 0, retires: 0 };
   for (const { name } of page.keys) {
     try {
       const f = await env.ABOS.get(name, "json"), m = f && POUSSE.test(f.e) ? message(f, envoi) : null;
@@ -339,10 +389,12 @@ async function alertes(env) {
       if (!jetons.has(cible)) jetons.set(cible, await signature(c, cible));
       const r = await lire(f.e, { method: "POST", body: await chiffre(f, JSON.stringify(m)), headers: {
         Authorization: `vapid t=${jetons.get(cible)}, k=${c.publique}`, TTL: "21600", "content-encoding": "aes128gcm", "content-type": "application/octet-stream" } });
-      if (r.status === 404 || r.status === 410) await env.ABOS.delete(name); // abonnement éteint
-      else if (!r.ok) console.log("alerte refusée : " + r.status);
-    } catch (e) { console.log("alerte : " + e); }
+      if (r.status === 404 || r.status === 410) { await env.ABOS.delete(name); n.retires++; } // abonnement éteint
+      else if (r.ok) n.ok++;
+      else { n.refus++; console.log("alerte refusée : " + r.status); }
+    } catch (e) { n.refus++; console.log("alerte : " + e); }
   }
+  await noter(env, envoi, n);
 }
 
 export default {
@@ -357,6 +409,10 @@ export default {
       const o = requete.headers.get("origin") || "";
       try {
         if (chemin === "/push/cle" && requete.method === "GET") return reponse(JSON.stringify({ cle: env.ABOS ? (await cles(env)).publique : null }), 200, o);
+        if (chemin === "/push/etat" && requete.method === "GET" && env.ABOS) {
+          const s = JSON.parse((await env.ABOS.get("envoi")) || "{}"), L = (await env.ABOS.get("suivi", "json")) || [];
+          return reponse(JSON.stringify({ passage: s.passage || null, envois: L.map(({ id, ...x }) => x) }), 200, o);
+        }
         if (env.ABOS && requete.method === "POST" && (chemin === "/push/abonner" || chemin === "/push/desabonner")) return await abonnement(requete, env, chemin, o);
       } catch (e) {
         console.log(String(e));

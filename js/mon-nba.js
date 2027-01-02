@@ -203,7 +203,7 @@ function monOnglet(t){monTab=t;monPlus=0;monKeep();const b=document.querySelecto
 function monEditer(){monTab="favoris";monKeep();const i=$("monIn");if(i){$("monAj").scrollIntoView({block:"start"});scrollBy(0,-120);i.focus({preventScroll:true})}}
 function monToggle(k,v){const a=MON[k],i=a.indexOf(v);i<0?a.push(v):a.splice(i,1);monPret.vide=true;monSave();monKeep();monCard()}
 /* redessiner sans perdre la place, la saisie en cours ni le curseur */
-function monKeep(){const y=scrollY,i=$("monIn"),v=i?i.value:"",f=!!i&&document.activeElement===i;monPage();const n=$("monIn");if(n&&v&&!monPret.vide){n.value=v}if(n&&f)n.focus({preventScroll:true});monPret.vide=false;scrollTo(0,y)}
+function monKeep(){const y=scrollY,i=$("monIn"),v=i?i.value:"",f=!!i&&document.activeElement===i;monPage();const n=$("monIn");if(n&&v&&!monPret.vide){n.value=v;n.dispatchEvent(new Event("input",{bubbles:true}))}if(n&&f)n.focus({preventScroll:true});monPret.vide=false;scrollTo(0,y)}
 /* un article lu dans le lecteur sort des non-lus */
 function lecturePrise(id){const L=lcLire();if(L.lu[id]&&!L.non[id])return;lcMarquer(id,true)}
 document.addEventListener("mn-alertes",()=>{if(view=="mon"&&monTab=="espace")monKeep()});

@@ -54,10 +54,12 @@ jobs:
         run: python3 -I scripts/controle_bloquant.py
       - name: Règles (Safe Zone, Radar, quotas, relais)
         run: |
+          for f in js/*.js sw.js; do node --check "$f" || exit 1; done
+          node --input-type=module --check < relais/worker.js
           node scripts/test_safezone.js
           node scripts/test_radar.js
           node scripts/test_relais.mjs
-          cd scripts && python3 test_quotas.py && python3 test_radar_journal.py && python3 test_fumee.py && python3 test_contrats.py
+          cd scripts && python3 test_quotas.py && python3 test_radar_journal.py && python3 test_fumee.py && python3 test_contrats.py && python3 test_publier.py
       - name: Construire le site à publier
         run: python3 -I scripts/publier.py
       - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3

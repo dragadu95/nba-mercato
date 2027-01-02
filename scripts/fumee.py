@@ -119,6 +119,27 @@ def verifier(site, lire=lire, maintenant=None, relais=RELAIS):
         mesures["version du relais (en ligne / dépôt)"] = f"{en_ligne or 'non annoncée'} / {attendue}"
         if en_ligne != attendue:
             oranges.append("relais : la version en ligne n'est pas celle du dépôt (recopier relais/worker.js dans Cloudflare)")
+        # alertes : la clé publique d'envoi ne doit jamais changer (elle rendrait muets tous les abonnements)
+        s, c, _ = lire(relais.rstrip("/") + "/push/cle")
+        try:
+            cle = json.loads(c).get("cle") if s == 200 else None
+        except (ValueError, AttributeError):
+            cle = None
+        attendue = (RACINE / "relais/vapid.pub").read_text(encoding="utf-8").strip()
+        if cle != attendue:
+            oranges.append("alertes : la clé d'envoi a changé" if cle else "alertes : le relais n'annonce pas de clé d'envoi")
+        s, c, _ = lire(relais.rstrip("/") + "/push/etat")
+        if s == 200:  # absent tant que le relais n'est pas recopié : la version le signale déjà
+            try:
+                d = json.loads(c)
+                envois = d.get("envois") or []
+                mesures["alertes : dernier passage du relais"] = d.get("passage") or "aucun"
+                mesures["alertes : envois récents (réussis / refusés / abonnements éteints)"] = " / ".join(str(sum(x.get(k, 0) for x in envois)) for k in ("ok", "refus", "retires"))
+                age = age_heures(str(d.get("passage") or "")[:13].replace("T", " ") + ":00", dt.datetime.utcnow())
+                if 9 <= maintenant.hour < 23 and age is not None and age > 2:
+                    oranges.append("alertes : le relais n'est pas passé depuis plus de 2 h (vérifier le Cron)")
+            except (ValueError, AttributeError, TypeError):
+                oranges.append("alertes : suivi illisible")
     return rouges, oranges, mesures
 
 

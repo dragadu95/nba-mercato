@@ -47,7 +47,7 @@ with sync_playwright() as p:
     pg.reload()
     verifie(pg.evaluate("window.CODE") == 2 and pg.evaluate("lire()") == 2, "nouvelle version après une mise en ligne")
     pg.wait_for_timeout(500)
-    cles = pg.evaluate("caches.open('pns-v6').then(c=>c.keys()).then(k=>k.map(x=>x.url))")
+    cles = pg.evaluate("caches.open('pns-v7').then(c=>c.keys()).then(k=>k.map(x=>x.url))")
     verifie([x for x in cles if "js/a.js" in x] == [url + "js/a.js?v=2"], "ancienne version retirée du cache : %s" % cles)
     c.set_offline(True)
     pg.reload()

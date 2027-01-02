@@ -1590,6 +1590,10 @@ async def centre_match(nav):
             await pg.click('#vMon .mntabs [data-mtab="espace"]')
             await pg.evaluate("document.querySelectorAll('#vMon details[data-mpli]').forEach(d=>d.open=true)")
             carte = pg.locator(f'#vMon [data-fm="{fin}"]').first
+            try:
+                await pg.wait_for_function("k=>(document.querySelectorAll('#vMon details').forEach(d=>d.open=true),true)&&[...document.querySelectorAll('#vMon [data-fm]')].some(e=>e.dataset.fm==k&&e.innerText.includes('à consulter'))", arg=fin, timeout=8000)
+            except Exception:
+                pass
             vu(await carte.count() == 1 and "à consulter" in await carte.inner_text(), "Mon NBA : le match gardé n'est pas à consulter")
             vu("Mes matchs à regarder" in await pg.inner_text("#vMon"), "Mon NBA : Mon espace sans les matchs gardés")
         r = await pg.evaluate("""()=>[cmScenario("Denver Nuggets","Utah Jazz",[20,25,30,35],[35,25,20,20]),cmScenario("Denver Nuggets","Utah Jazz",[20,null],[10,3]),cmScenario("Denver Nuggets","Utah Jazz",[25],[20])]""")
@@ -2713,8 +2717,12 @@ async def p1(nav):
                 await pg.click('#vMon .mntabs [data-mtab="favoris"]')
                 await pg.evaluate("document.querySelectorAll('#vMon details[data-mpli]').forEach(d=>d.open=true)")
                 await pg.wait_for_timeout(500)
+                try:  # les indisponibilités et les feuilles arrivent après l'écran : on attend qu'elles soient dessinées
+                    await pg.wait_for_function("()=>{const d=document.querySelector('#vMon .mjou');if(d)d.open=true;return !!d&&d.innerText.includes('Incertain')}", timeout=8000)
+                except Exception:
+                    pass
                 t = await pg.inner_text("#vMon .mjou")
-                vu("Incertain" in t and "découvrir" not in t.lower(), f"{largeur}/{ns} : Mon NBA")
+                vu("Incertain" in t and "découvrir" not in t.lower(), f"{largeur}/{ns} : Mon NBA : " + t[:300].replace("\n", " ¦ "))
                 await pg.evaluate("openRd('gf')")
                 await pg.wait_for_timeout(1800)
                 vu(await pg.locator("#rdC .angraphes").count() == (1 if ns == "0" else 0), f"{largeur}/{ns} : graphiques du grand format")
@@ -4238,8 +4246,44 @@ async def appli(nav):
             vu(await s.pg.evaluate(visible, "pwaA") and await s.pg.evaluate("document.getElementById('pwaCl').classList.contains('on')"), "la cloche ouvre les choix, orange quand actives")
             await s.pg.click("#pwaANon")
             await s.pg.wait_for_timeout(600)
-            vu(envoyes[-1][0] == "desabonner", "désabonnement envoyé")
+            x = json.loads(envoyes[-1][1])
+            vu(envoyes[-1][0] == "desabonner" and x["keys"] == {"auth": "a"}, "désabonnement envoyé avec le secret du navigateur : %s" % envoyes[-1:])
+            vu(await s.pg.evaluate("localStorage.getItem('nba:alertes-retrait')") == "[]", "rien en attente après réussite")
             vu(not s.erreurs, "erreurs : %s" % s.erreurs)
+    # désabonnement pendant une panne réseau : gardé, puis rejoué ; abonnement perdu par le navigateur : recréé
+    visite = {"nba:visite": json.dumps({"premier": "2000-01-01", "dernier": "2000-01-01"})}
+    async with Site(nav, stockage=visite) as s:
+        await s.pg.add_init_script(faux.replace("window.envois=[]", "window.envois=[];Notification0=1"))
+        panne, recus = [False], []
+        async def relais2(r):
+            entetes = {"access-control-allow-origin": "*"}
+            if r.request.method != "POST":
+                await r.fulfill(body=json.dumps({"cle": "A" * 87}), headers=entetes)
+            elif panne[0]:
+                await r.abort()
+            else:
+                recus.append(r.request.url.rsplit("/", 1)[1])
+                await r.fulfill(body='{"ok":true}', headers=entetes)
+        await s.ctx.route("https://nba-mercato-direct.dragadu95.workers.dev/push/**", relais2)
+        await s.va("", 1500)
+        await s.pg.click("#pwaAOui")
+        await s.pg.wait_for_timeout(600)
+        # rechargement : le faux navigateur a « perdu » l'abonnement, la permission reste accordée
+        await s.pg.add_init_script("window.Notification.permission='granted'")
+        await s.va("", 1500)
+        vu(recus.count("abonner") >= 2, "abonnement perdu : recréé (%s)" % recus)
+        panne[0] = True
+        await s.pg.click("#pwaCl")
+        await s.pg.click("#pwaANon")
+        await s.pg.wait_for_timeout(800)
+        vu("web.push.apple.com/essai" in await s.pg.evaluate("localStorage.getItem('nba:alertes-retrait')"), "hors réseau : effacement gardé en attente")
+        vu(not await s.pg.evaluate("document.getElementById('pwaCl').classList.contains('on')"), "coupées tout de suite sur l'appareil")
+        panne[0] = False
+        n = len(recus)
+        await s.va("", 1800)
+        vu(recus[n:] == ["desabonner"], "rejoué à la visite suivante, sans réinscription : %s" % recus[n:])
+        vu(await s.pg.evaluate("localStorage.getItem('nba:alertes-retrait')") == "[]", "file vidée")
+        vu(not [e for e in s.erreurs if "Failed to load" not in str(e)], "erreurs : %s" % s.erreurs)
     return E
 
 
@@ -4249,9 +4293,11 @@ async def edition_du_matin(nav):
     def vu(c, m):
         if not c:
             E.append(m)
-    async def bloc(edition, h, m=0):
+    async def bloc(edition, h, m=0, nuit=None):
         F = fichiers()
         F["nuit.json"] = {"edition": edition, "jours": {}, "articles": []}
+        if nuit:
+            F["nuit.json"]["nuit"] = nuit
         class S(Site):
             async def __aenter__(self):
                 await super().__aenter__()
@@ -4269,6 +4315,11 @@ async def edition_du_matin(nav):
     vu(not b and "vers 9 h" not in t, "édition complète, le programme s'ouvre : " + t)
     t, b = await bloc(J(1), 11)
     vu(not b and "vers 9 h" not in t, "passé 10 h 30, plus rien n'est retenu : " + t)
+    # règle partagée avec les alertes : rédaction passée mais un résultat manque, on attend encore
+    t, b = await bloc(J(0), 9, nuit={"d": J(1), "prete": False})
+    vu(b and "vers 9 h" in t, "résultat manquant avant 10 h 30 : " + t)
+    t, b = await bloc(J(0), 9, nuit={"d": J(1), "prete": True})
+    vu(not b, "nuit complète : ouvert : " + t)
     return E
 
 
