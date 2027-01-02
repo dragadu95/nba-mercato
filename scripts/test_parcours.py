@@ -4399,6 +4399,16 @@ async def dossiers_suivis(nav):
             vu(not s.erreurs, f"période {per} : {s.erreurs[:2]}")
 
 
+    # une vidéo refusée laisse sa place à un autre résumé autorisé du même match, s'il en existe un
+    async with Site(nav, stockage={"nba:nospoil": "0"}) as s:
+        await s.va("", 4000)
+        z = await s.pg.evaluate("""()=>{const d='2027-01-01',x={k:d+'|Miami Heat',ext:'Denver Nuggets',dom:'Miami Heat'};
+          const v=(id,chaine)=>({youtubeId:id,chaine,lecture:true,titre:'Résumé',match:d+'|'+x.dom,publie:d});
+          const A=[v('AAAAAAAAAAA','Prime Video Sport France'),v('BBBBBBBBBBB','NBA')];
+          const un=recapOf(d,x,A);VBAD.AAAAAAAAAAA=Date.now();const deux=recapOf(d,x,A);VBAD.BBBBBBBBBBB=Date.now();const trois=recapOf(d,x,A);
+          delete VBAD.AAAAAAAAAAA;delete VBAD.BBBBBBBBBBB;return[un&&un.youtubeId,deux&&deux.youtubeId,trois&&trois.youtubeId]}""")
+        vu(z == ["AAAAAAAAAAA", "BBBBBBBBBBB", None], f"vidéo de secours : {z}")
+
     return E
 
 
