@@ -86,7 +86,7 @@ with sync_playwright() as p:
         (D / ("article/p%d.html" % i)).write_text("<p>%d</p>" % i, encoding="utf-8")
         pg.goto(url + "article/p%d.html" % i)
     pg.wait_for_timeout(1000)
-    n = pg.evaluate("caches.open('pns-v7').then(c=>c.keys()).then(k=>k.filter(x=>x.url.includes('/article/')).length)")
+    n = pg.evaluate("caches.open('pns-v8').then(c=>c.keys()).then(k=>k.filter(x=>x.url.includes('/article/')).length)")
     verifie(n <= 30, "au plus 30 pages consultées gardées : %d" % n)
     b.close()
 s.shutdown(); shutil.rmtree(D)
