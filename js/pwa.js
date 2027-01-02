@@ -44,12 +44,24 @@ function suivis(c){let eq=[],j=[];try{eq=MON.teams.slice();j=MON.players.slice()
   const m=[...new Set([...eq,...j.map(n=>{try{return teamOfPlayer(n)}catch(e){return""}})].filter(Boolean))];
   return{equipes:c.moi?eq:[],joueurs:c.moi?j:[],matchs:c.fin?m:[]}}
 const dossier=s=>{const c=choix(),j=s.toJSON();return JSON.stringify({endpoint:s.endpoint,keys:j.keys,choix:c,...suivis(c)})};
-const envoyer=(route,corps)=>fetch(RELAIS+route,{method:"POST",body:corps}).then(r=>{if(!r.ok)throw new Error(r.status)});
+const limite=()=>window.AbortSignal&&AbortSignal.timeout?AbortSignal.timeout(8000):undefined;
+const envoyer=(route,corps)=>fetch(RELAIS+route,{method:"POST",body:corps,signal:limite()}).then(r=>{if(!r.ok){const e=new Error(r.status);e.statut=r.status;throw e}});
+/* désabonnement garanti : la demande d'effacement est notée avant tout, puis rejouée jusqu'à ce que le relais l'ait reçue */
+const FILE="nba:alertes-retrait",file=()=>{const L=lire(FILE);return Array.isArray(L)?L:[]};
+const retirer=e=>ecrire(FILE,file().filter(x=>x.endpoint!=e));
+let vidage=null;
+const vider=()=>vidage||(vidage=(async()=>{for(const x of file()){
+  try{await envoyer("desabonner",JSON.stringify(x));retirer(x.endpoint)}catch(e){if(e.statut>=400&&e.statut<500&&e.statut!=429)retirer(x.endpoint)}}})().finally(()=>{vidage=null}));
+const enOctets=k=>Uint8Array.from(atob(k.replace(/-/g,"+").replace(/_/g,"/")),c=>c.charCodeAt(0));
+const enTexte=o=>btoa(String.fromCharCode(...new Uint8Array(o))).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");
+async function inscrire(r){const s=await r.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:enOctets(cle)});
+  try{await envoyer("abonner",dossier(s))}catch(e){await s.unsubscribe();throw e}
+  retirer(s.endpoint);abo=s;ecrire("nba:alertes-envoye",{d:dossier(s),le:Date.now()})}
 /* renvoyé quand les choix ou les favoris changent, et une fois par semaine au cas où le relais l’aurait perdu */
 async function synchro(){if(!abo)return;const d=dossier(abo),v=lire("nba:alertes-envoye");if(v&&v.d==d&&Date.now()-v.le<7*864e5)return;
   try{await envoyer("abonner",d);ecrire("nba:alertes-envoye",{d,le:Date.now()})}catch(e){}}
-async function lireCle(){const c=lire("nba:alertes-cle");if(c&&Date.now()-c.le<(c.cle?864e5:36e5))return c.cle;
-  const j=await fetch(RELAIS+"cle").then(r=>r.ok?r.json():null);const k=j&&typeof j.cle=="string"?j.cle:null;ecrire("nba:alertes-cle",{cle:k,le:Date.now()});return k}
+async function lireCle(frais){const c=lire("nba:alertes-cle");if(!frais&&c&&Date.now()-c.le<(c.cle?864e5:36e5))return c.cle;
+  const j=await fetch(RELAIS+"cle",{signal:limite()}).then(r=>r.ok?r.json():null);const k=j&&typeof j.cle=="string"?j.cle:null;ecrire("nba:alertes-cle",{cle:k,le:Date.now()});return k}
 function alertes(){const box=q("#pwaA"),pied=q("#pwaAl");if(!box||!pied)return;
   pied.hidden=q("#pwaSep2").hidden=!cle;
   /* la cloche prend la place du bouton « Installer » dans le bandeau ; orange quand les alertes sont actives */
@@ -63,21 +75,31 @@ function alertes(){const box=q("#pwaA"),pied=q("#pwaAl");if(!box||!pied)return;
 /* Mon espace (js/mon-nba.js) règle les mêmes alertes, sans les dupliquer */
 window.mnAlertes={etat:()=>({dispo:!!cle&&capable(),actif:abo?choix():{},iphone:ios&&!installee(),avis}),
   regler(k,v){const c=abo?choix():{nuit:false,articles:false,moi:false,fin:false};c[k]=v;ecrire("nba:alertes-choix",c);return activer()}};
-async function initAlertes(){if(!capable())return;
-  try{cle=await lireCle();if(!cle)return;const r=await navigator.serviceWorker.ready;abo=await r.pushManager.getSubscription();alertes();await synchro()}catch(e){}}
+async function initAlertes(){vider();if(!capable())return;
+  try{cle=await lireCle();if(!cle)return;const r=await navigator.serviceWorker.ready;abo=await r.pushManager.getSubscription();
+    /* coupées mais pas encore résiliées par le navigateur : on finit le travail au lieu de réinscrire */
+    if(abo&&file().some(x=>x.endpoint==abo.endpoint)){await abo.unsubscribe();abo=null}
+    /* clé d'envoi changée, ou abonnement perdu par le navigateur alors que les alertes étaient voulues : on réinscrit */
+    const k=abo&&abo.options&&abo.options.applicationServerKey;
+    if(k&&enTexte(k)!=cle&&(cle=await lireCle(true))&&enTexte(k)!=cle){await abo.unsubscribe();abo=null}
+    const v=lire("nba:alertes-envoye"),n=lire("nba:alertes");
+    if(cle&&!abo&&v&&!(n&&n.non>v.le)&&Notification.permission=="granted")await inscrire(r);
+    alertes();await synchro()}catch(e){alertes()}}
 async function activer(){avis="";
   if(!Object.values(choix()).some(Boolean)){if(abo)return couper();avis="Coche au moins une alerte.";return alertes()}
   try{if(abo){await envoyer("abonner",dossier(abo));ecrire("nba:alertes-envoye",{d:dossier(abo),le:Date.now()});demande=false;return alertes()}
     if(await Notification.requestPermission()!="granted"){avis="Les notifications sont bloquées : autorise-les dans les réglages du navigateur.";return alertes()}
-    const r=await navigator.serviceWorker.ready,s=await r.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:Uint8Array.from(atob(cle.replace(/-/g,"+").replace(/_/g,"/")),c=>c.charCodeAt(0))});
-    try{await envoyer("abonner",dossier(s))}catch(e){await s.unsubscribe();throw e}
-    abo=s;demande=false;ecrire("nba:alertes-envoye",{d:dossier(s),le:Date.now()})}
+    await inscrire(await navigator.serviceWorker.ready);demande=false}
   catch(e){avis="Ça n’a pas marché. Réessaie un peu plus tard."}
   alertes()}
-async function couper(){const s=abo;abo=null;demande=false;ecrire("nba:alertes",{non:Date.now()});alertes();
-  try{await envoyer("desabonner",JSON.stringify({endpoint:s.endpoint}))}catch(e){}try{await s.unsubscribe()}catch(e){}}
+async function couper(){const s=abo;if(!s)return;abo=null;demande=false;
+  const x={endpoint:s.endpoint,keys:{auth:((s.toJSON()||{}).keys||{}).auth}};
+  ecrire(FILE,[...file().filter(y=>y.endpoint!=x.endpoint),x].slice(-5));
+  ecrire("nba:alertes",{non:Date.now()});try{localStorage.removeItem("nba:alertes-envoye")}catch(e){}alertes();
+  try{await s.unsubscribe()}catch(e){}await vider()}
 document.addEventListener("change",e=>{const k=e.target.dataset&&e.target.dataset.al;if(!k)return;ecrire("nba:alertes-choix",{...choix(),[k]:e.target.checked})});
-document.addEventListener("visibilitychange",()=>{if(!document.hidden)synchro()});
+document.addEventListener("visibilitychange",()=>{if(!document.hidden){vider();synchro()}});
+addEventListener("online",vider);
 
 document.addEventListener("click",e=>{const t=e.target.closest&&e.target.closest("#pwaOui,#pwaNon,#pwaPied,#pwaTete,#pwaMaj,#pwaTard,#pwaAOui,#pwaANon,#pwaAl,#pwaCl");if(!t)return;
   if(t.id=="pwaAOui"){activer();return}

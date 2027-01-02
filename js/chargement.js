@@ -30,10 +30,13 @@ async function load(){
 addEventListener("hashchange",()=>{try{if(location.hash==dlHash())return;if(!location.hash)go("home");else dlOpen()}catch(e){}});
 /* édition du matin : My Catch Up s’ouvre quand tout est là, d’un bloc. nuit.json dit de quel matin date la dernière édition complète ;
    sans cette information (ou passé 10 h 30, si une étape a manqué) rien n’est retenu. */
-let EDITION="";
-const lireEdition=async()=>{try{const j=await lireInfos(frais("nuit.json"));EDITION=String(j.edition||"")}catch(e){}};
+/* la règle « la nuit est prête » est calculée à la publication (scripts/publier.py) et partagée avec les alertes */
+let EDITION="",NUITPUB=null;
+const lireEdition=async()=>{if(navigator.onLine===false){EDITION="";return}
+  try{const j=await lireInfos(frais("nuit.json"));EDITION=String(j.edition||"");NUITPUB=j.nuit||null}catch(e){}};
 function attente(){const n=(matinee()||{}).d,p=new Date(maintenantParis()).toISOString(),hier=new Date(maintenantParis()-864e5).toISOString().slice(0,10);
-  return !!EDITION&&!!n&&n>=hier&&EDITION<p.slice(0,10)&&p.slice(11,16)<"10:30"}
+  if(!EDITION||!n||n<hier||p.slice(11,16)>="10:30")return false;
+  return EDITION<p.slice(0,10)||!!NUITPUB&&NUITPUB.d==hier&&NUITPUB.prete===false}
 /* appli gardée en arrière-plan : au retour (au plus toutes les 5 minutes), tout est relu, pour trouver l’édition du matin sans recharger la page */
 let RELU=Date.now(),RELIT=null;
 function rafraichir(){return RELIT||(RELIT=(async()=>{RELU=Date.now();

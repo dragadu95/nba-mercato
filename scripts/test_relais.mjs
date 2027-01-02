@@ -88,9 +88,9 @@ const v = await a.demander("/match?version=1");
 verifie(v.statut === 200 && /^[0-9a-f]{8}$/.test(v.corps.version), "version annoncée, sans autre donnée");
 // ---- alertes ----
 const magasin = () => {
-  const m = new Map(), ecritures = [];
-  return { m, ecritures, get: async (k, t) => (m.has(k) ? (t === "json" ? JSON.parse(m.get(k)) : m.get(k)) : null),
-    put: async (k, v) => { ecritures.push(k); m.set(k, v); }, delete: async (k) => { m.delete(k); },
+  const m = new Map(), ecritures = [], durees = new Map();
+  return { m, ecritures, durees, get: async (k, t) => (m.has(k) ? (t === "json" ? JSON.parse(m.get(k)) : m.get(k)) : null),
+    put: async (k, v, o) => { ecritures.push(k); m.set(k, v); if (o && o.expirationTtl) durees.set(k, o.expirationTtl); }, delete: async (k) => { m.delete(k); },
     list: async ({ prefix, limit, cursor }) => { const tout = [...m.keys()].filter((k) => k.startsWith(prefix)).sort(), d = +(cursor || 0);
       return { keys: tout.slice(d, d + limit).map((name) => ({ name })), list_complete: d + limit >= tout.length, cursor: String(d + limit) }; } };
 };
@@ -166,12 +166,62 @@ verifie(r.moi.titre === "Du nouveau sur Victor Wembanyama" && r.moi.url === "./#
 publie.articles = [art("n2"), ...publie.articles]; maintenant += 300000; verifie(Object.keys(await passe()).length === 0, "moins de 3 h : l'article attend");
 maintenant += 3 * 36e5; r = await passe(); verifie(r.art.corps === "Un nouvel article à lire." && !r.moi, "puis il part, titre masqué s'il pourrait dévoiler un résultat");
 // beaucoup d'abonnés : par paquets, chacun une fois
-for (let i = 0; i < 60; i++) await ab("https://fcm.googleapis.com/fcm/send/n" + i, { nuit: true });
+const modele = [...ABOS.m.entries()].find(([, v]) => v.includes("/nuit\""));
+for (let i = 0; i < 60; i++) ABOS.m.set("a:m" + i, modele[1].replace("https://web.push.apple.com/nuit", "https://fcm.googleapis.com/fcm/send/n" + i));
 maintenant = Date.parse("2027-01-02T09:30:00Z"); publie = { jours: { "2027-01-01": [6, 5] }, articles: [] }; matchs = [];
 const vus = [];
 for (let i = 0; i < 5; i++, maintenant += 300000) { envois.length = 0; let p; await P.scheduled({}, env, { waitUntil: (x) => (p = x) }); await p; verifie(envois.length <= 25, "au plus 25 par passage"); vus.push(...envois.map((x) => x.url)); }
 verifie(vus.length === 61 && new Set(vus).size === 61, "après 10 h, résultats partiels : tout le monde une fois (" + vus.length + ")");
-await appel("/push/desabonner", JSON.stringify({ endpoint: "https://web.push.apple.com/nuit" }));
+await appel("/push/desabonner", dossier("https://web.push.apple.com/nuit"));
 verifie(![...ABOS.m.values()].some((v) => v.includes("/nuit\"")), "désabonnement effacé");
+
+// ---- protection des abonnements
+await ab("https://web.push.apple.com/moi2", { nuit: true });
+const autreSecret = JSON.stringify({ endpoint: "https://web.push.apple.com/moi2", keys: { p256dh: B(uaPub), auth: "x".repeat(22) }, choix: { articles: true } });
+verifie((await appel("/push/abonner", autreSecret)).statut === 403 && (await appel("/push/desabonner", autreSecret)).statut === 403
+  && (await appel("/push/desabonner", JSON.stringify({ endpoint: "https://web.push.apple.com/moi2" }))).statut === 403, "sans le secret du navigateur : ni modification ni effacement");
+verifie((await appel("/push/desabonner", dossier("https://web.push.apple.com/inconnu"))).statut === 200, "effacer un absent : réussi");
+const fausse = JSON.stringify({ endpoint: "https://web.push.apple.com/faux", keys: { p256dh: "B".repeat(87), auth: B(auth) }, choix: { nuit: true } });
+verifie((await appel("/push/abonner", fausse)).statut === 400, "clé de navigateur impossible : refusée");
+const cleMoi2 = [...ABOS.m.entries()].find(([, v]) => v.includes("/moi2"));
+const dureeAvant = ABOS.ecritures.length; await ab("https://web.push.apple.com/moi2", { nuit: true });
+verifie(ABOS.ecritures.length === dureeAvant, "rien de neuf : aucune écriture");
+maintenant += 31 * 864e5; await ab("https://web.push.apple.com/moi2", { nuit: true });
+verifie(ABOS.ecritures.length === dureeAvant + 1 && ABOS.durees.get(cleMoi2[0]) === 180 * 86400, "revu après un mois : l'effacement automatique est repoussé");
+// plafond d'inscriptions par jour
+let refus = 0;
+for (let i = 0; i < 60; i++) if ((await ab("https://web.push.apple.com/foule" + i, { nuit: true })).statut === 429) refus++;
+verifie(refus === 10, "au plus 50 inscriptions neuves par jour (" + refus + " refus)");
+verifie((await ab("https://web.push.apple.com/moi2", { articles: true })).statut === 200, "un abonné déjà inscrit peut toujours changer ses choix");
+// plafond total
+for (let i = 0; i < 1000; i++) ABOS.m.set("a:z" + i, "{}");
+maintenant += 864e5;
+verifie((await ab("https://web.push.apple.com/plein", { nuit: true })).statut === 429, "au-delà de 1 000 abonnés : fermé");
+for (let i = 0; i < 1000; i++) ABOS.m.delete("a:z" + i);
+// cadence par visiteur
+const rafale = async () => (await P.fetch(new Request("https://relais.exemple/push/abonner", { method: "POST", body: "{}", headers: { origin: "https://pickandscroll.fr", "cf-connecting-ip": "192.0.2.1" } }), env)).status;
+const statuts = []; for (let i = 0; i < 25; i++) statuts.push(await rafale());
+verifie(statuts.filter((s) => s === 429).length === 5, "au plus 20 demandes par visiteur en dix minutes");
+// suivi : des nombres, aucune adresse
+const etatPublic = (await appel("/push/etat")).corps;
+verifie(etatPublic.passage && etatPublic.envois.some((x) => x.genre === "nuit" && x.ok >= 61) && etatPublic.envois.some((x) => x.retires === 1), "suivi des envois");
+verifie(!/https|apple|fcm|p256dh|Wemb/.test(JSON.stringify(etatPublic)), "le suivi ne contient aucune adresse ni préférence");
+// la clé d'envoi n'est jamais recréée par-dessus des abonnements
+const gardee = ABOS.m.get("vapid"); ABOS.m.delete("vapid");
+verifie((await appel("/push/cle")).statut === 502 && !ABOS.m.has("vapid"), "clé disparue : pas de paire neuve");
+ABOS.m.set("vapid", gardee);
+// règle unique de la nuit (champ « nuit » publié par le site)
+const seul = magasin(), env2 = { ABOS: seul, BALLDONTLIE_KEY: "cle-fictive" };
+seul.m.set("vapid", gardee); seul.m.set("a:u", modele[1].replace("/nuit", "/u"));
+const passe2 = async () => { envois.length = 0; let p; await P.scheduled({}, env2, { waitUntil: (x) => (p = x) }); await p; return envois.length ? lit(envois[0].o.body) : null; };
+maintenant = Date.parse("2027-03-01T07:00:00Z"); // 8 h à Paris
+publie = { jours: {}, articles: [], nuit: { d: "2027-02-28", resultats: 5, total: 5, prete: false } };
+verifie((await passe2()) === null, "résultats là mais rédaction pas passée : on attend");
+publie.nuit.prete = true; maintenant += 300000;
+verifie(/est prête/.test((await passe2()).corps), "nuit complète : « prête »");
+seul.m.set("envoi", "{}"); maintenant = Date.parse("2027-03-01T09:35:00Z"); publie.nuit = { d: "2027-02-28", resultats: 4, total: 5, prete: false };
+verifie(/encore incomplète/.test((await passe2()).corps), "après 10 h 30 : annoncée incomplète");
+seul.m.set("envoi", "{}"); publie.nuit = { d: "2027-02-27", resultats: 5, total: 5, prete: true };
+verifie((await passe2()) === null, "état d'une autre nuit : ignoré");
 
 console.log("test_relais :", ok, "vérifications ok");
