@@ -1,246 +1,112 @@
 {
- "maj": "2027-01-01T21:45",
+ "maj": "2027-01-02T07:25",
  "pistes": [
   {
-   "id": "2027-01-01-wizards-rachat-porzingis",
+   "id": "2027-01-02-spurs-wizards-120-101",
    "type": "actu",
-   "titre": "Wizards : le rachat de Porzingis devrait être finalisé sous quelques jours",
-   "resume": "Washington prévoit de racheter le contrat de Kristaps Porzingis, arrivé via l'échange Davis. Draymond Green est autorisé à rester à l'écart pendant la recherche d'un échange.",
+   "titre": "Spurs-Wizards : 120-101, jusqu'à 34 points d'avance",
+   "resume": "San Antonio enchaîne une quatrième victoire large en l'emportant à Washington, sans Castle ni Champagnie, au repos.",
    "importance": 4,
    "categories": [
-    "mercato",
-    "coulisses"
-   ],
-   "equipes": [
-    "Washington Wizards",
-    "Golden State Warriors"
-   ],
-   "joueurs": [
-    "Kristaps Porzingis",
-    "Draymond Green"
-   ],
-   "faits": [
-    "Les Wizards finaliseraient le rachat dans les prochains jours (Shams Charania, ESPN, relayé par Hoops Rumors)",
-    "Porzingis rendrait presque tout son salaire 2026/27 de 20 M$ (Charania, ESPN)",
-    "Green, 36 ans, a l'autorisation de rester loin de l'équipe ; son contrat expirant est de 27,7 M$ (Hoops Rumors)",
-    "Washington a obtenu un premier tour 2032 non protégé des Warriors (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/wizards-to-buy-out-porzingis-green-away-from-team.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2027-01-01",
-   "vuLe": "2027-01-01T21:45"
-  },
-  {
-   "id": "2027-01-01-heat-cinq-majeur-remanie",
-   "type": "actu",
-   "titre": "Heat : Spoelstra change son cinq de départ après cinq défaites de suite",
-   "resume": "Myron Gardner entre dans le cinq à la place de Pelle Larsson ; Portis et Wiggins n'ont pas joué, pour la première fois sur le banc cette saison.",
-   "importance": 3,
-   "categories": [
     "matchs",
-    "coulisses"
+    "francais"
    ],
    "equipes": [
-    "Miami Heat"
+    "San Antonio Spurs",
+    "Washington Wizards"
    ],
    "joueurs": [
-    "Myron Gardner",
-    "Bobby Portis",
-    "Andrew Wiggins"
+    "Victor Wembanyama",
+    "Dylan Harper",
+    "Bilal Coulibaly"
    ],
    "faits": [
-    "Défaite 114-109 face à Oklahoma City, cinquième de suite (Hoops Rumors)",
-    "Cinq : Davion Mitchell, Klay Thompson, Gardner, Giannis Antetokounmpo, Bam Adebayo (Anthony Chiang, Miami Herald)",
-    "Portis et Wiggins, sur le banc pour la première fois cette saison, n'ont pas joué (Chiang, Miami Herald)",
-    "Salaire de Gardner (2,2 M$) entièrement garanti le 10 janvier ; une coupe est jugée très improbable (Chiang)"
+    "Score final : Wizards 101, Spurs 120 le 1er janvier, mi-temps 53-62 (Basket USA)",
+    "Wembanyama : 24 points, 10 rebonds, 2 contres, 9/19 aux tirs, sorti en début de 4e quart-temps (Basket USA)",
+    "Dylan Harper : 21 points, 9 rebonds, 12 passes, à un rebond du triple-double (Basket USA)",
+    "Les Spurs ont compté jusqu'à 34 points d'avance, avec un 17-2 au retour des vestiaires (Basket USA)",
+    "Bilal Coulibaly : 16 points, 5 rebonds, 2 interceptions, 2 contres pour Washington ; AJ Dybantsa 23 points (Basket USA)",
+    "Castle et Champagnie étaient au repos, pas blessés ; San Antonio passe à 31 victoires en 37 matchs (Basket USA)"
    ],
    "sources": [
     {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2027/01/southeast-notes-heat-rotation-gardner-caporn-miller.html",
-     "langue": "en"
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/983828/les-spurs-sortent-lappareil-a-raclees/",
+     "langue": "fr"
     }
    ],
+   "date": "2027-01-02",
    "payant": false,
-   "date": "2027-01-01",
-   "vuLe": "2027-01-01T21:45"
+   "vuLe": "2027-01-02T07:25"
   },
   {
-   "id": "2027-01-01-nets-sabonis-pas-brooklyn",
-   "type": "actu",
-   "titre": "Nets : Sabonis ne devrait pas venir, aucun contact avec Sacramento",
-   "resume": "Selon le New York Post, Brooklyn n'envisage pas Domantas Sabonis, malgré les rumeurs d'échange avec Julius Randle.",
-   "importance": 3,
-   "categories": [
-    "mercato"
-   ],
-   "equipes": [
-    "Brooklyn Nets",
-    "Sacramento Kings"
-   ],
-   "joueurs": [
-    "Domantas Sabonis",
-    "Julius Randle"
-   ],
-   "faits": [
-    "Les Nets ne devraient pas viser Sabonis, aucun échange avec Sacramento (Brian Lewis, New York Post)",
-    "Sabonis reste bon rebondeur mais ne réglerait pas la protection du cercle (Lewis)",
-    "Il lui reste une saison à 48,6 M$ (Hoops Rumors)",
-    "Brooklyn a gagné 129-105 à Sacramento (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2027/01/nets-notes-sabonis-brown-jr-poole-nelson.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2027-01-01",
-   "vuLe": "2027-01-01T21:45"
-  },
-  {
-   "id": "2027-01-01-suns-booker-flagrant-2-edgecombe",
-   "type": "actu",
-   "titre": "Booker : sa faute sur Edgecombe relevée en flagrante 2",
-   "resume": "La ligue a durci la sanction de la faute de Devin Booker sur VJ Edgecombe.",
-   "importance": 3,
-   "categories": [
-    "matchs",
-    "coulisses"
-   ],
-   "equipes": [
-    "Phoenix Suns",
-    "Philadelphia 76ers"
-   ],
-   "joueurs": [
-    "Devin Booker",
-    "VJ Edgecombe"
-   ],
-   "faits": [
-    "Faute flagrante 1 relevée en flagrante 2 (Duane Rankin, Arizona Republic, via Hoops Rumors)",
-    "Booker dit avoir contacté Edgecombe, qui va bien (Hoops Rumors)",
-    "Edgecombe est incertain pour le déplacement à Milwaukee (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2027/01/suns-notes-booker-bouyea-flagrant-foul-murray.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2027-01-01",
-   "vuLe": "2027-01-01T21:45"
-  },
-  {
-   "id": "2027-01-01-suns-booker-joueur-du-mois-murray",
-   "type": "actu",
-   "titre": "Suns : Booker candidat au titre de joueur du mois, Murray en difficulté",
-   "resume": "Booker a tourné à 30,7 points en décembre ; Dejounte Murray peine à s'intégrer depuis son arrivée.",
+   "id": "2027-01-02-analyse-spurs-quatre-victoires-ecarts",
+   "type": "analyse",
+   "titre": "Spurs : quatre victoires de suite par 24 points d'écart moyen",
+   "resume": "San Antonio domine ses adversaires depuis sa défaite en finale de la Cup ; une seule défaite sur 12 matchs.",
+   "angle": "Que valent ces écarts énormes : domination durable ou calendrier favorable, et que devient la gestion des minutes de Wembanyama quand les matchs sont joués à la mi-temps ?",
    "importance": 3,
    "categories": [
     "matchs"
    ],
    "equipes": [
-    "Phoenix Suns"
+    "San Antonio Spurs"
    ],
    "joueurs": [
-    "Devin Booker",
-    "Dejounte Murray",
-    "Jamaree Bouyea"
+    "Victor Wembanyama"
    ],
    "faits": [
-    "Booker : 30,7 points en décembre, 27,4 sur la saison en 34 matchs (Arizona Republic, via Hoops Rumors)",
-    "Suns : 8 victoires sur les 10 derniers matchs (Duane Rankin, Arizona Republic)",
-    "Bouyea : 16 points en 19 minutes contre les Knicks (Rankin)",
-    "Murray : 40,7 % aux tirs, 28,9 % à 3 points sur 11 matchs à Phoenix (Kellan Olson, Arizona Sports)"
+    "Écarts des quatre derniers succès : Atlanta +36, Memphis +19, Charlotte +22, Washington +19 (Basket USA)",
+    "Une seule défaite, contre les Bulls, sur les 12 matchs depuis la finale de Cup perdue face à Boston (Basket USA)",
+    "Bilan de 31 victoires en 37 matchs (Basket USA)",
+    "Wembanyama a quitté le match de Washington au début du 4e quart-temps (Basket USA)"
    ],
    "sources": [
     {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2027/01/suns-notes-booker-bouyea-flagrant-foul-murray.html",
-     "langue": "en"
+     "nom": "Basket USA",
+     "url": "https://www.basketusa.com/news/983828/les-spurs-sortent-lappareil-a-raclees/",
+     "langue": "fr"
     }
    ],
+   "date": "2027-01-02",
    "payant": false,
-   "date": "2027-01-01",
-   "vuLe": "2027-01-01T21:45"
+   "vuLe": "2027-01-02T07:25"
   },
   {
-   "id": "2027-01-01-knicks-cinq-dadiet-double-pivot",
+   "id": "2027-01-02-knicks-pelicans-herb-jones-exploratoire",
    "type": "actu",
-   "titre": "Knicks : Dadiet titularisé, essai d'un double pivot Towns-Wiseman",
-   "resume": "Mike Brown a bousculé son cinq à Phoenix ; les Knicks reviennent à .500.",
-   "importance": 3,
-   "categories": [
-    "matchs",
-    "coulisses"
-   ],
-   "equipes": [
-    "New York Knicks"
-   ],
-   "joueurs": [
-    "Pacôme Dadiet",
-    "Karl-Anthony Towns",
-    "James Wiseman",
-    "Jalen Brunson"
-   ],
-   "faits": [
-    "Dadiet a démarré pour la première fois en carrière, puis a été sorti tôt en seconde période (Stefan Bondy, New York Post)",
-    "OG Anunoby absent (orteil) (Hoops Rumors)",
-    "Brunson : 24 points à 8/23 (Bondy)",
-    "New York a concédé 18 rebonds offensifs (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2027/01/knicks-notes-500-mark-dadiet-brunson-center-options-derozan-brooks.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2027-01-01",
-   "vuLe": "2027-01-01T21:45"
-  },
-  {
-   "id": "2027-01-01-knicks-brooks-confirme-bondy",
-   "type": "actu",
-   "titre": "Knicks-Dillon Brooks : intérêt confirmé, pas de discussion pour l'instant",
-   "resume": "Le New York Post recoupe le rapport de Chris Haynes sur l'intérêt des Knicks.",
+   "titre": "Knicks-Pelicans : des discussions exploratoires autour de Herb Jones",
+   "resume": "Selon Michael Scotto, les Knicks ont sondé La Nouvelle-Orléans pour Herbert Jones, avec un échange deux contre un ou trois contre deux évoqué.",
    "importance": 3,
    "categories": [
     "mercato"
    ],
    "equipes": [
     "New York Knicks",
-    "Phoenix Suns"
+    "New Orleans Pelicans"
    ],
    "joueurs": [
-    "Dillon Brooks"
+    "Herbert Jones",
+    "Yves Missi",
+    "Karlo Matkovic"
    ],
    "faits": [
-    "Intérêt confirmé par des sources de la ligue (Stefan Bondy, New York Post)",
-    "Aucune discussion encore (Bondy)",
-    "DeRozan peu probable aux Knicks (Bondy)",
-    "Fred Katz (The Athletic) cite Missi, Diabate, Sharpe et Jalen Smith comme pistes pour le poste de pivot"
+    "Rumeur rapportée par Michael Scotto (HoopsHype) sur SiriusXM, relayée par Hoops Rumors le 1er janvier ; aucune confirmation des équipes (Hoops Rumors)",
+    "Montage évoqué : Jones contre Yves Missi ou Karlo Matkovic (Hoops Rumors)",
+    "Jones touche 14,9 M$ cette saison, puis 67,6 M$ sur trois ans à partir de 2027-28 ; Missi 3,5 M$, Matkovic 2,3 M$ (Hoops Rumors)",
+    "Scotto suggère que les Knicks devraient céder un ailier titulaire pour équilibrer les salaires (Hoops Rumors)",
+    "Jones : 5,4 points, 2,6 rebonds, 32,5 % aux tirs cette saison (Hoops Rumors)"
    ],
    "sources": [
     {
      "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2027/01/knicks-notes-500-mark-dadiet-brunson-center-options-derozan-brooks.html",
+     "url": "https://www.hoopsrumors.com/2027/01/knicks-pelicans-held-exploratory-talks-about-herb-jones.html",
      "langue": "en"
     }
    ],
-   "payant": false,
    "date": "2027-01-01",
-   "vuLe": "2027-01-01T21:45"
+   "payant": false,
+   "vuLe": "2027-01-02T07:25"
   },
   {
    "id": "2026-12-31-analyse-classement-entree-2027",
@@ -698,99 +564,39 @@
    "vuLe": "2026-12-23T22:10"
   },
   {
-   "id": "2026-12-22-dossier-knicks-marche-urgence",
-   "type": "dossier",
-   "titre": "Knicks : urgence au classement, marché des pivots et limites financières",
-   "resume": "Dossier mercato sur New York : 15-14, un besoin de pivot et la question du second apron avant la date limite du 11 février.",
-   "angle": "Que peuvent vraiment faire les Knicks sous contrainte du second apron, et quel pivot est réaliste avant le 11 février ?",
-   "importance": 3,
+   "id": "2027-01-02-scores-1er-janvier",
+   "type": "actu",
+   "titre": "Scores du 1er janvier : Celtics, Raptors, Pistons, Sixers, Mavericks gagnent",
+   "resume": "Cinq autres résultats de la soirée américaine du 1er janvier, relevés dans le bandeau de scores de Basket USA.",
+   "importance": 2,
    "categories": [
-    "mercato"
+    "matchs"
    ],
    "equipes": [
-    "New York Knicks"
+    "Boston Celtics",
+    "Toronto Raptors",
+    "Detroit Pistons",
+    "Philadelphia 76ers",
+    "Dallas Mavericks"
    ],
-   "joueurs": [
-    "Josh Hart",
-    "Jalen Brunson",
-    "Karl-Anthony Towns"
-   ],
+   "joueurs": [],
    "faits": [
-    "Bilan 15-14, 8 défaites sur 11, 7e à l'Est ; les Knicks sondent le marché sans proposer leurs joueurs (ESPN, Basket USA)",
-    "Jalen Brunson : infiltration au poignet gauche, 42,8 % au tir cette saison (Hoops Rumors)",
-    "Hoops Rumors cite Yves Missi, Jalen Smith, Moussa Diabate et Brook Lopez comme pistes de pivot",
-    "Selon Basket USA, le propriétaire ne veut pas dépasser le second apron, ce qui limite les montages",
-    "Josh Hart dit que des échanges sont probables sans réaction (Basket USA)",
-    "Selon James L. Edwards III (The Athletic), les Knicks sont ouverts à échanger Bridges, Hart ou Anunoby ; seuls Brunson et Towns seraient intouchables selon Chris Haynes (Hoops Rumors, 23 déc.)",
-    "Bilan 15-14 ; Mikal Bridges serait le titulaire le plus disponible selon un dirigeant rival cité par Stefan Bondy (Hoops Rumors)",
-    "Anunoby a vu 25 % de ses tirs dans la raquette contrés cette saison, deuxième pire taux depuis 2013-14 (Fred Katz via Hoops Rumors)"
+    "Detroit 119, Orlando 104 (Basket USA)",
+    "Toronto 130, LA Clippers 95 (Basket USA)",
+    "Milwaukee 101, Philadelphie 113 (Basket USA)",
+    "Houston 104, Dallas 114 (Basket USA)",
+    "Utah 107, Boston 121 (Basket USA)"
    ],
    "sources": [
     {
      "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/975419/josh-hart-agite-le-spectre-des-transferts-a-new-york/",
+     "url": "https://www.basketusa.com/news/983828/les-spurs-sortent-lappareil-a-raclees/",
      "langue": "fr"
-    },
-    {
-     "nom": "ESPN",
-     "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-regular-season-buzz-latest-live-updates-news-intel-trades-deals",
-     "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/",
-     "langue": "en"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/knicks-rumors-core-trade-market-anunoby-bridges.html",
-     "langue": "en"
     }
    ],
+   "date": "2027-01-02",
    "payant": false,
-   "date": "2026-12-22",
-   "vuLe": "2026-12-23T22:10"
-  },
-  {
-   "id": "2026-12-22-analyse-sixers-rebond-sans-embiid",
-   "type": "analyse",
-   "titre": "Sixers : le problème du rebond, aggravé par l'absence d'Embiid",
-   "resume": "Philadelphie a perdu 54-26 au rebond à Charlotte ; la ligue la classe désormais 17e en pourcentage de rebonds.",
-   "angle": "Comment les Sixers peuvent-ils compenser sans Embiid, avec Brown et Bona, un déficit de rebond devenu structurel ?",
-   "importance": 3,
-   "categories": [
-    "matchs",
-    "blessures"
-   ],
-   "equipes": [
-    "Philadelphia 76ers"
-   ],
-   "joueurs": [
-    "Joel Embiid",
-    "Jaylen Brown",
-    "Tyrese Maxey"
-   ],
-   "faits": [
-    "54-26 au rebond à Charlotte, dont 12 rebonds offensifs des Hornets avant la pause (Basket USA, Hoops Rumors)",
-    "Selon le Philadelphia Inquirer, les Sixers captaient 71,4 % des rebonds au 14 novembre (4e) contre 67,5 % désormais (17e) (Basket USA)",
-    "Jaylen Brown : 3 rebonds en 32 minutes, tous offensifs, et reconnaît devoir aller davantage au rebond (Basket USA)",
-    "Embiid est écarté environ une semaine (entorse de cheville, contusion osseuse) ; Adem Bona a débuté au centre (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/975721/pour-rebondir-les-sixers-vont-devoir-se-reveiller-au-rebond/",
-     "langue": "fr"
-    },
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-22",
-   "vuLe": "2026-12-22T21:58"
+   "vuLe": "2027-01-02T07:25"
   },
   {
    "id": "2027-01-01-programme-celtics-jazz-raptors-clippers-suns-knicks",
@@ -838,76 +644,6 @@
    "payant": false,
    "date": "2027-01-01",
    "vuLe": "2027-01-01T07:30"
-  },
-  {
-   "id": "2027-01-01-nets-kings-brown-acuff",
-   "type": "actu",
-   "titre": "Nets-Kings 129-105 : Mikel Brown Jr. l'emporte sur Darius Acuff Jr.",
-   "resume": "Duel de rookies à Sacramento ; Brooklyn s'impose largement, aidé par un run de 20-0 en première période.",
-   "importance": 2,
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Brooklyn Nets",
-    "Sacramento Kings"
-   ],
-   "joueurs": [
-    "Mikel Brown Jr.",
-    "Darius Acuff Jr.",
-    "Jordan Poole"
-   ],
-   "faits": [
-    "Brown Jr. : 19 points (7/13), 4 passes, 2 interceptions (Brian Lewis, New York Post)",
-    "Acuff Jr. : 25 points, 5 passes, 4 pertes de balle (Lewis)",
-    "Poole : 8 points à 2/8 en 15 minutes, après 17 points la veille à Portland (Lewis)",
-    "Run de 20-0 : Kings à 8 tirs manqués et 3 pertes (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2027/01/nets-notes-sabonis-brown-jr-poole-nelson.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2027-01-01",
-   "vuLe": "2027-01-01T21:45"
-  },
-  {
-   "id": "2027-01-01-bulls-wilson-giddey-echeance",
-   "type": "actu",
-   "titre": "Bulls : Caleb Wilson à la peine au retour, l'échéance des échanges approche",
-   "resume": "Chicago (13-20) vise le play-in ; Giddey reste titulaire malgré 8 pertes de balle.",
-   "importance": 2,
-   "categories": [
-    "matchs",
-    "mercato"
-   ],
-   "equipes": [
-    "Chicago Bulls"
-   ],
-   "joueurs": [
-    "Caleb Wilson",
-    "Josh Giddey",
-    "Jalen Smith"
-   ],
-   "faits": [
-    "Wilson : 7/30 aux tirs, 2/15 à 3 points sur trois matchs de retour (Joel Lorenzi, The Athletic)",
-    "Giddey : 8,9 passes de moyenne, 2e de la ligue (Jeff Agrest, Chicago Sun-Times)",
-    "Jalen Smith manque son 6e match (Julia Poe, Chicago Tribune)",
-    "L'échange Davis sert de modèle au dirigeant Bryson Graham (Joe Cowley, Chicago Sun-Times)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2027/01/bulls-notes-wilson-smith-giddey-trade-deadline.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2027-01-01",
-   "vuLe": "2027-01-01T21:45"
   },
   {
    "id": "2027-01-01-wizards-caporn-australie",
@@ -975,6 +711,36 @@
    "payant": false,
    "date": "2027-01-01",
    "vuLe": "2027-01-01T21:45"
+  },
+  {
+   "id": "2027-01-01-kings-keegan-murray-retour",
+   "type": "actu",
+   "titre": "Kings : Keegan Murray de retour après six matchs manqués",
+   "resume": "L'ailier est revenu de sa blessure à la cheville gauche et a joué 30 minutes.",
+   "importance": 2,
+   "categories": [
+    "blessures"
+   ],
+   "equipes": [
+    "Sacramento Kings"
+   ],
+   "joueurs": [
+    "Keegan Murray"
+   ],
+   "faits": [
+    "Six matchs manqués pour une capsulite à la cheville gauche (Hoops Rumors)",
+    "Au retour : 6 points, 4 rebonds, 2 contres en 30 minutes (Hoops Rumors)"
+   ],
+   "sources": [
+    {
+     "nom": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/kings-keegan-murray-frustrated-by-ankle-issue.html",
+     "langue": "en"
+    }
+   ],
+   "date": "2026-12-31",
+   "payant": false,
+   "vuLe": "2027-01-02T07:25"
   },
   {
    "id": "2026-12-30-analyse-heat-quatre-defaites-defense",
@@ -1111,151 +877,6 @@
    "payant": false,
    "date": "2026-12-29",
    "vuLe": "2026-12-29T21:14"
-  },
-  {
-   "id": "2026-12-28-notes-blessures-mccollum-claxton",
-   "type": "actu",
-   "titre": "Notes blessures : McCollum questionable, Claxton douteux, Lively à l'entraînement",
-   "resume": "Plusieurs retours possibles : McCollum, Naz Reid, Moussa Diabaté ; Jalen Smith absent encore une semaine.",
-   "importance": 2,
-   "categories": [
-    "blessures"
-   ],
-   "equipes": [
-    "New Orleans Pelicans",
-    "Brooklyn Nets",
-    "Chicago Bulls",
-    "Dallas Mavericks",
-    "Charlotte Hornets"
-   ],
-   "joueurs": [
-    "CJ McCollum",
-    "Nic Claxton",
-    "Jalen Smith",
-    "Dereck Lively II"
-   ],
-   "faits": [
-    "CJ McCollum, absent depuis le 14 novembre (mollet gauche), passe questionable (Hoops Rumors)",
-    "Nic Claxton questionable (entorse du médio-pied gauche) (Hoops Rumors)",
-    "Jalen Smith absent au moins une semaine de plus, selon Joel Lorenzi (The Athletic, via Hoops Rumors)",
-    "Naz Reid et Moussa Diabaté probables chez les Hornets (Hoops Rumors)",
-    "Lively reprend l'entraînement, Kyrie Irving au jour le jour (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/injury-notes-mccollum-j-smith-mavericks-hornets.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-28",
-   "vuLe": "2026-12-29T07:45"
-  },
-  {
-   "id": "2026-12-28-flagg-miller-joueurs-de-la-semaine",
-   "type": "actu",
-   "titre": "Cooper Flagg et Brandon Miller élus joueurs de la semaine",
-   "resume": "La NBA distingue le rookie de Dallas à l'Ouest et l'arrière de Charlotte à l'Est.",
-   "importance": 2,
-   "categories": [
-    "matchs"
-   ],
-   "equipes": [
-    "Dallas Mavericks",
-    "Charlotte Hornets"
-   ],
-   "joueurs": [
-    "Cooper Flagg",
-    "Brandon Miller"
-   ],
-   "faits": [
-    "Annonce de la ligue relayée par Hoops Rumors",
-    "Flagg : 41 points et 15 passes contre Phoenix (Basket USA)",
-    "Miller : 33 points dans la remontée de Charlotte à Miami, 129-123 (Basket USA)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/cooper-flagg-brandon-miller-named-players-of-the-week.html",
-     "langue": "en"
-    },
-    {
-     "nom": "Basket USA",
-     "url": "https://www.basketusa.com/news/982524/les-hornets-retournent-le-heat-comme-une-crepe/",
-     "langue": "fr"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-28",
-   "vuLe": "2026-12-29T07:45"
-  },
-  {
-   "id": "2026-12-28-blazers-morant-nez",
-   "type": "actu",
-   "titre": "Blazers : Ja Morant a manqué le match à Boston, fracture du nez",
-   "resume": "Portland a joué sans son meneur ; Hoops Rumors relaie aussi un long portrait du propriétaire par un journal local.",
-   "importance": 2,
-   "categories": [
-    "blessures"
-   ],
-   "equipes": [
-    "Portland Trail Blazers"
-   ],
-   "joueurs": [
-    "Ja Morant",
-    "Deni Avdija"
-   ],
-   "faits": [
-    "Morant absent à Boston pour une fracture nasale (Hoops Rumors)",
-    "Aaron Mesh (Willamette Week) publie un long article sur la gestion de la franchise (Hoops Rumors)",
-    "Deni Avdija en méforme, relève Hoops Rumors"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/blazers-notes-dundon-morant-avdija-clingan.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-28",
-   "vuLe": "2026-12-29T07:45"
-  },
-  {
-   "id": "2026-12-30-hawks-johnson-wiggins-gueye-points-blessures",
-   "type": "actu",
-   "titre": "Hawks : Jalen Johnson et Aaron Wiggins réévalués dans 7 à 10 jours",
-   "resume": "Atlanta a annoncé lundi des nouvelles de trois joueurs ; Johnson (cheville) et Wiggins (tendon d'Achille) sont revus dans 7 à 10 jours, Gueye dans deux semaines.",
-   "importance": 2,
-   "categories": [
-    "blessures"
-   ],
-   "equipes": [
-    "Atlanta Hawks"
-   ],
-   "joueurs": [
-    "Jalen Johnson",
-    "Aaron Wiggins",
-    "Mouhamed Gueye"
-   ],
-   "faits": [
-    "Annonce officielle des Hawks lundi 28 décembre (Hoops Rumors)",
-    "Johnson : entorse à la cheville gauche subie le 12 décembre à Portland, activités sur le parquet reprises (Hoops Rumors)",
-    "Wiggins : absent depuis le 17 décembre, tendinite du tendon d'Achille gauche (Hoops Rumors)",
-    "Gueye : fracture du pied gauche, pas encore joué cette saison, réexamen dans deux semaines (Hoops Rumors)",
-    "Johnson tournait à 19,7 points, 8,9 rebonds et 6,2 passes en 21 matchs (Hoops Rumors)"
-   ],
-   "sources": [
-    {
-     "nom": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/hawks-announce-injury-updates-on-johnson-wiggins-gueye.html",
-     "langue": "en"
-    }
-   ],
-   "payant": false,
-   "date": "2026-12-28",
-   "vuLe": "2026-12-30T21:50"
   },
   {
    "id": "2026-12-27-portrait-ausar-thompson",
