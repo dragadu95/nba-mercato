@@ -1,22 +1,23 @@
 {
- "maj": "2027-01-02T07:39Z",
- "collectees": 239,
- "retenues": 201,
- "classees": 181,
- "exclues": 38,
+ "maj": "2027-01-02T09:22Z",
+ "collectees": 599,
+ "retenues": 212,
+ "classees": 192,
+ "exclues": 387,
  "motifs": {
-  "durée inattendue": 15,
-  "franchise : aucun joueur nommé, type non reconnu ou hommage": 14,
+  "franchise : aucun joueur nommé, type non reconnu ou hommage": 325,
+  "ni résumé d'un match identifié, ni contenu NBA Showtime reconnu": 33,
+  "durée inattendue": 21,
   "bloquée en France": 6,
-  "ni résumé d'un match identifié, ni contenu NBA Showtime reconnu": 3
+  "doublon": 2
  },
- "joueurs_couverts": 101,
- "franchises_couvertes": 25,
+ "joueurs_couverts": 104,
+ "franchises_couvertes": 26,
  "categories": {
-  "interview": 65,
-  "perf": 63,
-  "actions": 27,
-  "resume": 13,
+  "interview": 69,
+  "perf": 68,
+  "actions": 28,
+  "resume": 14,
   "top10": 8,
   "docu": 2,
   "debat": 1,
@@ -24,15 +25,15 @@
   "emission": 1
  },
  "langues": {
-  "en": 156,
-  "fr": 25
+  "en": 166,
+  "fr": 26
  },
- "associees_a_un_match": 97,
- "taux_association": 0.54,
- "doublons": 0,
+ "associees_a_un_match": 105,
+ "taux_association": 0.55,
+ "doublons": 2,
  "joueurs_par_profil": {
   "dunker": 0,
-  "shooter": 10,
+  "shooter": 11,
   "passeur": 4,
   "defenseur": 3,
   "dribbleur": 0,
@@ -41,5 +42,5 @@
   "rookie": 0,
   "explosion": 9
  },
- "flux_illisibles": 32
+ "flux_illisibles": 0
 }
