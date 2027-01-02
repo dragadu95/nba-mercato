@@ -1,483 +1,751 @@
 {
- "maj": "2027-01-01T21:56",
+ "maj": "2027-01-02T08:08",
  "articles": {
-  "2027-01-01-wizards-rachat-porzingis-green-reste-a-l-ecart": [
+  "2027-01-02-dossier-knicks-champions-17-17-marge-mercato": [
    {
-    "fait": "rumeur (wizards-kristaps-porzingis) : degré attendu",
-    "url": "https://www.espn.com/nba/story/_/id/50933215/kristaps-porzingis-forgo-nearly-20m-buyout-wizards",
-    "extrait": "is expected to relinquish nearly all of his $20 million"
+    "fait": "121-102, 17-17",
+    "url": "https://www.aol.co.uk/articles/knicks-end-title-winning-2026-054113000.html",
+    "extrait": "Knicks end title-winning 2026 ... fall to .500"
    },
    {
-    "fait": "près de finaliser le rachat",
-    "url": "https://www.espn.com/nba/story/_/id/50933215/kristaps-porzingis-forgo-nearly-20m-buyout-wizards",
-    "extrait": "Wizards are close to finalizing"
+    "fait": "derrière les 39 dernières minutes",
+    "url": "https://www.aol.co.uk/articles/knicks-end-title-winning-2026-054113000.html",
+    "extrait": "trailed for the final 39 minutes"
    },
    {
-    "fait": "dans les prochains jours",
-    "url": "https://www.hoopsrumors.com/2026/12/wizards-to-buy-out-porzingis-green-away-from-team.html",
-    "extrait": "in the coming days"
+    "fait": "18 rebonds offensifs",
+    "url": "https://www.aol.co.uk/articles/knicks-end-title-winning-2026-054113000.html",
+    "extrait": "18 offensive rebounds"
    },
    {
-    "fait": "20 M$ de salaire 2026-27",
-    "url": "https://www.espn.com/nba/story/_/id/50933215/kristaps-porzingis-forgo-nearly-20m-buyout-wizards",
-    "extrait": "nearly all of his $20 million salary"
-   },
-   {
-    "fait": "garantie partielle de 3 M$",
-    "url": "https://www.espn.com/nba/story/_/id/50933215/kristaps-porzingis-forgo-nearly-20m-buyout-wizards",
-    "extrait": "resolve the $3 million partial guarantee"
-   },
-   {
-    "fait": "40 M$ sur deux ans, signé l'été dernier",
-    "url": "https://www.espn.com/nba/story/_/id/50933215/kristaps-porzingis-forgo-nearly-20m-buyout-wizards",
-    "extrait": "two-year, $40 million contract"
-   },
-   {
-    "fait": "Green autorisé à rester à l'écart",
-    "url": "https://www.espn.com/nba/story/_/id/50933215/kristaps-porzingis-forgo-nearly-20m-buyout-wizards",
-    "extrait": "permission to remain away from the team"
-   },
-   {
-    "fait": "fortement possible qu'il ne joue jamais à Washington",
-    "url": "https://www.espn.com/nba/story/_/id/50933215/kristaps-porzingis-forgo-nearly-20m-buyout-wizards",
-    "extrait": "strong possibility Green will never play for the Wizards"
-   },
-   {
-    "fait": "rejoindrait plus tard faute d'échange",
-    "url": "https://www.hoopsrumors.com/2026/12/wizards-to-buy-out-porzingis-green-away-from-team.html",
-    "extrait": "report to the Wizards at an unspecified later date"
-   },
-   {
-    "fait": "premier tour 2032 non protégé",
-    "url": "https://www.espn.com/nba/story/_/id/50933215/kristaps-porzingis-forgo-nearly-20m-buyout-wizards",
-    "extrait": "an unprotected 2032 first-round pick"
-   },
-   {
-    "fait": "Gill et Vukcevic coupés",
-    "url": "https://www.espn.com/nba/story/_/id/50933215/kristaps-porzingis-forgo-nearly-20m-buyout-wizards",
-    "extrait": "waived Anthony Gill and Tristan Vukcevic"
-   },
-   {
-    "fait": "contrat de Green expirant",
-    "url": "https://www.espn.com/nba/story/_/id/50933215/kristaps-porzingis-forgo-nearly-20m-buyout-wizards",
-    "extrait": "his expiring $27.6 million contract"
-   }
-  ],
-  "2027-01-01-heat-spoelstra-cinq-gardner-portis-wiggins-banc": [
-   {
-    "fait": "cinq : Mitchell, Thompson, Gardner, Antetokounmpo, Adebayo",
-    "url": "https://www.hoopsrumors.com/2027/01/southeast-notes-heat-rotation-gardner-caporn-miller.html",
-    "extrait": "joined the starting unit in place of Pelle Larsson"
-   },
-   {
-    "fait": "Gardner à la place de Larsson",
-    "url": "https://www.hoopsrumors.com/2027/01/southeast-notes-heat-rotation-gardner-caporn-miller.html",
-    "extrait": "joined the starting unit in place of Pelle Larsson"
-   },
-   {
-    "fait": "Portis et Wiggins sur le banc, première fois",
-    "url": "https://www.hoopsrumors.com/2027/01/southeast-notes-heat-rotation-gardner-caporn-miller.html",
-    "extrait": "were benched for the first time this season"
-   },
-   {
-    "fait": "114-109, cinquième défaite de suite",
-    "url": "https://www.hoopsrumors.com/2027/01/southeast-notes-heat-rotation-gardner-caporn-miller.html",
-    "extrait": "its fifth straight loss, 114-109, to Oklahoma City"
-   },
-   {
-    "fait": "changer l'énergie",
-    "url": "https://www.hoopsrumors.com/2027/01/southeast-notes-heat-rotation-gardner-caporn-miller.html",
-    "extrait": "to change the energy"
-   },
-   {
-    "fait": "500 000 $ garantis sur 2,2 M$, garanti le 10 janvier",
-    "url": "https://www.hoopsrumors.com/2027/01/southeast-notes-heat-rotation-gardner-caporn-miller.html",
-    "extrait": "$500K of his $2.2MM salary guaranteed"
-   },
-   {
-    "fait": "coupe très improbable",
-    "url": "https://www.hoopsrumors.com/2027/01/southeast-notes-heat-rotation-gardner-caporn-miller.html",
-    "extrait": "but that's highly unlikely now"
-   },
-   {
-    "fait": "Anthony Chiang, Miami Herald",
-    "url": "https://www.hoopsrumors.com/2027/01/southeast-notes-heat-rotation-gardner-caporn-miller.html",
-    "extrait": "Anthony Cbiang of the Miami Herald notes"
-   },
-   {
-    "fait": "garanti le 10 janvier",
-    "url": "https://www.hoopsrumors.com/2027/01/southeast-notes-heat-rotation-gardner-caporn-miller.html",
-    "extrait": "full salary becoming guaranteed on Jan. 10"
-   },
-   {
-    "fait": "premier seuil de la taxe",
-    "url": "https://www.hoopsrumors.com/2027/01/southeast-notes-heat-rotation-gardner-caporn-miller.html",
-    "extrait": "under the first apron"
-   }
-  ],
-  "2027-01-01-suns-booker-decembre-30-points-flagrante-2-edgecombe": [
-   {
-    "fait": "460 points, 30,7 de moyenne, le plus de la ligue en décembre",
-    "url": "https://www.basketusa.com/news/983747/plus-devin-booker-shoote-plus-les-suns-gagnent/",
-    "extrait": "460 points inscrits en décembre (30.7 de moyenne)"
-   },
-   {
-    "fait": "11 matchs à 30 points, première aux Suns",
-    "url": "https://www.basketusa.com/news/983747/plus-devin-booker-shoote-plus-les-suns-gagnent/",
-    "extrait": "compiler 11 matchs à 30 points ou plus"
-   },
-   {
-    "fait": "37 points et 9 passes contre les Knicks",
-    "url": "https://www.basketusa.com/news/983747/plus-devin-booker-shoote-plus-les-suns-gagnent/",
-    "extrait": "9 passes décisives, son record de la saison"
-   },
-   {
-    "fait": "flagrante 1 requalifiée en flagrante 2, mercredi, Edgecombe",
-    "url": "https://www.hoopsrumors.com/2027/01/suns-notes-booker-bouyea-flagrant-foul-murray.html",
-    "extrait": "has been upgraded to a flagrant 2"
-   },
-   {
-    "fait": "Duane Rankin, Arizona Republic",
-    "url": "https://www.hoopsrumors.com/2027/01/suns-notes-booker-bouyea-flagrant-foul-murray.html",
-    "extrait": "Duane Rankin of The Arizona Republic"
-   },
-   {
-    "fait": "Booker a contacté Edgecombe",
-    "url": "https://www.hoopsrumors.com/2027/01/suns-notes-booker-bouyea-flagrant-foul-murray.html",
-    "extrait": "he reached out to the Sixers guard"
-   },
-   {
-    "fait": "Edgecombe incertain vendredi à Milwaukee, contusion lombaire",
-    "url": "https://www.hoopsrumors.com/2027/01/suns-notes-booker-bouyea-flagrant-foul-murray.html",
-    "extrait": "questionable for Friday’s game at Milwaukee"
-   },
-   {
-    "fait": "27,4 points en 34 matchs",
-    "url": "https://www.basketusa.com/news/983747/plus-devin-booker-shoote-plus-les-suns-gagnent/",
-    "extrait": "27,4 Points ; sur 34 de son club"
-   },
-   {
-    "fait": "14-2 avec 20 tirs ou plus, 4-14 sinon",
-    "url": "https://www.basketusa.com/news/983747/plus-devin-booker-shoote-plus-les-suns-gagnent/",
-    "extrait": "un bilan de 14 victoires pour 2 défaites"
-   },
-   {
-    "fait": "18-16, 8 victoires sur 10, 10-14 au 14 décembre",
-    "url": "https://www.basketusa.com/news/983747/plus-devin-booker-shoote-plus-les-suns-gagnent/",
-    "extrait": "à 18 victoires pour 16 défaites"
-   },
-   {
-    "fait": "34,4 points et 42,5 % à 3 points sur dix matchs",
-    "url": "https://www.basketusa.com/news/983747/plus-devin-booker-shoote-plus-les-suns-gagnent/",
-    "extrait": "tourne à 34.4 points de moyenne"
-   },
-   {
-    "fait": "4e titre de joueur du mois éventuel",
-    "url": "https://www.basketusa.com/news/983747/plus-devin-booker-shoote-plus-les-suns-gagnent/",
-    "extrait": "un quatrième trophée de joueur du mois en carrière"
-   },
-   {
-    "fait": "Murray 40,7 % et 28,9 % à 3 points sur 11 matchs",
-    "url": "https://www.hoopsrumors.com/2027/01/suns-notes-booker-bouyea-flagrant-foul-murray.html",
-    "extrait": "shooting 40.7% from the field and 28.9%"
-   },
-   {
-    "fait": "Murray arrivé de La Nouvelle-Orléans le mois dernier",
-    "url": "https://www.hoopsrumors.com/2027/01/suns-notes-booker-bouyea-flagrant-foul-murray.html",
-    "extrait": "acquired in a trade with New Orleans last month"
-   },
-   {
-    "fait": "Kellan Olson, Arizona Sports",
-    "url": "https://www.hoopsrumors.com/2027/01/suns-notes-booker-bouyea-flagrant-foul-murray.html",
-    "extrait": "Kellan Olson of Arizona Sports"
-   },
-   {
-    "fait": "37 points",
-    "url": "https://www.basketusa.com/news/983747/plus-devin-booker-shoote-plus-les-suns-gagnent/",
-    "extrait": "à ses 37 points (12/24 aux tirs)"
-   },
-   {
-    "fait": "plus gros total de la ligue en décembre",
-    "url": "https://www.basketusa.com/news/983747/plus-devin-booker-shoote-plus-les-suns-gagnent/",
-    "extrait": "personne n’a davantage scoré que lui en NBA"
-   },
-   {
-    "fait": "première aux Suns",
-    "url": "https://www.basketusa.com/news/983747/plus-devin-booker-shoote-plus-les-suns-gagnent/",
-    "extrait": "aucun joueur dans l’histoire des Suns"
-   },
-   {
-    "fait": "4-14 avec moins de 20 tirs",
-    "url": "https://www.basketusa.com/news/983747/plus-devin-booker-shoote-plus-les-suns-gagnent/",
-    "extrait": "avec 4 victoires pour 14 défaites"
-   },
-   {
-    "fait": "8 victoires sur 10",
-    "url": "https://www.basketusa.com/news/983747/plus-devin-booker-shoote-plus-les-suns-gagnent/",
-    "extrait": "a porté les Suns vers huit victoires en dix matchs"
-   },
-   {
-    "fait": "10-14 au 14 décembre",
-    "url": "https://www.basketusa.com/news/983747/plus-devin-booker-shoote-plus-les-suns-gagnent/",
-    "extrait": "d’un bilan de 10 victoires pour 14 défaites"
-   },
-   {
-    "fait": "42,5 % à 3 points",
-    "url": "https://www.basketusa.com/news/983747/plus-devin-booker-shoote-plus-les-suns-gagnent/",
-    "extrait": "dont 42.5% à 3-points"
-   },
-   {
-    "fait": "contusion lombaire",
-    "url": "https://www.hoopsrumors.com/2027/01/suns-notes-booker-bouyea-flagrant-foul-murray.html",
-    "extrait": "with a lumbar spine contusion"
-   },
-   {
-    "fait": "flagrante 1 à l'origine",
-    "url": "https://www.hoopsrumors.com/2027/01/suns-notes-booker-bouyea-flagrant-foul-murray.html",
-    "extrait": "A flagrant 1 foul called against Booker"
-   },
-   {
-    "fait": "Duane Rankin, Arizona Republic",
-    "url": "https://www.hoopsrumors.com/2027/01/suns-notes-booker-bouyea-flagrant-foul-murray.html",
-    "extrait": "Duane Rankin of The Arizona Republic"
-   },
-   {
-    "fait": "Kellan Olson, Arizona Sports",
-    "url": "https://www.hoopsrumors.com/2027/01/suns-notes-booker-bouyea-flagrant-foul-murray.html",
-    "extrait": "Kellan Olson of Arizona Sports"
-   },
-   {
-    "fait": "onze premiers matchs de Murray",
-    "url": "https://www.hoopsrumors.com/2027/01/suns-notes-booker-bouyea-flagrant-foul-murray.html",
-    "extrait": "struggled in his first 11 games with the Suns"
-   }
-  ],
-  "2027-01-01-knicks-dadiet-premiere-titularisation-10-points-quatre-minutes": [
-   {
-    "fait": "première titularisation, Anunoby absent (orteil)",
-    "url": "https://www.hoopsrumors.com/2027/01/knicks-notes-500-mark-dadiet-brunson-center-options-derozan-brooks.html",
-    "extrait": "received the first start of his career on Thursday"
-   },
-   {
-    "fait": "10 points en quatre minutes à 4 sur 4",
-    "url": "https://www.hoopsrumors.com/2027/01/knicks-notes-500-mark-dadiet-brunson-center-options-derozan-brooks.html",
-    "extrait": "scored 10 points in the opening four minutes"
-   },
-   {
-    "fait": "sur le banc au début de la seconde période",
-    "url": "https://www.hoopsrumors.com/2027/01/knicks-notes-500-mark-dadiet-brunson-center-options-derozan-brooks.html",
-    "extrait": "bench him to start the second half"
-   },
-   {
-    "fait": "association Towns-Wiseman",
-    "url": "https://www.hoopsrumors.com/2027/01/knicks-notes-500-mark-dadiet-brunson-center-options-derozan-brooks.html",
-    "extrait": "a double-big lineup of Towns and James Wiseman"
-   },
-   {
-    "fait": "121-102 à Phoenix",
-    "url": "https://www.espn.com/nba/recap?gameId=401910234",
-    "extrait": "Suns 121-102 Knicks"
-   },
-   {
-    "fait": "18 rebonds offensifs concédés",
-    "url": "https://www.hoopsrumors.com/2027/01/knicks-notes-500-mark-dadiet-brunson-center-options-derozan-brooks.html",
-    "extrait": "by allowing 18 offensive rebounds"
+    "fait": "citation Mike Brown",
+    "url": "https://www.aol.co.uk/articles/knicks-end-title-winning-2026-054113000.html",
+    "extrait": "We couldn't keep them off the glass"
    },
    {
     "fait": "Brunson 24 points à 8 sur 23",
-    "url": "https://www.hoopsrumors.com/2027/01/knicks-notes-500-mark-dadiet-brunson-center-options-derozan-brooks.html",
-    "extrait": "He made only eight of 23 field goal attempts."
+    "url": "https://www.aol.co.uk/articles/knicks-end-title-winning-2026-054113000.html",
+    "extrait": "24 points, 8-for-23"
    },
    {
-    "fait": "Knicks à 50 %",
-    "url": "https://www.hoopsrumors.com/2027/01/knicks-notes-500-mark-dadiet-brunson-center-options-derozan-brooks.html",
-    "extrait": "The Knicks fell to .500 by losing to the Suns"
+    "fait": "épaule strappée, cortisone au poignet",
+    "url": "https://www.aol.co.uk/articles/knicks-end-title-winning-2026-054113000.html",
+    "extrait": "kinesiology tape ... cortisone shot"
    },
    {
-    "fait": "Stefan Bondy, New York Post",
-    "url": "https://www.hoopsrumors.com/2027/01/knicks-notes-500-mark-dadiet-brunson-center-options-derozan-brooks.html",
-    "extrait": "Stefan Bondy of the New York Post"
+    "fait": "Towns 24 points, six balles perdues",
+    "url": "https://www.aol.co.uk/articles/knicks-end-title-winning-2026-054113000.html",
+    "extrait": "24 points ... six turnovers"
    },
    {
-    "fait": "Anunoby absent, entorse d'un orteil",
-    "url": "https://www.hoopsrumors.com/2027/01/knicks-notes-500-mark-dadiet-brunson-center-options-derozan-brooks.html",
-    "extrait": "sidelined by a toe sprain"
+    "fait": "Anunoby, orteil, septième match manqué",
+    "url": "https://www.aol.co.uk/articles/knicks-end-title-winning-2026-054113000.html",
+    "extrait": "left toe sprain, seventh missed game"
    },
    {
-    "fait": "Brunson 24 points",
+    "fait": "Dadiet 10 points en quatre minutes, 4 sur 4",
+    "url": "https://www.aol.co.uk/articles/knicks-end-title-winning-2026-054113000.html",
+    "extrait": "10 points in the first four minutes"
+   },
+   {
+    "fait": "15-14, septième, 8 défaites en 11 matchs (22 décembre)",
+    "url": "https://sports.yahoo.com/nba/article/whats-wrong-with-the-knicks-why-the-champs-may-be-open-to-shaking-things-up-194849606.html",
+    "extrait": "15-14 ... lost eight of past 11"
+   },
+   {
+    "fait": "20-9 et deuxième un an plus tôt",
+    "url": "https://sports.yahoo.com/nba/article/whats-wrong-with-the-knicks-why-the-champs-may-be-open-to-shaking-things-up-194849606.html",
+    "extrait": "20-9, second in the East"
+   },
+   {
+    "fait": "attaque 2e puis 15e (Cleaning the Glass)",
+    "url": "https://sports.yahoo.com/nba/article/whats-wrong-with-the-knicks-why-the-champs-may-be-open-to-shaking-things-up-194849606.html",
+    "extrait": "offense ranks 15th (Cleaning the Glass)"
+   },
+   {
+    "fait": "cinq titulaire -21 en 180 minutes",
+    "url": "https://sports.yahoo.com/nba/article/whats-wrong-with-the-knicks-why-the-champs-may-be-open-to-shaking-things-up-194849606.html",
+    "extrait": "outscored by 21 points in 180 minutes"
+   },
+   {
+    "fait": "possessions +2,9 puis -1,3",
+    "url": "https://sports.yahoo.com/nba/article/whats-wrong-with-the-knicks-why-the-champs-may-be-open-to-shaking-things-up-194849606.html",
+    "extrait": "losing by 1.3 possessions per game"
+   },
+   {
+    "fait": "117,9 points pour 100 possessions",
+    "url": "https://sports.yahoo.com/nba/article/whats-wrong-with-the-knicks-why-the-champs-may-be-open-to-shaking-things-up-194849606.html",
+    "extrait": "117.9 points per 100"
+   },
+   {
+    "fait": "près de 47 % de tirs à 3 points adverses, dernier",
+    "url": "https://sports.yahoo.com/nba/article/whats-wrong-with-the-knicks-why-the-champs-may-be-open-to-shaking-things-up-194849606.html",
+    "extrait": "About 47% ... threes ... dead last"
+   },
+   {
+    "fait": "citation Chris Haynes",
+    "url": "https://sports.yahoo.com/nba/article/whats-wrong-with-the-knicks-why-the-champs-may-be-open-to-shaking-things-up-194849606.html",
+    "extrait": "everyone is up for grabs"
+   },
+   {
+    "fait": "sauf Brunson et Towns",
+    "url": "https://sports.yahoo.com/nba/article/whats-wrong-with-the-knicks-why-the-champs-may-be-open-to-shaking-things-up-194849606.html",
+    "extrait": "except Brunson and Towns"
+   },
+   {
+    "fait": "Towns 4 ans 220 M$ jusqu'en 2030-31, Charania",
+    "url": "https://bleacherreport.com/articles/25548821-knicks-updated-nba-salary-cap-outlook-after-karl-anthony-towns-220m-contract-extension",
+    "extrait": "four-year, $220 million extension through 2030-31"
+   },
+   {
+    "fait": "Towns 13,5 rebonds, meilleur de la ligue",
+    "url": "https://bleacherreport.com/articles/25548821-knicks-updated-nba-salary-cap-outlook-after-karl-anthony-towns-220m-contract-extension",
+    "extrait": "NBA-high 13.5 rebounds per game"
+   },
+   {
+    "fait": "Scotto, discussions exploratoires, SiriusXM",
+    "url": "https://www.hoopsrumors.com/2027/01/knicks-pelicans-held-exploratory-talks-about-herb-jones.html",
+    "extrait": "exploratory conversations on Herb Jones"
+   },
+   {
+    "fait": "deux contre un ou trois contre deux",
+    "url": "https://www.hoopsrumors.com/2027/01/knicks-pelicans-held-exploratory-talks-about-herb-jones.html",
+    "extrait": "two-for-one (trade) or a three-for-two"
+   },
+   {
+    "fait": "Missi ou Matkovic",
+    "url": "https://www.hoopsrumors.com/2027/01/knicks-pelicans-held-exploratory-talks-about-herb-jones.html",
+    "extrait": "either Yves Missi or Karlo Matkovic"
+   },
+   {
+    "fait": "Brooks : intérêt confirmé par Bondy, pas de discussion",
     "url": "https://www.hoopsrumors.com/2027/01/knicks-notes-500-mark-dadiet-brunson-center-options-derozan-brooks.html",
-    "extrait": "despite scoring 24 points"
+    "extrait": "Bondy confirms ... have an interest"
+   },
+   {
+    "fait": "Katz : Missi, Diabate, Sharpe, Jalen Smith",
+    "url": "https://www.hoopsrumors.com/2027/01/knicks-notes-500-mark-dadiet-brunson-center-options-derozan-brooks.html",
+    "extrait": "Missi, Diabate, Sharpe, and Jalen Smith"
+   },
+   {
+    "fait": "DeRozan pas une cible probable",
+    "url": "https://www.hoopsrumors.com/2027/01/knicks-notes-500-mark-dadiet-brunson-center-options-derozan-brooks.html",
+    "extrait": "not a likely target"
+   },
+   {
+    "fait": "premier apron, pas de Green racheté",
+    "url": "https://www.hoopsrumors.com/2027/01/knicks-notes-500-mark-dadiet-brunson-center-options-derozan-brooks.html",
+    "extrait": "over the first tax apron"
+   },
+   {
+    "fait": "Dolan : pas de second apron, juin",
+    "url": "https://bleacherreport.com/articles/25548821-knicks-updated-nba-salary-cap-outlook-after-karl-anthony-towns-220m-contract-extension",
+    "extrait": "Dolan's June statement ... second apron"
+   },
+   {
+    "fait": "Gozlan environ 27 M$ sous le second apron, neuf joueurs",
+    "url": "https://bleacherreport.com/articles/25548821-knicks-updated-nba-salary-cap-outlook-after-karl-anthony-towns-220m-contract-extension",
+    "extrait": "about $27 million ... nine players"
+   },
+   {
+    "fait": "Jones 14,9 M$ puis 67,6 M$ sur trois ans dès 2027-28",
+    "url": "https://www.hoopsrumors.com/2027/01/knicks-pelicans-held-exploratory-talks-about-herb-jones.html",
+    "extrait": "$14.9MM ... three-year, $67.6MM extension"
+   },
+   {
+    "fait": "Missi 3,5 M$, Matkovic 2,3 M$",
+    "url": "https://www.hoopsrumors.com/2027/01/knicks-pelicans-held-exploratory-talks-about-herb-jones.html",
+    "extrait": "Missi $3.5MM ... Matkovic $2.3MM"
+   },
+   {
+    "fait": "céder un ailier titulaire",
+    "url": "https://www.hoopsrumors.com/2027/01/knicks-pelicans-held-exploratory-talks-about-herb-jones.html",
+    "extrait": "would likely have to trade one of their starting wings"
+   },
+   {
+    "fait": "Hart 20,9 M$, option 22,4 M$ ; Bridges 33,5 M$ ; Anunoby 42,5 M$",
+    "url": "https://www.hoopsrumors.com/2027/01/knicks-pelicans-held-exploratory-talks-about-herb-jones.html",
+    "extrait": "Hart $20.9MM ... Bridges $33.5MM ... Anunoby $42.5MM"
+   },
+   {
+    "fait": "Jones 5,4 points, 32,5 % aux tirs",
+    "url": "https://www.hoopsrumors.com/2027/01/knicks-pelicans-held-exploratory-talks-about-herb-jones.html",
+    "extrait": "5.4 pts ... 32.5 FG%"
+   },
+   {
+    "fait": "30,4 % à 3 points en 109 matchs depuis 2024-25",
+    "url": "https://www.hoopsrumors.com/2027/01/knicks-pelicans-held-exploratory-talks-about-herb-jones.html",
+    "extrait": "30.4% over 109 games"
+   },
+   {
+    "fait": "ancien premier cinq défensif",
+    "url": "https://www.hoopsrumors.com/2027/01/knicks-pelicans-held-exploratory-talks-about-herb-jones.html",
+    "extrait": "former first-team All-Defense"
+   },
+   {
+    "fait": "Brooks 3 ans 73 M$ dès la saison prochaine",
+    "url": "https://sports.yahoo.com/nba/articles/knicks-among-nba-contenders-showing-171447498.html",
+    "extrait": "three-year, $73 million extension"
+   },
+   {
+    "fait": "date limite 11 février",
+    "url": "https://sports.yahoo.com/nba/articles/knicks-among-nba-contenders-showing-171447498.html",
+    "extrait": "Trade deadline: Feb. 11"
+   },
+   {
+    "fait": "Hart : des échanges suivraient (NY Post via Yahoo)",
+    "url": "https://sports.yahoo.com/nba/article/whats-wrong-with-the-knicks-why-the-champs-may-be-open-to-shaking-things-up-194849606.html",
+    "extrait": "changes are going to be made, trades"
+   },
+   {
+    "fait": "rumeur (knicks-herb-jones) : degré intéressé",
+    "url": "https://www.hoopsrumors.com/2027/01/knicks-pelicans-held-exploratory-talks-about-herb-jones.html",
+    "extrait": "some type of exploratory conversations on Herb Jones"
    }
   ],
-  "2027-01-01-knicks-dillon-brooks-interet-confirme-bondy": [
+  "2027-01-02-knicks-pelicans-herb-jones-discussions-exploratoires-scotto": [
    {
-    "fait": "rumeur (knicks-dillon-brooks) : degré intéressé",
-    "url": "https://www.hoopsrumors.com/2027/01/knicks-notes-500-mark-dadiet-brunson-center-options-derozan-brooks.html",
-    "extrait": "have an interest in Suns wing"
+    "fait": "Scotto, HoopsHype, SiriusXM NBA Radio",
+    "url": "https://www.hoopsrumors.com/2027/01/knicks-pelicans-held-exploratory-talks-about-herb-jones.html",
+    "extrait": "Michael Scotto of HoopsHype ... SiriusXM NBA Radio"
    },
    {
-    "fait": "confirmation par des sources de la ligue du rapport de Haynes",
-    "url": "https://www.hoopsrumors.com/2027/01/knicks-notes-500-mark-dadiet-brunson-center-options-derozan-brooks.html",
-    "extrait": "from NBA insider Chris Haynes"
+    "fait": "Missi ou Matkovic, deux contre un ou trois contre deux",
+    "url": "https://www.hoopsrumors.com/2027/01/knicks-pelicans-held-exploratory-talks-about-herb-jones.html",
+    "extrait": "two-for-one (trade) or a three-for-two"
    },
    {
-    "fait": "aucune discussion d'échange",
-    "url": "https://www.hoopsrumors.com/2027/01/knicks-notes-500-mark-dadiet-brunson-center-options-derozan-brooks.html",
-    "extrait": "the two sides have not talked yet about a trade"
+    "fait": "céder un ailier titulaire",
+    "url": "https://www.hoopsrumors.com/2027/01/knicks-pelicans-held-exploratory-talks-about-herb-jones.html",
+    "extrait": "trade one of their starting wings"
    },
    {
-    "fait": "DeRozan peu probable",
-    "url": "https://www.hoopsrumors.com/2027/01/knicks-notes-500-mark-dadiet-brunson-center-options-derozan-brooks.html",
-    "extrait": "he’s not a likely target for the Knicks"
+    "fait": "14,9 M$ ; 67,6 M$ sur trois ans dès 2027-28",
+    "url": "https://www.hoopsrumors.com/2027/01/knicks-pelicans-held-exploratory-talks-about-herb-jones.html",
+    "extrait": "$14.9MM ... $67.6MM extension"
    },
    {
-    "fait": "DeRozan libéré par Denver cette semaine",
-    "url": "https://www.hoopsrumors.com/2027/01/knicks-notes-500-mark-dadiet-brunson-center-options-derozan-brooks.html",
-    "extrait": "waived by the Nuggets this week"
+    "fait": "5,4 points, 32,5 % aux tirs",
+    "url": "https://www.hoopsrumors.com/2027/01/knicks-pelicans-held-exploratory-talks-about-herb-jones.html",
+    "extrait": "5.4 pts ... 32.5 FG%"
    },
    {
-    "fait": "Knicks au-dessus du premier seuil, Green impossible",
-    "url": "https://www.hoopsrumors.com/2027/01/knicks-notes-500-mark-dadiet-brunson-center-options-derozan-brooks.html",
-    "extrait": "the Knicks are over the first tax apron"
+    "fait": "Missi 3,5 M$, Matkovic 2,3 M$",
+    "url": "https://www.hoopsrumors.com/2027/01/knicks-pelicans-held-exploratory-talks-about-herb-jones.html",
+    "extrait": "Missi $3.5MM ... Matkovic $2.3MM"
    },
    {
-    "fait": "DeRozan libéré par Denver cette semaine",
-    "url": "https://www.hoopsrumors.com/2027/01/knicks-notes-500-mark-dadiet-brunson-center-options-derozan-brooks.html",
-    "extrait": "was waived by the Nuggets this week"
+    "fait": "28 ans, premier cinq défensif",
+    "url": "https://www.hoopsrumors.com/2027/01/knicks-pelicans-held-exploratory-talks-about-herb-jones.html",
+    "extrait": "28 years old ... first-team All-Defense"
+   },
+   {
+    "fait": "Knicks 17-17",
+    "url": "https://www.aol.co.uk/articles/knicks-end-title-winning-2026-054113000.html",
+    "extrait": "fall to .500"
+   },
+   {
+    "fait": "rumeur (knicks-herb-jones) : degré intéressé",
+    "url": "https://www.hoopsrumors.com/2027/01/knicks-pelicans-held-exploratory-talks-about-herb-jones.html",
+    "extrait": "some type of exploratory conversations on Herb Jones"
+   },
+   {
+    "fait": "rumeur (knicks-missi) : degré intéressé",
+    "url": "https://www.hoopsrumors.com/2027/01/knicks-pelicans-held-exploratory-talks-about-herb-jones.html",
+    "extrait": "discussed Jones and either Yves Missi"
+   },
+   {
+    "fait": "rumeur (knicks-karlo-matkovic) : degré intéressé",
+    "url": "https://www.hoopsrumors.com/2027/01/knicks-pelicans-held-exploratory-talks-about-herb-jones.html",
+    "extrait": "exploratory ... either Yves Missi or Karlo Matkovic"
    }
   ],
-  "2027-01-01-nets-sabonis-pas-de-contact-kings-lewis": [
+  "2027-01-01-spurs-wizards-120-101-harper-wembanyama-coulibaly": [
    {
-    "fait": "rumeur (kings-sabonis) : degré pourrait, contredite",
-    "url": "https://www.hoopsrumors.com/2027/01/nets-notes-sabonis-brown-jr-poole-nelson.html",
-    "extrait": "Don’t expect Domantas Sabonis to wind up in Brooklyn"
+    "fait": "120-101 à Washington",
+    "url": "https://www.basketusa.com/news/983828/les-spurs-sortent-lappareil-a-raclees/",
+    "extrait": "Spurs 120, Wizards 101"
    },
    {
-    "fait": "aucune discussion avec Sacramento",
-    "url": "https://www.hoopsrumors.com/2027/01/nets-notes-sabonis-brown-jr-poole-nelson.html",
-    "extrait": "haven’t had any dialogue with Sacramento"
+    "fait": "34 points d'avance",
+    "url": "https://www.basketusa.com/news/983828/les-spurs-sortent-lappareil-a-raclees/",
+    "extrait": "jusqu'à 34 points d'avance"
    },
    {
-    "fait": "ne réglerait pas la protection du cercle",
-    "url": "https://www.hoopsrumors.com/2027/01/nets-notes-sabonis-brown-jr-poole-nelson.html",
-    "extrait": "wouldn’t solve the Nets’ rim protection issues"
+    "fait": "Castle et Champagnie au repos",
+    "url": "https://www.basketusa.com/news/983828/les-spurs-sortent-lappareil-a-raclees/",
+    "extrait": "Castle et Champagnie au repos"
    },
    {
-    "fait": "une saison de plus à 48,6 M$",
-    "url": "https://www.hoopsrumors.com/2027/01/nets-notes-sabonis-brown-jr-poole-nelson.html",
-    "extrait": "one more season at a $48.6MM salary"
+    "fait": "lendemain de Charlotte",
+    "url": "https://www.basketusa.com/news/983828/les-spurs-sortent-lappareil-a-raclees/",
+    "extrait": "son succès de la veille à Charlotte"
    },
    {
-    "fait": "129-105 à Sacramento",
-    "url": "https://www.hoopsrumors.com/2027/01/nets-notes-sabonis-brown-jr-poole-nelson.html",
-    "extrait": "in a 129-105 win over Sacramento on Thursday"
+    "fait": "Harper 21 pts, 9 rbds, 12 passes, record égalé",
+    "url": "https://www.thescore.com/nba/news/3698748/mavericks-beat-rockets-114-104-for-a-season-high-6-th-straight-win",
+    "extrait": "tied a career-high 12 assists"
    },
    {
-    "fait": "Brown Jr. 19 points, Acuff Jr. 25 points",
-    "url": "https://www.hoopsrumors.com/2027/01/nets-notes-sabonis-brown-jr-poole-nelson.html",
-    "extrait": "Acuff scored 25 points with five assists"
+    "fait": "à un rebond du triple-double",
+    "url": "https://www.basketusa.com/news/983828/les-spurs-sortent-lappareil-a-raclees/",
+    "extrait": "à un rebond du triple-double"
    },
    {
-    "fait": "Brian Lewis, New York Post",
-    "url": "https://www.hoopsrumors.com/2027/01/nets-notes-sabonis-brown-jr-poole-nelson.html",
-    "extrait": "The New York Post’s Brian Lewis"
+    "fait": "Wembanyama 24 pts 10 rbds, 27 minutes",
+    "url": "https://www.basketusa.com/news/983828/les-spurs-sortent-lappareil-a-raclees/",
+    "extrait": "24 points ... 10 rebonds ... 27 min"
    },
    {
-    "fait": "Brown Jr. 19 points",
-    "url": "https://www.hoopsrumors.com/2027/01/nets-notes-sabonis-brown-jr-poole-nelson.html",
-    "extrait": "had an efficient 19 points"
+    "fait": "Vassell 19 points",
+    "url": "https://www.basketusa.com/news/983828/les-spurs-sortent-lappareil-a-raclees/",
+    "extrait": "Devin Vassell 19 pts"
+   },
+   {
+    "fait": "62-53 à la pause, 14 premiers points du 3e quart",
+    "url": "https://www.thescore.com/nba/news/3698748/mavericks-beat-rockets-114-104-for-a-season-high-6-th-straight-win",
+    "extrait": "scored the first 14 points of the third"
+   },
+   {
+    "fait": "Dybantsa 23 points",
+    "url": "https://www.thescore.com/nba/news/3698748/mavericks-beat-rockets-114-104-for-a-season-high-6-th-straight-win",
+    "extrait": "AJ Dybantsa 23"
+   },
+   {
+    "fait": "Coulibaly 16 pts, 5 rbds, 2 int, 2 contres, 6/15",
+    "url": "https://www.basketusa.com/news/983828/les-spurs-sortent-lappareil-a-raclees/",
+    "extrait": "16 pts, 5 reb ... 2 int, 2 blk"
+   },
+   {
+    "fait": "Tre Johnson 21 points",
+    "url": "https://www.basketusa.com/news/983828/les-spurs-sortent-lappareil-a-raclees/",
+    "extrait": "Tre Johnson 21 pts"
+   },
+   {
+    "fait": "huitième victoire de suite, 31-6",
+    "url": "https://www.thescore.com/nba/news/3698748/mavericks-beat-rockets-114-104-for-a-season-high-6-th-straight-win",
+    "extrait": "eighth straight win ... 31-6"
+   },
+   {
+    "fait": "31 victoires en 37 matchs",
+    "url": "https://www.basketusa.com/news/983828/les-spurs-sortent-lappareil-a-raclees/",
+    "extrait": "31e des Spurs en 37 matchs"
+   },
+   {
+    "fait": "une seule défaite en 12 matchs, contre les Bulls",
+    "url": "https://www.basketusa.com/news/983828/les-spurs-sortent-lappareil-a-raclees/",
+    "extrait": "seule défaite ... contre les Bulls"
+   },
+   {
+    "fait": "24 points d'écart moyen sur 4 matchs",
+    "url": "https://www.basketusa.com/news/983828/les-spurs-sortent-lappareil-a-raclees/",
+    "extrait": "Atlanta +36, Memphis +19, Charlotte +22, Washington +19"
+   },
+   {
+    "fait": "Wizards reçoivent les Clippers dimanche",
+    "url": "https://www.cbssports.com/nba/news/collin-murray-boyles-raptors-rout-clippers-for-third-straight-win/",
+    "extrait": "Clippers at Washington on Sunday"
    }
   ],
-  "2027-01-01-bulls-caleb-wilson-retour-difficile-jalen-smith-mollet": [
+  "2027-01-01-celtics-jazz-121-107-paul-george-33-quatorze-victoires": [
    {
-    "fait": "fracture de la main droite, plus de six semaines",
-    "url": "https://www.hoopsrumors.com/2027/01/bulls-notes-wilson-smith-giddey-trade-deadline.html",
-    "extrait": "missed more than six weeks with a fractured right hand"
+    "fait": "121-107 à Salt Lake City",
+    "url": "https://www.tsn.ca/nba/article/george-scores-33-points-as-celtics-top-jazz-without-tatum-for-14th-straight-win/",
+    "extrait": "SALT LAKE CITY (AP)"
    },
    {
-    "fait": "7 sur 30, 2 sur 15 à 3 points en trois matchs",
-    "url": "https://www.hoopsrumors.com/2027/01/bulls-notes-wilson-smith-giddey-trade-deadline.html",
-    "extrait": "shooting just 7-of-30 from the field"
+    "fait": "14 victoires de suite",
+    "url": "https://www.tsn.ca/nba/article/george-scores-33-points-as-celtics-top-jazz-without-tatum-for-14th-straight-win/",
+    "extrait": "to run their winning streak to 14 games"
    },
    {
-    "fait": "séquences de 4 à 5 minutes, 22 minutes contre Boston mercredi",
-    "url": "https://www.hoopsrumors.com/2027/01/bulls-notes-wilson-smith-giddey-trade-deadline.html",
-    "extrait": "playing him four or five minutes at a time"
+    "fait": "Tatum et Robinson au repos, Portland samedi",
+    "url": "https://www.tsn.ca/nba/article/george-scores-33-points-as-celtics-top-jazz-without-tatum-for-14th-straight-win/",
+    "extrait": "rested Tatum and Mitchell Robinson"
    },
    {
-    "fait": "Jalen Smith 6e match manqué, mollet gauche, incertain samedi contre Detroit",
-    "url": "https://www.hoopsrumors.com/2027/01/bulls-notes-wilson-smith-giddey-trade-deadline.html",
-    "extrait": "missed his sixth straight game on Wednesday"
+    "fait": "George 33 pts, 10/16, 9/10 LF",
+    "url": "https://www.tsn.ca/nba/article/george-scores-33-points-as-celtics-top-jazz-without-tatum-for-14th-straight-win/",
+    "extrait": "33 points, 10-of-16 FG, 9-of-10 FT"
    },
    {
-    "fait": "Giddey 8,9 passes, 2e de la ligue",
-    "url": "https://www.hoopsrumors.com/2027/01/bulls-notes-wilson-smith-giddey-trade-deadline.html",
-    "extrait": "ranks second in the league with 8.9 assists per game"
+    "fait": "7 sur 7 en 1re mi-temps dont 4 à 3 pts",
+    "url": "https://www.tsn.ca/nba/article/george-scores-33-points-as-celtics-top-jazz-without-tatum-for-14th-straight-win/",
+    "extrait": "all seven of his first-half FGs"
    },
    {
-    "fait": "8 pertes de balle mardi contre Atlanta",
-    "url": "https://www.hoopsrumors.com/2027/01/bulls-notes-wilson-smith-giddey-trade-deadline.html",
-    "extrait": "turned the ball over eight times"
+    "fait": "White 28 pts 9 rbds 7 passes",
+    "url": "https://www.tsn.ca/nba/article/george-scores-33-points-as-celtics-top-jazz-without-tatum-for-14th-straight-win/",
+    "extrait": "28 pts, 9 reb, 7 ast"
    },
    {
-    "fait": "13-20, course au play-in",
-    "url": "https://www.hoopsrumors.com/2027/01/bulls-notes-wilson-smith-giddey-trade-deadline.html",
-    "extrait": "despite its 13-20 record"
+    "fait": "12-0, 109-90 à 9:14",
+    "url": "https://www.tsn.ca/nba/article/george-scores-33-points-as-celtics-top-jazz-without-tatum-for-14th-straight-win/",
+    "extrait": "12-0 run ... 109-90 lead"
    },
    {
-    "fait": "2 sur 15 à 3 points",
-    "url": "https://www.hoopsrumors.com/2027/01/bulls-notes-wilson-smith-giddey-trade-deadline.html",
-    "extrait": "2-of-15 from three-point range in his first three games"
+    "fait": "six victoires de suite à l'extérieur",
+    "url": "https://www.tsn.ca/nba/article/george-scores-33-points-as-celtics-top-jazz-without-tatum-for-14th-straight-win/",
+    "extrait": "won six straight on the road"
    },
    {
-    "fait": "22 minutes mercredi contre Boston",
-    "url": "https://www.hoopsrumors.com/2027/01/bulls-notes-wilson-smith-giddey-trade-deadline.html",
-    "extrait": "after playing 22 minutes in Wednesday’s loss to Boston"
+    "fait": "26-8",
+    "url": "https://www.tsn.ca/nba/article/george-scores-33-points-as-celtics-top-jazz-without-tatum-for-14th-straight-win/",
+    "extrait": "Boston (26-8)"
    },
    {
-    "fait": "mollet gauche, incertain samedi contre Detroit",
-    "url": "https://www.hoopsrumors.com/2027/01/bulls-notes-wilson-smith-giddey-trade-deadline.html",
-    "extrait": "may not be ready for Saturday’s contest against Detroit"
+    "fait": "premier Celtic depuis 1997, 25 pts en une mi-temps à 100 %",
+    "url": "https://www.tsn.ca/nba/article/george-scores-33-points-as-celtics-top-jazz-without-tatum-for-14th-straight-win/",
+    "extrait": "first Celtics player since at least 1997"
    },
    {
-    "fait": "défaite mardi contre Atlanta",
-    "url": "https://www.hoopsrumors.com/2027/01/bulls-notes-wilson-smith-giddey-trade-deadline.html",
-    "extrait": "in Tuesday’s loss to Atlanta"
+    "fait": "Utah 9-26, 8 défaites en 10, 3-15 à domicile",
+    "url": "https://www.tsn.ca/nba/article/george-scores-33-points-as-celtics-top-jazz-without-tatum-for-14th-straight-win/",
+    "extrait": "Utah (9-26) ... 3-15 at home"
    },
    {
-    "fait": "Joel Lorenzi, The Athletic",
-    "url": "https://www.hoopsrumors.com/2027/01/bulls-notes-wilson-smith-giddey-trade-deadline.html",
-    "extrait": "Joel Lorenzi of The Athletic"
+    "fait": "absents Bailey, Peterson, Nurkic, Hayes, Green",
+    "url": "https://www.tsn.ca/nba/article/george-scores-33-points-as-celtics-top-jazz-without-tatum-for-14th-straight-win/",
+    "extrait": "Ace Bailey (hip), Darryn Peterson (groin)"
    },
    {
-    "fait": "Julia Poe, Chicago Tribune",
-    "url": "https://www.hoopsrumors.com/2027/01/bulls-notes-wilson-smith-giddey-trade-deadline.html",
-    "extrait": "Julia Poe of the Chicago Tribune"
+    "fait": "Cam Thomas 17 points",
+    "url": "https://www.tsn.ca/nba/article/george-scores-33-points-as-celtics-top-jazz-without-tatum-for-14th-straight-win/",
+    "extrait": "Cam Thomas 17 pts off the bench"
+   },
+   {
+    "fait": "fautes techniques Jackson Jr. et Queta, 2e quart",
+    "url": "https://www.tsn.ca/nba/article/george-scores-33-points-as-celtics-top-jazz-without-tatum-for-14th-straight-win/",
+    "extrait": "Jackson Jr. and Queta scuffled"
+   },
+   {
+    "fait": "74-64 à la pause",
+    "url": "https://www.tsn.ca/nba/article/george-scores-33-points-as-celtics-top-jazz-without-tatum-for-14th-straight-win/",
+    "extrait": "Halftime: Boston 74, Utah 64"
+   },
+   {
+    "fait": "Jazz à Oklahoma City samedi",
+    "url": "https://www.tsn.ca/nba/article/george-scores-33-points-as-celtics-top-jazz-without-tatum-for-14th-straight-win/",
+    "extrait": "Jazz at Oklahoma City on Saturday"
+   }
+  ],
+  "2027-01-01-raptors-clippers-130-95-murray-boyles-28-points-9-interceptions": [
+   {
+    "fait": "130-95 à Toronto",
+    "url": "https://www.cbssports.com/nba/news/collin-murray-boyles-raptors-rout-clippers-for-third-straight-win/",
+    "extrait": "TORONTO (AP) ... 130-95"
+   },
+   {
+    "fait": "trois victoires de suite, une première",
+    "url": "https://www.cbssports.com/nba/news/collin-murray-boyles-raptors-rout-clippers-for-third-straight-win/",
+    "extrait": "for the first time this season"
+   },
+   {
+    "fait": "Murray-Boyles 28 pts et 9 int, records",
+    "url": "https://www.cbssports.com/nba/news/collin-murray-boyles-raptors-rout-clippers-for-third-straight-win/",
+    "extrait": "career-highs with 28 points and nine steals"
+   },
+   {
+    "fait": "record égalé de Doug Christie, février 1997",
+    "url": "https://www.cbssports.com/nba/news/collin-murray-boyles-raptors-rout-clippers-for-third-straight-win/",
+    "extrait": "tied Doug Christie's single-game Raptors record"
+   },
+   {
+    "fait": "seul joueur 20 pts et 7 int cette saison",
+    "url": "https://www.cbssports.com/nba/news/collin-murray-boyles-raptors-rout-clippers-for-third-straight-win/",
+    "extrait": "only NBA player ... 20+ points and 7+ steals"
+   },
+   {
+    "fait": "Barrett 25 pts, 4e match de suite, meilleure série",
+    "url": "https://www.cbssports.com/nba/news/collin-murray-boyles-raptors-rout-clippers-for-third-straight-win/",
+    "extrait": "a career-best streak"
+   },
+   {
+    "fait": "Quickley 19, retour doigt",
+    "url": "https://www.cbssports.com/nba/news/collin-murray-boyles-raptors-rout-clippers-for-third-straight-win/",
+    "extrait": "sprained finger on his right hand"
+   },
+   {
+    "fait": "Walter 18, Graves 14 rebonds",
+    "url": "https://www.cbssports.com/nba/news/collin-murray-boyles-raptors-rout-clippers-for-third-straight-win/",
+    "extrait": "Allen Graves: career-high 14 rebounds"
+   },
+   {
+    "fait": "Wagler 27 pts, six 3 pts",
+    "url": "https://www.cbssports.com/nba/news/collin-murray-boyles-raptors-rout-clippers-for-third-straight-win/",
+    "extrait": "27 pts, career-best six 3-pointers"
+   },
+   {
+    "fait": "Clippers 1-17 à l'extérieur, comme Milwaukee",
+    "url": "https://www.cbssports.com/nba/news/collin-murray-boyles-raptors-rout-clippers-for-third-straight-win/",
+    "extrait": "1-17 on the road, tied with Milwaukee"
+   },
+   {
+    "fait": "5 défaites de suite, 7 à l'extérieur, 0-5 en back-to-back",
+    "url": "https://www.cbssports.com/nba/news/collin-murray-boyles-raptors-rout-clippers-for-third-straight-win/",
+    "extrait": "0-5 in the second game of back-to-backs"
+   },
+   {
+    "fait": "Poeltl côtes, Leonard genou",
+    "url": "https://www.cbssports.com/nba/news/collin-murray-boyles-raptors-rout-clippers-for-third-straight-win/",
+    "extrait": "Poeltl sat with a right rib contusion"
+   },
+   {
+    "fait": "Garland cheville gauche",
+    "url": "https://www.cbssports.com/nba/news/collin-murray-boyles-raptors-rout-clippers-for-third-straight-win/",
+    "extrait": "sore left ankle"
+   },
+   {
+    "fait": "Raptors-Lakers dimanche, Clippers à Washington",
+    "url": "https://www.cbssports.com/nba/news/collin-murray-boyles-raptors-rout-clippers-for-third-straight-win/",
+    "extrait": "Raptors host the Lakers on Sunday"
+   }
+  ],
+  "2027-01-01-mavericks-rockets-114-104-remplacants-aldama-sasser-risacher": [
+   {
+    "fait": "114-104 à Houston",
+    "url": "https://www.wral.com/news/ap/43ec8-mavericks-reserves-notch-a-114-104-win-over-the-rockets-despite-missing-all-5-usual-starters/",
+    "extrait": "114-104 win ... in Houston"
+   },
+   {
+    "fait": "cinq titulaires absents et blessures",
+    "url": "https://www.thescore.com/nba/news/3698748/mavericks-beat-rockets-114-104-for-a-season-high-6-th-straight-win",
+    "extrait": "Flagg (right arm bruise), Irving (left knee soreness)"
+   },
+   {
+    "fait": "Aldama 23, Sasser 20, Risacher 15",
+    "url": "https://www.wral.com/news/ap/43ec8-mavericks-reserves-notch-a-114-104-win-over-the-rockets-despite-missing-all-5-usual-starters/",
+    "extrait": "Aldama 23 ... Sasser 20 ... Risacher 15"
+   },
+   {
+    "fait": "64-47 à la pause, 2e quart à 38 pts",
+    "url": "https://www.thescore.com/nba/news/3698748/mavericks-beat-rockets-114-104-for-a-season-high-6-th-straight-win",
+    "extrait": "38-point second quarter ... 64-47"
+   },
+   {
+    "fait": "110-102 à deux minutes",
+    "url": "https://www.thescore.com/nba/news/3698748/mavericks-beat-rockets-114-104-for-a-season-high-6-th-straight-win",
+    "extrait": "110-102 with about two minutes left"
+   },
+   {
+    "fait": "6 victoires, meilleure série",
+    "url": "https://www.thescore.com/nba/news/3698748/mavericks-beat-rockets-114-104-for-a-season-high-6-th-straight-win",
+    "extrait": "season-high six games"
+   },
+   {
+    "fait": "Houston 4e défaite, pire série",
+    "url": "https://www.thescore.com/nba/news/3698748/mavericks-beat-rockets-114-104-for-a-season-high-6-th-straight-win",
+    "extrait": "season-worst fourth straight game"
+   },
+   {
+    "fait": "Sengun 21, Durant 18, Smith Jr. 18",
+    "url": "https://www.wral.com/news/ap/43ec8-mavericks-reserves-notch-a-114-104-win-over-the-rockets-despite-missing-all-5-usual-starters/",
+    "extrait": "Sengun 21; Kevin Durant 18; Jabari Smith Jr. 18"
+   },
+   {
+    "fait": "Houston 11/37 à 3 pts, 18 pertes ; Dallas 7/28, 23/29 LF",
+    "url": "https://www.wral.com/news/ap/43ec8-mavericks-reserves-notch-a-114-104-win-over-the-rockets-despite-missing-all-5-usual-starters/",
+    "extrait": "11 of 37 from three, 18 turnovers"
+   },
+   {
+    "fait": "Mavericks à Atlanta samedi, Rockets-Cavaliers dimanche",
+    "url": "https://www.wral.com/news/ap/43ec8-mavericks-reserves-notch-a-114-104-win-over-the-rockets-despite-missing-all-5-usual-starters/",
+    "extrait": "Mavericks visit Atlanta Saturday night"
+   }
+  ],
+  "2027-01-01-sixers-bucks-113-101-lebron-triple-double-42-ans-treize-defaites": [
+   {
+    "fait": "113-101 à Milwaukee",
+    "url": "https://www.wsbradio.com/sports/brown-scores-30/FFJJS5LR4QZMDP2TZB2C5PMKLM/",
+    "extrait": "76ers beat the Bucks 113-101"
+   },
+   {
+    "fait": "Brown 30, Maxey 28, Embiid 26",
+    "url": "https://www.wsbradio.com/sports/brown-scores-30/FFJJS5LR4QZMDP2TZB2C5PMKLM/",
+    "extrait": "Brown 30; Maxey 28; Embiid 26"
+   },
+   {
+    "fait": "James 17 pts 11 passes 11 rbds, 2e de suite",
+    "url": "https://www.wsbradio.com/sports/brown-scores-30/FFJJS5LR4QZMDP2TZB2C5PMKLM/",
+    "extrait": "his second straight triple-double"
+   },
+   {
+    "fait": "premier match à 42 ans, record du plus âgé battu",
+    "url": "https://www.wsbradio.com/sports/brown-scores-30/FFJJS5LR4QZMDP2TZB2C5PMKLM/",
+    "extrait": "his first game as a 42-year-old"
+   },
+   {
+    "fait": "104-101 à deux minutes, trois tirs ratés, 9-0 après 1:34",
+    "url": "https://www.wsbradio.com/sports/brown-scores-30/FFJJS5LR4QZMDP2TZB2C5PMKLM/",
+    "extrait": "Maxey's three-point play with 1:34 left"
+   },
+   {
+    "fait": "13 défaites de suite, 2e série de 13, 15 en mars 1996",
+    "url": "https://www.wsbradio.com/sports/brown-scores-30/FFJJS5LR4QZMDP2TZB2C5PMKLM/",
+    "extrait": "15 straight ... March 1996"
+   },
+   {
+    "fait": "Herro 35, 6/9 à 3 pts",
+    "url": "https://www.wsbradio.com/sports/brown-scores-30/FFJJS5LR4QZMDP2TZB2C5PMKLM/",
+    "extrait": "Tyler Herro 35 (6 of 9 from three)"
+   },
+   {
+    "fait": "1 sur 14 à 3 pts au 4e quart",
+    "url": "https://www.wsbradio.com/sports/brown-scores-30/FFJJS5LR4QZMDP2TZB2C5PMKLM/",
+    "extrait": "1 of 14 from three in the fourth"
+   },
+   {
+    "fait": "Bucks sans Jaquez, Kuzma, Rollins",
+    "url": "https://www.wsbradio.com/sports/brown-scores-30/FFJJS5LR4QZMDP2TZB2C5PMKLM/",
+    "extrait": "Jaime Jaquez Jr., Kyle Kuzma, Ryan Rollins"
+   },
+   {
+    "fait": "Edgecombe lombaires, Caldwell-Pope orteil, au jour le jour",
+    "url": "https://www.wsbradio.com/sports/brown-scores-30/FFJJS5LR4QZMDP2TZB2C5PMKLM/",
+    "extrait": "left toe sprain; day to day"
+   },
+   {
+    "fait": "tournée 4-1",
+    "url": "https://www.wsbradio.com/sports/brown-scores-30/FFJJS5LR4QZMDP2TZB2C5PMKLM/",
+    "extrait": "complete 4-1 trip"
+   },
+   {
+    "fait": "Sixers-Hawks lundi, Bucks-Hornets dimanche",
+    "url": "https://www.wsbradio.com/sports/brown-scores-30/FFJJS5LR4QZMDP2TZB2C5PMKLM/",
+    "extrait": "Host the Charlotte Hornets on Sunday"
+   }
+  ],
+  "2027-01-01-pistons-magic-119-104-daniss-jenkins-25-banchero-wagner-retour": [
+   {
+    "fait": "119-104 à Detroit",
+    "url": "https://foxsports.com/articles/nba/daniss-jenkins-leads-balanced-scoring-for-pistons-in-119104-win-over-magic",
+    "extrait": "DETROIT (AP) ... 119-104"
+   },
+   {
+    "fait": "4e victoire de suite",
+    "url": "https://foxsports.com/articles/nba/daniss-jenkins-leads-balanced-scoring-for-pistons-in-119104-win-over-magic",
+    "extrait": "won their fourth straight game"
+   },
+   {
+    "fait": "Jenkins 25 ; Thompson 14-10-6 ; 7 joueurs à 10+",
+    "url": "https://foxsports.com/articles/nba/daniss-jenkins-leads-balanced-scoring-for-pistons-in-119104-win-over-magic",
+    "extrait": "Thompson 14 pts, 10 reb, 6 ast"
+   },
+   {
+    "fait": "52 % aux tirs, 54-36 raquette",
+    "url": "https://foxsports.com/articles/nba/daniss-jenkins-leads-balanced-scoring-for-pistons-in-119104-win-over-magic",
+    "extrait": "54-36 edge in points in the paint"
+   },
+   {
+    "fait": "98-87 après trois quarts, 8 tirs ratés sur 11",
+    "url": "https://foxsports.com/articles/nba/daniss-jenkins-leads-balanced-scoring-for-pistons-in-119104-win-over-magic",
+    "extrait": "missed 8 of their first 11 shots"
+   },
+   {
+    "fait": "Carter, Bane, Porter 20 chacun",
+    "url": "https://foxsports.com/articles/nba/daniss-jenkins-leads-balanced-scoring-for-pistons-in-119104-win-over-magic",
+    "extrait": "Carter Jr., Bane, Porter Jr.: 20 pts each"
+   },
+   {
+    "fait": "Banchero et Wagner absents, cheville",
+    "url": "https://foxsports.com/articles/nba/daniss-jenkins-leads-balanced-scoring-for-pistons-in-119104-win-over-magic",
+    "extrait": "Banchero (ankle) and Franz Wagner (ankle)"
+   },
+   {
+    "fait": "retour attendu la semaine prochaine, Chris Denari",
+    "url": "https://www.hoopsrumors.com/2027/01/magics-banchero-wagner-reportedly-expected-to-return-next-week.html",
+    "extrait": "expected to return to action ... next week"
+   },
+   {
+    "fait": "Banchero depuis le 23 octobre, entorse haute",
+    "url": "https://www.hoopsrumors.com/2027/01/magics-banchero-wagner-reportedly-expected-to-return-next-week.html",
+    "extrait": "high right ankle sprain"
+   },
+   {
+    "fait": "Wagner depuis le 12 décembre, cheville gauche",
+    "url": "https://www.hoopsrumors.com/2027/01/magics-banchero-wagner-reportedly-expected-to-return-next-week.html",
+    "extrait": "sprained his left ankle ... Dec. 12"
+   },
+   {
+    "fait": "18-15, sixième, 6-4 sans eux",
+    "url": "https://www.hoopsrumors.com/2027/01/magics-banchero-wagner-reportedly-expected-to-return-next-week.html",
+    "extrait": "18-15, sixth-best in the East"
+   },
+   {
+    "fait": "Pistons à Denver dimanche ; Magic : Memphis 3, Clippers 5, Cleveland 7",
+    "url": "https://www.hoopsrumors.com/2027/01/magics-banchero-wagner-reportedly-expected-to-return-next-week.html",
+    "extrait": "Memphis Jan. 3, the Clippers Jan. 5"
+   }
+  ],
+  "2027-01-01-warriors-podziemski-dechirure-oblique-deux-semaines": [
+   {
+    "fait": "déchirure oblique, réévalué dans deux semaines",
+    "url": "https://www.hoopsrumors.com/2027/01/brandin-podziemski-to-undergo-mri-on-hip.html",
+    "extrait": "torn oblique ... reevaluated in two weeks"
+   },
+   {
+    "fait": "ESPN : élongation, au moins deux semaines",
+    "url": "https://www.hoopsrumors.com/2027/01/brandin-podziemski-to-undergo-mri-on-hip.html",
+    "extrait": "strained oblique ... at least two weeks"
+   },
+   {
+    "fait": "sorti à 3:57, choc avec Amen Thompson, 106-105",
+    "url": "https://www.hoopsrumors.com/2027/01/brandin-podziemski-to-undergo-mri-on-hip.html",
+    "extrait": "exited with 3:57 left"
+   },
+   {
+    "fait": "26 points",
+    "url": "https://www.hoopsrumors.com/2027/01/brandin-podziemski-to-undergo-mri-on-hip.html",
+    "extrait": "team-high 26"
+   },
+   {
+    "fait": "17,3 pts, 3,8 passes en 32 matchs",
+    "url": "https://www.hoopsrumors.com/2027/01/brandin-podziemski-to-undergo-mri-on-hip.html",
+    "extrait": "17.3 pts and 3.8 ast"
+   },
+   {
+    "fait": "Melton depuis le 14 décembre, Payton II genou",
+    "url": "https://www.hoopsrumors.com/2027/01/brandin-podziemski-to-undergo-mri-on-hip.html",
+    "extrait": "Melton out since Dec. 14"
+   },
+   {
+    "fait": "Davis pourrait débuter samedi",
+    "url": "https://www.hoopsrumors.com/2027/01/brandin-podziemski-to-undergo-mri-on-hip.html",
+    "extrait": "Davis could debut Saturday"
    }
   ],
   "diffuseurs": [
    {
-    "fait": "2027-01-01|Washington Wizards : beIN SPORTS 1 (23h00, Spurs à Washington)",
-    "url": "https://www.basketusa.com/news/983796/programme-du-soir-les-spurs-et-les-celtics-veulent-prolonger-leur-serie/",
-    "extrait": "23h00 | Washington – San Antonio (beIN Sports 1)"
+    "fait": "2027-01-06|Philadelphia 76ers : beIN SPORTS 1",
+    "url": "https://www.agendatv-basket.com/competition/programme-tv-nba",
+    "extrait": "Philadelphia 76ers vs Oklahoma City Thunder, 01h30, Bein1"
    },
    {
-    "fait": "2027-01-01|Houston Rockets : beIN SPORTS 1 confirmé (02h30)",
-    "url": "https://www.basketusa.com/news/983796/programme-du-soir-les-spurs-et-les-celtics-veulent-prolonger-leur-serie/",
-    "extrait": "02h30 | Houston – Dallas (beIN Sports 1)"
+    "fait": "2027-01-08|Philadelphia 76ers : beIN SPORTS 1",
+    "url": "https://www.agendatv-basket.com/competition/programme-tv-nba",
+    "extrait": "Philadelphia 76ers vs Miami Heat, 01h00, Bein1"
+   },
+   {
+    "fait": "2027-01-08|Dallas Mavericks : beIN SPORTS 1",
+    "url": "https://www.basketfr.com/programme-tv",
+    "extrait": "Dallas Mavericks / Phoenix Suns, beIN SPORTS 1"
+   },
+   {
+    "fait": "2027-01-09|Cleveland Cavaliers : beIN SPORTS 2",
+    "url": "https://www.agendatv-basket.com/competition/programme-tv-nba",
+    "extrait": "Cleveland Cavaliers vs Denver Nuggets, 23h00, Bein2"
+   },
+   {
+    "fait": "2027-01-10|Toronto Raptors : beIN SPORTS 1",
+    "url": "https://www.agendatv-basket.com/competition/programme-tv-nba",
+    "extrait": "Toronto Raptors vs Philadelphia 76ers, 00h00, Bein1"
+   },
+   {
+    "fait": "absences : Podziemski réévalué dans deux semaines",
+    "url": "https://www.hoopsrumors.com/2027/01/brandin-podziemski-to-undergo-mri-on-hip.html",
+    "extrait": "reevaluated in two weeks, per the team"
    }
   ],
-  "videos": [
-   {
-    "fait": "Timberwolves-Nuggets : résumé Prime Video Sport France",
-    "url": "https://www.youtube.com/watch?v=SGbpbQuk5B8",
-    "extrait": "TIMBERWOLVES vs NUGGETS | LE RÉSUMÉ COMPLET DU MATCH"
-   },
-   {
-    "fait": "score 123-114, à Minneapolis",
-    "url": "https://www.espn.com/nba/recap?gameId=401910230",
-    "extrait": "Nuggets 123-114 Timberwolves"
-   }
-  ]
+  "videos": []
  }
 }
