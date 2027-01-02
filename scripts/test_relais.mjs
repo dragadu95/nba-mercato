@@ -86,7 +86,7 @@ verifie(a.appels.filter((u) => u.includes("/games")).length <= 20 && a.appels.fi
   "12 000 demandes en 10 min : au plus 2 appels de chaque sorte par minute (" + a.appels.length + ")");
 const v = await a.demander("/match?version=1");
 verifie(v.statut === 200 && /^[0-9a-f]{8}$/.test(v.corps.version), "version annoncée, sans autre donnée");
-// ---- alertes du matin ----
+// ---- alertes ----
 const magasin = () => {
   const m = new Map(), ecritures = [];
   return { m, ecritures, get: async (k, t) => (m.has(k) ? (t === "json" ? JSON.parse(m.get(k)) : m.get(k)) : null),
@@ -95,49 +95,83 @@ const magasin = () => {
       return { keys: tout.slice(d, d + limit).map((name) => ({ name })), list_complete: d + limit >= tout.length, cursor: String(d + limit) }; } };
 };
 const envois = [];
-let nuitPubliee = { "2026-12-31": [9, 8] };
+let publie = { jours: { "2026-12-31": [9, 8] }, articles: [] }, matchs = [];
 globalThis.fetch = async (url, o) => {
-  if (String(url).includes("nuit.json")) return json({ jours: nuitPubliee });
+  if (String(url).includes("nuit.json")) return json(publie);
+  if (String(url).includes("balldontlie")) return json({ data: matchs });
   envois.push({ url: String(url), o });
   return new Response("", { status: String(url).includes("mort") ? 410 : 201 });
 };
 const P = (await import("data:text/javascript," + encodeURIComponent(code + "\n//push"))).default;
-const ABOS = magasin(), env = { ABOS };
+const ABOS = magasin(), env = { ABOS, BALLDONTLIE_KEY: "cle-fictive" };
 const appel = async (chemin, corps, origine = "https://pickandscroll.fr", e = env) => {
   const r = await P.fetch(new Request("https://relais.exemple" + chemin, { method: corps === undefined ? "GET" : "POST", body: corps, headers: { origin: origine } }), e);
   return { statut: r.status, corps: JSON.parse(await r.text()) };
 };
+const S = crypto.subtle, B = (x) => Buffer.from(x).toString("base64url"), D = (x) => new Uint8Array(Buffer.from(x, "base64url")), O = (t) => new TextEncoder().encode(t);
+const ua = await S.generateKey({ name: "ECDH", namedCurve: "P-256" }, true, ["deriveBits"]);
+const uaPub = new Uint8Array(await S.exportKey("raw", ua.publicKey)), auth = crypto.getRandomValues(new Uint8Array(16));
+const derive = async (sel, ikm, info, n) => new Uint8Array(await S.deriveBits({ name: "HKDF", hash: "SHA-256", salt: sel, info }, await S.importKey("raw", ikm, "HKDF", false, ["deriveBits"]), n * 8));
+/* ce que ferait le navigateur à la réception */
+async function lit(corps) {
+  const sel = corps.slice(0, 16), n = corps[20], as = corps.slice(21, 21 + n), secret = corps.slice(21 + n);
+  const commun = new Uint8Array(await S.deriveBits({ name: "ECDH", public: await S.importKey("raw", as, { name: "ECDH", namedCurve: "P-256" }, false, []) }, ua.privateKey, 256));
+  const ikm = await derive(auth, commun, new Uint8Array([...O("WebPush: info\0"), ...uaPub, ...as]), 32);
+  const k = await S.importKey("raw", await derive(sel, ikm, O("Content-Encoding: aes128gcm\0"), 16), "AES-GCM", false, ["decrypt"]);
+  const clair = new Uint8Array(await S.decrypt({ name: "AES-GCM", iv: await derive(sel, ikm, O("Content-Encoding: nonce\0"), 12) }, k, secret));
+  return JSON.parse(new TextDecoder().decode(clair.slice(0, -1)));
+}
 verifie((await appel("/push/cle", undefined, undefined, {})).corps.cle === null, "sans stockage : alertes éteintes");
 verifie((await appel("/push/abonner", '{"endpoint":"https://web.push.apple.com/x"}', undefined, {})).statut === 404, "sans stockage : aucun abonnement");
 const cle = (await appel("/push/cle")).corps.cle;
 verifie(cle.length === 87 && (await appel("/push/cle")).corps.cle === cle, "clé publique créée une fois");
-const ab = (a, o) => appel("/push/abonner", JSON.stringify({ endpoint: a }), o);
+const dossier = (e, choix = { nuit: true }, plus = {}) => JSON.stringify({ endpoint: e, keys: { p256dh: B(uaPub), auth: B(auth) }, choix, ...plus });
+const ab = (e, choix, plus, o) => appel("/push/abonner", dossier(e, choix, plus), o);
 for (const mauvais of ["https://exemple.com/x", "http://web.push.apple.com/x", "https://web.push.apple.com.exemple.com/x", "https://web.push.apple.com/" + "x".repeat(700), ""])
   verifie((await ab(mauvais)).statut === 400, "adresse refusée : " + mauvais.slice(0, 50));
-verifie((await ab("https://web.push.apple.com/a", "https://exemple.com")).statut === 403, "autre site refusé");
-for (let i = 0; i < 90; i++) await ab("https://fcm.googleapis.com/fcm/send/" + i);
-await ab("https://web.push.apple.com/mort");
+verifie((await appel("/push/abonner", '{"endpoint":"https://web.push.apple.com/a"}')).statut === 400, "clés du navigateur exigées");
+verifie((await ab("https://web.push.apple.com/a", undefined, undefined, "https://exemple.com")).statut === 403, "autre site refusé");
+await ab("https://web.push.apple.com/nuit", { nuit: true }, { equipes: ["Miami Heat"], joueurs: ["Victor Wembanyama"] });
+verifie([...ABOS.m.values()].some((v) => v.includes("/nuit") && !v.includes("Wembanyama") && !v.includes("Heat")), "favoris non gardés sans alerte qui en a besoin");
 const avant = ABOS.ecritures.length;
-await ab("https://web.push.apple.com/mort");
-verifie(ABOS.ecritures.length === avant, "abonnement déjà connu : aucune écriture");
-const passe = async () => { let p; await P.scheduled({}, env, { waitUntil: (x) => (p = x) }); await p; };
-maintenant = Date.parse("2027-01-01T04:00:00Z"); await passe();
-verifie(envois.length === 0, "5 h à Paris : on ne réveille personne");
-maintenant = Date.parse("2027-01-01T06:30:00Z"); await passe();
-verifie(envois.length === 0, "7 h 30, résultats incomplets : on attend");
-nuitPubliee = { "2026-12-31": [9, 9] }; await passe();
-verifie(envois.length === 40, "premier passage : 40 envois");
+await ab("https://web.push.apple.com/nuit", { nuit: true });
+verifie(ABOS.ecritures.length === avant, "abonnement inchangé : aucune écriture");
+await ab("https://web.push.apple.com/moi", { moi: true }, { joueurs: ["Victor Wembanyama"], equipes: ["Miami Heat"] });
+await ab("https://web.push.apple.com/art", { articles: true });
+await ab("https://web.push.apple.com/fin", { fin: true }, { matchs: ["Boston Celtics"] });
+await ab("https://web.push.apple.com/mort", { nuit: true });
+const passe = async () => { envois.length = 0; let p; await P.scheduled({}, env, { waitUntil: (x) => (p = x) }); await p;
+  const r = {}; for (const e of envois) r[e.url.split("/").pop()] = await lit(e.o.body); return r; };
+maintenant = Date.parse("2027-01-01T04:00:00Z"); verifie(Object.keys(await passe()).length === 0, "5 h à Paris : on ne réveille personne");
+maintenant = Date.parse("2027-01-01T06:30:00Z"); verifie(Object.keys(await passe()).length === 0, "7 h 30, résultats incomplets : on attend");
+publie = { jours: { "2026-12-31": [9, 9] }, articles: [] }; maintenant += 300000;
+let r = await passe();
+verifie(Object.keys(r).sort().join() === "mort,nuit" && /Ta nuit NBA est prête/.test(r.nuit.corps), "la nuit : seulement pour ceux qui l'ont choisie, message lisible par leur navigateur");
 const e = envois[0], [, jwt, k] = e.o.headers.Authorization.match(/^vapid t=([^,]+), k=(.+)$/), [h, c, sig] = jwt.split(".");
-const o64 = (x) => Buffer.from(x, "base64url");
-const pub = await crypto.subtle.importKey("raw", o64(k), { name: "ECDSA", namedCurve: "P-256" }, false, ["verify"]);
-verifie(k === cle && !e.o.body && await crypto.subtle.verify({ name: "ECDSA", hash: "SHA-256" }, pub, o64(sig), new TextEncoder().encode(h + "." + c)), "envoi vide, signature valide");
-verifie(JSON.parse(o64(c)).aud === new URL(e.url).origin, "signature destinée au bon service");
-await passe(); await passe(); await passe();
-verifie(envois.length === 91 && new Set(envois.map((x) => x.url)).size === 91, "tout le monde une fois, jamais deux");
-verifie(![...ABOS.m.values()].includes("https://web.push.apple.com/mort"), "abonnement éteint retiré");
-await appel("/push/desabonner", JSON.stringify({ endpoint: "https://fcm.googleapis.com/fcm/send/0" }));
-verifie(![...ABOS.m.values()].includes("https://fcm.googleapis.com/fcm/send/0"), "désabonnement effacé");
-maintenant = Date.parse("2027-01-02T09:30:00Z"); nuitPubliee = { "2027-01-01": [6, 5] }; envois.length = 0; await passe();
-verifie(envois.length === 40, "après 10 h, résultats partiels : l’alerte part");
+const pub = await S.importKey("raw", D(k), { name: "ECDSA", namedCurve: "P-256" }, false, ["verify"]);
+verifie(k === cle && await S.verify({ name: "ECDSA", hash: "SHA-256" }, pub, D(sig), O(h + "." + c)) && JSON.parse(Buffer.from(c, "base64url")).aud === new URL(e.url).origin, "signature valide pour le bon service");
+verifie(e.o.headers["content-encoding"] === "aes128gcm" && !Buffer.from(e.o.body).includes("NBA"), "message chiffré");
+verifie(![...ABOS.m.values()].some((v) => v.includes("/mort")), "abonnement éteint retiré");
+maintenant += 300000; verifie(Object.keys(await passe()).length === 0, "une seule alerte par nuit");
+// matchs terminés
+matchs = [match({ status: "Final", status_state: "final", home_team: { id: 2, full_name: "Miami Heat" } })];
+maintenant += 300000; r = await passe();
+verifie(Object.keys(r).join() === "fin" && /Boston Celtics – Miami Heat/.test(r.fin.corps) && !/\d/.test(r.fin.corps), "fin de match : l'abonné concerné, sans score");
+maintenant += 300000; verifie(Object.keys(await passe()).length === 0, "même match : pas de redite");
+// articles : le premier passage ne fait qu'enregistrer
+const art = (id, plus) => ({ id, titre: "", equipes: [], joueurs: [], ...plus });
+publie.articles = [art("vieux")]; maintenant += 300000; verifie(Object.keys(await passe()).length === 0, "anciens articles jamais annoncés");
+publie.articles = [art("n1", { titre: "Wemby forfait", joueurs: ["Victor Wembanyama"] }), art("vieux")]; maintenant += 300000; r = await passe();
+verifie(r.moi.titre === "Du nouveau sur Victor Wembanyama" && r.moi.url === "./#/article/n1" && r.art.corps === "Wemby forfait" && !r.nuit && !r.fin, "articles : suivis et nouveautés");
+publie.articles = [art("n2"), ...publie.articles]; maintenant += 300000; verifie(Object.keys(await passe()).length === 0, "moins de 3 h : l'article attend");
+maintenant += 3 * 36e5; r = await passe(); verifie(r.art.corps === "Un nouvel article à lire." && !r.moi, "puis il part, titre masqué s'il pourrait dévoiler un résultat");
+// beaucoup d'abonnés : par paquets, chacun une fois
+for (let i = 0; i < 60; i++) await ab("https://fcm.googleapis.com/fcm/send/n" + i, { nuit: true });
+maintenant = Date.parse("2027-01-02T09:30:00Z"); publie = { jours: { "2027-01-01": [6, 5] }, articles: [] }; matchs = [];
+const vus = [];
+for (let i = 0; i < 5; i++, maintenant += 300000) { envois.length = 0; let p; await P.scheduled({}, env, { waitUntil: (x) => (p = x) }); await p; verifie(envois.length <= 25, "au plus 25 par passage"); vus.push(...envois.map((x) => x.url)); }
+verifie(vus.length === 61 && new Set(vus).size === 61, "après 10 h, résultats partiels : tout le monde une fois (" + vus.length + ")");
+await appel("/push/desabonner", JSON.stringify({ endpoint: "https://web.push.apple.com/nuit" }));
+verifie(![...ABOS.m.values()].some((v) => v.includes("/nuit\"")), "désabonnement effacé");
 
 console.log("test_relais :", ok, "vérifications ok");

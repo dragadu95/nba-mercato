@@ -32,37 +32,51 @@ async function version(){if(document.hidden||navigator.onLine===false)return;vue
 document.addEventListener("visibilitychange",()=>{if(!document.hidden&&Date.now()-vue>3e5)version()});
 setInterval(version,18e5);
 
-/* alertes du matin : rien ne s’affiche tant que le relais n’annonce pas de clé. La permission n’est demandée que sur un geste. */
+/* alertes au choix : rien ne s’affiche tant que le relais n’annonce pas de clé. La permission n’est demandée que sur un geste. */
 const RELAIS="https://nba-mercato-direct.dragadu95.workers.dev/push/";
+const CHOIX=[["nuit","Ma nuit est prête","Le matin"],["articles","Nouveaux articles","3 par jour au maximum"],["moi","Mes équipes et joueurs","Quand un article en parle"],["fin","Fin de mes matchs","Sans le score ; ceux de la nuit à 7 h"]];
 let cle=null,abo=null,avis="",demande=false;
 const capable=()=>"serviceWorker" in navigator&&"PushManager" in window&&"Notification" in window;
-const envoyer=(route,s)=>fetch(RELAIS+route,{method:"POST",body:JSON.stringify({endpoint:s.endpoint})}).then(r=>{if(!r.ok)throw new Error(r.status)});
 const ecrire=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const choix=()=>lire("nba:alertes-choix")||{nuit:true,articles:false,moi:false,fin:false};
+/* les équipes et joueurs suivis ne partent que si une alerte choisie en a besoin */
+function suivis(c){let eq=[],j=[];try{eq=MON.teams.slice();j=MON.players.slice()}catch(e){}
+  const m=[...new Set([...eq,...j.map(n=>{try{return teamOfPlayer(n)}catch(e){return""}})].filter(Boolean))];
+  return{equipes:c.moi?eq:[],joueurs:c.moi?j:[],matchs:c.fin?m:[]}}
+const dossier=s=>{const c=choix(),j=s.toJSON();return JSON.stringify({endpoint:s.endpoint,keys:j.keys,choix:c,...suivis(c)})};
+const envoyer=(route,corps)=>fetch(RELAIS+route,{method:"POST",body:corps}).then(r=>{if(!r.ok)throw new Error(r.status)});
+/* renvoyé quand les choix ou les favoris changent, et une fois par semaine au cas où le relais l’aurait perdu */
+async function synchro(){if(!abo)return;const d=dossier(abo),v=lire("nba:alertes-envoye");if(v&&v.d==d&&Date.now()-v.le<7*864e5)return;
+  try{await envoyer("abonner",d);ecrire("nba:alertes-envoye",{d,le:Date.now()})}catch(e){}}
 async function lireCle(){const c=lire("nba:alertes-cle");if(c&&Date.now()-c.le<(c.cle?864e5:36e5))return c.cle;
   const j=await fetch(RELAIS+"cle").then(r=>r.ok?r.json():null);const k=j&&typeof j.cle=="string"?j.cle:null;ecrire("nba:alertes-cle",{cle:k,le:Date.now()});return k}
 function alertes(){const box=q("#pwaA"),pied=q("#pwaAl");if(!box||!pied)return;
-  pied.hidden=q("#pwaSep2").hidden=!cle;pied.textContent=abo?"Couper les alertes du matin":"Alertes du matin";
+  pied.hidden=q("#pwaSep2").hidden=!cle;pied.textContent=abo?"Mes alertes":"Recevoir des alertes";
   const n=lire("nba:alertes"),v=lire("nba:visite"),proposer_=!!(v&&v.premier<jour())&&!(n&&Date.now()-n.non<60*864e5)&&Notification.permission!="denied"&&q("#pwaI").hidden;
-  box.hidden=!(cle&&!abo&&(demande||proposer_));
-  box.innerHTML=box.hidden?"":`<section class="pwa-c" aria-labelledby="pwaAT"><h2 id="pwaAT">Être prévenu quand ta nuit est prête</h2><p>Une notification le matin, sans aucun score. Tu peux la couper à tout moment.</p>${avis?`<p class="pwa-n" role="alert">${avis}</p>`:""}<div><button type="button" id="pwaAOui">Activer</button><button type="button" id="pwaANon">Non merci</button></div></section>`}
+  box.hidden=!(cle&&(demande||!abo&&proposer_));
+  if(box.hidden){box.innerHTML="";return}
+  const c=choix(),vide=(c.moi||c.fin)&&!suivis({moi:true,fin:true}).matchs.length;
+  box.innerHTML=`<section class="pwa-c" aria-labelledby="pwaAT"><h2 id="pwaAT">${abo?"Mes alertes":"Choisis tes alertes"}</h2><p>Aucune ne donne de score.</p>${CHOIX.map(([k,t,d])=>`<label class="pwa-l"><input type="checkbox" data-al="${k}"${c[k]?" checked":""}><span><b>${t}</b><small>${d}</small></span></label>`).join("")}${vide?`<p class="pwa-n">Tu ne suis encore rien : choisis tes équipes et joueurs dans Mon NBA.</p>`:""}${avis?`<p class="pwa-n" role="alert">${avis}</p>`:""}<div><button type="button" id="pwaAOui">${abo?"Enregistrer":"Activer"}</button><button type="button" id="pwaANon">${abo?"Tout couper":"Non merci"}</button></div></section>`}
 async function initAlertes(){if(!capable())return;
-  try{cle=await lireCle();if(!cle)return;const r=await navigator.serviceWorker.ready;abo=await r.pushManager.getSubscription();alertes();
-    /* réinscription discrète une fois par semaine, au cas où le relais l’aurait perdue */
-    const vu=lire("nba:alertes-vu");if(abo&&!(vu&&Date.now()-vu<7*864e5)){await envoyer("abonner",abo);ecrire("nba:alertes-vu",Date.now())}}catch(e){}}
+  try{cle=await lireCle();if(!cle)return;const r=await navigator.serviceWorker.ready;abo=await r.pushManager.getSubscription();alertes();await synchro()}catch(e){}}
 async function activer(){avis="";
-  try{if(await Notification.requestPermission()!="granted"){avis="Les notifications sont bloquées : autorise-les dans les réglages du navigateur.";return alertes()}
+  if(!Object.values(choix()).some(Boolean)){if(abo)return couper();avis="Coche au moins une alerte.";return alertes()}
+  try{if(abo){await envoyer("abonner",dossier(abo));ecrire("nba:alertes-envoye",{d:dossier(abo),le:Date.now()});demande=false;return alertes()}
+    if(await Notification.requestPermission()!="granted"){avis="Les notifications sont bloquées : autorise-les dans les réglages du navigateur.";return alertes()}
     const r=await navigator.serviceWorker.ready,s=await r.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:Uint8Array.from(atob(cle.replace(/-/g,"+").replace(/_/g,"/")),c=>c.charCodeAt(0))});
-    try{await envoyer("abonner",s)}catch(e){await s.unsubscribe();throw e}
-    abo=s;demande=false;ecrire("nba:alertes-vu",Date.now())}
+    try{await envoyer("abonner",dossier(s))}catch(e){await s.unsubscribe();throw e}
+    abo=s;demande=false;ecrire("nba:alertes-envoye",{d:dossier(s),le:Date.now()})}
   catch(e){avis="Ça n’a pas marché. Réessaie un peu plus tard."}
   alertes()}
 async function couper(){const s=abo;abo=null;demande=false;ecrire("nba:alertes",{non:Date.now()});alertes();
-  try{await envoyer("desabonner",s)}catch(e){}try{await s.unsubscribe()}catch(e){}}
+  try{await envoyer("desabonner",JSON.stringify({endpoint:s.endpoint}))}catch(e){}try{await s.unsubscribe()}catch(e){}}
+document.addEventListener("change",e=>{const k=e.target.dataset&&e.target.dataset.al;if(!k)return;ecrire("nba:alertes-choix",{...choix(),[k]:e.target.checked})});
+document.addEventListener("visibilitychange",()=>{if(!document.hidden)synchro()});
 
 document.addEventListener("click",e=>{const t=e.target.closest&&e.target.closest("#pwaOui,#pwaNon,#pwaPied,#pwaTete,#pwaMaj,#pwaTard,#pwaAOui,#pwaANon,#pwaAl");if(!t)return;
   if(t.id=="pwaAOui"){activer();return}
-  if(t.id=="pwaANon"){demande=false;ecrire("nba:alertes",{non:Date.now()});alertes();return}
-  if(t.id=="pwaAl"){if(abo)couper();else{demande=true;if(q("#vHome").hidden)q("#logoHome").click();alertes();q("#pwaA").scrollIntoView({block:"center"})}return}
+  if(t.id=="pwaANon"){if(abo)couper();else{demande=false;ecrire("nba:alertes",{non:Date.now()});alertes()}return}
+  if(t.id=="pwaAl"){demande=true;avis="";if(q("#vHome").hidden)q("#logoHome").click();alertes();q("#pwaA").scrollIntoView({block:"center"});return}
   if(t.id=="pwaOui"&&invite){const p=invite;invite=null;p.prompt();Promise.resolve(p.userChoice).finally(()=>{ouvert=false;carte()})}
   else if(t.id=="pwaNon"){ouvert=false;try{localStorage.setItem("nba:pwa",JSON.stringify({non:Date.now()}))}catch(x){}carte()}
   else if(t.id=="pwaPied"||t.id=="pwaTete")montrer();

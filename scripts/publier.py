@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Construit _site/ à partir d'une liste d'autorisation : rien d'autre n'est publié."""
-import datetime as dt, json, pathlib, shutil, subprocess, sys
+import datetime as dt, json, pathlib, re, shutil, subprocess, sys
 R = pathlib.Path.cwd(); S = R / "_site"
 AUTORISE = ["index.html", "404.html", "lecteur.html", "CNAME", ".nojekyll", "manifest.webmanifest", "sw.js", "robots.txt", "sitemap.xml",
             "icon-180.png", "icon-192.png", "icon-512.png", "icon-512-m.png", "og.png", "data.json", "data-accueil.json", "quarantaine.json",
@@ -23,7 +23,21 @@ try:
     jours = json.loads((S / "stats/calendrier.json").read_text(encoding="utf-8"))["jours"]
     fin = dt.date.today().isoformat()
     nuits = {d: [len(L), sum(x.get("sExt") is not None for x in L)] for d, L in sorted(jours.items()) if d <= fin}
-    (S / "nuit.json").write_text(json.dumps({"jours": dict(list(nuits.items())[-3:])}), encoding="utf-8")
+    # et les derniers articles : le titre n'est transmis que s'il ne peut pas dévoiler un résultat
+    articles = []
+    try:
+        retires = json.loads((S / "quarantaine.json").read_text(encoding="utf-8")).get("articles", {}) if (S / "quarantaine.json").exists() else {}
+        recent = (dt.date.today() - dt.timedelta(days=2)).isoformat()
+        liste = json.loads((S / "data.json").read_text(encoding="utf-8")).get("articles", [])
+        for a in sorted(liste, key=lambda a: str(a.get("ajouteLe", "")), reverse=True):
+            if a.get("id") in retires or str(a.get("ajouteLe", ""))[:10] < recent:
+                continue
+            cats = set(a.get("categories") or [])
+            sur = bool(cats) and cats <= {"mercato", "blessures", "coulisses"} and not re.search(r"\d{2,3}\s*[-–à]\s*\d{2,3}", a.get("titre", ""))
+            articles.append({"id": a["id"], "titre": a.get("titre", "")[:120] if sur else "", "equipes": a.get("equipes") or [], "joueurs": a.get("joueurs") or []})
+    except (OSError, ValueError, KeyError, TypeError, AttributeError) as e:
+        print("articles non transmis :", e)
+    (S / "nuit.json").write_text(json.dumps({"jours": dict(list(nuits.items())[-3:]), "articles": articles[:30]}, ensure_ascii=False), encoding="utf-8")
 except (OSError, ValueError, KeyError, TypeError, AttributeError) as e:
     print("nuit.json non écrit :", e)
 print(n, "fichiers publiés, version", commit[:8])
