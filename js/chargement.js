@@ -19,7 +19,7 @@ window.addEventListener("click",e=>{if(COMPLET)return;const b=e.target.closest&&
   const sel=b.id?"#"+b.id:b.tagName.toLowerCase()+[...b.attributes].filter(a=>a.name.startsWith("data-")&&a.name!="data-attend").map(a=>"["+a.name+'="'+CSS.escape(a.value)+'"]').join("");
   completer(SIGL).then(ok=>{delete b.dataset.attend;b.removeAttribute("aria-busy");const n=b.isConnected?b:document.querySelector(sel);if(!ok){COMPLET=true;}if(n)n.click();if(!ok)COMPLET=false})},true);
 async function load(){
-  const autres=[loadPT(),loadStats()],tout=()=>Promise.allSettled(autres).then(pret),qz=lireQZ();
+  const autres=[loadPT(),loadStats(),lireEdition().then(()=>sur(cuAccueil))],tout=()=>Promise.allSettled(autres).then(pret),qz=lireQZ();
   const tot=window.__leger;window.__leger=null;
   if(tot){try{const j=await lireInfos(tot);if(!Array.isArray(j.articles)||!j.leger)throw 0;SIGL=sig(j);COMPLET=false;await qz;apply(j);tout();
       if(!/^#\/(article|radar)/.test(location.hash))ouvreLien();completer(SIGL).then(ouvreLien);return}catch(e){COMPLET=true}}
@@ -27,20 +27,22 @@ async function load(){
   catch(e){pret();if(items.length)return;$("ed").textContent="";$("stw").innerHTML="";$("home").innerHTML='<p class="empty" role="alert"><b>Les actus sont momentanément indisponibles</b>Vérifie ta connexion, puis réessaie.<br><button type="button" class="teamgo" id="encore">Réessayer</button></p>';$("encore").onclick=()=>location.reload()}
 }
 addEventListener("hashchange",()=>{try{if(location.hash==dlHash())return;if(!location.hash)go("home");else dlOpen()}catch(e){}});
-/* tout relire sans recharger la page : actus, résultats, vidéos. Rend le nombre d’infos nouvelles, ou null si rien n’a pu être lu. */
-let RELU=Date.now(),RELIT=null,ACTU="";
+/* édition du matin : My Catch Up s’ouvre quand tout est là, d’un bloc. nuit.json dit de quel matin date la dernière édition complète ;
+   sans cette information (ou passé 10 h 30, si une étape a manqué) rien n’est retenu. */
+let EDITION="";
+const lireEdition=async()=>{try{const j=await lireInfos(frais("nuit.json"));EDITION=String(j.edition||"")}catch(e){}};
+function attente(){const n=(matinee()||{}).d,p=new Date(maintenantParis()).toISOString(),hier=new Date(maintenantParis()-864e5).toISOString().slice(0,10);
+  return !!EDITION&&!!n&&n>=hier&&EDITION<p.slice(0,10)&&p.slice(11,16)<"10:30"}
+/* appli gardée en arrière-plan : au retour (au plus toutes les 5 minutes), tout est relu, pour trouver l’édition du matin sans recharger la page */
+let RELU=Date.now(),RELIT=null;
 function rafraichir(){return RELIT||(RELIT=(async()=>{RELU=Date.now();
-  try{const avant=new Set(items.map(o=>o.id)),j=await lireInfos(frais("data.json")),s=sig(j),neuf=s!==SIGL||!COMPLET;
-    if(neuf){apply(j,true);SIGL=s;COMPLET=true}
-    await loadStats();sur(rerender);cuAccueil();return items.filter(o=>!avant.has(o.id)).length}
-  catch(e){return null}finally{RELIT=null}})())}
+  try{const[j]=await Promise.all([lireInfos(frais("data.json")),lireEdition()]),s=sig(j);
+    if(s!==SIGL||!COMPLET){apply(j,true);SIGL=s;COMPLET=true}
+    await loadStats();sur(rerender);cuAccueil()}
+  catch(e){}finally{RELIT=null}})())}
 /* en lecture, dans un programme ou une story, rien ne bouge sous les yeux */
 const occupe=()=>["cu","rd","sv","fmd"].some(i=>{const e=$(i);return e&&!e.hidden});
 const auCalme=()=>{if(!document.hidden&&!occupe()&&Date.now()-RELU>=3e5)rafraichir()};
-/* appli gardée en arrière-plan : au retour puis toutes les 10 minutes à l’écran, les infos sont relues (au plus toutes les 5 minutes) */
-document.addEventListener("visibilitychange",auCalme);setInterval(auCalme,6e5);
-/* le bouton du bloc My Catch Up */
-document.addEventListener("click",async e=>{const b=e.target.closest&&e.target.closest("[data-actu]");if(!b)return;e.preventDefault();e.stopImmediatePropagation();
-  ACTU="Actualisation…";cuAccueil();const n=await rafraichir();
-  ACTU=n==null?"Pas de réseau, réessaie":n?`✓ ${n} nouvelle${n>1?"s":""} info${n>1?"s":""}`:"✓ Tu as les dernières infos";cuAccueil();
-  setTimeout(()=>{ACTU="";if(!occupe())cuAccueil()},6e3)},true);
+document.addEventListener("visibilitychange",auCalme);
+/* écran resté ouvert pendant la préparation : on guette l’édition, et seulement elle */
+setInterval(()=>{if(attente())auCalme()},6e4);
