@@ -272,3 +272,25 @@
 .rr-radc .rr-dot.rr-froid,.rr-radc .rr-lb.rr-froid{opacity:.65}
 /* petit écran : noms un peu plus serrés, cercle inchangé */
 .rr-radc.rr-petit .rr-lb{font-size:11px;padding:1px 4px;min-height:0;line-height:15px}
+
+/* dossiers suivis */
+.rr-suivis{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:10px 12px;margin:0 0 10px}
+.rr-suivis h2{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin:0;font:800 18px var(--cond);text-transform:uppercase}.rr-suivis h2 small{font:600 12px Manrope,sans-serif;text-transform:none;color:var(--mut)}
+.rr-suivis ul{list-style:none;margin:0;padding:0}.rr-suivis li{display:grid;grid-template-columns:32px minmax(0,1fr) 44px;gap:8px;align-items:center;border-top:1px solid var(--line)}.rr-suivis li:first-child{border-top:0}
+.rr-suivis .rr-sn{min-height:52px;background:none;border:0;padding:6px 0;text-align:left;color:var(--ink);display:grid;font:800 15px Manrope,sans-serif}.rr-suivis .rr-sn small{font:600 12px Manrope,sans-serif;color:var(--mut)}
+.rr-suivis small.p{color:var(--g4)}.rr-suivis small.r{color:#6cc4ff}.rr-suivis small.n{color:var(--otxt)}
+.rr-suivis .rr-st{min-width:44px;min-height:44px;background:none;border:0;color:var(--otxt);font-size:20px}
+.rr-suivre{min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:800 14px Manrope,sans-serif;padding:0 14px}
+.rr-suivre[aria-pressed=true]{border-color:var(--otxt);color:var(--otxt)}
+.rr-fc>.rr-suivre{grid-column:1/-1}
+.rr-radc .rr-et{position:absolute;left:-3px;top:-4px;font:800 14px/1 Manrope,sans-serif;color:#ffd257;text-shadow:0 0 3px #000}
+/* ordinateur : le cercle à gauche, le dossier touché à côté, sans avoir à descendre */
+@media (min-width:1000px){
+  #vRadar .rr-wrap{max-width:980px}
+  #rrMain.rr-deux{display:grid;grid-template-columns:520px minmax(0,1fr);column-gap:28px;align-items:start}
+  #rrMain.rr-deux>*{grid-column:1}
+  #rrMain.rr-deux>#rrSuivis{grid-column:1/-1}
+  #rrMain.rr-deux>#rrSuivis.calme{grid-row:20;margin-top:14px}
+  #rrMain.rr-deux>#rrPrev{grid-column:2;grid-row:2/span 7;position:sticky;top:12px;max-height:calc(100vh - 130px);overflow:auto}
+  #rrMain.rr-deux .rr-radc{width:520px;max-width:520px;margin:0}
+}

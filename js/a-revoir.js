@@ -12,7 +12,7 @@ const SOURCES=["Prime Video Sport France","NBA Extra - beIN SPORTS France","beIN
 const PAS_RESUME=/interview|press conference|media|post[- ]?game|player highlights|\b\d+[ -]?(?:pts|points)\b|\bsound\b/i;
 function recapOf(d,x,A){const t0=new Date(d+"T00:00:00Z").getTime();let best=null;
   const franchises=SOURCES.indexOf("New York Knicks");
-  for(const v of A){const r=SOURCES.indexOf(v.chaine);if(r<0||v.lecture===false)continue;
+  for(const v of A){const r=SOURCES.indexOf(v.chaine);if(r<0||v.lecture===false||VBAD[v.youtubeId])continue;
     /* une franchise ne publie que des extraits et des interviews : jamais un résumé ; un type reconnu autre qu'un résumé non plus */
     if(r>=franchises||v.cat&&v.cat!="resume"||PAS_RESUME.test(v.titre||""))continue;
     if(v.match){if(v.match!=d+"|"+x.dom)continue}
