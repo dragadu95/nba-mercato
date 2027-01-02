@@ -4412,7 +4412,32 @@ async def dossiers_suivis(nav):
     return E
 
 
-GROUPES = {"edition": edition_du_matin, "appli": appli, "maturation": maturation, "evolution": radar_evolution, "cercle": radar_cercle, "operations": radar_operations, "pulse": nba_pulse, "centre": centre_match, "onair": onair, "finalisation": finalisation, "emission": emission, "passerelles": passerelles, "showtime": showtime, "videos": videos_, "interactions": interactions, "daily": daily, "reco": reco, "progres": progres, "morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "calculs": calculs, "fiabilite": fiabilite, "liens": liens, "direct": en_direct, "p0": p0, "p1": p1, "emission": emission, "conducteur": conducteur, "suivi": dossiers_suivis}
+async def mesure_anonyme(nav):
+    """Retours et fidélité : des compteurs sans identifiant, calculés dans le navigateur."""
+    E = []
+
+    def vu(cond, msg):
+        if not cond:
+            E.append(msg)
+
+    visite = json.dumps({"premier": J(7), "dernier": J(1), "j": [J(9), J(3), J(1)], "u": ["radar", "article"]})
+    async with Site(nav, stockage={"nba:nospoil": "0", "nba:visite": visite}) as s:
+        await s.va("?de=alerte", 3500)
+        st = (await lit(s))["stats"]
+        for n in ("site-j7", "revient-apres-radar", "revient-apres-article", "jours-sur-7-3", "alerte-ouverte"):
+            vu(st.get(n) == 1, f"{n} non compté : {sorted(st)}")
+        vu("de=alerte" not in await s.pg.evaluate("location.href"), "le repère d'alerte reste dans l'adresse")
+        await s.va("#/radar", 2000)
+        v = await lit(s, "nba:visite")
+        vu("radar" in v["u"] and v["dernier"] == J(0) and len(v["j"]) == 3, f"rubriques du jour : {v}")
+        vu(not s.erreurs, f"mesure : {s.erreurs[:2]}")
+        # aucun contenu ni nom propre dans les noms d'événements
+        st = (await lit(s))["stats"]
+        vu(all(re.fullmatch(r"[a-z0-9-]+", n) for n in st), f"noms d'événements : {sorted(st)}")
+    return E
+
+
+GROUPES = {"edition": edition_du_matin, "appli": appli, "maturation": maturation, "evolution": radar_evolution, "cercle": radar_cercle, "operations": radar_operations, "pulse": nba_pulse, "centre": centre_match, "onair": onair, "finalisation": finalisation, "emission": emission, "passerelles": passerelles, "showtime": showtime, "videos": videos_, "interactions": interactions, "daily": daily, "reco": reco, "progres": progres, "morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "calculs": calculs, "fiabilite": fiabilite, "liens": liens, "direct": en_direct, "p0": p0, "p1": p1, "emission": emission, "conducteur": conducteur, "suivi": dossiers_suivis, "mesure": mesure_anonyme}
 
 
 async def main():
