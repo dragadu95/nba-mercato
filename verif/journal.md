@@ -1353,3 +1353,31 @@ Porzingis (presque 20 M$, 40 M$ sur deux ans, garantie de 3 M$, Green à l'écar
 
 ### Lectures refusées
 - Aucune. Le recap ESPN 401910234 lu n'était qu'une capture à la mi-temps : score final confirmé par Hoops Rumors seulement pour ce texte (lien laissé).
+
+## 2027-01-02 08:30
+vérifié jusqu'à : 2027-01-02T08:08
+
+9 textes examinés (dossier Knicks 17-17, Spurs-Wizards, Celtics-Jazz, Raptors-Clippers, Mavericks-Rockets, Sixers-Bucks, Pistons-Magic, Knicks-Pelicans Herb Jones, Podziemski), environ 150 faits. Vidéos : aucune entrée. Diffuseurs : aucune entrée nouvelle contrôlée. Absences : entrée Podziemski (2 janvier) conforme au communiqué des Warriors. Retenir : 4 lignes conformes. Consignes du chef de projet : appliquées ; aucune écartée.
+
+### À signaler au rédacteur
+- Le lien theScore 3698748 (recap Mavericks-Rockets) était cité comme source de 7 textes sans rapport : retiré partout. Ne citer que des pages ouvertes.
+- Dossier Knicks : la page Bondy/AOL n'a pas pu être relue ; Towns « annoncé par Charania » : Bleacher Report dit que l'agent l'a annoncé à Charania ; marge de 27 M$ de Gozlan = estimation conditionnelle.
+
+### Corrections
+- Dossier Knicks : « 39 dernières minutes derrière », « six balles perdues » de Towns, « septième match manqué » d'Anunoby (page non relue) retirés ; citation de Mike Brown sans attribution au New York Post (Hoops Rumors l'attribue à New York Basketball) ; prolongation de Towns « annoncée à Charania par son agent » (Bleacher Report) ; marge Gozlan présentée comme estimation ; phrase sur la prolongation de Brooks (Suns On SI, non ouvert) et sources AOL et Suns On SI retirées.
+- Knicks-Pelicans : « aucune des deux équipes n'a confirmé » retiré (absent de la page) ; source AOL retirée.
+- Spurs-Wizards : « aucune blessure » remplacé par « laissés au repos, selon Basket USA » ; source AP via TSN ajoutée.
+- Celtics-Jazz : « dont six à l'extérieur » -> « dont les six dernières à l'extérieur ».
+- Raptors-Clippers : « records » -> record en carrière pour les 28 points seulement ; « dépasser 10 points » -> « atteindre 10 points ».
+- Sixers-Bucks : source WSB brown-scores-30 (non ouverte) remplacée par ESPN et Basket USA.
+- Podziemski : « pourrait débuter samedi » -> « devrait » ; communiqué Warriors ajouté en source.
+- Sources : lien theScore (non lié aux textes) retiré de 6 textes, remplacé par la page AP ouverte.
+
+### Retraits
+- Aucun texte retiré.
+
+### Confirmés
+Spurs 120-101 (Harper 21/9/12, Wembanyama 24/10, 8e victoire, 31-6, 62-53, 34 points d'avance), Celtics 121-107 (George 33, 7/7, White 28, 26-8, Jazz 9-26), Raptors 130-95 (28 pts, 9 interceptions, Christie 1997, 1-17), Mavericks 114-104, Sixers 113-101 (LeBron 17/11/11, 13 défaites, 1996), Pistons 119-104, Banchero/Wagner (Hoops Rumors, Denari), Jones et salaires (Hoops Rumors), Podziemski (warriors.com, ESPN, Hoops Rumors), Devine et Haynes (Yahoo), Towns 220 M$ et 13,5 rebonds (Bleacher Report).
+
+### Lectures refusées
+- AOL (Bondy) : erreur client, non relue. Recherches avec filtre rejetées deux fois par le proxy.
