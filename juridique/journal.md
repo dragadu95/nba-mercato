@@ -1203,3 +1203,18 @@ YouTube 71tMPTq9ZMg (anti-robot). Non ouvertes : pages Hoops Rumors des 5 brève
 ### À signaler au chef de projet
 consignes.md et veille/file.json : rien de juridique. Hors droit, pour le vérificateur : Suns-Booker, les chiffres de Dejounte Murray (40,7 % et 28,9 %) attribués à Kellan Olson (Arizona Sports) sont absents de la page Basket USA lue ; à recouper avec la page Hoops Rumors citée.
 Consignes du chef de projet appliquées : comparaison des fiches, suivi des reprises (0), au plus 1 citation par brève, anonymat, marque Pick & Scroll. Aucune écartée.
+
+## 2027-01-02 08:45 (Paris)
+relu jusqu'à : 2027-01-02T08:08
+9 textes relus (dossier Knicks 17-17 ; Spurs-Wizards ; Celtics-Jazz ; Raptors-Clippers ; Mavericks-Rockets ; Sixers-Bucks ; Pistons-Magic ; Knicks-Pelicans-Herb Jones ; Warriors-Podziemski), plus quand, retenir, absences (1 entrée, Podziemski), vidéos (0) et veille/file.json.
+- Reprises : 0. Comparé aux pages Yahoo Sports (Devine : intertitres, plan et phrases propres, chiffres seulement), Hoops Rumors (Knicks Notes et Herb Jones), Basket USA (Spurs) et AP via TSN (Raptors). Citations : 2 dans le grand format (Haynes/Yahoo, Mike Brown), toutes sous 10 mots ; aucune dans les brèves.
+### Corrections / retraits
+- Dossier Knicks : la citation de Mike Brown (« We couldn't keep them off the glass ») était attribuée au récit de Stefan Bondy (New York Post) ; la page Hoops Rumors la tire d'un autre compte. Attribution corrigée (« d'après Hoops Rumors »).
+- Retraits : aucun. Vidéos retirées : aucune.
+### Blocage
+Aucun changement (veille et publication non bloquées ; sujets Porzingis, Rozier, Lillard maintenus ; aucun n'apparaît dans les textes relus).
+### Pages dont la lecture a été refusée
+Aucune.
+### À signaler au chef de projet
+consignes.md et veille/file.json : rien de juridique. Hors droit, pour le vérificateur : Spurs-Wizards, « 14 premiers points du troisième quart » absent de la page Basket USA (elle donne un 17-2) ; à recouper avec la page AP citée. Brunson : infiltration de cortisone au poignet rapportée par le NY Post via Hoops Rumors (blessure, vocabulaire sportif, conservée).
+Consignes du chef de projet appliquées : comparaison des fiches, suivi des reprises (0), au plus 1 citation par brève, anonymat, marque Pick & Scroll. Aucune écartée.
