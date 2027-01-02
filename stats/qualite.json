@@ -1,16 +1,16 @@
 {
- "genere": "2027-01-02T03:46",
+ "genere": "2027-01-02T06:56",
  "jeux": {
   "articles": {
    "maj": "2027-01-01T21:56",
    "statut": "a_jour"
   },
   "calendrier": {
-   "maj": "2027-01-02T03:45",
+   "maj": "2027-01-02T06:55",
    "statut": "a_jour"
   },
   "feuilles": {
-   "maj": "2027-01-02T03:45",
+   "maj": "2027-01-02T06:55",
    "statut": "a_jour"
   },
   "classement": {
@@ -29,20 +29,25 @@
  "matin": {
   "programmes": 6,
   "matchs": 6,
-  "scores": 1,
+  "scores": 6,
   "annules": 0,
   "reportes": 0,
-  "confirmes": 1,
+  "confirmes": 6,
   "provisoires": [],
   "conflits": [],
   "complets": [
-   "Washington Wizards"
+   "Washington Wizards",
+   "Detroit Pistons",
+   "Toronto Raptors",
+   "Milwaukee Bucks",
+   "Houston Rockets",
+   "Utah Jazz"
   ],
-  "recommandations": 1,
+  "recommandations": 6,
   "videos": 0,
   "doublons": [],
   "date": "2027-01-01",
-  "etat": "encours"
+  "etat": "prete"
  },
  "soirees": {
   "2026-12-22": {
@@ -288,33 +293,30 @@
    "etat": "prete"
   },
   "2027-01-01": {
-   "statut": "indisponible",
+   "statut": "confirmee",
    "matchs": 6,
-   "scores": 1,
-   "feuilles": 1,
-   "manque": [
-    "Orlando Magic @ Detroit Pistons",
-    "LA Clippers @ Toronto Raptors",
-    "Philadelphia 76ers @ Milwaukee Bucks",
-    "Dallas Mavericks @ Houston Rockets",
-    "Boston Celtics @ Utah Jazz"
-   ],
+   "scores": 6,
+   "feuilles": 6,
+   "manque": [],
    "programmes": 6,
    "annules": 0,
    "reportes": 0,
-   "confirmes": 1,
+   "confirmes": 6,
    "provisoires": [],
    "conflits": [],
    "complets": [
-    "Washington Wizards"
+    "Washington Wizards",
+    "Detroit Pistons",
+    "Toronto Raptors",
+    "Milwaukee Bucks",
+    "Houston Rockets",
+    "Utah Jazz"
    ],
-   "recommandations": 1,
+   "recommandations": 6,
    "videos": 0,
    "doublons": [],
-   "etat": "encours"
+   "etat": "prete"
   }
  },
- "anomalies": [
-  "soirée du 2027-01-01 indisponible : Orlando Magic @ Detroit Pistons, LA Clippers @ Toronto Raptors, Philadelphia 76ers @ Milwaukee Bucks, Dallas Mavericks @ Houston Rockets, Boston Celtics @ Utah Jazz"
- ]
+ "anomalies": []
 }

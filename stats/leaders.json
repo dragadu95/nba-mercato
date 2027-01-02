@@ -184,15 +184,15 @@
      "val": 2.1
     },
     {
-     "joueur": "Kris Dunn",
+     "joueur": "Collin Murray-Boyles",
      "code": "",
-     "equipe": "Denver Nuggets",
+     "equipe": "Toronto Raptors",
      "val": 2.0
     },
     {
-     "joueur": "Paul George",
+     "joueur": "Kris Dunn",
      "code": "",
-     "equipe": "Boston Celtics",
+     "equipe": "Denver Nuggets",
      "val": 2.0
     }
    ]
@@ -213,7 +213,7 @@
      "joueur": "Desmond Bane",
      "code": "",
      "equipe": "Orlando Magic",
-     "val": 4.0
+     "val": 3.9
     },
     {
      "joueur": "Klay Thompson",

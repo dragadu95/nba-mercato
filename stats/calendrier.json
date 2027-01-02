@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-02T03:45",
+ "maj": "2027-01-02T06:55",
  "source": "BALLDONTLIE",
  "note": "Heures de début en heure de Paris. Diffuseurs en France : voir le programme du site.",
  "jours": {
@@ -18965,12 +18965,35 @@
     "dateParis": "2027-01-02",
     "ext": "Orlando Magic",
     "dom": "Detroit Pistons",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 104,
+    "sDom": 119,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": true,
+    "quarts": {
+     "periodes": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ],
+     "equipes": {
+      "Orlando Magic": [
+       23,
+       31,
+       32,
+       18
+      ],
+      "Detroit Pistons": [
+       34,
+       31,
+       32,
+       22
+      ]
+     }
+    },
+    "top": "Carter 20 pts, Jenkins 25 pts"
    },
    {
     "date": "2027-01-01",
@@ -18979,12 +19002,35 @@
     "dateParis": "2027-01-02",
     "ext": "LA Clippers",
     "dom": "Toronto Raptors",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 95,
+    "sDom": 130,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": true,
+    "quarts": {
+     "periodes": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ],
+     "equipes": {
+      "LA Clippers": [
+       29,
+       18,
+       25,
+       23
+      ],
+      "Toronto Raptors": [
+       33,
+       27,
+       28,
+       42
+      ]
+     }
+    },
+    "top": "Wagler 27 pts, Murray-Boyles 28 pts"
    },
    {
     "date": "2027-01-01",
@@ -18993,12 +19039,35 @@
     "dateParis": "2027-01-02",
     "ext": "Philadelphia 76ers",
     "dom": "Milwaukee Bucks",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 113,
+    "sDom": 101,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": true,
+    "quarts": {
+     "periodes": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ],
+     "equipes": {
+      "Philadelphia 76ers": [
+       29,
+       24,
+       30,
+       30
+      ],
+      "Milwaukee Bucks": [
+       19,
+       32,
+       29,
+       21
+      ]
+     }
+    },
+    "top": "Brown 30 pts, Herro 35 pts"
    },
    {
     "date": "2027-01-01",
@@ -19007,12 +19076,35 @@
     "dateParis": "2027-01-02",
     "ext": "Dallas Mavericks",
     "dom": "Houston Rockets",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 114,
+    "sDom": 104,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": true,
+    "quarts": {
+     "periodes": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ],
+     "equipes": {
+      "Dallas Mavericks": [
+       26,
+       38,
+       26,
+       24
+      ],
+      "Houston Rockets": [
+       20,
+       27,
+       31,
+       26
+      ]
+     }
+    },
+    "top": "Aldama 23 pts, Şengün 21 pts"
    },
    {
     "date": "2027-01-01",
@@ -19021,12 +19113,35 @@
     "dateParis": "2027-01-02",
     "ext": "Boston Celtics",
     "dom": "Utah Jazz",
-    "sExt": null,
-    "sDom": null,
+    "sExt": 121,
+    "sDom": 107,
     "prolongation": "",
     "note": "",
     "box": "",
-    "feuille": false
+    "feuille": true,
+    "quarts": {
+     "periodes": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ],
+     "equipes": {
+      "Boston Celtics": [
+       35,
+       39,
+       23,
+       24
+      ],
+      "Utah Jazz": [
+       28,
+       36,
+       24,
+       19
+      ]
+     }
+    },
+    "top": "George 33 pts, Thomas 17 pts"
    }
   ],
   "2027-01-02": [
