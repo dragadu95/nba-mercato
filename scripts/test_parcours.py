@@ -4133,6 +4133,12 @@ async def appli(nav):
         await s.pg.click("#pwaNon")
         await s.va("", 1200)
         vu(not await s.pg.evaluate(visible, "pwaI"), "refus retenu")
+        vu(await s.pg.evaluate(visible, "pwaTete"), "le bouton du haut reste après un refus")
+        await s.pg.click("#pwaTete")
+        vu(await s.pg.evaluate(visible, "pwaI"), "le bouton du haut rouvre le mode d'emploi")
+        await s.va("?installer", 2000)
+        vu(await s.pg.evaluate(visible, "pwaI"), "le lien à partager ouvre le mode d'emploi")
+        await s.va("", 1200)
         # nouvelle version : la page en ligne appelle un autre fichier
         vu(not await s.pg.evaluate(visible, "pwaN"), "pas de faux avis de mise à jour")
         page = (R / "index.html").read_text(encoding="utf-8").replace("js/socle.js?v=", "js/socle.js?v=neuf")
@@ -4143,6 +4149,35 @@ async def appli(nav):
         await s.pg.click("#pwaTard")
         vu(not await s.pg.evaluate(visible, "pwaN"), "avis refermé")
         vu(not s.erreurs, "erreurs : %s" % s.erreurs)
+    # alertes : invisibles sans clé ; abonnement sur un geste seulement ; désabonnement
+    faux = """(()=>{window.envois=[];window.permissions=0;let s=null;
+      window.PushManager=function(){};window.Notification={permission:'default',requestPermission:async()=>{permissions++;return 'granted'}};
+      const reg={pushManager:{getSubscription:async()=>s,subscribe:async()=>(s={endpoint:'https://web.push.apple.com/essai',unsubscribe:async()=>{s=null}})}};
+      Object.defineProperty(navigator,'serviceWorker',{get:()=>({ready:Promise.resolve(reg),register:async()=>reg})});})()"""
+    for cle in (None, "A" * 87):
+        async with Site(nav, stockage={"nba:visite": json.dumps({"premier": "2000-01-01", "dernier": "2000-01-01"})}) as s:
+            await s.pg.add_init_script(faux)
+            async def relais(r):
+                if r.request.method == "POST":
+                    await r.fulfill(body='{"ok":true}', headers={"access-control-allow-origin": "*"})
+                    envoyes.append((r.request.url.rsplit("/", 1)[1], r.request.post_data))
+                else:
+                    await r.fulfill(body=json.dumps({"cle": cle}), headers={"access-control-allow-origin": "*"})
+            envoyes = []
+            await s.ctx.route("https://nba-mercato-direct.dragadu95.workers.dev/push/**", relais)
+            await s.va("", 1500)
+            if not cle:
+                vu(not await s.pg.evaluate(visible, "pwaA") and not await s.pg.evaluate(visible, "pwaAl"), "relais non réglé : aucune trace des alertes")
+                continue
+            vu(await s.pg.evaluate(visible, "pwaA") and await s.pg.evaluate("permissions") == 0, "carte proposée sans demander la permission")
+            await s.pg.click("#pwaAOui")
+            await s.pg.wait_for_timeout(600)
+            vu(envoyes == [("abonner", '{"endpoint":"https://web.push.apple.com/essai"}')] and not await s.pg.evaluate(visible, "pwaA"), "abonnement : %s" % envoyes)
+            vu(await s.pg.evaluate("document.getElementById('pwaAl').textContent") == "Couper les alertes du matin", "lien pour couper")
+            await s.pg.click("#pwaAl")
+            await s.pg.wait_for_timeout(600)
+            vu(envoyes[-1][0] == "desabonner", "désabonnement envoyé")
+            vu(not s.erreurs, "erreurs : %s" % s.erreurs)
     return E
 
 

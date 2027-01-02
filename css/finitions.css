@@ -369,10 +369,14 @@ body.oa-on .tabs{bottom:var(--oah);padding-bottom:0}body.oa-on .cu,body.oa-on .r
 .pwa-c .pwa-n{font-size:13px;opacity:.8}
 .pwa-c div{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
 .pwa-c button,.pwa-v button{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid currentColor;background:none;color:inherit;font:700 14px/1 Manrope,system-ui,sans-serif;cursor:pointer}
-.pwa-c #pwaOui,.pwa-v #pwaMaj{background:#ff6b1f;border-color:#ff6b1f;color:#111214}
+.pwa-c #pwaOui,.pwa-c #pwaAOui,.pwa-v #pwaMaj{background:#ff6b1f;border-color:#ff6b1f;color:#111214}
 .pwa-h,.pwa-v{position:fixed;left:0;right:0;bottom:calc(var(--tabh) + env(safe-area-inset-bottom));z-index:26;background:#131417;color:#f1f0ec;border-top:1px solid #33363c}
 .pwa-h{padding:8px 12px;text-align:center;font-size:13px}
 .pwa-v{display:flex;align-items:center;justify-content:center;gap:8px;padding:6px 12px;font-size:14px}
 .pwa-h[hidden],.pwa-v[hidden]{display:none}
 body.horsligne .szpill{margin-bottom:38px}
 body.horsligne .pwa-v{margin-bottom:37px}
+.pwa-tete{flex:none;min-height:36px;padding:0 12px;border-radius:999px;border:0;background:#ff6b1f;color:#111214;font:800 13px/1 Manrope,system-ui,sans-serif;cursor:pointer}
+.pwa-tete[hidden]{display:none}
+@media (max-width:430px){.mast .logo small{display:none}.pwa-tete{padding:0 10px}}
+@media (max-width:359px){.pwa-tete{display:none}}
