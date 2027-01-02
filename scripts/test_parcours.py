@@ -1591,10 +1591,10 @@ async def centre_match(nav):
             await pg.evaluate("document.querySelectorAll('#vMon details[data-mpli]').forEach(d=>d.open=true)")
             carte = pg.locator(f'#vMon [data-fm="{fin}"]').first
             try:
-                await pg.wait_for_function("k=>[...document.querySelectorAll('#vMon [data-fm]')].some(e=>e.dataset.fm==k&&e.innerText.includes('à consulter'))", arg=fin, timeout=8000)
+                await pg.wait_for_function("k=>(document.querySelectorAll('#vMon details').forEach(d=>d.open=true),true)&&[...document.querySelectorAll('#vMon [data-fm]')].some(e=>e.dataset.fm==k&&e.innerText.includes('à consulter'))", arg=fin, timeout=8000)
             except Exception:
                 pass
-            vu(await carte.count() == 1 and "à consulter" in await carte.inner_text(), "Mon NBA : le match gardé n'est pas à consulter : " + str(await pg.evaluate("k=>[MG.a(k),PG.etat('fm:'+k),[...document.querySelectorAll('#vMon [data-fm]')].map(e=>e.dataset.fm+'|'+e.textContent),[...document.querySelectorAll('#vMon details')].map(d=>d.dataset.mpli+':'+d.open)]", fin)))
+            vu(await carte.count() == 1 and "à consulter" in await carte.inner_text(), "Mon NBA : le match gardé n'est pas à consulter")
             vu("Mes matchs à regarder" in await pg.inner_text("#vMon"), "Mon NBA : Mon espace sans les matchs gardés")
         r = await pg.evaluate("""()=>[cmScenario("Denver Nuggets","Utah Jazz",[20,25,30,35],[35,25,20,20]),cmScenario("Denver Nuggets","Utah Jazz",[20,null],[10,3]),cmScenario("Denver Nuggets","Utah Jazz",[25],[20])]""")
         vu(any("15 points de retard" in x for x in r[0]) and r[1] == [] and r[2] == [], f"scénario : faits faux ou inventés {r!r}")
