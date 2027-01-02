@@ -7,6 +7,9 @@ self.addEventListener("install",e=>{e.waitUntil(caches.open(C).then(async c=>{aw
  /* les infos dès la première visite : sans elles, le hors connexion n'aurait que la coquille. Un fichier absent ne bloque rien. */
  await Promise.all(["data-accueil.json","data.json","quarantaine.json","daily/francais.json","stats/calendrier.json","stats/classement.json","stats/leaders.json","stats/effectifs.json"].map(u=>c.add("./"+u).catch(()=>{})))}).then(()=>self.skipWaiting()))});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});
+/* alerte du matin : le relais envoie un signal vide, le texte est ici et ne dit jamais un score */
+self.addEventListener("push",e=>e.waitUntil(self.registration.showNotification("Pick & Scroll",{body:"Ta nuit NBA est prête. Aucun score dans cette alerte.",icon:"icon-192.png",badge:"icon-192.png",tag:"nuit",lang:"fr"})));
+self.addEventListener("notificationclick",e=>{e.notification.close();e.waitUntil(clients.matchAll({type:"window",includeUncontrolled:true}).then(L=>L.length?L[0].focus():clients.openWindow("./")))});
 self.addEventListener("fetch",e=>{const r=e.request,u=new URL(r.url);
  if(r.method!=="GET"||u.origin!==location.origin)return;
  /* un fichier à empreinte (?v=…) remplace ses anciennes versions : le cache ne grossit pas à chaque mise en ligne */

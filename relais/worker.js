@@ -4,7 +4,7 @@
 const SITES = ["https://dragadu95.github.io", "https://pickandscroll.fr", "https://www.pickandscroll.fr"];
 const DUREE = 30; // secondes
 // empreinte du code, écrite par scripts/versions.py : « /match?version » dit quelle version tourne réellement
-const VERSION = "0cde5bc6";
+const VERSION = "2fc2402d";
 const NOMS = { "Los Angeles Clippers": "LA Clippers", "LA Lakers": "Los Angeles Lakers" };
 let memoire = { quand: 0, corps: null };
 let memMatchs = { quand: 0, liste: null }; // réponse brute de la source, partagée entre le score et les feuilles
@@ -192,10 +192,96 @@ async function scores(env) {
   return memoire.corps; // en cas de panne : derniers scores connus, datés par « maj »
 }
 
+/* ---- Alertes du matin (Web Push) ----
+   Dormant tant que le stockage KV « ABOS » n’est pas lié. On ne garde que l’adresse d’envoi donnée par le navigateur.
+   La notification part sans contenu : le texte, sans aucun score, est écrit dans sw.js. */
+const POUSSE = /^https:\/\/(fcm\.googleapis\.com|[a-z0-9.-]+\.push\.apple\.com|[a-z0-9.-]+\.push\.services\.mozilla\.com|[a-z0-9.-]+\.notify\.windows\.com)\//;
+const PAR_PASSAGE = 40; // l’offre gratuite limite un passage à 50 appels sortants
+const b64 = (octets) => btoa(String.fromCharCode(...new Uint8Array(octets))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+const b64t = (texte) => b64(new TextEncoder().encode(texte));
+
+/* la paire de clés est créée au premier besoin et gardée dans le stockage : aucun secret à fabriquer à la main */
+async function cles(env) {
+  let c = await env.ABOS.get("vapid", "json");
+  if (!c) {
+    const p = await crypto.subtle.generateKey({ name: "ECDSA", namedCurve: "P-256" }, true, ["sign", "verify"]);
+    c = { privee: await crypto.subtle.exportKey("jwk", p.privateKey), publique: b64(await crypto.subtle.exportKey("raw", p.publicKey)) };
+    await env.ABOS.put("vapid", JSON.stringify(c));
+  }
+  return c;
+}
+
+const empreinte = async (texte) => "a:" + b64(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(texte)));
+
+async function abonnement(requete, env, chemin, origine) {
+  if (!SITES.includes(origine)) return reponse('{"erreur":"origine refusée"}', 403, origine);
+  let adresse = "";
+  try { const t = await requete.text(); if (t.length < 1000) adresse = String(JSON.parse(t).endpoint || ""); } catch {}
+  if (adresse.length > 600 || !POUSSE.test(adresse)) return reponse('{"erreur":"demande invalide"}', 400, origine);
+  const k = await empreinte(adresse);
+  if (chemin === "/push/desabonner") await env.ABOS.delete(k);
+  else if ((await env.ABOS.get(k)) !== adresse) await env.ABOS.put(k, adresse); // déjà connue : aucune écriture
+  return reponse('{"ok":true}', 200, origine);
+}
+
+async function signature(c, cible) {
+  const corps = b64t(JSON.stringify({ typ: "JWT", alg: "ES256" })) + "." +
+    b64t(JSON.stringify({ aud: cible, exp: Math.floor(Date.now() / 1000) + 12 * 3600, sub: SITES[1] }));
+  const cle = await crypto.subtle.importKey("jwk", c.privee, { name: "ECDSA", namedCurve: "P-256" }, false, ["sign"]);
+  return corps + "." + b64(await crypto.subtle.sign({ name: "ECDSA", hash: "SHA-256" }, cle, new TextEncoder().encode(corps)));
+}
+
+const heureParis = () => +new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Paris", hour: "2-digit", hourCycle: "h23" }).format(new Date(Date.now()));
+
+/* un passage : au plus 40 envois ; le passage suivant reprend où celui-ci s’est arrêté. Une alerte par nuit. */
+async function alertes(env) {
+  if (!env.ABOS || heureParis() < 7 || heureParis() >= 13) return;
+  const nuit = jourET(-1), etat = (await env.ABOS.get("envoi", "json")) || {};
+  if (etat.nuit === nuit && etat.fini) return;
+  if (etat.nuit !== nuit) {
+    // la nuit est-elle prête sur le site ? Avant 10 h on attend tous les résultats, ensuite un seul suffit.
+    const r = await lire(SITES[1] + "/nuit.json?n=" + nuit);
+    if (!r.ok) return;
+    const [total, finis] = ((await r.json()).jours || {})[nuit] || [0, 0];
+    if (!finis || (finis < total && heureParis() < 10)) return;
+  }
+  const page = await env.ABOS.list({ prefix: "a:", limit: PAR_PASSAGE, cursor: etat.nuit === nuit ? etat.curseur : undefined });
+  // noté avant l’envoi : une panne en cours de route ne fait jamais sonner deux fois
+  await env.ABOS.put("envoi", JSON.stringify({ nuit, curseur: page.cursor, fini: page.list_complete }));
+  if (!page.keys.length) return;
+  const c = await cles(env), jetons = new Map();
+  await Promise.all(page.keys.map(async ({ name }) => {
+    try {
+      const adresse = await env.ABOS.get(name);
+      if (!adresse || !POUSSE.test(adresse)) return;
+      const cible = new URL(adresse).origin;
+      if (!jetons.has(cible)) jetons.set(cible, signature(c, cible));
+      const r = await lire(adresse, { method: "POST", headers: { Authorization: `vapid t=${await jetons.get(cible)}, k=${c.publique}`, TTL: "21600" } });
+      if (r.status === 404 || r.status === 410) await env.ABOS.delete(name); // abonnement éteint
+      else if (!r.ok) console.log("alerte refusée : " + r.status);
+    } catch (e) { console.log("alerte : " + e); }
+  }));
+}
+
 export default {
+  async scheduled(evenement, env, ctx) {
+    ctx.waitUntil(alertes(env).catch((e) => console.log("alertes : " + e)));
+  },
   async fetch(requete, env, ctx) {
     /* si le premier lecteur s'en va, la récupération continue pour ceux qui l'attendent */
     const tenir = (p) => { ctx?.waitUntil?.(p.catch(() => {})); return p; };
+    const chemin = new URL(requete.url).pathname;
+    if (chemin.startsWith("/push/")) {
+      const o = requete.headers.get("origin") || "";
+      try {
+        if (chemin === "/push/cle" && requete.method === "GET") return reponse(JSON.stringify({ cle: env.ABOS ? (await cles(env)).publique : null }), 200, o);
+        if (env.ABOS && requete.method === "POST" && (chemin === "/push/abonner" || chemin === "/push/desabonner")) return await abonnement(requete, env, chemin, o);
+      } catch (e) {
+        console.log(String(e));
+        return reponse('{"erreur":"alertes indisponibles"}', 502, o);
+      }
+      return reponse('{"erreur":"demande invalide"}', 404, o);
+    }
     if (requete.method !== "GET") return reponse('{"erreur":"GET seulement"}', 405, requete.headers.get("origin") || "");
     const url = new URL(requete.url), origine = requete.headers.get("origin") || "";
     if (url.pathname === "/match") {

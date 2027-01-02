@@ -86,4 +86,58 @@ verifie(a.appels.filter((u) => u.includes("/games")).length <= 20 && a.appels.fi
   "12 000 demandes en 10 min : au plus 2 appels de chaque sorte par minute (" + a.appels.length + ")");
 const v = await a.demander("/match?version=1");
 verifie(v.statut === 200 && /^[0-9a-f]{8}$/.test(v.corps.version), "version annoncée, sans autre donnée");
+// ---- alertes du matin ----
+const magasin = () => {
+  const m = new Map(), ecritures = [];
+  return { m, ecritures, get: async (k, t) => (m.has(k) ? (t === "json" ? JSON.parse(m.get(k)) : m.get(k)) : null),
+    put: async (k, v) => { ecritures.push(k); m.set(k, v); }, delete: async (k) => { m.delete(k); },
+    list: async ({ prefix, limit, cursor }) => { const tout = [...m.keys()].filter((k) => k.startsWith(prefix)).sort(), d = +(cursor || 0);
+      return { keys: tout.slice(d, d + limit).map((name) => ({ name })), list_complete: d + limit >= tout.length, cursor: String(d + limit) }; } };
+};
+const envois = [];
+let nuitPubliee = { "2026-12-31": [9, 8] };
+globalThis.fetch = async (url, o) => {
+  if (String(url).includes("nuit.json")) return json({ jours: nuitPubliee });
+  envois.push({ url: String(url), o });
+  return new Response("", { status: String(url).includes("mort") ? 410 : 201 });
+};
+const P = (await import("data:text/javascript," + encodeURIComponent(code + "\n//push"))).default;
+const ABOS = magasin(), env = { ABOS };
+const appel = async (chemin, corps, origine = "https://pickandscroll.fr", e = env) => {
+  const r = await P.fetch(new Request("https://relais.exemple" + chemin, { method: corps === undefined ? "GET" : "POST", body: corps, headers: { origin: origine } }), e);
+  return { statut: r.status, corps: JSON.parse(await r.text()) };
+};
+verifie((await appel("/push/cle", undefined, undefined, {})).corps.cle === null, "sans stockage : alertes éteintes");
+verifie((await appel("/push/abonner", '{"endpoint":"https://web.push.apple.com/x"}', undefined, {})).statut === 404, "sans stockage : aucun abonnement");
+const cle = (await appel("/push/cle")).corps.cle;
+verifie(cle.length === 87 && (await appel("/push/cle")).corps.cle === cle, "clé publique créée une fois");
+const ab = (a, o) => appel("/push/abonner", JSON.stringify({ endpoint: a }), o);
+for (const mauvais of ["https://exemple.com/x", "http://web.push.apple.com/x", "https://web.push.apple.com.exemple.com/x", "https://web.push.apple.com/" + "x".repeat(700), ""])
+  verifie((await ab(mauvais)).statut === 400, "adresse refusée : " + mauvais.slice(0, 50));
+verifie((await ab("https://web.push.apple.com/a", "https://exemple.com")).statut === 403, "autre site refusé");
+for (let i = 0; i < 90; i++) await ab("https://fcm.googleapis.com/fcm/send/" + i);
+await ab("https://web.push.apple.com/mort");
+const avant = ABOS.ecritures.length;
+await ab("https://web.push.apple.com/mort");
+verifie(ABOS.ecritures.length === avant, "abonnement déjà connu : aucune écriture");
+const passe = async () => { let p; await P.scheduled({}, env, { waitUntil: (x) => (p = x) }); await p; };
+maintenant = Date.parse("2027-01-01T04:00:00Z"); await passe();
+verifie(envois.length === 0, "5 h à Paris : on ne réveille personne");
+maintenant = Date.parse("2027-01-01T06:30:00Z"); await passe();
+verifie(envois.length === 0, "7 h 30, résultats incomplets : on attend");
+nuitPubliee = { "2026-12-31": [9, 9] }; await passe();
+verifie(envois.length === 40, "premier passage : 40 envois");
+const e = envois[0], [, jwt, k] = e.o.headers.Authorization.match(/^vapid t=([^,]+), k=(.+)$/), [h, c, sig] = jwt.split(".");
+const o64 = (x) => Buffer.from(x, "base64url");
+const pub = await crypto.subtle.importKey("raw", o64(k), { name: "ECDSA", namedCurve: "P-256" }, false, ["verify"]);
+verifie(k === cle && !e.o.body && await crypto.subtle.verify({ name: "ECDSA", hash: "SHA-256" }, pub, o64(sig), new TextEncoder().encode(h + "." + c)), "envoi vide, signature valide");
+verifie(JSON.parse(o64(c)).aud === new URL(e.url).origin, "signature destinée au bon service");
+await passe(); await passe(); await passe();
+verifie(envois.length === 91 && new Set(envois.map((x) => x.url)).size === 91, "tout le monde une fois, jamais deux");
+verifie(![...ABOS.m.values()].includes("https://web.push.apple.com/mort"), "abonnement éteint retiré");
+await appel("/push/desabonner", JSON.stringify({ endpoint: "https://fcm.googleapis.com/fcm/send/0" }));
+verifie(![...ABOS.m.values()].includes("https://fcm.googleapis.com/fcm/send/0"), "désabonnement effacé");
+maintenant = Date.parse("2027-01-02T09:30:00Z"); nuitPubliee = { "2027-01-01": [6, 5] }; envois.length = 0; await passe();
+verifie(envois.length === 40, "après 10 h, résultats partiels : l’alerte part");
+
 console.log("test_relais :", ok, "vérifications ok");
