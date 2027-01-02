@@ -4167,9 +4167,10 @@ async def appli(nav):
             await s.ctx.route("https://nba-mercato-direct.dragadu95.workers.dev/push/**", relais)
             await s.va("", 1500)
             if not cle:
-                vu(not await s.pg.evaluate(visible, "pwaA") and not await s.pg.evaluate(visible, "pwaAl"), "relais non réglé : aucune trace des alertes")
+                vu(not await s.pg.evaluate(visible, "pwaA") and not await s.pg.evaluate(visible, "pwaAl") and not await s.pg.evaluate(visible, "pwaCl"), "relais non réglé : aucune trace des alertes")
                 continue
             vu(await s.pg.evaluate(visible, "pwaA") and await s.pg.evaluate("permissions") == 0, "carte proposée sans demander la permission")
+            vu(await s.pg.evaluate(visible, "pwaCl"), "cloche en haut de l'écran")
             await s.pg.evaluate("MON.teams=['Miami Heat']")
             await s.pg.click("[data-al=fin]")
             await s.pg.click("#pwaAOui")
@@ -4179,6 +4180,9 @@ async def appli(nav):
             vu(await s.pg.evaluate("document.getElementById('pwaAl').textContent") == "Mes alertes", "lien vers les choix")
             await s.pg.click("#pwaAl")
             vu(await s.pg.is_checked("[data-al=fin]"), "choix retrouvés")
+            await s.pg.evaluate("document.getElementById('pwaA').hidden=true")
+            await s.pg.click("#pwaCl")
+            vu(await s.pg.evaluate(visible, "pwaA") and await s.pg.evaluate("document.getElementById('pwaCl').classList.contains('on')"), "la cloche ouvre les choix, orange quand actives")
             await s.pg.click("#pwaANon")
             await s.pg.wait_for_timeout(600)
             vu(envoyes[-1][0] == "desabonner", "désabonnement envoyé")

@@ -13,8 +13,8 @@ function carte(){const box=q("#pwaI"),pied=q("#pwaPied");if(!box||!pied)return;
   pied.hidden=q("#pwaSep").hidden=q("#pwaTete").hidden=!possible();
   box.hidden=!(possible()&&(ouvert||proposer()));if(box.hidden){box.innerHTML="";return}
   box.innerHTML=`<section class="pwa-c" aria-labelledby="pwaT"><h2 id="pwaT">Pick &amp; Scroll sur ton écran d’accueil</h2><p>Plein écran, en un geste, comme une appli. Gratuit, sans boutique.</p>${ios&&!invite?`<ol><li>Ouvre ce site dans <b>Safari</b> (pas depuis une autre appli).</li><li>Touche le bouton <b>Partager</b> (parfois rangé sous « ••• »).</li><li>Choisis <b>Sur l’écran d’accueil</b>, puis <b>Ajouter</b>.</li></ol><p class="pwa-n">Sur iPhone, l’appli repart à zéro : tes équipes, joueurs suivis et réglages sont à choisir de nouveau.</p>`:""}<div>${invite?`<button type="button" id="pwaOui">Installer</button>`:""}<button type="button" id="pwaNon">${ios&&!invite?"J’ai compris":"Plus tard"}</button></div></section>`}
-addEventListener("beforeinstallprompt",e=>{e.preventDefault();invite=e;carte()});
-addEventListener("appinstalled",()=>{invite=null;ouvert=false;q("#pwaI").hidden=true;q("#pwaPied").hidden=q("#pwaSep").hidden=q("#pwaTete").hidden=true});
+addEventListener("beforeinstallprompt",e=>{e.preventDefault();invite=e;carte();if(cle)alertes()});
+addEventListener("appinstalled",()=>{setTimeout(alertes);invite=null;ouvert=false;q("#pwaI").hidden=true;q("#pwaPied").hidden=q("#pwaSep").hidden=q("#pwaTete").hidden=true});
 function montrer(){ouvert=true;if(q("#vHome").hidden)q("#logoHome").click();carte();q("#pwaI").scrollIntoView({block:"center"})}
 
 /* hors connexion : le dire, et dire de quand datent les infos à l'écran */
@@ -51,7 +51,9 @@ async function synchro(){if(!abo)return;const d=dossier(abo),v=lire("nba:alertes
 async function lireCle(){const c=lire("nba:alertes-cle");if(c&&Date.now()-c.le<(c.cle?864e5:36e5))return c.cle;
   const j=await fetch(RELAIS+"cle").then(r=>r.ok?r.json():null);const k=j&&typeof j.cle=="string"?j.cle:null;ecrire("nba:alertes-cle",{cle:k,le:Date.now()});return k}
 function alertes(){const box=q("#pwaA"),pied=q("#pwaAl");if(!box||!pied)return;
-  pied.hidden=q("#pwaSep2").hidden=!cle;pied.textContent=abo?"Mes alertes":"Recevoir des alertes";
+  pied.hidden=q("#pwaSep2").hidden=!cle;
+  /* la cloche prend la place du bouton « Installer » dans le bandeau ; orange quand les alertes sont actives */
+  const cl=q("#pwaCl");cl.hidden=!cle||!q("#pwaTete").hidden;cl.classList.toggle("on",!!abo);pied.textContent=abo?"Mes alertes":"Recevoir des alertes";
   const n=lire("nba:alertes"),v=lire("nba:visite"),proposer_=!!(v&&v.premier<jour())&&!(n&&Date.now()-n.non<60*864e5)&&Notification.permission!="denied"&&q("#pwaI").hidden;
   box.hidden=!(cle&&(demande||!abo&&proposer_));
   if(box.hidden){box.innerHTML="";return}
@@ -73,10 +75,10 @@ async function couper(){const s=abo;abo=null;demande=false;ecrire("nba:alertes",
 document.addEventListener("change",e=>{const k=e.target.dataset&&e.target.dataset.al;if(!k)return;ecrire("nba:alertes-choix",{...choix(),[k]:e.target.checked})});
 document.addEventListener("visibilitychange",()=>{if(!document.hidden)synchro()});
 
-document.addEventListener("click",e=>{const t=e.target.closest&&e.target.closest("#pwaOui,#pwaNon,#pwaPied,#pwaTete,#pwaMaj,#pwaTard,#pwaAOui,#pwaANon,#pwaAl");if(!t)return;
+document.addEventListener("click",e=>{const t=e.target.closest&&e.target.closest("#pwaOui,#pwaNon,#pwaPied,#pwaTete,#pwaMaj,#pwaTard,#pwaAOui,#pwaANon,#pwaAl,#pwaCl");if(!t)return;
   if(t.id=="pwaAOui"){activer();return}
   if(t.id=="pwaANon"){if(abo)couper();else{demande=false;ecrire("nba:alertes",{non:Date.now()});alertes()}return}
-  if(t.id=="pwaAl"){demande=true;avis="";if(q("#vHome").hidden)q("#logoHome").click();alertes();q("#pwaA").scrollIntoView({block:"center"});return}
+  if(t.id=="pwaAl"||t.id=="pwaCl"){demande=true;avis="";if(q("#vHome").hidden)q("#logoHome").click();alertes();q("#pwaA").scrollIntoView({block:"center"});return}
   if(t.id=="pwaOui"&&invite){const p=invite;invite=null;p.prompt();Promise.resolve(p.userChoice).finally(()=>{ouvert=false;carte()})}
   else if(t.id=="pwaNon"){ouvert=false;try{localStorage.setItem("nba:pwa",JSON.stringify({non:Date.now()}))}catch(x){}carte()}
   else if(t.id=="pwaPied"||t.id=="pwaTete")montrer();
