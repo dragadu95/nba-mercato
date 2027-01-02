@@ -1,5 +1,5 @@
 // Pick & Scroll : hors connexion. Les données (json) passent d'abord par le réseau, la page et les icônes par le cache.
-const C="pns-v8",BASE=["./","./index.html","./manifest.webmanifest","./icon-192.png","./icon-512.png","./icon-badge.png"];
+const C="pns-v9",BASE=["./","./index.html","./manifest.webmanifest","./icon-192.png","./icon-512.png","./icon-badge.png"];
 /* les styles et le code appelés par la page sont gardés avec elle, pour le mode hors connexion */
 self.addEventListener("install",e=>{e.waitUntil(caches.open(C).then(async c=>{await c.addAll(BASE);const p=await(await c.match("./index.html")).text();
  /* sans doublon : la page précharge aussi ses scripts, et addAll refuse deux fois la même adresse */
@@ -12,7 +12,8 @@ self.addEventListener("push",e=>{let m={};try{m=e.data.json()}catch(x){}
  const url=/^\.\//.test(m.url||"")?m.url:"./";
  e.waitUntil(self.registration.showNotification(String(m.titre||"Pick & Scroll"),{body:String(m.corps||"Du nouveau sur Pick & Scroll."),icon:"icon-192.png",badge:"icon-badge.png",tag:String(m.tag||"pns"),lang:"fr",data:{url}}))});
 self.addEventListener("notificationclick",e=>{e.notification.close();const url=new URL((e.notification.data||{}).url||"./",self.registration.scope).href;
- e.waitUntil(clients.matchAll({type:"window",includeUncontrolled:true}).then(L=>L.length?L[0].focus().then(c=>c.navigate?c.navigate(url):c).catch(()=>clients.openWindow(url)):clients.openWindow(url)))});
+ e.waitUntil(clients.matchAll({type:"window",includeUncontrolled:true}).then(L=>{const neuve=()=>{const u=new URL(url);u.searchParams.set("de","alerte");return clients.openWindow(u.href)};
+  if(!L.length)return neuve();L[0].postMessage("alerte-ouverte");return L[0].focus().then(c=>c.navigate?c.navigate(url):c).catch(neuve)}))});
 /* jamais servis depuis le cache : un état périmé de la nuit ou de la version tromperait */
 const VIFS=/\/(nuit|version)\.json$/,DELAI=5000,PAGES=30;
 const deLaPage=t=>[...new Set([...t.matchAll(/(?:href|src)="((?:css|js)\/[^"]+)"/g)].map(m=>new URL(m[1],self.registration.scope).href))];

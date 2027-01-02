@@ -229,7 +229,7 @@ function depuisSuivi(m,r){if(!r)return["Plus dans les articles en ligne",""];
   return empR(r)!=m.sig?["Nouvelle information","n"]:["Rien de neuf · "+NIV_D[r.degre],""]}
 const boutonSuivi=id=>{const on=!!suivis()[id];return`<button type="button" class="rr-suivre" data-rr-suivre="${esc(id)}" aria-pressed="${on}">${on?"★ Dossier suivi":"☆ Suivre ce dossier"}</button>`};
 function basculerSuivi(id){const m=suivis();if(m[id])delete m[id];else{const r=dossierDe(id);if(!r)return;m[id]=Object.assign(photo(r),{le:Date.now()});
-    const k=Object.keys(m).sort((a,b)=>m[b].le-m[a].le).slice(30);k.forEach(x=>delete m[x]);if(window.umami)try{window.umami.track("radar-suivre")}catch(e){}}
+    const k=Object.keys(m).sort((a,b)=>m[b].le-m[a].le).slice(30);k.forEach(x=>delete m[x]);if(window.cuPing)cuPing("radar-suivre")}
   noterSuivis(m)}
 /* consulter un dossier suivi remet son repère à jour */
 function vuSuivi(r){const m=suivis();if(!m[r.id])return;m[r.id]=Object.assign(photo(r),{le:m[r.id].le});noterSuivis(m)}

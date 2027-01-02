@@ -57,6 +57,7 @@ const enTexte=o=>btoa(String.fromCharCode(...new Uint8Array(o))).replace(/\+/g,"
 async function inscrire(r){const s=await r.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:enOctets(cle)});
   try{await envoyer("abonner",dossier(s))}catch(e){await s.unsubscribe();throw e}
   retirer(s.endpoint);abo=s;ecrire("nba:alertes-envoye",{d:dossier(s),le:Date.now()})}
+const mesure=n=>{if(window.cuPing)cuPing(n)};
 /* renvoyé quand les choix ou les favoris changent, et une fois par semaine au cas où le relais l’aurait perdu */
 async function synchro(){if(!abo)return;const d=dossier(abo),v=lire("nba:alertes-envoye");if(v&&v.d==d&&Date.now()-v.le<7*864e5)return;
   try{await envoyer("abonner",d);ecrire("nba:alertes-envoye",{d,le:Date.now()})}catch(e){}}
@@ -88,14 +89,14 @@ async function initAlertes(){vider();if(!capable())return;
 async function activer(){avis="";
   if(!Object.values(choix()).some(Boolean)){if(abo)return couper();avis="Coche au moins une alerte.";return alertes()}
   try{if(abo){await envoyer("abonner",dossier(abo));ecrire("nba:alertes-envoye",{d:dossier(abo),le:Date.now()});demande=false;return alertes()}
-    if(await Notification.requestPermission()!="granted"){avis="Les notifications sont bloquées : autorise-les dans les réglages du navigateur.";return alertes()}
-    await inscrire(await navigator.serviceWorker.ready);demande=false}
+    if(await Notification.requestPermission()!="granted"){mesure("alertes-refusees");avis="Les notifications sont bloquées : autorise-les dans les réglages du navigateur.";return alertes()}
+    await inscrire(await navigator.serviceWorker.ready);demande=false;mesure("alertes-activees");Object.entries(choix()).forEach(([k,v])=>v&&mesure("alertes-choix-"+k))}
   catch(e){avis="Ça n’a pas marché. Réessaie un peu plus tard."}
   alertes()}
 async function couper(){const s=abo;if(!s)return;abo=null;demande=false;
   const x={endpoint:s.endpoint,keys:{auth:((s.toJSON()||{}).keys||{}).auth}};
   ecrire(FILE,[...file().filter(y=>y.endpoint!=x.endpoint),x].slice(-5));
-  ecrire("nba:alertes",{non:Date.now()});try{localStorage.removeItem("nba:alertes-envoye")}catch(e){}alertes();
+  mesure("alertes-coupees");ecrire("nba:alertes",{non:Date.now()});try{localStorage.removeItem("nba:alertes-envoye")}catch(e){}alertes();
   try{await s.unsubscribe()}catch(e){}await vider()}
 document.addEventListener("change",e=>{const k=e.target.dataset&&e.target.dataset.al;if(!k)return;ecrire("nba:alertes-choix",{...choix(),[k]:e.target.checked})});
 document.addEventListener("visibilitychange",()=>{if(!document.hidden){vider();synchro()}});
@@ -105,6 +106,7 @@ document.addEventListener("click",e=>{const t=e.target.closest&&e.target.closest
   if(t.id=="pwaAOui"){activer();return}
   if(t.id=="pwaANon"){if(abo)couper();else{demande=false;ecrire("nba:alertes",{non:Date.now()});alertes()}return}
   if(t.id=="pwaAl"||t.id=="pwaCl"){demande=true;avis="";if(q("#vHome").hidden)q("#logoHome").click();alertes();q("#pwaA").scrollIntoView({block:"center"});return}
+  if(t.id=="pwaOui"||t.id=="pwaNon")mesure(t.id=="pwaOui"?"pwa-invite-oui":"pwa-invite-non");
   if(t.id=="pwaOui"&&invite){const p=invite;invite=null;p.prompt();Promise.resolve(p.userChoice).finally(()=>{ouvert=false;carte()})}
   else if(t.id=="pwaNon"){ouvert=false;try{localStorage.setItem("nba:pwa",JSON.stringify({non:Date.now()}))}catch(x){}carte()}
   else if(t.id=="pwaPied"||t.id=="pwaTete")montrer();

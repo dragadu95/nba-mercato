@@ -37,12 +37,22 @@ function visit(){const t=today();if(!S.vue&&S.last){S.vue=new Date(Date.parse(S.
 const night=()=>dkey((J.scores||{}).date||"");
 /* fréquentation du site : retour à J+1, J+7 et J+30 après la première visite, Safe Zone, installation. Dates gardées dans ce navigateur seulement. */
 (function(){const t=today();let v=null;try{v=JSON.parse(localStorage.getItem("nba:visite"))}catch(e){}
+  /* quelles rubriques font revenir : on note dans ce navigateur celles utilisées le jour de visite, et au retour on compte « revient-apres-… ».
+     Des noms d'événements seuls : aucun identifiant, aucun contenu consulté. */
+  const RUBRIQUES={demarre:"catchup","radar-vu":"radar","radar-suivre":"dossier-suivi","mon-nba-vu":"mon-nba","article-lu":"article","video-lue":"video","story-vue":"story","a-revoir-vu":"a-revoir","onair-ecoute":"podcast"};
+  const base=window.cuPing;window.cuPing=n=>{base(n);const f=RUBRIQUES[n];if(!f)return;try{const x=JSON.parse(localStorage.getItem("nba:visite"));if(x&&!(x.u||[]).includes(f)){x.u=[...(x.u||[]),f];localStorage.setItem("nba:visite",JSON.stringify(x))}}catch(e){}};
   if(v&&v.dernier==t)return;
-  if(!v||!v.premier){v={premier:t};cuPing("visite-nouvelle")}else{const n=Math.round((Date.parse(t)-Date.parse(v.premier))/864e5);if(n==1||n==7||n==30)cuPing("site-j"+n)}
-  v.dernier=t;try{localStorage.setItem("nba:visite",JSON.stringify(v))}catch(e){}
+  if(!v||!v.premier){v={premier:t};cuPing("visite-nouvelle")}else{const n=Math.round((Date.parse(t)-Date.parse(v.premier))/864e5);if(n==1||n==7||n==30)cuPing("site-j"+n);
+    (v.u||[]).forEach(f=>cuPing("revient-apres-"+f))}
+  /* fidélité : nombre de jours de visite sur les sept derniers */
+  v.j=[...(v.j||[]).filter(d=>d!=t&&(Date.parse(t)-Date.parse(d))/864e5<7),t];if(v.j.length>1)cuPing("jours-sur-7-"+v.j.length);
+  v.u=[];v.dernier=t;try{localStorage.setItem("nba:visite",JSON.stringify(v))}catch(e){}
   cuPing(document.body.classList.contains("nospoil")?"safezone-active":"safezone-coupee");
   if(matchMedia("(display-mode: standalone)").matches||navigator.standalone)cuPing("pwa-ouverte")})();
 addEventListener("appinstalled",()=>cuPing("pwa-installee"));
+/* ouverture depuis une alerte : le service worker le signale (fenêtre déjà ouverte) ou l'ajoute à l'adresse */
+if(new URLSearchParams(location.search).get("de")=="alerte"){cuPing("alerte-ouverte");try{history.replaceState(history.state,"",location.pathname+location.hash)}catch(e){}}
+if(navigator.serviceWorker&&navigator.serviceWorker.addEventListener)navigator.serviceWorker.addEventListener("message",e=>{if(e.data=="alerte-ouverte")cuPing("alerte-ouverte")});
 document.addEventListener("click",e=>{if(e.target.closest&&e.target.closest("#nsp,#szPill"))cuPing("safezone-bascule")});
 const sec=t=>Math.max(10,Math.round(String(t||"").split(/\s+/).filter(Boolean).length/200*60));
 /* Durées annoncées : ce que l'écran affiche, à 200 mots par minute. Aucune durée gonflée ni plafonnée. */
@@ -675,7 +685,8 @@ function end(){const r=R(),L=neufs(),ok=L.filter(i=>r.done[i.id]=="ok"),pa=L.fil
   ${plus.length&&(rst||r.min<15)?`<h3>Pour approfondir</h3>${plus.map(ligne).join("")}`:""}
   ${rst?"":r.min>=15?`<section class="cu-loin"><h3>Pour aller plus loin</h3><p class="cu-s">En option, hors durée du programme.</p>${stZone("fin",{m:r.min,n:oaNoms(prog)})}${oaCuFin(r.min,prog)}${plus.slice(0,1).map(ligne).join("")}</section>`:oaCuFin(r.min,prog)}${boutonExtension()}<p style="text-align:center;margin-top:22px"><b>Reviens demain matin.</b><br><span class="cu-s">La NBA ne dort jamais. Toi, si.</span></p></div><div class="cu-ft"><button type="button" class="cu-gh" data-cu="revoir">↺ Tout revoir</button><button type="button" class="cu-cta" data-cu="close">Retour à l’accueil</button></div>`}
 let last="";
-function render(){const zr=screen!="setup"&&R()&&R().ratt?R().ratt:screen=="setup"&&multi()?nuits(per()):null;SZCU=zr&&zr[0]||"";const sc=box.querySelector(".cu-sc"),y=sc?sc.scrollTop:0,k=screen+(R()?R().idx:"");
+function render(){const p_=R();if(p_&&screen=="play"&&!p_.moitie&&p_.ids.filter(i=>p_.done[i]).length*2>=p_.ids.length){p_.moitie=1;save();cuPing("moitie")}
+  const zr=screen!="setup"&&R()&&R().ratt?R().ratt:screen=="setup"&&multi()?nuits(per()):null;SZCU=zr&&zr[0]||"";const sc=box.querySelector(".cu-sc"),y=sc?sc.scrollTop:0,k=screen+(R()?R().idx:"");
   box.classList.toggle("cu-anim",k!=last);box.innerHTML=({setup,plan,play,end,maj,show:showEcran})[screen]();if(k==last){const n=box.querySelector(".cu-sc");if(n)n.scrollTop=y}last=k}
 
 const stop=()=>{};
