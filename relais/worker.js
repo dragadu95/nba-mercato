@@ -4,7 +4,7 @@
 const SITES = ["https://dragadu95.github.io", "https://pickandscroll.fr", "https://www.pickandscroll.fr"];
 const DUREE = 30; // secondes
 // empreinte du code, écrite par scripts/versions.py : « /match?version » dit quelle version tourne réellement
-const VERSION = "2fc2402d";
+const VERSION = "ad5b180d";
 const NOMS = { "Los Angeles Clippers": "LA Clippers", "LA Lakers": "Los Angeles Lakers" };
 let memoire = { quand: 0, corps: null };
 let memMatchs = { quand: 0, liste: null }; // réponse brute de la source, partagée entre le score et les feuilles
@@ -192,13 +192,18 @@ async function scores(env) {
   return memoire.corps; // en cas de panne : derniers scores connus, datés par « maj »
 }
 
-/* ---- Alertes du matin (Web Push) ----
-   Dormant tant que le stockage KV « ABOS » n’est pas lié. On ne garde que l’adresse d’envoi donnée par le navigateur.
-   La notification part sans contenu : le texte, sans aucun score, est écrit dans sw.js. */
+/* ---- Alertes (Web Push) ----
+   Dormantes tant que le stockage KV « ABOS » n’est pas lié. Chacun choisit : la nuit est prête, nouveaux articles,
+   ses équipes et joueurs, fin de ses matchs. Gardés : l’adresse d’envoi et ses clés, les choix, et les équipes et
+   joueurs suivis seulement si un choix en a besoin. Aucune alerte ne contient de score. */
 const POUSSE = /^https:\/\/(fcm\.googleapis\.com|[a-z0-9.-]+\.push\.apple\.com|[a-z0-9.-]+\.push\.services\.mozilla\.com|[a-z0-9.-]+\.notify\.windows\.com)\//;
-const PAR_PASSAGE = 40; // l’offre gratuite limite un passage à 50 appels sortants
-const b64 = (octets) => btoa(String.fromCharCode(...new Uint8Array(octets))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
-const b64t = (texte) => b64(new TextEncoder().encode(texte));
+const PAR_PASSAGE = 25; // limites de l’offre gratuite (appels sortants, temps de calcul) : le passage suivant reprend la suite
+const RONDES = 3, ECART = 3 * 36e5; // articles : au plus 3 envois par jour, espacés d’au moins 3 heures
+const octets = (t) => new TextEncoder().encode(t);
+const b64 = (o) => btoa(String.fromCharCode(...new Uint8Array(o))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+const deb64 = (t) => Uint8Array.from(atob(t.replace(/-/g, "+").replace(/_/g, "/")), (c) => c.charCodeAt(0));
+const colle = (...L) => { const r = new Uint8Array(L.reduce((n, x) => n + x.length, 0)); let i = 0; for (const x of L) { r.set(x, i); i += x.length; } return r; };
+const EC = { name: "ECDH", namedCurve: "P-256" };
 
 /* la paire de clés est créée au premier besoin et gardée dans le stockage : aucun secret à fabriquer à la main */
 async function cles(env) {
@@ -211,56 +216,133 @@ async function cles(env) {
   return c;
 }
 
-const empreinte = async (texte) => "a:" + b64(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(texte)));
+const empreinte = async (texte) => "a:" + b64(await crypto.subtle.digest("SHA-256", octets(texte)));
+const noms = (L, n) => (Array.isArray(L) ? L.filter((x) => typeof x === "string" && x && x.length <= 60).slice(0, n) : []);
+
+function fiche(d) {
+  const e = String(d.endpoint || ""), p = String((d.keys || {}).p256dh || ""), a = String((d.keys || {}).auth || "");
+  if (e.length > 600 || !POUSSE.test(e) || !/^[\w-]{87}$/.test(p) || !/^[\w-]{22}$/.test(a)) return null;
+  const c = d.choix || {}, t = { nuit: c.nuit === true, articles: c.articles === true, moi: c.moi === true, fin: c.fin === true };
+  return { e, p, a, t, eq: t.moi ? noms(d.equipes, 30) : [], j: t.moi ? noms(d.joueurs, 40) : [], m: t.fin ? noms(d.matchs, 30) : [] };
+}
 
 async function abonnement(requete, env, chemin, origine) {
   if (!SITES.includes(origine)) return reponse('{"erreur":"origine refusée"}', 403, origine);
-  let adresse = "";
-  try { const t = await requete.text(); if (t.length < 1000) adresse = String(JSON.parse(t).endpoint || ""); } catch {}
+  let d = {};
+  try { const t = await requete.text(); if (t.length < 6000) d = JSON.parse(t) || {}; } catch {}
+  const adresse = String(d.endpoint || "");
   if (adresse.length > 600 || !POUSSE.test(adresse)) return reponse('{"erreur":"demande invalide"}', 400, origine);
   const k = await empreinte(adresse);
   if (chemin === "/push/desabonner") await env.ABOS.delete(k);
-  else if ((await env.ABOS.get(k)) !== adresse) await env.ABOS.put(k, adresse); // déjà connue : aucune écriture
+  else {
+    const f = fiche(d);
+    if (!f) return reponse('{"erreur":"demande invalide"}', 400, origine);
+    const texte = JSON.stringify(f);
+    if ((await env.ABOS.get(k)) !== texte) await env.ABOS.put(k, texte); // rien de neuf : aucune écriture
+  }
   return reponse('{"ok":true}', 200, origine);
 }
 
 async function signature(c, cible) {
-  const corps = b64t(JSON.stringify({ typ: "JWT", alg: "ES256" })) + "." +
-    b64t(JSON.stringify({ aud: cible, exp: Math.floor(Date.now() / 1000) + 12 * 3600, sub: SITES[1] }));
+  const corps = b64(octets(JSON.stringify({ typ: "JWT", alg: "ES256" }))) + "." +
+    b64(octets(JSON.stringify({ aud: cible, exp: Math.floor(Date.now() / 1000) + 12 * 3600, sub: SITES[1] })));
   const cle = await crypto.subtle.importKey("jwk", c.privee, { name: "ECDSA", namedCurve: "P-256" }, false, ["sign"]);
-  return corps + "." + b64(await crypto.subtle.sign({ name: "ECDSA", hash: "SHA-256" }, cle, new TextEncoder().encode(corps)));
+  return corps + "." + b64(await crypto.subtle.sign({ name: "ECDSA", hash: "SHA-256" }, cle, octets(corps)));
+}
+
+const derive = async (sel, matiere, info, n) => new Uint8Array(await crypto.subtle.deriveBits(
+  { name: "HKDF", hash: "SHA-256", salt: sel, info }, await crypto.subtle.importKey("raw", matiere, "HKDF", false, ["deriveBits"]), n * 8));
+
+/* chiffrement du message pour ce seul navigateur (RFC 8291, aes128gcm) : le service d’envoi ne peut pas le lire */
+async function chiffre(f, texte) {
+  const ua = deb64(f.p), paire = await crypto.subtle.generateKey(EC, true, ["deriveBits"]);
+  const as = new Uint8Array(await crypto.subtle.exportKey("raw", paire.publicKey));
+  const commun = new Uint8Array(await crypto.subtle.deriveBits({ name: "ECDH", public: await crypto.subtle.importKey("raw", ua, EC, false, []) }, paire.privateKey, 256));
+  const ikm = await derive(deb64(f.a), commun, colle(octets("WebPush: info\0"), ua, as), 32);
+  const sel = crypto.getRandomValues(new Uint8Array(16));
+  const cle = await crypto.subtle.importKey("raw", await derive(sel, ikm, octets("Content-Encoding: aes128gcm\0"), 16), "AES-GCM", false, ["encrypt"]);
+  const clair = colle(octets(texte), new Uint8Array([2]));
+  const secret = new Uint8Array(await crypto.subtle.encrypt({ name: "AES-GCM", iv: await derive(sel, ikm, octets("Content-Encoding: nonce\0"), 12) }, cle, clair));
+  return colle(sel, new Uint8Array([0, 0, 16, 0, as.length]), as, secret);
+}
+
+const simple = (t) => String(t).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+
+/* ce que reçoit un abonné pour un envoi donné, ou rien si cela ne le concerne pas */
+function message(f, envoi) {
+  if (envoi.genre === "nuit") return f.t.nuit ? { titre: "Pick & Scroll", corps: "Ta nuit NBA est prête. Aucun score ici.", url: "./", tag: "nuit" } : null;
+  if (envoi.genre === "fin") {
+    if (!f.t.fin) return null;
+    const L = envoi.liste.filter(([ext, dom]) => f.m.includes(ext) || f.m.includes(dom));
+    if (!L.length) return null;
+    return { titre: "Pick & Scroll", corps: (L.length === 1 ? `${L[0][0]} – ${L[0][1]} : le match est terminé.` : `${L.length} de tes matchs sont terminés.`) + " Aucun score ici.", url: "./", tag: "fin" };
+  }
+  const suivis = f.j.map(simple);
+  if (f.t.moi) for (const a of envoi.liste) {
+    const qui = a.joueurs.find((n) => suivis.includes(simple(n))) || a.equipes.find((n) => f.eq.includes(n));
+    if (qui) return { titre: "Du nouveau sur " + qui, corps: a.titre || "Un article à lire sur Pick & Scroll.", url: "./#/article/" + encodeURIComponent(a.id), tag: "moi" };
+  }
+  if (!f.t.articles) return null;
+  const a = envoi.liste.find((x) => x.titre) || envoi.liste[0];
+  return { titre: "Nouveau sur Pick & Scroll", corps: a.titre || "Un nouvel article à lire.", url: "./#/article/" + encodeURIComponent(a.id), tag: "articles" };
 }
 
 const heureParis = () => +new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Paris", hour: "2-digit", hourCycle: "h23" }).format(new Date(Date.now()));
 
-/* un passage : au plus 40 envois ; le passage suivant reprend où celui-ci s’est arrêté. Une alerte par nuit. */
-async function alertes(env) {
-  if (!env.ABOS || heureParis() < 7 || heureParis() >= 13) return;
-  const nuit = jourET(-1), etat = (await env.ABOS.get("envoi", "json")) || {};
-  if (etat.nuit === nuit && etat.fini) return;
-  if (etat.nuit !== nuit) {
-    // la nuit est-elle prête sur le site ? Avant 10 h on attend tous les résultats, ensuite un seul suffit.
-    const r = await lire(SITES[1] + "/nuit.json?n=" + nuit);
-    if (!r.ok) return;
-    const [total, finis] = ((await r.json()).jours || {})[nuit] || [0, 0];
-    if (!finis || (finis < total && heureParis() < 10)) return;
+/* y a-t-il quelque chose à annoncer ? Dans l’ordre : la nuit, les matchs terminés, les articles. */
+async function nouveaute(env, etat) {
+  const h = heureParis(), nuit = jourET(-1), jour = jourET(0);
+  let pub = null;
+  try { const r = await lire(SITES[1] + "/nuit.json?n=" + Date.now()); if (r.ok) pub = await r.json(); } catch (e) { console.log(String(e)); }
+  if (pub && h < 13 && etat.nuit !== nuit) {
+    // avant 10 h on attend tous les résultats, ensuite un seul suffit
+    const [total, finis] = (pub.jours || {})[nuit] || [0, 0];
+    if (finis && (finis >= total || h >= 10)) { etat.nuit = nuit; return { genre: "nuit" }; }
   }
-  const page = await env.ABOS.list({ prefix: "a:", limit: PAR_PASSAGE, cursor: etat.nuit === nuit ? etat.curseur : undefined });
+  try {
+    const finis = (await matchsBruts(env)).map(convertir).filter((m) => m && m.fini).map((m) => [m.ext, m.dom, m.date + "|" + m.dom]);
+    const vus = etat.finis, neufs = vus ? finis.filter((m) => !vus.includes(m[2])) : [];
+    etat.finis = [...new Set([...(vus || []), ...finis.map((m) => m[2])])].slice(-60);
+    if (neufs.length) return { genre: "fin", liste: neufs.map(([ext, dom]) => [ext, dom]) };
+  } catch (e) { console.log(String(e)); }
+  const articles = (pub && Array.isArray(pub.articles) ? pub.articles : []).filter((a) => a && a.id && Array.isArray(a.equipes) && Array.isArray(a.joueurs));
+  if (!articles.length) return null;
+  if (!etat.vus) { etat.vus = articles.map((a) => a.id); return null; } // premier passage : rien d’ancien n’est annoncé
+  const neufs = articles.filter((a) => !etat.vus.includes(a.id));
+  const r = etat.ronde && etat.ronde.jour === jour ? etat.ronde : { jour, n: 0, le: 0 };
+  if (!neufs.length || r.n >= RONDES || Date.now() - r.le < ECART) return null; // ils attendent le prochain envoi
+  etat.vus = [...etat.vus, ...neufs.map((a) => a.id)].slice(-300);
+  etat.ronde = { jour, n: r.n + 1, le: Date.now() };
+  return { genre: "articles", liste: neufs.slice(0, 10) };
+}
+
+/* un passage toutes les 5 minutes, de 7 h à 23 h à Paris */
+async function alertes(env) {
+  if (!env.ABOS || heureParis() < 7 || heureParis() >= 23) return;
+  const avant = (await env.ABOS.get("envoi")) || "{}", etat = JSON.parse(avant);
+  const envoi = etat.encours || (await nouveaute(env, etat));
+  let page = null;
+  if (envoi) {
+    page = await env.ABOS.list({ prefix: "a:", limit: PAR_PASSAGE, cursor: envoi.curseur });
+    etat.encours = page.list_complete ? undefined : { ...envoi, curseur: page.cursor };
+  }
   // noté avant l’envoi : une panne en cours de route ne fait jamais sonner deux fois
-  await env.ABOS.put("envoi", JSON.stringify({ nuit, curseur: page.cursor, fini: page.list_complete }));
-  if (!page.keys.length) return;
+  const apres = JSON.stringify(etat);
+  if (apres !== avant) await env.ABOS.put("envoi", apres);
+  if (!page || !page.keys.length) return;
   const c = await cles(env), jetons = new Map();
-  await Promise.all(page.keys.map(async ({ name }) => {
+  for (const { name } of page.keys) {
     try {
-      const adresse = await env.ABOS.get(name);
-      if (!adresse || !POUSSE.test(adresse)) return;
-      const cible = new URL(adresse).origin;
-      if (!jetons.has(cible)) jetons.set(cible, signature(c, cible));
-      const r = await lire(adresse, { method: "POST", headers: { Authorization: `vapid t=${await jetons.get(cible)}, k=${c.publique}`, TTL: "21600" } });
+      const f = await env.ABOS.get(name, "json"), m = f && POUSSE.test(f.e) ? message(f, envoi) : null;
+      if (!m) continue;
+      const cible = new URL(f.e).origin;
+      if (!jetons.has(cible)) jetons.set(cible, await signature(c, cible));
+      const r = await lire(f.e, { method: "POST", body: await chiffre(f, JSON.stringify(m)), headers: {
+        Authorization: `vapid t=${jetons.get(cible)}, k=${c.publique}`, TTL: "21600", "content-encoding": "aes128gcm", "content-type": "application/octet-stream" } });
       if (r.status === 404 || r.status === 410) await env.ABOS.delete(name); // abonnement éteint
       else if (!r.ok) console.log("alerte refusée : " + r.status);
     } catch (e) { console.log("alerte : " + e); }
-  }));
+  }
 }
 
 export default {

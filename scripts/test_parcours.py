@@ -4152,7 +4152,7 @@ async def appli(nav):
     # alertes : invisibles sans clé ; abonnement sur un geste seulement ; désabonnement
     faux = """(()=>{window.envois=[];window.permissions=0;let s=null;
       window.PushManager=function(){};window.Notification={permission:'default',requestPermission:async()=>{permissions++;return 'granted'}};
-      const reg={pushManager:{getSubscription:async()=>s,subscribe:async()=>(s={endpoint:'https://web.push.apple.com/essai',unsubscribe:async()=>{s=null}})}};
+      const reg={pushManager:{getSubscription:async()=>s,subscribe:async()=>(s={endpoint:'https://web.push.apple.com/essai',toJSON:()=>({keys:{p256dh:'p',auth:'a'}}),unsubscribe:async()=>{s=null}})}};
       Object.defineProperty(navigator,'serviceWorker',{get:()=>({ready:Promise.resolve(reg),register:async()=>reg})});})()"""
     for cle in (None, "A" * 87):
         async with Site(nav, stockage={"nba:visite": json.dumps({"premier": "2000-01-01", "dernier": "2000-01-01"})}) as s:
@@ -4170,11 +4170,16 @@ async def appli(nav):
                 vu(not await s.pg.evaluate(visible, "pwaA") and not await s.pg.evaluate(visible, "pwaAl"), "relais non réglé : aucune trace des alertes")
                 continue
             vu(await s.pg.evaluate(visible, "pwaA") and await s.pg.evaluate("permissions") == 0, "carte proposée sans demander la permission")
+            await s.pg.evaluate("MON.teams=['Miami Heat']")
+            await s.pg.click("[data-al=fin]")
             await s.pg.click("#pwaAOui")
             await s.pg.wait_for_timeout(600)
-            vu(envoyes == [("abonner", '{"endpoint":"https://web.push.apple.com/essai"}')] and not await s.pg.evaluate(visible, "pwaA"), "abonnement : %s" % envoyes)
-            vu(await s.pg.evaluate("document.getElementById('pwaAl').textContent") == "Couper les alertes du matin", "lien pour couper")
+            d = json.loads(envoyes[0][1]) if envoyes else {}
+            vu(d.get("choix") == {"nuit": True, "articles": False, "moi": False, "fin": True} and d.get("matchs") == ["Miami Heat"] and d.get("equipes") == [] and not await s.pg.evaluate(visible, "pwaA"), "abonnement : %s" % envoyes)
+            vu(await s.pg.evaluate("document.getElementById('pwaAl').textContent") == "Mes alertes", "lien vers les choix")
             await s.pg.click("#pwaAl")
+            vu(await s.pg.is_checked("[data-al=fin]"), "choix retrouvés")
+            await s.pg.click("#pwaANon")
             await s.pg.wait_for_timeout(600)
             vu(envoyes[-1][0] == "desabonner", "désabonnement envoyé")
             vu(not s.erreurs, "erreurs : %s" % s.erreurs)
