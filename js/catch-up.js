@@ -516,7 +516,7 @@ const nuitCourte=d=>nightLabel(d).replace(/janvier|février|juillet|septembre|oc
 const incomplete=()=>{const e=matinee();return e&&e.etat!="prete"&&e.etat!="sans"?e:null};
 const avisNuit=()=>{const e=incomplete();return e?`<p class="cu-warn">${e.total&&e.dispo<e.total?"Nuit incomplète : "+resultats(e)+".":"Données de la nuit en cours de vérification."} Tu peux lancer ton programme maintenant.</p>`:""};
 const heureMaj=v=>{const m=/^(\d{4}-\d\d-\d\d)T(\d\d):(\d\d)/.exec(String(v||""));if(!m)return"";const auj=new Date(maintenantParis()).toISOString().slice(0,10);return"maj "+(m[1]==auj?"":+m[1].slice(8)+"/"+m[1].slice(5,7)+" ")+m[2]+"h"+m[3]};
-window.cuRun=()=>S.run;window.cuSauve=()=>save();window.cuProg=()=>prog; /* NBA On Air y range ses propositions */
+window.cuRun=()=>S.run;window.cuNuits=()=>[...(screen!="setup"&&S.run?periodeRun(S.run):nuitsVoulues())].filter(Boolean).sort();window.cuSauve=()=>save();window.cuProg=()=>prog; /* NBA On Air y range ses propositions */
 const R=()=>S.run,sum=L=>L.reduce((a,i)=>a+i.sec,0),left=()=>sum(prog.filter(i=>!R().done[i.id]));
 const name=x=>shortT(x.ext)+" – "+shortT(x.dom);
 function line(i){
