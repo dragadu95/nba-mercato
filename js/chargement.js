@@ -9,6 +9,7 @@ function completer(leger){return ATT||(ATT=(async()=>{try{const j=await lireInfo
     if(s!==leger)apply(j,true);
     else{delete J.leger;(j.articles||[]).forEach(a=>a&&a.id&&BRUT.set(a.id,JSON.stringify(a)));gardes();const M=new Map((j.articles||[]).map(a=>[a.id,a]));items.forEach(o=>{const f=M.get(o.id);if(f){o.fiche=f.fiche;o.papier=f.papier;delete o._m}});
       if($("sv").hidden)$("stw").innerHTML=rail();if(window.radarRefresh)radarRefresh()}
+    sur(monCard);
     COMPLET=true;return true}catch(e){ATT=null;return false}})())}
 let SIGL="";
 const ouvreLien=()=>{if(!dlFait){dlFait=true;try{dlOpen()}catch(e){}}};

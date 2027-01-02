@@ -56,9 +56,13 @@ function alertes(){const box=q("#pwaA"),pied=q("#pwaAl");if(!box||!pied)return;
   const cl=q("#pwaCl");cl.hidden=!cle||!q("#pwaTete").hidden;cl.classList.toggle("on",!!abo);pied.textContent=abo?"Mes alertes":"Recevoir des alertes";
   const n=lire("nba:alertes"),v=lire("nba:visite"),proposer_=!!(v&&v.premier<jour())&&!(n&&Date.now()-n.non<60*864e5)&&Notification.permission!="denied"&&q("#pwaI").hidden;
   box.hidden=!(cle&&(demande||!abo&&proposer_));
+  document.dispatchEvent(new Event("mn-alertes"));
   if(box.hidden){box.innerHTML="";return}
   const c=choix(),vide=(c.moi||c.fin)&&!suivis({moi:true,fin:true}).matchs.length;
   box.innerHTML=`<section class="pwa-c" aria-labelledby="pwaAT"><h2 id="pwaAT">${abo?"Mes alertes":"Choisis tes alertes"}</h2><p>Aucune ne donne de score.</p>${CHOIX.map(([k,t,d])=>`<label class="pwa-l"><input type="checkbox" data-al="${k}"${c[k]?" checked":""}><span><b>${t}</b><small>${d}</small></span></label>`).join("")}${vide?`<p class="pwa-n">Tu ne suis encore rien : choisis tes équipes et joueurs dans Mon NBA.</p>`:""}${avis?`<p class="pwa-n" role="alert">${avis}</p>`:""}<div><button type="button" id="pwaAOui">${abo?"Enregistrer":"Activer"}</button><button type="button" id="pwaANon">${abo?"Tout couper":"Non merci"}</button></div></section>`}
+/* Mon espace (js/mon-nba.js) règle les mêmes alertes, sans les dupliquer */
+window.mnAlertes={etat:()=>({dispo:!!cle&&capable(),actif:abo?choix():{},iphone:ios&&!installee(),avis}),
+  regler(k,v){const c=abo?choix():{nuit:false,articles:false,moi:false,fin:false};c[k]=v;ecrire("nba:alertes-choix",c);return activer()}};
 async function initAlertes(){if(!capable())return;
   try{cle=await lireCle();if(!cle)return;const r=await navigator.serviceWorker.ready;abo=await r.pushManager.getSubscription();alertes();await synchro()}catch(e){}}
 async function activer(){avis="";

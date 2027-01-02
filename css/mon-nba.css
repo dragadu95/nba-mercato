@@ -114,3 +114,31 @@ button.plien{border:0;background:none;padding:0;margin:0;color:inherit;font:inhe
 .mon-in .mchip{margin-top:10px}
 .mesp{border:1px solid var(--line);border-radius:14px;padding:0 14px;margin-bottom:8px;background:var(--card)}.mesp>summary{min-height:48px;display:flex;align-items:center;justify-content:space-between;cursor:pointer}.mesp .cum-hist{padding:0 0 12px}.mnr{margin:-2px 0 12px}
 .mna-t .etq{margin-right:6px}
+
+/* Mon NBA en cinq onglets */
+.mntabs{grid-template-columns:repeat(5,minmax(0,1fr))}.mntabs button{font-size:12px;padding:0 2px}
+@media (max-width:359px){.mntabs button{font-size:11px;letter-spacing:-.01em}}
+.mnav{width:48px;height:48px;flex:none;display:grid;place-items:center;border-radius:50%;border:1.5px solid var(--o);color:var(--o);font-size:20px}
+.mnsafe{display:inline-flex;align-items:center;gap:5px;min-height:32px;padding:0 10px;border-radius:99px;border:1px solid var(--line);background:var(--card2);color:var(--ink);font:700 11.5px "Manrope",sans-serif;font-style:normal;text-transform:none;cursor:pointer;white-space:nowrap}.mnsafe[aria-pressed=true]{border-color:#2f7a4d;color:light-dark(#1f7a4d,#7fd6a0)}
+.mnnuit{background:var(--card);border:1px solid var(--o);border-radius:16px;padding:12px 14px;margin:8px 0}.mnnh{display:flex;justify-content:space-between;align-items:center;gap:8px}.mnnh small{font:800 12px/1.2 var(--cond);text-transform:uppercase;letter-spacing:.06em;color:var(--otxt)}
+.mnnuit h3{font:800 italic 28px/1.05 var(--cond);margin:8px 0 2px}.mnnuit p{margin:0;font-size:13px;color:var(--mut)}
+.mnnc{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:10px 0;padding:8px 10px;border-radius:12px;background:var(--card2);font-size:12px;color:var(--mut)}.mnnc b{display:block;font:800 26px/1 var(--cond);color:var(--ink)}
+.mnngo{width:100%;min-height:48px;border:0;border-radius:12px;background:var(--o);color:#14151a;font:800 15px "Manrope",sans-serif;cursor:pointer}.mnngo:disabled{opacity:.55;cursor:default}
+.sb.mnaj .in{display:grid;place-items:center;font-size:26px}
+.mnart{display:flex;flex-wrap:wrap;align-items:center;border-bottom:1px solid var(--line)}.mnl .mnart:last-child{border-bottom:0}.mnpan>.mnart{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0 10px;margin:0 0 8px}
+.mnart .mna-o{flex:1 1 200px}.mnart.lu .mna-t>b{color:var(--mut)}.mna-t em{display:block;font-style:normal;font-size:12px;font-weight:700;color:var(--otxt)}
+.mnpt{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--o);margin-right:6px;vertical-align:1px}
+.mnlu{flex:1 0 100%;min-height:40px;border:0;border-top:1px solid var(--line);background:none;color:var(--otxt);font:700 12.5px "Manrope",sans-serif;text-align:left;cursor:pointer}
+.mnj{font:800 13px/1 var(--cond);text-transform:uppercase;letter-spacing:.05em;color:var(--mut);margin:14px 2px 6px}
+.mnf{flex-wrap:wrap;margin:0 0 8px}select.mnqui{width:100%;margin:0 0 8px;min-height:44px}
+.mon details.mjou,.mon details.mteam{display:block;padding:0 12px;border-left-width:1px;border-color:var(--line)}.mon details.mteam{border-left:4px solid var(--tc,var(--o))}.mon .mjou[open] .mjm{margin-top:6px}.mnpan summary{display:flex;align-items:center;gap:10px;min-height:68px;cursor:pointer;list-style:none}.mnpan .mjou summary::-webkit-details-marker,.mnpan .mteam summary::-webkit-details-marker,.mnacc summary::-webkit-details-marker{display:none}
+.mnfn{flex:1;min-width:0;display:grid;gap:1px}.mnfn b{font-size:15px;line-height:1.25}.mnfn small{font-size:12px;color:var(--mut)}.mnfn em{font-style:normal;font-size:12px;font-weight:700;color:var(--otxt)}
+.mnpc{padding:0 0 10px}.mnsuivi{flex:none;min-height:40px;padding:0 10px;border-radius:10px;border:1px solid var(--line);background:var(--card2);color:var(--otxt);font:800 12px "Manrope",sans-serif;cursor:pointer}
+.mncoeur{flex:none;width:40px;height:40px;border:0;background:none;color:var(--o);font-size:22px;cursor:pointer}
+.mnlarge{width:100%;min-height:46px;margin:6px 0 10px;border-radius:12px;border:1px solid var(--o);background:none;color:var(--otxt);font:800 14px "Manrope",sans-serif;cursor:pointer}
+.mnmed{margin:0 0 12px}.mnmed .st-c{margin-bottom:2px}.mnsv{display:inline-flex;align-items:center;gap:6px;min-height:40px;border:0;background:none;color:var(--mut);font:700 12.5px "Manrope",sans-serif;cursor:pointer}.mnsv[aria-pressed=true]{color:var(--otxt)}.mnsv[aria-pressed=true] path{fill:currentColor}
+.mnacc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0 12px;margin:0 0 8px}.mnacc summary>i{font-style:normal;color:var(--mut);font-size:20px}.mnacc[open] summary>i{transform:rotate(90deg)}
+.mninter{display:flex;align-items:center;gap:10px;width:100%;min-height:60px;border:0;border-bottom:1px solid var(--line);background:none;color:inherit;font:inherit;text-align:left;padding:8px 0;cursor:pointer}.mninter:last-child{border-bottom:0}.mninter>span{flex:1}.mninter b{display:block;font-size:14.5px}.mninter small{display:block;font-size:12px;color:var(--mut)}
+.mninter i{flex:none;width:46px;height:28px;border-radius:99px;background:var(--line);position:relative}.mninter i::after{content:"";position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:#fff;transition:left .15s}.mninter[aria-checked=true] i{background:var(--o)}.mninter[aria-checked=true] i::after{left:21px}.mninter:disabled{opacity:.5;cursor:default}
+.mon .mnf button{flex:1 1 auto}.mntabs button{font-size:11.5px;white-space:nowrap}
+@media (max-width:359px){.mntabs button{font-size:10px}.mnsuivi{padding:0 6px;font-size:11px}}

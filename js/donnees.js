@@ -11,7 +11,7 @@ function gardes(){for(const id of favs){const b=BRUT.get(id);if(b)GARDES[id]=JSO
   for(const id in GARDES)if(!favs.has(id))delete GARDES[id];
   try{localStorage.setItem("nba:gardes",JSON.stringify(GARDES))}catch(e){}
   const ici=new Set(items.map(o=>o.id));ARCH=Object.values(GARDES).filter(a=>a&&a.id&&!ici.has(a.id)&&!QZ.has(a.id)).map(a=>szWrap(Object.assign({},a)))}
-const article=id=>items.find(x=>x.id==id)||ARCH.find(x=>x.id==id);
+const article=id=>items.find(x=>x.id==id)||ARCH.find(x=>x.id==id)||nlArticle(id);
 let CALKO=false;
 /* Quarantaine : articles écartés par le contrôle automatique (quarantaine.json), ou inutilisables tels quels */
 let QZ=new Set(),ATQ={};const lireQZ=()=>Promise.race([fetch("quarantaine.json",{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(q=>{if(q&&q.articles)QZ=new Set(Object.keys(q.articles));ATQ=q&&q.attributions||{}}).catch(()=>{}),new Promise(f=>setTimeout(f,1500))]);

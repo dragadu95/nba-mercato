@@ -27,7 +27,7 @@ Règles : une rubrique n'est appelée par le socle qu'à travers `sur(...)` ; ri
 | `watch.js` | NBA Watch |
 | `equipe.js` | Page équipe |
 | `stories.js` | Stories |
-| `mon-nba.js` | Mon NBA |
+| `mon-nba.js` | Mon NBA : onglets Pour moi, Favoris, Mon fil, Médias, Mon espace (les articles non lus sont tenus par `favoris.js`) |
 | `audio.js` | Écoute des stories |
 | `navigation.js` | Onglet Équipe et navigation |
 | `lecteur.js` | Lecteur d'article |
