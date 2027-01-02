@@ -4190,7 +4190,38 @@ async def appli(nav):
     return E
 
 
-GROUPES = {"appli": appli, "maturation": maturation, "evolution": radar_evolution, "cercle": radar_cercle, "operations": radar_operations, "pulse": nba_pulse, "centre": centre_match, "onair": onair, "finalisation": finalisation, "emission": emission, "passerelles": passerelles, "showtime": showtime, "videos": videos_, "interactions": interactions, "daily": daily, "reco": reco, "progres": progres, "morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "calculs": calculs, "fiabilite": fiabilite, "liens": liens, "direct": en_direct, "p0": p0, "p1": p1, "emission": emission, "conducteur": conducteur}
+async def actualiser_infos(nav):
+    """Bouton Actualiser de My Catch Up : les nouvelles infos arrivent sans recharger la page."""
+    E = []
+    def vu(c, m):
+        if not c:
+            E.append(m)
+    F = fichiers()
+    async with Site(nav, F=F) as s:
+        await s.va("", 2000)
+        if not await s.pg.query_selector("[data-actu]"):
+            return ["bouton Actualiser absent"]
+        await s.pg.evaluate("window.temoin=1")
+        await s.pg.click("[data-actu]")
+        await s.pg.wait_for_timeout(1200)
+        t = await s.pg.evaluate("document.querySelector('[data-actu]').textContent")
+        vu("dernières infos" in t and await s.pg.evaluate("document.getElementById('cu').hidden"), "rien de neuf, sans ouvrir le programme : " + t)
+        F["data.json"] = donnees(ARTICLES + [art("neuf-1", ["mercato"], "Une info toute neuve", "Résumé de l'info neuve.")])
+        await s.pg.click("[data-actu]")
+        await s.pg.wait_for_timeout(1500)
+        t = await s.pg.evaluate("document.querySelector('[data-actu]').textContent")
+        vu("1 nouvelle info" in t and await s.pg.evaluate("items.some(o=>o.id=='neuf-1')&&window.temoin===1"), "nouvelle info sans rechargement : " + t)
+        await s.ctx.set_offline(True)
+        await s.ctx.unroute(BASE + "**")
+        await s.pg.click("[data-actu]")
+        await s.pg.wait_for_timeout(1200)
+        t = await s.pg.evaluate("document.querySelector('[data-actu]').textContent")
+        vu("Pas de réseau" in t, "hors ligne : " + t)
+        vu(not s.erreurs, "erreurs : %s" % s.erreurs)
+    return E
+
+
+GROUPES = {"actualiser": actualiser_infos, "appli": appli, "maturation": maturation, "evolution": radar_evolution, "cercle": radar_cercle, "operations": radar_operations, "pulse": nba_pulse, "centre": centre_match, "onair": onair, "finalisation": finalisation, "emission": emission, "passerelles": passerelles, "showtime": showtime, "videos": videos_, "interactions": interactions, "daily": daily, "reco": reco, "progres": progres, "morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "calculs": calculs, "fiabilite": fiabilite, "liens": liens, "direct": en_direct, "p0": p0, "p1": p1, "emission": emission, "conducteur": conducteur}
 
 
 async def main():
