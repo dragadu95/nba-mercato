@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Construit _site/ à partir d'une liste d'autorisation : rien d'autre n'est publié."""
 import datetime as dt, json, pathlib, re, shutil, subprocess, sys
+from zoneinfo import ZoneInfo
 R = pathlib.Path.cwd(); S = R / "_site"
 AUTORISE = ["index.html", "404.html", "lecteur.html", "CNAME", ".nojekyll", "manifest.webmanifest", "sw.js", "robots.txt", "sitemap.xml",
             "icon-180.png", "icon-192.png", "icon-512.png", "icon-512-m.png", "og.png", "data.json", "data-accueil.json", "quarantaine.json",
@@ -37,7 +38,19 @@ try:
             articles.append({"id": a["id"], "titre": a.get("titre", "")[:120] if sur else "", "equipes": a.get("equipes") or [], "joueurs": a.get("joueurs") or []})
     except (OSError, ValueError, KeyError, TypeError, AttributeError) as e:
         print("articles non transmis :", e)
-    (S / "nuit.json").write_text(json.dumps({"jours": dict(list(nuits.items())[-3:]), "articles": articles[:30]}, ensure_ascii=False), encoding="utf-8")
+    # édition du matin : complète quand la relecture juridique (dernière étape de la rédaction) a daté sa note du matin
+    edition = ""
+    try:
+        notes = (R / "juridique/journal.md").read_text(encoding="utf-8")
+        edition = max((j for j, h in re.findall(r"^## (\d{4}-\d\d-\d\d) (\d\d):\d\d", notes, re.M) if 5 <= int(h) < 12), default="")
+    except OSError as e:
+        print("édition du matin inconnue :", e)
+    # tant qu'elle manque (10 h 30 au plus tard), la nuit passée n'est pas annoncée comme finie : l'alerte attend
+    paris = dt.datetime.now(ZoneInfo("Europe/Paris"))
+    nuit = (paris.date() - dt.timedelta(days=1)).isoformat()
+    if edition and edition < paris.date().isoformat() and paris.strftime("%H:%M") < "10:30" and nuit in nuits:
+        nuits[nuit] = [nuits[nuit][0], 0]
+    (S / "nuit.json").write_text(json.dumps({"edition": edition, "jours": dict(list(nuits.items())[-3:]), "articles": articles[:30]}, ensure_ascii=False), encoding="utf-8")
 except (OSError, ValueError, KeyError, TypeError, AttributeError) as e:
     print("nuit.json non écrit :", e)
 print(n, "fichiers publiés, version", commit[:8])

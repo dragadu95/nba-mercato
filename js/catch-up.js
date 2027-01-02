@@ -736,6 +736,7 @@ function maj(){const N=nouveautes(),reste=R().ids.filter(id=>!R().done[id]).leng
 function voirVideos(){const N=nuitsVoulues(),av=REVOIR;REVOIR=true;try{VDISPO=N.length?conducteur(15,N).some(i=>i.type=="video"):null}finally{REVOIR=av}}
 async function open(how){stPrep();
   if(!items.length||!night())return;
+  if(how!="retour"&&attente()){cuAccueil();return}
   await loadINT();AR=await loadARC()||[];await ensureRec();await Promise.race([Promise.all([ensureFeu(),dpTout()]),new Promise(r=>setTimeout(r,3000))]);note="";visit();cuPing("ouvert");
   voirVideos();
   retour(false);const first=box.hidden;box.hidden=false;document.body.style.overflow="hidden";
@@ -859,10 +860,15 @@ window.catchUpBanner=()=>{suivi();
   if(fini&&box.hidden)prog=retrouve(r);
   const sit=fini&&INT?situation(periodeRun(r)):null,reste=sit?sit.non.length:0,ajour=fini&&!plus&&!absent()&&!reste,sur_=(!e||e.etat=="prete"||e.etat=="sans")&&!(fini&&(attendues(periodeRun(r)).length||enPreparation())),
     vu=!!(r&&n&&r.night===n&&r.ids.length&&r.ids.every(id=>r.done[id]))&&!plus&&!absent()&&sur_&&(!e||e.etat!="sans")&&(r.min==S.min||!(sur(rattrapable)||[]).length)&&!!sit&&sit.ajour;
+  if(attente())return`<div class="mcu"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="96"/><circle cx="100" cy="100" r="62"/><circle cx="100" cy="100" r="26"/><path d="M4 100H196"/></svg>
+  <span class="k"><span>My Catch <i>Up</i></span><small class="mr mr-actu">En préparation</small></span>
+  <span class="h">Ta nuit NBA,<em>à ton rythme.</em></span>
+  <span class="n"><span class="mr-t" role="status"><b>Ta nuit arrive, complète, vers 9 h</b><small>${esc(nuitCourte(n))} · résultats, infos et vérifications en cours</small></span></span>
+  <button type="button" class="mcu-go" disabled><i>▶</i>Bientôt prête</button></div>`;
   return`<div class="mcu"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="96"/><circle cx="100" cy="100" r="62"/><circle cx="100" cy="100" r="26"/><path d="M4 100H196"/></svg>
   <span class="k"><span>My Catch <i>Up</i></span>${e?`<small class="mr mr-${vu?"vu":e.etat}">${vu?"Déjà vu":ETATS[e.etat][0]}</small>`:n?`<small>${esc(nightLabel(n))}</small>`:""}</span>
   <span class="h">Ta nuit NBA,<em>à ton rythme.</em></span>
-  ${e?`<span class="n">${teams.length?`<span>${teams.map(t=>ecu(t,30)).join("")}</span>`:""}<span class="mr-t" role="status"><b>${esc(vu?"Tu as déjà vu ta nuit · "+resultats(e):titreE)}</b><small>${esc(detail)}</small><button type="button" class="mcu-actu" data-actu aria-live="polite">${ACTU||"↻ Actualiser"}</button></span></span>`:L.length?`<span class="n"><span>${teams.map(t=>ecu(t,30)).join("")}</span>${L.length} match${L.length>1?"s":""}</span>`:""}
+  ${e?`<span class="n">${teams.length?`<span>${teams.map(t=>ecu(t,30)).join("")}</span>`:""}<span class="mr-t" role="status"><b>${esc(vu?"Tu as déjà vu ta nuit · "+resultats(e):titreE)}</b><small>${esc(detail)}</small></span></span>`:L.length?`<span class="n"><span>${teams.map(t=>ecu(t,30)).join("")}</span>${L.length} match${L.length>1?"s":""}</span>`:""}
   ${absent()?`<span class="mcu-abs"><b>${resumeAbs().txt}</b>${resumeAbs().k?`<small>${resumeAbs().k} info${resumeAbs().k>1?"s":""} sur tes joueurs et équipes</small>`:""}</span>`:""}
   <span class="q">Tu as combien de temps ?<details class="mcu-menu"${document.querySelector("#stw .mcu-menu[open]")?" open":""}><summary class="mcu-sum" aria-label="Période et réglages">${PERIODES[per()]||"Réglages"} ▾</summary><span class="mcu-pop">${n?choixPeriode("mcu-per"):""}<button type="button" class="mcu-perso" data-cu="open" aria-label="Personnaliser : favoris et spoilers">⚙ Réglages</button></span></details></span>
   <span class="m">${[2,5,15,25].map(k=>`<button type="button" data-cu="pick" data-min="${k}"${S.min==k?' class="on" aria-pressed="true"':' aria-pressed="false"'}><b>${mnt(k)}<u>min</u></b><small>${short[k]}</small></button>`).join("")}</span>`+
