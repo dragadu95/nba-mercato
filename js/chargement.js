@@ -27,6 +27,20 @@ async function load(){
   catch(e){pret();if(items.length)return;$("ed").textContent="";$("stw").innerHTML="";$("home").innerHTML='<p class="empty" role="alert"><b>Les actus sont momentanément indisponibles</b>Vérifie ta connexion, puis réessaie.<br><button type="button" class="teamgo" id="encore">Réessayer</button></p>';$("encore").onclick=()=>location.reload()}
 }
 addEventListener("hashchange",()=>{try{if(location.hash==dlHash())return;if(!location.hash)go("home");else dlOpen()}catch(e){}});
-/* appli gardée en arrière-plan : au retour, les résultats sont relus (au plus toutes les 5 minutes) */
-let RELU=Date.now();
-document.addEventListener("visibilitychange",()=>{if(document.hidden||Date.now()-RELU<3e5)return;RELU=Date.now();loadStats().then(()=>sur(rerender))});
+/* tout relire sans recharger la page : actus, résultats, vidéos. Rend le nombre d’infos nouvelles, ou null si rien n’a pu être lu. */
+let RELU=Date.now(),RELIT=null,ACTU="";
+function rafraichir(){return RELIT||(RELIT=(async()=>{RELU=Date.now();
+  try{const avant=new Set(items.map(o=>o.id)),j=await lireInfos(frais("data.json")),s=sig(j),neuf=s!==SIGL||!COMPLET;
+    if(neuf){apply(j,true);SIGL=s;COMPLET=true}
+    await loadStats();sur(rerender);cuAccueil();return items.filter(o=>!avant.has(o.id)).length}
+  catch(e){return null}finally{RELIT=null}})())}
+/* en lecture, dans un programme ou une story, rien ne bouge sous les yeux */
+const occupe=()=>["cu","rd","sv","fmd"].some(i=>{const e=$(i);return e&&!e.hidden});
+const auCalme=()=>{if(!document.hidden&&!occupe()&&Date.now()-RELU>=3e5)rafraichir()};
+/* appli gardée en arrière-plan : au retour puis toutes les 10 minutes à l’écran, les infos sont relues (au plus toutes les 5 minutes) */
+document.addEventListener("visibilitychange",auCalme);setInterval(auCalme,6e5);
+/* le bouton du bloc My Catch Up */
+document.addEventListener("click",async e=>{const b=e.target.closest&&e.target.closest("[data-actu]");if(!b)return;e.preventDefault();e.stopImmediatePropagation();
+  ACTU="Actualisation…";cuAccueil();const n=await rafraichir();
+  ACTU=n==null?"Pas de réseau, réessaie":n?`✓ ${n} nouvelle${n>1?"s":""} info${n>1?"s":""}`:"✓ Tu as les dernières infos";cuAccueil();
+  setTimeout(()=>{ACTU="";if(!occupe())cuAccueil()},6e3)},true);
