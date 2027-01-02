@@ -17,7 +17,10 @@ let SZP=2;try{const v=localStorage.getItem("nba:szp");if(v!=null&&/^\d{1,2}$/.te
 function szLimite(){const n=dkey(J.szRef||(J.scores||{}).date||"");if(!SZP||n.length!=10)return"";return new Date(Date.parse(n)-(SZP-1)*864e5).toISOString().slice(0,10)}
 /* My Catch Up : tant qu'un rattrapage de plusieurs nuits est à l'écran, toute la période est protégée */
 let SZCU="";
-const szDans=d=>{let l=szLimite();if(l&&SZCU&&SZCU<l)l=SZCU;return!l||!d||dkey(d)>=l};
+/* la période choisie dans My Catch Up (« 3 jours », « Depuis ma visite »…) est protégée sur tous les écrans, pas seulement
+   dans le programme : on ne découvre pas sur l'accueil un résultat qu'on s'apprête à rattraper. Gardée d'une visite à l'autre. */
+let SZPER="";try{const v=localStorage.getItem("nba:szper");if(/^\d{4}-\d\d-\d\d$/.test(v||""))SZPER=v}catch(e){}
+const szDans=d=>{let l=szLimite();for(const x of[SZCU,SZPER])if(l&&x&&x<l)l=x;return!l||!d||dkey(d)>=l};
 const szProt=d=>nsOn()&&szDans(d);
 /* une seule règle pour tous les écrans. k = « date américaine|équipe à domicile ». Un match révélé (ou toute sa soirée
    depuis le calendrier) l'est partout ; les articles, eux, se révèlent un par un. */

@@ -383,3 +383,7 @@ body.horsligne .pwa-v{margin-bottom:37px}
 .pwa-l{display:flex;gap:10px;align-items:center;min-height:44px;cursor:pointer}.pwa-l input{width:20px;height:20px;accent-color:#ff6b1f;flex:none}.pwa-l span{display:grid;line-height:1.3}.pwa-l small{opacity:.75}
 .pwa-cl{flex:none;width:44px;height:44px;display:grid;place-items:center;border:0;border-radius:999px;background:none;color:#f1f0ec;cursor:pointer}.pwa-cl svg{width:22px;height:22px}.pwa-cl.on{color:#ff6b1f}.pwa-cl[hidden]{display:none}
 .mcu .mcu-go:disabled{opacity:.55;cursor:default}
+
+/* zone tactile élargie sans déplacer la mise en page */
+.mf-t,.mf-f,.ecu-t{position:relative}
+.mf-t::after,.mf-f::after,.ecu-t::after{content:"";position:absolute;left:-4px;right:-4px;top:50%;height:36px;transform:translateY(-50%)}

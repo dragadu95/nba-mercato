@@ -4323,7 +4323,96 @@ async def edition_du_matin(nav):
     return E
 
 
-GROUPES = {"edition": edition_du_matin, "appli": appli, "maturation": maturation, "evolution": radar_evolution, "cercle": radar_cercle, "operations": radar_operations, "pulse": nba_pulse, "centre": centre_match, "onair": onair, "finalisation": finalisation, "emission": emission, "passerelles": passerelles, "showtime": showtime, "videos": videos_, "interactions": interactions, "daily": daily, "reco": reco, "progres": progres, "morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "calculs": calculs, "fiabilite": fiabilite, "liens": liens, "direct": en_direct, "p0": p0, "p1": p1, "emission": emission, "conducteur": conducteur}
+async def dossiers_suivis(nav):
+    """Dossiers Radar suivis un par un, et Safe Zone alignée sur la période de My Catch Up."""
+    E = []
+
+    def vu(cond, msg):
+        if not cond:
+            E.append(msg)
+
+    U, H = "Utah Jazz", "Miami Heat"
+
+    def r(i, jour, joueur, degre, vers=H, insider="Insider A"):
+        x = {"dossier": joueur, "degre": degre, "type": "transfert", "joueurs": [joueur], "equipes": [U, vers], "insider": insider, "media": "Média", "resume": f"{joueur} : {degre} {vers}."}
+        return art(i, ["mercato"], f"{joueur} {i}", "Résumé.", [joueur], [U], {}, rumeur=x, date=J(jour), ajouteLe=J(jour) + "T08:00")
+
+    A = [r("a1", 3, "Suivi Un", "pourrait"), r("b1", 3, "Autre Deux", "intéressé")]
+    cle = "suivi-un"
+    async with Site(nav, fichiers(donnees(A)), stockage={"nba:nospoil": "0"}) as s:
+        pg = s.pg
+        await s.va("#/radar", 2500)
+        vu(not await pg.locator("#rrSuivis").is_visible(), "bloc de suivi visible sans aucun dossier suivi")
+        await pg.click(f'#rrRad .rr-dot[data-rr-sel="{cle}"]')
+        b = pg.locator("#rrPrev [data-rr-suivre]")
+        vu(await b.get_attribute("aria-pressed") == "false", "bouton déjà actif")
+        await b.click()
+        t = await pg.inner_text("#rrSuivis")
+        vu("Suivi Un" in t and "Rien de neuf" in t, f"dossier suivi absent : {t!r}")
+        vu(await pg.locator(f'#rrRad .rr-dot[data-rr-sel="{cle}"] .rr-et').count() == 1, "pas de repère sur le cercle")
+        garde = await pg.evaluate("localStorage.getItem('nba:dossiers')")
+        vu(bool(garde) and cle in json.loads(garde), "suivi non conservé")
+        # la fiche porte le même état, et permet de ne plus suivre
+        await pg.evaluate(f"radarDossier('{cle}')")
+        vu(await pg.locator("#rrC [data-rr-suivre]").get_attribute("aria-pressed") == "true", "fiche : état du suivi")
+        await pg.click("#rrC [data-rr-suivre]")
+        vu(await pg.evaluate("localStorage.getItem('nba:dossiers')") == "{}", "arrêt du suivi depuis la fiche")
+        vu(not s.erreurs, f"suivi : {s.erreurs[:2]}")
+    # le dossier évolue entre deux visites, même hors des favoris
+    A2 = A + [r("a2", 0, "Suivi Un", "attendu", insider="Insider B")]
+    for largeur, hauteur in ((390, 844), (1280, 800)):
+        async with Site(nav, fichiers(donnees(A2)), stockage={"nba:nospoil": "0", "nba:dossiers": garde}, largeur=largeur, hauteur=hauteur) as s:
+            pg = s.pg
+            await s.va("#/radar", 2500)
+            t = await pg.inner_text("#rrSuivis")
+            vu("Passe de « Simple rumeur » à « Ça se précise »" in t and "1 avec du nouveau" in t, f"{largeur} : évolution : {t!r}")
+            await s.va("#/mon-nba", 2000)
+            t = await pg.inner_text("#vMon")
+            vu("★ Suivi" in t and "Suivi Un" in t, f"{largeur} : dossier suivi absent de Mon NBA")
+            await s.va("#/radar", 1500)
+            await pg.click(f'#rrSuivis [data-rr-open="{cle}"]')
+            await pg.click("#rrX")
+            await pg.wait_for_timeout(300)
+            t = await pg.inner_text("#rrSuivis")
+            vu("Rien de neuf" in t, f"{largeur} : repère non remis à jour après lecture : {t!r}")
+            if largeur >= 1000:
+                c, p = await pg.locator("#rrRad").bounding_box(), await pg.locator("#rrPrev").bounding_box()
+                vu(p["x"] >= c["x"] + c["width"], f"ordinateur : dossier pas à côté du cercle ({c}, {p})")
+            else:
+                vu(await pg.evaluate("document.documentElement.scrollWidth<=innerWidth"), "mobile : défilement horizontal")
+            vu(not s.erreurs, f"{largeur} : {s.erreurs[:2]}")
+    # le dossier a quitté les articles en ligne : dit tel quel, et retirable
+    async with Site(nav, fichiers(donnees([A[1]])), stockage={"nba:nospoil": "0", "nba:dossiers": garde}) as s:
+        pg = s.pg
+        await s.va("#/radar", 2500)
+        t = await pg.inner_text("#rrSuivis")
+        vu("Plus dans les articles en ligne" in t and "Suivi Un" in t, f"dossier disparu : {t!r}")
+        await pg.click("#rrSuivis .rr-st")
+        vu(not await pg.locator("#rrSuivis").is_visible(), "dossier disparu impossible à retirer")
+        vu(not s.erreurs, f"disparu : {s.erreurs[:2]}")
+    # Safe Zone : la période choisie dans My Catch Up protège aussi l'accueil
+    for per, vue, attendu in (("nuit", J(4), False), ("3", J(4), True), ("3", J(0), False)):
+        async with Site(nav, stockage={"nba:nospoil": "1", "nba:szl": "1", "nba:visite": json.dumps({"premier": J(30), "dernier": J(1)}), "nba:catchup": etat(min=15, per=per, vue=vue, used=True)}) as s:
+            await s.va("", 4500)
+            z = await s.pg.evaluate("({p:localStorage.getItem('nba:szper')||'',l:typeof szLimite=='function'?szLimite():'',d:SZPER})")
+            vu(bool(z["d"]) == attendu and (not attendu or z["d"] < z["l"]), f"période {per}, vu {vue} : {z}")
+            vu(not s.erreurs, f"période {per} : {s.erreurs[:2]}")
+
+
+    # une vidéo refusée laisse sa place à un autre résumé autorisé du même match, s'il en existe un
+    async with Site(nav, stockage={"nba:nospoil": "0"}) as s:
+        await s.va("", 4000)
+        z = await s.pg.evaluate("""()=>{const d='2027-01-01',x={k:d+'|Miami Heat',ext:'Denver Nuggets',dom:'Miami Heat'};
+          const v=(id,chaine)=>({youtubeId:id,chaine,lecture:true,titre:'Résumé',match:d+'|'+x.dom,publie:d});
+          const A=[v('AAAAAAAAAAA','Prime Video Sport France'),v('BBBBBBBBBBB','NBA')];
+          const un=recapOf(d,x,A);VBAD.AAAAAAAAAAA=Date.now();const deux=recapOf(d,x,A);VBAD.BBBBBBBBBBB=Date.now();const trois=recapOf(d,x,A);
+          delete VBAD.AAAAAAAAAAA;delete VBAD.BBBBBBBBBBB;return[un&&un.youtubeId,deux&&deux.youtubeId,trois&&trois.youtubeId]}""")
+        vu(z == ["AAAAAAAAAAA", "BBBBBBBBBBB", None], f"vidéo de secours : {z}")
+
+    return E
+
+
+GROUPES = {"edition": edition_du_matin, "appli": appli, "maturation": maturation, "evolution": radar_evolution, "cercle": radar_cercle, "operations": radar_operations, "pulse": nba_pulse, "centre": centre_match, "onair": onair, "finalisation": finalisation, "emission": emission, "passerelles": passerelles, "showtime": showtime, "videos": videos_, "interactions": interactions, "daily": daily, "reco": reco, "progres": progres, "morning": morning, "modules": modules, "coherence": coherence, "safezone": safezone, "pages": pages, "donnees": donnees_douteuses, "catchup": catchup, "pannes": pannes, "soir": programme, "sansmatch": sans_match, "monnba": mon_nba, "evenements": evenements, "watch": watch, "calculs": calculs, "fiabilite": fiabilite, "liens": liens, "direct": en_direct, "p0": p0, "p1": p1, "emission": emission, "conducteur": conducteur, "suivi": dossiers_suivis}
 
 
 async def main():

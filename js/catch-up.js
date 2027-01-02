@@ -57,7 +57,7 @@ const rub=o=>o._rub||GENRES[isGrand(o)?o.genre:""]||RUB[catsOf(o).filter(c=>c!="
 const titre=o=>o.titre_sr&&nsOn()?o.titre_sr:hide(o.titre)&&!shown.has(o.id)?rub(o)+((o.equipes||[])[0]?" · "+shortT(o.equipes[0]):"")+" (titre masqué)":o.titre;
 
 function matches(){const d=night(),L=((INT&&INT.nuits)||{})[d]||[],G=((J.scores||{}).matchs)||[],P=habits();
-  return L.map(x=>{const v=videoFor(x,d),r=v>=0?{youtubeId:vids[v].youtubeId,lecture:true}:recapOf(d,x,AR);
+  return L.map(x=>{const v=videoFor(x,d),r=v>=0&&!VBAD[vids[v].youtubeId]?{youtubeId:vids[v].youtubeId,lecture:true}:recapOf(d,x,AR);
     const a=r&&AR.find(e=>e.youtubeId==r.youtubeId),rc=r&&r.lecture!==false&&!VBAD[r.youtubeId]?Object.assign({},a,r):null;
     const top=(G.find(m=>m.dom==x.dom&&m.ext==x.ext)||{}).top||"",pts=Math.max(0,...[...top.matchAll(/(\d+) pts/g)].map(q=>+q[1]));
     const fav=!!S.boost&&([x.ext,x.dom].some(t=>MON.teams.includes(t))||MON.players.some(p=>top.includes(p.split(" ").pop())));
@@ -473,7 +473,10 @@ function noterProposes(){const d=night();S.prop=S.prop||{};prog.forEach(i=>[i.id
   const j=prog.find(i=>i.chap=="pause"||i.chap=="culture");if(j)S.jeu=j.type=="pick"?"pick":j.mod}
 /* un résumé se révèle bloqué : la carte du match, avec son décryptage, prend sa place ; rien n'est ajouté pour combler */
 window.cuVideoFail=id=>{if(!R())return;const k=prog.findIndex(i=>i.type=="video"&&i.rc.youtubeId==id);if(k<0)return;
-  const o=prog[k],c=Object.assign({},o,{id:"m-"+o.x.k,type:"match",sec:ECRAN.match+secRenfort(o,R().min)+secProf(o,R().min,o.prof)});delete c.rc;(R().bad=R().bad||{})[c.id]=id;delete R().done[o.id];
+  const o=prog[k],autre=recapOf(nuitK(o.x.k),o.x,AR);
+  /* une autre source autorisée a le même résumé : on la propose avant de renoncer à la vidéo */
+  if(autre&&autre.lecture===true){prog[k]=Object.assign({},o,{rc:autre});note="Cette vidéo est refusée ici : en voici une autre.";save();render();return}
+  const c=Object.assign({},o,{id:"m-"+o.x.k,type:"match",sec:ECRAN.match+secRenfort(o,R().min)+secProf(o,R().min,o.prof)});delete c.rc;(R().bad=R().bad||{})[c.id]=id;delete R().done[o.id];
   if(prog.some(i=>i.id==c.id))prog.splice(k,1);else prog[k]=c;Object.assign(R(),empreinteProg(prog));R().idx=Math.min(k,prog.length-1);
   note="Résumé indisponible ici : voici la fiche du match.";save();render()};
 
@@ -850,7 +853,12 @@ if(history.state&&history.state.cu)try{history.replaceState(null,"")}catch(e){}
 /* jamais d'estimation avant les feuilles de match et les fiches : sans elles, plusieurs cartes manquent au calcul */
 const reel=()=>{if(!PRET||!FEUok||!DPD)return"";const L=sur(build)||[],t=sum(L);return L.length&&t<mnt(S.min)*60*(S.min==2?.6:.9)?`<span class="mcu-neuf">≈ ${dur(t)} de contenu réel pour l’instant</span>`:""};
 let PRET=false;
-window.catchUpBanner=()=>{suivi();
+/* la Safe Zone suit la période choisie, partout : tant que les infos ne sont pas là, on garde la dernière connue */
+function szPeriode(){if(!night()||!INT)return;/* seules les nuits pas encore rattrapées : une fois le programme terminé, la protection habituelle reprend */
+  const v=multi()?nuits(per()).find(k=>!S.vue||k>S.vue)||"":"";
+  const note=$("szCu");if(note){note.hidden=!v;note.textContent=v?"My Catch Up : « "+PERIODES[per()]+" » est choisi, les résultats depuis la nuit du "+quand(v)+" restent aussi protégés.":""}
+  if(v==SZPER)return;SZPER=v;try{localStorage.setItem("nba:szper",v)}catch(e){}if(nsOn())setTimeout(()=>sur(rerender))}
+window.catchUpBanner=()=>{suivi();sur(szPeriode);
   const L=((J.scores||{}).matchs)||[],teams=L.slice(0,3).flatMap(m=>[m.ext,m.dom]),n=night();
   const short={2:"Express",5:"Essentiel",15:PRET?(sur(voirVideos),modeNom(15)):"Highlights",25:"Immersion"};
   const e=matinee(),r=R(),meme=!r||!r.per||r.per==per(),fini=!!(r&&n&&r.night===n&&meme&&r.min==S.min&&r.ids.every(id=>r.done[id])),R2=fini&&!absent()?sur(rattrapable)||[]:[],plus=R2.length,duree=Math.max(1,Math.round(sum(R2)/60));
@@ -879,5 +887,5 @@ window.cuCarte=id=>prog.find(x=>x.id==id);window.cuRedessine=()=>{if(!box.hidden
 window.cuOublie=()=>{try{localStorage.removeItem("nba:modules")}catch(e){}S.seen={};S.modVus={};S.run=null;S.per="";S.vue="";S.used=false;RV.clear();save()};
 visit();cuAccueil();
 /* préchargement au calme : le programme s'ouvre sans attendre */
-setTimeout(async()=>{try{const[,a]=await Promise.all([loadINT(),loadARC(),ensureRec()]);AR=a||AR;PRET=true;cuAccueil();if(S.used){await Promise.all([ensureFeu(),dpTout()]);cuAccueil()}}catch(e){}},2500);
+setTimeout(async()=>{try{const[,a]=await Promise.all([loadINT(),loadARC(),ensureRec()]);AR=a||AR;PRET=true;sur(szPeriode);cuAccueil();if(S.used){await Promise.all([ensureFeu(),dpTout()]);cuAccueil()}}catch(e){}},2500);
 })();
