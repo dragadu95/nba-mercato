@@ -57,7 +57,7 @@ const PG=(function(){
   function peindre(id){if(id.slice(0,2)!="a:")return;const k=id.slice(2),e=etat(id);
     document.querySelectorAll("[data-o]").forEach(el=>{if(el.dataset.o!=k)return;el.classList.toggle("lu",e=="fini");const b=el.querySelector(".s,.m");if(!b)return;const v=b.querySelector(".pg");if(v)v.remove();b.insertAdjacentHTML("afterbegin",etiquette(id))})}
   function effacer(){D=vide();D.actif=Date.now();ecrire();
-    try{LUS.clear();localStorage.removeItem("nba:lus");SEENS.clear();localStorage.removeItem("nba:stseen")}catch(e){}
+    try{LUS.clear();localStorage.removeItem("nba:lus");SEENS.clear();localStorage.removeItem("nba:stseen");lcEffacer()}catch(e){}
     if(window.cuOublie)cuOublie()}
   /* ---- Ce qui est réellement à l'écran, seconde par seconde ---- */
   let quoi="",sec=0;

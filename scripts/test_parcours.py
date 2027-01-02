@@ -669,68 +669,111 @@ async def mon_nba(nav):
     st["feuilles-recentes"] = st["feuilles"]
     data = donnees(absences=[{"joueur": "LeBron James", "equipe": "Los Angeles Lakers", "date_match": J(0), "source": "Source Test", "url": "https://example.org/a"}])
     mon = {"teams": ["Denver Nuggets"], "players": ["Nikola Jokic", "LeBron James"], "cats": [], "prev": "2020-01-01T00:00:00Z", "last": "2020-01-01T00:00:00Z"}
+    aller = lambda pg, k: pg.click(f'#vMon .mntabs [data-mtab="{k}"]')
+    ouvrir = lambda pg: pg.evaluate("document.querySelectorAll('#vMon details[data-mpli]').forEach(d=>d.open=true)")
     for ns in ("1", "0"):
         async with Site(nav, fichiers(data, st), stockage={"nba:nospoil": ns, "nba:mon": json.dumps(mon)}) as s:
             await s.va("#/mon-nba", 2500)
-            onglet = lambda k: s.pg.click(f'#vMon .mntabs [data-mtab="{k}"]')
-            t = await s.pg.inner_text("#vMon")
-            vu("DEPUIS TA DERNIÈRE VISITE" in t.upper(), f"synthèse absente (nospoil={ns})")
-            for k in ("equipes", "actus", "resume", "joueurs"):
-                await onglet(k)
-                await s.pg.wait_for_timeout(500)
-                vu(await s.pg.locator(".mnpan h3").count() >= 1, f"onglet {k} vide (nospoil={ns})")
-                vu(await s.pg.evaluate("document.documentElement.scrollWidth<=innerWidth"), f"débordement : onglet {k}")
-            t = await s.pg.inner_text("#vMon")
+            pg = s.pg
+            vu(await pg.locator("#vMon .mntabs [data-mtab]").count() == 5, "cinq onglets")
+            t = (await pg.inner_text("#vMon")).upper()
+            vu("MES ARTICLES NON LUS" in t and "DEPUIS TA DERNIÈRE VISITE" not in t, f"Pour moi (nospoil={ns})")
+            for k in ("favoris", "fil", "medias", "espace", "moi"):
+                await aller(pg, k)
+                await pg.wait_for_timeout(700)
+                vu(await pg.locator(".mnpan h3").count() >= 1, f"onglet {k} vide (nospoil={ns})")
+                vu(await pg.evaluate("document.documentElement.scrollWidth<=innerWidth"), f"débordement : onglet {k}")
+            await aller(pg, "favoris")
+            await ouvrir(pg)
+            await pg.wait_for_timeout(1200)
+            await ouvrir(pg)
+            t = await pg.inner_text("#vMon")
             vu("Forfait annoncé" in t, "forfait sourcé absent")
             vu("aucune information vérifiée" in t or "Santé" in t, "disponibilité inconnue non signalée")
             if ns == "1":
                 vu("Tendance" not in t, "Safe Zone : tendance visible avant révélation")
-                await s.pg.click('[data-sz="player|Nikola Jokic"]')
-                await s.pg.wait_for_timeout(600)
-                vu("Tendance" in await s.pg.inner_text("#vMon"), "tendance absente après révélation")
-                await onglet("equipes")
-                await s.pg.wait_for_timeout(500)
-                vu(await s.pg.locator('[data-sz="team|Denver Nuggets"]').count() == 1, "Safe Zone : forme non protégée")
+                vu(await pg.locator('[data-sz="team|Denver Nuggets"]').count() == 1, "Safe Zone : forme non protégée")
+                await pg.click('[data-sz="player|Nikola Jokic"]')
+                await pg.wait_for_timeout(700)
+                vu("Tendance" in await pg.inner_text("#vMon"), "tendance absente après révélation")
             else:
                 vu("Tendance : 40,0 pts" in t, "tendance fausse ou absente")
-                await onglet("equipes")
-                await s.pg.wait_for_timeout(500)
-                vu(await s.pg.locator(".mforme i").count() == 5, "forme sur 5 matchs absente")
+                vu(await pg.locator(".mforme i").count() == 5, "forme sur 5 matchs absente")
             vu(not s.erreurs, f"erreurs : {s.erreurs}")
-            vu(await s.pg.evaluate("document.documentElement.scrollWidth<=innerWidth"), "débordement horizontal")
-    # commandes de l'interface : score manqué, recherche, filtres, article gardé, « + Suivre »
-    async with Site(nav, fichiers(data, st), stockage={"nba:nospoil": "1", "nba:mon": json.dumps(dict(mon, players=mon["players"] + ["Stephen Curry", "Luka Doncic"]))}) as s:
+    # articles non lus : ils restent d'une visite à l'autre, jusqu'à la lecture ou « Marquer comme lu »
+    stock = {"nba:nospoil": "0", "nba:mon": json.dumps(mon)}
+    async with Site(nav, fichiers(data, st), stockage=stock) as s:
         pg = s.pg
         await s.va("#/mon-nba", 2500)
-        voir = pg.locator("#vMon .mdv button[data-sz]")
-        if await voir.count():
-            cle = await voir.first.get_attribute("data-sz")
-            await voir.first.click()
-            await pg.wait_for_timeout(800)
-            vu(await pg.locator(f'#vMon .mdv button[data-sz="{cle}"]').count() == 0, "score manqué : « Voir » ne révèle rien")
-        else:
-            vu(False, "aucun match manqué à révéler")
-        await pg.click('#vMon .mntabs [data-mtab="joueurs"]')
-        await pg.fill("#monQ", "jokic")
-        vu(await pg.locator("#vMon .mjou:visible").count() == 1, "recherche parmi mes joueurs")
-        await pg.click('#vMon .mntabs [data-mtab="actus"]')
-        await pg.click('#vMon [data-mcat="blessures"]')
-        vu(await pg.locator('#vMon [data-mcat="blessures"]').get_attribute("aria-pressed") == "true", "filtre par rubrique")
-        await pg.click('#vMon [data-mcat="blessures"]')
-        garde = pg.locator("#vMon [data-mfav]").first
-        ident = await garde.get_attribute("data-mfav")
+        n = await pg.evaluate("monNonLus().length")
+        badge = lambda: pg.evaluate("document.getElementById('monN').textContent")
+        vu(n >= 2 and await badge() == str(n), f"badge et non-lus : {n} / {await badge()}")
+        await aller(pg, "fil")
+        vu(f"Non lus {n}" in await pg.inner_text("#vMon"), "compteur de Mon fil")
+        premier = await pg.locator("#vMon .mnart [data-mlu]").first.get_attribute("data-mlu")
+        await pg.locator(f'#vMon [data-mlu="{premier}"]').click()
+        await pg.wait_for_timeout(500)
+        vu(await pg.evaluate("monNonLus().length") == n - 1 and await badge() == (str(n - 1) if n > 1 else ""), "marquer comme lu : compteurs")
+        vu(await pg.locator(f'#vMon [data-mart="{premier}"]').count() == 0, "article lu encore dans les non-lus")
+        await pg.click('#vMon [data-mlf="tout"]')
+        vu(await pg.locator(f'#vMon [data-mart="{premier}"].lu').count() == 1, "article lu absent du fil complet")
+        garde = pg.locator(f'#vMon [data-mfav="{premier}"]')
         await garde.click()
         await pg.wait_for_timeout(400)
-        vu(ident in json.loads(await pg.evaluate("localStorage.getItem('nba:fav')") or "[]"), "article non gardé")
-        vu(await pg.locator(f'#vMon .mnpan [data-mfav="{ident}"]').get_attribute("aria-pressed") == "true", "marque-page non actualisé")
-        await pg.click("#vMon .monh [data-madd]")
-        vu(await pg.evaluate("document.activeElement.id=='monIn'&&$('monEd').open"), "« + Suivre » n'ouvre pas la saisie")
+        await pg.click(f'#vMon [data-mlu="{premier}"]')
+        await pg.wait_for_timeout(500)
+        vu(await pg.evaluate("monNonLus().length") == n, "remettre en non-lu")
+        vu(premier in json.loads(await pg.evaluate("localStorage.getItem('nba:fav')") or "[]"), "sauvegarde perdue avec le statut de lecture")
+        await pg.click(f'#vMon [data-mlu="{premier}"]')
+        await pg.wait_for_timeout(400)
+        await pg.reload()
+        await pg.wait_for_timeout(2500)
+        vu(await pg.evaluate("monNonLus().length") == n - 1, "statut de lecture perdu au rechargement")
+        ids = await pg.evaluate("monNonLus().map(o=>o.id)")
+        vu(len(ids) == len(set(ids)), "doublons dans les non-lus")
+        # une lecture dans le lecteur retire l'article des non-lus
+        await pg.evaluate("id=>marqueLu(id)", ids[0])
+        await pg.wait_for_timeout(400)
+        vu(ids[0] not in await pg.evaluate("monNonLus().map(o=>o.id)"), "lecture non prise en compte")
+        # un article retiré du site après 12 jours reste à lire sur l'appareil
+        vu(await pg.evaluate("id=>{nlGarder();items=items.filter(o=>o.id!=id);return monNonLus().some(o=>o.id==id)&&!!article(id)}", ids[1]) if len(ids) > 1 else True, "non-lu perdu quand l'article quitte le site")
         vu(not s.erreurs, f"erreurs : {s.erreurs}")
-    # rien de nouveau : la synthèse ne s'affiche pas
-    demain = "2099-01-01T00:00:00Z"
-    async with Site(nav, stockage={"nba:mon": json.dumps(dict(mon, prev=demain, last=demain))}) as s:
+    # favoris, filtres, médias, préférences
+    async with Site(nav, fichiers(data, st), stockage={"nba:nospoil": "1", "nba:mon": json.dumps(dict(mon, players=mon["players"] + ["Stephen Curry"]))}) as s:
+        pg = s.pg
+        pg.on("dialog", lambda d: asyncio.ensure_future(d.accept()))
+        await s.va("#/mon-nba", 2500)
+        await pg.click("#vMon .monh [data-madd]")
+        vu(await pg.evaluate("document.activeElement.id=='monIn'"), "« + Suivre » n'ouvre pas la saisie")
+        await pg.fill("#monIn", "celtics")
+        await pg.click('#monSug [data-mtc="Boston Celtics"]')
+        vu("Boston Celtics" in await pg.evaluate("MON.teams"), "équipe non ajoutée par la recherche")
+        await pg.click('#vMon [data-mcoeur="Boston Celtics"]')
+        vu(await pg.evaluate("MON.teams[0]") == "Boston Celtics", "équipe de cœur")
+        await pg.click('#vMon .mnsuivi[data-mpr="Stephen Curry"]')
+        vu("Stephen Curry" not in await pg.evaluate("MON.players"), "ne plus suivre")
+        await aller(pg, "fil")
+        await pg.click('#vMon [data-mcat="blessures"]')
+        vu(await pg.locator('#vMon [data-mcat="blessures"]').get_attribute("aria-pressed") == "true", "filtre par rubrique")
+        await aller(pg, "medias")
+        for k in ("videos", "podcasts", "sauves", "tout"):
+            await pg.click(f'#vMon [data-mmf="{k}"]')
+            await pg.wait_for_timeout(300)
+        await pg.click('#vMon [data-mqui="joueurs"]')
+        await pg.select_option("#vMon .mnqui", "p:Nikola Jokic")
+        await aller(pg, "espace")
+        await pg.click("#vMon .mninter[data-msz]")
+        await pg.wait_for_timeout(600)
+        vu(await pg.evaluate("localStorage.getItem('nba:nospoil')") == "0", "Safe Zone non réglable depuis Mon espace")
+        vu(not s.erreurs, f"erreurs : {s.erreurs}")
+    # aucun favori : les cinq onglets restent utiles, sans erreur
+    async with Site(nav) as s:
         await s.va("#/mon-nba", 2000)
-        vu("DEPUIS TA DERNIÈRE VISITE" not in (await s.pg.inner_text("#vMon")).upper(), "synthèse vide affichée")
+        for k in ("moi", "favoris", "fil", "medias", "espace"):
+            await aller(s.pg, k)
+            await s.pg.wait_for_timeout(300)
+            vu(len(await s.pg.inner_text("#vMon .mnpan")) > 20, f"sans favori : onglet {k} vide")
+        vu(await s.pg.evaluate("document.getElementById('monN').textContent") == "" and not s.erreurs, f"sans favori : {s.erreurs}")
     return E
 
 
@@ -893,6 +936,7 @@ async def watch(nav):
         vu(e["Test Montant"]["duree"] == 10 and len(e["Test Montant"]["matchs"]) == 6, f"prolongation incorrecte {e}")
         vu(e["Test Montant"]["cycles"] == [{"n": 5, "st": "Signal confirmé"}] and "cycles précédents : 5 matchs, signal confirmé" in (await s.pg.inner_text("#vDaily")).lower(), "conclusion du premier cycle perdue à la prolongation")
         await s.va("#/mon-nba", 1500)
+        await s.pg.click('#vMon .mntabs [data-mtab="favoris"]')
         vu("sous observation" in await s.pg.inner_text("#vMon"), "Mon NBA : accès au suivi absent")
         await s.pg.click('#vMon [data-scvue="coll"]')
         await s.pg.wait_for_timeout(500)
@@ -1449,7 +1493,8 @@ async def coherence(nav):
         await pg.reload()
         await pg.wait_for_timeout(2500)
         await aller("#/mon-nba")
-        await pg.locator('#vMon .mntabs [data-mtab="equipes"]').click()
+        await pg.locator('#vMon .mntabs [data-mtab="favoris"]').click()
+        await pg.evaluate("document.querySelectorAll('#vMon details[data-mpli]').forEach(d=>d.open=true)")
         await pg.wait_for_timeout(500)
         mt = pg.locator("#vMon .mteam").first
         vu(await mt.locator(f'[data-sz="{cle}"]').count() == 1, "Mon NBA : le dernier match n'est pas masqué avec la même règle")
@@ -1490,7 +1535,8 @@ async def coherence(nav):
     mon = json.dumps({"teams": ["Los Angeles Lakers"], "players": [], "cats": []})
     async with Site(nav, stockage={"nba:mon": mon}) as s:
         await s.va("#/mon-nba", 3000)
-        await s.pg.click('#vMon .mntabs [data-mtab="equipes"]')
+        await s.pg.click('#vMon .mntabs [data-mtab="favoris"]')
+        await s.pg.evaluate("document.querySelectorAll('#vMon details[data-mpli]').forEach(d=>d.open=true)")
         vu("Dernier match" in await s.pg.inner_text("#vMon"), "Mon NBA ouvert directement : matchs absents")
     return E
 
@@ -1541,9 +1587,11 @@ async def centre_match(nav):
             await pg.wait_for_timeout(2500)
             await pg.evaluate("location.hash='#/mon-nba'")
             await pg.wait_for_timeout(2000)
+            await pg.click('#vMon .mntabs [data-mtab="espace"]')
+            await pg.evaluate("document.querySelectorAll('#vMon details[data-mpli]').forEach(d=>d.open=true)")
             carte = pg.locator(f'#vMon [data-fm="{fin}"]').first
             vu(await carte.count() == 1 and "à consulter" in await carte.inner_text(), "Mon NBA : le match gardé n'est pas à consulter")
-            vu("Matchs gardés" in await pg.inner_text("#vMon"), "Mon NBA : Mon espace sans les matchs gardés")
+            vu("Mes matchs à regarder" in await pg.inner_text("#vMon"), "Mon NBA : Mon espace sans les matchs gardés")
         r = await pg.evaluate("""()=>[cmScenario("Denver Nuggets","Utah Jazz",[20,25,30,35],[35,25,20,20]),cmScenario("Denver Nuggets","Utah Jazz",[20,null],[10,3]),cmScenario("Denver Nuggets","Utah Jazz",[25],[20])]""")
         vu(any("15 points de retard" in x for x in r[0]) and r[1] == [] and r[2] == [], f"scénario : faits faux ou inventés {r!r}")
         E.extend(s.erreurs)
@@ -1591,7 +1639,9 @@ async def nba_pulse(nav):
         await pg.wait_for_timeout(2000)
         t = await pg.inner_text("#vMon")
         vu(await pg.locator("#vMon .pu-c").count() == 1 and "Texte d'essai" in t, "Mon NBA : tendances des favoris absentes ou non filtrées")
-        vu("tes joueurs observés" in t.lower(), "Mon NBA : joueur observé non relié")
+        await pg.click('#vMon .mntabs [data-mtab="favoris"]')
+        await pg.evaluate("document.querySelectorAll('#vMon details[data-mpli]').forEach(d=>d.open=true)")
+        vu("tes joueurs observés" in (await pg.inner_text("#vMon")).lower(), "Mon NBA : joueur observé non relié")
         E.extend(s.erreurs)
     return E
 
@@ -2336,6 +2386,7 @@ async def progres(nav):
         vu(v == ["fini", "fini", "fini"], f"migration incomplète : {v}")
         vu(await s.pg.evaluate("!!localStorage.getItem('nba:lus')&&!!JSON.parse(localStorage.getItem('nba:catchup')).seen.c1"), "anciennes données effacées à la migration")
         s.pg.on("dialog", lambda d: asyncio.ensure_future(d.accept()))
+        await s.pg.click('#vMon .mntabs [data-mtab="espace"]')
         await s.pg.click("[data-pgraz]")
         await s.pg.wait_for_timeout(600)
         v = await s.pg.evaluate("[PG.etat('a:b1'),MON.teams.length,localStorage.getItem('nba:fav'),JSON.parse(localStorage.getItem('nba:catchup')).seen.c1||null,localStorage.getItem('nba:nospoil')]")
@@ -2360,7 +2411,7 @@ async def progres(nav):
                 await s.va(h, 1800)
                 lu = await s.texte()
                 if h == "#/mon-nba":
-                    for k in ("joueurs", "equipes", "actus"):
+                    for k in ("favoris", "fil", "medias", "espace"):
                         await s.pg.click(f'#vMon .mntabs [data-mtab="{k}"]')
                         await s.pg.wait_for_timeout(500)
                         lu += await s.texte()
@@ -2659,9 +2710,10 @@ async def p1(nav):
                 vu("Incertain" in t and "pas de date de retour" in t, f"{largeur}/{ns} : indisponibilités absentes")
                 vu(("Effectif et contributeurs" in t.replace("\n", " ") or "EFFECTIF ET CONTRIBUTEURS" in t) == (ns == "0"), f"{largeur}/{ns} : effectif (Safe Zone)")
                 await s.va("#/mon-nba", 2000)
-                await pg.click('#vMon .mntabs [data-mtab="joueurs"]')
+                await pg.click('#vMon .mntabs [data-mtab="favoris"]')
+                await pg.evaluate("document.querySelectorAll('#vMon details[data-mpli]').forEach(d=>d.open=true)")
                 await pg.wait_for_timeout(500)
-                t = await pg.inner_text("#vMon")
+                t = await pg.inner_text("#vMon .mjou")
                 vu("Incertain" in t and "découvrir" not in t.lower(), f"{largeur}/{ns} : Mon NBA")
                 await pg.evaluate("openRd('gf')")
                 await pg.wait_for_timeout(1800)
@@ -2879,8 +2931,9 @@ async def emission(nav):
     vu(largeur <= 390, f"débordement : {largeur}")
     await clic(s, "close")
     await s.va("", 800)
-    await s.pg.evaluate("go('mon')")
+    await s.pg.evaluate("monTab='espace';go('mon')")
     await s.pg.wait_for_timeout(600)
+    await s.pg.evaluate("document.querySelectorAll('#vMon details[data-mpli]').forEach(d=>d.open=true)")
     t = (await s.pg.inner_text("#vMon")).lower()
     vu("tes mvp" in t and "1 en attente" in t and "1 capsule découverte" in t, "Mon NBA : historique des jeux absent")
     vu(not s.erreurs, f"modules : {s.erreurs[:2]}")
@@ -3329,7 +3382,7 @@ async def interactions(nav):
         vu("Ton cinq :" in await s.pg.inner_text("#cu"), "bilan sans le cinq")
         await clic(s, "close")
         await s.va("", 800)
-        await s.pg.evaluate("go('mon')")
+        await s.pg.evaluate("monTab='espace';go('mon')")
         await s.pg.wait_for_timeout(600)
         vu("tes cinq majeurs" in (await s.pg.locator("#vMon").evaluate("e=>e.textContent")).lower(), "Mon NBA : historique des cinq absent")
         vu(not s.erreurs, f"cinq : {s.erreurs[:2]}")
@@ -3943,9 +3996,9 @@ async def finalisation(nav):
     # Mon NBA : gardés, votes et jeux au même endroit
     async with Site(nav, F, stockage={"nba:nospoil": "0", "nba:fav": json.dumps(["accord"]), "nba:modules": json.dumps({"votes": {f"{NUIT}_{NUIT}": {"choix": "Grande Star", "algo": "Grande Star"}}})}) as s:
         await s.va("", 2000)
-        await s.pg.evaluate("go('mon')")
+        await s.pg.evaluate("monTab='espace';go('mon')")
         t = (await s.pg.locator("#vMon").evaluate("e=>e.textContent"))
-        vu("Mon espace" in t and "Articles gardés" in t and "Tes MVP" in t, f"Mon espace : {t[-500:]}")
+        vu("Mes sauvegardes" in t and await s.pg.locator('#vMon [data-o="accord"]').count() == 1 and "Tes MVP" in t, f"Mon espace : {t[-500:]}")
         vu(not s.erreurs, f"Mon NBA, erreurs : {s.erreurs[:3]}")
     return E
 
